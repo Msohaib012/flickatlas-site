@@ -66,6 +66,38 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 09 Dec 2026 18:53:25 +0200"
   },
+  "1jbsd5y": {
+    "id": "1jbsd5y",
+    "type": "news",
+    "headline": "Ibrahim Ali Khan Opens Up About Losing 70% of His Hearing on Koffee With Karan Season 9",
+    "dek": "During their appearance on Koffee With Karan Season 9, siblings Sara Ali Khan and Ibrahim Ali Khan shared candid moments, with Ibrahim revealing his lifelong battle with hearing loss and speech therapy.",
+    "entities": {
+      "people": [
+        "Ibrahim Ali Khan",
+        "Sara Ali Khan",
+        "Karan Johar",
+        "Amrita Singh"
+      ],
+      "titles": [
+        "Koffee With Karan",
+        "Nadaaniyan"
+      ]
+    },
+    "keywords": [
+      "Koffee With Karan Season 9",
+      "Ibrahim Ali Khan hearing",
+      "Sara Ali Khan Ibrahim Ali Khan",
+      "Koffee With Karan Episode 9"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-09t203238-329-48021796828576.jpg",
+        "caption": "Ibrahim Ali Khan Opens Up About Losing 70% of His Hearing on Koffee With Karan Season 9",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 20:33:13 +0530"
+  },
   "11punmn": {
     "id": "11punmn",
     "type": "news",
@@ -261,6 +293,109 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 14:49:54 GMT"
+  },
+  "v8xd6l": {
+    "id": "v8xd6l",
+    "type": "news",
+    "headline": "Silent Witness Season 30 Premiere Date Announced by the BBC",
+    "dek": "The long-running forensic crime drama Silent Witness will return for its landmark 30th season in January, bringing back Emilia Fox alongside new digital distribution plans.",
+    "entities": {
+      "people": [
+        "Emilia Fox",
+        "David Caves",
+        "Maggie Steed",
+        "Francesca Mills",
+        "Patrick Spence",
+        "Katy Karger"
+      ],
+      "titles": [
+        "Silent Witness",
+        "EastEnders"
+      ]
+    },
+    "keywords": [
+      "Silent Witness season 30",
+      "Emilia Fox Silent Witness",
+      "Silent Witness release date",
+      "Silent Witness BBC One"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/01/silent-witness-emilia-fox-ed7677e.jpg?resize=1200%2C630",
+        "caption": "Silent Witness Season 30 Premiere Date Announced by the BBC",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 14:47:21 GMT"
+  },
+  "896qbg": {
+    "id": "896qbg",
+    "type": "news",
+    "headline": "BBC Confirms Saturday Episode for The Traitors Season 5 Following New Year's Day Launch",
+    "dek": "The BBC has announced that the fifth season of the hit reality competition will kick off with back-to-back episodes over the New Year weekend.",
+    "entities": {
+      "people": [
+        "Katelyn Mensah",
+        "Claudia Winkleman",
+        "Ed Gamble"
+      ],
+      "titles": [
+        "The Traitors",
+        "The Traitors: Uncloaked"
+      ]
+    },
+    "keywords": [
+      "The Traitors season 5",
+      "Claudia Winkleman The Traitors",
+      "The Traitors BBC One 2027",
+      "The Traitors Uncloaked Ed Gamble"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/588132-c256c12.jpg?resize=1200%2C630",
+        "caption": "BBC Confirms Saturday Episode for The Traitors Season 5 Following New Year's Day Launch",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 14:45:31 GMT"
+  },
+  "1hhn80q": {
+    "id": "1hhn80q",
+    "type": "news",
+    "headline": "Bigg Boss Telugu 10 Voting Trends Week 14: Semi-Finale Week Brings High Stakes and Danger Zone Speculations",
+    "dek": "As Bigg Boss Telugu 10 approaches its grand finale, the semi-finale week voting trends indicate a fierce battle with Aman, Naresh, and Ramprasad landing in the bottom three.",
+    "entities": {
+      "people": [
+        "Nagarjuna Akkineni",
+        "Shiva",
+        "Sudheer",
+        "Ramkrishna",
+        "Thrigun",
+        "Mukesh",
+        "Debjani",
+        "Ramprasad",
+        "Aman",
+        "Naresh"
+      ],
+      "titles": [
+        "Bigg Boss Telugu 10"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss Telugu 10",
+      "Bigg Boss Telugu 10 voting trends",
+      "Bigg Boss Telugu 10 week 14",
+      "Ramkrishna ticket to finale",
+      "Nagarjuna Akkineni"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/bbtelugu10w14feature-97641796827114.jpg",
+        "caption": "Bigg Boss Telugu 10 Voting Trends Week 14: Semi-Finale Week Brings High Stakes and Danger Zone Speculations",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 20:10:00 +0530"
   },
   "1crexot": {
     "id": "1crexot",
@@ -4759,246 +4894,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 16:47:28 +0530"
-  },
-  "1s4gfkf": {
-    "id": "1s4gfkf",
-    "type": "news",
-    "headline": "Prime Video Offers Diverse Festive Film Lineup for the Holiday Season",
-    "dek": "From classic Hollywood romances and family animations to festive slashers, Prime Video features a wide-ranging collection of seasonal movies to explore.",
-    "entities": {
-      "people": [
-        "Patrick Cremona",
-        "Billy Wilder",
-        "Jack Lemmon",
-        "Jay Duplass",
-        "Michael Strassner",
-        "Liz Larsen",
-        "Diane Keaton",
-        "Sarah Jessica Parker",
-        "Claire Danes",
-        "Rachel McAdams",
-        "Emma Thompson",
-        "Paul Feig",
-        "Emilia Clarke",
-        "Henry Golding",
-        "George Michael",
-        "Charles Dickens",
-        "Alastair Sim",
-        "Michael Caine",
-        "Albert Finney",
-        "Alec Guinness",
-        "Roy Kinnear",
-        "James McAvoy",
-        "Hugh Laurie",
-        "Bill Nighy",
-        "Imelda Staunton",
-        "Jim Broadbent",
-        "Arnold Schwarzenegger",
-        "Swizzle",
-        "Awkwafina",
-        "Alan Ritchson",
-        "Hugh Grant",
-        "Martine McCutcheon",
-        "Keira Knightley",
-        "Alan Rickman",
-        "Colin Firth",
-        "Richard Curtis",
-        "Cary Grant",
-        "David Niven",
-        "Robert Nathan",
-        "Denzel Washington",
-        "Courtney B Vance",
-        "Whitney Houston",
-        "Kate Winslet",
-        "Jack Black",
-        "Cameron Diaz",
-        "Jude Law",
-        "Nancy Meyers",
-        "Lionel Jeffries",
-        "Antonia Barber",
-        "Laurence Naismith",
-        "Yonas Kibreab",
-        "Michelle Pfeiffer",
-        "Felicity Jones",
-        "Chloë Grace Moretz",
-        "Denis Leary",
-        "Dominic Sessa",
-        "Jason Schwartzman",
-        "Michael Showalter",
-        "Asa Butterfield",
-        "Cora Kirk",
-        "Daniel Mays",
-        "Harriet Walter",
-        "David Bradley"
-      ],
-      "titles": [
-        "The Apartment",
-        "Arthur Christmas",
-        "The Baltimorons",
-        "The Family Stone",
-        "Last Christmas",
-        "Scrooge",
-        "A Christmas Carol",
-        "Christmas Karma",
-        "The Man with the Bag",
-        "Love Actually",
-        "Four Weddings and a Funeral",
-        "Notting Hill",
-        "That Christmas",
-        "The Bishop's Wife",
-        "The Preacher's Wife",
-        "The Holiday",
-        "The Amazing Mr Blunden",
-        "The Railway Children",
-        "The Ghosts",
-        "Silent Night, Deadly Night",
-        "Merry Little Batman",
-        "Oh. What. Fun",
-        "Your Christmas or Mine?",
-        "Sex Education"
-      ]
-    },
-    "keywords": [
-      "The Apartment Prime Video",
-      "Best Christmas films on Prime Video",
-      "Arthur Christmas streaming",
-      "Love Actually holiday movie"
-    ],
-    "images": [
-      {
-        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2020/12/Arthur-Christmas-fb79274.jpg?resize=1200%2C630",
-        "caption": "Prime Video Offers Diverse Festive Film Lineup for the Holiday Season",
-        "source": "Radio Times"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 11:00:34 GMT"
-  },
-  "14lfvfr": {
-    "id": "14lfvfr",
-    "type": "news",
-    "headline": "Stree 3 Screenplay Finished But Release Pushed to 2028, Confirms Producer Dinesh Vijan",
-    "dek": "Producer Dinesh Vijan has revealed that the script for Stree 3 is complete, though the much-awaited third instalment will likely arrive in 2028 instead of its previously scheduled 2027 window.",
-    "entities": {
-      "people": [
-        "Dinesh Vijan",
-        "Shraddha Kapoor",
-        "Rajkummar Rao",
-        "Aneet Padda",
-        "Soumyabrata Gupta"
-      ],
-      "titles": [
-        "Stree 3",
-        "Stree",
-        "Shakti Shalini"
-      ]
-    },
-    "keywords": [
-      "Stree 3",
-      "Dinesh Vijan",
-      "Shraddha Kapoor",
-      "Rajkummar Rao",
-      "Shakti Shalini"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156632703,thumbsize-78158,width-1280,height-720,resizemode-75/156632703.jpg",
-        "caption": "Stree 3 Screenplay Finished But Release Pushed to 2028, Confirms Producer Dinesh Vijan",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-08T10:52:47Z"
-  },
-  "1k7r78r": {
-    "id": "1k7r78r",
-    "type": "news",
-    "headline": "Bigg Boss 20 Ep 93: Yung DSA and Aamrapali Dubey Target Kanika Mann in Ticket To Finale Task",
-    "dek": "Episode 93 of Bigg Boss 20 brought intense drama as housemates competed in the Ticket To Finale task, featuring sharp critiques against Kanika Mann and a surprising admission of bias from ScoutOP.",
-    "entities": {
-      "people": [
-        "Simran Khan",
-        "Yung DSA",
-        "Aamrapali Dubey",
-        "Kanika Mann",
-        "ScoutOP",
-        "Arishfa Khan",
-        "Kushal Tanwar",
-        "Qazi Touqeer",
-        "Love Gill"
-      ],
-      "titles": [
-        "Bigg Boss 20"
-      ]
-    },
-    "keywords": [
-      "Bigg Boss 20 Ep 93",
-      "Yung DSA Kanika Mann",
-      "Ticket To Finale task",
-      "ScoutOP Bigg Boss"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156631071,thumbsize-388478,width-1280,height-720,resizemode-75/156631071.jpg",
-        "caption": "Bigg Boss 20 Ep 93: Yung DSA and Aamrapali Dubey Target Kanika Mann in Ticket To Finale Task",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-08T10:52:47Z"
-  },
-  "t67iuv": {
-    "id": "t67iuv",
-    "type": "news",
-    "headline": "The Top Ten Rock Songs of 2026 Ranked",
-    "dek": "A retrospective look at the standout rock and alternative music releases that defined the year 2026 across various global scenes.",
-    "entities": {
-      "people": [
-        "Audrey Connelly",
-        "Taylor Hawkins",
-        "Dave Grohl",
-        "Lily Aron",
-        "Phoebe Bridgers",
-        "Bo Burnham",
-        "Kurt Vile",
-        "Mick Harvey",
-        "Courtney Barnett",
-        "Rosalía",
-        "Grian Chattan",
-        "Cameron Winter",
-        "Paul Banks",
-        "Nate Amos",
-        "Shawn Van Horn"
-      ],
-      "titles": [
-        "Bad Moons",
-        "Hey Sarah Is It Gonna Rain Forever",
-        "Your Favorite Toy",
-        "Hanging Out to Dry",
-        "Bobby",
-        "Lost Weekend",
-        "Kick Stones (The Boys)",
-        "It Goes On",
-        "One Thing At A Time",
-        "Creature of Habit",
-        "Where is Gone?",
-        "Dopamine Chamber",
-        "Au Pays du Cocaine",
-        "Ribbon Factory"
-      ]
-    },
-    "keywords": [
-      "Foo Fighters Your Favorite Toy",
-      "Phoebe Bridgers Bobby",
-      "Fontaines DC Where is Gone",
-      "Westside Cowboys Kick Stones",
-      "Madra Salach Ribbon Factory"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/06/dave-grohl-2-2000-44964937183944d5b266cb3bdd488d79-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "The Top Ten Rock Songs of 2026 Ranked",
-        "source": "Collider"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 10:42:12 GMT"
   },
   "mer2f4": {
     "id": "mer2f4",

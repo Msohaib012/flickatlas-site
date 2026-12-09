@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T16:52:15Z",
-    "run_id": "48110928527",
-    "status": "success",
-    "checked": {
-     "candidates": 524,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Kerala Box Office Collection Day 34 Prediction: Ranbir Kapoor And Yash's Film Eyes ₹90 Crore",
-      "Ravi Kishan reveals he plays a giant python opposite Kartik Aaryan's snake in 'Naagzilla'",
-      "Chitrangda calls Salman on stage; gets his commitment for another film: '1,000 per cent'",
-      "Sunny Deol's 'Suryaa' in legal trouble again; MP High Court bars teaser launch",
-      "Supreme Court rejects bail pleas in Zubeen Garg death case",
-      "Jordan Firstman donated sperm to help his sister and her wife have a baby",
-      "Naga Chaitanya praises Sobhita Dhulipala’s ‘Vettuvam’ teaser",
-      "Salman reveals losing friendships for rejecting films: 'Bhai badal gaya hai success ke baad'",
-      "Rishab Shetty to inaugurate Cine Talkies 2026 in Mumbai",
-      "Chitrangada Singh says Salman Khan came up with the tagline ‘may war rest in peace’ for Maatrubhumi and was clear about anti-war messaging",
-      "MP High Court restrains Sunny Deol's Suryaa teaser till censor clearance over doctors’ portrayal",
-      "Anupam Mittal invites 8-year-old running 3 businesses to Shark Tank India set: ‘Inko mat rokna’",
-      "Makkal Kaavalan director Santhosh on CBFC cuts: ‘I broke down, felt like I’d lost the film’",
-      "‘Let’s see’: Sudeep’s remarks on entering politics trigger speculations",
-      "Fawad Khan admits he ‘lost the inclination to work’, finds it difficult to pull off romance",
-      "‘Raj Babbar manipulated Smita Patil, Vinod Khanna played difficult’: Prahlad Kakkar says she ‘picked wrong men’",
-      "‘No Dalit heroine since PK Rosy’: Kani Kusruti calls out caste bias in Malayalam cinema",
-      "Akshay Kumar is ‘dead scared’ of wife Twinkle Khanna, says adman Prahlad Kakkar",
-      "Hema Malini, Sunny Deol remember Dharmendra on 91st birth anniversary: ‘The void remains but…’",
-      "Top 5 Malayalam films earned Rs 1,000 cr in 2026, only 6.25% succeeded: ‘Producers lost cars, houses’"
-     ],
-     "updated": [],
-     "count": 464,
-     "detail": "495 stories, 0 duplicates removed, 29 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-08T17:51:26Z",
     "run_id": "48123080047",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "400 stories, 3 duplicates removed, 26 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T17:55:10Z",
-    "run_id": "48123080047",
+    "run_at": "2026-12-09T15:51:10Z",
+    "run_id": "48341406746",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 389,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Anupam Mittal Invites Young Entrepreneurs to Shark Tank India Season 6",
-      "An Underrated Crime Thriller Series Is Leaving Netflix Soon",
-      "Ramayana: Part 1 Eyes 90 Crore Milestone at Kerala Box Office on Day 34",
-      "CBS Television Series CIA Sets Up A Major Turning Point For Its Second Season"
+      "'I Was Born Fine': Ibrahim Reveals How He Lost 70% Of Hearing On KWK 9; Admits He's Still In Speech Therapy",
+      "Bigg Boss Telugu 10 Voting Week 14: Who Is In Bottom 3 In Semi Finale Week? Debjani, Aman, Naresh or Ramprasad",
+      "'Streets of Minneapolis' to 'The Odyssey': Obama's 2026 music, movie, book recommendations",
+      "Ranveer picks 'Baazigar' villain Madan Chopra as his Grand Prix winner; Dalip Tahil replies",
+      "Aaryamann Sethi says fiancée Yogita Bihani is not a gold digger: 'I had zero rupees'",
+      "'Eetha' actor Shraddha calls Kriti Sanon her 'favourite actress'; Kriti reacts with warm shoutout",
+      "Ibrahim Ali Khan calls Orry ‘irrelevant’, Sara Ali Khan regrets introducing him to her family after he demands apology from Amrita Singh",
+      "Nafisa Ali reveals undergoing her fourth targeted therapy after chemotherapy stopped working for her cancer",
+      "CBFC repeals decision to modify ‘Ambedkar’ name in Makkal Kaavalan, director thanks audience as Manikandan's cop back to being called Ambethkar",
+      "One too many times: Salman Khan says he lost friends for refusing films",
+      "Samay Raina joins Jumanji: Open World as Kevin Hart's Hindi voice",
+      "Sonic The Hedgehog 4's Trailer Leans Into Time Travel, But I’m Bummed About One Change To Kristen Bell’s Amy",
+      "Hallmark Fans Think One Of This Year’s Christmas Movies Should Be A ‘Yearly Thing,’ And Sign Me Up",
+      "'Elsbeth' Goes Birding for a 'Cagney & Lacey' Legend in New Season 4 Sneak Peek",
+      "Dominic Cooper Is the Ultimate Con Man in Paramount+ Thriller Miniseries ‘Who the Hell Is Hamish?’ | Review",
+      "‘Tracker’ Officially Faces More Cast Changes in 2027",
+      "The Fate of Titus Welliver’s ‘Bosch’ Replacement Series Is Officially Confirmed",
+      "Hugh Laurie Officially Goes Full Taylor Sheridan in Apple TV's New Crime Thriller",
+      "First 'Sonic the Hedgehog 4' Trailer Officially Reveals a Terrifying New Threat",
+      "Only Good Feelings Trailer: Ryan McCartan Leads Award-Winning Crime Movie | Exclusive"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 372,
+     "detail": "389 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-09T15:52:42Z",
+    "run_id": "48341406746",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ibrahim Ali Khan Opens Up About Losing 70% of His Hearing on Koffee With Karan Season 9",
+      "Silent Witness Season 30 Premiere Date Announced by the BBC",
+      "BBC Confirms Saturday Episode for The Traitors Season 5 Following New Year's Day Launch",
+      "Bigg Boss Telugu 10 Voting Trends Week 14: Semi-Finale Week Brings High Stakes and Danger Zone Speculations"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-08T18:53:32Z",
-    "run_id": "48134999597",
-    "status": "success",
-    "checked": {
-     "candidates": 602,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 600, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,31 +1901,27 @@
      "detail": "now 606, coming 0"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-09T15:52:42Z",
+    "run_id": "48341406746",
+    "status": "success",
+    "checked": {
+     "candidates": 606,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 606, coming 0"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-08T18:11:50Z",
-    "run_id": "48123080047",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "5jou9g",
-      "fk7few",
-      "1o0uql0",
-      "arpa6f"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2430,27 +2408,26 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T17:02:19Z",
-    "run_id": "48110928527",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-09T15:52:45Z",
+    "run_id": "48341406746",
     "status": "success",
     "checked": {
-     "candidates": 841,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 794 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2864,19 +2841,27 @@
      "detail": "+0 new rows, 9 updated rows, 796 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T15:52:43Z",
+    "run_id": "48341406746",
+    "status": "success",
+    "checked": {
+     "candidates": 845,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 796 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3113,35 +3098,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-08T18:11:49Z",
-    "run_id": "48123080047",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Anupam Mittal Invites Young Entrepreneurs to Shark Tank India Season 6",
-      "An Underrated Crime Thriller Series Is Leaving Netflix Soon",
-      "Ramayana: Part 1 Eyes 90 Crore Milestone at Kerala Box Office on Day 34",
-      "CBS Television Series CIA Sets Up A Major Turning Point For Its Second Season",
-      "Tere Mere Darmiyan Episode 6 — Watch Online on HUM TV",
-      "Bano Episode 55 — Watch Online on Geo TV",
-      "Hurmat Episode 20 — Watch Online on HUM TV"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3669,19 +3638,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-09T15:52:44Z",
+    "run_id": "48341406746",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Ibrahim Ali Khan Opens Up About Losing 70% of His Hearing on Koffee With Karan Season 9",
+      "Silent Witness Season 30 Premiere Date Announced by the BBC",
+      "BBC Confirms Saturday Episode for The Traitors Season 5 Following New Year's Day Launch",
+      "Bigg Boss Telugu 10 Voting Trends Week 14: Semi-Finale Week Brings High Stakes and Danger Zone Speculations"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3951,19 +3933,19 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4281,31 +4263,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-08T16:54:57Z",
-    "run_id": "48110928527",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 464 still unprocessed; today by category: movies 10/6, tv_dramas 10/4, episodes 0/2, box_office 11/6, celebrities_events 13/5, upcoming_releases 4/4, ott_streaming 10/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Ravi Kishan Shares Details About His Python Role in 'Naagzilla'",
-      "New Harry Potter Series Trailer Spotlights Peeves and Dumbledore's Mystery",
-      "Chitrangda Singh Calls Salman Khan on Stage, Secures Film Commitment During Live Phone Call",
-      "Tony Gilroy Breaks Down The Ambiguous Conclusion Of Behemoth! And Potential Paternity Reveal"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4811,19 +4781,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-09T15:52:41Z",
+    "run_id": "48341406746",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 372 still unprocessed; today by category: movies 7/6, tv_dramas 11/4, episodes 0/2, box_office 11/6, celebrities_events 14/5, upcoming_releases 7/4, ott_streaming 6/4, trailers 5/3, awards 3/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Ibrahim Ali Khan Opens Up About Losing 70% of His Hearing on Koffee With Karan Season 9",
+      "Silent Witness Season 30 Premiere Date Announced by the BBC",
+      "BBC Confirms Saturday Episode for The Traitors Season 5 Following New Year's Day Launch",
+      "Bigg Boss Telugu 10 Voting Trends Week 14: Semi-Finale Week Brings High Stakes and Danger Zone Speculations"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5137,24 +5119,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 357,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5464,24 +5441,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 23,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5826,19 +5798,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6088,19 +6065,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6335,19 +6312,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6635,19 +6612,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6888,19 +6865,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7130,19 +7107,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7391,6 +7368,16 @@
     "category": "Trending News",
     "run_at": "2026-12-09T15:31:39Z",
     "run_id": "48334997990",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7935,16 +7922,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-08T18:11:58Z",
     "run_id": "48123080047",
     "status": "skipped",
@@ -8181,19 +8158,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-08T17:02:33Z",
-    "run_id": "48110928527",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8423,8 +8400,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-09T15:52:54Z",
+    "run_id": "48341406746",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-09T15:31:39Z"
+ "updated_at": "2026-12-09T15:52:54Z"
 }

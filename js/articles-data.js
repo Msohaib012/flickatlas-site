@@ -383616,5 +383616,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-09T20:22:02+05:30"
+  },
+  "1jbsd5y": {
+    "id": "1jbsd5y",
+    "type": "news",
+    "headline": "Ibrahim Ali Khan Opens Up About Losing 70% of His Hearing on Koffee With Karan Season 9",
+    "dek": "During their appearance on Koffee With Karan Season 9, siblings Sara Ali Khan and Ibrahim Ali Khan shared candid moments, with Ibrahim revealing his lifelong battle with hearing loss and speech therapy.",
+    "body": [
+      {
+        "h": "The Pataudi Siblings on the Koffee Couch",
+        "p": [
+          "The latest installment of the popular talk show brought together the dynamic brother-sister duo of Sara Ali Khan and Ibrahim Ali Khan. Known for their infectious energy and playful sibling rivalry, the pair made a memorable appearance on Season 9 Episode 9.",
+          "Streaming now on JioHotstar, the episode showcased the unique bond shared by the siblings, blending lighthearted banter with surprisingly candid personal revelations that caught viewers by surprise."
+        ]
+      },
+      {
+        "h": "An Unexpected Childhood Health Crisis",
+        "p": [
+          "Making his debut on the famous chat show alongside his sister, Ibrahim addressed a major personal detail regarding his health. Although widely known by his nickname Iggy Potter and recognized for his work in Nadaaniyan, the young actor opened up about a medical challenge he has managed since infancy.",
+          "Clarifying any misconceptions, the actor shared that he was actually born without any hearing complications. However, an extreme case of jaundice shortly after his birth changed the course of his early childhood development."
+        ]
+      },
+      {
+        "h": "The Impact of Severe Jaundice",
+        "p": [
+          "Recalling the frightening health scare, Sara explained that her mother, Amrita Singh, grew concerned when the infant's skin turned intensely yellow by the fourth day after birth. The family immediately rushed him to medical professionals for urgent intervention.",
+          "According to the doctors who examined him, the severe jaundice caused damage to a specific region of his brain. The injury affected the auditory pathways extending from the cerebellum to the medulla, ultimately resulting in a permanent seventy percent hearing loss."
+        ]
+      },
+      {
+        "h": "Navigating Life With Hearing Aids",
+        "p": [
+          "During the course of the conversation on the show, Ibrahim displayed the hearing aid device that assists him with his daily perception of sound. The siblings reflected on the extensive efforts undertaken by their mother during those formative years.",
+          "They shared memories of how Amrita Singh would regularly transport him from Lokhandwala to a specialized audiology centre located in Colaba to ensure he received the proper treatment and medical support."
+        ]
+      },
+      {
+        "h": "Continuing Speech Therapy as a Lifelong Journey",
+        "p": [
+          "Addressing the ongoing management of his condition, the Nadaaniyan actor revealed that he is still actively participating in speech therapy. He described this therapeutic process as a lifelong commitment rather than a temporary fix.",
+          "The candid admission provided fans with a deeper understanding of the dedication required behind the scenes to manage a significant sensory impairment while pursuing a career in the public eye."
+        ]
+      },
+      {
+        "h": "Realizing Differences During School Days",
+        "p": [
+          "Reflecting on when he first recognized that his experiences differed from those of his peers, Ibrahim pointed back to his high school years. It was during this educational phase that he became acutely conscious of his condition.",
+          "He specifically noted that he would frequently experience instances of stammering while speaking, marking a distinct point in his youth where the reality of his hearing deficiency became more prominent in social settings."
+        ]
+      },
+      {
+        "h": "Public Reaction and Social Media Response",
+        "p": [
+          "The deeply personal discussion resonated strongly with viewers watching the episode stream online. Fans took to social media platforms to express their admiration for the actor's openness and honesty regarding such a private matter.",
+          "Many users praised the courage it took to discuss a childhood disability on a mainstream platform, highlighting the positive impact of destigmatizing hidden health struggles in the entertainment industry."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ibrahim Ali Khan appeared alongside his sister Sara Ali Khan on Season 9 Episode 9 of Koffee With Karan. During the episode streaming on JioHotstar, he revealed that severe jaundice in infancy caused a seventy percent hearing loss and that he continues to use hearing aids and speech therapy."
+        ]
+      }
+    ],
+    "facts": [
+      "Ibrahim Ali Khan lost 70% of his hearing due to high jaundice shortly after birth.",
+      "Amrita Singh noticed the severe jaundice on the fourth day after birth.",
+      "Ibrahim uses a hearing aid and still undergoes speech therapy.",
+      "Koffee With Karan Season 9 Episode 9 is streaming on JioHotstar."
+    ],
+    "entities": {
+      "people": [
+        "Ibrahim Ali Khan",
+        "Sara Ali Khan",
+        "Karan Johar",
+        "Amrita Singh"
+      ],
+      "titles": [
+        "Koffee With Karan",
+        "Nadaaniyan"
+      ]
+    },
+    "keywords": [
+      "Koffee With Karan Season 9",
+      "Ibrahim Ali Khan hearing",
+      "Sara Ali Khan Ibrahim Ali Khan",
+      "Koffee With Karan Episode 9"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-09t203238-329-48021796828576.jpg",
+        "caption": "Ibrahim Ali Khan Opens Up About Losing 70% of His Hearing on Koffee With Karan Season 9",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 20:33:13 +0530"
+  },
+  "v8xd6l": {
+    "id": "v8xd6l",
+    "type": "news",
+    "headline": "Silent Witness Season 30 Premiere Date Announced by the BBC",
+    "dek": "The long-running forensic crime drama Silent Witness will return for its landmark 30th season in January, bringing back Emilia Fox alongside new digital distribution plans.",
+    "body": [
+      {
+        "h": "Milestone Season Premiere Date Confirmed",
+        "p": [
+          "The BBC has officially announced the launch date for the upcoming landmark thirtieth season of the forensic pathology crime drama Silent Witness. Fans of the enduring series will receive the new episodes as a traditional New Year release, with the season premiere scheduled to broadcast on Monday 4 January.",
+          "Viewers will be able to watch the new run of episodes across both BBC One and the BBC iPlayer streaming platform. This upcoming batch consists of ten brand-new episodes for audiences to enjoy."
+        ]
+      },
+      {
+        "h": "Broadcast History and Scheduling Trends",
+        "p": [
+          "Bringing the show out in January aligns with a familiar scheduling pattern for the crime drama. Although the previous twenty-ninth run debuted slightly later in February, the three seasons prior to that all kicked off their broadcasts during the month of January.",
+          "The decision to launch on January 4 continues a long-standing tradition of treating television fans to fresh forensic investigations right at the start of the calendar year."
+        ]
+      },
+      {
+        "h": "Returning Cast Members",
+        "p": [
+          "Emilia Fox is set to reprise her well-known role as Dr Nikki Alexander for the upcoming thirtieth season. Alongside her, David Caves will make his return to the screen as Jack Hodgson.",
+          "Additional familiar faces are expected to rejoin the program, including Maggie Steed in the role of Harriet Maven and Francesca Mills portraying Kit Brooks. The production team anticipates confirming the complete ensemble cast in the near future."
+        ]
+      },
+      {
+        "h": "The Secret Behind Long-Term Success",
+        "p": [
+          "Reflecting on the remarkable longevity and massive popularity of the series, early producer Patrick Spence offered insights into why the program continues to captivate audiences. He highlighted the high production standards and the enduring appeal of complicated forensic mystery plots.",
+          "Spence also emphasized that the television series consistently stays true to the foundational inspiration that sparked its creation decades ago."
+        ]
+      },
+      {
+        "h": "Vertical Format Adaptation for Smartphones",
+        "p": [
+          "In a major development for how audiences consume content, the series has been selected as one of the very first BBC programs to have its episodes recut into a vertical format. This digital-first initiative is being spearheaded by Pocket Screen Studios.",
+          "Existing narrative arcs from the programme will be re-edited into rapid, bite-sized instalments specifically optimized for mobile phone viewing. These vertical adaptations are scheduled to launch in 2027 on the streaming service Epis, which is operated by RoseBerry Media."
+        ]
+      },
+      {
+        "h": "Expanding Digital Horizons",
+        "p": [
+          "Katy Karger, the creative director at Pocket Screen Studios, discussed the innovative project, explaining that the new format aims to expand the universes of popular television shows. By reshaping these narratives for digital consumers, the studio hopes to forge original digital-first intellectual property.",
+          "Karger noted that established titles like this crime drama and EastEnders rely on strong hooks, twists, and memorable characters. Collaborating with Roseberry allows producers to translate those enduring qualities into a fresh format that reaches new viewers."
+        ]
+      },
+      {
+        "h": "Previous Seasons and Accessibility",
+        "p": [
+          "For enthusiasts looking to catch up or rewatch past investigations, seasons one through twenty-nine are currently available for streaming on BBC iPlayer. Followers can also utilize the Radio Times What to Watch application to track the programme, access daily television recommendations, and read related features."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The BBC has confirmed that season 30 of Silent Witness will premiere on January 4 with 10 new episodes starring returning cast members like Emilia Fox. Additionally, the show will expand into a vertical smartphone format through Pocket Screen Studios for release on Epis in 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Silent Witness season 30 starts on Monday 4 January",
+      "Season 30 features 10 new episodes",
+      "Emilia Fox returns as Dr Nikki Alexander",
+      "David Caves returns as Jack Hodgson",
+      "Maggie Steed returns as Harriet Maven",
+      "Francesca Mills returns as Kit Brooks",
+      "Vertical format episodes will launch in 2027 on Epis",
+      "Epis is owned by RoseBerry Media"
+    ],
+    "entities": {
+      "people": [
+        "Emilia Fox",
+        "David Caves",
+        "Maggie Steed",
+        "Francesca Mills",
+        "Patrick Spence",
+        "Katy Karger"
+      ],
+      "titles": [
+        "Silent Witness",
+        "EastEnders"
+      ]
+    },
+    "keywords": [
+      "Silent Witness season 30",
+      "Emilia Fox Silent Witness",
+      "Silent Witness release date",
+      "Silent Witness BBC One"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/01/silent-witness-emilia-fox-ed7677e.jpg?resize=1200%2C630",
+        "caption": "Silent Witness Season 30 Premiere Date Announced by the BBC",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 14:47:21 GMT"
+  },
+  "896qbg": {
+    "id": "896qbg",
+    "type": "news",
+    "headline": "BBC Confirms Saturday Episode for The Traitors Season 5 Following New Year's Day Launch",
+    "dek": "The BBC has announced that the fifth season of the hit reality competition will kick off with back-to-back episodes over the New Year weekend.",
+    "body": [
+      {
+        "h": "The Schedule Announcement",
+        "p": [
+          "The BBC has officially verified that the fifth season of The Traitors will broadcast its second episode on Saturday 2 January 2027. This follows immediately after the high-profile reality series launches on New Year's Day.",
+          "Fans will experience a swift turnaround with consecutive broadcasts across the weekend. Both installments will be accessible on BBC One and BBC iPlayer as the psychological competition begins anew."
+        ]
+      },
+      {
+        "h": "Launch Details and Location",
+        "p": [
+          "Season 5 premieres on Friday 1 January 2027 at 8 pm on BBC One and BBC iPlayer. The opening episode brings a fresh batch of participants to the familiar Scottish Highlands castle.",
+          "Claudia Winkleman resumes her role as the host, welcoming the contestants into the atmospheric stronghold where the intense social experiment unfolds."
+        ]
+      },
+      {
+        "h": "Core Format and Gameplay",
+        "p": [
+          "The fundamental mechanics of the format remain consistent with prior outings. Participants collaborate on various missions to accumulate a substantial cash prize pot worth up to £120,000.",
+          "Simultaneously, a select few players are designated as the Traitors, operating in secret to eliminate fellow contestants each night. The remaining Faithful must successfully deduce and banish the hidden saboteurs before the game concludes."
+        ]
+      },
+      {
+        "h": "Host and Companion Show",
+        "p": [
+          "Claudia Winkleman returns to helm the programme, having previously steered the British iteration to significant ratings highs and major awards success over its first four seasons.",
+          "In addition to the main broadcast, the companion show The Traitors: Uncloaked will air immediately afterward on BBC One. Hosted by Ed Gamble, the companion programme offers debriefs, celebrity reactions, exclusive interviews with departed contestants, and never-before-seen footage."
+        ]
+      },
+      {
+        "h": "Holiday Season Tradition",
+        "p": [
+          "The New Year's Day launch firmly establishes the programme's holiday tradition. The slot has become a dependable fixture for the broadcaster since the reality format first captured mainstream UK audiences.",
+          "By anchoring the beginning of the year schedule, the show continues to draw substantial viewer interest and serves as a major tentpole for the network's early-year entertainment lineup."
+        ]
+      },
+      {
+        "h": "Accessibility and Platforms",
+        "p": [
+          "Audiences can view the episodes live on television or stream them digitally through BBC iPlayer. The multi-platform rollout ensures that viewers can follow the drama across various devices.",
+          "Supplemental content for the companion series is also distributed across BBC Sounds, expanding the narrative reach for dedicated fans of the franchise."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The BBC has confirmed that The Traitors season 5 will premiere on New Year's Day 2027 with a follow-up episode airing the next day on Saturday 2 January 2027. Claudia Winkleman returns to host the competition set in a Scottish Highlands castle, accompanied by Ed Gamble presenting the companion series Uncloaked."
+        ]
+      }
+    ],
+    "facts": [
+      "The Traitors season 5 launches on Friday 1 January 2027 at 8pm on BBC One and BBC iPlayer.",
+      "Episode 2 will air on Saturday 2 January 2027.",
+      "The cash prize pot is worth up to £120,000.",
+      "Claudia Winkleman returns as host.",
+      "Ed Gamble hosts the companion show The Traitors: Uncloaked."
+    ],
+    "entities": {
+      "people": [
+        "Katelyn Mensah",
+        "Claudia Winkleman",
+        "Ed Gamble"
+      ],
+      "titles": [
+        "The Traitors",
+        "The Traitors: Uncloaked"
+      ]
+    },
+    "keywords": [
+      "The Traitors season 5",
+      "Claudia Winkleman The Traitors",
+      "The Traitors BBC One 2027",
+      "The Traitors Uncloaked Ed Gamble"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/588132-c256c12.jpg?resize=1200%2C630",
+        "caption": "BBC Confirms Saturday Episode for The Traitors Season 5 Following New Year's Day Launch",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 14:45:31 GMT"
+  },
+  "1hhn80q": {
+    "id": "1hhn80q",
+    "type": "news",
+    "headline": "Bigg Boss Telugu 10 Voting Trends Week 14: Semi-Finale Week Brings High Stakes and Danger Zone Speculations",
+    "dek": "As Bigg Boss Telugu 10 approaches its grand finale, the semi-finale week voting trends indicate a fierce battle with Aman, Naresh, and Ramprasad landing in the bottom three.",
+    "body": [
+      {
+        "h": "Reaching the Semi-Finale Stage",
+        "p": [
+          "The journey of Bigg Boss Telugu 10 has reached its critical final stretch after four months of broadcast. Guided by host Nagarjuna Akkineni, the reality show has presented numerous dramatic turns and a competitive race for the championship trophy.",
+          "The arrival of week 14 marks the semi-finale phase, significantly increasing the pressure on the remaining housemates as they approach the final stages of the competition."
+        ]
+      },
+      {
+        "h": "Recent Double Elimination and Ticket to Finale",
+        "p": [
+          "Dynamics inside the house shifted dramatically following a recent weekend ka vaar episode that featured a double elimination of Shiva and Sudheer.",
+          "Amidst the high-stakes exits, Ramkrishna secured safety and a spot in the finale by winning the ticket to finale task, establishing himself as the very first finalist of the season."
+        ]
+      },
+      {
+        "h": "Week 14 Nominations Overview",
+        "p": [
+          "Out of the remaining participants, six individuals face potential eviction during this crucial semi-finale week. While Ramkrishna remains protected due to his finalist status, the rest of the house experiences intense scrutiny.",
+          "The roster of nominated housemates comprises Thrigun, Mukesh, Debjani, Ramprasad, Aman, and Naresh."
+        ]
+      },
+      {
+        "h": "Unofficial Voting Trends and Bottom Three",
+        "p": [
+          "Current unofficial voting trends point toward a perilous situation for three specific participants. Aman, Naresh, and Ramprasad are currently occupying the bottom three positions in the polls.",
+          "This placement places them at the highest risk of facing eviction right before the much-anticipated grand finale."
+        ]
+      },
+      {
+        "h": "Final Eliminations Before the Grand Finale",
+        "p": [
+          "This particular week hosts the final weekend interaction with the host and will execute the last elimination procedure prior to the conclusion of the season.",
+          "Viewers and followers are closely watching the voting results to see which housemate will ultimately be sent home before the ultimate showdown."
+        ]
+      },
+      {
+        "h": "Grand Finale Date Announcement",
+        "p": [
+          "Audience members continue to show active support for their preferred players as the clock ticks down toward the end of the season.",
+          "The completion of this long-running television journey will culminate with the grand finale scheduled for December 20."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bigg Boss Telugu 10 has entered its semi-finale week 14 under the hosting of Nagarjuna Akkineni, following a double elimination of Shiva and Sudheer and Ramkrishna winning the ticket to finale. Unofficial voting trends indicate that Aman, Naresh, and Ramprasad are in the bottom three facing potential elimination ahead of the grand finale on December 20."
+        ]
+      }
+    ],
+    "facts": [
+      "Bigg Boss Telugu 10 is hosted by Nagarjuna Akkineni.",
+      "Shiva and Sudheer faced a double elimination.",
+      "Ramkrishna won the ticket to finale and became the first finalist.",
+      "Six contestants are nominated for elimination in week 14.",
+      "The nominated contestants are Thrigun, Mukesh, Debjani, Ramprasad, Aman, and Naresh.",
+      "Aman, Naresh, and Ramprasad are in the bottom three according to unofficial voting trends.",
+      "The grand finale is scheduled for December 20.",
+      "The story was published on December 9, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Nagarjuna Akkineni",
+        "Shiva",
+        "Sudheer",
+        "Ramkrishna",
+        "Thrigun",
+        "Mukesh",
+        "Debjani",
+        "Ramprasad",
+        "Aman",
+        "Naresh"
+      ],
+      "titles": [
+        "Bigg Boss Telugu 10"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss Telugu 10",
+      "Bigg Boss Telugu 10 voting trends",
+      "Bigg Boss Telugu 10 week 14",
+      "Ramkrishna ticket to finale",
+      "Nagarjuna Akkineni"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/bbtelugu10w14feature-97641796827114.jpg",
+        "caption": "Bigg Boss Telugu 10 Voting Trends Week 14: Semi-Finale Week Brings High Stakes and Danger Zone Speculations",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 20:10:00 +0530"
   }
 };
