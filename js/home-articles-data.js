@@ -32,6 +32,48 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 09 Dec 2026 18:53:25 +0200"
   },
+  "1psu11": {
+    "id": "1psu11",
+    "type": "news",
+    "headline": "Comic Book Legend And Filmmaker Frank Miller Passes Away At 69",
+    "dek": "The acclaimed creator behind Batman: The Dark Knight Returns and Daredevil has died in New York at the age of 69 due to atherosclerotic cardiovascular disease.",
+    "entities": {
+      "people": [
+        "Frank Miller",
+        "Steve Miller",
+        "Silenn Thomas",
+        "Robert Rodriguez"
+      ],
+      "titles": [
+        "Batman: The Dark Knight Returns",
+        "Daredevil: Born Again",
+        "Daredevil",
+        "Batman: The Dark Knight Rises Again",
+        "Elektra Lives Again",
+        "Sin City",
+        "Sin City: A Dame to Kill For",
+        "300",
+        "The Spirit",
+        "Push the Wall: My Life, Writing, Drawing, and the Art of Storytelling",
+        "Ronin",
+        "Wolverine"
+      ]
+    },
+    "keywords": [
+      "Frank Miller",
+      "Frank Miller dead",
+      "Batman The Dark Knight Returns",
+      "Daredevil Born Again"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156637613,thumbsize-118873,width-1280,height-720,resizemode-75/156637613.jpg",
+        "caption": "Comic Book Legend And Filmmaker Frank Miller Passes Away At 69",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T14:51:53Z"
+  },
   "1crexot": {
     "id": "1crexot",
     "type": "news",
@@ -100,6 +142,52 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 09 Dec 2026 13:38:47 +0000"
   },
+  "riwhe3": {
+    "id": "riwhe3",
+    "type": "news",
+    "headline": "Katrina Kaif and Vicky Kaushal Celebrate Fifth Wedding Anniversary With Unseen Photos",
+    "dek": "The popular Bollywood couple marked half a decade of marriage by sharing previously unreleased photographs and heartfelt social media messages.",
+    "entities": {
+      "people": [
+        "Katrina Kaif",
+        "Vicky Kaushal",
+        "Karan Johar",
+        "Zoya Akhtar",
+        "Rhea Kapoor",
+        "Sriram Raghavan",
+        "Vijay Sethupathi",
+        "Laxman Utekar",
+        "Sanjay Leela Bhansali",
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Amar Kaushik",
+        "Vihaan Kaushal",
+        "Neeshita Nyayapati",
+        "Vikram Chandra"
+      ],
+      "titles": [
+        "Merry Christmas",
+        "Chhaava",
+        "Love War",
+        "Mahavatar",
+        "Koffee With Karan"
+      ]
+    },
+    "keywords": [
+      "Katrina Kaif Vicky Kaushal anniversary",
+      "Katrina Kaif unseen wedding pics",
+      "Vicky Kaushal Instagram post",
+      "Vihaan Kaushal birth"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Katrina_Kaif_Vicky_Kaushal_2_1796820597049_XhbG_1796820614593_3gXl_38799f66-6180-45fa-a712-38f03e2cb419_GyyX.jpg",
+        "caption": "Katrina Kaif and Vicky Kaushal Celebrate Fifth Wedding Anniversary With Unseen Photos",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 18:44:09 +0530"
+  },
   "1suwuu0": {
     "id": "1suwuu0",
     "type": "news",
@@ -154,6 +242,42 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 13:00:00 +0000"
+  },
+  "1p6jo0t": {
+    "id": "1p6jo0t",
+    "type": "news",
+    "headline": "Spaceballs: The New One Official Trailer Brings Back Rick Moranis As Dark Helmet",
+    "dek": "Amazon MGM Studios has dropped the official trailer for Spaceballs: The New One, marking the return of Rick Moranis as Dark Helmet forty years after the original sci-fi spoof comedy.",
+    "entities": {
+      "people": [
+        "Rick Moranis",
+        "Mel Brooks",
+        "Hannah Hunt",
+        "Vespa",
+        "Lone Starr",
+        "Prince Starburst",
+        "Destiny",
+        "Yogurt"
+      ],
+      "titles": [
+        "Spaceballs",
+        "Spaceballs: The New One"
+      ]
+    },
+    "keywords": [
+      "Spaceballs The New One trailer",
+      "Rick Moranis Dark Helmet",
+      "Spaceballs sequel release date",
+      "Amazon MGM Studios Spaceballs"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-09-at-7-51-11-am.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Spaceballs: The New One Official Trailer Brings Back Rick Moranis As Dark Helmet",
+        "source": "Collider"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:57:38 GMT"
   },
   "rjv6dn": {
     "id": "rjv6dn",
@@ -1092,6 +1216,36 @@ window.FA_HOME_ARTICLES = {
     ],
     "images": [],
     "published": "Wed, 09 Dec 2026 07:02:38 +0000"
+  },
+  "1auimfa": {
+    "id": "1auimfa",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Collections: Salman Khan Starrer Stalls on Discounted Tuesday and Nears Theatrical Run Conclusion",
+    "dek": "Salman Khan's latest movie Maatrubhumi: May W*r Rest in Peace faces a tough box office phase, recording minimal growth on Tuesday and heading toward a low first week total.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Sandeep"
+      ],
+      "titles": [
+        "Maatrubhumi: May W*r Rest in Peace",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film box office",
+      "Salman Khan Maatrubhumi collections",
+      "Maatrubhumi May War Rest in Peace",
+      "Salman Khan starrer box office drop"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/1238636776_maatrubhumi-webp.webp",
+        "caption": "Maatrubhumi Box Office Collections: Salman Khan Starrer Stalls on Discounted Tuesday and Nears Theatrical Run Conclusion",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:32:03 +0530"
   },
   "17vj1xq": {
     "id": "17vj1xq",
@@ -4881,97 +5035,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 08 Dec 2026 11:40:04 +0200"
   },
-  "1cg38k9": {
-    "id": "1cg38k9",
-    "type": "news",
-    "headline": "Kabir Khan Explains Why Bajrangi Bhaijaan 2 Remains on Hold Despite Lucrative Streaming Offers",
-    "dek": "Director Kabir Khan has revealed that while a sequel to the 2015 hit Bajrangi Bhaijaan would easily attract massive digital rights offers, he and Salman Khan refuse to move forward without a compelling creative spark.",
-    "entities": {
-      "people": [
-        "Kabir Khan",
-        "Salman Khan",
-        "Faridoon Shahryar",
-        "Kareena Kapoor Khan",
-        "Nawazuddin Siddiqui",
-        "Harshaali Malhotra",
-        "Apoorva Lakhia",
-        "Chitrangada Singh",
-        "Anoop Bikram Shahi",
-        "Zeyn Shaw",
-        "Prashant Tamang",
-        "Shraddha Kapoor"
-      ],
-      "titles": [
-        "Bajrangi Bhaijaan",
-        "Bajrangi Bhaijaan 2",
-        "Maatrubhumi: May War Rest in Peace",
-        "Ek Tha Tiger",
-        "Kabul Express",
-        "New York",
-        "Antim",
-        "Eetha"
-      ]
-    },
-    "keywords": [
-      "Bajrangi Bhaijaan 2",
-      "Kabir Khan Salman Khan",
-      "Maatrubhumi box office",
-      "Bajrangi Bhaijaan streaming deals"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/bajrangi-bhaijaan-2-082500817-16x9_0.jpg?VersionId=YcBweb1PH9IUK6v.4LurHZJekyNOmmOi",
-        "caption": "Kabir Khan Explains Why Bajrangi Bhaijaan 2 Remains on Hold Despite Lucrative Streaming Offers",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 14:58:52 +0530"
-  },
-  "rse5t8": {
-    "id": "rse5t8",
-    "type": "news",
-    "headline": "Alexandra Burke Announces 2027 Pop Music Comeback and Honors Her Late Mother",
-    "dek": "The singer and former X Factor star opened up about her upcoming studio projects, her Christmas panto role, and her continued charitable efforts.",
-    "entities": {
-      "people": [
-        "Alexandra Burke",
-        "Melissa Bell",
-        "Sophie Hamilton",
-        "Nick Ede",
-        "Chaka Khan",
-        "Brenda Edwards",
-        "Christopher Chung",
-        "Kylie Minogue",
-        "Darren Randolph",
-        "Tommy Blaize",
-        "HARDY",
-        "Dave Keuning",
-        "Andy Taylor"
-      ],
-      "titles": [
-        "I'm Every Woman: The Chaka Khan Musical",
-        "Sleeping Beauty",
-        "Slow Horses",
-        "Loose Women",
-        "Livin' on a Prayer",
-        "Born in the U.S.A."
-      ]
-    },
-    "keywords": [
-      "Alexandra Burke",
-      "Alexandra Burke pop comeback",
-      "Melissa Bell Foundation",
-      "Alexandra Burke music 2027"
-    ],
-    "images": [
-      {
-        "url": "https://images.hellomagazine.com/horizon/landscape/1200/89a65553a71b-909.jpg",
-        "caption": "Alexandra Burke Announces 2027 Pop Music Comeback and Honors Her Late Mother",
-        "source": "HELLO! Magazine"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 09:23:13 GMT"
-  },
   "mer2f4": {
     "id": "mer2f4",
     "type": "news",
@@ -4996,42 +5059,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-08T09:00:15Z"
-  },
-  "1bnwesm": {
-    "id": "1bnwesm",
-    "type": "news",
-    "headline": "Bullet Train Director’s Latest Action Movie Arrives on Digital After Losing 2,700+ Theaters",
-    "dek": "David Leitch's How to Rob a Bank makes its digital debut after a difficult box-office run, as Amazon MGM shifts its focus to home viewing.",
-    "entities": {
-      "people": [
-        "David Leitch",
-        "Mark Bianculli",
-        "Nicholas Hoult",
-        "Zoe Kravitz",
-        "Anna Sawai",
-        "Pete Davidson",
-        "John C. Reilly"
-      ],
-      "titles": [
-        "How to Rob a Bank",
-        "Masters of the Universe",
-        "Crime 101"
-      ]
-    },
-    "keywords": [
-      "How to Rob a Bank film",
-      "David Leitch How to Rob a Bank",
-      "Nicholas Hoult How to Rob a Bank",
-      "How to Rob a Bank digital release"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-47.jpg?resize=1200,630",
-        "caption": "Bullet Train Director’s Latest Action Movie Arrives on Digital After Losing 2,700+ Theaters",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 08:25:36 +0000"
   },
   "1s2yc2l": {
     "id": "1s2yc2l",

@@ -382792,5 +382792,375 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 13:00:00 +0000"
+  },
+  "1psu11": {
+    "id": "1psu11",
+    "type": "news",
+    "headline": "Comic Book Legend And Filmmaker Frank Miller Passes Away At 69",
+    "dek": "The acclaimed creator behind Batman: The Dark Knight Returns and Daredevil has died in New York at the age of 69 due to atherosclerotic cardiovascular disease.",
+    "body": [
+      {
+        "h": "Passing of a Comic Icon",
+        "p": [
+          "The world of comic books and filmmaking has lost one of its most defining visionaries with the death of Frank Miller at the age of 69. His brother, Steve Miller, confirmed that the legendary writer passed away on December 6.",
+          "An official statement shared by the family revealed that the creator died in New York. The medical cause of his passing was identified as atherosclerotic cardiovascular disease."
+        ]
+      },
+      {
+        "h": "Family Tributes and Memorial Wishes",
+        "p": [
+          "Reflecting on his brother's remarkable life, Steve Miller shared memories of watching a vulnerable child transform into an absolute powerhouse in the realm of storytelling. He noted that Frank began pursuing his life's work at the tender age of five before tackling New York City at 19.",
+          "In honoring the late writer, the family requested that donations be directed toward the Hero Initiative and the Central Park Conservancy. Additionally, plans were made to hold a private service to celebrate his profound impact."
+        ]
+      },
+      {
+        "h": "Reflections from Industry Collaborators",
+        "p": [
+          "Silenn Thomas, the CEO of Frank Miller Ink, offered heartfelt reflections on the creator's enduring influence. Thomas emphasized that his life stood as a powerful testament to following one's creative truth with steadfast conviction.",
+          "Expressing deep sorrow over the loss, Thomas highlighted the honor of serving as a steward for his legacy, ensuring that his celebrated art and stories continue to inspire audiences for generations to come."
+        ]
+      },
+      {
+        "h": "Defining Contributions to Graphic Literature",
+        "p": [
+          "Born on January 27, 1957, Frank Miller built an extraordinary career that reshaped the landscape of modern graphic novels. Between 1979 and 1983, he made a major mark working on the Daredevil comic book series, later returning in 1986 for Daredevil: Born Again.",
+          "His creative portfolio expanded to include other monumental titles such as Batman: The Dark Knight Returns, Batman: The Dark Knight Rises Again, Elektra Lives Again, Ronin, and Wolverine, cementing his status as an industry titan."
+        ]
+      },
+      {
+        "h": "Venture Into Cinema and Direction",
+        "p": [
+          "Beyond his triumphs on the printed page, Miller left an indelible footprint in the film industry as a director, writer, and producer. He co-directed the cinematic adaptations Sin City and Sin City: A Dame to Kill For alongside Robert Rodriguez.",
+          "Further showcasing his versatility in Hollywood, he served as a producer for the blockbuster film 300 and took on the director's chair for the film adaptation of The Spirit."
+        ]
+      },
+      {
+        "h": "Recent Autobiography and Memoirs",
+        "p": [
+          "Earlier in the year, the legendary creator celebrated the release of his autobiography titled Push the Wall: My Life, Writing, Drawing, and the Art of Storytelling. The book offered fans a deep dive into his creative process.",
+          "Within the pages of his memoir, Miller reflected candidly upon his most iconic professional milestones, discussing the creation of legendary works that defined his decades-long career."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Comic book legend and filmmaker Frank Miller passed away on December 6 at the age of 69 in New York due to atherosclerotic cardiovascular disease. Remembered for iconic works like Batman: The Dark Knight Returns and Daredevil, his legacy is celebrated by family, fans, and collaborators alike."
+        ]
+      }
+    ],
+    "facts": [
+      "Frank Miller died on December 6, 2026",
+      "He was 69 years old at the time of his death",
+      "His death occurred in New York",
+      "The cause of death was atherosclerotic cardiovascular disease",
+      "He was born on January 27, 1957",
+      "His autobiography Push the Wall: My Life, Writing, Drawing, and the Art of Storytelling was published earlier in the year"
+    ],
+    "entities": {
+      "people": [
+        "Frank Miller",
+        "Steve Miller",
+        "Silenn Thomas",
+        "Robert Rodriguez"
+      ],
+      "titles": [
+        "Batman: The Dark Knight Returns",
+        "Daredevil: Born Again",
+        "Daredevil",
+        "Batman: The Dark Knight Rises Again",
+        "Elektra Lives Again",
+        "Sin City",
+        "Sin City: A Dame to Kill For",
+        "300",
+        "The Spirit",
+        "Push the Wall: My Life, Writing, Drawing, and the Art of Storytelling",
+        "Ronin",
+        "Wolverine"
+      ]
+    },
+    "keywords": [
+      "Frank Miller",
+      "Frank Miller dead",
+      "Batman The Dark Knight Returns",
+      "Daredevil Born Again"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156637613,thumbsize-118873,width-1280,height-720,resizemode-75/156637613.jpg",
+        "caption": "Comic Book Legend And Filmmaker Frank Miller Passes Away At 69",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T14:51:53Z"
+  },
+  "1auimfa": {
+    "id": "1auimfa",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Collections: Salman Khan Starrer Stalls on Discounted Tuesday and Nears Theatrical Run Conclusion",
+    "dek": "Salman Khan's latest movie Maatrubhumi: May W*r Rest in Peace faces a tough box office phase, recording minimal growth on Tuesday and heading toward a low first week total.",
+    "body": [
+      {
+        "h": "The Tuesday Slump for Salman Khan Starrer",
+        "p": [
+          "The Salman Khan starrer Maatrubhumi: May W*r Rest in Peace has encountered significant struggles at the box office, failing to record any upward momentum even on a typically advantageous discounted Tuesday. Despite ticket prices being lowered to entice audiences back into cinema halls, the feature managed to pull in only Rs. 2.25 crore nett on its fifth day in theaters. This stagnation highlights a general lack of audience enthusiasm and demonstrates that promotional pricing strategies were not enough to reverse the downward trend.",
+          "With weekday numbers remaining consistently sluggish following the initial weekend, the project's box office trajectory points toward an early and subdued conclusion for its theatrical run. Trade analysts note that the lack of growth on a day that usually witnesses a spike indicates minimal repeat value and waning word-of-mouth support. Consequently, the feature is projected to wrap up its opening week with approximately Rs. 30 crore nett or potentially even lower."
+        ]
+      },
+      {
+        "h": "Breakdown of the Five-Day Earnings",
+        "p": [
+          "A closer look at the daily box office performance reveals a steep drop-off after the opening weekend concluded. Maatrubhumi kicked off its theatrical journey with a steady Rs. 6.50 crore on its first day and matched that identical figure on the second day. The project experienced a slight bump on its third day, touching a peak of Rs. 7.25 crore nett before witnessing a dramatic plunge on the fourth day down to Rs. 2.25 crore.",
+          "The earnings remained completely stagnant on the fifth day, matching the previous day's Rs. 2.25 crore collection. This brings the cumulative five-day India nett total to a modest Rs. 24.75 crore. Such a sharp deceleration from the opening weekend numbers underscores the difficulties the release has faced in sustaining momentum on weekdays."
+        ]
+      },
+      {
+        "h": "Pre-Release Hurdles and Negative Sentiment",
+        "p": [
+          "Market observers point out that the feature suffered from limited audience appeal right from the outset. Unfavorable pre-release perceptions coupled with extremely low production values considerably dampened the project's commercial prospects before it even hit the silver screen. These factors created an uphill battle for ticket sales, preventing the movie from capitalizing on star power alone.",
+          "The heavy reliance on Salman Khan's established fan base was expected to buffer early earnings, but the negative reception surrounding technical and artistic aspects quickly caught up with the box office figures. As word spread, prospective theatergoers opted to stay away, leaving the commercial performance heavily reliant on casual walk-ins that ultimately failed to materialize in sufficient numbers."
+        ]
+      },
+      {
+        "h": "Plot and Character Journey in Maatrubhumi",
+        "p": [
+          "Set against the tense backdrop of an escalating border standoff in Ladakh, Maatrubhumi: May W*r Rest in Peace centers on an officer named Sandeep. As diplomatic channels break down completely and regional tensions flare into an intense, brutal confrontation, Sandeep is tasked with safeguarding his men while confronting the grim and devastating human cost of armed conflict.",
+          "Through Sandeep's internal struggles, personal sacrifices, and leadership under fire, the narrative attempts to delve into broader themes of shared humanity and the pursuit of peace. However, these narrative ambitions appear to have been overshadowed by the negative commercial reception and the swift decline in theater occupancy."
+        ]
+      },
+      {
+        "h": "Analytical Tracking and Trade Projections",
+        "p": [
+          "It is important to note that the box office statistics, opening-day forecasts, and lifetime collection projections detailed in this report are subjective trade estimates derived from various commercial parameters, market sentiment, and advance booking trends. These figures represent analytical tracking rather than certified accounting statements or finalized collections.",
+          "Industry trackers compile these numbers to gauge general market performance and audience reception in real time. While they offer a comprehensive snapshot of how a release is faring commercially, they do not carry any official endorsement or guarantee of pinpoint accuracy from distribution networks."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's Maatrubhumi failed to show any growth on a discounted Tuesday, collecting Rs. 2.25 crore to bring its five-day total to Rs. 24.75 crore. Facing negative pre-release sentiment and low production values, the film is rapidly nearing the end of its theatrical run."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan starrer Maatrubhumi: May W*r Rest in Peace collected Rs. 2.25 crore nett on Day 5.",
+      "The five-day India nett total for the film is Rs. 24.75 crore.",
+      "Day 1 collections were Rs. 6.50 crore.",
+      "Day 2 collections were Rs. 6.50 crore.",
+      "Day 3 collections were Rs. 7.25 crore.",
+      "Day 4 collections were Rs. 2.25 crore.",
+      "The film's first week total is expected to be around Rs. 30 crore nett or lower."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Sandeep"
+      ],
+      "titles": [
+        "Maatrubhumi: May W*r Rest in Peace",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film box office",
+      "Salman Khan Maatrubhumi collections",
+      "Maatrubhumi May War Rest in Peace",
+      "Salman Khan starrer box office drop"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/1238636776_maatrubhumi-webp.webp",
+        "caption": "Maatrubhumi Box Office Collections: Salman Khan Starrer Stalls on Discounted Tuesday and Nears Theatrical Run Conclusion",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:32:03 +0530"
+  },
+  "1p6jo0t": {
+    "id": "1p6jo0t",
+    "type": "news",
+    "headline": "Spaceballs: The New One Official Trailer Brings Back Rick Moranis As Dark Helmet",
+    "dek": "Amazon MGM Studios has dropped the official trailer for Spaceballs: The New One, marking the return of Rick Moranis as Dark Helmet forty years after the original sci-fi spoof comedy.",
+    "body": [
+      {
+        "h": "The Return of a Sci-Fi Spoof Classic",
+        "p": [
+          "Four decades after Mel Brooks lampooned cinematic space epics with his iconic 1987 comedy, the universe is expanding once again. Amazon MGM Studios has officially released the first trailer for Spaceballs: The New One, giving audiences their very first look at the long-awaited follow-up. The upcoming feature film is scheduled to open in theaters on April 23, 2027.",
+          "The original film famously poked fun at blockbuster merchandising, featuring gags like a flamethrower branded with the movie's logo. The new installment updates those satirical jabs for a modern era, leaning into contemporary cinematic trends where intellectual properties are endlessly revived and monetized."
+        ]
+      },
+      {
+        "h": "Rick Moranis Back as Dark Helmet",
+        "p": [
+          "One of the most exciting reveals in the newly released footage is the official comeback of Rick Moranis reprising his beloved role as the diminutive villain Dark Helmet. The trailer showcases his iconic oversized headwear turning up unexpectedly in a barren desert landscape.",
+          "The preview also features a prominent gag involving a big red button marked with the word \"Reboot.\" This meta-humor highlights the central premise of the narrative: forty years later, the galaxy finds itself in peril because decision-makers believe resurrecting elements from the past is the best path forward."
+        ]
+      },
+      {
+        "h": "A New Generation and Familiar Faces",
+        "p": [
+          "When the narrative catches up with the classic ensemble, the political landscape of the cosmos has shifted significantly. Princess Vespa has ascended to become queen, while the heroic rogue Lone Starr has chosen to retreat into hiding.",
+          "This dynamic forces Vespa’s son, Prince Starburst, along with a palace adviser named Destiny, to embark on a journey to track Lone Starr down. Along the way, they will need the assistance of Yogurt and other familiar faces from the original adventure, provided ongoing negotiations pan out."
+        ]
+      },
+      {
+        "h": "Satire of Modern Franchise Culture",
+        "p": [
+          "The thematic core of the sequel takes direct aim at modern Hollywood's obsession with legacy sequels and nostalgia-driven storytelling. In a galaxy where even a defeated villain can stage a comeback simply because consumers remember buying their merchandise, corporate reboots are treated with characteristic absurdity.",
+          "Studio synopses have playfully leaned into the chaotic nature of gathering the original cast members together, acknowledging that lining up nostalgic reunions is an ongoing behind-the-scenes negotiation process."
+        ]
+      },
+      {
+        "h": "Release Details and Anticipation",
+        "p": [
+          "With a theatrical release date locked in for April 23, 2027, anticipation among comedy fans and science fiction enthusiasts is rapidly building. The arrival of the first trailer provides concrete proof that the sequel is finally moving forward after years of speculation.",
+          "As the countdown to opening day begins, audiences eager for another dose of Mel Brooks-style parody can look forward to seeing how the franchise handles four decades of cinematic history."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon MGM Studios has released the official trailer for Spaceballs: The New One, set for a theatrical release on April 23, 2027. The footage confirms the return of Rick Moranis as Dark Helmet forty years after the original 1987 comedy, alongside a new generation of characters navigating a galaxy obsessed with reviving the past."
+        ]
+      }
+    ],
+    "facts": [
+      "Mel Brooks made fun of Star Wars merchandising in 1987.",
+      "Amazon MGM Studios released the official trailer for Spaceballs: The New One.",
+      "Spaceballs: The New One opens in theaters on April 23, 2027.",
+      "Rick Moranis returns as Dark Helmet forty years after the events of the first movie."
+    ],
+    "entities": {
+      "people": [
+        "Rick Moranis",
+        "Mel Brooks",
+        "Hannah Hunt",
+        "Vespa",
+        "Lone Starr",
+        "Prince Starburst",
+        "Destiny",
+        "Yogurt"
+      ],
+      "titles": [
+        "Spaceballs",
+        "Spaceballs: The New One"
+      ]
+    },
+    "keywords": [
+      "Spaceballs The New One trailer",
+      "Rick Moranis Dark Helmet",
+      "Spaceballs sequel release date",
+      "Amazon MGM Studios Spaceballs"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-09-at-7-51-11-am.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Spaceballs: The New One Official Trailer Brings Back Rick Moranis As Dark Helmet",
+        "source": "Collider"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:57:38 GMT"
+  },
+  "riwhe3": {
+    "id": "riwhe3",
+    "type": "news",
+    "headline": "Katrina Kaif and Vicky Kaushal Celebrate Fifth Wedding Anniversary With Unseen Photos",
+    "dek": "The popular Bollywood couple marked half a decade of marriage by sharing previously unreleased photographs and heartfelt social media messages.",
+    "body": [
+      {
+        "h": "Marking Half a Decade Together",
+        "p": [
+          "Bollywood power couple Katrina Kaif and Vicky Kaushal have reached a major relationship milestone, celebrating five years of marriage. To mark the occasion, the duo took to social media to share affectionate notes and previously unseen photographs with their followers.",
+          "The anniversary brought a wave of warmth across the film industry, with several notable colleagues extending their best wishes to the pair on their special day."
+        ]
+      },
+      {
+        "h": "A Peek Into Their Private Celebrations",
+        "p": [
+          "Katrina uploaded pictures on Instagram capturing candid moments with her husband, featuring an embrace from behind and a cheerful kiss on the cheek. Her post was captioned simply with sweet sentiments and heart emojis.",
+          "Vicky responded with his own charming share, highlighting a moment of lighthearted conversation and referencing their private routine with an affectionate caption wishing his partner a lifetime of whispering and chatting."
+        ]
+      },
+      {
+        "h": "Industry Friends Join the Celebration",
+        "p": [
+          "Fellow film personalities quickly filled the comments sections of both posts with loving messages. Filmmaker Zoya Akhtar and producer Rhea Kapoor were among the prominent names who sent their affectionate greetings.",
+          "The joyous occasion served as a reminder of the strong bonds the couple shares within the Hindi film fraternity, garnering widespread attention from fans and peers alike."
+        ]
+      },
+      {
+        "h": "From Coffee Couch to Royal Wedding",
+        "p": [
+          "The romance between the two actors first sparked public interest after Katrina mentioned on a talk show that they might make a good pairing. Following quiet courtship periods and persistent public sightings, they chose to solidify their bond.",
+          "They eventually tied the knot in December 2021 during an exclusive ceremony hosted at a heritage fort in Rajasthan, keeping the guest list strictly limited to their closest family and friends."
+        ]
+      },
+      {
+        "h": "Expanding Their Family",
+        "p": [
+          "The couple's personal life reached another joyful chapter when they announced they were expecting their first child. Their son, Vihaan Kaushal, was born in late 2025.",
+          "Earlier, during festival celebrations, they chose to share the infant's face publicly for the first time, describing the period as their brightest festive season yet."
+        ]
+      },
+      {
+        "h": "Current Professional Endeavors",
+        "p": [
+          "Away from their family life, both actors remain active in their respective professional domains. Katrina has focused heavily on her entrepreneurial ventures, specifically her successful beauty brand.",
+          "Vicky continues to take on prominent cinematic projects, having recently appeared in a major historical hit and maintaining a packed schedule with upcoming high-profile feature films."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Katrina Kaif and Vicky Kaushal marked five years of marriage by posting previously unseen photos and loving messages on social media. The milestone was celebrated by industry peers and followed a journey that began with their private 2021 wedding in Rajasthan and the recent birth of their son."
+        ]
+      }
+    ],
+    "facts": [
+      "Katrina Kaif and Vicky Kaushal married on December 9, 2021",
+      "The wedding took place at Six Senses Fort Barwara in Rajasthan",
+      "Their son, Vihaan Kaushal, was born on November 7, 2025",
+      "Katrina Kaif starred in Merry Christmas in 2024",
+      "Vicky Kaushal starred in Chhaava in 2025"
+    ],
+    "entities": {
+      "people": [
+        "Katrina Kaif",
+        "Vicky Kaushal",
+        "Karan Johar",
+        "Zoya Akhtar",
+        "Rhea Kapoor",
+        "Sriram Raghavan",
+        "Vijay Sethupathi",
+        "Laxman Utekar",
+        "Sanjay Leela Bhansali",
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Amar Kaushik",
+        "Vihaan Kaushal",
+        "Neeshita Nyayapati",
+        "Vikram Chandra"
+      ],
+      "titles": [
+        "Merry Christmas",
+        "Chhaava",
+        "Love War",
+        "Mahavatar",
+        "Koffee With Karan"
+      ]
+    },
+    "keywords": [
+      "Katrina Kaif Vicky Kaushal anniversary",
+      "Katrina Kaif unseen wedding pics",
+      "Vicky Kaushal Instagram post",
+      "Vihaan Kaushal birth"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Katrina_Kaif_Vicky_Kaushal_2_1796820597049_XhbG_1796820614593_3gXl_38799f66-6180-45fa-a712-38f03e2cb419_GyyX.jpg",
+        "caption": "Katrina Kaif and Vicky Kaushal Celebrate Fifth Wedding Anniversary With Unseen Photos",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 18:44:09 +0530"
   }
 };
