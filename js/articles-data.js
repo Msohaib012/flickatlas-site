@@ -383162,5 +383162,459 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 18:44:09 +0530"
+  },
+  "1p57avu": {
+    "id": "1p57avu",
+    "type": "news",
+    "headline": "Mera Ghar Episode 23 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 23 aired on 2026-12-09 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 23 aired on 2026-12-09 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=g0ZmbOm8mT8"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Faryal aur Zunaid ke darmiyan baatcheet hoti hai jahan Faryal Zunaid se poochti hai ke uske aur Hurain ke darmiyan sab khatam ho chuka hai, aur ab usey meri pasand se shadi karni hogi. Baad mein, Zunaid aur Faryal ghar aate hain jahan baqi sab maujood hote hain aur sab khush nazar aate hain. Faryal ghar mein logo se milti hai aur unke sath waqt guzarti hai. Ek scene mein, Faryal aur Zunaid ke sath ghar ke log milte hain aur chai peete hain, jahan Faryal apne sasurel jane ki khabar sunati hai. Zunaid ke ghar wale fikarmand hain kyonke Faryal aur Zunaid ke beech shadi ka masla hai. Episode ke aakhir mein, ek twist aati hai jab Faryal kisi aur ke sath nazar aati hai aur yeh pata chalta hai ke mamla kuch aur hai, aur episode ek suspenseful moment par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 23 aired on 2026-12-09.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=g0ZmbOm8mT8",
+      "YouTube views: 1,070.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-09."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/g0ZmbOm8mT8/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 23",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-09T15:00:12Z"
+  },
+  "vvyhzf": {
+    "id": "vvyhzf",
+    "type": "news",
+    "headline": "Jumanji: Open World Shifts Release Date in India to Avoid Christmas Box Office Clash with Shah Rukh Khan’s King",
+    "dek": "The Hollywood adventure franchise Jumanji: Open World has officially moved away from its Christmas slot, rescheduling its Indian theatrical debut to late December while announcing a major local voice cast addition.",
+    "body": [
+      {
+        "h": "Rescheduling the Festive Strategy",
+        "p": [
+          "The theatrical release strategy for the upcoming Hollywood adventure picture Jumanji: Open World has undergone a significant adjustment in the Indian market. Initially slated to arrive during the festive Christmas weekend, the international production has pulled back from its planned December launch slot to sidestep a high-profile box office confrontation.",
+          "Industry watchers and trade analysts had anticipated a fierce holiday battle at the ticket counters when the international feature was initially mapped for a December 25 premiere. However, promotional materials distributed by the studio confirm that the adventure franchise will now reach domestic theaters several days later, clearing the path for competing holiday openers."
+        ]
+      },
+      {
+        "h": "Stepping Away from King",
+        "p": [
+          "The primary catalyst behind the scheduling shift is the presence of Shah Rukh Khan’s highly anticipated cinematic project, King. With the domestic superstar's film locked into a December 24 release date, keeping the original Christmas window would have triggered a direct box office rivalry during a lucrative holiday period.",
+          "By moving the arrival date, the international studio has opted to bypass the immediate competitive pressure of sharing screens with one of the most talked-about Hindi film productions of the season, ensuring a less crowded opening environment for both titles."
+        ]
+      },
+      {
+        "h": "The New December Launch",
+        "p": [
+          "The updated promotional campaign reveals that Jumanji: Open World is now scheduled to premiere across the country on December 31. This strategic placement positions the adventure movie to capture end-of-the-year audiences as moviegoers head to cinemas for New Year celebrations.",
+          "Sony Pictures Entertainment India has planned a widespread domestic rollout for the late December date. The title will be accessible to viewers across multiple regional language tracks, maximizing its reach as the calendar turns over."
+        ]
+      },
+      {
+        "h": "Localizing the Franchise Experience",
+        "p": [
+          "Alongside the revised calendar placement, the studio unveiled a localized casting choice designed to connect with domestic audiences. Comedian Samay Raina has been officially announced as the Hindi voice actor for Kevin Hart’s character in the movie.",
+          "This creative partnership marks a notable milestone, bringing together two distinct comedic styles in a crossover effort. As a self-proclaimed admirer of the Hollywood star, the digital creator's involvement introduces an individualized local spin to the character of Franklin “Mouse” Finbar within the broader cinematic universe."
+        ]
+      },
+      {
+        "h": "Expanding the Jumanji Lore",
+        "p": [
+          "The narrative premise of the latest installment builds upon the survival mechanics established in previous chapters of the popular franchise. While the main characters previously navigated the perilous wilderness contained within gaming equipment, the upcoming plot escalates the danger significantly.",
+          "In this new adventure, the fictional game breaks free of its console constraints, spilling its wild chaos directly into the real world. This setup brings back the central ensemble featuring Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan as they confront fresh hazards outside the digital realm."
+        ]
+      },
+      {
+        "h": "Formats and Regional Availability",
+        "p": [
+          "To accommodate diverse viewer preferences, the distribution team has arranged an extensive array of screening formats for the domestic market. The feature will be accessible in English, Hindi, Tamil, and Telugu language options when it hits the big screen.",
+          "Cinemas will equip the release across a multitude of specialized viewing technologies, including 2D, 3D, IMAX, Dolby Vision 2D, HDR by Barco, 4Dx, Mx4D, and Screen X, ensuring a technologically immersive experience for ticket holders."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jumanji: Open World has shifted its Indian theatrical release from December 25 to December 31 to avoid a box office clash with Shah Rukh Khan's King. Additionally, the studio announced Samay Raina as the Hindi voice of Kevin Hart, alongside widespread multilingual and multi-format release plans managed by Sony Pictures Entertainment India."
+        ]
+      }
+    ],
+    "facts": [
+      "Jumanji: Open World was originally scheduled to release on December 25.",
+      "Shah Rukh Khan’s King is scheduled for release on December 24.",
+      "Jumanji: Open World will now release in India on December 31, 2026.",
+      "Samay Raina is the Hindi voice of Kevin Hart in the movie.",
+      "The film stars Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan.",
+      "Sony Pictures Entertainment India is releasing the film in English, Hindi, Tamil, and Telugu."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Samay Raina",
+        "Kevin Hart",
+        "Dwayne Johnson",
+        "Jack Black",
+        "Karen Gillan"
+      ],
+      "titles": [
+        "Jumanji: Open World",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Jumanji: Open World",
+      "Shah Rukh Khan King",
+      "Samay Raina Kevin Hart",
+      "Jumanji Open World release date"
+    ],
+    "images": [
+      {
+        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.13.09.jpeg",
+        "caption": "Jumanji: Open World Shifts Release Date in India to Avoid Christmas Box Office Clash with Shah Rukh Khan’s King",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 19:21:45 +0200"
+  },
+  "1y4gfzf": {
+    "id": "1y4gfzf",
+    "type": "news",
+    "headline": "Grantchester Season 11 Final Episodes Get Official UK Release Date on ITV",
+    "dek": "ITV confirms the broadcast schedule for the eleventh and final season of the beloved Cambridgeshire-set crime drama, bringing an end to over a decade of television history.",
+    "body": [
+      {
+        "h": "Official UK Premiere Date Confirmed",
+        "p": [
+          "Viewers in the UK finally have a concrete date to mark on their calendars for the emotional conclusion of Grantchester. ITV has officially announced that the opening installment of the eleventh and final season will broadcast on Wednesday 6 January 2027 at 9pm.",
+          "The episodes will be accessible simultaneously via the ITV1 television channel and the ITVX streaming platform, allowing audiences nationwide to tune in as the long-running mystery series prepares to close its doors for good."
+        ]
+      },
+      {
+        "h": "A Decade of Cambridgeshire Mystery",
+        "p": [
+          "This upcoming farewell run officially brings down the curtain on the popular Cambridgeshire-based detective drama after more than ten years on television screens. While international audiences in the United States have already had the opportunity to view these concluding stories, domestic fans have exercised patient restraint.",
+          "The impending arrival of these final episodes carries a bittersweet atmosphere for loyal followers who have accompanied the picturesque period drama through its many transformations and years of successful broadcasting."
+        ]
+      },
+      {
+        "h": "Returning Leads and Dynamic Partnerships",
+        "p": [
+          "Robson Green anchors the final outings by reprising his familiar role as Detective Inspector Geordie Keating. He is joined once again by Rishi Nair, who portrays Reverend Alphy Kottaram, the clergyman-turned-amateur-sleuth who stepped into the role of Geordie's primary crime-solving partner.",
+          "Green has maintained a constant presence since the programme's initial 2014 launch, frequently describing the project as a vital lifeline in his professional life while teasing deeply emotional developments ahead for his character."
+        ]
+      },
+      {
+        "h": "Plot Details and Era Setting",
+        "p": [
+          "Structured as an eight-part television event, the final season is chronologically set during the summer of 1963. The narrative places considerable focus on Alphy as he uncovers startling discoveries concerning his birth family and personal past.",
+          "These revelations actively challenge the young clergyman's foundational sense of identity and personal faith. Meanwhile, Detective Inspector Keating finds himself seriously evaluating a career-altering proposition presented by his chief superintendent."
+        ]
+      },
+      {
+        "h": "Historical Clerical Succession",
+        "p": [
+          "The television series has famously undergone multiple transitions in its central religious lead since inception. James Norton originally launched the programme portraying vicar Sidney Chambers before passing clerical duties to Tom Brittney's character, Will Davenport.",
+          "Rishi Nair assumed the mantle as Alphy during the ninth season, establishing himself as the third distinct clergyman to form a professional and personal alliance with Robson Green's veteran detective."
+        ]
+      },
+      {
+        "h": "Central Themes and Ensemble Cast",
+        "p": [
+          "According to the network, this concluding chapter heavily explores foundational thematic elements including family, forgiveness, personal identity, and enduring faith. Concurrently, Leonard Finch wrestles with new existential questions of purpose after stumbling upon an unexpected paternal facet of his life.",
+          "The comprehensive returning ensemble cast features Al Weaver as Leonard, Tessa Peake-Jones portraying Mrs Chapman, Kacey Ainsworth as Cathy Keating, alongside supporting performances from Oliver Dimsdale, Nick Brimble, Bradley Hall, and Melissa Johns."
+        ]
+      },
+      {
+        "h": "Future Possibilities and Speculation",
+        "p": [
+          "With the definitive broadcast schedule now established, public curiosity naturally pivots toward how the intertwined journeys of Geordie and Alphy will ultimately resolve. Speculation has also surfaced regarding potential future revivals.",
+          "Show producers have deliberately kept doors open regarding the prospect of Grantchester returning eventually for a standalone one-off special down the line, though nothing official has been guaranteed."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "ITV has officially scheduled the premiere of Grantchester season 11 for 6 January 2027, marking the end of the long-running crime drama. The final eight-part season features returning stars Robson Green and Rishi Nair navigating emotional personal trials set against the summer of 1963."
+        ]
+      }
+    ],
+    "facts": [
+      "Grantchester season 11 starts on Wednesday 6 January 2027 at 9pm on ITV1 and ITVX.",
+      "The final season consists of eight parts and is set in the summer of 1963.",
+      "Robson Green plays DI Geordie Keating and Rishi Nair plays Reverend Alphy Kottaram.",
+      "James Norton originally starred as vicar Sidney Chambers when the show launched in 2014, followed by Tom Brittney as Will Davenport, before Nair joined in season nine."
+    ],
+    "entities": {
+      "people": [
+        "Morgan Cormack",
+        "Robson Green",
+        "Rishi Nair",
+        "James Norton",
+        "Tom Brittney",
+        "Leonard Finch",
+        "Al Weaver",
+        "Tessa Peake-Jones",
+        "Kacey Ainsworth",
+        "Oliver Dimsdale",
+        "Nick Brimble",
+        "Bradley Hall",
+        "Melissa Johns",
+        "Sacha Dhawan",
+        "Jodie Whittaker",
+        "Danny Dyer"
+      ],
+      "titles": [
+        "Grantchester",
+        "Doctor Who",
+        "The Walking Dead"
+      ]
+    },
+    "keywords": [
+      "Grantchester season 11",
+      "Grantchester ITV release date",
+      "Robson Green Grantchester",
+      "Rishi Nair Grantchester"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/11/GRANTCHESTER-11-05-dd79fca-e1795102813858.jpg?resize=1200%2C630",
+        "caption": "Grantchester Season 11 Final Episodes Get Official UK Release Date on ITV",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 14:49:54 GMT"
+  },
+  "11punmn": {
+    "id": "11punmn",
+    "type": "news",
+    "headline": "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
+    "dek": "During a recent appearance on Koffee With Karan Season 9, filmmaker Karan Johar publicly apologised to Ibrahim Ali Khan for how his initial movies fared.",
+    "body": [
+      {
+        "h": "Addressing The Elephant In The Room",
+        "p": [
+          "The latest season of the popular talk show Koffee With Karan, specifically Season 9, has been generating significant buzz while streaming online. In a recent episode that dropped on Wednesday, siblings Sara Ali Khan and Ibrahim Ali Khan appeared as the guest duo. Before diving into their personal lives and career updates, host Karan Johar decided to clear the air right at the start of the program.",
+          "Karan addressed what he termed the elephant in the room by offering a direct apology to Ibrahim. As someone who helped introduce the young star to the cinematic world and aimed to be his mentor, the producer felt responsible for the disappointing outcomes of the actor's earliest cinematic projects."
+        ]
+      },
+      {
+        "h": "Taking Full Responsibility",
+        "p": [
+          "Elaborating on his decision to issue an apology, Karan stated that he takes full blame for the films not performing or landing the way they should have. He explicitly noted that neither the directors nor the technical crew should be held accountable, emphasizing that as the senior figure involved, he shoulders all the responsibility.",
+          "The filmmaker expressed optimism about the future, assuring viewers that the team intends to do a much better job next time. Despite the producer taking the blame, Ibrahim quickly interjected to share accountability, admitting that he also felt he did not do a great job with his acting performances in those projects."
+        ]
+      },
+      {
+        "h": "A Difficult Entry Into The Industry",
+        "p": [
+          "Ibrahim's cinematic journey has faced its share of hurdles following considerable public anticipation. Long before his official acting debut, he made a brief cameo appearance as a younger version of his father's character, Jimmy, in the 2008 film Tashan. He later gained behind-the-scenes experience by working as an assistant director for Karan on the Ranveer Singh and Alia Bhatt-starrer Rocky Aur Rani Kii Prem Kahaani.",
+          "His official transition to lead acting roles came with high expectations, but the reception proved challenging. The intensive scrutiny and criticism that followed his early releases left a distinct mark on his initial years in the industry, making the public apology from his mentor a significant moment for the young actor."
+        ]
+      },
+      {
+        "h": "The Debut Projects In Question",
+        "p": [
+          "The rough start being discussed stems primarily from two high-profile streaming releases in 2025. First, Ibrahim starred as a lead actor in Nadaaniyan, a Netflix film directed by debutant Shauna Gautam which featured Khushi Kapoor as his co-star. Unfortunately, the movie was panned by critics and faced widespread negative feedback across various social media platforms.",
+          "Later that same year, he appeared in Sarzameen, a JioHotstar film directed by Kayoze Irani that offered a completely different role compared to his debut. Co-starring alongside seasoned performers Kajol and Prithviraj Sukumaran, Ibrahim hoped for a turnaround, but this project also encountered harsh reviews from critics and online audiences alike."
+        ]
+      },
+      {
+        "h": "Candid Admissions On Camera",
+        "p": [
+          "Throughout the Koffee With Karan episode, the dialogue between the host and his guest remained remarkably candid. While Karan defended the young actor by noting the immense amount of criticism and questioning that came his way, Ibrahim remained humble about his own shortcomings.",
+          "The candid exchange allowed both industry veterans and newer talents to acknowledge the harsh realities of cinematic launches. By putting the struggles out in the open, the pair demonstrated a willingness to confront past failures head-on before looking forward to future creative endeavors."
+        ]
+      },
+      {
+        "h": "Looking Ahead To Future Projects",
+        "p": [
+          "Despite the setbacks faced by his initial releases, Ibrahim Ali Khan is already preparing for his next cinematic venture. He is set to star in Diler, an upcoming sports drama directed by Kunal Deshmukh that features Sreeleela as his co-star.",
+          "Industry observers and fans alike are keeping a close eye on this upcoming project, which is expected to release in 2027. It provides the young actor with a fresh opportunity to showcase his growth and win over audiences with a different genre of storytelling."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "During an episode of Koffee With Karan Season 9 featuring Sara Ali Khan and Ibrahim Ali Khan, host Karan Johar apologised to Ibrahim for the difficult start to his acting career in 2025. Ibrahim acknowledged his own shortcomings regarding his performances in Nadaaniyan and Sarzameen, while both looked forward to his upcoming 2027 sports drama Diler."
+        ]
+      }
+    ],
+    "facts": [
+      "Karan Johar apologised to Ibrahim Ali Khan on Koffee With Karan Season 9.",
+      "The episode featuring Sara Ali Khan and Ibrahim Ali Khan dropped on Wednesday, December 9, 2026.",
+      "Ibrahim played a cameo as young Jimmy in the 2008 film Tashan.",
+      "Ibrahim worked as an assistant director on Rocky Aur Rani Kii Prem Kahaani.",
+      "Nadaaniyan released on Netflix in 2025 with Khushi Kapoor as his co-star and Shauna Gautam as director.",
+      "Sarzameen released on JioHotstar in 2025, directed by Kayoze Irani, co-starring Kajol and Prithviraj Sukumaran.",
+      "Ibrahim's upcoming film Diler is directed by Kunal Deshmukh, co-stars Sreeleela, and is expected to release in 2027."
+    ],
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Ibrahim Ali Khan",
+        "Sara Ali Khan",
+        "Ranveer Singh",
+        "Alia Bhatt",
+        "Shauna Gautam",
+        "Khushi Kapoor",
+        "Kayoze Irani",
+        "Kajol",
+        "Prithviraj Sukumaran",
+        "Kunal Deshmukh",
+        "Sreeleela"
+      ],
+      "titles": [
+        "Koffee With Karan",
+        "Tashan",
+        "Rocky Aur Rani Kii Prem Kahaani",
+        "Nadaaniyan",
+        "Sarzameen",
+        "Diler"
+      ]
+    },
+    "keywords": [
+      "Karan Johar Ibrahim Ali Khan",
+      "Koffee With Karan Season 9",
+      "Nadaaniyan Sarzameen",
+      "Ibrahim Ali Khan debut",
+      "Diler film 2027"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Karan_Johar_Ibrahim_Ali_Khan_1796826618179_5elI_1796826624736_dGfe_d4169ae3-ba13-440b-9a16-32399b26d36c_85VV.jpg",
+        "caption": "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 20:32:42 +0530"
+  },
+  "1eiitdj": {
+    "id": "1eiitdj",
+    "type": "news",
+    "headline": "Filmmaker Prahlad Kakkar Opens Up About Aishwarya Rai's Past Relationship and Industry Reaction",
+    "dek": "Renowned director Prahlad Kakkar shares insights into Aishwarya Rai Bachchan's difficult past relationship with Salman Khan, detailing late-night incidents and the film industry's divided response.",
+    "body": [
+      {
+        "h": "Longstanding Connections and Early Associations",
+        "p": [
+          "Filmmaker Prahlad Kakkar has shared fresh perspectives regarding the historical dynamics between prominent Bollywood stars Aishwarya Rai Bachchan and Salman Khan. Having known Aishwarya since her early modeling days, Kakkar maintained a close bond with her as they lived in the same building.",
+          "Their professional association dates back to 1993, long before she won the Miss World crown in 1994, when Kakkar directed her in a prominent commercial featuring Aamir Khan and Mahima Chaudhry."
+        ]
+      },
+      {
+        "h": "Recalling Late-Night Incidents at the Residence",
+        "p": [
+          "Kakkar recounted a turbulent late-night episode outside Aishwarya's residential building involving an intoxicated Salman Khan. After security personnel denied him entry around 12:30 am, the actor reportedly began banging his head against a wall, resulting in a bleeding forehead.",
+          "The commotion prompted security to alert Aishwarya's father, who came down to handle the situation and brought the actor upstairs for a brief meeting to defuse the intense public drama."
+        ]
+      },
+      {
+        "h": "Industry Fallout and Alleged Professional Impact",
+        "p": [
+          "According to Kakkar, the aftermath of the couple's separation saw a significant portion of the Hindi film industry rallying behind Salman while leaving Aishwarya isolated. He noted that this perceived lack of support deeply hurt the actress, who chose to remain quiet about her grievances rather than speak out publicly.",
+          "The fallout from the troubled relationship allegedly spilled over into professional projects as well. Aishwarya was reportedly replaced by Rani Mukerji in the 2003 film Chalte Chalte after Salman allegedly created a scene on the sets."
+        ]
+      },
+      {
+        "h": "Public Statements and Historical Context",
+        "p": [
+          "Years later, during an appearance on Rendezvous with Simi Garewal, Aishwarya addressed being dropped from multiple films featuring Shah Rukh Khan without receiving any official explanation. She also detailed allegations of abuse in subsequent print interviews.",
+          "Salman similarly addressed the turbulence in various media interactions during that era, acknowledging that reports regarding the late-night residential incident held truth while asserting they had been exaggerated."
+        ]
+      },
+      {
+        "h": "Clarifying Vivek Oberoi's Press Conference",
+        "p": [
+          "Following her separation from Salman, Aishwarya was briefly linked with Vivek Oberoi. In 2003, Vivek held a notable press conference alleging that Salman had threatened him over telephone calls.",
+          "Kakkar strongly defended Aishwarya's personal code of conduct regarding the matter, emphasizing that Vivek acted entirely on his own accord and that Aishwarya would never publicly air personal grievances."
+        ]
+      },
+      {
+        "h": "Consistent Revelations Over Time",
+        "p": [
+          "Kakkar has previously touched upon these events in past interviews, including a September 2025 conversation with Vickey Lalwani. His accounts consistently highlight that the actress was less troubled by the breakup itself than by the perceived betrayal from industry colleagues.",
+          "Despite the passage of years, these reflections continue to shed light on one of Bollywood's most scrutinized historical chapters and the private emotional toll it exacted on the prominent actress."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Prahlad Kakkar has revisited the tumultuous past relationship between Aishwarya Rai Bachchan and Salman Khan, detailing a late-night residential incident and the film industry's divided response. He also clarified that Aishwarya had no involvement in Vivek Oberoi's 2003 press conference, emphasizing her preference for maintaining personal privacy."
+        ]
+      }
+    ],
+    "facts": [
+      "Aishwarya Rai won Miss World in 1994.",
+      "The 1993 Pepsi commercial directed by Prahlad Kakkar featured Aishwarya Rai, Aamir Khan, and Mahima Chaudhry.",
+      "Aishwarya Rai was replaced by Rani Mukerji in the 2003 film Chalte Chalte.",
+      "Vivek Oberoi held a press conference in 2003 accusing Salman Khan of threats.",
+      "Aishwarya Rai spoke about her relationship in a September 2002 interview with The Times of India and released a signed statement in April 2003."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Aishwarya Rai",
+        "Prahlad Kakkar",
+        "Vivek Oberoi",
+        "Shah Rukh Khan",
+        "Rani Mukerji",
+        "Aamir Khan",
+        "Mahima Chaudhry",
+        "Simi Garewal",
+        "Vickey Lalwani"
+      ],
+      "titles": [
+        "Chalte Chalte",
+        "Rendezvous with Simi Garewal"
+      ]
+    },
+    "keywords": [
+      "Aishwarya Rai Salman Khan",
+      "Prahlad Kakkar Aishwarya Rai",
+      "Vivek Oberoi press conference",
+      "Chalte Chalte Rani Mukerji"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136597192,width-1280,height-720,imgsize-158165,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Filmmaker Prahlad Kakkar Opens Up About Aishwarya Rai's Past Relationship and Industry Reaction",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T20:22:02+05:30"
   }
 };

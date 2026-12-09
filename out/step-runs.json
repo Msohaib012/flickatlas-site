@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T15:49:32Z",
-    "run_id": "48098175388",
-    "status": "success",
-    "checked": {
-     "candidates": 298,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Tum Dena Saath Mera 2 Cast! Tanish Mahendru Reveals What Makes Season 2 Special: Audience Will Connect With…",
-      "Chitrangda calls Salman on camera, gets his commitment on another movie with her",
-      "We STILL Haven't Gotten A Trailer For The Legend Of Zelda Movie, And Now I'm Starting To Get Worried",
-      "I Had No Idea Candace Cameron Bure Was ‘Mortified’ Over One Classic Full House Storyline",
-      "Netflix’s Best Series Since ‘Arcane’ Officially Gets Major Cast Expansion With New Season 2 Trailer",
-      "CBS Is Officially Rewriting the Rules of Yellowstone In 2027",
-      "Goodbye Reacher, a New One-Man Army Action Thriller Hero Is Officially a 200-Day Streaming Hit",
-      "Nathan Fillion’s Rookie Replacement & Crossover Officially Unveiled In New Footage",
-      "Hogwarts Legacy 2 Official Announcement Has Fans Split Over Game's Setting",
-      "CBS Confirms New Details About Forgotten Original NCIS Character’s Return",
-      "A Tolkien Hero Has Now Appeared In LOTR, The Hobbit, And Rings Of Power",
-      "Disney's $200M Flop Capsizes With Their Biggest Box Office Drop In Recorded History",
-      "PlayStation Plus Officially Adds 2002 PS2 Masterpiece",
-      "Above the Below Interview with Idris Elba, Martin Owen, Caitlin FitzGerald & Hero Fiennes Tiffin",
-      "Belgian Model and Intersex Rights Advocate Hanne Gaby Odiele Makes Acting Debut in ‘My Name Is Lily’ (EXCLUSIVE)",
-      "‘Waltz With Bashir’ Director Ari Folman Sheds Light on Displacement of Palestinian Shepherds in the West Bank in New Documentary ‘Tabu’ (EXCLUSIVE)",
-      "‘Pokémon: Wild Card’ Trailer: A Trading Card Game Player Battles a Fiery Legendary Pokémon in Japan",
-      "Misan Harriman to Be Honored With Lucie Award (EXCLUSIVE)",
-      "Andrew Tate’s Ties to Trump Sons Exposed in ‘Andrew Tate: Toxic Empire’",
-      "Kai Cenat Inks Major Amazon Pact Spanning Exclusive Twitch Livestreams, Prime Video Series and More"
-     ],
-     "updated": [],
-     "count": 286,
-     "detail": "298 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-08T16:52:15Z",
     "run_id": "48110928527",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "274 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T16:54:58Z",
-    "run_id": "48110928527",
+    "run_at": "2026-12-09T15:21:34Z",
+    "run_id": "48334997990",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 426,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ravi Kishan Shares Details About His Python Role in 'Naagzilla'",
-      "New Harry Potter Series Trailer Spotlights Peeves and Dumbledore's Mystery",
-      "Chitrangda Singh Calls Salman Khan on Stage, Secures Film Commitment During Live Phone Call",
-      "Tony Gilroy Breaks Down The Ambiguous Conclusion Of Behemoth! And Potential Paternity Reveal"
+      "Jumanji: Open World AVOIDS Christmas clash with Shah Rukh Khan’s King in India, to now release on December 31",
+      "'I Was Born Fine': Ibrahim Reveals How He Lost 70% Of Hearing On KWK 9; Admits He's Still In Speech Therapy",
+      "Bigg Boss Telugu 10 Voting Week 14: Who Is In Bottom 3 In Semi Finale Week? Debjani, Aman, Naresh or Ramprasad",
+      "Jumanji: Open World Officially Postponed to December 31 in India, Averting Direct Clash With Shah Rukh Khan's King",
+      "'Streets of Minneapolis' to 'The Odyssey': Obama's 2026 music, movie, book recommendations",
+      "'Aishwarya was hurt when the industry took Salman's side,' says Prahlad Kakkar",
+      "Ranveer picks 'Baazigar' villain Madan Chopra as his Grand Prix winner; Dalip Tahil replies",
+      "Aaryamann Sethi says fiancée Yogita Bihani is not a gold digger: 'I had zero rupees'",
+      "'Eetha' actor Shraddha calls Kriti Sanon her 'favourite actress'; Kriti reacts with warm shoutout",
+      "Karan Johar apologises to Ibrahim Ali Khan for rough start to his career with Nadaaniyan, Sarzameen",
+      "Ibrahim Ali Khan calls Orry ‘irrelevant’, Sara Ali Khan regrets introducing him to her family after he demands apology from Amrita Singh",
+      "Nafisa Ali reveals undergoing her fourth targeted therapy after chemotherapy stopped working for her cancer",
+      "CBFC repeals decision to modify ‘Ambedkar’ name in Makkal Kaavalan, director thanks audience as Manikandan's cop back to being called Ambethkar",
+      "One too many times: Salman Khan says he lost friends for refusing films",
+      "Samay Raina joins Jumanji: Open World as Kevin Hart's Hindi voice",
+      "Sonic The Hedgehog 4's Trailer Leans Into Time Travel, But I’m Bummed About One Change To Kristen Bell’s Amy",
+      "Hallmark Fans Think One Of This Year’s Christmas Movies Should Be A ‘Yearly Thing,’ And Sign Me Up",
+      "'Elsbeth' Goes Birding for a 'Cagney & Lacey' Legend in New Season 4 Sneak Peek",
+      "Penn Badgley and Meghann Fahy’s ‘How To Lose a Guy in 10 Days’ Replacement Gets First Trailer",
+      "Dominic Cooper Is the Ultimate Con Man in Paramount+ Thriller Miniseries ‘Who the Hell Is Hamish?’ | Review"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 389,
+     "detail": "400 stories, 3 duplicates removed, 26 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-09T15:25:00Z",
+    "run_id": "48334997990",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Jumanji: Open World Shifts Release Date in India to Avoid Christmas Box Office Clash with Shah Rukh Khan’s King",
+      "Grantchester Season 11 Final Episodes Get Official UK Release Date on ITV",
+      "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
+      "Filmmaker Prahlad Kakkar Opens Up About Aishwarya Rai's Past Relationship and Industry Reaction"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-08T17:55:10Z",
-    "run_id": "48123080047",
-    "status": "success",
-    "checked": {
-     "candidates": 598,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 596, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,31 +1901,27 @@
      "detail": "now 606, coming 0"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-09T15:25:00Z",
+    "run_id": "48334997990",
+    "status": "success",
+    "checked": {
+     "candidates": 606,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 606, coming 0"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-08T17:02:23Z",
-    "run_id": "48110928527",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "lmhw07",
-      "1o0uql0",
-      "1y9at17",
-      "arpa6f"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2432,27 +2410,29 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-09T15:31:29Z",
+    "run_id": "48334997990",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "716slr",
+      "1se6qwt"
+     ],
+     "updated": [],
+     "count": 2
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T15:57:07Z",
-    "run_id": "48098175388",
-    "status": "success",
-    "checked": {
-     "candidates": 841,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 794 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2866,19 +2846,27 @@
      "detail": "+0 new rows, 9 updated rows, 796 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T15:31:26Z",
+    "run_id": "48334997990",
+    "status": "success",
+    "checked": {
+     "candidates": 845,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 796 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-08T15:57:19Z",
-    "run_id": "48098175388",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3115,32 +3103,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-09T15:31:39Z",
+    "run_id": "48334997990",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-08T17:02:22Z",
-    "run_id": "48110928527",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "New Harry Potter Series Trailer Spotlights Peeves and Dumbledore's Mystery",
-      "Tony Gilroy Breaks Down The Ambiguous Conclusion Of Behemoth! And Potential Paternity Reveal",
-      "Ravi Kishan Shares Details About His Python Role in 'Naagzilla'",
-      "Chitrangda Singh Calls Salman Khan on Stage, Secures Film Commitment During Live Phone Call"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3670,30 +3645,33 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-08T15:50:05Z",
-    "run_id": "48098175388",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-09T15:31:28Z",
+    "run_id": "48334997990",
     "status": "success",
     "checked": {
-     "candidates": 17,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 7 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Mera Ghar Ep 22"
+      "Jumanji: Open World Shifts Release Date in India to Avoid Christmas Box Office Clash with Shah Rukh Khan’s King",
+      "Grantchester Season 11 Final Episodes Get Official UK Release Date on ITV",
+      "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
+      "Mera Ghar Episode 23 — Watch Online on ARY Digital",
+      "Filmmaker Prahlad Kakkar Opens Up About Aishwarya Rai's Past Relationship and Industry Reaction"
      ],
-     "updated": [
-      "Mera Ghar Ep 22"
-     ],
-     "count": 2
+     "updated": [],
+     "count": 5,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3952,19 +3930,30 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-09T15:21:59Z",
+    "run_id": "48334997990",
+    "status": "success",
+    "checked": {
+     "candidates": 19,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 10 new detected"
+    },
+    "changed": {
+     "added": [
+      "Mera Ghar Ep 23"
+     ],
+     "updated": [
+      "Mera Ghar Ep 23"
+     ],
+     "count": 2
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T15:57:19Z",
-    "run_id": "48098175388",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4282,31 +4271,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T15:31:39Z",
+    "run_id": "48334997990",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-08T15:51:31Z",
-    "run_id": "48098175388",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 286 still unprocessed; today by category: movies 8/6, tv_dramas 9/4, episodes 0/2, box_office 11/6, celebrities_events 12/5, upcoming_releases 4/4, ott_streaming 10/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan Commits To Another Movie With Chitrangda Singh During Live Event Call",
-      "Below Deck Season 13 Episode 9 Delivers Locker-Room Toxicity and Workplace Humiliation",
-      "Tanish Mahendru Explores Character Dynamics and Emotional Core in Tum Dena Saath Mera 2",
-      "BTS Sets All-Time Touring Records With ARIRANG World Tour on Billboard Boxscore Charts"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4812,26 +4789,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-09T15:24:58Z",
+    "run_id": "48334997990",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 389 still unprocessed; today by category: movies 7/6, tv_dramas 7/4, episodes 0/2, box_office 11/6, celebrities_events 14/5, upcoming_releases 7/4, ott_streaming 6/4, trailers 5/3, awards 3/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Jumanji: Open World Shifts Release Date in India to Avoid Christmas Box Office Clash with Shah Rukh Khan’s King",
+      "Grantchester Season 11 Final Episodes Get Official UK Release Date on ITV",
+      "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
+      "Filmmaker Prahlad Kakkar Opens Up About Aishwarya Rai's Past Relationship and Industry Reaction"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-08T15:52:57Z",
-    "run_id": "48098175388",
-    "status": "success",
-    "checked": {
-     "candidates": 75,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5138,24 +5120,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-08T15:57:19Z",
-    "run_id": "48098175388",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-09T15:26:45Z",
+    "run_id": "48334997990",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 75,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 418,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5470,24 +5454,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-09T15:31:39Z",
+    "run_id": "48334997990",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T15:57:19Z",
-    "run_id": "48098175388",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 26,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5832,19 +5811,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T15:31:39Z",
+    "run_id": "48334997990",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T15:57:19Z",
-    "run_id": "48098175388",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6094,19 +6078,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-08T15:57:19Z",
-    "run_id": "48098175388",
+    "run_at": "2026-12-09T15:31:39Z",
+    "run_id": "48334997990",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6341,19 +6325,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T15:57:19Z",
-    "run_id": "48098175388",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T15:31:39Z",
+    "run_id": "48334997990",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6641,19 +6625,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-08T15:57:19Z",
-    "run_id": "48098175388",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T15:31:39Z",
+    "run_id": "48334997990",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6894,19 +6878,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-09T15:31:39Z",
+    "run_id": "48334997990",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T15:57:19Z",
-    "run_id": "48098175388",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7136,19 +7120,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T15:31:39Z",
+    "run_id": "48334997990",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-08T15:57:19Z",
-    "run_id": "48098175388",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7401,31 +7385,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-09T15:31:39Z",
+    "run_id": "48334997990",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-07T15:52:57Z",
-    "run_id": "47858992193",
-    "status": "success",
-    "checked": {
-     "candidates": 661,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 647"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7935,19 +7907,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-09T15:25:49Z",
+    "run_id": "48334997990",
+    "status": "success",
+    "checked": {
+     "candidates": 668,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 654"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-08T15:57:19Z",
-    "run_id": "48098175388",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8187,19 +8171,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-09T15:31:39Z",
+    "run_id": "48334997990",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-08T15:57:19Z",
-    "run_id": "48098175388",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8429,8 +8413,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-09T15:31:39Z",
+    "run_id": "48334997990",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-09T14:52:04Z"
+ "updated_at": "2026-12-09T15:31:39Z"
 }
