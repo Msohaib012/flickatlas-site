@@ -384389,5 +384389,473 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 16:41:24 +0000"
+  },
+  "1o5k4ca": {
+    "id": "1o5k4ca",
+    "type": "news",
+    "headline": "Bano Episode 56 — Watch Online on Geo TV",
+    "dek": "Bano episode 56 aired on 2026-12-09 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 56 aired on 2026-12-09 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=dALdxZIyHyA"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Shehryar aur uski walida gaadi mein baithay hain. Shehryar ki walida usko samjhata hai ke woh apna khayal rakhe kyun ke Bano ko abhi uski sabse ziyada zarurat hai. Woh kehti hain ke Bano ne apna bacha khoya hai aur unki walida ne bhi apni khwahish ko samne dam todte dekha hai. Woh yeh bhi kehti hain ke Bano ko ek psychiatrist ki zarurat hai kyun ke woh mentally disturb lag rahi hai. Dusri taraf, Bano ek kamre mein akeli hai aur apne bachay (jo asal mein ek doll hai) ko sula rahi hai. Shehryar ki walida Bano ke paas aati hain aur usay ek dawa deti hain taqay Bano ko sukoon mil sake, aur Bano us dawa ko kha leti hai. \n\nBaad mein, Shehryar aur ek dost aaps mein baat karte hain jahan unka business contract cancel ho jata hai kyun ke unki quality theek nahi thi, aur Shehryar pareshan hota hai kyun ke uske paas aur koi kaam nahi bachta. Episode ke ek aur scene mein, Bano ki dost ya koi aur uske paas aati hai jab Bano apne doll ke sath hoti hai, aur Bano sab ko chup rehne ka kehti hai kyun ke \"Shamheer\" so raha hota hai. Aakhir mein, Shehryar aur Murtaza ya kisi doosre kirdar ke darmiyan phone par baat hoti hai ya Bano aur Shehryar ki phone call hoti hai jahan wo aapas mein jazbati guftugu karte hain, aur episode ek emotional aur tense moment par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 56 aired on 2026-12-09.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=dALdxZIyHyA",
+      "YouTube views: 155,202.",
+      "Episode summary added 2026-12-09."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/dALdxZIyHyA/hqdefault.jpg",
+        "caption": "Bano Episode 56",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-09T17:00:21Z"
+  },
+  "1wcbsxv": {
+    "id": "1wcbsxv",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 7 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 7 aired on 2026-12-09 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Tere Mere Darmiyan Episode 7 aired on 2026-12-09 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=6d-M-HRSqtU"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Episode ki shuruaat mein Bareera phone par apni dadi ko roti hui batati hai ke uske ammi-baba ka car accident ho gaya hai aur woh dono hospital mein hain. Sabhi ghar walon ko jab pata chalta hai toh woh sab pareshan ho kar Islamabad ke liye nikalte hain. Lekin raste mein unhe khabar milti hai ke unke ammi-baba is dunya mein nahi rahe. Bareera apne ghar wapas aati hai jahan dadi aur baaki sab uski sakht dekhbhal karte hain aur usko dildasa dete hain ke woh is ghar ki beti ban kar rahegi. \n\nSaahir aur Saina apni wedding photoshoot ki tayyari kar rahe hote hain jab Saahir ko khabar milti hai ke Saina ke ammi-baba ka accident ho gaya hai aur is wajah se Saina ka walima cancel ho jata hai. Saina jab yeh sunti hai toh woh gusse aur dukh mein aa jati hai aur Saahir se ladti hai ke uski shadi ka sabse khaas din barbad ho gaya. Saina baad mein Bareera ke ghar jati hai aur usse bura-bhala kehti hai ke uske waley ki wajah se uska sab kuch khatam ho gaya. \n\nEpisode ke aakhir mein dadi sabhi ghar walon ke sath mil kar khana kha rahi hoti hain jahan Bareera bhi maujood hoti hai aur dadi usko samjhaati hain ke ab unhe dukh ke sath aage badhna hoga aur unke dunya mein aage ke raste par dhyan dena hoga, jabke episode ek udas aur gamgeen mahol par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Tere Mere Darmiyan Episode 7 aired on 2026-12-09.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=6d-M-HRSqtU",
+      "YouTube views: 16,118.",
+      "Episode summary added 2026-12-09."
+    ],
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/6d-M-HRSqtU/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 7",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-09T17:00:16Z"
+  },
+  "13re5wk": {
+    "id": "13re5wk",
+    "type": "news",
+    "headline": "Daryl Dixon Season 4 Release Date Announced, Concluding Norman Reedus's Walking Dead Legacy",
+    "dek": "AMC has confirmed the release date for the final season of The Walking Dead: Daryl Dixon, marking the approaching conclusion of Norman Reedus's long-running tenure in the zombie franchise.",
+    "body": [
+      {
+        "h": "The End of an Era for Norman Reedus",
+        "p": [
+          "The journey of Norman Reedus portraying the iconic crossbow-wielding survivor is officially reaching its final chapters. AMC has revealed that the upcoming fourth season of the popular franchise expansion will serve as the definitive conclusion for the character's storyline.",
+          "This announcement brings a profound milestone for the television universe, signaling that one of its most enduring figures will finally complete his narrative arc after more than a decade of survival on screen."
+        ]
+      },
+      {
+        "h": "Origins in the Flagship Series",
+        "p": [
+          "The character's history traces all the way back to the early days of the original television series during its initial season. Over the years, the survivor evolved from an abrasive outsider into a foundational pillar of the group and a trusted brother figure to Rick Grimes.",
+          "Unlike many other prominent figures in the television universe, this specific persona was originally created entirely for the screen and did not originate in the source comic book material written by Robert Kirkman."
+        ]
+      },
+      {
+        "h": "Transition to the European Spin-off",
+        "p": [
+          "Following the conclusion of the main eleventh season of the flagship show, the fan-favorite survivor was chosen to lead his own dedicated narrative continuation overseas.",
+          "This international expansion carried the character into entirely new territories, introducing fresh faces and unique challenges while keeping the core elements of survival and loyalty intact."
+        ]
+      },
+      {
+        "h": "Release Details and Platform Information",
+        "p": [
+          "Network executives have officially scheduled the premiere of the upcoming fourth season to debut on Sunday, February 21, 2027.",
+          "Viewers will be able to catch the final episodes as they broadcast on AMC as well as stream them directly through the AMC+ platform."
+        ]
+      },
+      {
+        "h": "Reuniting Key Characters for the Finale",
+        "p": [
+          "The upcoming final installment brings back familiar faces, uniting the lead protagonist once again with Melissa McBride's character, Carol Peletier, for a fresh set of adventures.",
+          "Recent promotional footage highlights this dynamic partnership while preparing audiences for the emotional and high-stakes conclusion to their ongoing journey."
+        ]
+      },
+      {
+        "h": "Teasing the Final Chapters and Homecoming",
+        "p": [
+          "Recent promotional material for the final run begins by looking backward, utilizing flashbacks to revisit pivotal moments from the European adventures and featuring appearances by characters like Laurent and Isabelle.",
+          "As the footage progresses into high-octane action sequences, it culminates in a dramatic tease suggesting a long-awaited return to American soil, complete with a United States flag and a walk through a familiar-looking American school setting."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "AMC has announced that The Walking Dead: Daryl Dixon season 4 will premiere on Sunday, February 21, 2027, marking the final season of Norman Reedus's spin-off series. The upcoming episodes will reunite Reedus and Melissa McBride as Carol Peletier, featuring a teaser that hints at a potential homecoming to the United States."
+        ]
+      }
+    ],
+    "facts": [
+      "Norman Reedus has played Daryl since The Walking Dead season 1.",
+      "Daryl Dixon was not in the comics written by Robert Kirkman.",
+      "The Walking Dead season 11 ended the flagship show.",
+      "The Walking Dead: Daryl Dixon season 4 will debut on Sunday, February 21, 2027.",
+      "Season 4 will air on AMC and AMC+.",
+      "Season 4 is the final season of the spin-off.",
+      "Melissa McBride stars alongside Norman Reedus as Carol Peletier."
+    ],
+    "entities": {
+      "people": [
+        "Norman Reedus",
+        "Rick Grimes",
+        "Robert Kirkman",
+        "Melissa McBride",
+        "Carol Peletier",
+        "Laurent",
+        "Isabelle",
+        "Felipe Rangel",
+        "Dan Harmon"
+      ],
+      "titles": [
+        "The Walking Dead",
+        "The Walking Dead: Daryl Dixon",
+        "Yellowstone",
+        "Rick Morty"
+      ]
+    },
+    "keywords": [
+      "The Walking Dead Daryl Dixon season 4",
+      "Norman Reedus Daryl Dixon release date",
+      "The Walking Dead Daryl Dixon final season",
+      "Melissa McBride Carol Peletier"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/untitled-design-2026-09-03t142309-683.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Daryl Dixon Season 4 Release Date Announced, Concluding Norman Reedus's Walking Dead Legacy",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 17:27:35 GMT"
+  },
+  "s0fw2k": {
+    "id": "s0fw2k",
+    "type": "news",
+    "headline": "Janhvi Kapoor's Pali Hill Residence Breached By Intruder Posing As Writer",
+    "dek": "A 33-year-old man managed to slip into Janhvi Kapoor's Bandra bungalow by pretending to be a scriptwriter, leading to a police case involving theft and misconduct.",
+    "body": [
+      {
+        "h": "Security Breach at Pali Hill Bungalow",
+        "p": [
+          "High-profile residences in Mumbai's most affluent neighbourhoods have once again come under scrutiny following a shocking security breach at actress Janhvi Kapoor's home. The incident unfolded at her Kubelisk bungalow situated in the elite Union Park area of Pali Hill, Bandra.",
+          "Despite the heavy security presence typically maintained around celebrity properties, the accused managed to bypass protocol completely undetected by spinning a deceptive tale to the guards stationed at the main gate."
+        ]
+      },
+      {
+        "h": "The Intruder's Clever Ruse",
+        "p": [
+          "The man responsible for the breach has been identified as 33-year-old Nitish Sadanandan Kalarikkal, who reportedly trailed the actress prior to arriving at her private residence. Operating under false pretences, he brazenly introduced himself to the security personnel as a story writer looking to pitch a concept.",
+          "Taken in by his confident demeanor and professional guise, the guards granted him entry onto the premises without demanding proper verification or official clearance, illustrating a critical lapse in on-site vigilance."
+        ]
+      },
+      {
+        "h": "Theft and Unauthorised Access",
+        "p": [
+          "Once he gained access to the inside of the bungalow, the situation escalated rapidly from a trespass into a criminal offence. Police reports indicate that the intruder wandered into one of the residential rooms and helped himself to designer apparel.",
+          "The stolen items included a black full-sleeved shirt alongside a pair of sky-blue jeans, with the total stolen wardrobe estimated to be worth around Rs 50,000."
+        ]
+      },
+      {
+        "h": "Confrontation with Domestic Staff",
+        "p": [
+          "The intrusion took an even more distressing turn when the suspect crossed paths with a female domestic help inside the house. Upon discovering an uninvited stranger moving through the private quarters, she immediately challenged his presence.",
+          "Rather than retreating, Kalarikkal allegedly grabbed her right hand with wrongful intent and behaved inappropriately towards her when she strongly resisted his unauthorised entry into the home."
+        ]
+      },
+      {
+        "h": "Swift Police Action and Arrest",
+        "p": [
+          "Prompt action by law enforcement ensured that the suspect was apprehended quickly following the incident. Upon receiving a formal complaint regarding the security violation, theft, and misconduct, officials from the Khar Police Station registered a First Information Report.",
+          "Investigators tracked down Kalarikkal, who is a driver by profession and hails from the Koratty area located in Kerala's Thrissur district. He was promptly taken into custody while authorities continue to probe how he managed to tail the actress and breach her defenses."
+        ]
+      },
+      {
+        "h": "Broader Concerns Over Celebrity Safety",
+        "p": [
+          "This unsettling episode highlights the persistent vulnerabilities surrounding the private homes of Bollywood personalities in Mumbai. It arrives in the wake of other recent high-profile security scares involving stars like Tiger Shroff and Amitabh Bachchan, which had already prompted calls for elevated vigilance across the film fraternity.",
+          "While Janhvi Kapoor has not yet released an official public statement addressing the breach, the rapid response and subsequent arrest by the Khar Police have offered immediate reassurance to the household."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A 33-year-old man named Nitish Sadanandan Kalarikkal breached Janhvi Kapoor's Pali Hill bungalow by falsely claiming to be a story writer. He stole designer clothes worth approximately Rs 50,000 and behaved inappropriately with a domestic help before being arrested by the Khar Police."
+        ]
+      }
+    ],
+    "facts": [
+      "The incident took place at Janhvi Kapoor's Kubelisk bungalow in Union Park, Pali Hill, Bandra.",
+      "The accused was identified as 33-year-old Nitish Sadanandan Kalarikkal from Koratty in Kerala's Thrissur district.",
+      "The intruder stole a black full-sleeved shirt and a pair of sky-blue jeans valued at approximately Rs 50,000.",
+      "The Khar Police registered an FIR and took the accused into custody."
+    ],
+    "entities": {
+      "people": [
+        "Janhvi Kapoor",
+        "Nitish Sadanandan Kalarikkal",
+        "Tiger Shroff",
+        "Amitabh Bachchan",
+        "Khushi Mundhwa"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Janhvi Kapoor Pali Hill home",
+      "Janhvi Kapoor bungalow breach",
+      "Nitish Sadanandan Kalarikkal",
+      "Kubelisk bungalow Bandra"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/janhvi-kapoor-s-pali-hill-home-breached-by-man-posing-as-story-writer1796799315.jpg",
+        "caption": "Janhvi Kapoor's Pali Hill Residence Breached By Intruder Posing As Writer",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-09T12:27:02+05:30"
+  },
+  "1qfxh3p": {
+    "id": "1qfxh3p",
+    "type": "news",
+    "headline": "DC Fans Deeply Divided Following Revelations of Creative Clashes Between Matt Reeves and James Gunn",
+    "dek": "Recent reports regarding behind-the-scenes friction between filmmaker Matt Reeves and former studio heads James Gunn and Peter Safran have sparked intense debate among superhero movie enthusiasts.",
+    "body": [
+      {
+        "h": "Behind-the-Scenes Friction at DC Studios",
+        "p": [
+          "Recent entertainment reporting has brought to light significant creative friction that occurred behind closed doors at DC Studios following the leadership appointments of James Gunn and Peter Safran.",
+          "Reports indicate that filmmaker Matt Reeves encountered several hurdles regarding his Batman Epic Crime Saga after the new leadership took charge of the studio."
+        ]
+      },
+      {
+        "h": "Disagreements Over Character Usage and Crossovers",
+        "p": [
+          "According to the reports, tensions arose when Matt Reeves sought to utilize specific DC characters within his gritty corner of the franchise, only to be blocked by James Gunn and Peter Safran.",
+          "Conversely, the studio leadership allegedly floated the concept of incorporating Robert Pattinson’s version of the Dark Knight into their wider DCU projects, such as upcoming Superman films, though the universes ultimately remained strictly separate."
+        ]
+      },
+      {
+        "h": "Contract Expirations and Corporate Shifts",
+        "p": [
+          "The reported back-and-forth creative disagreements culminated in Matt Reeves and his production banner choosing not to renew their studio contract when it expired in the year 2025.",
+          "Major corporate restructuring followed soon after, including the merger of Paramount and Warner Bros. into Skydance, alongside the departure of James Gunn and Peter Safran from their positions as studio heads."
+        ]
+      },
+      {
+        "h": "Leadership Changes and Future Outlook",
+        "p": [
+          "Following the departure of the previous leadership duo, the studio appointed Jeremy Latcham to step in as their replacement.",
+          "Furthermore, the exit has allowed Matt Reeves to return to working alongside Skydance through his production company, 6th Idaho, opening up fresh possibilities for his cinematic projects."
+        ]
+      },
+      {
+        "h": "Sharp Division Among the Fanbase",
+        "p": [
+          "The public revelation of these creative disputes has caused a major schism within the wider DC fanbase across social media platforms.",
+          "Followers remain intensely polarized over how the situation was handled, with opinions sharply split regarding the leadership decisions made by James Gunn."
+        ]
+      },
+      {
+        "h": "Diverse Reactions on Social Media",
+        "p": [
+          "Some social media users have defended James Gunn, arguing that his overarching vision, while not universally loved, was entirely fair and justifiable for the studio.",
+          "On the other side of the debate, other fans expressed immense relief that James Gunn stepped away, praising Matt Reeves for protecting his distinct vision from studio dilution."
+        ]
+      },
+      {
+        "h": "Revived Nostalgia for Past Eras",
+        "p": [
+          "The ongoing controversy has also prompted segments of the fandom to revisit earlier iterations of the cinematic universe.",
+          "Certain commentators have even pointed back to Zack Snyder's tenure, arguing that the franchise was previously in better hands and asserting that earlier fan sentiments regarding those creative directions have been vindicated."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Recent reports outline creative differences between Matt Reeves and former DC Studios heads James Gunn and Peter Safran regarding character usage and potential crossovers with Robert Pattinson's Batman. The situation contributed to contract non-renewals and leadership changes at the studio, sparking intense debates and deep divisions among fans online."
+        ]
+      }
+    ],
+    "facts": [
+      "James Gunn and Peter Safran exited as DC Studios heads",
+      "Matt Reeves wanted to use certain DC characters in his Batman Epic Crime Saga but was barred",
+      "Gunn and Safran allegedly floated the idea of having Robert Pattinson's Batman in their Superman projects",
+      "Matt Reeves and his production company did not renew their contract when it expired in 2025",
+      "Paramount and Warner Bros. merged to become Skydance",
+      "Jeremy Latcham was hired to replace Gunn and Safran",
+      "Matt Reeves is working with Skydance with his production house, 6th Idaho"
+    ],
+    "entities": {
+      "people": [
+        "Matt Reeves",
+        "James Gunn",
+        "Peter Safran",
+        "Robert Pattinson",
+        "Jeremy Latcham",
+        "Zack Snyder"
+      ],
+      "titles": [
+        "The Batman",
+        "The Penguin"
+      ]
+    },
+    "keywords": [
+      "Matt Reeves Batman",
+      "James Gunn DC Studios",
+      "Robert Pattinson Batman",
+      "Peter Safran DC"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/matt-reeves-batman.jpg?resize=1200,630",
+        "caption": "DC Fans Deeply Divided Following Revelations of Creative Clashes Between Matt Reeves and James Gunn",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 17:20:49 +0000"
+  },
+  "17saxs4": {
+    "id": "17saxs4",
+    "type": "news",
+    "headline": "South Asian Filmmakers Krishna Anaberi and Karan Archana Selected for TIFF Creators' Lab 2026",
+    "dek": "Montréal-based creators Krishna Anaberi and Karan Archana have been chosen for the 2026 TIFF Series Creators' Lab with their original crime-comedy television series, U-Haul Boys.",
+    "body": [
+      {
+        "h": "Selected for TIFF Creators' Lab",
+        "p": [
+          "Filmmakers Krishna Anaberi and Karan Archana have earned a spot in the 2026 TIFF Series Creators' Lab, presented by the Toronto International Film Festival. The duo was chosen for their original television series project titled U-Haul Boys, a Montréal-set crime comedy that places the immigrant experience at the forefront of its storytelling.",
+          "The creative pair noted that participating in the lab provided an invaluable platform to test their concepts and evaluate how a story centred on immigrant workers resonates with diverse audiences. They stated that the experience gave them renewed confidence in their unique voices as television writers and directors."
+        ]
+      },
+      {
+        "h": "The Premise of U-Haul Boys",
+        "p": [
+          "Set in Montréal's culturally rich neighbourhood of Parc-Extension, U-Haul Boys follows the lives of six immigrant delivery drivers. Their routine working day takes a sharp and perilous turn following a fatal accident.",
+          "Opting to conceal the tragedy, the characters become entangled in a dangerous cover-up. The narrative explores complex themes of friendship, identity, loyalty, and survival as the men try to build new lives far from home."
+        ]
+      },
+      {
+        "h": "Inspirations and Character Development",
+        "p": [
+          "Karan Archana drew inspiration for the six delivery drivers from his observations while living in Sainte-Adèle, a small town in the Laurentians. He noticed young immigrant men delivering packages to doorsteps, prompting him to wonder about the private lives and dreams hidden behind the services they provided.",
+          "When balancing heavy themes like death and guilt with dark humour, the creators relied on the natural bickering and petty arguments among the characters. They aimed to ensure that individual reactions remained authentic, allowing audiences to experience both absurdity and emotional weight."
+        ]
+      },
+      {
+        "h": "Roots in Bollywood and Canadian Cinema",
+        "p": [
+          "Krishna Anaberi gathered foundational filmmaking experience working on notable Indian film sets. As an assistant director, he worked under Reema Kagti on Talaash and Rakeysh Omprakash Mehra on Bhaag Milkha Bhaag, learning the operational demands of large-scale productions.",
+          "Comparing the Indian and Canadian film industries, Anaberi pointed out that independent filmmaking in Canada involves extensive time spent on development and financing partners, whereas many Hindi and Telugu projects rely more heavily on private investors and producers with distribution considerations built in from the start."
+        ]
+      },
+      {
+        "h": "Formative Cinematic Memories",
+        "p": [
+          "Karan Archana's ambition to become a filmmaker sparked at age nine while watching Hum Aapke Hain Koun at the Rivoli cinema in Shimla alongside his mother and brother. He eventually moved to Québec, embedding himself in the local film ecosystem while retaining a desire to portray familiar communities.",
+          "His third short film, Pass the Salt, marked a significant milestone by drawing on personal material concerning mental health and family dynamics. Meanwhile, Anaberi's COVID-era black-and-white project, Rest of the Nights, unexpectedly found a home on Disney+ Hotstar."
+        ]
+      },
+      {
+        "h": "Potential Adaptations and Future Projects",
+        "p": [
+          "Discussing the global appeal of U-Haul Boys, Archana expressed interest in developing an Indian adaptation set in Mumbai or Delhi, following delivery workers along familiar urban routes. Additionally, Archana is working on a dystopian story titled A Drop of Water that explores themes of separation.",
+          "Working as a collaborative partnership, Anaberi and Archana frequently engage in intense creative debates regarding character arcs and narrative pacing. Despite their disagreements, they consistently find middle ground to shape their season arcs."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Montréal-based filmmakers Krishna Anaberi and Karan Archana have been selected for the 2026 TIFF Series Creators' Lab to pitch their crime comedy series, U-Haul Boys. The project focuses on six immigrant delivery drivers navigating a dangerous cover-up in Parc-Extension, drawing on the creators' diverse industry backgrounds in Canada and India."
+        ]
+      }
+    ],
+    "facts": [
+      "Krishna Anaberi and Karan Archana were selected for the 2026 TIFF Series Creators' Lab.",
+      "Their television series is titled U-Haul Boys.",
+      "U-Haul Boys is set in Montréal's Parc-Extension neighbourhood.",
+      "Karan Archana was inspired by encounters with delivery workers in Sainte-Adèle.",
+      "Krishna Anaberi worked as an AD on Talaash and Bhaag Milkha Bhaag.",
+      "Karan Archana's short film is titled Pass the Salt.",
+      "Krishna Anaberi's pandemic-era project is titled Rest of the Nights and streamed on Disney+ Hotstar."
+    ],
+    "entities": {
+      "people": [
+        "Krishna Anaberi",
+        "Karan Archana",
+        "Reema Kagti",
+        "Rakeysh Omprakash Mehra",
+        "Ronica Sajnani",
+        "Richard Young",
+        "Jiya Surana"
+      ],
+      "titles": [
+        "U-Haul Boys",
+        "Talaash",
+        "Bhaag Milkha Bhaag",
+        "Hum Aapke Hain Koun",
+        "Pass the Salt",
+        "Rest of the Nights",
+        "A Drop of Water"
+      ]
+    },
+    "keywords": [
+      "Krishna Anaberi",
+      "Karan Archana",
+      "TIFF Creators Lab",
+      "U-Haul Boys",
+      "Pass the Salt"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/tiff-creators1796797890.jpeg",
+        "caption": "South Asian Filmmakers Krishna Anaberi and Karan Archana Selected for TIFF Creators' Lab 2026",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-09T12:01:32+05:30"
   }
 };

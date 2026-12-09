@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T18:51:49Z",
-    "run_id": "48134999597",
-    "status": "success",
-    "checked": {
-     "candidates": 474,
-     "detail": "RSS/Atom items across 137 sources; 11 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Ramayana South Indian Territories Box Office Collection Day 34 Update: Ranbir-Yash's Film Crosses Rs 460 Crore",
-      "Aakasamlo Oka Tara Kerala Box Office Collection Day 19 Update: Dulquer Salmaan's Film Crosses Rs 11 Crore Mark",
-      "Aaram OTT Release Date: When And Where To Watch Saiju Kurup, Siddique's Malayalam Thriller Online",
-      "Hail Mary Kerala Box Office Collection Day 13 Prediction: Kunchacko Boban's Film Set To Cross ₹12 Crore",
-      "Frank Miller, creator of 'Sin City', 'Batman: The Dark Knight Returns' and '300', dies at 69",
-      "Singer James Taylor's USD 3.7 mn Massachusetts estate reduces to ruins after MASSIVE FIRE",
-      "'So What' singer Pink files for divorce from Carey Hart after nearly 21 years of marriage",
-      "Sharmila Tagore turns 82: Saif, Soha, Saba, and Kareena celebrate with cake and balloons",
-      "Eetha box office collection day 5: Shraddha Kapoor film shows spike even on a weekday and crosses  ₹40 crore",
-      "Maatrubhumi box office collection day 5: Salman Khan's film continues to struggle, crosses  ₹26 crore",
-      "More Taylor Swift Tea Could Be Spilled Thanks To Blake Lively And An (Alleged) New Cover Story",
-      "Leonard Nimoy’s Son Dropped The Perfect Star Trek Reference To Celebrate The Holidays",
-      "The First Trailer For Fallout's New Show Feels Like Big Brother In The Apocalypse, And I Have Questions",
-      "I Just Found Out Sebastian Stan Auditioned For American Idol (And It Did Not Go Well)",
-      "The Decade’s Best Fantasy Spin-Off Is Officially Returning For Another Season",
-      "‘The Sopranos’ Officially Returns to HBO Max With a Major Upgrade",
-      "‘Bones’ Star David Boreanaz Revives an Iconic Detective in NBC’s New Trailer",
-      "Jason Statham’s ‘Home Alone’ Meets ‘Die Hard’ Thriller Officially Sets Prime Video Release Date",
-      "'Band of Brothers' and 'Saving Private Ryan' Veteran Officially Joins New WWII Movie",
-      "8 Best Thriller Movies Where the Bad Guys Win"
-     ],
-     "updated": [],
-     "count": 431,
-     "detail": "457 stories, 3 duplicates removed, 17 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-08T19:52:19Z",
     "run_id": "48146793280",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "404 stories, 1 duplicates removed, 20 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T19:53:35Z",
-    "run_id": "48146793280",
+    "run_at": "2026-12-09T17:51:58Z",
+    "run_id": "48366548627",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 379,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Frank Miller, Legendary Creator Behind Batman: The Dark Knight Returns and Sin City, Passes Away at 69",
-      "Fire Country and Sheriff Country Set Their Year-End Finales and Upcoming 2026 Return Dates",
-      "Netflix Sci-Fi Mystery The Signal Continues to Draw Viewers Years After Release",
-      "The 84th Golden Globe Awards Unveils Nominations List for Upcoming Ceremony"
+      "KJo's 'Ananya got him first' remark on 'KWK 9' sets off dating rumours about Sara and Aditya",
+      "Does Amanda Seyfried Feel Guilty About Playing Elizabeth Holmes (Twice)? Here’s What She Said",
+      "Cameron Diaz Is Already Worried About Shrek 5 Red Carpets With Zendaya, But Has A Suggestion",
+      "Stephen Amell Called Out A Fan’s AI Baywatch Pic Of His Abs In The Most Hilarious Way",
+      "Marvel’s ‘X-Men’ Reboot Star Reveals How He’s Preparing To Play Angel",
+      "Forget ‘Interview With the Vampire,’ AMC+ Debuts a New 4-Part Romance This Month",
+      "‘Saw’ Meets ‘The Hunger Games’ in a Brutal New Hollywood Thriller",
+      "‘Yellowjackets’ Brings Two Horror Favorites Together in New Season 4 Sneak Peek",
+      "Forget ‘The Diplomat,’ Netflix’s 6-Part Spy Thriller Is a Perfect One-Night Binge",
+      "Ben Affleck Is Finally Making a Dunkin’ Donuts TV Show, Matt Damon Also Involved",
+      "Russell Crowe Ventures Back Into Comedy After The Nice Guys for New Movie With Jason Segel",
+      "Supergirl Just Got a New DC Costume That Looks Completely Different Than Milly Alcock’s",
+      "‘Snyder Fans Were Right’: DC Fans Are Very Divided on James Gunn’s & Matt Reeves’ Batman Battle",
+      "Fallout Gets an Unexpected New Spin-off Game That’s Out Today",
+      "Criminal Trailer: Charlie Hunnam, Emilia Clarke, & More A-Listers Lead Dark Prime Video Show",
+      "Watch Gwyneth Paltrow Hilariously Forget Who a Major MCU Character Is In Front of RDJ",
+      "Sundance 2027: Official Selection of All 107 Feature Films Announced",
+      "Charlie Hunnam & Adria Arjona in Thriller Series 'Criminal' Full Trailer",
+      "Marvel's $1.5 Billion Superhero Epic Makes History Just 9 Days Ahead of 'Avengers: Doomsday'",
+      "James Gunn's R-Rated Directorial Debut Officially Gets New Release After 20 Years"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 357,
+     "detail": "367 stories, 1 duplicates removed, 12 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +2 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-09T17:59:26Z",
+    "run_id": "48366548627",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Daryl Dixon Season 4 Release Date Announced, Concluding Norman Reedus's Walking Dead Legacy",
+      "Janhvi Kapoor's Pali Hill Residence Breached By Intruder Posing As Writer",
+      "DC Fans Deeply Divided Following Revelations of Creative Clashes Between Matt Reeves and James Gunn",
+      "South Asian Filmmakers Krishna Anaberi and Karan Archana Selected for TIFF Creators' Lab 2026"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-08T20:52:49Z",
-    "run_id": "48158352296",
-    "status": "success",
-    "checked": {
-     "candidates": 602,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 600, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,35 +1901,27 @@
      "detail": "now 606, coming 0"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-09T17:59:27Z",
+    "run_id": "48366548627",
+    "status": "success",
+    "checked": {
+     "candidates": 606,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 606, coming 0"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-08T20:32:45Z",
-    "run_id": "48146793280",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "tw1pqu",
-      "5jou9g",
-      "xowuyd",
-      "fk7few",
-      "1nslvus",
-      "sy6mla",
-      "bzl49r",
-      "1o0uql0"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2431,27 +2405,34 @@
      "count": 5
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-09T18:05:27Z",
+    "run_id": "48366548627",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1kejy3u",
+      "12dd6x7",
+      "1hjjb7z",
+      "1usqtyh",
+      "19d5jrf",
+      "km7h42",
+      "lqcu32"
+     ],
+     "updated": [],
+     "count": 7
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T18:53:32Z",
-    "run_id": "48134999597",
-    "status": "success",
-    "checked": {
-     "candidates": 841,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 794 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2865,19 +2846,27 @@
      "detail": "+0 new rows, 9 updated rows, 796 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T18:05:24Z",
+    "run_id": "48366548627",
+    "status": "success",
+    "checked": {
+     "candidates": 845,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 796 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3114,32 +3103,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-08T20:32:44Z",
-    "run_id": "48146793280",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Frank Miller, Legendary Creator Behind Batman: The Dark Knight Returns and Sin City, Passes Away at 69",
-      "Fire Country and Sheriff Country Set Their Year-End Finales and Upcoming 2026 Return Dates",
-      "Netflix Sci-Fi Mystery The Signal Continues to Draw Viewers Years After Release",
-      "The 84th Golden Globe Awards Unveils Nominations List for Upcoming Ceremony"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3667,19 +3643,34 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-09T18:05:26Z",
+    "run_id": "48366548627",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Daryl Dixon Season 4 Release Date Announced, Concluding Norman Reedus's Walking Dead Legacy",
+      "DC Fans Deeply Divided Following Revelations of Creative Clashes Between Matt Reeves and James Gunn",
+      "Bano Episode 56 — Watch Online on Geo TV",
+      "Tere Mere Darmiyan Episode 7 — Watch Online on HUM TV",
+      "Janhvi Kapoor's Pali Hill Residence Breached By Intruder Posing As Writer",
+      "South Asian Filmmakers Krishna Anaberi and Karan Archana Selected for TIFF Creators' Lab 2026"
+     ],
+     "updated": [],
+     "count": 6,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3934,61 +3925,32 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T18:52:14Z",
-    "run_id": "48134999597",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-09T17:55:35Z",
+    "run_id": "48366548627",
     "status": "success",
     "checked": {
-     "candidates": 522,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 40,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 48,
-      "pk_movies": 14
-     },
-     "picked": 16,
-     "skipped": 0,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
+     "candidates": 20,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 13 new detected"
     },
     "changed": {
      "added": [
-      "Pabbar (1555766)",
-      "Amaya vs. The Devil (1867447)",
-      "Live in This Moment (304083)",
-      "SCHATZI (1862684)",
-      "Quarantine (1750185)",
-      "Cheer Bloody Murder (926382)",
-      "Manzanita Lane (1866539)",
-      "NATURE MORTE (1862776)",
-      "Natural High (231620)",
-      "Only Murders in the Building (107113)",
-      "Signal (64840)",
-      "The Simpsons (456)",
-      "The Godawan (1792972)",
-      "Suraag 2.0 (344868)",
-      "I'm Dating a Dark Summoner (335790)",
-      "Tsugi (1796220)"
+      "Bano Ep 56",
+      "Tere Mere Darmiyan Ep 7"
      ],
-     "updated": [],
-     "count": 16
+     "updated": [
+      "Bano Ep 56",
+      "Tere Mere Darmiyan Ep 7"
+     ],
+     "count": 4
     },
     "reason": null
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4264,31 +4226,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-08T18:53:30Z",
-    "run_id": "48134999597",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 431 still unprocessed; today by category: movies 10/6, tv_dramas 12/4, episodes 0/2, box_office 14/6, celebrities_events 14/5, upcoming_releases 4/4, ott_streaming 12/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Ramayana: Part 1 Surpasses Rs 460 Crore in South Indian Territories by Day 33",
-      "Dulquer Salmaan's Aakasamlo Oka Tara Crosses Rs 11 Crore at Kerala Box Office on Day 19",
-      "Leonard Nimoy's Son Celebrates Hanukkah With A Clever Star Trek Tribute",
-      "Malayalam Crime Thriller 'Aaram' Sets December Digital Premiere on Sony LIV"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4794,19 +4744,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-09T17:59:25Z",
+    "run_id": "48366548627",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 357 still unprocessed; today by category: movies 9/6, tv_dramas 13/4, episodes 0/2, box_office 13/6, celebrities_events 16/5, upcoming_releases 7/4, ott_streaming 6/4, trailers 5/3, awards 3/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Daryl Dixon Season 4 Release Date Announced, Concluding Norman Reedus's Walking Dead Legacy",
+      "Janhvi Kapoor's Pali Hill Residence Breached By Intruder Posing As Writer",
+      "DC Fans Deeply Divided Following Revelations of Creative Clashes Between Matt Reeves and James Gunn",
+      "South Asian Filmmakers Krishna Anaberi and Karan Archana Selected for TIFF Creators' Lab 2026"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5120,24 +5082,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 450,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5437,24 +5394,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 20,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5799,24 +5751,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 79,
+     "count": 16,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6061,19 +6013,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6308,19 +6260,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6608,19 +6560,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6861,19 +6813,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7103,19 +7055,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7364,6 +7316,16 @@
     "category": "Trending News",
     "run_at": "2026-12-09T17:01:18Z",
     "run_id": "48354144403",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7909,21 +7871,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 56,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-08T20:32:55Z",
     "run_id": "48146793280",
     "status": "skipped",
@@ -8155,19 +8102,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-08T18:53:48Z",
-    "run_id": "48134999597",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8397,8 +8344,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-09T18:05:36Z",
+    "run_id": "48366548627",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-09T17:01:18Z"
+ "updated_at": "2026-12-09T18:05:36Z"
 }
