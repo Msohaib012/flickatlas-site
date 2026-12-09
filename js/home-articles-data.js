@@ -25,6 +25,77 @@ window.FA_HOME_ARTICLES = {
     "images": [],
     "published": "Wed, 09 Dec 2026 09:00:00 EST"
   },
+  "1c4j04z": {
+    "id": "1c4j04z",
+    "type": "news",
+    "headline": "Naomika Saran Bollywood Debut: Granddaughter Of Rajesh Khanna And Dimple Kapadia Enters Cinema",
+    "dek": "Naomika Saran, granddaughter of legendary actors Rajesh Khanna and Dimple Kapadia, is stepping into the film industry with her debut movie.",
+    "entities": {
+      "people": [
+        "Naomika Saran",
+        "Rajesh Khanna",
+        "Dimple Kapadia",
+        "Akshay Kumar",
+        "Twinkle Khanna",
+        "Vedang Raina",
+        "Rinke Khanna",
+        "Sameer Saran"
+      ],
+      "titles": [
+        "Jaan Hai Tu Meri",
+        "Pyaar Mein Kabhi Kabhi",
+        "Chameli"
+      ]
+    },
+    "keywords": [
+      "Naomika Saran Bollywood Debut",
+      "Jaan Hai Tu Meri film",
+      "Naomika Saran Vedang Raina",
+      "Rajesh Khanna granddaughter"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b17ca6eab659-dimple-kapadia-granddaughter-naomika-081421638-16x9.jpg",
+        "caption": "Naomika Saran Bollywood Debut: Granddaughter Of Rajesh Khanna And Dimple Kapadia Enters Cinema",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T10:52:30Z"
+  },
+  "i89hpj": {
+    "id": "i89hpj",
+    "type": "news",
+    "headline": "Australian Film Institute Responds to George Miller After His Resignation and AACTA Criticism",
+    "dek": "The Australian Film Institute issues a formal statement addressing George Miller's departure as patron and his scathing critique of the AACTA Awards.",
+    "entities": {
+      "people": [
+        "George Miller",
+        "Doug Mitchell",
+        "John Polson",
+        "Jesse Whittock"
+      ],
+      "titles": [
+        "AACTA Awards",
+        "Mad Max",
+        "Only Love Can Hurt Like This",
+        "Furiosa"
+      ]
+    },
+    "keywords": [
+      "George Miller AACTA Awards",
+      "Australian Film Institute George Miller",
+      "George Miller new awards body",
+      "AACTA Awards controversy"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/AFI.jpeg?w=1024",
+        "caption": "Australian Film Institute Responds to George Miller After His Resignation and AACTA Criticism",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 09:58:31 +0000"
+  },
   "15z5yly": {
     "id": "15z5yly",
     "type": "news",
@@ -471,6 +542,60 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 13:10:34 +0530"
+  },
+  "xf8qpz": {
+    "id": "xf8qpz",
+    "type": "news",
+    "headline": "IMDb Reveals Most Popular Indian Series of 2026 With Rajkumar Hirani's Streaming Debut Claiming the Top Spot",
+    "dek": "The year-end streaming roundup highlights the biggest digital hits across major platforms, placing Rajkumar Hirani's cybercrime comedy thriller at number one while showcasing diverse content ranging from military dramas to YouTube releases.",
+    "entities": {
+      "people": [
+        "Rajkumar Hirani",
+        "Ashish Chanchlani",
+        "Vikrant Massey",
+        "Arshad Warsi",
+        "Vir Hirani",
+        "Ali Fazal",
+        "Sonali Bendre",
+        "Prosit Roy",
+        "Ambrish Verma",
+        "Emraan Hashmi",
+        "Divya Dutta",
+        "Kay Kay Menon",
+        "Oni Sen",
+        "Robbie Grewal",
+        "Xerxes Desai",
+        "JRD Tata",
+        "Jim Sarbh"
+      ],
+      "titles": [
+        "Pritam and Pedro",
+        "Raakh",
+        "Sapne vs Everyone",
+        "Ekaki",
+        "Musafir Cafe",
+        "Taskaree: The Smuggler's Web",
+        "Chiraiya",
+        "Adarsh Baal Vidyalaya",
+        "Operation Safed Sagar",
+        "Made in India: A Titan Story",
+        "Sampurna"
+      ]
+    },
+    "keywords": [
+      "Pritam and Pedro IMDb 2026",
+      "most popular Indian series 2026",
+      "Rajkumar Hirani Pritam and Pedro",
+      "Ekaki YouTube series IMDb"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/imdb.jpg",
+        "caption": "IMDb Reveals Most Popular Indian Series of 2026 With Rajkumar Hirani's Streaming Debut Claiming the Top Spot",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 07:25:55 +0000"
   },
   "kirszh": {
     "id": "kirszh",
@@ -1237,6 +1362,48 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 02:02:28 +0000"
+  },
+  "1q6bvgq": {
+    "id": "1q6bvgq",
+    "type": "news",
+    "headline": "The Real Housewives of New York City Season 16 Episode 13 Recap: Good Vibes Only",
+    "dek": "A rooftop party with a Good Vibes Only theme turns into an explosive confrontation between Daisy, Hailey, and Erika, while Erin sits down for a tense lunch with her mother.",
+    "entities": {
+      "people": [
+        "Hailey",
+        "Daisy",
+        "James Kennedy",
+        "Erin Lichy",
+        "Dorothy Somekh",
+        "Abe",
+        "Jessel",
+        "Carole",
+        "Sai",
+        "Andy Cohen",
+        "Erika",
+        "Devyn",
+        "Ankur"
+      ],
+      "titles": [
+        "The Real Housewives of New York City",
+        "Vanderpump Rules",
+        "Michael Clayton II"
+      ]
+    },
+    "keywords": [
+      "The Real Housewives of New York City",
+      "Good Vibes Only",
+      "Erin Lichy Dorothy Somekh",
+      "Sai Somewhere Nowhere rooftop party"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/680/da8/15b3f7aa9bb51a6bba8217400e7e910359-rhony-13.1x.rsocial.w1200.png",
+        "caption": "The Real Housewives of New York City Season 16 Episode 13 Recap: Good Vibes Only",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-12-09T02:01:57.973Z"
   },
   "1s2mlka": {
     "id": "1s2mlka",
@@ -4850,229 +5017,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 05:21:47 +0000"
-  },
-  "1wb060e": {
-    "id": "1wb060e",
-    "type": "news",
-    "headline": "Prime Video Greenlights Season 2 of Campus Drivers Following Global Success",
-    "dek": "The French young adult romance series Campus Drivers has officially secured a second season renewal on Prime Video just a month after its debut.",
-    "entities": {
-      "people": [
-        "Devanshi Basu",
-        "C.S. Quill",
-        "Lane",
-        "Lois",
-        "Carmen Kassovitz",
-        "Baptiste Masseline",
-        "Madior Fall",
-        "Esteban Vial",
-        "Félix Nebel",
-        "Thomas Boullé",
-        "Tom Goris",
-        "Vianney Lebasque",
-        "Donovan",
-        "Sara Boustany"
-      ],
-      "titles": [
-        "Campus Drivers",
-        "Crash Course",
-        "Home Alone",
-        "The Batman Part II",
-        "Hexed",
-        "Road House 2"
-      ]
-    },
-    "keywords": [
-      "Campus Drivers",
-      "Campus Drivers Season 2",
-      "C.S. Quill",
-      "Carmen Kassovitz",
-      "Baptiste Masseline"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/primevideo.webp?resize=1200,630",
-        "caption": "Prime Video Greenlights Season 2 of Campus Drivers Following Global Success",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 05:19:01 +0000"
-  },
-  "trsimb": {
-    "id": "trsimb",
-    "type": "news",
-    "headline": "Harrison Ford Shares Candid Thoughts on Retirement and Career Longevity",
-    "dek": "The legendary actor opens up about why he has no plans to step away from the entertainment industry anytime soon.",
-    "entities": {
-      "people": [
-        "Harrison Ford",
-        "Taylor Sheridan",
-        "Dr. Paul Rhoades",
-        "Han Solo"
-      ],
-      "titles": [
-        "Dead Heat on a Merry-Go-Round",
-        "Star Wars",
-        "1923",
-        "Shrinking"
-      ]
-    },
-    "keywords": [
-      "Harrison Ford retirement",
-      "Harrison Ford Shrinking",
-      "Paley Honors Fall Gala",
-      "Harrison Ford acting career"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/harrison-retire.jpg",
-        "caption": "Harrison Ford Shares Candid Thoughts on Retirement and Career Longevity",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 05:10:31 +0000"
-  },
-  "zqfpon": {
-    "id": "zqfpon",
-    "type": "news",
-    "headline": "Shah Rukh Khan's 'King' to Carry 'Golmaal 5' Trailer in Theatres",
-    "dek": "Rohit Shetty is reportedly planning to attach the theatrical trailer of 'Golmaal 5' to prints of Shah Rukh Khan's upcoming action film 'King', following a grand promotional launch in Mumbai.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Rohit Shetty",
-        "Ajay Devgn",
-        "Akshay Kumar",
-        "Kunal Kemmu",
-        "Tusshar Kapoor",
-        "Arshad Warsi",
-        "Shreyas Talpade",
-        "Sharman Joshi",
-        "Siddharth Anand",
-        "Rimi Sen"
-      ],
-      "titles": [
-        "King",
-        "Golmaal 5",
-        "Golmaal: Fun Unlimited"
-      ]
-    },
-    "keywords": [
-      "King movie trailer",
-      "Golmaal 5 theatrical trailer",
-      "Shah Rukh Khan King",
-      "Rohit Shetty Golmaal 5",
-      "Ajay Devgn King Golmaal"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136548526,width-1280,height-720,imgsize-310824,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Shah Rukh Khan's 'King' to Carry 'Golmaal 5' Trailer in Theatres",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-08T10:34:47+05:30"
-  },
-  "14jsbjs": {
-    "id": "14jsbjs",
-    "type": "news",
-    "headline": "Golden Globes 2027 Nominations: Biggest Snubs and Surprises",
-    "dek": "A breakdown of the unexpected omissions and shocking inclusions from the newly announced 2027 Golden Globe nominations.",
-    "entities": {
-      "people": [
-        "Maria Fontoura",
-        "David Fear",
-        "CT Jones",
-        "Katherine LaNasa",
-        "Jafar Jackson",
-        "Tom Cruise",
-        "Amy Adams",
-        "Antoine Fuqua",
-        "Michael Jackson",
-        "Jaafar Jackson",
-        "Alejandro G. Iñárritu",
-        "Liz Meriwether",
-        "Emmy Rossum",
-        "Alice Black",
-        "Lola Petticrew",
-        "Catherine",
-        "Quincy Tyler Bernstine",
-        "Nora",
-        "Ursula Wills",
-        "Olivia Colman",
-        "Alexander Skarsgård",
-        "Sepideh Moafi",
-        "Fiona Dourif",
-        "Taylor Dearden",
-        "Robby",
-        "Lee Chang-dong",
-        "Ryusuke Hamaguchi",
-        "Jeon Do-yeon",
-        "Ken Leung",
-        "Eric Tao",
-        "Taylor Sheridan",
-        "Michelle Pfeiffer",
-        "Stacy Clyburn",
-        "Stephen Root",
-        "Matthew Rhys",
-        "Kate O'Flynn",
-        "Ben Whishaw",
-        "Keira Knightley",
-        "Jon Blistein",
-        "Emily Zemler",
-        "Oscar Hartzog",
-        "Cindy Crawford",
-        "Presley Gerber",
-        "Billy Joel",
-        "Taylor Swift",
-        "Julia Roberts",
-        "Emma Watson",
-        "Breanna Stewart"
-      ],
-      "titles": [
-        "The Pitt",
-        "Michael",
-        "Digger",
-        "The Invite",
-        "Cape Fear",
-        "You Can See Everything",
-        "Furious",
-        "Wicker",
-        "The Wicker Husband",
-        "The Odyssey",
-        "Club Kid",
-        "La Bola Negra",
-        "Fjord",
-        "Possible Love",
-        "Industry",
-        "Yellowstone",
-        "Landman",
-        "The Madison",
-        "Margo’s Got Money Troubles",
-        "Widow's Bay",
-        "Black Doves",
-        "The Simpsons",
-        "Avengers",
-        "Spider-Man: Beyond the Spider-Verse",
-        "Thriller",
-        "Wildwood"
-      ]
-    },
-    "keywords": [
-      "Golden Globes 2027 nominations",
-      "Michael biopic Golden Globes",
-      "Tom Cruise Digger Golden Globes",
-      "The Pitt Golden Globes snubs",
-      "Olivia Colman Wicker Husband"
-    ],
-    "images": [
-      {
-        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GoldenGlobes-2026-snubs-surprises.jpg?w=1600&#038;h=900&#038;crop=1",
-        "caption": "Golden Globes 2027 Nominations: Biggest Snubs and Surprises",
-        "source": "Rolling Stone"
-      }
-    ],
-    "published": "2026-12-08T04:53:10Z"
   },
   "1nzdcex": {
     "id": "1nzdcex",

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T10:52:01Z",
-    "run_id": "48043802644",
-    "status": "success",
-    "checked": {
-     "candidates": 282,
-     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Maatrubhumi's Salman Khan Hits Backs At Trolls Criticising Him For 'Overacting' In Sikandar",
-      "Scene North America Box Office (Closing Collection): Suriya’s Film Ends Its Run With A 42% Profit!",
-      "Aadi Anant Box Office Collection Day 26: Becomes 5th Marathi Film Of 2026 To Secure A Hit Verdict!",
-      "Tiger Shroff, Janhvi Kapoor and Lakshya's Lag Ja Gale Locks April 2027 Release Date",
-      "Vijay Sethupathi's 'Train' Telugu Trailer Out, Asian Suresh To Release Mysskin's Thriller",
-      "Hema Malini, Sunny, Bobby and Esha Deol remember Dharmendra on 91st birth anniversary",
-      "Rashmika Mandanna posts picture with Ranveer Singh after bumping into him at Abu Dhabi Grand Prix; fans want them in a film together",
-      "Ambedkar's name in Makkal Kaavalan is not a problem. CBFC's double standards are",
-      "The void remains: Hema Malini remembers Dharmendra on his 90th birth anniversary",
-      "Salman reacts to Maatrubhumi overacting criticism, says acting is about being natural",
-      "The Top Ten Rock Songs of 2026, Ranked",
-      "Netflix’s Newest Western Hit Is Officially a $13M Tommy Lee Jones Classic",
-      "Colin Farrell’s Sci-Fi Remake Is Officially Back From the Dead on Prime Video",
-      "Kristian Alfonso Makes a Blunt Admission About Hope’s Days of Our Lives Return",
-      "Guy Fieri’s Food Network Show Quietly Gets Season 2 Release Date With 3 More Shows",
-      "Hit 200-Hour Steam RPG Is Officially Going Free-To-Play",
-      "Marvel Officially Unveils Brand-New Black Panther Costume",
-      "Pokémon Winds & Waves Drops Official Teaser For Gen 10 Starter Evolutions",
-      "GTA 6 First Official Post-Launch Release Arrives December 18",
-      "The Legend Of Zelda: Wind Waker Officially Returns This Month In New Collection"
-     ],
-     "updated": [],
-     "count": 270,
-     "detail": "274 stories, 0 duplicates removed, 8 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-08T11:51:10Z",
     "run_id": "48053648909",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "345 stories, 5 duplicates removed, 121 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T11:52:04Z",
-    "run_id": "48053648909",
+    "run_at": "2026-12-09T10:52:02Z",
+    "run_id": "48285258802",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 298,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Tiger Shroff, Janhvi Kapoor, and Lakshya Team Up for Dharma Productions' Lag Ja Gale, Locking an April 2027 Release",
-      "Food Network Announces January 2027 Lineup Featuring Guy Fieri's Flavortown Food Fight Season 2",
-      "Guru Randhawa Talks Delhi Concert, Song Controversies, and Personal Life in Exclusive Interview",
-      "The Top Ten Rock Songs of 2026 Ranked"
+      "Aakasamlo Oka Tara Box Office Collection Day 19: Enters Tollywood’s Top 10 Grossers Of 2026 In India!",
+      "‘Doom demands your silence’: Russo Brothers appeal to Avengers Doomsday fans to avoid spoilers, reveal major moments were kept secret from the cast",
+      "Madirapan song removed from Salman Khan's Maatrubhumi, taken down from YouTube after court order",
+      "Peeves, Hermione’s muggle home, Dumbledore’s secret: What makes the Harry Potter show new",
+      "Archana Puran Singh’s son Aaryamann says fiance Yogita ‘not a gold digger’: ‘I had 0 rupees when we met’",
+      "‘People ask what is Nitin Gadkari doing even if there’s a pothole’: Minister to Kapil Sharma about his brand",
+      "Avengers Doomsday set to cross Rs 150 cr in advance sales in India; sells Rs 10,000 ticket",
+      "Yash-Radhika Pandit celebrate 10th wedding anniversary, share unseen video: ‘Believed in us’",
+      "IMDb’s most popular Indian series 2026: Pritam and Pedro tops, Ekaki only YouTube series on list",
+      "Dhurandhar 2 beats Ramayana, Hanuman Ansh top IMDb’s most popular Indian movies of 2026",
+      "Adult movie star Dani Daniels’ husband dies by suicide, leaves behind 3 suicide notes",
+      "Bigg Boss 20’s Uditi Singh says she was targeted, hurt by Qazi Touqeer: ‘Won’t clarify anything with him’",
+      "‘Shattered’ Cindy Crawford pens note 2 months after son’s death: ‘I will never be old Cindy again’",
+      "The Odyssey, Disclosure Day, Project Hail Mary: Barack Obama reveals 2026’s favourite movies",
+      "Eetha box office day 5: Shraddha Kapoor’s film earns over Rs 56 cr, widens lead over Maatrubhumi",
+      "Javed Akhtar denied Dubai visa despite agreeing not to discuss religion, politics",
+      "Dhamaal actor Manoj Kumar Bhatia dies; Sudhaa Chandran, Vindu Dara Singh mourn his death",
+      "Maatrubhumi box office collection day 5 LIVE updates: Salman Khan’s Madirapan video removed from YouTube amid legal row, film struggles to cross Rs 50 crore worldwide",
+      "Dia Mirza got dumped from films by male actors: ‘Makes you feel unseen, disrespected’",
+      "DC’s Villain Spin-Off Officially Leaves 3K+ Theaters as It Lands on Digital"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 277,
+     "detail": "285 stories, 0 duplicates removed, 13 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-09T10:52:31Z",
+    "run_id": "48285258802",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "IMDb Reveals Most Popular Indian Series of 2026 With Rajkumar Hirani's Streaming Debut Claiming the Top Spot",
+      "Australian Film Institute Responds to George Miller After His Resignation and AACTA Criticism",
+      "Naomika Saran Bollywood Debut: Granddaughter Of Rajesh Khanna And Dimple Kapadia Enters Cinema",
+      "The Real Housewives of New York City Season 16 Episode 13 Recap: Good Vibes Only"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-08T12:52:50Z",
-    "run_id": "48063788643",
-    "status": "success",
-    "checked": {
-     "candidates": 598,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 596, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,35 +1901,27 @@
      "detail": "now 606, coming 0"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-09T10:52:31Z",
+    "run_id": "48285258802",
+    "status": "success",
+    "checked": {
+     "candidates": 606,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 606, coming 0"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-08T11:56:25Z",
-    "run_id": "48053648909",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1k7r78r",
-      "mzxj4b",
-      "18k96ap",
-      "lmhw07",
-      "cekn4h",
-      "1xy2zkl",
-      "1pqpcb",
-      "1o0uql0"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2432,27 +2406,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-09T10:52:33Z",
+    "run_id": "48285258802",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "wbjwy7",
+      "xf8qpz",
+      "12rgv1w",
+      "od6345",
+      "1yh1jls",
+      "5ctdgt",
+      "mzxj4b",
+      "8esahw"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T10:52:48Z",
-    "run_id": "48043802644",
-    "status": "success",
-    "checked": {
-     "candidates": 841,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 794 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2866,19 +2848,27 @@
      "detail": "+0 new rows, 9 updated rows, 796 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T10:52:31Z",
+    "run_id": "48285258802",
+    "status": "success",
+    "checked": {
+     "candidates": 845,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 796 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3115,32 +3105,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-08T11:56:24Z",
-    "run_id": "48053648909",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Tiger Shroff, Janhvi Kapoor, and Lakshya Team Up for Dharma Productions' Lag Ja Gale, Locking an April 2027 Release",
-      "Food Network Announces January 2027 Lineup Featuring Guy Fieri's Flavortown Food Fight Season 2",
-      "Guru Randhawa Talks Delhi Concert, Song Controversies, and Personal Life in Exclusive Interview",
-      "The Top Ten Rock Songs of 2026 Ranked"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3674,19 +3651,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-09T10:52:32Z",
+    "run_id": "48285258802",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "IMDb Reveals Most Popular Indian Series of 2026 With Rajkumar Hirani's Streaming Debut Claiming the Top Spot",
+      "Australian Film Institute Responds to George Miller After His Resignation and AACTA Criticism",
+      "Naomika Saran Bollywood Debut: Granddaughter Of Rajesh Khanna And Dimple Kapadia Enters Cinema",
+      "The Real Housewives of New York City Season 16 Episode 13 Recap: Good Vibes Only"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3962,19 +3952,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4292,31 +4282,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-08T10:52:46Z",
-    "run_id": "48043802644",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 270 still unprocessed; today by category: movies 8/6, tv_dramas 6/4, episodes 0/2, box_office 8/6, celebrities_events 9/5, upcoming_releases 2/4, ott_streaming 4/4, trailers 3/3, awards 2/2, music_ost 0/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Stree 3 Screenplay Finished But Release Pushed to 2028, Confirms Producer Dinesh Vijan",
-      "U.K. Parliament Lays Out Regulations to Bar Under-16s From Social Media Accounts Starting in May",
-      "Bigg Boss 20 Ep 93: Yung DSA and Aamrapali Dubey Target Kanika Mann in Ticket To Finale Task",
-      "Tommy Lee Jones Directed Western Finds New Life on Netflix Streaming Charts"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4822,19 +4800,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-09T10:52:30Z",
+    "run_id": "48285258802",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 277 still unprocessed; today by category: movies 6/6, tv_dramas 4/4, episodes 0/2, box_office 7/6, celebrities_events 8/5, upcoming_releases 5/4, ott_streaming 6/4, trailers 4/3, awards 1/2, music_ost 1/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "IMDb Reveals Most Popular Indian Series of 2026 With Rajkumar Hirani's Streaming Debut Claiming the Top Spot",
+      "Australian Film Institute Responds to George Miller After His Resignation and AACTA Criticism",
+      "Naomika Saran Bollywood Debut: Granddaughter Of Rajesh Khanna And Dimple Kapadia Enters Cinema",
+      "The Real Housewives of New York City Season 16 Episode 13 Recap: Good Vibes Only"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5148,24 +5138,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 420,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5490,24 +5475,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 26,
+     "count": 389,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5852,19 +5837,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 17,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6114,19 +6104,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6361,19 +6351,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6661,19 +6651,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6914,19 +6904,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7156,19 +7146,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7417,6 +7407,16 @@
     "category": "Trending News",
     "run_at": "2026-12-09T10:05:53Z",
     "run_id": "48274910534",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7961,16 +7961,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-08T11:56:35Z",
     "run_id": "48053648909",
     "status": "skipped",
@@ -8207,19 +8197,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-08T10:53:01Z",
-    "run_id": "48043802644",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8449,8 +8439,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-09T10:52:42Z",
+    "run_id": "48285258802",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-09T10:05:53Z"
+ "updated_at": "2026-12-09T10:52:42Z"
 }
