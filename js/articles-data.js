@@ -386462,5 +386462,415 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-09T21:51:47Z"
+  },
+  "67n2wq": {
+    "id": "67n2wq",
+    "type": "news",
+    "headline": "Maatrubhumi Vs Eetha Box Office Collection Day 6: Shraddha Kapoor Starrer Dominates Salman Khan Film",
+    "dek": "The box office face-off between Shraddha Kapoor's Eetha and Salman Khan's Maatrubhumi continues on Day 6, with Kapoor's musical drama maintaining a strong lead.",
+    "body": [
+      {
+        "h": "The Clash Continues",
+        "p": [
+          "The theatrical showdown between two of the biggest releases of the year remains a major talking point across the film industry. Released on December 4, 2026, the twin arrivals brought massive star power to the big screen simultaneously. Observers and fans have closely monitored the daily revenue figures to see how both features perform in ticket halls.",
+          "As the first week progresses, the trajectory clearly favors one side. The competitive landscape has kept trade analysts busy evaluating the commercial pull of both leading stars in a crowded marketplace."
+        ]
+      },
+      {
+        "h": "Eetha Day 6 Performance",
+        "p": [
+          "Shraddha Kapoor's musical drama continued its impressive run by pulling in substantial numbers on its sixth day. The feature played across 8,168 shows domestically, bringing in Rs 6 crore in India. Ticket sales remained robust with an estimated 3,61,497 admissions recorded for the day, lifting the cumulative ticket count to 27,38,436.",
+          "International markets also contributed to the tally, adding Rs 75 lakh on Day 6. This pushed the film's total overseas gross to Rs 7.75 crore, while its overall worldwide gross collection reached a notable Rs 64.96 crore, bringing its total India net collection to Rs 48 crore."
+        ]
+      },
+      {
+        "h": "Maatrubhumi Day 6 Figures",
+        "p": [
+          "Salman Khan's war drama experienced more modest returns on its sixth day at the box office. Exhibited across 7,782 shows in India, the film collected Rs 1.75 crore net. An estimated 1,23,834 tickets were purchased domestically on the day, raising its overall ticket sales to 17,00,750.",
+          "On the international front, the production added Rs 50 lakh to its overseas gross on Day 6, taking its total overseas collection to Rs 10.60 crore. Its total India net collection reached Rs 28.25 crore, with the total India gross standing at Rs 33.40 crore and the worldwide gross touching Rs 44 crore."
+        ]
+      },
+      {
+        "h": "Background of Eetha",
+        "p": [
+          "Led by Shraddha Kapoor, Eetha is a musical drama inspired by the life of legendary Lavani and Tamasha performer Vithabai Bhau Mang Narayangaonkar. The narrative chronicles a woman's determined path to achieving fame despite numerous obstacles in her way.",
+          "Helmed by director Laxman Utekar, the cast also features Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, and Akshara Singh, blending biographical elements with musical performances."
+        ]
+      },
+      {
+        "h": "Background of Maatrubhumi",
+        "p": [
+          "Starring Salman Khan and Chitrangda Singh, Maatrubhumi: May War Rest In Peace is a war drama directed by Apoorva Lakhia. The plot follows an Indian Army officer and his battalion as they confront extraordinary challenges stationed at the border, highlighting themes of bravery, sacrifice, and brotherhood.",
+          "The production faced notable hurdles before its premiere, including rumors of a postponement due to controversy surrounding its 'drunk soldier scenes'. Furthermore, the project was originally conceptualized around the Galwan Valley clash under the title Battle of Galwan before undergoing extensive reshoots and storyline modifications away from the India-China conflict angle."
+        ]
+      },
+      {
+        "h": "Market Significance and Trends",
+        "p": [
+          "Industry analysts point out that maintaining audience interest throughout the opening week is crucial for determining a project's theatrical longevity. The sustained momentum shown by Kapoor's vehicle highlights shifting viewer preferences toward biographical musical dramas.",
+          "Meanwhile, Khan's action-heavy war feature continues to pull in dedicated fans despite facing hurdles prior to its launch, showcasing the resilient drawing power of veteran superstars even when numbers lag behind competitors."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The box office race between Eetha and Maatrubhumi on December 9, 2026, shows Shraddha Kapoor's musical maintaining its lead over Salman Khan's war drama. Both films continue their theatrical runs following their December 4 release amidst varying commercial results and prior production controversies."
+        ]
+      }
+    ],
+    "facts": [
+      "December 4, 2026 release date",
+      "Shraddha Kapoor's Eetha earned Rs 6 crore on Day 6 across 8,168 shows",
+      "Eetha total India net collection stands at Rs 48 crore",
+      "Eetha overseas collection on Day 6 was Rs 75 lakh",
+      "Eetha worldwide gross collection reached Rs 64.96 crore",
+      "Salman Khan's Maatrubhumi collected Rs 1.75 crore net in India across 7,782 shows on Day 6",
+      "Maatrubhumi total India net collection reached Rs 28.25 crore",
+      "Maatrubhumi overseas collection on Day 6 was Rs 50 lakh",
+      "Maatrubhumi worldwide gross collection stands at Rs 44 crore"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Simran Khan",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Akshara Singh",
+        "Chitrangda Singh",
+        "Apoorva Lakhia",
+        "Laxman Utekar",
+        "Vithabai Bhau Mang Narayangaonkar"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Eetha",
+        "Maatrubhumi: May War Rest In Peace",
+        "Battle of Galwan"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Eetha box office collection",
+      "Salman Khan Maatrubhumi",
+      "Shraddha Kapoor Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156644115,thumbsize-490042,width-1280,height-720,resizemode-75/156644115.jpg",
+        "caption": "Maatrubhumi Vs Eetha Box Office Collection Day 6: Shraddha Kapoor Starrer Dominates Salman Khan Film",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T22:52:57Z"
+  },
+  "jtaj35": {
+    "id": "jtaj35",
+    "type": "news",
+    "headline": "Robert Downey Jr. and Simu Liu Video Sparks Online Debate Over London Fan Event",
+    "dek": "A viral clip from the London promotional event for Avengers: Doomsday has ignited intense social media discussion regarding an alleged snub between Robert Downey Jr. and Simu Liu.",
+    "body": [
+      {
+        "h": "The Viral London Premiere Moment",
+        "p": [
+          "A piece of footage circulating widely on internet platforms from the London premiere of Avengers: Doomsday has generated significant controversy among film enthusiasts. The video captures Hollywood actor Robert Downey Jr. moving down a line of cast members to greet them individually at a fan event.",
+          "While walking the line, Downey Jr. embraces performers such as Kathryn Newton and Sebastian Stan. However, the recording appears to show him walking past Simu Liu without stopping to exchange greetings, an interaction that immediately caught the attention of online observers."
+        ]
+      },
+      {
+        "h": "Social Media Backlash and Accusations",
+        "p": [
+          "The short clip quickly triggered a heavy debate across various social media channels, with numerous users criticizing Downey Jr. for how he handled the encounter. Some commenters accused the veteran actor of deliberately ignoring his Asian co-star during the public appearance.",
+          "At the same time, other viewers questioned whether the moment was being misinterpreted or taken entirely out of context. A fraction of the online audience suggested that Liu's folded arms might have made initiating a standard hug difficult, while others argued that Liu appeared to reach out toward Downey Jr. regardless."
+        ]
+      },
+      {
+        "h": "Prior Incidents and Context",
+        "p": [
+          "The current online discussion also revived memories of previous events involving Robert Downey Jr. Some internet users brought up the 2024 Academy Awards, where the actor had similarly faced public scrutiny over his interaction with Ke Huy Quan.",
+          "These repeated discussions highlight the intense microscopic attention Hollywood stars face during live public appearances, where every micro-expression and passing second is recorded, scrutinized, and debated by millions online."
+        ]
+      },
+      {
+        "h": "Inside Sources Dismiss Fallout Rumors",
+        "p": [
+          "Amid the growing speculation and mounting criticism online, individuals close to the situation quickly stepped forward to dismiss any claims of actual tension or a fallout between the two Marvel actors. An insider speaking to Page Six firmly stated that there was absolutely no drama between them.",
+          "Furthermore, this source described the relationship between Downey Jr. and Liu as incredible. Additional reports from TMZ corroborated this perspective, noting that the two performers share a great relationship and have spent considerable time together over recent days."
+        ]
+      },
+      {
+        "h": "Explaining the Greeting Pattern",
+        "p": [
+          "To clear up the confusion generated by the viral footage, sources explained the practical reasons behind the greeting choices at the event. According to the reports, Downey Jr. was specifically focusing on welcoming cast members he had not recently been on tour with.",
+          "Because of the complex scheduling and separate promotional tours required for such a massive ensemble film, certain actors had spent less time together in the days leading up to the London photo call, explaining the specific choices made during the line-up."
+        ]
+      },
+      {
+        "h": "Plot and Release Details of Avengers: Doomsday",
+        "p": [
+          "Away from the social media controversy, Avengers: Doomsday continues to build anticipation for its upcoming theatrical run. The narrative will explore the severe threat of multiversal incursions, where dangerous collisions between different universes put countless lives at risk.",
+          "The movie brings together a massive roster of heroes including the Avengers, New Avengers, Wakandans, Fantastic Four, and X-Men. They must unite to face Victor von Doom, portrayed by Robert Downey Jr., who blends science and sorcery to become a formidable antagonist before the release of Avengers: Secret Wars in December 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A viral video from the London event for Avengers: Doomsday showed Robert Downey Jr. appearing to bypass Simu Liu while greeting other cast members, sparking online accusations of a snub. However, sources close to the production dismissed these rumors, clarifying that the actors share an incredible relationship and that Downey Jr. was simply greeting co-stars he had not recently toured with."
+        ]
+      }
+    ],
+    "facts": [
+      "The event took place at the London premiere and fan event for Avengers: Doomsday.",
+      "Robert Downey Jr. plays Victor von Doom in the film.",
+      "Avengers: Doomsday is scheduled to release in Indian theatres on December 17, 2026.",
+      "Avengers: Secret Wars is scheduled to release in December 2027."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Simu Liu",
+        "Kathryn Newton",
+        "Sebastian Stan",
+        "Ke Huy Quan"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Shang-Chi"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday London premiere",
+      "Robert Downey Jr Simu Liu video",
+      "Simu Liu Avengers Doomsday controversy",
+      "Robert Downey Jr Victor von Doom"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156643335,thumbsize-217397,width-1280,height-720,resizemode-75/156643335.jpg",
+        "caption": "Robert Downey Jr. and Simu Liu Video Sparks Online Debate Over London Fan Event",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T22:52:57Z"
+  },
+  "1h5ms1p": {
+    "id": "1h5ms1p",
+    "type": "news",
+    "headline": "Spider-Man 1994 Animated Series Finally Resolves 28-Year-Old Mary Jane Mystery",
+    "dek": "After nearly three decades, the unresolved fate of Mary Jane Watson from Spider-Man: The Animated Series gets official closure in a brand new comic book issue penned by the showrunner.",
+    "body": [
+      {
+        "h": "The Legacy of a 90s Television Staple",
+        "p": [
+          "During the 1990s, Saturday morning television served as a primary ritual for young viewers, with Fox Kids broadcasting Spider-Man: The Animated Series from 1994 to 1998. The program achieved significant popularity thanks to memorable narrative arcs and a strong voice cast, even though visual elements like the CGI backdrops of New York City show their age today. Unlike other cartoons focused strictly on younger student days, this iteration placed Peter Parker outside of high school.",
+          "Despite its enduring fan base, the series concluded leaving several major storylines dangling without proper conclusions. Viewers who tuned in week after week faced frustratingly open-ended developments that demanded a resolution long after the television broadcast went off the air."
+        ]
+      },
+      {
+        "h": "The Disappearance of Mary Jane",
+        "p": [
+          "A major unresolved plot point involved the true return of Mary Jane Watson. Following traditional constraints of 1990s broadcast television cartoons, writers often avoided bloodless deaths by relying on familiar tropes to write characters out of the narrative. Consequently, Mary Jane fell victim to being trapped within another dimension.",
+          "Her fate involved getting pulled into a time dilation portal without ever officially making an escape. Although the premiere issue of Spider-Man '94 hinted at Peter embarking on a perilous journey through severe dangers to rescue her, the actual narrative payoff arrived years later to fulfill the missing sixth season storyline."
+        ]
+      },
+      {
+        "h": "Spider-Man '94 Annual #1 Delivers Closure",
+        "p": [
+          "The long-awaited rescue mission finally materialized in Spider-Man '94 Annual #1. This special release provided a fitting creative change-up by bringing back John Semper, who originally served as the head writer and showrunner for the classic 1994 animated television program.",
+          "Visuals for the comic were handled by artist Alessio Cammardella alongside colorist Jim Campbell. Together, they illustrated the perilous expedition of Peter Parker into the Infinite Dimensional Vortex where Mary Jane originally vanished years prior."
+        ]
+      },
+      {
+        "h": "Journey Through Time and Space",
+        "p": [
+          "The rescue operation required the multiversal and time travel capabilities provided by Madame Web and her iconic chair. As soon as Spider-Man located Mary Jane, the group was unexpectedly pulled deeper into limbo, ultimately landing them in Victorian-era London in the year 1888.",
+          "This detour transformed the rescue into an adventurous romp through the nineteenth century. The historical setting featured notable literary figures and icons, including cameos from H.G. Wells, Sherlock Holmes, and John Watson."
+        ]
+      },
+      {
+        "h": "Villains and Final Battles in Victorian London",
+        "p": [
+          "The temporal limbo gimmick served to strand several displaced antagonists in the historical era, including the villain Carnage. The narrative also brought together an unusual cooperative pairing between Mysterio and the Green Goblin.",
+          "The adventure culminated in a satisfying final battle against Carnage near Big Ben just before the clock struck midnight. While the journey lacked truly terrifying horrors, it functioned primarily as a time travel story packed with fan service and amusing moments, such as H.G. Wells gaining inspiration from Madame Web's chair."
+        ]
+      },
+      {
+        "h": "Fulfilling an Unresolved Continuity",
+        "p": [
+          "Ultimately, the comic book publication successfully tied off a loose end that had persisted for 28 years. It provided definitive closure to a romance that could not be properly reunited within the constraints of the original television continuity.",
+          "The inability to resolve the plotline during the original broadcast era remained an unfortunate side effect of restrictive storytelling tropes that plagued many beloved animated shows of that decade."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "After 28 years, Spider-Man: The Animated Series finally received closure regarding the fate of Mary Jane Watson through Spider-Man '94 Annual #1. Written by original showrunner John Semper, the comic details Peter Parker's journey through the Infinite Dimensional Vortex and Victorian-era London to rescue her."
+        ]
+      }
+    ],
+    "facts": [
+      "Spider-Man: The Animated Series aired on Fox Kids from 1994 to 1998.",
+      "Spider-Man '94 Annual #1 was published on December 9, 2026.",
+      "John Semper was the head writer and showrunner of the 1994 animated series.",
+      "Alessio Cammardella provided the art and Jim Campbell handled the colors for Spider-Man '94 Annual #1."
+    ],
+    "entities": {
+      "people": [
+        "J.R. Waugh",
+        "John Semper",
+        "Alessio Cammardella",
+        "Jim Campbell",
+        "Peter Parker",
+        "Mary Jane",
+        "Madame Web",
+        "H.G. Wells",
+        "Sherlock Holmes",
+        "John Watson",
+        "Carnage",
+        "Mysterio",
+        "Green Goblin"
+      ],
+      "titles": [
+        "Spider-Man",
+        "Shonen Jump",
+        "Spider-Man '94 Annual #1",
+        "Spider-Man '94",
+        "Spider-Man: The Animated Series",
+        "Spider-Man Strikes Back",
+        "Spider-Man: The Dragon's Challenge",
+        "Spider-Man 2",
+        "Spider-Man 3",
+        "The Amazing Spider-Man",
+        "The Amazing Spider-Man 2",
+        "Spider-Man: Homecoming",
+        "Spider-Man: Into The Spider-Verse",
+        "Spider-Man: Far from Home",
+        "Spider-Man: No Way Home",
+        "Spider-Man: Across the Spider-Verse",
+        "Spider-Man: Brand New Day",
+        "Spider-Man: Beyond the Spider-Verse",
+        "Spider-Man and His Amazing Friends",
+        "Spider-Man Unlimited",
+        "Spider-Man: The New Animated Series",
+        "The Spectacular Spider-Man",
+        "Ultimate Spider-Man",
+        "Your Friendly Neighborhood Spider-Man",
+        "Spider-Noir"
+      ]
+    },
+    "keywords": [
+      "Spider-Man '94 Annual #1",
+      "Spider-Man The Animated Series Mary Jane",
+      "John Semper Spider-Man comic",
+      "Spider-Man 1994 missing episode"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/spider-man-94-missing-episode-mary-jane-rescue.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Spider-Man 1994 Animated Series Finally Resolves 28-Year-Old Mary Jane Mystery",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 22:00:19 GMT"
+  },
+  "unmxp1": {
+    "id": "unmxp1",
+    "type": "news",
+    "headline": "Srinagar Police Crack Down on Narco-Empire, Freezing Assets Worth Over Rs 15.91 Crore",
+    "dek": "Authorities in Srinagar have attached, frozen, and seized substantial movable and immovable properties valued at over ₹15.91 crore across three major NDPS investigations.",
+    "body": [
+      {
+        "h": "Targeting the Financial Roots of Drug Syndicates",
+        "p": [
+          "Law enforcement in Srinagar has launched a comprehensive financial assault on local narcotics networks, successfully freezing and attaching assets valued at a total of ₹15,91,96,898. This aggressive operation focuses squarely on dismantling the financial infrastructure that supports the illegal drug trade across the district.",
+          "By going after properties and monetary resources acquired through illicit trafficking, authorities aim to permanently cripple the operational capabilities of organized syndicates rather than solely arresting low-level peddlers."
+        ]
+      },
+      {
+        "h": "The Safakadal Module Investigation",
+        "p": [
+          "The largest share of the recent asset seizures stems from an ongoing inquiry under FIR No. 135/2026 at Police Station Safakadal. This specific case has involved multiple charges under the NDPS Act, the Arms Act, and the Bharatiya Nyaya Sanhita.",
+          "Investigators recently attached seven additional residential houses alongside their underlying land, valued at ₹1,08,13,6737. With previous asset seizures adding another ₹3,82,79,060 to the tally, the cumulative value of frozen holdings tied to this single module has reached ₹14,64,15,797."
+        ]
+      },
+      {
+        "h": "Key Figures Tied to the Safakadal Probe",
+        "p": [
+          "Ten individuals accused of participating in this organized network have been taken into custody as part of the Safakadal module investigation. Alongside the property attachments, authorities recovered commercial quantities of narcotic substances, a firearm, cash, and gold.",
+          "The properties linked to this branch of the investigation belong to several local individuals, including Ansar Hussain Bhat, Inam Ahmad Zargar, Haris Hamid Malla, Sahib Ahmad Ganie, Aqib Saleem, Peer Shakoor, and Harron Pandith."
+        ]
+      },
+      {
+        "h": "Ahmadnagar Operation Under Section 68-F",
+        "p": [
+          "In a separate parallel operation conducted under Section 68-F of the NDPS Act, Police Station Ahmadnagar targeted assets belonging to accused drug peddler Irshad Ahmad Dar. Officials identified a residential house valued at ₹80,00,000 in Gousia Colony, Ellahibagh.",
+          "This property was officially determined to have been purchased using proceeds from illegal drug trafficking linked to FIR No. 04/2026. The formal attachment was executed in the presence of an Executive Magistrate following standard legal procedures."
+        ]
+      },
+      {
+        "h": "Zadibal Action and Multi-Case History",
+        "p": [
+          "A third major enforcement action was executed by Police Station Zadibal, focusing on immovable property connected to Ajaz Ahmad Dar. The attached assets comprise twelve marlas of land and a double-storey residential house valued at ₹47,81,101.",
+          "This particular property valuation was certified by Revenue and R B authorities. The individual in question faces multiple drug-related cases across various jurisdictions, including FIR No. 30/2025, FIR No. 23/2022, FIR No. 28/2026, and FIR No. 131/2026."
+        ]
+      },
+      {
+        "h": "Ongoing Investigations and Zero-Tolerance Policy",
+        "p": [
+          "The combined totals from the three primary police stations—Safakadal, Ahmadnagar, and Zadibal—culminate in the overall seized and frozen asset value of ₹15,91,96,898. Law enforcement officials have emphasized that further financial probes remain actively underway.",
+          "Authorities have reiterated a strict zero-tolerance stance toward individuals attempting to profit from the narcotics trade, signaling that additional illicit wealth and wider trafficking connections will continue to be investigated."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Srinagar Police have frozen and seized assets valued at over ₹15.91 crore across three major NDPS investigations to dismantle local drug trafficking networks. The sweeping financial crackdown includes multiple residential properties, land, and valuables tied to various accused individuals and modules."
+        ]
+      }
+    ],
+    "facts": [
+      "Total frozen and seized assets amount to ₹15,91,96,898.",
+      "FIR No. 135/2026 was registered at Police Station Safakadal.",
+      "Seven additional residential houses in the Safakadal module were valued at ₹1,08,13,6737.",
+      "Previous seizures in the Safakadal probe were worth ₹3,82,79,060.",
+      "Ten accused individuals have been arrested in connection with the Safakadal module.",
+      "Police Station Ahmadnagar attached a residential house valued at ₹80,00,000 belonging to Irshad Ahmad Dar under FIR No. 04/2026.",
+      "Police Station Zadibal attached property valued at ₹47,81,101 belonging to Ajaz Ahmad Dar.",
+      "Ajaz Ahmad Dar is linked to FIR No. 30/2025, FIR No. 23/2022, FIR No. 28/2026, and FIR No. 131/2026."
+    ],
+    "entities": {
+      "people": [
+        "Ansar Hussain Bhat",
+        "Inam Ahmad Zargar",
+        "Haris Hamid Malla",
+        "Sahib Ahmad Ganie",
+        "Aqib Saleem",
+        "Peer Shakoor",
+        "Harron Pandith",
+        "Irshad Ahmad Dar",
+        "Ab. Ahad Dar",
+        "Ajaz Ahmad Dar",
+        "Abdul Rashid Dar",
+        "Syed Khalid Hussain"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Srinagar Police drug cash",
+      "NDPS Act asset seizure Srinagar",
+      "Safakadal module drug trafficking",
+      "Irshad Ahmad Dar Ahmadnagar",
+      "Ajaz Ahmad Dar Zadibal property"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/09/9404-your-us-air-defence-munitions-running-low-paragraph-text-2026-12-09t222519481.jpg",
+        "caption": "Srinagar Police Crack Down on Narco-Empire, Freezing Assets Worth Over Rs 15.91 Crore",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T22:52:57Z"
   }
 };
