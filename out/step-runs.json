@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-07T23:51:51Z",
-    "run_id": "47948205125",
-    "status": "success",
-    "checked": {
-     "candidates": 413,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Gunjan Saini Reveals Why She Quit Nursing At AIIMS Bhopal To Follow Her Passion For Storytelling- EXCLUSIVE",
-      "Gunmaster G9: BC Aunty Snehil Dixit Mehra Reveals Why She Immediately Said Yes To Emraan's Film-EXCLUSIVE",
-      "Golden Globes 2027 Nominations: The Odyssey dominates; Ramayana snubbed",
-      "Salman Khan's mother Salma Khan hospitalised: Report",
-      "Holiday Overlays Are Popular At Disney World, But One Attraction Reached A Wait Over 100 Minutes",
-      "It Makes Me Sad That A Very Harold & Kumar 3D Christmas Has Been Largely Forgotten. Here's Why",
-      "I Loved Elsinore’s Take On Hamlet (But Now I Need to See Andrew Scott’s OG Version)",
-      "I Can't Stop Envisioning Timothèe Chalamet And Co. Pretending To Ride The Dune Sandworm In A Parking Lot Now",
-      "Billy Bob Thornton’s Historical Series Is Officially Removed From the Streaming Top 300",
-      "'Only Murders in the Building' Season 5 Recap: What To Remember Before Hulu's Mystery Series Goes to London",
-      "3 Best Movies on Prime Video This Week (Dec 7-Dec 11)",
-      "’Reacher’s Alan Ritchson Is Officially Back at No. 1 After Dethroning a ‘Landman’ Star’s New Movie",
-      "78 Years Later, John Wayne’s Stellar Western Officially Scores a New Streaming Home",
-      "8 Best Movies About the British Royal Family",
-      "Ridley Scott’s Sci-Fi Flop Officially Lands at No. 1 on Disney+ After Being Removed from 3,000+ Theaters",
-      "Hugh Jackman’s Underrated Sci-Fi Movie Officially Returns to Netflix 15 Years Later",
-      "John Travolta Officially Joins a ‘Yellowstone’ Favorite in Gritty R-Rated Thriller",
-      "3 Forgotten Murder Mystery Books Perfect To Read in December",
-      "Home Alone’s Streaming Resurgence Can’t Overpower This Jacob Elordi Movie",
-      "X-Men: Marvel Just Issued a Major Storm Warning for New Release Fans Won’t Want to Ignore"
-     ],
-     "updated": [],
-     "count": 371,
-     "detail": "385 stories, 0 duplicates removed, 28 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-08T00:51:14Z",
     "run_id": "47957364960",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "364 stories, 0 duplicates removed, 27 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-07T23:52:16Z",
-    "run_id": "47948205125",
+    "run_at": "2026-12-08T23:51:47Z",
+    "run_id": "48190503501",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 281,
+     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
     },
     "changed": {
      "added": [
-      "Golden Globes 2027 Nominations: The Odyssey Leads the Field While Ramayana Misses Out",
-      "The Second Signal Debuts Strong on tvN with Solid Premiere Ratings",
-      "Kala Hiran Producer Amit Jani Files Police Complaint After Receiving Instagram Death Threat Over Salman Khan Project",
-      "Crash Season 2 Episode 7 Ratings Drop"
+      "Mahesh Babu's 'Varanasi' eyes NEW release date",
+      "'Avengers: Doomsday' star Robert Downey Jr hit with racism allegations",
+      "I’m Guilty Of Skipping Cliff Booth In Movie Theaters, But I Still Think Netflix Is Making The Right Call",
+      "Idris Elba DJ'd At Prince Harry's Wedding. Where The Two Stand Now",
+      "One Part Of Leonardo DiCaprio And Vittoria Ceretti’s Romance Is Supposedly Getting ‘Hard’",
+      "January 2027 TV Premiere Dates, Including Baywatch, High Potential, And The Pitt",
+      "10 Movies From 2026 That Will Be Considered Classics",
+      "‘The Legend of Vox Machina’ Creators Officially Announce New Live-Action Fantasy Project",
+      "Apple TV’s ‘Bad Monkey’ Officially Throws Vince Vaughn Into New Territory This Week",
+      "Brandon Sanderson’s ‘The Fires of December’ Is Good but Slightly Underwhelming | Review",
+      "Encanto: Stephanie Beatriz Makes Major Announcement About Disney Franchise’s Return",
+      "Marvel & DC Honor Frank Miller With Perfect Batman, Daredevil, & Wolverine Tributes",
+      "Brad Pitt’s Cliff Booth Movie Has New Release With Leonardo DiCaprio’s Cut Scenes Out Today",
+      "Italian Family 'Faust' Horror Film Remix 'The Spiral' Official US Trailer",
+      "Al Pacino's R-Rated '90s Cult Classic Officially Sets Historical New Release 27 Years Later",
+      "Netflix's New Fantasy Epic Brings Classic Villain to Life With 182-Year-Old Inspiration",
+      "Netflix’s Trinity Sets Up A Major Genre Shift For Season 2",
+      "6 Disney Animated Box Office Flops That Became Cult Classics, Including The Emperor's New Groove",
+      "Kayce & Beth’s Yellowstone Crossover Gets New Update Amid Dutton Ranch Creative Overhaul",
+      "The Latest Fourth Wing Book Is Officially Topped By Rebecca Yarros’ Other 2026 Bestseller"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 265,
+     "detail": "269 stories, 0 duplicates removed, 12 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-08T23:52:13Z",
+    "run_id": "48190503501",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "SS Rajamouli's 'Varanasi' Starring Mahesh Babu and Priyanka Chopra Eyes August 2027 Theatrical Launch",
+      "Matt Reeves Secures New Three-Year First-Look Agreement With Warner Bros.",
+      "Golden Globe Early Predictions: The Invite and The Odyssey Lead the Pack With Three Projected Wins Each",
+      "Nicky Hilton Faces Online Backlash Following Podcast Remarks About Former Nanny"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-08T01:52:30Z",
-    "run_id": "47965925148",
-    "status": "success",
-    "checked": {
-     "candidates": 576,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 575, coming 1"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,33 +1906,27 @@
      "detail": "now 600, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-08T23:52:13Z",
+    "run_id": "48190503501",
+    "status": "success",
+    "checked": {
+     "candidates": 602,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 600, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-08T00:01:01Z",
-    "run_id": "47948205125",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "k7byqu",
-      "8p5r4k",
-      "nj91xt",
-      "11jll9s",
-      "c54fkw",
-      "1ihh8wi"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2434,27 +2410,33 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-09T00:01:16Z",
+    "run_id": "48190503501",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1b8g7nn",
+      "15f1x7o",
+      "xowuyd",
+      "1nslvus",
+      "sy6mla",
+      "bzl49r"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T00:00:58Z",
-    "run_id": "47948205125",
-    "status": "success",
-    "checked": {
-     "candidates": 834,
-     "detail": "719 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 8,
-     "detail": "+0 new rows, 8 updated rows, 789 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2868,19 +2850,27 @@
      "detail": "+0 new rows, 9 updated rows, 794 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T00:01:13Z",
+    "run_id": "48190503501",
+    "status": "success",
+    "checked": {
+     "candidates": 841,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 794 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3117,32 +3107,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-08T00:01:01Z",
-    "run_id": "47948205125",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "The Second Signal Debuts Strong on tvN with Solid Premiere Ratings",
-      "Kala Hiran Producer Amit Jani Files Police Complaint After Receiving Instagram Death Threat Over Salman Khan Project",
-      "Crash Season 2 Episode 7 Ratings Drop",
-      "Golden Globes 2027 Nominations: The Odyssey Leads the Field While Ramayana Misses Out"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3678,19 +3655,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-09T00:01:15Z",
+    "run_id": "48190503501",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Matt Reeves Secures New Three-Year First-Look Agreement With Warner Bros.",
+      "Golden Globe Early Predictions: The Invite and The Odyssey Lead the Pack With Three Projected Wins Each",
+      "Nicky Hilton Faces Online Backlash Following Podcast Remarks About Former Nanny",
+      "SS Rajamouli's 'Varanasi' Starring Mahesh Babu and Priyanka Chopra Eyes August 2027 Theatrical Launch"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3966,19 +3956,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4295,31 +4285,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-07T23:52:15Z",
-    "run_id": "47948205125",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 371 still unprocessed; today by category: movies 6/6, tv_dramas 15/4, episodes 0/2, box_office 16/6, celebrities_events 22/5, upcoming_releases 11/4, ott_streaming 7/4, trailers 5/3, awards 8/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Golden Globes 2027 Nominations: The Odyssey Leads the Field While Ramayana Misses Out",
-      "The Second Signal Debuts Strong on tvN with Solid Premiere Ratings",
-      "Kala Hiran Producer Amit Jani Files Police Complaint After Receiving Instagram Death Threat Over Salman Khan Project",
-      "Crash Season 2 Episode 7 Ratings Drop"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4825,26 +4803,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-08T23:52:12Z",
+    "run_id": "48190503501",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 265 still unprocessed; today by category: movies 11/6, tv_dramas 17/4, episodes 0/2, box_office 14/6, celebrities_events 20/5, upcoming_releases 6/4, ott_streaming 14/4, trailers 4/3, awards 4/2, music_ost 3/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "SS Rajamouli's 'Varanasi' Starring Mahesh Babu and Priyanka Chopra Eyes August 2027 Theatrical Launch",
+      "Matt Reeves Secures New Three-Year First-Look Agreement With Warner Bros.",
+      "Golden Globe Early Predictions: The Invite and The Odyssey Lead the Pack With Three Projected Wins Each",
+      "Nicky Hilton Faces Online Backlash Following Podcast Remarks About Former Nanny"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-07T23:54:11Z",
-    "run_id": "47948205125",
-    "status": "success",
-    "checked": {
-     "candidates": 75,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5151,24 +5134,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-08T23:53:23Z",
+    "run_id": "48190503501",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 75,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 405,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5493,24 +5478,24 @@
     "checked": null,
     "changed": null,
     "reason": "error"
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 15,
+     "count": 405,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5855,19 +5840,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 26,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6117,19 +6107,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6364,19 +6354,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6662,19 +6652,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6915,19 +6905,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7157,19 +7147,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7422,30 +7412,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-06T23:52:09Z",
-    "run_id": "47718592292",
-    "status": "success",
-    "checked": {
-     "candidates": 658,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 606"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)"
-     ],
-     "updated": [],
-     "count": 10
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7956,19 +7935,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-08T23:52:31Z",
+    "run_id": "48190503501",
+    "status": "success",
+    "checked": {
+     "candidates": 667,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 653"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8208,19 +8199,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-08T00:01:07Z",
-    "run_id": "47948205125",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8450,8 +8441,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-09T00:01:30Z",
+    "run_id": "48190503501",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-08T22:52:41Z"
+ "updated_at": "2026-12-09T00:01:30Z"
 }

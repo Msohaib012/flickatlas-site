@@ -376862,5 +376862,410 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 22:30:18 GMT"
+  },
+  "2hwtni": {
+    "id": "2hwtni",
+    "type": "news",
+    "headline": "SS Rajamouli's 'Varanasi' Starring Mahesh Babu and Priyanka Chopra Eyes August 2027 Theatrical Launch",
+    "dek": "Fresh industry chatter points towards a possible August 5 release window for SS Rajamouli's high-profile adventure drama Varanasi, featuring Mahesh Babu and Priyanka Chopra.",
+    "body": [
+      {
+        "h": "A Potential New Arrival Window",
+        "p": [
+          "Speculation surrounding the theatrical arrival of SS Rajamouli's ambitious adventure drama Varanasi has intensified within the film industry. Following an earlier postponement that left audiences wondering about the project's schedule, fresh reports indicate that the production might secure a prime early August launch.",
+          "Sources point towards a possible debut on August 5, 2027. This potential date has drawn considerable attention from trade analysts tracking major tentpole releases, setting expectations for a massive cinematic spectacle."
+        ]
+      },
+      {
+        "h": "Strategic Calendar Considerations",
+        "p": [
+          "Choosing an early August slot presents distinct scheduling advantages for the production team. By targeting a Thursday launch date, the film would immediately secure an extended four-day opening weekend to maximize early box office returns.",
+          "Alternatively, industry discussions had previously revolved around an August 12 arrival. That slightly later window would have positioned the feature directly against the Independence Day holiday rush, followed closely by Raksha Bandhan festivities during its opening week."
+        ]
+      },
+      {
+        "h": "Aligning With Special Milestones",
+        "p": [
+          "A Thursday opening on August 5 would strategically precede lead star Mahesh Babu's birthday on Monday, August 9. This timing creates a unique synergy with the actor's dedicated fan base.",
+          "Director SS Rajamouli previously utilized the actor's birthday in 2026 to reveal character posters for Rudra. Tying the actual theatrical run to this personal milestone could provide an organic promotional lift."
+        ]
+      },
+      {
+        "h": "Evaluating Box Office Sustainability",
+        "p": [
+          "While celebrity birthdays and festive weekends generate initial excitement, industry observers note that sustained ticket sales ultimately depend on audience word-of-mouth. A strong opening weekend must translate into stable weekday holds.",
+          "Particularly, the film's performance on its crucial first Monday will serve as an early indicator of its long-term commercial trajectory and overall box office staying power."
+        ]
+      },
+      {
+        "h": "Current Production Status",
+        "p": [
+          "Behind the scenes, the delay has been officially attributed to heavy technical demands. The makers previously confirmed that extensive post-production, computer-generated visual effects, re-recording sessions, and dubbing preparations have been unfolding concurrently at a rapid pace.",
+          "In response to fan inquiries on social media, the core team shared brief updates confirming that principal photography is complete, while digital artists and sound engineers continue intensive work on the remaining technical elements."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "The multilingual project boasts a formidable ensemble cast led by Mahesh Babu alongside global star Priyanka Chopra. Chopra is set to essay a prominent character named Mandakini.",
+          "Adding further dramatic weight to the narrative, acclaimed actor Prithviraj takes on the role of the primary antagonist, portraying a character named Kumbha under Rajamouli's directorial vision."
+        ]
+      },
+      {
+        "h": "Official Confirmation Awaited",
+        "p": [
+          "Despite the swirling reports and enthusiastic discussions across entertainment portals, the creative team has yet to formally lock or announce a revised calendar date.",
+          "Audiences and trade pundits alike continue to await an official announcement from the producers, mindful that any official release confirmation will likely arrive alongside a major promotional reveal."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Unconfirmed industry reports suggest that SS Rajamouli's adventure drama Varanasi, starring Mahesh Babu and Priyanka Chopra, is eyeing an August 5, 2027 release date. The film's makers have previously cited ongoing post-production and CG work as the reasons for earlier schedule shifts while featuring a cast that includes Prithviraj as the antagonist."
+        ]
+      }
+    ],
+    "facts": [
+      "Mahesh Babu and Priyanka Chopra star in Varanasi",
+      "SS Rajamouli is the director of Varanasi",
+      "The potential release date being discussed is August 5, 2027",
+      "Mahesh Babu's birthday is on August 9",
+      "Prithviraj plays the antagonist Kumbha",
+      "Priyanka Chopra plays Mandakini"
+    ],
+    "entities": {
+      "people": [
+        "Mahesh Babu",
+        "Priyanka Chopra",
+        "SS Rajamouli",
+        "Prithviraj"
+      ],
+      "titles": [
+        "Varanasi"
+      ]
+    },
+    "keywords": [
+      "Varanasi film release date",
+      "Mahesh Babu Varanasi movie",
+      "SS Rajamouli Varanasi cast",
+      "Priyanka Chopra Varanasi"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136576378,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "SS Rajamouli's 'Varanasi' Starring Mahesh Babu and Priyanka Chopra Eyes August 2027 Theatrical Launch",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T05:02:07+05:30"
+  },
+  "10hogep": {
+    "id": "10hogep",
+    "type": "news",
+    "headline": "Matt Reeves Secures New Three-Year First-Look Agreement With Warner Bros.",
+    "dek": "The acclaimed filmmaker extends his creative partnership alongside producing partner Lynn Harris under a new pact running through 2027 and beyond.",
+    "body": [
+      {
+        "h": "The New Partnership Details",
+        "p": [
+          "Filmmaker Matt Reeves has officially finalized a fresh three-year first-look agreement with Warner Bros. This new arrangement keeps the director closely tied to the studio alongside his producing partner and former Warner/New Line Cinema executive Lynn Harris. Together, the pair operates the production banner 6th and Idaho.",
+          "The newly minted agreement is scheduled to officially commence in 2027. Under this partnership, Reeves will continue developing major cinematic projects while maintaining a solid creative base at the studio alongside film chiefs Josh Greenstein and Dana Goldberg."
+        ]
+      },
+      {
+        "h": "Continuation of The Batman Franchise",
+        "p": [
+          "The primary focus of this ongoing creative relationship remains rooted in the dark cinematic world of Gotham. Reeves is deeply immersed in active work on The Batman Part II, which currently holds a scheduled theatrical release date in February 2028.",
+          "During earlier phases of the production, temporary leadership adjustments took place. Steven Soderbergh stepped in to handle principal photography duties earlier in the fall while Reeves needed to step away to address a personal family matter."
+        ]
+      },
+      {
+        "h": "Leadership Perspectives and Studio Statements",
+        "p": [
+          "Studio executives have expressed immense enthusiasm regarding the renewed collaboration. Warner Bros. motion picture group chair Jesse Ehrman highlighted the unique perspective and distinctive storytelling that Reeves and the 6th and Idaho team consistently deliver to global audiences.",
+          "Reves echoed these sentiments, expressing genuine excitement about returning to Warner Bros. and establishing fresh collaborations under the studio's current management structure. The director specifically voiced deep appreciation for the unwavering support shown by Dana Goldberg and Josh Greenstein during a challenging period in his personal life."
+        ]
+      },
+      {
+        "h": "Changes at DC Studios",
+        "p": [
+          "The broader implications of this deal within the superhero division remain slightly ambiguous. It is not entirely clear whether the pact will encompass additional projects under DC Studios, particularly following recent leadership shifts at the top.",
+          "Jeremy Latcham recently took over as the new head of DC Studios last week, stepping into the role previously held by James Gunn and Peter Safran."
+        ]
+      },
+      {
+        "h": "Upcoming Slates Beyond Gotham",
+        "p": [
+          "Beyond the core Batman universe, Reeves and Harris maintain an active slate of productions. Among these titles is Dynamic Duo, an upcoming animated feature film that will center around two notable iterations of Batman's sidekick Robin, specifically Dick Grayson and Jason Todd.",
+          "Outside the realm of comic book adaptations, 6th and Idaho is also actively developing other prominent features. These include a narrative film adapted from a New York Times article detailing a United States military rescue mission involving an injured airman during the war in Iran, as well as a feature remake of the classic 1954 science fiction monster film Them!"
+        ]
+      },
+      {
+        "h": "Collaborators and Television Success",
+        "p": [
+          "The wider production ecosystem surrounding 6th and Idaho extends firmly into television as well. The banner operates under a separate television agreement with Warner Bros. Television, which underwent a formal renewal in September 2026.",
+          "Through this television division, Reeves served as an executive producer on HBO's acclaimed series The Penguin. That project achieved significant critical acclaim, pulling in a remarkable total of 24 Emmy nominations and ultimately securing nine wins."
+        ]
+      },
+      {
+        "h": "Representation and Industry Standing",
+        "p": [
+          "The business aspects of these high-profile negotiations and ongoing productions are managed through established industry channels. Reeves and his production company 6th and Idaho receive professional representation from CAA and Narrative.",
+          "The initial reporting regarding this major career development and studio extension was brought to light by THR before being widely discussed across the entertainment industry."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Matt Reeves and producing partner Lynn Harris have signed a new three-year first-look agreement with Warner Bros. starting in 2027, ensuring their continued work on projects like The Batman Part II. The arrangement follows recent executive shifts at DC Studios and runs alongside their separate television deals and diverse slate of upcoming feature films."
+        ]
+      }
+    ],
+    "facts": [
+      "Matt Reeves signed a three-year first-look deal with Warner Bros.",
+      "Lynn Harris is Reeves' producing partner at 6th and Idaho.",
+      "The deal begins in 2027.",
+      "The Batman Part II is set for release in February 2028.",
+      "Steven Soderbergh completed principal photography on The Batman Part II in the fall while Reeves handled a family matter.",
+      "Jesse Ehrman is the Warner Bros. motion picture group chair.",
+      "Josh Greenstein and Dana Goldberg are film chiefs under Skydance.",
+      "Jeremy Latcham took over as the new head of DC Studios last week, succeeding James Gunn and Peter Safran.",
+      "Dynamic Duo is an animated film about Dick Grayson and Jason Todd produced by Reeves and Harris.",
+      "6th and Idaho is developing a film based on a New York Times article about a U.S. military rescue of an injured airman during the war in Iran.",
+      "A remake of the 1954 sci-fi monster film Them! is in development, directed by Michael Giacchino and co-produced by J.J. Abrams' Bad Robot.",
+      "The 6th Idaho television deal with Warner Bros. Television was renewed in September 2026.",
+      "HBO's The Penguin earned 24 Emmy nominations and won nine.",
+      "Reeves and 6th and Idaho are represented by CAA and Narrative."
+    ],
+    "entities": {
+      "people": [
+        "Matt Reeves",
+        "Lynn Harris",
+        "Josh Greenstein",
+        "Dana Goldberg",
+        "Steven Soderbergh",
+        "Jesse Ehrman",
+        "Jeremy Latcham",
+        "James Gunn",
+        "Peter Safran",
+        "Dick Grayson",
+        "Jason Todd",
+        "Michael Giacchino",
+        "J.J. Abrams"
+      ],
+      "titles": [
+        "The Batman",
+        "The Batman Part II",
+        "Clayface",
+        "Dynamic Duo",
+        "Them!",
+        "The Penguin"
+      ]
+    },
+    "keywords": [
+      "Matt Reeves Warner Bros deal",
+      "The Batman Part II release date",
+      "6th and Idaho production company",
+      "Lynn Harris Warner Bros",
+      "The Penguin Emmy wins"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/10/THEWRAPSTAFF-12.jpg",
+        "caption": "Matt Reeves Secures New Three-Year First-Look Agreement With Warner Bros.",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 23:38:29 +0000"
+  },
+  "1l9epmb": {
+    "id": "1l9epmb",
+    "type": "news",
+    "headline": "Golden Globe Early Predictions: The Invite and The Odyssey Lead the Pack With Three Projected Wins Each",
+    "dek": "Fresh off the heels of the Golden Globe nominations announcement, early prediction data from Gold Derby points to a dominant night for several major contenders.",
+    "body": [
+      {
+        "h": "The Front-Runners Pace the Field",
+        "p": [
+          "Following the recent unveiling of the Golden Globe nominations, early forecasting data indicates that two prominent titles will share the top spot for film victories. Both The Invite and Universal's massive adaptation of Homer's epic poem are currently positioned to secure three trophies apiece when the ceremony takes place.",
+          "This projection places these two projects at the forefront of the cinematic categories, reflecting strong early support from awards prognosticators and setting high expectations for the upcoming gala event."
+        ]
+      },
+      {
+        "h": "The Invite Dominates Comedy and Musical Categories",
+        "p": [
+          "Olivia Wilde's character study focusing on two neighboring couples has emerged as a powerhouse in the comedy and musical races. The picture is currently favored to take home the prize for Best Film Comedy or Musical, alongside recognition for Penélope Cruz in the Best Film Supporting Actress category.",
+          "Additionally, Will McCormack and Rashida Jones are out front in the race for Best Film Screenplay. Overall, the project pulled in seven total nominations, with Wilde earning dual recognition for her work in both directing and acting."
+        ]
+      },
+      {
+        "h": "The Odyssey Continues Awards Season Momentum",
+        "p": [
+          "Universal's supersized venture into ancient mythology has maintained a formidable presence across the entire awards circuit. Industry forecasters expect the picture to claim victory for Best Film Drama, while Christopher Nolan is heavily favored to win Best Film Director.",
+          "Rounding out its projected trio of wins, Ludwig Göransson is currently predicted to take the trophy for Best Film Score. These early accolades follow a historic run that includes nine Golden Globe nods and a record-breaking nineteen bids at the Critics Choice Awards."
+        ]
+      },
+      {
+        "h": "Strong Showings for The Debut and La Bola Negra",
+        "p": [
+          "Jesse Eisenberg's quirky feature about a New Jersey housewife auditioning for a demanding play director is projected to capture two awards out of its six total nominations. Julianne Moore is heavily favored for Best Film Comedy or Musical Actress, while Paul Giamatti leads the category for Best Film Supporting Actor.",
+          "Meanwhile, the Spanish-language narrative exploring multiple gay love stories across eras is also on track to secure a pair of wins. The production is a front-runner for Best Non-English Language Film and Best Film Song, thanks to the track \"La Nieve\" penned by Raúl Refree and Guitarricadelafuente."
+        ]
+      },
+      {
+        "h": "Single-Win Predictions Across Diverse Genres",
+        "p": [
+          "Several other notable contenders are currently forecasted to pick up a single Golden Globe trophy during the ceremony. These anticipated victors span various genres, highlighting a diverse spread of international and domestic filmmaking talent.",
+          "Among those poised to win one category are Possible Love with Jeon Do-yeon for Best Film Drama Actress, Elsinore with Andrew Scott for Best Film Drama Actor, Wild Horse Nine featuring John Malkovich for Best Film Comedy or Musical Actor, Wildwood for Best Animated Feature, and You Can See Everything in the Cinematic and Box Office Achievement category."
+        ]
+      },
+      {
+        "h": "Ceremony Details and Broadcast Information",
+        "p": [
+          "The upcoming gala will be hosted by Nikki Glaser, who returns to helm the event for the third consecutive year. The ceremony is scheduled to take place on January 10, bringing together Hollywood's biggest stars to celebrate the finest cinematic achievements of the year.",
+          "With multiple front-runners vying for supremacy and several records already broken during the nomination phase, the night promises to be an unpredictable and exciting culmination of the film awards season."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Early Gold Derby predictions following the Golden Globe nominations indicate that The Invite and The Odyssey are tied as the projected top winners with three trophies each. Other notable films like The Debut and La Bola Negra are also poised for multiple wins ahead of the January 10 ceremony hosted by Nikki Glaser."
+        ]
+      }
+    ],
+    "facts": [
+      "The 2027 Golden Globes take place on January 10.",
+      "Nikki Glaser hosts the Golden Globes for the third year in a row.",
+      "The Invite and The Odyssey are predicted to win three Golden Globes each.",
+      "The Odyssey received nine Golden Globe nominations and a record nineteen Critics Choice nominations.",
+      "The Invite received seven total nominations.",
+      "La Bola Negra received seven total nominations.",
+      "The Debut received six total nominations."
+    ],
+    "entities": {
+      "people": [
+        "Marcus James Dixon",
+        "Olivia Wilde",
+        "Penélope Cruz",
+        "Will McCormack",
+        "Rashida Jones",
+        "Christopher Nolan",
+        "Ludwig Göransson",
+        "Jesse Eisenberg",
+        "Julianne Moore",
+        "Paul Giamatti",
+        "Guitarricadelafuente",
+        "Raúl Refree",
+        "Jeon Do-yeon",
+        "Andrew Scott",
+        "John Malkovich",
+        "Nikki Glaser"
+      ],
+      "titles": [
+        "The Invite",
+        "The Odyssey",
+        "The Debut",
+        "La Bola Negra",
+        "La Nieve",
+        "Wild Horse Nine",
+        "Possible Love",
+        "Elsinore",
+        "Wildwood",
+        "You Can See Everything"
+      ]
+    },
+    "keywords": [
+      "Golden Globe predictions",
+      "The Invite film",
+      "The Odyssey movie",
+      "Golden Globe nominations"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2026/12/invite-odyssey.jpg?w=650",
+        "caption": "Golden Globe Early Predictions: The Invite and The Odyssey Lead the Pack With Three Projected Wins Each",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 23:00:00 +0000"
+  },
+  "1b8g7nn": {
+    "id": "1b8g7nn",
+    "type": "news",
+    "headline": "Nicky Hilton Faces Online Backlash Following Podcast Remarks About Former Nanny",
+    "dek": "Socialite Nicky Hilton has sparked heavy criticism online after sharing a controversial story on a podcast regarding her former nanny and an expensive lunch order at a celebrity hotspot.",
+    "body": [
+      {
+        "h": "The Podcast Revelation",
+        "p": [
+          "Socialite Nicky Hilton recently found herself at the center of a major online controversy following her appearance on The Bossticks podcast. During the episode, the forty-three-year-old discussed etiquette and manners while recounting a specific interaction with a former nanny. She explained an instance where she offered to purchase lunch for the employee from the renowned Los Angeles restaurant known as The Ivy.",
+          "Instead of keeping the order modest, the nanny opted for a lobster salad. Hilton expressed her displeasure with the choice, viewing it as a breach of standard dining etiquette when someone else is paying for the meal."
+        ]
+      },
+      {
+        "h": "Etiquette Expectations",
+        "p": [
+          "During her podcast appearance, Hilton elaborated on the strict codes of manners instilled in her growing up. She emphasized foundational rules such as maintaining eye contact, offering a firm handshake, avoiding chewing gum, and remaining mindful of financial boundaries.",
+          "According to her philosophy, guests or employees dining on someone else's dime should traditionally select one of the more affordable options available on the menu as a sign of consideration and respect."
+        ]
+      },
+      {
+        "h": "The Cost at The Ivy",
+        "p": [
+          "The focal point of the internet debate quickly turned to the actual price of the disputed dish at the upscale celebrity establishment. While the venue's online menu does not feature a standalone lobster salad, patrons can order a grilled vegetable salad priced at forty-two dollars and add half a lobster for an additional twelve dollars, bringing the total to fifty-four dollars.",
+          "Alternative seafood selections on the menu feature similar high-end pricing, such as a lobster club sandwich priced at forty-nine dollars and lobster tacos costing fifty-two dollars, placing the meal roughly within the fifty to sixty dollar range."
+        ]
+      },
+      {
+        "h": "Public Backlash and Defense",
+        "p": [
+          "The anecdote immediately drew widespread negative reactions across social media platforms, with many users criticizing Hilton's attitude toward the employee's menu selection. Commentators debated the nuances of treating workers and whether expecting someone to choose cheaper items when offered a meal is appropriate.",
+          "In response to the mounting criticism, Hilton took to the comments section of TikTok to defend her statements. She argued that audiences were misinterpreting her intentions and missing the broader discussion regarding overall manners."
+        ]
+      },
+      {
+        "h": "Clarifying the Intent",
+        "p": [
+          "Addressing the online uproar directly, the socialite maintained that her remarks were solely focused on teaching mindfulness and consideration when another party is picking up the restaurant bill.",
+          "She asserted that her underlying message had nothing to do with monetary value itself, but rather about the principles of thoughtfulness during everyday transactions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nicky Hilton faced online backlash after sharing a podcast story about her former nanny ordering an expensive lobster salad from The Ivy. Hilton defended her comments on TikTok, stating she was addressing manners and consideration rather than the price point."
+        ]
+      }
+    ],
+    "facts": [
+      "Nicky Hilton is 43 years old.",
+      "Nicky Hilton appeared on The Bossticks podcast.",
+      "The restaurant in question is The Ivy in Los Angeles.",
+      "The grilled vegetable salad with half a lobster costs $54.",
+      "The lobster club sandwich costs $49.",
+      "The lobster tacos cost $52."
+    ],
+    "entities": {
+      "people": [
+        "Nicky Hilton"
+      ],
+      "titles": [
+        "The Bossticks"
+      ]
+    },
+    "keywords": [
+      "Nicky Hilton",
+      "The Ivy Los Angeles",
+      "Nicky Hilton nanny controversy",
+      "The Bossticks podcast"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/nicky-hilton-the-ivy-lobster-salad.jpg",
+        "caption": "Nicky Hilton Faces Online Backlash Following Podcast Remarks About Former Nanny",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 23:37:27 +0000"
   }
 };
