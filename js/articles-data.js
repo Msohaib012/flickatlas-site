@@ -382388,5 +382388,409 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 12:02:00 +0000"
+  },
+  "1kt3tps": {
+    "id": "1kt3tps",
+    "type": "news",
+    "headline": "Ramayana Box Office: Ranbir Kapoor Starrer Crosses Rs 1034 Crore Mark in 34 Days",
+    "dek": "The Nitesh Tiwari directed epic drama starring Ranbir Kapoor, Sai Pallavi and Yash continues its steady theatrical run, recording strong numbers even on its fifth Tuesday.",
+    "body": [
+      {
+        "h": "Steady Box Office Performance on Fifth Tuesday",
+        "p": [
+          "The theatrical run of the epic drama Ramayana: Part 1 continues to exhibit remarkable resilience at the box office. Even as the film entered its fifth week and faced competition from newer releases, it managed to maintain a stable audience turnout across cinemas nationwide.",
+          "On its thirty-fourth day, which marked the fifth Tuesday of its theatrical run, the feature film added notable sums to its overall tally. Industry tracking figures indicate that the production sustained its momentum remarkably well through the mid-week period."
+        ]
+      },
+      {
+        "h": "Milestone Collection Crossing the Rs 1034 Crore Threshold",
+        "p": [
+          "With the latest additions to its daily earnings, the cumulative box office collections for the feature have surpassed a massive financial milestone. Total figures, which incorporate 3D ticket charges, have climbed past the Rs 1033 crore mark.",
+          "The overall gross includes strong contributions from both the primary Hindi version and various dubbed regional formats, showcasing widespread appeal among audiences across different language markets throughout the country."
+        ]
+      },
+      {
+        "h": "Breakdown of Fifth Weekend and Weekday Holdings",
+        "p": [
+          "The trajectory of the fifth week began with a solid collection on Friday, followed by substantial jumps over the weekend. Ticket sales saw a notable surge on Saturday and Sunday before experiencing the customary weekday normalization.",
+          "Following the weekend numbers, the daily collections held firm through Monday and Tuesday. This consistent performance prevented any sharp drop-offs typically seen in a film's fifth week of exhibition."
+        ]
+      },
+      {
+        "h": "Hindi Version Performance and Regional Dubs",
+        "p": [
+          "A significant portion of the total revenue stems from the Hindi language distribution, which has accumulated hundreds of crores since its initial premiere. Meanwhile, the dubbed versions have collectively added substantial amounts to the overall national gross.",
+          "Projections for the Hindi version alone suggest it is heading toward a notable lifetime total. This anticipated finish places it among the highest-grossing Hindi language features of recent times."
+        ]
+      },
+      {
+        "h": "Comparison with Other Major Grossers",
+        "p": [
+          "In the broader landscape of Indian cinema box office records, the film's total positions it competitively among top-earning titles. Analysts note that its Hindi gross places it behind only select major blockbusters released in recent years.",
+          "Furthermore, trade observers have discussed the possibility of the epic drama challenging other high-performing titles in all-language cumulative collections, depending on how long it can sustain screen counts."
+        ]
+      },
+      {
+        "h": "Financial Reality Versus Gross Revenue",
+        "p": [
+          "Despite achieving massive box office gross numbers, industry evaluations highlight a different side to its commercial journey. Due to exceptionally high production expenses and associated costs, the project faces challenges in achieving formal hit status.",
+          "Trade analysts point out that the sheer scale of the budget means that gross earnings alone do not translate directly into a profitable venture for all stakeholders involved in the financing and distribution."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Part 1 has crossed Rs 1033 crore in total India gross after completing thirty-four days in theaters, holding steady on its fifth Tuesday. The Ranbir Kapoor, Sai Pallavi, and Yash starrer is approaching a strong finish for its Hindi version, though high production costs mean it remains a financial loss overall."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part 1 collected Rs. 2.60 crore on its 5th Monday and Tuesday.",
+      "The film crossed the Rs. 1033 crore mark in India gross in 34 days.",
+      "The Hindi gross total reached Rs. 780.75 crore while dubbed versions reached Rs. 253 crore.",
+      "The film stars Ranbir Kapoor, Sai Pallavi, and Yash.",
+      "The film is directed by Nitesh Tiwari."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Nitesh Tiwari"
+      ],
+      "titles": [
+        "Ramayana: Part 1",
+        "Dhurandhar: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office collection",
+      "Ranbir Kapoor Ramayana movie",
+      "Ramayana Part 1 day 34 collections",
+      "Ramayana total collection 1034 crore"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/2116748432_ramayana-2-webp.webp",
+        "caption": "Ramayana Box Office: Ranbir Kapoor Starrer Crosses Rs 1034 Crore Mark in 34 Days",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 13:12:07 +0530"
+  },
+  "1r7frp7": {
+    "id": "1r7frp7",
+    "type": "news",
+    "headline": "Jesse Eisenberg Jokes Taylor Swift Should Be Worried About Their Golden Globes Race",
+    "dek": "During an appearance on Jimmy Kimmel Live!, Jesse Eisenberg joked that Taylor Swift should be worried about competing against him in the Best Original Song category at the 84th annual Golden Globes.",
+    "body": [
+      {
+        "h": "Jesse Eisenberg Appears on Jimmy Kimmel Live!",
+        "p": [
+          "Actor and director Jesse Eisenberg recently appeared on Jimmy Kimmel Live! to promote his latest creative project, a comedic film focusing on community theater titled The Debut.",
+          "While chatting with the host, Eisenberg discussed various aspects of his career, including his unexpected passion for writing musical theater pieces."
+        ]
+      },
+      {
+        "h": "Songwriting as a Personal Hobby",
+        "p": [
+          "Eisenberg revealed to the studio audience that crafting original musical tracks is a personal hobby of his, something he typically keeps to himself rather than sharing widely.",
+          "However, this private hobby evolved into professional work when he penned original songs for his new directorial feature, including his Golden Globe-nominated track titled This City May Have Chewed Me Up (But It Hasn't Spit Me Out)."
+        ]
+      },
+      {
+        "h": "Facing Off Against Taylor Swift",
+        "p": [
+          "The nomination places the first-time actor-director in direct competition with pop superstar Taylor Swift at the upcoming 84th annual Golden Globes ceremony.",
+          "Swift secured her fourth nomination in the Best Original Song category with her Billboard Hot 100 number-one hit I Knew It, I Knew You from the soundtrack of Toy Story 5."
+        ]
+      },
+      {
+        "h": "A Playful War of Words",
+        "p": [
+          "When Jimmy Kimmel pointed out the intimidating prospect of competing against Swift, Eisenberg responded with mock seriousness to the delight of the audience.",
+          "He playfully claimed that Swift should be worried about the race, before wryly adding that he was feeling anxious about it as well."
+        ]
+      },
+      {
+        "h": "Comedic Banter and Fan Reactions",
+        "p": [
+          "Kimmel humorously warned the actor that he needed to watch out because Swift's passionate fans might come after him if he happens to win the category.",
+          "Playing along with the joke, a visibly amused Eisenberg remarked that he had not considered that specific danger and joked about finding a way to self-destruct before the event takes place."
+        ]
+      },
+      {
+        "h": "The Crowded Best Original Song Field",
+        "p": [
+          "The 2027 Golden Globes Best Original Song category features a diverse group of competing tracks alongside the entries from Eisenberg and Swift.",
+          "Other nominees include La Nieve from La Bola Negra, The Better Part of Bravery from Wildwood, When I'm Home from The Odyssey, and Your God Is Sleeping from Behemoth!."
+        ]
+      },
+      {
+        "h": "Ceremony Details and Date",
+        "p": [
+          "The 84th annual Golden Globes are scheduled to take place on January 10, 2027, at the Beverly Hilton located in Los Angeles.",
+          "The event will bring together major figures from across the film and music industries to celebrate the year's top entertainment achievements."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jesse Eisenberg appeared on Jimmy Kimmel Live! to discuss his film The Debut and his Golden Globe-nominated song. He joked that Taylor Swift should be worried about competing against him in the Best Original Song category at the upcoming ceremony on January 10, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Jesse Eisenberg appeared on Jimmy Kimmel Live! on Dec. 8, 2026",
+      "The Debut is a comedic take on community theater written and directed by Jesse Eisenberg",
+      "Jesse Eisenberg's nominated track is titled This City May Have Chewed Me Up (But It Hasn't Spit Me Out)",
+      "Taylor Swift received her fourth nomination in the Best Original Song category",
+      "Taylor Swift's nominated song is I Knew It, I Knew You from Toy Story 5",
+      "The 84th annual Globes will take place on Jan. 10, 2027 at the Beverly Hilton in Los Angeles"
+    ],
+    "entities": {
+      "people": [
+        "Jesse Eisenberg",
+        "Taylor Swift",
+        "Jimmy Kimmel",
+        "Bruno Mars",
+        "Rihanna",
+        "Colin Meloy",
+        "James Blake",
+        "Ludwig Göransson",
+        "Travis Scott",
+        "Christopher Nolan",
+        "Lukas Frank"
+      ],
+      "titles": [
+        "The Debut",
+        "Toy Story 5",
+        "La Bola Negra",
+        "Wildwood",
+        "The Odyssey",
+        "Behemoth!"
+      ]
+    },
+    "keywords": [
+      "Jesse Eisenberg Golden Globes",
+      "Taylor Swift Best Original Song",
+      "The Debut movie",
+      "Jimmy Kimmel Live Jesse Eisenberg"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Jesse-eisenberg-kimmel-2026-billboard-1800.jpg?w=1024",
+        "caption": "Jesse Eisenberg Jokes Taylor Swift Should Be Worried About Their Golden Globes Race",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 13:38:47 +0000"
+  },
+  "8f96aq": {
+    "id": "8f96aq",
+    "type": "news",
+    "headline": "Sanjay Leela Bhansali Sets December 10 Release Date for Highly Anticipated Love & War Trailer",
+    "dek": "Fans can finally catch a glimpse of Sanjay Leela Bhansali’s upcoming directorial venture, Love & War, as the makers confirm a grand Mumbai launch event for the official trailer.",
+    "body": [
+      {
+        "h": "The Official Trailer Announcement",
+        "p": [
+          "Following weeks of extensive speculation across various media platforms and social channels, the producers of Sanjay Leela Bhansali’s upcoming project have put rumors to rest. The official trailer is scheduled to debut tomorrow at 1 PM India time.",
+          "The announcement immediately captured the attention of movie enthusiasts everywhere, triggering a countdown across the internet as supporters eagerly await the first major promotional material from the ambitious production."
+        ]
+      },
+      {
+        "h": "A Star-Studded Leading Trio",
+        "p": [
+          "Positioned as one of the most prominent cinematic events of recent years, the feature unites a powerhouse ensemble cast on the big screen. The narrative is led by prominent actors Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
+          "Bringing these three celebrated performers together under the direction of Sanjay Leela Bhansali has amplified audience expectations significantly, establishing the project as a major talking point within the industry."
+        ]
+      },
+      {
+        "h": "Grand Event in Mumbai",
+        "p": [
+          "The promotional rollout will kick off in style with a high-profile launch event set to take place in Mumbai. Organizers have pulled out all the stops to ensure the unveiling matches the grandeur associated with the filmmaker's brand.",
+          "Industry insiders and fans alike are tracking the preparations for the city gathering, which is expected to host the primary cast members alongside the director to mark the official commencement of the campaign."
+        ]
+      },
+      {
+        "h": "Signature Bhansali Aesthetics",
+        "p": [
+          "A project bearing Sanjay Leela Bhansali’s signature is widely anticipated to deliver lavish visual storytelling, grand set pieces, and elaborate cinematic design. The filmmaker is renowned for creating immersive worlds on the silver screen.",
+          "In addition to the visual scale, audiences look forward to the trademark musical elements and intense character performances that traditionally define the director's filmography, elements that this new title is expected to maintain."
+        ]
+      },
+      {
+        "h": "Theatrical Release Schedule",
+        "p": [
+          "While the trailer arrives tomorrow, audiences will need to exercise patience for the complete feature film. The makers have confirmed that the movie is slated to open in theaters on January 21, 2027.",
+          "The long runway between the trailer drop and the eventual theatrical premiere gives the marketing team ample time to build momentum and sustain viewer interest over the coming months."
+        ]
+      },
+      {
+        "h": "Production House Expansion",
+        "p": [
+          "Alongside the main cinematic updates, the studio behind the project has made notable strategic moves. Recent reports indicate that Bhansali Productions is expanding its business scope by venturing into film distribution and acquisition.",
+          "This corporate development marks a significant step for the banner, allowing greater control over how its cinematic offerings reach commercial markets and expanding its footprint within the entertainment business."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The makers of Sanjay Leela Bhansali's Love & War have announced that the official trailer will be launched tomorrow at 1 PM India time during a grand event in Mumbai. Starring Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal, the film is scheduled for a theatrical release on January 21, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Trailer release date: December 10 at 1 PM India time",
+      "Launch location: Mumbai",
+      "Lead cast: Ranbir Kapoor, Alia Bhatt, Vicky Kaushal",
+      "Director: Sanjay Leela Bhansali",
+      "Theatrical release date: January 21, 2027"
+    ],
+    "entities": {
+      "people": [
+        "Sanjay Leela Bhansali",
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal"
+      ],
+      "titles": [
+        "Love & War"
+      ]
+    },
+    "keywords": [
+      "Love & War",
+      "Sanjay Leela Bhansali",
+      "Ranbir Kapoor",
+      "Alia Bhatt",
+      "Vicky Kaushal"
+    ],
+    "images": [
+      {
+        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/Love-and-War.jpeg",
+        "caption": "Sanjay Leela Bhansali Sets December 10 Release Date for Highly Anticipated Love & War Trailer",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 18:53:25 +0200"
+  },
+  "1suwuu0": {
+    "id": "1suwuu0",
+    "type": "news",
+    "headline": "The Best Country and Americana Albums Shaping 2026",
+    "dek": "Rolling Stone highlights the standout country and Americana records of 2026, showcasing a diverse array of releases from both established icons and rising independent voices.",
+    "body": [
+      {
+        "h": "The State of Country Music in 2026",
+        "p": [
+          "The year 2026 proved to be a dominant period for country music, driving the national conversation and charts through viral hits, clever singles, and major stadium tours. While megastars and pop-adjacent crossovers captured massive audiences, the most daring and vital work often came from artists operating just outside the commercial mainstream.",
+          "From veteran stalwarts offering boldly adult statements to emerging singer-songwriters finding their true voices, the year delivered an abundance of powerful storytelling, sharp lyricism, and creative album-making across the entire genre."
+        ]
+      },
+      {
+        "h": "Ashley Monroe Leads the Pack with Dear Nashville",
+        "p": [
+          "At the center of the year's critical acclaim is Ashley Monroe and her record Dear Nashville. The album serves as an unvarnished examination of her complex love-hate relationship with Music Row, offering hard truths and messy vulnerability directed at an industry hub that has frequently overlooked her.",
+          "Featuring pointed lyricism and a steadfast refusal to compromise her artistic vision, Monroe's project stands out as a defining statement of what makes modern country music compelling and authentic."
+        ]
+      },
+      {
+        "h": "Standout Solo Projects from Ernest, Madeline Edwards, and Laci Kaye Booth",
+        "p": [
+          "Ernest expanded his songwriting prowess with Deep Blue, a smooth-country collection that infuses traditional beachy escapism with genuine gravitas. Tracks like the fiddle-forward title track showcase his ability to anchor melancholy themes within laid-back arrangements.",
+          "Madeline Edwards delivered Low Hanging Fruit, a sparse and daring collection of piano-backed ballads and narrative tracks. Meanwhile, Laci Kaye Booth explored the complexities of modern relationships on Love Ain't for the Faint of Heart, blending dreamy twang with sharp, relatable storytelling."
+        ]
+      },
+      {
+        "h": "Roots, Compilations, and Independent Folk Records",
+        "p": [
+          "Lizzie No helmed Outlaws' Almanac, a rich compilation celebrating roots music through multigenerational collaborations and fresh perspectives on traditional sounds. The project serves as a treasure trove for discovering diverse singer-songwriters committed to honest storytelling.",
+          "River Shook released an acclaimed self-titled folk debut drawing on years of touring and independent grit. The record seamlessly blends percussion and strings over classic instrumentation while reflecting on personal growth and past struggles."
+        ]
+      },
+      {
+        "h": "Rock-Infused Country and Appalachian Sounds",
+        "p": [
+          "Ashley McBryde embraced her hard-rocking inclinations on Wild, leaning heavily into stormy blues and blistering guitar work. The album features clear-eyed songwriting that highlights her creative stride a decade into her career.",
+          "Bella White captured a lonesome Appalachian spirit on A Sign in the Weather, using off-kilter phrasing and a near-yodel to navigate the emotional aftermath of a breakup. The Red Clay Strays blended gospel, southern rock, and traditional country on their third album, Grateful, highlighted by striking vocal performances and evocative slide guitar."
+        ]
+      },
+      {
+        "h": "Reflections on Home, Heartache, and Hard Times",
+        "p": [
+          "Megan Moroney continued her strong momentum with Cloud 9, balancing revved-up tunes with poignant explorations of modern heartache. Emily Scott Robinson channeled five years of intense personal upheaval and regional disaster into Appalachia, a universal roots record that doubles as a love letter to North Carolina.",
+          "Kaitlin Butts invited listeners straight to the dance floor with Hello, Honky Tonk, embedding deep emotional commentary within high-energy barroom anthems. Brit Taylor kept her creative process close to home on Land of the Forgotten, drawing inspiration from her native Kentucky hollers."
+        ]
+      },
+      {
+        "h": "Legendary Contributions from Lucinda Williams",
+        "p": [
+          "At seventy-three years old, Americana icon Lucinda Williams addressed working-class angst and political turmoil on her sixteenth studio album, World's Gone Wrong. The project features powerful collaborations across generations, pairing her distinct perspective with artists like Mavis Staples and Big Thief.",
+          "The record demonstrates a late-career urgency and a vision of resilience that resonates deeply amidst turbulent times."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rolling Stone published its comprehensive look at the top country and Americana albums of 2026, highlighting a massive year for the genre defined by both mainstream dominance and independent artistry. The review detailed standout projects from artists like Ashley Monroe, Ernest, Ashley McBryde, and Lucinda Williams, illustrating a rich landscape of storytelling and musical evolution."
+        ]
+      }
+    ],
+    "facts": [
+      "Rolling Stone published a list of the best country and Americana albums on December 9, 2026.",
+      "Ashley Monroe released the album Dear Nashville.",
+      "Ernest released the album Deep Blue.",
+      "Lucinda Williams released her 16th album, World's Gone Wrong, at age 73."
+    ],
+    "entities": {
+      "people": [
+        "Ashley Monroe",
+        "Ernest",
+        "Madeline Edwards",
+        "Laci Kaye Booth",
+        "Lizzie No",
+        "River Shook",
+        "Ashley McBryde",
+        "Bella White",
+        "Megan Moroney",
+        "Emily Scott Robinson",
+        "Kaitlin Butts",
+        "Brit Taylor",
+        "Lucinda Williams",
+        "Mavis Staples",
+        "Norah Jones"
+      ],
+      "titles": [
+        "Dear Nashville",
+        "Deep Blue",
+        "Low Hanging Fruit",
+        "Love Ain't for the Faint of Heart",
+        "Outlaws' Almanac",
+        "River Shook",
+        "Wild",
+        "A Sign in the Weather",
+        "Grateful",
+        "Cloud 9",
+        "Appalachia",
+        "Hello, Honky Tonk",
+        "Land of the Forgotten",
+        "World's Gone Wrong"
+      ]
+    },
+    "keywords": [
+      "Ashley Monroe Dear Nashville",
+      "Best Country Albums of 2026",
+      "Rolling Stone country music",
+      "Lucinda Williams Worlds Gone Wrong"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/11/Best-Country.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "The Best Country and Americana Albums Shaping 2026",
+        "source": "Rolling Stone Music"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 13:00:00 +0000"
   }
 };
