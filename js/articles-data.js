@@ -379217,5 +379217,431 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 08:45:05 +0530"
+  },
+  "88ttxi": {
+    "id": "88ttxi",
+    "type": "news",
+    "headline": "Avengers: Doomsday Dubbed Pre-Sales Surge Past Rs 40 Crore as English Language Share Settles at 73 Percent",
+    "dek": "Marvel Studios' upcoming blockbuster sees rapid growth in regional language pre-sales ahead of its theatrical debut, shifting box office dynamics in India.",
+    "body": [
+      {
+        "h": "Expanding Horizons for Hollywood in India",
+        "p": [
+          "The commercial footprint of major Hollywood releases across the Indian subcontinent relies heavily on reaching viewers outside purely English-speaking urban centers. While premium screening formats and elevated ticket pricing drive substantial collections in major metropolitan hubs, localized audio tracks consistently broaden overall admissions. This strategic expansion is clearly reflected in the pre-release sales trajectory of Marvel Studios' upcoming tentpole release.",
+          "With slightly over a week remaining before its official theatrical rollout, the Anthony and Joe Russo-directed feature has accumulated massive pre-sales figures. The growing demand for localized versions highlights a structural shift in how foreign franchises capture audiences across diverse linguistic territories in the country."
+        ]
+      },
+      {
+        "h": "Explosive Growth in Regional Language Pre-Sales",
+        "p": [
+          "Initial tracking data from late November indicated that the English audio track drove the vast majority of opening weekend pre-sales. However, momentum has shifted noticeably over a two-week period as regional screening allocations scaled up across various cinema chains nationwide. While the original-language version doubled its figures over the same span, regional pre-sales multiplied at a much faster rate.",
+          "Combined figures for alternative audio tracks have climbed dramatically from initial single-digit crores to cross a significant milestone. This fourfold expansion demonstrates that enthusiasm for the franchise extends deeply into tier-two markets and non-metro sectors well ahead of premiere day."
+        ]
+      },
+      {
+        "h": "Hindi Leads the Regional Charge While Southern Markets Expand",
+        "p": [
+          "Among the localized options, the Hindi translation captures the lion's share of alternative pre-order revenue, dominating the non-English sector. This massive contribution underlines the strength of the franchise in northern territories and major Hindi-speaking belts.",
+          "Concurrently, Tamil and Telugu language offerings are steadily building a formidable base of early buyers. The Tamil version has generated double the pre-sale revenue of its Telugu counterpart, contributing meaningfully to the overall regional tally before the film hits screens."
+        ]
+      },
+      {
+        "h": "Parallels with Previous Marvel Blockbusters",
+        "p": [
+          "The surging popularity of localized versions mirrors trends observed during the theatrical runs of earlier Marvel milestones. Historical data from major franchise entries reveals a steady upward trend in the contribution of non-English presentations to final domestic earnings.",
+          "When comparing past heavyweights like Avengers: Endgame and Spider-Man: Brand New Day, the growth in regional collections accounts for a major portion of the box office difference. Increased regional penetration has consistently helped newer titles establish higher performance benchmarks in the region."
+        ]
+      },
+      {
+        "h": "Shifting Language Share Dynamics",
+        "p": [
+          "Despite the rapid acceleration of alternative language bookings, the original English track remains the single largest revenue generator for the upcoming release. The apparent decline in the English version's percentage share of overall pre-sales does not point to waning interest among purists or core fans.",
+          "Instead, the proportional shift is a natural consequence of regional screening options multiplying rapidly as release day approaches. More screens opening up in local languages naturally distribute the booking percentages across a broader linguistic spectrum."
+        ]
+      },
+      {
+        "h": "Theatrical Expectations and Upcoming Milestones",
+        "p": [
+          "Industry observers continue to monitor pre-sales closely as the film approaches its mid-December premiere date. The robust performance across multiple languages positions the title strongly among the major theatrical events slated for the current calendar year.",
+          "With high-profile competition and immense fan anticipation surrounding the project, final admission figures will likely depend on how strongly word-of-mouth translates across both metropolitan multiplexes and single-screen regional centers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has surpassed Rs 40 crore in dubbed advance bookings in India as regional language pre-sales grew over fourfold in two weeks, reducing the English version's share to 73%. Directed by Anthony and Joe Russo, the film continues to showcase strong pre-release momentum across Hindi, Tamil, and Telugu markets ahead of its December theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases on December 17, 2026",
+      "Anthony and Joe Russo directed Avengers: Doomsday",
+      "Advance bookings reached Rs 148.04 crore gross across the four-day opening weekend as of December 9, 2026",
+      "Dubbed version advance business crossed Rs 40 crore",
+      "English language share stands at 73 percent"
+    ],
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Christa Lincy",
+        "Shah Rukh Khan",
+        "Suriya",
+        "Tovino Thomas",
+        "Mysskin",
+        "Namit Malhotra",
+        "Naga Chaitanya",
+        "Mahesh Babu",
+        "Prabhas",
+        "Sunit Jangir"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "Spider-Man: Brand New Day",
+        "King",
+        "KGF Chapter 2",
+        "RRR",
+        "Train",
+        "Ramayana",
+        "Dhurandhar 2",
+        "Eetha",
+        "Vrushakarma",
+        "Varanasi",
+        "Thandel"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday box office",
+      "Avengers Doomsday dubbed collection",
+      "Anthony and Joe Russo Avengers Doomsday"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028991.jpg",
+        "caption": "Avengers: Doomsday Dubbed Pre-Sales Surge Past Rs 40 Crore as English Language Share Settles at 73 Percent",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 04:27:14 +0000"
+  },
+  "53x9fl": {
+    "id": "53x9fl",
+    "type": "news",
+    "headline": "Dhurandhar The Revenge and Pritam and Pedro Claim Top Spots on IMDb India 2026 Lists",
+    "dek": "Ranveer Singh's blockbuster film and Rajkumar Hirani's streaming series have been crowned the most popular Indian titles of the year by IMDb, drawing on millions of monthly visitors.",
+    "body": [
+      {
+        "h": "IMDb India Announces Most Popular Titles of 2026",
+        "p": [
+          "The year-end rankings compiled by IMDb have highlighted the biggest entertainment triumphs across India for 2026. Leading the movie category is Ranveer Singh's major feature 'Dhurandhar The Revenge', which captured widespread audience attention throughout the year. Meanwhile, the streaming landscape was led by 'Pritam and Pedro', marking the debut streaming series venture for filmmaker Rajkumar Hirani.",
+          "These rankings are formulated using data derived from the massive traffic of over 250 million monthly visitors who access IMDb globally. To qualify for consideration, movies needed theatrical or digital releases between January 1 and November 30, while series were required to launch fresh episodes within that timeframe. Additionally, every featured title had to maintain a user rating of at least 6 on the platform."
+        ]
+      },
+      {
+        "h": "Metrics and Consistency on IMDbPro Charts",
+        "p": [
+          "Securing a spot on the coveted top ten lists required exceptional staying power. The final selections represent the ten movies and ten series that achieved the highest and most consistent rankings over the course of the year on IMDbPro's MOVIEmeter and weekly television charts.",
+          "The methodology ensures that only projects generating sustained public interest and consistent user engagement make the cut, reflecting true audience popularity rather than opening-week hype alone."
+        ]
+      },
+      {
+        "h": "Language Diversity and Franchise Power in Cinema",
+        "p": [
+          "The top ten movie list reflects a diverse linguistic landscape across the country. Of the ten featured films, six are in the Hindi language, three are in Tamil, and one is notably in Malayalam.",
+          "Franchises and sequels also played a massive role in driving viewer engagement this year. Four of the ranked titles are sequels or expansions of established cinematic universes, including 'Dhurandhar The Revenge', 'Cocktail 2', 'Mirzapur: The Movie' which transitioned a streaming universe to the big screen, and 'Jailer 2' following up on Rajinikanth's earlier hit."
+        ]
+      },
+      {
+        "h": "Industry Voices and Creative Leadership",
+        "p": [
+          "Jyoti Deshpande, president of Jio Studios, spoke about the profound cultural footprint left by the leading movie franchise. She emphasized that the true measure of a story's success is its ability to linger in public conversations long after its theatrical run concludes.",
+          "Deshpande specifically commended key contributors behind 'Dhurandhar The Revenge', including Aditya Dhar, Lokesh Dhar, Ranveer Singh, Shashwat Sachdev, Shiv Panicker, and Vikash Nowlakha, for helping cement the duology as a true pop culture phenomenon."
+        ]
+      },
+      {
+        "h": "Streaming Dominance and Platform Breakdown",
+        "p": [
+          "On the series side, 'Raakh' secured the second position while 'Sapne vs Everyone' came in at third place. The broader series list highlights content distributed across four major streaming services, demonstrating a healthy competition in the digital ecosystem.",
+          "Prime Video led with four titles, Netflix followed with three, JioHotstar claimed two spots, and YouTube secured a single entry. Alok Jain of JioStar noted that 'Pritam and Pedro' resonated deeply because of its everyday relatability, warmth, and multi-generational appeal across six languages."
+        ]
+      },
+      {
+        "h": "Expanding Horizons and Diverse Genres",
+        "p": [
+          "YouTube's sole entry on the list, 'Ekaki', marked a major milestone for creator Ashish Chanchlani as he stepped into the director's chair for the first time. The show captured significant viewership and audience appreciation.",
+          "Across both movies and series, the 2026 selections spanned a vast array of genres. Viewers gravitated toward everything from high-octane action and espionage thrillers to mythological epics, romance, comedy, crime dramas, and horror."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ranveer Singh's 'Dhurandhar The Revenge' and Rajkumar Hirani's series 'Pritam and Pedro' have been named the most popular Indian movie and series of 2026 by IMDb based on user traffic and engagement. The rankings highlight a diverse mix of languages, returning franchises, and multi-platform streaming hits that dominated public conversations throughout the year."
+        ]
+      }
+    ],
+    "facts": [
+      "Dhurandhar The Revenge is the most popular Indian movie of 2026 according to IMDb.",
+      "Pritam and Pedro is Rajkumar Hirani's first streaming series and topped the Indian series list.",
+      "IMDb draws traffic from more than 250 million monthly visitors worldwide.",
+      "Movies on the list were released between Jan. 1 and Nov. 30, 2026.",
+      "Of the 10 movies, six are in Hindi, three in Tamil, and one in Malayalam.",
+      "Ekaki is created and directed by Ashish Chanchlani, representing YouTube's sole entry on the series list."
+    ],
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Rajkumar Hirani",
+        "Rajinikanth",
+        "Jyoti Deshpande",
+        "Aditya Dhar",
+        "Lokesh Dhar",
+        "Shashwat Sachdev",
+        "Shiv Panicker",
+        "Vikash Nowlakha",
+        "Alok Jain",
+        "Ashish Chanchlani"
+      ],
+      "titles": [
+        "Dhurandhar The Revenge",
+        "Pritam and Pedro",
+        "Cocktail 2",
+        "Mirzapur: The Movie",
+        "Jailer 2",
+        "Ramayana",
+        "Hanuman Ansh",
+        "Karuppu",
+        "Main Vaapas Aaunga",
+        "Vishwanath Sons",
+        "Bethlehem Kudumba Unit",
+        "Raakh",
+        "Sapne vs Everyone",
+        "Ekaki",
+        "Musafir Cafe",
+        "Taskaree: The Smuggler’s Web",
+        "Chiraiya",
+        "Adarsh Baal Vidyalaya",
+        "Operation Safed Sagar",
+        "Made in India: A Titan Story"
+      ]
+    },
+    "keywords": [
+      "Dhurandhar The Revenge",
+      "Pritam and Pedro",
+      "IMDb India 2026 lists",
+      "Ranveer Singh Dhurandhar",
+      "Rajkumar Hirani series"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/03/Dhurandhar-The-Revenge.jpg?crop=0px%2C25px%2C1000px%2C562px&#038;resize=1000%2C563",
+        "caption": "Dhurandhar The Revenge and Pritam and Pedro Claim Top Spots on IMDb India 2026 Lists",
+        "source": "Variety"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 04:30:00 +0000"
+  },
+  "mv9t3j": {
+    "id": "mv9t3j",
+    "type": "news",
+    "headline": "Ananya Panday and Vihaan Samat draw attention with their on-screen chemistry in Call Me Bae 2 following the release of the song Mileya",
+    "dek": "The pairing of Ananya Panday and Vihaan Samat in the upcoming second season of Call Me Bae has sparked fresh conversations after the drop of the track Mileya.",
+    "body": [
+      {
+        "h": "The Return of Bella and Agastya",
+        "p": [
+          "Ananya Panday and Vihaan Samat are preparing to reprise their respective roles as Bella 'Bae' Chowdhary and Agastya Chowdhary in the highly anticipated second installment of the popular streaming series Call Me Bae. Following the narrative established in the initial run, the dynamic between the two actors has quickly transformed into a major talking point across digital platforms.",
+          "The renewed enthusiasm from viewers largely stems from the promotional rollout surrounding the show, which recently offered fresh glimpses into the evolving equation between the characters. Their returning partnership highlights how central their interactions are expected to remain as the overarching narrative unfolds in the upcoming episodes."
+        ]
+      },
+      {
+        "h": "Sparking Interest Through the Song Mileya",
+        "p": [
+          "Public focus intensified significantly after the release of the new track titled Mileya, which surfaced online as part of the promotional campaign for the second season. The musical offering provides audiences with an explicit look at the interpersonal relationship shared by Bella and Agastya through multiple shared sequences.",
+          "Within the context of the song, the visual storytelling effectively juxtaposes Bae's lively and high-energy personality with Agastya's much more reserved and composed screen demeanor. This contrasting blend has successfully generated widespread curiosity regarding how their romantic or professional alignment will shift throughout the upcoming season."
+        ]
+      },
+      {
+        "h": "Previous Collaborations and Professional History",
+        "p": [
+          "Before coming together for the streaming series, Ananya Panday and Vihaan Samat previously established their working relationship on a feature-length project. They both appeared in the 2024 suspense film CTRL, which was helmed by director Vikramaditya Motwane.",
+          "That earlier collaboration allowed the performers to test their on-screen coordination before officially transitioning into their recurring roles within the universe of Call Me Bae. Their familiarity with one another from past sets appears to contribute heavily to the natural ease visible in their current promotional appearances."
+        ]
+      },
+      {
+        "h": "Background of the Streaming Series",
+        "p": [
+          "For context, the core premise of Call Me Bae centers upon Bella Chowdhary, an affluent young woman who undergoes a dramatic lifestyle shift. After losing her wealthy privileges, she is forced to relocate to Mumbai and learn how to navigate an entirely independent existence.",
+          "The first season of the show cleverly blended elements of comedy, fashion, and relational drama to document Bae's ongoing journey of personal reinvention and self-discovery. This unique blend of lifestyle themes and character growth laid a strong foundation for the expanded storylines explored in the subsequent season."
+        ]
+      },
+      {
+        "h": "Promotional Strategy and Character Dynamics",
+        "p": [
+          "While specific narrative beats and the exact trajectory of Bella and Agastya's connection remain strictly under wraps, the makers have utilized visual assets to keep audiences engaged. Promotional materials have consistently placed the character reunion at the forefront of the marketing push.",
+          "In addition to musical tracks, promotional posters—such as one featuring Ananya Panday taking center court while Vihaan Samat and co-star Gurfateh Pirzada compete for her attention—have kept anticipation high. These strategic reveals ensure that fan discussions remain active while official release dates continue to be awaited."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ananya Panday and Vihaan Samat are returning as Bella and Agastya for the second season of Call Me Bae, drawing renewed attention due to their chemistry in the newly released song Mileya. The actors, who previously collaborated in the 2024 film CTRL, continue to be a focal point of the show's promotional campaign while exact release details remain pending."
+        ]
+      }
+    ],
+    "facts": [
+      "Ananya Panday plays Bella 'Bae' Chowdhary in Call Me Bae.",
+      "Vihaan Samat plays Agastya Chowdhary in Call Me Bae.",
+      "The song released for the show is titled Mileya.",
+      "The two actors previously worked together in the 2024 film CTRL.",
+      "CTRL was directed by Vikramaditya Motwane.",
+      "Gurfateh Pirzada also appears in promotional material alongside Ananya Panday and Vihaan Samat."
+    ],
+    "entities": {
+      "people": [
+        "Ananya Panday",
+        "Vihaan Samat",
+        "Vikramaditya Motwane",
+        "Gurfateh Pirzada"
+      ],
+      "titles": [
+        "Call Me Bae",
+        "Call Me Bae 2",
+        "CTRL"
+      ]
+    },
+    "keywords": [
+      "Call Me Bae 2",
+      "Ananya Panday",
+      "Vihaan Samat",
+      "Mileya song",
+      "CTRL movie"
+    ],
+    "images": [
+      {
+        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/Call-Me-Bae-2-promotional.jpeg",
+        "caption": "Ananya Panday and Vihaan Samat draw attention with their on-screen chemistry in Call Me Bae 2 following the release of t",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 10:03:25 +0200"
+  },
+  "1kejy3u": {
+    "id": "1kejy3u",
+    "type": "news",
+    "headline": "Sharmila Tagore Turns 82 in the Company of Saif Ali Khan, Kareena Kapoor, and Family",
+    "dek": "Veteran actor Sharmila Tagore marked her 82nd birthday with an intimate family gathering featuring children Saif, Soha, and Saba, along with Kareena Kapoor and her grandchildren.",
+    "body": [
+      {
+        "h": "An Intimate Milestone Celebration",
+        "p": [
+          "Veteran cinematic icon Sharmila Tagore marked her 82nd birthday surrounded by her closest family members in a private and heartwarming celebration. The gathering brought together her children and grandchildren for a day of shared laughter, warmth, and cake-cutting.",
+          "Images and glimpses from the special day quickly surfaced across social media platforms, highlighting the tight-knit bond shared among the members of the Pataudi household."
+        ]
+      },
+      {
+        "h": "Heartfelt Tributes from Family",
+        "p": [
+          "Soha Ali Khan took to social media to share pictures from the event, posting a loving message dedicated to her mother. One of the highlights captured during the celebration showed Soha's daughter standing closely beside her grandmother during the cake-cutting ceremony.",
+          "Saba Pataudi also posted a series of photographs from the family milestone, referring to the veteran actor as the captain of the ship and expressing deep affection for the family matriarch."
+        ]
+      },
+      {
+        "h": "Grandchildren Join the Festivities",
+        "p": [
+          "The birthday gathering saw the presence of several grandchildren, including Taimur, Jeh, Ibrahim Ali Khan, and Inaaya Naumi Kemmu. The youngsters joined in to celebrate the special occasion with their grandmother.",
+          "While most of the grandchildren were able to attend the intimate event and pose for pictures with the family, Sara Ali Khan could not make it to the gathering."
+        ]
+      },
+      {
+        "h": "Warm Wishes from the Industry",
+        "p": [
+          "Kareena Kapoor shared a monochrome photograph of the veteran actor on her social media profile, extending birthday greetings to her mother-in-law alongside affectionate emojis.",
+          "The post drew warm responses and birthday wishes from various industry colleagues and friends, including Rhea Kapoor and Malaika Arora, who commented to celebrate the occasion."
+        ]
+      },
+      {
+        "h": "Sharmila Tagore's Recent Career",
+        "p": [
+          "The birthday celebration coincided with a busy period for the family as they continue to juggle their respective cinematic commitments. Sharmila Tagore was recently seen playing a home minister in Kunal Kemmu's second directorial project, Vibe.",
+          "Prior to that appearance, the veteran actor delivered a notable performance in the 2025 Bengali language film titled Puratawn."
+        ]
+      },
+      {
+        "h": "Active Projects Across the Pataudi Family",
+        "p": [
+          "Saif Ali Khan maintained a busy schedule this year with roles in the Netflix release Kartavya and Priyadarshan's directorial Haiwaan. He also has upcoming ventures titled Hum Hindustani and a project with Ritesh Batra.",
+          "Meanwhile, Kareena Kapoor appeared in Meghna Gulzar's Daayra alongside Prithviraj Sukumaran and made a special appearance in Siddharth Anand's King. Soha Ali Khan was last seen in Chhorii 2 and has an upcoming film named Bridge."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Veteran actor Sharmila Tagore celebrated her 82nd birthday on December 8 with a private family gathering attended by her children Saif, Soha, and Saba, alongside Kareena Kapoor and several grandchildren. Family members shared pictures and tributes on social media while continuing their respective cinematic projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Sharmila Tagore celebrated her 82nd birthday on December 8, 2026.",
+      "Children Saif Ali Khan, Soha Ali Khan, and Saba Pataudi attended the gathering.",
+      "Grandchildren present included Taimur, Jeh, Ibrahim Ali Khan, and Inaaya Naumi Kemmu.",
+      "Sara Ali Khan could not attend the celebration.",
+      "Sharmila Tagore played a home minister in Kunal Kemmu's Vibe.",
+      "Sharmila Tagore appeared in the 2025 Bengali film Puratawn."
+    ],
+    "entities": {
+      "people": [
+        "Sharmila Tagore",
+        "Saif Ali Khan",
+        "Kareena Kapoor",
+        "Soha Ali Khan",
+        "Saba Pataudi",
+        "Inaaya Naumi Kemmu",
+        "Taimur",
+        "Jeh",
+        "Ibrahim Ali Khan",
+        "Sara Ali Khan",
+        "Kunal Kemmu",
+        "Priyadarshan",
+        "Akshay Kumar",
+        "Ritesh Batra",
+        "Prithviraj Sukumaran",
+        "Meghna Gulzar",
+        "Siddharth Anand",
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Rani Mukerji",
+        "Rhea Kapoor",
+        "Malaika Arora"
+      ],
+      "titles": [
+        "Vibe",
+        "Puratawn",
+        "Kartavya",
+        "Haiwaan",
+        "Hum Hindustani",
+        "Daayra",
+        "King",
+        "Daddy Cool",
+        "Chhorii 2",
+        "Bridge"
+      ]
+    },
+    "keywords": [
+      "Sharmila Tagore birthday",
+      "Sharmila Tagore 82nd birthday",
+      "Saif Ali Khan Kareena Kapoor Sharmila Tagore",
+      "Soha Ali Khan Saba Pataudi Sharmila Tagore"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/sharmila-tagore-090002135-16x9_0.jpg?VersionId=DRw.veChW7_KixWT6dkIQuNDQFK9N0FU",
+        "caption": "Sharmila Tagore Turns 82 in the Company of Saif Ali Khan, Kareena Kapoor, and Family",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 10:06:05 +0530"
   }
 };

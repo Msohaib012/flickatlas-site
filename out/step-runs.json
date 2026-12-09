@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T05:52:43Z",
-    "run_id": "47997394319",
-    "status": "success",
-    "checked": {
-     "candidates": 388,
-     "detail": "RSS/Atom items across 137 sources; 11 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Manish Malhotra 60th Birthday: Aishwarya Flaunts Her Red Hair Look As She Poses With Abhishek; See Pics",
-      "Alias Rukmini Box Office Day 4: Nithiin’s Film Fails Monday Test With A 60% Drop From Opening Day!",
-      "Ramayana Box Office Collection Day 33: Enters The 1100 Crore Club In India, Becomes 3rd Film To Achieve This Feat!",
-      "Above the Below Ending Explained: How Do Jackson, Brooks & Rhodes Escape The Sinking Pod?",
-      "Kennedy: Why Has Jackie Kennedy’s Iconic Pink Suit Never Been Washed In Over 60 Years?",
-      "Vrushakarma North America Box Office: Creates History For Naga Chaitanya With A Record-Breaking Opening Weekend!",
-      "Amitabh Bachchan Wraps Short Shooting Schedule of Kalki 2 With Prabhas, Praises His Humility and Dedication",
-      "Sudeep Says He Would Consider Entering Politics 'When The Necessity Arises'",
-      "Robert Downey Jr., Pedro Pascal And Others Attend 'Avengers: Doomsday' London Fan Event",
-      "Shah Rukh Khan's King Nears $150K in Overseas Opening-Day Advance Bookings Before Its Trailer Release",
-      "golden globes 2027 the odyssey leads with nine nominations tom cruise returns to awards race 87603.html",
-      "Jithin K. Jose responds to T.D. Ramakrishnan's plagiarism allegations",
-      "Shah Rukh Khan's 'King' to carry 'Golmaal 5' trailer in theatres",
-      "Denis Villeneuve: Timothee went on a dark path in ‘Dune: Part Three’",
-      "‘Love and War’ trailer to release this week?",
-      "Kani Kusruti calls out Malayalam cinema's caste bias, asks why Dalit women are still missing from lead roles since PK Rosy",
-      "Aishwarya Rai-Abhishek Bachchan twin in black at Manish Malhotra’s 60th birthday bash",
-      "Mindy Kaling opens up on weight loss using GLP-1: ‘Feel vulnerable talking about it’",
-      "Amitabh Bachchan resumes Kalki 2 shoot after break, calls Prabhas ‘stratospheric superstar’",
-      "Eetha box office day 4: Shraddha Kapoor’s film beats Salman’s Maatrubhumi, earns Rs 47 cr"
-     ],
-     "updated": [],
-     "count": 295,
-     "detail": "302 stories, 3 duplicates removed, 86 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-08T06:51:07Z",
     "run_id": "48005553147",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "305 stories, 0 duplicates removed, 15 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T06:52:52Z",
-    "run_id": "48005553147",
+    "run_at": "2026-12-09T05:51:08Z",
+    "run_id": "48239080727",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 301,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "Robert Downey Jr., Pedro Pascal, and Ensemble Cast Gather for Avengers: Doomsday Fan Event in London",
-      "Tracker Season 4 Showrunner Details Jensen Ackles' Return and Upcoming Russell Storyline",
-      "Sanjay Leela Bhansali's 'Love and War' Trailer Secured by CBFC Ahead of January Premiere",
-      "Prime Video Greenlights Season 2 of Campus Drivers Following Global Success"
+      "Ananya Panday and Vihaan Samat’s chemistry in Call Me Bae 2 gets attention after ‘Mileya’ song release",
+      "It’s a wrap! Rohit Shetty concludes Golmaal 5 shoot, announces December 18 trailer release ahead of January 2027 debut",
+      "Janhvi Kapoor’s residence targeted by alleged intruder; clothes worth Rs 50,000 stolen: Reports",
+      "Sunny Deol’s Suryaa faces legal hurdle as MP High Court blocks teaser release on YouTube: Report",
+      "Maatrubhumi Box Office Collection Day 5: Salman's Film Falls Flat On Tuesday; Fails To Touch 28Cr",
+      "Ban Than Ke: Jyoti Saxena Looks Impressive In Her Musical Avatar As She Brings New Wedding Anthem",
+      "Imran Khan Did Not Apologise Over Joining The Protest; Confirms His Lawyer",
+      "Avengers: Doomsday Advance Booking: Dubbed Versions Cross Rs 40 Crore With Fourfold Growth in Two Weeks as English Share Drops to 73%",
+      "'Gunmaaster G9' vs 'Yeh Prem Mol Liya' box office collection day 12",
+      "Dhamaal actor Manoj Kumar Bhatia dies, CINTAA pays tribute",
+      "Sara Ali Khan dons her Kedarnath yellow outfit, dances to Sweetheart at close friend's wedding, brother Ibrahim Ali Khan joins the fun",
+      "Sharmila Tagore turns 82 with Saif, Kareena and grandchildren by her side",
+      "Shattered Cindy Crawford asks people to respect her grief 2 months after son's death",
+      "Captain meets Thor, X-Men are here. Avengers: Doomsday raises stakes with new clips",
+      "This Bold, Trippy Sci-Fi Thriller From the ’80s Did ‘Mickey 17’ First",
+      "Beyoncé’s Erotic R-Rated Thriller Is Streaming for Free",
+      "Days of Our Lives Is Losing 2 Huge Cast Members Today",
+      "General Hospital’s Rick Hearst Makes His Feelings Clear on Ric & Lulu’s Pairing",
+      "Bold & Beautiful’s Lawrence Saint-Victor Agrees With What Fans Say About Carter",
+      "Kathryn Hahn Gives a Clear Verdict on Agatha’s MCU Return"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 288,
+     "detail": "301 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-09T05:51:50Z",
+    "run_id": "48239080727",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Avengers: Doomsday Dubbed Pre-Sales Surge Past Rs 40 Crore as English Language Share Settles at 73 Percent",
+      "Dhurandhar The Revenge and Pritam and Pedro Claim Top Spots on IMDb India 2026 Lists",
+      "Ananya Panday and Vihaan Samat draw attention with their on-screen chemistry in Call Me Bae 2 following the release of the song Mileya",
+      "Sharmila Tagore Turns 82 in the Company of Saif Ali Khan, Kareena Kapoor, and Family"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-08T08:51:40Z",
-    "run_id": "48023424342",
-    "status": "success",
-    "checked": {
-     "candidates": 598,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 596, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,31 +1901,27 @@
      "detail": "now 606, coming 0"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-09T05:51:50Z",
+    "run_id": "48239080727",
+    "status": "success",
+    "checked": {
+     "candidates": 606,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 606, coming 0"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-08T06:52:59Z",
-    "run_id": "48005553147",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "5jou9g",
-      "fk7few",
-      "c5wq5v",
-      "1q47jwy"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2413,27 +2391,33 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-09T06:01:20Z",
+    "run_id": "48239080727",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "53x9fl",
+      "127hnlx",
+      "5ctdgt",
+      "1o0uql0",
+      "ndlm88",
+      "1q47jwy"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T06:11:51Z",
-    "run_id": "47997394319",
-    "status": "success",
-    "checked": {
-     "candidates": 840,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 794 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2847,19 +2831,27 @@
      "detail": "+0 new rows, 9 updated rows, 795 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T06:01:17Z",
+    "run_id": "48239080727",
+    "status": "success",
+    "checked": {
+     "candidates": 845,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 10,
+     "detail": "+0 new rows, 10 updated rows, 795 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3096,32 +3088,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-08T06:52:58Z",
-    "run_id": "48005553147",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Robert Downey Jr., Pedro Pascal, and Ensemble Cast Gather for Avengers: Doomsday Fan Event in London",
-      "Tracker Season 4 Showrunner Details Jensen Ackles' Return and Upcoming Russell Storyline",
-      "Prime Video Greenlights Season 2 of Campus Drivers Following Global Success",
-      "Sanjay Leela Bhansali's 'Love and War' Trailer Secured by CBFC Ahead of January Premiere"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3654,19 +3633,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-09T06:01:19Z",
+    "run_id": "48239080727",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Avengers: Doomsday Dubbed Pre-Sales Surge Past Rs 40 Crore as English Language Share Settles at 73 Percent",
+      "Dhurandhar The Revenge and Pritam and Pedro Claim Top Spots on IMDb India 2026 Lists",
+      "Ananya Panday and Vihaan Samat draw attention with their on-screen chemistry in Call Me Bae 2 following the release of the song Mileya",
+      "Sharmila Tagore Turns 82 in the Company of Saif Ali Khan, Kareena Kapoor, and Family"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3942,19 +3934,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4271,31 +4263,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-08T05:55:31Z",
-    "run_id": "47997394319",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 295 still unprocessed; today by category: movies 3/6, tv_dramas 3/4, episodes 0/2, box_office 8/6, celebrities_events 5/5, upcoming_releases 1/4, ott_streaming 0/4, trailers 1/3, awards 2/2, music_ost 0/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Golden Globes 2027 Nominations Announced: The Odyssey Dominates With Nine Nods",
-      "Harrison Ford Shares Candid Thoughts on Retirement and Career Longevity",
-      "Vrushakarma North America Box Office: Creates History For Naga Chaitanya With A Record-Breaking Opening Weekend",
-      "Shah Rukh Khan's 'King' to Carry 'Golmaal 5' Trailer in Theatres"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4801,26 +4781,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-09T05:51:49Z",
+    "run_id": "48239080727",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 288 still unprocessed; today by category: movies 2/6, tv_dramas 1/4, episodes 0/2, box_office 4/6, celebrities_events 4/5, upcoming_releases 4/4, ott_streaming 3/4, trailers 3/3, awards 0/2, music_ost 1/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Avengers: Doomsday Dubbed Pre-Sales Surge Past Rs 40 Crore as English Language Share Settles at 73 Percent",
+      "Dhurandhar The Revenge and Pritam and Pedro Claim Top Spots on IMDb India 2026 Lists",
+      "Ananya Panday and Vihaan Samat draw attention with their on-screen chemistry in Call Me Bae 2 following the release of the song Mileya",
+      "Sharmila Tagore Turns 82 in the Company of Saif Ali Khan, Kareena Kapoor, and Family"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-08T05:57:36Z",
-    "run_id": "47997394319",
-    "status": "success",
-    "checked": {
-     "candidates": 75,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5127,24 +5112,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-09T05:53:12Z",
+    "run_id": "48239080727",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 75,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 394,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5469,24 +5456,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 426,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5831,19 +5818,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 20,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6093,19 +6085,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6340,19 +6332,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6638,19 +6630,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6891,19 +6883,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7133,19 +7125,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7398,31 +7390,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-07T05:52:46Z",
-    "run_id": "47759265077",
-    "status": "success",
-    "checked": {
-     "candidates": 660,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 645"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7931,19 +7911,32 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-09T05:52:18Z",
+    "run_id": "48239080727",
+    "status": "success",
+    "checked": {
+     "candidates": 669,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 24; attempt cooldown deferred: 645"
+    },
+    "changed": {
+     "added": [
+      "Ramayana: Rise of a Legend (656908)",
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 15
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8183,19 +8176,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-08T06:12:03Z",
-    "run_id": "47997394319",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8425,8 +8418,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-09T06:01:30Z",
+    "run_id": "48239080727",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-09T04:55:22Z"
+ "updated_at": "2026-12-09T06:01:30Z"
 }
