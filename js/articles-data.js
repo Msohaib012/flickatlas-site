@@ -378845,5 +378845,377 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 02:02:28 +0000"
+  },
+  "yhiyck": {
+    "id": "yhiyck",
+    "type": "news",
+    "headline": "Ramayana box office Day 34: Just Rs 150 crore away from Dangal's worldwide record",
+    "dek": "Ramayana: Part One reached nearly Rs 1,920 crore worldwide after 34 days, leaving it about Rs 150 crore behind Dangal's reported record as domestic collections slow down.",
+    "body": [
+      {
+        "h": "The Journey to the Top",
+        "p": [
+          "Director Nitesh Tiwari's cinematic spectacle Ramayana: Part One has moved within striking distance of the all-time worldwide box-office record currently held by Dangal. Following 34 days in cinemas, the Ranbir Kapoor-starrer has accumulated a massive worldwide gross of Rs 1,919.95 crore. This leaves the epic just Rs 150.35 crore short of the benchmark Rs 2,070.30 crore global lifetime collection amassed by Aamir Khan's 2016 biographical sports drama.",
+          "Trade tracker Sacnilk reported that the mythological epic registered Rs 3.10 crore in India net on its thirty-fourth day, which fell on Tuesday, December 8, playing across 3,661 shows. This figure marked a 26.5 percent increase compared to the Rs 2.45 crore earned on Monday. The film's overall domestic net collection now stands at an impressive Rs 1,078 crore, while the domestic gross has touched Rs 1,286.95 crore alongside an estimated 4.56 crore total footfalls across the country."
+        ]
+      },
+      {
+        "h": "Breakdown of Overseas and Domestic Earnings",
+        "p": [
+          "While domestic figures have begun to taper off, international markets continue to contribute steadily to the overall tally. The film's overseas gross currently sits at Rs 633 crore, pushing the combined global collection to the Rs 1,920-crore milestone. Within India, the Hindi language version has performed the strongest, pulling in a massive Rs 808.30 crore in net collections.",
+          "Regional contributions have further fortified the box-office run. The Kannada version has brought in Rs 86.92 crore, Malayalam stands at Rs 63.52 crore, Tamil has collected Rs 59.82 crore, and Telugu contributes Rs 59.44 crore to the domestic ledger."
+        ]
+      },
+      {
+        "h": "Slowing Domestic Momentum",
+        "p": [
+          "Despite its extraordinary cumulative earnings, Ramayana is currently experiencing a noticeable deceleration in its domestic theatrical run. During the first five days of its fifth week, spanning from December 4 to December 8, the feature brought in Rs 23.75 crore in India net.",
+          "This performance represents a sharp 55 percent decline when compared to the corresponding five-day period of its fourth week, during which it earned Rs 52.80 crore. On Day 34 specifically, the Hindi version generated Rs 2.25 crore, Malayalam added Rs 32 lakh, Tamil and Kannada brought in Rs 25 lakh each, and Telugu contributed Rs 3 lakh."
+        ]
+      },
+      {
+        "h": "The China Factor in the Dangal Chase",
+        "p": [
+          "A critical element in the comparison between the two blockbusters involves the Chinese box office. A significant share of Dangal's lifetime global revenue originated from China after its 2017 release there, where it reportedly grossed more than Rs 1,200 crore to secure its record-breaking worldwide total.",
+          "Ramayana has not yet secured a release in Chinese theatres. However, Yu Jing, spokesperson of the Chinese Embassy in India, recently expressed optimism that the film could experience a record-breaking theatrical run in China in January 2027, though the makers have not yet made any official release announcements."
+        ]
+      },
+      {
+        "h": "Navigating Future Release Windows",
+        "p": [
+          "Opening in international markets like China could present Ramayana with the extra theatrical window required to bridge the remaining Rs 150.35-crore gap. Nevertheless, expansion into that territory remains uncertain.",
+          "Securing necessary regulatory approvals, finding a favorable release window, and connecting with local audiences in a shifting overseas landscape present ongoing challenges for Indian cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Part One has reached a worldwide gross of Rs 1,919.95 crore after 34 days in theatres, placing it roughly Rs 150 crore behind Dangal's global record. While domestic collections have begun to slow down, potential future international releases and existing overseas earnings will determine if the film can claim the top spot."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part One reached a worldwide gross of Rs 1,919.95 crore after 34 days.",
+      "The film trails Dangal's record of Rs 2,070.30 crore by Rs 150.35 crore.",
+      "On Day 34 (Tuesday, December 8), Ramayana collected Rs 3.10 crore India nett across 3,661 shows.",
+      "Monday's collection was Rs 2.45 crore, marking a 26.5 per cent rise.",
+      "Cumulative India nett collection stands at Rs 1,078 crore, with India gross at Rs 1,286.95 crore and overseas gross at Rs 633 crore.",
+      "The film recorded an estimated 4.56 crore footfalls in India.",
+      "Dangal reportedly collected more than Rs 1,200 crore in China after its release in 2017.",
+      "Yu Jing is the spokesperson of the Chinese Embassy in India.",
+      "Ramayana earned Rs 23.75 crore India nett in the first five days of its fifth week (December 4 to 8), compared to Rs 52.80 crore in the corresponding period of Week 4.",
+      "On Day 34, Hindi contributed Rs 2.25 crore, Malayalam Rs 32 lakh, Tamil and Kannada Rs 25 lakh each, and Telugu Rs 3 lakh.",
+      "Hindi nett stands at Rs 808.30 crore, Kannada at Rs 86.92 crore, Malayalam at Rs 63.52 crore, Tamil at Rs 59.82 crore, and Telugu at Rs 59.44 crore."
+    ],
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Aamir Khan",
+        "Yu Jing",
+        "Yash",
+        "Sai Pallavi"
+      ],
+      "titles": [
+        "Ramayana: Part One",
+        "Dangal"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ramayana Part One",
+      "Dangal worldwide record",
+      "Nitesh Tiwari Ramayana",
+      "Ranbir Kapoor Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ramayana-and-dangal-09262457-16x9_0.jpg?VersionId=12oWxQDpU.ytezzugtURJ6.uy1nO54rM",
+        "caption": "Ramayana box office Day 34: Just Rs 150 crore away from Dangal's worldwide record",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 08:58:20 +0530"
+  },
+  "fz5yps": {
+    "id": "fz5yps",
+    "type": "news",
+    "headline": "Robert Downey Jr and Simu Liu Viral Video Sparks Racism Controversy",
+    "dek": "A promotional clip from Avengers: Doomsday in London has ignited online debate and racism allegations after Robert Downey Jr appeared to walk past Simu Liu, though representatives have denied any friction.",
+    "body": [
+      {
+        "h": "The London Promotional Event Controversy",
+        "p": [
+          "A recent promotional gathering in London for the upcoming film Avengers: Doomsday has placed Robert Downey Jr at the center of an unexpected online controversy. Footage circulating across social media platforms captured a moment where Downey greeted several cast members with hugs and handshakes. However, as he moved down the line, he seemingly bypassed Simu Liu, who portrays Shang-Chi in the Marvel Cinematic Universe, and instead approached Sebastian Stan.",
+          "The brief visual exchange immediately triggered widespread debate among internet users. A segment of viewers questioned the circumstances surrounding the moment, with some alleging that the apparent oversight could have been racially motivated. The discourse quickly escalated into accusations of an intentional snub by the veteran actor."
+        ]
+      },
+      {
+        "h": "Social Media Backlash and Criticisms",
+        "p": [
+          "Online reactions to the clipped video were swift and divided. Critics pointed out that Simu Liu briefly opened his arms for an interaction before retracting them, interpreting the body language as a sign of being ignored. Social media users expressed frustration over the perceived slight directed at the prominent Asian actor during the press event.",
+          "The viral nature of the post generated substantial traffic and commentary, drawing attention away from the standard promotional activities of the Marvel project and placing the spotlight squarely on interpersonal dynamics among the cast."
+        ]
+      },
+      {
+        "h": "Defense From Fans and Supporters",
+        "p": [
+          "Despite the heavy criticism, many fans came forward to defend Robert Downey Jr, arguing that the online outrage was based on an out-of-context snippet. Supporters noted that the two actors had previously spent considerable time together during promotional tours and suggested the moment was merely an awkward red-carpet interaction rather than a deliberate dismissal.",
+          "Others observed that Downey was specifically greeting individuals he had not interacted with recently. Some comments highlighted that Simu Liu was later seen smiling and offering a casual shoulder pat, leading many to conclude that no genuine issue existed between the two performers."
+        ]
+      },
+      {
+        "h": "Official Clarifications and Representative Statement",
+        "p": [
+          "In response to the growing speculation and allegations of racism, a representative addressed the situation through a report by Page Six. The official clarification firmly denied any friction or bad blood between Robert Downey Jr and Simu Liu.",
+          "According to the statement, Downey was directing his greetings specifically toward cast members who had not accompanied him on that particular leg of the promotional tour, explaining the selective nature of the acknowledgments."
+        ]
+      },
+      {
+        "h": "Prior History and Public Relations Context",
+        "p": [
+          "The current controversy led internet sleuths to unearth similar past incidents. An older clip from the 2024 Oscars resurfaced, showing Robert Downey Jr appearing not to acknowledge Ke Huy Quan while accepting his Best Supporting Actor award. That previous instance had also attracted initial online criticism before both actors were seen sharing a warm backstage interaction.",
+          "Furthermore, mutual respect has historically marked the relationship between Downey and Liu. Downey previously praised Shang-Chi and the Legend of the Ten Rings as one of the franchise's most significant films, while Liu has openly complimented Downey for being a generous host on set."
+        ]
+      },
+      {
+        "h": "Upcoming Film Release and Promotional Buzz",
+        "p": [
+          "The timing of the viral video coincides with heavy promotional momentum for Avengers: Doomsday. The film marks Robert Downey Jr's notable return to the Marvel universe, this time stepping into the role of the supervillain Dr Doom.",
+          "As the theatrical premiere approaches, the unexpected social media discourse has added an extra layer of buzz to the movie's rollout. The feature is scheduled to release in India on December 17, preceding its worldwide release by a single day."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A viral video from the London promotional event for Avengers: Doomsday sparked racism allegations against Robert Downey Jr after he appeared to overlook co-star Simu Liu. While online critics debated the brief interaction, a representative clarified that there was no friction between the actors, noting that Downey was simply greeting cast members he had not recently traveled with. The incident also brought renewed attention to a similar past occurrence at the 2024 Oscars involving Ke Huy Quan."
+        ]
+      }
+    ],
+    "facts": [
+      "Robert Downey Jr is playing Dr Doom in Avengers: Doomsday.",
+      "Simu Liu plays Shang-Chi in the Marvel Cinematic Universe.",
+      "Avengers: Doomsday is scheduled to release in India on December 17, a day before its worldwide release.",
+      "A representative denied any friction between Robert Downey Jr and Simu Liu according to a report by Page Six.",
+      "Robert Downey Jr faced similar questions over an interaction with Ke Huy Quan at the 2024 Oscars."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Simu Liu",
+        "Sebastian Stan",
+        "Ke Huy Quan"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Shang-Chi and the Legend of the Ten Rings"
+      ]
+    },
+    "keywords": [
+      "Robert Downey Jr Simu Liu",
+      "Avengers Doomsday viral video",
+      "Simu Liu racism row",
+      "Robert Downey Jr Dr Doom"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/did-robert-downey-jr-snub-actor-simu-liu-viral-doomsday-video-sparks-racism-row-09421469-16x9_0.jpg?VersionId=vx0wr6FqP99HQRW.TVUDS.S.IWWAVTOe",
+        "caption": "Robert Downey Jr and Simu Liu Viral Video Sparks Racism Controversy",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 10:14:56 +0530"
+  },
+  "5xkng5": {
+    "id": "5xkng5",
+    "type": "news",
+    "headline": "Coyote Vs. Acme Sets Official Paramount+ Streaming Premiere Date",
+    "dek": "The rescued Looney Tunes hybrid film has locked in its Paramount+ release date following a strong box office run and major awards season recognition.",
+    "body": [
+      {
+        "h": "Paramount+ Streaming Debut Date",
+        "p": [
+          "The rescued hybrid animated film Coyote Vs. Acme has officially locked in its streaming debut on Paramount+. Directed by Dave Green and produced by Chris DeFaria, the movie will arrive on the platform on December 18.",
+          "The digital rollout will happen simultaneously across multiple regions, including the United States, Canada, the United Kingdom, Ireland, Australia, France, and Italy. Meanwhile, subscribers in Germany, Switzerland, and Austria will gain access to the title later on January 17, 2027."
+        ]
+      },
+      {
+        "h": "Awards Season Momentum",
+        "p": [
+          "The streaming announcement arrives on the heels of a successful awards season run for the Looney Tunes feature. Notably, the project secured a Golden Globe nomination for Best Animated Film ahead of the upcoming ceremony on January 10.",
+          "In addition to the Golden Globe nod, the feature picked up three Critics Choice nominations spanning the Animated Feature, Comedy, and Visual Effects categories. Furthermore, the New York Film Critics Circle previously recognized it as Best Animated Film on December 1."
+        ]
+      },
+      {
+        "h": "Rescue and Theatrical Journey",
+        "p": [
+          "The film's path to audiences involved a turbulent journey after Warner Bros. initially shelved the project for a tax write-off back in 2023. Independent distributor Ketchup Entertainment subsequently stepped in to rescue the project, acquiring worldwide rights for $50 million in March 2025.",
+          "Following the acquisition, Ketchup Entertainment gave the feature a theatrical release on August 28, 2026. V10 Entertainment partnered on the distribution effort to handle the pay-1 rights for the production."
+        ]
+      },
+      {
+        "h": "Box Office and Home Media Milestones",
+        "p": [
+          "During its theatrical run, the movie opened to a domestic total of $15.9 million and has since gone on to gross $126.5 million worldwide. The title also previously became available for digital purchase on Amazon Prime Video back in September.",
+          "Physical media collectors also gained access to the release when it arrived on Ultra HD Blu-ray, Blu-ray, and DVD on December 1."
+        ]
+      },
+      {
+        "h": "Cast and Industry Dynamics",
+        "p": [
+          "The hybrid feature stars Will Forte, John Cena, and Lana Condor in prominent roles. Their performances helped drive the film's commercial and critical success following its theatrical revival.",
+          "The streaming agreement on a rival studio's platform highlights a shift in industry dynamics. Warner Bros. had previously blocked Paramount from co-distributing the movie prior to Skydance's acquisition, a hurdle that ultimately cleared the way for the current arrangement."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Coyote Vs. Acme has officially scheduled its Paramount+ streaming premiere for December 18 following a rescue by Ketchup Entertainment and a successful box office and awards season run. The hybrid film stars Will Forte, John Cena, and Lana Condor, and arrives on the platform with multiple recent nominations including a Golden Globe nod."
+        ]
+      }
+    ],
+    "facts": [
+      "Coyote Vs. Acme premieres on Paramount+ on December 18.",
+      "The film was directed by Dave Green and produced by Chris DeFaria.",
+      "It received a Golden Globe nomination for Best Animated Film ahead of the January 10 ceremony.",
+      "The New York Film Critics Circle named it Best Animated Film on December 1.",
+      "Ketchup Entertainment acquired worldwide rights for $50 million in March 2025.",
+      "The movie received a theatrical release on August 28, 2026.",
+      "It opened to $15.9 million domestically and grossed $126.5 million worldwide.",
+      "The cast includes Will Forte, John Cena, and Lana Condor."
+    ],
+    "entities": {
+      "people": [
+        "Vritti Johar",
+        "Dave Green",
+        "Chris DeFaria",
+        "Will Forte",
+        "John Cena",
+        "Lana Condor"
+      ],
+      "titles": [
+        "Coyote Vs. Acme",
+        "Star Wars: Return of the Jedi",
+        "Encanto",
+        "Godzilla X Kong: Supernova",
+        "Nova",
+        "Lord of the Rings",
+        "Avengers: Secret Wars",
+        "Home Alone",
+        "Frankenstein"
+      ]
+    },
+    "keywords": [
+      "Coyote Vs. Acme film",
+      "Coyote Vs. Acme Paramount plus",
+      "Dave Green Coyote Vs. Acme",
+      "Ketchup Entertainment Coyote Vs. Acme"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Coyote-vs-Acme-3.jpg?resize=1200,630",
+        "caption": "Coyote Vs. Acme Sets Official Paramount+ Streaming Premiere Date",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 03:11:56 +0000"
+  },
+  "uxgr7": {
+    "id": "uxgr7",
+    "type": "news",
+    "headline": "Abhishek Bachchan Reveals He Joined King Primarily For Suhana Khan",
+    "dek": "Actor Abhishek Bachchan opens up about joining the cast of the upcoming action film King to support Suhana Khan, sharing memories of seeing her on set as a baby and discussing the challenges of filming intense scenes with Shah Rukh Khan.",
+    "body": [
+      {
+        "h": "Joining the Project for Suhana",
+        "p": [
+          "Actor Abhishek Bachchan has shared that a major factor in his decision to sign up for the upcoming action movie King was his desire to work with Suhana Khan. The project marks a significant milestone as it brings Shah Rukh Khan and his daughter together on the big screen for the first time.",
+          "Speaking in an interview, Abhishek highlighted that watching Suhana grow up made this collaboration deeply personal. His involvement adds substantial weight to the supporting cast of this high-profile cinematic venture."
+        ]
+      },
+      {
+        "h": "Memories From Past Sets",
+        "p": [
+          "The connection between Abhishek and the Khan family goes back many years. He recalled visiting the production sets of Kabhi Khushi Kabhie Gham and seeing Suhana as a newborn infant.",
+          "Reflecting on how time has passed, the actor expressed immense joy in witnessing her transition into a performer. He noted that seeing her journey firsthand made sharing screen space with her a very special experience."
+        ]
+      },
+      {
+        "h": "Praise for Her Performance",
+        "p": [
+          "Beyond personal nostalgia, Abhishek holds high praise for Suhana's acting abilities in the upcoming film. He described her work on set as nothing short of sensational.",
+          "This upcoming project serves as a major theatrical platform for Suhana following her earlier screen debut in The Archies. The large-scale action setting offers a completely different challenge for the young actor."
+        ]
+      },
+      {
+        "h": "Filming Action With a Lifelong Friend",
+        "p": [
+          "Abhishek also touched upon the emotional complexity of performing intense action sequences opposite Shah Rukh Khan, a friend he has known for a long time. He admitted that it was difficult to completely suppress personal ties while executing dramatic scenes.",
+          "According to the actor, he would frequently offer apologies after completing a take because of the aggressive nature of the sequences. Meanwhile, Shah Rukh jokingly urged him to simply focus on finishing the work at hand."
+        ]
+      },
+      {
+        "h": "Shah Rukh Khan and the Action Genre",
+        "p": [
+          "The discussions around the film also highlighted Shah Rukh's long-term desire to explore action cinema. Abhishek noted that the superstar has wanted to dive deeply into this specific genre since the early 1990s.",
+          "King provides the leading actor with another opportunity to showcase large-scale action sequences, continuing a trajectory that recently included his work in Pathaan under the same director."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Release Details",
+        "p": [
+          "Directed by Siddharth Anand, King boasts a star-studded ensemble featuring Shah Rukh Khan, Suhana Khan, Deepika Padukone, Abhishek Bachchan, Anil Kapoor, and Jackie Shroff. The production is backed by Gauri Khan, Siddharth Anand, and Mamta Anand under Red Chillies Entertainment and Marflix Pictures.",
+          "Fans eagerly awaiting the film can mark their calendars for its theatrical release on December 24, 2026. The unique pairing of father and daughter has already made it one of the most talked-about upcoming releases in Bollywood."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Abhishek Bachchan revealed that he joined the upcoming film King primarily to support Suhana Khan, recalling when he saw her as a newborn on the sets of Kabhi Khushi Kabhie Gham. He praised her sensational performance and discussed the emotional hurdles of shooting intense action scenes with his long-time friend Shah Rukh Khan, ahead of the film's scheduled theatrical release on December 24, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Abhishek Bachchan joined the film King primarily for Suhana Khan.",
+      "Abhishek saw Suhana as a newborn on the sets of Kabhi Khushi Kabhie Gham.",
+      "King is directed by Siddharth Anand.",
+      "The cast of King includes Shah Rukh Khan, Suhana Khan, Deepika Padukone, Abhishek Bachchan, Anil Kapoor, and Jackie Shroff.",
+      "King is produced by Gauri Khan, Siddharth Anand, and Mamta Anand under Red Chillies Entertainment and Marflix Pictures.",
+      "King is scheduled for a theatrical release on December 24, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Abhishek Bachchan",
+        "Suhana Khan",
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Gauri Khan",
+        "Mamta Anand"
+      ],
+      "titles": [
+        "King",
+        "Kabhi Khushi Kabhie Gham",
+        "The Archies",
+        "Pathaan"
+      ]
+    },
+    "keywords": [
+      "King film",
+      "Abhishek Bachchan King",
+      "Suhana Khan King",
+      "Shah Rukh Khan King",
+      "Siddharth Anand King"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/abhisheksuhanakingfeature-77101796785428.jpg",
+        "caption": "Abhishek Bachchan Reveals He Joined King Primarily For Suhana Khan",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 08:45:05 +0530"
   }
 };
