@@ -347866,11 +347866,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Avengers Doomsday",
-      "MCU recap",
-      "Multiverse Saga",
-      "Avengers Endgame",
-      "Marvel Cinematic Universe"
+      "Marvel Cinematic Universe Recap Avengers Doomsday",
+      "Avengers Doomsday essential films and events",
+      "MCU Multiverse Saga Avengers Endgame",
+      "X-Men and Avengers Doomsday preview"
     ],
     "images": [
       {
@@ -348050,10 +348049,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Eetha box office collection",
-      "Shraddha Kapoor Eetha",
-      "Eetha Day 2 collection",
-      "Laxman Utekar Eetha film"
+      "Eetha Day 2 Box Office Collection Shraddha Kapoor",
+      "Shraddha Kapoor film crosses Rs 15 Crore",
+      "Eetha musical biographical drama Laxman Utekar",
+      "Eetha box office growth day 2"
     ],
     "images": [
       {
@@ -348264,10 +348263,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Teach You A Lesson",
-      "Teach You A Lesson Critics Choice Awards",
-      "Teach You A Lesson Netflix",
-      "Teach You A Lesson cast"
+      "Teach You A Lesson Critics Choice Awards 2026",
+      "Netflix action school drama Teach You A Lesson",
+      "Teach You A Lesson sole Korean series nominated",
+      "Teach You A Lesson Best Foreign Language Series"
     ],
     "images": [
       {
@@ -348463,10 +348462,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana Rise of a Legend box office",
-      "Ranbir Kapoor Ramayana collection",
-      "Ramayana day 31 box office",
-      "Ramayana worldwide gross 1898 cr"
+      "Ramayana Rise of a Legend Box Office Day 31",
+      "Ranbir Kapoor Yash Ramayana collection",
+      "Ramayana Rise of a Legend worldwide gross",
+      "Ramayana Nitesh Tiwari box office"
     ],
     "images": [
       {
@@ -348569,10 +348568,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Katseye Variety Hitmakers",
-      "Katseye Group of the Year",
-      "Lara Raj Megan Skiendiel",
-      "Katseye Wild EP Billboard"
+      "Katseye Variety Hitmakers Group of the Year",
+      "Lara Raj Megan Skiendiel Katseye award",
+      "Katseye Hitmakers event Los Angeles",
+      "Katseye Group of the Year December 2026"
     ],
     "images": [
       {
@@ -348648,10 +348647,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Kabhi Khushi Kabhie Gham sequel",
-      "Karan Johar",
-      "Hrithik Roshan Kareena Kapoor Khan reunion",
-      "Kabhi Khushi Kabhie Gham re-release"
+      "Karan Johar Kabhi Khushi Kabhie Gham sequel",
+      "Karan Johar Hrithik Roshan Kareena Kapoor reunion",
+      "Kabhi Khushi Kabhie Gham part two ruled out",
+      "Karan Johar 2001 blockbuster film"
     ],
     "images": [
       {
@@ -348735,10 +348734,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Frosty the Snowman NBC",
-      "Frosty the Snowman censored",
-      "Christopher Columbus Frosty the Snowman",
-      "Benny Johnson NBC Frosty"
+      "Frosty the Snowman NBC censorship",
+      "Fans slam NBC Frosty the Snowman",
+      "Christopher Columbus line muted Frosty the Snowman",
+      "Frosty the Snowman holiday classic broadcast"
     ],
     "images": [
       {
@@ -348833,10 +348832,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Eetha box office collection",
-      "Shraddha Kapoor Eetha",
-      "Eetha day 2 collection",
-      "Laxman Utekar Eetha film"
+      "Eetha Box Office Collection Day 2 Shraddha Kapoor",
+      "Eetha 54.5 percent jump box office",
+      "Shraddha Kapoor dance biopic Eetha day 2",
+      "Eetha total nett collection Rs 15.65cr"
     ],
     "images": [
       {
@@ -348915,10 +348914,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Chris Hemsworth Avengers Doomsday",
-      "Johnson Wen charged",
-      "Chris Hemsworth Australia event",
-      "Johnson Wen influencer"
+      "Man charged rushing Chris Hemsworth",
+      "Chris Hemsworth Avengers Doomsday event Australia",
+      "Johnson Wen rushes Chris Hemsworth",
+      "Influencer Johnson Wen Avengers Doomsday"
     ],
     "images": [
       {
@@ -349017,10 +349016,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Mysaa film release date",
-      "Rashmika Mandanna Mysaa",
-      "King 100 Nagarjuna",
-      "Balakrishna Dada movie"
+      "Rashmika Mandanna Mysaa Christmas 2026",
+      "Mysaa release window December 24",
+      "Rashmika Mandanna action spectacle Mysaa",
+      "Mysaa box office clash Telugu titles"
     ],
     "images": [
       {
@@ -349123,10 +349122,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Furnace Town BBC drama",
-      "Christopher Eccleston Tom Cullen",
-      "Furnace Town cast 1971",
-      "Peter McKenna Gareth Evans"
+      "Christopher Eccleston Tom Cullen Furnace Town",
+      "BBC crime drama Furnace Town",
+      "Furnace Town south Wales 1971 series",
+      "Peter McKenna Gareth Evans Furnace Town"
     ],
     "images": [
       {
@@ -349217,10 +349216,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Eetha box office collection",
-      "Shraddha Kapoor Eetha film",
-      "Maatrubhumi Salman Khan",
-      "Eetha day 2 collection"
+      "Eetha Box Office Collection Day 2",
+      "Shraddha Kapoor Film Crosses Rs 22 Crore",
+      "Laxman Utekar Eetha worldwide collection",
+      "Eetha outperforms Salman Khan Maatrubhumi"
     ],
     "images": [
       {
@@ -349322,10 +349321,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Drake Fortnite concert",
-      "Out of Time concert",
-      "Fortnite Infinite",
-      "Drake digital concert record"
+      "Drake Fortnite Event",
+      "Drake Out of Time virtual concert",
+      "Drake breaks digital concert record",
+      "19 million Fortnite players Drake concert"
     ],
     "images": [
       {
@@ -349426,10 +349425,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Daddy Cool King version",
-      "Shah Rukh Khan Kareena Kapoor",
-      "King movie release date",
-      "Daddy Cool Barcelona match"
+      "Shah Rukh Khan Kareena Kapoor Daddy Cool",
+      "King song Daddy Cool Barcelona football match",
+      "Daddy Cool plays at Spotify Camp Nou",
+      "Arijit Singh Shilpa Rao Daddy Cool King"
     ],
     "images": [
       {
@@ -349525,11 +349524,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Miley Cyrus",
-      "Dolly Parton",
-      "CNN Heroes Legacy Award",
-      "Light of a Clear Blue Morning",
-      "Dolly Parton The Songs That Shaped Us"
+      "Miley Cyrus Honors Dolly Parton",
+      "Miley Cyrus CNN Heroes Tribute",
+      "Miley Cyrus Dolly Parton CNN Heroes Legacy Award",
+      "Miley Cyrus conversation with Dolly Parton"
     ],
     "images": [
       {
@@ -378466,5 +378464,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 01:55:17 +0000"
+  },
+  "1rnoz4s": {
+    "id": "1rnoz4s",
+    "type": "news",
+    "headline": "Cindy Crawford opens up on the tragic death of her son Presley Gerber in an emotional statement",
+    "dek": "Supermodel Cindy Crawford has shared a deeply moving public statement regarding the passing of her son Presley Gerber, admitting she is completely shattered and will never be her former self.",
+    "body": [
+      {
+        "h": "A Heartbreaking Loss",
+        "p": [
+          "Supermodel Cindy Crawford has broken her silence following the tragic death of her son, Presley Gerber. In an emotional social media post shared on Monday, the grieving mother opened up about the profound sorrow she has been experiencing over the last two months.",
+          "Presley Gerber passed away at the age of 27. Reports indicated that his tragic death, which occurred in September, was due to a drug overdose at a facility in Santa Monica, California."
+        ]
+      },
+      {
+        "h": "Coming to Terms With Grief",
+        "p": [
+          "In her candid Instagram statement, Crawford expressed that she previously knew very little about true grief. She described how losing a loved one extends far beyond missing their physical presence in the earthly realm.",
+          "The former supermodel noted that the tragedy also meant losing the entire future she had envisioned alongside her son. She admitted to feeling entirely shattered by the brutal reality of her new circumstances."
+        ]
+      },
+      {
+        "h": "Feeling Separated From the World",
+        "p": [
+          "Crawford reflected on the strange disconnect of watching life move on for everyone else while her own world had fundamentally changed. She pointed out that daily phone calls began to slow down as others returned to their normal routines.",
+          "The veteran model acknowledged that people who have never endured such a tragedy often claim they cannot imagine the pain, and remarked that they are entirely correct in that assessment."
+        ]
+      },
+      {
+        "h": "A Changed Perspective on Life",
+        "p": [
+          "Reflecting on her internal transformation, Crawford stated with brutal honesty that she will never be the old Cindy again. She confessed that the realization is a terrifying prospect to face.",
+          "Despite her immense sorrow, she mentioned she is actively searching for hope. While she cannot imagine feeling joy right now, she deliberately adds those two words to leave room for potential light in the future."
+        ]
+      },
+      {
+        "h": "Family Support and Tributes",
+        "p": [
+          "Husband Rande Gerber responded to the emotional post, expressing that their hearts are shattered and noting that their daughter Kaia Gerber also shares in the deep family sorrow.",
+          "Presley Gerber, much like his mother and his sister Kaia, had previously worked as a fashion model. His passing in September at a rehabilitation and sober-living facility marked a devastating loss for the family."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Supermodel Cindy Crawford shared an emotional Instagram statement two months after the death of her 27-year-old son, Presley Gerber, who passed away in September from a drug overdose in Santa Monica. Crawford expressed that she is completely shattered, feels disconnected from a world that has moved on, and realizes she will never be her old self again. Her husband Rande Gerber also voiced his heartbreak over the family's tragic loss."
+        ]
+      }
+    ],
+    "facts": [
+      "Cindy Crawford's son, Presley Gerber, died in September at the age of 27.",
+      "Presley Gerber died at a rehabilitation and sober-living facility in Santa Monica, California.",
+      "Reports claimed Presley Gerber's death was due to a drug overdose.",
+      "Cindy Crawford is 60 years old.",
+      "Rande Gerber is Cindy Crawford's husband and Presley's father.",
+      "Kaia Gerber is Presley Gerber's sister."
+    ],
+    "entities": {
+      "people": [
+        "Cindy Crawford",
+        "Presley Gerber",
+        "Rande Gerber",
+        "Kaia Gerber"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Cindy Crawford",
+      "Presley Gerber",
+      "Rande Gerber",
+      "Kaia Gerber"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/cindy-crawford-and-presley-gerber_1796783431188_tj1S_1796783437501_vHfq_5419ed04-b748-4942-85f7-af86c745e778_Uit3.png",
+        "caption": "Cindy Crawford opens up on the tragic death of her son Presley Gerber in an emotional statement",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 08:05:50 +0530"
+  },
+  "od6345": {
+    "id": "od6345",
+    "type": "news",
+    "headline": "Sonic the Hedgehog 4 Announces Major Casting Expansion",
+    "dek": "Five fresh faces join eight returning fan favorites as production gears up for the fourth installment of the Sega video game adaptation.",
+    "body": [
+      {
+        "h": "The Journey to the Fourth Film",
+        "p": [
+          "The beloved Sega video game adaptation franchise is officially expanding with a fourth major movie installment. Paramount Pictures has slated the upcoming picture for a Spring 2027 theatrical release, continuing the massive cinematic journey of the famous blue hedgehog and his companions. Fans of the franchise have eagerly anticipated further updates regarding the continuation of the series following the trajectory of the previous box office hits.",
+          "The upcoming project promises to maintain the established creative vision that built the franchise's popularity. Paramount continues to rely on the proven formula that blended live-action environments with vibrant digital character animations based on the classic video game properties."
+        ]
+      },
+      {
+        "h": "Returning Creative Leadership",
+        "p": [
+          "Behind the camera, familiar forces are once again steering the production. Jeff Fowler is officially returning to direct the fourth installment, keeping his unbroken streak of directing every entry in the live-action movie series so far.",
+          "The screenplay is being crafted by John Whittington, who previously co-wrote the second and third films in the franchise. His returning presence ensures stylistic continuity and narrative familiarity as the cinematic universe expands into new territories."
+        ]
+      },
+      {
+        "h": "Release Date and Schedule",
+        "p": [
+          "Audiences will not have to wait overly long to experience the next chapter on the big screen. The studio has locked in an official theatrical premiere date of March 19, 2027.",
+          "This strategic scheduling positions the family-friendly blockbuster for a lucrative spring holiday window, mirroring the successful release patterns of its predecessors within the competitive global marketplace."
+        ]
+      },
+      {
+        "h": "Plot Background and Context",
+        "p": [
+          "While full plot specifics and an official synopsis for the fourth movie remain tightly under wraps, the narrative will undoubtedly build upon the high-stakes events of the preceding film. The third installment pushed the heroes to their absolute limits as Sonic, Knuckles, and Tails faced off against a formidable and mysterious adversary named Shadow.",
+          "That confrontation forced Team Sonic into an unexpected and desperate alliance to protect the planet from a villain whose powers surpassed anything they had previously encountered, setting a dramatic precedent for whatever challenges await them in the upcoming sequel."
+        ]
+      },
+      {
+        "h": "Expanding the Ensemble Cast",
+        "p": [
+          "The upcoming film is bulking up its ensemble significantly by welcoming five brand new actors to the cinematic universe. Among these fresh additions are both an Emmy nominee and an Emmy winner, elevating the prestigious acting pedigree of the voice and live-action cast.",
+          "These incoming performers will join a robust group of eight returning franchise veterans who are reprising their well-known roles, ensuring a seamless blend of established characters and fresh dynamics for the narrative."
+        ]
+      },
+      {
+        "h": "Franchise Legacy and Expectations",
+        "p": [
+          "The enduring success of the movie series highlights the viability of adapting classic video game properties for mainstream theatrical audiences. By successfully balancing nostalgic elements with fresh cinematic storytelling, the franchise has cemented itself as a cornerstone of modern family entertainment.",
+          "As anticipation builds toward the March 2027 premiere, speculation continues to grow regarding which specific characters from the expansive video game lore might finally make their live-action or CGI feature debuts alongside the newly announced cast members."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Paramount Pictures has announced that Sonic the Hedgehog 4 will hit theaters on March 19, 2027, with Jeff Fowler returning to direct and John Whittington writing the script. The upcoming fourth movie will feature eight returning franchise stars alongside five newly added actors, though a specific plot synopsis has not yet been revealed."
+        ]
+      }
+    ],
+    "facts": [
+      "Sonic the Hedgehog 4 is set to hit theaters on March 19, 2027.",
+      "Jeff Fowler is returning to direct the movie.",
+      "John Whittington is writing the script for the fourth film.",
+      "Five actors are joining the cast, including an Emmy nominee and an Emmy winner.",
+      "Eight stars from the franchise are confirmed to return.",
+      "The third movie featured Sonic, Knuckles, Tails, and Shadow."
+    ],
+    "entities": {
+      "people": [
+        "Jeff Fowler",
+        "John Whittington",
+        "Sonic",
+        "Knuckles",
+        "Tails",
+        "Shadow"
+      ],
+      "titles": [
+        "Sonic the Hedgehog 4",
+        "Sonic the Hedgehog"
+      ]
+    },
+    "keywords": [
+      "Sonic the Hedgehog 4",
+      "Sonic the Hedgehog 4 release date",
+      "Sonic the Hedgehog 4 cast",
+      "Jeff Fowler Sonic 4"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/sonic-4-cast.jpg",
+        "caption": "Sonic the Hedgehog 4 Announces Major Casting Expansion",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 01:49:26 +0000"
+  },
+  "1w3q02b": {
+    "id": "1w3q02b",
+    "type": "news",
+    "headline": "Millie Bobby Brown and Gabriel LaBelle Star in Netflix Rom-Com Just Picture It",
+    "dek": "Millie Bobby Brown and Gabriel LaBelle are set to headline the upcoming Netflix romantic comedy Just Picture It, scheduled to premiere on January 29, 2027.",
+    "body": [
+      {
+        "h": "Upcoming Netflix Release Details",
+        "p": [
+          "Millie Bobby Brown is preparing to lead her first romantic comedy titled Just Picture It, marking her continued partnership with Netflix. The film is scheduled to launch globally on the streaming platform on January 29, 2027.",
+          "Directed by Lee Toland Krieger, the project serves as a major streaming kickoff for the platform's early-year schedule. The film was previously shot on location in Atlanta, Georgia."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The story follows two college students, played by Brown and Gabriel LaBelle, whose lives turn upside down when their phones glitch. The devices suddenly display photographs of them ten years in the future, depicting them as a happily married couple with children.",
+          "The characters, named Bea and Sam, must navigate their current lives while confronting a predetermined future. The narrative blends a grounded love story with a fantastical time-bending element."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Cast",
+        "p": [
+          "Millie Bobby Brown stars opposite Gabriel LaBelle, who previously appeared in The Fabelmans. The supporting cast includes veteran actresses Idina Menzel and Margo Martindale, who portray Bea's mother and grandmother, respectively.",
+          "Additional cast members feature Amrit Kaur, Julian Dennison, Brec Bassinger, Anthony Keyvan, and Ben Jackson Walker, rounding out the college-set ensemble."
+        ]
+      },
+      {
+        "h": "Behind the Camera and Production",
+        "p": [
+          "The script for the romantic comedy was written by Jesse Lasky, with Lee Toland Krieger directing. Brown is also taking on a behind-the-scenes role as a producer alongside her husband, Jake Bongiovi, who serves as an executive producer.",
+          "The actress has expressed her long-standing desire to star in a romance film, noting that the project offers a balance of authentic emotion and fantastical concepts."
+        ]
+      },
+      {
+        "h": "Millie Bobby Brown's Netflix Partnership",
+        "p": [
+          "Just Picture It marks Brown's fifth film collaboration with Netflix following her work on the Enola Holmes film trilogy and the fantasy adventure Damsel. Her ongoing creative relationship with the streamer has yielded multiple high-profile titles.",
+          "The actress has noted that she enjoys exploring diverse genres with the platform, transitioning from action and mystery into the romantic comedy space."
+        ]
+      },
+      {
+        "h": "More Projects in the Pipeline",
+        "p": [
+          "Beyond her upcoming rom-com, Brown has several other ventures lined up with Netflix. She is set to star in and executive produce the supernatural television series Prism, where her character possesses the ability to converse with ghosts.",
+          "She is also reuniting with her Stranger Things co-star David Harbour for an untitled spy drama about an estranged father and daughter, written by Jack Thorne. Additionally, she is developing the feature film Nineteen Steps, set during World War II and directed by Tom Hooper."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Millie Bobby Brown and Gabriel LaBelle are starring in the upcoming Netflix romantic comedy Just Picture It, which premieres on January 29, 2027. Directed by Lee Toland Krieger, the film follows two college students whose phones glitch to show them a future married life together."
+        ]
+      }
+    ],
+    "facts": [
+      "Millie Bobby Brown stars in Just Picture It.",
+      "Gabriel LaBelle stars opposite Millie Bobby Brown.",
+      "The film premieres on January 29, 2027.",
+      "The film will be released on Netflix.",
+      "Lee Toland Krieger is the director.",
+      "Idina Menzel and Margo Martindale are part of the cast.",
+      "The film was shot in Atlanta, Georgia."
+    ],
+    "entities": {
+      "people": [
+        "Millie Bobby Brown",
+        "Gabriel LaBelle",
+        "Lee Toland Krieger",
+        "Jake Bongiovi",
+        "Idina Menzel",
+        "Margo Martindale",
+        "Jesse Lasky",
+        "Amrit Kaur",
+        "Julian Dennison",
+        "Brec Bassinger",
+        "Anthony Keyvan",
+        "Ben Jackson Walker",
+        "David Harbour",
+        "Jack Thorne",
+        "Tom Hooper"
+      ],
+      "titles": [
+        "Just Picture It",
+        "The Fabelmans",
+        "Enola Holmes",
+        "Damsel",
+        "Stranger Things",
+        "Prism",
+        "Adolescence",
+        "Nineteen Steps"
+      ]
+    },
+    "keywords": [
+      "Just Picture It film",
+      "Millie Bobby Brown Netflix rom-com",
+      "Gabriel LaBelle Just Picture It",
+      "Lee Toland Krieger movie"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156636942,thumbsize-1425043,width-1280,height-720,resizemode-75/156636942.jpg",
+        "caption": "Millie Bobby Brown and Gabriel LaBelle Star in Netflix Rom-Com Just Picture It",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T03:51:31Z"
+  },
+  "7d1x1v": {
+    "id": "7d1x1v",
+    "type": "news",
+    "headline": "A$AP Rocky Secures First Career Diamond Certification for Hit Single",
+    "dek": "The RIAA has officially certified A$AP Rocky, Drake, 2 Chainz, and Kendrick Lamar's 2012 smash hit as diamond.",
+    "body": [
+      {
+        "h": "The Diamond Milestone",
+        "p": [
+          "The Recording Industry Association of America has officially announced a major certification for a classic hip-hop collaboration. A$AP Rocky's popular 2012 track has officially achieved diamond status, marking a massive milestone for the Harlem-born artist. The achievement brings widespread attention back to one of the most memorable rap collaborations of the decade.",
+          "The single famously united a powerhouse lineup consisting of A$AP Rocky alongside Drake, 2 Chainz, and Kendrick Lamar. Produced by 40, the song continues to hold a revered place in modern hip-hop culture."
+        ]
+      },
+      {
+        "h": "Individual Achievements for the Artists",
+        "p": [
+          "This notable certification represents several distinct career records for the performers involved. While it stands as the very first diamond plaque for A$AP Rocky, it also extends Drake's staggering record as his 20th diamond certification. Additionally, the honor marks the first career diamond entry for 2 Chainz and the second for Kendrick Lamar.",
+          "Kendrick Lamar's previous diamond recognition came from his appearance on Travis Scott's track 'Goosebumps'. The accumulation of these milestones highlights the enduring commercial power of everyone featured on the record."
+        ]
+      },
+      {
+        "h": "Origins and Chart Success",
+        "p": [
+          "Originally released in October 2012, the track served as a crucial promotional single ahead of A$AP Rocky's debut studio album titled 'LONG.LIVE.A$AP'. Upon its release, the song quickly resonated with mainstream audiences and hip-hop enthusiasts alike.",
+          "The anthem ultimately became the highest-charting song for Rocky as a lead artist. It achieved a peak position of No. 8 on the Billboard Hot 100 chart and secured the No. 2 spot on the Hot Rap Songs chart."
+        ]
+      },
+      {
+        "h": "Streaming Milestones and Industry Impact",
+        "p": [
+          "Beyond physical and certified sales achievements, the track has accumulated massive numbers across digital platforms. The song successfully crossed the threshold of one billion streams on Spotify, highlighting its continuous playback over the years.",
+          "In September, streaming giant Spotify commemorated this digital milestone by presenting 2 Chainz with a plaque for joining their exclusive Billions Club for the very first time. Reflecting on the monumental collaboration, 2 Chainz noted the sheer improbability of assembling such an elite group of artists on a single track again."
+        ]
+      },
+      {
+        "h": "Historical Context and Touring Past",
+        "p": [
+          "Looking back at the timeline, the convergence of these four rap titans feels like a surreal fever dream over a decade later. Interestingly, Drake previously brought both A$AP Rocky and Kendrick Lamar out on his Club Paradise Tour earlier in 2012, shortly before the official release of the single.",
+          "The landscape of hip-hop has shifted dramatically since those early touring days, particularly with subsequent rivalries and tensions developing among the artists involved in the years following."
+        ]
+      },
+      {
+        "h": "Current Dynamics and Recent Projects",
+        "p": [
+          "The relationship between the major players has seen significant changes, notably with Kendrick Lamar and Drake engaging in a high-profile feud in 2024, which also saw A$AP Rocky receiving indirect shots. Rocky has since addressed these tensions through his own musical output.",
+          "In January, A$AP Rocky returned with his album 'Don't Be Dumb', which debuted at the very top of the Billboard 200 chart. He is presently on the road in Australia continuing his tour, with scheduled concert appearances in Sydney."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A$AP Rocky has earned his first-ever diamond single certification from the RIAA for his 2012 track featuring Drake, 2 Chainz, and Kendrick Lamar. The milestone also extends Drake's record to twenty diamond plaques and marks significant achievements for his collaborators amid their ongoing musical journeys."
+        ]
+      }
+    ],
+    "facts": [
+      "The Recording Industry Association of America announced the diamond certification on Monday.",
+      "The single was released in October 2012.",
+      "The track peaked at No. 8 on the Billboard Hot 100.",
+      "The song peaked at No. 2 on the Hot Rap Songs chart.",
+      "Drake achieved his 20th diamond plaque.",
+      "A$AP Rocky and 2 Chainz earned their first diamond plaques.",
+      "Kendrick Lamar earned his second diamond plaque.",
+      "A$AP Rocky's album 'Don't Be Dumb' debuted at No. 1 on the Billboard 200."
+    ],
+    "entities": {
+      "people": [
+        "A$AP Rocky",
+        "Drake",
+        "2 Chainz",
+        "Kendrick Lamar",
+        "Travis Scott",
+        "40"
+      ],
+      "titles": [
+        "F**kin' Problems",
+        "LONG.LIVE.A$AP",
+        "Goosebumps",
+        "For All the Dogs",
+        "Burning Bridges",
+        "Ruby Rosary",
+        "Don't Be Dumb",
+        "Stole Ya Flow",
+        "The Dark Side of the Moon"
+      ]
+    },
+    "keywords": [
+      "ASAP Rocky Fkin Problems diamond",
+      "ASAP Rocky RIAA certification",
+      "Drake 2 Chainz Kendrick Lamar song",
+      "ASAP Rocky LONG LIVE ASAP"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/asap-rocky-fuckin-problems-video-billboard-1800.jpg?w=1024",
+        "caption": "A$AP Rocky Secures First Career Diamond Certification for Hit Single",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 02:02:28 +0000"
   }
 };
