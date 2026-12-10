@@ -390067,5 +390067,422 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 12:31:38 +0530"
+  },
+  "npxdfr": {
+    "id": "npxdfr",
+    "type": "news",
+    "headline": "Rajkummar Rao and Keerthy Suresh's 'Raftaar' Postponed to February 2027",
+    "dek": "Amazon MGM Studios has delayed the theatrical arrival of Raftaar, pushing the Rajkummar Rao and Keerthy Suresh starrer from October 2026 to February 2027.",
+    "body": [
+      {
+        "h": "Release Date Shift Announced",
+        "p": [
+          "Amazon MGM Studios has officially pushed the theatrical release date of Raftaar, starring Rajkummar Rao and Keerthy Suresh. The movie is now scheduled to arrive in cinemas on February 26, 2027.",
+          "This update marks another change in schedule for the project, which was initially targeted for a July 2026 premiere before shifting to October 16, 2026."
+        ]
+      },
+      {
+        "h": "First Look and Studio Confirmation",
+        "p": [
+          "The studio confirmed the revised arrival timeline via Instagram alongside the unveiling of a brand-new poster. Amazon MGM Studios has emphasized that the film will enjoy a strictly theatrical window rather than a direct-to-digital premiere.",
+          "Fans and industry watchers received their first updated visual material through this official social media drop on Wednesday, generating renewed discussion online."
+        ]
+      },
+      {
+        "h": "Cast and Production Team",
+        "p": [
+          "Raftaar is directed by filmmaker Aditya Nimbalkar and features a supporting cast that includes Anurag Thakur, Rohan Verma, Tanya Maniktala, and Rajat Kapoor.",
+          "The story and screenplay have been written by Rohan Narula, while Tarun Bali serves as the executive producer for the venture."
+        ]
+      },
+      {
+        "h": "Kampa Film Banner Milestones",
+        "p": [
+          "The movie is produced by Patralekhaa under the banner Kampa Film. This production house was jointly established by Rajkummar Rao and Patralekhaa in January 2025.",
+          "Raftaar holds the distinction of being the second official production under the Kampa Film banner following its formation."
+        ]
+      },
+      {
+        "h": "Box Office Clash Ahead",
+        "p": [
+          "The newly locked date sets the film up for a direct box office clash at the ticket counters. Raftaar will go head-to-head with Tiger Shroff's Hitman, which has also booked February 26, 2027, for its theatrical release.",
+          "Industry observers note that box office performance will heavily rely on the promotional campaign intensity and audience buzz leading up to the final launch weekend."
+        ]
+      },
+      {
+        "h": "Rajkummar Rao's Recent Filmography",
+        "p": [
+          "Rajkummar Rao's cinematic slate features several notable recent outings. His film Prahaar - The Ujjwal Nikam Story opened in October 2026 with an India net collection of 2.35 crores on its first day, going on to achieve a lifetime India net total of 24.04 crores.",
+          "Prior to that, Bhool Chuk Maaf brought in 7.00 crores on its opening day in May 2025, accumulating a lifetime India net of 72.73 crores. His highest-grossing recent project remains Stree 2 from August 2024, which achieved a historic all-time blockbuster run with 597.99 crores net in India and 857.15 crores gross worldwide."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon MGM Studios has delayed the theatrical release of the Rajkummar Rao and Keerthy Suresh starrer Raftaar to February 26, 2027. The project, directed by Aditya Nimbalkar and produced by Patralekhaa under Kampa Film, now faces a box office clash with Tiger Shroff's Hitman upon arrival."
+        ]
+      }
+    ],
+    "facts": [
+      "Amazon MGM Studios moved Raftaar to February 26, 2027",
+      "The film was earlier slated for October 16, 2026",
+      "The movie was originally planned for a July 2026 release",
+      "Aditya Nimbalkar is the director",
+      "Patralekhaa produced the film under the Kampa Film banner",
+      "Kampa Film was started by Rao and Patralekhaa in January 2025",
+      "Raftaar is the 2nd production of Kampa Film",
+      "Anurag Thakur, Rohan Verma, Tanya Maniktala, and Rajat Kapoor star in the film",
+      "Rohan Narula penned the story and screenplay",
+      "Tarun Bali serves as the executive producer",
+      "Tiger Shroff's Hitman is also set for release on February 26, 2027",
+      "Prahaar - The Ujjwal Nikam Story collected 24.04 crores net in India",
+      "Bhool Chuk Maaf did 72.73 crores net",
+      "Stree 2 minted 597.99 crores net and 857.15 crores gross worldwide"
+    ],
+    "entities": {
+      "people": [
+        "Rajkummar Rao",
+        "Keerthy Suresh",
+        "Aditya Nimbalkar",
+        "Patralekhaa",
+        "Anurag Thakur",
+        "Rohan Verma",
+        "Tanya Maniktala",
+        "Rajat Kapoor",
+        "Rohan Narula",
+        "Tarun Bali",
+        "Tiger Shroff"
+      ],
+      "titles": [
+        "Raftaar",
+        "Hitman",
+        "Prahaar - The Ujjwal Nikam Story",
+        "Bhool Chuk Maaf",
+        "Stree 2"
+      ]
+    },
+    "keywords": [
+      "Rajkummar Rao Raftaar",
+      "Keerthy Suresh Raftaar",
+      "Amazon MGM Studios Raftaar",
+      "Raftaar release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029028.jpg",
+        "caption": "Rajkummar Rao and Keerthy Suresh's 'Raftaar' Postponed to February 2027",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 08:16:46 +0000"
+  },
+  "1kxilhj": {
+    "id": "1kxilhj",
+    "type": "news",
+    "headline": "The Ultimate Guide to the Best Christmas Movies for Every Festive Mood",
+    "dek": "Discover a curated guide of holiday films tailored to every possible emotion, from sweeping romances and vintage classics to dark thrillers and family-friendly favorites.",
+    "body": [
+      {
+        "h": "Navigating Holiday Viewing by Mood",
+        "p": [
+          "The festive season brings a wide range of emotions, moving from nostalgic longings for childhood to a desire for romance or even a complete escape from traditional holiday cheer. Rather than relying on standard greatest-of-all-time rankings, critics have assembled a specialized guide based on decades of reviews to match specific films to whatever viewers might be feeling.",
+          "Drawing on selections from beloved past classics to offbeat cinematic gems, this curated approach ensures that audiences can find the exact tone they need as winter approaches. Whether seeking comfort, thrills, or laughter, there is a holiday-adjacent feature suited for every distinct viewing preference."
+        ]
+      },
+      {
+        "h": "Romantic Masterpieces Set in Winter",
+        "p": [
+          "While mid-2000s romantic comedies often dominate modern holiday discussions, Todd Haynes's 2015 masterpiece Carol offers a different, more sophisticated kind of seasonal romance. Set in 1950s New York against a backdrop of festive store displays and snowy streets, the film follows the intense bond between an uptown housewife played by Cate Blanchett and a young shop assistant portrayed by Rooney Mara.",
+          "Adapted from Patricia Highsmith's novel The Price of Salt, the film delivers classic Hollywood melodrama characterized by visual poise and emotional depth. Critics have praised its chic aesthetic and poignant tenderness, making it a standout selection for those wanting a romantic yet chilly Yuletide viewing experience."
+        ]
+      },
+      {
+        "h": "Golden Age Classics and Nostalgic Gems",
+        "p": [
+          "No holiday list is complete without Frank Capra's It's a Wonderful Life, a foundational pillar of festive cinema that has grown in stature since its initial modest box office run. Centered around James Stewart's deeply human portrayal of George Bailey and Lionel Barrymore's villainous Mr. Potter, the film continues to resonate powerfully through its exploration of community spirit and the true value of an individual life.",
+          "For those seeking a direct shortcut to childhood nostalgia, animated adaptations like The Snowman provide a magical connection to past Decembers. Featuring hand-drawn animation and the iconic musical track Walking in the Air, such short features effortlessly recapture an unadulterated sense of festive wonder."
+        ]
+      },
+      {
+        "h": "Unconventional and Non-Festive Thrillers",
+        "p": [
+          "Audiences seeking a break from traditional comfort and joy can turn to a sub-genre of films set during the holidays that offer very little seasonal cheer. The 2000s noir thriller Eileen, adapted by Ottessa Moshfegh from her own novel, places Thomasin McKenzie and Anne Hathaway in a 1964 Massachusetts winter setting that quickly veers into dark and shocking territory.",
+          "Similarly, Bob Clark's 1974 release Black Christmas stands out as a pioneering slasher film that predates Halloween by four years. Set within a closed-for-the-holidays girls' boarding school, its atmospheric chill and inventive suspense cemented its status as an enduring cult classic for horror fans."
+        ]
+      },
+      {
+        "h": "Family Entertainment and Musical Favorites",
+        "p": [
+          "Among holiday adaptations of Charles Dickens's classic novella, The Muppet Christmas Carol remains an undisputed high point of family-friendly entertainment. Directed by Brian Henson, the production pairs Michael Caine's utterly sincere portrayal of Ebenezer Scrooge with a vast ensemble of Muppet performers, including Kermit the Frog and Miss Piggy.",
+          "Blending wry humor, catchy musical numbers, and unexpected faithfulness to the original Victorian setting, the film balances levity with emotional resonance. Disney+ releases have even included versions featuring the previously restored ballad When Love Is Gone, enhancing its enduring appeal."
+        ]
+      },
+      {
+        "h": "Bittersweet Contemporary Dramas",
+        "p": [
+          "Alexander Payne's comedy-drama The Holdovers successfully injected a fresh, bittersweet perspective into modern holiday filmmaking by trading excessive sentimentality for genuine character growth. Set at a New England boarding school in 1970, the narrative follows a grumpy professor played by Paul Giamatti, a troubled student played by Dominic Sessa, and a grieving head cook played by Da'Vine Joy Randolph.",
+          "The trio forms an unlikely bond over the Christmas break, embodying themes of redemption, renewal, and generosity. Anchored by sharp writing and stellar performances, the film channels the spirit of American New Wave cinema to deliver a profoundly moving holiday story."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A newly published guide highlights the best Christmas films tailored to various viewer moods, drawing on extensive historical reviews. The curated selections span multiple genres, encompassing romantic dramas like Carol, golden age classics like It's a Wonderful Life, dark thrillers, and family favorites.",
+          "This diverse approach provides audiences with alternative viewing options for the festive season, ranging from comforting nostalgia to unconventional seasonal horror."
+        ]
+      }
+    ],
+    "facts": [
+      "Carol is directed by Todd Haynes and stars Cate Blanchett and Rooney Mara.",
+      "It's a Wonderful Life was directed by Frank Capra and stars James Stewart and Lionel Barrymore.",
+      "Eileen was adapted by Ottessa Moshfegh and stars Thomasin McKenzie and Anne Hathaway.",
+      "The Muppet Christmas Carol stars Michael Caine and features various Muppet characters.",
+      "The Snowman features the track Walking in the Air.",
+      "The Holdovers is set in 1970 and stars Paul Giamatti, Dominic Sessa, and Da'Vine Joy Randolph.",
+      "Black Christmas was released in 1974 and directed by Bob Clark."
+    ],
+    "entities": {
+      "people": [
+        "Todd Haynes",
+        "Cate Blanchett",
+        "Rooney Mara",
+        "Frank Capra",
+        "James Stewart",
+        "Lionel Barrymore",
+        "Ottessa Moshfegh",
+        "Thomasin McKenzie",
+        "Anne Hathaway",
+        "Brian Henson",
+        "Michael Caine",
+        "Raymond Briggs",
+        "Alexander Payne",
+        "Paul Giamatti",
+        "Dominic Sessa",
+        "Da'Vine Joy Randolph",
+        "Bob Clark"
+      ],
+      "titles": [
+        "Carol",
+        "It's a Wonderful Life",
+        "Eileen",
+        "The Muppet Christmas Carol",
+        "The Snowman",
+        "The Holdovers",
+        "Black Christmas",
+        "Halloween",
+        "Love Actually",
+        "The Holiday",
+        "Lady Macbeth",
+        "The Last Detail",
+        "Five Easy Pieces"
+      ]
+    },
+    "keywords": [
+      "best Christmas movies",
+      "It's a Wonderful Life",
+      "The Muppet Christmas Carol",
+      "Carol film",
+      "The Holdovers"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/10122026-04ce435.jpg?resize=1200%2C630",
+        "caption": "The Ultimate Guide to the Best Christmas Movies for Every Festive Mood",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 07:00:40 GMT"
+  },
+  "1aq2x6r": {
+    "id": "1aq2x6r",
+    "type": "news",
+    "headline": "Madhuri Dixit Announces First Ever ₹1 Crore Winner on Kon Honar Crorepati",
+    "dek": "Mumbai resident Dilip Kulkarni makes history as the first contestant to win ₹1 crore on the Marathi quiz show Kon Honar Crorepati during Madhuri Dixit's debut season as host.",
+    "body": [
+      {
+        "h": "Historic Win on Kon Honar Crorepati",
+        "p": [
+          "Actor Madhuri Dixit has declared the first-ever ₹ 1 crore winner in the history of the Marathi quiz show Kon Honar Crorepati. The milestone event took place during Dixit's inaugural season hosting the program, bringing unprecedented attention to the popular television quiz show.",
+          "The top prize was claimed by 60-year-old Mumbai resident Dilip Kulkarni, who successfully navigated the final question to secure the historic payout according to official press statements released by the network."
+        ]
+      },
+      {
+        "h": "Host Madhuri Dixit Shares Her Experience",
+        "p": [
+          "Madhuri Dixit expressed immense pride regarding the landmark victory during her first stint as the show's host. She noted that the season's tagline of changing the game truly manifested with this record-breaking achievement.",
+          "Recalling the tension of the final moments, the actor admitted that her heart was racing as Kulkarni approached the ultimate question, and she expressed profound joy upon seeing him succeed."
+        ]
+      },
+      {
+        "h": "Dilip Kulkarni's Early Hardships",
+        "p": [
+          "Dilip Kulkarni reflected on a challenging youth marked by significant financial struggles. At the age of 15, he left his home to pursue an education supported by a meager allowance of ₹ 200 per month.",
+          "To sustain himself during those difficult years, he took on various odd jobs, which included working as a light handler during video shoots and cleaning apartments to make ends meet."
+        ]
+      },
+      {
+        "h": "Overcoming Obstacles to Achieve Success",
+        "p": [
+          "Recalling his early academic hurdles, Kulkarni shared an instance where a friend stepped in anonymously to pay the ₹ 17 examination fee required for him to sit for a crucial test.",
+          "When the ₹ 1 crore figure flashed on his screen, the contestant admitted he froze in disbelief, unaware until the host confirmed that he had set a new benchmark for the quiz format."
+        ]
+      },
+      {
+        "h": "Fulfilling a Promise with a Special Dance",
+        "p": [
+          "True to a prior commitment made when Kulkarni crossed the ₹ 50 lakh milestone, Madhuri Dixit joined him on stage to perform a celebratory dance.",
+          "The two danced to the popular Marathi track 'Zingaat', with Kulkarni describing the moment as a childhood dream come true, noting that the actor graciously followed his lead."
+        ]
+      },
+      {
+        "h": "Philanthropic Plans for the Winnings",
+        "p": [
+          "Kulkarni outlined clear intentions for utilizing his substantial cash prize to support social causes close to his heart. He intends to allocate a portion of the funds toward promoting moral education across schools and colleges.",
+          "Additionally, he plans to contribute financial assistance to drought-affected farmers residing within the state of Maharashtra."
+        ]
+      },
+      {
+        "h": "Broadcast Details",
+        "p": [
+          "Viewers interested in watching the historic episode can catch the special telecast scheduled for December 11 and December 12 at 9 pm.",
+          "The program will be broadcast on Sony Marathi as well as available for streaming on the Sony LIV platform."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Madhuri Dixit announced 60-year-old Mumbai resident Dilip Kulkarni as the first-ever ₹ 1 crore winner on the Marathi quiz show Kon Honar Crorepati during her debut season as host. Kulkarni, a former All India Radio employee, shared his plans to use his winnings for moral education and drought-affected farmers, while also celebrating with a dance alongside Dixit."
+        ]
+      }
+    ],
+    "facts": [
+      "Dilip Kulkarni is a 60-year-old Mumbai resident and former All India Radio employee.",
+      "He won ₹1 crore on the Marathi quiz show Kon Honar Crorepati.",
+      "The special episode featuring his win is scheduled to broadcast on December 11 and 12 at 9 pm on Sony Marathi and Sony LIV.",
+      "Madhuri Dixit is the host of this season of the show."
+    ],
+    "entities": {
+      "people": [
+        "Madhuri Dixit",
+        "Dilip Kulkarni"
+      ],
+      "titles": [
+        "Kon Honar Crorepati"
+      ]
+    },
+    "keywords": [
+      "Kon Honar Crorepati",
+      "Madhuri Dixit",
+      "Dilip Kulkarni",
+      "Kon Honar Crorepati winner"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/tv1_1753008002709_1753008018560.jpeg",
+        "caption": "Madhuri Dixit Announces First Ever ₹1 Crore Winner on Kon Honar Crorepati",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 13:30:47 +0530"
+  },
+  "50fdcn": {
+    "id": "50fdcn",
+    "type": "news",
+    "headline": "Allahabad High Court Orders CCPA To Wrap Up Celebrity Pan Masala Probe",
+    "dek": "The Lucknow bench of the Allahabad High Court has instructed the Central Consumer Protection Authority to finalize its investigation into high-profile advertisements for gutkha and pan masala within three months.",
+    "body": [
+      {
+        "h": "Court Direction",
+        "p": [
+          "The Lucknow bench of the Allahabad High Court has mandated that the Central Consumer Protection Authority finalize its ongoing investigation within three months. The inquiry centers on endorsements of gutkha and pan masala brands by well-known Bollywood actors and former sports stars.",
+          "A bench consisting of Justice Rajan Roy and Justice A K Chaudhary issued the directive during court proceedings. The panel instructed that the regulatory body must complete its review, barring any legal obstacles, and submit an affidavit containing its final findings."
+        ]
+      },
+      {
+        "h": "Origin of the Public Interest Litigation",
+        "p": [
+          "The judicial intervention stems from a Public Interest Litigation filed by local advocate Motilal Yadav. The petitioner approached the judiciary to challenge the widespread promotion of tobacco-adjacent and mouth freshener products by famous personalities.",
+          "The legal filing argues that endorsements by celebrated public figures create a misleading impression on ordinary consumers. Furthermore, the petition contends that these promotional campaigns breach established consumer protection regulations."
+        ]
+      },
+      {
+        "h": "Delay in Regulatory Proceedings",
+        "p": [
+          "During the recent hearing, the Central Consumer Protection Authority submitted an affidavit acknowledging that the inquiry remains open. The bench highlighted that the investigation originally commenced on September 12, 2023, following an initial representation from the petitioner.",
+          "Because the probe has lingered for an extended period without a conclusion, the judges underscored the necessity of expediting the process. The court has scheduled the matter for a subsequent review in March 2027 to monitor compliance."
+        ]
+      },
+      {
+        "h": "Prominent Personalities Named",
+        "p": [
+          "The legal petition incorporates a substantial list of respondents, including various manufacturing companies alongside a roster of legendary cricketers. Former sports icons named in the documents comprise Kapil Dev, Sunil Gavaskar, Virender Sehwag, and Chris Gayle.",
+          "In addition to the cricketers, a large contingent of prominent film stars is cited in the complaint. The actor respondents feature Amitabh Bachchan, Shah Rukh Khan, Akshay Kumar, Ajay Devgn, Salman Khan, Hrithik Roshan, Tiger Shroff, Saif Ali Khan, and Ranveer Singh."
+        ]
+      },
+      {
+        "h": "Debate Over National Honors",
+        "p": [
+          "A central argument presented in the litigation involves the moral responsibility of individuals who hold prestigious civilian distinctions. The petitioner specifically pointed out that several celebrities who actively promote these commercial items are also recipients of Padma awards.",
+          "This aspect of the complaint raises questions about the influence and example set by citizens recognized for exceptional service to the nation. Critics and petitioners argue that such commercial associations conflict with the dignity associated with elite state honors."
+        ]
+      },
+      {
+        "h": "Broader Implications for Advertising",
+        "p": [
+          "The case draws attention to the intersection of celebrity culture, corporate advertising, and public health standards. Promotional campaigns for surrogate products often utilize star power to maintain visibility despite restrictions on direct tobacco marketing.",
+          "A definitive ruling or finding by the consumer protection authority could influence how regulatory bodies oversee similar endorsements in the future. Observers are closely watching the proceedings to see if stricter guidelines emerge for high-profile advertising contracts."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Allahabad High Court directed the Central Consumer Protection Authority to finish its pending investigation into pan masala ads featuring major Bollywood stars and cricketers within three months. The probe, stemming from a public interest litigation filed by an advocate, has been pending since September 2023 and will be reviewed again in March 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "The Allahabad High Court Lucknow bench issued the direction on Wednesday.",
+      "The bench comprises Justice Rajan Roy and Justice A K Chaudhary.",
+      "The PIL was filed by advocate Motilal Yadav.",
+      "The CCPA investigation was initiated on September 12, 2023.",
+      "The next hearing is scheduled for March 2027.",
+      "Cricketers named include Kapil Dev, Sunil Gavaskar, Virender Sehwag, and Chris Gayle.",
+      "Bollywood actors named include Amitabh Bachchan, Shah Rukh Khan, Akshay Kumar, Ajay Devgn, Salman Khan, Hrithik Roshan, Tiger Shroff, Saif Ali Khan, and Ranveer Singh."
+    ],
+    "entities": {
+      "people": [
+        "Amitabh Bachchan",
+        "Shah Rukh Khan",
+        "Salman Khan",
+        "Akshay Kumar",
+        "Ajay Devgn",
+        "Hrithik Roshan",
+        "Tiger Shroff",
+        "Saif Ali Khan",
+        "Ranveer Singh",
+        "Kapil Dev",
+        "Sunil Gavaskar",
+        "Virender Sehwag",
+        "Chris Gayle",
+        "Rajan Roy",
+        "A K Chaudhary",
+        "Motilal Yadav"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Amitabh Bachchan pan masala ads",
+      "Shah Rukh Khan pan masala investigation",
+      "Allahabad High Court CCPA probe",
+      "pan masala advertisements PIL"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136616219,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Allahabad High Court Orders CCPA To Wrap Up Celebrity Pan Masala Probe",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T13:59:42+05:30"
   }
 };
