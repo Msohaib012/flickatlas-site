@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T08:51:10Z",
-    "run_id": "48264718538",
-    "status": "success",
-    "checked": {
-     "candidates": 245,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Lokesh Kanagaraj - Ajith Kumar Movie Update: Raghava Lawrence Hints At Collaboration After Allu Arjun's AA23",
-      "Aakasamlo Oka Tara North America Box Office: Dulquer Salmaan’s Film Achieves Breakeven In 18 Days!",
-      "Suriya's Scene Records the Second-Biggest Tamil Film Debut on Netflix Since 2024 and Ranks Second Globally in Weekly Non-English Viewing Hours",
-      "Raj ‘manipulated’ Smita Patil, says Prahlad Kakkar, recalls Vinod Khanna being ‘very irregular'",
-      "Janhvi Kapoor's Mumbai home burgled",
-      "SJ Suryah helps elderly woman after car accident in Chennai",
-      "Radhika Pandit celebrates 10th wedding anniversary with Yash",
-      "Manoj Kumar Bhatia Dies: CINTAA confirms his death",
-      "Naseeruddin Shah declines to comment on Delimitation Bill",
-      "Ram Charan reveals Chiranjeevi treats him like competition and not son, says his father goes quiet on his ‘bad films’",
-      "Batman', 'Sin City' creator Frank Miller dies at 69",
-      "Millie Bobby Brown to star in rom-com 'Just Picture It'",
-      "Barack Obama's 18 favourite films of 2026 are out. Here's where to stream them",
-      "Veteran ABC Affiliate Reporter Is Leaving TV News for New Role After 7+ Years",
-      "Christina Applegate Recalls Her Cheeky ‘No T-tties’ Warning to Playboy’s Hugh Hefner",
-      "Megyn Kelly Criticizes Meghan Markle, Says She’s Copying Kate Middleton Again",
-      "Paramount+’s 98-Episode Space Sci-Fi Adventure Is A Masterpiece Until Its Disastrous Finale",
-      "All 45 Episodes Of Netflix's Best Sci-Fi Series Deliver Peak Visuals",
-      "Netflix’s 32-Episode Psychological Spy Thriller Delivers A Masterclass In Cat-And-Mouse Warfare",
-      "All 50 Episodes Of This 10/10 Sci-Fi Series Deliver An Acting Masterclass"
-     ],
-     "updated": [],
-     "count": 230,
-     "detail": "245 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-09T09:52:21Z",
     "run_id": "48274910534",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "239 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T09:53:00Z",
-    "run_id": "48274910534",
+    "run_at": "2026-12-10T07:51:49Z",
+    "run_id": "48499131237",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 309,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Salman Khan Addresses Paid Trolling Amid Mixed Reviews and Box Office Figures for Maatrubhumi",
-      "AI-Generated Microdrama 'My Boyfriend Is a Black Cat' Sets Global NetShort Premiere",
-      "Ram Charan Shares Insights on Father Chiranjeevi Treating Him Like a Competitor",
-      "Red Velvet Member Wendy Joins Boom and Jang Min Ho on Pyeonstorang to Enjoy Farm Fresh Vegetables"
+      "Fool In Love Episode 19 Release Timings TODAY: Ing & Yok's Heartbreaking Reunion ALERT! When & Where To Watch?",
+      "Bigg Boss 20: CM Omar Abdullah Urges Audience To Vote For Qazi Touqeer Ahead Of BB20 Finale",
+      "Rajinikanth Dismisses Rumours Of Becoming President Of India, Says Claims Have 'No Truth'",
+      "Allahabad High Court Directs CCPA To Complete Probe Into Celebs Promoting Pan Masala In 3 Months",
+      "Top TV Updates: Gullu Decodes Bigg Boss 20 Ticket To Finale Task. Why Yung DSA Praised Him?",
+      "Rajinikanth Birthday: Murattu Kalai, Annamalai, Thalapathy, Sivaji & Other Films Re-Releasing On Dec 11",
+      "Avengers: Doomsday India Box Office Day 1 Advance Booking (7 Days To Go): Only 2.2 Crore Away From Becoming 2nd Biggest MCU Opener Of All Time!",
+      "Vrushakarma Worldwide Box Office: Naga Chaitanya Scores His 8th 50 Crore Grosser, Twice As Many As Vijay Deverakonda!",
+      "The Hunger Games: Sunrise On The Reaping North America Box Office: Closes In On Steven Spielberg’s Jaws, The OG Summer Blockbuster",
+      "Ramayana Box Office: Ranbir Kapoor, Yash starrer epic continues good hold on 5th Wednesday, collects Rs 1036 crore in 35 days",
+      "Maatrubhumi Box Office Collections: Salman Khan starrer continues to struggle, nets Rs 26 crore in 6 days",
+      "Eetha Box Office Collections: Shraddha Kapoor starrer holds steady on Wednesday, mints Rs 45 crore in 6 days",
+      "Ranbir, Alia, Vicky's 'Love & War' Trailer Out Today; Film Releases On January 21, 2027",
+      "Sanjay Dutt Urges Rajkumar Hirani to Make Munna Bhai 3 at the Munna Bhai MBBS Re-Release Premiere",
+      "Case filed against SJ Suryah for rash driving after Chennai accident",
+      "Jayasurya explains ‘Kathanar’ delay; compares it to ‘Ramayana'",
+      "Jayasurya reveals how 'Kantara' led to his friendship with Rishab Shetty",
+      "Anant Joshi defends Shraddha Kapoor amid 'Eetha' criticism",
+      "Swara Bhasker’s father-in-law passes away",
+      "Nagarjuna praises son Naga Chaitanya's film choices at 'Vrushakarma' event"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 291,
+     "detail": "302 stories, 2 duplicates removed, 7 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 0 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-10T07:52:28Z",
+    "run_id": "48499131237",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Box Office: Ranbir Kapoor and Yash Starrer Maintains Steady Pace on Fifth Wednesday",
+      "Case Filed Against Actor-Director SJ Suryah Following Road Accident in Chennai",
+      "Prime Video's 40-Episode Dystopian Sci-Fi Series Expands On Chris Evans Movie Masterpiece",
+      "Superstar Rajinikanth Clears the Air, Rejects Rumors of Presidential Candidature"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-09T08:51:52Z",
-    "run_id": "48264718538",
-    "status": "success",
-    "checked": {
-     "candidates": 606,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 606, coming 0"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,34 +1896,27 @@
      "detail": "now 611, coming 0"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-10T07:52:28Z",
+    "run_id": "48499131237",
+    "status": "success",
+    "checked": {
+     "candidates": 611,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 611, coming 0"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-09T08:59:16Z",
-    "run_id": "48264718538",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "wbjwy7",
-      "1as7xpl",
-      "5ctdgt",
-      "mzxj4b",
-      "8esahw",
-      "1lww0ki",
-      "ndlm88"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2450,27 +2425,26 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T08:59:14Z",
-    "run_id": "48264718538",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-10T07:53:27Z",
+    "run_id": "48499131237",
     "status": "success",
     "checked": {
-     "candidates": 845,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 796 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2884,19 +2858,27 @@
      "detail": "+0 new rows, 9 updated rows, 798 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T07:53:25Z",
+    "run_id": "48499131237",
+    "status": "success",
+    "checked": {
+     "candidates": 848,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 798 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3133,33 +3115,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-09T10:05:44Z",
-    "run_id": "48274910534",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Red Velvet Member Wendy Joins Boom and Jang Min Ho on Pyeonstorang to Enjoy Farm Fresh Vegetables",
-      "Salman Khan Addresses Paid Trolling Amid Mixed Reviews and Box Office Figures for Maatrubhumi",
-      "AI-Generated Microdrama 'My Boyfriend Is a Black Cat' Sets Global NetShort Premiere",
-      "Ram Charan Shares Insights on Father Chiranjeevi Treating Him Like a Competitor",
-      "Tiger Shroff To Lead Action Romance Hitman Under Bhansali Productions And Cine1 Studios"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3682,19 +3650,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-10T07:53:26Z",
+    "run_id": "48499131237",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Box Office: Ranbir Kapoor and Yash Starrer Maintains Steady Pace on Fifth Wednesday",
+      "Prime Video's 40-Episode Dystopian Sci-Fi Series Expands On Chris Evans Movie Masterpiece",
+      "Superstar Rajinikanth Clears the Air, Rejects Rumors of Presidential Candidature",
+      "Case Filed Against Actor-Director SJ Suryah Following Road Accident in Chennai"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3962,19 +3943,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4288,31 +4269,19 @@
      "count": 20
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-09T08:51:51Z",
-    "run_id": "48264718538",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 230 still unprocessed; today by category: movies 6/6, tv_dramas 2/4, episodes 0/2, box_office 6/6, celebrities_events 7/5, upcoming_releases 4/4, ott_streaming 4/4, trailers 4/3, awards 0/2, music_ost 1/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Frank Miller, Legendary Comic Book Creator of Batman and Sin City, Passes Away at 69",
-      "Harry Potter Fans Express Thrill as HBO Drops Final Trailer for Upcoming TV Adaption",
-      "Sunny Deol's Suryaa Teaser Faces Fresh Hurdle As MP High Court Restrains YouTube Release Till Censor Certification",
-      "Barack Obama Releases His 18 Favorite Films of 2026 With Streaming Details"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4813,19 +4782,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-10T07:52:27Z",
+    "run_id": "48499131237",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 291 still unprocessed; today by category: movies 5/6, tv_dramas 6/4, episodes 0/2, box_office 5/6, celebrities_events 4/5, upcoming_releases 1/4, ott_streaming 4/4, trailers 3/3, awards 2/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Box Office: Ranbir Kapoor and Yash Starrer Maintains Steady Pace on Fifth Wednesday",
+      "Case Filed Against Actor-Director SJ Suryah Following Road Accident in Chennai",
+      "Prime Video's 40-Episode Dystopian Sci-Fi Series Expands On Chris Evans Movie Masterpiece",
+      "Superstar Rajinikanth Clears the Air, Rejects Rumors of Presidential Candidature"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5139,24 +5120,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 435,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5441,24 +5417,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 15,
+     "count": 362,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5803,19 +5779,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 27,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6065,19 +6046,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6312,19 +6293,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6607,19 +6588,19 @@
      "count": 43
     },
     "reason": null
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6860,19 +6841,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7102,19 +7083,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7363,6 +7344,16 @@
     "category": "Trending News",
     "run_at": "2026-12-10T07:01:19Z",
     "run_id": "48490621713",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7906,16 +7897,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-09T10:05:53Z",
     "run_id": "48274910534",
     "status": "skipped",
@@ -8152,19 +8133,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-09T08:59:27Z",
-    "run_id": "48264718538",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8394,8 +8375,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-10T07:53:33Z",
+    "run_id": "48499131237",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-10T07:01:19Z"
+ "updated_at": "2026-12-10T07:53:33Z"
 }

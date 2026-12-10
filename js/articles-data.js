@@ -389705,5 +389705,367 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-10T06:52:54Z"
+  },
+  "cvgy74": {
+    "id": "cvgy74",
+    "type": "news",
+    "headline": "Ramayana Box Office: Ranbir Kapoor and Yash Starrer Maintains Steady Pace on Fifth Wednesday",
+    "dek": "The mythological epic Ramayana: Part 1 continues its strong theatrical run, crossing a massive milestone in its fifth week despite facing competition from fresh cinematic releases.",
+    "body": [
+      {
+        "h": "The Box Office Journey on Day 35",
+        "p": [
+          "The cinematic epic Ramayana: Part 1 has demonstrated remarkable endurance at the box office, maintaining a solid foothold during its fifth week in theaters. On its thirty-fifth day, which marked the fifth Wednesday of its theatrical run, the feature brought in a collection of Rs. 1.75 crore.",
+          "This steady weekday performance pushed the cumulative domestic gross of the feature to a staggering Rs. 1035.50 crore, a total that includes applicable 3D charges. Even after completing more than a month in cinemas, the film continues to draw audiences."
+        ]
+      },
+      {
+        "h": "Fifth Weekend Resilience Amidst New Releases",
+        "p": [
+          "The feature successfully withstood competition from fresh titles arriving on the previous Friday by putting up a resilient display over its fifth weekend. Ticket sales picked up notably as the weekend progressed, starting with Rs. 3 crore on Friday.",
+          "Momentum accelerated further over the next two days, with the production earning Rs. 6 crore on Saturday followed by an even stronger collection of Rs. 8 crore on Sunday. As the week transitioned into weekdays, earnings softened gradually to Rs. 2.15 crore on Monday and Rs. 2.60 crore on Tuesday before arriving at the Wednesday figures."
+        ]
+      },
+      {
+        "h": "Breakdown Across Language Versions",
+        "p": [
+          "A closer look at the linguistic performance reveals that the Hindi-language version of the film has been the primary driver of its domestic success. The Hindi belt has contributed a massive Rs. 782 crore to the overall tally.",
+          "Meanwhile, various dubbed versions of the project have collectively added another Rs. 253.50 crore to the domestic ledger. Industry projections indicate that the Hindi collections are tracking toward a final lifetime finish of approximately Rs. 795 crore."
+        ]
+      },
+      {
+        "h": "Comparison with Other Major Grossers",
+        "p": [
+          "Should the Hindi version reach its projected final earnings of around Rs. 795 crore, it would secure its position as the second-highest Hindi grosser of all time. However, it would still trail behind Dhurandhar: The Revenge by a considerable margin of nearly Rs. 200 crore.",
+          "Despite this gap, trade analysts note that the multi-language epic still retains a reasonable opportunity to surpass Dhurandhar: The Revenge when evaluated on the basis of total all-language collections combined."
+        ]
+      },
+      {
+        "h": "Financial Realities Versus Theatrical Numbers",
+        "p": [
+          "Although the enterprise has achieved blockbuster status in terms of raw ticket sales and footfalls, its underlying financial health tells a different story. Due to an extraordinarily high production budget and associated expenditures, the venture faces difficulties in turning a profit.",
+          "Consequently, industry observers emphasize that despite generating extraordinary figures at the ticket window, the feature technically qualifies as a financial losing affair and cannot be classified as a commercial hit."
+        ]
+      },
+      {
+        "h": "Insights Into 3D Charge Reporting Norms",
+        "p": [
+          "An interesting aspect of the current box office tracking involves the inclusion of 3D charges within the reported numbers. While historical industry standards typically excluded such fees from primary box office reporting, practices have evolved gradually over recent years.",
+          "The commercial run of this mythological venture has served as a prominent test case for this shift in reporting norms. When calculated exclusively without 3D charges, the cumulative domestic collection stands at a revised total of Rs. 960.95 crore."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ranbir Kapoor and Yash starrer Ramayana: Part 1 collected Rs. 1.75 crore on its fifth Wednesday, bringing its 35-day total to Rs. 1035.50 crore. Despite massive box office numbers, high production costs mean the film is not a financial hit."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part 1 collected Rs. 1.75 crore on its 5th Wednesday (Day 35).",
+      "The cumulative India gross reached Rs. 1035.50 crore in 35 days, including 3D charges.",
+      "The 5th weekend collections were Rs. 3 crore on Friday, Rs. 6 crore on Saturday, and Rs. 8 crore on Sunday.",
+      "The 5th Monday collection was Rs. 2.15 crore and the 5th Tuesday collection was Rs. 2.60 crore.",
+      "The Hindi version contributed Rs. 782 crore while dubbed versions contributed Rs. 253.50 crore.",
+      "Without 3D charges, the total India collection is Rs. 960.95 crore."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Nitesh Tiwari"
+      ],
+      "titles": [
+        "Ramayana: Part 1",
+        "Dhurandhar: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Ramayana Box Office",
+      "Ramayana Part 1 collection",
+      "Ranbir Kapoor Yash Ramayana",
+      "Ramayana 35 days box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/1527530415_1804234414_ramayan-2.webp",
+        "caption": "Ramayana Box Office: Ranbir Kapoor and Yash Starrer Maintains Steady Pace on Fifth Wednesday",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 13:09:34 +0530"
+  },
+  "1tntrl": {
+    "id": "1tntrl",
+    "type": "news",
+    "headline": "Case Filed Against Actor-Director SJ Suryah Following Road Accident in Chennai",
+    "dek": "A legal case has been registered against actor and director SJ Suryah in Chennai after his vehicle was involved in a collision that left a 60-year-old woman and a truck driver injured.",
+    "body": [
+      {
+        "h": "The Incident Near Kasimedu Signal",
+        "p": [
+          "Renowned actor and director SJ Suryah found himself at the center of an unexpected controversy following a road accident in Chennai. The incident occurred during the morning hours on Surya Narayanan Road, specifically near the Kasimedu signal.",
+          "According to reports detailing the event, the automobile driven by the celebrity collided with a fish-loading truck. The impact of this initial crash forced the truck into a pedestrian, a sixty-year-old woman identified as Vasuki, who was walking along the roadway."
+        ]
+      },
+      {
+        "h": "Injuries Sustained by Victims",
+        "p": [
+          "The collision resulted in significant injuries for those directly caught in the path of the vehicles. Vasuki suffered severe head trauma from the impact of the truck.",
+          "Additionally, the driver of the fish-loading truck, named Chandran, sustained injuries during the crash as well, prompting immediate concern and response from bystanders in the area."
+        ]
+      },
+      {
+        "h": "Immediate Assistance Provided",
+        "p": [
+          "Following the mishap, local residents rushed to the scene to render aid to the injured individuals. Demonstrating accountability, SJ Suryah joined forces with these onlookers to secure urgent medical assistance.",
+          "Together, they arranged transport for both Vasuki and the truck driver, sending them to a nearby private hospital via an autorickshaw so they could receive prompt treatment for their respective injuries."
+        ]
+      },
+      {
+        "h": "Travel Details and Film Shoot Context",
+        "p": [
+          "At the time the accident took place, the filmmaker and actor was en route to a specific destination for his professional commitments. He was traveling from Kasimedu toward Ennore.",
+          "The purpose of his morning journey was to participate in the ongoing filming schedule for his upcoming cinematic project titled Killer."
+        ]
+      },
+      {
+        "h": "Police Intervention and Legal Case",
+        "p": [
+          "Law enforcement authorities promptly stepped in to investigate the circumstances surrounding the collision. Officers attached to the Kasimedu Traffic Investigation Police arrived at the location to conduct thorough inquiries.",
+          "Upon concluding their preliminary assessments, authorities officially registered a case against SJ Suryah under multiple legal provisions, citing negligent driving that resulted in physical injury."
+        ]
+      },
+      {
+        "h": "Vehicle Confiscation and Ongoing Investigation",
+        "p": [
+          "As part of their active investigation into the mishap, police personnel seized the luxury vehicle belonging to the actor. The automobile was confiscated as part of the formal protocol.",
+          "Authorities confirmed that further inquiries regarding the exact sequence of events and liability in the crash are still actively underway."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A legal case has been filed against actor and director SJ Suryah in Chennai after his car collided with a fish-loading truck, which subsequently struck a 60-year-old pedestrian named Vasuki. While traveling to a film shoot for Killer, the actor helped transport the injured woman and the truck driver to the hospital before police confiscated his car and launched a formal investigation."
+        ]
+      }
+    ],
+    "facts": [
+      "The accident happened on a Wednesday morning.",
+      "The location of the accident was near the Kasimedu signal on Surya Narayanan Road in Chennai.",
+      "The 60-year-old woman injured in the accident is named Vasuki.",
+      "The driver of the fish-loading truck is named Chandran.",
+      "SJ Suryah was traveling from Kasimedu to Ennore for the filming of his movie Killer."
+    ],
+    "entities": {
+      "people": [
+        "SJ Suryah",
+        "Vasuki",
+        "Chandran"
+      ],
+      "titles": [
+        "Killer"
+      ]
+    },
+    "keywords": [
+      "SJ Suryah",
+      "Killer movie",
+      "SJ Suryah Chennai accident",
+      "SJ Suryah case"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136614668,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Case Filed Against Actor-Director SJ Suryah Following Road Accident in Chennai",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T12:54:51+05:30"
+  },
+  "nt50tp": {
+    "id": "nt50tp",
+    "type": "news",
+    "headline": "Prime Video's 40-Episode Dystopian Sci-Fi Series Expands On Chris Evans Movie Masterpiece",
+    "dek": "Discover how the acclaimed 40-episode streaming hit Snowpiercer reinvents the classic dystopian film through deeper worldbuilding, class warfare, and an incredible ensemble cast.",
+    "body": [
+      {
+        "h": "Reimagining A Cinematic Masterpiece For Television",
+        "p": [
+          "The acclaimed 40-episode television adaptation of Snowpiercer successfully brings a brilliant dystopian sci-fi premise from the big screen to streaming platforms. Based on the 2013 movie directed by Bong Joon Ho and starring Chris Evans, the series offers a fresh yet faithful take on the original concept.",
+          "Blending science-fiction, action, drama, and thriller elements, the show has captured the attention of viewers. Fans looking for an immersive binge-watching experience can find the series available across multiple streaming platforms."
+        ]
+      },
+      {
+        "h": "Roots In Graphic Novels And Film",
+        "p": [
+          "Both the cinematic adaptation and the serialized television version draw their foundational inspiration from Le Transperceneige, a French graphic novel created by Jacques Lob and Jean-Marc Rochette.",
+          "While the 2013 film provided a condensed and striking look at humanity's last survivors aboard a perpetually moving train, the television format allows for far more expansive storytelling and meticulous worldbuilding."
+        ]
+      },
+      {
+        "h": "Ambitious Worldbuilding And A Frozen Earth",
+        "p": [
+          "The narrative unfolds on a perpetually moving train carrying the remainder of human civilization across a frozen planet. This global catastrophe was triggered by failed attempts to combat severe global warming, freezing the Earth solid.",
+          "The series goes beyond the original film by establishing a fully functioning society on board. Passengers rely on structured food systems, specialized entertainment outlets, and dedicated medical services within the mechanical ark."
+        ]
+      },
+      {
+        "h": "An All-Star Ensemble Cast Led By Jennifer Connelly And Daveed Diggs",
+        "p": [
+          "The sprawling narrative features powerhouse performances from a notable ensemble cast, including Jennifer Connelly, Daveed Diggs, and Sean Bean.",
+          "Diggs stars as Andre Layton, a former police detective whose revolutionary spirit parallels Chris Evans' character from the film. Connelly portrays Melanie Cavill, an engineer maintaining the train's strict social order, while Bean plays billionaire creator Joseph Wilford."
+        ]
+      },
+      {
+        "h": "Complex Class Warfare Across Four Distinct Tiers",
+        "p": [
+          "While the 2013 film presents a stark binary divide between the privileged and the impoverished, the television series divides humanity into four distinct social classes. These include wealthy first class, professional second class, laboring third class, and the heavily discriminated Tail.",
+          "This intricate division deepens the central theme of class warfare. An initial murder mystery allows Layton to traverse these social tiers, giving viewers a comprehensive look at the entire train's stratified society."
+        ]
+      },
+      {
+        "h": "Critical Reception And Lasting Significance",
+        "p": [
+          "Critics have praised the series for elevating the scope of the original cinematic vision. NPR highlighted how the television adaptation successfully builds upon the science-fiction fueled dystopia established in the film.",
+          "By exploring what exists beyond the train in later seasons, the production introduces a mysterious environmental layer that resonates with fans of modern speculative fiction."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 40-episode dystopian sci-fi thriller Snowpiercer successfully expands on the 2013 film starring Chris Evans and directed by Bong Joon Ho. Featuring star performances from Jennifer Connelly, Daveed Diggs, and Sean Bean, the series deepens its exploration of class warfare and worldbuilding across streaming platforms."
+        ]
+      }
+    ],
+    "facts": [
+      "Snowpiercer is a 40-episode dystopian sci-fi thriller.",
+      "The original 2013 movie was directed by Bong Joon Ho and starred Chris Evans.",
+      "The series stars Jennifer Connelly, Daveed Diggs, and Sean Bean.",
+      "The story is inspired by the French graphic novel Le Transperceneige created by Jacques Lob and Jean-Marc Rochette."
+    ],
+    "entities": {
+      "people": [
+        "Chris Evans",
+        "Greg MacArthur",
+        "Bong Joon Ho",
+        "Jennifer Connelly",
+        "Daveed Diggs",
+        "Sean Bean",
+        "Jacques Lob",
+        "Jean-Marc Rochette",
+        "Andre Layton",
+        "Curtis",
+        "Melanie Cavill",
+        "Joseph Wilford",
+        "Paul Zbyszewski",
+        "Mickey Sumner",
+        "Bess Till"
+      ],
+      "titles": [
+        "Snowpiercer",
+        "Le Transperceneige",
+        "Silo",
+        "The Expanse"
+      ]
+    },
+    "keywords": [
+      "Snowpiercer TV series",
+      "Chris Evans Snowpiercer movie",
+      "Jennifer Connelly Snowpiercer",
+      "Daveed Diggs Snowpiercer",
+      "Bong Joon Ho Snowpiercer"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/snowpiercer-jennifer-connelly.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Prime Video's 40-Episode Dystopian Sci-Fi Series Expands On Chris Evans Movie Masterpiece",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 07:15:18 GMT"
+  },
+  "1cpjegj": {
+    "id": "1cpjegj",
+    "type": "news",
+    "headline": "Superstar Rajinikanth Clears the Air, Rejects Rumors of Presidential Candidature",
+    "dek": "Iconic actor Rajinikanth has formally addressed widespread social media speculation, firmly denying that he is being considered for the post of President of India.",
+    "body": [
+      {
+        "h": "Addressing the Presidential Speculation",
+        "p": [
+          "Renowned actor Rajinikanth has officially responded to intense online rumors suggesting his name was linked to the highest constitutional office in the country. Over the past few days, social media platforms and various media outlets became swamped with discussions claiming that the legendary film star might be in line for a presidential nomination.",
+          "These unverified reports quickly caught the attention of both his vast fan base and the general public, sparking widespread debate online regarding a potential shift in the actor's career path towards national politics."
+        ]
+      },
+      {
+        "h": "The Direct Clarification on X",
+        "p": [
+          "Putting an end to the swirling chatter, Rajinikanth took to social media to issue a direct statement clarifying his position. Utilizing his official account on the platform X, the superstar posted a clear rejection of the claims at 10:20 AM on December 10, 2026.",
+          "In his published message, the actor explicitly stated that the reports lacked any factual basis. He emphasized that there was zero truth to the allegations and dismissed the notion that such a political elevation would happen anytime in the future either."
+        ]
+      },
+      {
+        "h": "Origin of the Rumors",
+        "p": [
+          "The flurry of online speculation did not emerge from an official political source or institutional announcement. Instead, the narrative reportedly began following a specific prediction shared on social media by a journalist named Mahesh.",
+          "Following that initial social media post, the idea snowballed rapidly across multiple digital spaces, generating immense public curiosity despite the complete absence of confirmation from any political party or the actor himself."
+        ]
+      },
+      {
+        "h": "Prior Political Ambitions and Pivot",
+        "p": [
+          "Talk of Rajinikanth entering the political arena is not entirely new, as his name has frequently surfaced in discussions concerning Tamil Nadu politics over the years. The public discourse around his political entry intensified dramatically in December 2020.",
+          "At that specific juncture, the cinematic icon publicly announced his intention to establish a political party and dive straight into electoral politics, detailing specific ambitions to serve the public through governance."
+        ]
+      },
+      {
+        "h": "The 2020 Reversal Due to Health and COVID-19",
+        "p": [
+          "However, those anticipated political plans were short-lived. Citing severe health considerations alongside the challenging circumstances presented by the prevailing COVID-19 pandemic, Rajinikanth ultimately reversed his earlier decision.",
+          "By withdrawing his plans to launch the political party, he effectively halted all expectations surrounding his formal transition into electoral politics, choosing to prioritize his well-being instead."
+        ]
+      },
+      {
+        "h": "Consistency With His Stance",
+        "p": [
+          "Ever since stepping back from his electoral aspirations, the veteran actor has maintained a consistent distance from active political pursuits. His swift rejection of the recent presidential rumors aligns seamlessly with this long-standing boundary.",
+          "By dismissing the high-profile claims, Rajinikanth has reinforced his earlier stance of staying away from electoral politics, reassuring his followers that his focus remains elsewhere."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Rajinikanth took to X on December 10, 2026, to firmly dismiss false social media reports and rumors claiming he was being considered for the post of President of India. Noting that the claims stemmed from a journalist's prediction, the superstar clarified that the speculation had no truth to it and reaffirmed his ongoing distance from active politics following his 2020 withdrawal from electoral plans."
+        ]
+      }
+    ],
+    "facts": [
+      "Rajinikanth posted on X at 10:20 AM on December 10, 2026.",
+      "A journalist named Mahesh shared a prediction that triggered the speculation.",
+      "Rajinikanth announced his intention to launch a political party in December 2020.",
+      "Rajinikanth withdrew his decision to launch a political party due to health concerns and the COVID-19 situation."
+    ],
+    "entities": {
+      "people": [
+        "Rajinikanth",
+        "Mahesh"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Rajinikanth President of India",
+      "Rajinikanth X post December 10",
+      "Rajinikanth political news",
+      "Rajinikanth presidential rumours"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/rajinikanth-73531796886026.jpg",
+        "caption": "Superstar Rajinikanth Clears the Air, Rejects Rumors of Presidential Candidature",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 12:31:38 +0530"
   }
 };
