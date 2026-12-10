@@ -32,6 +32,134 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-10T22:52:06Z"
   },
+  "8wgnuv": {
+    "id": "8wgnuv",
+    "type": "news",
+    "headline": "James Cameron Moves to Skydance, Raising Questions About Future 'Avatar' Directing Duties",
+    "dek": "While James Cameron and Lightstorm Entertainment have signed a new film and TV deal with Skydance, the fate of the upcoming 'Avatar' sequels and who will direct them remains a key topic of discussion.",
+    "entities": {
+      "people": [
+        "James Cameron",
+        "Billie Eilish",
+        "Ellison",
+        "Channing Dungey",
+        "Matt Thunell",
+        "Adam Mason",
+        "Simon Boyes",
+        "Shirley Chen",
+        "Miku Martineau",
+        "Leonardo DiCaprio",
+        "Rupert Murdoch",
+        "Ron Howard",
+        "Jeremy Renner",
+        "Sean Astin",
+        "Don McLean",
+        "Paul Grellong",
+        "Ryan Paevey",
+        "Robbie G.K.",
+        "François Arnaud",
+        "Scott Clifton",
+        "John Kennedy",
+        "Brad Pitt",
+        "Denzel Washington",
+        "Jeff Bridges",
+        "Sarah Pidgeon",
+        "Meryl Streep",
+        "Colin Farrell",
+        "Kim Magnusson"
+      ],
+      "titles": [
+        "Avatar",
+        "Avatar 4",
+        "Avatar 5",
+        "Avatar: The Way of Water",
+        "Avatar: Fire and Ash",
+        "Blowback",
+        "Admission",
+        "The Sun",
+        "Ghosts of Hiroshima",
+        "Titanic",
+        "Terminator: Genisys",
+        "Terminator: Dark Fate",
+        "Billie Eilish: Hit Me Hard Soft",
+        "Ghost Army",
+        "Heated Rivalry",
+        "General Hospital",
+        "The Corrections",
+        "We Begin At The End",
+        "Silver",
+        "A Family Woman"
+      ]
+    },
+    "keywords": [
+      "James Cameron Skydance deal",
+      "Avatar 4",
+      "Avatar 5",
+      "James Cameron Lightstorm Entertainment"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/03/MCDAVAT_FE019.jpg?w=1024",
+        "caption": "James Cameron Moves to Skydance, Raising Questions About Future 'Avatar' Directing Duties",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 22:44:50 +0000"
+  },
+  "13ojyel": {
+    "id": "13ojyel",
+    "type": "news",
+    "headline": "Zero A.D. Chases $15M Debut to Challenge The Hunger Games at the Box Office",
+    "dek": "Angel Studios is hoping its new biblical thriller can dethrone Sunrise on the Reaping after a three-week box-office streak.",
+    "entities": {
+      "people": [
+        "Denton Davidson",
+        "Alejandro Monteverde",
+        "Jim Caviezel",
+        "Mel Gibson",
+        "Sam Worthington",
+        "Ben Mendelsohn",
+        "Gael García Bernal",
+        "Deva Cassel",
+        "Jesse Eisenberg",
+        "Julianne Moore",
+        "Paul Giamatti",
+        "Markus Schleinzer",
+        "Sandra Hüller",
+        "David Austin",
+        "Andrew Morahan",
+        "George Michael"
+      ],
+      "titles": [
+        "Zero A.D.: The Birth of Christ",
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Passion of the Christ",
+        "King of Kings",
+        "David",
+        "The Debut",
+        "Rose",
+        "Project Hail Mary",
+        "George Michael: The Faith Tour",
+        "Focker-in-Law",
+        "Hexed",
+        "Violent Night 2"
+      ]
+    },
+    "keywords": [
+      "Zero A.D. box office",
+      "Zero A.D. The Birth of Christ",
+      "Alejandro Monteverde Zero A.D.",
+      "Jim Caviezel Herod"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2026/12/9a55a6d6-a265-41cf-b643-90e6d5ad519f.webp?w=650",
+        "caption": "Zero A.D. Chases $15M Debut to Challenge The Hunger Games at the Box Office",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 22:30:00 +0000"
+  },
   "jru4z7": {
     "id": "jru4z7",
     "type": "news",
@@ -66,6 +194,123 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-11T03:23:39+05:30"
+  },
+  "1p4y3o8": {
+    "id": "1p4y3o8",
+    "type": "news",
+    "headline": "Channing Tatum's Acclaimed Thriller Josephine Expands to Hundreds of Theaters After Strong Festival Run",
+    "dek": "Channing Tatum and Gemma Chan's critically praised independent thriller Josephine has dramatically increased its theatrical footprint following a successful limited run.",
+    "entities": {
+      "people": [
+        "Channing Tatum",
+        "Gemma Chan",
+        "Mason Reeves",
+        "Beth de Araújo",
+        "Philip Ettinger"
+      ],
+      "titles": [
+        "Josephine",
+        "Avengers: Doomsday",
+        "Magic Mike",
+        "21 Jump Street",
+        "Kingsman: The Golden Circle",
+        "Foxcatcher"
+      ]
+    },
+    "keywords": [
+      "Josephine movie box office",
+      "Channing Tatum Josephine thriller",
+      "Beth de Araújo Josephine film",
+      "Josephine Sundance award winner"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/channing-tatum-in-josephine.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Channing Tatum's Acclaimed Thriller Josephine Expands to Hundreds of Theaters After Strong Festival Run",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 21:41:19 GMT"
+  },
+  "1hb16ka": {
+    "id": "1hb16ka",
+    "type": "news",
+    "headline": "Lionsgate Studios and French Firm Mediawan Enter Merger Negotiations",
+    "dek": "Lionsgate Studios is reportedly in discussion regarding a potential merger with France's Mediawan, as part of a proposal involving a cash component of approximately $2 billion.",
+    "entities": {
+      "people": [
+        "Todd Spangler",
+        "Elsa Keslassy",
+        "Paolo Strippoli",
+        "Pierre-Antoine Capton",
+        "David Ellison",
+        "Seth Rogen",
+        "Brad Pitt",
+        "Martin Scorsese",
+        "Angelina Jolie",
+        "Kelsey Grammer",
+        "Robert Eggers",
+        "Aaron",
+        "Ranbir Kapoor",
+        "Vicky Kaushal",
+        "Alia Bhatt",
+        "Sanjay Leela Bhansali",
+        "Nathan Fielder",
+        "Jennifer Lawrence",
+        "Elizabeth Holmes",
+        "Randy Newman",
+        "Taylor Swift",
+        "Manni Perez",
+        "Dylan Rourke",
+        "Robert Downey Jr.",
+        "Gwyneth Paltrow",
+        "Iman Vellani",
+        "Raye",
+        "Beyoncé",
+        "Andrew Wallenstein",
+        "Ben Affleck",
+        "Michael Burns"
+      ],
+      "titles": [
+        "The Spiral",
+        "The Hunger Games",
+        "John Wick",
+        "Saw",
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Invite",
+        "Tangles",
+        "The Studio",
+        "Darkwing Duck",
+        "This Is the End",
+        "12 Years a Slave",
+        "Cleopatra",
+        "Frasier",
+        "Werwulf",
+        "Love War",
+        "Andor",
+        "GTA 6",
+        "Iron Man",
+        "Avengers: Doomsday",
+        "Ms. Marvel",
+        "Where Is My Husband!",
+        "La Bola Negra"
+      ]
+    },
+    "keywords": [
+      "Lionsgate Studios",
+      "Mediawan merger",
+      "Pierre-Antoine Capton",
+      "Michael Burns",
+      "Lionsgate Starz separation"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/10/The-Hunger-Games-Sunrise-on-the-Reaping-112025-2-898cb8cfc0dd456aa1349862722bdf26.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Lionsgate Studios and French Firm Mediawan Enter Merger Negotiations",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 21:32:01 +0000"
   },
   "32obcx": {
     "id": "32obcx",
@@ -4638,40 +4883,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 09 Dec 2026 19:21:45 +0200"
   },
-  "1qfxh3p": {
-    "id": "1qfxh3p",
-    "type": "news",
-    "headline": "DC Fans Deeply Divided Following Revelations of Creative Clashes Between Matt Reeves and James Gunn",
-    "dek": "Recent reports regarding behind-the-scenes friction between filmmaker Matt Reeves and former studio heads James Gunn and Peter Safran have sparked intense debate among superhero movie enthusiasts.",
-    "entities": {
-      "people": [
-        "Matt Reeves",
-        "James Gunn",
-        "Peter Safran",
-        "Robert Pattinson",
-        "Jeremy Latcham",
-        "Zack Snyder"
-      ],
-      "titles": [
-        "The Batman",
-        "The Penguin"
-      ]
-    },
-    "keywords": [
-      "Matt Reeves Batman",
-      "James Gunn DC Studios",
-      "Robert Pattinson Batman",
-      "Peter Safran DC"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/matt-reeves-batman.jpg?resize=1200,630",
-        "caption": "DC Fans Deeply Divided Following Revelations of Creative Clashes Between Matt Reeves and James Gunn",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 17:20:49 +0000"
-  },
   "1o5k4ca": {
     "id": "1o5k4ca",
     "type": "news",
@@ -4712,38 +4923,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-09T17:00:16Z"
   },
-  "8f96aq": {
-    "id": "8f96aq",
-    "type": "news",
-    "headline": "Sanjay Leela Bhansali Sets December 10 Release Date for Highly Anticipated Love & War Trailer",
-    "dek": "Fans can finally catch a glimpse of Sanjay Leela Bhansali’s upcoming directorial venture, Love & War, as the makers confirm a grand Mumbai launch event for the official trailer.",
-    "entities": {
-      "people": [
-        "Sanjay Leela Bhansali",
-        "Ranbir Kapoor",
-        "Alia Bhatt",
-        "Vicky Kaushal"
-      ],
-      "titles": [
-        "Love & War"
-      ]
-    },
-    "keywords": [
-      "Love & War",
-      "Sanjay Leela Bhansali",
-      "Ranbir Kapoor",
-      "Alia Bhatt",
-      "Vicky Kaushal"
-    ],
-    "images": [
-      {
-        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/Love-and-War.jpeg",
-        "caption": "Sanjay Leela Bhansali Sets December 10 Release Date for Highly Anticipated Love & War Trailer",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 18:53:25 +0200"
-  },
   "1jbsd5y": {
     "id": "1jbsd5y",
     "type": "news",
@@ -4775,6 +4954,51 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 20:33:13 +0530"
+  },
+  "11punmn": {
+    "id": "11punmn",
+    "type": "news",
+    "headline": "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
+    "dek": "During a recent appearance on Koffee With Karan Season 9, filmmaker Karan Johar publicly apologised to Ibrahim Ali Khan for how his initial movies fared.",
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Ibrahim Ali Khan",
+        "Sara Ali Khan",
+        "Ranveer Singh",
+        "Alia Bhatt",
+        "Shauna Gautam",
+        "Khushi Kapoor",
+        "Kayoze Irani",
+        "Kajol",
+        "Prithviraj Sukumaran",
+        "Kunal Deshmukh",
+        "Sreeleela"
+      ],
+      "titles": [
+        "Koffee With Karan",
+        "Tashan",
+        "Rocky Aur Rani Kii Prem Kahaani",
+        "Nadaaniyan",
+        "Sarzameen",
+        "Diler"
+      ]
+    },
+    "keywords": [
+      "Karan Johar Ibrahim Ali Khan",
+      "Koffee With Karan Season 9",
+      "Nadaaniyan Sarzameen",
+      "Ibrahim Ali Khan debut",
+      "Diler film 2027"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Karan_Johar_Ibrahim_Ali_Khan_1796826618179_5elI_1796826624736_dGfe_d4169ae3-ba13-440b-9a16-32399b26d36c_85VV.jpg",
+        "caption": "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 20:32:42 +0530"
   },
   "1p57avu": {
     "id": "1p57avu",
@@ -4893,48 +5117,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-08T15:00:08Z"
-  },
-  "hp4git": {
-    "id": "hp4git",
-    "type": "news",
-    "headline": "BTS Sets All-Time Touring Records With ARIRANG World Tour on Billboard Boxscore Charts",
-    "dek": "The Korean septet's 2026 reunion tour grossed $586.3 million and sold nearly three million tickets during the chart year, breaking previous historical records.",
-    "entities": {
-      "people": [
-        "Jin",
-        "Jimin",
-        "Suga",
-        "Jung Kook",
-        "V",
-        "j-hope",
-        "RM",
-        "Bad Bunny",
-        "Beyoncé",
-        "Taylor Swift",
-        "The Weeknd",
-        "Usher",
-        "Chris Brown",
-        "Lady Gaga"
-      ],
-      "titles": [
-        "ARIRANG",
-        "SWIM"
-      ]
-    },
-    "keywords": [
-      "BTS ARIRANG World Tour",
-      "BTS Billboard Boxscore 2026",
-      "BTS tour gross $586.3 million",
-      "BTS Top Tours chart"
-    ],
-    "images": [
-      {
-        "url": "https://www.billboard.com/wp-content/uploads/2026/12/2296012565-e1796311506335.jpg?w=1024",
-        "caption": "BTS Sets All-Time Touring Records With ARIRANG World Tour on Billboard Boxscore Charts",
-        "source": "Billboard"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 14:26:12 +0000"
   },
   "mer2f4": {
     "id": "mer2f4",

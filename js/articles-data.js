@@ -396113,5 +396113,488 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-10T22:52:06Z"
+  },
+  "8wgnuv": {
+    "id": "8wgnuv",
+    "type": "news",
+    "headline": "James Cameron Moves to Skydance, Raising Questions About Future 'Avatar' Directing Duties",
+    "dek": "While James Cameron and Lightstorm Entertainment have signed a new film and TV deal with Skydance, the fate of the upcoming 'Avatar' sequels and who will direct them remains a key topic of discussion.",
+    "body": [
+      {
+        "h": "The New Skydance Partnership",
+        "p": [
+          "James Cameron and his Lightstorm Entertainment banner have established an exclusive film and television agreement with Skydance. This major industry shift opens up fresh opportunities for the celebrated filmmaker to craft original stories across various platforms.",
+          "Under the terms of this new pact, Cameron is slated to develop, write, and produce original concepts while also directing two event-scale theatrical tentpoles. Furthermore, the arrangement grants him access to prominent brands, franchises, and intellectual property housed under the Warner Bros. and Paramount umbrellas."
+        ]
+      },
+      {
+        "h": "Implications for the 'Avatar' Franchise",
+        "p": [
+          "Following the announcement of the Skydance partnership, immediate questions arose concerning the trajectory of the immensely popular 'Avatar' series. Insiders indicate that although nothing is officially greenlit yet, Cameron will remain involved in developing the subsequent installments in the franchise.",
+          "Disney currently maintains future release dates for 'Avatar 4' and 'Avatar 5', setting them for December 21, 2029, and December 19, 2031, respectively. Reports also show that portions of 'Avatar 4' have already been filmed."
+        ]
+      },
+      {
+        "h": "Uncertainty Surrounding the Director's Chair",
+        "p": [
+          "While Cameron's continued involvement in development is assured, the identity of the person who will direct the upcoming sequels is still undecided. Prior to finalizing his new deal with Skydance, the filmmaker hinted that he might be ready to pass the helming duties to another individual.",
+          "Compounding this decision is Cameron's interest in potentially pursuing a World War II picture titled 'Ghosts of Hiroshima' as his next directing project. Should he choose that path, Disney will face a significant choice regarding who should take over the reins of the 'Avatar' universe."
+        ]
+      },
+      {
+        "h": "Box Office Legacy and Recent Performance",
+        "p": [
+          "The 'Avatar' franchise stands as the highest-grossing trilogy in the history of cinema. Through the original 2009 film 'Avatar', 2022's 'Avatar: The Way of Water', and 2025's 'Avatar: Fire and Ash', the series has accumulated an impressive $6.74 billion at the global box office.",
+          "However, 'Avatar: Fire and Ash' brought in $1.49 billion globally, which fell nearly $1 billion short of 'The Way of Water'. Given the massive budgets required for these productions, Disney will weigh these performance figures carefully moving forward."
+        ]
+      },
+      {
+        "h": "Cameron's Record-Breaking Cinematic History",
+        "p": [
+          "James Cameron holds a unique distinction as the only filmmaker to place three movies in the all-time global box office top ten, with each surpassing the $2 billion threshold worldwide. These include 'Avatar' at number two with $2.92 billion, 'Avatar: The Way of Water' at number four with $2.33 billion, and 'Titanic' at number six with $2.66 billion.",
+          "Altogether, the cinematic works directed by Cameron have grossed approximately $10.3 billion worldwide. His historic commercial success underscores the massive scale and enduring appeal of his tentpole projects."
+        ]
+      },
+      {
+        "h": "Prior Collaborations With Ellison",
+        "p": [
+          "The partnership between James Cameron and Skydance builds upon a history of prior collaborations. Cameron previously worked alongside Ellison on 'Terminator: Genisys' in 2015 and 'Terminator: Dark Fate' in 2019, where Skydance served as a financier and producer.",
+          "Additionally, Cameron recently partnered with Ellison's new Paramount venture this past spring for the release of the 3D concert film 'Billie Eilish: Hit Me Hard Soft', further solidifying their professional relationship before this latest overarching pact."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "James Cameron has signed a major film and television deal with Skydance to develop original content and direct two tentpole films, utilizing properties from Paramount and Warner Bros. Although this move sparks questions about who will direct 'Avatar 4' and 'Avatar 5', sources confirm that Cameron will still help develop these upcoming Disney-scheduled sequels. Cameron's established cinematic history, highlighted by multi-billion-dollar blockbusters like the 'Avatar' trilogy and 'Titanic', positions this new partnership as a significant milestone in modern Hollywood."
+        ]
+      }
+    ],
+    "facts": [
+      "James Cameron and Lightstorm Entertainment signed an exclusive film and TV deal at Skydance.",
+      "Avatar 4 is scheduled for release on December 21, 2029.",
+      "Avatar 5 is scheduled for release on December 19, 2031.",
+      "The Avatar franchise has grossed $6.74 billion at the global box office.",
+      "Avatar: Fire and Ash brought in $1.49 billion at the global box office.",
+      "Avatar has grossed $2.92B globally, ranking No. 2.",
+      "Avatar: The Way of Water has grossed $2.33B globally, ranking No. 4.",
+      "Titanic has grossed $2.66B worldwide, ranking No. 6.",
+      "Cameron's films have grossed roughly $10.3 billion worldwide.",
+      "Terminator: Genisys was released in 2015.",
+      "Terminator: Dark Fate was released in 2019."
+    ],
+    "entities": {
+      "people": [
+        "James Cameron",
+        "Billie Eilish",
+        "Ellison",
+        "Channing Dungey",
+        "Matt Thunell",
+        "Adam Mason",
+        "Simon Boyes",
+        "Shirley Chen",
+        "Miku Martineau",
+        "Leonardo DiCaprio",
+        "Rupert Murdoch",
+        "Ron Howard",
+        "Jeremy Renner",
+        "Sean Astin",
+        "Don McLean",
+        "Paul Grellong",
+        "Ryan Paevey",
+        "Robbie G.K.",
+        "François Arnaud",
+        "Scott Clifton",
+        "John Kennedy",
+        "Brad Pitt",
+        "Denzel Washington",
+        "Jeff Bridges",
+        "Sarah Pidgeon",
+        "Meryl Streep",
+        "Colin Farrell",
+        "Kim Magnusson"
+      ],
+      "titles": [
+        "Avatar",
+        "Avatar 4",
+        "Avatar 5",
+        "Avatar: The Way of Water",
+        "Avatar: Fire and Ash",
+        "Blowback",
+        "Admission",
+        "The Sun",
+        "Ghosts of Hiroshima",
+        "Titanic",
+        "Terminator: Genisys",
+        "Terminator: Dark Fate",
+        "Billie Eilish: Hit Me Hard Soft",
+        "Ghost Army",
+        "Heated Rivalry",
+        "General Hospital",
+        "The Corrections",
+        "We Begin At The End",
+        "Silver",
+        "A Family Woman"
+      ]
+    },
+    "keywords": [
+      "James Cameron Skydance deal",
+      "Avatar 4",
+      "Avatar 5",
+      "James Cameron Lightstorm Entertainment"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/03/MCDAVAT_FE019.jpg?w=1024",
+        "caption": "James Cameron Moves to Skydance, Raising Questions About Future 'Avatar' Directing Duties",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 22:44:50 +0000"
+  },
+  "13ojyel": {
+    "id": "13ojyel",
+    "type": "news",
+    "headline": "Zero A.D. Chases $15M Debut to Challenge The Hunger Games at the Box Office",
+    "dek": "Angel Studios is hoping its new biblical thriller can dethrone Sunrise on the Reaping after a three-week box-office streak.",
+    "body": [
+      {
+        "h": "The Box Office Battle",
+        "p": [
+          "As the weekend approaches, the cinematic landscape is bracing for a potential shift at the top of the box-office charts. The Hunger Games: Sunrise on the Reaping has maintained a firm grip on the number one position for three consecutive weekends. However, a new contender from Angel Studios is stepping up to challenge that dominance.",
+          "Zero A.D.: The Birth of Christ arrives in theaters on Friday with strong expectations of capturing the top spot. Industry projections place the film's opening weekend debut between $12 million and $15 million, setting up an intriguing showdown against Lionsgate's reigning champion."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Creative Vision",
+        "p": [
+          "Directed by Alejandro Monteverde, the film tackles the familiar Nativity narrative through the lens of a thriller. The story follows Mary and Joseph as they protect the infant child from King Herod's decree of the slaughter of the innocents.",
+          "The production features a recognizable ensemble cast. Jim Caviezel steps into the role of Herod, marking another significant religious-themed project nearly two decades after his performance in Mel Gibson's The Passion of the Christ. The supporting lineup includes Sam Worthington, Ben Mendelsohn, Gael García Bernal, and Deva Cassel."
+        ]
+      },
+      {
+        "h": "Presales and Studio Expectations",
+        "p": [
+          "Angel Studios has utilized a unique distribution approach for the project, publicly stating a goal of selling one million tickets ahead of release. According to the studio's internal tracking data, advance sales had surpassed 820,000 tickets by Thursday morning.",
+          "This release strategy follows a pattern of commercial performance for the studio's previous faith-based theatrical ventures. Earlier biblical features from Angel Studios, specifically King of Kings and David, achieved domestic openings of $19.4 million and $22 million respectively."
+        ]
+      },
+      {
+        "h": "The Competition's Standing",
+        "p": [
+          "While the new arrival aims for the crown, Lionsgate expects Sunrise on to the Reaping to pull in roughly $13 million during its fourth weekend in release. The dystopian prequel has already accumulated a strong domestic total of $272.9 million alongside a worldwide gross exceeding $500 million.",
+          "Other titles entering the weekend market include A24's limited release of The Debut, a comedy directed by Jesse Eisenberg that features awards buzz for stars Julianne Moore and Paul Giamatti before its wide rollout on Christmas."
+        ]
+      },
+      {
+        "h": "Additional Weekend Releases",
+        "p": [
+          "Mubi is also introducing Markus Schleinzer's drama Rose to audiences, featuring Sandra Hüller as a 17th-century woman disguised as a man. Meanwhile, Bleecker Street presents George Michael: The Faith Tour, a restored concert documentary capturing 1988 performances in Paris.",
+          "Rounding out the projected weekend top five rankings compiled for December 11 through December 13, Zero A.D. leads with $15 million, followed by Sunrise on the Reaping at $13 million, Focker-in-Law at $5 million, Hexed at $4.5 million, and Violent Night 2 at $4 million."
+        ]
+      },
+      {
+        "h": "Critical Reception and Formats",
+        "p": [
+          "Critical responses to the new slate vary across releases. Zero A.D. currently holds a 50% approval rating on Rotten Tomatoes, placing it in the rotten category, though it has not yet received a Metacritic score.",
+          "In addition to standard theatrical runs, specialty screenings are dotting the weekend schedule. Project Hail Mary is returning to select theaters for a single-week engagement in IMAX and 70mm formats, though it is not projected to impact the overall top tier box-office standings."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Angel Studios is aiming to end the three-week box-office reign of The Hunger Games: Sunrise on the Reaping with the release of the biblical thriller Zero A.D.: The Birth of Christ. Directed by Alejandro Monteverde and starring Jim Caviezel, the film enters the weekend with strong advance ticket sales and projections pointing toward a $15 million debut.",
+          "Meanwhile, other limited and wide releases such as The Debut, Rose, and George Michael: The Faith Tour populate the weekend marquee as industry watchers await actual grosses."
+        ]
+      }
+    ],
+    "facts": [
+      "Zero A.D.: The Birth of Christ is projected to debut between $12 million and $15 million.",
+      "The Hunger Games: Sunrise on the Reaping has been number one at the box office for three consecutive weekends.",
+      "The Hunger Games: Sunrise on the Reaping has grossed $272.9 million domestically and over $500 million worldwide.",
+      "Angel Studios tracked more than 820,000 tickets sold as of Thursday morning.",
+      "King of Kings and David opened to $19.4 million and $22 million respectively.",
+      "Zero A.D. holds a 50% score on Rotten Tomatoes."
+    ],
+    "entities": {
+      "people": [
+        "Denton Davidson",
+        "Alejandro Monteverde",
+        "Jim Caviezel",
+        "Mel Gibson",
+        "Sam Worthington",
+        "Ben Mendelsohn",
+        "Gael García Bernal",
+        "Deva Cassel",
+        "Jesse Eisenberg",
+        "Julianne Moore",
+        "Paul Giamatti",
+        "Markus Schleinzer",
+        "Sandra Hüller",
+        "David Austin",
+        "Andrew Morahan",
+        "George Michael"
+      ],
+      "titles": [
+        "Zero A.D.: The Birth of Christ",
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Passion of the Christ",
+        "King of Kings",
+        "David",
+        "The Debut",
+        "Rose",
+        "Project Hail Mary",
+        "George Michael: The Faith Tour",
+        "Focker-in-Law",
+        "Hexed",
+        "Violent Night 2"
+      ]
+    },
+    "keywords": [
+      "Zero A.D. box office",
+      "Zero A.D. The Birth of Christ",
+      "Alejandro Monteverde Zero A.D.",
+      "Jim Caviezel Herod"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2026/12/9a55a6d6-a265-41cf-b643-90e6d5ad519f.webp?w=650",
+        "caption": "Zero A.D. Chases $15M Debut to Challenge The Hunger Games at the Box Office",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 22:30:00 +0000"
+  },
+  "1p4y3o8": {
+    "id": "1p4y3o8",
+    "type": "news",
+    "headline": "Channing Tatum's Acclaimed Thriller Josephine Expands to Hundreds of Theaters After Strong Festival Run",
+    "dek": "Channing Tatum and Gemma Chan's critically praised independent thriller Josephine has dramatically increased its theatrical footprint following a successful limited run.",
+    "body": [
+      {
+        "h": "Major Theatrical Expansion",
+        "p": [
+          "The R-rated thriller Josephine has significantly broadened its theatrical reach after spending its initial two weeks in a very limited release. Distributed widely across domestic markets, the film increased its theater count exponentially over the December weekend.",
+          "This wide rollout provides a crucial opportunity for the independent project to secure a larger viewership amidst a crowded schedule filled with major holiday blockbusters."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "Written and directed by Beth de Araújo, the narrative focuses on an eight-year-old girl who witnesses a terrifying crime inside San Francisco's Golden Gate Park. The filmmaker drew heavily upon her own childhood experiences to shape the story.",
+          "The movie adopts an unconventional psychological thriller approach, viewing the violent incident and its aftermath directly through the perspective of a young child attempting to process what she saw."
+        ]
+      },
+      {
+        "h": "Cast and Character Dynamics",
+        "p": [
+          "Channing Tatum and Gemma Chan portray the parents of the young protagonist, with child actor Mason Reeves taking on the role of the daughter, Josephine. Philip Ettinger also appears in the film as a character named Greg.",
+          "To build authenticity in their father-daughter relationship, Tatum engaged in unusual preparation with young co-star Mason Reeves, attending jiu-jitsu practice and getting pedicures together before filming."
+        ]
+      },
+      {
+        "h": "Sundance Success and Critical Acclaim",
+        "p": [
+          "Before reaching wider audiences, the project established itself as a major awards-season contender by capturing both the Grand Jury Prize and the Audience Award in the U.S. Dramatic competition at the Sundance Film Festival.",
+          "The feature entered its expanded theatrical run backed by a stellar 95 percent critics' score and a 91 percent audience rating on Rotten Tomatoes, highlighting its strong reception across the board."
+        ]
+      },
+      {
+        "h": "Box Office Numbers",
+        "p": [
+          "According to Box Office Mojo, the feature expanded from four domestic locations to 468 theaters over the December 4 through December 6 weekend, marking a massive 117-fold increase in its exhibition footprint.",
+          "The wider distribution drove a nearly 1,598 percent surge in earnings, yielding $397,358 for the weekend and elevating the domestic box office cumulative total to $546,387."
+        ]
+      },
+      {
+        "h": "Channing Tatum's Dramatic Shift",
+        "p": [
+          "While Tatum remains heavily associated with high-profile blockbusters and upcoming franchise entries like Avengers: Doomsday, this indie release highlights his serious dramatic capabilities reminiscent of his work in Foxcatcher.",
+          "Unlike his physically imposing roles in movies like Magic Mike, 21 Jump Street, and Kingsman: The Golden Circle, his performance here portrays a father facing an emotional crisis that cannot be resolved through physical force."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Channing Tatum and Gemma Chan's critically acclaimed indie thriller Josephine has expanded to 468 theaters, boosting its weekend earnings significantly. Directed by Beth de Araújo, the film follows a young girl who witnesses a crime in San Francisco and builds on its prior Sundance success."
+        ]
+      }
+    ],
+    "facts": [
+      "Channing Tatum stars in Josephine.",
+      "Gemma Chan stars in Josephine.",
+      "Mason Reeves plays an eight-year-old girl in Josephine.",
+      "Beth de Araújo wrote and directed Josephine.",
+      "Josephine won the Grand Jury Prize and the Audience Award in the U.S. Dramatic competition at the Sundance Film Festival.",
+      "Josephine expanded from 4 domestic theaters to 468 theaters over the December 4-6 weekend.",
+      "Josephine generated $397,358 over the December 4-6 weekend, bringing its domestic total to $546,387."
+    ],
+    "entities": {
+      "people": [
+        "Channing Tatum",
+        "Gemma Chan",
+        "Mason Reeves",
+        "Beth de Araújo",
+        "Philip Ettinger"
+      ],
+      "titles": [
+        "Josephine",
+        "Avengers: Doomsday",
+        "Magic Mike",
+        "21 Jump Street",
+        "Kingsman: The Golden Circle",
+        "Foxcatcher"
+      ]
+    },
+    "keywords": [
+      "Josephine movie box office",
+      "Channing Tatum Josephine thriller",
+      "Beth de Araújo Josephine film",
+      "Josephine Sundance award winner"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/channing-tatum-in-josephine.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Channing Tatum's Acclaimed Thriller Josephine Expands to Hundreds of Theaters After Strong Festival Run",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 21:41:19 GMT"
+  },
+  "1hb16ka": {
+    "id": "1hb16ka",
+    "type": "news",
+    "headline": "Lionsgate Studios and French Firm Mediawan Enter Merger Negotiations",
+    "dek": "Lionsgate Studios is reportedly in discussion regarding a potential merger with France's Mediawan, as part of a proposal involving a cash component of approximately $2 billion.",
+    "body": [
+      {
+        "h": "The Merger Discussions",
+        "p": [
+          "Lionsgate Studios has engaged in talks concerning a potential merger with Mediawan, a prominent French entertainment production company. While both organizations have previously been viewed as acquisition targets, these current discussions have brought the two entertainment entities into the spotlight.",
+          "Representatives for both Lionsgate and Mediawan have officially declined to comment on the ongoing negotiations. The initial report regarding these discussions was published by Reuters on a Thursday."
+        ]
+      },
+      {
+        "h": "Financial Structure and Backing",
+        "p": [
+          "The proposed merger structure includes a significant cash component estimated at around $2 billion. According to reports, this funding would be sourced through outside investors, which encompasses long-term sovereign funds as well as other private equity firms.",
+          "This potential financial arrangement underscores the scale of the transaction being contemplated between the two major entertainment players."
+        ]
+      },
+      {
+        "h": "Mediawan's Recent Acquisition Streak",
+        "p": [
+          "These merger talks follow a very active period of expansion for Mediawan under the leadership of co-founder and CEO Pierre-Antoine Capton. In October, the firm completed the purchase of Reese Witherspoon's Hello Sunshine production company from Candle Media.",
+          "Earlier in the year, Mediawan also acquired Peter Chernin's North Road Company. Additionally, the company announced a five-year international production partnership with David Ellison's Skydance."
+        ]
+      },
+      {
+        "h": "Lionsgate's Evaluation of Bidders",
+        "p": [
+          "As merger talks unfold, Lionsgate has also been assessing proposals from other prospective bidders. Among them is Legendary Entertainment, which revived its own takeover bid for Lionsgate during the fall.",
+          "The studio's ongoing evaluation of various M&A prospects highlights its positioning within the current entertainment market landscape."
+        ]
+      },
+      {
+        "h": "Corporate Restructuring and Starz Separation",
+        "p": [
+          "Lionsgate's strategic positioning comes after it officially separated from Starz in May 2025, a corporate maneuver widely interpreted as preparation for a potential studio sale. The studio division currently houses its film and television production and distribution arms, along with a massive content library exceeding 20,000 titles.",
+          "Speaking at an investor conference at the Wells Fargo 10th Annual TMT Summit, Lionsgate vice chairman Michael Burns addressed the company's merger and acquisition prospects, noting that the board holds a fiduciary responsibility to drive shareholder value."
+        ]
+      },
+      {
+        "h": "Board Responsibility and Shareholder Value",
+        "p": [
+          "During his appearance at the Wells Fargo conference, Burns emphasized that the board has cleaned up the company's capital structure, established one class of stock, and onboarded new board members.",
+          "He reiterated that the primary duty of the board is to maximize shareholder value and remain attentive to any viable avenues for achieving that objective."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Lionsgate Studios is currently discussing a potential merger with French entertainment firm Mediawan in a proposal backed by approximately $2 billion in outside financing. The talks arrive as Lionsgate evaluates multiple bidders following its separation from Starz, while Mediawan continues an aggressive international expansion strategy."
+        ]
+      }
+    ],
+    "facts": [
+      "Lionsgate Studios and Mediawan are in merger talks.",
+      "The merger proposal includes a cash component of about $2 billion.",
+      "Mediawan is led by co-founder and CEO Pierre-Antoine Capton.",
+      "Lionsgate separated from Starz in May 2025.",
+      "Michael Burns is the vice chairman of Lionsgate."
+    ],
+    "entities": {
+      "people": [
+        "Todd Spangler",
+        "Elsa Keslassy",
+        "Paolo Strippoli",
+        "Pierre-Antoine Capton",
+        "David Ellison",
+        "Seth Rogen",
+        "Brad Pitt",
+        "Martin Scorsese",
+        "Angelina Jolie",
+        "Kelsey Grammer",
+        "Robert Eggers",
+        "Aaron",
+        "Ranbir Kapoor",
+        "Vicky Kaushal",
+        "Alia Bhatt",
+        "Sanjay Leela Bhansali",
+        "Nathan Fielder",
+        "Jennifer Lawrence",
+        "Elizabeth Holmes",
+        "Randy Newman",
+        "Taylor Swift",
+        "Manni Perez",
+        "Dylan Rourke",
+        "Robert Downey Jr.",
+        "Gwyneth Paltrow",
+        "Iman Vellani",
+        "Raye",
+        "Beyoncé",
+        "Andrew Wallenstein",
+        "Ben Affleck",
+        "Michael Burns"
+      ],
+      "titles": [
+        "The Spiral",
+        "The Hunger Games",
+        "John Wick",
+        "Saw",
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Invite",
+        "Tangles",
+        "The Studio",
+        "Darkwing Duck",
+        "This Is the End",
+        "12 Years a Slave",
+        "Cleopatra",
+        "Frasier",
+        "Werwulf",
+        "Love War",
+        "Andor",
+        "GTA 6",
+        "Iron Man",
+        "Avengers: Doomsday",
+        "Ms. Marvel",
+        "Where Is My Husband!",
+        "La Bola Negra"
+      ]
+    },
+    "keywords": [
+      "Lionsgate Studios",
+      "Mediawan merger",
+      "Pierre-Antoine Capton",
+      "Michael Burns",
+      "Lionsgate Starz separation"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/10/The-Hunger-Games-Sunrise-on-the-Reaping-112025-2-898cb8cfc0dd456aa1349862722bdf26.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Lionsgate Studios and French Firm Mediawan Enter Merger Negotiations",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 21:32:01 +0000"
   }
 };
