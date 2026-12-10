@@ -394567,5 +394567,411 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 17:22:03 +0000"
+  },
+  "13lpx1b": {
+    "id": "13lpx1b",
+    "type": "news",
+    "headline": "Google Reveals India's Top 10 Trending Movies of 2026",
+    "dek": "Ranveer Singh's Dhurandhar: The Revenge leads Google's Year in Search report for Indian cinema in 2026, with Ramayana and Jailer 2 following close behind.",
+    "body": [
+      {
+        "h": "Google Year in Search 2026 Rankings Unveiled",
+        "p": [
+          "As another monumental year at the box office concludes, search engine giant Google has officially published its annual Year in Search report for the Indian cinema landscape. Highlighting the films that captured the public imagination most intensely, the list reflects a blend of massive theatrical spectacles, highly anticipated sequels, and unexpected breakout hits.",
+          "Topping the chart as the most searched movie in the country is Ranveer Singh's blockbuster vehicle Dhurandhar: The Revenge. Helmed by director Aditya Dhar, the film has enjoyed an extraordinary run, maintaining digital supremacy alongside its massive commercial accomplishments throughout the year."
+        ]
+      },
+      {
+        "h": "Top Contenders and Industry Representation",
+        "p": [
+          "Following closely behind the leader are Namit Malhotra's grand project Ramayana taking the second spot and Rajinikanth's action-packed Jailer 2 claiming third place. The comprehensive top ten rundown spans multiple regional industries, showcasing six Bollywood titles alongside individual entries from Tamil and Kannada cinema.",
+          "The complete list also features titles like Toxic, Hanuman Ansh, Border 2, Drishyam: The Conclusion, and Mirzapur: The Movie, proving that diverse storytelling genres continued to fuel intense public curiosity online."
+        ]
+      },
+      {
+        "h": "Yash Secures Dual Presence in Top Four",
+        "p": [
+          "A notable highlight of the 2026 search trends is actor Yash, who maintains a connection to two of the four highest-ranking movies on the tally. His involvement spans across the massive project Ramayana and the heavily discussed title Toxic.",
+          "Even though Toxic faced commercial challenges that did not align completely with its enormous pre-release expectations, its fourth-place standing demonstrates that intense advance anticipation can successfully drive substantial search engagement regardless of final box office tallies."
+        ]
+      },
+      {
+        "h": "Surprise Success of Hanuman Ansh",
+        "p": [
+          "Among the most remarkable inclusions on the compilation is the devotional drama Hanuman Ansh. Competing directly against some of the year's most heavily financed and widely publicized undertakings, the movie carved its own path to prominence.",
+          "Amassing over Rs 453 crore in worldwide gross earnings, the film won over audiences largely through strong post-release acceptance. This organic growth mirrored its third-place finish in IMDb's annual rankings, cementing its status as one of the ultimate surprise success stories of the year."
+        ]
+      },
+      {
+        "h": "Hollywood Inclusions Led by Obsession",
+        "p": [
+          "International cinema also carved out space in the top ten, with two Hollywood productions capturing significant digital attention from Indian users. Outpacing expectations, the horror thriller Obsession secured the sixth position on the list.",
+          "Remarkably, Obsession managed to outrank Christopher Nolan's high-profile venture The Odyssey in search interest, despite collecting a lower domestic gross of approximately Rs 101 crore compared to The Odyssey's Rs 235 crore."
+        ]
+      },
+      {
+        "h": "Understanding the Search Metrics",
+        "p": [
+          "Google's annual compilation method evaluates queries that experienced the most substantial sustained traffic growth relative to the preceding year, rather than merely counting absolute search volumes. This specific metric accounts for why the digital ranking differs from standard box office tallies.",
+          "By measuring spikes in sustained curiosity rather than raw ticket sales, the index offers a fascinating look into the specific titles that genuinely provoked questions, discussions, and excitement among moviegoers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Google has released its Year in Search report for Indian cinema in 2026, naming Ranveer Singh's Dhurandhar: The Revenge as the top trending movie search in the country. The rankings feature a mix of major national blockbusters, regional hits, and Hollywood titles like Obsession, based on sustained traffic growth rather than absolute box office figures."
+        ]
+      }
+    ],
+    "facts": [
+      "Google's Year in Search 2026 report was released on December 10, 2026.",
+      "Dhurandhar: The Revenge is directed by Aditya Dhar and stars Ranveer Singh.",
+      "Ramayana is directed by Nitesh Tiwari and produced by Namit Malhotra.",
+      "Hanuman Ansh grossed over Rs 453 crore worldwide.",
+      "Obsession collected approximately Rs 101 crore gross in India.",
+      "The Odyssey collected Rs 235 crore in India."
+    ],
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Namit Malhotra",
+        "Rajinikanth",
+        "Aditya Dhar",
+        "Nitesh Tiwari",
+        "Yash",
+        "Christopher Nolan"
+      ],
+      "titles": [
+        "Dhurandhar: The Revenge",
+        "Ramayana",
+        "Jailer 2",
+        "Toxic",
+        "Hanuman Ansh",
+        "Obsession",
+        "Border 2",
+        "Drishyam: The Conclusion",
+        "Mirzapur: The Movie",
+        "The Odyssey",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Dhurandhar The Revenge",
+      "Ramayana Part 1",
+      "Jailer 2",
+      "Hanuman Ansh",
+      "Obsession"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029038.jpg",
+        "caption": "Google Reveals India's Top 10 Trending Movies of 2026",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 18:29:56 +0000"
+  },
+  "r1lr97": {
+    "id": "r1lr97",
+    "type": "news",
+    "headline": "Heated Rivalry Holiday Film Announced, Shifting Focus to Scott and Kip",
+    "dek": "A spinoff feature film titled A Kingfisher Christmas is officially in production, turning the spotlight away from the primary leads to follow supporting characters Scott Hunter and Kip Grady.",
+    "body": [
+      {
+        "h": "Introduction to the Holiday Spinoff",
+        "p": [
+          "Fans of the hit streaming phenomenon Heated Rivalry can look forward to a brand-new holiday feature film that shifts narrative directions away from its original central pairing. Instead of following the breakout main actors, the upcoming production turns its primary focus toward the beloved supporting characters Scott Hunter and Kip Grady.",
+          "Production officially began on the special project, which bears the title Heated Rivalry Presents … A Kingfisher Christmas, as announced by Accent Aigu Entertainment on a Thursday."
+        ]
+      },
+      {
+        "h": "Origins and Background of the Franchise",
+        "p": [
+          "The universe of Heated Rivalry stems from the popular Game Changers novels written by author Rachel Reid. Following its late 2025 premiere on streaming platforms like Canada's Crave and HBO Max, the adaptation quickly evolved into a massive word-of-mouth success story.",
+          "During its initial run, the series captivated audiences and ultimately reached 10.6 million viewers within the United States. Remarkably, viewership figures more than doubled following the broadcast of the dramatic Season 1 finale."
+        ]
+      },
+      {
+        "h": "Core Characters and Supporting Romance",
+        "p": [
+          "While the flagship television property primarily traces the secret, yearslong romance between rival hockey stars Shane Hollander and Ilya Rozanov, the upcoming holiday movie zeroes in on a different dynamic entirely.",
+          "The heartfelt romance shared by Scott and Kip was first introduced during the third episode of the inaugural season, famously kicking off with a charming meet-cute encounter set inside a local smoothie establishment."
+        ]
+      },
+      {
+        "h": "Cast Members and Fictional Settings",
+        "p": [
+          "The characters of Scott and Kip are brought to life by talented performers François Arnaud and Robbie G.K., who will reprise their respective roles for the holiday feature length narrative.",
+          "The title of the special film originates from The Kingfisher, a fictional gay bar located in New York where Kip and his close friends traditionally gather together to watch Scott play his professional hockey games."
+        ]
+      },
+      {
+        "h": "Creative Team and Literary Inspiration",
+        "p": [
+          "Jacob Tierney, who originally created the television adaptation of Heated Rivalry and wrote and directed the entire first season, returns to helm the new project. Tierney co-wrote the script alongside Mike Goldbach and is serving as the director.",
+          "The narrative of A Kingfisher Christmas draws direct inspiration from a specific piece of source material by Rachel Reid, titled Merry Christmas Scott and Kip: A Game Changers Epilogue."
+        ]
+      },
+      {
+        "h": "Plot Details and Production Status",
+        "p": [
+          "The storyline of the holiday special tracks Scott as he races against time to reach Kip in New York City, all while an intense winter storm threatens to derail his travel plans completely.",
+          "Principal photography for the holiday film is currently underway in and around the Toronto area. Producers have scheduled an initial theatrical release for the project in the year 2027."
+        ]
+      },
+      {
+        "h": "Future Seasons and Franchise Growth",
+        "p": [
+          "Alongside the holiday feature announcement, creators revealed that the flagship series has already completed back-to-back production on both its second and third seasons.",
+          "Viewers will not have to wait too much longer for more episodes, as Season 2 is officially slated to premiere on Crave and HBO Max in the spring of 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Accent Aigu Entertainment has announced a holiday spinoff film titled A Kingfisher Christmas based on Rachel Reid's writings, which will center on supporting characters Scott and Kip instead of the original leads. Production is currently underway in Toronto with a theatrical release planned for 2027, while the flagship series prepares for its Season 2 premiere in spring 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Production is underway on Heated Rivalry Presents … A Kingfisher Christmas",
+      "Announced by Accent Aigu Entertainment on Thursday",
+      "Based on Rachel Reid's Game Changers novels",
+      "Heated Rivalry premiered in late 2025 on Canada's Crave and HBO Max",
+      "Reached 10.6 million viewers in the U.S.",
+      "Scott and Kip are played by François Arnaud and Robbie G.K.",
+      "Introduced in Episode 3 of Season 1",
+      "The Kingfisher is a fictional New York gay bar",
+      "Jacob Tierney created Heated Rivalry for TV and co-wrote the upcoming film with Mike Goldbach",
+      "Inspired by Merry Christmas Scott and Kip: A Game Changers Epilogue",
+      "Filming is underway in and around Toronto",
+      "Initial theatrical release planned for 2027",
+      "Season 2 slated to premiere in spring 2027"
+    ],
+    "entities": {
+      "people": [
+        "Scott Hunter",
+        "Kip Grady",
+        "Hudson Williams",
+        "Connor Storrie",
+        "Rachel Reid",
+        "Shane Hollander",
+        "Ilya Rozanov",
+        "François Arnaud",
+        "Robbie G.K.",
+        "Jacob Tierney",
+        "Mike Goldbach"
+      ],
+      "titles": [
+        "Heated Rivalry",
+        "A Kingfisher Christmas",
+        "Game Changers",
+        "Merry Christmas Scott and Kip: A Game Changers Epilogue"
+      ]
+    },
+    "keywords": [
+      "Heated Rivalry holiday film",
+      "A Kingfisher Christmas",
+      "Scott and Kip Heated Rivalry",
+      "Rachel Reid Game Changers"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2024/04/17/1600x900/logo/web-series_1713353092172_1713353099719.jpg",
+        "caption": "Heated Rivalry Holiday Film Announced, Shifting Focus to Scott and Kip",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 00:04:38 +0530"
+  },
+  "qfo4ua": {
+    "id": "qfo4ua",
+    "type": "news",
+    "headline": "Pakistan Regulator Sends Second Notice To Netflix Demanding Total Block On Indian Media Content",
+    "dek": "The Pakistan Telecommunication Authority has escalated its demands to Netflix, asking the streaming service to restrict Indian films and television series following controversy surrounding Jo Bachay Hain Sang Samait Lo.",
+    "body": [
+      {
+        "h": "Second Formal Communication Issued",
+        "p": [
+          "The Pakistan Telecommunication Authority has renewed its pressure on Netflix by sending a secondary formal communication. This latest measure follows an earlier outreach at the close of November that failed to yield any reply from the streaming platform's corporate office.",
+          "Released from Islamabad through an official announcement on the platform X, the regulatory body confirmed that the matter has now been escalated directly to senior leadership at Netflix to demand a comprehensive response regarding the availability of entertainment content."
+        ]
+      },
+      {
+        "h": "The Core Demand Regarding Indian Content",
+        "p": [
+          "The primary objective of the regulatory demand is the total suspension of Indian films, television dramas, web series, and associated entertainment offerings within Pakistan.",
+          "Authorities have framed this request as a reaction to external policies, specifically citing an alleged restriction placed on Pakistani entertainment productions within India over the past few weeks."
+        ]
+      },
+      {
+        "h": "Warnings of Regulatory Penalties",
+        "p": [
+          "While stating that cultural collaboration is welcomed when grounded in mutual respect, equal treatment, and non-discrimination, the authority made its stance clear regarding non-compliance.",
+          "The regulator cautioned that if the platform fails to demonstrate progress on the matter, additional measures and enforcement actions will be evaluated under the local legal and regulatory framework of Pakistan."
+        ]
+      },
+      {
+        "h": "Background On The Jo Bachay Hain Sang Samait Lo Dispute",
+        "p": [
+          "This diplomatic and regulatory friction is rooted in ongoing tensions over the streaming premiere of Jo Bachay Hain Sang Samait Lo. The production holds the distinction of being the very first Pakistani original title developed for the Netflix platform.",
+          "The project initially drew intense scrutiny across the border, culminating in measures that prevented its scheduled release to audiences in neighboring territories."
+        ]
+      },
+      {
+        "h": "Actions Taken By Indian Authorities And Industry Groups",
+        "p": [
+          "The restriction of the series in India followed directives issued by the Ministry of Information and Broadcasting, which reminded the platform to comply with earlier advisories restricting Pakistani media imports.",
+          "Reports indicate that local film workers' organizations and industry representatives actively lobbied government officials, including Prime Minister Narendra Modi, expressing opposition to the project's digital distribution."
+        ]
+      },
+      {
+        "h": "Current Status And Platform Response",
+        "p": [
+          "As the diplomatic standoff continues to develop, representatives for the major streaming service have remained silent. No public statements or policy updates have been issued by the company regarding the dual regulatory pressures.",
+          "Observers and industry analysts are closely monitoring how international platforms navigate these conflicting regional mandates and government directives."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Pakistan Telecommunication Authority has sent a second letter to Netflix demanding a complete ban on Indian films and shows following the restriction of the Pakistani original series Jo Bachay Hain Sang Samait Lo in India. With no response received from the streaming giant's initial notice, regulators have warned that further legal measures under domestic laws will be considered if their concerns remain unaddressed."
+        ]
+      }
+    ],
+    "facts": [
+      "The Pakistan Telecommunication Authority issued a press statement on December 10, 2026.",
+      "The initial letter to Netflix was sent at the end of November 2026.",
+      "India's Ministry of Information and Broadcasting directed Netflix to adhere to an advisory regarding Pakistani content on November 26, 2026.",
+      "Jo Bachay Hain Sang Samait Lo was scheduled to premiere on December 4, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Narendra Modi"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Jo Bachay Hain Sang Samait Lo",
+      "Pakistan Telecommunication Authority Netflix",
+      "Netflix Indian content ban Pakistan",
+      "Jo Bachay Hain Sang Samait Lo Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136633880,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Pakistan Regulator Sends Second Notice To Netflix Demanding Total Block On Indian Media Content",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T23:30:05+05:30"
+  },
+  "17j7jjf": {
+    "id": "17j7jjf",
+    "type": "news",
+    "headline": "Sarah Pidgeon Completes Main Cast of Netflix's 'The Corrections' Adaptation",
+    "dek": "The acclaimed actor joins an all-star ensemble including Meryl Streep and Kevin Kline for the upcoming television adaptation of Jonathan Franzen’s award-winning novel.",
+    "body": [
+      {
+        "h": "Finalizing the Family Lineup",
+        "p": [
+          "Netflix has officially rounded out the central family for its upcoming series adaptation of Jonathan Franzen’s celebrated novel The Corrections. With the latest casting announcements complete, the production has locked in the core group of characters who will drive the narrative of the highly anticipated television project.",
+          "The addition of Sarah Pidgeon marks a major milestone for the series as it brings together a stellar multi-generational ensemble. The show will explore complex family dynamics and deep-seated tensions against the backdrop of a midwestern household preparing for what could be their final holiday celebration together."
+        ]
+      },
+      {
+        "h": "Sarah Pidgeon Steps into the Role of Denise",
+        "p": [
+          "Sarah Pidgeon has been cast to portray Denise Lambert, the strong-willed yet self-sabotaging daughter of the family. Denise works as a celebrity chef and navigates a complicated personal life while attempting to balance the demands of running a popular restaurant with pleasing her parents.",
+          "Pidgeon completes the sibling dynamic at the heart of the story. Her character joins brothers Gary and Chip, rounding out the trio of adult children who find themselves unmoored and resisting their mother's wish for one final family Christmas."
+        ]
+      },
+      {
+        "h": "An All-Star Ensemble Cast",
+        "p": [
+          "Pidgeon will star alongside an illustrious roster of award-winning talent in the Netflix adaptation. Meryl Streep and Kevin Kline have been cast as Enid and Alfred, the matriarch and patriarch of the family at the center of the story.",
+          "The sibling roles are equally stacked with prominent actors. Ebon Moss-Bachrach takes on the role of the older brother Gary, while Alden Ehrenreich steps in to play the younger brother Chip, completing the dysfunctional family lineup."
+        ]
+      },
+      {
+        "h": "Source Material and Creative Team",
+        "p": [
+          "The series is based on Jonathan Franzen’s 2001 novel of the same name, which earned widespread critical acclaim and won the prestigious National Book Award. Franzen is actively involved in bringing his work to the screen by writing the television adaptation.",
+          "The narrative follows a Midwestern family whose adult children are undone by delusional ambitions that were supposed to save them from repeating their parents' lives. Cord Jefferson, known for American Fiction, is attached to direct every single episode of the series."
+        ]
+      },
+      {
+        "h": "Production and Executive Leadership",
+        "p": [
+          "The Corrections is being produced under the banner of Paramount Television Studios. The high-profile project brings together a powerhouse team of executive producers to oversee its development and production execution.",
+          "Jonathan Franzen serves as an executive producer alongside Mark Roybal and Paul Lee of Wiip. Additional executive producers on the series include Nicole Clemens, Amy Sayres, Cord Jefferson, and star Meryl Streep."
+        ]
+      },
+      {
+        "h": "Sarah Pidgeon's Rising Career",
+        "p": [
+          "The casting news arrives on the heels of a massive career breakthrough year for Sarah Pidgeon. She earned an Emmy nomination for her standout portrayal of Carolyn Bessette in FX's Love Story: John F. Kennedy Jr. and Carolyn Bessette, alongside Golden Globe and Critics Choice nominations for the same role.",
+          "Her extensive television and film credits include roles in I Know What You Did Last Summer, Hulu's Tiny Beautiful Things, Prime Video's The Wilds, and Netflix's upcoming Enigma Variations. On stage, she also earned a Tony nomination in 2024 for her performance in Stereophonic."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sarah Pidgeon has joined the cast of Netflix's adaptation of Jonathan Franzen's novel The Corrections, playing the celebrity chef daughter Denise. She stars alongside an ensemble cast featuring Meryl Streep, Kevin Kline, Ebon Moss-Bachrach, and Alden Ehrenreich under the direction of Cord Jefferson.",
+          "The series is produced by Paramount Television Studios and features Franzen as a writer and executive producer alongside several industry veterans."
+        ]
+      }
+    ],
+    "facts": [
+      "Sarah Pidgeon joined the cast of The Corrections series at Netflix on December 10, 2026.",
+      "The Corrections is based on Jonathan Franzen's 2001 novel which won the National Book Award.",
+      "Meryl Streep and Kevin Kline play Enid and Alfred.",
+      "Ebon Moss-Bachrach plays Gary and Alden Ehrenreich plays Chip.",
+      "Cord Jefferson is directing every episode of the series.",
+      "Sarah Pidgeon received an Emmy nomination for playing Carolyn Bessette in Love Story.",
+      "Sarah Pidgeon received a Tony nomination in 2024 for Stereophonic."
+    ],
+    "entities": {
+      "people": [
+        "Sarah Pidgeon",
+        "Jonathan Franzen",
+        "Meryl Streep",
+        "Kevin Kline",
+        "Ebon Moss-Bachrach",
+        "Alden Ehrenreich",
+        "Cord Jefferson",
+        "Mark Roybal",
+        "Paul Lee",
+        "Nicole Clemens",
+        "Amy Sayres",
+        "Carolyn Bessette"
+      ],
+      "titles": [
+        "The Corrections",
+        "Love Story: John F. Kennedy Jr. and Carolyn Bessette",
+        "American Fiction",
+        "I Know What You Did Last Summer",
+        "Tiny Beautiful Things",
+        "The Wilds",
+        "Enigma Variations",
+        "Stereophonic"
+      ]
+    },
+    "keywords": [
+      "Sarah Pidgeon The Corrections",
+      "Netflix The Corrections series",
+      "Jonathan Franzen The Corrections adaptation",
+      "Meryl Streep The Corrections cast"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2307137447-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+        "caption": "Sarah Pidgeon Completes Main Cast of Netflix's 'The Corrections' Adaptation",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 18:30:00 +0000"
   }
 };

@@ -34,6 +34,47 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 10 Dec 2026 18:38:50 +0000"
   },
+  "r1lr97": {
+    "id": "r1lr97",
+    "type": "news",
+    "headline": "Heated Rivalry Holiday Film Announced, Shifting Focus to Scott and Kip",
+    "dek": "A spinoff feature film titled A Kingfisher Christmas is officially in production, turning the spotlight away from the primary leads to follow supporting characters Scott Hunter and Kip Grady.",
+    "entities": {
+      "people": [
+        "Scott Hunter",
+        "Kip Grady",
+        "Hudson Williams",
+        "Connor Storrie",
+        "Rachel Reid",
+        "Shane Hollander",
+        "Ilya Rozanov",
+        "François Arnaud",
+        "Robbie G.K.",
+        "Jacob Tierney",
+        "Mike Goldbach"
+      ],
+      "titles": [
+        "Heated Rivalry",
+        "A Kingfisher Christmas",
+        "Game Changers",
+        "Merry Christmas Scott and Kip: A Game Changers Epilogue"
+      ]
+    },
+    "keywords": [
+      "Heated Rivalry holiday film",
+      "A Kingfisher Christmas",
+      "Scott and Kip Heated Rivalry",
+      "Rachel Reid Game Changers"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2024/04/17/1600x900/logo/web-series_1713353092172_1713353099719.jpg",
+        "caption": "Heated Rivalry Holiday Film Announced, Shifting Focus to Scott and Kip",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 00:04:38 +0530"
+  },
   "1ve0j9h": {
     "id": "1ve0j9h",
     "type": "news",
@@ -64,6 +105,125 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 00:00:19 +0530"
+  },
+  "17j7jjf": {
+    "id": "17j7jjf",
+    "type": "news",
+    "headline": "Sarah Pidgeon Completes Main Cast of Netflix's 'The Corrections' Adaptation",
+    "dek": "The acclaimed actor joins an all-star ensemble including Meryl Streep and Kevin Kline for the upcoming television adaptation of Jonathan Franzen’s award-winning novel.",
+    "entities": {
+      "people": [
+        "Sarah Pidgeon",
+        "Jonathan Franzen",
+        "Meryl Streep",
+        "Kevin Kline",
+        "Ebon Moss-Bachrach",
+        "Alden Ehrenreich",
+        "Cord Jefferson",
+        "Mark Roybal",
+        "Paul Lee",
+        "Nicole Clemens",
+        "Amy Sayres",
+        "Carolyn Bessette"
+      ],
+      "titles": [
+        "The Corrections",
+        "Love Story: John F. Kennedy Jr. and Carolyn Bessette",
+        "American Fiction",
+        "I Know What You Did Last Summer",
+        "Tiny Beautiful Things",
+        "The Wilds",
+        "Enigma Variations",
+        "Stereophonic"
+      ]
+    },
+    "keywords": [
+      "Sarah Pidgeon The Corrections",
+      "Netflix The Corrections series",
+      "Jonathan Franzen The Corrections adaptation",
+      "Meryl Streep The Corrections cast"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2307137447-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+        "caption": "Sarah Pidgeon Completes Main Cast of Netflix's 'The Corrections' Adaptation",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 18:30:00 +0000"
+  },
+  "13lpx1b": {
+    "id": "13lpx1b",
+    "type": "news",
+    "headline": "Google Reveals India's Top 10 Trending Movies of 2026",
+    "dek": "Ranveer Singh's Dhurandhar: The Revenge leads Google's Year in Search report for Indian cinema in 2026, with Ramayana and Jailer 2 following close behind.",
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Namit Malhotra",
+        "Rajinikanth",
+        "Aditya Dhar",
+        "Nitesh Tiwari",
+        "Yash",
+        "Christopher Nolan"
+      ],
+      "titles": [
+        "Dhurandhar: The Revenge",
+        "Ramayana",
+        "Jailer 2",
+        "Toxic",
+        "Hanuman Ansh",
+        "Obsession",
+        "Border 2",
+        "Drishyam: The Conclusion",
+        "Mirzapur: The Movie",
+        "The Odyssey",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Dhurandhar The Revenge",
+      "Ramayana Part 1",
+      "Jailer 2",
+      "Hanuman Ansh",
+      "Obsession"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029038.jpg",
+        "caption": "Google Reveals India's Top 10 Trending Movies of 2026",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 18:29:56 +0000"
+  },
+  "qfo4ua": {
+    "id": "qfo4ua",
+    "type": "news",
+    "headline": "Pakistan Regulator Sends Second Notice To Netflix Demanding Total Block On Indian Media Content",
+    "dek": "The Pakistan Telecommunication Authority has escalated its demands to Netflix, asking the streaming service to restrict Indian films and television series following controversy surrounding Jo Bachay Hain Sang Samait Lo.",
+    "entities": {
+      "people": [
+        "Narendra Modi"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Jo Bachay Hain Sang Samait Lo",
+      "Pakistan Telecommunication Authority Netflix",
+      "Netflix Indian content ban Pakistan",
+      "Jo Bachay Hain Sang Samait Lo Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136633880,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Pakistan Regulator Sends Second Notice To Netflix Demanding Total Block On Indian Media Content",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T23:30:05+05:30"
   },
   "941u5m": {
     "id": "941u5m",
@@ -4581,187 +4741,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 09 Dec 2026 14:45:31 GMT"
   },
-  "1hhn80q": {
-    "id": "1hhn80q",
-    "type": "news",
-    "headline": "Bigg Boss Telugu 10 Voting Trends Week 14: Semi-Finale Week Brings High Stakes and Danger Zone Speculations",
-    "dek": "As Bigg Boss Telugu 10 approaches its grand finale, the semi-finale week voting trends indicate a fierce battle with Aman, Naresh, and Ramprasad landing in the bottom three.",
-    "entities": {
-      "people": [
-        "Nagarjuna Akkineni",
-        "Shiva",
-        "Sudheer",
-        "Ramkrishna",
-        "Thrigun",
-        "Mukesh",
-        "Debjani",
-        "Ramprasad",
-        "Aman",
-        "Naresh"
-      ],
-      "titles": [
-        "Bigg Boss Telugu 10"
-      ]
-    },
-    "keywords": [
-      "Bigg Boss Telugu 10",
-      "Bigg Boss Telugu 10 voting trends",
-      "Bigg Boss Telugu 10 week 14",
-      "Ramkrishna ticket to finale",
-      "Nagarjuna Akkineni"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/bbtelugu10w14feature-97641796827114.jpg",
-        "caption": "Bigg Boss Telugu 10 Voting Trends Week 14: Semi-Finale Week Brings High Stakes and Danger Zone Speculations",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 20:10:00 +0530"
-  },
-  "1crexot": {
-    "id": "1crexot",
-    "type": "news",
-    "headline": "Red Velvet Member Wendy Joins Boom and Jang Min Ho on Pyeonstorang to Enjoy Farm Fresh Vegetables",
-    "dek": "K-pop star Wendy of Red Velvet appears on the popular variety program Pyeonstorang alongside cast members Boom and Jang Min Ho.",
-    "entities": {
-      "people": [
-        "Wendy",
-        "Boom",
-        "Jang Min Ho"
-      ],
-      "titles": [
-        "Pyeonstorang",
-        "Red Velvet"
-      ]
-    },
-    "keywords": [
-      "Wendy Pyeonstorang",
-      "Red Velvet Wendy",
-      "Boom Jang Min Ho",
-      "Wendy farm vegetables"
-    ],
-    "images": [],
-    "published": "Wed, 09 Dec 2026 09:00:00 EST"
-  },
-  "1r7frp7": {
-    "id": "1r7frp7",
-    "type": "news",
-    "headline": "Jesse Eisenberg Jokes Taylor Swift Should Be Worried About Their Golden Globes Race",
-    "dek": "During an appearance on Jimmy Kimmel Live!, Jesse Eisenberg joked that Taylor Swift should be worried about competing against him in the Best Original Song category at the 84th annual Golden Globes.",
-    "entities": {
-      "people": [
-        "Jesse Eisenberg",
-        "Taylor Swift",
-        "Jimmy Kimmel",
-        "Bruno Mars",
-        "Rihanna",
-        "Colin Meloy",
-        "James Blake",
-        "Ludwig Göransson",
-        "Travis Scott",
-        "Christopher Nolan",
-        "Lukas Frank"
-      ],
-      "titles": [
-        "The Debut",
-        "Toy Story 5",
-        "La Bola Negra",
-        "Wildwood",
-        "The Odyssey",
-        "Behemoth!"
-      ]
-    },
-    "keywords": [
-      "Jesse Eisenberg Golden Globes",
-      "Taylor Swift Best Original Song",
-      "The Debut movie",
-      "Jimmy Kimmel Live Jesse Eisenberg"
-    ],
-    "images": [
-      {
-        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Jesse-eisenberg-kimmel-2026-billboard-1800.jpg?w=1024",
-        "caption": "Jesse Eisenberg Jokes Taylor Swift Should Be Worried About Their Golden Globes Race",
-        "source": "Billboard"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 13:38:47 +0000"
-  },
-  "riwhe3": {
-    "id": "riwhe3",
-    "type": "news",
-    "headline": "Katrina Kaif and Vicky Kaushal Celebrate Fifth Wedding Anniversary With Unseen Photos",
-    "dek": "The popular Bollywood couple marked half a decade of marriage by sharing previously unreleased photographs and heartfelt social media messages.",
-    "entities": {
-      "people": [
-        "Katrina Kaif",
-        "Vicky Kaushal",
-        "Karan Johar",
-        "Zoya Akhtar",
-        "Rhea Kapoor",
-        "Sriram Raghavan",
-        "Vijay Sethupathi",
-        "Laxman Utekar",
-        "Sanjay Leela Bhansali",
-        "Ranbir Kapoor",
-        "Alia Bhatt",
-        "Amar Kaushik",
-        "Vihaan Kaushal",
-        "Neeshita Nyayapati",
-        "Vikram Chandra"
-      ],
-      "titles": [
-        "Merry Christmas",
-        "Chhaava",
-        "Love War",
-        "Mahavatar",
-        "Koffee With Karan"
-      ]
-    },
-    "keywords": [
-      "Katrina Kaif Vicky Kaushal anniversary",
-      "Katrina Kaif unseen wedding pics",
-      "Vicky Kaushal Instagram post",
-      "Vihaan Kaushal birth"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Katrina_Kaif_Vicky_Kaushal_2_1796820597049_XhbG_1796820614593_3gXl_38799f66-6180-45fa-a712-38f03e2cb419_GyyX.jpg",
-        "caption": "Katrina Kaif and Vicky Kaushal Celebrate Fifth Wedding Anniversary With Unseen Photos",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 18:44:09 +0530"
-  },
-  "1rnoz4s": {
-    "id": "1rnoz4s",
-    "type": "news",
-    "headline": "Cindy Crawford opens up on the tragic death of her son Presley Gerber in an emotional statement",
-    "dek": "Supermodel Cindy Crawford has shared a deeply moving public statement regarding the passing of her son Presley Gerber, admitting she is completely shattered and will never be her former self.",
-    "entities": {
-      "people": [
-        "Cindy Crawford",
-        "Presley Gerber",
-        "Rande Gerber",
-        "Kaia Gerber"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Cindy Crawford",
-      "Presley Gerber",
-      "Rande Gerber",
-      "Kaia Gerber"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/cindy-crawford-and-presley-gerber_1796783431188_tj1S_1796783437501_vHfq_5419ed04-b748-4942-85f7-af86c745e778_Uit3.png",
-        "caption": "Cindy Crawford opens up on the tragic death of her son Presley Gerber in an emotional statement",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 08:05:50 +0530"
-  },
   "jl7zro": {
     "id": "jl7zro",
     "type": "news",
@@ -4853,6 +4832,48 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-08T15:00:08Z"
+  },
+  "hp4git": {
+    "id": "hp4git",
+    "type": "news",
+    "headline": "BTS Sets All-Time Touring Records With ARIRANG World Tour on Billboard Boxscore Charts",
+    "dek": "The Korean septet's 2026 reunion tour grossed $586.3 million and sold nearly three million tickets during the chart year, breaking previous historical records.",
+    "entities": {
+      "people": [
+        "Jin",
+        "Jimin",
+        "Suga",
+        "Jung Kook",
+        "V",
+        "j-hope",
+        "RM",
+        "Bad Bunny",
+        "Beyoncé",
+        "Taylor Swift",
+        "The Weeknd",
+        "Usher",
+        "Chris Brown",
+        "Lady Gaga"
+      ],
+      "titles": [
+        "ARIRANG",
+        "SWIM"
+      ]
+    },
+    "keywords": [
+      "BTS ARIRANG World Tour",
+      "BTS Billboard Boxscore 2026",
+      "BTS tour gross $586.3 million",
+      "BTS Top Tours chart"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/2296012565-e1796311506335.jpg?w=1024",
+        "caption": "BTS Sets All-Time Touring Records With ARIRANG World Tour on Billboard Boxscore Charts",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 14:26:12 +0000"
   },
   "mer2f4": {
     "id": "mer2f4",

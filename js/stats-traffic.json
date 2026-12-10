@@ -1,8 +1,8 @@
 {
   "connected": true,
-  "generated": "2026-12-10T19:03:03Z",
+  "generated": "2026-12-10T20:32:05Z",
   "realtime": {
-    "active_users": 41
+    "active_users": 31
   },
   "today": {
     "users": 0,
@@ -11,22 +11,22 @@
     "avg_session_seconds": 0
   },
   "last7": {
-    "users": 2662,
-    "pageviews": 2850,
-    "sessions": 2678,
-    "avg_session_seconds": 7.6
+    "users": 2765,
+    "pageviews": 2945,
+    "sessions": 2780,
+    "avg_session_seconds": 7.5
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 1018,
+      "views": 1070,
       "avg_time_seconds": 2.8
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 622,
+      "views": 657,
       "avg_time_seconds": 4.5
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 2559,
-      "users": 2546
+      "sessions": 2653,
+      "users": 2641
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 141,
-      "users": 140
+      "sessions": 150,
+      "users": 149
     },
     {
       "source": "google",
@@ -113,23 +113,23 @@
   "countries": [
     {
       "country": "United States",
-      "users": 621
+      "users": 628
     },
     {
       "country": "Singapore",
-      "users": 519
+      "users": 546
     },
     {
       "country": "Hong Kong",
-      "users": 343
+      "users": 369
     },
     {
       "country": "Indonesia",
-      "users": 269
+      "users": 296
     },
     {
       "country": "Brazil",
-      "users": 231
+      "users": 236
     },
     {
       "country": "United Kingdom",
@@ -145,17 +145,17 @@
     },
     {
       "country": "Argentina",
-      "users": 81
+      "users": 86
     },
     {
       "country": "Japan",
-      "users": 62
+      "users": 63
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 2610
+      "users": 2713
     },
     {
       "device": "mobile",

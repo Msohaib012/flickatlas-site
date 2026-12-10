@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T19:51:11Z",
-    "run_id": "48390630521",
-    "status": "success",
-    "checked": {
-     "candidates": 345,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Fool In Love Episode 19 Release Date, Platform: Are Singha & Leo Lovers? Fans Demand Preview Ahead Of Finale",
-      "Nagarjuna Akkineni and producer Dil Raju to work for the first time? Find out",
-      "Tiger Shroff's Bandra neighbourhood on ALERT, live cartridges found dumped near his home",
-      "Karan apologises to Ibrahim for his rocky start in Bollywood and 'Nadaaniyan' and 'Sarzameen'",
-      "Fred again.. treats Mumbai with one more show; brings rapper Bamboy on stage",
-      "Makkal Kaavalan makers on CBFC’s U-turn on film: ‘It’s the people’s response’",
-      "Ibrahim Ali Khan lost 70 percent hearing when he was 4 days old: ‘It was really bad’",
-      "Makkal Kaavalan wins censorship battle as CBFC restores Ambedkar’s name in the film",
-      "Aishwarya Rai questioned Bollywood for supporting Salman Khan, says Prahlad Kakkar: ‘He’s so wrong’",
-      "Veteran actor BS Saroja dies at 101",
-      "Ram Charan on what keeps father Chiranjeevi going at 71: ‘He treats me like competition’",
-      "Before Bigg Boss 20, Qazi Touqeer was evicted from a reality show where players paid taxes",
-      "Bhumi Pednekar’s sister Samiksha gets mistaken for actor by paparazzi at Mumbai airport; watch",
-      "Makkal Kaavalan director Santhosh Kumar thanks audience amid CBFC row: ‘Belief in humanity’",
-      "Farah Khan celebrates anniversary with Shirish Kunder, answers detractors: ‘Force behind our family’",
-      "Panchayat Season 5: When did our beloved Sachiv ji become so difficult to like?",
-      "Actor SJ Suryah’s car collides with two-wheeler in Chennai, elderly woman sustains head injury",
-      "Christopher Nolan’s Unhinged When It Comes To Uggs. Emily Blunt Told Matt Damon How She Trolled Him",
-      "Savannah Chrisley Gets Real About Why She’s Having Her Wedding At Trump’s Mar-A-Lago",
-      "People Still Asking Pro Golfer Charley Hull Why She Defended Sydney Sweeney's Risquè ‘Just Sports’ Ad"
-     ],
-     "updated": [],
-     "count": 335,
-     "detail": "345 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-09T20:51:46Z",
     "run_id": "48402259252",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "470 stories, 1 duplicates removed, 12 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T20:52:56Z",
-    "run_id": "48402259252",
+    "run_at": "2026-12-10T19:51:09Z",
+    "run_id": "48632892374",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 436,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Jesse Eisenberg Returns with 'The Debut', a Comic Community Theater Fairy Tale Starring Julianne Moore",
-      "Owen Wilson And Rhea Seehorn Break Down The Major Relationship Twist In Stick Season 2",
-      "CBFC Reverses Decision on Makkal Kaavalan to Restore Ambethkar Name",
-      "Paramount Pictures Secures Major Multi-Year Partnership With Leonardo DiCaprio and Appian Way"
+      "Google's Top 10 Trending Movies in India in 2026: Dhurandhar The Revenge Leads, Yash Secures Two Entries",
+      "Pakistan's PTA sends second letter to OTT platform seeking ban on Indian shows and films",
+      "Chitrangda drops BTS clip with Salman from 'Maatrubhumi' sets: 'Will come with good knees next time'",
+      "A 'Heated Rivalry' holiday film is coming, but its story shifts to Scott and Kip",
+      "Beyond the clichés: 5 shows that capture the real highs and lows of female friendships",
+      "Google’s Most Searched Movies of 2026: From Dhurandhar 2 to Obsession",
+      "Eetha box office collection day 7: Shraddha Kapoor ends 1st week with  ₹52 crore haul, far ahead of Maatrubhumi",
+      "Maatrubhumi box office collection day 7: Salman Khan's film shows no growth, falls short of  ₹30 crore in its first week",
+      "Justin Timberlake Was Shooting His Docuseries When His DWI Arrest Happened. How He Responded",
+      "Seeing Cate Blanchett In How To Train Your Dragon 2’s Trailer Has Me Curious About Another Character",
+      "12 Most Shocking ‘Law & Order: SVU' Plot Twists of All Time, Ranked",
+      "The 9 Best Dystopian Book Masterpieces of the 20th Century, Ranked",
+      "Ewan McGregor’s New 8-Part Psychological Thriller Gets Twisted First Trailer",
+      "The 10 Greatest Female Video Game Characters of All Time, Ranked",
+      "‘A Quiet Place 3’ Star Reveals the “Rude Awakening” He Got Behind the Scenes",
+      "Prime Video's 8-Part 'Vikings' Replacement Debuts Epic First Trailer",
+      "Apple TV's Ambitious 8-Part Heist Thriller Is Officially Free to Stream on 12/12",
+      "General Hospital’s Rick Springfield Nearly Said No To Popular ABC Show, Here’s Why",
+      "Doctor Who Revives One of Tom Baker’s Most Ambitious Adventures With Exciting New Release",
+      "Bloodaxe Trailer Reveals a Brutal Fight for Norway’s Throne in New Prime Video Show"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 432,
+     "detail": "436 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-10T19:51:57Z",
+    "run_id": "48632892374",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Google Reveals India's Top 10 Trending Movies of 2026",
+      "Heated Rivalry Holiday Film Announced, Shifting Focus to Scott and Kip",
+      "Pakistan Regulator Sends Second Notice To Netflix Demanding Total Block On Indian Media Content",
+      "Sarah Pidgeon Completes Main Cast of Netflix's 'The Corrections' Adaptation"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-09T19:52:04Z",
-    "run_id": "48390630521",
-    "status": "success",
-    "checked": {
-     "candidates": 607,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 607, coming 0"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,35 +1896,27 @@
      "detail": "now 612, coming 0"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-10T19:51:57Z",
+    "run_id": "48632892374",
+    "status": "success",
+    "checked": {
+     "candidates": 612,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 612, coming 0"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-09T20:31:57Z",
-    "run_id": "48390630521",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "46b9fx",
-      "ykrowq",
-      "1kejy3u",
-      "5xkng5",
-      "12dd6x7",
-      "1hjjb7z",
-      "1usqtyh",
-      "987up3"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2430,27 +2404,30 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-10T20:31:58Z",
+    "run_id": "48632892374",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "140e0lw",
+      "1jbsd5y",
+      "hp4git"
+     ],
+     "updated": [],
+     "count": 3
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T19:52:04Z",
-    "run_id": "48390630521",
-    "status": "success",
-    "checked": {
-     "candidates": 845,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 796 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2864,26 +2841,27 @@
      "detail": "+0 new rows, 9 updated rows, 798 unchanged"
     },
     "reason": null
-   }
-  ],
-  "gemini_reviews": [
+   },
    {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-09T20:31:54Z",
-    "run_id": "48390630521",
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T19:51:58Z",
+    "run_id": "48632892374",
     "status": "success",
     "checked": {
-     "candidates": 1702,
-     "detail": "released movies without a review; Tavily searches: 1968"
+     "candidates": 849,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 798 unchanged"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "gemini_reviews": [
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3113,32 +3091,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-10T20:31:55Z",
+    "run_id": "48632892374",
+    "status": "success",
+    "checked": {
+     "candidates": 1740,
+     "detail": "released movies without a review; Tavily searches: 2016"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-09T21:04:49Z",
-    "run_id": "48402259252",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Jesse Eisenberg Returns with 'The Debut', a Comic Community Theater Fairy Tale Starring Julianne Moore",
-      "Owen Wilson And Rhea Seehorn Break Down The Major Relationship Twist In Stick Season 2",
-      "CBFC Reverses Decision on Makkal Kaavalan to Restore Ambethkar Name",
-      "Paramount Pictures Secures Major Multi-Year Partnership With Leonardo DiCaprio and Appian Way"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3661,26 +3633,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-10T20:31:57Z",
+    "run_id": "48632892374",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Google Reveals India's Top 10 Trending Movies of 2026",
+      "Heated Rivalry Holiday Film Announced, Shifting Focus to Scott and Kip",
+      "Sarah Pidgeon Completes Main Cast of Netflix's 'The Corrections' Adaptation",
+      "Pakistan Regulator Sends Second Notice To Netflix Demanding Total Block On Indian Media Content"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-09T19:51:15Z",
-    "run_id": "48390630521",
-    "status": "success",
-    "checked": {
-     "candidates": 19,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 10 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3941,19 +3919,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-10T19:51:13Z",
+    "run_id": "48632892374",
+    "status": "success",
+    "checked": {
+     "candidates": 18,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 12 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T20:32:08Z",
-    "run_id": "48390630521",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4274,31 +4259,19 @@
      "count": 19
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T20:32:06Z",
+    "run_id": "48632892374",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-09T19:52:03Z",
-    "run_id": "48390630521",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 335 still unprocessed; today by category: movies 10/6, tv_dramas 15/4, episodes 0/2, box_office 13/6, celebrities_events 19/5, upcoming_releases 8/4, ott_streaming 6/4, trailers 6/3, awards 3/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Fool In Love Episode 19 Release Date, Platform, And Fan Reactions",
-      "A Complete Chronological Guide to Every Christmas Episode of The Simpsons",
-      "Live Cartridges Discovered Near Tiger Shroff's Bandra Home Raising Security Concerns",
-      "Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4799,19 +4772,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-10T19:51:56Z",
+    "run_id": "48632892374",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 432 still unprocessed; today by category: movies 13/6, tv_dramas 13/4, episodes 2/2, box_office 8/6, celebrities_events 15/5, upcoming_releases 6/4, ott_streaming 9/4, trailers 5/3, awards 5/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Google Reveals India's Top 10 Trending Movies of 2026",
+      "Heated Rivalry Holiday Film Announced, Shifting Focus to Scott and Kip",
+      "Pakistan Regulator Sends Second Notice To Netflix Demanding Total Block On Indian Media Content",
+      "Sarah Pidgeon Completes Main Cast of Netflix's 'The Corrections' Adaptation"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-09T20:32:08Z",
-    "run_id": "48390630521",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5125,19 +5110,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-10T20:32:06Z",
+    "run_id": "48632892374",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-09T20:32:08Z",
-    "run_id": "48390630521",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5447,24 +5432,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-10T20:32:06Z",
+    "run_id": "48632892374",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T20:32:08Z",
-    "run_id": "48390630521",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 56,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5809,19 +5789,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T20:32:06Z",
+    "run_id": "48632892374",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 20,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T20:32:08Z",
-    "run_id": "48390630521",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6071,19 +6056,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-09T20:32:08Z",
-    "run_id": "48390630521",
+    "run_at": "2026-12-10T20:32:06Z",
+    "run_id": "48632892374",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6318,19 +6303,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T20:32:08Z",
-    "run_id": "48390630521",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T20:32:06Z",
+    "run_id": "48632892374",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6613,19 +6598,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-09T20:32:08Z",
-    "run_id": "48390630521",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T20:32:06Z",
+    "run_id": "48632892374",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6866,19 +6851,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T20:32:08Z",
-    "run_id": "48390630521",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-10T20:32:06Z",
+    "run_id": "48632892374",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7108,19 +7093,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-09T20:32:08Z",
-    "run_id": "48390630521",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T20:32:06Z",
+    "run_id": "48632892374",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7369,6 +7354,16 @@
     "category": "Trending News",
     "run_at": "2026-12-10T19:03:06Z",
     "run_id": "48620979397",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-10T20:32:06Z",
+    "run_id": "48632892374",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7912,16 +7907,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-09T20:32:08Z",
-    "run_id": "48390630521",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-09T21:04:59Z",
     "run_id": "48402259252",
     "status": "skipped",
@@ -8158,19 +8143,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-09T20:32:08Z",
-    "run_id": "48390630521",
+    "run_at": "2026-12-10T20:32:06Z",
+    "run_id": "48632892374",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8400,8 +8385,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-10T20:32:06Z",
+    "run_id": "48632892374",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-10T19:03:06Z"
+ "updated_at": "2026-12-10T20:32:06Z"
 }
