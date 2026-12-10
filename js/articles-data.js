@@ -394973,5 +394973,381 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 18:30:00 +0000"
+  },
+  "32obcx": {
+    "id": "32obcx",
+    "type": "news",
+    "headline": "Aaliyah Qureishi Breaks Silence on Dating Rumors Involving Vijay Varma",
+    "dek": "Actress Aaliyah Qureishi has addressed the swirling speculation linking her romantically to actor Vijay Varma, offering insight into how media speculation and restaurant publicity strategies work.",
+    "body": [
+      {
+        "h": "Introduction to the Dating Rumors",
+        "p": [
+          "Aaliyah Qureishi, who has previously shared screen space with superstar Shah Rukh Khan, has recently found herself making headlines for her personal life rather than her acting credits. Over the past few months, rumors began circulating that she was in a relationship with fellow actor Vijay Varma.",
+          "These romantic speculations gained traction after a viral video emerged showing Vijay Varma enthusiastically cheering for Aaliyah, followed by public sightings of the two together. Ever since, media outlets and fans have closely tracked their potential association."
+        ]
+      },
+      {
+        "h": "Addressing the Link-Up Speculations",
+        "p": [
+          "Breaking her silence on the matter, Aaliyah Qureishi spoke openly about the rumors linking her to the actor without explicitly naming him. She addressed the frequent media reports that attempt to frame their public outings as romantic milestones.",
+          "The actress expressed frustration over how quickly casual interactions are misconstrued as relationships. She pointed out that people often jump to conclusions merely by seeing two individuals standing together at a party or public venue."
+        ]
+      },
+      {
+        "h": "Insights on Restaurant Publicity and Paparazzi",
+        "p": [
+          "In an interview with Free Press Journal, Aaliyah shed light on the mechanics behind celebrity sightings and how establishments utilize them for marketing. She revealed that many restaurants maintain dedicated public relations teams specifically tasked with alerting photographers.",
+          "According to the actress, these venues call paparazzi in a calculated move to secure free marketing and publicity. While she did not explicitly claim that her specific outing with Vijay Varma was engineered by the restaurant, she hinted at how commercial venues capitalize on celebrity visits."
+        ]
+      },
+      {
+        "h": "The Random Nature of Rumors",
+        "p": [
+          "Aaliyah criticized the baseless nature of many entertainment reports, noting that they frequently lack any verified sources. She described the entire phenomenon of fabricating relationships from routine sightings as completely absurd.",
+          "For the actress, the tendency of observers to invent narratives based on superficial glances is a baffling aspect of being in the public eye. She emphasized that these stories often bear no resemblance to reality."
+        ]
+      },
+      {
+        "h": "Maintaining Focus on Career",
+        "p": [
+          "Despite the constant chatter surrounding her personal life, Aaliyah remains firmly focused on her professional trajectory. Beyond acting, she is also pursuing her passion as a singer, striving to build her footprint in the industry following her debut.",
+          "Her primary attention is dedicated to honing her craft and seizing new opportunities in cinema. Because of this career-centric mindset, she chooses not to let unverified gossip about her age gap or associations distract her."
+        ]
+      },
+      {
+        "h": "Indifference Toward Uncontrollable Gossip",
+        "p": [
+          "Aaliyah adopted a pragmatic philosophy regarding media scrutiny, acknowledging that rumors are something she simply cannot control. She believes that stressing over public perception is a waste of her time and energy.",
+          "By refusing to complain or worry about things outside her jurisdiction, the actress maintains her peace of mind. She prefers to let her work speak for itself rather than dignifying baseless claims with excessive attention."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actress Aaliyah Qureishi has addressed recent rumors linking her romantically to actor Vijay Varma following a viral video and joint public appearance. In a recent interview, she explained how restaurants use public relations teams to invite paparazzi for free publicity and dismissed unverified dating rumors as absurd and baseless."
+        ]
+      }
+    ],
+    "facts": [
+      "Aaliyah Qureishi worked with Shah Rukh Khan in the film Jawan.",
+      "Aaliyah Qureishi and Vijay Varma were seen leaving a restaurant in Bandra, Mumbai, in April 2026.",
+      "Aaliyah Qureishi is both an actress and a singer.",
+      "Aaliyah Qureishi spoke about restaurant PR teams and paparazzi in an interview with Free Press Journal."
+    ],
+    "entities": {
+      "people": [
+        "Aaliyah Qureishi",
+        "Vijay Varma",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Jawan"
+      ]
+    },
+    "keywords": [
+      "Aaliyah Qureishi Vijay Varma",
+      "Aaliyah Qureishi dating rumors",
+      "Vijay Varma relationship news",
+      "Aaliyah Qureishi interview Free Press Journal"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b194aa64d974-vijay-verma--aaliyah-qureishi-093340987-16x9.jpg",
+        "caption": "Aaliyah Qureishi Breaks Silence on Dating Rumors Involving Vijay Varma",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T20:52:41Z"
+  },
+  "7v5fy3": {
+    "id": "7v5fy3",
+    "type": "news",
+    "headline": "French Studio Mediawan Reportedly Weighs Acquisition Merger With Entertainment Giant Lionsgate",
+    "dek": "Recent reports indicate that French entertainment company Mediawan is in discussions to acquire Lionsgate, a potential merger featuring a multibillion-dollar cash component backed by outside investors.",
+    "body": [
+      {
+        "h": "The Proposed Merger Details",
+        "p": [
+          "French entertainment company Mediawan is reportedly engaged in discussions to acquire Lionsgate, the prominent film and television studio behind major franchises like The Hunger Games, Twilight, John Wick, and Michael. According to reports published by Reuters, the proposed transaction is structured as a merger that would keep the combined enterprise publicly traded.",
+          "As part of the potential arrangement, outside investors would bankroll a $2 billion cash component. While the initial report generated significant industry attention, neither Mediawan nor Lionsgate immediately provided a formal response or comment on the matter."
+        ]
+      },
+      {
+        "h": "Strategic Options After The Starz Separation",
+        "p": [
+          "Lionsgate has not announced an official sales process, but the studio has actively explored various strategic options since completing its split with Starz in 2025. Prior to the current discussions with Mediawan, the company reportedly received a takeover offer from Legendary Entertainment back in October.",
+          "However, sources with knowledge of those previous negotiations indicated that Lionsgate ultimately sought a higher valuation, with one insider noting that the studio had moved the goal post during talks."
+        ]
+      },
+      {
+        "h": "Mediawan Expands Its Stateside Footprint",
+        "p": [
+          "Mediawan has steadily built up its presence and assets within the United States through a series of high-profile partnerships and acquisitions. Most recently, the French company partnered with Reese Witherspoon to buy back her production company Hello Sunshine from Candle Media.",
+          "Beyond its collaboration with Witherspoon, Mediawan has established business ties with several other prominent Hollywood entities. Its additional Stateside deals include investments and partnerships with Chernin Entertainment, Brad Pitt's Plan B, and See-Saw Films."
+        ]
+      },
+      {
+        "h": "Capital Structure And Boardroom Shifts",
+        "p": [
+          "Following its separation from Starz, Lionsgate implemented significant changes to its internal framework by eliminating super-voting stock. The studio transitioned to a streamlined one-share, one-vote capital structure designed to make potential corporate deals easier to execute.",
+          "The company also refreshed its board of directors to better navigate future strategic decisions. These leadership adjustments included the appointment of former U.S. Treasury Secretary Steven Mnuchin to the board in January."
+        ]
+      },
+      {
+        "h": "Leadership Perspectives On Shareholder Value",
+        "p": [
+          "Lionsgate Vice Chairman Michael Burns addressed the company's fiduciary responsibilities and merger and acquisition strategy during an appearance at a Wells Fargo annual TMT conference. While declining to comment on specific M&A activities, Burns emphasized the board's primary focus on driving shareholder value.",
+          "Burns highlighted the studio's advantageous market position, noting that the company benefits from valuable asset scarcity. He pointed to the leadership longevity of CEO Jon Feltheimer and himself, having served at the studio for 27 years."
+        ]
+      },
+      {
+        "h": "The Value Of A Massive Library",
+        "p": [
+          "A cornerstone of Lionsgate's financial strength is its extensive content catalog, which boasts over 20,000 titles. According to Burns, this massive library generates close to a billion dollars in revenue with a profit margin approaching 60 percent.",
+          "He explained that the reliable revenue generated from the vast archive provides financial stability, helping the studio fund future successes and absorb occasional missteps. Furthermore, the library serves as dependable collateral that gives lenders increased comfort when providing capital to support ongoing operations."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Reports indicate that French entertainment company Mediawan is discussing a potential merger acquisition with studio Lionsgate, featuring outside investors backing a $2 billion cash component. Lionsgate has been exploring strategic options since separating from Starz in 2025 and adjusting its capital structure to drive shareholder value."
+        ]
+      }
+    ],
+    "facts": [
+      "The report about merger talks was published by Reuters.",
+      "The proposed deal includes a $2 billion cash component from outside investors.",
+      "Lionsgate split with Starz in 2025.",
+      "Lionsgate received a takeover offer from Legendary Entertainment in October.",
+      "Mediawan partnered with Reese Witherspoon to buy back Hello Sunshine from Candle Media.",
+      "Steven Mnuchin joined the Lionsgate board in January.",
+      "Jon Feltheimer and Michael Burns have been at Lionsgate for 27 years.",
+      "Lionsgate's library includes over 20,000 titles.",
+      "The Lionsgate library generates close to a billion dollars in revenue with a margin close to 60 percent."
+    ],
+    "entities": {
+      "people": [
+        "Anthony D'Alessandro",
+        "Jill Goldsmith",
+        "Michael Burns",
+        "Steven Mnuchin",
+        "Jon Feltheimer",
+        "Reese Witherspoon",
+        "Brad Pitt"
+      ],
+      "titles": [
+        "The Hunger Games",
+        "Twilight",
+        "John Wick",
+        "Michael",
+        "Hello Sunshine"
+      ]
+    },
+    "keywords": [
+      "Mediawan Lionsgate merger",
+      "Lionsgate acquisition talks",
+      "Mediawan Lionsgate Reuters report",
+      "Michael Burns Lionsgate conference"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2020/04/lionsgate-logo-headquarters-1.jpg?w=1024",
+        "caption": "French Studio Mediawan Reportedly Weighs Acquisition Merger With Entertainment Giant Lionsgate",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 20:06:19 +0000"
+  },
+  "4bddj1": {
+    "id": "4bddj1",
+    "type": "news",
+    "headline": "Rajinikanth Debunks Presidential Rumours And Confirms No Political Future",
+    "dek": "Iconic actor Rajinikanth has formally dismissed recent media speculation claiming his name was evaluated for the upcoming Indian presidency.",
+    "body": [
+      {
+        "h": "Addressing The Presidential Speculation",
+        "p": [
+          "Veteran cinema superstar Rajinikanth has officially stepped forward to clarify recent rumors regarding the Indian presidency. Reports had circulated across various media platforms and social networks suggesting that the acclaimed actor was under consideration to succeed the incumbent head of state. Addressing the public directly, the actor labeled these claims entirely baseless.",
+          "The actor utilized his official social media presence on X to set the record straight in Tamil. He explicitly noted that neither was there any current truth to the stories, nor would any such possibility materialize in the foreseeable future. This definitive denial arrived amid broader public discussions concerning potential candidates for the country's highest constitutional post."
+        ]
+      },
+      {
+        "h": "Context Of The Presidential Election",
+        "p": [
+          "The discussions surrounding prospective presidential candidates stem from the scheduled conclusion of President Droupadi Murmu's term, which wraps up in July 2027. As political circles begin speculating about potential successors, various names routinely enter public discourse. However, Rajinikanth's prompt and unequivocal statement successfully halted any further suggestions regarding his potential entry into constitutional governance.",
+          "By addressing the matter directly, the superstar ensured that speculation about a prospective pivot into public service or political appointments was put to rest. His clear stance underscores a desire to remain outside the political arena entirely, distancing himself from any role in the upcoming electoral process."
+        ]
+      },
+      {
+        "h": "Past Political Ambitions And Retreat",
+        "p": [
+          "Rumors linking Rajinikanth to politics carry historical context stemming from his previous announcements. Back in December 2017, the legendary performer publicly revealed his intention to enter the political sphere, outlining plans to establish a dedicated political party that would contest all 234 constituencies in the Tamil Nadu Legislative Assembly elections. To support this vision, he built an organizational framework known as the Rajini Makkal Mandram.",
+          "Although subsequent plans pointed toward an official party launch in January 2021, those initiatives were abruptly cancelled in late December 2020. Citing health complications related to his previous kidney transplant alongside the challenges of the COVID-19 pandemic, the actor formally stepped back from electoral politics and apologized to his dedicated followers."
+        ]
+      },
+      {
+        "h": "Dissolution Of Political Networks",
+        "p": [
+          "Following his decision to abandon electoral aspirations, Rajinikanth moved to officially close that chapter of his career. On July 12, 2021, he announced the formal dissolution of the Rajini Makkal Mandram network. The organization was subsequently restructured into the Rajinikanth Rasigar Narpani Mandram, shifting its operational focus entirely toward fan club activities and public welfare initiatives.",
+          "At the time of the restructuring, the actor reiterated his definitive stance against pursuing political ambitions in the future. Since then, he has consistently maintained a distance from political affairs, choosing instead to concentrate fully on his expanding cinematic endeavors."
+        ]
+      },
+      {
+        "h": "Cinematic Success And 2026 Film Slate",
+        "p": [
+          "On the professional front, the year 2026 proved remarkably eventful for the veteran superstar. His recent film release, Jailer 2, directed by Nelson Dilipkumar, emerged as a massive commercial triumph. Serving as a follow-up to the 2023 blockbuster, the sequel successfully concluded its global theatrical run with an impressive worldwide gross of approximately Rs 836 crore.",
+          "Prior to Jailer 2, the actor starred in Coolie, directed by Lokesh Kanagaraj, which garnered a more mixed reception from audiences upon arrival. Despite mixed responses to individual titles, Rajinikanth's enduring box-office standing remains extraordinarily robust within the film industry."
+        ]
+      },
+      {
+        "h": "Upcoming Projects And Collaborations",
+        "p": [
+          "Looking ahead, Rajinikanth remains deeply occupied with upcoming cinematic ventures. He is currently filming Dharman, a project directed by Ashwath Marimuthu and produced by Kamal Haasan under the Raaj Kamal Films International banner. This venture brings together two legendary figures of Indian cinema, with Kamal backing the production while Rajinikanth portrays the leading character.",
+          "The star-studded cast for Dharman features prominent names including Simran, Raashi Khanna, Yogi Babu, Ram Pothineni, Sreeleela, and Nayanthara, with musical scores composed by Anirudh Ravichander. Furthermore, Rajinikanth is slated to reunite with Kamal Haasan on screen for a tentatively titled project, KHxRK, to be directed by Nelson Dilipkumar."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rajinikanth has publicly dismissed rumors on social media suggesting he was being considered for the presidency of India, confirming he has no political ambitions. The veteran actor continues to focus entirely on his film career, highlighted by the box-office success of Jailer 2 and his ongoing work in upcoming projects like Dharman."
+        ]
+      }
+    ],
+    "facts": [
+      "Rajinikanth denied rumors of being considered for the presidency of India on December 10, 2026.",
+      "President Droupadi Murmu's term is scheduled to conclude in July 2027.",
+      "Rajinikanth announced his intention to enter politics in December 2017.",
+      "The Rajini Makkal Mandram was dissolved on July 12, 2021.",
+      "Jailer 2 was directed by Nelson Dilipkumar and grossed approximately Rs 836 crore worldwide.",
+      "Coolie was directed by Lokesh Kanagaraj.",
+      "Dharman is directed by Ashwath Marimuthu and produced by Kamal Haasan."
+    ],
+    "entities": {
+      "people": [
+        "Rajinikanth",
+        "Droupadi Murmu",
+        "Nelson Dilipkumar",
+        "Lokesh Kanagaraj",
+        "Ashwath Marimuthu",
+        "Kamal Haasan",
+        "Simran",
+        "Raashi Khanna",
+        "Yogi Babu",
+        "Ram Pothineni",
+        "Sreeleela",
+        "Nayanthara",
+        "Anirudh Ravichander"
+      ],
+      "titles": [
+        "Jailer 2",
+        "Coolie",
+        "Dharman",
+        "KHxRK"
+      ]
+    },
+    "keywords": [
+      "Rajinikanth president rumours",
+      "Rajinikanth political ambitions",
+      "Jailer 2 box office",
+      "Dharman film cast"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/rajinikanth1796898863.jpg",
+        "caption": "Rajinikanth Debunks Presidential Rumours And Confirms No Political Future",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T16:07:41+05:30"
+  },
+  "1il2g01": {
+    "id": "1il2g01",
+    "type": "news",
+    "headline": "Colin Farrell Joins A24 And Prime Video Series Adaptation Of Chris Whitaker Novel We Begin At The End",
+    "dek": "The acclaimed actor is set to headline the television project based on the bestselling 2020 crime book, featuring creative leadership from David E. Kelley and Boo Killebrew.",
+    "body": [
+      {
+        "h": "A Major New Television Project",
+        "p": [
+          "Renowned actor Colin Farrell has secured his next major television commitment through a high-profile collaboration between A24 and Prime Video. Industry reports confirm that the celebrated performer will take on the lead role in an upcoming episodic adaptation of a highly successful modern crime story.",
+          "The production brings together several powerhouse creative forces to translate the written page into a serialized format. Fans of gripping dramatic storytelling can anticipate a faithful yet expansive translation of the original text for home screens."
+        ]
+      },
+      {
+        "h": "Adapting A Bestselling 2020 Novel",
+        "p": [
+          "The upcoming television series draws its inspiration from Chris Whitaker's celebrated 2020 publication titled We Begin At The End. The original book won widespread acclaim among readers and critics alike for its intricate plotting, emotional resonance, and deep character development within a gripping crime framework.",
+          "Translating this literary success into a visual medium has been a major goal for producers. The narrative is expected to retain the dark, complex atmosphere that made the source material a standout hit upon its initial release several years ago."
+        ]
+      },
+      {
+        "h": "Creative Leadership And Writing Team",
+        "p": [
+          "Behind the scenes, the adaptation boasts significant creative firepower with experienced showrunner David E. Kelley steering the overarching vision of the project. His extensive background in television drama ensures meticulous oversight of the serialized narrative.",
+          "Working alongside him to shape the foundational episodes is Boo Killebrew, who is co-writing the pilot script. This collaborative writing partnership aims to establish a compelling tone right from the very first episode of the series."
+        ]
+      },
+      {
+        "h": "The Production Partnership",
+        "p": [
+          "The partnership between A24 and Prime Video highlights the continuing trend of premium film studios investing heavily in high-end episodic content. A24 brings its signature prestige aesthetic to the endeavor, while Prime Video offers a massive global platform for distribution.",
+          "This alliance allows the creative team the necessary resources to faithfully capture the rich, atmospheric setting and deep emotional conflicts central to the original story without compromising on production quality."
+        ]
+      },
+      {
+        "h": "Colin Farrell Continues His Television Run",
+        "p": [
+          "This latest casting choice further cements Colin Farrell's active presence in prestigious television projects alongside his celebrated film career. Known for delivering intense, layered performances, the actor is well-equipped to handle the heavy emotional demands of the source material.",
+          "Viewers and industry observers have eagerly anticipated news of his follow-up television ventures, and taking on a leading role in a major A24 and Prime Video collaboration marks an exciting next chapter for the star."
+        ]
+      },
+      {
+        "h": "Anticipation For The Crime Drama",
+        "p": [
+          "As development continues on the adaptation of We Begin At The End, excitement continues to build across the entertainment landscape. The combination of a bestselling novel, a top-tier leading actor, and experienced showrunners creates high expectations for the final product.",
+          "Further details regarding additional casting, supporting characters, and an official release timeline are expected to emerge as production progresses under the guidance of A24 and Prime Video."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Colin Farrell is set to star in an upcoming television series adaptation of Chris Whitaker's 2020 novel We Begin At The End, produced jointly by A24 and Prime Video. The project features David E. Kelley as showrunner and Boo Killebrew as co-writer of the pilot episode."
+        ]
+      }
+    ],
+    "facts": [
+      "Colin Farrell will star in the series.",
+      "The project is a series adaptation of Chris Whitaker's 2020 novel We Begin At The End.",
+      "The production is a joint effort between A24 and Prime Video.",
+      "David E. Kelley serves as the showrunner.",
+      "Boo Killebrew co-writes the pilot."
+    ],
+    "entities": {
+      "people": [
+        "Colin Farrell",
+        "Chris Whitaker",
+        "David E. Kelley",
+        "Boo Killebrew",
+        "Ned Booth"
+      ],
+      "titles": [
+        "We Begin At The End"
+      ]
+    },
+    "keywords": [
+      "We Begin At The End",
+      "Colin Farrell We Begin At The End",
+      "Chris Whitaker novel adaptation",
+      "A24 Prime Video series"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/10151542/We-Begin-At-The-End-Colin-Farrell.jpg",
+        "caption": "Colin Farrell Joins A24 And Prime Video Series Adaptation Of Chris Whitaker Novel We Begin At The End",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 20:16:55 +0000"
   }
 };
