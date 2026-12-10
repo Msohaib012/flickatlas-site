@@ -386872,5 +386872,398 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-09T22:52:57Z"
+  },
+  "4ivz7f": {
+    "id": "4ivz7f",
+    "type": "news",
+    "headline": "Dhurandhar 2 Tops Google's Most Searched Movies of 2026 List in India",
+    "dek": "Google's Year in Search 2026 has officially placed Dhurandhar 2 at the very top of its most-searched movies in India, beating heavyweights like Ramayana and Toxic.",
+    "body": [
+      {
+        "h": "Google Year in Search 2026 Revealed",
+        "p": [
+          "The annual Google Year in Search 2026 data for India has officially been made public, revealing the feature films that drove the highest curiosity and attention among digital users. Throughout the year, domestic cinema witnessed massive commercial milestones alongside notable challenges.",
+          "Among the vast lineup of theatrical offerings, specific tentpole projects managed to stand out dramatically by dominating internet queries and online discussions across the entire country."
+        ]
+      },
+      {
+        "h": "Dhurandhar 2 Claims the Top Spot",
+        "p": [
+          "Starring Ranveer Singh and directed by Aditya Dhar, Dhurandhar: The Revenge secured the number one rank on Google's search index for 2026. The sequel followed the continuation of the protagonist's narrative arc from the earlier spy thriller.",
+          "Driven by immense pre-release hype and strong audience turnout, the movie broke records at the box office to cement its legacy as a massive commercial earner."
+        ]
+      },
+      {
+        "h": "Ramayana and Toxic Rank High",
+        "p": [
+          "Director Nitesh Tiwari's mythological epic Ramayana: Part One took the second position on the list. The project attracted substantial public fascination due to its massive scale, visual effects, and a prominent cast featuring Ranbir Kapoor as Lord Ram and Yash as Ravana.",
+          "Meanwhile, Geetu Mohandas directed Toxic: A Fairy Tale for Grown-Ups, an action thriller starring Yash alongside Nayanthara, Kiara Advani, Huma Qureshi, Tara Sutaria, and Rukmini Vasanth, which also secured a place in the upper tiers of the rankings."
+        ]
+      },
+      {
+        "h": "Jailer 2 and Hanuman Ansh Success",
+        "p": [
+          "Rajinikanth returned as Tiger Muthuvel Pandian in Jailer 2, directed by Nelson Dilipkumar, which featured an ensemble cast including S J Suryah, Ramya Krishnan, Vidya Balan, Mithun Chakraborty, and Suraj Venjaramoodu. The action drama crossed Rs 836 crore in worldwide collections.",
+          "Another major talking point was the devotional drama Hanuman Ansh, focusing on the life of Neem Karoli Baba. It emerged as a surprise hit of the year, riding heavily on positive word of mouth to land the fifth position."
+        ]
+      },
+      {
+        "h": "The Complete Top Search List",
+        "p": [
+          "The broader top ten rankings compiled by the search engine featured a diverse mix of domestic and international titles that grabbed headlines throughout the calendar year.",
+          "The full compilation listed Dhurandhar: The Revenge, Ramayana: Part 1, Jailer 2, Toxic, Hanuman Ansh, Obsession, Border 2, Drishyam: The Conclusion, Mirzapur: The Movie, and Christopher Nolan's The Odyssey."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Google's Year in Search 2026 India list has crowned Dhurandhar 2 as the most searched movie of the year, outranking other major titles like Ramayana and Toxic. The comprehensive top ten rundown highlights the films that commanded the greatest online attention and curiosity from Indian netizens throughout 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Dhurandhar: The Revenge ranked first on Google's Year in Search List 2026.",
+      "Ramayana took the second spot on the list.",
+      "Jailer 2 earned around Rs 836 crore worldwide.",
+      "Hanuman Ansh secured the fifth position on Google's most-searched movies list."
+    ],
+    "entities": {
+      "people": [
+        "Simran Khan",
+        "Ranveer Singh",
+        "Aditya Dhar",
+        "Ranbir Kapoor",
+        "Yash",
+        "Nitesh Tiwari",
+        "Rajinikanth",
+        "Nelson Dilipkumar",
+        "S J Suryah",
+        "Ramya Krishnan",
+        "Vidya Balan",
+        "Mithun Chakraborty",
+        "Suraj Venjaramoodu",
+        "Geetu Mohandas",
+        "Nayanthara",
+        "Kiara Advani",
+        "Huma Qureshi",
+        "Tara Sutaria",
+        "Rukmini Vasanth",
+        "Christopher Nolan"
+      ],
+      "titles": [
+        "Dhurandhar 2",
+        "Ramayana",
+        "Toxic",
+        "Dhurandhar: The Revenge",
+        "Ramayana : Part One",
+        "Toxic: A Fairytale For Grown-Ups",
+        "Jailer 2",
+        "Hanuman Ansh",
+        "Obsession",
+        "Border 2",
+        "Drishyam: The Conclusion",
+        "Mirzapur: The Movie",
+        "The Odyssey"
+      ]
+    },
+    "keywords": [
+      "Dhurandhar 2",
+      "Ramayana Part One",
+      "Toxic A Fairy Tale for Grown Ups",
+      "Jailer 2",
+      "Hanuman Ansh"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156642654,thumbsize-427352,width-1280,height-720,resizemode-75/156642654.jpg",
+        "caption": "Dhurandhar 2 Tops Google's Most Searched Movies of 2026 List in India",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T00:52:25Z"
+  },
+  "1mdalxs": {
+    "id": "1mdalxs",
+    "type": "news",
+    "headline": "The Hunting Wives Dominates Netflix Streaming Charts with Massive Viewership",
+    "dek": "Netflix's hit crime thriller series The Hunting Wives achieved massive streaming numbers, pulling in over 80 million viewing hours across both seasons in early December.",
+    "body": [
+      {
+        "h": "A Streaming Goliath Emerges on Netflix",
+        "p": [
+          "The popular crime thriller series The Hunting Wives has officially solidified its status as a major streaming powerhouse on Netflix. Recent viewership data released by the platform highlights an overwhelming wave of engagement from audiences tuning into the drama.",
+          "Both seasons of the gripping drama captured immense attention, driving up massive watch times and proving that serialized crime storytelling continues to hold immense appeal for subscribers across the globe."
+        ]
+      },
+      {
+        "h": "Breaking Down the Impressive Viewing Hours",
+        "p": [
+          "According to Netflix's official figures covering the week from November 30 to December 6, the entire series generated a combined total of 80.5 million hours of viewing time. This stellar performance placed the show firmly at the forefront of audience engagement metrics.",
+          "The newly released second season was responsible for the lion's share of that success, pulling in an impressive 50 million viewing hours and securing 6.6 million total views after debuting on Thanksgiving Day."
+        ]
+      },
+      {
+        "h": "First Season Makes a Powerful Global Return",
+        "p": [
+          "Adding to the platform's triumph, the show's inaugural season surged back onto the global Top 10 chart alongside its successor. Viewers continued to revisit or discover the origin of the story, contributing another 30.5 million viewing hours and 4.6 million views.",
+          "This sustained interest in the first batch of episodes demonstrated rare long-tail engagement for a serialized drama, keeping both chapters relevant in the weekly conversation."
+        ]
+      },
+      {
+        "h": "Surpassing High-Profile Competition",
+        "p": [
+          "The incredible numbers posted by The Hunting Wives allowed it to comfortably outpace other prominent titles on the service. While Richard Madden's Trinity performed well and topped Netflix's English-language television chart last week, its 59.6 million hours of viewing fell considerably short of the combined total achieved by both seasons of the thriller.",
+          "This dominance underscores the unique momentum creator Rebecca Perry Cutter's series has built since its initial premiere."
+        ]
+      },
+      {
+        "h": "Characters and Cast Driving the Narrative",
+        "p": [
+          "The narrative momentum builds heavily upon the volatile dynamics between its central figures. Brittany Snow portrays Sophie O'Neil, a character who finds herself closely entangled with Malin Akerman's captivating yet dangerous Margo Banks in Maple Brook, Texas.",
+          "Following the high-stakes events of the first eight episodes, the second season explores uncharted territory that departs from May Cobb's original source novel, offering unexpected developments for both women."
+        ]
+      },
+      {
+        "h": "Critical Reception and Creative Direction",
+        "p": [
+          "Beyond commercial success in streaming hours, the second season has also enjoyed a warmer reception from professional reviewers than its predecessor. Creator Rebecca Perry Cutter steered the story in a direction that even dedicated readers of the book could not have anticipated.",
+          "This creative leap paid off critically, with the second season earning a stellar Rotten Tomatoes approval rating of 89 percent, marking a notable step up from the first season's 81 percent score."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Hunting Wives established itself as a major streaming giant on Netflix, generating a combined 80.5 million viewing hours between November 30 and December 6. The second season arrived on Thanksgiving Day with 50 million hours, while the first season added 30.5 million hours to top rival shows like Richard Madden's Trinity.",
+          "Both seasons star Brittany Snow and Malin Akerman, with the second season securing an 89 percent score on Rotten Tomatoes."
+        ]
+      }
+    ],
+    "facts": [
+      "The Hunting Wives generated a combined 80.5 million hours of viewing between November 30 and December 6.",
+      "The second season arrived on Netflix on Thanksgiving Day.",
+      "The second season generated 50 million hours and 6.6 million views.",
+      "The first season generated 30.5 million hours and 4.6 million views.",
+      "Richard Madden's Trinity generated 59.6 million hours of viewing.",
+      "The second season has a Rotten Tomatoes score of 89%.",
+      "The first season has a Rotten Tomatoes score of 81%."
+    ],
+    "entities": {
+      "people": [
+        "Brittany Snow",
+        "Malin Akerman",
+        "May Cobb",
+        "Rebecca Perry Cutter",
+        "Richard Madden"
+      ],
+      "titles": [
+        "The Hunting Wives",
+        "Trinity"
+      ]
+    },
+    "keywords": [
+      "The Hunting Wives",
+      "The Hunting Wives season 2",
+      "Netflix streaming hours",
+      "Brittany Snow Malin Akerman"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/netflix2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Hunting Wives Dominates Netflix Streaming Charts with Massive Viewership",
+        "source": "Collider"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 00:00:12 GMT"
+  },
+  "1b270ri": {
+    "id": "1b270ri",
+    "type": "news",
+    "headline": "Love And War Trailer Prepares For Release Alongside High Anticipation",
+    "dek": "Sanjay Leela Bhansali's upcoming romantic drama Love And War starring Ranbir Kapoor, Alia Bhatt and Vicky Kaushal is set to unveil its trailer tomorrow.",
+    "body": [
+      {
+        "h": "Introduction To The Highly Anticipated Trailer",
+        "p": [
+          "The theatrical calendar for Hindi cinema in the coming year is preparing for a major launch as the trailer for Sanjay Leela Bhansali's Love And War prepares to debut tomorrow. The production banner confirmed that the promotional video will be unveiled at 1 pm.",
+          "Audiences have eagerly awaited official footage from the romantic drama, which stands as one of the most talked-about upcoming releases. The impending trailer launch marks a significant milestone in the promotional campaign for the film."
+        ]
+      },
+      {
+        "h": "A Star-Studded Main Cast",
+        "p": [
+          "Love And War brings together three prominent Bollywood stars in Ranbir Kapoor, Alia Bhatt and Vicky Kaushal. This marks a notable screen reunion for Ranbir Kapoor and Alia Bhatt following their previous collaboration in Ayan Mukerji's Brahmastra: Part One – Shiva.",
+          "The inclusion of Vicky Kaushal alongside the established duo adds another layer of excitement for moviegoers. The combination of these three performers, each known for distinct acting approaches, forms a primary pillar of interest surrounding the project."
+        ]
+      },
+      {
+        "h": "Plot Inspiration And Narrative Themes",
+        "p": [
+          "Moving away from a conventional romantic narrative, the film reportedly draws inspiration from Raj Kapoor's 1964 classic Sangam. The storyline centers on a complex love triangle involving a woman and two army officers.",
+          "Set against the intense backdrop of war, the plot explores profound themes encompassing love, duty, loyalty, and personal sacrifice. These narrative elements suggest a dramatic depth that distinguishes the project from standard romantic features."
+        ]
+      },
+      {
+        "h": "Character Portrayals And First Looks",
+        "p": [
+          "Initial promotional material and posters have given viewers a preliminary look at the distinct personas featured in the story. Ranbir Kapoor portrays an army officer, appearing in a retro aesthetic with a bullet wound and a bloodied arm while driving a convertible.",
+          "Alia Bhatt is introduced in a glamorous role as a cabaret dancer and showgirl, sporting a bold appearance. Meanwhile, Vicky Kaushal also steps into the role of an army officer, captured in his introductory poster while smoking a cigarette, highlighting contrasting character dynamics."
+        ]
+      },
+      {
+        "h": "The Directorial Vision Of Sanjay Leela Bhansali",
+        "p": [
+          "Projects directed by Sanjay Leela Bhansali are widely recognized for offering a distinct cinematic experience characterized by elaborate costumes, grand sets, and striking visual frames. His previous works, including Devdas, Bajirao Mastani, and Gangubai Kathiawadi, established a signature aesthetic style.",
+          "With Love And War, followers of the filmmaker anticipate another immersive and emotionally charged world. The upcoming trailer is expected to provide a clearer view of the scale and visual execution crafted for this period setting."
+        ]
+      },
+      {
+        "h": "Theatrical Release Schedule",
+        "p": [
+          "The cinematic release of Love And War is officially scheduled to take place on January 21, 2027. The arrival of the film in cinema halls is positioned to set the pace for major Hindi movie releases during that year.",
+          "As anticipation builds toward the premiere date, the forthcoming trailer release serves as a crucial moment for fans looking to examine the narrative scope, character interactions, and overall tone of the production."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The trailer for Sanjay Leela Bhansali's Love And War, starring Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal, is scheduled to launch tomorrow at 1 pm. The romantic drama, reportedly inspired by Sangam, is set to arrive in theatres on January 21, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Love And War releases in cinema halls on January 21, 2027",
+      "The trailer of Love And War drops on December 10 at 1 pm",
+      "The film stars Ranbir Kapoor, Alia Bhatt and Vicky Kaushal",
+      "Raj Kapoor's Sangam is a 1964 classic",
+      "Ranbir Kapoor and Alia Bhatt previously starred in Brahmastra: Part One – Shiva directed by Ayan Mukerji"
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal",
+        "Sanjay Leela Bhansali",
+        "Raj Kapoor",
+        "Ayan Mukerji"
+      ],
+      "titles": [
+        "Love And War",
+        "Sangam",
+        "Brahmastra: Part One – Shiva",
+        "Devdas",
+        "Bajirao Mastani",
+        "Gangubai Kathiawadi"
+      ]
+    },
+    "keywords": [
+      "Love And War film",
+      "Ranbir Kapoor Alia Bhatt Vicky Kaushal",
+      "Sanjay Leela Bhansali Love And War",
+      "Love And War trailer release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156642896,thumbsize-425658,width-1280,height-720,resizemode-75/156642896.jpg",
+        "caption": "Love And War Trailer Prepares For Release Alongside High Anticipation",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T00:52:25Z"
+  },
+  "yf5ruy": {
+    "id": "yf5ruy",
+    "type": "news",
+    "headline": "Cha Joo Young and Yoo Yeon Seok Confirmed for New Time-Slip Romance Series 'My Troika'",
+    "dek": "The ENA network has officially locked in its lead actors for the upcoming time-slip drama focusing on a 1970s movie icon landing in modern Seoul.",
+    "body": [
+      {
+        "h": "Casting Announcement and Premise",
+        "p": [
+          "The production team behind ENA's upcoming project officially confirmed the main lineup on December 10, 2026. The new Monday-Tuesday drama is titled \"My Troika\" and explores a fascinating time-slip romance concept.",
+          "The narrative revolves around a prominent 1970s cinema star who inexplicably crosses a span of fifty years to arrive in present-day Seoul, completely upending the dull routine of a reserved bodyguard."
+        ]
+      },
+      {
+        "h": "Meet the Characters",
+        "p": [
+          "Actress Cha Joo Young takes on the role of Cheon Ha Young, a celebrated figure from the golden age of 1970s Korean cinema. Recognized as a guaranteed box office success and a three-time consecutive Best Actress winner, her character frequently remarked that she belonged to a different era entirely.",
+          "Actor Yoo Yeon Seok steps into the shoes of Min Sa Jun, a former competitive fencer who transitioned into a professional bodyguard. Burdened by personal guilt over his father's death, he chooses to keep everyone at arm's length to avoid future heartbreak."
+        ]
+      },
+      {
+        "h": "The Era-Bridging Dynamic",
+        "p": [
+          "The core conflict and charm of the series stem from the dramatic clash between two entirely different timelines separated by half a century. Once Cheon Ha Young materializes in the modern world, she has to navigate a society where her once-immense fame is completely forgotten.",
+          "Meanwhile, Min Sa Jun finds his carefully constructed boundaries repeatedly breached by the unpredictable actress, forcing him to confront the guarded isolation he has maintained for years."
+        ]
+      },
+      {
+        "h": "Cast Reflections on the Project",
+        "p": [
+          "Reflecting on the upcoming venture, Cha Joo Young acknowledged the immense preparation required to pull off the role. She expressed deep gratitude toward the production crew and viewed the challenge as a profoundly meaningful undertaking.",
+          "Yoo Yeon Seok urged viewers to watch how his character evolves. He noted that Min Sa Jun, despite being accustomed to shielding others while neglecting his own well-being, undergoes a gradual transformation upon encountering Cheon Ha Young."
+        ]
+      },
+      {
+        "h": "Creative Team and Production Background",
+        "p": [
+          "Behind the camera, the series is directed by Oh Hyun Jong, whose previous directorial works include \"Doctor Slump\" and \"Weightlifting Fairy Kim Bok Joo.\" The screenplay is written by Choi A Il, well known for penning \"My Demon.\"",
+          "On the corporate and production front, the project is planned by KT Studio Genie and physically produced by Binge Works."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Notable Credits",
+        "p": [
+          "Audiences can anticipate the premiere of \"My Troika\" during the second half of 2027. The drama will air on the ENA network as part of their regular Monday-Tuesday lineup.",
+          "The lead actors bring substantial recognition to the project from their prior hit roles. Cha Joo Young gained widespread acclaim for her performance in \"The Glory,\" while Yoo Yeon Seok built a strong following through his appearances in \"Hospital Playlist\" and \"When the Phone Rings.\""
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Cha Joo Young and Yoo Yeon Seok are officially confirmed to star in ENA's upcoming Monday-Tuesday time-slip romance drama titled \"My Troika.\" Directed by Oh Hyun Jong and written by Choi A Il, the series is scheduled to air in the second half of 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "The casting for \"My Troika\" was confirmed on December 10, 2026.",
+      "The drama is scheduled to air in the second half of 2027.",
+      "Cha Joo Young plays Cheon Ha Young, a 1970s movie star.",
+      "Yoo Yeon Seok plays Min Sa Jun, a bodyguard and former fencer.",
+      "The series is directed by Oh Hyun Jong and written by Choi A Il."
+    ],
+    "entities": {
+      "people": [
+        "Cha Joo Young",
+        "Yoo Yeon Seok",
+        "Oh Hyun Jong",
+        "Choi A Il",
+        "Cheon Ha Young",
+        "Min Sa Jun"
+      ],
+      "titles": [
+        "My Troika",
+        "Doctor Slump",
+        "Weightlifting Fairy Kim Bok Joo",
+        "My Demon",
+        "The Glory",
+        "Hospital Playlist",
+        "When the Phone Rings"
+      ]
+    },
+    "keywords": [
+      "My Troika",
+      "Cha Joo Young My Troika",
+      "Yoo Yeon Seok My Troika",
+      "My Troika drama cast"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/L2EEDL_2d.jpg",
+        "caption": "Cha Joo Young and Yoo Yeon Seok Confirmed for New Time-Slip Romance Series 'My Troika'",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 00:34:26 +0000"
   }
 };
