@@ -1,6 +1,6 @@
 {
  "bucket": "99",
- "count": 67,
+ "count": 68,
  "titles": {
   "movie:101299": {
    "backdrop_path": "/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
@@ -316,6 +316,161 @@
    "type": "movie",
    "vote_average": 7.066,
    "vote_count": 21480
+  },
+  "movie:10299": {
+   "backdrop_path": "/oe9YRZv9FTtOJ9IKbJxyh23MYO1.jpg",
+   "budget": 2200000,
+   "cast": [
+    {
+     "c": "Charlotte Hollis",
+     "n": "Bette Davis"
+    },
+    {
+     "c": "Miriam Deering",
+     "n": "Olivia de Havilland"
+    },
+    {
+     "c": "Drew Bayliss",
+     "n": "Joseph Cotten"
+    },
+    {
+     "c": "Velma Cruther",
+     "n": "Agnes Moorehead"
+    },
+    {
+     "c": "Harry Willis",
+     "n": "Cecil Kellaway"
+    },
+    {
+     "c": "Big Sam Hollis",
+     "n": "Victor Buono"
+    },
+    {
+     "c": "Jewel Mayhew",
+     "n": "Mary Astor"
+    },
+    {
+     "c": "Sheriff Standish",
+     "n": "Wesley Addy"
+    },
+    {
+     "c": "Paul Marchand",
+     "n": "William Campbell"
+    },
+    {
+     "c": "John Mayhew",
+     "n": "Bruce Dern"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "12",
+   "date_kind": "release",
+   "director": [
+    "Robert Aldrich"
+   ],
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "id": 10299,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "An aging, reclusive Southern belle plagued by a horrifying family secret descends into madness after the arrival of a lost relative.",
+   "popularity": 2.8728,
+   "poster_path": "/hwVGNaVXFblluLwUjGcJ7RgW1rV.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-10",
+   "release_date": "1964-12-16",
+   "revenue": 4000000,
+   "runtime": 133,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "The years will soon erase a lover's lies...the blood on his face!",
+   "title": "Hush... Hush, Sweet Charlotte",
+   "trailer": {
+    "key": "-NHC-Re-kfo",
+    "name": "Masters of Cinema Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 7.302,
+   "vote_count": 300
   },
   "movie:10399": {
    "backdrop_path": "/w3jB1liVZioKssQ9V18mEZaTG9V.jpg",

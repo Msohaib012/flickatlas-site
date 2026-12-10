@@ -1,6 +1,6 @@
 {
  "bucket": "36",
- "count": 60,
+ "count": 61,
  "titles": {
   "movie:10536": {
    "backdrop_path": "/jkYdRAhshaRwiRAB4KdDz1Ocj4e.jpg",
@@ -4621,6 +4621,110 @@
    "type": "movie",
    "vote_average": 7.2,
    "vote_count": 447
+  },
+  "movie:437036": {
+   "backdrop_path": "/aWWJ8YrqVTLQIwkplhdT5Gj8alo.jpg",
+   "budget": 2691410,
+   "cast": [
+    {
+     "c": "Álvaro",
+     "n": "Javier Gutiérrez"
+    },
+    {
+     "c": "Amanda",
+     "n": "María León"
+    },
+    {
+     "c": "Building Manager",
+     "n": "Adelfa Calvo"
+    },
+    {
+     "c": "Irene",
+     "n": "Adriana Paz"
+    },
+    {
+     "c": "Enrique",
+     "n": "Tenoch Huerta Mejía"
+    },
+    {
+     "c": "Teacher",
+     "n": "Antonio de la Torre"
+    },
+    {
+     "c": "Policía 2",
+     "n": "Cris Nollet"
+    },
+    {
+     "c": "Mr. Montero",
+     "n": "Rafael Téllez"
+    },
+    {
+     "c": "Presenter",
+     "n": "Domi del Postigo"
+    },
+    {
+     "c": "Jesús",
+     "n": "José Carlos Carmona"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "14",
+   "date_kind": "release",
+   "director": [
+    "Manuel Martín Cuenca"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "id": 437036,
+   "industry": "world",
+   "origin_country": [
+    "MX"
+   ],
+   "original_language": "es",
+   "overview": "Álvaro, a man obsessed with the idea of writing what he brands as “high literature,” manipulates the lives and feelings of the people around him to write about the consequences caused by his devious acts.",
+   "popularity": 0.9137,
+   "poster_path": "/2GOG0cLhVVnRVyOd3j7AEEpTsh.jpg",
+   "production_countries": [
+    "MX",
+    "ES"
+   ],
+   "providers": [
+    {
+     "name": "Netflix"
+    },
+    {
+     "name": "Netflix Standard with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+     "name": "Netflix",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-10",
+   "release_date": "2017-11-17",
+   "revenue": 0,
+   "runtime": 104,
+   "source": "catalogue",
+   "spoken_languages": [
+    "es",
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "The Motive",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.222,
+   "vote_count": 300
   },
   "movie:520736": {
    "backdrop_path": "/4WdbKzOjaCepV7PEbJpcMhFjcJu.jpg",

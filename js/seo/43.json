@@ -1,6 +1,6 @@
 {
  "bucket": "43",
- "count": 80,
+ "count": 81,
  "titles": {
   "movie:10243": {
    "d": "The Flight of the Phoenix (1965): Adventure/Drama film. Story: A cargo aircraft crashes in a sandstorm in the Sahara… See cast and budget $5.36M.",
@@ -3482,6 +3482,70 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Here Come the Teachers (2018)</h1>\n<p class=\"ssr-lead\">The Manzoni High School in Milan is the worst in Italy. When the percentage of those promoted falls to 12%, it&#x27;s time for the last resort: to entrust the classes to the worst of the available teachers.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 May 2018</li><li>Runtime: 97 minutes</li><li>Director: Ivan Silvestrini</li><li>Genres: Comedy</li><li>Certification: T</li><li>Original language: IT</li><li>Spoken languages: IT</li><li>Production countries: Italy</li><li>TMDB rating: 5.4/10 (394 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Claudio Bisio as Prof. Locuratolo</li><li>Lino Guanciale as Prof. Cioncoloni</li><li>Maurizio Nichetti as Prof. Fanfulla</li><li>Maria Di Biase as Prof.ssa Melis</li><li>Andrea Pennacchi as Preside</li><li>Pietro Ragusa as Prof. Maurizi</li><li>Alessio Sakara as Prof. Golia</li><li>Shalana Santana as Prof.ssa Venturi</li><li>Francesco Procopio as Provveditore Aristide Montini</li><li>Christian Ginepro as prof. Fabbri</li></ul>\n</article>",
    "t": "Here Come the Teachers (2018) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2018"
+  },
+  "movie:543": {
+   "d": "Blackmail (1929): Drama/Thriller film. Story: London, 1929. Frank Webber, a very busy Scotland Yard… See cast and TMDB rating 6.6/10.",
+   "img": "https://image.tmdb.org/t/p/w780/3fWwpoAVj3mhgQxTnv2O0F1ElAM.jpg",
+   "industry": "world",
+   "k": "Blackmail, Blackmail movie, Blackmail cast, Blackmail story, Blackmail box office collection, Blackmail budget, Blackmail review, Blackmail rating, Blackmail release date, Blackmail Drama, Blackmail Thriller, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Anny Ondra"
+     },
+     {
+      "@type": "Person",
+      "name": "Sara Allgood"
+     },
+     {
+      "@type": "Person",
+      "name": "Charles Paton"
+     },
+     {
+      "@type": "Person",
+      "name": "John Longden"
+     },
+     {
+      "@type": "Person",
+      "name": "Donald Calthrop"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 300,
+     "ratingValue": 6.6,
+     "worstRating": 0
+    },
+    "description": "Blackmail (1929): Drama/Thriller film. Story: London, 1929. Frank Webber, a very busy Scotland Yard… See cast and TMDB rating 6.6/10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Alfred Hitchcock"
+     }
+    ],
+    "duration": "PT86M",
+    "genre": [
+     "Drama",
+     "Thriller"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/3fWwpoAVj3mhgQxTnv2O0F1ElAM.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=543",
+    "name": "Blackmail",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "1929-07-28"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=543"
+   },
+   "modified": "",
+   "published": "2026-12-10",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Blackmail (1929)</h1>\n<p class=\"ssr-lead\">London, 1929. Frank Webber, a very busy Scotland Yard detective, seems to be more interested in his work than in Alice White, his girlfriend. Feeling herself ignored, Alice agrees to go out with an elegant and well-mannered artist who invites her to visit his fancy apartment.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 28 July 1929</li><li>Runtime: 86 minutes</li><li>Director: Alfred Hitchcock</li><li>Genres: Drama, Thriller, Crime</li><li>Tagline: A romance of Scotland Yard</li><li>Certification: NR</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United Kingdom</li><li>TMDB rating: 6.6/10 (300 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Anny Ondra as Alice White</li><li>Sara Allgood as Mrs. White</li><li>Charles Paton as Mr. White</li><li>John Longden as Detective Frank Webber</li><li>Donald Calthrop as Tracy</li><li>Cyril Ritchard as The Artist</li><li>Hannah Jones as The Landlady</li><li>Harvey Braban as The Chief Inspector</li><li>Ex-Det. Sergt. Bishop as The Detective Sergeant</li><li>Alfred Hitchcock as Man on Subway (uncredited)</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Artiflix</li></ul>\n</article>",
+   "t": "Blackmail (1929) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "1929"
   },
   "movie:543343": {
    "d": "Guava Island (2019): Comedy/Thriller film. Story: Deni Maroon, a musician and dock worker is determined… See cast and TMDB rating 6.7/10.",
