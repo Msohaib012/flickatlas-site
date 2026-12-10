@@ -390484,5 +390484,380 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-10T13:59:42+05:30"
+  },
+  "1dgh3vk": {
+    "id": "1dgh3vk",
+    "type": "news",
+    "headline": "Vijay Sethupathi defends Baththa's success, questions the 100 crore box office benchmark",
+    "dek": "Tamil actor Vijay Sethupathi has spoken out about industry box office expectations, declaring his film Baththa a superhit despite earning ₹38 crore worldwide and questioning why only 100 crore films are considered successful.",
+    "body": [
+      {
+        "h": "Challenging the 100 Crore Club",
+        "p": [
+          "In modern Indian cinema, entering the ₹100 crore club has frequently served as the primary yardstick for measuring a movie's commercial triumph. However, prominent Tamil actor Vijay Sethupathi has openly rejected this conventional standard during a recent promotional event.",
+          "The actor pointed out that financial success should be measured by whether a project recoups its production expenses rather than hitting arbitrary massive figures. He emphasized that if a motion picture manages to generate double its investment, it firmly qualifies as a success."
+        ]
+      },
+      {
+        "h": "The Box Office Reality of Baththa",
+        "p": [
+          "Vijay Sethupathi addressed the box office run of his previous release, Baththa, which earned critical acclaim from reviewers despite not reaching the grand ₹100 crore or ₹200 crore milestones that dominate headlines. Globally, the project accumulated around ₹38.85 crore, while bringing in ₹29.87 crore net within India.",
+          "Despite falling short of massive blockbuster metrics, the actor asserted that the feature remains an undeniable superhit. He highlighted that audiences warmly embraced the movie and celebrated its theatrical run, ensuring that the financial backers safely doubled their initial capital."
+        ]
+      },
+      {
+        "h": "Plot and Premise of Baththa",
+        "p": [
+          "Directed by filmmaker Balaji Tharaneetharan, Baththa presents a gritty narrative set in 1986 Madras. The storyline centers on a feared gangster whose intimidating life undergoes a drastic transformation following an unexpected incident.",
+          "The criminal finds himself accidentally locked inside a school restroom by a timid eight-year-old child named Sabari. Stripped of his usual authority and forced into isolation, the gangster develops an unlikely bond with the boy, ultimately prompting him to reconsider his violent existence and family connections."
+        ]
+      },
+      {
+        "h": "Cast and Production Background",
+        "p": [
+          "The film features a diverse ensemble cast supporting the lead performance by Vijay Sethupathi. Notable actors including Lijomol Jose, Hari Krishnan, Arjun Chidambaram, Vishnu Govindan, Santhy Balachandran, Sai Prithviraj, and Sahasra Shree take on key supporting roles.",
+          "Production duties for the project were handled collaboratively by Cine1 Studios, A for Apple Studios, and Star Studio18. Sai Prithviraj portrayed the young child Sabari who shares the pivotal screen dynamic with the lead actor."
+        ]
+      },
+      {
+        "h": "Promotional Trail and Recent Work",
+        "p": [
+          "The remarks regarding film benchmarks were made while the actor was actively promoting his subsequent action thriller project titled Train. During this promotional appearance on December 9, the conversation naturally drifted toward the commercial reception of his earlier work.",
+          "His latest release, Train, is directed by Mysskin and features a cast that includes Nassar and Shruti Haasan alongside the lead star. The plot follows a former CBCID officer confronting armed criminals who hijack a train."
+        ]
+      },
+      {
+        "h": "Performance of Train",
+        "p": [
+          "Released on December 4, Train opened to a mixed critical reception upon hitting the big screen. The action thriller has so far gathered ₹8 crore at the domestic box office during its theatrical run.",
+          "The contrasting commercial journeys of his recent releases have placed the actor at the center of discussions regarding how contemporary cinema evaluates profitability versus critical appreciation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Tamil actor Vijay Sethupathi defended the commercial success of his film Baththa, asserting that it is a superhit despite grossing ₹38.85 crore worldwide because its producers doubled their investments. During a promotional event for his latest movie Train, he questioned the industry obsession with the ₹100 crore club as the sole indicator of a film's success."
+        ]
+      }
+    ],
+    "facts": [
+      "Vijay Sethupathi's film Baththa earned ₹29.87 crore net in India and ₹38.85 crore worldwide.",
+      "Baththa was directed by Balaji Tharaneetharan.",
+      "Train was released on December 4 and has collected ₹8 crore domestically.",
+      "Train was directed by Mysskin."
+    ],
+    "entities": {
+      "people": [
+        "Vijay Sethupathi",
+        "Balaji Tharaneetharan",
+        "Lijomol Jose",
+        "Hari Krishnan",
+        "Arjun Chidambaram",
+        "Vishnu Govindan",
+        "Santhy Balachandran",
+        "Sai Prithviraj",
+        "Sahasra Shree",
+        "Mysskin",
+        "Nassar",
+        "Shruti Haasan"
+      ],
+      "titles": [
+        "Baththa",
+        "Train"
+      ]
+    },
+    "keywords": [
+      "Vijay Sethupathi Baththa",
+      "Baththa box office collection",
+      "Vijay Sethupathi Train film",
+      "Baththa film success"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/10/1600x900/logo/HYnXkPPXUAA0rSW_1796884276279_pBxG_1796884303687_74Jo_3b3eabc9-db14-49be-895e-1f5957c9380e_bLMV.jpg",
+        "caption": "Vijay Sethupathi defends Baththa's success, questions the 100 crore box office benchmark",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 13:13:11 +0530"
+  },
+  "hl6emr": {
+    "id": "hl6emr",
+    "type": "news",
+    "headline": "Bigg Boss 20 Episode 95 Highlights: Yung DSA Eliminates Kanika Mann in Ticket to Finale Task",
+    "dek": "Episode 95 of Bigg Boss 20 brings intense competition, playful banter, and a dramatic turning point as Yung DSA eliminates Kanika Mann from the Ticket to Finale challenge.",
+    "body": [
+      {
+        "h": "Introduction to Episode 95",
+        "p": [
+          "Bigg Boss 20 Episode 95 delivers a fresh combination of tension, entertainment, and strategic gameplay as the contestants advance further into their reality television journey. The housemates experience light moments and enjoyable interactions, offering them a brief respite from the ongoing pressures of the compound. However, the light-hearted atmosphere quickly gives way to intense competition.",
+          "The primary focus of the episode centers on the second round of the highly anticipated Ticket to Finale task. Housemates must utilize quick thinking and fast reflexes to secure a crucial advantage in the game, driving the stakes even higher for everyone involved."
+        ]
+      },
+      {
+        "h": "The Mechanics of the Task",
+        "p": [
+          "The second round of the Ticket to Finale challenge features contestants Amrapali, Kanika, Yung, Gullu, and Qazi competing directly against one another. Bigg Boss tests their speed and accuracy by asking a series of questions that require split-second decisions.",
+          "According to the established rules, participants must press a buzzer as fast as possible to register their answers. The first individual to hit the buzzer earns the right to place a red cross under a designated picture, and the contestant who accumulates the most red crosses faces elimination from the task."
+        ]
+      },
+      {
+        "h": "Roles and Warnings Before the Task",
+        "p": [
+          "Specific responsibilities are assigned to other house members during the challenge. Scout takes on the crucial role of the buzzer, while Arishfa Khan acts as the dictator overseeing the proceedings.",
+          "Before the competition begins, Gullu offers a direct warning to Kanika, suggesting that she might be targeted during the round. Kanika remains completely unfazed by the caution and asserts that she will handle whatever unfolds."
+        ]
+      },
+      {
+        "h": "Yung DSA Eliminates Kanika Mann",
+        "p": [
+          "The challenge witnesses shifting dynamics as the rounds progress. Initially, Gullu wins the first round and places a red cross under Yung's name, establishing an early offensive strategy.",
+          "The tables turn decisively by the third round when Yung delivers the correct answer to Bigg Boss's prompt. His success allows him to eliminate Kanika Mann from the Ticket to Finale task, realizing the earlier warning she had received from Gullu."
+        ]
+      },
+      {
+        "h": "Trivia and Interactions in the House",
+        "p": [
+          "Alongside the main task, lighter and more conversational moments unfold inside the house. During one interaction, Bigg Boss asks Arishfa how many cats she owns, to which she replies that she has ten.",
+          "Another talking point from the episode involves a physical interaction between Gullu and Yung. After Gullu pushes Yung, he immediately asks whether Yung is hurt, prompting concern and questions from Amrapali."
+        ]
+      },
+      {
+        "h": "Amrapali's Stance on the Incident",
+        "p": [
+          "Amrapali expresses her belief that Gullu pushed Yung intentionally during their interaction. She questions Gullu about the incident while simultaneously checking on Yung to ensure he is fine.",
+          "Despite suspecting an intentional push, Amrapali also takes a stand for Gullu during the ensuing exchange, adding another layer of interpersonal drama to the house dynamics."
+        ]
+      },
+      {
+        "h": "Broadcast Details",
+        "p": [
+          "Viewers can follow the ongoing drama of the reality show daily. Episodes air on JioHotstar at 9 pm and on Colors TV at 10:30 pm."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Episode 95 of Bigg Boss 20 features the second round of the Ticket to Finale task where Yung DSA successfully eliminates Kanika Mann. The episode includes strategic gameplay, house conflicts, and specific roles assigned to contestants like Scout and Arishfa Khan."
+        ]
+      }
+    ],
+    "facts": [
+      "Bigg Boss 20 Episode 95 aired on December 9, 2026.",
+      "Yung DSA eliminated Kanika Mann from the Ticket to Finale task.",
+      "Amrapali, Kanika, Yung, Gullu, and Qazi competed in the task.",
+      "Scout served as the buzzer and Arishfa Khan acted as the dictator.",
+      "Arishfa Khan stated she has 10 cats.",
+      "Bigg Boss 20 airs on JioHotstar at 9pm and Colors TV at 10:30pm."
+    ],
+    "entities": {
+      "people": [
+        "Yung DSA",
+        "Kanika Mann",
+        "Amrapali",
+        "Gullu",
+        "Qazi",
+        "Scout",
+        "Arishfa Khan"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20 Episode 95",
+      "Yung DSA Kanika Mann",
+      "Ticket to Finale task",
+      "Bigg Boss 20 update"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156644132,thumbsize-212437,width-1280,height-720,resizemode-75/156644132.jpg",
+        "caption": "Bigg Boss 20 Episode 95 Highlights: Yung DSA Eliminates Kanika Mann in Ticket to Finale Task",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T09:52:25Z"
+  },
+  "l06vzb": {
+    "id": "l06vzb",
+    "type": "news",
+    "headline": "Taskmaster Expands to Global Arenas with Massive International Tour",
+    "dek": "Greg Davies and Alex Horne are taking their hit comedy game show on the road for a massive arena tour, including stops at Madison Square Garden and the Hollywood Bowl.",
+    "body": [
+      {
+        "h": "Hitting the Global Stage",
+        "p": [
+          "Fans of the popular comedy game show Taskmaster have plenty to celebrate as the series prepares for an unprecedented global arena tour. The production, known for pitting comedians against absurd challenges, is expanding far beyond its traditional studio setting to entertain massive crowds worldwide.",
+          "The upcoming venture promises to bring the chaotic energy of the television favorite into some of the most iconic performance spaces on the planet. Audiences across multiple continents will soon get the chance to witness the comedic mayhem in person."
+        ]
+      },
+      {
+        "h": "The Dynamic Duo Returns",
+        "p": [
+          "At the helm of the massive live production are the show's recognizable masterminds, Greg Davies and Little Alex Horne. Davies will resume his commanding role as the titular host, while Horne acts as his loyal assistant and the creative force behind the format.",
+          "Both creators expressed immense enthusiasm regarding the upcoming expansion. Their comedic chemistry, which has driven the television broadcast to critical acclaim, will serve as the core attraction for the live stage performances."
+        ]
+      },
+      {
+        "h": "UK and Ireland Arena Schedule",
+        "p": [
+          "Before taking their antics across the Atlantic, the comedic pair will kick off their itinerary closer to home. The initial leg of the tour features 12 major arena dates scheduled across the United Kingdom and Ireland.",
+          "These opening performances will give local audiences the first opportunity to experience the new stage format. Demand is expected to be exceptionally high given the television program's massive domestic following."
+        ]
+      },
+      {
+        "h": "Conquering Iconic American Venues",
+        "p": [
+          "Following their domestic dates, the tour will cross over to the United States for high-profile performances at legendary venues. The itinerary includes a major stop at New York's famous Madison Square Garden.",
+          "Additionally, the production will settle down on the West Coast for a multi-night residency. Performers are scheduled to take over the Hollywood Bowl for three consecutive evenings."
+        ]
+      },
+      {
+        "h": "Special Guest Competitors",
+        "p": [
+          "True to the spirit of the television series, each live show will incorporate guest participants into the lineup. While specific names have been kept under wraps, these individuals will step up as live contestants.",
+          "The inclusion of special guests ensures that every single arena performance will feature unique unscripted moments and distinct comedic interactions with the host."
+        ]
+      },
+      {
+        "h": "Ticket Sales and Future Expansion",
+        "p": [
+          "Eager supporters looking to secure their attendance will be able to purchase tickets starting on December 17. The initial announcement highlights a robust schedule, but organizers indicate that more performances are on the horizon.",
+          "Additional international dates covering Canada, Australia, New Zealand, and other regions are slated to be revealed at a later time, promising an even broader reach for the global outing."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Greg Davies and Alex Horne are bringing Taskmaster to international arenas for a massive global tour titled The Taskmaster Live On Stage tour. The schedule features 12 UK and Ireland shows followed by performances at Madison Square Garden and a three-night residency at the Hollywood Bowl, with tickets going on sale on December 17."
+        ]
+      }
+    ],
+    "facts": [
+      "Greg Davies and Alex Horne are launching a tour titled The Taskmaster Live On Stage tour.",
+      "The tour includes 12 arena shows across the UK and Ireland.",
+      "Performances will take place at New York's Madison Square Garden and the Hollywood Bowl for three nights.",
+      "Tickets go on sale on December 17.",
+      "Further dates in the US, Canada, Australia, New Zealand, and other countries are yet to be revealed."
+    ],
+    "entities": {
+      "people": [
+        "Greg Davies",
+        "Alex Horne"
+      ],
+      "titles": [
+        "Taskmaster",
+        "The Taskmaster Live On Stage tour"
+      ]
+    },
+    "keywords": [
+      "Taskmaster",
+      "Greg Davies",
+      "Alex Horne",
+      "The Taskmaster Live On Stage tour",
+      "Madison Square Garden"
+    ],
+    "images": [
+      {
+        "url": "https://metro.co.uk/wp-content/uploads/2025/04/SEI_247866969-1efe.jpg?quality=90&strip=all&w=500&resize=200,200&zoom=1",
+        "caption": "Taskmaster Expands to Global Arenas with Massive International Tour",
+        "source": "Metro — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T09:52:25Z"
+  },
+  "1uukphv": {
+    "id": "1uukphv",
+    "type": "news",
+    "headline": "The Melody Of Love Episodes 22-23 Release: Yang Yang Faces Danger And Shao Yi Steps In",
+    "dek": "As The Melody Of Love reaches its halfway mark, episodes 22 and 23 bring new perils for Yang Yang and tense confrontations involving Master Situ.",
+    "body": [
+      {
+        "h": "Reaching The Halfway Milestone",
+        "p": [
+          "The supernatural fantasy romance historical Chinese drama The Melody Of Love has successfully crossed the midpoint of its broadcast schedule. Based on the manhua Gu Le Feng Hua Lu by Aimo, the series has continuously captured the attention of C-drama enthusiasts with its intricate plot and mystical elements.",
+          "With chapters 22 and 23 launching today, the narrative enters a critical phase. The central relationship between the main characters faces severe trials, keeping followers eager to witness how the unfolding conflicts will impact the overarching storyline."
+        ]
+      },
+      {
+        "h": "Romance And Misunderstandings",
+        "p": [
+          "The journey of Yang Yang and Shao Yi has experienced numerous twists, shifting from an initial contractual arrangement to developing genuine affection, followed by periods of distance caused by misunderstandings.",
+          "Recent moments showcased powerful chemistry between the leads, highlighted by a quiet exchange during a fireworks display set against an emotional background score. Following a bout of jealousy involving A'li, a drunken Shao Yi confessed his true feelings, adding emotional depth to their dynamic before fresh crises emerged."
+        ]
+      },
+      {
+        "h": "Impending Danger And Rescue",
+        "p": [
+          "Previews for the latest installments indicate a hazardous situation where Master Situ's music spirit targets Yang Yang with lethal intent. Fortunately, Shao Yi arrives promptly to intervene and rescue her from the brink of catastrophe.",
+          "Confrontations in the forest involving Zhaoshuang, acting under Mitu's directives, heighten the tension. Viewers are left wondering if Shao Yi can successfully protect his beloved as the threats intensify."
+        ]
+      },
+      {
+        "h": "Revelations And Punishments",
+        "p": [
+          "As the main characters confront Master Situ alongside his music spirit, startling secrets come to light. An injured Master Situ reveals a scarred, bloody mark on his chest, explaining it as a punitive measure enforced by Huanyin Pavilion.",
+          "This seal strips musicians who violate rules of their spiritual powers. He questions the Goddess of Music about whether the mark appears familiar, deepening the mystery surrounding the divine script Feng Hua Lu and the fallen Twelve Holy Music Spirits."
+        ]
+      },
+      {
+        "h": "Release Timings And Schedules",
+        "p": [
+          "Audiences can catch the newest chapters starting today at 6:00 PM Beijing Time, which corresponds to 3:30 PM Indian Standard Time. The rollout brings continuous excitement as the drama approaches crucial resolutions.",
+          "Fans eagerly tracking the release have been sharing updates and behind-the-scenes content from locations like Taoli Manor, celebrating the natural dynamic and on-screen chemistry of the principal cast members."
+        ]
+      },
+      {
+        "h": "Streaming Platforms And Access",
+        "p": [
+          "The primary streaming destination for the series is WeTV, where SVIP members receive immediate access to the latest episodes, while VIP subscribers can view instalments 21 and 22. Indian viewers can access the platform through its official website since the app is missing from the local Google Play Store.",
+          "Additionally, some audiences look toward Dailymotion for English-subtitled uploads of episodes 22 and 23 after their official premiere by searching for the appropriate keywords."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Melody Of Love reaches its halfway point with the release of episodes 22 and 23, bringing new dangers for Yang Yang and tense confrontations involving Master Situ. Viewers can access the episodes through WeTV or look for English-subtitled uploads on Dailymotion."
+        ]
+      }
+    ],
+    "facts": [
+      "The Melody Of Love is adapted from Aimo's manhua Gu Le Feng Hua Lu",
+      "Episodes 22 and 23 release on December 10, 2026",
+      "The release time is 6:00 PM Beijing Time or 3:30 PM IST",
+      "The series stars Li Yi Tong and Chen Xin Hai"
+    ],
+    "entities": {
+      "people": [
+        "Yang Yang",
+        "Shao Yi",
+        "Li Yi Tong",
+        "Chen Xin Hai",
+        "Master Situ",
+        "A'li",
+        "Zhaoshuang",
+        "Mitu"
+      ],
+      "titles": [
+        "The Melody Of Love",
+        "Gu Le Feng Hua Lu",
+        "Feng Hua Lu"
+      ]
+    },
+    "keywords": [
+      "The Melody Of Love",
+      "Li Yi Tong",
+      "Chen Xin Hai",
+      "The Melody Of Love episodes 22 23"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-10t135242-823-31431796890967.jpg",
+        "caption": "The Melody Of Love Episodes 22-23 Release: Yang Yang Faces Danger And Shao Yi Steps In",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 13:53:09 +0530"
   }
 };

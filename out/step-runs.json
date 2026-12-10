@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T10:52:02Z",
-    "run_id": "48285258802",
-    "status": "success",
-    "checked": {
-     "candidates": 298,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Aakasamlo Oka Tara Box Office Collection Day 19: Enters Tollywood’s Top 10 Grossers Of 2026 In India!",
-      "‘Doom demands your silence’: Russo Brothers appeal to Avengers Doomsday fans to avoid spoilers, reveal major moments were kept secret from the cast",
-      "Madirapan song removed from Salman Khan's Maatrubhumi, taken down from YouTube after court order",
-      "Peeves, Hermione’s muggle home, Dumbledore’s secret: What makes the Harry Potter show new",
-      "Archana Puran Singh’s son Aaryamann says fiance Yogita ‘not a gold digger’: ‘I had 0 rupees when we met’",
-      "‘People ask what is Nitin Gadkari doing even if there’s a pothole’: Minister to Kapil Sharma about his brand",
-      "Avengers Doomsday set to cross Rs 150 cr in advance sales in India; sells Rs 10,000 ticket",
-      "Yash-Radhika Pandit celebrate 10th wedding anniversary, share unseen video: ‘Believed in us’",
-      "IMDb’s most popular Indian series 2026: Pritam and Pedro tops, Ekaki only YouTube series on list",
-      "Dhurandhar 2 beats Ramayana, Hanuman Ansh top IMDb’s most popular Indian movies of 2026",
-      "Adult movie star Dani Daniels’ husband dies by suicide, leaves behind 3 suicide notes",
-      "Bigg Boss 20’s Uditi Singh says she was targeted, hurt by Qazi Touqeer: ‘Won’t clarify anything with him’",
-      "‘Shattered’ Cindy Crawford pens note 2 months after son’s death: ‘I will never be old Cindy again’",
-      "The Odyssey, Disclosure Day, Project Hail Mary: Barack Obama reveals 2026’s favourite movies",
-      "Eetha box office day 5: Shraddha Kapoor’s film earns over Rs 56 cr, widens lead over Maatrubhumi",
-      "Javed Akhtar denied Dubai visa despite agreeing not to discuss religion, politics",
-      "Dhamaal actor Manoj Kumar Bhatia dies; Sudhaa Chandran, Vindu Dara Singh mourn his death",
-      "Maatrubhumi box office collection day 5 LIVE updates: Salman Khan’s Madirapan video removed from YouTube amid legal row, film struggles to cross Rs 50 crore worldwide",
-      "Dia Mirza got dumped from films by male actors: ‘Makes you feel unseen, disrespected’",
-      "DC’s Villain Spin-Off Officially Leaves 3K+ Theaters as It Lands on Digital"
-     ],
-     "updated": [],
-     "count": 277,
-     "detail": "285 stories, 0 duplicates removed, 13 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-09T11:51:10Z",
     "run_id": "48295468174",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "249 stories, 1 duplicates removed, 2 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T11:52:14Z",
-    "run_id": "48295468174",
+    "run_at": "2026-12-10T09:51:11Z",
+    "run_id": "48518722122",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 246,
+     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ella Rutherford Seeks Tattoo Removal Just One Day After Bitter Split From GK Barry",
-      "Navjot Singh Sidhu and Navjot Kaur Sidhu's Remarkable Love Story and Political Return",
-      "China's 2026 Box Office Slumps Nearly 40 Percent Amid Severe Drought of Blockbuster Releases",
-      "Dhurandhar 2, Ramayana and Hanuman Ansh Lead IMDb’s Most Popular Indian Movies of 2026"
+      "Khan Sir Road Accident: Is He Out Of Danger? Injured Educator's Video Raises Concern After Fatal Car Crash",
+      "The Melody Of Love Episodes 22-23 Release Time TODAY: Yang Yang In Trouble? Will Shao Yi Manage To Save Her?",
+      "Love And War Trailer Review: Sanjay Leela Bhansali Shows Us The Entire Film But Why Doesn’t Anything Look Impressive Here? Ft. Ranbir Kapoor, Alia Bhatt & Vicky Kaushal!",
+      "Nawazuddin Siddiqui says 'Main actor nahin hoon' got just 40 shows",
+      "Akshay Kumar and Paresh Rawal have a more powerful chemistry than Shah Rukh Khan and Kajol, says OMG producer",
+      "Vijay Sethupathi says Baththa is a ‘superhit’ despite earning just  ₹38 crore, questions  ₹100 crore benchmark for films' success",
+      "Ajith's next film with Lokesh Kanagaraj? Raghava Lawrence lets the secret out",
+      "‘Mix Tape’ Is a Timeless, Bittersweet Ode to the Power of First Love and Great Music | Review",
+      "Robert Eggers’ Werwulf First Reactions Are All Saying the Same Thing",
+      "Major MCU Disney+ Hero Seemingly Confirmed For Avengers: Doomsday Return After 3 Years Absence",
+      "Pokémon Evergreen Takes Players Back To Kanto January 10, 2027",
+      "HBO’s 6-Part Crime Thriller Masterpiece Is Not An Easy Binge, But It’s Worth Every Minute",
+      "Matt Brittin Says “Netflix Tax” Is “Valid” Because BBC Trained Creatives Working On Streamer’s Shows",
+      "Har Kisi Se Umeedein Mat Lagaya Karo | Lagan Lagi",
+      "Heart Broken Scene 😭💔 | Lagan Lagi Episode 35",
+      "Meer Ke Ghar Ki Talashi Dein Warna... | Rutba | Mehwish Hayat | Talha Chahour | ARY Digital",
+      "Good Morning Pakistan | Haar Meri Manzil Nahi Special Show | 10th December 2026 | ARY Digital",
+      "#HeyFam Upcoming Episode 26 | #ZaviyarEjaz | #DuaaZahra | #ZarrarKhan | #shorts",
+      "Cop martyred, 3 injured in terrorist attack on Lakki Marwat checkpost",
+      "Israeli parliament to vote on new government today, pushing Netanyahu from office"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 231,
+     "detail": "246 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-10T09:52:26Z",
+    "run_id": "48518722122",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Vijay Sethupathi defends Baththa's success, questions the 100 crore box office benchmark",
+      "Bigg Boss 20 Episode 95 Highlights: Yung DSA Eliminates Kanika Mann in Ticket to Finale Task",
+      "Taskmaster Expands to Global Arenas with Massive International Tour",
+      "The Melody Of Love Episodes 22-23 Release: Yang Yang Faces Danger And Shao Yi Steps In"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-09T10:52:31Z",
-    "run_id": "48285258802",
-    "status": "success",
-    "checked": {
-     "candidates": 606,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 606, coming 0"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,35 +1896,27 @@
      "detail": "now 611, coming 0"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-10T09:52:27Z",
+    "run_id": "48518722122",
+    "status": "success",
+    "checked": {
+     "candidates": 611,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 611, coming 0"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-09T10:52:33Z",
-    "run_id": "48285258802",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "wbjwy7",
-      "xf8qpz",
-      "12rgv1w",
-      "od6345",
-      "1yh1jls",
-      "5ctdgt",
-      "mzxj4b",
-      "8esahw"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2442,27 +2416,30 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-10T10:07:31Z",
+    "run_id": "48518722122",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "wbjwy7",
+      "s0fw2k",
+      "5bfspt"
+     ],
+     "updated": [],
+     "count": 3
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T10:52:31Z",
-    "run_id": "48285258802",
-    "status": "success",
-    "checked": {
-     "candidates": 845,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 796 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2876,19 +2853,27 @@
      "detail": "+0 new rows, 9 updated rows, 798 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T10:07:27Z",
+    "run_id": "48518722122",
+    "status": "success",
+    "checked": {
+     "candidates": 849,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 798 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3125,32 +3110,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-09T12:00:26Z",
-    "run_id": "48295468174",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ella Rutherford Seeks Tattoo Removal Just One Day After Bitter Split From GK Barry",
-      "Navjot Singh Sidhu and Navjot Kaur Sidhu's Remarkable Love Story and Political Return",
-      "China's 2026 Box Office Slumps Nearly 40 Percent Amid Severe Drought of Blockbuster Releases",
-      "Dhurandhar 2, Ramayana and Hanuman Ansh Lead IMDb’s Most Popular Indian Movies of 2026"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3673,19 +3645,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-10T10:07:30Z",
+    "run_id": "48518722122",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Vijay Sethupathi defends Baththa's success, questions the 100 crore box office benchmark",
+      "Bigg Boss 20 Episode 95 Highlights: Yung DSA Eliminates Kanika Mann in Ticket to Finale Task",
+      "Taskmaster Expands to Global Arenas with Massive International Tour",
+      "The Melody Of Love Episodes 22-23 Release: Yang Yang Faces Danger And Shao Yi Steps In"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3953,19 +3938,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4279,31 +4264,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-09T10:52:30Z",
-    "run_id": "48285258802",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 277 still unprocessed; today by category: movies 6/6, tv_dramas 4/4, episodes 0/2, box_office 7/6, celebrities_events 8/5, upcoming_releases 5/4, ott_streaming 6/4, trailers 4/3, awards 1/2, music_ost 1/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "IMDb Reveals Most Popular Indian Series of 2026 With Rajkumar Hirani's Streaming Debut Claiming the Top Spot",
-      "Australian Film Institute Responds to George Miller After His Resignation and AACTA Criticism",
-      "Naomika Saran Bollywood Debut: Granddaughter Of Rajesh Khanna And Dimple Kapadia Enters Cinema",
-      "The Real Housewives of New York City Season 16 Episode 13 Recap: Good Vibes Only"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4804,19 +4777,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-10T09:52:25Z",
+    "run_id": "48518722122",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 231 still unprocessed; today by category: movies 7/6, tv_dramas 9/4, episodes 1/2, box_office 5/6, celebrities_events 5/5, upcoming_releases 2/4, ott_streaming 4/4, trailers 3/3, awards 2/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Vijay Sethupathi defends Baththa's success, questions the 100 crore box office benchmark",
+      "Bigg Boss 20 Episode 95 Highlights: Yung DSA Eliminates Kanika Mann in Ticket to Finale Task",
+      "Taskmaster Expands to Global Arenas with Massive International Tour",
+      "The Melody Of Love Episodes 22-23 Release: Yang Yang Faces Danger And Shao Yi Steps In"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5130,24 +5115,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 389,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5432,24 +5412,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 17,
+     "count": 375,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5794,19 +5774,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 27,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6056,19 +6041,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6303,19 +6288,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6598,19 +6583,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6851,19 +6836,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7093,19 +7078,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7354,6 +7339,16 @@
     "category": "Trending News",
     "run_at": "2026-12-10T09:03:48Z",
     "run_id": "48508466289",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7897,16 +7892,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-09T12:00:45Z",
     "run_id": "48295468174",
     "status": "skipped",
@@ -8143,19 +8128,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-09T10:52:42Z",
-    "run_id": "48285258802",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8385,8 +8370,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-10T10:07:40Z",
+    "run_id": "48518722122",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-10T09:03:48Z"
+ "updated_at": "2026-12-10T10:07:40Z"
 }
