@@ -388873,5 +388873,449 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 03:59:12 GMT"
+  },
+  "1xsx5zh": {
+    "id": "1xsx5zh",
+    "type": "news",
+    "headline": "Avengers Doomsday Surpasses Local Indian Blockbusters With Record Advance Bookings",
+    "dek": "Marvel's latest cinematic event is setting new milestones in India, outpacing the pre-release figures of major domestic titles well ahead of its official premiere.",
+    "body": [
+      {
+        "h": "Unprecedented Advance Sales in India",
+        "p": [
+          "The upcoming Hollywood release Avengers Doomsday has achieved remarkable pre-sale figures in India, outperforming several local blockbusters weeks before its scheduled premiere. With ticket sales opening at midnight on November 17, fans rushed to secure their seats, resulting in numerous midnight shows selling out within hours.",
+          "By Thursday, December 10, exactly one week prior to its screening, the Marvel Cinematic Universe feature crossed ₹ 140 crore gross in total advance bookings. This incredible momentum highlights the immense anticipation surrounding the studio's latest superhero ensemble."
+        ]
+      },
+      {
+        "h": "Beating Domestic Records",
+        "p": [
+          "The pre-sales for the Marvel picture have already eclipsed the final advance booking tallies of major Indian films released earlier in the year. Specifically, the film brought in ₹ 62 crore for its opening day alone, alongside selling nearly 13 lakh tickets.",
+          "This opening day figure surpassed the final pre-sale amounts recorded by Dhurandhar 2 at ₹ 52 crore and Ramayana at ₹ 43 crore. Furthermore, it outpaced Yash's Toxic, which previously held the top 2026 advance booking record at ₹ 58 crore."
+        ]
+      },
+      {
+        "h": "Historic Opening Projections",
+        "p": [
+          "Given the current trajectory of ticket sales, industry observers note that the superhero feature is heading toward one of the most substantial box office openings ever recorded in the region. Its numbers are currently drawing comparisons to historic theatrical debuts such as Baahubali 2 and RRR.",
+          "The strong demand is driven heavily by the opening day figures, proving that Hollywood properties can achieve unprecedented commercial milestones in the Indian market even before their worldwide rollout."
+        ]
+      },
+      {
+        "h": "Release Timeline and Global Context",
+        "p": [
+          "Scheduled for a global release on December 18, the movie is receiving an early rollout in India and select other international territories. This strategy allows the regional audience to experience the blockbuster slightly ahead of the rest of the world.",
+          "Marvel Studios opened reservations a full month prior to the premiere, establishing a massive window for ticket purchases that fans eagerly utilized across the country."
+        ]
+      },
+      {
+        "h": "Cast and Creative Leadership",
+        "p": [
+          "The production is directed by Anthony and Joe Russo, marking their return to the franchise. It serves as the first Avengers installment for the studio since the release of Endgame in 2019.",
+          "The expansive cast features numerous prominent performers, including Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Grammer, Kathryn Newton, Danny Ramirez, Winston Duke, Alan Cumming, Hannah John-Kamen, Rebecca Romijn, Mabel Cadena, and Tenoch Huerta Mejia."
+        ]
+      },
+      {
+        "h": "Plot Premise and Universe Crossover",
+        "p": [
+          "Within the narrative of the film, characters originating from three separate universes find themselves on a dangerous collision path. They must collectively confront Doom, described as an existential threat far greater than any challenge they have faced previously.",
+          "This multidimensional conflict drives the core tension of the narrative, uniting a massive roster of heroes for a high-stakes confrontation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers Doomsday has surpassed the final advance booking figures of major Indian films like Ramayana and Dhurandhar 2 by grossing ₹ 62 crore for its opening day a week before release. Directed by Anthony and Joe Russo, the Marvel Cinematic Universe film features a massive star cast and is tracking toward historic opening numbers in India."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers Doomsday releases globally on December 18, 2026.",
+      "Ticket bookings opened at midnight on November 17.",
+      "By December 10, advance bookings crossed ₹ 140 crore gross in India.",
+      "Opening day advance bookings reached ₹ 62 crore with nearly 13 lakh tickets sold.",
+      "Dhurandhar 2 collected ₹ 52 crore in advance bookings.",
+      "Ramayana collected ₹ 43 crore in advance bookings.",
+      "Toxic held the previous 2026 record at ₹ 58 crore.",
+      "The film is directed by Anthony and Joe Russo.",
+      "It is the first Avengers title since Endgame in 2019."
+    ],
+    "entities": {
+      "people": [
+        "Abhimanyu Mathur",
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach",
+        "Wyatt Russell",
+        "Channing Tatum",
+        "Simu Liu",
+        "Ian McKellen",
+        "Hayley Atwell",
+        "Tom Hiddleston",
+        "James Marsden",
+        "Patrick Stewart",
+        "Joseph Quinn",
+        "Sebastian Stan",
+        "David Harbour",
+        "Letitia Wright",
+        "Lewis Pullman",
+        "Kelsey Grammer",
+        "Kathryn Newton",
+        "Danny Ramirez",
+        "Winston Duke",
+        "Alan Cumming",
+        "Hannah John-Kamen",
+        "Rebecca Romijn",
+        "Mabel Cadena",
+        "Tenoch Huerta Mejia",
+        "Yash"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Ramayana",
+        "Dhurandhar: The Revenge",
+        "Dhurandhar 2",
+        "Baahubali",
+        "Baahubali 2",
+        "Toxic",
+        "RRR",
+        "Avengers: Endgame",
+        "Endgame"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Avengers Doomsday advance booking",
+      "Robert Downey Jr.",
+      "Ramayana and Dhurandhar 2"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/10/1600x900/logo/Britain-Avengers-Doomsday_1796872881135_SCQn_1796872881393_445o_e3e88851-8e5e-4c50-ad01-85c2500a0b27_kHDa.jpg",
+        "caption": "Avengers Doomsday Surpasses Local Indian Blockbusters With Record Advance Bookings",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 09:11:32 +0530"
+  },
+  "1c3ycxh": {
+    "id": "1c3ycxh",
+    "type": "news",
+    "headline": "Melissa McCarthy to Receive the Carol Burnett Award at the 2027 Golden Globes",
+    "dek": "The acclaimed comedy star will be honored for her remarkable television and film career during a special primetime broadcast ahead of the main ceremony.",
+    "body": [
+      {
+        "h": "The Carol Burnett Award Announcement",
+        "p": [
+          "Ahead of the 84th Golden Globes, organizers announced that comedy icon Melissa McCarthy will be honored with the 2027 Carol Burnett Award. The prestigious accolade recognizes her outstanding contributions to television and comedy, highlighting her work both in front of and behind the camera."
+        ]
+      },
+      {
+        "h": "A Special Primetime Celebration",
+        "p": [
+          "McCarthy will accept her honor alongside Sylvester Stallone, who has been named the 2027 recipient of the Cecil B. DeMille Award. Both actors will be celebrated in a primetime television special titled Golden Eve: The Golden Globes Honor Melissa McCarthy Sylvester Stallone, which will revisit their iconic bodies of work."
+        ]
+      },
+      {
+        "h": "Praise From the Golden Globes President",
+        "p": [
+          "Golden Globes President Helen Hoehne praised the actress in a statement, describing her as one of the most distinctive comedic voices of her generation. Hoehne highlighted McCarthy's remarkable ability to infuse humor, heart, and humanity into every role she plays across both television and film."
+        ]
+      },
+      {
+        "h": "A Storied Career in Comedy and Drama",
+        "p": [
+          "Known for her boisterous comedic energy and physical gags, McCarthy built her early television profile with supporting roles in Gilmore Girls before transitioning into a box office heavy hitter. Her blockbuster successes include Identity Thief, The Heat, and Spy."
+        ]
+      },
+      {
+        "h": "Acclaimed Performances and Major Nominations",
+        "p": [
+          "Throughout her career, McCarthy has earned numerous accolades, including two Emmy awards for her work on Mike & Molly and Saturday Night Live. She has also received two Academy Award nominations, earning a Best Supporting Actress nod for Bridesmaids and a Best Actress nomination for the biopic Can You Ever Forgive Me?"
+        ]
+      },
+      {
+        "h": "Event Details and Schedule",
+        "p": [
+          "The Golden Eve special is scheduled to premiere on January 5, leading up to the main awards ceremony. The 84th Golden Globes will take place at The Beverly Hilton in Beverly Hills, California, on Sunday, January 10, hosted by Nikki Glaser."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Melissa McCarthy has been named the 2027 recipient of the Golden Globes Carol Burnett Award for her extensive contributions to television and comedy. She will be honored alongside Cecil B. DeMille Award recipient Sylvester Stallone during the Golden Eve primetime special on January 5, ahead of the main ceremony on January 10."
+        ]
+      }
+    ],
+    "facts": [
+      "Melissa McCarthy is the 2027 Carol Burnett Award honoree.",
+      "Sylvester Stallone is the 2027 Cecil B. DeMille Award honoree.",
+      "The 84th Golden Globes will take place on Sunday, January 10.",
+      "Golden Eve will premiere on January 5.",
+      "Helen Hoehne is the Golden Globes President.",
+      "Nikki Glaser will host the 84th Golden Globes."
+    ],
+    "entities": {
+      "people": [
+        "Melissa McCarthy",
+        "Sylvester Stallone",
+        "Carol Burnett",
+        "Helen Hoehne",
+        "Sarah Jessica Parker",
+        "Ted Danson",
+        "Ryan Murphy",
+        "Lee Israel",
+        "Nikki Glaser"
+      ],
+      "titles": [
+        "Bridesmaids",
+        "Tammy",
+        "Can You Ever Forgive Me?",
+        "Gilmore Girls",
+        "Identity Thief",
+        "The Heat",
+        "Spy",
+        "Mike & Molly",
+        "Saturday Night Live",
+        "The Odyssey",
+        "The Invite",
+        "Beef"
+      ]
+    },
+    "keywords": [
+      "Melissa McCarthy Carol Burnett Award",
+      "Golden Globes 2027",
+      "Sylvester Stallone Cecil B DeMille Award",
+      "Golden Eve special"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/Melissa-McCarthy-golden-globes-award.jpg?crop=0px%2C26px%2C1800px%2C1015px&#038;resize=1600%2C900",
+        "caption": "Melissa McCarthy to Receive the Carol Burnett Award at the 2027 Golden Globes",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-10T05:51:34Z"
+  },
+  "z55fdq": {
+    "id": "z55fdq",
+    "type": "news",
+    "headline": "How Prime Video’s Vought Rising Is Redefining The Boys Universe",
+    "dek": "While The Boys has concluded its television run, the sprawling universe continues to expand with the gritty prequel series Vought Rising, shifting from dark comedy to intense period drama.",
+    "body": [
+      {
+        "h": "A New Era for the Franchise",
+        "p": [
+          "Following the conclusion of The Boys with its final fifth season, Amazon Prime Video is keeping the franchise alive through expansion. Rather than ending the universe entirely, the network is shifting focus to a brand-new prequel project titled Vought Rising.",
+          "This upcoming series aims to explore the early foundational days of the supes. While only a trailer has been made public so far, it has already provided viewers with a clear indication of the story's direction, aided by narrative breadcrumbs dropped throughout the final season of the flagship show."
+        ]
+      },
+      {
+        "h": "Tone Shift From Dark Comedy to Gritty Period Drama",
+        "p": [
+          "A major distinction between the original flagship series and the upcoming prequel lies in the comedic approach. While The Boys relied heavily on dark humor, satirical elements, and shocking moments, Vought Rising appears to adopt a radically different path.",
+          "Instead of balancing gore with sharp laughs, the promotional trailer for the prequel delivers high tension without any comedic relief. It frames the narrative more like a gritty historical drama, focusing deeply on the oppressive atmosphere of early corporate-backed superhero management."
+        ]
+      },
+      {
+        "h": "Exploring the Origins of Vought America",
+        "p": [
+          "The plot of Vought Rising centers heavily on the initial emergence of Vought America. It chronicles how the powerful organization first began assembling a superhero army and gradually evolved into the monolithic corporate force recognized in the main series.",
+          "Additionally, the footage hints at early investigations into corporate misconduct long before Billy Butcher ever harbored his lifelong grudge. Even though viewers are aware that Vought will maintain absolute power for decades, watching the early corruption unfold provides fresh dramatic stakes."
+        ]
+      },
+      {
+        "h": "Soldier Boy Takes Center Stage",
+        "p": [
+          "Fan-favorite character Soldier Boy, portrayed by Jensen Ackles, steps into a leading role for this prequel. The trailer shows him leading operations, though he frequently displays hesitation when forced to follow direct orders.",
+          "Knowing how the original series pans out, fans are well aware that Soldier Boy will eventually succumb to profound corruption. Witnessing his earlier days adds a tragic layer of character development to his overall arc within the franchise."
+        ]
+      },
+      {
+        "h": "Franchise Fatigue and the Need for Change",
+        "p": [
+          "The shift in tone could be vital for the long-term survival of the franchise. Although The Boys achieved massive popularity, its specific formula did not translate seamlessly into every supporting project, as seen with the spin-off Gen V concluding after two seasons despite structural similarities.",
+          "By shedding the trademark dark comedy in favor of a tense, serious period aesthetic, Vought Rising successfully separates itself from its predecessors. This clear stylistic divergence offers audiences a genuinely fresh viewing experience."
+        ]
+      },
+      {
+        "h": "High Expectations and Chronological Placement",
+        "p": [
+          "As the third television entry in the overarching universe, Vought Rising holds the distinction of being the first project set chronologically prior to everything else. This positions it as a unique starting point for both new viewers and returning fans.",
+          "Because Jensen Ackles' character has cultivated such a dedicated following, audience expectations are understandably high. Examining institutional corruption through a completely different historical lens gives the writers a broad canvas to explore."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video is expanding The Boys universe with the prequel series Vought Rising, exploring the early origins of Vought America and Soldier Boy. Unlike its predecessor, the new show drops dark comedy in favor of a tense period drama style to set itself apart."
+        ]
+      }
+    ],
+    "facts": [
+      "The Boys Season 5 brought the story to a close earlier this year.",
+      "Vought Rising is a prequel exploring the early days of supes.",
+      "Gen V ran for two seasons.",
+      "Jensen Ackles plays Soldier Boy."
+    ],
+    "entities": {
+      "people": [
+        "Kendall Myers",
+        "Adam Blevins",
+        "Karl Urban",
+        "Jensen Ackles",
+        "Aya Cash",
+        "Will Hochman",
+        "Elizabeth Posey",
+        "Mason Dye"
+      ],
+      "titles": [
+        "The Boys",
+        "Vought Rising",
+        "Gen V"
+      ]
+    },
+    "keywords": [
+      "Vought Rising",
+      "The Boys",
+      "Jensen Ackles",
+      "Soldier Boy"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/vought-rising-soldier-boy.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "How Prime Video’s Vought Rising Is Redefining The Boys Universe",
+        "source": "Collider"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 04:15:12 GMT"
+  },
+  "177ybgq": {
+    "id": "177ybgq",
+    "type": "news",
+    "headline": "Robert Pattinson Responds to Internet Memes Claiming He Is Stealing Roles After James Bond Casting",
+    "dek": "The actor laughed off viral online jokes regarding his heavy workload and recent casting as James Bond during a red carpet appearance.",
+    "body": [
+      {
+        "h": "The Viral Internet Meme",
+        "p": [
+          "Robert Pattinson has experienced an exceptionally busy year, capturing widespread attention across multiple major film projects and high-profile franchise castings. His extensive presence throughout Hollywood led internet users to create viral memes suggesting the actor was intentionally taking roles away from other performers. The discussions gained fresh momentum after he was officially chosen as the next James Bond, securing a milestone by holding two legendary cinematic titles simultaneously.",
+          "The lighthearted online joke painted the 40-year-old star as an omnipresent force in contemporary cinema. Fans and social media commentators began tracking his various upcoming and current projects, fueling humorous speculation about how many Hollywood characters he might portray next. This digital conversation quickly transformed into one of the most talked-about entertainment topics of the season."
+        ]
+      },
+      {
+        "h": "Red Carpet Reaction in London",
+        "p": [
+          "Addressing the online humor for the first time, Robert reacted to the job-stealing accusations during a red carpet event in London. He attended the premiere of his upcoming film Dune: Part 3, where a media correspondent asked him about the widespread internet jokes. Displaying a bemused expression, the actor humorously questioned his accusers by asking what response they expected from him.",
+          "Continuing his playful commentary, he downplayed the scale of his busy schedule by describing his current output as mere crumbs and small parts. His witty and candid response immediately delighted reporters and quickly circulated across social media platforms, further endearing him to audiences following the viral interview snippet."
+        ]
+      },
+      {
+        "h": "A Packed Cinematic Year",
+        "p": [
+          "The actor's heavy schedule began early in the year with a leading role opposite Zendaya in The Drama. Following that project, he delivered a widely praised supporting performance in Christopher Nolan's sprawling epic The Odyssey, sharing screen space with notable names such as Matt Damon, Anne Hathaway, and Tom Holland. His work in that film has positioned him as a frontrunner for the Best Supporting Actor Oscar.",
+          "In addition to those high-profile releases, he appeared in Primetime, a project based on the real-life experiences of television host Chris Hansen. The upcoming premiere of Dune Part 3 marks his fourth major film release within a single calendar year, cementing an unprecedented level of productivity for the English star."
+        ]
+      },
+      {
+        "h": "Securing the Iconic James Bond Role",
+        "p": [
+          "Beyond his crowded slate of feature films, Robert secured one of the most coveted roles in cinema history by being cast as the new James Bond. Taking over the prestigious mantle from Daniel Craig, he successfully surpassed several contemporaries during the casting process, including Jack Lowden, Nicholas Hoult, and Josh O'Connor.",
+          "This major career milestone makes him the first performer to hold both the Batman and James Bond titles in a lifetime. Industry observers noted that this rare achievement significantly elevates his status within global action cinema and sets high expectations for his tenure as the famous secret agent."
+        ]
+      },
+      {
+        "h": "Past Jokes About Younger Actors",
+        "p": [
+          "The recent internet memes drew unexpected parallels to previous remarks made by the actor during past promotional tours. While promoting his film Die My Love alongside Jennifer Lawrence, the pair participated in a lie-detector test for an interview with Vanity Fair. During the humorous segment, he deadpanned that he enjoyed taking work away from younger performers.",
+          "In that interview, the then-39-year-old joked that he would gladly star in another Twilight installment if directors Josh and Benny Safdie took the helm, purely because he liked depriving younger actors of opportunities and fancied playing a seventeen-year-old character once again."
+        ]
+      },
+      {
+        "h": "Future Projects on the Horizon",
+        "p": [
+          "Looking past his current releases, the actor maintains a heavily booked production calendar for the coming years. Following his work in Dune Part III, he is set to appear in Fernando Meirelles' heist feature The Take, which is scheduled to premiere in 2027 and features a star-studded cast including Denzel Washington, Daisy Edgar-Jones, Danai Gurira, and Moisés Arias.",
+          "Further ahead, he is slated to star in The Batman Part II in 2028 and will subsequently begin active production on his inaugural James Bond film. That upcoming espionage project, to be directed by Denis Villeneuve, is anticipated to reach movie theaters sometime in 2028."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Robert Pattinson humorously responded to internet memes claiming he is stealing roles after being cast as the next James Bond. During a London premiere for Dune: Part 3, the actor laughed off the viral online jokes about his busy schedule."
+        ]
+      }
+    ],
+    "facts": [
+      "Robert Pattinson was recently cast as the next James Bond.",
+      "The actor is 40 years old.",
+      "He attended the premiere of Dune: Part 3 in London on Wednesday, December 9, 2026.",
+      "He starred in The Drama opposite Zendaya.",
+      "He appeared in Christopher Nolan's The Odyssey alongside Matt Damon, Anne Hathaway, and Tom Holland.",
+      "He was seen in Primetime, based on the life of Chris Hansen.",
+      "He beat Jack Lowden, Nicholas Hoult, and Josh O'Connor for the James Bond role.",
+      "He appeared in Die My Love opposite Jennifer Lawrence.",
+      "His upcoming film The Take is set to release in 2027 and stars Denzel Washington, Daisy Edgar-Jones, Danai Gurira, and Moisés Arias.",
+      "The Batman Part II is scheduled for 2028, and his first James Bond film is expected to hit screens in 2028 under the direction of Denis Villeneuve."
+    ],
+    "entities": {
+      "people": [
+        "Robert Pattinson",
+        "Abhimanyu Mathur",
+        "Millie Turner",
+        "Zendaya",
+        "Christopher Nolan",
+        "Matt Damon",
+        "Anne Hathaway",
+        "Tom Holland",
+        "Chris Hansen",
+        "Daniel Craig",
+        "Jack Lowden",
+        "Nicholas Hoult",
+        "Josh O'Connor",
+        "Jennifer Lawrence",
+        "Josh Safdie",
+        "Benny Safdie",
+        "Fernando Meirelles",
+        "Denzel Washington",
+        "Daisy Edgar-Jones",
+        "Danai Gurira",
+        "Moisés Arias",
+        "Denis Villeneuve"
+      ],
+      "titles": [
+        "The Batman Part II",
+        "Dune",
+        "Twilight",
+        "James Bond",
+        "Dune: Part Three",
+        "The Drama",
+        "The Odyssey",
+        "Primetime",
+        "Die My Love",
+        "The Take"
+      ]
+    },
+    "keywords": [
+      "Robert Pattinson",
+      "James Bond casting",
+      "Robert Pattinson job stealing meme",
+      "Dune Part 3 London premiere"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/10/1600x900/logo/Britain-Dune--Part-Three-premiere-_1796875620861_iB7U_1796875621043_4VkU_e6a841d5-e4d8-4f60-b01d-43a7d4c53c24_mnXE.jpg",
+        "caption": "Robert Pattinson Responds to Internet Memes Claiming He Is Stealing Roles After James Bond Casting",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 10:05:07 +0530"
   }
 };
