@@ -391237,5 +391237,390 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 16:17:16 +0530"
+  },
+  "1yjdzk0": {
+    "id": "1yjdzk0",
+    "type": "news",
+    "headline": "Suriya, Ravi Teja, Chiranjeevi and Emraan Hashmi Deliver Rs 1,000 Crore in Box Office Comebacks",
+    "dek": "Four established Indian actors flipped their theatrical fortunes in 2026, collectively vaulting from under Rs 200 crore to over Rs 1,000 crore at the worldwide box office.",
+    "body": [
+      {
+        "h": "The 2026 Box Office Turnaround",
+        "p": [
+          "The theatrical landscape of Indian cinema in 2026 was largely defined by massive spectacles and established franchises, yet it also witnessed remarkable reversals of fortune for several seasoned actors. Four major stars whose previous lead projects suffered from muted box office numbers managed to collectively generate over Rs 1,000 crore worldwide through their respective comeback features. This stunning financial recovery highlighted how audience appetite can quickly shift when actors align with the right material.",
+          "Before these comeback releases, the preceding films of these four actors pulled in a combined worldwide total of less than Rs 200 crore. The striking 2026 slate turned that narrative entirely on its head, producing total revenues scaling past Rs 1,070 crore. However, the subsequent theatrical paths of these stars revealed sharply contrasting trajectories, proving that a single triumphant comeback does not automatically guarantee sustained commercial stability for all future projects."
+        ]
+      },
+      {
+        "h": "Ravi Teja and Chiranjeevi Reconnect with Domestic Viewers",
+        "p": [
+          "Among the group, Ravi Teja registered the most substantial percentage improvement. His earlier cinematic outings, which included Bhartha Mahasayulaku Wignyapthi, yielded modest returns before his comeback vehicle Irumudi changed the tide entirely. In fact, Irumudi managed to eclipse the combined worldwide figures of his previous three films within its opening weekend alone.",
+          "Similarly, veteran star Chiranjeevi engineered a powerful domestic and international resurgence. Following the disappointing run of Bholaa Shankar, his comeback project Mana ShankaraVaraprasad Garu pulled in impressive numbers, drawing over Rs 43 crore from overseas markets alone. Notably, both Telugu stars relied heavily on their core domestic audiences, generating more than 85 percent of their total comeback revenues from India."
+        ]
+      },
+      {
+        "h": "Suriya Delivers Sustained Consistency",
+        "p": [
+          "While Ravi Teja saw explosive short-term growth, Suriya's 2026 box office journey stood out for its remarkable consistency. His earlier releases like Retro and Kanguva had collected roughly Rs 204 crore globally, but his subsequent 2026 features smashed past those benchmarks. Even Vishwanath and Sons, which ranked as his lowest earner among three releases that year, outperformed his older combined totals.",
+          "Suriya's total 2026 output accumulated nearly Rs 790 crore worldwide, backed by robust overseas contributions exceeding Rs 238 crore. This steady stream of successful projects positioned him as the clear frontrunner among the comeback stars in terms of building long-term theatrical demand across multiple consecutive releases."
+        ]
+      },
+      {
+        "h": "Emraan Hashmi and Franchise Nostalgia",
+        "p": [
+          "Emraan Hashmi approached his commercial revival through a strategy rooted deeply in nostalgia and franchise connection. His comeback film Awarapan 2 performed exponentially better than the combined worldwide tallies of his earlier projects like Haq and Ground Zero, generating nearly six times their joint collection.",
+          "Despite the massive success of Awarapan 2, his subsequent release Gunmaaster G9 faced tougher hurdles at the box office. This contrast demonstrated that while audience fondness for an established character can supercharge a specific comeback, it does not automatically translate into identical commercial demand for every subsequent venture."
+        ]
+      },
+      {
+        "h": "Distinguishing Comebacks from Franchise Peaks",
+        "p": [
+          "Evaluating the 2026 theatrical landscape requires drawing a clear line between true career comebacks and the natural peaks of ongoing franchises. Major stars like Ajay Devgn and Ranveer Singh achieved massive commercial milestones with titles like Drishyam 3 and Dhurandhar 2, but those films largely benefited from the pre-existing momentum of established cinematic universes rather than rescuing a slumping career.",
+          "Similarly, Akshay Kumar capitalized on steady multi-film momentum established through projects like Sky Force and Housefull 5 to strengthen his box office standing. A genuine comeback, by contrast, involves an actor successfully rebuilding eroded theatrical demand after a string of underperforming lead releases, a feat best demonstrated by Suriya's steady 2026 slate."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Four prominent Indian actors—Suriya, Ravi Teja, Chiranjeevi, and Emraan Hashmi—transformed a combined previous worldwide business of under Rs 200 crore into more than Rs 1,000 crore through their 2026 comeback films. While stars like Ravi Teja and Chiranjeevi leaned heavily on domestic audiences to secure massive percentage growths, Suriya maintained consistent multi-film success, and Emraan Hashmi experienced mixed results following his franchise-led return."
+        ]
+      }
+    ],
+    "facts": [
+      "Four actors turned a combined worldwide business of less than Rs 200 crore into over Rs 1,000 crore in 2026.",
+      "Ravi Teja's preceding films included Bhartha Mahasayulaku Wignyapthi, Mr. Bachchan, and Mass Jathara.",
+      "Ravi Teja's comeback film Irumudi grossed Rs 246.88 crore with a 1,005% growth.",
+      "Emraan Hashmi's Haq grossed Rs 29 crore, while Awarapan 2 grossed Rs 213.05 crore.",
+      "Chiranjeevi's Bholaa Shankar grossed Rs 42.25 crore, while Mana ShankaraVaraprasad Garu grossed Rs 301.49 crore.",
+      "Mana ShankaraVaraprasad Garu collected Rs 43 crore overseas alone.",
+      "Suriya's Retro and Kanguva had collectively grossed approximately Rs 204 crore worldwide before 2026.",
+      "Suriya's Karuppu grossed Rs 310.12 crore.",
+      "Both Telugu stars derived more than 85% of their comeback films' collections from India."
+    ],
+    "entities": {
+      "people": [
+        "Suriya",
+        "Ravi Teja",
+        "Chiranjeevi",
+        "Emraan Hashmi",
+        "Ranveer Singh",
+        "Ajay Devgn",
+        "Akshay Kumar"
+      ],
+      "titles": [
+        "Bhartha Mahasayulaku Wignyapthi",
+        "Irumudi",
+        "Haq",
+        "Awarapan 2",
+        "Bholaa Shankar",
+        "Mana ShankaraVaraprasad Garu",
+        "Retro",
+        "Karuppu",
+        "Mr. Bachchan",
+        "Mass Jathara",
+        "Kanguva",
+        "Vishwanath and Sons",
+        "Ground Zero",
+        "Gunmaaster G9",
+        "Dhurandhar 2",
+        "Drishyam 3",
+        "Bhooth Bangla",
+        "Sky Force",
+        "Housefull 5",
+        "Jana Nayagan"
+      ]
+    },
+    "keywords": [
+      "Suriya box office comebacks 2026",
+      "Ravi Teja Irumudi collection",
+      "Chiranjeevi Mana ShankaraVaraprasad Garu",
+      "Emraan Hashmi Awarapan 2"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029032.jpg",
+        "caption": "Suriya, Ravi Teja, Chiranjeevi and Emraan Hashmi Deliver Rs 1,000 Crore in Box Office Comebacks",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 10:07:02 +0000"
+  },
+  "16gbhw5": {
+    "id": "16gbhw5",
+    "type": "news",
+    "headline": "Post Malone Celebrates Stoney Anniversary With Intimate Palladium Show and Teases New Album",
+    "dek": "During a one-night-only celebration of his debut album Stoney at the Hollywood Palladium, Post Malone thrilled 4,000 fans with a career-spanning set and dropped a major update about his next project.",
+    "body": [
+      {
+        "h": "An Intimate Celebration at the Hollywood Palladium",
+        "p": [
+          "Post Malone delivered an unforgettable experience to 4,000 ecstatic fans packed inside the Hollywood Palladium. Performing in such an intimate environment created an electric atmosphere for the crowd, especially given that the headlining star routinely fills massive festival grounds like Coachella and Stagecoach.",
+          "Dubbed Stoney 10th Anniversary – Live at The Palladium, the exclusive Wednesday night concert was organized specifically to honor his groundbreaking 2016 studio release. Walking right through the audience to reach the stage, the artist took a moment early in the night to express his profound gratitude for the venue and the journey that brought him there."
+        ]
+      },
+      {
+        "h": "Looking Back at Stoney and Its Chart Legacy",
+        "p": [
+          "The milestone concert paid direct tribute to the album that launched his incredible career into the mainstream. Stoney originally debuted at No. 6 before eventually climbing to a peak position of No. 4 on the Billboard 200 chart.",
+          "The landmark release gave way to major chart successes, most notably his breakout smash 'White Iverson,' which reached No. 14 on the Hot 100. Other standout tracks from the project that found chart placement include 'Congratulations' featuring Quavo, 'I Fall Apart,' 'Deja Vu' featuring Justin Bieber, and 'Go Flex.'"
+        ]
+      },
+      {
+        "h": "A Major Tease Regarding a New Project",
+        "p": [
+          "Amid the celebratory mood of the evening, the performer shared an exciting announcement with the excited crowd regarding his future musical endeavors. Revealing that his next project is fully completed, he noted that the highly anticipated release might arrive as a double album titled Eternal Buzz.",
+          "Fans have eagerly awaited updates on the upcoming collection, which he has previously teased across his social media channels. His casual confirmation during the live set sent waves of excitement through the music community."
+        ]
+      },
+      {
+        "h": "Expanding Across Genres and Chart Records",
+        "p": [
+          "In the years since his debut, the hitmaker has consistently demonstrated immense versatility across hip-hop, pop, rock, and country. He has successfully landed eight additional albums on the Billboard 200, which includes three chart-topping records: Beerbongs Bentleys from 2018, Hollywood's Bleeding from 2019, and his country debut set F-1 Trillion from 2024.",
+          "Furthermore, his remarkable run on the Hot 100 includes an impressive total of 97 entries. This extensive catalog underscores his enduring reliability as a hitmaker across multiple genres."
+        ]
+      },
+      {
+        "h": "Delivering a Dynamic and Wide-Ranging Setlist",
+        "p": [
+          "The 90-minute concert featured a diverse selection of music, blending classic tracks with deep cuts and recent hits. Alongside Stoney staples like 'Big Lie,' the set included a rare live performance of 'Leave' and an a cappella, acoustic rendition of 'Feeling Whitney' where he shared a sweet moment with a young fan wearing a cowboy hat.",
+          "Without any pyrotechnics—marking a first for him since the Stoney era—the performance seamlessly connected older rap material with massive melodic pop songs like 'Sunflower' featuring Swae Lee and 'Circles,' alongside his recent country collaboration 'I Had Some Help' featuring Morgan Wallen."
+        ]
+      },
+      {
+        "h": "Reflecting on a Decade of Success",
+        "p": [
+          "Nearing the conclusion of the evening, the artist took time to reflect on his remarkable decade in the spotlight. He offered words of encouragement to the audience, emphasizing that personal dreams and aspirations are entirely achievable.",
+          "Expressing his deep appreciation for his supporters, the 31-year-old musician confessed that he felt like the luckiest person in the world. He closed out the night by thanking everyone for sharing the special anniversary experience with him."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Post Malone celebrated the anniversary of his 2016 album Stoney with a one-night-only performance for 4,000 fans at the Hollywood Palladium. During the career-spanning concert, the artist performed various hits and teased that his next album is finished."
+        ]
+      }
+    ],
+    "facts": [
+      "Post Malone performed at the Hollywood Palladium on Wednesday night (Dec. 9).",
+      "The crowd consisted of 4,000 fans.",
+      "The concert was titled Stoney 10th Anniversary – Live at The Palladium.",
+      "Stoney debuted at No. 6 on the Billboard 200 and peaked at No. 4.",
+      "'White Iverson' reached a No. 14 peak on the Hot 100.",
+      "Post Malone has charted eight more albums on the Billboard 200, including three chart-toppers: Beerbongs Bentleys (2018), Hollywood's Bleeding (2019), and F-1 Trillion (2024).",
+      "He has racked up 97 entries on the Hot 100.",
+      "The concert set lasted 90 minutes.",
+      "The artist is 31 years old."
+    ],
+    "entities": {
+      "people": [
+        "Post Malone",
+        "Quavo",
+        "Justin Bieber",
+        "Swae Lee",
+        "Morgan Wallen"
+      ],
+      "titles": [
+        "Stoney",
+        "White Iverson",
+        "Congratulations",
+        "I Fall Apart",
+        "Deja Vu",
+        "Go Flex",
+        "Eternal Buzz",
+        "Beerbongs Bentleys",
+        "Hollywood's Bleeding",
+        "F-1 Trillion",
+        "Big Lie",
+        "Leave",
+        "Feeling Whitney",
+        "Sunflower",
+        "Circles",
+        "Rockstar",
+        "I Had Some Help"
+      ]
+    },
+    "keywords": [
+      "Post Malone Stoney anniversary show",
+      "Post Malone Hollywood Palladium concert",
+      "Post Malone new album Eternal Buzz",
+      "Post Malone Stoney live performance"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/2213292132.jpg?w=1024",
+        "caption": "Post Malone Celebrates Stoney Anniversary With Intimate Palladium Show and Teases New Album",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 09:59:36 +0000"
+  },
+  "19osm1d": {
+    "id": "19osm1d",
+    "type": "news",
+    "headline": "Vijay Sethupathi challenges the Rs 100 crore benchmark, declares 'Baththa' a super hit",
+    "dek": "The acclaimed actor weighs in on commercial metrics, explaining why traditional box office figures do not tell the whole story of a film's success.",
+    "body": [
+      {
+        "h": "Redefining Cinematic Success",
+        "p": [
+          "Renowned actor Vijay Sethupathi has offered a fresh perspective on how the film industry measures commercial success. Addressing questions regarding his recent movie 'Baththa', the actor pushed back against the industry-wide obsession with arbitrary box office milestones.",
+          "While the film found it challenging to make a massive splash in terms of raw ticket sales, Sethupathi argued that the modern compulsion to label a project a triumph solely based on crossing a Rs 100 crore threshold is deeply flawed and unrealistic."
+        ]
+      },
+      {
+        "h": "The True Measure of Profitability",
+        "p": [
+          "Elaborating on his philosophy during a public discussion, the performer laid out a more pragmatic formula for commercial viability. He asserted that a genuine hit should simply recover its expenses by generating twice the capital spent on its production.",
+          "Applying this balanced standard to his own recent release, Sethupathi maintained that the project comfortably cleared its hurdle. He emphasized that the producer faced zero financial loss, cementing the project's status as a profitable venture."
+        ]
+      },
+      {
+        "h": "Audience Reception Over Numbers",
+        "p": [
+          "Beyond cold ledgers and spreadsheets, the actor underscored the immense emotional resonance the film found with everyday viewers. He noted that regular audiences actively watched, enjoyed, and celebrated the narrative on the big screen.",
+          "This organic grassroots appreciation, according to the star, outweighs any inflated statistical milestone manufactured by the trade, proving that genuine connection with spectators remains paramount."
+        ]
+      },
+      {
+        "h": "Navigating Theatrical Competition",
+        "p": [
+          "The conversation also shed light on the logistical hurdles that limited the feature's commercial reach during its theatrical window. Sethupathi pointed out that the release had to fight for breathing room against five other competing movies arriving in cinemas simultaneously.",
+          "This heavy congestion directly compressed the availability of screens and restricted overall distribution. He expressed confidence that the title could have achieved even stronger financial returns if it had secured a wider and less crowded exhibition schedule."
+        ]
+      },
+      {
+        "h": "Collaborative Background and Craft",
+        "p": [
+          "The project represents another creative chapter in the ongoing partnership between the lead actor and director Balaji Tharaneetharan. The duo previously teamed up for critically acclaimed works like 'Naduvula Konjam Pakkatha Kaanom' and 'Seethakaathi'.",
+          "Arriving as an October release, the production featured a modest estimated budget of roughly Rs 30 crore and is projected to yield around Rs 50 crore. It gained widespread acclaim for its emotional depth, standout work by child artist Sai Prithviraj, and the musical contributions of Sai Abhyankkar."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Vijay Sethupathi defended his film 'Baththa' against box office criticism, stating that a Rs 100 crore collection does not define a hit and noting that the film succeeded by earning twice its production cost. He also highlighted screen shortages caused by competing releases alongside the strong audience appreciation driven by its core cast and crew."
+        ]
+      }
+    ],
+    "facts": [
+      "Vijay Sethupathi starred in Baththa",
+      "Baththa was directed by Balaji Tharaneetharan",
+      "Baththa co-starred Lijomol Jose",
+      "Baththa had an estimated budget of roughly Rs 30 crore",
+      "Baththa is expected to earn roughly Rs 50 crore",
+      "Baththa was released in October"
+    ],
+    "entities": {
+      "people": [
+        "Vijay Sethupathi",
+        "Balaji Tharaneetharan",
+        "Lijomol Jose",
+        "Sai Prithviraj",
+        "Sai Abhyankkar"
+      ],
+      "titles": [
+        "Baththa",
+        "Naduvula Konjam Pakkatha Kaanom",
+        "Seethakaathi"
+      ]
+    },
+    "keywords": [
+      "Vijay Sethupathi Baththa",
+      "Baththa box office collection",
+      "Balaji Tharaneetharan film",
+      "Vijay Sethupathi interview"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136618058,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Vijay Sethupathi challenges the Rs 100 crore benchmark, declares 'Baththa' a super hit",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T15:17:00+05:30"
+  },
+  "ntgd29": {
+    "id": "ntgd29",
+    "type": "news",
+    "headline": "The Truth Behind IShowSpeed's Viral Hangzhou Wedding Livestream",
+    "dek": "A detailed look at how a popular streamer's theme park visit in China turned into a massive internet rumor about an accidental wedding.",
+    "body": [
+      {
+        "h": "The Viral Stream That Sparked Confusion",
+        "p": [
+          "A regular broadcast from a popular internet personality quickly transformed into one of the most talked-about moments on social media platforms. The central figure, known globally for his high-energy and entirely unscripted reactions, found himself at the center of a widespread rumor regarding an unexpected marital status.",
+          "Clips circulating online showed the young creator dressed in ornate traditional garments, participating in ancient rituals, and eventually being told by a host that he had just entered into a legal union. Viewers across the globe questioned whether the broadcast captured a genuine, binding ceremony or something entirely different."
+        ]
+      },
+      {
+        "h": "Background of the Asia Tour",
+        "p": [
+          "The incident occurred during an extensive multi-country journey across East and Southeast Asia, which marked a major milestone in the creator's international travels. The itinerary spanned thirteen nations, designed to bring live broadcasts directly to international fans.",
+          "Prior to the viral location, the tour kicked off with a major broadcast from a towering skyscraper in a bustling major metropolis, where the host even showcased linguistic efforts and introduced a brand-new footwear line to eager supporters."
+        ]
+      },
+      {
+        "h": "Inside the Songcheng Attraction",
+        "p": [
+          "The specific location responsible for the uproar was a prominent cultural tourist destination in Hangzhou built around historical dynasties. Rather than functioning as an official registry office or legal institution, the venue serves as a theme park where visitors can experience historical customs.",
+          "Guests frequently engage in interactive theatrical activities, wearing period-appropriate garments and enacting ancient ceremonies for entertainment purposes. The individual playing the opposing role in the broadcast was a professional performer rather than a private citizen."
+        ]
+      },
+      {
+        "h": "The Mechanics of the Mock Ceremony",
+        "p": [
+          "The sequence of events began with an interactive matchmaking custom where an embroidered ball was tossed from an elevated platform. The creator successfully caught the object, which automatically designated him as the groom for the staged performance.",
+          "Park staff immediately fitted him into traditional red robes and ceremonial headwear, guiding him through various traditional motions. These included bowing to elders, exchanging cups of wine, and holding a decorative red ribbon alongside the professional actress."
+        ]
+      },
+      {
+        "h": "The Climax and Genuine Shock",
+        "p": [
+          "Throughout the entire process, the streamer followed instructions without fully comprehending the dialogue or the eventual punchline of the scripted show. His genuine confusion was visible as he participated in the cultural steps on a decorated stage.",
+          "The moment of revelation arrived indoors when a staff member explained the tea-serving custom and explicitly declared that he was now a husband. His immediate shouted reaction and frantic search for a mock father-in-law provided peak unscripted comedy for his live audience."
+        ]
+      },
+      {
+        "h": "Misinformation and Internet Memes",
+        "p": [
+          "Within hours of the broadcast, edited clips and exaggerated captions flooded social media networks. Some exaggerated posts falsely claimed the streamer had married a royal figure or secured a permanent political status within the region.",
+          "Fact-checkers and community notes quickly clarified that no marriage certificate had been signed and no civil registration had occurred. Despite the quick corrections, internet users leaned heavily into the humor, turning the confused reactions into widespread memes and jokes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Internet personality IShowSpeed did not legally marry anyone during his December 8, 2026, broadcast in Hangzhou, China. The ceremony was merely a scripted tourist performance at the Songcheng theme park where the streamer caught an embroidered ball and followed traditional wedding customs without knowing it was a show. Fact-checkers quickly debunked the viral claims, confirming the bride was a professional performer and no official paperwork was signed."
+        ]
+      }
+    ],
+    "facts": [
+      "The event took place on December 8, 2026.",
+      "The location was Hangzhou, China.",
+      "The venue was Songcheng.",
+      "The creator's real name is Darren Watkins Jr.",
+      "The creator is 21 years old."
+    ],
+    "entities": {
+      "people": [
+        "Darren Watkins Jr",
+        "IShowSpeed"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "IShowSpeed Hangzhou wedding",
+      "Darren Watkins Jr China stream",
+      "IShowSpeed married in China",
+      "Songcheng tourist park wedding clip"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/nexus-image_66kb-3.webp",
+        "caption": "The Truth Behind IShowSpeed's Viral Hangzhou Wedding Livestream",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 10:47:57 +0000"
   }
 };

@@ -36,6 +36,33 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 10 Dec 2026 15:14:50 +0200"
   },
+  "ntgd29": {
+    "id": "ntgd29",
+    "type": "news",
+    "headline": "The Truth Behind IShowSpeed's Viral Hangzhou Wedding Livestream",
+    "dek": "A detailed look at how a popular streamer's theme park visit in China turned into a massive internet rumor about an accidental wedding.",
+    "entities": {
+      "people": [
+        "Darren Watkins Jr",
+        "IShowSpeed"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "IShowSpeed Hangzhou wedding",
+      "Darren Watkins Jr China stream",
+      "IShowSpeed married in China",
+      "Songcheng tourist park wedding clip"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/nexus-image_66kb-3.webp",
+        "caption": "The Truth Behind IShowSpeed's Viral Hangzhou Wedding Livestream",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 10:47:57 +0000"
+  },
   "srg0i6": {
     "id": "srg0i6",
     "type": "news",
@@ -113,6 +140,59 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 10 Dec 2026 16:17:16 +0530"
   },
+  "1yjdzk0": {
+    "id": "1yjdzk0",
+    "type": "news",
+    "headline": "Suriya, Ravi Teja, Chiranjeevi and Emraan Hashmi Deliver Rs 1,000 Crore in Box Office Comebacks",
+    "dek": "Four established Indian actors flipped their theatrical fortunes in 2026, collectively vaulting from under Rs 200 crore to over Rs 1,000 crore at the worldwide box office.",
+    "entities": {
+      "people": [
+        "Suriya",
+        "Ravi Teja",
+        "Chiranjeevi",
+        "Emraan Hashmi",
+        "Ranveer Singh",
+        "Ajay Devgn",
+        "Akshay Kumar"
+      ],
+      "titles": [
+        "Bhartha Mahasayulaku Wignyapthi",
+        "Irumudi",
+        "Haq",
+        "Awarapan 2",
+        "Bholaa Shankar",
+        "Mana ShankaraVaraprasad Garu",
+        "Retro",
+        "Karuppu",
+        "Mr. Bachchan",
+        "Mass Jathara",
+        "Kanguva",
+        "Vishwanath and Sons",
+        "Ground Zero",
+        "Gunmaaster G9",
+        "Dhurandhar 2",
+        "Drishyam 3",
+        "Bhooth Bangla",
+        "Sky Force",
+        "Housefull 5",
+        "Jana Nayagan"
+      ]
+    },
+    "keywords": [
+      "Suriya box office comebacks 2026",
+      "Ravi Teja Irumudi collection",
+      "Chiranjeevi Mana ShankaraVaraprasad Garu",
+      "Emraan Hashmi Awarapan 2"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029032.jpg",
+        "caption": "Suriya, Ravi Teja, Chiranjeevi and Emraan Hashmi Deliver Rs 1,000 Crore in Box Office Comebacks",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 10:07:02 +0000"
+  },
   "8p4vws": {
     "id": "8p4vws",
     "type": "news",
@@ -143,6 +223,54 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 10:00:12 GMT"
+  },
+  "16gbhw5": {
+    "id": "16gbhw5",
+    "type": "news",
+    "headline": "Post Malone Celebrates Stoney Anniversary With Intimate Palladium Show and Teases New Album",
+    "dek": "During a one-night-only celebration of his debut album Stoney at the Hollywood Palladium, Post Malone thrilled 4,000 fans with a career-spanning set and dropped a major update about his next project.",
+    "entities": {
+      "people": [
+        "Post Malone",
+        "Quavo",
+        "Justin Bieber",
+        "Swae Lee",
+        "Morgan Wallen"
+      ],
+      "titles": [
+        "Stoney",
+        "White Iverson",
+        "Congratulations",
+        "I Fall Apart",
+        "Deja Vu",
+        "Go Flex",
+        "Eternal Buzz",
+        "Beerbongs Bentleys",
+        "Hollywood's Bleeding",
+        "F-1 Trillion",
+        "Big Lie",
+        "Leave",
+        "Feeling Whitney",
+        "Sunflower",
+        "Circles",
+        "Rockstar",
+        "I Had Some Help"
+      ]
+    },
+    "keywords": [
+      "Post Malone Stoney anniversary show",
+      "Post Malone Hollywood Palladium concert",
+      "Post Malone new album Eternal Buzz",
+      "Post Malone Stoney live performance"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/2213292132.jpg?w=1024",
+        "caption": "Post Malone Celebrates Stoney Anniversary With Intimate Palladium Show and Teases New Album",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 09:59:36 +0000"
   },
   "hl6emr": {
     "id": "hl6emr",
@@ -208,6 +336,40 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-10T09:52:25Z"
+  },
+  "19osm1d": {
+    "id": "19osm1d",
+    "type": "news",
+    "headline": "Vijay Sethupathi challenges the Rs 100 crore benchmark, declares 'Baththa' a super hit",
+    "dek": "The acclaimed actor weighs in on commercial metrics, explaining why traditional box office figures do not tell the whole story of a film's success.",
+    "entities": {
+      "people": [
+        "Vijay Sethupathi",
+        "Balaji Tharaneetharan",
+        "Lijomol Jose",
+        "Sai Prithviraj",
+        "Sai Abhyankkar"
+      ],
+      "titles": [
+        "Baththa",
+        "Naduvula Konjam Pakkatha Kaanom",
+        "Seethakaathi"
+      ]
+    },
+    "keywords": [
+      "Vijay Sethupathi Baththa",
+      "Baththa box office collection",
+      "Balaji Tharaneetharan film",
+      "Vijay Sethupathi interview"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136618058,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Vijay Sethupathi challenges the Rs 100 crore benchmark, declares 'Baththa' a super hit",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T15:17:00+05:30"
   },
   "50fdcn": {
     "id": "50fdcn",
@@ -4614,176 +4776,34 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 09 Dec 2026 05:47:02 +0000"
   },
-  "cjlj3l": {
-    "id": "cjlj3l",
+  "1rnoz4s": {
+    "id": "1rnoz4s",
     "type": "news",
-    "headline": "Finola Hughes Praises General Hospital Co-Star Braedyn Bruner",
-    "dek": "General Hospital veteran Finola Hughes opens up about her deep admiration for young on-screen granddaughter Braedyn Bruner.",
+    "headline": "Cindy Crawford opens up on the tragic death of her son Presley Gerber in an emotional statement",
+    "dek": "Supermodel Cindy Crawford has shared a deeply moving public statement regarding the passing of her son Presley Gerber, admitting she is completely shattered and will never be her former self.",
     "entities": {
       "people": [
-        "Finola Hughes",
-        "Braedyn Bruner",
-        "Frank Valentini"
+        "Cindy Crawford",
+        "Presley Gerber",
+        "Rande Gerber",
+        "Kaia Gerber"
       ],
-      "titles": [
-        "General Hospital"
-      ]
+      "titles": []
     },
     "keywords": [
-      "Finola Hughes",
-      "Braedyn Bruner",
-      "General Hospital Emma",
-      "Finola Hughes Braedyn Bruner"
+      "Cindy Crawford",
+      "Presley Gerber",
+      "Rande Gerber",
+      "Kaia Gerber"
     ],
     "images": [
       {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-57.jpg?resize=1200,630",
-        "caption": "Finola Hughes Praises General Hospital Co-Star Braedyn Bruner",
-        "source": "ComingSoon.net"
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/cindy-crawford-and-presley-gerber_1796783431188_tj1S_1796783437501_vHfq_5419ed04-b748-4942-85f7-af86c745e778_Uit3.png",
+        "caption": "Cindy Crawford opens up on the tragic death of her son Presley Gerber in an emotional statement",
+        "source": "Hindustan Times — Entertainment"
       }
     ],
-    "published": "Wed, 09 Dec 2026 05:19:10 +0000"
-  },
-  "1as7xpl": {
-    "id": "1as7xpl",
-    "type": "news",
-    "headline": "Avengers: Doomsday and King Set to Take 2026 Tally to 30 Films in India's Rs 100 Crore Net Club",
-    "dek": "A comprehensive five-year analysis of India's Rs 100 crore net club reveals changing box office trends, revenue concentration, and the potential impact of major December theatrical releases.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Ranveer Singh",
-        "Namit Malhotra"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "King",
-        "KGF Chapter 2",
-        "RRR",
-        "Jawan",
-        "Animal",
-        "Pathaan",
-        "Gadar 2",
-        "Pushpa 2: The Rule",
-        "Dhurandhar 2: The Revenge",
-        "Ramayana",
-        "Manjummel Boys",
-        "Lokah: Chapter 1 - Chandra",
-        "Thudarum",
-        "L2: Empuraan",
-        "Bethlehem Kudumba Unit",
-        "Vaazha 2",
-        "Drishyam 3",
-        "Avengers: Endgame",
-        "Spider-Man: Brand New Day"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday box office",
-      "Shah Rukh Khan King film",
-      "India 100 crore net club",
-      "Dhurandhar 2 The Revenge collection",
-      "Ramayana box office 2026"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000028992.jpg",
-        "caption": "Avengers: Doomsday and King Set to Take 2026 Tally to 30 Films in India's Rs 100 Crore Net Club",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 05:12:44 +0000"
-  },
-  "fz5yps": {
-    "id": "fz5yps",
-    "type": "news",
-    "headline": "Robert Downey Jr and Simu Liu Viral Video Sparks Racism Controversy",
-    "dek": "A promotional clip from Avengers: Doomsday in London has ignited online debate and racism allegations after Robert Downey Jr appeared to walk past Simu Liu, though representatives have denied any friction.",
-    "entities": {
-      "people": [
-        "Robert Downey Jr",
-        "Simu Liu",
-        "Sebastian Stan",
-        "Ke Huy Quan"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Shang-Chi and the Legend of the Ten Rings"
-      ]
-    },
-    "keywords": [
-      "Robert Downey Jr Simu Liu",
-      "Avengers Doomsday viral video",
-      "Simu Liu racism row",
-      "Robert Downey Jr Dr Doom"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/did-robert-downey-jr-snub-actor-simu-liu-viral-doomsday-video-sparks-racism-row-09421469-16x9_0.jpg?VersionId=vx0wr6FqP99HQRW.TVUDS.S.IWWAVTOe",
-        "caption": "Robert Downey Jr and Simu Liu Viral Video Sparks Racism Controversy",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 10:14:56 +0530"
-  },
-  "1kejy3u": {
-    "id": "1kejy3u",
-    "type": "news",
-    "headline": "Sharmila Tagore Turns 82 in the Company of Saif Ali Khan, Kareena Kapoor, and Family",
-    "dek": "Veteran actor Sharmila Tagore marked her 82nd birthday with an intimate family gathering featuring children Saif, Soha, and Saba, along with Kareena Kapoor and her grandchildren.",
-    "entities": {
-      "people": [
-        "Sharmila Tagore",
-        "Saif Ali Khan",
-        "Kareena Kapoor",
-        "Soha Ali Khan",
-        "Saba Pataudi",
-        "Inaaya Naumi Kemmu",
-        "Taimur",
-        "Jeh",
-        "Ibrahim Ali Khan",
-        "Sara Ali Khan",
-        "Kunal Kemmu",
-        "Priyadarshan",
-        "Akshay Kumar",
-        "Ritesh Batra",
-        "Prithviraj Sukumaran",
-        "Meghna Gulzar",
-        "Siddharth Anand",
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Rani Mukerji",
-        "Rhea Kapoor",
-        "Malaika Arora"
-      ],
-      "titles": [
-        "Vibe",
-        "Puratawn",
-        "Kartavya",
-        "Haiwaan",
-        "Hum Hindustani",
-        "Daayra",
-        "King",
-        "Daddy Cool",
-        "Chhorii 2",
-        "Bridge"
-      ]
-    },
-    "keywords": [
-      "Sharmila Tagore birthday",
-      "Sharmila Tagore 82nd birthday",
-      "Saif Ali Khan Kareena Kapoor Sharmila Tagore",
-      "Soha Ali Khan Saba Pataudi Sharmila Tagore"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/sharmila-tagore-090002135-16x9_0.jpg?VersionId=DRw.veChW7_KixWT6dkIQuNDQFK9N0FU",
-        "caption": "Sharmila Tagore Turns 82 in the Company of Saif Ali Khan, Kareena Kapoor, and Family",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 10:06:05 +0530"
+    "published": "Wed, 09 Dec 2026 08:05:50 +0530"
   },
   "5bfspt": {
     "id": "5bfspt",
@@ -5162,6 +5182,38 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T15:00:27Z"
+  },
+  "1xy2zkl": {
+    "id": "1xy2zkl",
+    "type": "news",
+    "headline": "Resident Evil Code Veronica Remake Teased for The Game Awards Ahead of 2027 Launch",
+    "dek": "Fans can expect a fresh look at the upcoming horror title during the upcoming awards showcase.",
+    "entities": {
+      "people": [
+        "Claire Redfield",
+        "Chris Redfield",
+        "Geoff Keighley"
+      ],
+      "titles": [
+        "Resident Evil: Code Veronica",
+        "Resident Evil Veronica",
+        "The Witcher 4"
+      ]
+    },
+    "keywords": [
+      "Resident Evil Code Veronica remake",
+      "The Game Awards Resident Evil",
+      "Resident Evil Veronica 2027",
+      "Claire Redfield Rockfort Island"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/DwdwkTiXZjcUwNJbn4FA7D-1920-80.jpg",
+        "caption": "Resident Evil Code Veronica Remake Teased for The Game Awards Ahead of 2027 Launch",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 12:27:10 +0000"
   },
   "1yobmv": {
     "id": "1yobmv",
