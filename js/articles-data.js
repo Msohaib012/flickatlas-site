@@ -395740,5 +395740,378 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-10T15:32:21+05:30"
+  },
+  "jru4z7": {
+    "id": "jru4z7",
+    "type": "news",
+    "headline": "Met Gala 2027 Announces Star-Studded Co-Chairs and 'Simply Extraordinary' Dress Code",
+    "dek": "Margot Robbie, Magic Johnson, Jacob Elordi, Audra McDonald, and Anna Wintour will lead the upcoming Metropolitan Museum of Art fundraiser, replacing a previously cancelled exhibition theme.",
+    "body": [
+      {
+        "h": "The Host Lineup for the Upcoming Gala",
+        "p": [
+          "The Metropolitan Museum of Art has officially revealed the diverse group of co-chairs who will lead the festivities at the upcoming Met Gala. Bringing together talent from Hollywood, Broadway, and professional sports, the committee features prominent actors alongside legendary athletic greatness.",
+          "The announcement confirms that acclaimed movie stars Margot Robbie and Jacob Elordi will take on hosting duties alongside award-winning stage performer Audra McDonald and basketball icon Magic Johnson. Naturally, longtime Vogue editor Anna Wintour will also oversee the grand affair."
+        ]
+      },
+      {
+        "h": "Date and Dress Code Details",
+        "p": [
+          "Fashion enthusiasts and celebrity watchers can mark their calendars for the prestigious event, which is scheduled to take place on the first Monday in May. The gathering serves as the primary annual fundraiser for the institution's Costume Institute.",
+          "To match the spirit of the evening, organizers have selected 'Simply extraordinary' as the official dress code. This directive is designed to steer the high-profile attendees without imposing overly restrictive styling limitations."
+        ]
+      },
+      {
+        "h": "Theme and Exhibit Background",
+        "p": [
+          "The guiding dress code directly reflects the concept behind the museum's new accompanying exhibition, titled extraORDINARY: Fashion and the Poetics of the Everyday. Rather than focusing purely on avant-garde haute couture, the showcase investigates how design elevates commonplace materials and familiar garments.",
+          "Visitors walking through the galleries will encounter creative uses of everyday items such as denim jeans, basic T-shirts, and heavy puffer coats. The display also highlights unconventional manufacturing materials like paper, plastic, and metal to reveal hidden artistic potential."
+        ]
+      },
+      {
+        "h": "Exploring Everyday Poetics",
+        "p": [
+          "Curated by the institute's head curator Andrew Bolton, the exhibit invites the public to look at familiar objects with renewed perspective. It examines how the simple acts of wearing, styling, and maintaining everyday apparel shape its cultural significance over long periods of time.",
+          "Bolton noted that the core idea honors the unheralded sentimental value embedded in clothing that people wear until it falls apart. The curation emphasizes how personal favorites develop deep emotional meaning through continuous everyday usage."
+        ]
+      },
+      {
+        "h": "Notable Pieces Featured in the Exhibit",
+        "p": [
+          "Among the historical garments secured for public display is an iconic 1930s puffer coat designed by Charles James. Another major highlight included in the lineup is a famous sleeping bag coat created by Norma Kamali.",
+          "The collection will also feature a controversial piece of fashion history: the Calvin Klein denim jeans contributed by Brooke Shields from her legendary 1980 ad campaign. Those commercials famously captured public attention when she was just fifteen years old."
+        ]
+      },
+      {
+        "h": "Context Behind the Replaced Exhibition",
+        "p": [
+          "The current theme marks a complete shift from the museum's original plan, which was first announced with great fanfare in late July. That initial concept was intended to celebrate the design career of British creator John Galliano.",
+          "However, museum administrators scrapped that original plan following immense public outcry from community leaders, donors, and critics. The backlash stemmed directly from the designer's past antisemitic statements and controversial conduct."
+        ]
+      },
+      {
+        "h": "Curator and Leadership Reactions",
+        "p": [
+          "Andrew Bolton addressed the sudden pivot, noting the immense challenge of conceptualizing an entirely new exhibition from scratch amid the disappointment of cancellation. The museum had initially planned to directly confront the designer's career-altering controversies within that showcase.",
+          "Vogue's global editorial director Anna Wintour, a vocal and longtime supporter of Galliano, previously addressed the cancellation in a public statement. She commended the designer's decision to step back as a measure of his character during a difficult period."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Metropolitan Museum of Art announced that Margot Robbie, Magic Johnson, Jacob Elordi, Audra McDonald, and Anna Wintour will host the gala on May 3 under the dress code 'Simply extraordinary'. This event accompanies the newly devised exhibition exploring everyday garments, which replaced a previously cancelled showcase honoring John Galliano."
+        ]
+      }
+    ],
+    "facts": [
+      "Margot Robbie, Magic Johnson, Jacob Elordi, Audra McDonald, and Anna Wintour are the hosts.",
+      "The gala takes place on May 3.",
+      "The dress code is 'Simply extraordinary'.",
+      "The exhibit is titled extraORDINARY: Fashion and the Poetics of the Everyday.",
+      "Andrew Bolton is the head curator.",
+      "Brooke Shields contributed her Calvin Klein jeans from her ad campaign at age 15."
+    ],
+    "entities": {
+      "people": [
+        "Margot Robbie",
+        "Magic Johnson",
+        "Jacob Elordi",
+        "Audra McDonald",
+        "Anna Wintour",
+        "Andrew Bolton",
+        "John Galliano",
+        "Charles James",
+        "Norma Kamali",
+        "Brooke Shields"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Met Gala 2027 hosts",
+      "Margot Robbie Met Gala",
+      "extraORDINARY Fashion and the Poetics of the Everyday",
+      "Met Gala Simply extraordinary dress code"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136636430,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Met Gala 2027 Announces Star-Studded Co-Chairs and 'Simply Extraordinary' Dress Code",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T03:23:39+05:30"
+  },
+  "1xpqdux": {
+    "id": "1xpqdux",
+    "type": "news",
+    "headline": "Robert Pattinson Responds to Viral Memes About His Massive Hollywood Takeover",
+    "dek": "The actor laughed off internet jokes claiming he is securing every major role in town after a massive run of blockbuster castings in 2026.",
+    "body": [
+      {
+        "h": "The Unstoppable 2026 Run",
+        "p": [
+          "Robert Pattinson has quickly become the most ubiquitous presence on global cinema screens throughout 2026. His impressive lineup features prominent appearances in major features such as The Drama, Primetime, Christopher Nolan’s The Odyssey, and Denis Villeneuve’s Dune: Part Three.",
+          "The actor celebrated his milestone projects while attending the UK premiere of Dune: Part Three, where his packed professional schedule became the primary focus for fans and media alike."
+        ]
+      },
+      {
+        "h": "Stepping Into the Tuxedo",
+        "p": [
+          "The internet reached a tipping point when Amazon MGM Studios officially announced that Pattinson would succeed Daniel Craig as the seventh James Bond. This major casting sparked an unprecedented wave of hilarious social media memes accusing the star of monopolizing every high-profile role in the industry.",
+          "Reports indicate that he successfully beat out a competitive field of fellow contenders including Callum Turner, Jack Lowden, Josh O’Connor, and Nicholas Hoult to secure the legendary licence to kill."
+        ]
+      },
+      {
+        "h": "Deadpan Red Carpet Humor",
+        "p": [
+          "Addressing the viral running joke during the red carpet event on Wednesday, December 9, Pattinson deployed his characteristic deadpan humor when speaking to Reuters. He playfully dismissed claims of running a Hollywood monopoly by pointing out the modest nature of his workload.",
+          "With a humorous shrug, the actor joked about the accusations, asking what else he was supposed to do and claiming he only took on small parts and mere crumbs."
+        ]
+      },
+      {
+        "h": "A Resume Built on Franchises",
+        "p": [
+          "Describing the coveted 007 role as a few crumbs highlights classic Pattinson wit, especially when looking at the monumental franchises that already anchor his resume. From his early days in Harry Potter and Twilight to acclaimed indie dramas and Matt Reeves' The Batman, his career trajectory has been nothing short of extraordinary.",
+          "The internet banter even drew attention from unusual quarters, with the official UK government social media handle playfully teasing the star to submit applications for thousands of open job listings."
+        ]
+      },
+      {
+        "h": "Surreal Success and Future Plans",
+        "p": [
+          "Despite his cheeky red-carpet quips, Pattinson confessed in another conversation that his whirlwind career throughout 2026 remains entirely surreal. He admitted that the rapid sequence of events is completely beyond his imagination and difficult to fully comprehend.",
+          "Looking ahead, the actor shows zero intentions of slowing down. His upcoming slate includes Fernando Meirelles’ heist thriller The Take arriving in 2027, The Batman: Part II slated for 2028, and his Denis Villeneuve-directed James Bond debut."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Robert Pattinson addressed viral internet memes claiming he has taken over Hollywood by securing every major role, including his recent casting as the seventh James Bond. Walking the red carpet on December 9, the actor playfully dismissed the jokes by calling his heavy workload a few crumbs."
+        ]
+      }
+    ],
+    "facts": [
+      "Robert Pattinson is 40 years old.",
+      "Amazon MGM Studios announced him as the seventh James Bond last month.",
+      "He addressed the memes at the UK premiere of Dune: Part Three on Wednesday, December 9.",
+      "He beat contenders Callum Turner, Jack Lowden, Josh O’Connor, and Nicholas Hoult for the James Bond role.",
+      "The Take releases in 2027.",
+      "The Batman: Part II is slated for 2028."
+    ],
+    "entities": {
+      "people": [
+        "Robert Pattinson",
+        "Daniel Craig",
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "Matt Reeves",
+        "Ian Fleming",
+        "Callum Turner",
+        "Jack Lowden",
+        "Josh O’Connor",
+        "Nicholas Hoult",
+        "Fernando Meirelles",
+        "Khushi Mundhwa"
+      ],
+      "titles": [
+        "The Drama",
+        "Primetime",
+        "The Odyssey",
+        "Dune: Part Three",
+        "Harry Potter",
+        "Twilight",
+        "The Batman",
+        "The Take",
+        "The Batman: Part II"
+      ]
+    },
+    "keywords": [
+      "Robert Pattinson",
+      "James Bond",
+      "Dune Part Three",
+      "The Take"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/what-am-i-supposed-to-do-say-no-robert-pattinson-reacts-to-memes-about-his1796888976.jpg",
+        "caption": "Robert Pattinson Responds to Viral Memes About His Massive Hollywood Takeover",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T14:56:52+05:30"
+  },
+  "1q4z7ai": {
+    "id": "1q4z7ai",
+    "type": "news",
+    "headline": "Sonam Kapoor Criticizes BMC Over Mumbai Air Quality",
+    "dek": "Actress Sonam Kapoor expresses outrage on social media over Mumbai's severe air quality, directly calling out municipal authorities.",
+    "body": [
+      {
+        "h": "Rising Pollution Concerns in Mumbai",
+        "p": [
+          "December in Mumbai has brought an unusually thick haze that dominates the city skyline, making it difficult for residents to ignore the environmental downturn. The heavy blanket of smog has sparked widespread frustration across the city, leading many to question the effectiveness of local environmental management.",
+          "As visibility drops and the air grows increasingly heavy, citizens have begun demanding stronger action from administrative bodies to tackle the persistent haze affecting daily life."
+        ]
+      },
+      {
+        "h": "Sonam Kapoor Calls Out BMC",
+        "p": [
+          "Adding her voice to the rising public concern, actress Sonam Kapoor publicly criticized the Brihanmumbai Municipal Corporation regarding the city's declining environmental conditions.",
+          "The actress utilized her social media platform to highlight the worsening situation, directly tagging the civic administration to demand accountability for the heavy smog."
+        ]
+      },
+      {
+        "h": "Social Media Alert and AQI Comparison",
+        "p": [
+          "On Wednesday, December 9, the prominent actress shared a striking digital update on her Instagram Stories. The post featured a comparative screenshot displaying Air Quality Index readings for both Mumbai and Delhi.",
+          "With both metropolitan regions registering readings exceeding the 200 mark and entering severe pollution zones, she did not hold back her criticism of the municipal organization."
+        ]
+      },
+      {
+        "h": "Strong Words from the Actress",
+        "p": [
+          "Describing the distressing urban environment, the star posted a sharp message across her digital update. She labeled the situation as living in a gas chamber and directly tagged the civic body while calling their inaction shameful.",
+          "Her statement reflected the deep discontent shared by numerous residents who wake up daily to poor visibility and grey skies."
+        ]
+      },
+      {
+        "h": "Other Bollywood Voices on Pollution",
+        "p": [
+          "Sonam is not the sole celebrity from the film industry to voice worries about the city's air quality in recent weeks. Earlier in November, actor Varun Dhawan shared a local weather alert highlighting pollution levels and questioned how urban growth could happen without harming public health.",
+          "Additionally, veteran actress Juhi Chawla previously took to social media to question a lingering fuel-like stench hanging over the city from early morning."
+        ]
+      },
+      {
+        "h": "Personal Context and Family",
+        "p": [
+          "For Sonam, environmental health is a deeply personal issue as she is a mother to two young boys. Just days earlier on December 4, she celebrated her love anniversary with her husband Anand Ahuja alongside their sons Vayu and Rudralokh.",
+          "Sharing a warm celebratory message online, she expressed gratitude for her family, making her public stand on the city's air quality resonate even closer to her everyday life."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actress Sonam Kapoor publicly criticized the Brihanmumbai Municipal Corporation over Mumbai's worsening air quality on December 9. By sharing AQI readings exceeding 200 on Instagram, she joined other Bollywood figures like Varun Dhawan and Juhi Chawla in raising awareness about the city's severe smog."
+        ]
+      }
+    ],
+    "facts": [
+      "Sonam Kapoor criticized the BMC on Wednesday, December 9, 2026.",
+      "Air Quality Index readings in Mumbai and Delhi soared past the 200 mark into severe territory.",
+      "Varun Dhawan posted a local weather alert flagging moderate pollution levels in November.",
+      "Sonam Kapoor shared an anniversary post with Anand Ahuja, Vayu, and Rudralokh on December 4, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Sonam Kapoor",
+        "Varun Dhawan",
+        "Juhi Chawla",
+        "Anand Ahuja",
+        "Vayu",
+        "Rudralokh",
+        "Khushi Mundhwa"
+      ],
+      "titles": [
+        "Neerja",
+        "Aisha"
+      ]
+    },
+    "keywords": [
+      "Sonam Kapoor BMC Mumbai air quality",
+      "Sonam Kapoor Instagram smog",
+      "Mumbai air quality index December",
+      "Bollywood celebrities Mumbai pollution"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/living-in-a-gas-chamber-sonam-kapoor-slams-bmc-as-mumbai-s-air-quality-worsens1796887921.jpg",
+        "caption": "Sonam Kapoor Criticizes BMC Over Mumbai Air Quality",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T14:53:45+05:30"
+  },
+  "1tzlvqi": {
+    "id": "1tzlvqi",
+    "type": "news",
+    "headline": "Kangana Ranaut Attends Dharmendra Pradhan Daughter Wedding Reception",
+    "dek": "Politicians and film stars gathered in New Delhi for the grand wedding reception of Dharmendra Pradhan daughter Naimisha and Akshat Sharma, where Kangana Ranaut caught attention in a traditional ethnic outfit.",
+    "body": [
+      {
+        "h": "The Grand Wedding Reception",
+        "p": [
+          "A lavish wedding reception was recently hosted in New Delhi following the marriage ceremony of Naimisha, daughter of senior Bharatiya Janata Party leader and former Union Education Minister Dharmendra Pradhan. Naimisha tied the knot with Akshat Sharma, who hails from Bilaspur, Chhattisgarh.",
+          "The high-profile celebration brought together prominent figures from the political arena as well as the entertainment industry to bless the newly married couple."
+        ]
+      },
+      {
+        "h": "Prime Minister Narendra Modi Graces the Event",
+        "p": [
+          "Among the notable political leaders in attendance, Prime Minister Narendra Modi personally arrived at the venue to congratulate Naimisha and Akshat and offer them his blessings.",
+          "Other significant political figures who attended the grand ceremony to extend their warm wishes included Madhya Pradesh Chief Minister Mohan Yadav and Uttar Pradesh cabinet minister JPS Rathore."
+        ]
+      },
+      {
+        "h": "Kangana Ranaut Captivates in Traditional Attire",
+        "p": [
+          "Bollywood actress and Member of Parliament Kangana Ranaut was among the prominent entertainment personalities present at the reception. She later took to her social media account to share several photographs from the grand celebration.",
+          "Known for her distinct fashion choices, Kangana stole the spotlight by opting for an elegant traditional look, wearing a stunning Banarasi suit paired gracefully with a shawl."
+        ]
+      },
+      {
+        "h": "Detailed Look and Social Media Shares",
+        "p": [
+          "Kangana completed her ethnic ensemble with a statement necklace, matching earrings, and a small bindi on her forehead that enhanced her overall traditional appearance.",
+          "Her graceful presence and classic styling at the reception quickly caught the attention of attendees and fans alike as the photos circulated widely online."
+        ]
+      },
+      {
+        "h": "Interactions with the Family",
+        "p": [
+          "During the celebratory evening, Kangana interacted warmly with the newlyweds, sharing a picture with Naimisha and Akshat alongside congratulatory messages.",
+          "She also took the opportunity to meet Dharmendra Pradhan personally at the venue, extending her greetings to the senior politician on his daughter's wedding."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dharmendra Pradhan daughter Naimisha celebrated her wedding to Akshat Sharma with a grand reception in New Delhi attended by Prime Minister Narendra Modi and other political leaders. Bollywood actress Kangana Ranaut also attended the celebration in a traditional Banarasi outfit, meeting the newly married couple and the prominent BJP leader."
+        ]
+      }
+    ],
+    "facts": [
+      "Dharmendra Pradhan is a senior BJP leader and former Union Education Minister.",
+      "Dharmendra Pradhan's daughter is named Naimisha.",
+      "Naimisha married Akshat Sharma, who is from Bilaspur, Chhattisgarh.",
+      "The wedding reception took place in New Delhi.",
+      "Prime Minister Narendra Modi attended the reception to bless the couple.",
+      "Madhya Pradesh Chief Minister Mohan Yadav and Uttar Pradesh minister JPS Rathore attended the event.",
+      "Kangana Ranaut attended the reception wearing a Banarasi suit and shawl."
+    ],
+    "entities": {
+      "people": [
+        "Dharmendra Pradhan",
+        "Naimisha",
+        "Akshat Sharma",
+        "Narendra Modi",
+        "Mohan Yadav",
+        "JPS Rathore",
+        "Kangana Ranaut"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Dharmendra Pradhan daughter wedding reception",
+      "Kangana Ranaut Dharmendra Pradhan reception",
+      "Naimisha Akshat Sharma wedding",
+      "PM Modi Dharmendra Pradhan daughter"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b1a2ddeb281d-kangana-ranaut-steals-limelight-at-dharmendra-pradhan-daughter-reception-104309632-16x9.jpg",
+        "caption": "Kangana Ranaut Attends Dharmendra Pradhan Daughter Wedding Reception",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T22:52:06Z"
   }
 };
