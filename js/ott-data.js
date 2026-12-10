@@ -23,6 +23,22 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-12-09",
+      "date_kind": "release",
+      "id": 1866031,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        },
+        {
+          "logo_path": "/rjPaInWHH1nPgtRFF17BbHN2gu.png",
+          "name": "Netflix Kids"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "AU",
       "date": "2026-12-09",
       "date_kind": "digital",

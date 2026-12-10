@@ -1,6 +1,6 @@
 {
  "bucket": "63",
- "count": 93,
+ "count": 94,
  "titles": {
   "movie:10063": {
    "d": "The Breed (2006): Thriller/Horror film. Story: Brothers John and Matt have inherited an island cabin… See cast and TMDB rating 5.5/10.",
@@ -2449,6 +2449,50 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>[2 - the son] (2026)</h1>\n<p class=\"ssr-lead\">Can we find freedom in our abandonment</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 20 November 2026</li><li>Runtime: 3 minutes</li><li>Director: Folke Lundin</li><li>Genres: Horror, Science Fiction</li><li>Certification: NR</li><li>Original language: SV</li><li>Spoken languages: SV</li></ul>\n<h2>Top cast</h2>\n<ul><li>Tore Östlin Westman</li><li>Sigge von Schewen</li></ul>\n</article>",
    "t": "[2 - the son] (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1817963": {
+   "d": "Malu Tatu (2026): Animation film. See cast and release date 17 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/QhO07Xgu5YwCcwHkbFNpwr5qWU.jpg",
+   "industry": "world",
+   "k": "Malu Tatu, Malu Tatu movie, Malu Tatu cast, Malu Tatu story, Malu Tatu box office collection, Malu Tatu budget, Malu Tatu review, Malu Tatu rating, Malu Tatu release date, Malu Tatu Animation, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Tainá Müller"
+     }
+    ],
+    "description": "Malu Tatu (2026): Animation film. See cast and release date 17 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Carol Sakura"
+     },
+     {
+      "@type": "Person",
+      "name": "Iuri Moreno"
+     }
+    ],
+    "genre": [
+     "Animation"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/QhO07Xgu5YwCcwHkbFNpwr5qWU.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1817963",
+    "name": "Malu Tatu",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-17"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1817963"
+   },
+   "modified": "",
+   "published": "2026-12-10",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Malu Tatu (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 17 December 2026</li><li>Director: Carol Sakura, Iuri Moreno</li><li>Genres: Animation</li><li>Original language: PT</li><li>Production countries: Brazil</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Tainá Müller as Malu</li></ul>\n</article>",
+   "t": "Malu Tatu (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1830763": {

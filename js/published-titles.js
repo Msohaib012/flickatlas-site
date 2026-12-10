@@ -90800,5 +90800,816 @@ window.FA_PUBLISHED = {
     "runtime": 90,
     "providers": [],
     "providers_wtw": []
+  },
+  "1625106": {
+    "id": 1625106,
+    "type": "movie",
+    "title": "Permafrost",
+    "poster_path": "/fxlJ2rbqyYSDv2dPcMq6pwutwX3.jpg",
+    "backdrop_path": "/vEboPaZRDTD8wUGev1GX37Gy0Kt.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Follows Marcus Tell and Ann Wilding, the Swedish police's most unlikely duo, forced to unite when their seemingly vastly different investigations lead to the same dramatic conclusion: an attack during Stockholm's Nobel Week.",
+    "industry": "world",
+    "popularity": 1.59,
+    "original_language": "sv",
+    "origin_country": [
+      "SE"
+    ],
+    "trailer": {
+      "key": "G18Dztgn81c",
+      "name": "Permafrost | Official Trailer | Netflix",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "SE"
+    ],
+    "spoken_languages": [
+      "sv"
+    ],
+    "certification": "14",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 105,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1460933": {
+    "id": 1460933,
+    "type": "movie",
+    "title": "Angh",
+    "poster_path": "/jkmdnLSOV5Bdc9VtCezvZp4Uexz.jpg",
+    "backdrop_path": "/uTq0clZWHunnmIX1otGt6slHrlF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In 1960s Nagaland, a proud Konyak chief struggles to protect his dying traditions when an American missionary arrives with promises of aid that threaten his people’s identity. As his wife’s health deteriorates and famine looms, he and his mute son must make an impossible choice between survival and staying true to their ancestral ways.",
+    "industry": "bollywood",
+    "popularity": 1.1481,
+    "original_language": "my",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "my"
+    ],
+    "certification": "R-13",
+    "release_date": "2026-09-13",
+    "date_kind": "festival",
+    "runtime": 104,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1874599": {
+    "id": 1874599,
+    "type": "movie",
+    "title": "Hidupku Untuk Maafmu",
+    "poster_path": "/9TldKBJW06pjt4RLZvkqvNwOyqa.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "For Adam, forgiveness is no easy matter—especially when the person who once caused him such deep hurt reappears, bringing with them a host of problems that threaten his family. Amidst the anger, the secrets, and the truths that are slowly coming to light, will Adam be able to find a reason to forgive?",
+    "industry": "world",
+    "popularity": 0,
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1866031": {
+    "id": 1866031,
+    "type": "movie",
+    "title": "Sing: Holiday Dance-Off",
+    "poster_path": "/brXnS6gHNbSG5ajHwZc2taFLhh1.jpg",
+    "backdrop_path": "/5tjugOHNlHX3JHew207GG044nsJ.jpg",
+    "vote_average": 4.0,
+    "vote_count": 2,
+    "overview": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
+    "industry": "world",
+    "popularity": 4.5882,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "mvK2xK3U4nY",
+      "name": "Sing: Holiday Dance-Off TRAILER 🎤 Netflix Family",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Music",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "G",
+    "release_date": "2026-12-09",
+    "date_kind": "release",
+    "runtime": 15,
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Netflix Kids",
+        "logo_path": "/rjPaInWHH1nPgtRFF17BbHN2gu.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Netflix Kids",
+        "logo_path": "/rjPaInWHH1nPgtRFF17BbHN2gu.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1817963": {
+    "id": 1817963,
+    "type": "movie",
+    "title": "Malu Tatu",
+    "poster_path": "/QhO07Xgu5YwCcwHkbFNpwr5qWU.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.6565,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1787111": {
+    "id": 1787111,
+    "type": "movie",
+    "title": "Dosa Pelakor",
+    "poster_path": "/7ypeMV53YvqOIGyxkUXlnJQeTZ7.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Sarah and Aldi are a married couple who have just moved into a new home. They’ve brought Sarah’s mother to live with them. Sarah and Aldi’s life was going normally at first, until a mysterious woman named Indah suddenly entered Aldi’s life. A series of supernatural events began to haunt Sarah and her mother. It turns out that Indah was using black magic and witchcraft to influence Aldi into taking her as his second wife. And to carry out her plan, she teamed up with a shaman.",
+    "industry": "world",
+    "popularity": 0.938,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "17+",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 80,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1786205": {
+    "id": 1786205,
+    "type": "movie",
+    "title": "The Christmas Treehouse",
+    "poster_path": "/cpxuro102TZhTrk2YOoVV16QviI.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Emma returns to her hometown for Christmas after years away, she reconnects with Ryan, who never left. Drawn together by holiday traditions and a treasured childhood treehouse, old feelings resurface, revealing that love may be closer than she imagined.",
+    "industry": "world",
+    "popularity": 0.4606,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "TV Movie"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 87,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1782294": {
+    "id": 1782294,
+    "type": "movie",
+    "title": "Duren (Duda Keren)",
+    "poster_path": "/4wPbKapc7E1qLOCnbfW9x4flZ8y.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Felix, a successful businessman, is left behind after his wife passes away. At home, he lives with his daughter, his sister-in-law Indah, and Oma. Over time, Oma tries to set Felix up with Indah, but Felix isn’t particularly fond of her. On the other hand, Felix has a female secretary, Gina, who is kind-hearted and dotes on his daughter.",
+    "industry": "world",
+    "popularity": 0.2243,
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "certification": "13+",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 81,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1780133": {
+    "id": 1780133,
+    "type": "movie",
+    "title": "nois",
+    "poster_path": "/9mIWeqgcsqWQR9UtTCdLyRp5X1G.jpg",
+    "backdrop_path": "/lZYBPDmdpfsTPXLXRZx1cEMMEsb.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Pietro Ximenes, through an old Cyber-shot camera, records his last year with Ana, João Matheus, Pedro, Antônia, Luiz Felipe, Arthur, Yan, Daniel and Laura studying together",
+    "industry": "world",
+    "popularity": 0.024,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Comedy"
+    ],
+    "tagline": "A great inside joke that you don’t understand but somehow make you laugh",
+    "status": "In Production",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "14",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1771370": {
+    "id": 1771370,
+    "type": "movie",
+    "title": "Even If It's Cinema",
+    "poster_path": "/avHRewn3KDEAe9XVZyK7TA15Gud.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In contemporary Kolkata, an aspiring actor struggles to define herself in a world where everyone seems to be performing a version of their own life. When an unexpected opportunity disrupts the future she has imagined, she finds herself caught between her ambitions and her responsibilities towards her family. As she and her mother confront different ideas of security, freedom and what constitutes a meaningful life, their generational differences come to the surface. A portrait of a generation overwhelmed by possibilities, Cinema Holeo Satyi explores love, ambition, family and the fragile line between the lives we live and the roles we perform.",
+    "industry": "bollywood",
+    "popularity": 0.2785,
+    "original_language": "bn",
+    "origin_country": [],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "festival",
+    "runtime": 116,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1717243": {
+    "id": 1717243,
+    "type": "movie",
+    "title": "Cowboy de Ojitos Tristes",
+    "poster_path": "/gqDBjXV3RqulDHL1r81JHJzyevO.jpg",
+    "backdrop_path": "/mrMRywM8B1oQeumWLz8fUF4X53g.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After losing his beloved in a railway accident, a melancholic cowboy steals a car and drives to the site of the tragedy, a remote wasteland. Upon arriving, he discovers a mysterious cowgirl hiding in the trunk.",
+    "industry": "world",
+    "popularity": 0.4556,
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "tagline": "He misses his girl. He wishes he were dead.",
+    "status": "Planned",
+    "production_countries": [
+      "ES"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 17,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1706730": {
+    "id": 1706730,
+    "type": "movie",
+    "title": "Hijamat",
+    "poster_path": "/9ogOaLikTv2ZVxK2lImbOsJ3N1R.jpg",
+    "backdrop_path": "/lJnlxv3NiE2a4jaomLLmg3H0Xd4.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Fifty-year-old Murad’s life is shaken to the core when he learns that his younger brother is gay. Murad would like to support his brother, but their traditional Muslim family is against it. As a result, he finds himself subjected to pressures from all sides – from his father, who has close ties to the local imam, and from his brother’s circle of friends as well. He would like to help everyone, but as he slowly falls into a spiral of conflicts and mounting difficulties, he finds that he, too, is in need of help. Another integral part of this family drama is the theme of migration and dialogue – not just between different religions, but within communities themselves.",
+    "industry": "world",
+    "popularity": 1.9401,
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "DE"
+    ],
+    "spoken_languages": [
+      "de"
+    ],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 104,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1677956": {
+    "id": 1677956,
+    "type": "movie",
+    "title": "How to Survive a Marriage",
+    "poster_path": "/sb1KZdjSyMM2FJO3hHwiK3rrGpo.jpg",
+    "backdrop_path": "/4t0DWOWtuUSjR8uqV6ugJjbgiFh.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Maryana is a successful divorce lawyer, but her own marriage to Dima is far from ideal. On her birthday, her eccentric mother Margarita, a provincial actress, arrives unexpectedly and decides to stay, hoping to reconnect with her daughter. When Margarita claims that Dima is having an affair, Maryana begins to question her husband and their relationship, soon finding herself drawn into a family drama about love, trust, and the ways people try to stay together.",
+    "industry": "world",
+    "popularity": 0.5583,
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "certification": "18+",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 79,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1676282": {
+    "id": 1676282,
+    "type": "movie",
+    "title": "Winter in Prostokvashino",
+    "poster_path": "/64QTsefaiYJRhsSXsZJ0DR1zFP1.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Winter has arrived in Prostokvashino, but the chill isn’t just outdoors: Matroskin and Sharik have had a falling out and divided the house between them, while Uncle Fyodor’s own family is facing problems of its own. Hoping to reconcile the friends and bring everyone together for the New Year, Uncle Fyodor sets off for the village. Meanwhile, his parents and various postmen from all corners of the country are also converging on Prostokvashino, each facing their own personal challenges. As the holiday approaches, everyone will have to set aside old grievances and remember that what matters most is being with the ones you love.",
+    "industry": "world",
+    "popularity": 0.6619,
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "certification": "6+",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 90,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1661859": {
+    "id": 1661859,
+    "type": "movie",
+    "title": "Three Heroes and the Swan Geese",
+    "poster_path": "/tAASJki2vevkZI0CgXhtuNrPZpG.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The swan-geese have snatched the children right from under the noses of their brave fathers: Ilya, Dobrynya, and Alyosha. There's nothing else to do but set out on a quest along rivers of milk and jelly, fending off various fairytale villains along the way, not with hands and feet, but more with your head. Resourcefulness is key in fighting geese, swans, and more important birds, like Koschey and Baba Yaga.",
+    "industry": "world",
+    "popularity": 0.5578,
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Adventure"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "certification": "6+",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1655898": {
+    "id": 1655898,
+    "type": "movie",
+    "title": "Три кота. Вокруг света",
+    "poster_path": "/hEnAvKRRHH8YoMKcvbHqyOoUaiJ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The new special expands the animated series universe and offers viewers a grand family adventure. The story follows Korzhik, Karamelka, and Kompot, along with their parents, as they journey through China, India, and Brazil, where they discover the cultural traditions of various countries, meet new characters, and find themselves at the center of vibrant and captivating events.",
+    "industry": "world",
+    "popularity": 0.2056,
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "certification": "0+",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 63,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1653912": {
+    "id": 1653912,
+    "type": "movie",
+    "title": "Три кота. Дальние страны",
+    "poster_path": "/jHJXvyZUidAcN7qTk4uMNECHvLq.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.1854,
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "certification": "0+",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1632174": {
+    "id": 1632174,
+    "type": "movie",
+    "title": "For Better And For Worse",
+    "poster_path": "/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
+    "backdrop_path": "/ugJZz21COQ53EPyI44PVuCA15OG.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A group of friends, and the power of memory.",
+    "industry": "world",
+    "popularity": 0.8992,
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [
+      "it"
+    ],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1523433": {
+    "id": 1523433,
+    "type": "movie",
+    "title": "Времена любви",
+    "poster_path": "/koTcOioRiW0ltQxFufvXHpAHHDh.jpg",
+    "backdrop_path": "/aDzAm0yMLWv3kGe7Zbq0XQMjpg3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Artem and Tanya are a young couple who separated a few weeks ago. Despite the breakup, they continue to live together in a rented apartment, unable to separate. Despite the chasm of disappointment and misunderstanding that has arisen, strong feelings remain between the couple. Another argument shatters the unbearable circumstances of their protracted separation. However, the question of \"how to be together\" hangs over the lovers like an unsettling shadow of indecipherability. Trying to answer it, they spend a long night in the confined space of their apartment. Recalling a past they can no longer return and imagining a future that frightens them with its uncertainty, Tanya and Artem wish to grasp the present, where they can live happily together.",
+    "industry": "world",
+    "popularity": 1.3076,
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "certification": "18+",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 73,
+    "providers": [],
+    "providers_wtw": []
   }
 };

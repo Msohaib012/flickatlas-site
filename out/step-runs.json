@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T18:51:53Z",
-    "run_id": "48378696553",
-    "status": "success",
-    "checked": {
-     "candidates": 366,
-     "detail": "RSS/Atom items across 137 sources; 9 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Fool In Love Episode 19 Release Date, Platform: Are Singha & Leo Lovers? Fans Demand Preview Ahead Of Finale",
-      "Nagarjuna Akkineni and producer Dil Raju to work for the first time? Find out",
-      "Tiger Shroff's Bandra neighbourhood on ALERT, live cartridges found dumped near his home",
-      "Karan apologises to Ibrahim for his rocky start in Bollywood and 'Nadaaniyan' and 'Sarzameen'",
-      "Fred again.. treats Mumbai with one more show; brings rapper Bamboy on stage",
-      "Makkal Kaavalan makers on CBFC’s U-turn on film: ‘It’s the people’s response’",
-      "Ibrahim Ali Khan lost 70 percent hearing when he was 4 days old: ‘It was really bad’",
-      "Makkal Kaavalan wins censorship battle as CBFC restores Ambedkar’s name in the film",
-      "Aishwarya Rai questioned Bollywood for supporting Salman Khan, says Prahlad Kakkar: ‘He’s so wrong’",
-      "Veteran actor BS Saroja dies at 101",
-      "Ram Charan on what keeps father Chiranjeevi going at 71: ‘He treats me like competition’",
-      "Before Bigg Boss 20, Qazi Touqeer was evicted from a reality show where players paid taxes",
-      "Bhumi Pednekar’s sister Samiksha gets mistaken for actor by paparazzi at Mumbai airport; watch",
-      "Makkal Kaavalan director Santhosh Kumar thanks audience amid CBFC row: ‘Belief in humanity’",
-      "Day after Avengers: Doomsday, a B-grade studio to release its rip-off Doomsday Avengers in India",
-      "Farah Khan celebrates anniversary with Shirish Kunder, answers detractors: ‘Force behind our family’",
-      "Panchayat Season 5: When did our beloved Sachiv ji become so difficult to like?",
-      "Actor SJ Suryah’s car collides with two-wheeler in Chennai, elderly woman sustains head injury",
-      "Actor K Manikandan on Makkal Kaavalan censorship over protagonist's name change",
-      "I Expected The New Spaceballs Trailer To Mock Star Wars, But It Leaned Way More Into Another Franchise"
-     ],
-     "updated": [],
-     "count": 345,
-     "detail": "360 stories, 0 duplicates removed, 6 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-09T19:51:11Z",
     "run_id": "48390630521",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "384 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T19:52:04Z",
-    "run_id": "48390630521",
+    "run_at": "2026-12-10T18:51:56Z",
+    "run_id": "48620979397",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 482,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Fool In Love Episode 19 Release Date, Platform, And Fan Reactions",
-      "A Complete Chronological Guide to Every Christmas Episode of The Simpsons",
-      "Live Cartridges Discovered Near Tiger Shroff's Bandra Home Raising Security Concerns",
-      "Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction"
+      "EXCL! Influencer Preeti Recalls FIRST Meeting With Mrunal Thakur; REVEALS What Made Working With Her Special",
+      "Did Pavitra Punia Break Up With Jaskomal? Actress DELETES Engagement Pics; Unfollows Fiancé On Instagram",
+      "Google's Top 10 Trending Movies in India in 2026: Dhurandhar The Revenge Leads, Yash Secures Two Entries",
+      "Pakistan's PTA sends second letter to OTT platform seeking ban on Indian shows and films",
+      "Chitrangda drops BTS clip with Salman from 'Maatrubhumi' sets: 'Will come with good knees next time'",
+      "A 'Heated Rivalry' holiday film is coming, but its story shifts to Scott and Kip",
+      "Beyond the clichés: 5 shows that capture the real highs and lows of female friendships",
+      "Google’s Most Searched Movies of 2026: From Dhurandhar 2 to Obsession",
+      "Eetha box office collection day 7: Shraddha Kapoor ends 1st week with  ₹52 crore haul, far ahead of Maatrubhumi",
+      "Maatrubhumi box office collection day 7: Salman Khan's film shows no growth, falls short of  ₹30 crore in its first week",
+      "Daniel Radcliffe & Rupert Grint Wrote Letters To New Harry Potter Stars. Emma Watson Hasn’t ‘Reached Out’",
+      "Hannah Montana Never Won An Emmy, But Miley Cyrus Got Her Flowers 20 Years Later",
+      "Justin Timberlake Was Shooting His Docuseries When His DWI Arrest Happened. How He Responded",
+      "Seeing Cate Blanchett In How To Train Your Dragon 2’s Trailer Has Me Curious About Another Character",
+      "12 Most Shocking ‘Law & Order: SVU' Plot Twists of All Time, Ranked",
+      "The 9 Best Dystopian Book Masterpieces of the 20th Century, Ranked",
+      "Ewan McGregor’s New 8-Part Psychological Thriller Gets Twisted First Trailer",
+      "The 10 Greatest Female Video Game Characters of All Time, Ranked",
+      "‘A Quiet Place 3’ Star Reveals the “Rude Awakening” He Got Behind the Scenes",
+      "Prime Video's 8-Part 'Vikings' Replacement Debuts Epic First Trailer"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 436,
+     "detail": "470 stories, 1 duplicates removed, 12 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-10T18:54:42Z",
+    "run_id": "48620979397",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Influencer and Actress Preeti Sarkar Recalls Her First Encounter with Bollywood Star Mrunal Thakur",
+      "Daniel Radcliffe and Rupert Grint Reach Out to New Harry Potter Cast While Emma Watson Remains Silent",
+      "Pavitra Punia And Jaskomal Singh Spark Split Rumors After Engagement Photos Disappear From Instagram",
+      "Miley Cyrus Lands First Emmy Nomination 20 Years After Hannah Montana Premiere"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-09T18:53:25Z",
-    "run_id": "48378696553",
-    "status": "success",
-    "checked": {
-     "candidates": 607,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 607, coming 0"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,35 +1896,27 @@
      "detail": "now 611, coming 0"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-10T18:54:42Z",
+    "run_id": "48620979397",
+    "status": "success",
+    "checked": {
+     "candidates": 612,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 612, coming 0"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-09T18:57:36Z",
-    "run_id": "48378696553",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "ykrowq",
-      "1kejy3u",
-      "12dd6x7",
-      "1hjjb7z",
-      "1usqtyh",
-      "19d5jrf",
-      "km7h42",
-      "lqcu32"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2434,27 +2408,31 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-10T19:02:54Z",
+    "run_id": "48620979397",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "140e0lw",
+      "1y77osc",
+      "1jbsd5y",
+      "1rnoz4s"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T18:57:32Z",
-    "run_id": "48378696553",
-    "status": "success",
-    "checked": {
-     "candidates": 845,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 796 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2868,19 +2846,27 @@
      "detail": "+0 new rows, 9 updated rows, 798 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T19:02:46Z",
+    "run_id": "48620979397",
+    "status": "success",
+    "checked": {
+     "candidates": 849,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 798 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-09T18:57:46Z",
-    "run_id": "48378696553",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3117,32 +3103,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-10T19:03:06Z",
+    "run_id": "48620979397",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-09T20:31:56Z",
-    "run_id": "48390630521",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction",
-      "Fool In Love Episode 19 Release Date, Platform, And Fan Reactions",
-      "A Complete Chronological Guide to Every Christmas Episode of The Simpsons",
-      "Live Cartridges Discovered Near Tiger Shroff's Bandra Home Raising Security Concerns"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3665,19 +3638,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-10T19:02:53Z",
+    "run_id": "48620979397",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Influencer and Actress Preeti Sarkar Recalls Her First Encounter with Bollywood Star Mrunal Thakur",
+      "Daniel Radcliffe and Rupert Grint Reach Out to New Harry Potter Cast While Emma Watson Remains Silent",
+      "Pavitra Punia And Jaskomal Singh Spark Split Rumors After Engagement Photos Disappear From Instagram",
+      "Miley Cyrus Lands First Emmy Nomination 20 Years After Hannah Montana Premiere"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-09T18:57:46Z",
-    "run_id": "48378696553",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3945,57 +3931,19 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-10T19:03:06Z",
+    "run_id": "48620979397",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T18:52:17Z",
-    "run_id": "48378696553",
-    "status": "success",
-    "checked": {
-     "candidates": 521,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 39,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 48,
-      "pk_movies": 14
-     },
-     "picked": 14,
-     "skipped": 2,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
-    },
-    "changed": {
-     "added": [
-      "Domestic Circus (1775689)",
-      "Tarian Iblis (1779922)",
-      "Nighthawks (1552053)",
-      "Classe Libre (1527278)",
-      "Viva Carmen (1061821)",
-      "Six Months in a Pink and Blue Building (1025407)",
-      "Vodka Jelly (1870605)",
-      "Godzilla x Kong: Supernova (1288438)",
-      "Madhur Virli: Casual - Tea (1787802)",
-      "Bandbudh aur Budbak 2.0 (335678)",
-      "Peter Rebello (1772825)",
-      "Prem Keetanu (1640396)"
-     ],
-     "updated": [],
-     "count": 12
-    },
-    "reason": null
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4271,31 +4219,64 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-09T18:53:24Z",
-    "run_id": "48378696553",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T18:52:48Z",
+    "run_id": "48620979397",
     "status": "success",
     "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 345 still unprocessed; today by category: movies 10/6, tv_dramas 13/4, episodes 0/2, box_office 13/6, celebrities_events 17/5, upcoming_releases 8/4, ott_streaming 6/4, trailers 6/3, awards 3/2, music_ost 2/2, viral 2/2"
+     "candidates": 519,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 39,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 46,
+      "pk_movies": 14
+     },
+     "picked": 20,
+     "skipped": 1,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "B-Grade Studio The Asylum to Release Mockbuster 'Doomsday Avengers' in India Just Day After Marvel's Blockbuster",
-      "Rick Moranis and Bill Pullman Return in Spaceballs: The New One Trailer",
-      "Actor K Manikandan Discusses Censorship Hurdles Faced by Tamil Film Makkal Kaavalan",
-      "Sundance Film Festival Unveils 2027 Lineup for Boulder Debut"
+      "Permafrost (1625106)",
+      "Angh (1460933)",
+      "Hidupku Untuk Maafmu (1874599)",
+      "Sing: Holiday Dance-Off (1866031)",
+      "Malu Tatu (1817963)",
+      "Dosa Pelakor (1787111)",
+      "The Christmas Treehouse (1786205)",
+      "Duren (Duda Keren) (1782294)",
+      "nois (1780133)",
+      "Even If It's Cinema (1771370)",
+      "Cowboy de Ojitos Tristes (1717243)",
+      "Hijamat (1706730)",
+      "How to Survive a Marriage (1677956)",
+      "Winter in Prostokvashino (1676282)",
+      "Three Heroes and the Swan Geese (1661859)",
+      "Три кота. Вокруг света (1655898)",
+      "Три кота. Дальние страны (1653912)",
+      "For Better And For Worse (1632174)",
+      "Времена любви (1523433)"
      ],
      "updated": [],
-     "count": 4
+     "count": 19
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4796,26 +4777,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-10T18:54:41Z",
+    "run_id": "48620979397",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 436 still unprocessed; today by category: movies 12/6, tv_dramas 12/4, episodes 2/2, box_office 8/6, celebrities_events 15/5, upcoming_releases 6/4, ott_streaming 7/4, trailers 5/3, awards 5/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Influencer and Actress Preeti Sarkar Recalls Her First Encounter with Bollywood Star Mrunal Thakur",
+      "Daniel Radcliffe and Rupert Grint Reach Out to New Harry Potter Cast While Emma Watson Remains Silent",
+      "Pavitra Punia And Jaskomal Singh Spark Split Rumors After Engagement Photos Disappear From Instagram",
+      "Miley Cyrus Lands First Emmy Nomination 20 Years After Hannah Montana Premiere"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-09T18:54:37Z",
-    "run_id": "48378696553",
-    "status": "success",
-    "checked": {
-     "candidates": 75,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5122,19 +5108,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-10T18:56:00Z",
+    "run_id": "48620979397",
+    "status": "success",
+    "checked": {
+     "candidates": 75,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-09T18:57:46Z",
-    "run_id": "48378696553",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5444,24 +5437,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-10T19:03:06Z",
+    "run_id": "48620979397",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T18:57:46Z",
-    "run_id": "48378696553",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 39,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5806,24 +5794,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-09T18:57:46Z",
-    "run_id": "48378696553",
+    "run_at": "2026-12-10T19:03:06Z",
+    "run_id": "48620979397",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 82,
+     "count": 60,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6068,19 +6056,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T19:03:06Z",
+    "run_id": "48620979397",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 80,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T18:57:46Z",
-    "run_id": "48378696553",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6315,19 +6308,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T18:57:46Z",
-    "run_id": "48378696553",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T19:03:06Z",
+    "run_id": "48620979397",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6610,19 +6603,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-09T18:57:46Z",
-    "run_id": "48378696553",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T19:03:06Z",
+    "run_id": "48620979397",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6863,19 +6856,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-10T19:03:06Z",
+    "run_id": "48620979397",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T18:57:46Z",
-    "run_id": "48378696553",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7105,19 +7098,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T19:03:06Z",
+    "run_id": "48620979397",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-09T18:57:46Z",
-    "run_id": "48378696553",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7370,31 +7363,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-10T19:03:06Z",
+    "run_id": "48620979397",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-08T19:53:54Z",
-    "run_id": "48146793280",
-    "status": "success",
-    "checked": {
-     "candidates": 667,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 653"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7903,24 +7884,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-10T18:55:02Z",
+    "run_id": "48620979397",
+    "status": "success",
+    "checked": {
+     "candidates": 670,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 656"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-09T18:57:46Z",
-    "run_id": "48378696553",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 56,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8155,19 +8143,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-10T19:03:06Z",
+    "run_id": "48620979397",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 95,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-09T18:57:46Z",
-    "run_id": "48378696553",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8397,8 +8390,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-10T19:03:06Z",
+    "run_id": "48620979397",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-10T17:57:57Z"
+ "updated_at": "2026-12-10T19:03:06Z"
 }

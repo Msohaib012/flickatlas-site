@@ -394217,5 +394217,355 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-10T16:08:06+05:30"
+  },
+  "1ve0j9h": {
+    "id": "1ve0j9h",
+    "type": "news",
+    "headline": "Influencer and Actress Preeti Sarkar Recalls Her First Encounter with Bollywood Star Mrunal Thakur",
+    "dek": "Bengali creator and actress Preeti Sarkar opens up about sharing screen space with Mrunal Thakur, detailing her experiences across regional and national entertainment industries.",
+    "body": [
+      {
+        "h": "Rising Stars and Regional Transitions",
+        "p": [
+          "The entertainment landscape is undergoing a significant transformation as digital influencers and content creators successfully transition into mainstream television, films, and advertisements. This evolving trend creates remarkable pathways for regional talents to step onto bigger platforms.",
+          "For artists working within regional spheres, securing opportunities alongside prominent Bollywood names marks a major milestone. Preeti Sarkar, a recognized Bengali influencer and actress, is steadily building her presence in the broader entertainment domain through strategic career choices."
+        ]
+      },
+      {
+        "h": "An Exclusive Conversation With Filmibeat",
+        "p": [
+          "Riding high on the positive reception of her recent performances, Preeti Sarkar sat down for an exclusive discussion with Filmibeat Sub Editor Mimtaz. The conversation took place during her very first public meet-up event.",
+          "During this interaction, the young actress shared behind-the-scenes insights regarding her journey, her time on various production sets, and her memorable encounters with established Bollywood personalities."
+        ]
+      },
+      {
+        "h": "First Impressions of Mrunal Thakur",
+        "p": [
+          "A major highlight of the discussion was Preeti's recollection of her initial meeting with Bollywood actress Mrunal Thakur. She described the established star as a cheerful, happy-go-lucky individual who immediately put newcomers at ease.",
+          "Instead of intimidating a fresh face, Thakur went out of her way to provide helpful acting tips and guidance, demonstrating a supportive attitude that left a lasting impression on the rising creator."
+        ]
+      },
+      {
+        "h": "Mentorship on the Sets of Birangana Season 2",
+        "p": [
+          "Preeti also reflected on her collaborative experience working on the Hoichoi series Birangana Season 2. In this regional project, she shared screen space with Sandipta Sen, who offered similar encouragement.",
+          "According to Preeti, Sen was equally supportive throughout production, guiding her whenever mistakes happened and demonstrating how genuine artists always strive to uplift newer colleagues."
+        ]
+      },
+      {
+        "h": "Contrasting Work Cultures: Mumbai Versus Kolkata",
+        "p": [
+          "Beyond individual personalities, the interview touched upon the distinct operational differences between working in the Mumbai film industry and the Kolkata entertainment sector. Preeti noted that Mumbai shoots generally operate at a much faster, high-intensity pace.",
+          "On the other hand, she observed that the Bengali media industry tends to take a more measured, deliberate approach to projects, with each environment offering its own unique set of professional advantages."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Influencer and actress Preeti Sarkar recently discussed her work experiences in an exclusive interview following the success of Birangana Season 2. She highlighted the supportive mentorship she received from Bollywood actress Mrunal Thakur and Sandipta Sen, while also comparing the fast-paced production style of Mumbai with the more deliberate work culture in Kolkata."
+        ]
+      }
+    ],
+    "facts": [
+      "Preeti Sarkar is a Bengali influencer and actress.",
+      "Preeti Sarkar acted in Hoichoi's Birangana Season 2.",
+      "Sandipta Sen also starred in Birangana Season 2.",
+      "The interview was conducted by Filmibeat Sub Editor Mimtaz."
+    ],
+    "entities": {
+      "people": [
+        "Preeti Sarkar",
+        "Mrunal Thakur",
+        "Sandipta Sen",
+        "Mimtaz"
+      ],
+      "titles": [
+        "Birangana Season 2"
+      ]
+    },
+    "keywords": [
+      "Preeti Sarkar",
+      "Mrunal Thakur",
+      "Birangana Season 2",
+      "Sandipta Sen"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-10t220902-408-89631796920759.jpg",
+        "caption": "Influencer and Actress Preeti Sarkar Recalls Her First Encounter with Bollywood Star Mrunal Thakur",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 00:00:19 +0530"
+  },
+  "10ukxi8": {
+    "id": "10ukxi8",
+    "type": "news",
+    "headline": "Daniel Radcliffe and Rupert Grint Reach Out to New Harry Potter Cast While Emma Watson Remains Silent",
+    "dek": "As the highly anticipated HBO television adaptation of J.K. Rowling's beloved books approaches its December debut, original trio members offer contrasting responses to the next generation of young stars.",
+    "body": [
+      {
+        "h": "The Wizarding World Expands to Television",
+        "p": [
+          "The expansive Wizarding World created by J.K. Rowling continues to captivate global audiences across multiple mediums, ranging from original novels and stage plays to theme parks and blockbuster feature films. Now, the franchise is preparing for its next major book-to-screen adaptation through an upcoming television series scheduled to air on HBO and stream via HBO Max.",
+          "With a massive legacy built by the iconic movie adaptations, the pressure on the television production to satisfy dedicated fans is immense. This weight is felt particularly strongly by the young actors stepping into the famous roles originally inhabited by the original movie cast."
+        ]
+      },
+      {
+        "h": "Arabella Stanton Shares Hermione Update",
+        "p": [
+          "During a recent appearance on People's Instagram, the three newly cast young stars discussed their upcoming journey into the magical universe. Among them is Arabella Stanton, who has been selected to portray the brilliant witch Hermione Granger.",
+          "When questioned during the appearance regarding whether she had established contact with her predecessor, Stanton revealed that Emma Watson has not yet reached out to her. However, the young actress expressed optimism about potentially meeting Watson in the future to discuss portraying the iconic character."
+        ]
+      },
+      {
+        "h": "Daniel Radcliffe's Encouragement for The Boy Who Lived",
+        "p": [
+          "While Watson has not made contact, other original actors have taken proactive steps to welcome the newcomers. Dominic McLaughlin, who has been cast to play Harry Potter, shared his astonishment after receiving a personal letter from Daniel Radcliffe.",
+          "McLaughlin recounted discovering the letter while traveling on a train back to Glasgow after his father handed him the note, which concluded with a signature from the Tony-winning actor. Having experienced the overwhelming transformation from an ordinary child to a household name overnight, Radcliffe offered vital encouragement to his successor."
+        ]
+      },
+      {
+        "h": "Rupert Grint Welcomes the New Ron Weasley",
+        "p": [
+          "Similarly, Rupert Grint reached out to Alistair Stout, the young actor chosen to take on the role of Ron Weasley. Grint publicly discussed sending a supporting note to Stout to help ease him into the demanding environment of the franchise.",
+          "Having enjoyed a remarkably fun time during his own childhood tenure in the films, Grint expressed his sincere hope that the new generation of actors will experience that same joy. He acknowledged that while the television commitment will span multiple years, the participants remain children at heart who deserve to enjoy their time at Hogwarts."
+        ]
+      },
+      {
+        "h": "Emma Watson's Absence from Franchise Discourse",
+        "p": [
+          "The lack of communication from Emma Watson has not gone unnoticed by observers and followers of the franchise. Having largely stepped away from acting in recent years, Watson's decision to avoid involvement in the television show's discourse may stem from personal boundaries regarding her career.",
+          "Fans will undoubtedly observe the contrast between her silence and the warm, welcoming letters sent by her former co-stars Radcliffe and Grint to Dominic McLaughlin and Alistair Stout respectively."
+        ]
+      },
+      {
+        "h": "Anticipation and Premiere Details",
+        "p": [
+          "As excitement surrounding the upcoming television adaptation reaches a fever pitch, audiences are eagerly awaiting the start of the magical journey. The series is set to officially premiere on December 25th as part of the television schedule.",
+          "Viewers will be treated to a special holiday release strategy, with the platform dropping a two-episode premiere for fans to binge-watch over the Christmas holiday season."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Original Harry Potter film stars Daniel Radcliffe and Rupert Grint have written welcoming letters to the franchise's new television leads, Dominic McLaughlin and Alistair Stout. Meanwhile, fellow original lead Emma Watson has not yet reached out to new Hermione actress Arabella Stanton as the HBO television series prepares for its two-episode Christmas premiere."
+        ]
+      }
+    ],
+    "facts": [
+      "Daniel Radcliffe wrote a letter to new Harry Potter actor Dominic McLaughlin.",
+      "Rupert Grint wrote a letter to new Ron Weasley actor Alistair Stout.",
+      "Emma Watson has not reached out to new Hermione actress Arabella Stanton.",
+      "The Harry Potter TV series is scheduled to premiere on December 25.",
+      "The premiere will feature two episodes on HBO and HBO Max."
+    ],
+    "entities": {
+      "people": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson",
+        "Arabella Stanton",
+        "Alastair Stout",
+        "Dominic McLaughlin",
+        "J.K. Rowling"
+      ],
+      "titles": [
+        "Harry Potter"
+      ]
+    },
+    "keywords": [
+      "Daniel Radcliffe Harry Potter letter",
+      "Rupert Grint Alistair Stout",
+      "Arabella Stanton Hermione Granger",
+      "Harry Potter TV series HBO"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/Y9QeM3d4i3qyGLkGSadd3b-2000-80.jpg",
+        "caption": "Daniel Radcliffe and Rupert Grint Reach Out to New Harry Potter Cast While Emma Watson Remains Silent",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 18:38:50 +0000"
+  },
+  "941u5m": {
+    "id": "941u5m",
+    "type": "news",
+    "headline": "Pavitra Punia And Jaskomal Singh Spark Split Rumors After Engagement Photos Disappear From Instagram",
+    "dek": "Bigg Boss 14 fame Pavitra Punia has triggered breakup speculations with her fiancé Jaskomal Singh by removing engagement posts and unfollowing him on social media.",
+    "body": [
+      {
+        "h": "Breakup Speculations Surface Online",
+        "p": [
+          "Television actress Pavitra Punia has found herself at the centre of intense breakup speculation alongside her fiancé, Jaskomal Singh. Followers and fans noticed sudden changes on the actress's profile, leading to widespread discussions across entertainment circles about the status of their relationship.",
+          "The whispers began when observant users spotted alterations on her social media, suggesting that things might not be smooth between the couple nearly a year after their initial commitment."
+        ]
+      },
+      {
+        "h": "Disappearance Of Engagement Pictures",
+        "p": [
+          "The primary catalyst for the separation rumours was the sudden removal of all engagement-related content from Pavitra Punia's verified account. The pictures from their romantic beach proposal, which had previously delighted supporters, are no longer visible on her profile.",
+          "This digital cleanup immediately caught the attention of dedicated followers, who closely track celebrity updates and quickly noted the missing posts from the milestone event."
+        ]
+      },
+      {
+        "h": "Unfollowing Each Other On Instagram",
+        "p": [
+          "Adding fuel to the burning speculation, digital activity revealed that Pavitra has also unfollowed Jaskomal Singh on the platform. Reports from entertainment outlets confirmed that the reciprocal unfollowing extends both ways.",
+          "Jaskomal has similarly removed Pavitra from his following list on Instagram, prompting further concern among well-wishers who monitor their online interactions."
+        ]
+      },
+      {
+        "h": "Background Of Their Relationship",
+        "p": [
+          "The romance first made headlines in October 2025 when Pavitra surprised her admirers by publishing dreamy snapshots from a beach engagement ceremony. For several months following the announcement, she kept her partner's identity completely concealed from the public eye.",
+          "It was not until March 2026 that the veil of mystery lifted, when Jaskomal shared photographs of the sunset beach proposal, officially introducing himself to the public and confirming his identity."
+        ]
+      },
+      {
+        "h": "Who Is Jaskomal Singh?",
+        "p": [
+          "Jaskomal Singh is a United States-based businessman and musician who maintains an online presence with a following of approximately 23.9K users on Instagram.",
+          "While he operates primarily outside the traditional television industry, his association with Pavitra brought him into the spotlight of the Indian entertainment media."
+        ]
+      },
+      {
+        "h": "Silence From The Couple",
+        "p": [
+          "Despite the swirling rumours and widespread media attention regarding their digital actions, neither Pavitra Punia nor Jaskomal Singh has issued a public statement addressing the chatter.",
+          "The pair has maintained complete silence, leaving fans uncertain whether they have officially called off their engagement or if the social media changes signify something else entirely."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pavitra Punia and her fiancé Jaskomal Singh are facing split rumours after the actress deleted her engagement pictures and unfollowed him on Instagram. Both individuals have also stopped following each other on the platform, though neither has made any official statement confirming a breakup."
+        ]
+      }
+    ],
+    "facts": [
+      "Pavitra Punia participated in Bigg Boss 14 and acted in Yeh Hai Mohabbatein.",
+      "Pavitra and Jaskomal got engaged in October 2025.",
+      "Jaskomal Singh's identity was publicly revealed in March 2026.",
+      "Jaskomal Singh is a US-based businessman and musician with about 23.9K Instagram followers.",
+      "The split rumors emerged in December 2026."
+    ],
+    "entities": {
+      "people": [
+        "Pavitra Punia",
+        "Jaskomal Singh",
+        "Gauri Khan"
+      ],
+      "titles": [
+        "Bigg Boss 14",
+        "Yeh Hai Mohabbatein",
+        "TORII"
+      ]
+    },
+    "keywords": [
+      "Pavitra Punia",
+      "Jaskomal Singh",
+      "Pavitra Punia breakup",
+      "Pavitra Punia engagement"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/untitledproject-98221796925312.jpg",
+        "caption": "Pavitra Punia And Jaskomal Singh Spark Split Rumors After Engagement Photos Disappear From Instagram",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 23:27:10 +0530"
+  },
+  "51x7z": {
+    "id": "51x7z",
+    "type": "news",
+    "headline": "Miley Cyrus Lands First Emmy Nomination 20 Years After Hannah Montana Premiere",
+    "dek": "Miley Cyrus has secured her first-ever Emmy nomination for co-writing and performing the original song 'Younger You' in the Hannah Montana 20th Anniversary Special.",
+    "body": [
+      {
+        "h": "A Historic First Emmy Nod for Miley Cyrus",
+        "p": [
+          "Miley Cyrus has officially achieved a major career milestone by earning her very first Emmy nomination. The exciting announcement arrived when nominations for the 2027 Children's Family Emmy Awards were revealed, putting the spotlight on her recent creative work. Decades after she first captured global stardom on television, the recognized Disney Legend has finally secured an individual Emmy nod.",
+          "This recognition marks a thrilling shift in her award season journey. Despite dominating pop culture for years, Cyrus had never previously received a nomination from the Television Academy throughout her legendary tenure on children's television or her subsequent music career."
+        ]
+      },
+      {
+        "h": "The Connection to the Hannah Montana 20th Anniversary Special",
+        "p": [
+          "The historic nomination stems from her contributions to the Hannah Montana 20th Anniversary Special, which is currently streaming on Disney+. Cyrus co-wrote and performed the emotional original song titled 'Younger You' for the milestone retrospective.",
+          "Tying her first-ever Emmy recognition directly to the character that launched her career provides a deeply poetic circle. Fans who tuned into the special were treated to musical performances and nostalgic callbacks that celebrated the enduring legacy of the hit franchise."
+        ]
+      },
+      {
+        "h": "Looking Back at Hannah Montana's Emmy History",
+        "p": [
+          "The recent nomination feels particularly poetic given the original series' history with the Emmys. During its original four-season run on the Disney Channel, Hannah Montana earned four consecutive nominations in the category of Outstanding Children's Program.",
+          "Despite achieving massive commercial success with sold-out tours, hit CDs, and immense merchandise sales, the beloved show never actually took home a trophy. Twenty years after the phenomenon began, Cyrus's new nomination brings a triumphant sense of closure to the franchise's award journey."
+        ]
+      },
+      {
+        "h": "Inside the Anniversary Special's Nostalgic Reunion",
+        "p": [
+          "Disney pulled out all the stops for the 20th-anniversary celebration by recreating the iconic Stewart family Malibu beach house. The special welcomed back familiar elements like the famous closet while bringing together special guests to honor the milestone.",
+          "While Emily Osment was absent due to her commitments on Georgie Mandy's First Marriage, Selena Gomez made a notable appearance. Gomez stopped by to nod to her historical role as Mikayla, Hannah's former musical nemesis before she starred in Wizards of Waverly Place."
+        ]
+      },
+      {
+        "h": "Navigating a Complicated Relationship with Past Fame",
+        "p": [
+          "Cyrus has previously spoken about having a complicated relationship with her early Disney fame after the series concluded in 2011. She admitted to experiencing a decade-long identity crisis while trying to separate herself from the pop star persona.",
+          "Despite those past struggles, she has increasingly embraced her roots over time. In 2021, she penned an emotional public letter celebrating the show's 15th anniversary, and her participation in the recent 20th-anniversary special demonstrates a warm renewed connection to her character."
+        ]
+      },
+      {
+        "h": "What Lies Ahead at the Children and Family Emmy Awards",
+        "p": [
+          "The competition for the upcoming award ceremony will certainly be fierce. 'Younger You' is competing in the category of Outstanding Original Song for a Children's or Young Teen Program.",
+          "Supporters will have to wait until the Children's Family Emmy Awards ceremony takes place on March 23 to discover if the track emerges victorious. Securing a win would add a remarkable capstone to two decades of pop culture history."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Miley Cyrus received her first-ever Emmy nomination for co-writing and performing the song 'Younger You' in the Hannah Montana 20th Anniversary Special. The original series never won an Emmy during its four-season run despite four nominations, making this recognition a historic milestone 20 years later. Fans can find out if the song wins when the awards ceremony takes place on March 23."
+        ]
+      }
+    ],
+    "facts": [
+      "Hannah Montana received four consecutive Emmy nominations for Outstanding Children’s Program during its four-season run.",
+      "Miley Cyrus received her first-ever Emmy nomination for co-writing and performing 'Younger You' in the Hannah Montana 20th Anniversary Special.",
+      "The Hannah Montana 20th Anniversary Special is streaming on Disney+.",
+      "Emily Osment could not appear in the anniversary special due to Georgie Mandy's First Marriage.",
+      "Selena Gomez appeared in the anniversary special, referencing her past role as musical nemesis Mikayla.",
+      "The Children’s Family Emmy Awards will take place on March 23."
+    ],
+    "entities": {
+      "people": [
+        "Miley Cyrus",
+        "Emily Osment",
+        "Selena Gomez"
+      ],
+      "titles": [
+        "Hannah Montana",
+        "Hannah Montana 20th Anniversary Special",
+        "Georgie Mandy's First Marriage"
+      ]
+    },
+    "keywords": [
+      "Miley Cyrus Emmy nomination",
+      "Hannah Montana 20th Anniversary Special",
+      "Younger You song",
+      "Children Family Emmy Awards"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/cHurjLqSRTcbasn68aWLDk-2000-80.jpg",
+        "caption": "Miley Cyrus Lands First Emmy Nomination 20 Years After Hannah Montana Premiere",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 17:22:03 +0000"
   }
 };
