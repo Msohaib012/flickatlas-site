@@ -390859,5 +390859,383 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 13:53:09 +0530"
+  },
+  "12nffsn": {
+    "id": "12nffsn",
+    "type": "news",
+    "headline": "Siddharth Expresses Gratitude to Veer Nari Alka Ahuja After Being Honoured for Operation Safed Sagar",
+    "dek": "Actor Siddharth reflects on the profound honor of playing Squadron Leader Ajay Ahuja in Operation Safed Sagar, acknowledging the Indian Air Force and the martyr's family.",
+    "body": [
+      {
+        "h": "Receiving a Distinguished Honour",
+        "p": [
+          "Actor Siddharth has been receiving immense appreciation for his powerful portrayal of Squadron Leader Ajay Ahuja in the series Operation Safed Sagar. The project depicts the real-life hero and his ultimate sacrifice, earning the leading man yet another prestigious accolade for his compelling performance. Reflecting on this special recognition, the star called it one of the most distinguished honors of his entire life and professional career.",
+          "The acknowledgment highlights his dedication to dramatic roles that require deep emotional intensity. Bringing a real historical figure to life on screen carries massive expectations, and his earnest approach has resonated strongly with audiences and critics alike who have followed his journey throughout the release of the project."
+        ]
+      },
+      {
+        "h": "A Deep Personal Connection to Delhi",
+        "p": [
+          "During his acceptance, the actor reflected on his long-standing ties to Delhi, a place he affectionately considers his second home. This recognition holds special meaning because he spent his formative educational years studying in the capital city. His academic background includes attending Mount St. Mary's, Sardar Patel Vidyalaya, and Kirori Mal College.",
+          "Returning to Delhi to receive such an honor as an individual felt full circle for the performer. He noted the rare significance of being recognized in the very city where he grew up and built the early foundations of his life before transitioning into a career in the entertainment industry."
+        ]
+      },
+      {
+        "h": "Portraying Real-Life Heroes Twice",
+        "p": [
+          "This project marks the second time Siddharth has stepped into the shoes of a real-life martyr on screen, following his acclaimed role in Rang De Basanti. He emphasized how monumental this second opportunity is for him as an artist striving to honor genuine historical figures with utmost respect and sincerity.",
+          "Taking on roles of such magnitude requires an immense amount of psychological preparation and respect for the legacy left behind. By carefully balancing dramatic flair with factual reverence, he has carved out a niche for himself in portraying patriotic individuals who made the ultimate sacrifice for the country."
+        ]
+      },
+      {
+        "h": "Gratitude to the Indian Air Force and Family",
+        "p": [
+          "A central element of his speech involved thanking the Indian Air Force for granting official permission to wear their revered uniform. Bringing the life, personality, and daring exploits of Squadron Leader Ajay Ahuja to viewers was described as an incredible privilege that demanded complete dedication to authenticity.",
+          "Crucially, the actor extended his heartfelt gratitude to Veer Nari Alka Ahuja. He thanked her directly for providing the blessing and permission required to properly portray her husband on screen, acknowledging that such a sensitive portrayal would not have been possible without the family's trust and support."
+        ]
+      },
+      {
+        "h": "Acknowledging the Creative Team and VFX Artists",
+        "p": [
+          "The success of a war-drama series relies heavily on a collaborative effort behind the scenes. Siddharth made sure to thank the creators, fellow cast members, and the Golden Arrows squadron for their invaluable contributions in helping him accurately shape his performance as an Air Force officer.",
+          "He also gave immense credit to the technical crew, specifically highlighting over a thousand visual effects artists. Their painstaking work on the aerial sequences successfully convinced audiences that the actors were genuinely piloting high-flying aircraft across the skies."
+        ]
+      },
+      {
+        "h": "Closing Remarks and Co-Stars",
+        "p": [
+          "Concluding his address on a high note, the actor expressed appreciation for the overwhelming positive response from viewers tuning into the series. He wrapped up by singing lines from ‘Ae Mere Watan Ke Logon’ and recalling the inspirational words of Shaheed Bhagat Singh to inspire the gathering.",
+          "Alongside his standout performance, Operation Safed Sagar features a talented ensemble cast that includes Jimmy Shergill, Abhay Verma, and Dia Mirza, all of whom contribute to the emotional weight of the web series."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Siddharth received a major honor in Delhi for his portrayal of Squadron Leader Ajay Ahuja in Operation Safed Sagar. He expressed deep gratitude to the Indian Air Force and Veer Nari Alka Ahuja while reflecting on his journey of playing real-life martyrs."
+        ]
+      }
+    ],
+    "facts": [
+      "Siddharth portrayed Squadron Leader Ajay Ahuja in Operation Safed Sagar.",
+      "This is the second time Siddharth played a real-life martyr, after Rang De Basanti.",
+      "Siddharth studied in Delhi at Mount St. Mary's, Sardar Patel Vidyalaya, and Kirori Mal College.",
+      "The series also features Jimmy Shergill, Abhay Verma, and Dia Mirza."
+    ],
+    "entities": {
+      "people": [
+        "Siddharth",
+        "Ajay Ahuja",
+        "Alka Ahuja",
+        "Jimmy Shergill",
+        "Abhay Verma",
+        "Dia Mirza",
+        "Bhagat Singh"
+      ],
+      "titles": [
+        "Operation Safed Sagar",
+        "Rang De Basanti",
+        "Ae Mere Watan Ke Logon"
+      ]
+    },
+    "keywords": [
+      "Siddharth Operation Safed Sagar",
+      "Squadron Leader Ajay Ahuja series",
+      "Veer Nari Alka Ahuja honour",
+      "Operation Safed Sagar cast"
+    ],
+    "images": [
+      {
+        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-1.55.24-PM.jpeg",
+        "caption": "Siddharth Expresses Gratitude to Veer Nari Alka Ahuja After Being Honoured for Operation Safed Sagar",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 15:14:50 +0200"
+  },
+  "srg0i6": {
+    "id": "srg0i6",
+    "type": "news",
+    "headline": "How Streaming Platforms Transformed the Careers of Acclaimed Indian Actors",
+    "dek": "A look at five remarkable performers who achieved massive mainstream fame and redefined their careers after starring in hit digital web series.",
+    "body": [
+      {
+        "h": "The Rise of Streaming Giants",
+        "p": [
+          "Ask any dedicated binge-watcher about their favorite digital platform shows, and familiar faces consistently emerge. While certain performers were entirely new to the mainstream, others spent years quietly grinding in the industry.",
+          "It only took one standout streaming web series for these individuals to transform into household names overnight, completely altering the trajectory of their professional lives."
+        ]
+      },
+      {
+        "h": "Jaideep Ahlawat in Paatal Lok",
+        "p": [
+          "Jaideep Ahlawat already functioned as a strong character actor in cinema, quietly impressing audiences for years prior to his digital breakthrough.",
+          "When Paatal Lok arrived, it handed him his biggest lead role yet as Inspector Hathiram Chaudhary. The part earned him widespread acclaim and recognition, allowing viewers to finally put a name to his face through his quiet, realistic intensity."
+        ]
+      },
+      {
+        "h": "Pankaj Tripathi in Mirzapur",
+        "p": [
+          "Few fictional characters generate the level of discussion that Kaleen Bhaiya achieved. Pankaj Tripathi was already a known figure in movies, but Mirzapur cemented him as a defining face of Indian streaming.",
+          "His calm and menacing delivery turned into a major pop culture favorite, while projects like Sacred Games and Criminal Justice further expanded his impressive range."
+        ]
+      },
+      {
+        "h": "Manoj Bajpayee in The Family Man",
+        "p": [
+          "Manoj Bajpayee never required any formal introduction, having established himself as a highly respected veteran film actor long before entering the digital space.",
+          "Streaming exposed him to a much broader audience, with his work in web series like The Family Man widening his mainstream reach and injecting fresh, rare momentum into his long-standing career."
+        ]
+      },
+      {
+        "h": "Shefali Shah in Delhi Crime",
+        "p": [
+          "Shefali Shah delivered a career-defining lead performance as DCP Vartika Chaturvedi, anchoring Delhi Crime with her restrained and powerful acting.",
+          "Her work demonstrated that digital shows could offer strong women leads the kind of profound space that traditional films often failed to provide."
+        ]
+      },
+      {
+        "h": "Sobhita Dhulipala in Made in Heaven",
+        "p": [
+          "Sobhita Dhulipala earned major recognition by portraying Tara Khanna in Made in Heaven, standing out within a crowded cast through her polished and layered take.",
+          "This specific role successfully transitioned her from supporting film work into a prominent lead presence on streaming services, making her perhaps the closest example of a true breakout."
+        ]
+      },
+      {
+        "h": "Years of Preparation Behind Overnight Success",
+        "p": [
+          "While fans frequently use the term overnight success, most of these talented actors invested years of rigorous work into their craft beforehand.",
+          "Streaming platforms simply provided the vital ingredients: longer narratives, bolder characters, and the necessary room to showcase their full potential when the right opportunity finally appeared."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Several established film actors experienced monumental career shifts and widespread mainstream recognition after starring in popular digital web series. Performers such as Jaideep Ahlawat, Pankaj Tripathi, Manoj Bajpayee, Shefali Shah, and Sobhita Dhulipala found new momentum and broader audiences through streaming platforms."
+        ]
+      }
+    ],
+    "facts": [
+      "Jaideep Ahlawat starred as Inspector Hathiram Chaudhary in Paatal Lok",
+      "Pankaj Tripathi starred in Mirzapur, Sacred Games, and Criminal Justice",
+      "Manoj Bajpayee starred in The Family Man",
+      "Shefali Shah played DCP Vartika Chaturvedi in Delhi Crime",
+      "Sobhita Dhulipala played Tara Khanna in Made in Heaven"
+    ],
+    "entities": {
+      "people": [
+        "Jaideep Ahlawat",
+        "Pankaj Tripathi",
+        "Manoj Bajpayee",
+        "Shefali Shah",
+        "Sobhita Dhulipala"
+      ],
+      "titles": [
+        "Paatal Lok",
+        "Mirzapur",
+        "Sacred Games",
+        "Criminal Justice",
+        "The Family Man",
+        "Delhi Crime",
+        "Made in Heaven"
+      ]
+    },
+    "keywords": [
+      "Jaideep Ahlawat Paatal Lok",
+      "Pankaj Tripathi Mirzapur",
+      "Manoj Bajpayee The Family Man",
+      "Shefali Shah Delhi Crime",
+      "Sobhita Dhulipala Made in Heaven"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/thefamilyman-12261796895745.jpg",
+        "caption": "How Streaming Platforms Transformed the Careers of Acclaimed Indian Actors",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 16:17:20 +0530"
+  },
+  "8p4vws": {
+    "id": "8p4vws",
+    "type": "news",
+    "headline": "Classic Sitcom 2 Broke Girls Rises as a Major Streaming Hit on Netflix",
+    "dek": "Years after ending its original television run, the beloved comedy series starring Kat Dennings and Beth Behrs has found a fresh audience on streaming.",
+    "body": [
+      {
+        "h": "A Strong Year for Netflix Library Additions",
+        "p": [
+          "The year 2026 has proven to be a vibrant period for the Netflix platform, bringing a steady stream of engaging new content and returning audience favorites as the calendar nears its conclusion. Subscribers have enjoyed diverse viewing options ranging from cozy historical dramas to tense thrillers.",
+          "Amidst this busy release schedule, older library titles frequently compete with brand new originals for viewer attention. The ability of classic shows to resurface and claim high placement on viewing charts highlights the ongoing appeal of comfort television for modern audiences."
+        ]
+      },
+      {
+        "h": "The Unexpected Comeback of Max and Caroline",
+        "p": [
+          "One of the most surprising entries climbing the U.S. viewership charts is the popular sitcom 2 Broke Girls, which returned to prominence after being added to the platform at the start of December. The series originally aired on television for six seasons, accumulating a total of 138 episodes.",
+          "Created by Whitney Cummings and Michael Patrick King, the program follows the humorous adventures of two cash-strapped roommates, Max Black and Caroline Channing, as they navigate life in New York City while pursuing their entrepreneurial dream of opening a cupcake business."
+        ]
+      },
+      {
+        "h": "Starring Talent and Critical Recognition",
+        "p": [
+          "The enduring popularity of the comedy largely rests on the dynamic chemistry between its lead performers, Kat Dennings and Beth Behrs, who brought distinct personalities and comedic timing to their respective roles. Their portrayals resonated deeply with viewers throughout the show's broadcast history.",
+          "During its initial run on the network, the series achieved notable milestones, including recognition from the Primetime Emmy Awards. This industry acknowledgment cemented its place as a standout comedy of its era before its conclusion nearly a decade ago."
+        ]
+      },
+      {
+        "h": "Competing in the December Streaming Wars",
+        "p": [
+          "As the year winds down, platforms experience intense competition for the final breakout hit. While brand new collaborations and high-profile dramas battle for the top spot, comfort sitcoms demonstrate remarkable staying power by capturing steady daily viewership.",
+          "The return of familiar characters provides viewers with a nostalgic viewing option that stands out against heavier prestige dramas and intense thrillers dominating current discussions across various media outlets."
+        ]
+      },
+      {
+        "h": "Other Popular Titles on the Platform",
+        "p": [
+          "Alongside the resurgence of vintage sitcoms, several other prominent shows continue to hold strong positions in user queues. Adaptations of popular novels, including dramatic series and literary adaptations, maintain a steady presence among top-watched programs.",
+          "The mix of contemporary adaptations and nostalgic library additions demonstrates the diverse viewing habits of subscribers as they look for both fresh storytelling and comforting familiarity during the winter season."
+        ]
+      },
+      {
+        "h": "Streaming Legacy and Ongoing Appeal",
+        "p": [
+          "The successful transition of broadcast comedies to modern streaming environments emphasizes how digital platforms extend the lifespan of older television properties. Viewers who missed the original broadcast or wish to revisit familiar episodes can easily experience complete series runs.",
+          "By securing a spot among the most-watched programs in the United States, the beloved comedy proves that strong characters and lighthearted storytelling retain their charm long after initial production concludes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The classic sitcom 2 Broke Girls has successfully entered the top ten most-watched shows on Netflix in the United States following its addition to the platform in December. Created by Whitney Cummings and Michael Patrick King, the six-season comedy stars Kat Dennings and Beth Behrs as two friends pursuing their business ambitions."
+        ]
+      }
+    ],
+    "facts": [
+      "2 Broke Girls ran for 138 episodes across six seasons.",
+      "The sitcom was created by Whitney Cummings and Michael Patrick King.",
+      "Kat Dennings and Beth Behrs star as Max Black and Caroline Channing.",
+      "The series was added to Netflix at the start of December.",
+      "2 Broke Girls became one of the ten most-watched shows on Netflix in the U.S."
+    ],
+    "entities": {
+      "people": [
+        "Whitney Cummings",
+        "Michael Patrick King",
+        "Kat Dennings",
+        "Beth Behrs"
+      ],
+      "titles": [
+        "2 Broke Girls"
+      ]
+    },
+    "keywords": [
+      "2 Broke Girls Netflix",
+      "Kat Dennings 2 Broke Girls",
+      "Beth Behrs Netflix streaming",
+      "Whitney Cummings sitcom"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/netflix-logo.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Classic Sitcom 2 Broke Girls Rises as a Major Streaming Hit on Netflix",
+        "source": "Collider"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 10:00:12 GMT"
+  },
+  "zvx3uz": {
+    "id": "zvx3uz",
+    "type": "news",
+    "headline": "Rashmika Mandanna to Kavya Maran: The Big Fat Indian Weddings That Ruled 2026",
+    "dek": "From Udaipur palaces to Greek shores, the biggest celebrity weddings of 2026 captured public attention with cultural mashups, destination backdrops, and memorable guest lists.",
+    "body": [
+      {
+        "h": "The Grand Opening in Udaipur",
+        "p": [
+          "The celebrity wedding calendar for the year officially commenced in January with high style. Nupur Sanon and Stebin Ben chose the palaces of Udaipur to host their multi-ceremony celebrations.",
+          "The couple embraced a unique cross-cultural celebration by holding both Christian and Hindu ceremonies on January 11, setting a lavish tone for the rest of the year's festivities."
+        ]
+      },
+      {
+        "h": "Rashmika Mandanna and Vijay Deverakonda Unite",
+        "p": [
+          "One of the most anticipated events of the year finally came to fruition when Rashmika Mandanna and Vijay Deverakonda tied the knot. Their destination wedding took place in Udaipur on February 26.",
+          "The celebration highlighted both Telugu and Kodava traditions, providing the happy ending that countless internet fans had spent ages rooting for."
+        ]
+      },
+      {
+        "h": "Allu Sirish Celebrates at Home",
+        "p": [
+          "Opting for a local celebration rather than a faraway destination, Allu Sirish and Nayanika Reddy held their wedding in Hyderabad on March 6.",
+          "The gathering kept things close to home for the prominent Telugu film family, proving that a hometown celebration surrounded by local loved ones holds its own special charm."
+        ]
+      },
+      {
+        "h": "Anirudh Ravichander and Kavya Maran in Greece",
+        "p": [
+          "After months of ongoing speculation and rumors, Anirudh Ravichander and Kavya Maran made headlines with their wedding on November 11. The private self-respect ceremony took place on a Greek island.",
+          "The guest list drew considerable attention, featuring prominent figures such as Rajinikanth and MK Stalin, with a subsequent Chennai reception planned to continue the festivities."
+        ]
+      },
+      {
+        "h": "Rinku Singh Closes Out the Year",
+        "p": [
+          "The wedding season wrapped up with a grand finale in the northern city of Lucknow. Rinku Singh and Priya Saroj celebrated their marriage in a large affair on December 4.",
+          "This late-year event brought the cricketer's major milestone home, serving as the most recent celebration to close out the calendar year."
+        ]
+      },
+      {
+        "h": "Diversity in Style and Scale",
+        "p": [
+          "Across the entire year, Indian celebrity weddings showcased a vast spectrum of sizes, aesthetics, and geographical locations. From private island vows to palace destinations, each event offered a distinct flavor.",
+          "Fans eagerly tracked every update, turning these high-profile unions into major talking points throughout the entire annual cycle."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Throughout 2026, numerous high-profile Indian celebrity weddings captured public interest across various domestic and international locations. Events ranging from January ceremonies in Udaipur to December celebrations in Lucknow highlighted diverse cultural traditions and prominent guest lists."
+        ]
+      }
+    ],
+    "facts": [
+      "Nupur Sanon and Stebin Ben married on January 11, 2026, in Udaipur.",
+      "Rashmika Mandanna and Vijay Deverakonda married on February 26, 2026, in Udaipur.",
+      "Allu Sirish and Nayanika Reddy married on March 6, 2026, in Hyderabad.",
+      "Anirudh Ravichander and Kavya Maran married on November 11, 2026, in Greece.",
+      "Rinku Singh and Priya Saroj married on December 4, 2026, in Lucknow."
+    ],
+    "entities": {
+      "people": [
+        "Rashmika Mandanna",
+        "Vijay Deverakonda",
+        "Nupur Sanon",
+        "Stebin Ben",
+        "Allu Sirish",
+        "Nayanika Reddy",
+        "Anirudh Ravichander",
+        "Kavya Maran",
+        "Rajinikanth",
+        "MK Stalin",
+        "Rinku Singh",
+        "Priya Saroj"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Rashmika Mandanna wedding",
+      "Kavya Maran wedding",
+      "Nupur Sanon Stebin Ben",
+      "Allu Sirish Nayanika Reddy",
+      "Rinku Singh Priya Saroj"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/rashmikavijay-200kb-53321796896572.jpg",
+        "caption": "Rashmika Mandanna to Kavya Maran: The Big Fat Indian Weddings That Ruled 2026",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 16:17:16 +0530"
   }
 };
