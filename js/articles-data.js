@@ -388483,5 +388483,395 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-10T03:52:04Z"
+  },
+  "mz3pd2": {
+    "id": "mz3pd2",
+    "type": "news",
+    "headline": "Ramayana and Jailer 2 Enter Exclusive South Indian Box Office Club",
+    "dek": "Namit Malhotra's Ramayana matches a rare South India box office achievement previously held by Jailer 2 alone, hitting massive figures across all four southern markets.",
+    "body": [
+      {
+        "h": "A Historic Box Office Milestone",
+        "p": [
+          "Major pan-India blockbusters routinely pull in strong numbers across various languages, but achieving comparable theatrical success in all four primary southern markets remains an elite feat. Namit Malhotra's Ramayana has now stepped into this exclusive bracket, matching a benchmark previously achieved by Rajinikanth's Jailer 2.",
+          "When the Tamil Nadu collection for Ramayana touched Rs 75.32 crore on its fifth Saturday, it officially became the first Bollywood production and only the second Indian film overall to gross over Rs 75 crore individually across Karnataka, Kerala, Tamil Nadu, and the combined Andhra Pradesh-Telangana region."
+        ]
+      },
+      {
+        "h": "Timeline Comparison Between the Two Films",
+        "p": [
+          "While both cinematic ventures accomplished the rare four-market milestone, their timelines to reach the target differed considerably. Directed by Nitesh Tiwari, Ramayana achieved the feat over a period of 31 days.",
+          "In contrast, Jailer 2 completed the same milestone in just 16 days. For the Rajinikanth starrer, it was the Kerala territory that ultimately pushed it across the line to complete the quartet of major southern markets."
+        ]
+      },
+      {
+        "h": "Other Major Blockbusters Fell Short",
+        "p": [
+          "Several massive historical hits missed out on this distinct achievement during their respective theatrical runs. Even cultural phenomena like Baahubali 2, KGF Chapter 2, and Pushpa 2 could not clear the Rs 75 crore threshold across all four individual states.",
+          "Baahubali 2 came close with approximately Rs 72.25 crore in Kerala, while KGF Chapter 2 finished at Rs 64.98 crore in the same state. Meanwhile, Pushpa 2 fell significantly short of the Kerala benchmark despite its dominant run in the Telugu states and Hindi belts."
+        ]
+      },
+      {
+        "h": "Regional Contribution Breakdown",
+        "p": [
+          "The two films adopted vastly different paths to accumulating their southern earnings. Jailer 2 leveraged Rajinikanth's powerful and established fanbase inside Tamil Nadu, whereas Karnataka stood out as Ramayana's top southern region, aided by the presence of Yash and the strong reception of its Kannada language version.",
+          "Leaving aside their individual highest-earning southern regions, the gap between them narrows significantly. Jailer 2 earned Rs 256.05 crore across Karnataka, Kerala, and the Telugu states at its milestone mark, while Ramayana pulled in Rs 246.95 crore from Tamil Nadu, Kerala, and the Telugu states."
+        ]
+      },
+      {
+        "h": "Pacing and Domestic Share Differences",
+        "p": [
+          "Despite taking an additional 15 days to reach the joint milestone, Ramayana trailed Jailer 2 by a mere Rs 9.10 crore across their respective three smaller southern markets at that specific stage.",
+          "Another striking contrast lies in how much the southern territories contributed to each film's total domestic business. The four southern regions made up roughly 89 percent of Jailer 2's India gross at the time of its milestone, whereas they accounted for about 34 percent of Ramayana's domestic haul."
+        ]
+      },
+      {
+        "h": "Expanding Bollywood's Theatrical Footprint",
+        "p": [
+          "For a primarily Hindi-led production whose core earnings traditionally stem from outside the southern states, equalling a milestone set by a major Tamil blockbuster highlights a notable expansion in Bollywood's commercial reach.",
+          "Both films stand alone as the only Indian titles to secure individual grosses exceeding Rs 75 crore across Karnataka, Kerala, Tamil Nadu, and the Andhra Pradesh-Telangana region, cementing their unique places in box office history."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana has joined Jailer 2 as the only Indian films to gross over Rs 75 crore individually across the four major South Indian box office markets. While Rajinikanth's film achieved the feat in 16 days, Namit Malhotra's production crossed the threshold in 31 days, demonstrating a significant expansion of Bollywood's reach in southern territories."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana reached a Tamil Nadu collection of Rs 75.32 crore on its fifth Saturday, December 5, 2026.",
+      "Ramayana accomplished the four-market feat in 31 days.",
+      "Jailer 2 achieved the four-market milestone in 16 days.",
+      "Baahubali 2 collected approximately Rs 72.25 crore gross in Kerala.",
+      "KGF Chapter 2 finished with Rs 64.98 crore in Kerala.",
+      "Ramayana's South India gross reached Rs 433.55 crore.",
+      "Jailer 2's South India gross reached Rs 454.75 crore.",
+      "Ramayana released on Thursday, November 5, 2026, with an India net of Rs 1,080.20 Cr and a worldwide gross of Rs 1,923.58 Cr."
+    ],
+    "entities": {
+      "people": [
+        "Christa Lincy",
+        "Rajinikanth",
+        "Namit Malhotra",
+        "Nitesh Tiwari",
+        "Yash"
+      ],
+      "titles": [
+        "Ramayana",
+        "Jailer 2",
+        "Baahubali 2",
+        "KGF Chapter 2",
+        "Pushpa 2"
+      ]
+    },
+    "keywords": [
+      "Ramayana film box office",
+      "Jailer 2 South India collection",
+      "Ramayana and Jailer 2 record",
+      "Namit Malhotra Ramayana gross"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029019.jpg",
+        "caption": "Ramayana and Jailer 2 Enter Exclusive South Indian Box Office Club",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 04:33:15 +0000"
+  },
+  "1196pg8": {
+    "id": "1196pg8",
+    "type": "news",
+    "headline": "The Amazing Race Season 39 Finale Crowns Its Grand Prize Winners",
+    "dek": "The dramatic conclusion of The Amazing Race Season 39 aired on CBS, revealing which of the final three teams outpaced the competition to claim the $1 million prize.",
+    "body": [
+      {
+        "h": "The Season 39 Finale Journey",
+        "p": [
+          "The latest season of the long-running CBS reality competition reached its dramatic conclusion on Wednesday night, December 9, 2026. Viewers tuning into the broadcast witnessed the final leg of an intense global journey that ultimately crowned a new team of champions.",
+          "With the grand prize hanging in the balance, the remaining contestants faced their final set of obstacles after traveling an incredible distance to reach the end of the road."
+        ]
+      },
+      {
+        "h": "Traveling From New Zealand to Hawaii",
+        "p": [
+          "For the ultimate leg of the race, the competing pairs were forced to make the massive leap from Christchurch, New Zealand, all the way to Honolulu, Hawaii. Upon arrival, the finalists immediately plunged into demanding physical challenges set against the scenic island backdrop.",
+          "The contestants had to brave the ocean waves to gather a multitude of floating puzzle pieces scattered across the water. Once collected, they raced to assemble a complicated compass puzzle in order to track down a crucial clue-bearing turtle buried beneath the sand."
+        ]
+      },
+      {
+        "h": "The Final Pit Stop at Turtle Bay",
+        "p": [
+          "Following the completion of the grueling ocean and sand challenges, the duos hurried onward toward Oahu's North Shore. Their final destination was Turtle Bay, the luxury resort designated as the ultimate Pit Stop for the conclusion of Season 39.",
+          "Tensions ran extremely high as the pairs pushed their remaining stamina to the absolute limit, knowing that any minor mistake at this late stage could cost them the entire competition."
+        ]
+      },
+      {
+        "h": "The Final Three Teams",
+        "p": [
+          "Entering the last leg of the competition were three distinct and formidable pairs. Former professional soccer players Ali Krieger and Joanna Lohman brought their elite athletic background to the table, while childhood friends Conner Wilson and Garrett McGuire relied on their deep personal bond.",
+          "The third remaining duo consisted of married couple Erin Taylor and Javi Vintimilla. Each of these pairs had successfully outlasted all other contestants throughout the lengthy season to reach this final showdown."
+        ]
+      },
+      {
+        "h": "Third and Second Place Results",
+        "p": [
+          "Securing third place in the competition were 27-year-old media producer Conner Wilson and 27-year-old engineer Garrett McGuire. The childhood friends hail from Loomis, California, and Rocklin, California, respectively.",
+          "Taking the runner-up spot in second place were professional athletes and mothers Ali Krieger, 42, and Joanna Lohman, 44. The pair traveled across the globe representing Montclair, New Jersey, and Silver Spring, Maryland."
+        ]
+      },
+      {
+        "h": "The Grand Prize Winners",
+        "p": [
+          "Crossing the finish line ahead of everyone else to claim the ultimate victory were married couple Erin Taylor, 28, and Javi Vintimilla, 30. Erin works as a head of human resources, while Javi is employed as a pilot.",
+          "Hailing from Fort Lauderdale, Florida, the victorious duo outpaced their competitors during the final challenges in Hawaii to secure the title and the coveted $1 million grand prize."
+        ]
+      },
+      {
+        "h": "Network Renewal News",
+        "p": [
+          "Ahead of the dramatic season finale broadcast, CBS delivered exciting news to fans of the franchise by officially renewing the hit show for Season 40.",
+          "Alongside the renewal announcement, network executives also confirmed that they have completely ruled out the possibility of a celebrity edition for the upcoming milestone season."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Amazing Race concluded its thirty-ninth season on December 9, 2026, with a finale that sent the final three teams from New Zealand to Hawaii. Married couple Erin Taylor and Javi Vintimilla crossed the finish line first to claim the $1 million grand prize, while CBS also announced the show's renewal for a fortieth season."
+        ]
+      }
+    ],
+    "facts": [
+      "The Amazing Race season 39 finale aired on Wednesday night, December 9, 2026.",
+      "The grand prize for the winners is $1 million.",
+      "The final three teams traveled from Christchurch, New Zealand to Honolulu, Hawaii.",
+      "Conner Wilson and Garrett McGuire finished in third place.",
+      "Ali Krieger and Joanna Lohman finished in second place.",
+      "Erin Taylor and Javi Vintimilla won first place.",
+      "CBS renewed The Amazing Race for Season 40 and ruled out a celebrity edition."
+    ],
+    "entities": {
+      "people": [
+        "Ali Krieger",
+        "Joanna Lohman",
+        "Conner Wilson",
+        "Garrett McGuire",
+        "Erin Taylor",
+        "Javi Vintimilla"
+      ],
+      "titles": [
+        "The Amazing Race"
+      ]
+    },
+    "keywords": [
+      "The Amazing Race",
+      "Erin Taylor and Javi Vintimilla",
+      "Ali Krieger and Joanna Lohman",
+      "Conner Wilson and Garrett McGuire"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/amazing-race-logo-1600x900.jpg",
+        "caption": "The Amazing Race Season 39 Finale Crowns Its Grand Prize Winners",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 04:31:00 +0000"
+  },
+  "bg67a2": {
+    "id": "bg67a2",
+    "type": "news",
+    "headline": "Ramayana Approaches Rs 450 Crore Milestone in South India Ahead of Avengers Doomsday Release",
+    "dek": "Namit Malhotra's blockbuster Ramayana is nearing a major regional box office milestone in South India, though its path forward faces intense competition from upcoming Hollywood and regional releases.",
+    "body": [
+      {
+        "h": "Reaching for a New Regional Landmark",
+        "p": [
+          "Namit Malhotra's epic production Ramayana has continued its stellar run across the southern cinema markets, setting unprecedented benchmarks for a Bollywood title. At the conclusion of thirty-five days in theaters, the Nitesh Tiwari directorial has amassed a cumulative gross of Rs 441.83 crore across the five southern states.",
+          "The mythological drama secured an additional Rs 1.08 crore during its fifth Wednesday of release. It now requires just Rs 8.17 crore more to cross the coveted Rs 450 crore gross threshold within the southern regional markets."
+        ]
+      },
+      {
+        "h": "Analyzing the Sixth Weekend Potential",
+        "p": [
+          "As the feature enters its sixth weekend, industry analysts are closely observing whether it can replicate its previous weekend momentum. Between its fifth Friday and Sunday, the film managed to pull in Rs 10.40 crore gross across South India despite facing reduced show allocations due to newer cinematic arrivals.",
+          "Following that weekend surge, weekday collections experienced a modest dip, bringing in Rs 1.20 crore on Monday and Rs 1.30 crore on Tuesday. This pattern places significant emphasis on the upcoming Saturday and Sunday numbers to bridge the remaining financial gap."
+        ]
+      },
+      {
+        "h": "Advance Booking Trends for the Sixth Weekend",
+        "p": [
+          "Advance ticket sales paint an encouraging picture as the film moves further into its theatrical lifecycle. By the morning of December 10, advance collections reached approximately Rs 2.41 crore gross across India, which includes Rs 1.38 crore when excluding block seats.",
+          "Notably, Saturday advanced sales have tracked slightly ahead of Friday figures despite operating with fewer available screenings. Analysts project that a sixth-weekend gross between Rs 5 crore and Rs 6.50 crore is entirely feasible in the southern region."
+        ]
+      },
+      {
+        "h": "Upcoming Theatrical Competition from Hollywood",
+        "p": [
+          "The journey toward the Rs 450 crore landmark encounters an imminent hurdle with the scheduled arrival of Avengers Doomsday. Unlike prior regional competitors, the Marvel release is expected to contest directly for both standard multiplex allocations and vital premium-format screens.",
+          "Key urban centers like Bengaluru, which have consistently driven robust numbers for Ramayana throughout its run, have already displayed heavy advance booking demand for the incoming superhero feature."
+        ]
+      },
+      {
+        "h": "Impact of Premium Formats and Screenings",
+        "p": [
+          "The allocation of 3D and premium large-format screens will serve as a critical variable for the Hindi epic's box office longevity starting December 17. Because major metropolitan markets favor these specialized formats, sharing screen space could temper daily collections.",
+          "Nonetheless, early trend projections suggest that if the feature captures enough momentum through the weekend and preserves a steady weekday hold, the milestone could be attained between the sixth Monday and Wednesday."
+        ]
+      },
+      {
+        "h": "Broader Box Office Standing",
+        "p": [
+          "The strong performance in South India reinforces the film's pan-India dominance during a remarkable calendar year for theatrical releases. Achieving this impending benchmark would further solidify its legacy among the highest-grossing cinematic ventures of the era.",
+          "Whether the target is achieved before the superhero spectacle dominates screens or shortly thereafter, the title's footprint in southern markets remains a historic achievement for contemporary Hindi cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Namit Malhotra's Ramayana is closing in on a Rs 450 crore gross milestone across South India after thirty-five days in cinemas, needing just over eight crore more to reach the target. While advance ticket sales for its sixth weekend indicate strong potential, the upcoming theatrical debut of Avengers Doomsday introduces heavy competition for premium screens and multiplex showtimes."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana has accumulated Rs 441.83 crore gross across the five southern states at the end of 35 days.",
+      "The film added Rs 1.08 crore on its fifth Wednesday.",
+      "The film needs Rs 8.17 crore to reach the Rs 450 crore milestone in South India.",
+      "The film generated Rs 10.40 crore gross across South India between its fifth Friday and Sunday.",
+      "Regional business dropped to Rs 1.20 crore on Monday and Rs 1.30 crore on Tuesday.",
+      "As of 9 AM on December 10, Ramayana registered approximately Rs 2.41 crore gross in advance bookings across India for its sixth weekend, including Rs 1.38 crore excluding block seats.",
+      "Avengers Doomsday arrives in cinemas next Thursday.",
+      "Ramayana could reach the Rs 450 crore South India gross milestone between its sixth Monday and Wednesday (December 14-16)."
+    ],
+    "entities": {
+      "people": [
+        "Namit Malhotra",
+        "Nitesh Tiwari",
+        "Christa Lincy"
+      ],
+      "titles": [
+        "Ramayana",
+        "Avengers Doomsday"
+      ]
+    },
+    "keywords": [
+      "Ramayana South India box office",
+      "Ramayana sixth weekend collection",
+      "Namit Malhotra Ramayana",
+      "Ramayana Rs 450 crore milestone"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029018.jpg",
+        "caption": "Ramayana Approaches Rs 450 Crore Milestone in South India Ahead of Avengers Doomsday Release",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 04:19:38 +0000"
+  },
+  "19zff35": {
+    "id": "19zff35",
+    "type": "news",
+    "headline": "Marshals Sparks Fan Debate Over Kayce Dutton And Shelby Gaines Romance Arc",
+    "dek": "The CBS drama Marshals faces criticism for rushing into a brand-new romance for Kayce Dutton just episodes after a major tragedy.",
+    "body": [
+      {
+        "h": "A Surprising Turn in the Mid-Season Finale",
+        "p": [
+          "The mid-season finale of the CBS television drama Marshals delivered a significant turning point for its principal character, Kayce Dutton. In the episode titled Off the Rails, Kayce opens up emotionally to a newcomer from Texas named Shelby Gaines. Shelby has recently relocated to Montana to help manage the equestrian therapy program at East Camp.",
+          "Rather than taking a slow burn approach, the narrative pivots almost immediately. After spending merely two episodes together, Kayce and Shelby share a night together, signaling that the series has chosen its next central romantic relationship for the time being."
+        ]
+      },
+      {
+        "h": "Critique Over Pacing and Emotional Timing",
+        "p": [
+          "The swift development has left many viewers questioning the pacing of the storyline. Introducing fresh faces to broaden Kayce's environment is standard for a spinoff of this nature, but the transition feels exceptionally abrupt. Shelby has barely established herself in Montana, mirroring classic television tropes by residing out of an Airstream trailer.",
+          "More importantly, this new relationship unfolds only a few months after the sudden and tragic death of Dolly Weaver earlier in the season. With everything else happening with Tate, the timing strikes many as ill-considered and difficult to fully invest in emotionally."
+        ]
+      },
+      {
+        "h": "Contradictions in Character Backgrounds",
+        "p": [
+          "Adding to the narrative friction, Shelby herself admits that her previous marriage to her high school sweetheart ended poorly. This revelation makes her sudden jump into a whirlwind romance feel somewhat contradictory. If past experiences taught her the hazards of moving too fast, her current choices seem out of character.",
+          "At the same time, Kayce continues a pattern of diving into relationships with mysterious blonde characters. Given his history, viewers might expect him to exercise greater caution before embarking on another high-speed emotional entanglement."
+        ]
+      },
+      {
+        "h": "Stepping Out of the Dutton Shadow",
+        "p": [
+          "In a broader sense, Marshals is actively attempting to establish an identity separate from the original Yellowstone brand that initially defined Kayce. There is no inherent rule preventing him from finding new happiness following the tragic passing of Monica.",
+          "However, critics note that this particular storyline leans heavily into soapy territory. Some observers feel it surpasses the melodramatic bounds typically established by Taylor Sheridan's gritty, grounded storytelling universes."
+        ]
+      },
+      {
+        "h": "Fan Reaction and Franchise Expectations",
+        "p": [
+          "The broader television universe overseen by Taylor Sheridan is known for its brutal realism, complex power dynamics, and focus on survival over conventional romance. Shows like Yellowstone, Tulsa King, Mayor of Kingstown, and Landman usually prioritize legacy, family duty, and high-stakes negotiation.",
+          "Against that backdrop, a rapid-fire romantic subplot feels jarring to fans accustomed to the heavier, consequence-driven plots typical of the franchise. It challenges audience expectations regarding how characters process grief and move forward."
+        ]
+      },
+      {
+        "h": "Looking Ahead in the Season",
+        "p": [
+          "As Marshals prepares to return from its mid-season break, the direction of Kayce and Shelby's relationship remains a major talking point. Whether the writers will slow down the romance or lean further into the drama is yet to be seen.",
+          "For now, the creative team has ignited a vigorous debate about narrative pacing, character consistency, and how best to handle grief and new beginnings within a beloved television universe."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The CBS drama Marshals has drawn scrutiny for quickly pairing Kayce Dutton with newcomer Shelby Gaines during its mid-season finale. Fans and critics question the rapid pacing of this romance, especially coming so soon after Dolly Weaver's death and amidst ongoing family pressures. The storyline has sparked wider discussions about whether such soapy developments fit within the gritty tone of the broader television franchise."
+        ]
+      }
+    ],
+    "facts": [
+      "The mid-season finale of Marshals is titled Off the Rails.",
+      "Kayce Dutton is portrayed by Luke Grimes.",
+      "Shelby Gaines is played by Scarlett Burke.",
+      "Shelby comes to Montana to help head up the equestrian therapy program at East Camp.",
+      "Kayce and Shelby spend the night together after knowing each other for two episodes.",
+      "Dolly Weaver is played by Ellyn Jameson.",
+      "Tate is played by Brecken Merrill.",
+      "Monica is played by Kelsey Asbille."
+    ],
+    "entities": {
+      "people": [
+        "Michael John Petty",
+        "Kayce Dutton",
+        "Luke Grimes",
+        "Shelby Gaines",
+        "Scarlett Burke",
+        "Dolly Weaver",
+        "Ellyn Jameson",
+        "Tate",
+        "Brecken Merrill",
+        "Kelsey Asbille",
+        "Monica",
+        "Taylor Sheridan"
+      ],
+      "titles": [
+        "Marshals",
+        "Yellowstone",
+        "Tracker",
+        "Landman",
+        "Tulsa King",
+        "Mayor of Kingstown"
+      ]
+    },
+    "keywords": [
+      "Marshals TV show",
+      "Kayce Dutton romance",
+      "Shelby Gaines Marshals",
+      "Luke Grimes Marshals season 2"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/copy-of-collider-template-2026-10-06t080605-790.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Marshals Sparks Fan Debate Over Kayce Dutton And Shelby Gaines Romance Arc",
+        "source": "Collider"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 03:59:12 GMT"
   }
 };
