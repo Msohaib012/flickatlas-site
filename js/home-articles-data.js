@@ -30,6 +30,47 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-10T20:52:41Z"
   },
+  "uzhcvs": {
+    "id": "uzhcvs",
+    "type": "news",
+    "headline": "Alejandro González Iñárritu to Receive Inaugural Spirit of Independence Award",
+    "dek": "The five-time Oscar-winning director will be honored at the upcoming 42nd Film Independent Spirit Awards ceremony.",
+    "entities": {
+      "people": [
+        "Alejandro González Iñárritu",
+        "Juan Devis",
+        "Roman Coppola",
+        "Tom Cruise",
+        "Kate Berlant",
+        "John Early",
+        "Robert Redford"
+      ],
+      "titles": [
+        "Digger",
+        "Amores perros",
+        "21 Grams",
+        "Birdman or (The Unexpected Virtue Of Ignorance)",
+        "The Revenant",
+        "Carne y Arena",
+        "Babel",
+        "Your Mother Your Mother Your Mother"
+      ]
+    },
+    "keywords": [
+      "Alejandro González Iñárritu",
+      "Spirit of Independence Award",
+      "Film Independent Spirit Awards",
+      "Digger"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2022/04/Alejandro-G.-Inarritu.jpg?w=1000",
+        "caption": "Alejandro González Iñárritu to Receive Inaugural Spirit of Independence Award",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 20:47:50 +0000"
+  },
   "1il2g01": {
     "id": "1il2g01",
     "type": "news",
@@ -1613,6 +1654,81 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-10T15:59:39+05:30"
   },
+  "4os7aq": {
+    "id": "4os7aq",
+    "type": "news",
+    "headline": "Tamizh Padam 3 First Glimpse Teases An Intergalactic Alien Twist For Shiva",
+    "dek": "The makers of Tamizh Padam 3 have released a special birthday teaser for actor Shiva, revealing a sci-fi spoof direction under the guidance of director CS Amudhan.",
+    "entities": {
+      "people": [
+        "Shiva",
+        "CS Amudhan",
+        "Athulya Ravi",
+        "Rohit Panikker",
+        "S Sashikanth",
+        "Chakravarthy Ramachandra"
+      ],
+      "titles": [
+        "Tamizh Padam 3",
+        "Tamizh Padam",
+        "Tamizh Padam 2"
+      ]
+    },
+    "keywords": [
+      "Tamizh Padam 3",
+      "Shiva",
+      "CS Amudhan",
+      "Athulya Ravi"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/cs-amudhan1796898108.jpg",
+        "caption": "Tamizh Padam 3 First Glimpse Teases An Intergalactic Alien Twist For Shiva",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T15:53:37+05:30"
+  },
+  "1p4utwc": {
+    "id": "1p4utwc",
+    "type": "news",
+    "headline": "Director Gopichand Malineni Clarifies Balakrishna Performed Own Stunts in Dada",
+    "dek": "Filmmaker Gopichand Malineni has spoken out against speculation that Nandamuri Balakrishna used a body double for his action sequences in the upcoming film Dada.",
+    "entities": {
+      "people": [
+        "Gopichand Malineni",
+        "Balakrishna",
+        "Nandamuri Balakrishna",
+        "Sunny Deol",
+        "Vijay Master",
+        "Manchu Manoj",
+        "Koratala Siva"
+      ],
+      "titles": [
+        "Dada",
+        "Jaat",
+        "Akhanda",
+        "Jai Simha",
+        "Paisa Vasool",
+        "Gautamiputra Satakarni",
+        "Devara"
+      ]
+    },
+    "keywords": [
+      "Dada film",
+      "Balakrishna Dada",
+      "Gopichand Malineni",
+      "Manchu Manoj"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/gopichand-malineni-balakrishna-balakrishna-dada-dada-telugu-film-balakrishna1796897349.jpg",
+        "caption": "Director Gopichand Malineni Clarifies Balakrishna Performed Own Stunts in Dada",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T15:44:26+05:30"
+  },
   "1yjdzk0": {
     "id": "1yjdzk0",
     "type": "news",
@@ -1665,6 +1781,46 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 10:07:02 +0000"
+  },
+  "14yztge": {
+    "id": "14yztge",
+    "type": "news",
+    "headline": "Ram Charan Dismisses Political Ambitions, Stating Career Demands High Intellect and Dedication",
+    "dek": "Telugu superstar Ram Charan has explicitly dismissed entering politics, citing the immense intellect and dedication the field demands, while industry peers continue to face heavy speculation.",
+    "entities": {
+      "people": [
+        "Ram Charan",
+        "Chiranjeevi",
+        "Pawan Kalyan",
+        "KT Rama Rao",
+        "Vijay",
+        "Sukumar",
+        "Dhanush",
+        "Sivakarthikeyan",
+        "Suriya",
+        "Kichcha Sudeep"
+      ],
+      "titles": [
+        "RRR",
+        "Vinaya Vidheya Rama",
+        "Pushpa",
+        "Game Changer"
+      ]
+    },
+    "keywords": [
+      "Ram Charan politics",
+      "Ram Charan pawan kalyan",
+      "Ram Charan chiranjeevi",
+      "Kichcha Sudeep politics"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/ram-charan-rules-out-politics-as-south-indian-stars-face-speculation-over1796896765.jpg",
+        "caption": "Ram Charan Dismisses Political Ambitions, Stating Career Demands High Intellect and Dedication",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T15:32:21+05:30"
   },
   "8p4vws": {
     "id": "8p4vws",
@@ -4623,51 +4779,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 09 Dec 2026 20:33:13 +0530"
   },
-  "11punmn": {
-    "id": "11punmn",
-    "type": "news",
-    "headline": "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
-    "dek": "During a recent appearance on Koffee With Karan Season 9, filmmaker Karan Johar publicly apologised to Ibrahim Ali Khan for how his initial movies fared.",
-    "entities": {
-      "people": [
-        "Karan Johar",
-        "Ibrahim Ali Khan",
-        "Sara Ali Khan",
-        "Ranveer Singh",
-        "Alia Bhatt",
-        "Shauna Gautam",
-        "Khushi Kapoor",
-        "Kayoze Irani",
-        "Kajol",
-        "Prithviraj Sukumaran",
-        "Kunal Deshmukh",
-        "Sreeleela"
-      ],
-      "titles": [
-        "Koffee With Karan",
-        "Tashan",
-        "Rocky Aur Rani Kii Prem Kahaani",
-        "Nadaaniyan",
-        "Sarzameen",
-        "Diler"
-      ]
-    },
-    "keywords": [
-      "Karan Johar Ibrahim Ali Khan",
-      "Koffee With Karan Season 9",
-      "Nadaaniyan Sarzameen",
-      "Ibrahim Ali Khan debut",
-      "Diler film 2027"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Karan_Johar_Ibrahim_Ali_Khan_1796826618179_5elI_1796826624736_dGfe_d4169ae3-ba13-440b-9a16-32399b26d36c_85VV.jpg",
-        "caption": "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 20:32:42 +0530"
-  },
   "1p57avu": {
     "id": "1p57avu",
     "type": "news",
@@ -4693,44 +4804,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-09T15:00:12Z"
-  },
-  "1eiitdj": {
-    "id": "1eiitdj",
-    "type": "news",
-    "headline": "Filmmaker Prahlad Kakkar Opens Up About Aishwarya Rai's Past Relationship and Industry Reaction",
-    "dek": "Renowned director Prahlad Kakkar shares insights into Aishwarya Rai Bachchan's difficult past relationship with Salman Khan, detailing late-night incidents and the film industry's divided response.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Aishwarya Rai",
-        "Prahlad Kakkar",
-        "Vivek Oberoi",
-        "Shah Rukh Khan",
-        "Rani Mukerji",
-        "Aamir Khan",
-        "Mahima Chaudhry",
-        "Simi Garewal",
-        "Vickey Lalwani"
-      ],
-      "titles": [
-        "Chalte Chalte",
-        "Rendezvous with Simi Garewal"
-      ]
-    },
-    "keywords": [
-      "Aishwarya Rai Salman Khan",
-      "Prahlad Kakkar Aishwarya Rai",
-      "Vivek Oberoi press conference",
-      "Chalte Chalte Rani Mukerji"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136597192,width-1280,height-720,imgsize-158165,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Filmmaker Prahlad Kakkar Opens Up About Aishwarya Rai's Past Relationship and Industry Reaction",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-09T20:22:02+05:30"
   },
   "jl7zro": {
     "id": "jl7zro",

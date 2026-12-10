@@ -395349,5 +395349,396 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 20:16:55 +0000"
+  },
+  "4os7aq": {
+    "id": "4os7aq",
+    "type": "news",
+    "headline": "Tamizh Padam 3 First Glimpse Teases An Intergalactic Alien Twist For Shiva",
+    "dek": "The makers of Tamizh Padam 3 have released a special birthday teaser for actor Shiva, revealing a sci-fi spoof direction under the guidance of director CS Amudhan.",
+    "body": [
+      {
+        "h": "Celebrating A Birthday With A New Teaser",
+        "p": [
+          "The creative team behind the comedy franchise Tamizh Padam 3 has unveiled the initial glimpse of the project to coincide with the birthday of its lead actor Shiva. Released on December 10, 2026, the promotional video gives audiences an early look at how the upcoming instalment plans to blend its signature humor with fresh narrative elements.",
+          "Rather than sticking solely to standard behind-the-scenes footage, the video blends set celebrations with a narrative preview. It sets a quirky tone right from the start by introducing a twist concerning the protagonist's supposed destiny."
+        ]
+      },
+      {
+        "h": "An Unexpected Twist Of Fate",
+        "p": [
+          "The opening sequence of the glimpse presents a narrative revelation that the main character was fated to die at birth. Despite this grim forecast, he has somehow defied all odds and continued living to serve a much grander purpose.",
+          "This dramatic voiceover is juxtaposed with classic moments from the previous two films in the franchise, reminding fans of the series' long history of poking fun at exaggerated heroism and familiar tropes in commercial Tamil cinema."
+        ]
+      },
+      {
+        "h": "From Agila Ulaga Superstar To Intergalactic Superstar",
+        "p": [
+          "For years, Shiva has been affectionately known in the franchise by the tongue-in-cheek title Agila Ulaga Superstar, which poked fun at the grand monikers often given to major mainstream stars. Director CS Amudhan has now pushed that joke several galaxies further by dubbing him the Intergalactic Saviour and Intergalactic Superstar.",
+          "The director shared the video alongside birthday wishes declaring the actor a man of mystery and destiny who will live for billions of years, officially cementing this massive title upgrade for the third movie."
+        ]
+      },
+      {
+        "h": "The Extraterrestrial Clue On Set",
+        "p": [
+          "The promotional video shifts from cinematic parody to actual filming locations, showing the cast and crew celebrating the lead star's birthday on set. A seemingly normal interaction takes a strange turn when Shiva looks directly at the director.",
+          "During this moment, one of the actor's eyes briefly flashes blue before returning to normal. This subtle visual cue directly hints at an alien avatar or extraterrestrial plot point that will drive a significant portion of the comedy."
+        ]
+      },
+      {
+        "h": "A Long-Awaited Franchise Return",
+        "p": [
+          "The announcement of Tamizh Padam 3 marks a notable milestone, arriving eight years after the second film and sixteen years after the original movie debuted in 2010. The first instalment established a fresh template for cinematic spoofing in Tamil cinema.",
+          "Following the success of the 2010 original, Tamizh Padam 2 arrived in 2018 to expand on the satirical scope. The upcoming third chapter brings back both the lead actor and the director after a considerable gap."
+        ]
+      },
+      {
+        "h": "Expanding The Cast And Production Backing",
+        "p": [
+          "Beyond the returning core team, the upcoming comedy features actor Athulya Ravi as a fresh addition to the franchise ensemble. A previously released first-look poster already hinted at outer space themes by showing the lead in a spacesuit standing before a spaceship.",
+          "The project receives financial backing from AP International and YNOT Studios, with S Sashikanth and Chakravarthy Ramachandra serving as producers. YNOT Studios previously produced both of the preceding films in the series."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The makers of Tamizh Padam 3 released a first-look glimpse on Shiva's birthday, showcasing an interstellar sci-fi twist for the comedy franchise. Directed by CS Amudhan, the film upgrades the lead actor's moniker to Intergalactic Superstar while retaining the series' trademark satirical humor."
+        ]
+      }
+    ],
+    "facts": [
+      "Tamizh Padam 3 first glimpse was published on December 10, 2026.",
+      "The original Tamizh Padam released in 2010.",
+      "Tamizh Padam 2 released in 2018.",
+      "CS Amudhan is the director of the Tamizh Padam franchise.",
+      "Shiva plays the lead role in the Tamizh Padam franchise.",
+      "Athulya Ravi is a new addition to the cast of Tamizh Padam 3.",
+      "YNOT Studios and AP International are backing the project.",
+      "S Sashikanth and Chakravarthy Ramachandra are the producers."
+    ],
+    "entities": {
+      "people": [
+        "Shiva",
+        "CS Amudhan",
+        "Athulya Ravi",
+        "Rohit Panikker",
+        "S Sashikanth",
+        "Chakravarthy Ramachandra"
+      ],
+      "titles": [
+        "Tamizh Padam 3",
+        "Tamizh Padam",
+        "Tamizh Padam 2"
+      ]
+    },
+    "keywords": [
+      "Tamizh Padam 3",
+      "Shiva",
+      "CS Amudhan",
+      "Athulya Ravi"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/cs-amudhan1796898108.jpg",
+        "caption": "Tamizh Padam 3 First Glimpse Teases An Intergalactic Alien Twist For Shiva",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T15:53:37+05:30"
+  },
+  "uzhcvs": {
+    "id": "uzhcvs",
+    "type": "news",
+    "headline": "Alejandro González Iñárritu to Receive Inaugural Spirit of Independence Award",
+    "dek": "The five-time Oscar-winning director will be honored at the upcoming 42nd Film Independent Spirit Awards ceremony.",
+    "body": [
+      {
+        "h": "An Inaugural Honor for a Visionary Director",
+        "p": [
+          "Film Independent has announced that five-time Oscar-winning director Alejandro González Iñárritu will receive the inaugural Spirit of Independence Award. This brand-new honor is set to be presented for the first time during the upcoming ceremony.",
+          "The recognition highlights artists and industry leaders whose bodies of work reflect artistic integrity, creative freedom, and an unwavering commitment to independent cinema."
+        ]
+      },
+      {
+        "h": "Ceremony Details and Venue",
+        "p": [
+          "The debut of the Spirit of Independence Award is part of a series of updates planned for the 42nd edition of the Film Independent Spirit Awards. The event is scheduled to take place on Saturday, March 6, 2027.",
+          "For the second consecutive year, the ceremony will be held at the Hollywood Palladium, moving away from its long-time former home under a large tent on Santa Monica Beach."
+        ]
+      },
+      {
+        "h": "Celebrating 'Digger' and Artistic Risk",
+        "p": [
+          "Iñárritu's latest film, 'Digger' starring Tom Cruise, serves as a prime example of the director's enduring spirit of independence. The movie recently earned Iñárritu a Best Director nomination from the Golden Globes.",
+          "Film Independent President Juan Devis noted that true independence is defined by the courage to take risks rather than the size of a budget, praising Iñárritu for consistently challenging conventions."
+        ]
+      },
+      {
+        "h": "Expanding Categories and New Leadership",
+        "p": [
+          "The introduction of the new accolade coincides with several other additions to the awards lineup, including the Best International First Feature category and the Digital Creator Award. Furthermore, the Robert Redford Environmental Vision Award has been created to recognize works exploring environmental themes.",
+          "In addition to these new categories, Roman Coppola has joined President Juan Devis in the newly established role of Creative Consultant to help guide the long-running show."
+        ]
+      },
+      {
+        "h": "A Storied Career of Acclaim",
+        "p": [
+          "Throughout his career, Iñárritu has earned widespread recognition across genres and mediums. He notably won back-to-back Academy Awards for Best Director for 'Birdman or (The Unexpected Virtue Of Ignorance)' and 'The Revenant'.",
+          "His extensive list of accolades also includes a Special Achievement Academy Award for his 2017 virtual reality short 'Carne y Arena', alongside previous Film Independent honors for 'Birdman' and '21 Grams'."
+        ]
+      },
+      {
+        "h": "Looking Ahead to the 42nd Ceremony",
+        "p": [
+          "Nominations for the 42nd annual ceremony were announced on December 2, 2026, with 'Your Mother Your Mother Your Mother' leading all films with seven nominations. Comedians Kate Berlant and John Early are set to host the event.",
+          "Reflecting on the upcoming honor, Iñárritu expressed deep gratitude to Film Independent, dedicating the recognition to his past collaborators and audiences who embrace challenging cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Five-time Oscar-winning director Alejandro González Iñárritu has been chosen to receive the inaugural Spirit of Independence Award at the 42nd Film Independent Spirit Awards. The ceremony will take place on March 6, 2027, at the Hollywood Palladium, celebrating his long-standing commitment to artistic integrity and his latest film 'Digger'."
+        ]
+      }
+    ],
+    "facts": [
+      "Alejandro González Iñárritu is a five-time Oscar-winning director.",
+      "The 42nd Film Independent Spirit Awards will take place on Saturday, March 6, 2027.",
+      "The ceremony will be held at the Hollywood Palladium for the second consecutive year.",
+      "Nominations for the 42nd annual awards show were announced on December 2, 2026.",
+      "'Your Mother Your Mother Your Mother' received 7 nominations.",
+      "Kate Berlant and John Early will host the ceremony."
+    ],
+    "entities": {
+      "people": [
+        "Alejandro González Iñárritu",
+        "Juan Devis",
+        "Roman Coppola",
+        "Tom Cruise",
+        "Kate Berlant",
+        "John Early",
+        "Robert Redford"
+      ],
+      "titles": [
+        "Digger",
+        "Amores perros",
+        "21 Grams",
+        "Birdman or (The Unexpected Virtue Of Ignorance)",
+        "The Revenant",
+        "Carne y Arena",
+        "Babel",
+        "Your Mother Your Mother Your Mother"
+      ]
+    },
+    "keywords": [
+      "Alejandro González Iñárritu",
+      "Spirit of Independence Award",
+      "Film Independent Spirit Awards",
+      "Digger"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2022/04/Alejandro-G.-Inarritu.jpg?w=1000",
+        "caption": "Alejandro González Iñárritu to Receive Inaugural Spirit of Independence Award",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 20:47:50 +0000"
+  },
+  "1p4utwc": {
+    "id": "1p4utwc",
+    "type": "news",
+    "headline": "Director Gopichand Malineni Clarifies Balakrishna Performed Own Stunts in Dada",
+    "dek": "Filmmaker Gopichand Malineni has spoken out against speculation that Nandamuri Balakrishna used a body double for his action sequences in the upcoming film Dada.",
+    "body": [
+      {
+        "h": "Addressing the Body Double Speculation",
+        "p": [
+          "Recent industry whispers suggested that Nandamuri Balakrishna relied on a body double to execute heavy action sequences for his upcoming feature Dada. Director Gopichand Malineni firmly addressed these claims, confirming that the lead actor completed all of his own stunts without any substitute.",
+          "The filmmaker emphasized that the star's dedication remained absolute throughout the production schedule. This transparency aims to assure fans that every intense physical moment captured on screen belongs entirely to the lead actor."
+        ]
+      },
+      {
+        "h": "Overcoming Surgery and Production Delays",
+        "p": [
+          "The project previously faced a period of uncertainty when Balakrishna underwent knee surgery. The medical procedure necessitated a two-month recovery window, halting production for eight weeks and causing anxiety over whether the team could maintain their planned timeline.",
+          "Despite the setback and the physical toll of recovering from surgery, the lead actor returned to active filming. His swift resumption of duties stabilized the production and reassured the crew regarding the upcoming theatrical schedule."
+        ]
+      },
+      {
+        "h": "Enduring Extreme Cold for Musical Sequences",
+        "p": [
+          "The actor's physical commitment extended far beyond hand-to-hand combat and dramatic sequences into the musical portions of the production. During the filming of a high-energy track, the crew faced remarkably harsh weather conditions.",
+          "Temperatures at the shooting location plummeted to minus 20 degrees Celsius. Undertaking such a demanding physical assignment in freezing weather proved especially challenging given his recent medical procedure."
+        ]
+      },
+      {
+        "h": "A History of Rejecting Stunt Doubles",
+        "p": [
+          "This refusal to use stunt doubles is a long-standing pattern in the actor's career. During the making of Jai Simha, a producer suggested utilizing a double, only to be turned down as the producer worried about potential risks.",
+          "Similar instances occurred on the sets of Paisa Vasool, where promotional videos highlighted him executing a car stunt personally, and during Gautamiputra Satakarni, where he reportedly declined similar stand-in offers. Action director Vijay Master has also noted that viewers can easily tell when a star is swapped out."
+        ]
+      },
+      {
+        "h": "Cast and Future Collaborations",
+        "p": [
+          "Alongside Balakrishna, the film features Manchu Manoj in a prominent role, adding further star power to the mass action entertainer. This project marks the lead actor's second consecutive December release.",
+          "Looking ahead, the star is slated to work with Koratala Siva, who previously directed Devara. Before these future plans materialize, however, the immediate focus remains firmly on the upcoming holiday launch of their current collaboration."
+        ]
+      },
+      {
+        "h": "Release Details and Timeline",
+        "p": [
+          "Concerns regarding the Christmas release window ultimately proved unfounded once production resumed smoothly. The mass action feature remains firmly on track to arrive in cinemas on December 24, 2026.",
+          "Director Gopichand Malineni, who previously directed Sunny Deol in Jaat, oversaw the recovery and return of the lead actor to ensure the schedule stayed intact without compromising the action choreography."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Gopichand Malineni dismissed rumours that Nandamuri Balakrishna used a body double for action sequences in Dada. Despite recovering from knee surgery and shooting in minus 20 degree weather, the actor performed his own stunts ahead of the December 24 release."
+        ]
+      }
+    ],
+    "facts": [
+      "Dada is scheduled for release on December 24, 2026",
+      "Nandamuri Balakrishna underwent knee surgery requiring two months to recover",
+      "Production on Dada was halted for eight weeks",
+      "Temperatures dropped to minus 20 degrees Celsius during a song shoot",
+      "Gopichand Malineni previously directed Sunny Deol in Jaat",
+      "Manchu Manoj features in a prominent role in Dada"
+    ],
+    "entities": {
+      "people": [
+        "Gopichand Malineni",
+        "Balakrishna",
+        "Nandamuri Balakrishna",
+        "Sunny Deol",
+        "Vijay Master",
+        "Manchu Manoj",
+        "Koratala Siva"
+      ],
+      "titles": [
+        "Dada",
+        "Jaat",
+        "Akhanda",
+        "Jai Simha",
+        "Paisa Vasool",
+        "Gautamiputra Satakarni",
+        "Devara"
+      ]
+    },
+    "keywords": [
+      "Dada film",
+      "Balakrishna Dada",
+      "Gopichand Malineni",
+      "Manchu Manoj"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/gopichand-malineni-balakrishna-balakrishna-dada-dada-telugu-film-balakrishna1796897349.jpg",
+        "caption": "Director Gopichand Malineni Clarifies Balakrishna Performed Own Stunts in Dada",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T15:44:26+05:30"
+  },
+  "14yztge": {
+    "id": "14yztge",
+    "type": "news",
+    "headline": "Ram Charan Dismisses Political Ambitions, Stating Career Demands High Intellect and Dedication",
+    "dek": "Telugu superstar Ram Charan has explicitly dismissed entering politics, citing the immense intellect and dedication the field demands, while industry peers continue to face heavy speculation.",
+    "body": [
+      {
+        "h": "Ram Charan Rejects Political Career",
+        "p": [
+          "Actor Ram Charan has firmly dismissed any plans of transitioning into politics, explaining that public office demands a high level of intellect, knowledge, and dedication. Speaking in an interview, the RRR star noted that only a very small number of film personalities have managed to achieve genuine success in the political arena.",
+          "Given his prominent family background, questions regarding a potential political entry are frequently raised. However, the actor has made it clear that such a path is simply not on his personal agenda."
+        ]
+      },
+      {
+        "h": "Acknowledging Industry Peers",
+        "p": [
+          "During his conversation with NDTV, Charan specifically referenced Tamil star Vijay, acknowledging the tremendous achievements the actor has accomplished in his own political journey.",
+          "The conversation surrounding cinema figures entering public service often includes several prominent South Indian stars, keeping the topic constantly alive among fans and media analysts alike."
+        ]
+      },
+      {
+        "h": "A Strong Family Legacy",
+        "p": [
+          "The speculation surrounding Charan's political future is largely rooted in his family lineage. His father is the renowned Megastar Chiranjeevi, who previously served as a Union Minister.",
+          "Additionally, his uncle Pawan Kalyan holds a prominent role in government, currently serving as the Deputy Chief Minister of Andhra Pradesh."
+        ]
+      },
+      {
+        "h": "Past Political Teases and Responses",
+        "p": [
+          "The notion of Charan taking up public office is not entirely new. Back in December 2018, during the pre-release event for Vinaya Vidheya Rama, then Telangana minister KT Rama Rao playfully suggested that the actor spoke well enough to potentially enter politics one day.",
+          "At that time, Charan responded by shaking his head to signal that he could not imagine pursuing such a path, a stance that remains entirely consistent with his recent statements."
+        ]
+      },
+      {
+        "h": "Balancing Cinema and Screen Themes",
+        "p": [
+          "While avoiding real-world politics, Charan continues to focus heavily on his cinematic career. He recently starred as an activist bureaucrat in Game Changer, a 2025 release that explored anti-corruption themes without resorting to overt political commentary.",
+          "Looking ahead, the actor is actively collaborating with Pushpa filmmaker Sukumar on an ambitious new pan-Indian project, which he has described as a roller coaster ride."
+        ]
+      },
+      {
+        "h": "Wider Industry Speculation",
+        "p": [
+          "The intersection of South Indian cinema and politics extends far beyond Charan. With figures like Pawan Kalyan and Vijay actively pursuing political careers, constant speculation surrounds other major stars in the region.",
+          "Discussion frequently touches upon Tamil actors such as Dhanush, Sivakarthikeyan, and Suriya, while Kannada star Kichcha Sudeep has publicly stated he is in no hurry and will decide on a political entry at the right time."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Ram Charan has ruled out entering politics, citing the dedication required for the field, despite his family background involving Chiranjeevi and Pawan Kalyan. While peers like Vijay and Kichcha Sudeep navigate political paths or keep options open, Charan remains focused on his film career, including collaborations with director Sukumar."
+        ]
+      }
+    ],
+    "facts": [
+      "Ram Charan stated politics requires intellect, knowledge and dedication.",
+      "Ram Charan spoke to NDTV about political speculation.",
+      "Chiranjeevi is a former Union Minister and Ram Charan's father.",
+      "Pawan Kalyan serves as the Deputy Chief Minister of Andhra Pradesh and is Ram Charan's uncle.",
+      "KT Rama Rao teased Ram Charan about entering politics at the December 2018 pre-release event of Vinaya Vidheya Rama.",
+      "Game Changer released in 2025 and featured Ram Charan as an activist bureaucrat.",
+      "Kichcha Sudeep stated he is in no hurry regarding a political entry."
+    ],
+    "entities": {
+      "people": [
+        "Ram Charan",
+        "Chiranjeevi",
+        "Pawan Kalyan",
+        "KT Rama Rao",
+        "Vijay",
+        "Sukumar",
+        "Dhanush",
+        "Sivakarthikeyan",
+        "Suriya",
+        "Kichcha Sudeep"
+      ],
+      "titles": [
+        "RRR",
+        "Vinaya Vidheya Rama",
+        "Pushpa",
+        "Game Changer"
+      ]
+    },
+    "keywords": [
+      "Ram Charan politics",
+      "Ram Charan pawan kalyan",
+      "Ram Charan chiranjeevi",
+      "Kichcha Sudeep politics"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/ram-charan-rules-out-politics-as-south-indian-stars-face-speculation-over1796896765.jpg",
+        "caption": "Ram Charan Dismisses Political Ambitions, Stating Career Demands High Intellect and Dedication",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T15:32:21+05:30"
   }
 };
