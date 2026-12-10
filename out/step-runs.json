@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-09T07:53:10Z",
-    "run_id": "48255432434",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Sofia Franklyn’s Bestselling Memoir 'Daddy Issues' Headed to Netflix in Major Film Deal",
-      "Salman Khan's Mother Salma Khan Hospitalised in South Mumbai for Stone-Related Treatment",
-      "Classic 1990s Disaster Blockbuster Now Streaming on Amazon Prime",
-      "Choreographer Jani Master's Ban Lifted After Wife Sumalatha Apologises to Telugu Industry Leaders"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-09T08:51:52Z",
     "run_id": "48264718538",
     "status": "success",
@@ -1483,6 +1460,24 @@
      "updated": [],
      "count": 7,
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-10T06:04:12Z",
+    "run_id": "48482935917",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
    }
@@ -3143,29 +3138,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-09T08:01:44Z",
-    "run_id": "48255432434",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan's Mother Salma Khan Hospitalised in South Mumbai for Stone-Related Treatment",
-      "Classic 1990s Disaster Blockbuster Now Streaming on Amazon Prime",
-      "Choreographer Jani Master's Ban Lifted After Wife Sumalatha Apologises to Telugu Industry Leaders",
-      "Sofia Franklyn’s Bestselling Memoir 'Daddy Issues' Headed to Netflix in Major Film Deal"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-09T08:59:15Z",
     "run_id": "48264718538",
     "status": "success",
@@ -3691,6 +3663,24 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-10T06:04:13Z",
+    "run_id": "48482935917",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": "no-new-data"
    }
   ],
   "episode_guides": [
@@ -8292,5 +8282,5 @@
    }
   ]
  },
- "updated_at": "2026-12-10T05:56:48Z"
+ "updated_at": "2026-12-10T06:04:13Z"
 }
