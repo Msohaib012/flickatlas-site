@@ -387265,5 +387265,398 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 00:34:26 +0000"
+  },
+  "1i2e879": {
+    "id": "1i2e879",
+    "type": "news",
+    "headline": "Love & War Trailer First Reviews Surface Online Ahead of Official Launch",
+    "dek": "Early reactions and critical breakdowns for Sanjay Leela Bhansali's upcoming romantic war drama Love & War highlight breathtaking visuals, intense performances, and a grand cinematic scale.",
+    "body": [
+      {
+        "h": "Introduction to the Anticipation",
+        "p": [
+          "The excitement surrounding Sanjay Leela Bhansali's upcoming directorial venture has reached a fever pitch. Titled Love & War, the film is categorized as a romantic war drama and has consistently dominated headlines. Following earlier major successes, the director is back with a project that promises high-octane drama and a grand visual canvas.",
+          "Audiences were initially captivated by the release of the first look poster, which featured the lead trio and generated immense curiosity. As the release date approaches, anticipation has shifted toward the official promotional material, setting the stage for one of the most talked-about cinematic events of the coming year."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Major Reunions",
+        "p": [
+          "The film boasts a prominent lead cast featuring Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal. This project marks a significant milestone as it is Ranbir Kapoor's first on-screen collaboration with Vicky Kaushal. Furthermore, it represents Ranbir's second feature alongside his wife Alia Bhatt, following their previous joint appearance in Brahmastra.",
+          "In addition to these fresh dynamics, Love & War marks a major reunion between Ranbir Kapoor and filmmaker Sanjay Leela Bhansali. The two are working together again nearly two decades after Ranbir made his industry debut in Saawariya, adding a layer of legacy and expectation to the production."
+        ]
+      },
+      {
+        "h": "Early Critical Reactions and Social Media Buzz",
+        "p": [
+          "Ahead of the wider public rollout, initial reactions to the promotional preview have begun circulating on digital platforms. Social media users and independent commentators have praised the stylish execution, intense dialogue delivery, and high-action sequences orchestrated by the director.",
+          "Specific commentary pointed to the dramatic clashes between the principal actors, with individual reviews singling out different cast members for their standout screen presence. The overarching sentiment across these early notices suggests that the feature will make a powerful impact upon its theatrical arrival."
+        ]
+      },
+      {
+        "h": "Taran Adarsh Breaks Down the Preview",
+        "p": [
+          "Noted film trade analyst Taran Adarsh shared a detailed assessment of the preview, confirming that the runtime is measured at 3.36 minutes. According to his evaluation, the footage carries the distinct stylistic signature of the director, featuring grand scales and deep emotional conflicts.",
+          "Adarsh highlighted the contributions of the three primary actors, noting specific character identities revealed in the project: Ranbir Kapoor as Samar, Alia Bhatt as Rozy, and Vicky Kaushal as Karam. He particularly emphasized an unmissable finale scene that left him entirely transfixed by the screen."
+        ]
+      },
+      {
+        "h": "Character Dynamics and Performance Highlights",
+        "p": [
+          "Early reviewers have been vocal about how the principal cast interacts within the narrative framework. While some online opinions suggest that specific actors might dominate certain sequences, the collective consensus points toward a fierce and engaging interplay among the three leads.",
+          "The juxtaposition of romance and warfare appears to provide ample room for each performer to showcase intense emotions. The clash of characters portrayed by Ranbir Kapoor and Vicky Kaushal, coupled with the dramatic weight carried by Alia Bhatt, forms the emotional core of the promotional teaser."
+        ]
+      },
+      {
+        "h": "Release Timeline and Schedule",
+        "p": [
+          "The official trailer launch has been scheduled to take place following these initial critical drops, building a steady stream of momentum. The promotional campaign is carefully timed to maximize audience engagement in the days leading up to the main premiere.",
+          "Fans and industry watchers will be able to experience the full promotional cut before the feature officially hits the big screen. The theatrical release has been locked in for January 21 of next year, promising a major cinematic spectacle for moviegoers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Early reviews and a detailed duration breakdown for the Love & War trailer have emerged online ahead of its official launch. The Sanjay Leela Bhansali-directed romantic war drama stars Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal, and is scheduled to release in theaters on January 21, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Love & War is directed by Sanjay Leela Bhansali.",
+      "The film stars Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
+      "Ranbir Kapoor plays the character Samar, Alia Bhatt plays Rozy, and Vicky Kaushal plays Karam.",
+      "The film is scheduled to release on January 21, 2027.",
+      "The trailer has a duration of 3.36 minutes.",
+      "The official trailer launch date is December 10, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal",
+        "Sanjay Leela Bhansali",
+        "Taran Adarsh",
+        "Umair Sandhu"
+      ],
+      "titles": [
+        "Love & War",
+        "Ramayana",
+        "Brahmastra",
+        "Saawariya"
+      ]
+    },
+    "keywords": [
+      "Love & War trailer",
+      "Ranbir Kapoor Love & War",
+      "Sanjay Leela Bhansali film",
+      "Alia Bhatt Vicky Kaushal Love & War"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/loveandwartrailerreviewfeature-48731796845956.jpg",
+        "caption": "Love & War Trailer First Reviews Surface Online Ahead of Official Launch",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 07:05:24 +0530"
+  },
+  "1lfim1x": {
+    "id": "1lfim1x",
+    "type": "news",
+    "headline": "‘Avengers: Doomsday’ Advance Booking Crosses Rs 150 Crore In India, Outpaces Major Releases",
+    "dek": "The upcoming Marvel blockbuster starring Robert Downey Jr and Chris Evans has shattered pre-sales records in India, surpassing big domestic openings and eyeing a historic weekend.",
+    "body": [
+      {
+        "h": "Record-Breaking Advance Sales",
+        "p": [
+          "With only a single week left before its theatrical debut, the highly anticipated Marvel feature ‘Avengers: Doomsday’ has achieved a monumental financial milestone at the Indian box office. Driven by intense fan enthusiasm, pre-ticket sales have powered past the Rs 150 crore mark in advance bookings alone. This astonishing surge positions the superhero epic far ahead of several major domestic releases, establishing an unprecedented pre-release demand for a Hollywood title within the country.",
+          "Detailed figures indicate that the total gross, inclusive of blocked seats, has reached a staggering Rs 152.40 crore. Even when calculating strictly without blocked seats, the collection remains immense at Rs 134.60 crore. Total ticket sales have approached approximately 30.68 lakh admissions, demonstrating a massive wave of eager moviegoers securing their seats well ahead of the premiere."
+        ]
+      },
+      {
+        "h": "Momentum And Daily Projections",
+        "p": [
+          "The momentum shows no sign of slowing down, with ticket sales continuing to pile up following recent inventory cut-offs. The film managed to pull in an additional Rs 11.20 crore specifically after the morning update on December 9, highlighting steady day-by-day consumer interest leading into the December 17 theatrical rollout.",
+          "Current tracking indicates that the opening day collection is projected to land around Rs 66.29 crore with blocked seats included, and roughly Rs 60.40 crore without them. Industry analysts note that these figures could realistically escalate to touch or cross the Rs 70 crore threshold by the time the first shows actually commence across cinemas."
+        ]
+      },
+      {
+        "h": "Surpassing Domestic Milestones",
+        "p": [
+          "Through its phenomenal pre-sales performance, ‘Avengers: Doomsday’ has successfully eclipsed the initial opening day benchmarks set by prominent Indian titles. The project has moved past the Rs 64.85 crore opening day haul recorded by ‘Ramayana’ just last month, alongside Rajinikanth's major action vehicle ‘Coolie’, which previously pulled in an opening of Rs 65 crore.",
+          "Furthermore, the Marvel venture has easily secured its status as the highest-opening Hollywood film in the region, comfortably overtaking earlier milestones held by features like ‘Spider-Man: Brand New Day’."
+        ]
+      },
+      {
+        "h": "Chasing The Ultimate Opening Club",
+        "p": [
+          "Looking ahead at higher echelons of box office history, the next major target for the feature is the Rs 75 crore opening day record currently credited to ‘Jawan’. If the current buying trajectory persists through the remaining days, challenging that high watermark remains a distinct possibility.",
+          "An even more ambitious horizon involves targeting a historic Rs 100 crore opening day in India, a feat that would make it the very first Hollywood release to achieve such numbers locally. Elite company in this bracket currently features heavy-hitters such as ‘Toxic’, ‘Dhurandhar: The Revenge’, ‘KGF: Chapter 2’, ‘Baahubali 2: The Conclusion’, ‘RRR’, and ‘Pushpa: The Rule’."
+        ]
+      },
+      {
+        "h": "Extended Weekend Outlook",
+        "p": [
+          "Beyond the opening day excitement, advance metrics point toward a tremendously lucrative extended opening weekend for the studio. Projections estimate consecutive strong holds over the subsequent days, with Day 2 targeted at Rs 29.79 crore, Day 3 tracking for Rs 29 crore, and Day 4 expected to add another Rs 27.32 crore to the ledger.",
+          "Such consistency across the first four days suggests that ticket buyers are planning major theatrical outings throughout the initial weekend run, promising a dominant commercial performance nationwide."
+        ]
+      },
+      {
+        "h": "Language Breakdown And Censorship",
+        "p": [
+          "An analysis of the regional contributions reveals that the English-language version commands the vast majority of advance revenue, pulling in an estimated Rs 109.27 crore. Meanwhile, the Hindi-dubbed alternative accounts for Rs 32.60 crore, with Tamil and Telugu versions contributing roughly Rs 6.69 crore and Rs 3.84 crore respectively.",
+          "On the regulatory front, the Central Board of Film Certification has granted the feature a U/A 13+ rating without any cuts. The English Infinity Vision edition was certified by the Mumbai regional office with a specified runtime of 151 minutes and 30 seconds, while regular screenings are slated for a slightly shorter duration of roughly 149 minutes."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast And Arrival",
+        "p": [
+          "The project marks the highly anticipated return of Robert Downey Jr to the Marvel Cinematic Universe, this time stepping into the shoes of the formidable antagonist Victor von Doom. He is joined by an expansive ensemble cast featuring Chris Evans, Chris Hemsworth, Tom Hiddleston, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Ian McKellen, and Patrick Stewart.",
+          "Audiences will be able to experience the spectacle when the feature officially opens in Indian theatres on December 17, 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has surpassed Rs 150 crore in Indian advance bookings ahead of its December 17 release, outperforming major openings like Ramayana and Coolie. The Robert Downey Jr and Chris Evans starrer is eyeing a projected opening day near Rs 70 crore while setting new benchmarks for Hollywood releases in the region."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday crossed Rs 150 crore in advance bookings at the Indian box office",
+      "Total gross including blocked seats stands at Rs 152.40 crore",
+      "Total tickets sold equal approximately 30.68 lakh",
+      "The film adds Rs 11.20 crore after the 6 am cut-off on December 9",
+      "The film is scheduled to release on December 17, 2026",
+      "Projected Day 1 collection is estimated around Rs 66.29 crore with blocked seats",
+      "English version generated an estimated Rs 109.27 crore in advance bookings",
+      "Hindi-dubbed version contributed Rs 32.60 crore",
+      "Tamil and Telugu versions collected Rs 6.69 crore and Rs 3.84 crore respectively",
+      "The film received a U/A 13+ certificate with a runtime of 151 minutes and 30 seconds for the English Infinity Vision version"
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Chris Evans",
+        "Rajinikanth",
+        "Chris Hemsworth",
+        "Tom Hiddleston",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Ian McKellen",
+        "Patrick Stewart"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Ramayana",
+        "Coolie",
+        "Spider-Man: Brand New Day",
+        "Jawan",
+        "Toxic",
+        "Dhurandhar: The Revenge",
+        "KGF: Chapter 2",
+        "Baahubali 2: The Conclusion",
+        "RRR",
+        "Pushpa: The Rule"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday box office",
+      "Robert Downey Jr Marvel film",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136607968,width-1280,height-720,imgsize-400371,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "‘Avengers: Doomsday’ Advance Booking Crosses Rs 150 Crore In India, Outpaces Major Releases",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T06:06:51+05:30"
+  },
+  "flaxk1": {
+    "id": "flaxk1",
+    "type": "news",
+    "headline": "Diane Warren Returns to the Oscar Race With Two New Contending Songs",
+    "dek": "The legendary songwriter discusses her latest Oscar nominations, working with iconic vocalists, and why she still loves the awards season grind.",
+    "body": [
+      {
+        "h": "The Return of a Music Legend",
+        "p": [
+          "Renowned songwriter Diane Warren is once again competing for Academy Award recognition, securing a place in the current Oscar race with two distinct tracks. Warren continues her historic presence in the film music community, maintaining a reputation for writing every note and lyric completely on her own.",
+          "Her persistent involvement in the awards circuit highlights an enduring career defined by prolific output. With a legacy already cemented by numerous nominations and an Honorary Oscar, she remains a formidable and active presence in Hollywood's music composition landscape."
+        ]
+      },
+      {
+        "h": "The Two Contending Tracks",
+        "p": [
+          "The first of Warren's two competing songs is the title track from 'By Any Means', characterized as a bluesy, orchestrated mid-tempo stomper. This specific tune features performances by David Kushner and the Isley Brothers.",
+          "The second entry is 'One Right Here', a powerful ballad delivered as an Italian and English duet by Andrea Bocelli and Jennifer Hudson. This particular track has already secured a Hollywood Music in Media Award within the Best Original Song for a Feature Film category."
+        ]
+      },
+      {
+        "h": "Collaboration With Andrea Bocelli",
+        "p": [
+          "Securing Andrea Bocelli for 'One Right Here' fulfilled a decade-long aspiration for Warren, who had spent over ten years attempting to collaborate with the esteemed vocalist. When the song was written, she was unaware it would be heavily integrated into the film's score during emotional love scenes, comparing its placement to the sweeping style of 'Titanic'.",
+          "The duet made its live debut at the Hollywood Bowl in September, where Warren accompanied the performers on the piano. Performing on that stage held personal nostalgia for the songwriter, recalling a childhood memory of sitting in the very last row to watch the Beatles with her older sister."
+        ]
+      },
+      {
+        "h": "Perspective on Nominations and Voting",
+        "p": [
+          "Reflecting on her frequent presence in award races, Warren attributes her success to the undeniable quality of her work and the respect of her peers. She emphasizes that the film music branch consists of the top talent in the industry, validating the nomination process.",
+          "However, she expressed a critique of the broader voting structure, noting a preference for a system where only the relevant branch votes on final winners, drawing a comparison to the TV Academy's methods versus the overarching Oscar voting rules."
+        ]
+      },
+      {
+        "h": "Embracing Awards Season",
+        "p": [
+          "Despite describing her normal routine as somewhat reclusive, Warren actively participates in the bustling social calendar of awards season. She rejects the idea of sitting out the campaign trail, noting that she genuinely enjoys the events and interacting with industry colleagues.",
+          "Maintaining a lighthearted attitude about her extensive history of winless nominations—reaching 17 losses, including the previous nine consecutive years—she finds humor in the attention, recalling how her phone blew up with press inquiries following her latest defeat."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Renowned songwriter Diane Warren has secured two songs in the current Oscar race, 'By Any Means' and 'One Right Here'. Despite her extensive history of previous Oscar losses and her self-described hermit lifestyle, she embraces awards season campaigning and continues to garner critical recognition."
+        ]
+      }
+    ],
+    "facts": [
+      "Diane Warren has been nominated 17 times for an Oscar.",
+      "She has been nominated for nine years in a row.",
+      "She is the only songwriter to receive an Honorary Oscar.",
+      "Her song 'By Any Means' is performed by David Kushner and the Isley Brothers.",
+      "Her song 'One Right Here' is performed by Andrea Bocelli and Jennifer Hudson.",
+      "'One Right Here' won a Hollywood Music in Media Award in the Best Original Song - Feature Film category.",
+      "Andrea Bocelli and Jennifer Hudson debuted 'One Right Here' at the Hollywood Bowl in September."
+    ],
+    "entities": {
+      "people": [
+        "Diane Warren",
+        "David Kushner",
+        "Andrea Bocelli",
+        "Jennifer Hudson",
+        "Morgan Neville"
+      ],
+      "titles": [
+        "By Any Means",
+        "One Right Here",
+        "Titanic",
+        "Flamin’ Hot"
+      ]
+    },
+    "keywords": [
+      "Diane Warren",
+      "One Right Here",
+      "By Any Means",
+      "Andrea Bocelli",
+      "Jennifer Hudson"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/03/Diane-Warren-Relentless.jpg",
+        "caption": "Diane Warren Returns to the Oscar Race With Two New Contending Songs",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 01:44:52 +0000"
+  },
+  "ir1mip": {
+    "id": "ir1mip",
+    "type": "news",
+    "headline": "Russo Brothers Issue Stern Spoiler Warning for Avengers: Doomsday",
+    "dek": "Joe and Anthony Russo have released a heartfelt letter urging Marvel fans to keep secrets and avoid spoilers ahead of the theatrical release of Avengers: Doomsday.",
+    "body": [
+      {
+        "h": "The Direct Appeal to Fans",
+        "p": [
+          "Directors Joe and Anthony Russo have officially reached out to the global Marvel Cinematic Universe community with a very specific request regarding their upcoming feature film. Ahead of the theatrical debut, the filmmakers shared an open message asking audiences to protect the narrative secrets of the movie.",
+          "The directors emphasized the importance of experiencing major twists and turns for the very first time inside a packed theater alongside other fans, ensuring that the magic of the initial screening remains completely intact."
+        ]
+      },
+      {
+        "h": "Echoing the Endgame Strategy",
+        "p": [
+          "This approach mirrors a similar strategy deployed seven years prior before the premiere of Avengers: Endgame in 2019. During that campaign, the directing duo successfully persuaded millions of viewers to withhold major plot reveals.",
+          "In their recent letter, the filmmakers acknowledged the cooperation of the fandom during that past release, thanking them for gifting each other a spoiler-free viewing experience and hoping for a repeat performance."
+        ]
+      },
+      {
+        "h": "A New Chapter in the Multiverse Saga",
+        "p": [
+          "Framed as a beginning rather than an ending, Avengers: Doomsday arrives as a pivotal turning point for the ongoing Multiverse Saga. The narrative promises to bring together a wide array of superheroes from different corners of the Marvel library.",
+          "Characters ranging from traditional Avengers and X-Men to the Fantastic Four are expected to cross paths in a massive multiversal clash, elevating the stakes for the entire cinematic universe."
+        ]
+      },
+      {
+        "h": "Guarding the Secrets of Victor Von Doom",
+        "p": [
+          "At the center of this new storyline is Doctor Doom, whose impending arrival has intensified anticipation across the fandom. The character's introduction marks a significant milestone for the franchise.",
+          "The letter was accompanied by a silver mask of Victor Von Doom, serving as a striking visual reminder of the formidable villain who is set to dominate the upcoming plot."
+        ]
+      },
+      {
+        "h": "Extreme Measures by Cast and Crew",
+        "p": [
+          "Protecting the narrative integrity of the project required extraordinary measures behind the scenes. The Russos revealed that certain pivotal moments were hidden for years.",
+          "In an effort to prevent leaks, the filmmakers deliberately kept these specific sequences concealed even from members of the cast and crew throughout production."
+        ]
+      },
+      {
+        "h": "High Stakes and Heavy Anticipation",
+        "p": [
+          "Excitement for the film has been heavily fueled by speculation surrounding potential character appearances and the broader future of the Avengers franchise. Adding to the magnitude of the project is the return of Robert Downey Jr. to the Marvel fold, this time portraying Doctor Doom.",
+          "With fans eagerly analyzing clues and debating theories, the desire to preserve the viewing experience has become more crucial than ever."
+        ]
+      },
+      {
+        "h": "Release Details and the Final Rule",
+        "p": [
+          "The movie is scheduled to hit theaters in India a day ahead of its worldwide premiere on December 17, 2026. This staggered release increases the risk of early plot leaks for international audiences.",
+          "Concluding their message with a firm call to action, the directors summarized their stance succinctly: Doom demands your silence."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Joe and Anthony Russo published an open letter on Instagram urging Marvel fans to protect the plot secrets of Avengers: Doomsday and avoid spoilers. Highlighting strict security measures that kept certain moments hidden even from the cast and crew, the filmmakers stressed the importance of experiencing Doctor Doom's MCU debut together in theaters."
+        ]
+      }
+    ],
+    "facts": [
+      "Joe and Anthony Russo posted a letter on Instagram regarding Avengers: Doomsday.",
+      "A similar spoiler plea was made seven years ago before the release of Avengers: Endgame in 2019.",
+      "Robert Downey Jr. is returning to Marvel as Doctor Doom.",
+      "Avengers: Doomsday is scheduled for release in Indian theaters on December 17, 2026, a day ahead of its worldwide premiere."
+    ],
+    "entities": {
+      "people": [
+        "Joe Russo",
+        "Anthony Russo",
+        "Robert Downey Jr."
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday spoiler warning",
+      "Russo Brothers letter Marvel fans",
+      "Doctor Doom Avengers Doomsday",
+      "Robert Downey Jr Marvel return"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156643490,thumbsize-875917,width-1280,height-720,resizemode-75/156643490.jpg",
+        "caption": "Russo Brothers Issue Stern Spoiler Warning for Avengers: Doomsday",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T01:52:35Z"
   }
 };
