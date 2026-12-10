@@ -357519,10 +357519,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Maatrubhumi box office collection",
-      "Salman Khan Maatrubhumi",
-      "Maatrubhumi day 3 collection",
-      "Maatrubhumi vs Eetha box office"
+      "Maatrubhumi box office collection Day 3",
+      "Salman Khan Maatrubhumi India net collection",
+      "Maatrubhumi May War Rest in Peace Rs 20 crore",
+      "Salman Khan war drama Maatrubhumi"
     ],
     "images": [
       {
@@ -357672,10 +357672,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Possible Love film",
-      "Jeon Do-yeon Possible Love",
-      "LAFCA awards winners",
-      "Sophie Okonedo Mouse"
+      "Possible Love Los Angeles Film Critics Association Awards",
+      "Lee Chang-dong Possible Love Best Picture LAFCA",
+      "Jeon Do-yeon Best Actress Possible Love",
+      "52nd LAFCA awards Possible Love"
     ],
     "images": [
       {
@@ -357780,10 +357780,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Aakasamlo Oka Tara box office",
-      "Dulquer Salmaan Aakasamlo Oka Tara",
-      "Aakasamlo Oka Tara day 17 collection",
-      "Aakasamlo Oka Tara budget recovery"
+      "Aakasamlo Oka Tara box office collection Day 17",
+      "Dulquer Salmaan Aakasamlo Oka Tara Sunday collection",
+      "Aakasamlo Oka Tara worldwide gross mark",
+      "Dulquer Salmaan Satvika Veeravalli Aakasamlo Oka Tara"
     ],
     "images": [
       {
@@ -357871,10 +357871,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Vrushakarma box office",
-      "Alias Rukmini collection",
-      "Naga Chaitanya Vrushakarma",
-      "Nithiin Alias Rukmini"
+      "Vrushakarma Alias Rukmini box office Day 3",
+      "Naga Chaitanya Vrushakarma worldwide gross",
+      "Nithiin Alias Rukmini box office",
+      "Vrushakarma vs Alias Rukmini theaters"
     ],
     "images": [
       {
@@ -357983,10 +357983,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Toxic A Fairytale For Grown-Ups budget",
-      "Ramayana film budget Indian cinema",
-      "Hanuman Ansh collection",
-      "Taran Adarsh movie budgets trade experts"
+      "Indian cinema budgets 2026 releases trade experts",
+      "Hanuman Ansh budget and collection",
+      "Indian movie budgets containment 2026",
+      "film industry experts box office 2026"
     ],
     "images": [
       {
@@ -358204,10 +358204,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Aakasamlo Oka Tara",
-      "Dulquer Salmaan",
-      "Aakasamlo Oka Tara box office",
-      "Pavan Sadineni"
+      "Aakasamlo Oka Tara Day 16 box office update",
+      "Dulquer Salmaan Aakasamlo Oka Tara Telugu drama",
+      "Aakasamlo Oka Tara Day 16 collections",
+      "Dulquer Salmaan Aakasamlo Oka Tara milestone"
     ],
     "images": [
       {
@@ -358286,10 +358286,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Gwyneth Paltrow Avengers Doomsday",
-      "Pepper Potts Marvel return",
-      "Gwyneth Paltrow Jimmy Kimmel Live",
-      "Robert Downey Jr Doctor Doom"
+      "Gwyneth Paltrow Avengers: Doomsday rumors",
+      "Gwyneth Paltrow Marvel Cinematic Universe return",
+      "Pepper Potts Avengers: Doomsday Jimmy Kimmel",
+      "Gwyneth Paltrow interview December 2026"
     ],
     "images": [
       {
@@ -358392,10 +358392,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana box office",
-      "Ranbir Kapoor Ramayana",
-      "Ramayana collection Rs 1900 crore",
-      "Nitesh Tiwari Ramayana"
+      "Ramayana box office Day 32 worldwide gross",
+      "Ramayana Ranbir Kapoor Yash Sai Pallavi",
+      "Ramayana Rs 1900 crore gross",
+      "Nitesh Tiwari Ramayana Day 32"
     ],
     "images": [
       {
@@ -358489,10 +358489,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Demon Slayer Infinity Castle",
-      "Infinity Castle Blu-ray",
-      "Tanjiro Kamado",
-      "Crunchyroll Netflix anime"
+      "Demon Slayer Infinity Castle Part 1 Blu-ray",
+      "Demon Slayer Infinity Castle Blu-ray release date",
+      "Demon Slayer Infinity Castle Part 1 Standard and Deluxe",
+      "Demon Slayer Infinity Castle home video"
     ],
     "images": [
       {
@@ -358598,10 +358598,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Avengers Doomsday advance booking",
-      "Avengers Doomsday box office collection",
-      "Avengers Endgame record",
-      "Spider-Man Brand New Day pre booking"
+      "Avengers: Doomsday advance booking records",
+      "Avengers: Doomsday pre-booking milestones",
+      "Avengers: Doomsday gross advance collection",
+      "Avengers: Doomsday ticket counters"
     ],
     "images": [
       {
@@ -358701,10 +358701,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Dog Flowers Live in the Palace",
-      "Park Eun-Bin",
-      "Kim Jae-Won",
-      "Gungeneun Gaeggeuki Sanda"
+      "Park Eun-Bin Kim Jae-Won Dog Flowers Live in the Palace",
+      "Dog Flowers Live in the Palace MBC period drama",
+      "Park Eun-Bin Kim Jae-Won historical romance",
+      "Dog Flowers Live in the Palace Goryeo era"
     ],
     "images": [
       {
@@ -358792,10 +358792,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Love And War",
-      "Ranbir Kapoor Love And War",
-      "Sanjay Leela Bhansali Love And War",
-      "Love And War teaser date"
+      "Sanjay Leela Bhansali Love And War teaser",
+      "Love And War December 9 release",
+      "Ranbir Kapoor Alia Bhatt Vicky Kaushal Love And War",
+      "Love And War teaser report"
     ],
     "images": [
       {
@@ -358878,10 +358878,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Possible Love film",
-      "Los Angeles Film Critics Association",
-      "Lee Chang-dong Possible Love",
-      "All of a Sudden Ryusuke Hamaguchi"
+      "Possible Love Best Film Los Angeles Film Critics Association",
+      "Lee Chang-dong Possible Love LAFCA",
+      "Possible Love 2026 film award",
+      "Los Angeles Film Critics Association Possible Love"
     ],
     "images": [
       {
@@ -358981,10 +358981,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ranveer Singh Rashmika Mandanna",
-      "Abu Dhabi Grand Prix 2026",
-      "Rashmika Mandanna Mysaa",
-      "Ranveer Singh Pralay"
+      "Ranveer Singh Rashmika Mandanna Abu Dhabi Grand Prix",
+      "Ranveer Singh at Yas Marina Circuit",
+      "Rashmika Mandanna Abu Dhabi Grand Prix",
+      "Ranveer Singh Rashmika Mandanna meeting"
     ],
     "images": [
       {
@@ -359066,10 +359066,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Yi-Seob's Romance",
-      "Minhyun",
-      "Kim Hye-Yoon",
-      "tvN drama"
+      "Minhyun Kim Hye-Yoon Yi-Seob's Romance",
+      "Yi-Seob's Romance tvN series leads",
+      "Minhyun Kim Hye-Yoon cast in Yi-Seob's Romance",
+      "Yi-Seob's Romance workplace romance"
     ],
     "images": [
       {
@@ -388081,5 +388081,407 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-10T02:51:34Z"
+  },
+  "1t859rc": {
+    "id": "1t859rc",
+    "type": "news",
+    "headline": "Shah Rukh Khan's King Trailer Speculation Sparked By Director's Cryptic Social Media Post",
+    "dek": "A mysterious update from director Siddharth Anand has ignited intense speculation about an impending trailer launch for the upcoming action thriller King starring Shah Rukh Khan.",
+    "body": [
+      {
+        "h": "Cryptic Social Media Update Sparks Buzz",
+        "p": [
+          "Excitement surrounding the upcoming action thriller King has reached a fever pitch following a mysterious and unexpected social media update from its director, Siddharth Anand. The filmmaker shared a simple one-character post containing just the number five, which immediately caught the attention of film enthusiasts across the internet.",
+          "Followers and movie buffs swiftly interpreted the concise message as a countdown towards the unveiling of the official promotional video for the feature. Observers believe the update hints at a trailer dropping in five days, building immense anticipation right before the scheduled theatrical premiere."
+        ]
+      },
+      {
+        "h": "Theatrical Release and Major Scale",
+        "p": [
+          "The high-octane action film is slated to arrive in cinemas worldwide on Thursday, December 24, 2026, targeting the lucrative Christmas Eve window. Backed by major production houses Red Chillies Entertainment and Marflix Pictures, the project is positioned as one of the most significant cinematic events of the period.",
+          "International distribution for the massive entertainer is being handled by Phars Film, with advance ticket bookings already underway across various overseas territories to cater to the immense global fanbase eagerly waiting to catch the superstar back on the big screen."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew Reunion",
+        "p": [
+          "King brings together an extensive ensemble cast featuring several prominent names from the industry. Alongside the lead star, the film marks the theatrical debut of Suhana Khan and includes acclaimed actors such as Deepika Padukone, Abhishek Bachchan, and Rani Mukerji.",
+          "The impressive lineup is further rounded out by veteran performers Anil Kapoor, Jackie Shroff, and Arshad Warsi. Additionally, the venture reunites the lead actor with director Siddharth Anand following the monumental global triumph of their previous collaboration, Pathaan."
+        ]
+      },
+      {
+        "h": "Chartbuster Musical Numbers",
+        "p": [
+          "Before any official trailer arrival, the film's promotional campaign has already sustained tremendous momentum through the release of two major chartbuster tracks. The first romantic offering, Tu Mil Jaaye, features the lead actor alongside Deepika Padukone and was unveiled to coincide with the superstar's birthday.",
+          "Another energetic addition, the Daddy Cool King version, showcases the lead actor alongside a special appearance by Kareena Kapoor Khan, marking a notable onscreen reunion between the two stars after a span of fifteen years."
+        ]
+      },
+      {
+        "h": "Embracing Paternal Roles Onscreen",
+        "p": [
+          "During a recent Meta promotional event, the lead actor discussed his creative choice to embrace a paternal role opposite his daughter Suhana Khan within the narrative. Reflecting on his career stage, he noted that at age 61, he recognizes the importance of portraying characters appropriate to his actual age.",
+          "He shared that playing a father was a conscious decision so that young audiences watching the feature might feel inspired and wish for a father figure just like the one portrayed on screen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Siddharth Anand posted a cryptic numerical update on social media, fueling speculation about an imminent trailer release for the upcoming action thriller King. Starring Shah Rukh Khan and featuring an ensemble cast including Suhana Khan, the film is scheduled for a worldwide cinematic release on December 24, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan's King is set to hit theatres on Thursday, December 24, 2026.",
+      "Director Siddharth Anand shared a cryptic post that read 5 on December 9, 2026.",
+      "Shah Rukh Khan is 61 years old.",
+      "King features Suhana Khan in her theatrical debut.",
+      "Kareena Kapoor Khan makes a special appearance in the track Daddy Cool (King version).",
+      "Shah Rukh Khan and Kareena Kapoor Khan reunite after 15 years in Daddy Cool."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Rani Mukerji",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Kareena Kapoor Khan",
+        "Ahana Tiwari",
+        "Mark Carney",
+        "Modi",
+        "Revanth Reddy",
+        "Himanta Sarma",
+        "Nukaga",
+        "Salman Khan"
+      ],
+      "titles": [
+        "King",
+        "Pathaan",
+        "Tu Mil Jaaye",
+        "Daddy Cool",
+        "Maatrubhumi",
+        "Avengers",
+        "Dune"
+      ]
+    },
+    "keywords": [
+      "King Shah Rukh Khan",
+      "Siddharth Anand King trailer",
+      "Suhana Khan King movie",
+      "Tu Mil Jaaye King track"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/27/7932-shah-rukh-khan-king-1.png",
+        "caption": "Shah Rukh Khan's King Trailer Speculation Sparked By Director's Cryptic Social Media Post",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T03:52:04Z"
+  },
+  "18j4muy": {
+    "id": "18j4muy",
+    "type": "news",
+    "headline": "Ramayana Box Office Day 35: Epic Earns Rs 3 Crore Worldwide, Is Its Run Ending?",
+    "dek": "Ramayana: Part One added Rs 3.63 crore worldwide on Day 35 as daily earnings slowed, leaving the Rs 2,000-crore milestone still out of reach.",
+    "body": [
+      {
+        "h": "Theatrical Slowdown on Day 35",
+        "p": [
+          "After five weeks of a record-breaking theatrical run, Nitesh Tiwari's Ramayana: Part One is showing signs of a slowdown at the box office. Starring Ranbir Kapoor as Lord Ram and Yash as Ravana, the epic added around Rs 3.63 crore to its worldwide gross on Day 35, according to trade tracker Sacnilk.",
+          "With daily collections dropping to single digits, the film appears to be approaching the final stretch of its theatrical run. The latest figures suggest that the film's theatrical momentum is dwindling significantly after a prolonged stay in cinemas."
+        ]
+      },
+      {
+        "h": "Domestic and Overseas Earnings Breakdown",
+        "p": [
+          "The film collected Rs 2.20 crore India nett on Wednesday, registering a 29 per cent drop from Tuesday's Rs 3.10 crore. Its India gross for the day stood at Rs 2.63 crore, while overseas markets contributed Rs 1 crore, taking the day's worldwide gross to Rs 3.63 crore.",
+          "On Day 35, it played across 3,632 shows in India, averaging Rs 6,057 per show. The overall occupancy for its Hindi 3D version stood at 13.1 per cent, reflecting a cooling off in audience turnout during weekdays."
+        ]
+      },
+      {
+        "h": "Fluctuating Daily Figures",
+        "p": [
+          "The film's collections have also been fluctuating at increasingly lower levels over the past few days. After earning Rs 8.55 crore on Sunday, it saw a sharp fall to Rs 2.45 crore on Monday.",
+          "It recovered slightly to Rs 3.10 crore on Tuesday before dropping again on Wednesday, highlighting the unpredictable nature of its late-stage box office journey."
+        ]
+      },
+      {
+        "h": "Comparing Weekly Collections",
+        "p": [
+          "The film's fifth-week collections underline the ongoing slowdown. Between December 4 and December 9, Ramayana collected Rs 25.95 crore India nett.",
+          "This is considerably lower than its fourth-week total of Rs 62.15 crore, marking a decline of nearly 58 per cent compared to the previous week."
+        ]
+      },
+      {
+        "h": "Milestones and Regional Contributions",
+        "p": [
+          "After 35 days in theatres, Ramayana: Part One has collected Rs 1,080.20 crore India nett and Rs 1,289.58 crore India gross. Its overseas gross stands at Rs 634 crore, taking its worldwide gross collection to Rs 1,923.58 crore.",
+          "Hindi continues to be the film's biggest contributor in India, accounting for Rs 809.80 crore, or 75 per cent of its domestic nett collections. The Kannada version has contributed Rs 87.12 crore, followed by Malayalam at Rs 63.77 crore, Tamil at Rs 60.04 crore and Telugu at Rs 59.47 crore."
+        ]
+      },
+      {
+        "h": "Footfalls and Theatrical Legacy",
+        "p": [
+          "With 4.58 crore footfalls across India, the film has already established itself as one of the biggest theatrical successes of 2026. Its immense multi-language reach has solidified its presence in box office history.",
+          "However, its shrinking weekly totals and lower daily numbers point toward the wind-down of its major exhibition window."
+        ]
+      },
+      {
+        "h": "The Road Ahead to Rs 2,000 Crore",
+        "p": [
+          "So, is Ramayana nearing the end of its theatrical run? Its daily collections and shrinking weekly totals certainly point towards that possibility.",
+          "While it could continue adding to its already impressive worldwide total, the days of massive box office numbers appear to be behind it. The bigger question now is whether it can get closer to the Rs 2,000-crore worldwide milestone before its theatrical run winds down."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nitesh Tiwari's Ramayana: Part One is experiencing a notable slowdown in its fifth week, adding Rs 3.63 crore worldwide on Day 35 to bring its global gross to Rs 1,923.58 crore.",
+          "Starring Ranbir Kapoor and Yash, the epic's dwindling daily figures and falling weekly collections indicate that its historic theatrical run is nearing its final stages while keeping the Rs 2,000-crore mark just out of reach."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part One added Rs 3.63 crore worldwide on Day 35.",
+      "The film was directed by Nitesh Tiwari.",
+      "The film stars Ranbir Kapoor as Lord Ram and Yash as Ravana.",
+      "Day 35 India nett collection was Rs 2.20 crore on Wednesday, a 29 percent drop from Tuesday's Rs 3.10 crore.",
+      "Day 35 India gross was Rs 2.63 crore and overseas gross was Rs 1 crore.",
+      "On Day 35, the film played across 3,632 shows in India with an average of Rs 6,057 per show and 13.1 percent occupancy for the Hindi 3D version.",
+      "Collections on previous days included Rs 8.55 crore on Sunday, Rs 2.45 crore on Monday, and Rs 3.10 crore on Tuesday.",
+      "Fifth-week India nett collection between December 4 and December 9 was Rs 25.95 crore.",
+      "Fourth-week India nett collection was Rs 62.15 crore, marking a 58 percent decline.",
+      "Week 1 India nett collection was Rs 564.60 crore.",
+      "Week 2 India nett collection was Rs 299.15 crore.",
+      "Week 3 India nett collection was Rs 128.35 crore.",
+      "Total India nett collection after 35 days stands at Rs 1,080.20 crore.",
+      "Total India gross collection after 35 days stands at Rs 1,289.58 crore.",
+      "Overseas gross stands at Rs 634 crore.",
+      "Worldwide gross collection stands at Rs 1,923.58 crore.",
+      "Hindi version contributed Rs 809.80 crore domestic nett.",
+      "Kannada version contributed Rs 87.12 crore, Malayalam contributed Rs 63.77 crore, Tamil contributed Rs 60.04 crore, and Telugu contributed Rs 59.47 crore.",
+      "The film recorded 4.58 crore footfalls across India."
+    ],
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Yash"
+      ],
+      "titles": [
+        "Ramayana: Part One"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ramayana Part One collections",
+      "Ranbir Kapoor Yash Ramayana",
+      "Nitesh Tiwari Ramayana earnings"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ramayana-box-office-collection-day-29-04205025-16x9.jpg?VersionId=_.TdHp7YF4HPbov7u4VcBuQOmppenbW_",
+        "caption": "Ramayana Box Office Day 35: Epic Earns Rs 3 Crore Worldwide, Is Its Run Ending?",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 09:13:10 +0530"
+  },
+  "1tceujh": {
+    "id": "1tceujh",
+    "type": "news",
+    "headline": "Yoo Yeon Seok and Cha Joo Young Confirmed to Star in Upcoming Romance Drama 'My Troika'",
+    "dek": "Popular actors Yoo Yeon Seok and Cha Joo Young are set to lead the upcoming ENA Monday-Tuesday romance series 'My Troika', featuring a time-transcending plot and a stellar creative team.",
+    "body": [
+      {
+        "h": "Official Casting Confirmation",
+        "p": [
+          "Major television announcements have revealed that prominent actors Yoo Yeon Seok and Cha Joo Young will share the screen in a brand new television series. The official casting confirmation brings together two highly recognizable faces for an anticipated project that has already begun generating considerable industry attention.",
+          "The upcoming program has been designated as an ENA Monday-Tuesday drama. Viewers and fans of Korean television can expect the series to carve out a distinct space in the network's weekday lineup upon its eventual arrival."
+        ]
+      },
+      {
+        "h": "Premise and Plot Details",
+        "p": [
+          "Titled 'My Troika', the narrative centers on a uniquely compelling premise involving time travel and emotional healing. The story follows Min Sa Joon, an emotionally closed-off bodyguard whose monotonous existence is entirely upended when an unexpected figure materializes right before his eyes.",
+          "That unexpected figure is Cheon Ha Young, an actress whom Min Sa Joon has watched exclusively through black-and-white films every single night. Her sudden appearance bridges a fifty-year gap, thrusting her into a modern world where her past fame is entirely unrecognized."
+        ]
+      },
+      {
+        "h": "Character Breakdown: Min Sa Joon",
+        "p": [
+          "Yoo Yeon Seok steps into the role of Min Sa Joon, a character carrying a complex personal background. Before working as a professional protector, Sa Joon trained as a fencing athlete and ultimately shifted his career path following the tragic passing of his father.",
+          "Living with lingering guilt over his inability to save his father, Sa Joon maintains strict emotional distance from others. However, his professional competence remains exceptionally high, marked by swift decision-making, sharp senses, and considerable bravery."
+        ]
+      },
+      {
+        "h": "Character Breakdown: Cheon Ha Young",
+        "p": [
+          "Cha Joo Young portrays Cheon Ha Young, a legendary 'troika actress' who famously dominated the 1970s Korean film industry. The term highlights a trio of leading women who defined an entire era of cinematic and television pop culture.",
+          "Boasting a haughty and bold demeanor, Ha Young has always insisted on taking the central role wherever she goes. After leaping half a century into the future, she must rebuild her life from scratch in an unfamiliar era."
+        ]
+      },
+      {
+        "h": "Star Perspectives and Expectations",
+        "p": [
+          "Both lead actors have expressed deep enthusiasm regarding their involvement in the project. Cha Joo Young noted that the production demands significant preparation both on and off set, praising the supportive crew and acknowledging the unique challenges of portraying a time-displaced star.",
+          "Yoo Yeon Seok highlighted the charming nature of a love story that transcends temporal boundaries. He pointed out that while his character is adept at guarding others, he struggles with self-care until the arrival of Ha Young initiates his gradual personal transformation."
+        ]
+      },
+      {
+        "h": "Creative Team and Production Pedigree",
+        "p": [
+          "The dramatic venture benefits immensely from an experienced behind-the-scenes crew known for hit television series. Director Oh Hyun Jong, whose previous works include 'Doctor Slump' and 'Weightlifting Fairy Kim Bok Joo', takes charge of the visual direction.",
+          "Meanwhile, the script is penned by screenwriter Choi Ah Il, celebrated for contributing to popular shows like 'My Demon' and 'Mr. Queen'. This combination of directorial and writing talent raises expectations for the overall quality of the production."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Timeline",
+        "p": [
+          "Industry announcements indicate that the television series is currently slated to broadcast during the second half of 2027. Fans will need to exercise patience as production moves forward toward its eventual premiere date.",
+          "As anticipation builds, viewers can pass the time by watching Yoo Yeon Seok in 'Phantom Lawyer' or catching Cha Joo Young's performances in projects like 'The Queen Who Crowns'."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actors Yoo Yeon Seok and Cha Joo Young have officially joined the upcoming ENA romance drama 'My Troika', scheduled to air in the second half of 2027. Directed by Oh Hyun Jong and written by Choi Ah Il, the series explores a time-transcending romance between a guarded bodyguard and a legendary 1970s actress."
+        ]
+      }
+    ],
+    "facts": [
+      "Yoo Yeon Seok and Cha Joo Young were confirmed for the new drama on December 10, 2026.",
+      "The drama is titled 'My Troika'.",
+      "It will air as an ENA Monday-Tuesday drama in the second half of 2027.",
+      "The director of the drama is Oh Hyun Jong.",
+      "The screenwriter of the drama is Choi Ah Il."
+    ],
+    "entities": {
+      "people": [
+        "Yoo Yeon Seok",
+        "Cha Joo Young",
+        "Oh Hyun Jong",
+        "Choi Ah Il"
+      ],
+      "titles": [
+        "My Troika",
+        "Doctor Slump",
+        "Weightlifting Fairy Kim Bok Joo",
+        "My Demon",
+        "Mr. Queen",
+        "Phantom Lawyer",
+        "The Queen Who Crowns"
+      ]
+    },
+    "keywords": [
+      "My Troika",
+      "Yoo Yeon Seok My Troika",
+      "Cha Joo Young My Troika",
+      "My Troika ENA drama"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/10110945/yoo-yeon-seok-cha-joo-young.png",
+        "caption": "Yoo Yeon Seok and Cha Joo Young Confirmed to Star in Upcoming Romance Drama 'My Troika'",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 02:41:18 +0000"
+  },
+  "1ni9f9u": {
+    "id": "1ni9f9u",
+    "type": "news",
+    "headline": "Salman Khan's War Film Maatrubhumi Faces Legal Setback As Song Madirapan Is Pulled From YouTube",
+    "dek": "The controversial track Madirapan from the Salman Khan-starrer Maatrubhumi has been taken down from YouTube after the Supreme Court declined to grant relief to the producers.",
+    "body": [
+      {
+        "h": "The Removal Of Madirapan",
+        "p": [
+          "The track titled Madirapan from the war drama Maatrubhumi: May War Rest in Peace has been officially removed from YouTube following a significant legal development. This digital takedown follows the Apex Court's decision to decline interference with a prior judicial restriction.",
+          "The track became the center of controversy due to specific visual sequences depicting military personnel consuming alcohol and dancing while dressed in official uniforms."
+        ]
+      },
+      {
+        "h": "Supreme Court Proceedings",
+        "p": [
+          "Salman Khan Ventures Private Limited approached the Supreme Court with a petition challenging an earlier ruling delivered by the Punjab and Haryana High Court. However, the bench presiding over the matter expressed clear agreement that the disputed track cast the armed forces in an unfavorable light.",
+          "During the hearing, the apex bench showed distinct reluctance to offer any interim protection to the production banner. Consequently, the legal representatives representing the production house sought permission to withdraw the legal challenge, which the court permitted while granting liberty to seek remedies back at the High Court level."
+        ]
+      },
+      {
+        "h": "High Court And Public Interest Litigation",
+        "p": [
+          "The legal turmoil surrounding the track originated from a Public Interest Litigation filed before the Punjab and Haryana High Court. The PIL raised serious objections regarding the portrayal of military personnel drinking while wearing their uniforms.",
+          "Responding to the petition, the High Court issued an interim order on December 4, instructing the makers to ensure that the controversial video was completely withheld from exhibition across all platforms and media channels."
+        ]
+      },
+      {
+        "h": "Production Challenges And Director's Stance",
+        "p": [
+          "Beyond the legal battles over the music video, the feature has encountered multiple obstacles during its journey from conception to release. Director Apoorva Lakhia recently utilized social media to discuss the immense difficulties faced during production.",
+          "In an extensive Instagram post, the filmmaker revealed feeling creatively stifled due to mandatory alterations imposed on key narrative arcs, shooting locations, and the overall storyline, though he refrained from explicitly naming who requested the script modifications."
+        ]
+      },
+      {
+        "h": "Narrative Rumors And Box Office Struggles",
+        "p": [
+          "The production also faced speculation regarding whether the storyline had been altered under pressure from government authorities. However, Salman Khan firmly denied those circulating reports prior to the legal escalation.",
+          "Meanwhile, the director highlighted that navigating these continuous alterations made the filmmaking process exceptionally arduous, coinciding with the feature's ongoing struggle to perform strongly at the box office while currently playing in cinemas."
+        ]
+      },
+      {
+        "h": "Cast Reactions And Online Reception",
+        "p": [
+          "Amid the controversies and legal roadblocks, the project has still generated varied discussions among the cast and audiences alike. Co-star Heera Sohal recently shared behind-the-scenes insights regarding the lead actor, praising his attentiveness toward the crew's well-being on set.",
+          "On digital platforms, early viewer reactions on social media showcased mixed engagement, with certain internet users labeling the war drama a blockbuster following its theatrical arrival."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The track Madirapan from Salman Khan's war film Maatrubhumi has been taken down from YouTube after the Supreme Court refused to intervene against a Punjab and Haryana High Court order restricting its exhibition. The legal action stemmed from a PIL objecting to the depiction of uniformed military personnel consuming alcohol, adding to a series of production and box office challenges faced by the movie."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan's war drama is titled Maatrubhumi: May War Rest in Peace",
+      "The song removed from YouTube is called Madirapan",
+      "The Supreme Court refused to stay a Punjab and Haryana High Court order",
+      "The Punjab and Haryana High Court issued its interim order on December 4",
+      "The petition was filed by Salman Khan Ventures Private Limited",
+      "Apoorva Lakhia is the director of the film",
+      "Heera Sohal is a star in Maatrubhumi"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Heera Sohal"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Madirapan",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Salman Khan Maatrubhumi",
+      "Madirapan song removed",
+      "Apoorva Lakhia Maatrubhumi"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/07/5119-salman-khan-s-maatrubhumi.png",
+        "caption": "Salman Khan's War Film Maatrubhumi Faces Legal Setback As Song Madirapan Is Pulled From YouTube",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T03:52:04Z"
   }
 };
