@@ -392411,5 +392411,408 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-10T08:24:55+05:30"
+  },
+  "1q8v9vs": {
+    "id": "1q8v9vs",
+    "type": "news",
+    "headline": "Ranbir Kapoor and Alia Bhatt Show Respect to Sham Kaushal at Love And War Trailer Launch",
+    "dek": "Ranbir Kapoor touched the feet of veteran action director Sham Kaushal at the promotional event for Sanjay Leela Bhansali's upcoming period war drama, drawing widespread praise from fans.",
+    "body": [
+      {
+        "h": "The Trailer Launch Event",
+        "p": [
+          "The promotional campaign for the highly anticipated period war drama reached a major milestone with its official trailer launch event. The gathering brought together the prominent star cast alongside acclaimed filmmaker Sanjay Leela Bhansali, who happily posed for the paparazzi.",
+          "Set for a theatrical release in January next year, the film has generated immense buzz across social media and entertainment platforms, making this trailer debut one of the most talked-about happenings of the season."
+        ]
+      },
+      {
+        "h": "Warm Interractions With Sham Kaushal",
+        "p": [
+          "Among the notable attendees at the venue was veteran action director Sham Kaushal, father of co-star Vicky Kaushal. His presence added a warm family dynamic to the star-studded promotional affair as he interacted closely with the leading actors.",
+          "Both Ranbir Kapoor and Alia Bhatt took time out during the proceedings to greet the senior stunt coordinator, demonstrating their warmth and deep regard for him in front of the assembled media."
+        ]
+      },
+      {
+        "h": "Alia Bhatt Embraces the Senior Action Director",
+        "p": [
+          "Alia Bhatt made a stunning appearance at the event wearing a stylish bodycon dress. Upon spotting Sham Kaushal, she walked up to him immediately to seek his blessings.",
+          "The veteran action director warmly hugged her and placed a gentle hand on her head in affection, while Vicky Kaushal stood nearby posing for the cameras."
+        ]
+      },
+      {
+        "h": "Ranbir Kapoor Touches Feet",
+        "p": [
+          "In one of the most discussed moments of the evening, Ranbir Kapoor approached Sham Kaushal and respectfully touched his feet to seek blessings.",
+          "Moved by the gesture, Vicky Kaushal's father pulled the actor into a warm embrace, creating a memorable moment that was heavily captured by photographers."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Cultural Values",
+        "p": [
+          "Photographs and video clips of Ranbir bowing down to touch the senior Kaushal's feet quickly went viral across various social media platforms. Fans flooded the comment sections with appreciation for the actor's upbringing and traditional values.",
+          "Viewers and followers commended both actors for displaying such genuine humility and respect toward industry elders despite their massive star status."
+        ]
+      },
+      {
+        "h": "Plot and Character Dynamics",
+        "p": [
+          "The newly released trailer offers a glimpse into an intense narrative featuring Ranbir Kapoor and Vicky Kaushal portraying Air Force officers. The story explores a gripping love triangle involving both actors alongside Alia Bhatt.",
+          "With Sanjay Leela Bhansali at the helm, the period war drama promises grand visuals, emotional depth, and high-stakes dramatic conflicts when it hits theatres."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ranbir Kapoor and Alia Bhatt met veteran action director Sham Kaushal at the trailer launch event for Sanjay Leela Bhansali's upcoming movie. Ranbir touched Sham Kaushal's feet to seek his blessings while Alia received a warm hug, prompting widespread praise from fans for their respectful conduct.",
+          "The event also showcased the main cast, including Vicky Kaushal, as they promoted the period war drama ahead of its release next January."
+        ]
+      }
+    ],
+    "facts": [
+      "The trailer launch event took place on December 10, 2026.",
+      "The film stars Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
+      "The movie is directed by Sanjay Leela Bhansali.",
+      "Sham Kaushal is Vicky Kaushal's father.",
+      "Ranbir Kapoor touched Sham Kaushal's feet at the event.",
+      "The film features Ranbir Kapoor and Vicky Kaushal as Air Force officers in a love triangle with Alia Bhatt.",
+      "The film is scheduled for release in January of next year."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal",
+        "Sham Kaushal",
+        "Sanjay Leela Bhansali"
+      ],
+      "titles": [
+        "Love And War"
+      ]
+    },
+    "keywords": [
+      "Love And War trailer",
+      "Ranbir Kapoor Sham Kaushal",
+      "Alia Bhatt Love And War",
+      "Sanjay Leela Bhansali movie",
+      "Vicky Kaushal father"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b1a6e112781a-ranbir-kapoor-alia-bhatt-10170490-16x9.jpg",
+        "caption": "Ranbir Kapoor and Alia Bhatt Show Respect to Sham Kaushal at Love And War Trailer Launch",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T14:52:41Z"
+  },
+  "miqjqw": {
+    "id": "miqjqw",
+    "type": "news",
+    "headline": "Saudi Arabia Box Office Crosses 1 Billion Riyals As Local Films Rise",
+    "dek": "The Saudi Arabian theatrical market achieves a historic financial landmark, driven by local productions like 'The Watchful Eyes' challenging Hollywood releases.",
+    "body": [
+      {
+        "h": "Reaching a Billion-Riyal Milestone",
+        "p": [
+          "The theatrical marketplace in Saudi Arabia has officially crossed the symbolic and financial threshold of 1 billion riyals, translating to roughly $267 million in yearly earnings. This achievement arrives for the very first time since cinema halls made their official comeback to the kingdom back in 2018, following a long 35-year prohibition.",
+          "Industry experts note that this rapid expansion highlights a booming entertainment ecosystem. With dozens of modern screens now active across the territory, local and international stakeholders are witnessing unprecedented box-office numbers that cement the region as a vital global film hub."
+        ]
+      },
+      {
+        "h": "The Blockbuster Opening of 'The Watchful Eyes'",
+        "p": [
+          "A major catalyst behind this milestone is the local kidnapping thriller titled 'The Watchful Eyes'. Debuting in its December 3 frame, the film pulled off a massive opening weekend, racking up roughly 530,000 admissions alongside more than $6 million in total ticket receipts, according to tracking data from Comscore.",
+          "The movie's initial box-office numbers managed to outpace record-breaking opening admissions previously established locally by 'Spider-Man: Brand New Day' in July. Industry observers point out that ticket prices for the homegrown feature were initially discounted during a special promotional push, contributing to the staggering volume of admissions."
+        ]
+      },
+      {
+        "h": "Creative Roots and Real-World Inspiration",
+        "p": [
+          "Rooted in true events pulled directly from anti-narcotics records kept by the Saudi ministry of interior, 'The Watchful Eyes' presents a tense narrative centering on a five-year-old child disappearing from a shopping center in Riyadh. The ensuing police investigation ultimately unravels and busts a major drug trafficking ring.",
+          "The production features an entirely Saudi cast and was directed by Robert Grasmere. Furthermore, the project benefited heavily from creative input and collaboration provided by acclaimed filmmaker Phillip Noyce, well known for directing 'Rabbit Proof Fence'."
+        ]
+      },
+      {
+        "h": "Homegrown Hits and Local Market Share",
+        "p": [
+          "According to a report issued by the Saudi Film Commission, more than 500 local, regional, and international films screened inside Saudi cinemas throughout 2026. Homegrown productions collectively contributed over 100 million riyals, which equates to roughly $26.6 million, accounting for more than ten percent of the total local box office pie.",
+          "Aside from 'Watchful Eyes', other prominent domestic hits include the high-octane thriller '7 Dogs' helmed by the directorial duo Adil El Arbi and Bilall Fallah. Shot entirely in Saudi Arabia and starring Monica Bellucci as a trafficker dealing in a lethal new substance named Pink Lady, the film grossed 31 million riyals, roughly $8.4 million. It was followed closely by the family comedy 'Shabab Al Bomb 3' at $8 million and the action comedy 'Aks Seir' at $4.8 million."
+        ]
+      },
+      {
+        "h": "Ministerial Perspective on Cultural Growth",
+        "p": [
+          "Prince Bader bin Abdullah bin Farhan Al Saud, who serves as Saudi Arabia's minister of culture and acts as chairman of the board of directors for the Saudi Film Commission, shared official remarks regarding the landmark achievement. He emphasized the remarkable journey the kingdom has undertaken since movie theaters reopened in 2018.",
+          "He further noted that the simultaneous rise in popularity for indigenous Saudi motion pictures highlights the emergence of a brand-new generation of filmmakers alongside a rapidly growing public appetite for authentic local storytelling."
+        ]
+      },
+      {
+        "h": "Hollywood's Ongoing Footprint",
+        "p": [
+          "Despite the surge in domestic releases, Hollywood blockbusters continue to claim a substantial piece of the Saudi cinematic landscape. Christopher Nolan's 'The Odyssey' currently holds the top spot on the 2026 Saudi box office chart with $20.2 million in earnings.",
+          "Other notable international performers include Antoine Fuqua's biographical drama 'Michael' at $11.2 million, 'Spider-Man: Brand New Day' at $7.7 million, and 'Project Hail Mary' at $4 million. The kingdom is also slated to receive upcoming day-and-date December theatrical rollouts for major projects like 'Avengers: Doomsday' and 'Dune: Part Three'."
+        ]
+      },
+      {
+        "h": "Infrastructure Expansion Supporting the Boom",
+        "p": [
+          "The historic revenue numbers are thoroughly backed by consistent capital investment directed toward upgrading theatrical exhibition infrastructure across the region. Saudi Arabia currently boasts an extensive network consisting of 647 screens operating across 70 distinct cinema locations spread throughout 20 cities.",
+          "This robust footprint represents the most expansive theater network established in the kingdom since the 35-year ban on motion picture exhibition was officially lifted eight years ago."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Saudi Arabia's annual box office has officially surpassed one billion riyals for the first time since cinemas reopened in 2018, fueled by heavy infrastructure investments and strong domestic titles. Local thriller 'The Watchful Eyes' led this surge with a massive opening weekend, outperforming major Hollywood releases in admissions and signaling a thriving future for homegrown cinema."
+        ]
+      }
+    ],
+    "facts": [
+      "Saudi Arabia annual box office surpassed 1 billion riyals ($267 million) for the first time since cinemas returned in 2018.",
+      "Cinemas previously faced a 35-year ban before reopening.",
+      "The Saudi action drama 'The Watchful Eyes' opened in its Dec. 3 frame, garnering 530,000 admissions and over $6 million.",
+      "'The Watchful Eyes' bested opening admissions numbers pulled locally by 'Spider-Man: Brand New Day' in July.",
+      "'The Watchful Eyes' is directed by Robert Grasmere with collaboration from Phillip Noyce.",
+      "More than 500 films screened in Saudi cinemas in 2026, with homegrown productions contributing over 100 million riyals ($26.6 million).",
+      "'7 Dogs' grossed 31 million riyals ($8.4 million) locally.",
+      "'Shabab Al Bomb 3' grossed $8 million.",
+      "'Aks Seir' grossed $4.8 million.",
+      "Christopher Nolan's 'The Odyssey' tops the 2026 Saudi chart with $20.2 million.",
+      "Antoine Fuqua's 'Michael' grossed $11.2 million.",
+      "'Spider-Man: Brand New Day' grossed $7.7 million.",
+      "'Project Hail Mary' grossed $4 million.",
+      "Saudi Arabia has 647 screens in 70 cinemas across 20 cities."
+    ],
+    "entities": {
+      "people": [
+        "Nick Vivarelli",
+        "Renzo Piano",
+        "Robert Grasmere",
+        "Phillip Noyce",
+        "Adil El Arbi",
+        "Bilall Fallah",
+        "Monica Bellucci",
+        "Prince Bader bin Abdullah bin Farhan Al Saud",
+        "Christopher Nolan",
+        "Antoine Fuqua"
+      ],
+      "titles": [
+        "The Watchful Eyes",
+        "Spider-Man: Brand New Day",
+        "Rabbit Proof Fence",
+        "7 Dogs",
+        "Shabab Al Bomb 3",
+        "Aks Seir",
+        "The Odyssey",
+        "Michael",
+        "Project Hail Mary",
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Saudi box office 1 billion riyals",
+      "The Watchful Eyes Saudi movie",
+      "Saudi Film Commission 2026",
+      "The Watchful Eyes box office"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/watchful-eye.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Saudi Arabia Box Office Crosses 1 Billion Riyals As Local Films Rise",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 13:33:15 +0000"
+  },
+  "u96smx": {
+    "id": "u96smx",
+    "type": "news",
+    "headline": "Pakistan Telecommunication Authority Writes to Netflix Again Demanding Restriction of Indian Shows",
+    "dek": "Following a lack of response to an earlier communication, the Pakistan Telecommunication Authority has escalated the matter regarding Indian content on Netflix to the platform's senior management.",
+    "body": [
+      {
+        "h": "Escalation of Content Restrictions",
+        "p": [
+          "The Pakistan Telecommunication Authority has intensified its diplomatic and regulatory push concerning streaming platforms. Following an initial communication sent to Netflix at the end of November which went unanswered, the telecom authority has reached out to the streaming service once again.",
+          "This renewed correspondence specifically targets the availability of Indian entertainment content within the region, framing the demand around regulatory concerns and reciprocal content policies."
+        ]
+      },
+      {
+        "h": "The Catalyst: Jo Bachay Hain Sang Samait Lo",
+        "p": [
+          "The ongoing friction between regulatory bodies began following developments surrounding Netflix's upcoming Pakistani original series, Jo Bachay Hain Sang Samait Lo. The series became a focal point of contention after it faced restrictions within India prior to its scheduled release.",
+          "The project, which is adapted from a 2013 Urdu novel authored by Farhat Ishtiaq, features prominent actors including Fawad Khan, Mahira Khan, and Sanam Saeed."
+        ]
+      },
+      {
+        "h": "Regulatory Demands and Press Releases",
+        "p": [
+          "In an official press release issued from Islamabad, the Pakistan Telecommunication Authority detailed the transmission of a formal follow-up letter to Netflix's senior management. The communication was prompted by the absence of any substantive reply within the stipulated timeframe set by the regulatory body.",
+          "The authority has reiterated its comprehensive demand for the complete suspension of Indian films, dramas, and web series from being streamed on the platform within the country."
+        ]
+      },
+      {
+        "h": "Stance on Cultural Exchanges",
+        "p": [
+          "The regulatory body emphasized that the nation continues to support artistic and cultural collaborations, provided they are built upon foundational principles of mutual respect, non-discrimination, and equal treatment.",
+          "According to the official statements released to the public, the current actions are viewed as a direct response to what officials describe as an alleged ban on Pakistani entertainment content within India."
+        ]
+      },
+      {
+        "h": "Potential Regulatory Measures",
+        "p": [
+          "The communications from the telecommunication authority concluded with a clear warning regarding potential future actions. If the platform fails to demonstrate tangible progress or provide a comprehensive response, further measures will be evaluated.",
+          "Any subsequent steps taken by the authorities would be executed under the framework of applicable domestic laws and regulations governing telecommunications and digital media in the country."
+        ]
+      },
+      {
+        "h": "Background of the Cross-Border Controversy",
+        "p": [
+          "The broader regulatory standoff escalated when the Indian Ministry of Information and Broadcasting requested Netflix to adhere to an advisory ensuring that content originating in Pakistan remained unavailable to audiences in India.",
+          "These regulatory moves followed formal representations and complaints from various industry bodies, including cine worker organizations that had petitioned leadership regarding the platform's upcoming releases."
+        ]
+      },
+      {
+        "h": "Current Status of the Platform",
+        "p": [
+          "As the diplomatic and regulatory discussions continue to unfold between regional authorities and the streaming giant, public responses from the platform's leadership remain absent.",
+          "At the time of writing, Netflix has not publicly addressed the telecommunication authority's follow-up letter or issued any formal statement regarding the contested titles."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Pakistan Telecommunication Authority has sent a second letter to Netflix's senior management after receiving no response to its November communication demanding the restriction of Indian shows. This regulatory action stems from an ongoing dispute following the restriction of the Pakistani original series Jo Bachay Hain Sang Samait Lo in India. Authorities have warned that further measures under domestic laws will be considered if the platform fails to address these concerns."
+        ]
+      }
+    ],
+    "facts": [
+      "The Pakistan Telecommunication Authority sent a letter to Netflix on November 30, 2026.",
+      "A follow-up letter was sent and announced via press release on December 10, 2026, from Islamabad.",
+      "Jo Bachay Hain Sang Samait Lo is based on Farhat Ishtiaq's 2013 Urdu novel.",
+      "The cast of Jo Bachay Hain Sang Samait Lo includes Fawad Khan, Mahira Khan, and Sanam Saeed.",
+      "The Indian Ministry of Information and Broadcasting asked Netflix to follow its advisory regarding content originating in Pakistan on November 26, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Fawad Khan",
+        "Mahira Khan",
+        "Sanam Saeed",
+        "Farhat Ishtiaq",
+        "Neeshita Nyayapati",
+        "Narendra Modi"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Pakistan Telecommunication Authority Netflix",
+      "Jo Bachay Hain Sang Samait Lo",
+      "Fawad Khan Netflix series",
+      "Netflix Indian shows Pakistan"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/10/1600x900/logo/Jo_Bachay__1796905401557_KlQn_1796905401758_VWuQ_20548c97-f4fe-426d-8b9e-4ba00d3b0232_xSQs.png",
+        "caption": "Pakistan Telecommunication Authority Writes to Netflix Again Demanding Restriction of Indian Shows",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 18:18:29 +0530"
+  },
+  "d9hj1e": {
+    "id": "d9hj1e",
+    "type": "news",
+    "headline": "Jacob Elordi and Margot Robbie Named Among Co-Chairs for the 2027 Met Gala",
+    "dek": "The upcoming Metropolitan Museum of Art Costume Institute fundraiser has announced its leadership team and dress code for the 2027 event.",
+    "body": [
+      {
+        "h": "Leadership Team Revealed for 2027",
+        "p": [
+          "Preparations for the upcoming Metropolitan Museum of Art Costume Institute fundraiser are officially underway with the announcement of the official leadership team. A prominent group of entertainment figures has been selected to guide the high-profile annual celebration.",
+          "Joining the veteran leadership at the event, several notable actors and personalities will serve in the primary hosting roles alongside Anna Wintour for the major New York gathering."
+        ]
+      },
+      {
+        "h": "Co-Chair Roster Features Major Stars",
+        "p": [
+          "The official lineup for the upcoming gala includes Jacob Elordi, Margot Robbie, Audra McDonald, and Magic Johnson. These four prominent individuals will take on co-chair responsibilities for the grand evening.",
+          "Their involvement brings a diverse mix of talent from film, stage, and sports to the forefront of fashion's biggest night, operating under the continued guidance of Anna Wintour."
+        ]
+      },
+      {
+        "h": "Date and Venue Set in New York",
+        "p": [
+          "In keeping with long-standing traditions, the high-profile benefit will take place at the Metropolitan Museum of Art in New York. The schedule dictates that the event happens on the first Monday in May.",
+          "For the upcoming year, the official calendar places the specific date on May 3. Additional members comprising the host committee are slated to be revealed at a later point."
+        ]
+      },
+      {
+        "h": "The Official Dress Code Announced",
+        "p": [
+          "Alongside the leadership announcement, organizers have revealed the official theme-inspired dress code for attendees. Participants will dress to match the concept of \"Simply Extraordinary.\"",
+          "This directive sets the stylistic tone for the red carpet arrivals, guiding designers and celebrity guests as they interpret the core philosophy of the evening's accompanying museum showcase."
+        ]
+      },
+      {
+        "h": "Details on the 'extraORDINARY' Exhibition",
+        "p": [
+          "The gala directly coincides with the upcoming museum presentation titled \"extraORDINARY: Fashion and the Poetics of the Everyday.\" The display is scheduled to remain open to the public from May 9, 2027, through January 9, 2028.",
+          "According to institutional descriptions, the showcase focuses on how creative professionals elevate conventional garments and common materials into novel creations through craft, material experimentation, and conceptual wit."
+        ]
+      },
+      {
+        "h": "Leadership Perspectives on the Showcase",
+        "p": [
+          "Museum CEO Max Hollein noted that everyday clothing and objects offer a compelling lens to view the world, inviting visitors to find ingenuity in familiar encounters. The display merges Costume Institute holdings with important loans and fresh acquisitions.",
+          "Andrew Bolton, curator in charge of the Costume Institute, added that ordinary items like a white shirt or a pair of jeans carry personal traces and memories. He explained that designers work with this familiarity to reveal unexpected possibilities within recognized forms."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jacob Elordi, Margot Robbie, Audra McDonald, and Magic Johnson will serve as co-chairs for the 2027 Met Gala alongside Anna Wintour on May 3 at the Metropolitan Museum of Art. The event features the \"Simply Extraordinary\" dress code and coincides with the \"extraORDINARY: Fashion and the Poetics of the Everyday\" exhibition running from May 2027 through January 2028."
+        ]
+      }
+    ],
+    "facts": [
+      "Jacob Elordi, Margot Robbie, Audra McDonald, and Magic Johnson will co-chair the 2027 Met Gala.",
+      "The gala will take place on May 3, 2027, at the Metropolitan Museum of Art in New York.",
+      "The dress code for the event is \"Simply Extraordinary.\"",
+      "The exhibition is titled \"extraORDINARY: Fashion and the Poetics of the Everyday.\"",
+      "The exhibition will be on view from May 9, 2027, through January 9, 2028.",
+      "Max Hollein is the museum's CEO.",
+      "Andrew Bolton is the curator in charge of The Costume Institute."
+    ],
+    "entities": {
+      "people": [
+        "Jacob Elordi",
+        "Margot Robbie",
+        "Audra McDonald",
+        "Magic Johnson",
+        "Anna Wintour",
+        "Max Hollein",
+        "Andrew Bolton"
+      ],
+      "titles": [
+        "extraORDINARY: Fashion and the Poetics of the Everyday"
+      ]
+    },
+    "keywords": [
+      "Jacob Elordi Met Gala",
+      "Margot Robbie Met Gala 2027",
+      "extraORDINARY Fashion and the Poetics of the Everyday",
+      "Met Gala co chairs"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/The-Dog-Stars-World-Premiere-Arrivals-Hurlevent-Photocall-Invest-Fest-2025-The-78th-Annual-Tony-Awards-Arrivals-1000.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Jacob Elordi and Margot Robbie Named Among Co-Chairs for the 2027 Met Gala",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 13:30:00 +0000"
   }
 };

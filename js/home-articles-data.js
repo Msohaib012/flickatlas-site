@@ -30,6 +30,39 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 10 Dec 2026 18:03:30 +0200"
   },
+  "1q8v9vs": {
+    "id": "1q8v9vs",
+    "type": "news",
+    "headline": "Ranbir Kapoor and Alia Bhatt Show Respect to Sham Kaushal at Love And War Trailer Launch",
+    "dek": "Ranbir Kapoor touched the feet of veteran action director Sham Kaushal at the promotional event for Sanjay Leela Bhansali's upcoming period war drama, drawing widespread praise from fans.",
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal",
+        "Sham Kaushal",
+        "Sanjay Leela Bhansali"
+      ],
+      "titles": [
+        "Love And War"
+      ]
+    },
+    "keywords": [
+      "Love And War trailer",
+      "Ranbir Kapoor Sham Kaushal",
+      "Alia Bhatt Love And War",
+      "Sanjay Leela Bhansali movie",
+      "Vicky Kaushal father"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b1a6e112781a-ranbir-kapoor-alia-bhatt-10170490-16x9.jpg",
+        "caption": "Ranbir Kapoor and Alia Bhatt Show Respect to Sham Kaushal at Love And War Trailer Launch",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T14:52:41Z"
+  },
   "oijqol": {
     "id": "oijqol",
     "type": "news",
@@ -60,6 +93,87 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 13:35:16 GMT"
+  },
+  "miqjqw": {
+    "id": "miqjqw",
+    "type": "news",
+    "headline": "Saudi Arabia Box Office Crosses 1 Billion Riyals As Local Films Rise",
+    "dek": "The Saudi Arabian theatrical market achieves a historic financial landmark, driven by local productions like 'The Watchful Eyes' challenging Hollywood releases.",
+    "entities": {
+      "people": [
+        "Nick Vivarelli",
+        "Renzo Piano",
+        "Robert Grasmere",
+        "Phillip Noyce",
+        "Adil El Arbi",
+        "Bilall Fallah",
+        "Monica Bellucci",
+        "Prince Bader bin Abdullah bin Farhan Al Saud",
+        "Christopher Nolan",
+        "Antoine Fuqua"
+      ],
+      "titles": [
+        "The Watchful Eyes",
+        "Spider-Man: Brand New Day",
+        "Rabbit Proof Fence",
+        "7 Dogs",
+        "Shabab Al Bomb 3",
+        "Aks Seir",
+        "The Odyssey",
+        "Michael",
+        "Project Hail Mary",
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Saudi box office 1 billion riyals",
+      "The Watchful Eyes Saudi movie",
+      "Saudi Film Commission 2026",
+      "The Watchful Eyes box office"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/watchful-eye.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Saudi Arabia Box Office Crosses 1 Billion Riyals As Local Films Rise",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 13:33:15 +0000"
+  },
+  "d9hj1e": {
+    "id": "d9hj1e",
+    "type": "news",
+    "headline": "Jacob Elordi and Margot Robbie Named Among Co-Chairs for the 2027 Met Gala",
+    "dek": "The upcoming Metropolitan Museum of Art Costume Institute fundraiser has announced its leadership team and dress code for the 2027 event.",
+    "entities": {
+      "people": [
+        "Jacob Elordi",
+        "Margot Robbie",
+        "Audra McDonald",
+        "Magic Johnson",
+        "Anna Wintour",
+        "Max Hollein",
+        "Andrew Bolton"
+      ],
+      "titles": [
+        "extraORDINARY: Fashion and the Poetics of the Everyday"
+      ]
+    },
+    "keywords": [
+      "Jacob Elordi Met Gala",
+      "Margot Robbie Met Gala 2027",
+      "extraORDINARY Fashion and the Poetics of the Everyday",
+      "Met Gala co chairs"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/The-Dog-Stars-World-Premiere-Arrivals-Hurlevent-Photocall-Invest-Fest-2025-The-78th-Annual-Tony-Awards-Arrivals-1000.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Jacob Elordi and Margot Robbie Named Among Co-Chairs for the 2027 Met Gala",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 13:30:00 +0000"
   },
   "1ebiq3e": {
     "id": "1ebiq3e",
@@ -148,6 +262,39 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 15:14:50 +0200"
+  },
+  "u96smx": {
+    "id": "u96smx",
+    "type": "news",
+    "headline": "Pakistan Telecommunication Authority Writes to Netflix Again Demanding Restriction of Indian Shows",
+    "dek": "Following a lack of response to an earlier communication, the Pakistan Telecommunication Authority has escalated the matter regarding Indian content on Netflix to the platform's senior management.",
+    "entities": {
+      "people": [
+        "Fawad Khan",
+        "Mahira Khan",
+        "Sanam Saeed",
+        "Farhat Ishtiaq",
+        "Neeshita Nyayapati",
+        "Narendra Modi"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Pakistan Telecommunication Authority Netflix",
+      "Jo Bachay Hain Sang Samait Lo",
+      "Fawad Khan Netflix series",
+      "Netflix Indian shows Pakistan"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/10/1600x900/logo/Jo_Bachay__1796905401557_KlQn_1796905401758_VWuQ_20548c97-f4fe-426d-8b9e-4ba00d3b0232_xSQs.png",
+        "caption": "Pakistan Telecommunication Authority Writes to Netflix Again Demanding Restriction of Indian Shows",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 18:18:29 +0530"
   },
   "f88hzv": {
     "id": "f88hzv",
@@ -4550,234 +4697,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-09T07:53:09Z"
-  },
-  "v7900a": {
-    "id": "v7900a",
-    "type": "news",
-    "headline": "Salman Khan's Mother Salma Khan Hospitalised in South Mumbai for Stone-Related Treatment",
-    "dek": "Salma Khan, mother of Bollywood actor Salman Khan, was admitted to a hospital in South Mumbai for a stone-related condition and has successfully undergone a minor surgical procedure.",
-    "entities": {
-      "people": [
-        "Salma Khan",
-        "Salman Khan",
-        "Helen",
-        "Salim Khan",
-        "Apoorva Lakhia",
-        "Chitrangda Singh",
-        "Vamshi Paidipally",
-        "Dil Raju",
-        "Nayanthara"
-      ],
-      "titles": [
-        "Maatrubhumi: May War Rest in Peace",
-        "Battle of Galwa",
-        "SVC63"
-      ]
-    },
-    "keywords": [
-      "Salma Khan hospitalised",
-      "Salman Khan mother health",
-      "Salma Khan Mumbai hospital",
-      "Maatrubhumi May War Rest in Peace"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/08/9243-salman-khan-salma-khan.png",
-        "caption": "Salman Khan's Mother Salma Khan Hospitalised in South Mumbai for Stone-Related Treatment",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-09T07:53:09Z"
-  },
-  "1kt3tps": {
-    "id": "1kt3tps",
-    "type": "news",
-    "headline": "Ramayana Box Office: Ranbir Kapoor Starrer Crosses Rs 1034 Crore Mark in 34 Days",
-    "dek": "The Nitesh Tiwari directed epic drama starring Ranbir Kapoor, Sai Pallavi and Yash continues its steady theatrical run, recording strong numbers even on its fifth Tuesday.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Sai Pallavi",
-        "Yash",
-        "Nitesh Tiwari"
-      ],
-      "titles": [
-        "Ramayana: Part 1",
-        "Dhurandhar: The Revenge"
-      ]
-    },
-    "keywords": [
-      "Ramayana box office collection",
-      "Ranbir Kapoor Ramayana movie",
-      "Ramayana Part 1 day 34 collections",
-      "Ramayana total collection 1034 crore"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2026-12/2116748432_ramayana-2-webp.webp",
-        "caption": "Ramayana Box Office: Ranbir Kapoor Starrer Crosses Rs 1034 Crore Mark in 34 Days",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 13:12:07 +0530"
-  },
-  "wbjwy7": {
-    "id": "wbjwy7",
-    "type": "news",
-    "headline": "Barack Obama Releases His 18 Favorite Films of 2026 With Streaming Details",
-    "dek": "Former US President Barack Obama has shared his annual list of favorite movies, highlighting a diverse mix of Hollywood blockbusters, indie projects, international features, and documentaries.",
-    "entities": {
-      "people": [
-        "Barack Obama",
-        "Steven Spielberg",
-        "Emily Blunt",
-        "Josh O'Connor",
-        "Michelle Obama",
-        "Christopher Nolan",
-        "Matt Damon",
-        "Anne Hathaway",
-        "Tom Holland",
-        "Robert Pattinson",
-        "Zendaya",
-        "Charlize Theron",
-        "Himesh Patel",
-        "Ryan Gosling",
-        "Phil Lord",
-        "Christopher Miller",
-        "Andy Weir",
-        "Lance Oppenheim",
-        "Nathan Fielder",
-        "Elizabeth Holmes",
-        "Amanda Seyfried",
-        "William Greaves",
-        "David Greaves",
-        "Matt Johnson",
-        "Dominic Sessa",
-        "Anthony Bourdain",
-        "Beth de Arajo",
-        "Channing Tatum",
-        "Gemma Chan",
-        "James Gray",
-        "Adam Driver",
-        "Scarlett Johansson",
-        "Miles Teller",
-        "Alshea Harris",
-        "Steven Soderbergh",
-        "Ian McKellen",
-        "Michaela Coel",
-        "Jordan Firstman",
-        "Ryusuke Hamaguchi",
-        "Virginie Efira",
-        "Tao Okamoto",
-        "Pawe Pawlikowski",
-        "Sandra Hller",
-        "Sophy Romvari",
-        "Lee Chang-dong",
-        "Jeon Do-yeon",
-        "Sul Kyung-gu",
-        "Andrew Scott",
-        "Simon Stone",
-        "Ian Charleson",
-        "Olivia Colman",
-        "Mike Leigh"
-      ],
-      "titles": [
-        "Disclosure Day",
-        "The Odyssey",
-        "West Side Story",
-        "The Fabelmans",
-        "Oppenheimer",
-        "Project Hail Mary",
-        "You Can See Everything",
-        "The Dropout",
-        "Once Upon a Time in Harlem",
-        "Tony",
-        "Josephine",
-        "Paper Tiger",
-        "Is God Is",
-        "The Christophers",
-        "Club Kid",
-        "All of a Sudden",
-        "Drive My Car",
-        "Fatherland",
-        "Ida",
-        "Cold War",
-        "Blue Heron",
-        "Possible Love",
-        "Poetry",
-        "Burning",
-        "Elsinore",
-        "Tender Loving Care"
-      ]
-    },
-    "keywords": [
-      "Barack Obama favorite films 2026",
-      "Disclosure Day streaming options",
-      "Christopher Nolan The Odyssey",
-      "Project Hail Mary film streaming"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/barack-obama-095702850-16x9_0.jpg?VersionId=3nb6DxQ0HA3L4d4TdGtIRVs3Y32ai7er",
-        "caption": "Barack Obama Releases His 18 Favorite Films of 2026 With Streaming Details",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 13:10:34 +0530"
-  },
-  "xf8qpz": {
-    "id": "xf8qpz",
-    "type": "news",
-    "headline": "IMDb Reveals Most Popular Indian Series of 2026 With Rajkumar Hirani's Streaming Debut Claiming the Top Spot",
-    "dek": "The year-end streaming roundup highlights the biggest digital hits across major platforms, placing Rajkumar Hirani's cybercrime comedy thriller at number one while showcasing diverse content ranging from military dramas to YouTube releases.",
-    "entities": {
-      "people": [
-        "Rajkumar Hirani",
-        "Ashish Chanchlani",
-        "Vikrant Massey",
-        "Arshad Warsi",
-        "Vir Hirani",
-        "Ali Fazal",
-        "Sonali Bendre",
-        "Prosit Roy",
-        "Ambrish Verma",
-        "Emraan Hashmi",
-        "Divya Dutta",
-        "Kay Kay Menon",
-        "Oni Sen",
-        "Robbie Grewal",
-        "Xerxes Desai",
-        "JRD Tata",
-        "Jim Sarbh"
-      ],
-      "titles": [
-        "Pritam and Pedro",
-        "Raakh",
-        "Sapne vs Everyone",
-        "Ekaki",
-        "Musafir Cafe",
-        "Taskaree: The Smuggler's Web",
-        "Chiraiya",
-        "Adarsh Baal Vidyalaya",
-        "Operation Safed Sagar",
-        "Made in India: A Titan Story",
-        "Sampurna"
-      ]
-    },
-    "keywords": [
-      "Pritam and Pedro IMDb 2026",
-      "most popular Indian series 2026",
-      "Rajkumar Hirani Pritam and Pedro",
-      "Ekaki YouTube series IMDb"
-    ],
-    "images": [
-      {
-        "url": "https://images.indianexpress.com/2026/12/imdb.jpg",
-        "caption": "IMDb Reveals Most Popular Indian Series of 2026 With Rajkumar Hirani's Streaming Debut Claiming the Top Spot",
-        "source": "Indian Express — Entertainment"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 07:25:55 +0000"
   },
   "1rnoz4s": {
     "id": "1rnoz4s",

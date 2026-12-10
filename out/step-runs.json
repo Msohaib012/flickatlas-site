@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T15:21:34Z",
-    "run_id": "48334997990",
-    "status": "success",
-    "checked": {
-     "candidates": 426,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Jumanji: Open World AVOIDS Christmas clash with Shah Rukh Khan’s King in India, to now release on December 31",
-      "'I Was Born Fine': Ibrahim Reveals How He Lost 70% Of Hearing On KWK 9; Admits He's Still In Speech Therapy",
-      "Bigg Boss Telugu 10 Voting Week 14: Who Is In Bottom 3 In Semi Finale Week? Debjani, Aman, Naresh or Ramprasad",
-      "Jumanji: Open World Officially Postponed to December 31 in India, Averting Direct Clash With Shah Rukh Khan's King",
-      "'Streets of Minneapolis' to 'The Odyssey': Obama's 2026 music, movie, book recommendations",
-      "'Aishwarya was hurt when the industry took Salman's side,' says Prahlad Kakkar",
-      "Ranveer picks 'Baazigar' villain Madan Chopra as his Grand Prix winner; Dalip Tahil replies",
-      "Aaryamann Sethi says fiancée Yogita Bihani is not a gold digger: 'I had zero rupees'",
-      "'Eetha' actor Shraddha calls Kriti Sanon her 'favourite actress'; Kriti reacts with warm shoutout",
-      "Karan Johar apologises to Ibrahim Ali Khan for rough start to his career with Nadaaniyan, Sarzameen",
-      "Ibrahim Ali Khan calls Orry ‘irrelevant’, Sara Ali Khan regrets introducing him to her family after he demands apology from Amrita Singh",
-      "Nafisa Ali reveals undergoing her fourth targeted therapy after chemotherapy stopped working for her cancer",
-      "CBFC repeals decision to modify ‘Ambedkar’ name in Makkal Kaavalan, director thanks audience as Manikandan's cop back to being called Ambethkar",
-      "One too many times: Salman Khan says he lost friends for refusing films",
-      "Samay Raina joins Jumanji: Open World as Kevin Hart's Hindi voice",
-      "Sonic The Hedgehog 4's Trailer Leans Into Time Travel, But I’m Bummed About One Change To Kristen Bell’s Amy",
-      "Hallmark Fans Think One Of This Year’s Christmas Movies Should Be A ‘Yearly Thing,’ And Sign Me Up",
-      "'Elsbeth' Goes Birding for a 'Cagney & Lacey' Legend in New Season 4 Sneak Peek",
-      "Penn Badgley and Meghann Fahy’s ‘How To Lose a Guy in 10 Days’ Replacement Gets First Trailer",
-      "Dominic Cooper Is the Ultimate Con Man in Paramount+ Thriller Miniseries ‘Who the Hell Is Hamish?’ | Review"
-     ],
-     "updated": [],
-     "count": 389,
-     "detail": "400 stories, 3 duplicates removed, 26 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-09T15:51:10Z",
     "run_id": "48341406746",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "322 stories, 0 duplicates removed, 13 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T15:52:42Z",
-    "run_id": "48341406746",
+    "run_at": "2026-12-10T14:51:08Z",
+    "run_id": "48572735092",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 313,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ibrahim Ali Khan Opens Up About Losing 70% of His Hearing on Koffee With Karan Season 9",
-      "Silent Witness Season 30 Premiere Date Announced by the BBC",
-      "BBC Confirms Saturday Episode for The Traitors Season 5 Following New Year's Day Launch",
-      "Bigg Boss Telugu 10 Voting Trends Week 14: Semi-Finale Week Brings High Stakes and Danger Zone Speculations"
+      "Mr Bhaarath Early Review: Bhaarath, Samyuktha Viswanathan's Film Receives Positive Pre-Release Feedback",
+      "Sara Ali Khan recalls becoming Ibrahim's 'second mom' after Saif and Amrita's divorce",
+      "Satvika Veeravalli hits back at body shaming after 'Aakasamlo Oka Tara' success",
+      "Exclusive | Mrunal Thakur, Abhishek Banerjee, Sparsh Walia, Rajshri Deshpande and Sumona Chakravarti to shoot in Lucknow",
+      "Archana Puran Singh's son Aaryamann to marry fiancée Yogita Bihani in November 2027, couple share details of their ‘Sooraj Barjatya-style wedding’",
+      "Pakistan telecom authority writes to Netflix again over restricting Indian shows",
+      "Rani Mukerji approaches Bombay HC over obscene online content",
+      "I Know You Know Dunesday Is Coming To Theaters. There Are Two Other Movies That May Be Even Cooler",
+      "Someone Brought Back The MCU Best Chris Argument By Asking Hemsworth Whom He Could ‘Best’",
+      "7 Forgotten '80s Sitcoms That Have Aged Like Milk (#1 Is Unwatchable Today)",
+      "A 100% Rotten Tomatoes Masterpiece Is Officially Available To Stream for Free",
+      "8 Classic Sci-Fi Books That Are Still Perfect From Start to Finish",
+      "5 Unwatchable Fantasy Shows That Were Once Considered Masterpieces",
+      "Ryan Murphy Officially Confirms That ‘Glee’s Return Is “Not a Reboot”",
+      "The 8 Most Influential Novels of the 20th Century, Ranked",
+      "Jamie Foxx & Netflix’s New Olympics Movie With Oscars Potential Gets Gripping Trailer",
+      "Alexander Skarsgård’s Bizarre Wicker Suit Was So Real, It Attracted Unusual Co-Stars",
+      "8 The White Lotus Characters Who Need To Come Back For The 'All-Star' Season",
+      "6 Guillermo Del Toro Creature Designs That Are 10/10 Perfect",
+      "40 Years Later, Frank Miller’s Best Batman Quote Remains The Greatest Quote In Comic History"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 297,
+     "detail": "313 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-10T14:52:41Z",
+    "run_id": "48572735092",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ranbir Kapoor and Alia Bhatt Show Respect to Sham Kaushal at Love And War Trailer Launch",
+      "Saudi Arabia Box Office Crosses 1 Billion Riyals As Local Films Rise",
+      "Pakistan Telecommunication Authority Writes to Netflix Again Demanding Restriction of Indian Shows",
+      "Jacob Elordi and Margot Robbie Named Among Co-Chairs for the 2027 Met Gala"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-09T15:25:00Z",
-    "run_id": "48334997990",
-    "status": "success",
-    "checked": {
-     "candidates": 606,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 606, coming 0"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,29 +1896,27 @@
      "detail": "now 611, coming 0"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-10T14:52:42Z",
+    "run_id": "48572735092",
+    "status": "success",
+    "checked": {
+     "candidates": 611,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 611, coming 0"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-09T15:31:29Z",
-    "run_id": "48334997990",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "716slr",
-      "1se6qwt"
-     ],
-     "updated": [],
-     "count": 2
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2440,27 +2420,32 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-10T15:01:11Z",
+    "run_id": "48572735092",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "oijqol",
+      "1y77osc",
+      "802efj",
+      "1rnoz4s",
+      "1xy2zkl"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T15:31:26Z",
-    "run_id": "48334997990",
-    "status": "success",
-    "checked": {
-     "candidates": 845,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 796 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2874,19 +2859,27 @@
      "detail": "+0 new rows, 9 updated rows, 798 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T15:01:07Z",
+    "run_id": "48572735092",
+    "status": "success",
+    "checked": {
+     "candidates": 849,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 798 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-09T15:31:39Z",
-    "run_id": "48334997990",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3123,32 +3116,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-09T15:52:44Z",
-    "run_id": "48341406746",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ibrahim Ali Khan Opens Up About Losing 70% of His Hearing on Koffee With Karan Season 9",
-      "Silent Witness Season 30 Premiere Date Announced by the BBC",
-      "BBC Confirms Saturday Episode for The Traitors Season 5 Following New Year's Day Launch",
-      "Bigg Boss Telugu 10 Voting Trends Week 14: Semi-Finale Week Brings High Stakes and Danger Zone Speculations"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3670,30 +3650,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-09T15:21:59Z",
-    "run_id": "48334997990",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-10T15:01:10Z",
+    "run_id": "48572735092",
     "status": "success",
     "checked": {
-     "candidates": 19,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 10 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Mera Ghar Ep 23"
+      "Ranbir Kapoor and Alia Bhatt Show Respect to Sham Kaushal at Love And War Trailer Launch",
+      "Saudi Arabia Box Office Crosses 1 Billion Riyals As Local Films Rise",
+      "Pakistan Telecommunication Authority Writes to Netflix Again Demanding Restriction of Indian Shows",
+      "Jacob Elordi and Margot Robbie Named Among Co-Chairs for the 2027 Met Gala"
      ],
-     "updated": [
-      "Mera Ghar Ep 23"
-     ],
-     "count": 2
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3950,19 +3932,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T15:31:39Z",
-    "run_id": "48334997990",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4276,31 +4258,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-09T15:24:58Z",
-    "run_id": "48334997990",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 389 still unprocessed; today by category: movies 7/6, tv_dramas 7/4, episodes 0/2, box_office 11/6, celebrities_events 14/5, upcoming_releases 7/4, ott_streaming 6/4, trailers 5/3, awards 3/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Jumanji: Open World Shifts Release Date in India to Avoid Christmas Box Office Clash with Shah Rukh Khan’s King",
-      "Grantchester Season 11 Final Episodes Get Official UK Release Date on ITV",
-      "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
-      "Filmmaker Prahlad Kakkar Opens Up About Aishwarya Rai's Past Relationship and Industry Reaction"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4801,26 +4771,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-10T14:52:41Z",
+    "run_id": "48572735092",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 297 still unprocessed; today by category: movies 10/6, tv_dramas 11/4, episodes 2/2, box_office 7/6, celebrities_events 8/5, upcoming_releases 4/4, ott_streaming 7/4, trailers 5/3, awards 2/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Ranbir Kapoor and Alia Bhatt Show Respect to Sham Kaushal at Love And War Trailer Launch",
+      "Saudi Arabia Box Office Crosses 1 Billion Riyals As Local Films Rise",
+      "Pakistan Telecommunication Authority Writes to Netflix Again Demanding Restriction of Indian Shows",
+      "Jacob Elordi and Margot Robbie Named Among Co-Chairs for the 2027 Met Gala"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-09T15:26:45Z",
-    "run_id": "48334997990",
-    "status": "success",
-    "checked": {
-     "candidates": 75,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5127,19 +5102,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-10T14:54:01Z",
+    "run_id": "48572735092",
+    "status": "success",
+    "checked": {
+     "candidates": 75,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-09T15:31:39Z",
-    "run_id": "48334997990",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5439,24 +5421,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T15:31:39Z",
-    "run_id": "48334997990",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 2,
+     "count": 403,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5801,19 +5783,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 23,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T15:31:39Z",
-    "run_id": "48334997990",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6063,19 +6050,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-09T15:31:39Z",
-    "run_id": "48334997990",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6310,19 +6297,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T15:31:39Z",
-    "run_id": "48334997990",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6605,19 +6592,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-09T15:31:39Z",
-    "run_id": "48334997990",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6858,19 +6845,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T15:31:39Z",
-    "run_id": "48334997990",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7100,19 +7087,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-09T15:31:39Z",
-    "run_id": "48334997990",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7365,31 +7352,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-08T15:52:02Z",
-    "run_id": "48098175388",
-    "status": "success",
-    "checked": {
-     "candidates": 667,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 653"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7898,19 +7873,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-10T14:53:02Z",
+    "run_id": "48572735092",
+    "status": "success",
+    "checked": {
+     "candidates": 670,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 656"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-09T15:31:39Z",
-    "run_id": "48334997990",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8150,19 +8137,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-09T15:31:39Z",
-    "run_id": "48334997990",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8392,8 +8379,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-10T15:01:19Z",
+    "run_id": "48572735092",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-10T13:58:36Z"
+ "updated_at": "2026-12-10T15:01:19Z"
 }
