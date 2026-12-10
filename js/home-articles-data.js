@@ -30,6 +30,89 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 10 Dec 2026 18:03:30 +0200"
   },
+  "oijqol": {
+    "id": "oijqol",
+    "type": "news",
+    "headline": "Microsoft Store Accidentally Leaks Star Wars: Knights of the Old Republic Remake Trailer Ahead of The Game Awards",
+    "dek": "A premature listing on the Microsoft Store has given eager gamers a first substantial look at the Saber Interactive-developed remake.",
+    "entities": {
+      "people": [
+        "Bastila Shan",
+        "Belle Law"
+      ],
+      "titles": [
+        "Star Wars: Knights of the Old Republic",
+        "Mass Effect 5",
+        "GTA 6"
+      ]
+    },
+    "keywords": [
+      "Star Wars Knights of the Old Republic remake",
+      "Star Wars Knights of the Old Republic trailer leak",
+      "Microsoft Store leak Star Wars",
+      "Saber Interactive Star Wars KOTOR"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/ssa54ab126bac19558cf077a2b131da7773f952c0f.1920x1080-resized-1600x1066-b4efeb8.jpg?resize=1200%2C630",
+        "caption": "Microsoft Store Accidentally Leaks Star Wars: Knights of the Old Republic Remake Trailer Ahead of The Game Awards",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 13:35:16 GMT"
+  },
+  "1ebiq3e": {
+    "id": "1ebiq3e",
+    "type": "news",
+    "headline": "Iman Vellani Confirmed to Return as Ms. Marvel in Avengers: Doomsday",
+    "dek": "Marvel Studios has officially confirmed that Iman Vellani will reprise her role as Kamala Khan in the upcoming film Avengers: Doomsday.",
+    "entities": {
+      "people": [
+        "Iman Vellani",
+        "Hailee Steinfeld",
+        "Kathryn Newton",
+        "Joe Locke",
+        "Xochitl Gomez",
+        "Dominique Thorne",
+        "Elijah Richardson",
+        "Letitia Wright",
+        "Hugh Jackman",
+        "Tobey Maguire",
+        "Robert Downey Jr.",
+        "Pedro Pascal",
+        "Chris Hemsworth",
+        "Vanessa Kirby",
+        "Anthony Russo",
+        "Joe Russo",
+        "Stephen McFeely",
+        "Michael Waldron",
+        "Kevin Feige",
+        "Louis D'Esposito",
+        "Jonathan Schwartz"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "The Marvels",
+        "Countdown to Avengers: Doomsday",
+        "Spider-Man: Brand New Day",
+        "Avengers: Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Iman Vellani",
+      "Ms Marvel Avengers Doomsday",
+      "Kamala Khan Avengers Doomsday",
+      "Avengers Doomsday cast"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/c-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Iman Vellani Confirmed to Return as Ms. Marvel in Avengers: Doomsday",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 13:14:54 GMT"
+  },
   "12nffsn": {
     "id": "12nffsn",
     "type": "news",
@@ -499,6 +582,54 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-10T09:52:25Z"
+  },
+  "ubqp4o": {
+    "id": "ubqp4o",
+    "type": "news",
+    "headline": "Shah Rukh Khan's KING Completes Censor Screening With 3 Hours 17 Minutes Runtime",
+    "dek": "Confirming early ticketing listings, Siddharth Anand’s actioner KING becomes Shah Rukh Khan’s longest film in two decades.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Karan Johar",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Rani Mukerji",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Raghav Juyal",
+        "Diljit Dosanjh",
+        "SS Rajamouli",
+        "Sukumar"
+      ],
+      "titles": [
+        "King",
+        "Pathaan",
+        "Jawan",
+        "Dunki",
+        "Kabhi Alvida Naa Kehna",
+        "Don",
+        "Baazigar"
+      ]
+    },
+    "keywords": [
+      "King film runtime",
+      "Shah Rukh Khan King",
+      "Siddharth Anand King censor",
+      "King cast Suhana Khan"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/shah-rukh-khan-s-king-completes-censor-screening-with-3-hours-17-minutes-runtime1796889801.jpg",
+        "caption": "Shah Rukh Khan's KING Completes Censor Screening With 3 Hours 17 Minutes Runtime",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T15:19:27+05:30"
   },
   "19osm1d": {
     "id": "19osm1d",
@@ -1534,6 +1665,40 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 09:11:32 +0530"
+  },
+  "wn4tbp": {
+    "id": "wn4tbp",
+    "type": "news",
+    "headline": "Samay Raina Set To Voice Kevin Hart In Jumanji: Open World",
+    "dek": "Popular comedian Samay Raina joins the Hindi voice cast for the upcoming Hollywood adventure film Jumanji: Open World.",
+    "entities": {
+      "people": [
+        "Samay Raina",
+        "Kevin Hart",
+        "Dwayne Johnson",
+        "Jack Black",
+        "Karen Gillan",
+        "Siddharth Thampi"
+      ],
+      "titles": [
+        "Jumanji: Open World",
+        "Jaane Jaan"
+      ]
+    },
+    "keywords": [
+      "Samay Raina Jumanji Open World",
+      "Kevin Hart Jumanji Open World",
+      "Samay Raina voice Kevin Hart",
+      "Jumanji Open World release date"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/samay-raina-will-voice-kevin-hart-in-the-upcoming-jumanji-open-world1796839968.jpg",
+        "caption": "Samay Raina Set To Voice Kevin Hart In Jumanji: Open World",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T08:24:55+05:30"
   },
   "3r5czg": {
     "id": "3r5czg",
@@ -4613,178 +4778,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 07:25:55 +0000"
-  },
-  "kirszh": {
-    "id": "kirszh",
-    "type": "news",
-    "headline": "Choreographer Jani Master's Ban Lifted After Wife Sumalatha Apologises to Telugu Industry Leaders",
-    "dek": "The Telugu Film Industry Employees Federation has officially revoked the ban on choreographer Jani Master following an apology from his wife and dancers' association president Sumalatha.",
-    "entities": {
-      "people": [
-        "Jani Master",
-        "Sumalatha",
-        "Vallabhaneni Anil",
-        "Lanka Prasad",
-        "Tummala Prasanna Kumar",
-        "Shaik Jani Basha",
-        "Ayesha"
-      ],
-      "titles": [
-        "Ala Vaikunthapurramuloo",
-        "Maari 2",
-        "Pushpa: The Rise",
-        "Jailer",
-        "Varisu",
-        "Stree 2"
-      ]
-    },
-    "keywords": [
-      "Jani Master ban revoked",
-      "Sumalatha Telugu Film Industry Employees Federation",
-      "Jani Master choreography work",
-      "Tollywood Dancers Association dispute"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Jani_Master_1796800292287_DZkt_1796800292447_Urkk_5b1eae19-ea76-4fa3-ad1a-798b2ac4233b_ctjt.jpg",
-        "caption": "Choreographer Jani Master's Ban Lifted After Wife Sumalatha Apologises to Telugu Industry Leaders",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 12:41:46 +0530"
-  },
-  "10jobtx": {
-    "id": "10jobtx",
-    "type": "news",
-    "headline": "Dhurandhar 2, Ramayana and Hanuman Ansh Lead IMDb’s Most Popular Indian Movies of 2026",
-    "dek": "Aditya Dhar's spy thriller Dhurandhar 2: The Revenge has claimed the top spot on IMDb's list of most popular Indian movies for 2026, followed by Nitesh Tiwari's Ramayana: Part 1 and Vishal Chaturvedi's indie devotional drama Hanuman Ansh.",
-    "entities": {
-      "people": [
-        "Aditya Dhar",
-        "Ranveer Singh",
-        "Nitesh Tiwari",
-        "Ranbir Kapoor",
-        "Sai Pallavi",
-        "Yash",
-        "Vishal Chaturvedi",
-        "Shobhinaw Satyaa",
-        "Neem Karoli Baba",
-        "Suriya",
-        "RJ Balaji",
-        "Venky Atluri",
-        "Rajinikanth",
-        "Nelson Dilipkumar",
-        "SJ Suryah",
-        "Vidya Balan",
-        "Hrithik Roshan",
-        "Mohanlal",
-        "Girish AD",
-        "Nivin Pauly",
-        "Mamitha Baiju",
-        "Imtiaz Ali",
-        "Naseeruddin Shah",
-        "Diljit Dosanjh",
-        "Vedang Raina",
-        "Sharvari",
-        "Gurmeet Singh",
-        "Pankaj Tripathi",
-        "Ali Fazal",
-        "Divyenndu",
-        "Rasika Dugal",
-        "Shweta Tripathi",
-        "Jitendra Kumar",
-        "Ravi Kishan",
-        "Homi Adajania",
-        "Shahid Kapoor",
-        "Kriti Sanon",
-        "Rashmika Mandanna"
-      ],
-      "titles": [
-        "Dhurandhar 2: The Revenge",
-        "Ramayana: Part 1",
-        "Hanuman Ansh",
-        "Karuppu",
-        "Vishwanath & Sons",
-        "Jailer 2",
-        "Bethlehem Kudumba Unit",
-        "Main Vaapas Aaunga",
-        "Mirzapur: The Movie",
-        "Cocktail 2"
-      ]
-    },
-    "keywords": [
-      "Dhurandhar 2",
-      "Ramayana Part 1",
-      "Hanuman Ansh",
-      "IMDb most popular Indian movies 2026",
-      "Suriya Karuppu"
-    ],
-    "images": [],
-    "published": "Wed, 09 Dec 2026 07:02:38 +0000"
-  },
-  "1auimfa": {
-    "id": "1auimfa",
-    "type": "news",
-    "headline": "Maatrubhumi Box Office Collections: Salman Khan Starrer Stalls on Discounted Tuesday and Nears Theatrical Run Conclusion",
-    "dek": "Salman Khan's latest movie Maatrubhumi: May W*r Rest in Peace faces a tough box office phase, recording minimal growth on Tuesday and heading toward a low first week total.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Sandeep"
-      ],
-      "titles": [
-        "Maatrubhumi: May W*r Rest in Peace",
-        "Maatrubhumi"
-      ]
-    },
-    "keywords": [
-      "Maatrubhumi film box office",
-      "Salman Khan Maatrubhumi collections",
-      "Maatrubhumi May War Rest in Peace",
-      "Salman Khan starrer box office drop"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2026-12/1238636776_maatrubhumi-webp.webp",
-        "caption": "Maatrubhumi Box Office Collections: Salman Khan Starrer Stalls on Discounted Tuesday and Nears Theatrical Run Conclusion",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 12:32:03 +0530"
-  },
-  "17vj1xq": {
-    "id": "17vj1xq",
-    "type": "news",
-    "headline": "Classic 1990s Disaster Blockbuster Now Streaming on Amazon Prime",
-    "dek": "The iconic weather-chasing feature film that defined a generation of cinematic thrills is currently accessible for digital viewing on Amazon Prime Video.",
-    "entities": {
-      "people": [
-        "Maria Letícia Gomes",
-        "Helen Hunt",
-        "Bill Paxton",
-        "Jamie Gertz",
-        "Cary Elwes",
-        "Philip Seymour Hoffman",
-        "Jan de Bont"
-      ],
-      "titles": [
-        "Twister",
-        "Dante's Peak",
-        "Volcano",
-        "Deep Impact",
-        "Armageddon",
-        "Twisters"
-      ]
-    },
-    "keywords": [
-      "Twister",
-      "Amazon Prime",
-      "Helen Hunt",
-      "Bill Paxton",
-      "Jan de Bont"
-    ],
-    "images": [],
-    "published": "Wed, 9 Dec 2026 07:00:00 +0000"
   },
   "1rnoz4s": {
     "id": "1rnoz4s",

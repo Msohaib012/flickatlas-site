@@ -392020,5 +392020,396 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 18:03:30 +0200"
+  },
+  "ubqp4o": {
+    "id": "ubqp4o",
+    "type": "news",
+    "headline": "Shah Rukh Khan's KING Completes Censor Screening With 3 Hours 17 Minutes Runtime",
+    "dek": "Confirming early ticketing listings, Siddharth Anand’s actioner KING becomes Shah Rukh Khan’s longest film in two decades.",
+    "body": [
+      {
+        "h": "Pre-Release Milestone Completed",
+        "p": [
+          "With only two weeks remaining before its Christmas Eve premiere, anticipation for Shah Rukh Khan's upcoming theatrical release King has intensified dramatically. The high-profile action production recently crossed a vital pre-release hurdle by finishing its censor screening in Mumbai on Wednesday evening, December 9, concluding around 9 pm.",
+          "Attendees at the private evaluation reportedly reacted very favorably to the project's combination of intense action sequences, mainstream entertainment value, and emotional depth. The completed evaluation formally validated the official duration of 3 hours and 17 minutes, matching previous details displayed on US ticketing platforms like Fandango."
+        ]
+      },
+      {
+        "h": "A Historic Runtime for the Superstar",
+        "p": [
+          "This substantial length establishes King as Shah Rukh Khan's longest cinematic project in twenty years. It easily exceeds the durations of his recent major releases, including Jawan at 2 hours 49 minutes and Pathaan at 2 hours 26 minutes.",
+          "Furthermore, this milestone marks his first motion picture exceeding the three-hour threshold since Karan Johar's directorial venture Kabhi Alvida Naa Kehna debuted back in 2006. The scale constructed by director Siddharth Anand clearly requires every single minute of its extended duration."
+        ]
+      },
+      {
+        "h": "Guarded Plot and Thrilling Climax",
+        "p": [
+          "While specific narrative details continue to be heavily protected, insider whispers stemming from the Mumbai screening have generated immense excitement among supporters. An anonymous source linked to the production team characterized the ending as exceptionally compelling, drawing comparisons between its suspense and Shah Rukh's legendary thriller roles in Don and Baazigar.",
+          "Despite the mounting curiosity, audiences hoping for early plot disclosures must wait until the official theatrical rollout on December 24. Censor board evaluators across domestic and international territories are strictly bound by non-disclosure agreements prohibiting any commentary regarding the narrative or final sequences."
+        ]
+      },
+      {
+        "h": "Social Media Teasers and Countdowns",
+        "p": [
+          "Adding further momentum to the ongoing publicity, director Siddharth Anand shared an enigmatic message on the platform X on Wednesday. The post consisted entirely of the digit '5', prompting enthusiastic followers to interpret it as a precise countdown pointing toward December 14, exactly ten days ahead of the grand premiere.",
+          "In addition to the visual media excitement, musical contributions continue to shape the project's journey. Diljit Dosanjh recently finished recording sessions for the production, offering a public apology regarding minor scheduling delays."
+        ]
+      },
+      {
+        "h": "An All-Star Ensemble Cast",
+        "p": [
+          "The theatrical spectacle features a massive star-studded cast alongside the primary lead. Suhana Khan shares the screen alongside prominent industry names such as Deepika Padukone, Abhishek Bachchan, Rani Mukerji, and Anil Kapoor.",
+          "The stellar lineup is further rounded out by veteran and acclaimed performers including Jackie Shroff, Arshad Warsi, Jaideep Ahlawat, and Raghav Juyal, positioning the project as a major year-end cinematic celebration."
+        ]
+      },
+      {
+        "h": "Context of Recent Blockbuster Success",
+        "p": [
+          "This upcoming release follows a tremendously successful theatrical run for the lead actor throughout 2023. His previous consecutive blockbusters Pathaan, Jawan, and Dunki reestablished his dominance at the box office on a global scale.",
+          "As anticipation builds for this December theatrical arrival, ongoing industry discussions indicate the superstar is already evaluating future collaborations with notable filmmakers like SS Rajamouli and Sukumar for potential upcoming projects."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan's upcoming action film King has completed its censor screening in Mumbai with an official runtime of 3 hours and 17 minutes. Directed by Siddharth Anand and co-starring an extensive ensemble cast, the film stands as the lead actor's longest project in two decades ahead of its December 24 release."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan's King completed its censor screening in Mumbai on Wednesday evening, December 9, wrapping up around 9 pm.",
+      "The official runtime of King is 3 hours and 17 minutes.",
+      "King is Shah Rukh Khan's longest film in twenty years, and his first three-hour-plus outing since Kabhi Alvida Naa Kehna in 2006.",
+      "Jawan had a runtime of 2 hours 49 minutes and Pathaan had a runtime of 2 hours 26 minutes.",
+      "Director Siddharth Anand posted the number '5' on X on Wednesday.",
+      "King stars Suhana Khan, Deepika Padukone, Abhishek Bachchan, Rani Mukerji, Anil Kapoor, Jackie Shroff, Arshad Warsi, Jaideep Ahlawat, and Raghav Juyal.",
+      "The theatrical release date is December 24."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Karan Johar",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Rani Mukerji",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Raghav Juyal",
+        "Diljit Dosanjh",
+        "SS Rajamouli",
+        "Sukumar"
+      ],
+      "titles": [
+        "King",
+        "Pathaan",
+        "Jawan",
+        "Dunki",
+        "Kabhi Alvida Naa Kehna",
+        "Don",
+        "Baazigar"
+      ]
+    },
+    "keywords": [
+      "King film runtime",
+      "Shah Rukh Khan King",
+      "Siddharth Anand King censor",
+      "King cast Suhana Khan"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/shah-rukh-khan-s-king-completes-censor-screening-with-3-hours-17-minutes-runtime1796889801.jpg",
+        "caption": "Shah Rukh Khan's KING Completes Censor Screening With 3 Hours 17 Minutes Runtime",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T15:19:27+05:30"
+  },
+  "oijqol": {
+    "id": "oijqol",
+    "type": "news",
+    "headline": "Microsoft Store Accidentally Leaks Star Wars: Knights of the Old Republic Remake Trailer Ahead of The Game Awards",
+    "dek": "A premature listing on the Microsoft Store has given eager gamers a first substantial look at the Saber Interactive-developed remake.",
+    "body": [
+      {
+        "h": "The Unintentional Leak",
+        "p": [
+          "The gaming community has experienced yet another major pre-release disclosure, though this time the source was entirely internal. Instead of an anonymous user or a rogue forum poster, the digital storefront managed by Microsoft itself published materials for an anticipated title.",
+          "Screenshots and promotional video footage for the project appeared directly on the storefront page. Although staff acted quickly to remove the listing, internet users and platform members preserved copies of the media before the page vanished."
+        ]
+      },
+      {
+        "h": "Timing and The Game Awards",
+        "p": [
+          "The accidental publication occurred immediately prior to The Game Awards, rendering the timing exceptionally awkward for the platform runners. Observers note that the timing strongly suggests the promotional clip was originally earmarked for a formal broadcast debut during the ceremony.",
+          "Major industry events frequently rely on surprise reveals to generate excitement. With the footage already circulating online, the intended surprise factor for the broadcast has been substantially diminished."
+        ]
+      },
+      {
+        "h": "Development Background",
+        "p": [
+          "The project was initially revealed to the public in 2021, but very little official information regarding its development progress emerged in the years following. The original concept stems from BioWare's classic role-playing title released in 2003.",
+          "Development duties for the modern version have been handled by Saber Interactive. The newly surfaced video finally provides the community with a clear demonstration of what the studio has been working on over the development cycle."
+        ]
+      },
+      {
+        "h": "What the Footage Shows",
+        "p": [
+          "The leaked recording offers glimpses of various gameplay elements, including intense combat sequences featuring lightsabers and the application of the Force during engagements. Fans also spotted the return of recognizable characters such as Bastila Shan alongside updated digital environments.",
+          "Fortunately for the teams involved, the leaked material did not feature any specific release date window. This leaves the final scheduling details under wraps while development continues."
+        ]
+      },
+      {
+        "h": "Platforms and Availability",
+        "p": [
+          "Confirmation has emerged regarding the hardware platforms that will support the title upon its eventual launch. The software is slated for release on Xbox Series X/S hardware.",
+          "In addition to standard purchases, subscribers to Game Pass will be granted access to the game on the very first day of its release. Personal computer players will also receive the title, offering an alternative for veterans still playing the 2003 original via Steam."
+        ]
+      },
+      {
+        "h": "Fan Response and Legacy",
+        "p": [
+          "Community reception to the surfaced media has been overwhelmingly enthusiastic. Many online participants have celebrated the preview as reminiscent of a previous era of platform prominence.",
+          "The original 2003 release remains a beloved classic among role-playing enthusiasts. The anticipation for a modernized version has kept the community engaged despite years of relative silence from the developers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Microsoft Store accidentally leaked promotional trailers and screenshots for the upcoming Star Wars: Knights of the Old Republic remake just before The Game Awards. Developed by Saber Interactive, the game is confirmed for release on PC and Xbox Series X/S, with day-one access for Game Pass subscribers."
+        ]
+      }
+    ],
+    "facts": [
+      "Released date of leak report: Thursday, 10 December 2026",
+      "Game originally announced in 2021",
+      "Original game released in 2003",
+      "Developer: Saber Interactive",
+      "Platforms: Xbox Series X/S, PC",
+      "Day one availability on Game Pass"
+    ],
+    "entities": {
+      "people": [
+        "Bastila Shan",
+        "Belle Law"
+      ],
+      "titles": [
+        "Star Wars: Knights of the Old Republic",
+        "Mass Effect 5",
+        "GTA 6"
+      ]
+    },
+    "keywords": [
+      "Star Wars Knights of the Old Republic remake",
+      "Star Wars Knights of the Old Republic trailer leak",
+      "Microsoft Store leak Star Wars",
+      "Saber Interactive Star Wars KOTOR"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/ssa54ab126bac19558cf077a2b131da7773f952c0f.1920x1080-resized-1600x1066-b4efeb8.jpg?resize=1200%2C630",
+        "caption": "Microsoft Store Accidentally Leaks Star Wars: Knights of the Old Republic Remake Trailer Ahead of The Game Awards",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 13:35:16 GMT"
+  },
+  "1ebiq3e": {
+    "id": "1ebiq3e",
+    "type": "news",
+    "headline": "Iman Vellani Confirmed to Return as Ms. Marvel in Avengers: Doomsday",
+    "dek": "Marvel Studios has officially confirmed that Iman Vellani will reprise her role as Kamala Khan in the upcoming film Avengers: Doomsday.",
+    "body": [
+      {
+        "h": "Surprise Confirmation in Podcast Finale",
+        "p": [
+          "Marvel Studios expanded the massive ensemble cast of Avengers: Doomsday just eight days prior to its release. Rather than using a standard press release or a new trailer to make the announcement, the studio chose a subtler approach.",
+          "The confirmation came through a post-credits tag on the final episode of the Countdown to Avengers: Doomsday podcast. As the retrospective series hosted by MCU actors wrapped up, the camera framed a signature director's chair bearing Iman Vellani's name against the Doomsday logo."
+        ]
+      },
+      {
+        "h": "The Return of Kamala Khan",
+        "p": [
+          "This reveal officially locks in Iman Vellani's return as Kamala Khan, also known as Ms. Marvel. This appearance marks her first time back in the Marvel Cinematic Universe since her role in 2023's The Marvels.",
+          "Her absence from the initial roster had previously fueled months of speculation over whether she would sit out the multiversal crossover entirely. Her selection as the host of the final Countdown podcast served as a telling hint leading up to the reveal."
+        ]
+      },
+      {
+        "h": "Building the Next-Generation Team",
+        "p": [
+          "Kamala's inclusion aligns with narrative seeds planted at the conclusion of The Marvels, where she tracked down Kate Bishop to pitch a new team. That scene also hinted at Cassie Lang as another potential member.",
+          "With Hailee Steinfeld and Kathryn Newton already confirmed to reprise their roles as Kate Bishop and Cassie Lang respectively, Vellani's confirmation allows the trio to finally unite on screen as established heroes confront a multiversal threat."
+        ]
+      },
+      {
+        "h": "Young Avengers Speculation",
+        "p": [
+          "Bringing this core trio together immediately revives long-standing rumors surrounding a potential Young Avengers project. While Marvel Studios has yet to formally address these speculations, audience wishlists frequently point toward a younger-hero lineup.",
+          "Other younger-generation characters often discussed by fans include Wiccan, America Chavez, Ironheart, and Patriot. However, out of these fan favorites, only Letitia Wright's Shuri is currently confirmed to join the roster alongside the trio."
+        ]
+      },
+      {
+        "h": "Actor Comments and Crossover Wishes",
+        "p": [
+          "Vellani has previously been candid about her potential return to the MCU, noting in past interviews that Marvel kept her in the dark regarding Kamala's future. She also joked earlier in the year that she prefers the comic-book Champions over the Young Avengers.",
+          "Additionally, Vellani has shared dream crossover wishlists naming Hugh Jackman's Wolverine and Tobey Maguire's Spider-Man. Whether she encounters these legacy heroes in Doomsday remains unconfirmed, as neither actor is officially announced for the film."
+        ]
+      },
+      {
+        "h": "Production and Release Details",
+        "p": [
+          "Avengers: Doomsday is directed by Anthony and Joe Russo with a screenplay by Stephen McFeely and Michael Waldron. The film holds a PG-13 rating and boasts a runtime of 165 minutes.",
+          "The star-studded cast features Robert Downey Jr. as Victor von Doom alongside Pedro Pascal, Chris Hemsworth, and Vanessa Kirby. The movie is scheduled for release on December 18, 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios confirmed Iman Vellani's return as Kamala Khan in Avengers: Doomsday via a post-credits tag on a podcast finale just eight days before the film's release. Her inclusion reunites her with fellow young heroes Kate Bishop and Cassie Lang, setting the stage for potential next-generation team-ups in the upcoming multiversal crossover."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases on December 18, 2026.",
+      "Iman Vellani returns as Kamala Khan / Ms. Marvel.",
+      "The confirmation was revealed in the final episode of the Countdown to Avengers: Doomsday podcast.",
+      "The film has a runtime of 165 minutes and is rated PG-13.",
+      "Anthony and Joe Russo direct Avengers: Doomsday."
+    ],
+    "entities": {
+      "people": [
+        "Iman Vellani",
+        "Hailee Steinfeld",
+        "Kathryn Newton",
+        "Joe Locke",
+        "Xochitl Gomez",
+        "Dominique Thorne",
+        "Elijah Richardson",
+        "Letitia Wright",
+        "Hugh Jackman",
+        "Tobey Maguire",
+        "Robert Downey Jr.",
+        "Pedro Pascal",
+        "Chris Hemsworth",
+        "Vanessa Kirby",
+        "Anthony Russo",
+        "Joe Russo",
+        "Stephen McFeely",
+        "Michael Waldron",
+        "Kevin Feige",
+        "Louis D'Esposito",
+        "Jonathan Schwartz"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "The Marvels",
+        "Countdown to Avengers: Doomsday",
+        "Spider-Man: Brand New Day",
+        "Avengers: Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Iman Vellani",
+      "Ms Marvel Avengers Doomsday",
+      "Kamala Khan Avengers Doomsday",
+      "Avengers Doomsday cast"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/c-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Iman Vellani Confirmed to Return as Ms. Marvel in Avengers: Doomsday",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 13:14:54 GMT"
+  },
+  "wn4tbp": {
+    "id": "wn4tbp",
+    "type": "news",
+    "headline": "Samay Raina Set To Voice Kevin Hart In Jumanji: Open World",
+    "dek": "Popular comedian Samay Raina joins the Hindi voice cast for the upcoming Hollywood adventure film Jumanji: Open World.",
+    "body": [
+      {
+        "h": "Stepping Into The Franchise",
+        "p": [
+          "The upcoming adventure film Jumanji: Open World is fast approaching its theatrical release, bringing fresh excitement to audiences with an unexpected casting announcement. Popular comedian Samay Raina is officially joining the project to lend his voice to one of the main characters. As the third instalment in the modern series, the movie promises to continue the franchise's tradition of high-stakes comedy and action."
+        ]
+      },
+      {
+        "h": "The Character Of Franklin Finbar",
+        "p": [
+          "In the film, Hollywood star Kevin Hart portrays the virtual avatar Franklin 'Mouse' Finbar. Within the game's mechanics, this character possesses distinct strengths including zoology and linguistics, alongside notable weaknesses such as cake, speed, and physical strength. Hart's energetic performance relies heavily on sharp storytelling, physical comedy, and good-natured roasting."
+        ]
+      },
+      {
+        "h": "A Natural Comedic Fit",
+        "p": [
+          "Known for his unfiltered and direct style of stand-up comedy, Samay Raina brings a unique comedic sensibility to the role. As an openly confessed fan of Kevin Hart, Raina holds deep admiration for the Hollywood comedian and entertainer, making this voice-over partnership a meaningful milestone in his career."
+        ]
+      },
+      {
+        "h": "Behind-The-Scenes Humor",
+        "p": [
+          "A promotional behind-the-scenes clip shared by Sony Pictures IN highlighted Raina stepping into the recording booth. True to his comical persona, the comedian humorously asked whether he would be allowed to use curse words during the dubbing process, adding a touch of his signature wit to the production."
+        ]
+      },
+      {
+        "h": "Plot And Star-Studded Cast",
+        "p": [
+          "The movie features a major Hollywood ensemble cast including Dwayne 'The Rock' Johnson, Jack Black, Karen Gillan, and Kevin Hart. While previous chapters focused on the characters navigating the dangerous inside of the game console, this new narrative features the wild world of Jumanji breaking out into the real world, forcing the heroes to contain the chaos."
+        ]
+      },
+      {
+        "h": "Release Details Across India",
+        "p": [
+          "Fans waiting to experience the next chapter can catch the film when it hits cinema halls across India on December 31, 2026. The action-adventure movie will release in multiple languages including English, Hindi, Tamil, and Telugu."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Comedian Samay Raina is joining the voice cast of the upcoming adventure film Jumanji: Open World to voice Kevin Hart's character, Franklin Finbar. The movie features a prominent Hollywood cast and is scheduled to release in Indian cinemas on December 31, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Samay Raina will voice Kevin Hart in Jumanji: Open World",
+      "Jumanji: Open World is the third instalment in the new Jumanji series",
+      "Kevin Hart plays Franklin 'Mouse' Finbar",
+      "Other cast members include Dwayne 'The Rock' Johnson, Jack Black, and Karen Gillan",
+      "The film releases in cinemas on December 31, 2026",
+      "It will release in English, Hindi, Tamil and Telugu"
+    ],
+    "entities": {
+      "people": [
+        "Samay Raina",
+        "Kevin Hart",
+        "Dwayne Johnson",
+        "Jack Black",
+        "Karen Gillan",
+        "Siddharth Thampi"
+      ],
+      "titles": [
+        "Jumanji: Open World",
+        "Jaane Jaan"
+      ]
+    },
+    "keywords": [
+      "Samay Raina Jumanji Open World",
+      "Kevin Hart Jumanji Open World",
+      "Samay Raina voice Kevin Hart",
+      "Jumanji Open World release date"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/samay-raina-will-voice-kevin-hart-in-the-upcoming-jumanji-open-world1796839968.jpg",
+        "caption": "Samay Raina Set To Voice Kevin Hart In Jumanji: Open World",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T08:24:55+05:30"
   }
 };

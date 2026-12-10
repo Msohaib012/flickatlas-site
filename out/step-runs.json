@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T14:51:08Z",
-    "run_id": "48328795756",
-    "status": "success",
-    "checked": {
-     "candidates": 274,
-     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Government Of Telangana Joins The 27th IIFA Weekend & Awards 2027 As Official State Partner",
-      "Pride and Prejudice 2026 Secretly Continues a 31-Year-Old Mr. Darcy Tradition, But You Probably Missed It In The Netflix Series",
-      "Ajith Kumar and director Lokesh Kanagaraj to collaborate together for first time? Here’s what we know",
-      "5 Tamil, Telugu OTT Releases to Watch This Week: Sharwanand’s Bhogi to DNK and Arjun Das’ John Doe",
-      "Yash and Radhika Pandit's 10th Anniversary: Actress drops unseen glimpse from wedding, says ‘Thousand reasons to choose’",
-      "EXCLUSIVE: Jason Momoa on sharing screen space with son Nakoa Wolf-Momoa in Dune Part Three: 'It’s overly emotional'",
-      "Maatrubhumi Box Office Collections: Salman Khan starrer shows no growth on discounted Tuesday, nears theatrical end",
-      "Eetha Box Office Collections: Shraddha Kapoor’s film spikes by 17 per cent on discounted Tuesday, nets Rs 39 crore in 5 days",
-      "Pink separates from Carey Hart after nearly 21 years of marriage; Couple shares joint statement",
-      "Salman Khan says people are paying money for trolling",
-      "Katrina Kaif hugs Vicky Kaushal, gives him a sweet kiss in unseen pics on their 5th wedding anniversary",
-      "Censor board reverses decision to mute Ambedkar's name in Makkal Kaavalan",
-      "A Popular Avengers: Doomsday Theory Just Got A Lot Of Traction After The Russos Dodged A Big Question",
-      "One TV Trivia Category Jeopardy’s Ken Jennings Definitely Does NOT Excel At",
-      "Netflix's 'Emily in Paris' Is Officially Expanding Into a Target Near You",
-      "HBO Confirms Harry Potter Yearly Release Plan Is Officially in Trouble",
-      "40 Years Later, ‘Spaceballs’ Officially Brings Back Rick Moranis’ Dark Helmet in First Trailer",
-      "The 10 Greatest Classic Movies of All Time, Ranked",
-      "Slayground Trailer Previews Tense A24 Thriller Movie With Sophie Wilde & Matty Matheson",
-      "Cameron Diaz Gives a Very Unexpected Reply to Shrek 5 Reunion Question"
-     ],
-     "updated": [],
-     "count": 261,
-     "detail": "274 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-09T15:21:34Z",
     "run_id": "48334997990",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "392 stories, 7 duplicates removed, 147 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T15:25:00Z",
-    "run_id": "48334997990",
+    "run_at": "2026-12-10T13:51:49Z",
+    "run_id": "48560767304",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 335,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Jumanji: Open World Shifts Release Date in India to Avoid Christmas Box Office Clash with Shah Rukh Khan’s King",
-      "Grantchester Season 11 Final Episodes Get Official UK Release Date on ITV",
-      "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
-      "Filmmaker Prahlad Kakkar Opens Up About Aishwarya Rai's Past Relationship and Industry Reaction"
+      "Mr Bhaarath Early Review: Bhaarath, Samyuktha Viswanathan's Film Receives Positive Pre-Release Feedback",
+      "Sara Ali Khan recalls becoming Ibrahim's 'second mom' after Saif and Amrita's divorce",
+      "Aaryamann and Yogita plan intimate home wedding",
+      "Satvika Veeravalli hits back at body shaming after 'Aakasamlo Oka Tara' success",
+      "Gulshan marries Kallirroi for the second time after divorce in 2020",
+      "Exclusive | Mrunal Thakur, Abhishek Banerjee, Sparsh Walia, Rajshri Deshpande and Sumona Chakravarti to shoot in Lucknow",
+      "Archana Puran Singh's son Aaryamann to marry fiancée Yogita Bihani in November 2027, couple share details of their ‘Sooraj Barjatya-style wedding’",
+      "Pakistan telecom authority writes to Netflix again over restricting Indian shows",
+      "Rani Mukerji approaches Bombay HC over obscene online content",
+      "I Know You Know Dunesday Is Coming To Theaters. There Are Two Other Movies That May Be Even Cooler",
+      "Someone Brought Back The MCU Best Chris Argument By Asking Hemsworth Whom He Could ‘Best’",
+      "7 Forgotten '80s Sitcoms That Have Aged Like Milk (#1 Is Unwatchable Today)",
+      "A 100% Rotten Tomatoes Masterpiece Is Officially Available To Stream for Free",
+      "8 Classic Sci-Fi Books That Are Still Perfect From Start to Finish",
+      "5 Unwatchable Fantasy Shows That Were Once Considered Masterpieces",
+      "Ryan Murphy Officially Confirms That ‘Glee’s Return Is “Not a Reboot”",
+      "The 8 Most Influential Novels of the 20th Century, Ranked",
+      "Jamie Foxx & Netflix’s New Olympics Movie With Oscars Potential Gets Gripping Trailer",
+      "Alexander Skarsgård’s Bizarre Wicker Suit Was So Real, It Attracted Unusual Co-Stars",
+      "'Doomsday' Officially Confirms the Return of Another Avenger Just 8 Days Before Release"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 313,
+     "detail": "322 stories, 0 duplicates removed, 13 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-10T13:52:29Z",
+    "run_id": "48560767304",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Shah Rukh Khan's KING Completes Censor Screening With 3 Hours 17 Minutes Runtime",
+      "Microsoft Store Accidentally Leaks Star Wars: Knights of the Old Republic Remake Trailer Ahead of The Game Awards",
+      "Iman Vellani Confirmed to Return as Ms. Marvel in Avengers: Doomsday",
+      "Samay Raina Set To Voice Kevin Hart In Jumanji: Open World"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-09T14:51:53Z",
-    "run_id": "48328795756",
-    "status": "success",
-    "checked": {
-     "candidates": 606,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 606, coming 0"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,26 +1896,27 @@
      "detail": "now 611, coming 0"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-09T14:51:55Z",
-    "run_id": "48328795756",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-10T13:52:30Z",
+    "run_id": "48560767304",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 611,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 611, coming 0"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2435,27 +2418,31 @@
      "count": 3
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-10T13:58:25Z",
+    "run_id": "48560767304",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "oijqol",
+      "wbjwy7",
+      "1rnoz4s",
+      "1xy2zkl"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T14:51:54Z",
-    "run_id": "48328795756",
-    "status": "success",
-    "checked": {
-     "candidates": 845,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 796 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2869,19 +2856,27 @@
      "detail": "+0 new rows, 9 updated rows, 798 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T13:58:23Z",
+    "run_id": "48560767304",
+    "status": "success",
+    "checked": {
+     "candidates": 849,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 798 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3118,33 +3113,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-09T15:31:28Z",
-    "run_id": "48334997990",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Jumanji: Open World Shifts Release Date in India to Avoid Christmas Box Office Clash with Shah Rukh Khan’s King",
-      "Grantchester Season 11 Final Episodes Get Official UK Release Date on ITV",
-      "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
-      "Mera Ghar Episode 23 — Watch Online on ARY Digital",
-      "Filmmaker Prahlad Kakkar Opens Up About Aishwarya Rai's Past Relationship and Industry Reaction"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3666,19 +3647,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-10T13:58:24Z",
+    "run_id": "48560767304",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Microsoft Store Accidentally Leaks Star Wars: Knights of the Old Republic Remake Trailer Ahead of The Game Awards",
+      "Iman Vellani Confirmed to Return as Ms. Marvel in Avengers: Doomsday",
+      "Shah Rukh Khan's KING Completes Censor Screening With 3 Hours 17 Minutes Runtime",
+      "Samay Raina Set To Voice Kevin Hart In Jumanji: Open World"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3939,19 +3933,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-10T13:51:53Z",
+    "run_id": "48560767304",
+    "status": "success",
+    "checked": {
+     "candidates": 17,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 10 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4265,31 +4266,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-09T14:51:52Z",
-    "run_id": "48328795756",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 261 still unprocessed; today by category: movies 7/6, tv_dramas 6/4, episodes 0/2, box_office 11/6, celebrities_events 12/5, upcoming_releases 6/4, ott_streaming 6/4, trailers 5/3, awards 3/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Comic Book Legend And Filmmaker Frank Miller Passes Away At 69",
-      "Maatrubhumi Box Office Collections: Salman Khan Starrer Stalls on Discounted Tuesday and Nears Theatrical Run Conclusion",
-      "Spaceballs: The New One Official Trailer Brings Back Rick Moranis As Dark Helmet",
-      "Katrina Kaif and Vicky Kaushal Celebrate Fifth Wedding Anniversary With Unseen Photos"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4790,19 +4779,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-10T13:52:28Z",
+    "run_id": "48560767304",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 313 still unprocessed; today by category: movies 10/6, tv_dramas 11/4, episodes 2/2, box_office 6/6, celebrities_events 7/5, upcoming_releases 4/4, ott_streaming 6/4, trailers 4/3, awards 2/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Shah Rukh Khan's KING Completes Censor Screening With 3 Hours 17 Minutes Runtime",
+      "Microsoft Store Accidentally Leaks Star Wars: Knights of the Old Republic Remake Trailer Ahead of The Game Awards",
+      "Iman Vellani Confirmed to Return as Ms. Marvel in Avengers: Doomsday",
+      "Samay Raina Set To Voice Kevin Hart In Jumanji: Open World"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5116,19 +5117,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5423,24 +5424,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
+     "count": 391,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5785,19 +5786,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 25,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6047,19 +6053,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6294,19 +6300,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6589,19 +6595,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6842,19 +6848,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7084,19 +7090,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7345,6 +7351,16 @@
     "category": "Trending News",
     "run_at": "2026-12-10T13:02:33Z",
     "run_id": "48549789096",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7888,16 +7904,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-09T15:31:39Z",
     "run_id": "48334997990",
     "status": "skipped",
@@ -8134,19 +8140,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-09T14:52:04Z",
-    "run_id": "48328795756",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8376,8 +8382,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-10T13:58:36Z",
+    "run_id": "48560767304",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-10T13:02:33Z"
+ "updated_at": "2026-12-10T13:58:36Z"
 }
