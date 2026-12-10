@@ -4481,7 +4481,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-06",
     "date_kind": "release",
     "runtime": 144,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "popularity": 15.618
   },
   "1355228": {
@@ -26139,7 +26146,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-05",
     "date_kind": "release",
     "runtime": 129,
-    "providers": []
+    "providers": [
+      {
+        "name": "Angel Studios",
+        "logo_path": "/pusUxS9dP5VK7HkN8SLf2wnP9gm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ]
   },
   "1733518": {
     "id": 1733518,
@@ -29935,7 +29949,14 @@ window.FA_PUBLISHED = {
       }
     ],
     "created_by": [],
-    "providers": []
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ]
   },
   "1445172": {
     "id": 1445172,
@@ -44114,12 +44135,6 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [
       {
-        "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
-        "type": "flatrate"
-      },
-      {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
         "region": "US",
@@ -50181,6 +50196,12 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "runtime": 0,
     "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
       {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
@@ -86536,7 +86557,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-15",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Curiosity University Amazon Channel",
+        "logo_path": "/nHcjSvLY2MoIwRz8N5DJF45uYuq.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1863391": {

@@ -387658,5 +387658,428 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-10T01:52:35Z"
+  },
+  "3r5czg": {
+    "id": "3r5czg",
+    "type": "news",
+    "headline": "Andhra Pradesh High Court Disposes Of PIL After Netflix Refuses India Release for Jo Bachay Hain Sang Samait Lo",
+    "dek": "The Andhra Pradesh High Court has closed a public interest litigation regarding the Pakistani series starring Fawad Khan and Mahira Khan after the Centre confirmed Netflix will not release the show in India.",
+    "body": [
+      {
+        "h": "Court Closes PIL Following Netflix Decision",
+        "p": [
+          "The legal proceedings surrounding the anticipated Indian release of the Pakistani streaming project have come to a close. The Andhra Pradesh High Court officially disposed of a public interest litigation that aimed to block the platform from broadcasting the series locally.",
+          "This outcome arrived after the Union government informed the judicial bench that the streaming service had explicitly stated to the Ministry of Information and Broadcasting that the program would not be made accessible to viewers in the country."
+        ]
+      },
+      {
+        "h": "Bench Observation and Government Submission",
+        "p": [
+          "During the court proceedings, a Division Bench consisting of Chief Justice Lisa Gill and Justice Challa Gunaranjan reviewed the update presented by the government. Deputy Solicitor General T Niranjan represented the Union of India during the hearing.",
+          "The counsel presented an official communication received from the Ministry of Information and Broadcasting dated December 1. Because the platform had already dropped its plans for the regional rollout, the bench determined the petition was rendered infructuous and closed the matter without issuing a separate judgment on the underlying legal debates."
+        ]
+      },
+      {
+        "h": "Origins of the Legal Challenge",
+        "p": [
+          "The litigation was originally initiated by Vijayawada-based petitioner K Kranthi Kumar. The filing requested formal directives compelling the Union government to prevent Netflix Entertainment India Services LLP from distributing the Pakistani production.",
+          "The petitioner argued that official inaction regarding an earlier representation submitted on November 25 was legally flawed. The legal challenge also cited specific compliance issues relating to the Information Technology Act, 2000, along with constitutional provisions under Articles 14 and 21."
+        ]
+      },
+      {
+        "h": "Advisory Regulations Governing Pakistani Content",
+        "p": [
+          "The dispute found its roots in regulatory guidelines concerning media originating from neighboring nations. Specifically, the petitioner highlighted an advisory issued by the Centre on May 8, 2025.",
+          "That directive instructed digital platforms, intermediaries, and media streaming services operating within the territory to halt the distribution of foreign web series, films, music tracks, and related content sourced from Pakistan."
+        ]
+      },
+      {
+        "h": "Star Cast and Production Background",
+        "p": [
+          "The series at the center of the regulatory discussion features prominent actors Fawad Khan and Mahira Khan in lead roles. Both performers enjoy significant international recognition and sizeable fan bases.",
+          "The involvement of these major artists generated substantial anticipation for the project across global audiences, even as it encountered complex distribution hurdles regarding its planned geographic reach."
+        ]
+      },
+      {
+        "h": "Resolution Without a Judicial Ruling",
+        "p": [
+          "Because the streaming provider elected to withhold the title from its Indian catalog voluntarily, the court avoided issuing a detailed verdict on the broader statutory questions raised in the petition.",
+          "The legal chapter concluded strictly on the grounds that the primary grievance outlined in the filing had already been resolved through the platform's independent communication with federal authorities."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Andhra Pradesh High Court disposed of a public interest litigation filed by K Kranthi Kumar seeking to block the streaming of the Pakistani series Jo Bachay Hain Sang Samait Lo in India. The decision followed a submission by Deputy Solicitor General T Niranjan, who noted that Netflix informed the Ministry of Information and Broadcasting on December 1 that the show would not be released on its Indian platform. Consequently, the division bench closed the matter as infructuous without issuing a formal ruling on the legal arguments."
+        ]
+      }
+    ],
+    "facts": [
+      "The Andhra Pradesh High Court disposed of a PIL seeking a ban on the India streaming of Jo Bachay Hain Sang Samait Lo.",
+      "Netflix informed the Ministry of Information and Broadcasting that the series would not be made available on its service in India.",
+      "The Division Bench comprised Chief Justice Lisa Gill and Justice Challa Gunaranjan.",
+      "Deputy Solicitor General T Niranjan appeared for the Union government.",
+      "The Ministry of Information and Broadcasting received communication from Netflix on December 1, 2026.",
+      "The petitioner who filed the PIL was Vijayawada-based K Kranthi Kumar.",
+      "The petitioner submitted a representation on November 25.",
+      "The Centre's advisory regarding streaming content originating in Pakistan was issued on May 8, 2025."
+    ],
+    "entities": {
+      "people": [
+        "Fawad Khan",
+        "Mahira Khan",
+        "Lisa Gill",
+        "Challa Gunaranjan",
+        "T Niranjan",
+        "K Kranthi Kumar",
+        "Mudit Bhatnagar"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Jo Bachay Hain Sang Samait Lo",
+      "Andhra Pradesh High Court",
+      "Netflix India release",
+      "Fawad Khan Mahira Khan"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156643854,thumbsize-100136,width-1280,height-720,resizemode-75/156643854.jpg",
+        "caption": "Andhra Pradesh High Court Disposes Of PIL After Netflix Refuses India Release for Jo Bachay Hain Sang Samait Lo",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T02:51:34Z"
+  },
+  "1ebcyma": {
+    "id": "1ebcyma",
+    "type": "news",
+    "headline": "Ben Affleck and Matt Damon Team Up for Food Network's 'Dan the Donut Man'",
+    "dek": "Longtime collaborators Ben Affleck and Matt Damon are producing a new Food Network series titled Dan the Donut Man, starring Dunkin’ Head of Donut Development Dan Cole.",
+    "body": [
+      {
+        "h": "New Producing Venture",
+        "p": [
+          "Hollywood figures Ben Affleck and Matt Damon are expanding their television portfolio by producing a brand new series for the Food Network. The project, titled Dan the Donut Man, features Dan Cole, who serves as the Head of Donut Development for Dunkin’.",
+          "The creative partners are bringing this culinary show to the screen through their production company, Artists Equity. The series is scheduled to make its television debut early in the new year."
+        ]
+      },
+      {
+        "h": "Exploring Culinary Destinations",
+        "p": [
+          "The show follows Dan Cole as he travels across eight different locations to examine local food traditions and culinary history. The featured destinations include Albuquerque, Boston, Dallas/Fort Worth, Los Angeles, Miami, New Orleans, Philadelphia, and Seattle.",
+          "Rather than sticking purely to tasting food, Dan dives directly into regional ingredients and local cultures. His journey involves participating in activities such as partying at Miami nightclubs and stepping into a ring for a Muay Thai demonstration in Los Angeles."
+        ]
+      },
+      {
+        "h": "Innovative Pastry Creations",
+        "p": [
+          "Throughout the episodes, Dan pushes the boundaries of traditional pastry making by developing a wide variety of unique recipes. His creations range from classic sweet items like a King Cake Donut to unhindered savory options such as a Texas BBQ Donut.",
+          "No flavor concept is left off the table as he experiments with what a donut can become. Viewers will also have the chance to experience these flavors firsthand when eight donuts inspired by the show arrive at select Dunkin' locations nationwide in March."
+        ]
+      },
+      {
+        "h": "Collaboration and Commentary",
+        "p": [
+          "Ben Affleck expressed gratitude toward the network and long-standing partners at Dunkin' for bringing the project together. He highlighted that Dan Cole is the creative mind behind many popular flavors and expressed joy in finally bringing him in front of the camera.",
+          "Betsy Ayala, President of Food Network, praised the partnership, calling the show a dream come true for dessert lovers. Jill Nelson, Chief Marketing Officer at Dunkin', added that the series provides a rare look inside the brand's creative innovation process."
+        ]
+      },
+      {
+        "h": "Broadcast and Streaming Details",
+        "p": [
+          "The premiere of Dan the Donut Man is officially scheduled for Friday, January 22nd, at 9:30 pm ET/PT. For viewers who prefer streaming, episodes will become available to stream the very next day on HBO Max."
+        ]
+      },
+      {
+        "h": "Partnership History",
+        "p": [
+          "This television project adds to a long list of collaborations between Ben Affleck and Matt Damon. Their joint producing credits span various movies such as Air, The Greatest Love Story Never Told, Unstoppable, Kiss of the Spider Woman, The Accountant 2, The Rip, and Animals.",
+          "In addition to film work, their television credits include shows like City on a Hill, The Runner, Project Greenlight, Incorporated, and Push, Nevada. Ben Affleck has also maintained a personal working relationship with Dunkin', which included starring in the brand's Super Bowl commercial earlier in the year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ben Affleck and Matt Damon are producing a new Food Network series titled Dan the Donut Man through Artists Equity, featuring Dunkin' Head of Donut Development Dan Cole. The eight-episode show explores culinary traditions across multiple cities and debuts on January 22nd before streaming on HBO Max."
+        ]
+      }
+    ],
+    "facts": [
+      "Ben Affleck and Matt Damon are producing Dan the Donut Man through Artists Equity.",
+      "Dan Cole is the Dunkin Head of Donut Development.",
+      "The series consists of eight episodes.",
+      "Featured locations include Albuquerque, Boston, Dallas/Ft. Worth, Los Angeles, Miami, New Orleans, Philadelphia, and Seattle.",
+      "Dan Cole creates items ranging from a King Cake Donut to a Texas BBQ Donut.",
+      "Eight donuts inspired by the series will arrive at select Dunkin restaurants in March.",
+      "Dan the Donut Man debuts on Friday, January 22nd, at 9:30 pm ET/PT.",
+      "The show will stream the next day on HBO Max.",
+      "Previous movie productions by Ben and Matt include Air, The Greatest Love Story Never Told, Unstoppable, Kiss of the Spider Woman, The Accountant 2, The Rip, and Animals.",
+      "Previous TV shows produced by Ben and Matt include City on a Hill, The Runner, Project Greenlight, Incorporated, and Push, Nevada."
+    ],
+    "entities": {
+      "people": [
+        "Ben Affleck",
+        "Matt Damon",
+        "Dan Cole",
+        "Betsy Ayala",
+        "Jill Nelson"
+      ],
+      "titles": [
+        "Dan the Donut Man",
+        "Air",
+        "The Greatest Love Story Never Told",
+        "Unstoppable",
+        "Kiss of the Spider Woman",
+        "The Accountant 2",
+        "The Rip",
+        "Animals",
+        "City on a Hill",
+        "The Runner",
+        "Project Greenlight",
+        "Incorporated",
+        "Push, Nevada"
+      ]
+    },
+    "keywords": [
+      "Ben Affleck Matt Damon Dan the Donut Man",
+      "Dan the Donut Man Food Network",
+      "Dan Cole Dunkin series",
+      "Ben Affleck Matt Damon Artists Equity"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/matt-ben-dunkin.jpg",
+        "caption": "Ben Affleck and Matt Damon Team Up for Food Network's 'Dan the Donut Man'",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 01:34:01 +0000"
+  },
+  "az8o4k": {
+    "id": "az8o4k",
+    "type": "news",
+    "headline": "Aspect Filmfare OTT Awards 2026 Announces Full Nominations List With Vijay Varma, Mona Singh, and Radhika Madan",
+    "dek": "The nominations for the Aspect Filmfare OTT Awards 2026 have been revealed at a press conference in Mumbai, highlighting top web series, films, and streaming talent.",
+    "body": [
+      {
+        "h": "Press Conference Launch in Mumbai",
+        "p": [
+          "The complete list of nominations for the Aspect Filmfare OTT Awards 2026 was officially revealed during a press conference held in Mumbai. Performers and creators from across the Indian digital entertainment industry gathered for the announcement event.",
+          "Prominent figures including Mona Singh, Vijay Varma, and Radhika Madan attended the conference to present the contenders. Several popular streaming titles emerged as major highlights of the upcoming celebration."
+        ]
+      },
+      {
+        "h": "Top Nominated Shows and Series",
+        "p": [
+          "Multiple acclaimed titles and web series secured nominations across several competitive categories for the upcoming streaming honors. Shows such as Raakh, Kohrra Season 2, Musafir Cafe, and The Ba***ds of Bollywood successfully turned heads with their nods.",
+          "The contenders for the Best Series category encompass Freedom At Midnight Season 2, Kohrra Season 2, Made In India: A Titan Story, Musafir Cafe, Raakh, Real Kashmir Football Club, and The Ba***ds of Bollywood."
+        ]
+      },
+      {
+        "h": "Directorial and Acting Contenders",
+        "p": [
+          "The directing category features notable names such as Ambrish Verma for Sapne Vs Everyone Season 2, Aryan Khan for The Ba***ds of Bollywood, and Nikkhil Advani for Freedom At Midnight Season 2. Other nominated directors include Prosit Roy, Anusha Nandakumar, and Sandeep Saket for Raakh, alongside Raj Dk, Suman Kumar, and Tusshar Seyth for The Family Man Season 3.",
+          "Drama acting categories feature prominent actors competing for top honors. Male drama series nominees include Ambrish Verma, Jim Sarbh, Lakshya, Manoj Bajpayee, Sidhant Gupta, Vijay Varma for Matka King, and Vikrant Massey. Female drama nominees include Bhumi Pednekar, Huma Qureshi, Madhuri Dixit, Mona Singh, Shefali Shah, and Vedika Pinto."
+        ]
+      },
+      {
+        "h": "Vijay Varma on OTT Representation",
+        "p": [
+          "Actor Vijay Varma expressed gratitude toward Filmfare for introducing streaming-specific awards that give digital talent a seat at the table. He reminisced about his time as a film student between 2005 and 2008 when he used past Filmfare winning credits as a guide to acclaimed cinema.",
+          "Reflecting on his past victory, Varma recalled his mindset during his dual nominations for Dahaad and Darlings. He shared how he used to admire the iconic Black Lady trophy in offices and homes before finally claiming his own win when his time arrived."
+        ]
+      },
+      {
+        "h": "Mona Singh Recalls Her Winning Moment",
+        "p": [
+          "Mona Singh shared a memorable anecdote regarding her attendance at a previous ceremony while she was busy shooting for Kohrra in Amritsar. Initially planning to skip the event despite her nomination for Made in Heaven, a persuasive call from Filmfare editor Jitesh Pillaai altered her plans.",
+          "With assistance from show producer Saurabh Malhotra, she managed to reach the airport in time to attend the gala. She ultimately won the Best Supporting Actor award for Made in Heaven, describing the evening as an exceptionally special memory."
+        ]
+      },
+      {
+        "h": "Web Original Films and Ceremony Date",
+        "p": [
+          "Aside from episodic web series, the nominations also highlighted web original films vying for recognition. The contenders in the Best Film, Web Original category include Ikka, Maa, Behen, Raat Akeli Hai: The Bansal Murders, Satluj, and Subedaar.",
+          "The main award ceremony for the Aspect Filmfare OTT Awards 2026 has been scheduled to take place on December 17. The event aims to celebrate the finest streaming shows and films across India's growing digital landscape."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Aspect Filmfare OTT Awards 2026 announced its full nominations during a Mumbai press conference attended by stars like Vijay Varma, Mona Singh, and Radhika Madan. The event highlighted top streaming titles and featured actors recalling their memorable experiences with winning the iconic Black Lady trophy. The main awards ceremony is set to be held on December 17, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "The Aspect Filmfare OTT Awards 2026 nominations press conference took place in Mumbai.",
+      "The awards ceremony is scheduled for December 17, 2026.",
+      "Vijay Varma won his first Black Lady trophy in 2023 for Dahaad and Darlings.",
+      "Mona Singh won Best Supporting Actor for Made in Heaven.",
+      "Jitesh Pillaai is the Filmfare editor who encouraged Mona Singh to attend the ceremony."
+    ],
+    "entities": {
+      "people": [
+        "Vijay Varma",
+        "Mona Singh",
+        "Radhika Madan",
+        "Shyam Benegal",
+        "Jitesh Pillaai",
+        "Saurabh Malhotra",
+        "Ambrish Verma",
+        "Aryan Khan",
+        "Nikkhil Advani",
+        "Prosit Roy",
+        "Anusha Nandakumar",
+        "Sandeep Saket",
+        "Raj Dk",
+        "Suman Kumar",
+        "Tusshar Seyth",
+        "Robbie Grewal",
+        "Sudip Sharma",
+        "Faisal Rahman",
+        "Jim Sarbh",
+        "Lakshya",
+        "Manoj Bajpayee",
+        "Sidhant Gupta",
+        "Vikrant Massey",
+        "Bhumi Pednekar",
+        "Huma Qureshi",
+        "Madhuri Dixit",
+        "Shefali Shah",
+        "Vedika Pinto"
+      ],
+      "titles": [
+        "Raakh",
+        "Kohrra: Season 2",
+        "Musafir Cafe",
+        "The Ba***ds of Bollywood",
+        "Dahaad",
+        "Darlings",
+        "Made in Heaven",
+        "Freedom At Midnight: Season 2",
+        "Made In India: A Titan Story",
+        "Real Kashmir Football Club",
+        "Sapne Vs Everyone: Season 2",
+        "The Family Man - Season 3",
+        "Matka King",
+        "Daldal",
+        "Maharani: Season 4",
+        "Mrs Deshpande",
+        "Delhi Crime Season 3",
+        "Ikka",
+        "Maa",
+        "Behen",
+        "Raat Akeli Hai: The Bansal Murders",
+        "Satluj",
+        "Subedaar"
+      ]
+    },
+    "keywords": [
+      "Aspect Filmfare OTT Awards 2026",
+      "Vijay Varma Mona Singh Radhika Madan",
+      "Filmfare OTT Awards nominations list",
+      "Kohrra Season 2 Musafir Cafe Raakh",
+      "The Ba***ds of Bollywood web series"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156643286,thumbsize-459856,width-1280,height-720,resizemode-75/156643286.jpg",
+        "caption": "Aspect Filmfare OTT Awards 2026 Announces Full Nominations List With Vijay Varma, Mona Singh, and Radhika Madan",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T02:51:34Z"
+  },
+  "qs0hw6": {
+    "id": "qs0hw6",
+    "type": "news",
+    "headline": "Google Year In Search 2026: Nana Patekar and Asha Bhosle Rank Among India's Top Trending News",
+    "dek": "Google's Year in Search for 2026 revealed that the passing of legendary actor Nana Patekar and iconic playback singer Asha Bhosle ranked among the most searched news moments in the country.",
+    "body": [
+      {
+        "h": "Annual Search Rankings Reflect Deep Public Grief",
+        "p": [
+          "Google released its annual Year in Search rankings for 2026, highlighting the events and moments that commanded the highest volume of public curiosity across the nation. Among the most prominent trends in the news category were the deaths of two celebrated icons of the Indian entertainment industry. The passing of veteran actor Nana Patekar secured the fourth position in the trending news moments list, while the demise of legendary playback singer Asha Bhosle came in at the eighth spot.",
+          "These rankings demonstrate that the departure of both figures resonated far beyond conventional headlines and formal tributes. Their extensive careers had touched millions of fans across generations, languages, and geographic regions. Consequently, their passing transformed into intensely personal and emotional milestones for moviegoers and music listeners alike throughout the country."
+        ]
+      },
+      {
+        "h": "The Passing of Veteran Actor Nana Patekar",
+        "p": [
+          "Nana Patekar passed away on October 8, 2026, at the age of 75, while at his residence in Goa. After feeling unwell, the actor was rushed to a hospital, though medical professionals were ultimately unable to save him. Initial reports suggested a possible heart attack, and a subsequent post-mortem report confirmed that he died of natural causes due to a massive heart attack triggered by a blood clot in his main artery.",
+          "Following his demise, Patekar was cremated with full state honours at his farmhouse situated in the Pune district. The news immediately sent shock waves through the entire film community. Colleagues, filmmakers, and admirers reflected on his commanding screen presence, unique vocal delivery, and extraordinary ability to infuse complex and vulnerable characters with striking realism."
+        ]
+      },
+      {
+        "h": "An Iconic Legacy in Cinema",
+        "p": [
+          "Patekar built a formidable reputation across both Hindi and Marathi cinema. His filmography features celebrated critically acclaimed dramas such as Prahaar, Parinda, and Salaam Bombay, alongside major commercial hits like Krantiveer and Welcome. Recognized widely for his intense and individualistic acting style, he earned a Padma Shri award and won the prestigious National Award three times during his illustrious career."
+        ]
+      },
+      {
+        "h": "Asha Bhosle Passes Away at 92",
+        "p": [
+          "Asha Bhosle breathed her last on April 12, 2026, at the age of 92. One day prior to her passing, the legendary singer was admitted to Mumbai's Breach Candy Hospital after suffering from extreme exhaustion and a severe chest infection. Her son, Anand Bhosle, formally confirmed her demise, noting that she succumbed to multi-organ failure.",
+          "Her passing concluded an extraordinary musical journey that spanned more than eight decades. Political figures, fellow musicians, actors, and fans shared widespread tributes, noting that her voice had become permanently woven into India's cultural memory. She was laid to rest with full state honours at Shivaji Park in Mumbai."
+        ]
+      },
+      {
+        "h": "A Versatile Musical Journey",
+        "p": [
+          "Bhosle remains celebrated as one of the most versatile playback singers in the history of Indian cinema. Her unmatched vocal range allowed her to transition effortlessly across romantic tracks, cabaret numbers, ghazals, bhajans, and contemporary sounds while recording across multiple languages. Honoured with the prestigious Dadasaheb Phalke Award and the Padma Vibhushan, she left behind a vast treasury of thousands of songs that continue to shape Indian music."
+        ]
+      },
+      {
+        "h": "Surge of Public Interest and Retrospectives",
+        "p": [
+          "The prominent placement of both artists on Google's yearly index highlighted the immense public engagement that followed their deaths. Online searches likely encompassed breaking news updates regarding their passing, medical circumstances, official causes of death, heartfelt tributes from industry colleagues, and comprehensive retrospectives celebrating their long-standing contributions to art and culture."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Google's Year in Search 2026 highlighted the deaths of veteran actor Nana Patekar and legendary singer Asha Bhosle as major trending topics in India. Patekar passed away in October at age 75, while Bhosle died in April at age 92, with both icons receiving state funerals. Their high search rankings reflected the profound personal grief felt by millions across the nation for two artists whose careers spanned generations."
+        ]
+      }
+    ],
+    "facts": [
+      "Nana Patekar died on October 8, 2026 at the age of 75 at his Goa residence.",
+      "Nana Patekar's passing ranked fourth in Google's Year in Search 2026 news events.",
+      "Asha Bhosle died on April 12, 2026 at the age of 92.",
+      "Asha Bhosle's passing ranked eighth in Google's Year in Search 2026 news events.",
+      "Nana Patekar was a three-time National Award winner and Padma Shri awardee."
+    ],
+    "entities": {
+      "people": [
+        "Nana Patekar",
+        "Asha Bhosle",
+        "Anand Bhosle",
+        "Mimansa Shekhar"
+      ],
+      "titles": [
+        "Prahaar",
+        "Parinda",
+        "Salaam Bombay",
+        "Krantiveer",
+        "Welcome"
+      ]
+    },
+    "keywords": [
+      "Nana Patekar Google Year In Search",
+      "Asha Bhosle Google Year In Search",
+      "Nana Patekar passing 2026",
+      "Asha Bhosle death 2026"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156642678,thumbsize-664933,width-1280,height-720,resizemode-75/156642678.jpg",
+        "caption": "Google Year In Search 2026: Nana Patekar and Asha Bhosle Rank Among India's Top Trending News",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T02:51:34Z"
   }
 };

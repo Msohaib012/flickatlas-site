@@ -1673,6 +1673,10 @@ window.FA_OTT = {
       "id": 1776668,
       "providers": [
         {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
         },
@@ -2529,10 +2533,6 @@ window.FA_OTT = {
       "date_kind": "release",
       "id": 1776645,
       "providers": [
-        {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "name": "fuboTV"
-        },
         {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
@@ -3411,6 +3411,18 @@ window.FA_OTT = {
     },
     {
       "date": "2026-11-06",
+      "date_kind": "release",
+      "id": 1327835,
+      "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-06",
       "date_kind": "digital",
       "id": 1794569,
       "providers": [
@@ -3468,6 +3480,18 @@ window.FA_OTT = {
       "id": 1815736,
       "providers": [],
       "type": "movie"
+    },
+    {
+      "date": "2026-11-06",
+      "date_kind": "release",
+      "id": 307853,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
     },
     {
       "date": "2026-11-06",
@@ -3651,6 +3675,18 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-05",
+      "date_kind": "release",
+      "id": 1697911,
+      "providers": [
+        {
+          "logo_path": "/pusUxS9dP5VK7HkN8SLf2wnP9gm.png",
+          "name": "Angel Studios"
         }
       ],
       "type": "movie"
