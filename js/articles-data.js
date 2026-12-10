@@ -391622,5 +391622,403 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 10:47:57 +0000"
+  },
+  "1qsat60": {
+    "id": "1qsat60",
+    "type": "news",
+    "headline": "Fool In Love Episode 19 Release Details: Timings, Streaming Platforms, and Plot Spoilers",
+    "dek": "As the hit Thai BL series Fool In Love approaches its dramatic conclusion, excitement builds for Episode 19 amid high-stakes underground boxing subplots and tense character reunions.",
+    "body": [
+      {
+        "h": "Approaching the Finale",
+        "p": [
+          "With only two episodes remaining in its run, the Thai BL series Fool In Love has captured the immense attention of global audiences. The unfolding narrative surrounding Ing and Yok has reached critical heights as the story races toward its final conclusion.",
+          "The inclusion of high-stakes elements like illegal underground boxing has added layers of danger and emotional tension to the plot, keeping followers deeply invested in the outcome of the primary relationship."
+        ]
+      },
+      {
+        "h": "Absence of Initial Previews",
+        "p": [
+          "Unlike previous installments of the program, the broadcast of Episode 18 concluded without the customary teaser or preview for the next chapter. This deliberate omission left followers guessing about the immediate trajectory of the storyline.",
+          "However, the creative team remedied this brief silence by distributing short promotional clips throughout the following morning, offering eager enthusiasts a clear glimpse into the intense dramatic sequences awaiting them."
+        ]
+      },
+      {
+        "h": "Sneak Peek and Dangerous Stakes",
+        "p": [
+          "Promotional snippets released for the latest chapter reveal a panicked Ing discovering Yok injured and covered in blood inside an underground boxing ring. This harrowing discovery immediately sets a grim tone for the unfolding scenes.",
+          "Anxiety escalates further as Ing spots Itt and Singha together, leading him to realize that a malicious plot is underway to take Yok's life. These mounting threats heighten the danger surrounding the couple."
+        ]
+      },
+      {
+        "h": "Emotional Reunion and Hospital Spoilers",
+        "p": [
+          "The upcoming segment is expected to focus heavily on an emotional reunion between the two central characters. Ing attempts to offer comfort and reassurance to his wounded partner, begging him to stay awake.",
+          "Despite these comforting efforts, spoilers suggest that Yok momentarily loses hope of survival during the ordeal. However, subsequent developments indicate that Yok will eventually wake up safely in a hospital setting."
+        ]
+      },
+      {
+        "h": "Broadcast Timings and Release Schedule",
+        "p": [
+          "Fool In Love Episode 19 is officially scheduled to premiere on iQIYI at 8:00 PM ICT for viewers in Thailand. The timing ensures synchronous viewing for local fans of the program.",
+          "Audiences residing in India can access the latest English-subtitled installment of the Bank Artit and Copter Nuntapong-starrer starting from approximately 6:30 PM IST."
+        ]
+      },
+      {
+        "h": "Streaming on Alternative Platforms",
+        "p": [
+          "In addition to its primary debut on iQIYI, the nineteenth episode is anticipated to appear on Dailymotion following its official launch. Viewers opting for this secondary platform may experience a slight delay before the uploads become publicly available.",
+          "Fans with active iQIYI memberships can stream the episode directly through their accounts without incurring extra fees, while others can search for shared English-subtitled versions across alternative video hosting sites."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "As the Thai BL series Fool In Love approaches its final episodes, Episode 19 brings intense drama involving Ing, Yok, and an underground boxing plot. The episode premieres on iQIYI with English subtitles available for international fans."
+        ]
+      }
+    ],
+    "facts": [
+      "Fool In Love is a Thai BL series.",
+      "Episode 19 is the second to last episode of the series.",
+      "Episode 19 releases on iQIYI at 8:00 PM ICT (Thailand time).",
+      "Viewers in India can watch the episode with English subtitles from around 6:30 PM IST.",
+      "Bank Artit and Copter Nuntapong star in the series.",
+      "Tailai Entertainment shared promotional content on Instagram."
+    ],
+    "entities": {
+      "people": [
+        "Ing",
+        "Yok",
+        "Itt",
+        "Singha",
+        "Bank Artit",
+        "Copter Nuntapong"
+      ],
+      "titles": [
+        "Fool In Love"
+      ]
+    },
+    "keywords": [
+      "Fool In Love Episode 19",
+      "Bank Artit Copter Nuntapong",
+      "Fool In Love iQIYI Dailymotion",
+      "Fool In Love Thai BL series"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-10t174637-877-78281796905180.jpg",
+        "caption": "Fool In Love Episode 19 Release Details: Timings, Streaming Platforms, and Plot Spoilers",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 17:56:53 +0530"
+  },
+  "f88hzv": {
+    "id": "f88hzv",
+    "type": "news",
+    "headline": "CBS' 'Fire Country' Sets Up Major 'Sons of Anarchy' Reunion for Season 5 Fall Finale",
+    "dek": "The hit procedural drama is bringing a familiar face to Edgewater as Emilio Rivera joins the cast to play Manny's dangerous imprisoned brother, sparking a major Sons of Anarchy reunion.",
+    "body": [
+      {
+        "h": "A Memorable Close to the Year",
+        "p": [
+          "As longtime viewers would expect, the hit procedural drama Fire Country is preparing to wrap up its current television run with a memorable narrative milestone. The series is set to deliver an unexpected casting crossover that calls back to classic television crime dramas, thrilling fans who have followed the journeys of the characters across multiple seasons.",
+          "Before reaching that major turning point, the show returns to television screens following a brief hiatus of nearly a month since its previous broadcast. The upcoming episode promises high stakes as the ensemble cast tackles new emergencies and secret conflicts."
+        ]
+      },
+      {
+        "h": "Upcoming December Episodes",
+        "p": [
+          "The newly scheduled broadcast titled 'Fight the Future' is directed by Gabriel Correa and written by the creative team of Eric Guggenheim and David Gould. In this installment, the heroic firefighters race against time to pull a trapped victim from a dangerous frozen industrial accident.",
+          "Simultaneously, the character Sharon, portrayed by Diane Farr, confronts an urgent life-or-death scenario that threatens to bring a perilous secret out into the open, adding immense tension to the ongoing narrative arc."
+        ]
+      },
+      {
+        "h": "Fall Finale and New Family Dynamics",
+        "p": [
+          "The excitement peaks with the fall finale of the season, designated as Season 5, Episode 8 and titled 'Let It Burn'. This crucial chapter introduces a brand new family dynamic by finally bringing Manny's estranged brother into the fold.",
+          "The narrative pressure continues to mount around Sharon, whose safety and the very foundation of Station 42 come under severe threat. This escalating crisis forces characters like Bode and Manny into corners where they must make impossible decisions."
+        ]
+      },
+      {
+        "h": "Casting Emilio Rivera as Ricardo",
+        "p": [
+          "Reports indicate that the production has officially cast veteran actor Emilio Rivera to portray Manny's brother, Ricardo. Character details describe him as a charming yet dangerous individual who operates as a manipulative shot-caller.",
+          "From his prison cell in Pelican Bay where he is serving a life sentence, Ricardo manages an entire Southern California criminal network. Growing up under harsh conditions forced him to value absolute loyalty above all else, even if it means sacrificing those closest to him."
+        ]
+      },
+      {
+        "h": "Deepening Family Tensions",
+        "p": [
+          "The arrival of Ricardo has been foreshadowed since the opening episodes of the fifth season, which also introduced his son, Angel, played by Ethan Jones Romero. Upon meeting his nephew, Manny immediately displayed deep distrust toward the young inmate firefighter stationed at Three Rock.",
+          "The fall finale serves as the boiling point for these simmering family conflicts, forcing Manny to finally come face to face with his imprisoned brother and deal with the fallout of their shared history."
+        ]
+      },
+      {
+        "h": "A Historic Television Reunion",
+        "p": [
+          "This strategic casting decision creates a significant reunion for television fans, bringing Emilio Rivera back together with Kevin Alejandro. The two actors previously shared the screen portraying a father-and-son dynamic on the FX hit series Sons of Anarchy.",
+          "In addition to their work on the motorcycle club drama, the pair also previously collaborated on the TNT crime series Southland, adding a rich history of shared television pedigree to their upcoming confrontation on screen."
+        ]
+      }
+    ],
+    "facts": [
+      "Fire Country is airing its Season 5 fall finale titled 'Let It Burn' on Friday, December 18.",
+      "The episode 'Fight the Future' airs on Friday, December 11.",
+      "Gabriel Correa directed 'Fight the Future', which was written by Eric Guggenheim and David Gould.",
+      "Emilio Rivera was cast as Ricardo, Manny's brother.",
+      "Kevin Alejandro plays Manny on Fire Country.",
+      "Diane Farr plays Sharon on Fire Country.",
+      "Max Thieriot plays Bode on Fire Country.",
+      "Ethan Jones Romero plays Angel, Manny's nephew.",
+      "Ricardo is described as running a criminal network from Pelican Bay prison where he is serving a life sentence."
+    ],
+    "entities": {
+      "people": [
+        "Lade Omotade",
+        "Gabriel Correa",
+        "Eric Guggenheim",
+        "David Gould",
+        "Diane Farr",
+        "Kevin Alejandro",
+        "Max Thieriot",
+        "Emilio Rivera",
+        "Ethan Jones Romero",
+        "Noah Wyle",
+        "John Wells",
+        "R. Scott Gemmill",
+        "Michael Crichton",
+        "George Clooney",
+        "Julianna Margulies"
+      ],
+      "titles": [
+        "Fire Country",
+        "Sons of Anarchy",
+        "Demon Slayer",
+        "The Gardener",
+        "The Pacific",
+        "Altered Carbon",
+        "Survivors",
+        "Southland",
+        "The Pitt",
+        "ER",
+        "Grey's Anatomy",
+        "House",
+        "Scrubs"
+      ]
+    },
+    "keywords": [
+      "Fire Country",
+      "Emilio Rivera",
+      "Kevin Alejandro",
+      "Sons of Anarchy",
+      "Let It Burn"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/3221554_srfc_s2_0521b-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "CBS' 'Fire Country' Sets Up Major 'Sons of Anarchy' Reunion for Season 5 Fall Finale",
+        "source": "Collider"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 12:30:12 GMT"
+  },
+  "ofhki": {
+    "id": "ofhki",
+    "type": "news",
+    "headline": "Patience Season 3 Release Date Confirmed by Channel 4 for January 2027",
+    "dek": "The acclaimed crime drama set in York is returning to Channel 4 with an expanded ten-episode run.",
+    "body": [
+      {
+        "h": "Official Premiere Date Announced",
+        "p": [
+          "Channel 4 has officially locked in the debut schedule for the upcoming third chapter of its hit crime drama. Fans can mark their calendars for Wednesday 6 January 2027, with the broadcast kicking off at 9 pm.",
+          "This announcement comes after the network renewed the series earlier in the year, sparking anticipation among viewers who have followed the investigative narrative set against the historic backdrop of York."
+        ]
+      },
+      {
+        "h": "Expanded Episode Order for Season 3",
+        "p": [
+          "The third run represents a substantial expansion in scope for the television series. While the inaugural installment consisted of six episodes and the second season grew to eight, this upcoming round will deliver a full ten episodes.",
+          "The increased episode count gives the creative team more room to explore complex mysteries and character arcs, offering a much longer run for audiences to enjoy."
+        ]
+      },
+      {
+        "h": "Returning Cast and Central Characters",
+        "p": [
+          "Ella Maisy Purvis leads the ensemble once again as Patience Evans, an autistic criminologist whose meticulous handling of police archives and exceptional eye for patterns brings her directly into active cases.",
+          "She is joined by Laura Fraser as Detective Bea Metcalf, the officer who initially recognized Patience's unique capabilities, alongside Jessica Hynes as DI Frankie Monroe, forming the core investigative partnership of the program."
+        ]
+      },
+      {
+        "h": "Evolution of Key On-Screen Relationships",
+        "p": [
+          "Viewers will witness further development in how the main characters relate to one another following past friction. Although Patience and DI Frankie Monroe experienced sharp clashes during the beginning of the second season, Channel 4 hints they have evolved into close colleagues and friends.",
+          "In addition to these professional bonds, the new scripts will push personal relationships into focus as the protagonist confronts new horizons involving her family."
+        ]
+      },
+      {
+        "h": "Personal Mysteries and Romantic Developments",
+        "p": [
+          "The plot will delve deeper into familial ties as Patience attempts to forge a connection with her estranged half-sister, Joy. At the same time, she digs into the circumstances surrounding her father's death, questioning whether a fatal car crash was truly an accident.",
+          "On the romantic front, Tom Lewis is set to reprise his role as Elliot Scott, bringing the character back into the narrative as Patience navigates a new stage in her romantic life."
+        ]
+      },
+      {
+        "h": "Returning Supporting Ensemble",
+        "p": [
+          "Alongside the main leads, a robust supporting cast will return to round out the television drama. Viewers can expect to see Nathan Welsh, Mark Benton, Adrian Rawlins, Ali Ariaie, and Liza Sadovy back on screen.",
+          "The return of these familiar faces ensures continuity for the town's atmosphere and the various subplots that weave through the overarching crime investigations."
+        ]
+      },
+      {
+        "h": "Broadcaster and Executive Commentary",
+        "p": [
+          "Polly Scates, head of acquisitions at Channel 4, expressed enthusiasm regarding the show's return. She noted that the program has successfully captured viewer hearts and highlighted the genuine excitement surrounding the next phase of investigations in York.",
+          "The broadcaster continues to lean heavily into its popular drama offerings, positioning this series as a key title in its upcoming winter schedule."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Channel 4 has confirmed that the crime drama Patience will return for its third season on Wednesday 6 January 2027 at 9 pm. The expanded ten-episode run will feature returning stars Ella Maisy Purvis, Laura Fraser, and Jessica Hynes, as the protagonist tackles family secrets and romantic developments in York."
+        ]
+      }
+    ],
+    "facts": [
+      "Channel 4 confirmed the release date as Wednesday 6 January 2027 at 9pm.",
+      "Season 3 has an expanded order of 10 episodes.",
+      "Season 1 had 6 episodes and season 2 had 8 episodes.",
+      "Ella Maisy Purvis stars as Patience Evans.",
+      "Laura Fraser plays Detective Bea Metcalf.",
+      "Jessica Hynes plays DI Frankie Monroe.",
+      "Tom Lewis reprises his role as Elliot Scott.",
+      "Other returning cast members include Nathan Welsh, Mark Benton, Adrian Rawlins, Ali Ariaie, and Liza Sadovy.",
+      "Polly Scates is the head of acquisitions at Channel 4."
+    ],
+    "entities": {
+      "people": [
+        "Amy Brammall",
+        "Morgan Cormack",
+        "Ella Maisy Purvis",
+        "Laura Fraser",
+        "Jessica Hynes",
+        "Sacha Dhawan",
+        "Jodie Whittaker",
+        "Danny Dyer",
+        "Tom Lewis",
+        "Nathan Welsh",
+        "Mark Benton",
+        "Adrian Rawlins",
+        "Ali Ariaie",
+        "Liza Sadovy",
+        "Polly Scates"
+      ],
+      "titles": [
+        "Patience",
+        "Doctor Who",
+        "The Walking Dead",
+        "The Radio Times Podcast"
+      ]
+    },
+    "keywords": [
+      "Patience season 3",
+      "Patience Channel 4 release date",
+      "Ella Maisy Purvis Patience",
+      "Patience cast season 3"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/Patience-season-3-Ella-Maisy-Purvis-dc33013.jpg?resize=1200%2C630",
+        "caption": "Patience Season 3 Release Date Confirmed by Channel 4 for January 2027",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 11:43:50 GMT"
+  },
+  "16oexrq": {
+    "id": "16oexrq",
+    "type": "news",
+    "headline": "Salman Khan May Unveil First Look Asset From Action Film Monster On His 61st Birthday",
+    "dek": "Makers of the upcoming action entertainer Monster are reportedly planning a special teaser release for Salman Khan's 61st birthday, setting the stage for an Eid 2027 theatrical arrival.",
+    "body": [
+      {
+        "h": "First Look Teaser Planned For Milestone Birthday",
+        "p": [
+          "Superstar Salman Khan could potentially treat his massive fan base to an early glimpse of his upcoming cinematic venture on a very special occasion. Industry reports indicate that the production team behind the action entertainer Monster is actively considering December 27, which marks the actor's 61st birthday, to launch the film's official first-look teaser.",
+          "Should this strategy move forward as planned, the special asset reveal would effectively serve as the kickoff for the movie's extensive promotional campaign. With an anticipated release window set for Eid 2027, an introductory promotional push late in December would build considerable anticipation among moviegoers."
+        ]
+      },
+      {
+        "h": "Current Production Schedule In Mumbai",
+        "p": [
+          "The superstar has reportedly re-entered active production, returning to the film sets in Mumbai to complete the final scheduled blocks. Helmed by director Vamshi Paidipally, the project has entered its crucial concluding leg of principal photography, utilizing locations across the city.",
+          "Joining the leading man for this intensive two-week schedule in Goregaon is co-star Nayanthara. Both central actors are heavily involved in filming vital narrative portions and high-octane sequences designed to establish the gritty tone of the feature."
+        ]
+      },
+      {
+        "h": "Transforming A Mumbai Hotel Into Hong Kong",
+        "p": [
+          "Production designers have undertaken major set transformations to suit the narrative needs of the script. Specifically, a hotel located in Goregaon has been completely redesigned and dressed to visually resemble an atmospheric Hong Kong environment.",
+          "Insiders close to the production unit note that Salman Khan is scheduled to film on these sets through December 21, while the broader technical crew will continue active work until December 23. Furthermore, several critical action sequences are slated to be captured after December 15."
+        ]
+      },
+      {
+        "h": "What To Expect From The Teaser Footage",
+        "p": [
+          "Trade sources suggest that if the birthday launch materializes, the video assets will incorporate material gathered from both the current Mumbai schedule and an earlier shooting leg held in Pune. This combination aims to showcase diverse cinematic locations.",
+          "The promotional clip is expected to highlight the leading actor in a rugged, action-driven persona. By merging footage from multiple shooting phases, the makers intend to offer a comprehensive preview of the project's distinct aesthetic and high-energy universe."
+        ]
+      },
+      {
+        "h": "Strategic Release Timing For Eid 2027",
+        "p": [
+          "While studio executives and producers have yet to issue an official confirmation regarding the December 27 teaser premiere, the calendar date carries immense promotional value. Tying a major media drop to the birthday of the lead star creates immediate public buzz.",
+          "The feature film is currently slated to land in cinema halls during the Eid festival in 2027. Fans have already begun expressing excitement online, echoing promotional sentiments that emphasize the actor's anticipated holiday box office return."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Makers of the action entertainer Monster are reportedly considering Salman Khan's 61st birthday on December 27 to unveil a first-look teaser featuring footage from Mumbai and Pune shoots. The star is currently wrapping up his final schedule in Goregaon alongside Nayanthara ahead of an expected Eid 2027 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan is turning 61 years old.",
+      "The film is titled Monster.",
+      "Vamshi Paidipally is directing the film.",
+      "Nayanthara stars alongside Salman Khan.",
+      "Filming is taking place in a Goregaon hotel transformed into Hong Kong.",
+      "The current Mumbai schedule runs until December 23, with Salman filming until December 21.",
+      "Action sequences are scheduled to be filmed after December 15.",
+      "The teaser may be released on December 27.",
+      "The film is expected to release in theatres on Eid 2027."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Vamshi Paidipally",
+        "Nayanthara"
+      ],
+      "titles": [
+        "Monster"
+      ]
+    },
+    "keywords": [
+      "Monster film",
+      "Salman Khan Monster",
+      "Vamshi Paidipally Monster",
+      "Nayanthara Monster"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/Salman-Khan-in-Monster.jpeg",
+        "caption": "Salman Khan May Unveil First Look Asset From Action Film Monster On His 61st Birthday",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 18:03:30 +0200"
   }
 };

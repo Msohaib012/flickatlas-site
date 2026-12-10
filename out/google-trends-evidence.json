@@ -1,8 +1,888 @@
 {
  "source": "google-rss",
- "checked_at": "2026-12-10T11:51:37.532580Z",
+ "checked_at": "2026-12-10T13:02:20.545797Z",
  "status": "ok",
  "items": [
+  {
+   "q": "dadeschools",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-10T12:40:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Miami-Dade schools consider ‘early retirement’ buyouts to save millions",
+     "url": "https://www.miamiherald.com/news/local/education/article318472157.html"
+    },
+    {
+     "title": "Miami-Dade schools lost 88,000 students. Now they're considering employee buyouts",
+     "url": "https://www.nbcmiami.com/news/local/miami-dade-schools-lost-88000-students-now-theyre-considering-employee-buyouts/3897803/"
+    },
+    {
+     "title": "Miami-Dade County Public Schools proposes early retirement buyouts for teachers",
+     "url": "https://www.cbsnews.com/miami/video/miami-dade-county-public-schools-proposes-early-retirement-buyouts-for-teachers/"
+    }
+   ]
+  },
+  {
+   "q": "dario amodei",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-10T12:40:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Prediction: This Will Be Anthropic's Stock Price by the End of 2027",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-anthropics-stock-price-end-205001568.html"
+    },
+    {
+     "title": "Anthropic Gets Bullish Rating On This Long-Term Opportunity",
+     "url": "https://www.investors.com/news/technology/anthropic-stock-ipo-ant-evercore-initiation-outperform/"
+    },
+    {
+     "title": "Anthropic: Tokenmaxing Is The Past, Datacenter Slowdown And Volatility The Present (ANT)",
+     "url": "https://seekingalpha.com/article/4976441-anthropic-tokenmaxing-is-the-past-datacenter-slowdown-and-volatility-the-present"
+    }
+   ]
+  },
+  {
+   "q": "g20 summit 2026",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-10T12:40:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "70 miles of major South Florida highway to close for G20 summit",
+     "url": "https://www.sun-sentinel.com/2026/12/04/70-miles-of-major-south-florida-highway-to-close-for-g20-summit/"
+    },
+    {
+     "title": "Doral is hosting the G20 next week. Expect impacts to traffic, transit and schools",
+     "url": "https://www.axios.com/local/miami/2026/12/10/doral-g20-traffic-schools-transit-security"
+    },
+    {
+     "title": "All G20 Summit traffic impacts: See the road closures, detours in South Florida",
+     "url": "https://www.nbcmiami.com/g20-miami/all-g20-summit-traffic-impacts-see-the-road-closures-detours-in-south-florida/3898002/"
+    }
+   ]
+  },
+  {
+   "q": "philadelphia phillies",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-10T12:40:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Where Do the Philadelphia Phillies Rank in the NL East Right Now?",
+     "url": "https://sports.yahoo.com/mlb/articles/where-philadelphia-phillies-rank-nl-134549190.html"
+    },
+    {
+     "title": "State of the NL East: Can the Phillies Take Three More From Atlanta?",
+     "url": "https://www.bravestoday.com/p/state-of-the-nl-east-philadelphia-phillies-offseason"
+    },
+    {
+     "title": "Phillies News: Cole Hamels, Aaron Rowand, Emmanuel Clase",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-news-cole-hamels-aaron-120000072.html"
+    }
+   ]
+  },
+  {
+   "q": "putin",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-12-10T12:40:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Takeaways from Putin’s epic end-of-year press conference",
+     "url": "https://www.cnn.com/2026/12/10/europe/putin-annual-press-conference-nukes-melania-trump-ukraine-intl"
+    },
+    {
+     "title": "As War Weighs on Russians, Putin Holds Marathon Question Session",
+     "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+    },
+    {
+     "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+    }
+   ]
+  },
+  {
+   "q": "eritrea",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-10T12:30:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+    },
+    {
+     "title": "Eritrean nationals blocked from visiting UK",
+     "url": "https://www.bbc.com/news/articles/cw772ynrdl03o"
+    },
+    {
+     "title": "Mahmood bans Eritreans from entering Britain over migrant row",
+     "url": "https://www.telegraph.co.uk/news/2026/12/10/mahmood-bans-eritreans-from-britain-after-migrant-row/"
+    }
+   ]
+  },
+  {
+   "q": "navi pillay",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-10T12:20:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Opinion | She spread antisemitic myths. Now she’s receiving a Nobel Prize.",
+     "url": "https://www.washingtonpost.com/opinions/2026/12/09/adl-ceo-navi-pillays-nobel-peace-prize-isnt-deserved/"
+    },
+    {
+     "title": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure",
+     "url": "https://www.nbcnews.com/world/europe/nobel-peace-prize-winner-navi-pillay-international-legal-order-rcna613856"
+    },
+    {
+     "title": "South Africans see Nobel Peace Prize as 'a win over Trump', laureate Pillay says",
+     "url": "https://www.reuters.com/world/europe/south-africans-see-nobel-peace-prize-a-win-over-trump-laureate-pillay-says-2026-12-09/"
+    }
+   ]
+  },
+  {
+   "q": "kash patel",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-10T12:10:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+     "url": "https://www.bbc.com/news/articles/c9m2jrd2re1lo"
+    },
+    {
+     "title": "US confirms FBI’s Patel made unannounced trip to Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia"
+    },
+    {
+     "title": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow",
+     "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow"
+    }
+   ]
+  },
+  {
+   "q": "time person of the year 2026",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-10T12:00:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Why Dario Amodei Is TIME’s 2026 Person of the Year",
+     "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+    },
+    {
+     "title": "Dario Amodei: Person of the Year 2026",
+     "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+    },
+    {
+     "title": "And the Person of the Year is….",
+     "url": "https://www.southshorepress.com/national/and-the-person-of-the-year-is-9614e2fd"
+    }
+   ]
+  },
+  {
+   "q": "bryan kohberger",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-12-10T12:00:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Kohberger’s former co-worker reveals he obsessed over murder, serial killers",
+     "url": "https://www.idahostatesman.com/news/local/crime/article318473795.html"
+    },
+    {
+     "title": "Are we closer to Bryan Kohberger’s motive? FBI expert sees clues",
+     "url": "https://www.newsnationnow.com/crime/idaho-college-killings/kohberger-motive-idaho-murders-fbi-expert/"
+    },
+    {
+     "title": "Kaylee Goncalves’ father questions Kohberger’s protection after photos released",
+     "url": "https://www.wfla.com/news/national/kaylee-goncalves-father-questions-kohbergers-protection-after-photos-released/"
+    }
+   ]
+  },
+  {
+   "q": "नोएडा",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-10T12:40:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "नोएडा श्रमिक आंदोलन में गिरफ्तार सत्यम वर्मा को राहत, NSA के तहत हिरासत रद्द",
+     "url": "https://www.aajtak.in/india/news/story/journalist-satyam-verma-relief-allahabad-high-court-nsa-noida-workers-protest-ntc-dhrj-rpti-2718962-2026-12-10"
+    },
+    {
+     "title": "नोएडा डीएम मेधा रूपम से NSA लगाने का अधिकार छीना: हाईकोर्ट ने पत्रकार की हिरासत रद्द की, कहा- IAS का रवैया ...",
+     "url": "https://www.bhaskar.com/g/local/uttar-pradesh/prayagraj/news/noida-violence-high-court-dm-medha-rupam-journalists-nsa-quashed-139944754.html"
+    },
+    {
+     "title": "नोएडा DM मेधा रूपम पर हाईकोर्ट सख्त, सरकार से कहा- इनसे NSA के तहत गिरफ्तारी का अधिकार",
+     "url": "https://www.abplive.com/states/up-uk/allahabad-high-court-directs-government-to-withdraw-powers-of-detention-from-noida-dm-medha-roopam-3225504"
+    }
+   ]
+  },
+  {
+   "q": "ಕರ್ನಾಟಕ",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-10T12:40:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Exclude non-Hindus from temple development entities: Karnataka MLA",
+     "url": "https://www.thehindu.com/news/national/karnataka/exclude-non-hindus-from-temple-development-entities-mla-urges-karnataka-government/article71798863.ece"
+    },
+    {
+     "title": "Karnataka CM Shivakumar drops Minister Khader from proposed role in temple board after BJP uproar",
+     "url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/10/karnataka-cm-shivakumar-drops-minister-khader-from-proposed-role-in-temple-board-after-bjp-uproar"
+    },
+    {
+     "title": "Kukke Temple Authority Bill: Nalin Objects To Khader's Proposed Role",
+     "url": "https://www.deccanchronicle.com/southern-states/karnataka/kukke-temple-authority-bill-nalin-objects-to-khaders-proposed-role-2012396"
+    }
+   ]
+  },
+  {
+   "q": "navi pillay",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-10T12:40:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to International Criminal Court",
+     "url": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece"
+    },
+    {
+     "title": "Opinion | She spread antisemitic myths. Now she’s receiving a Nobel Prize.",
+     "url": "https://www.washingtonpost.com/opinions/2026/12/09/adl-ceo-navi-pillays-nobel-peace-prize-isnt-deserved/"
+    },
+    {
+     "title": "Award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/peace/2026/ceremony-speech/"
+    }
+   ]
+  },
+  {
+   "q": "അക്സര് പട്ടേല്",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-10T12:40:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "ഡൽഹി ക്യാപിറ്റൽസിന് ഇനി പുതിയ നായകൻ; അക്ഷർ പട്ടേലിന് പകരക്കാരനായി ഇന്ത്യയുടെ വൈസ് ക്യാപ്റ്റൻ",
+     "url": "https://www.manoramaonline.com/sports/cricket/2026/12/10/ipl-2027-kl-rahul-set-to-replace-axar-patel-as-delhi-capitals-captain.html"
+    },
+    {
+     "title": "അക്‌സർ പട്ടേൽ സ്ഥാനമൊഴിഞ്ഞു; ഇന്ത്യയുടെ വൈസ് ക്യാപ്റ്റൻ ഇനി ഡൽഹിയുടെ ക്യാപ്റ്റൻ | കെ.എല്‍ രാഹുല്‍ ഡല്‍ഹി ക്യാപിറ്റല്‍സ് ക്യാപ്റ്റന്‍; അക്‌സര്‍ പട്ടേല്‍ സ്ഥാനമൊഴിഞ്ഞു | KL Rahul Appointed Delhi C",
+     "url": "https://www.mathrubhumi.com/sports/cricket/kl-rahul-delhi-capitals-captain-axar-patel-agoloast"
+    },
+    {
+     "title": "നായകൻ വരാർ!; ഡൽഹി ക്യാപിറ്റൽസ് ക്യാപ്റ്റനാകാൻ കെ എൽ രാഹുൽ",
+     "url": "https://www.reporterlive.com/sports/cricket/2026/12/10/kl-rahul-set-to-replace-axar-patel-as-delhi-capitals-captain-ipl-2027"
+    }
+   ]
+  },
+  {
+   "q": "नेहा स्वामी",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-10T12:40:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Manoj Tiwari Re-Marriage: दोबारा शादी करने से पहले बागेश्वर धाम में मनोज तिवारी, धीरेंद्र शास्त्री के चरणों में बैठे, पत्नी ने किया दंडवत प्रणाम",
+     "url": "https://www.aajtak.in/entertainment/television/photo/manoj-tiwari-with-wife-surabhi-at-bageshwar-dham-dhirendra-shastri-ahead-of-second-marriage-photos-tmova-2718456-2026-12-10"
+    },
+    {
+     "title": "मनोज तिवारी ने अर्जुन बिजलानी की पत्नी नेहा स्वामी को बनाया बेटी, पोछे आंसू और दिया आशीर्वाद",
+     "url": "https://www.indiatv.in/entertainment/tv/manoj-tiwari-makes-arjun-bijlani-wife-neha-swami-his-daughter-blesses-couple-on-pati-patni-aur-panga-2-2026-12-09-1258987"
+    },
+    {
+     "title": "पत्नी के सामने विदेशी हसीना पर फिदा हुए मनोज तिवारी, बेटी ने टोका तो हो गए शर्म से पानी-पानी",
+     "url": "https://www.prabhatkhabar.com/entertainment/tv-news/pati-patni-aur-panga-2-manoj-tiwari-blushes-daughter-rhiti-teases-him-promo"
+    }
+   ]
+  },
+  {
+   "q": "state bank of india",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-10T12:30:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "SBI website hacked? Bank denies, but proof is all over internet that Pak hackers got into SBI servers",
+     "url": "https://www.indiatoday.in/technology/news/story/sbi-website-hacked-bank-denies-but-proof-is-all-over-internet-that-pak-hackers-got-into-sbi-servers-3058324-2026-12-10"
+    },
+    {
+     "title": "SBI denies the hack after archived pages show compromised website",
+     "url": "https://www.medianama.com/2026/12/223-sbi-hack-archived-pages-compromised-website/"
+    },
+    {
+     "title": "SBI website hacked? Pakistani group claims cyberattack as tribute to SSG commandos; bank firmly denies",
+     "url": "https://www.ibtimes.co.in/sbi-website-hacked-pakistani-group-claims-cyberattack-tribute-ssg-commandos-bank-firmly-denies-909044"
+    }
+   ]
+  },
+  {
+   "q": "abha vs al-riyadh",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-10T12:30:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Abha Club - Al Riyadh prediction & tips 10.12.2026",
+     "url": "https://www.transfermarkt.com/betting/tips/abha-club-vs-al-riyadh-prediction-10-12-2026/"
+    },
+    {
+     "title": "Abha vs Al-Riyadh Live Stream, TV Channel, Kick-off & Line-ups (Saudi Pro League) | All Football",
+     "url": "https://m.dongqiudi.com/en/live/al-riyadh-vs-abha/50002904-50004254"
+    },
+    {
+     "title": "Abha vs Al-Riyadh goals prediction: about 2.2 expected",
+     "url": "https://m.dongqiudi.com/en/news/364009"
+    }
+   ]
+  },
+  {
+   "q": "neha bora",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-10T12:20:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "At least 50, including AISA’s Neha Bora, Anjali Bhardwaj, detained at protest against Delimitation Bill, SIR",
+     "url": "https://www.thehindu.com/news/cities/Delhi/at-least-50-detained-at-human-rights-day-protest-against-delimitation-bill-sir/article71798974.ece"
+    },
+    {
+     "title": "SIR, delimitation ‘twin weapons’ against democracy: Protesters at Delhi's Mandi House",
+     "url": "https://www.newindianexpress.com/cities/delhi/2026/Dec/10/sir-delimitation-twin-weapons-against-democracy-protesters-at-delhis-mandi-house"
+    },
+    {
+     "title": "Neha Bora, Anjali Bhardwaj Among Scores of Activists Detained at Human Rights Day Protest",
+     "url": "https://m.thewire.in/article/rights/neha-bora-anjali-bhardwaj-among-scores-of-activists-detained-at-human-rights-day-protest"
+    }
+   ]
+  },
+  {
+   "q": "ಅಮಿತಾಭ್ ಬಚ್ಚನ್",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-10T12:20:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "ಅಮಿತಾಭ್ ಬಚ್ಚನ್ ಬೆಂಗಳೂರಿಗೆ ಬಂದು ಅಣ್ಣಾವ್ರನ್ನು ಭೇಟಿಯಾಗಿದ್ದೇಕೆ? 70 ಅಡಿ ಕಟೌಟ್ ಮೂಲಕ ಸದ್ದು ಮಾಡಿದ ಸಿನಿಮಾವಿದು",
+     "url": "https://kannada.asianetnews.com/sandalwood/haalu-jenu-untold-stories-70-foot-rajkumar-cutout-to-amitabh-bachchan-bengaluru-visit/articleshow-rgcs1hr"
+    },
+    {
+     "title": "ರಾಜಕೀಯಕ್ಕೆ ಹೋಗ್ಬೇಡಿ ಅಂತ ರಜನಿಗೆ ಮೊದಲೇ ಹೇಳಿದ್ದೆ, PK ನನ್ನ ಮಾತು ಕೇಳಲಿಲ್ಲ- ಬಚ್ಚನ್; ಚಿರಂಜೀವಿ ಪಶ್ಚಾತ್ತಾಪ",
+     "url": "https://www.kannadaprabha.com/cinema/bollywood/2026/Dec/08/amitabh-bachchan-stopped-rajinikanth-chiranjeevi-from-joining-politics-never-listened-to-him-now-regret-it"
+    },
+    {
+     "title": "ರಾಜಕೀಯಕ್ಕೆ ಬರಬೇಡಿ ಎಂಬ ಅಮಿತಾಭ್ ಸಲಹೆ ಮೀರಿದ ದಕ್ಷಿಣದ ಮೂವರು ದಿಗ್ಗಜರು! ಬಿಗ್ ಬಿ ಮಾತು ಮೀರಿದ ಸ್ಟಾರ್‌ಗಳ ರಾಜಕೀಯ ಪಯಣ ಹೇಗಿದೆ?",
+     "url": "https://www.kannadaprabha.com/cinema/news/2026/Dec/08/why-amitabh-bachchan-warned-chiranjeevi-rajinikanth-and-pawan-kalyan-against-politics"
+    }
+   ]
+  },
+  {
+   "q": "ind vs sa w",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-10T12:20:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+     "url": "https://www.cricbuzz.com/player-match-performance/match/169743/player/9082/batting"
+    },
+    {
+     "title": "India Women in South Africa Matches",
+     "url": "https://www.bcci.tv/series/international/11ba38c8-30d4-438c-8214-0d5ffdc0d9ca/india-women-in-south-africa-9313"
+    },
+    {
+     "title": "Satghare, Rana skittle South Africa for 276",
+     "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-only-test-1543896/match-report"
+    }
+   ]
+  },
+  {
+   "q": "jason manford",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-10T12:40:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "CASTING NEWS: Jason Manford joins the cast of Coronation Street!",
+     "url": "https://www.itv.com/coronationstreet/articles/jason-manford-joins-corrie"
+    },
+    {
+     "title": "Corrie signs up huge stand-up star as hunky firefighter for steamy romance plot",
+     "url": "https://www.thesun.co.uk/tv/41336592/coronation-street-casts-jason-manford-firefighter-romance/"
+    },
+    {
+     "title": "Coronation Street casts comedian Jason Manford as love interest for Glenda Shuttleworth in \"unexpected\" new story",
+     "url": "https://www.radiotimes.com/tv/soaps/coronation-street/coronation-street-jason-manford-love-interest-glenda-shuttleworth-unexpected-story-newsupdate/"
+    }
+   ]
+  },
+  {
+   "q": "driving",
+   "traffic": "10000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-10T12:20:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+     "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+    },
+    {
+     "title": "Rivian takes aim at Tesla FSD with new 'Point-to-Point' self-driving",
+     "url": "https://finance.yahoo.com/markets/stocks/article/rivian-takes-aim-at-tesla-fsd-with-new-point-to-point-self-driving-153919339.html"
+    },
+    {
+     "title": "Rivian Announces Point to Point Hands-Free Navigation Starting This Month",
+     "url": "https://www.caranddriver.com/news/a74645082/rivian-point-to-point-hands-free-navigation-details/"
+    }
+   ]
+  },
+  {
+   "q": "luca cumani",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-10T12:10:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Legendary trainer Luca Cumani dies aged 77",
+     "url": "https://www.racingpost.com/news/people/luca-cumani-1949-2026/legendary-trainer-luca-cumani-dies-aged-77-agvNN9U54UB9/"
+    },
+    {
+     "title": "Horse racing world rallies around Francesca Cumani's father after sad development for icon",
+     "url": "https://au.news.yahoo.com/horse-racing-world-rallies-around-francesca-cumanis-father-after-sad-development-for-icon-012435045.html"
+    },
+    {
+     "title": "Commanche Run, High-Rise and Kahyasi just three Cumani stars",
+     "url": "https://www.chesterstandard.co.uk/sport/national/26806609.commanche-run-high-rise-kahyasi-just-three-cumani-stars/"
+    }
+   ]
+  },
+  {
+   "q": "isl",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-10T12:10:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Kerala Blasters vs Delhi Sports Live Stream – Where to Watch Indian Super League Free in HD | All Football",
+     "url": "https://m.dongqiudi.com/en/live/4655887"
+    },
+    {
+     "title": "'We are nowhere near where we want to be': Ashley Westwood addresses media ahead of Kerala Blasters FC vs SC Delhi",
+     "url": "https://khelnow.com/football/indian-football-kerala-blasters-vs-sc-delhi-ashley-westwood-pre-pc"
+    },
+    {
+     "title": "ISL 2026-27 Clubs Target Points in December 10 Fixtures",
+     "url": "https://suaragarut.id/en/isl-december-ten-fixtures"
+    }
+   ]
+  },
+  {
+   "q": "everyone loves rasmus",
+   "traffic": "2000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-10T11:30:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+     "url": "https://www.bbc.com/news/articles/c59vw2yyp737o"
+    },
+    {
+     "title": "This could be the cruellest reality TV show ever | Imogen West-Knights",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/reality-tv-everybody-loves-rasmus-danish-comedian"
+    },
+    {
+     "title": "Denmark’s ‘Everybody Loves Rasmus’ Scandal Claims Another Exec: This Time TV2’s CEO",
+     "url": "https://deadline.com/2026/12/tv2-ceo-resigns-everybody-loves-rasmus-scandal-1237240638/"
+    }
+   ]
+  },
+  {
+   "q": "akira ioane",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-10T11:20:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "‘Aki, Aki - stop’: Ex-All Black confirmed by club as man in Japanese attack video",
+     "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/former-all-black-akira-ioanes-japanese-club-investigating-incident-after-assault-video-emerges/LFXG4WSDBVHUXEHVB4XW5PTC54/"
+    },
+    {
+     "title": "Former All Black Akira Ioane ‘attacks’ man in Japan",
+     "url": "https://www.telegraph.co.uk/rugby-union/2026/12/10/akira-ioane-all-black-new-zealand-attacks-man-japan-osaka/"
+    },
+    {
+     "title": "‘Aki, Aki - stop’: Ex-All Black’s Japanese club investigating as assault video emerges",
+     "url": "https://www.newstalkzb.co.nz/news/sport/former-all-black-akira-ioane-s-japanese-club-investigating-incident-after-assault-video-emerges/"
+    }
+   ]
+  },
+  {
+   "q": "ben shephard",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-10T11:20:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Ben Shephard Joins Wife and Son at Dune Premiere",
+     "url": "https://demokratis.co.id/en/ben-shephard-dune-premiere"
+    },
+    {
+     "title": "Ben Shephard's son towers over him at the Dune 3 premiere",
+     "url": "https://www.dailymail.com/tvshowbiz/article-16359075/This-Morning-Ben-Shephards-son-wife-Annie-Dune-3-premiere.html"
+    },
+    {
+     "title": "Ben Shephard Attends Dune 3 Premiere With Family in London",
+     "url": "https://cwibc.co.id/en/ben-shephard-dune-premiere-family"
+    }
+   ]
+  },
+  {
+   "q": "neil jones strictly",
+   "traffic": "5000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-10T11:00:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Strictly Come Dancing's Neil Jones to leave show after 10 years",
+     "url": "https://www.bbc.co.uk/news/articles/c69vw2ek217do"
+    },
+    {
+     "title": "Strictly dancer quits after 11 years",
+     "url": "https://www.telegraph.co.uk/news/2026/12/10/strictly-dancer-quits-after-11-years/"
+    },
+    {
+     "title": "Neil Jones is leaving Strictly Come Dancing after 11 Years",
+     "url": "https://entertainment-focus.com/2026/12/10/neil-jones-announces-departure-from-strictly-come-dancing-after-11-years/"
+    }
+   ]
+  },
+  {
+   "q": "michael skubala",
+   "traffic": "5000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-10T11:00:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Michael Skubala: Bristol City sack manager after seven months in charge",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o"
+    },
+    {
+     "title": "Michael Skubala leaves Bristol City",
+     "url": "https://www.bcfc.co.uk/city-men-news/michael-skubala-leaves-bristol-city/"
+    },
+    {
+     "title": "Bristol City sack Michael Skubala after six defeats in seven Championship games",
+     "url": "https://www.theguardian.com/football/2026/dec/09/championship-roundup-derby-bristol-city-southampton-burnley"
+    }
+   ]
+  },
+  {
+   "q": "unai emery",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-10T11:00:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Aston Villa: Unai Emery signs new contract until 2031",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko"
+    },
+    {
+     "title": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
+     "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031"
+    },
+    {
+     "title": "Unai Emery can become Aston Villa’s Sir Alex Ferguson after signing five-year deal",
+     "url": "https://www.telegraph.co.uk/football/2026/12/10/unai-emery-new-contract-aston-villa-sir-alex-ferguson/"
+    }
+   ]
+  },
+  {
+   "q": "eritrea",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-10T12:20:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+    },
+    {
+     "title": "UK suspends Eritrean visit visas in first-of-its-kind action",
+     "url": "https://www.gov.uk/government/news/uk-suspends-eritrean-visit-visas-in-first-of-its-kind-action"
+    },
+    {
+     "title": "Britain bans all 3.7 million citizens of one country from entering UK for the first time",
+     "url": "https://metro.co.uk/2026/12/10/britain-bans-3-7-million-citizens-one-country-entering-uk-first-time-29844145/"
+    }
+   ]
+  },
+  {
+   "q": "tropical cyclones",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-10T11:50:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean"
+    },
+    {
+     "title": "Twin cyclones near the equator could soak Perth’s Christmas",
+     "url": "https://www.perthnow.com.au/wa/weather/wet-christmas-on-the-cards-for-south-west-wa-spurred-on-by-rare-twin-tropical-cyclones-in-the-indian-ocean-c-23280044"
+    },
+    {
+     "title": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated",
+     "url": "https://www.reuters.com/business/environment/cyclone-kaani-affects-23000-sri-lankans-with-over-2400-evacuated-2026-12-09/"
+    }
+   ]
+  },
+  {
+   "q": "presley gerber",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-10T11:20:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Cindy Crawford says she ‘can’t imagine feeling joy again’ after son Presley Gerber’s death",
+     "url": "https://www.smh.com.au/culture/celebrity/cindy-crawford-says-she-can-t-imagine-feeling-joy-again-after-son-presley-gerber-s-death-20261208-p61kko.html"
+    },
+    {
+     "title": "Cindy Crawford Spoke About the Grief of Losing a Child. I Thought About My Pregnancy Loss Nine Years Ago",
+     "url": "https://www.parents.com/cindy-crawford-words-about-grief-resonate-so-deeply-12357352"
+    },
+    {
+     "title": "Cindy Crawford Says She Feels 'Shattered' Two Months After Losing Son Presley",
+     "url": "https://www.ndtv.com/lifestyle/cindy-crawford-says-she-feels-shattered-two-months-after-losing-son-presley-12438869"
+    }
+   ]
+  },
+  {
+   "q": "akira ioane",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-10T11:10:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Former All Black ‘attacks’ man in Japan",
+     "url": "https://www.aol.com/articles/former-black-attacks-man-japan-121818000.html"
+    },
+    {
+     "title": "‘Aki, Aki - stop’: Ex-All Black confirmed by club as man in Japanese attack video",
+     "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/former-all-black-akira-ioanes-japanese-club-investigating-incident-after-assault-video-emerges/LFXG4WSDBVHUXEHVB4XW5PTC54/"
+    },
+    {
+     "title": "‘Aki, Aki - stop’: Ex-All Black’s Japanese club investigating as assault video emerges",
+     "url": "https://www.newstalkzb.co.nz/news/sport/former-all-black-akira-ioane-s-japanese-club-investigating-incident-after-assault-video-emerges/"
+    }
+   ]
+  },
+  {
+   "q": "geminids meteor shower australia",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-10T11:00:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Australia's best meteor shower of the year is almost here. Here's when to look up",
+     "url": "https://www.sbs.com.au/news/article/geminid-meteor-shower-australia-2026-best-time-to-watch/7cmtw6w67"
+    },
+    {
+     "title": "Geminid Joy — Terrific Timing for Year's Richest Meteor Shower",
+     "url": "https://skyandtelescope.org/astronomy-news/geminid-joy-terrific-timing-for-years-richest-meteor-shower/"
+    },
+    {
+     "title": "The Geminids peak on the night of December 13. This year, a thin crescent Moon sets right after the Sun",
+     "url": "https://www.futura-sciences.com/en/the-geminids-peak-on-the-night-of-december-13-this-year-a-thin-crescent-moon-sets-right-after-the-sun-c1_904128/"
+    }
+   ]
+  },
+  {
+   "q": "bill nighy",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-10T10:40:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Bill Nighy on making a radio Lord of the Rings: ‘We squelched through a bath of wet newspaper in wellingtons’",
+     "url": "https://www.theguardian.com/culture/2026/nov/30/bill-nighy-radio-lord-of-the-rings-gollum-orcs-gandalf"
+    },
+    {
+     "title": "This is still the greatest Tolkien adaptation ever made",
+     "url": "https://www.telegraph.co.uk/radio/what-to-listen-to/lotr-greatest-tolkien-adaptation/"
+    },
+    {
+     "title": "Netflix Removes Emma as Miranda Hart Returns to BBC",
+     "url": "https://cwibc.co.id/en/netflix-removes-emma-miranda-hart"
+    }
+   ]
+  },
+  {
+   "q": "power outage",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-10T10:30:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Thousands of Orange homes lose power in sudden afternoon outage",
+     "url": "https://www.centralwesterndaily.com.au/story/9407041/essential-energy-investigating-orange-power-outage/"
+    },
+    {
+     "title": "Power restored after truck crash sparks major power blackout",
+     "url": "https://www.geelongadvertiser.com.au/news/geelong/geelong-blackout-leaves-20000-without-power-and-cuts-traffic-lights-along-ballarat-rd/news-story/587fc031958b48a0910614fd6ebe9f66"
+    },
+    {
+     "title": "Power outage hits Geelong",
+     "url": "https://www.krock.com.au/local-news/power-outage-hits-geelong/"
+    }
+   ]
+  },
+  {
+   "q": "hacks",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-10T10:30:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+     "url": "https://www.bbc.com/news/articles/cmde1j27l2r8o"
+    },
+    {
+     "title": "Passport data of 1.7m passengers exposed in cyberattack on one of world’s busiest airports",
+     "url": "https://au.news.yahoo.com/passport-data-1-7m-passengers-112304767.html"
+    },
+    {
+     "title": "Singapore's Changi Airport Says It's Investigating A Cybersecurity Incident Involving Unauthorised Access To One Of Its Cloud-Based Computing Environments",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L1MY:0-singapore-s-changi-airport-says-it-s-investigating-a-cybersecurity-incident-involving-unauthorised-access-to-one-of-its-cloud-based-computing-environments/"
+    }
+   ]
+  },
+  {
+   "q": "canterbury-bankstown bulldogs",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-10T10:10:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Bulldogs begin extension talks with promising talent",
+     "url": "https://www.zerotackle.com/bulldogs-begin-extension-talks-with-promising-talent-262444/"
+    },
+    {
+     "title": "Bitter Dogs blow as recruit struck down with devastating injury; how Benji fills gaping holes — R1 Teams",
+     "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/nrl-2026-predicted-round-1-teams-analysis-injuries-news/gn62h3nz3iz01bbuhzqx2zx2j"
+    },
+    {
+     "title": "Bulldogs suffer another injury blow",
+     "url": "https://www.zerotackle.com/bulldogs-suffer-another-injury-blow-262445/"
+    }
+   ]
+  },
+  {
+   "q": "vera wang",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-10T10:10:00Z",
+   "observed_at": "2026-12-10T13:02:20.545797Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Lily Collins and Ashley Park Say a Big, Ballgowned Au Revoir to “Emily in Paris”",
+     "url": "https://www.vogue.com/article/lily-collins-and-ashley-park-emily-in-paris-premiere-ballgowns-2026-12-09"
+    },
+    {
+     "title": "'Emily in Paris' cast arrive in style for Season 6 Netflix premiere",
+     "url": "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/09/emily-in-paris-premiere-red-carpet-cast-photos/93160809007/"
+    },
+    {
+     "title": "‘Emily In Paris’ Season 6 NYC Premiere Red Carpet Photos",
+     "url": "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/"
+    }
+   ]
+  },
   {
    "q": "pick 4",
    "traffic": "200+",
@@ -444,94 +1324,6 @@
    ]
   },
   {
-   "q": "everyone loves rasmus",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-10T11:30:00Z",
-   "observed_at": "2026-12-10T11:51:37.532580Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "This could be the cruellest reality TV show ever | Imogen West-Knights",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/reality-tv-everybody-loves-rasmus-danish-comedian"
-    },
-    {
-     "title": "This real-life take on The Truman Show is contemporary culture at its most cruel",
-     "url": "https://www.irishtimes.com/opinion/2026/12/06/this-real-life-take-on-the-truman-show-is-contemporary-culture-at-its-most-cruel/"
-    },
-    {
-     "title": "Denmark’s ‘Everybody Loves Rasmus’ Scandal Claims Another Exec: This Time TV2’s CEO",
-     "url": "https://deadline.com/2026/12/tv2-ceo-resigns-everybody-loves-rasmus-scandal-1237240638/"
-    }
-   ]
-  },
-  {
-   "q": "ben shephard",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-10T11:20:00Z",
-   "observed_at": "2026-12-10T11:51:37.532580Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Ben Shephard's son towers over him at the Dune 3 premiere",
-     "url": "https://www.dailymail.com/tvshowbiz/article-16359075/This-Morning-Ben-Shephards-son-wife-Annie-Dune-3-premiere.html"
-    },
-    {
-     "title": "Ben Shepherd divides fans & reveals why his parents are moving in with him",
-     "url": "https://www.thesun.co.uk/tv/41303331/ben-shephard-divides-fans-parents-moving-in/"
-    },
-    {
-     "title": "VIDEO: Ben Shephard reveals he's moving his parents into his 10-bed home",
-     "url": "https://www.dailymail.com/video/news/video-3754327/VIDEO-Ben-Shephard-reveals-hes-moving-parents-10-bed-home.html"
-    }
-   ]
-  },
-  {
-   "q": "akira ioane",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-10T11:20:00Z",
-   "observed_at": "2026-12-10T11:51:37.532580Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "‘Aki, Aki - stop’: Ex-All Black confirmed by club as man in Japanese attack video",
-     "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/former-all-black-akira-ioanes-japanese-club-investigating-incident-after-assault-video-emerges/LFXG4WSDBVHUXEHVB4XW5PTC54/"
-    },
-    {
-     "title": "Ex-All Blacks star under investigation after fight footage surfaces",
-     "url": "https://www.thesouthafrican.com/sport/rugby/ex-all-blacks-star-akira-ioane-under-investigation-after-fight-footage-surfaces/"
-    },
-    {
-     "title": "Ex-All Black being investigated after footage of serious assault emerges",
-     "url": "https://www.sportsjoe.ie/rugby/ex-all-black-being-investigated-after-footage-of-serious-assault-emerges-366936"
-    }
-   ]
-  },
-  {
-   "q": "unai emery",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-10T11:00:00Z",
-   "observed_at": "2026-12-10T11:51:37.532580Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Aston Villa: Unai Emery signs new contract until 2031",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko"
-    },
-    {
-     "title": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
-     "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031"
-    },
-    {
-     "title": "Unai Emery can become Aston Villa’s Sir Alex Ferguson after new five-year deal",
-     "url": "https://www.telegraph.co.uk/football/2026/12/10/unai-emery-new-contract-aston-villa-sir-alex-ferguson/"
-    }
-   ]
-  },
-  {
    "q": "eritrea",
    "traffic": "10000+",
    "geo": "GB",
@@ -682,68 +1474,6 @@
    ]
   },
   {
-   "q": "presley gerber",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T11:20:00Z",
-   "observed_at": "2026-12-10T11:51:37.532580Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Cindy Crawford says she ‘can’t imagine feeling joy again’ after son Presley Gerber’s death",
-     "url": "https://www.smh.com.au/culture/celebrity/cindy-crawford-says-she-can-t-imagine-feeling-joy-again-after-son-presley-gerber-s-death-20261208-p61kko.html"
-    },
-    {
-     "title": "Cindy Crawford Spoke About the Grief of Losing a Child. I Thought About My Pregnancy Loss Nine Years Ago",
-     "url": "https://www.parents.com/cindy-crawford-words-about-grief-resonate-so-deeply-12357352"
-    },
-    {
-     "title": "Like Cindy Crawford, I needed strangers to know I was grieving",
-     "url": "https://www.thetimes.com/life-style/life/article/erin-baker-journalist-podcaster-postcards-grief-badge-bereavement-substack-62l890c8h"
-    }
-   ]
-  },
-  {
-   "q": "akira ioane",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T11:10:00Z",
-   "observed_at": "2026-12-10T11:51:37.532580Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "‘Aki, Aki - stop’: Ex-All Black confirmed by club as man in Japanese attack video",
-     "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/former-all-black-akira-ioanes-japanese-club-investigating-incident-after-assault-video-emerges/LFXG4WSDBVHUXEHVB4XW5PTC54/"
-    },
-    {
-     "title": "Ex-All Blacks star under investigation after fight footage surfaces",
-     "url": "https://www.thesouthafrican.com/sport/rugby/ex-all-blacks-star-akira-ioane-under-investigation-after-fight-footage-surfaces/"
-    }
-   ]
-  },
-  {
-   "q": "geminids meteor shower australia",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T11:00:00Z",
-   "observed_at": "2026-12-10T11:51:37.532580Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Australia's best meteor shower of the year is almost here. Here's when to look up",
-     "url": "https://www.sbs.com.au/news/article/geminid-meteor-shower-australia-2026-best-time-to-watch/7cmtw6w67"
-    },
-    {
-     "title": "When & Where To See The 2026 Geminid Meteor Shower In Australia",
-     "url": "https://www.marieclaire.com.au/life/horoscopes/geminid-meteor-shower-2026-australia/"
-    },
-    {
-     "title": "The Geminids peak on the night of December 13. This year, a thin crescent Moon sets right after the Sun",
-     "url": "https://www.futura-sciences.com/en/the-geminids-peak-on-the-night-of-december-13-this-year-a-thin-crescent-moon-sets-right-after-the-sun-c1_904128/"
-    }
-   ]
-  },
-  {
    "q": "microsoft critical vulnerability",
    "traffic": "2000+",
    "geo": "AU",
@@ -784,94 +1514,6 @@
     {
      "title": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated",
      "url": "https://www.reuters.com/business/environment/cyclone-kaani-affects-23000-sri-lankans-with-over-2400-evacuated-2026-12-09/"
-    }
-   ]
-  },
-  {
-   "q": "bill nighy",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T10:40:00Z",
-   "observed_at": "2026-12-10T11:51:37.532580Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Netflix Removes Emma as Miranda Hart Returns to BBC",
-     "url": "https://cwibc.co.id/en/netflix-removes-emma-miranda-hart"
-    },
-    {
-     "title": "Netflix is removing \"wonderful\" period drama with Bill Nighy and Miranda Hart very soon",
-     "url": "https://www.digitalspy.com/movies/a74650750/emma-netflix-leaving-bill-nighy/"
-    },
-    {
-     "title": "Bill Nighy on making a radio Lord of the Rings: ‘We squelched through a bath of wet newspaper in wellingtons’",
-     "url": "https://www.theguardian.com/culture/2026/nov/30/bill-nighy-radio-lord-of-the-rings-gollum-orcs-gandalf"
-    }
-   ]
-  },
-  {
-   "q": "power outage",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T10:30:00Z",
-   "observed_at": "2026-12-10T11:51:37.532580Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Thousands of Orange homes lose power in sudden afternoon outage",
-     "url": "https://www.centralwesterndaily.com.au/story/9407041/essential-energy-investigating-orange-power-outage/"
-    },
-    {
-     "title": "Power restored after truck crash sparks major power blackout",
-     "url": "https://www.geelongadvertiser.com.au/news/geelong/geelong-blackout-leaves-20000-without-power-and-cuts-traffic-lights-along-ballarat-rd/news-story/587fc031958b48a0910614fd6ebe9f66"
-    },
-    {
-     "title": "Power outage hits Geelong",
-     "url": "https://www.krock.com.au/local-news/power-outage-hits-geelong/"
-    }
-   ]
-  },
-  {
-   "q": "canterbury-bankstown bulldogs",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T10:10:00Z",
-   "observed_at": "2026-12-10T11:51:37.532580Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Bulldogs begin extension talks with promising talent",
-     "url": "https://www.zerotackle.com/bulldogs-begin-extension-talks-with-promising-talent-262444/"
-    },
-    {
-     "title": "Bitter Dogs blow as recruit struck down with devastating injury; how Benji fills gaping holes — R1 Teams",
-     "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/nrl-2026-predicted-round-1-teams-analysis-injuries-news/gn62h3nz3iz01bbuhzqx2zx2j"
-    },
-    {
-     "title": "Bulldogs suffer another injury blow",
-     "url": "https://www.zerotackle.com/bulldogs-suffer-another-injury-blow-262445/"
-    }
-   ]
-  },
-  {
-   "q": "vera wang",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T10:10:00Z",
-   "observed_at": "2026-12-10T11:51:37.532580Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Lily Collins and Ashley Park Say a Big, Ballgowned Au Revoir to “Emily in Paris”",
-     "url": "https://www.vogue.com/article/lily-collins-and-ashley-park-emily-in-paris-premiere-ballgowns-2026-12-09"
-    },
-    {
-     "title": "‘Emily in Paris’ Season Six Premiere: Lily Collins, Ashley Park and More Celebrity Style, Photos",
-     "url": "https://wwd.com/pop-culture/celebrity-news/gallery/emily-in-paris-season-six-premiere-photos-1239486932/"
-    },
-    {
-     "title": "‘Emily In Paris’ Season 6 NYC Premiere Red Carpet Photos",
-     "url": "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/"
     }
    ]
   },
@@ -1554,640 +2196,6 @@
     {
      "title": "Iconic show’s cast held intervention for star amid addiction struggles",
      "url": "https://www.al.com/life/2026/12/iconic-shows-cast-held-intervention-for-star-amid-addiction-struggles-its-revealed.html"
-    }
-   ]
-  },
-  {
-   "q": "game awards 2026",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T09:30:00Z",
-   "observed_at": "2026-12-10T10:07:29.422172Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "All The Aussie Times For Tomorrow’s The Game Awards And Where To Watch",
-     "url": "https://press-start.com.au/news/2026/12/10/all-the-aussie-times-for-tomorrows-the-game-awards-and-where-to-watch/"
-    },
-    {
-     "title": "Game Awards 2026 Preview: Every Record ‘GTA 6’ Could Break on Its Way to Becoming the ‘Titanic’ of Gaming",
-     "url": "https://variety.com/2026/gaming/awards/gta-6-records-game-awards-preview-2026-1236969033/"
-    },
-    {
-     "title": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
-     "url": "https://www.polygon.com/game-awards-2026-confirmed-announcements-reveals-witcher-4/"
-    }
-   ]
-  },
-  {
-   "q": "australia national cricket team vs new zealand national cricket team",
-   "traffic": "20000+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T09:20:00Z",
-   "observed_at": "2026-12-10T10:07:29.422172Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "LIVE BLOG: Kiwi dig in after Rocchiccioli denied first wicket",
-     "url": "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham"
-    },
-    {
-     "title": "Australia v New Zealand: first men’s cricket Test, day two – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/10/australia-v-new-zealand-first-test-day-two-cricket-optus-stadium-perth-live-updates?page=with:block-6b1a68428f08c2e3f1ab438e"
-    },
-    {
-     "title": "'That was OUT': Even Aussie rivals thought Rocc was robbed... until Smith said this",
-     "url": "https://www.foxsports.com.au/en-AU/news/cricket/steve-smith-unsure-if-clean-catch-corey-rocchiccioli-first-test-wicket-conway/a1anntjyx5r512m46kxib04d3"
-    }
-   ]
-  },
-  {
-   "q": "department of justice",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T09:10:00Z",
-   "observed_at": "2026-12-10T10:07:29.422172Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Qld government rocked by malicious cyber attack",
-     "url": "https://www.couriermail.com.au/news/queensland/qld-politics/queensland-justice-department-hit-by-malicious-cyber-attack-sparking-urgent-data-investigation/news-story/cad7dc8ed5ee9c9e40440961bed1da73"
-    },
-    {
-     "title": "Queensland justice department latest hit in latest cyberattack",
-     "url": "https://www.brisbanetimes.com.au/national/queensland/queensland-justice-department-latest-hit-in-latest-cyberattack-20261210-p61lj6.html"
-    },
-    {
-     "title": "Queensland justice department hit in cyberattack",
-     "url": "https://www.smh.com.au/national/queensland/queensland-justice-department-latest-hit-in-latest-cyberattack-20261210-p61lj6.html"
-    }
-   ]
-  },
-  {
-   "q": "denza",
-   "traffic": "2000+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T09:00:00Z",
-   "observed_at": "2026-12-10T10:07:29.422172Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "This is Australia's most powerful wagon",
-     "url": "https://www.drive.com.au/news/denza-z9-gt-becomes-byd-groups-most-expensive-car-in-australia/"
-    },
-    {
-     "title": "Denza Z9 GT undercuts Porsche Taycan by $65K",
-     "url": "https://www.carsales.com.au/editorial/details/denza-z9-gt-undercuts-porsche-taycan-by-65k-153724/"
-    },
-    {
-     "title": "$80k cheaper: China car giant’s bold move",
-     "url": "https://www.couriermail.com.au/motoring/on-the-road/chinese-luxury-brand-denza-shocks-rivals-with-z9-gt-price/news-story/006c487cd465e508629228d706249bcd"
-    }
-   ]
-  },
-  {
-   "q": "carrie bickmore",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T09:00:00Z",
-   "observed_at": "2026-12-10T10:07:29.422172Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "‘Shafted’: Radio duo’s teary final show",
-     "url": "https://www.news.com.au/entertainment/tv/radio/carrie-bickmore-and-tommy-little-break-down-on-air-during-final-radio-show/news-story/928f95a8f53b95ce9845dd24ad9cd420"
-    },
-    {
-     "title": "Carrie, Tommy seen fighting in street",
-     "url": "https://www.thechronicle.com.au/entertainment/television/carrie-bickmore-and-tommy-little-clash-on-final-road-tour-after-secret-radio-defection/news-story/947b16551475a1457c7292dc7a891362"
-    }
-   ]
-  },
-  {
-   "q": "playstation wrapped",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T09:00:00Z",
-   "observed_at": "2026-12-10T10:07:29.422172Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
-     "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
-    },
-    {
-     "title": "Astro Bot Is Coming To PlayStation Plus Extra/Deluxe",
-     "url": "https://press-start.com.au/news/playstation/2026/12/10/astro-bot-is-coming-to-playstation-plus-extra-deluxe/"
-    },
-    {
-     "title": "The Mass Effect games are more accessible than ever as Sony adds the RPG trilogy to PlayStation Plus after EA's BioWare shutdown",
-     "url": "https://www.gamesradar.com/games/mass-effect/the-mass-effect-games-are-more-accessible-than-ever-as-sony-adds-the-rpg-trilogy-to-playstation-plus-after-eas-bioware-shutdown/"
-    }
-   ]
-  },
-  {
-   "q": "yoshua bengio",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T08:50:00Z",
-   "observed_at": "2026-12-10T10:07:29.422172Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "'Godfather' of AI issues stark warning after swathe of cyber attacks",
-     "url": "https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322"
-    },
-    {
-     "title": "Go on the offensive to win the ‘Great AI Game’ against hackers",
-     "url": "https://www.afr.com/technology/go-on-the-offensive-to-win-the-great-ai-game-against-hackers-20261210-p61l6o"
-    },
-    {
-     "title": "AI-assisted hacks costing millions of dollars a day",
-     "url": "https://www.theaustralian.com.au/commentary/editorials/half-of-all-australians-data-hacked-we-need-a-global-posse-to-fight-back/news-story/0b0e11cd2c02b6fc1eac5aebcd1648e6"
-    }
-   ]
-  },
-  {
-   "q": "mick gatto",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T08:50:00Z",
-   "observed_at": "2026-12-10T10:07:29.422172Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "‘Uncle Mick Gatto told me to give you a call’: Getting a Big Build job",
-     "url": "https://www.afr.com/work-and-careers/workplace/former-cfmeu-official-wiped-phone-as-police-raided-home-20261210-p61lb8"
-    },
-    {
-     "title": "VIDEO: Mick Gatto's surprise appearance at the Big Build royal commission",
-     "url": "https://www.abc.net.au/news/2026-12-10/mick-gatto-surprise-appearance-big-build-royal-commission/107486522"
-    },
-    {
-     "title": "Underworld figure’s T-shirt says it all",
-     "url": "https://www.theaustralian.com.au/breaking-news/mick-gatto-pops-up-at-royal-commission-saying-dont-let-the-truth-get-in-the-way-of-a-good-story/news-story/fd79e110412f7f983c42b053ad9450f3"
-    }
-   ]
-  },
-  {
-   "q": "kotor remake",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-10T08:40:00Z",
-   "observed_at": "2026-12-10T10:07:29.422172Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "The Rebooted Star Wars: Knights Of The Old Republic Remake Trailer Just Leaked And It Looks Fantastic",
-     "url": "https://press-start.com.au/news/playstation/2026/12/10/the-rebooted-star-wars-knights-of-the-old-republic-remake-trailer-just-leaked-and-it-looks-fantastic/"
-    },
-    {
-     "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
-     "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/"
-    },
-    {
-     "title": "Star Wars: KOTOR Remake Gets Re-Revealed, And It's Coming To Xbox Game Pass",
-     "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-gets-re-revealed-and-its-coming-to-xbox-game-pass"
-    }
-   ]
-  },
-  {
-   "q": "weather today",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-10T08:50:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Cloudy weather today with a chance of rain",
-     "url": "https://www.dukagjini.com/en/2026/12/cloudy-weather-chance-rain/"
-    },
-    {
-     "title": "Birmingham weather forecast: Light showers and cool temperatures expected today, December 10, 2026",
-     "url": "https://timesofindia.indiatimes.com/weather/uk/birmingham-weather-forecast-light-showers-and-cool-temperatures-expected-today-december-10-2026/articleshow/136611417.cms"
-    },
-    {
-     "title": "Birmingham weather forecast: Overcast, chilly temperatures of 10°C expected throughout the week",
-     "url": "https://timesofindia.indiatimes.com/weather/uk/birmingham-weather-forecast-overcast-chilly-temperatures-of-10c-expected-throughout-the-week/articleshow/136471866.cms"
-    }
-   ]
-  },
-  {
-   "q": "cricbuzz",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-10T08:50:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "The BBL comes to Chennai, where Australian cricket has found itself before",
-     "url": "https://www.cricbuzz.com/cricket-news/141219/the-bbl-comes-to-chennai-where-australian-cricket-has-found-itself-before"
-    },
-    {
-     "title": "BBL FAQs: the move to Chennai, availability of Australia stars, and more",
-     "url": "https://www.cricinfo.com/story/bbl-2026-27-faqs-the-move-to-chennai-availability-of-australia-stars-and-more-1566022"
-    },
-    {
-     "title": "Perth pacer Richardson ready to put on a show in Big Bash League's India debut",
-     "url": "https://www.reuters.com/sports/cricket/perth-pacer-richardson-ready-put-show-big-bash-leagues-india-debut-2026-12-10/"
-    }
-   ]
-  },
-  {
-   "q": "jonbenet ramsey",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-10T08:40:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "All the evidence in the JonBenét Ramsey case — and what it reveals — as Netflix revisits her story",
-     "url": "https://www.yahoo.com/news/us/article/all-the-evidence-in-the-jonbenet-ramsey-case--and-what-it-reveals--as-netflix-revisits-her-story-002947787.html"
-    },
-    {
-     "title": "Why Can’t We Let JonBenét Ramsey Rest in Peace? This Well-Intentioned Drama Can’t Find a Reason",
-     "url": "https://time.com/article/2026/12/10/murder-of-jonbenet-ramsey-review-netflix/"
-    },
-    {
-     "title": "Where Is Burke Ramsey Now? JonBenét Ramsey’s Brother Speaks Out Ahead of a New Netflix Series",
-     "url": "https://www.biography.com/crime/a74651322/burke-ramsey-jonbenet-brother"
-    }
-   ]
-  },
-  {
-   "q": "costco stock",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-10T08:40:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Dear Costco Stock Fans, Mark Your Calendars for December 10",
-     "url": "https://www.barchart.com/story/news/9204279/dear-costco-stock-fans-mark-your-calendars-for-december-10"
-    },
-    {
-     "title": "Want to Buy Costco (COST) Stock? Maybe Wait Until January",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/want-buy-costco-cost-stock-203134652.html"
-    },
-    {
-     "title": "Costco Wholesale Could Swing $14.8 Billion After Earnings",
-     "url": "https://www.benzinga.com/markets/options/26/12/64019394/costco-wholesale-could-swing-14-8-billion-after-earnings"
-    }
-   ]
-  },
-  {
-   "q": "smh stock",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-10T08:40:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop",
-     "url": "https://www.barrons.com/articles/semiconductor-stocks-vaneck-etf-770ba7cc"
-    },
-    {
-     "title": "These 3 AI ETFs Are on Sale with Up to 37% off Their Highs. Time to Load Up?",
-     "url": "https://www.tipranks.com/news/these-3-ai-etfs-are-on-sale-with-up-to-37-off-their-highs-time-to-load-up"
-    },
-    {
-     "title": "Prediction: Here's What a $5,000 Stake in the Semiconductor ETF Could Grow Into by 2030",
-     "url": "https://www.fool.com/investing/2026/12/07/prediction-here-s-what-a-usd5-000-stake-in-the-semiconductor-etf-could-grow-into-by-2030/"
-    }
-   ]
-  },
-  {
-   "q": "radio",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-10T08:40:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "End of an era: ESPN 97.5 Houston sold after nearly 20 years",
-     "url": "https://www.khou.com/article/entertainment/espn-975-houston-sold/285-3d30c5a4-2c57-4d3b-bd21-75ec99fe470a"
-    },
-    {
-     "title": "Houston's ESPN 97.5 sports talk radio station sold and will shut down sports format",
-     "url": "https://www.houstonchronicle.com/sports/article/espn-radio-975-houston-sold-shutting-down-22573555.php"
-    },
-    {
-     "title": "ESPN 97.5 Houston Announces Upcoming Sale & Flip",
-     "url": "https://radioinsight.com/headlines/378769/espn-97-5-houston-announces-upcoming-sale-flip/"
-    }
-   ]
-  },
-  {
-   "q": "cricinfo",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-10T08:30:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
-     "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary"
-    },
-    {
-     "title": "Australia v New Zealand: first men’s cricket Test, day two – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/10/australia-v-new-zealand-first-test-day-two-cricket-optus-stadium-perth-live-updates?page=with:block-6b1a63dc8f083308010538a6"
-    },
-    {
-     "title": "LIVE BLOG: Kiwi dig in after Rocchiccioli denied first wicket",
-     "url": "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham"
-    }
-   ]
-  },
-  {
-   "q": "india",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-10T08:30:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-     "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
-    },
-    {
-     "title": "Carney says he will not attend Toronto rally with Modi",
-     "url": "https://www.reuters.com/world/india/carney-will-not-attend-toronto-rally-with-modi-senior-official-says-2026-12-09/"
-    },
-    {
-     "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
-     "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow"
-    }
-   ]
-  },
-  {
-   "q": "mackenzie scott",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-10T08:20:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Billionaire MacKenzie Scott donates $39 million to Addison-based nonprofit",
-     "url": "https://www.bizjournals.com/dallas/news/2026/12/08/mackenzie-scott-partnership-native-americans-gift.html"
-    },
-    {
-     "title": "MacKenzie Scott Gives $39M to Native American Education",
-     "url": "https://nativenewsonline.net/education/mackenzie-scott-gives-39-to-native-american-education/"
-    },
-    {
-     "title": "MacKenzie Scott gives $39 million to Addison Native American nonprofit",
-     "url": "https://www.dallasnews.com/business/philanthropy/article/mackenzie-scott-39million-texas-nonprofit-22569238.php"
-    }
-   ]
-  },
-  {
-   "q": "jimmy kimmel",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-10T08:20:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Kimmel says he almost retired but stayed because he ‘loves’ poking fun of Trump",
-     "url": "https://thehill.com/homenews/media/6270514-kimmel-trump-late-night-career/"
-    },
-    {
-     "title": "Jimmy Kimmel Says He Wanted to Retire Seven Years Ago, But Trump Spurred Him to Stay",
-     "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-david-letterman-retirement-donald-trump-1235673329/"
-    },
-    {
-     "title": "Jimmy Kimmel, ABC Still in Contract Limbo a Year After His Last Renewal",
-     "url": "https://latenighter.com/features/jimmy-kimmel-abc-contract-limbo-one-year-later/"
-    }
-   ]
-  },
-  {
-   "q": "reliance share",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-10T08:40:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Defence, satellites and chips: Where could Mukesh Ambani's next $100 billion growth opportunity lie?",
-     "url": "https://m.economictimes.com/markets/stocks/news/defence-satellites-and-chips-where-could-mukesh-ambanis-next-100-billion-growth-opportunity-lie/articleshow/136579249.cms"
-    },
-    {
-     "title": "BNP Paribas India cuts RIL stock target price to Rs 1,800; maintains outperform",
-     "url": "https://www.business-standard.com/markets/news/bnp-paribas-india-cuts-ril-stock-target-price-to-rs-1-800-maintains-outperform-126120800246_1.html"
-    },
-    {
-     "title": "Reliance Industries shares: Why Morgan Stanley, Goldman Sachs, Jefferies are bullish on Mukesh Ambani-led RIL stock?",
-     "url": "https://www.livemint.com/market/stock-market-news/reliance-industries-shares-why-morgan-stanley-goldman-sachs-jefferies-are-bullish-on-mukesh-ambani-led-ril-stock-11796809087011.html"
-    }
-   ]
-  },
-  {
-   "q": "janhvi kapoor",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-10T08:40:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Janhvi Kapoor: రెండు గంటలు జాన్వీ ఇంట్లోనే.. చోరీ ఘటనలో కీలక విషయాలు",
-     "url": "https://www.eenadu.net/telugu-news/movies/the-accused-was-inside-janhvis-house-for-two-hours/0201/126224994"
-    },
-    {
-     "title": "జాన్వీ కపూర్ ఇంట్లో చోరీ",
-     "url": "https://prajasakti.com/te-IN/entertainment-95/_/theft-at-janhvi-kapoors-home"
-    },
-    {
-     "title": "రైటర్ పేరుతో జాన్వీ ఇంట్లో ప్రవేశం.. రూ.50 వేల విలువైన దుస్తుల చోరీ",
-     "url": "https://www.andhrajyothy.com/2026/national/man-poses-as-story-writer-to-enter-janhvi-kapoors-home-steals-clothes-worth-rs-50000-1583917.html"
-    }
-   ]
-  },
-  {
-   "q": "orry sara ali khan",
-   "traffic": "2000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-10T08:30:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Sara Ali Khan Calls Introducing Orry To Her Family A 'Mistake', Ibrahim Reacts",
-     "url": "https://www.ndtv.com/entertainment/sara-ali-khan-calls-introducing-orry-to-her-family-a-mistake-ibrahim-reacts-12441459"
-    },
-    {
-     "title": "Sara Ali Khan regrets introducing Orry to her family, Ibrahim takes the high road",
-     "url": "https://www.indiatoday.in/movies/celebrities/story/sara-ali-khan-orry-fallout-regrets-introducing-him-to-family-3057959-2026-12-09"
-    },
-    {
-     "title": "Sara Ali Khan and Ibrahim Ali Khan BREAK THEIR SILENCE on Orry's 'fake friend' remark and call his commen",
-     "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-and-ibrahim-ali-khan-break-their-silence-on-orrys-fake-friend-remark-and-call-his-comments-irrelevant-on-kwk-9-i-shouldnt-have-introduced-him-to-my-mother-and-brother/articleshow/136597855.cms"
-    }
-   ]
-  },
-  {
-   "q": "call of juarez gunslinger",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-10T08:30:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Call of Juarez: Gunslinger Is Free to Keep on Steam",
-     "url": "https://in.ign.com/call-of-juarez-gunslinger/279058/call-of-juarez-gunslinger-is-free-to-keep-on-steam"
-    },
-    {
-     "title": "Steam makes a 9/10 Wild West shooter completely free to keep forever",
-     "url": "https://www.polygon.com/call-of-juarez-gunslinger-free-steam-december-2026/"
-    },
-    {
-     "title": "Call of Juarez: Gunslinger Is Free to Keep On Steam for a Limited Time",
-     "url": "https://www.dsogaming.com/news/call-of-juarez-gunslinger-is-free-to-keep-on-steam-for-a-limited-time/"
-    }
-   ]
-  },
-  {
-   "q": "स्वरा भास्कर",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-10T08:30:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "स्वरा भास्कर के ससुर जिरार अहमद का निधन, एक्ट्रेस ने इमोशनल नोट में लिखा- आप आखिरी",
-     "url": "https://www.abplive.com/entertainment/bollywood/swara-bhasker-father-in-law-zirar-ahmed-passes-away-actress-share-emotional-note-3225382"
-    },
-    {
-     "title": "अभिनेत्री स्वरा भास्कर के ससुर का हुआ निधन",
-     "url": "https://inshorts.com/hi/news/%E0%A4%85%E0%A4%AD-%E0%A4%A8-%E0%A4%A4-%E0%A4%B0--%E0%A4%B8-%E0%A4%B5%E0%A4%B0--%E0%A4%AD-%E0%A4%B8-%E0%A4%95%E0%A4%B0-%E0%A4%95--%E0%A4%B8%E0%A4%B8-%E0%A4%B0-%E0%A4%95--%E0%A4%B9-%E0%A4%86-%E0%A4%A8-%E0%A4%A7%E0%A4%A8-1796884211890"
-    },
-    {
-     "title": "स्वरा भास्कर के ससुर जिरार अहमद का निधन: कई महीनों से कोमा में थे, बरेली के निजी अस्पताल में इलाज चल रहा था",
-     "url": "https://www.bhaskar.com/local/uttar-pradesh/bareilly/baheri/news/swara-bhaskar-father-in-law-jirar-ahmed-death-bareilly-hospital-139941618.html"
-    }
-   ]
-  },
-  {
-   "q": "ರಮ್ಯಾ",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-10T08:20:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "ಕಾಡಾನೆಗಳಿಗಾಗಿ ಹೋರಾಟ ಮಾಡಿ, ಸಾವನದುರ್ಗ ದೇವಸ್ಥಾನಕ್ಕೆ ಓಡಾಡದ ಆನೆ ಕೊಟ್ಟ ನಟಿ ರಮ್ಯಾ!",
-     "url": "https://kannada.asianetnews.com/karnataka-districts/former-mp-actress-ramya-robotic-elephant-handover-savandurga-veerabhadraswamy-temple-sat/articleshow-rknwruf"
-    },
-    {
-     "title": "ಕಾಡಾನೆಗಳ ಉಳಿವಿಗಾಗಿ ಅಖಾಡಕ್ಕೆ ಇಳಿದ ನಟಿ ರಮ್ಯಾ: ಕೇಂದ್ರ ಸಚಿವ ನಿತಿನ್ ಗಡ್ಕರಿಗೆ ಪತ್ರ ಬರೆದ ಮಾಜಿ ಸಂಸದೆ!",
-     "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/07/actress-ramya-writes-letter-to-minister-nitin-gadkari-seeking-elephant-underpasses-in-hassan"
-    },
-    {
-     "title": "ಕಾಡಾನೆಗಳ ರಕ್ಷಣೆಗೆ ಮತ್ತೊಂದು ಹೆಜ್ಜೆ; ಸಾವನದುರ್ಗ ದೇವಸ್ಥಾನಕ್ಕೆ ಆನೆ ನೀಡಿದ ನಟಿ ರಮ್ಯಾ!",
-     "url": "https://pratidhvani.com/another-step-towards-the-protection-of-wild-elephants-actress-ramya-gifts-an-elephant-to-the-savanadurga-temple/"
-    }
-   ]
-  },
-  {
-   "q": "பொங்கல்",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-10T08:10:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "பொங்கல் வெளியீட்டில் ஜிவி பிரகாஷ் இசையமைத்த 3 திரைப்படங்கள்!",
-     "url": "https://www.dinamani.com/cinema/cinema-news/2026/Dec/08/gv-prakash-movies-on-pongal"
-    },
-    {
-     "title": "திரையுலகில் 20 ஆண்டுகளை நிறைவு செய்த ஜிவி பிரகாஷ்குமார்",
-     "url": "https://cinema.dinamalar.com/news/kollywood/gv-prakash-kumar-completes-20-years-in-the-film-industry/142692"
-    },
-    {
-     "title": "ஜி.வி. பிரகாஷ் இசையமைப்பாளராகி 20 ஆண்டுகள் நிறைவு: டீனேஜராக வந்து 3 தேசிய விருதுகளுக்கு சொந்தக்காரர்",
-     "url": "https://tamil.samayam.com/tamil-cinema/movie-news/it-is-a-special-day-for-national-award-winning-music-director-gv-prakash-kumar/articleshow/136557527.cms"
-    }
-   ]
-  },
-  {
-   "q": "up police constable",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-10T08:10:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "UP Police Constable Recruitment 2026 Notification Out For 2954 Posts, Apply Online On 11 Dec",
-     "url": "https://www.adda247.com/exams/up/up-police-constable-recruitment-2026/"
-    },
-    {
-     "title": "Over 1,600 UP Police SI vacancies announced, application begins today",
-     "url": "https://www.indiatoday.in/jobs/story/up-police-si-recruitment-2026-notification-out-vacancies-application-dates-eligibility-educ-3054584-2026-12-05"
-    },
-    {
-     "title": "UP Police to recruit over 3k constables, personnel",
-     "url": "https://timesofindia.indiatimes.com/city/lucknow/up-police-to-recruit-over-3k-constables-personnel/articleshow/136508834.cms"
-    }
-   ]
-  },
-  {
-   "q": "दक्षिण अफ़्रीका महिलाएं बनाम भारतीय महिला",
-   "traffic": "20000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-10T08:00:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Honours even on Day 1 as South Africa finish with 276",
-     "url": "https://www.cricbuzz.com/cricket-news/141215/honours-even-on-day-1-as-south-africa-finish-with-276"
-    },
-    {
-     "title": "South Africa Women vs India Women at Gqeberha, Only Test, 9-12 Dec 2026",
-     "url": "https://www.bcci.tv/matches/9d88cd92-4d2b-4901-bad2-884652a5f226/south-africa-women-vs-india-women/commentary"
-    },
-    {
-     "title": "South Africa field six debutants, ask India to bowl in Gqeberha",
-     "url": "https://www.cricinfo.com/story/sa-vs-ind-women-s-test-south-africa-bat-and-field-six-debutants-against-india-in-gqeberha-1566203"
-    }
-   ]
-  },
-  {
-   "q": "jonbenet ramsey",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-10T08:40:00Z",
-   "observed_at": "2026-12-10T09:03:38.049077Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "I’ve investigated JonBenét Ramsey’s murder – the ‘new confession’ falls short",
-     "url": "https://www.independent.co.uk/news/world/americas/jonbenet-ramsey-netflix-killer-b3099859.html"
-    },
-    {
-     "title": "Netflix’s JonBenét Ramsey drama marks a new low in true crime",
-     "url": "https://www.telegraph.co.uk/tv/0/the-murder-of-jonbenet-ramsey-netflix-review/"
-    },
-    {
-     "title": "All the evidence in the JonBenét Ramsey case — and what it reveals — as Netflix revisits her story",
-     "url": "https://www.yahoo.com/news/us/article/all-the-evidence-in-the-jonbenet-ramsey-case--and-what-it-reveals--as-netflix-revisits-her-story-002947787.html"
     }
    ]
   }
