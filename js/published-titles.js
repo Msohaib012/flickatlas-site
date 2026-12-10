@@ -63572,7 +63572,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "What happend? Inside an isolated hotel, a fatal plunge sets off a web of shifting alibis, blackmail or suicide, and deadpan confessions among the survivors. you to decide who is actually responsible.",
     "industry": "world",
-    "popularity": 0.2273,
+    "popularity": 0.2535,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -74750,7 +74750,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A cocky young pool player risks his father's approval, forcing him to choose between his father or the game he was born to play.",
     "industry": "world",
-    "popularity": 0.4094,
+    "popularity": 0.2662,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -74782,10 +74782,10 @@ window.FA_PUBLISHED = {
     "id": 1854439,
     "type": "movie",
     "title": "Les archives de l'ombre : Les dossiers secrets d'Hitler",
-    "poster_path": "/u4QRMoiKrzPAZbQyRUKnuVszx0c.jpg",
+    "poster_path": "/deANyj2BqhOapgdVKVa5zqFVM1U.jpg",
     "backdrop_path": "/vKC1y3qJ6upXlTZ6m3ZDnmLTMpY.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 7.0,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
     "popularity": 0.5046,
@@ -76377,7 +76377,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In a movie theater, films are only part of the experience. Through screenings, encounters, and shared stories, Cine Líbero Luxardo, in Belém, Brazil, becomes a space for affection, discovery, and memories that span generations. Through the voices of its audience and reflections on its cultural significance, how to comprehend what makes a cinema meaningful to those who inhabit it and why its continued existence matters to the life of a city?",
     "industry": "world",
-    "popularity": 0.5651,
+    "popularity": 0.5497,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -76477,7 +76477,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "John can't sleep. His house has a leak, and he's determined to find it. He's about to wish he hadn't.",
     "industry": "world",
-    "popularity": 0.6569,
+    "popularity": 0.3718,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -76561,7 +76561,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1433,
+    "popularity": 0.1786,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -76650,7 +76650,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4297,
+    "popularity": 0.4684,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -76734,7 +76734,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.7331,
+    "popularity": 0.8752,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -76849,7 +76849,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Ukraine after the annexation. Haunted and reckless, Mykhailo returns to bury his father, only to discover that the old man has effectively been a ghost for 20 years. Like Schrödinger's cat, he seems ready to reappear at any moment.",
     "industry": "world",
-    "popularity": 0.6801,
+    "popularity": 0.964,
     "original_language": "cs",
     "origin_country": [
       "CZ",
@@ -76898,7 +76898,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Anaya awakes in the middle of the night and is entranced by the glow of the television screen.",
     "industry": "world",
-    "popularity": 0.6536,
+    "popularity": 0.5882,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -76933,7 +76933,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1723,
+    "popularity": 0.2078,
     "original_language": "de",
     "origin_country": [
       "DE"
@@ -76974,7 +76974,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Detective Tom Webourne isn’t your average rugged scrappy looking detective… He has  heightened senses. When the police stumble across a crime scene which they are clueless  about it’s the detective’s time to shine. Will he be able to shed some light and give the police  an idea of what really went down?",
     "industry": "world",
-    "popularity": 0.7211,
+    "popularity": 0.7428,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -77058,7 +77058,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.7972,
+    "popularity": 0.7682,
     "original_language": "fr",
     "origin_country": [
       "FR",
@@ -77145,7 +77145,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Through five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and recorded voices, she retraces more than 40 years of Iran’s history. From the early days of 1979, until the war that began in 2026, she pieces together intimate and collective memories, forming the portrait of a country shaped by political repression and in constant hope for a revolution.",
     "industry": "world",
-    "popularity": 1.3829,
+    "popularity": 1.7776,
     "original_language": "fa",
     "origin_country": [
       "ES",
@@ -77292,7 +77292,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Fresh out of prison, Gwang-su, a physically impaired ex-thug, returns to his quiet seaside hometown of Yeongdeok. Hardened by years of violence, he drifts through the harbor town doing odd jobs for a small-time gang involved in a shady redevelopment project. After mistakenly assaulting Yeon-jeon, a mute single mother, Gwang-su is confronted with guilt and the fragile humanity he thought he had lost. As an unlikely bond forms between them, he learns that the redevelopment scheme will force her and her son from their home. Caught between loyalty to the gang and the chance for redemption, Gwang-su must decide whether to remain part of the violence—or risk everything to protect the only people who have shown him kindness.",
     "industry": "world",
-    "popularity": 1.3579,
+    "popularity": 1.4794,
     "original_language": "ko",
     "origin_country": [
       "KR"
@@ -77566,7 +77566,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "When every movement is watched, the body finds new ways to express truth and resistance beyond language.",
     "industry": "world",
-    "popularity": 0.176,
+    "popularity": 0.1862,
     "original_language": "en",
     "origin_country": [
       "NL",
@@ -77731,7 +77731,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The Sami people, mainly found in Russia and Lapland, continue their struggle against oppression and colonialism. For centuries, they have faced institutionalized racism, marginalization, and repression of their culture and language. Through activism, they have gained recognition and respect in recent years, but the struggle is not over. Through art and cultural resilience, the Sami assert their rights to exist and thrive in their ancestral lands.",
     "industry": "world",
-    "popularity": 1.0125,
+    "popularity": 0.8979,
     "original_language": "en",
     "origin_country": [
       "FI",
@@ -77777,7 +77777,7 @@ window.FA_PUBLISHED = {
     "vote_count": 1,
     "overview": "The Puig family has seven children. And today is the wedding of the youngest: Jacques. It's March 1978 in a church in a suburb of Nantes. The father isn't attending the wedding; he's been banished from the family. Jacques is marrying Martine, a young woman who lives in the same neighborhood. It's a love match. But can love heal the wounds of childhood?",
     "industry": "world",
-    "popularity": 2.2959,
+    "popularity": 2.4209,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -77857,11 +77857,11 @@ window.FA_PUBLISHED = {
     "title": "Violette",
     "poster_path": "/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
     "backdrop_path": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
-    "vote_average": 7.0,
-    "vote_count": 3,
+    "vote_average": 6.5,
+    "vote_count": 15,
     "overview": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
     "industry": "world",
-    "popularity": 4.8741,
+    "popularity": 7.7328,
     "original_language": "fr",
     "origin_country": [
       "IT",
@@ -78206,7 +78206,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "During a solo training session, aspiring soccer striker Diego Herrera is tormented by Future, an imaginary commentator who scrutinizes his every move. As missed free kicks fuel his self-doubt, Diego becomes increasingly desperate to complete a seemingly impossible drill and prove he has what it takes to become a professional.",
     "industry": "world",
-    "popularity": 0.0582,
+    "popularity": 0.4623,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -78223,7 +78223,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "A DISAPPOINTMENT AT EVERY ATTEMPT",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -78284,7 +78284,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0,
+    "popularity": 0.4672,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -78303,7 +78303,7 @@ window.FA_PUBLISHED = {
       "Family"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -78367,14 +78367,14 @@ window.FA_PUBLISHED = {
   "1858182": {
     "id": 1858182,
     "type": "movie",
-    "title": "Scenskräck",
-    "poster_path": "/evtmA9WhEK2rPyvZyzgsht72f4K.jpg",
+    "title": "Stage Fright",
+    "poster_path": "/uqUUkH8cOlYij1btaFEzuKMrbzn.jpg",
     "backdrop_path": "/4rdaguJqxUc69Pog9MYeHFGCg5u.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Ophelia moves to Stockholm to study musical theatre, but unexpectedly joins a new pop group. As the band takes over her life, she faces betrayal and disappointment, while falling for Zakarias, who hides a dark secret.",
     "industry": "world",
-    "popularity": 0.1553,
+    "popularity": 0.4715,
     "original_language": "sv",
     "origin_country": [
       "SE"
@@ -78473,7 +78473,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Indiana, 1963. Two high schoolers go on a first date to the movies, where, over a shared bucket of popcorn, they witness their visions of how the date will go as they plot how to make their next moves on each other.",
     "industry": "world",
-    "popularity": 0.168,
+    "popularity": 1.4332,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -78491,7 +78491,7 @@ window.FA_PUBLISHED = {
       "Romance"
     ],
     "tagline": "A Major Motion Picture",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -78561,7 +78561,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "khmer horror movie",
     "industry": "world",
-    "popularity": 0.2587,
+    "popularity": 0.3895,
     "original_language": "km",
     "origin_country": [
       "KH"
@@ -78578,7 +78578,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "KH"
     ],
@@ -78588,7 +78588,7 @@ window.FA_PUBLISHED = {
     "certification": "",
     "release_date": "2026-12-10",
     "date_kind": "release",
-    "runtime": 120,
+    "runtime": 72,
     "providers": [],
     "providers_wtw": []
   },
@@ -78642,17 +78642,17 @@ window.FA_PUBLISHED = {
   "1843371": {
     "id": 1843371,
     "type": "movie",
-    "title": "វង្វេង",
+    "title": "Demantia",
     "poster_path": "/cMsuHsVulfUKO8rQ59yKfGL8GDn.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "khmer movie",
     "industry": "world",
-    "popularity": 0.2139,
-    "original_language": "en",
+    "popularity": 0.2828,
+    "original_language": "km",
     "origin_country": [
-      "US"
+      "KH"
     ],
     "trailer": null,
     "categories": [
@@ -78662,17 +78662,21 @@ window.FA_PUBLISHED = {
     "source": "tmdb",
     "budget": 0,
     "revenue": 0,
-    "genres": [],
+    "genres": [
+      "Drama"
+    ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "KH"
     ],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "km"
+    ],
     "certification": "",
     "release_date": "2026-12-10",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 71,
     "providers": [],
     "providers_wtw": []
   },
@@ -78733,7 +78737,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Facing difficulties in dealing with her father's death, Olivia needs to find out how to confront grief without losing herself in the process.",
     "industry": "world",
-    "popularity": 0.4181,
+    "popularity": 0.9466,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -78750,7 +78754,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "pt"
@@ -78818,7 +78822,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A group of whimsical girls go on an adventure to commemorate Charlotte's late sister and save the dying tree from their childhood from being cut down.",
     "industry": "world",
-    "popularity": 0.1563,
+    "popularity": 0.6064,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -78836,7 +78840,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "\"We can't save her, but we can say goodbye.\"",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -78856,7 +78860,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In a remote forest full of secrets, two people, Bella and Amar, are forced to rely on each other when a group of mysterious and unseen entities begin to hunt them throughout the seemingly endless night.",
     "industry": "world",
-    "popularity": 0.3465,
+    "popularity": 1.3623,
     "original_language": "ms",
     "origin_country": [
       "MY"
@@ -78874,7 +78878,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "Obsessions. Dimensions. Delusions.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "MY"
     ],
@@ -78898,7 +78902,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3271,
+    "popularity": 0.4026,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -78917,7 +78921,7 @@ window.FA_PUBLISHED = {
       "War"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -78939,7 +78943,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4651,
+    "popularity": 0.2341,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -78957,7 +78961,7 @@ window.FA_PUBLISHED = {
       "Family"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "id"
@@ -79160,7 +79164,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "When a Sudden Invasion threatens their kingdom, a fractured royal family must face their long-avoided differences in order to protect their denizens, restore the peace, and secure their domain.",
     "industry": "world",
-    "popularity": 0.1528,
+    "popularity": 0.3216,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -79178,7 +79182,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -79305,7 +79309,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0997,
+    "popularity": 0.1904,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -79323,7 +79327,7 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "pt"
@@ -79385,7 +79389,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "When a celebrity baker is found unconscious during Winter Haven's 100th Annual Christmas Cookie Challenge, amateur sleuth Vera Vexley races to clear her friend's name. With stolen recipes, hidden secrets and a cryptic crossword clue leading the way, Vera must solve the mystery before Christmas.",
     "industry": "world",
-    "popularity": 0.8066,
+    "popularity": 1.2526,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -79403,7 +79407,7 @@ window.FA_PUBLISHED = {
       "TV Movie"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -79425,7 +79429,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In Brazil, bereaved families from different eras search for the remains of their loved ones and the truth about how they died. In old home movies, the dead come back to life. But even decades later, the authorities would rather keep the facts hidden.",
     "industry": "world",
-    "popularity": 0.3513,
+    "popularity": 0.515,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -79466,7 +79470,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Nature documentary",
     "industry": "world",
-    "popularity": 0.1109,
+    "popularity": 0.1958,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -79483,7 +79487,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Post Production",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "E",
@@ -79503,7 +79507,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A documentary film about Prof. Mochtar Kusumaatmadja.",
     "industry": "world",
-    "popularity": 0.3946,
+    "popularity": 0.5383,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -79545,7 +79549,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After waking up in an isolated cell surrounded by a vast ocean, Nora must remember why she is there. With few memories due to trauma, she spends most of her time trying to piece together fragments of her past while dealing with her intrusive cellmate.",
     "industry": "world",
-    "popularity": 0.1571,
+    "popularity": 0.4662,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -79563,7 +79567,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "pt"
@@ -79579,13 +79583,13 @@ window.FA_PUBLISHED = {
     "id": 1733009,
     "type": "movie",
     "title": "Breaking the ICE",
-    "poster_path": "/gl4bazfRHuiINhxUgFJmiBLqg3B.jpg",
+    "poster_path": "/fDXsXPGfzdslBM3EmERg91StJkt.jpg",
     "backdrop_path": "/vZSrHPhYE5DvvnsQguIozmgtJ6m.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "A student-produced documentary created by Radio and Television students and faculty at Suffolk County Community College. The film explores the local impacts of ICE enforcement, deportation, and immigration on Long Island communities.",
+    "overview": "A student-produced documentary from the Radio and Television Production program and the Suffolk Broadcasters Club at Suffolk County Community College. The film explores the local impacts of ICE enforcement, deportation, and immigration on Long Island communities with the goal of starting a dialogue.",
     "industry": "world",
-    "popularity": 0.1294,
+    "popularity": 0.199,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -79602,7 +79606,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "A Story of Polar Opposites on Long Island.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -79612,7 +79616,7 @@ window.FA_PUBLISHED = {
     "certification": "",
     "release_date": "2026-12-10",
     "date_kind": "festival",
-    "runtime": 0,
+    "runtime": 50,
     "providers": [],
     "providers_wtw": []
   },
@@ -79626,7 +79630,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Filmed over six years across different parts of Thailand, the documentary follows three children as they grow through friendship, loss, confusion, silence, and change during their childhood.",
     "industry": "world",
-    "popularity": 0.3822,
+    "popularity": 1.1456,
     "original_language": "th",
     "origin_country": [
       "TH"
@@ -79665,7 +79669,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A broke widower facing eviction with his daughter turns to reckless get-rich-quick schemes that quickly spiral into chaos.",
     "industry": "world",
-    "popularity": 0.2853,
+    "popularity": 0.9834,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -79682,7 +79686,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "NL"
     ],
@@ -79706,7 +79710,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A decade after Jallow's  sexual relationship with his teacher, Miss Watkins, they meet again and are forced to confront the past they never quite escaped.",
     "industry": "world",
-    "popularity": 0.3973,
+    "popularity": 0.3371,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -79725,7 +79729,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -79741,13 +79745,13 @@ window.FA_PUBLISHED = {
     "id": 1644597,
     "type": "movie",
     "title": "Yolki 13",
-    "poster_path": "/zACvr860cjKyFGKblBybsdGmaut.jpg",
-    "backdrop_path": null,
+    "poster_path": "/lOSgyHrjRa3txCkhE2Bgq0eX4vy.jpg",
+    "backdrop_path": "/zXuP2XL5ICvHYJelfeO01oEXd3.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "The stories of people's destinies, intertwined by genuine New Year's magic and sorcery in one grand story, are told through the serial number of the new installment, a symbol of change and transformation. The hero of one of the short stories, filming of which recently concluded in Moscow, is a wayward businessman named Igor, who finds himself caught in a whirlwind of adventures on New Year's Eve: a fortune teller places a curse on him that can only be lifted by reuniting with his daughter, whose existence Igor has long preferred to forget. He turns to the renowned and fashionable psychic Aleksandr Sheps for help. Furthermore, Igor must discover what truly matters most in life.",
     "industry": "world",
-    "popularity": 0.9124,
+    "popularity": 1.3901,
     "original_language": "ru",
     "origin_country": [
       "RU"
@@ -79761,10 +79765,11 @@ window.FA_PUBLISHED = {
     "budget": 0,
     "revenue": 0,
     "genres": [
-      "Comedy"
+      "Comedy",
+      "Family"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "RU"
     ],
@@ -79788,7 +79793,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Emma, a curious and imaginative nine-year-old girl, loves unicorns, spaceships, and Christmas trees. She lives with her quirky family: her mother Sara, a molecular gastronomy enthusiast; her sharp-witted grandmother Loredana; and her stern father Leo, a science teacher worried about the fantasy world Emma inhabits. Emma’s imaginary friend, Mojito, helps her escape reality, but her parents—on the verge of separation—struggle to understand her. Meanwhile, Bob, Leo’s long-forgotten imaginary friend, reappears, trying to reconnect with him before vanishing forever. The story explores Emma’s journey to find a balance between her dreams, reality, and her family dynamics.",
     "industry": "world",
-    "popularity": 0.4419,
+    "popularity": 0.6724,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -89854,5 +89859,946 @@ window.FA_PUBLISHED = {
         "kind": "rent"
       }
     ]
+  },
+  "1417487": {
+    "id": 1417487,
+    "type": "movie",
+    "title": "Chor Nikal Ke Bhaga 2",
+    "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+    "industry": "bollywood",
+    "popularity": 1.6491,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": {
+      "key": "GdQmEBFxuJg",
+      "name": "Chor Nikal Ke Bhaga 2 | Official Trailer | Yami Gautam Dhar, Sunny Kaushal | Netflix India",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "NC16",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1872903": {
+    "id": 1872903,
+    "type": "movie",
+    "title": "Sur la trace des Indiens des Caraïbes",
+    "poster_path": "/tU5beVU57xqOJvu8MCVoYgiqoNQ.jpg",
+    "backdrop_path": "/9BZFGMm3M9iw4q7NYQjco3ibrC1.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0388,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "TP",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1391239": {
+    "id": 1391239,
+    "type": "movie",
+    "title": "The Debut",
+    "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+    "backdrop_path": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+    "vote_average": 7.7,
+    "vote_count": 3,
+    "overview": "When Mona Friedman is cast in a big part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+    "industry": "world",
+    "popularity": 16.137,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "lF9n06SMDPU",
+      "name": "Official Trailer 2",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Music",
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "There's a method to the madness.",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "R",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 105,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "336108": {
+    "id": 336108,
+    "type": "tv",
+    "title": "Grifters",
+    "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+    "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+    "vote_average": 2.0,
+    "vote_count": 3,
+    "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+    "industry": "world",
+    "popularity": 22.5924,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2026-12-09",
+    "networks": [
+      "Netflix"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 8,
+    "channel": "Netflix",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 8,
+        "air_date": "2026-12-09",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Kaique Alves",
+      "KondZilla"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1822049": {
+    "id": 1822049,
+    "type": "movie",
+    "title": "Pinnale",
+    "poster_path": "/a0onlvLJdVrxbvEmKMHqj5FFBxj.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 1.6217,
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "certification": "U/A 13+",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1872811": {
+    "id": 1872811,
+    "type": "movie",
+    "title": "Dorothée - \"Se retrouver\"",
+    "poster_path": "/6JlRVZG6vzAY27FEbx7gOHqu7SW.jpg",
+    "backdrop_path": "/8S5fQkyaD745RLIq6uoO53n6VnO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.097,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Music",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "TP",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1532610": {
+    "id": 1532610,
+    "type": "movie",
+    "title": "INK",
+    "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+    "backdrop_path": "/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+    "vote_average": 5.5,
+    "vote_count": 2,
+    "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+    "industry": "world",
+    "popularity": 9.5645,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "-IK_cCkRqfU",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "tagline": "They broke the news.",
+    "status": "Released",
+    "production_countries": [
+      "GB",
+      "US",
+      "FR"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "R",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 116,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1861859": {
+    "id": 1861859,
+    "type": "movie",
+    "title": "Pistachios' Iris",
+    "poster_path": "/3iKKkFsRKphKwGHmZuZr7DPASi0.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Through the seemingly ordinary act of opening pistachios, a woman's internal world begins to unfold. An experimental exploration of the space between perception, intuition and understanding, Pistachio's Iris draws upon a vital biological system to construct a cinematic language of its own.",
+    "industry": "world",
+    "popularity": 1.099,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "PG",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 18,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1386749": {
+    "id": 1386749,
+    "type": "movie",
+    "title": "Merry Missed Connection",
+    "poster_path": "/qoLCxXu3di0bHxwsTMxzcpRoq9s.jpg",
+    "backdrop_path": "/7MPeSTZk4xF7271i9coWyVbqfYZ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Marie accidentally swaps diaries with a stranger at speed dating. As Christmas approaches, the holiday magic helps her find the right diary, and the right man, to make her Christmas season truly unforgettable.",
+    "industry": "world",
+    "popularity": 2.4838,
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "TV Movie"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "6",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 85,
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Video",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Google Play Movies",
+        "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "YouTube",
+        "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Fandango At Home",
+        "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Plex",
+        "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Amazon Video",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "Google Play Movies",
+        "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "YouTube",
+        "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "Fandango At Home",
+        "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+        "region": "US",
+        "kind": "buy"
+      }
+    ]
+  },
+  "1855224": {
+    "id": 1855224,
+    "type": "movie",
+    "title": "Doppelganger",
+    "poster_path": "/vAm6CX6K3kARfwov7LjQUHdHkiE.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A security guard wakes up in a room, with no memory of how he arrived. Tensions arise when another suspect debates his existence.",
+    "industry": "world",
+    "popularity": 0.1665,
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Thriller",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "AU"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 5,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1856294": {
+    "id": 1856294,
+    "type": "movie",
+    "title": "Le Cœur a ses raisons - Épisode spécial",
+    "poster_path": "/tGd6PfBBKeK4ZJauI4E2gejMiL7.jpg",
+    "backdrop_path": "/aaEjD8FQpDo08ZWDfXddcHWzW0h.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After a heart attack, Ridge tries to reach the Montreal Heart Institute despite Brett and Criquette's improvised care.",
+    "industry": "world",
+    "popularity": 1.3698,
+    "original_language": "fr",
+    "origin_country": [
+      "CA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "G",
+    "release_date": "2026-12-07",
+    "date_kind": "release",
+    "runtime": 11,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1854828": {
+    "id": 1854828,
+    "type": "movie",
+    "title": "Breitscheidplatz Undercover",
+    "poster_path": "/6r3bySeLfhejy8B6qCEYeyAO64i.jpg",
+    "backdrop_path": "/z4GgCCPJPtRevJqlv6sVeDZSGx3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Murat Cem led a double life. As a police informant, he moved within radical Islamist circles, where he became close to Anis Amri. He issued warnings about Amri on several occasions, but no one took him seriously. On December 19, 2016, Amri drove a truck into the Christmas market at Breitscheidplatz.",
+    "industry": "world",
+    "popularity": 0.3382,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 84,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1589108": {
+    "id": 1589108,
+    "type": "movie",
+    "title": "Vulkanherzen",
+    "poster_path": "/3ajmdNPMFzvcBhzasZBVRCv3Knz.jpg",
+    "backdrop_path": "/me8o2UzZzkBVbhGLRSctphey2dF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Marc Steinhauer meets Stella again after 20 years. Back then, she broke his heart, but now Stella asks the volcano researcher for help: her daughter has disappeared in Tenerife and Marc is supposed to help her find Mia. But Marc doesn't want to get involved at first – after all, Stella simply left him back then. But Stella has an ace up her sleeve, and the two set off on a search together.",
+    "industry": "world",
+    "popularity": 1.7182,
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "TV Movie",
+      "Drama",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "DE"
+    ],
+    "spoken_languages": [
+      "de"
+    ],
+    "certification": "6",
+    "release_date": "2026-12-04",
+    "date_kind": "release",
+    "runtime": 89,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1853326": {
+    "id": 1853326,
+    "type": "movie",
+    "title": "На ход ноги",
+    "poster_path": "/a2tlL5zKEEUj46VfFadyjAZmjUo.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.8227,
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "certification": "18+",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1851898": {
+    "id": 1851898,
+    "type": "movie",
+    "title": "The Terrace Garden",
+    "poster_path": "/633tYOGimtkL1VGBnoQsOODBME9.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Niladri is consumed by an obsessive love towards Jayeeta, a married woman in a troubled relationship. As their affair deepens, her husband Somnath becomes an increasingly unsettling presence in Niladri's life. Guided by his enigmatic friend Asit Da, Niladri begings searching for a solution. But he ends up finding himself drawn into something far darker than he bargained for- as the twisting vines of a terrace garden starts unravelling the lives of the three unfortunate souls caught in it's grasp.",
+    "industry": "bollywood",
+    "popularity": 0.3129,
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "festival",
+    "runtime": 93,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1845269": {
+    "id": 1845269,
+    "type": "movie",
+    "title": "Racing Johnny",
+    "poster_path": "/n4AQOjzWJKx1WThPfq0Z9KWIfuE.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.6755,
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Family",
+      "Adventure"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "NL"
+    ],
+    "spoken_languages": [
+      "nl"
+    ],
+    "certification": "6",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1831031": {
+    "id": 1831031,
+    "type": "movie",
+    "title": "Under The Turban",
+    "poster_path": "/vP8pxKsAcVvgMEjkmxMqE08H2Qu.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In a patriarchal Rajasthani home, Rekha and Rashmi bond over shared oppression. Their quiet resistance turns into defiance, provoking the patriarch's harsh control. Their struggle ends in silence, leaving only the echo of unheard voices.",
+    "industry": "bollywood",
+    "popularity": 0.5185,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "festival",
+    "runtime": 86,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1830823": {
+    "id": 1830823,
+    "type": "movie",
+    "title": "Gurucharan from Pindi",
+    "poster_path": "/djN4emwU0JQgcolskpFODTxX6wr.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A deeply human story of sacrifice and misunderstood identity, the film explores the enduring spirit of compassion within the Sikh community, based on the celebrated story ‘Sardar Ji’ by the renowned writer, filmmaker, and producer Khwaja Ahmad Abbas.",
+    "industry": "bollywood",
+    "popularity": 0.1085,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "Gurucharan from Pindi",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "festival",
+    "runtime": 100,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1827906": {
+    "id": 1827906,
+    "type": "movie",
+    "title": "My New Year’s Story",
+    "poster_path": "/rKK7xLjBvVjcQWAmfxp6QYD3R5y.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Khomustaan ​​is a guy from a factory who dreams of the big stage, believing that his talent has the power to change his life. Aina is a ballet soloist, accustomed to a world defined by strict rules and the expectations of others.  Their paths cross at a moment when both are acutely aware of the price they must pay for their dreams. Gradually, they become not only a source of support for one another but also a challenge: Khomustaan ​​must learn discipline and responsibility, while Aina needs to listen to her own inner voice and discover what she truly desires. As they draw closer to their goals, a fundamental question emerges: is it possible to hold onto love when a dream demands one’s total devotion?",
+    "industry": "world",
+    "popularity": 0.3424,
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "certification": "12+",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 99,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1824444": {
+    "id": 1824444,
+    "type": "movie",
+    "title": "The Waves",
+    "poster_path": "/tdm9l7NisbxOdLPaJe4YNkpeyBH.jpg",
+    "backdrop_path": "/ygvYw9Qev40mk9n55JVohs4uXM8.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Georges is recently separated and living in Marseille when a visit from his mother turns his life upside down. Kathryn announces she is terminally ill, and asks her son to join her in a secluded mountain home where she plans to spend her final days.",
+    "industry": "world",
+    "popularity": 1.4067,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-10",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "festival",
+    "runtime": 90,
+    "providers": [],
+    "providers_wtw": []
   }
 };

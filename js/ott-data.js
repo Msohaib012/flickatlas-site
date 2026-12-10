@@ -3,6 +3,26 @@ window.FA_OTT = {
   "coming": [],
   "now": [
     {
+      "date": "2026-12-10",
+      "date_kind": "release",
+      "id": 1386749,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        },
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name": "Netflix Standard with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "AU",
       "date": "2026-12-09",
       "date_kind": "digital",

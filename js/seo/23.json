@@ -1,6 +1,6 @@
 {
  "bucket": "23",
- "count": 101,
+ "count": 102,
  "titles": {
   "movie:1023": {
    "d": "Adam's Apples (2005): Drama/Comedy film. Story: A neo-nazi sentenced to community service at a church… See cast, budget $3.7M, and TMDB rating 7.5/10.",
@@ -2291,6 +2291,50 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Seldom Seen (2026)</h1>\n<p class=\"ssr-lead\">Final entry in Sandman Series trilogy.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 5 December 2026</li><li>Director: Sandy Loaf</li><li>Tagline: The Final Sandman</li><li>Original language: English</li></ul>\n</article>",
    "t": "Seldom Seen (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1830823": {
+   "d": "Gurucharan from Pindi (2026): Drama film. Story: A deeply human story of sacrifice and misunderstood… See cast and release date 17 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/djN4emwU0JQgcolskpFODTxX6wr.jpg",
+   "industry": "bollywood",
+   "k": "Gurucharan from Pindi, Gurucharan from Pindi movie, Gurucharan from Pindi cast, Gurucharan from Pindi story, Gurucharan from Pindi box office collection, Gurucharan from Pindi budget, Gurucharan from Pindi review, Gurucharan from Pindi rating, Gurucharan from Pindi release date, Gurucharan from Pindi Drama, Indian movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Gurmeet Chawla - Gurucharan"
+     },
+     {
+      "@type": "Person",
+      "name": "Badrul Islam-Burhan"
+     }
+    ],
+    "description": "Gurucharan from Pindi (2026): Drama film. Story: A deeply human story of sacrifice and misunderstood… See cast and release date 17 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Sanjay Shanti Gupta"
+     }
+    ],
+    "duration": "PT100M",
+    "genre": [
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/djN4emwU0JQgcolskpFODTxX6wr.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1830823",
+    "name": "Gurucharan from Pindi",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-17"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1830823"
+   },
+   "modified": "",
+   "published": "2026-12-10",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Gurucharan from Pindi (2026)</h1>\n<p class=\"ssr-lead\">A deeply human story of sacrifice and misunderstood identity, the film explores the enduring spirit of compassion within the Sikh community, based on the celebrated story ‘Sardar Ji’ by the renowned writer, filmmaker, and producer Khwaja Ahmad Abbas.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 17 December 2026</li><li>Runtime: 100 minutes</li><li>Director: Sanjay Shanti Gupta</li><li>Genres: Drama</li><li>Tagline: Gurucharan from Pindi</li><li>Original language: Hindi</li><li>Spoken languages: Hindi</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Gurmeet Chawla - Gurucharan</li><li>Badrul Islam-Burhan</li></ul>\n</article>",
+   "t": "Gurucharan from Pindi (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:18823": {

@@ -39518,7 +39518,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 0.2273
+    "popularity": 0.2535
   },
   "1800682": {
     "id": 1800682,
@@ -46313,16 +46313,16 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-08",
-    "popularity": 0.4094
+    "popularity": 0.2662
   },
   "1854439": {
     "id": 1854439,
     "type": "movie",
     "title": "Les archives de l'ombre : Les dossiers secrets d'Hitler",
-    "poster_path": "/u4QRMoiKrzPAZbQyRUKnuVszx0c.jpg",
+    "poster_path": "/deANyj2BqhOapgdVKVa5zqFVM1U.jpg",
     "backdrop_path": "/vKC1y3qJ6upXlTZ6m3ZDnmLTMpY.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 7.0,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
     "original_language": "fr",
@@ -47298,7 +47298,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 0.5651
+    "popularity": 0.5497
   },
   "1137888": {
     "id": 1137888,
@@ -47361,7 +47361,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 0.6569
+    "popularity": 0.3718
   },
   "1452168": {
     "id": 1452168,
@@ -47415,7 +47415,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 0.1433
+    "popularity": 0.1786
   },
   "940009": {
     "id": 940009,
@@ -47469,7 +47469,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 0.4297
+    "popularity": 0.4684
   },
   "1705147": {
     "id": 1705147,
@@ -47521,7 +47521,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 0.7331
+    "popularity": 0.8752
   },
   "1841905": {
     "id": 1841905,
@@ -47601,7 +47601,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 0.6801
+    "popularity": 0.964
   },
   "1789499": {
     "id": 1789499,
@@ -47624,7 +47624,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 0.6536
+    "popularity": 0.5882
   },
   "1781301": {
     "id": 1781301,
@@ -47651,7 +47651,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 0.1723
+    "popularity": 0.2078
   },
   "1775272": {
     "id": 1775272,
@@ -47674,7 +47674,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 0.7211
+    "popularity": 0.7428
   },
   "1766184": {
     "id": 1766184,
@@ -47731,7 +47731,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 0.7972
+    "popularity": 0.7682
   },
   "1670376": {
     "id": 1670376,
@@ -47789,7 +47789,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 1.3829
+    "popularity": 1.7776
   },
   "344424": {
     "id": 344424,
@@ -47867,7 +47867,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 1.3579
+    "popularity": 1.4794
   },
   "1528721": {
     "id": 1528721,
@@ -48014,7 +48014,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 0.176
+    "popularity": 0.1862
   },
   "1853649": {
     "id": 1853649,
@@ -48082,7 +48082,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 1.0125
+    "popularity": 0.8979
   },
   "1563891": {
     "id": 1563891,
@@ -48109,7 +48109,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 2.2959
+    "popularity": 2.4209
   },
   "1457470": {
     "id": 1457470,
@@ -48144,8 +48144,8 @@ window.FA_PUBLISHED = {
     "title": "Violette",
     "poster_path": "/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
     "backdrop_path": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
-    "vote_average": 7.0,
-    "vote_count": 3,
+    "vote_average": 6.5,
+    "vote_count": 15,
     "overview": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
     "industry": "world",
     "original_language": "fr",
@@ -48166,7 +48166,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-09",
-    "popularity": 4.8741
+    "popularity": 7.7328
   },
   "1856350": {
     "id": 1856350,
@@ -48331,10 +48331,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-03",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.0582
+    "popularity": 0.4623
   },
   "1301248": {
     "id": 1301248,
@@ -48385,10 +48385,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0
+    "popularity": 0.4672
   },
   "1408207": {
     "id": 1408207,
@@ -48421,8 +48421,8 @@ window.FA_PUBLISHED = {
   "1858182": {
     "id": 1858182,
     "type": "movie",
-    "title": "Scenskräck",
-    "poster_path": "/evtmA9WhEK2rPyvZyzgsht72f4K.jpg",
+    "title": "Stage Fright",
+    "poster_path": "/uqUUkH8cOlYij1btaFEzuKMrbzn.jpg",
     "backdrop_path": "/4rdaguJqxUc69Pog9MYeHFGCg5u.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -48443,7 +48443,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.1553
+    "popularity": 0.4715
   },
   "1629109": {
     "id": 1629109,
@@ -48506,10 +48506,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.168
+    "popularity": 1.4332
   },
   "1198746": {
     "id": 1198746,
@@ -48561,10 +48561,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.2587
+    "popularity": 0.3895
   },
   "1732866": {
     "id": 1732866,
@@ -48596,27 +48596,29 @@ window.FA_PUBLISHED = {
   "1843371": {
     "id": 1843371,
     "type": "movie",
-    "title": "វង្វេង",
+    "title": "Demantia",
     "poster_path": "/cMsuHsVulfUKO8rQ59yKfGL8GDn.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "khmer movie",
     "industry": "world",
-    "original_language": "en",
+    "original_language": "km",
     "origin_country": [
-      "US"
+      "KH"
     ],
     "production_countries": [
       "KH"
     ],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "km"
+    ],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.2139
+    "popularity": 0.2828
   },
   "1499546": {
     "id": 1499546,
@@ -48669,10 +48671,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.4181
+    "popularity": 0.9466
   },
   "1689948": {
     "id": 1689948,
@@ -48719,10 +48721,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.1563
+    "popularity": 0.6064
   },
   "1837194": {
     "id": 1837194,
@@ -48746,10 +48748,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.3465
+    "popularity": 1.3623
   },
   "1811024": {
     "id": 1811024,
@@ -48771,10 +48773,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-03",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.3271
+    "popularity": 0.4026
   },
   "1799126": {
     "id": 1799126,
@@ -48796,10 +48798,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.4651
+    "popularity": 0.2341
   },
   "1481097": {
     "id": 1481097,
@@ -48924,10 +48926,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.1528
+    "popularity": 0.3216
   },
   "1480672": {
     "id": 1480672,
@@ -49009,10 +49011,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.0997
+    "popularity": 0.1904
   },
   "1814949": {
     "id": 1814949,
@@ -49059,10 +49061,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.8066
+    "popularity": 1.2526
   },
   "1784668": {
     "id": 1784668,
@@ -49089,7 +49091,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.3513
+    "popularity": 0.515
   },
   "1784339": {
     "id": 1784339,
@@ -49109,10 +49111,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Post Production",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.1109
+    "popularity": 0.1958
   },
   "1771024": {
     "id": 1771024,
@@ -49139,7 +49141,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.3946
+    "popularity": 0.5383
   },
   "1750957": {
     "id": 1750957,
@@ -49161,20 +49163,20 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.1571
+    "popularity": 0.4662
   },
   "1733009": {
     "id": 1733009,
     "type": "movie",
     "title": "Breaking the ICE",
-    "poster_path": "/gl4bazfRHuiINhxUgFJmiBLqg3B.jpg",
+    "poster_path": "/fDXsXPGfzdslBM3EmERg91StJkt.jpg",
     "backdrop_path": "/vZSrHPhYE5DvvnsQguIozmgtJ6m.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "A student-produced documentary created by Radio and Television students and faculty at Suffolk County Community College. The film explores the local impacts of ICE enforcement, deportation, and immigration on Long Island communities.",
+    "overview": "A student-produced documentary from the Radio and Television Production program and the Suffolk Broadcasters Club at Suffolk County Community College. The film explores the local impacts of ICE enforcement, deportation, and immigration on Long Island communities with the goal of starting a dialogue.",
     "industry": "world",
     "original_language": "en",
     "origin_country": [
@@ -49188,10 +49190,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.1294
+    "popularity": 0.199
   },
   "1727974": {
     "id": 1727974,
@@ -49216,7 +49218,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.3822
+    "popularity": 1.1456
   },
   "1721627": {
     "id": 1721627,
@@ -49240,10 +49242,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.2853
+    "popularity": 0.9834
   },
   "1655305": {
     "id": 1655305,
@@ -49265,17 +49267,17 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.3973
+    "popularity": 0.3371
   },
   "1644597": {
     "id": 1644597,
     "type": "movie",
     "title": "Yolki 13",
-    "poster_path": "/zACvr860cjKyFGKblBybsdGmaut.jpg",
-    "backdrop_path": null,
+    "poster_path": "/lOSgyHrjRa3txCkhE2Bgq0eX4vy.jpg",
+    "backdrop_path": "/zXuP2XL5ICvHYJelfeO01oEXd3.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "The stories of people's destinies, intertwined by genuine New Year's magic and sorcery in one grand story, are told through the serial number of the new installment, a symbol of change and transformation. The hero of one of the short stories, filming of which recently concluded in Moscow, is a wayward businessman named Igor, who finds himself caught in a whirlwind of adventures on New Year's Eve: a fortune teller places a curse on him that can only be lifted by reuniting with his daughter, whose existence Igor has long preferred to forget. He turns to the renowned and fashionable psychic Aleksandr Sheps for help. Furthermore, Igor must discover what truly matters most in life.",
@@ -49292,10 +49294,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.9124
+    "popularity": 1.3901
   },
   "1632190": {
     "id": 1632190,
@@ -49322,7 +49324,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-10",
-    "popularity": 0.4419
+    "popularity": 0.6724
   },
   "281722": {
     "id": 281722,
@@ -55104,5 +55106,553 @@ window.FA_PUBLISHED = {
     ],
     "release_date": "2026-10-02",
     "popularity": 1.933
+  },
+  "1417487": {
+    "id": 1417487,
+    "type": "movie",
+    "title": "Chor Nikal Ke Bhaga 2",
+    "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 1.6491
+  },
+  "1872903": {
+    "id": 1872903,
+    "type": "movie",
+    "title": "Sur la trace des Indiens des Caraïbes",
+    "poster_path": "/tU5beVU57xqOJvu8MCVoYgiqoNQ.jpg",
+    "backdrop_path": "/9BZFGMm3M9iw4q7NYQjco3ibrC1.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 0.0388
+  },
+  "1391239": {
+    "id": 1391239,
+    "type": "movie",
+    "title": "The Debut",
+    "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+    "backdrop_path": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+    "vote_average": 7.7,
+    "vote_count": 3,
+    "overview": "When Mona Friedman is cast in a big part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-10",
+    "popularity": 16.137
+  },
+  "336108": {
+    "id": 336108,
+    "type": "tv",
+    "title": "Grifters",
+    "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+    "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+    "vote_average": 2.0,
+    "vote_count": 3,
+    "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-10",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-09",
+    "popularity": 22.5924
+  },
+  "1822049": {
+    "id": 1822049,
+    "type": "movie",
+    "title": "Pinnale",
+    "poster_path": "/a0onlvLJdVrxbvEmKMHqj5FFBxj.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-10",
+    "popularity": 1.6217
+  },
+  "1872811": {
+    "id": 1872811,
+    "type": "movie",
+    "title": "Dorothée - \"Se retrouver\"",
+    "poster_path": "/6JlRVZG6vzAY27FEbx7gOHqu7SW.jpg",
+    "backdrop_path": "/8S5fQkyaD745RLIq6uoO53n6VnO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 0.097
+  },
+  "1532610": {
+    "id": 1532610,
+    "type": "movie",
+    "title": "INK",
+    "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+    "backdrop_path": "/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+    "vote_average": 5.5,
+    "vote_count": 2,
+    "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "GB",
+      "US",
+      "FR"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-10",
+    "popularity": 9.5645
+  },
+  "1861859": {
+    "id": 1861859,
+    "type": "movie",
+    "title": "Pistachios' Iris",
+    "poster_path": "/3iKKkFsRKphKwGHmZuZr7DPASi0.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Through the seemingly ordinary act of opening pistachios, a woman's internal world begins to unfold. An experimental exploration of the space between perception, intuition and understanding, Pistachio's Iris draws upon a vital biological system to construct a cinematic language of its own.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 1.099
+  },
+  "1386749": {
+    "id": 1386749,
+    "type": "movie",
+    "title": "Merry Missed Connection",
+    "poster_path": "/qoLCxXu3di0bHxwsTMxzcpRoq9s.jpg",
+    "backdrop_path": "/7MPeSTZk4xF7271i9coWyVbqfYZ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Marie accidentally swaps diaries with a stranger at speed dating. As Christmas approaches, the holiday magic helps her find the right diary, and the right man, to make her Christmas season truly unforgettable.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-12-10",
+    "popularity": 2.4838
+  },
+  "1855224": {
+    "id": 1855224,
+    "type": "movie",
+    "title": "Doppelganger",
+    "poster_path": "/vAm6CX6K3kARfwov7LjQUHdHkiE.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A security guard wakes up in a room, with no memory of how he arrived. Tensions arise when another suspect debates his existence.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [
+      "AU"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 0.1665
+  },
+  "1856294": {
+    "id": 1856294,
+    "type": "movie",
+    "title": "Le Cœur a ses raisons - Épisode spécial",
+    "poster_path": "/tGd6PfBBKeK4ZJauI4E2gejMiL7.jpg",
+    "backdrop_path": "/aaEjD8FQpDo08ZWDfXddcHWzW0h.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After a heart attack, Ridge tries to reach the Montreal Heart Institute despite Brett and Criquette's improvised care.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-07",
+    "popularity": 1.3698
+  },
+  "1854828": {
+    "id": 1854828,
+    "type": "movie",
+    "title": "Breitscheidplatz Undercover",
+    "poster_path": "/6r3bySeLfhejy8B6qCEYeyAO64i.jpg",
+    "backdrop_path": "/z4GgCCPJPtRevJqlv6sVeDZSGx3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Murat Cem led a double life. As a police informant, he moved within radical Islamist circles, where he became close to Anis Amri. He issued warnings about Amri on several occasions, but no one took him seriously. On December 19, 2016, Amri drove a truck into the Christmas market at Breitscheidplatz.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 0.3382
+  },
+  "1589108": {
+    "id": 1589108,
+    "type": "movie",
+    "title": "Vulkanherzen",
+    "poster_path": "/3ajmdNPMFzvcBhzasZBVRCv3Knz.jpg",
+    "backdrop_path": "/me8o2UzZzkBVbhGLRSctphey2dF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Marc Steinhauer meets Stella again after 20 years. Back then, she broke his heart, but now Stella asks the volcano researcher for help: her daughter has disappeared in Tenerife and Marc is supposed to help her find Mia. But Marc doesn't want to get involved at first – after all, Stella simply left him back then. But Stella has an ace up her sleeve, and the two set off on a search together.",
+    "industry": "world",
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "production_countries": [
+      "DE"
+    ],
+    "spoken_languages": [
+      "de"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-04",
+    "popularity": 1.7182
+  },
+  "1853326": {
+    "id": 1853326,
+    "type": "movie",
+    "title": "На ход ноги",
+    "poster_path": "/a2tlL5zKEEUj46VfFadyjAZmjUo.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 0.8227
+  },
+  "1851898": {
+    "id": 1851898,
+    "type": "movie",
+    "title": "The Terrace Garden",
+    "poster_path": "/633tYOGimtkL1VGBnoQsOODBME9.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Niladri is consumed by an obsessive love towards Jayeeta, a married woman in a troubled relationship. As their affair deepens, her husband Somnath becomes an increasingly unsettling presence in Niladri's life. Guided by his enigmatic friend Asit Da, Niladri begings searching for a solution. But he ends up finding himself drawn into something far darker than he bargained for- as the twisting vines of a terrace garden starts unravelling the lives of the three unfortunate souls caught in it's grasp.",
+    "industry": "bollywood",
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 0.3129
+  },
+  "1845269": {
+    "id": 1845269,
+    "type": "movie",
+    "title": "Racing Johnny",
+    "poster_path": "/n4AQOjzWJKx1WThPfq0Z9KWIfuE.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "production_countries": [
+      "NL"
+    ],
+    "spoken_languages": [
+      "nl"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 0.6755
+  },
+  "1831031": {
+    "id": 1831031,
+    "type": "movie",
+    "title": "Under The Turban",
+    "poster_path": "/vP8pxKsAcVvgMEjkmxMqE08H2Qu.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In a patriarchal Rajasthani home, Rekha and Rashmi bond over shared oppression. Their quiet resistance turns into defiance, provoking the patriarch's harsh control. Their struggle ends in silence, leaving only the echo of unheard voices.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 0.5185
+  },
+  "1830823": {
+    "id": 1830823,
+    "type": "movie",
+    "title": "Gurucharan from Pindi",
+    "poster_path": "/djN4emwU0JQgcolskpFODTxX6wr.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A deeply human story of sacrifice and misunderstood identity, the film explores the enduring spirit of compassion within the Sikh community, based on the celebrated story ‘Sardar Ji’ by the renowned writer, filmmaker, and producer Khwaja Ahmad Abbas.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 0.1085
+  },
+  "1827906": {
+    "id": 1827906,
+    "type": "movie",
+    "title": "My New Year’s Story",
+    "poster_path": "/rKK7xLjBvVjcQWAmfxp6QYD3R5y.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Khomustaan ​​is a guy from a factory who dreams of the big stage, believing that his talent has the power to change his life. Aina is a ballet soloist, accustomed to a world defined by strict rules and the expectations of others.  Their paths cross at a moment when both are acutely aware of the price they must pay for their dreams. Gradually, they become not only a source of support for one another but also a challenge: Khomustaan ​​must learn discipline and responsibility, while Aina needs to listen to her own inner voice and discover what she truly desires. As they draw closer to their goals, a fundamental question emerges: is it possible to hold onto love when a dream demands one’s total devotion?",
+    "industry": "world",
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 0.3424
+  },
+  "1824444": {
+    "id": 1824444,
+    "type": "movie",
+    "title": "The Waves",
+    "poster_path": "/tdm9l7NisbxOdLPaJe4YNkpeyBH.jpg",
+    "backdrop_path": "/ygvYw9Qev40mk9n55JVohs4uXM8.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Georges is recently separated and living in Marseille when a visit from his mother turns his life upside down. Kathryn announces she is terminally ill, and asks her son to join her in a secluded mountain home where she plans to spend her final days.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-10",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 1.4067
   }
 };

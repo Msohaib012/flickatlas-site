@@ -389317,5 +389317,393 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 10:05:07 +0530"
+  },
+  "1gme8t9": {
+    "id": "1gme8t9",
+    "type": "news",
+    "headline": "Dune: Part Three Unveils Complete Cast, Global Release Dates, and Plot Details",
+    "dek": "The highly anticipated continuation of the sci-fi franchise sets its theatrical debut for December 2026, bringing back Timothée Chalamet and Zendaya under the direction of Denis Villeneuve.",
+    "body": [
+      {
+        "h": "Introduction to the Next Chapter",
+        "p": [
+          "The theatrical landscape is gearing up for the continuation of one of modern cinema's most acclaimed science fiction franchises. Details regarding the production, scheduling, and narrative direction of the upcoming feature have emerged, offering fans a clear look at what to expect when the project hits cinema screens.",
+          "As a live-action production rooted in the literary works of Frank Herbert, the project continues the sprawling epic with substantial backing from major financing studios and a returning creative team."
+        ]
+      },
+      {
+        "h": "Plot and Narrative Synopsis",
+        "p": [
+          "The storyline advances nearly twenty years following the events where Paul Atreides established dominion over the Imperium. Operating now as a stringent ruler, the central character must deal with the repercussions of his governance while dealing with returning acquaintances and novel dangers.",
+          "Plagued by premonitions regarding the downfall of his empire and the return of Chani, Paul finds himself entangled in a massive conspiracy. With uprisings forming and adversaries advancing, the narrative centers on the ultimate price of absolute authority."
+        ]
+      },
+      {
+        "h": "Global Theatrical Release Schedule",
+        "p": [
+          "International audiences will receive the feature slightly ahead of domestic territories, with wide international openings scheduled in countries such as Australia, South Korea, New Zealand, Sweden, and France.",
+          "Domestic viewers in the United States will experience the wide and IMAX deployments courtesy of Warner Bros. in mid-December, marking a major cinematic event for the holiday season."
+        ]
+      },
+      {
+        "h": "Cast and Character Lineup",
+        "p": [
+          "Timothée Chalamet reprises his central role as Paul Atreides, alongside Zendaya as Chani. The ensemble features returning and new faces filling out the expansive universe created by the source novels.",
+          "The supporting cast includes Florence Pugh as Irulan, Rebecca Ferguson as Lady Jessica, Javier Bardem as Stilgar, Josh Brolin as Gurney Halleck, Anya Taylor-Joy as Alia Atreides, and Jason Momoa as Hayt, among others."
+        ]
+      },
+      {
+        "h": "Production and Creative Leadership",
+        "p": [
+          "Behind the camera, Denis Villeneuve leads the production as director and screenwriter, adapting the concepts established in the original literary series. Villeneuve also produces alongside Mary Parent, Cale Boyter, Tanya Lapointe, and Joseph M. Caracciolo Jr.",
+          "The technical crew is rounded out by composer Hans Zimmer providing the musical score, editor Joe Walker, and director of photography Linus Sandgren."
+        ]
+      },
+      {
+        "h": "Technical Specifications and Classification",
+        "p": [
+          "The motion picture carries a runtime of one hundred and fifty minutes and has received a rating from the MPA for intense sequences of violence, bloody visuals, strong language, and suggestive content.",
+          "Produced primarily in the United States and Denmark, the dialogue is delivered in English, with international localized titles applied in specific overseas markets."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dune: Part Three is scheduled for a mid-December theatrical release in 2026 under the direction of Denis Villeneuve, featuring a star-studded cast led by Timothée Chalamet and Zendaya. The story picks up two decades after Paul Atreides takes control of the Imperium, presenting a narrative focused on rebellion, political conspiracy, and the consequences of supreme power."
+        ]
+      }
+    ],
+    "facts": [
+      "Dune: Part Three is scheduled for release in December 2026.",
+      "The film has a runtime of 150 minutes.",
+      "Denis Villeneuve serves as the director and co-producer.",
+      "Timothée Chalamet stars as Paul Atreides and Zendaya stars as Chani.",
+      "The MPA rated the film PG-13 for strong violence and bloody images, some strong language and suggestive material."
+    ],
+    "entities": {
+      "people": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Isaach de Bankolé",
+        "Florence Pugh",
+        "Rebecca Ferguson",
+        "Robert Pattinson",
+        "Javier Bardem",
+        "Charlotte Rampling",
+        "Anya Taylor-Joy",
+        "Josh Brolin",
+        "Ida Brooke",
+        "Nakoa-Wolf Momoa",
+        "Denis Villeneuve",
+        "Frank Herbert",
+        "Mary Parent",
+        "Cale Boyter",
+        "Tanya Lapointe",
+        "Joseph M. Caracciolo Jr.",
+        "Joe Walker",
+        "Hans Zimmer",
+        "Linus Sandgren"
+      ],
+      "titles": [
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three",
+      "Timothée Chalamet Paul Atreides",
+      "Denis Villeneuve Dune Part Three",
+      "Zendaya Chani"
+    ],
+    "images": [],
+    "published": "2026-12-10T06:52:54Z"
+  },
+  "l7p4p0": {
+    "id": "l7p4p0",
+    "type": "news",
+    "headline": "CBFC Reverses Decision on Makkal Kaavalan, Restores Dr BR Ambedkar's Name",
+    "dek": "The Central Board of Film Certification has walked back its choice to mute Dr BR Ambedkar's name in Makkal Kaavalan following intense public and political backlash.",
+    "body": [
+      {
+        "h": "CBFC Changes Course on Makkal Kaavalan",
+        "p": [
+          "The certification board overseeing Indian cinema has officially retracted its prior mandate to remove Dr BR Ambedkar's name from the social drama. Originally, authorities insisted on censoring these specific references, sparking a widespread debate across the entertainment industry.",
+          "In a fresh development, the Central Board of Film Certification decided to restore the references, bringing a significant end to the immediate censorship hurdle that had overshadowed the theatrical run."
+        ]
+      },
+      {
+        "h": "Makers Express Gratitude and Relief",
+        "p": [
+          "Following the reversal, the production team issued a formal statement expressing immense appreciation for the public's vocal solidarity. They noted that the collective outpouring of emotion played a crucial role in compelling the authorities to reconsider.",
+          "The creators admitted they initially chose to mute the protagonist's name rather than alter it entirely, emphasizing that calling the character anything else was completely unthinkable for them."
+        ]
+      },
+      {
+        "h": "Artistic Integrity Versus Economic Realities",
+        "p": [
+          "The creators highlighted the difficult compromises filmmakers often face when trying to balance their creative convictions against the financial pressures of producing a feature film. They pointed out that artistic expression should never rely on a studio's deep pockets to defend it.",
+          "By standing firm and receiving widespread backing, the team hopes this outcome creates a positive precedent for other directors and writers who wish to tell authentic stories without facing unnecessary administrative hurdles."
+        ]
+      },
+      {
+        "h": "Plot Details and Character Discrimination",
+        "p": [
+          "Starring K Manikandan, the movie follows a narrative centered around a police officer named S Ambedkar. Within the storyline, the protagonist faces overt discrimination purely because of his given name.",
+          "The social drama ran into substantial hurdles during its initial certification phase, ultimately securing its censor clearance at the very last moment through the intervention of the Revising Committee before hitting cinemas."
+        ]
+      },
+      {
+        "h": "Political Pressure and Public Backlash",
+        "p": [
+          "The initial decision to censor the historical figure's name drew sharp criticism from prominent figures in the South Indian film industry, alongside various political organizations and cultural bodies.",
+          "Adding to the pressure, the Tamil Nadu SC/ST Commission formally reached out to the certification board regarding the matter, amplifying the voices demanding a retraction of the cuts."
+        ]
+      },
+      {
+        "h": "Call to Audiences to Celebrate the Win",
+        "p": [
+          "With the dispute settled in favor of the creators, the team encouraged moviegoers to head to local theaters to watch the protagonist, SI Ambethkar, on the big screen.",
+          "Concluding their public statement with the phrase Jai Bhim, the makers invited supporters to celebrate this collective victory for artistic freedom together."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Central Board of Film Certification has reversed its earlier ruling to mute Dr BR Ambedkar's name in the K Manikandan-starrer Makkal Kaavalan. The about-face follows intense backlash from political entities, celebrities, and the Tamil Nadu SC/ST Commission. Consequently, the filmmakers welcomed the restored references and urged audiences to support the movie in theaters."
+        ]
+      }
+    ],
+    "facts": [
+      "The Central Board of Film Certification reversed its decision to mute Dr BR Ambedkar's name on December 9, 2026.",
+      "The film stars K Manikandan as a police officer named S Ambedkar.",
+      "The Tamil Nadu SC/ST Commission wrote to the CBFC regarding the issue.",
+      "The movie received its censor certificate at the last minute through the Revising Committee and released earlier in the month."
+    ],
+    "entities": {
+      "people": [
+        "Simran Khan",
+        "Dr BR Ambedkar",
+        "K Manikandan"
+      ],
+      "titles": [
+        "Makkal Kaavalan"
+      ]
+    },
+    "keywords": [
+      "Makkal Kaavalan",
+      "K Manikandan",
+      "CBFC Makkal Kaavalan",
+      "Dr BR Ambedkar name restored",
+      "Makkal Kaavalan row"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156643386,thumbsize-350534,width-1280,height-720,resizemode-75/156643386.jpg",
+        "caption": "CBFC Reverses Decision on Makkal Kaavalan, Restores Dr BR Ambedkar's Name",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T06:52:54Z"
+  },
+  "1i1oo7s": {
+    "id": "1i1oo7s",
+    "type": "news",
+    "headline": "Paul McCartney Remembers Kevin Godley as a 'Supremely Creative' and Brave Artist",
+    "dek": "The Beatles legend has shared a heartfelt tribute to late 10cc co-founder and music video pioneer Kevin Godley, highlighting his courage and extensive collaborations.",
+    "body": [
+      {
+        "h": "Paul McCartney Pays Tribute",
+        "p": [
+          "Beatles great Paul McCartney has shared fond memories of his late friend, collaborator, and supremely creative artist Kevin Godley. McCartney praised Godley for his unflinching animal rights activism and an extremely brave streak that defined much of his career.",
+          "The two musicians grew up in the northwest of England and maintained a warm friendship over the decades, frequently crossing paths professionally and personally."
+        ]
+      },
+      {
+        "h": "Collaborations Across Decades",
+        "p": [
+          "McCartney and Godley worked together on several notable projects, spanning concert films, music videos, and vocal contributions. McCartney sang backing vocals on Get Well Soon from 10cc's 1979 collection Freeze Frame.",
+          "In return, Godley directed music videos for McCartney's tracks Only Love Remains and C'Mon People. Godley also co-directed the mid-1990s music video for The Beatles song Real Love alongside Geoff Wonfor."
+        ]
+      },
+      {
+        "h": "An Uncompromising Perspective",
+        "p": [
+          "Reflecting on their joint projects, McCartney highlighted a film Godley created that was shown before McCartney's concerts. He described it as an uncompromising look at the cruelty humans impose on animals.",
+          "McCartney noted that it took an extremely brave artist to execute such a project, emphasizing that this fearlessness was quintessential Kevin."
+        ]
+      },
+      {
+        "h": "Annual Reunions at LIPA",
+        "p": [
+          "Beyond their creative endeavors, the two artists shared regular meetings at the Liverpool Institute for Performing Arts. McCartney, who serves as the lead patron for the institution, looked forward to seeing Godley each year at the graduation ceremony.",
+          "These annual gatherings included a traditional hug, and McCartney remembered his friend as someone who was always a great laugh every time they met."
+        ]
+      },
+      {
+        "h": "Legacy with 10cc and Godley Creme",
+        "p": [
+          "Godley achieved widespread fame as a member of 10cc, performing on the band's biggest hits including I'm Not In Love, which climbed to No. 2 on the Billboard Hot 100 in 1975.",
+          "He later partnered with Lol Creme to form Godley Creme, an influential creative powerhouse at the forefront of the 1980s music video revolution."
+        ]
+      },
+      {
+        "h": "Pioneering the Music Video Era",
+        "p": [
+          "As part of Godley Creme, he directed iconic music videos for legendary acts such as Duran Duran, Frankie Goes to Hollywood, and The Police.",
+          "The duo also released a string of albums and earned an outright hit in 1985 with the ballad Cry, which was driven by a self-directed music video."
+        ]
+      },
+      {
+        "h": "Passing of an Icon",
+        "p": [
+          "Kevin Godley passed away at the age of 81. His death was announced by his publicist Lynne Franks after receiving word from the artist's wife, Sue."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Paul McCartney has shared a touching tribute to late 10cc co-founder and music video pioneer Kevin Godley, highlighting his brave animal rights work and creative collaborations. Godley, who passed away at 81, left a lasting legacy through his work with The Beatles, 10cc, and Godley Creme."
+        ]
+      }
+    ],
+    "facts": [
+      "Kevin Godley was the co-founder of 10cc and a music video pioneer.",
+      "Paul McCartney remembered Godley as supremely creative and extremely brave.",
+      "Paul McCartney sang backing vocals on Get Well Soon from 10cc's 1979 collection Freeze Frame.",
+      "Godley directed music videos for McCartney's Only Love Remains and C'Mon People.",
+      "Godley and Geoff Wonfor directed the mid-90s music video for The Beatles' Real Love.",
+      "10cc's I'm Not In Love hit No. 2 on the Billboard Hot 100 in 1975.",
+      "Godley formed Godley Creme with Lol Creme, directing videos for Duran Duran, Frankie Goes to Hollywood, and The Police.",
+      "Godley Creme earned a hit with the 1985 ballad Cry.",
+      "Godley's death was announced on Dec. 6 by publicist Lynne Franks after word from his wife, Sue.",
+      "Kevin Godley died at the age of 81."
+    ],
+    "entities": {
+      "people": [
+        "Paul McCartney",
+        "Kevin Godley",
+        "Lol Creme",
+        "Geoff Wonfor",
+        "Lynne Franks",
+        "Sue"
+      ],
+      "titles": [
+        "Two Tribes",
+        "Man on the Run",
+        "Freeze Frame",
+        "Get Well Soon",
+        "Only Love Remains",
+        "C'Mon People",
+        "Real Love",
+        "I'm Not In Love",
+        "Girls on Film",
+        "A View To A Kill",
+        "The Power of Love",
+        "Every Breath You Take",
+        "Cry"
+      ]
+    },
+    "keywords": [
+      "Paul McCartney Kevin Godley",
+      "Kevin Godley death",
+      "10cc band history",
+      "Godley Creme music videos"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/1146278951-e1796875000144.jpg?w=1024",
+        "caption": "Paul McCartney Remembers Kevin Godley as a 'Supremely Creative' and Brave Artist",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 04:02:13 +0000"
+  },
+  "s1f7n4": {
+    "id": "s1f7n4",
+    "type": "news",
+    "headline": "Diljit Dosanjh, Sunidhi Chauhan, and Arijit Singh Drive Viral Concert Search Trends in India for 2026",
+    "dek": "Google's Year In Search 2026 report highlights the massive surge in online interest for live music performances, featuring homegrown icons and international stars across India.",
+    "body": [
+      {
+        "h": "Google's Year In Search 2026 Report Highlights Live Music",
+        "p": [
+          "Live music performances and major concert events emerged as major discussion points for Indian audiences throughout 2026, capturing widespread attention online. Google released its annual Year In Search report on December 9, shedding light on the entertainment trends that sparked the greatest curiosity among internet users across the country.",
+          "The newly published report highlights searches that recorded significant spikes in interest when compared to the previous year. This upward trend reflects a growing enthusiasm for live entertainment, large-scale music productions, and massive public gatherings centered around music acts."
+        ]
+      },
+      {
+        "h": "Diljit Dosanjh Dominates Search Charts Amid Security Challenges",
+        "p": [
+          "Among the most prominent names driving online search interest was Punjabi singer Diljit Dosanjh. His massive fan following and ongoing AURA India Tour generated substantial buzz across various digital platforms, making him a central figure in the concert circuit.",
+          "However, his tour also frequently made headlines due to multiple security-related concerns. Several scheduled stops, including performances in Indore, Mumbai, and Bengaluru, faced serious bomb threats that triggered extensive police investigations and heightened security measures. The singer actively addressed these threats during his Mumbai show, and his name continued circulating in the news as additional threats emerged surrounding his upcoming Kolkata performance."
+        ]
+      },
+      {
+        "h": "Karan Aujla Captivates Younger Audiences on the Live Circuit",
+        "p": [
+          "Karan Aujla firmly established himself as a major force within India's live music scene, drawing immense support particularly from younger demographics. His widespread popularity has been heavily propelled by a series of chart-topping Punjabi tracks and viral songs.",
+          "The artist's high-energy performances and rapidly expanding international fan base have turned his live shows into major talking points among music enthusiasts. This rising prominence highlights the expanding footprint of Punjabi music well beyond its traditional listening audience."
+        ]
+      },
+      {
+        "h": "Arijit Singh Sustains Enduring Demand for Playback Performances",
+        "p": [
+          "Arijit Singh maintained his status as one of India's most beloved playback singers, commanding a devoted following that stretches far beyond conventional film music. Known for deeply emotional renditions and a soulful voice, his live concerts provide fans an opportunity to experience popular tracks in person.",
+          "His cross-generational appeal and massive catalogue of Bollywood hits have helped sustain strong, continuous interest in his live events. His presence among the top trending searches demonstrates the persistent national demand for traditional, established Indian vocalists."
+        ]
+      },
+      {
+        "h": "Sunidhi Chauhan Shines With Dynamic Stage Presence",
+        "p": [
+          "Sunidhi Chauhan continued to captivate audiences as a powerhouse live performer, backed by robust vocals and an engaging stage presence. Known for delivering high-octane renditions of numerous Bollywood hits, her diverse musical catalogue spans multiple genres seamlessly.",
+          "Her ability to consistently connect with crowds through energetic performances has secured her a formidable presence in the live entertainment space. The elevated search metrics also point toward an ongoing, strong demand for established female artists on the modern concert circuit."
+        ]
+      },
+      {
+        "h": "Shakira Draws Curiosity Amid Postponed India Tour Dates",
+        "p": [
+          "International pop superstar Shakira secured a spot among India's top five trending concert-related searches, despite currently lacking any confirmed performance dates in the country. Substantial anticipation had surrounded her proposed visit as part of a high-profile tour.",
+          "She was originally slated to headline the Feeding India Concert in Mumbai on April 10 and in Delhi on April 15, 2026. However, organizers postponed the shows indefinitely in March due to regional geopolitical tensions in the Middle East linked to the US-Iran conflict, leaving fans eagerly searching for revised schedule updates."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Google's Year In Search 2026 report, published on December 9, revealed that live music performances captured massive online interest across India. Top trending concert searches featured homegrown artists like Diljit Dosanjh, Karan Aujla, Arijit Singh, and Sunidhi Chauhan alongside international pop star Shakira, whose anticipated tour faced an indefinite postponement."
+        ]
+      }
+    ],
+    "facts": [
+      "Google's Year In Search 2026 report was released on December 9, 2026.",
+      "Diljit Dosanjh's tour faced bomb threats in Indore, Mumbai, and Bengaluru.",
+      "Shakira was originally scheduled to headline the Feeding India Concert in Mumbai on April 10, 2026, and Delhi on April 15, 2026.",
+      "Shakira's India concerts were postponed indefinitely in March 2026 due to geopolitical tensions in the Middle East linked to the US-Iran conflict."
+    ],
+    "entities": {
+      "people": [
+        "Diljit Dosanjh",
+        "Karan Aujla",
+        "Arijit Singh",
+        "Sunidhi Chauhan",
+        "Shakira",
+        "Arpita Sarkar"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Diljit Dosanjh Concert",
+      "Karan Aujla Concert",
+      "Arijit Singh Concert",
+      "Sunidhi Chauhan Concert",
+      "Shakira Concert"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156642809,thumbsize-222100,width-1280,height-720,resizemode-75/156642809.jpg",
+        "caption": "Diljit Dosanjh, Sunidhi Chauhan, and Arijit Singh Drive Viral Concert Search Trends in India for 2026",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T06:52:54Z"
   }
 };
