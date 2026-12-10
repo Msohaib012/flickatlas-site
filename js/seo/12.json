@@ -1,6 +1,6 @@
 {
  "bucket": "12",
- "count": 85,
+ "count": 86,
  "titles": {
   "movie:10012": {
    "d": "Cursed (2005): Horror film. Story: A werewolf loose in Los Angeles changes the lives of… See cast, budget $35M, and TMDB rating 5.3/10.",
@@ -2346,6 +2346,70 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>In the Name of the King: A Dungeon Siege Tale (2007)</h1>\n<p class=\"ssr-lead\">A man named Farmer sets out to rescue his kidnapped wife and avenge the death of his son – two acts committed by the Krugs, a race of animal-warriors who are controlled by the evil Gallian.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 29 November 2007</li><li>Runtime: 127 minutes</li><li>Director: Uwe Boll</li><li>Genres: Action, Adventure, Fantasy</li><li>Tagline: Rise and Fight</li><li>Certification: PG-13</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Canada, Germany, United States</li><li>Official trailer: Trailer</li><li>Budget: $60M</li><li>TMDB rating: 4.8/10 (974 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jason Statham as Farmer</li><li>Ray Liotta as Gallian</li><li>Leelee Sobieski as Muriella</li><li>John Rhys-Davies as Merick</li><li>Burt Reynolds as King Konreid</li><li>Matthew Lillard as Duke Fallow</li><li>Brian J. White as Tarish</li><li>Claire Forlani as Solana</li><li>Ron Perlman as Norick</li><li>Kristanna Loken as Elora</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Amazon Prime Video, Hulu, Amazon Prime Video with Ads</li><li>Rent: Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home</li><li>Buy: Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home</li></ul>\n</article>",
    "t": "In the Name of the King: A Dungeon Siege Tale (2007) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2007"
+  },
+  "movie:2912": {
+   "d": "The Butcher (1970): Thriller/Crime film. Story: An unlikely friendship between a dour, working class… See cast and TMDB rating 7.1/10.",
+   "img": "https://image.tmdb.org/t/p/w780/8cyxP51631Pfi2yMfYafkcg7y7u.jpg",
+   "industry": "world",
+   "k": "The Butcher, The Butcher movie, The Butcher cast, The Butcher story, The Butcher box office collection, The Butcher budget, The Butcher review, The Butcher rating, The Butcher release date, The Butcher Thriller, The Butcher Crime, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Stéphane Audran"
+     },
+     {
+      "@type": "Person",
+      "name": "Jean Yanne"
+     },
+     {
+      "@type": "Person",
+      "name": "Roger Rudel"
+     },
+     {
+      "@type": "Person",
+      "name": "Antonio Passalia"
+     },
+     {
+      "@type": "Person",
+      "name": "Mario Beccara"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 300,
+     "ratingValue": 7.1,
+     "worstRating": 0
+    },
+    "description": "The Butcher (1970): Thriller/Crime film. Story: An unlikely friendship between a dour, working class… See cast and TMDB rating 7.1/10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Claude Chabrol"
+     }
+    ],
+    "duration": "PT93M",
+    "genre": [
+     "Thriller",
+     "Crime"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/8cyxP51631Pfi2yMfYafkcg7y7u.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=2912",
+    "name": "The Butcher",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "1970-02-27"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=2912"
+   },
+   "modified": "",
+   "published": "2026-12-10",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Butcher (1970)</h1>\n<p class=\"ssr-lead\">An unlikely friendship between a dour, working class butcher and a repressed schoolteacher coincides with a grisly series of Ripper-type murders in a provincial French town.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 27 February 1970</li><li>Runtime: 93 minutes</li><li>Director: Claude Chabrol</li><li>Genres: Thriller, Crime, Drama</li><li>Tagline: An outstanding new film by one of France&#x27;s leading directors.</li><li>Certification: NR</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France, Italy</li><li>TMDB rating: 7.1/10 (300 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Stéphane Audran as Hélène Davile, aka &#x27;Mlle Hélène&#x27;</li><li>Jean Yanne as Paul Thomas, aka &#x27;Popaul&#x27;</li><li>Roger Rudel as Commissioner Grumbach</li><li>Antonio Passalia as Angelo</li><li>Mario Beccara as Léon Hamel</li><li>William Guérault as Charles</li><li>Pascal Ferone as Father Charpy</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Rent: Amazon Video</li><li>Buy: Amazon Video</li></ul>\n</article>",
+   "t": "The Butcher (1970) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "1970"
   },
   "movie:29912": {
    "d": "The Robe (1953): Drama/History film. Story: Drunk and disillusioned Roman, Marcellus Gallio, wins… See cast, budget $4.35M, and TMDB rating 6.8/10.",

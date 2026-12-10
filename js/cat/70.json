@@ -1,6 +1,6 @@
 {
  "bucket": "70",
- "count": 72,
+ "count": 73,
  "titles": {
   "movie:10170": {
    "backdrop_path": "/vPdb3zCAS4nxdRkc5S2hp1zh4pQ.jpg",
@@ -3796,6 +3796,174 @@
    "type": "movie",
    "vote_average": 6.955,
    "vote_count": 14678
+  },
+  "movie:330070": {
+   "backdrop_path": "/pPuTRbSIpTU8dDvWoyXTtNl9iAe.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Shokichi Komachi",
+     "n": "Hideaki Ito"
+    },
+    {
+     "c": "Nanao Akita",
+     "n": "Emi Takei"
+    },
+    {
+     "c": "Jin Muto",
+     "n": "Tomohisa Yamashita"
+    },
+    {
+     "c": "Ichiro Hiruma",
+     "n": "Takayuki Yamada"
+    },
+    {
+     "c": "Ko Honda",
+     "n": "Shun Oguri"
+    },
+    {
+     "c": "God Lee",
+     "n": "Kane Kosugi"
+    },
+    {
+     "c": "Asuka Moriki",
+     "n": "Rinko Kikuchi"
+    },
+    {
+     "c": "Keisuke Dojima",
+     "n": "Masaya Katō"
+    },
+    {
+     "c": "Sorae Osako",
+     "n": "Mariko Shinoda"
+    },
+    {
+     "c": "Shunji Tezuka",
+     "n": "Kenichi Takitoh"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "14",
+   "date_kind": "release",
+   "director": [
+    "Takashi Miike"
+   ],
+   "genres": [
+    "Action",
+    "Horror",
+    "Science Fiction"
+   ],
+   "id": 330070,
+   "industry": "world",
+   "origin_country": [
+    "JP"
+   ],
+   "original_language": "ja",
+   "overview": "With the space program attempting to travel to Mars, 21st century scientists were tasked with warming up the planet so that humans could survive on its surface. They came up with an efficient and cost effective plan of sending cockroaches and mold to the surface so that the mold would absorb the sunlight and the insect corpses would serve as a food source for the mold.  It is now the year 2577 and the first manned ship to Mars has landed on the planet and the six crew members are ready for their mission. But what they find are giant mutated humanoid cockroaches with incredible physical strength. The crew members are easily wiped out, but not before sending a transmission back to Earth. Now, humanity will send elite warriors to exterminate the mutated bugs and claim back Mars.",
+   "popularity": 3.4347,
+   "poster_path": "/z1A7bajfwadBi5eAgXiWDMpY5i9.jpg",
+   "production_countries": [
+    "JP",
+    "IS"
+   ],
+   "providers": [
+    {
+     "name": "Night Flight Plus"
+    },
+    {
+     "name": "ARROW"
+    },
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Arrow Video Amazon Channel"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/acUxuVlP96MVPbUdxdGu0pUHTht.png",
+     "name": "Night Flight Plus",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/uVhUzKH7taAxHZGrRMZ4IqIbQxe.png",
+     "name": "ARROW",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-10",
+   "release_date": "2016-04-29",
+   "revenue": 0,
+   "runtime": 109,
+   "source": "catalogue",
+   "spoken_languages": [
+    "ja"
+   ],
+   "status": "Released",
+   "tagline": "We're the ones who will survive.",
+   "title": "Terra Formars",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.058,
+   "vote_count": 300
   },
   "movie:338970": {
    "backdrop_path": "/ohijjhvNqAPKTURQr6VIF7xuAjY.jpg",

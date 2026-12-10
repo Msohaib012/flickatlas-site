@@ -1,6 +1,6 @@
 {
  "bucket": "96",
- "count": 71,
+ "count": 72,
  "titles": {
   "movie:1028196": {
    "backdrop_path": "/kmLssINCNdXnIDjWkBsk6LUNSbe.jpg",
@@ -2545,6 +2545,112 @@
    "type": "movie",
    "vote_average": 7.494,
    "vote_count": 12015
+  },
+  "movie:20196": {
+   "backdrop_path": "/2shhKQsnL4DxZvY3m5PkAHnPOLf.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Janet Cruise",
+     "n": "Christine Ebersole"
+    },
+    {
+     "c": "Michael Cruise",
+     "n": "Jonathan Ward"
+    },
+    {
+     "c": "Courtney",
+     "n": "Tina Caspary"
+    },
+    {
+     "c": "Debbie",
+     "n": "Lauren Stanley"
+    },
+    {
+     "c": "Eric Cruise",
+     "n": "Jade Calegory"
+    },
+    {
+     "c": "Mitford",
+     "n": "Vinnie Torrente"
+    },
+    {
+     "c": "Wickett",
+     "n": "Martin West"
+    },
+    {
+     "c": "Zimmerman",
+     "n": "Ivan J. Rado"
+    },
+    {
+     "c": "Jack Jr",
+     "n": "Danny Cooksey"
+    },
+    {
+     "c": "Linda",
+     "n": "Laura Waterbury"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG",
+   "date_kind": "release",
+   "director": [
+    "Stewart Raffill"
+   ],
+   "genres": [
+    "Family",
+    "Fantasy",
+    "Science Fiction",
+    "Adventure"
+   ],
+   "id": 20196,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "A Mysterious Alien Creature (MAC) escaping from nefarious NASA agents, is befriended by a young boy in a wheelchair. Together, they try to find MAC's family from whom he has been separated.",
+   "popularity": 2.6096,
+   "poster_path": "/gZsIgK2W9K6e1ebNro3WT7u5yGX.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "MGM Plus Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+     "name": "MGM Plus Amazon Channel",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-10",
+   "release_date": "1988-08-12",
+   "revenue": 5935269,
+   "runtime": 99,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Eric's new in the neighborhood. Mac's new on the planet.",
+   "title": "Mac and Me",
+   "trailer": {
+    "key": "XjY35XqjVZ8",
+    "name": "4K UHD + Blu-ray Promo Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 4.492,
+   "vote_count": 301
   },
   "movie:205596": {
    "backdrop_path": "/8FCHJ21JBQOgATY2WI8vwYAiXg8.jpg",

@@ -1,6 +1,6 @@
 {
  "bucket": "33",
- "count": 57,
+ "count": 58,
  "titles": {
   "movie:10333": {
    "backdrop_path": "/oqosaCWqrh3geYMksXhBaZQjwOJ.jpg",
@@ -4355,6 +4355,154 @@
    "type": "movie",
    "vote_average": 6.446,
    "vote_count": 864
+  },
+  "movie:470333": {
+   "backdrop_path": "/6XznuR5s363S8ZqrqEFO0qXl7V5.jpg",
+   "budget": 2000000,
+   "cast": [
+    {
+     "c": "Francis James \"Frank\" Fisher",
+     "n": "Nick Offerman"
+    },
+    {
+     "c": "Samantha Lee \"Sam\" Fisher",
+     "n": "Kiersey Clemons"
+    },
+    {
+     "c": "Marianne Fisher",
+     "n": "Blythe Danner"
+    },
+    {
+     "c": "Leslie",
+     "n": "Toni Collette"
+    },
+    {
+     "c": "Rose",
+     "n": "Sasha Lane"
+    },
+    {
+     "c": "Dave",
+     "n": "Ted Danson"
+    },
+    {
+     "c": "Record Customer",
+     "n": "Jesse Patch"
+    },
+    {
+     "c": "Professor Berg",
+     "n": "Alex Reznik"
+    },
+    {
+     "c": "Officer Johnson",
+     "n": "Rafael Poueriet"
+    },
+    {
+     "c": "Callie",
+     "n": "Linda Lee McBride"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG-13",
+   "date_kind": "release",
+   "director": [
+    "Brett Haley"
+   ],
+   "genres": [
+    "Music",
+    "Drama",
+    "Comedy",
+    "Family"
+   ],
+   "id": 470333,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "In the hip Brooklyn neighborhood of Red Hook, single dad and record store owner Frank is preparing to send his hard-working daughter Sam off to college while being forced to close his vintage shop. Hoping to stay connected through their shared musical passions, Frank urges Sam to turn their weekly jam sessions into a father-daughter live act. After their first song becomes an internet breakout, the two embark on a journey of love, growing up and musical discovery.",
+   "popularity": 1.996,
+   "poster_path": "/h1wKptD8iXJbtAUSz9OlXS3q4Co.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Sony Pictures Amazon Channel"
+    },
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "fuboTV"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    },
+    {
+     "name": "Shout! Factory Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/eBWPJM5uHLjiuYmPQKz8LPLza7o.png",
+     "name": "Sony Pictures Amazon Channel",
+     "region": "IN"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "IN"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-10",
+   "release_date": "2018-06-08",
+   "revenue": 2115765,
+   "runtime": 97,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Music runs in the family",
+   "title": "Hearts Beat Loud",
+   "trailer": {
+    "key": "PXNOg_SK7Vs",
+    "name": "Hearts Beat Loud | OFFICIAL TRAILER | Nick Offerman, Kiersey Clemons",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.823,
+   "vote_count": 300
   },
   "movie:47933": {
    "backdrop_path": "/auT0H5fFUnPKjHNj0OkQMkxdbl2.jpg",

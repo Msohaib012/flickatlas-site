@@ -1,6 +1,6 @@
 {
  "bucket": "12",
- "count": 68,
+ "count": 69,
  "titles": {
   "movie:10012": {
    "backdrop_path": "/aJ4s9UjVdmkmsnx9NHpmdUqZxlz.jpg",
@@ -3374,6 +3374,108 @@
    "type": "movie",
    "vote_average": 4.776,
    "vote_count": 974
+  },
+  "movie:2912": {
+   "backdrop_path": "/8cyxP51631Pfi2yMfYafkcg7y7u.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Hélène Davile, aka 'Mlle Hélène'",
+     "n": "Stéphane Audran"
+    },
+    {
+     "c": "Paul Thomas, aka 'Popaul'",
+     "n": "Jean Yanne"
+    },
+    {
+     "c": "Commissioner Grumbach",
+     "n": "Roger Rudel"
+    },
+    {
+     "c": "Angelo",
+     "n": "Antonio Passalia"
+    },
+    {
+     "c": "Léon Hamel",
+     "n": "Mario Beccara"
+    },
+    {
+     "c": "Charles",
+     "n": "William Guérault"
+    },
+    {
+     "c": "Father Charpy",
+     "n": "Pascal Ferone"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Claude Chabrol"
+   ],
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama"
+   ],
+   "id": 2912,
+   "industry": "world",
+   "origin_country": [
+    "FR"
+   ],
+   "original_language": "fr",
+   "overview": "An unlikely friendship between a dour, working class butcher and a repressed schoolteacher coincides with a grisly series of Ripper-type murders in a provincial French town.",
+   "popularity": 2.0301,
+   "poster_path": "/An2gkXn5TATag9Adul2Zbq5Ndrv.jpg",
+   "production_countries": [
+    "FR",
+    "IT"
+   ],
+   "providers": [
+    {
+     "name": "BFI Player"
+    },
+    {
+     "name": "BFI Player Amazon Channel"
+    },
+    {
+     "name": "BFI Player Apple TV Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-10",
+   "release_date": "1970-02-27",
+   "revenue": 0,
+   "runtime": 93,
+   "source": "catalogue",
+   "spoken_languages": [
+    "fr"
+   ],
+   "status": "Released",
+   "tagline": "An outstanding new film by one of France's leading directors.",
+   "title": "The Butcher",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.105,
+   "vote_count": 300
   },
   "movie:29912": {
    "backdrop_path": "/nWCcl7iY718qikjbYfERstvcBrn.jpg",
