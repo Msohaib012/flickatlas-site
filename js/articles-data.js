@@ -393293,5 +393293,470 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 15:11:36 +0000"
+  },
+  "mkvmw4": {
+    "id": "mkvmw4",
+    "type": "news",
+    "headline": "Vijay Sethupathi Defends Baththa And Questions The Rs 100 Crore Box Office Metric",
+    "dek": "Actor Vijay Sethupathi recently spoke about the commercial success of his film Baththa, challenging the industry's obsession with the Rs 100 crore milestone.",
+    "body": [
+      {
+        "h": "Challenging Industry Standards",
+        "p": [
+          "Vijay Sethupathi recently addressed the common industry mindset that measures a movie's success strictly by its ability to cross the Rs 100 crore mark at the box office. During promotional events for his latest theatrical release Train, the actor emphasized that financial triumphs should be evaluated relative to production expenses rather than arbitrary industry milestones.",
+          "He highlighted that his earlier project Baththa achieved phenomenal financial returns by earning double its initial production cost. According to Sethupathi, dismissing profitable films simply because they fall short of the elite hundred-crore club creates a distorted perception of cinematic success."
+        ]
+      },
+      {
+        "h": "Promotional Trail in Hyderabad",
+        "p": [
+          "While visiting Hyderabad to promote his current venture Train, Sethupathi faced inquiries from media personnel regarding why Baththa did not generate larger overall box-office figures despite winning critical acclaim.",
+          "The actor used the platform to urge audiences and industry analysts alike to rethink how they quantify a project's commercial viability, pointing out that recovering double the invested capital firmly places a film in the superhit category."
+        ]
+      },
+      {
+        "h": "Plot and Setting of Baththa",
+        "p": [
+          "Directed by filmmaker Balaji Tharaneetharan, Baththa transports viewers back to 1986 Madras to explore a compelling narrative. The story centers on a feared local gangster whose life takes an entirely unexpected turn during a routine day.",
+          "A clever schoolboy manages to lock the formidable criminal inside an empty school restroom, forcing the street enforcer to experience an environment completely devoid of his usual power and territorial control."
+        ]
+      },
+      {
+        "h": "Theatrical Clash and Streaming Journey",
+        "p": [
+          "Baththa officially premiered in theatres on October 1, 2026, taking advantage of the Gandhi Jayanti holiday weekend frame. However, it faced heavy competition at the box office, clashing directly against several simultaneous releases including Yezhu Kadal Yezhu Malai, Sigma, and Anbil Avan.",
+          "Following its theatrical run, the feature expanded its reach to digital audiences by landing on the Netflix streaming platform on October 29, 2026, allowing more viewers to discover the acclaimed drama."
+        ]
+      },
+      {
+        "h": "Nani Praises the Feature",
+        "p": [
+          "The film also drew high praise from fellow actor and producer Nani, who shared his enthusiastic reaction during an interaction with YouWe Media. Nani revealed that he viewed the film late at night while sitting alone in his home theatre.",
+          "So deeply moved was he by the cinematic experience that when the credits rolled around 1:30 or 2:00 AM, he stood up entirely by himself and applauded out of sheer respect for the storytelling."
+        ]
+      },
+      {
+        "h": "Producer Connections and Future Projects",
+        "p": [
+          "Nani also noted during his conversation with the media that if he had not already been deeply committed to producing Alias Rukmini, he would have gladly stepped in to produce Baththa himself.",
+          "Meanwhile, Vijay Sethupathi continues to stay busy with multiple cinematic undertakings. He was recently seen starring in Mysskin's project Train alongside Nassar and Shruti Haasan, and he has also signed on for Puri Jagan's upcoming Telugu venture Slumdog-33 Temple Road."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Vijay Sethupathi defended the box office success of his film Baththa during promotions for Train, arguing that the movie is a superhit because it earned double its production cost. The film, directed by Balaji Tharaneetharan and co-starring in a crowded October 2026 theatrical window, also earned praise from actor-producer Nani."
+        ]
+      }
+    ],
+    "facts": [
+      "Vijay Sethupathi starred in Baththa and Train.",
+      "Baththa was directed by Balaji Tharaneetharan.",
+      "Baththa released in theatres on October 1, 2026.",
+      "Baththa began streaming on Netflix on October 29, 2026.",
+      "Baththa clashed at the box office with Yezhu Kadal Yezhu Malai, Sigma, and Anbil Avan.",
+      "Nani praised Baththa after watching it at home.",
+      "Train features Nassar and Shruti Haasan and is directed by Mysskin.",
+      "Vijay Sethupathi's upcoming film is Puri Jagan's Slumdog-33 Temple Road."
+    ],
+    "entities": {
+      "people": [
+        "Vijay Sethupathi",
+        "Balaji Tharaneetharan",
+        "Nani",
+        "Mysskin",
+        "Nassar",
+        "Shruti Haasan",
+        "Puri Jagan"
+      ],
+      "titles": [
+        "Baththa",
+        "Train",
+        "Yezhu Kadal Yezhu Malai",
+        "Sigma",
+        "Anbil Avan",
+        "Alias Rukmini",
+        "Slumdog-33 Temple Road"
+      ]
+    },
+    "keywords": [
+      "Vijay Sethupathi Baththa",
+      "Baththa box office collection",
+      "Balaji Tharaneetharan Baththa",
+      "Vijay Sethupathi Train film"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156644912,thumbsize-565769,width-1280,height-720,resizemode-75/156644912.jpg",
+        "caption": "Vijay Sethupathi Defends Baththa And Questions The Rs 100 Crore Box Office Metric",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T16:53:01Z"
+  },
+  "16iip5v": {
+    "id": "16iip5v",
+    "type": "news",
+    "headline": "Rukmini Vasanth's First Look in Nivin Pauly's NP 51 Revealed on Her Birthday",
+    "dek": "The makers of the upcoming Malayalam film NP 51 have unveiled the first-look poster of Kannada actor Rukmini Vasanth, marking her entry into the Malayalam film industry.",
+    "body": [
+      {
+        "h": "First Look Unveiled on Birthday",
+        "p": [
+          "The team behind Nivin Pauly's upcoming Malayalam film, tentatively titled NP 51, revealed a special first-look poster featuring actor Rukmini Vasanth on Thursday. The character reveal was timed to coincide with her birthday, giving audiences their first glimpse of her role in the project.",
+          "The promotional poster showcases the Kannada actor wearing a blue churidar and walking down a road with a warm smile. While the production team has kept specific character details under wraps, the release officially confirms her casting as the female lead in the Malayalam venture."
+        ]
+      },
+      {
+        "h": "Directorial Debut and Creative Team",
+        "p": [
+          "NP 51 is helmed by Nashid Famy, marking his feature directorial debut. Famy previously worked as a co-writer on the Malayalam comedy Jaya Jaya Jaya Jaya Hey, which starred Basil Joseph and Darshana Rajendran and gained acclaim for its humor and domestic relationship dynamics.",
+          "The technical crew assembled for the production includes Electronic Kili as the music composer, Bablu Aju handling cinematography, and Kannan Mohan editing the feature. The film is a collaborative production backed by Martin Prakkat under his banner, Nivin Pauly's Pauly Jr Pictures, alongside Siby Chavara and Renjith Nair through Green Room Productions."
+        ]
+      },
+      {
+        "h": "Cast and Plot Expectations",
+        "p": [
+          "Positioned as a family entertainer, the film is set to blend elements of comedy, romance, and family drama. The supporting cast features familiar Malayalam performers including Aju Varghese, Jagadish, Kalaranjini, and Ashokan.",
+          "The project also marks another on-screen reunion for Nivin Pauly and Aju Varghese, who have previously shared screen space in several movies over the years. Although an official title has not yet been announced, Nivin previously indicated plans for a theatrical release during Vishu in April 2027."
+        ]
+      },
+      {
+        "h": "Rukmini Vasanth's Career Trajectory",
+        "p": [
+          "The Malayalam project represents an important milestone in Rukmini Vasanth's expanding career beyond Kannada cinema. She initially gained widespread recognition for her role as Priya in Hemanth M Rao's two-part romantic drama Sapta Sagaradaache Ello.",
+          "Her filmography has since grown to include roles in Bhairathi Ranagal, Bagheera, and Tamil action thrillers like Ace and Madharaasi. She also appeared as Princess Kanakavathi in Rishab Shetty's Kantara: A Legend - Chapter 1 and was featured in Geetu Mohandas' Toxic, starring Yash."
+        ]
+      },
+      {
+        "h": "Upcoming Projects and Lineup",
+        "p": [
+          "Beyond NP 51, Rukmini has several high-profile assignments lined up across various South Indian film industries. She is set to play a police officer in the Kannada film Mangala Gowri and stars in Prashanth Neel's ambitious action drama Dragon, headlined by Jr NTR.",
+          "Additionally, she has signed a coming-of-age drama directed by Shree Karthick, who previously helmed the film Kanam, released in Telugu as Oke Oka Jeevitham."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The makers of NP 51 revealed Rukmini Vasanth's first look on her birthday, celebrating her debut in Malayalam cinema alongside lead star Nivin Pauly. Directed by Nashid Famy, the family entertainer is slated for a theatrical release in April 2027 during Vishu."
+        ]
+      }
+    ],
+    "facts": [
+      "Rukmini Vasanth's first look from NP 51 was unveiled on Thursday.",
+      "The reveal coincided with the actor's birthday, published on December 10, 2026.",
+      "NP 51 is directed by Nashid Famy.",
+      "The film is planned for a theatrical release during Vishu in April 2027.",
+      "Rukmini Vasanth previously starred in Sapta Sagaradaache Ello and Kantara: A Legend - Chapter 1."
+    ],
+    "entities": {
+      "people": [
+        "Rukmini Vasanth",
+        "Nivin Pauly",
+        "Nashid Famy",
+        "Basil Joseph",
+        "Darshana Rajendran",
+        "Aju Varghese",
+        "Jagadish",
+        "Kalaranjini",
+        "Ashokan",
+        "Martin Prakkat",
+        "Siby Chavara",
+        "Renjith Nair",
+        "Hemanth M Rao",
+        "Rishab Shetty",
+        "Yash",
+        "Geetu Mohandas",
+        "Prashanth Neel",
+        "Jr NTR",
+        "Shree Karthick"
+      ],
+      "titles": [
+        "NP 51",
+        "Sapta Sagaradaache Ello",
+        "Kantara: A Legend - Chapter 1",
+        "Jaya Jaya Jaya Jaya Hey",
+        "Bhairathi Ranagal",
+        "Bagheera",
+        "Ace",
+        "Madharaasi",
+        "Toxic",
+        "Mangala Gowri",
+        "Dragon",
+        "Kanam",
+        "Oke Oka Jeevitham"
+      ]
+    },
+    "keywords": [
+      "Rukmini Vasanth",
+      "NP 51",
+      "Nivin Pauly",
+      "Nashid Famy",
+      "Sapta Sagaradaache Ello"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/rukmini-vasanth-s-first-look-from-nivin-pauly-s-np-51-unveiled-on-her-birthday1796898479.jpg",
+        "caption": "Rukmini Vasanth's First Look in Nivin Pauly's NP 51 Revealed on Her Birthday",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T15:59:39+05:30"
+  },
+  "140e0lw": {
+    "id": "140e0lw",
+    "type": "news",
+    "headline": "Eamonn Holmes, Prolific British Daytime TV Host, Dies at 67",
+    "dek": "The Northern Irish broadcaster, known for presenting 'This Morning' alongside his wife Ruth Langsford and anchoring on GB News, has passed away in Belfast.",
+    "body": [
+      {
+        "h": "Passing of a Broadcasting Veteran",
+        "p": [
+          "Eamonn Holmes, the well-known Northern Irish television broadcaster and daytime host, has passed away at the age of 67. His death occurred on a Thursday at a hospital located in Belfast.",
+          "The prominent presenter had been dealing with significant health struggles in the months leading up to his passing, having suffered a stroke eight months prior to his death."
+        ]
+      },
+      {
+        "h": "Tributes From Ruth Langsford",
+        "p": [
+          "Ruth Langsford, Holmes's former co-presenter and wife, shared the sad news of his death through an emotional post on Instagram. Although the couple went their separate ways in 2024, they spent 26 years together.",
+          "In her statement, Langsford highlighted their shared history, working relationship, and the wonderful son they raised together named Jack, while requesting privacy for the family during this difficult time."
+        ]
+      },
+      {
+        "h": "Early Career in Northern Ireland and the BBC",
+        "p": [
+          "Born and raised in Belfast, Holmes initially launched his professional media career in his home region working on Ulster TV. He eventually expanded his reach by securing prominent roles with the BBC.",
+          "During his tenure with the broadcaster, he hosted several notable programs including Jet Set, The Friday Show, and the daytime series Open Air, alongside various radio assignments."
+        ]
+      },
+      {
+        "h": "Waking Up British Television",
+        "p": [
+          "Holmes became a familiar face across British households by anchoring breakfast and morning television programs. He spent time waking up viewers on GMTV before establishing a long-running partnership on ITV's This Morning.",
+          "Alongside Langsford, he co-hosted This Morning from 2006 until 2021, forming a powerful presenting duo alongside other notable television stars like Phillip Schofield and Holly Willoughby."
+        ]
+      },
+      {
+        "h": "Extensive Television Portfolio",
+        "p": [
+          "Beyond his primary daytime roles, Holmes appeared on a wide variety of high-profile television projects. His versatility allowed him to take part in programs such as Have I Got News for You, Celebrity Gogglebox, and Good Morning Britain.",
+          "He also collaborated with Langsford on additional projects including Gift Wrapped and the documentary series Eamonn Ruth: How the Other Half Lives."
+        ]
+      },
+      {
+        "h": "Recent Years and Health Challenges",
+        "p": [
+          "In his later career, Holmes anchored the breakfast program on GB News starting in 2002 until his stroke forced him to step away in April of that same year. He had been very open with the public regarding his physical struggles.",
+          "His health battles included chronic back pain that required him to use a wheelchair, as well as undergoing a double hip replacement."
+        ]
+      },
+      {
+        "h": "Honors and Surviving Family",
+        "p": [
+          "In recognition of his extensive contributions to the broadcasting industry, Holmes received an OBE in 2018 directly from Queen Elizabeth II for his services to media.",
+          "He is survived by four children in total, which includes three children from his first marriage to Gabrielle Doherty and one son shared with Ruth Langsford."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Eamonn Holmes, the veteran broadcaster and daytime television fixture, has died at the age of 67 following a stroke. His ex-wife and former co-host Ruth Langsford confirmed the passing, which follows a decades-long career across British television and radio."
+        ]
+      }
+    ],
+    "facts": [
+      "Eamonn Holmes died at age 67 in a Belfast hospital on Thursday, eight months after suffering a stroke.",
+      "He presented ITV's This Morning alongside Ruth Langsford from 2006 to 2021 before their separation in 2024.",
+      "He anchored the breakfast show on GB News from 2022 until his stroke in April.",
+      "He was made an OBE for services to broadcasting in 2018 by Queen Elizabeth II.",
+      "He is survived by four children: three with his first wife Gabrielle Doherty, and one with Ruth Langsford."
+    ],
+    "entities": {
+      "people": [
+        "Eamonn Holmes",
+        "Ruth Langsford",
+        "Jack",
+        "Phillip Schofield",
+        "Holly Willoughby",
+        "Queen Elizabeth II",
+        "Gabrielle Doherty",
+        "Lily Ford",
+        "Matthew Macfadyen",
+        "Claire Foy",
+        "Warren Littlefield",
+        "Michael Douglas",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Denis Villeneuve",
+        "Melissa McCarthy",
+        "Clive Owen",
+        "James Hibberd",
+        "Frank Miller",
+        "Borys Kit",
+        "Matt Reeves",
+        "Taylor Swift",
+        "Julia Roberts",
+        "Chris Gardner",
+        "Mikey O'Connell",
+        "Seija Rankin",
+        "Kirsten Chuba",
+        "Nicole Fell",
+        "Mia Galuppo"
+      ],
+      "titles": [
+        "This Morning",
+        "Jet Set",
+        "The Friday Show",
+        "Open Air",
+        "Have I Got News for You",
+        "Celebrity Gogglebox",
+        "Good Morning Britain",
+        "GMTV",
+        "Gift Wrapped",
+        "Eamonn Ruth: How the Other Half Lives",
+        "GB News",
+        "You Are Here",
+        "Severance",
+        "Slow Horses",
+        "Dangerous Liaisons",
+        "Sweetpea",
+        "A Knight of the Seven Kingdoms",
+        "Black Doves",
+        "Dune: Part Three",
+        "The Murder of JonBenét Ramsey",
+        "Avengers",
+        "Batman: Dark Knight Returns",
+        "Sin City",
+        "300",
+        "The Batman"
+      ]
+    },
+    "keywords": [
+      "Eamonn Holmes",
+      "Ruth Langsford",
+      "This Morning",
+      "GB News",
+      "Eamonn Holmes dead"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Eamonn-Holmes-Obit-Template-Headshot-Getty-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+        "caption": "Eamonn Holmes, Prolific British Daytime TV Host, Dies at 67",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 16:22:04 +0000"
+  },
+  "xnseya": {
+    "id": "xnseya",
+    "type": "news",
+    "headline": "Suriya Ascends to Tamil Cinema's Top Ranks Following a Record-Breaking 2026",
+    "dek": "Noted producer Elred Kumar praises Suriya as Tamil cinema's leading star after Rajinikanth and Kamal Haasan, driven by a historic hat-trick of blockbusters in 2026.",
+    "body": [
+      {
+        "h": "Producer Elred Kumar Hails Suriya's Stardom",
+        "p": [
+          "Prominent Tamil film producer Elred Kumar has publicly recognized actor Suriya as the foremost star in the Tamil film industry right after legendary veterans Rajinikanth and Kamal Haasan. Speaking in an interview with Galatta Plus, the RS Infotainment head reflected on the actor's phenomenal box office performance and stated that Suriya currently occupies a distinct and elite zone within the industry.",
+          "Elred Kumar brings substantial experience to his assessment, having previously produced notable films such as 'Ko', 'Vinnaithaandi Varuvaayaa', and the acclaimed 'Viduthalai' franchise directed by Vetri Maaran. When asked whether Suriya's recent commercial milestones have elevated him to the absolute top tier, the producer offered an unequivocal endorsement, designating him right behind the ultimate stalwarts."
+        ]
+      },
+      {
+        "h": "The Potential for Even Greater Milestones",
+        "p": [
+          "Despite Suriya selecting highly successful projects throughout the year, Kumar believes that the actor has not yet reached his absolute ceiling. The producer expressed absolute certainty that future scripts could yield even more staggering financial returns, specifically predicting that an upcoming venture could easily achieve a distributor share of Rs 100 crore.",
+          "According to Kumar, finding screenplays that surpass his recent offerings will allow the actor to break his own benchmarks. He emphasized that complacency is unlikely to set in, noting that the star possesses the unmatched capability to continually elevate his cinematic output."
+        ]
+      },
+      {
+        "h": "A Remarkable Turnaround in 2026",
+        "p": [
+          "The current year has completely redefined Suriya's professional trajectory following a previous stretch of challenging box office returns. By delivering three consecutive major hits in a single calendar year, the actor successfully reversed his fortunes through carefully curated scripts spanning entirely different storytelling genres.",
+          "Significantly, each of these three successive motion pictures managed to surpass the massive milestone of Rs 200 crore in worldwide gross collections. This remarkable achievement highlights the actor's versatile appeal and enduring commercial viability across diverse audience segments."
+        ]
+      },
+      {
+        "h": "The Success of 'Karuppu'",
+        "p": [
+          "The winning streak began with the action entertainer 'Karuppu', directed by RJ Balaji and co-starring Trisha Krishnan. Hitting cinema halls on May 15, the project immediately resonated with ticket buyers.",
+          "According to trade tracker Sacnilk, the action-heavy venture pulled in a massive global gross of Rs 310.12 crore, establishing an explosive foundation for the actor's triumphant calendar year."
+        ]
+      },
+      {
+        "h": "Family Drama Triumph with 'Vishwanath Sons'",
+        "p": [
+          "Following the action success, Suriya shifted gears into family entertainment with Venky Atluri's directorial venture 'Vishwanath Sons'. Opening on August 14, the film featured an ensemble cast including Mamitha Baiju, Raveena Tandon, and Radikaa Sarathkumar.",
+          "The family drama accumulated a strong worldwide collection of Rs 209.46 crore, proving the actor's capability to draw crowds with emotionally driven narratives during the competitive theatrical window."
+        ]
+      },
+      {
+        "h": "Festive Hit with 'Scene'",
+        "p": [
+          "The third triumph arrived during the Diwali season on November 6 with Jithu Madhavan's crime comedy 'Scene'. Co-starring Nazriya Nazim and Naslen, the lighthearted yet thrilling feature captured festive audiences completely.",
+          "The film has accumulated Rs 270.04 crore globally to date, rounding out an extraordinary trilogy of theatrical releases that dominated the international box office charts."
+        ]
+      },
+      {
+        "h": "A Historic Record in Tamil Cinema",
+        "p": [
+          "Sacnilk data indicates that Suriya's three 2026 releases have collectively raked in an astounding Rs 789.62 crore worldwide. This impressive aggregate includes Rs 551.17 crore from domestic ticket sales and Rs 238.45 crore derived from international markets.",
+          "By pushing 'Scene' well past the Rs 200 crore threshold, Suriya has officially etched his name in history books as the very first Tamil actor to secure three separate Rs 200 crore worldwide grossers within a single calendar year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Elred Kumar has praised Suriya as Tamil cinema's leading star after Rajinikanth and Kamal Haasan, pointing to his exceptional hat-trick of blockbusters in 2026. With 'Karuppu', 'Vishwanath Sons', and 'Scene' all crossing the Rs 200 crore mark globally, the actor has set a historic industry record."
+        ]
+      }
+    ],
+    "facts": [
+      "Suriya delivered three back-to-back blockbusters in 2026 named 'Karuppu', 'Vishwanath Sons', and 'Scene'.",
+      "Elred Kumar runs the production banner RS Infotainment and has backed films like 'Ko', 'Vinnaithaandi Varuvaayaa', and 'Viduthalai'.",
+      "'Karuppu' released on May 15, 2026, co-starred Trisha Krishnan, was directed by RJ Balaji, and collected Rs 310.12 crore globally.",
+      "'Vishwanath Sons' opened on August 14, 2026, was directed by Venky Atluri, featured Mamitha Baiju, Raveena Tandon, and Radikaa Sarathkumar, and earned Rs 209.46 crore worldwide.",
+      "'Scene' released on November 6, 2026, was directed by Jithu Madhavan, starred Nazriya Nazim and Naslen, and minted Rs 270.04 crore globally.",
+      "The combined worldwide collection of the three films reached Rs 789.62 crore, comprising Rs 551.17 crore from India and Rs 238.45 crore from international markets."
+    ],
+    "entities": {
+      "people": [
+        "Suriya",
+        "Elred Kumar",
+        "Rajinikanth",
+        "Kamal Haasan",
+        "Vetri Maaran",
+        "RJ Balaji",
+        "Trisha Krishnan",
+        "Venky Atluri",
+        "Mamitha Baiju",
+        "Raveena Tandon",
+        "Radikaa Sarathkumar",
+        "Jithu Madhavan",
+        "Nazriya Nazim",
+        "Naslen"
+      ],
+      "titles": [
+        "Karuppu",
+        "Vishwanath Sons",
+        "Scene",
+        "Ko",
+        "Vinnaithaandi Varuvaayaa",
+        "Viduthalai"
+      ]
+    },
+    "keywords": [
+      "Suriya Karuppu Vishwanath Sons Scene",
+      "Elred Kumar Suriya star",
+      "Suriya 2026 box office record",
+      "Karuppu film collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136630108,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Suriya Ascends to Tamil Cinema's Top Ranks Following a Record-Breaking 2026",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T21:26:54+05:30"
   }
 };
