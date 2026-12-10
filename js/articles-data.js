@@ -392814,5 +392814,484 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 13:30:00 +0000"
+  },
+  "11q6zep": {
+    "id": "11q6zep",
+    "type": "news",
+    "headline": "Mera Ghar Episode 24 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 24 aired on 2026-12-10 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 24 aired on 2026-12-10 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=TWQ-sljwJk8"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Hureen ghar ke bahar jati hai jahan use Shahnaz milti hai jo use andr aane se mana karti hai kyunke Faisal buhat pareshan hai. Hureen us se baat karne se inkaar kar deti hai aur wapas chali jati hai. Faisal ke abbu aur baqi ghar wale kisi rishte ki baat karte hain. Hureen ko Samira ka phone aata hai aur wo use daant kar phone kaat deti hai. Shahnaz jab ghar wapas aati hai toh Faisal us se puchta hai ke wo kahan gayi thi, aur jab use pata chalta hai ke wo Hureen ke ghar gayi thi toh wo gusse mein aa jata hai aur kehta hai ke ab wo kabhi wahan nahi jayegi kyunke ab sab khatam ho gaya hai. Hureen apni dadi ke sath baith kar roti hai aur kehti hai ke wo apna ghar chhod kar kahan jayegi. Faisal aur uske ghar wale kisi aur din ki baat karte hain jabki Hureen aur uski dadi mazeed pareshan dikhayi dete hain. Episode ke aakhir mein Hureen aur Faisal aamne saamne aate hain aur episode ek serious aur udaas mode par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 24 aired on 2026-12-10.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=TWQ-sljwJk8",
+      "YouTube views: 2,508.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-10."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/TWQ-sljwJk8/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 24",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-10T15:00:39Z"
+  },
+  "ow9igc": {
+    "id": "ow9igc",
+    "type": "news",
+    "headline": "Shraddha Kapoor's Eetha Outpaces Salman Khan's Maatrubhumi in First Week Box Office Clash",
+    "dek": "As both films complete their first week in cinemas, Eetha crosses the fifty crore milestone while Maatrubhumi struggles to keep pace.",
+    "body": [
+      {
+        "h": "The Box Office Clash",
+        "p": [
+          "The theatrical showdown between the two major releases generated high anticipation before their cinematic debut. However, the subsequent box office race has evolved into a much quieter contest than many expected, with neither production breaking records out of the gate.",
+          "Amidst the modest numbers, the feature led by Shraddha Kapoor has managed to pull ahead of the Salman Khan starrer. Both films have completed their initial seven-day run in theatres under a watchful eye from industry trackers."
+        ]
+      },
+      {
+        "h": "Maatrubhumi Background and Plot",
+        "p": [
+          "Directed by Apoorva Lakhia, Maatrubhumi draws loose inspiration from the historical Galwan Valley military clash that occurred in the year 2020 between Chinese and Indian troops along the Line of Actual Control. Despite its topical military premise, the picture met with a lukewarm reaction from both general viewers and professional reviewers upon arrival.",
+          "The production features performances by Salman Khan and Chitrangada Singh in prominent roles. Its initial theatrical journey began on a modest note before facing further downward trends during the middle of the week."
+        ]
+      },
+      {
+        "h": "Maatrubhumi First Week Numbers",
+        "p": [
+          "The Salman Khan vehicle opened its box office tally with an initial day collection of six point seven five crore rupees according to Sacnilk. Midweek figures experienced an additional decline, yielding a single-day total of one point seven five crore rupees by Wednesday.",
+          "Over the course of its first six days, the film accumulated an India net total of twenty-eight point two five crore rupees. As the feature wrapped up its seventh day, live tracking data pointed to an approximate collection of one point two six crore rupees across six thousand eight hundred and five shows."
+        ]
+      },
+      {
+        "h": "Eetha Inspiration and Direction",
+        "p": [
+          "On the other side of the marquee stands Eetha, directed by filmmaker Laxman Utekar and starring Shraddha Kapoor. The narrative draws inspiration from the real-life journey of Vithabai Narayangaonkar, a renowned Lavani and Tamasha folk performer hailing from the state of Maharashtra.",
+          "Although the cultural roots and biographical nature of the subject matter carry considerable artistic significance, the feature has similarly experienced a gradual climb rather than an explosive commercial launch."
+        ]
+      },
+      {
+        "h": "Eetha Milestone Achievements",
+        "p": [
+          "The Shraddha Kapoor starrer commenced its box office journey with an opening India net collection of six crore rupees. Following fluctuations through the subsequent days, it matched that daily figure with another six crore rupees on Wednesday, bringing its six-day India net total to forty-eight crore rupees.",
+          "By the close of its seventh day in cinemas, the picture officially crossed the fifty crore threshold. Live tracking data for day seven recorded approximately three point nine two crore rupees across seven thousand two hundred and twelve shows."
+        ]
+      },
+      {
+        "h": "Comparative Performance",
+        "p": [
+          "When evaluating the overall scorecard of this theatrical face-off, the standings are remarkably clear. Live tracking updates demonstrate that the Shraddha Kapoor vehicle holds a substantial advantage over the Salman Khan release.",
+          "At the conclusion of the first week, Eetha maintains a lead exceeding twenty crore rupees over Maatrubhumi, setting the tone for the remainder of their theatrical runs."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's Eetha has crossed the fifty crore mark in its first week at the box office, holding a lead of over twenty crore rupees against Salman Khan's Maatrubhumi. Both films experienced a lukewarm response overall, though Eetha has consistently outperformed its competitor since their theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi is directed by Apoorva Lakhia and inspired by the 2020 Galwan Valley clash.",
+      "Maatrubhumi stars Salman Khan and Chitrangada Singh.",
+      "Maatrubhumi opened with Rs 6.75 cr and earned Rs 1.75 cr on Wednesday, totaling Rs 28.25 cr net in 6 days.",
+      "Maatrubhumi collected approximately Rs 1.26 cr on Day 7 across 6,805 shows, with a total India net of Rs 29.51 cr and gross of Rs 34.89 cr.",
+      "Eetha is directed by Laxman Utekar and inspired by folk artist Vithabai Narayangaonkar.",
+      "Eetha stars Shraddha Kapoor.",
+      "Eetha opened with Rs 6 cr and earned another Rs 6 cr on Wednesday, reaching a 6-day net of Rs 48 cr.",
+      "Eetha crossed the Rs 50 cr club on Day 7, collecting approximately Rs 3.92 cr across 7,212 shows, with an India net of Rs 51.92 cr and gross of Rs 61.84 cr.",
+      "Eetha maintains a lead of over Rs 20 cr over Maatrubhumi.",
+      "The story was published on December 10, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Laxman Utekar",
+        "Vithabai Narayangaonkar"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha",
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi vs Eetha week 1"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-10t205011-119-48691796916032.jpg",
+        "caption": "Shraddha Kapoor's Eetha Outpaces Salman Khan's Maatrubhumi in First Week Box Office Clash",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 20:50:56 +0530"
+  },
+  "tgq2w8": {
+    "id": "tgq2w8",
+    "type": "news",
+    "headline": "House Committee Begins Hearings on Proposed Federal Film and TV Tax Incentive",
+    "dek": "Prominent industry figures including Ron Howard, Jeremy Renner, and Sean Astin testified before the House Ways and Means Committee to advocate for a federal film tax credit amid rising production flight.",
+    "body": [
+      {
+        "h": "The Congressional Hearing",
+        "p": [
+          "The House Ways and Means Committee initiated its formal hearing on Thursday concerning a proposed federal film and television tax incentive. Lawmakers listened to testimony from several high-profile entertainment figures regarding the shifting landscape of American production and the departure of film projects to other countries.",
+          "The timing of the session coincided with fading prospects for the legislation's immediate passage in the current Congress. Although advocates initially hoped to integrate the bill into a broader year-end legislative package, the Senate shifted focus toward a slimmer measure aimed primarily at preventing a government shutdown."
+        ]
+      },
+      {
+        "h": "Advocacy by Industry Leaders",
+        "p": [
+          "Director Ron Howard, representing the Directors Guild of America, delivered stark warnings to lawmakers regarding the state of domestic filmmaking. He noted that American production is at a critical tipping point as global competitors offer aggressive incentives.",
+          "In his advance written testimony, Howard revealed that his recent film Alone at Dawn was filmed almost entirely in Budapest, Hungary, after scouting multiple locations across the United States. He pointed out that incentives in Hungary saved the production millions of dollars while translating into substantial lost wages for domestic workers."
+        ]
+      },
+      {
+        "h": "Impact on Crew Members and Performers",
+        "p": [
+          "Actors Jeremy Renner and Sean Astin also appeared before the committee to emphasize how production flight directly impacts middle-class workers, crew members, background performers, and stunt workers.",
+          "Renner stressed that the United States competes in an aggressive global marketplace where other nations recognize the economic value of the entertainment sector. Astin highlighted the intermittent nature of employment in the industry, explaining how steady local production allows workers to sustain careers and support their families."
+        ]
+      },
+      {
+        "h": "Decline in Domestic Production Share",
+        "p": [
+          "Howard's testimony provided extensive data illustrating the steady erosion of America's footprint in global media creation. Over the past twenty years, the United States share of worldwide feature film production dropped significantly from seventy-four percent down to forty-two percent.",
+          "A similar downward trend affected television production, with the domestic share falling from ninety-four percent to sixty-four percent over the same two-decade period. Furthermore, Howard cited a forty percent decline in work for Directors Guild members over the preceding five years alone."
+        ]
+      },
+      {
+        "h": "Proposed Legislation and Support",
+        "p": [
+          "The proposed legislation, known as the Motion Picture, Television and Entertainment Revitalization Act, seeks to establish federal incentives ranging between twenty and thirty percent. These federal tax breaks would stack on top of existing incentives offered by individual states.",
+          "The bill has drawn backing from numerous lawmakers, boasting more than one hundred co-sponsors across both the House and the Senate. Industry executives such as Netflix co-CEO Ted Sarandos and Skydance head David Ellison have also pushed for the initiative alongside labor unions."
+        ]
+      },
+      {
+        "h": "Looking Toward Future Congresses",
+        "p": [
+          "Despite the obstacles preventing a vote during the chaotic lame-duck funding process, supporters remain optimistic that the high-profile hearing will build vital momentum. Proponents are looking ahead to the next Congress to advance the bipartisan measure.",
+          "Advocates continue to stress that losing domestic infrastructure poses a permanent threat to the economy. Industry leaders maintain that once production facilities and skilled workforces are dismantled overseas, rebuilding the domestic ecosystem becomes nearly impossible."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The House Ways and Means Committee held a hearing on a proposed federal film and television tax incentive, featuring testimony from Ron Howard, Jeremy Renner, and Sean Astin. Industry leaders emphasized that the shift of productions overseas threatens American jobs and infrastructure, though immediate legislative prospects remain stalled as Congress addresses government funding."
+        ]
+      }
+    ],
+    "facts": [
+      "The House Ways and Means Committee started its hearing on Thursday.",
+      "Ron Howard stated members experienced a 40 percent decline in work in the past 5 years.",
+      "The American share of global production fell from 74 percent to 42 percent for feature films.",
+      "The American share of global production fell from 94 percent to 64 percent for television.",
+      "Ron Howard's film Alone at Dawn shot in Hungary.",
+      "Hungary's incentives saved 18 percent of production costs, translating to $37.5 million in lost wages for American workers.",
+      "The Motion Picture, Television and Entertainment Revitalization Act would provide incentives between 20 percent and 30 percent."
+    ],
+    "entities": {
+      "people": [
+        "Ron Howard",
+        "Jeremy Renner",
+        "Sean Astin",
+        "Laura Friedman",
+        "Luis Fernández",
+        "Javier Pons",
+        "Donald Trump",
+        "David Ellison",
+        "Ted Sarandos"
+      ],
+      "titles": [
+        "Alone at Dawn"
+      ]
+    },
+    "keywords": [
+      "Ron Howard tax incentive hearing",
+      "Motion Picture Television and Entertainment Revitalization Act",
+      "Alone at Dawn film Hungary",
+      "Jeremy Renner federal film incentive"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2025/06/GettyImages-2221857723.jpg?w=1024",
+        "caption": "House Committee Begins Hearings on Proposed Federal Film and TV Tax Incentive",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 15:04:50 +0000"
+  },
+  "6r336a": {
+    "id": "6r336a",
+    "type": "news",
+    "headline": "Addinath Kothare Commences Shooting for Marathi Film 'Gauri' Starring Prajakta Mali",
+    "dek": "Filmmaker Addinath Kothare has officially initiated production on his second directorial venture, the Marathi feature film 'Gauri', which features popular actress Prajakta Mali in the primary role.",
+    "body": [
+      {
+        "h": "Production Kickoff and Director's Vision",
+        "p": [
+          "Filmmaker Addinath Kothare has officially commenced production on his upcoming Marathi feature film titled 'Gauri'. Headlined by prominent actress Prajakta Mali, the project marks Kothare's second venture sitting in the director's chair, following his previous directorial work on the movie 'Paani'.",
+          "Expressing his enthusiasm for the newly launched project, Kothare noted that every cinematic endeavor begins as a mere concept before truly taking shape on the actual film set. He emphasized that 'Gauri' centers around a deeply meaningful narrative that he is eager to translate to the screen alongside his lead actress and the rest of the production crew."
+        ]
+      },
+      {
+        "h": "Collaborative Synergy and Producer Insights",
+        "p": [
+          "The creative collaboration has drawn positive remarks from key figures behind the scenes, including producer Shreyans Hirawat. According to Hirawat, the commencement of the film's muhurat signifies an important milestone for the production banner NH Studioz as it continues to expand its footprint in the realm of Marathi cinema.",
+          "Hirawat highlighted that the feature brings together a compelling subject matter, a dedicated director, and a versatile leading lady in Prajakta Mali. The production team aims to craft a viewing experience that resonates deeply with audiences and creates a lasting impact through its storytelling approach."
+        ]
+      },
+      {
+        "h": "Thematic Focus and Narrative Core",
+        "p": [
+          "Initially announced during the auspicious occasion of Dussehra, 'Gauri' delves into powerful themes centered around sisterhood, acts of courage, and the ongoing struggle to attain justice. The storyline specifically sheds light on how women can support one another while navigating various societal barriers and unfair treatment.",
+          "While full specifics regarding the plot and character arcs remain under wraps, further updates and announcements about the project are anticipated to be revealed in the near future as production moves forward."
+        ]
+      },
+      {
+        "h": "Prajakta Mali's Artistic Journey",
+        "p": [
+          "Leading lady Prajakta Mali brings a wealth of experience to the project, having established herself as a recognizable face across Marathi cinema, television serials, and digital streaming platforms. Her rise to widespread recognition was anchored by popular television programs such as 'Julun Yeti Reshimgathi' and 'Naktichya Lagnala Yaycha Ha'.",
+          "In addition to her television footprint, Mali has built a diverse filmography with credits in features like 'Kho-Kho', 'Hampi', 'Dokyala Shot', 'Pandu', 'Luckdown Be Positive', and 'Phullwanti'. Her transition into the OTT space further broadened her audience reach, notably through her performance as Ratna in the web series 'RaanBaazaar' and her role in 'Devkhel'."
+        ]
+      },
+      {
+        "h": "Addinath Kothare's Directorial Evolution",
+        "p": [
+          "For Addinath Kothare, 'Gauri' represents the next step in his evolution as a filmmaker following the reception of his directorial debut, 'Paani'. Transitioning further into directing allows Kothare to helm narratives that carry strong social undercurrents and distinct perspectives.",
+          "With both Kothare and Hirawat expressing high levels of sincerity and dedication toward the production, the team is approaching the cinematic journey with the goal of delivering a thought-provoking narrative to regional moviegoers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Addinath Kothare has officially started shooting his second directorial project, a Marathi film titled 'Gauri', starring Prajakta Mali in the lead role alongside producer Shreyans Hirawat. The movie, which was first announced on Dussehra, focuses on sisterhood, bravery, and the pursuit of justice for women facing societal hurdles."
+        ]
+      }
+    ],
+    "facts": [
+      "Addinath Kothare is the director of the film 'Gauri'.",
+      "Prajakta Mali plays the lead role in 'Gauri'.",
+      "'Gauri' is Addinath Kothare's second directorial project after 'Paani'.",
+      "Shreyans Hirawat is the producer of the film representing NH Studioz.",
+      "The film was initially announced on the occasion of Dussehra."
+    ],
+    "entities": {
+      "people": [
+        "Addinath Kothare",
+        "Prajakta Mali",
+        "Shreyans Hirawat"
+      ],
+      "titles": [
+        "Gauri",
+        "Paani",
+        "Julun Yeti Reshimgathi",
+        "Naktichya Lagnala Yaycha Ha",
+        "Kho-Kho",
+        "Hampi",
+        "Dokyala Shot",
+        "Pandu",
+        "Luckdown Be Positive",
+        "Phullwanti",
+        "RaanBaazaar",
+        "Devkhel"
+      ]
+    },
+    "keywords": [
+      "Addinath Kothare Gauri",
+      "Prajakta Mali Marathi movie",
+      "Gauri Marathi film shoot",
+      "Shreyans Hirawat NH Studioz"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136629342,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Addinath Kothare Commences Shooting for Marathi Film 'Gauri' Starring Prajakta Mali",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T21:00:45+05:30"
+  },
+  "1gystim": {
+    "id": "1gystim",
+    "type": "news",
+    "headline": "77th Berlinale Announces First Wave of Galas and World Premieres for 2027 Festival",
+    "dek": "The prestigious film festival unveils its initial selection of upcoming movies and series, featuring star-studded casts, prominent directors, and diverse international storytelling.",
+    "body": [
+      {
+        "h": "First Wave of Galas and Premieres Revealed",
+        "p": [
+          "The 77th Berlinale has officially unveiled the initial selection of films and television series joining its upcoming lineup. Set to run from February 10 through February 21, 2027, the festival has generated substantial anticipation by highlighting high-profile projects featuring globally recognized talent.",
+          "Among the prominent titles announced for the upcoming event are major cinematic features and episodic series that promise to draw significant attention from critics and international audiences alike when the festival opens its doors."
+        ]
+      },
+      {
+        "h": "Star-Studded Galas and Special Presentations",
+        "p": [
+          "The festival roster includes several high-profile special galas and presentations. Richard Eyre directs The Housekeeper, which stars Anthony Hopkins, Caitríona Balfe, Emma Laird, and Helena Bonham Carter, bringing a distinguished cast to a story set at Manderville Hall.",
+          "Additionally, Brian Welsh directs The Return of Stanley Atwell, featuring Nicholas Galitzine and Ella Purnell, while Alireza Golafshan presents the German production Zoma, starring Leonie Benesch and Barbara Sukowa, exploring the complex boundaries of artificial intelligence."
+        ]
+      },
+      {
+        "h": "Generation Premieres and New Strands",
+        "p": [
+          "For the 2027 edition, the festival is introducing a brand new strand named Generation Premieres. This section is specifically curated to showcase cinematic works that possess exceptional appeal across a wide variety of age groups.",
+          "The German production Super Boobs serves as the inaugural confirmed title for this new category. Adapted from a bestselling novel and directed by Constanze Klaue, the feminist coming-of-age narrative stars Finna and Fritzi Haberlandt."
+        ]
+      },
+      {
+        "h": "Acclaimed Festival Favorites Heading to Berlin",
+        "p": [
+          "Several notable titles originating from other prominent film gatherings are also scheduled to make appearances at the Berlinale. Nathan and David Zellner bring their alien invasion feature Alpha Gang, which features a starry cast including Léa Seydoux and Dave Bautista.",
+          "Simon Stone's Elsinore, focusing on actor Ian Charleson preparing for a legendary theatrical performance, also makes its way to the festival with a cast featuring Andrew Scott, Olivia Colman, and Billie Piper."
+        ]
+      },
+      {
+        "h": "Compelling Series and Documentary Showcases",
+        "p": [
+          "Television and episodic storytelling feature heavily in the newly announced lineup. Hamburg Days, directed by Christian Schwochow, explores the origins of a legendary music group in the St. Pauli red-light district with actors like Asa Butterfield and Jonny Lee Miller.",
+          "On the documentary front, Brian Bennett presents I Think It's Going to Rain Today, offering an intimate portrait of acclaimed musician and multi-Grammy winner Randy Newman."
+        ]
+      },
+      {
+        "h": "Panorama and International Co-Productions",
+        "p": [
+          "The Panorama section hosts a diverse array of international storytelling. Julia von Heinz directs She Gets It From Me, starring Marisa Tomei and Rachel Zegler in an emotional adoption reunion narrative.",
+          "Another Panorama title, Anne Paulicevich's The Man Who Could Have Changed the World, transports viewers back to 1938 to follow an art historian guiding political leaders through historical European cities."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 77th Berlinale has revealed its initial slate of films and television projects for the festival running in February 2027. The announcement highlights numerous international co-productions, high-profile actors, and specialized new programming strands."
+        ]
+      }
+    ],
+    "facts": [
+      "The 77th Berlinale runs from February 10-21, 2027.",
+      "Anthony Hopkins and Caitríona Balfe star in The Housekeeper.",
+      "Nicholas Galitzine stars in The Return of Stanley Atwell.",
+      "Alpha Gang features Léa Seydoux and Dave Bautista."
+    ],
+    "entities": {
+      "people": [
+        "Anthony Hopkins",
+        "Caitríona Balfe",
+        "Marisa Tomei",
+        "Nicholas Galitzine",
+        "Asa Butterfield",
+        "Jonny Lee Miller",
+        "Rachel Zegler",
+        "Rebecca Zlotowski",
+        "Constanze Klaue",
+        "Finna",
+        "Fritzi Haberlandt",
+        "Nathan Zellner",
+        "David Zellner",
+        "Léa Seydoux",
+        "Dave Bautista",
+        "Kelvin Harrison Jr.",
+        "Lily-Rose Depp",
+        "Doona Bae",
+        "Simon Stone",
+        "Andrew Scott",
+        "Olivia Colman",
+        "Billie Piper",
+        "Johnny Flynn",
+        "Brian Bennett",
+        "Randy Newman",
+        "Yann Gonzalez",
+        "Vanessa Paradis",
+        "Anne Paulicevich",
+        "Elio Germano",
+        "Julia von Heinz",
+        "Matija Dragojević",
+        "Lennart Ruff",
+        "Richard Eyre",
+        "Emma Laird",
+        "Helena Bonham Carter",
+        "Brian Welsh",
+        "Ella Purnell",
+        "Damian Lewis",
+        "Antonia Campbell-Hughes",
+        "Alireza Golafshan",
+        "Leonie Benesch",
+        "Barbara Sukowa",
+        "Tobias Moretti",
+        "Tom Schilling",
+        "Devid Striesow"
+      ],
+      "titles": [
+        "Zoma",
+        "The Housekeeper",
+        "Hamburg Days",
+        "She Gets It From Me",
+        "Glamsquad",
+        "Super Boobs",
+        "Alpha Gang",
+        "Elsinore",
+        "I Think It's Going to Rain Today",
+        "Dying to Love",
+        "The Man Who Could Have Changed the World",
+        "Sonnental",
+        "The Return of Stanley Atwell",
+        "Violence Violence"
+      ]
+    },
+    "keywords": [
+      "77th Berlinale 2027",
+      "The Housekeeper Anthony Hopkins",
+      "Alpha Gang movie",
+      "Hamburg Days series"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/berlinale-2027-1.png?fit=2000%2C1600&#038;ssl=1",
+        "caption": "77th Berlinale Announces First Wave of Galas and World Premieres for 2027 Festival",
+        "source": "AwardsWatch"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 15:11:36 +0000"
   }
 };

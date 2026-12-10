@@ -30,6 +30,229 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 10 Dec 2026 18:03:30 +0200"
   },
+  "6r336a": {
+    "id": "6r336a",
+    "type": "news",
+    "headline": "Addinath Kothare Commences Shooting for Marathi Film 'Gauri' Starring Prajakta Mali",
+    "dek": "Filmmaker Addinath Kothare has officially initiated production on his second directorial venture, the Marathi feature film 'Gauri', which features popular actress Prajakta Mali in the primary role.",
+    "entities": {
+      "people": [
+        "Addinath Kothare",
+        "Prajakta Mali",
+        "Shreyans Hirawat"
+      ],
+      "titles": [
+        "Gauri",
+        "Paani",
+        "Julun Yeti Reshimgathi",
+        "Naktichya Lagnala Yaycha Ha",
+        "Kho-Kho",
+        "Hampi",
+        "Dokyala Shot",
+        "Pandu",
+        "Luckdown Be Positive",
+        "Phullwanti",
+        "RaanBaazaar",
+        "Devkhel"
+      ]
+    },
+    "keywords": [
+      "Addinath Kothare Gauri",
+      "Prajakta Mali Marathi movie",
+      "Gauri Marathi film shoot",
+      "Shreyans Hirawat NH Studioz"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136629342,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Addinath Kothare Commences Shooting for Marathi Film 'Gauri' Starring Prajakta Mali",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-10T21:00:45+05:30"
+  },
+  "ow9igc": {
+    "id": "ow9igc",
+    "type": "news",
+    "headline": "Shraddha Kapoor's Eetha Outpaces Salman Khan's Maatrubhumi in First Week Box Office Clash",
+    "dek": "As both films complete their first week in cinemas, Eetha crosses the fifty crore milestone while Maatrubhumi struggles to keep pace.",
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Laxman Utekar",
+        "Vithabai Narayangaonkar"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha",
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi vs Eetha week 1"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-10t205011-119-48691796916032.jpg",
+        "caption": "Shraddha Kapoor's Eetha Outpaces Salman Khan's Maatrubhumi in First Week Box Office Clash",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 20:50:56 +0530"
+  },
+  "1gystim": {
+    "id": "1gystim",
+    "type": "news",
+    "headline": "77th Berlinale Announces First Wave of Galas and World Premieres for 2027 Festival",
+    "dek": "The prestigious film festival unveils its initial selection of upcoming movies and series, featuring star-studded casts, prominent directors, and diverse international storytelling.",
+    "entities": {
+      "people": [
+        "Anthony Hopkins",
+        "Caitríona Balfe",
+        "Marisa Tomei",
+        "Nicholas Galitzine",
+        "Asa Butterfield",
+        "Jonny Lee Miller",
+        "Rachel Zegler",
+        "Rebecca Zlotowski",
+        "Constanze Klaue",
+        "Finna",
+        "Fritzi Haberlandt",
+        "Nathan Zellner",
+        "David Zellner",
+        "Léa Seydoux",
+        "Dave Bautista",
+        "Kelvin Harrison Jr.",
+        "Lily-Rose Depp",
+        "Doona Bae",
+        "Simon Stone",
+        "Andrew Scott",
+        "Olivia Colman",
+        "Billie Piper",
+        "Johnny Flynn",
+        "Brian Bennett",
+        "Randy Newman",
+        "Yann Gonzalez",
+        "Vanessa Paradis",
+        "Anne Paulicevich",
+        "Elio Germano",
+        "Julia von Heinz",
+        "Matija Dragojević",
+        "Lennart Ruff",
+        "Richard Eyre",
+        "Emma Laird",
+        "Helena Bonham Carter",
+        "Brian Welsh",
+        "Ella Purnell",
+        "Damian Lewis",
+        "Antonia Campbell-Hughes",
+        "Alireza Golafshan",
+        "Leonie Benesch",
+        "Barbara Sukowa",
+        "Tobias Moretti",
+        "Tom Schilling",
+        "Devid Striesow"
+      ],
+      "titles": [
+        "Zoma",
+        "The Housekeeper",
+        "Hamburg Days",
+        "She Gets It From Me",
+        "Glamsquad",
+        "Super Boobs",
+        "Alpha Gang",
+        "Elsinore",
+        "I Think It's Going to Rain Today",
+        "Dying to Love",
+        "The Man Who Could Have Changed the World",
+        "Sonnental",
+        "The Return of Stanley Atwell",
+        "Violence Violence"
+      ]
+    },
+    "keywords": [
+      "77th Berlinale 2027",
+      "The Housekeeper Anthony Hopkins",
+      "Alpha Gang movie",
+      "Hamburg Days series"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/berlinale-2027-1.png?fit=2000%2C1600&#038;ssl=1",
+        "caption": "77th Berlinale Announces First Wave of Galas and World Premieres for 2027 Festival",
+        "source": "AwardsWatch"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 15:11:36 +0000"
+  },
+  "tgq2w8": {
+    "id": "tgq2w8",
+    "type": "news",
+    "headline": "House Committee Begins Hearings on Proposed Federal Film and TV Tax Incentive",
+    "dek": "Prominent industry figures including Ron Howard, Jeremy Renner, and Sean Astin testified before the House Ways and Means Committee to advocate for a federal film tax credit amid rising production flight.",
+    "entities": {
+      "people": [
+        "Ron Howard",
+        "Jeremy Renner",
+        "Sean Astin",
+        "Laura Friedman",
+        "Luis Fernández",
+        "Javier Pons",
+        "Donald Trump",
+        "David Ellison",
+        "Ted Sarandos"
+      ],
+      "titles": [
+        "Alone at Dawn"
+      ]
+    },
+    "keywords": [
+      "Ron Howard tax incentive hearing",
+      "Motion Picture Television and Entertainment Revitalization Act",
+      "Alone at Dawn film Hungary",
+      "Jeremy Renner federal film incentive"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2025/06/GettyImages-2221857723.jpg?w=1024",
+        "caption": "House Committee Begins Hearings on Proposed Federal Film and TV Tax Incentive",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 15:04:50 +0000"
+  },
+  "11q6zep": {
+    "id": "11q6zep",
+    "type": "news",
+    "headline": "Mera Ghar Episode 24 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 24 aired on 2026-12-10 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/TWQ-sljwJk8/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 24",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-10T15:00:39Z"
+  },
   "1q8v9vs": {
     "id": "1q8v9vs",
     "type": "news",
@@ -4527,177 +4750,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-09T08:51:51Z"
   },
-  "1ual5c2": {
-    "id": "1ual5c2",
-    "type": "news",
-    "headline": "Harry Potter Fans Express Thrill as HBO Drops Final Trailer for Upcoming TV Adaption",
-    "dek": "HBO has unveiled the concluding preview for the new Harry Potter and the Philosopher's Stone television series, driving fans into a frenzy ahead of its Christmas Day premiere.",
-    "entities": {
-      "people": [
-        "Chiara Fiorillo",
-        "Peter Serafinowicz"
-      ],
-      "titles": [
-        "Harry Potter",
-        "Harry Potter and the Philosopher's Stone"
-      ]
-    },
-    "keywords": [
-      "Harry Potter trailer HBO series",
-      "Harry Potter and the Philosopher's Stone",
-      "Peter Serafinowicz Peeves",
-      "HBO Harry Potter release date"
-    ],
-    "images": [],
-    "published": "2026-12-09T08:51:51Z"
-  },
-  "1gtn6dy": {
-    "id": "1gtn6dy",
-    "type": "news",
-    "headline": "Release Date Reshuffle: Varanasi Pushed Back As Lag Ja Gale Moves Forward",
-    "dek": "A major scheduling shift in the 2027 cinema calendar sees the Mahesh Babu starrer delayed, while Tiger Shroff's upcoming film secures an early April slot, averting a high-profile box office clash with Rajkummar Rao.",
-    "entities": {
-      "people": [
-        "Mahesh Babu",
-        "Priyanka Chopra Jonas",
-        "Tiger Shroff",
-        "Janhvi Kapoor",
-        "Lakshya",
-        "Raj Mehta",
-        "Karan Johar",
-        "Adar Poonawalla",
-        "Apoorva Mehta",
-        "Sourav Ganguly",
-        "Rajkummar Rao"
-      ],
-      "titles": [
-        "Varanasi",
-        "Lag Ja Gale",
-        "Good Newwz",
-        "JugJugg Jeeyo",
-        "Dada: The Sourav Ganguly Story"
-      ]
-    },
-    "keywords": [
-      "Lag Ja Gale film",
-      "Varanasi movie release date",
-      "Tiger Shroff Lag Ja Gale",
-      "Rajkummar Rao Sourav Ganguly biopic"
-    ],
-    "images": [
-      {
-        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/Lag-Ja-Gale.jpg",
-        "caption": "Release Date Reshuffle: Varanasi Pushed Back As Lag Ja Gale Moves Forward",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 10:43:27 +0200"
-  },
-  "1mwyadg": {
-    "id": "1mwyadg",
-    "type": "news",
-    "headline": "Ram Charan Shares Insights on Father Chiranjeevi Treating Him Like a Competitor",
-    "dek": "Telugu actor Ram Charan opens up about his dynamic with his superstar father Chiranjeevi, discussing how the veteran actor handles box office outcomes and maintains his legendary career consistency.",
-    "entities": {
-      "people": [
-        "Ram Charan",
-        "Chiranjeevi",
-        "Bobby Kolli",
-        "Sukumar"
-      ],
-      "titles": [
-        "Kaaka",
-        "Peddi",
-        "RC17",
-        "RRR",
-        "Pushpa"
-      ]
-    },
-    "keywords": [
-      "Ram Charan",
-      "Chiranjeevi",
-      "Kaaka movie",
-      "Peddi film"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136585921,width-1280,height-720,imgsize-111653,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Ram Charan Shares Insights on Father Chiranjeevi Treating Him Like a Competitor",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-09T13:53:58+05:30"
-  },
-  "mv9t3j": {
-    "id": "mv9t3j",
-    "type": "news",
-    "headline": "Ananya Panday and Vihaan Samat draw attention with their on-screen chemistry in Call Me Bae 2 following the release of the song Mileya",
-    "dek": "The pairing of Ananya Panday and Vihaan Samat in the upcoming second season of Call Me Bae has sparked fresh conversations after the drop of the track Mileya.",
-    "entities": {
-      "people": [
-        "Ananya Panday",
-        "Vihaan Samat",
-        "Vikramaditya Motwane",
-        "Gurfateh Pirzada"
-      ],
-      "titles": [
-        "Call Me Bae",
-        "Call Me Bae 2",
-        "CTRL"
-      ]
-    },
-    "keywords": [
-      "Call Me Bae 2",
-      "Ananya Panday",
-      "Vihaan Samat",
-      "Mileya song",
-      "CTRL movie"
-    ],
-    "images": [
-      {
-        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/Call-Me-Bae-2-promotional.jpeg",
-        "caption": "Ananya Panday and Vihaan Samat draw attention with their on-screen chemistry in Call Me Bae 2 following the release of t",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 10:03:25 +0200"
-  },
-  "16vutf3": {
-    "id": "16vutf3",
-    "type": "news",
-    "headline": "Sofia Franklyn’s Bestselling Memoir 'Daddy Issues' Headed to Netflix in Major Film Deal",
-    "dek": "Former podcast host Sofia Franklyn has closed a massive $2 million movie deal with Netflix to adapt her bestselling memoir, 'Daddy Issues.'",
-    "entities": {
-      "people": [
-        "Sofia Franklyn",
-        "Alex Cooper",
-        "Michael De Luca",
-        "Pam Abdy",
-        "Jon Blistein"
-      ],
-      "titles": [
-        "Daddy Issues",
-        "Call Her Daddy",
-        "One Battle After Another",
-        "Sinners",
-        "Weapons"
-      ]
-    },
-    "keywords": [
-      "Sofia Franklyn Daddy Issues memoir",
-      "Daddy Issues Netflix movie",
-      "Sofia Franklyn Netflix deal",
-      "Call Her Daddy memoir film"
-    ],
-    "images": [
-      {
-        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2304553278.jpg?w=1600&#038;h=900&#038;crop=1",
-        "caption": "Sofia Franklyn’s Bestselling Memoir 'Daddy Issues' Headed to Netflix in Major Film Deal",
-        "source": "Rolling Stone"
-      }
-    ],
-    "published": "2026-12-09T07:53:09Z"
-  },
   "1rnoz4s": {
     "id": "1rnoz4s",
     "type": "news",
@@ -5590,25 +5642,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-02T15:00:09Z"
-  },
-  "4hlqyc": {
-    "id": "4hlqyc",
-    "type": "news",
-    "headline": "Tere Mere Darmiyan Episode 2 — Watch Online on HUM TV",
-    "dek": "Tere Mere Darmiyan episode 2 aired on 2026-12-01 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Tere Mere Darmiyan"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/G5Up-vYwtHU/hqdefault.jpg",
-        "caption": "Tere Mere Darmiyan Episode 2",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-12-01T17:00:27Z"
   }
 };
