@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T17:51:58Z",
-    "run_id": "48366548627",
-    "status": "success",
-    "checked": {
-     "candidates": 379,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "KJo's 'Ananya got him first' remark on 'KWK 9' sets off dating rumours about Sara and Aditya",
-      "Does Amanda Seyfried Feel Guilty About Playing Elizabeth Holmes (Twice)? Here’s What She Said",
-      "Cameron Diaz Is Already Worried About Shrek 5 Red Carpets With Zendaya, But Has A Suggestion",
-      "Stephen Amell Called Out A Fan’s AI Baywatch Pic Of His Abs In The Most Hilarious Way",
-      "Marvel’s ‘X-Men’ Reboot Star Reveals How He’s Preparing To Play Angel",
-      "Forget ‘Interview With the Vampire,’ AMC+ Debuts a New 4-Part Romance This Month",
-      "‘Saw’ Meets ‘The Hunger Games’ in a Brutal New Hollywood Thriller",
-      "‘Yellowjackets’ Brings Two Horror Favorites Together in New Season 4 Sneak Peek",
-      "Forget ‘The Diplomat,’ Netflix’s 6-Part Spy Thriller Is a Perfect One-Night Binge",
-      "Ben Affleck Is Finally Making a Dunkin’ Donuts TV Show, Matt Damon Also Involved",
-      "Russell Crowe Ventures Back Into Comedy After The Nice Guys for New Movie With Jason Segel",
-      "Supergirl Just Got a New DC Costume That Looks Completely Different Than Milly Alcock’s",
-      "‘Snyder Fans Were Right’: DC Fans Are Very Divided on James Gunn’s & Matt Reeves’ Batman Battle",
-      "Fallout Gets an Unexpected New Spin-off Game That’s Out Today",
-      "Criminal Trailer: Charlie Hunnam, Emilia Clarke, & More A-Listers Lead Dark Prime Video Show",
-      "Watch Gwyneth Paltrow Hilariously Forget Who a Major MCU Character Is In Front of RDJ",
-      "Sundance 2027: Official Selection of All 107 Feature Films Announced",
-      "Charlie Hunnam & Adria Arjona in Thriller Series 'Criminal' Full Trailer",
-      "Marvel's $1.5 Billion Superhero Epic Makes History Just 9 Days Ahead of 'Avengers: Doomsday'",
-      "James Gunn's R-Rated Directorial Debut Officially Gets New Release After 20 Years"
-     ],
-     "updated": [],
-     "count": 357,
-     "detail": "367 stories, 1 duplicates removed, 12 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-09T18:51:53Z",
     "run_id": "48378696553",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "392 stories, 1 duplicates removed, 9 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-09T18:53:25Z",
-    "run_id": "48378696553",
+    "run_at": "2026-12-10T17:51:11Z",
+    "run_id": "48609029078",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 384,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "B-Grade Studio The Asylum to Release Mockbuster 'Doomsday Avengers' in India Just Day After Marvel's Blockbuster",
-      "Rick Moranis and Bill Pullman Return in Spaceballs: The New One Trailer",
-      "Actor K Manikandan Discusses Censorship Hurdles Faced by Tamil Film Makkal Kaavalan",
-      "Sundance Film Festival Unveils 2027 Lineup for Boulder Debut"
+      "Gauri Khan Mumbai Restaurant Shut Down: TORII Under FDA Scanner; Licence Suspended Over Food Safety Violation",
+      "Suriya is the biggest superstar in Kollywood, barring Rajinikanth and Kamal Haasan, says Tamil producer",
+      "I Watched Chicago Med Last Night, And Was So Happy The Show Paid Tribute To Nurse Maggie",
+      "Survivor Fans Have Lost All Patience For One Castaway Who Is Blaming The Wrong Player",
+      "Bethenny Frankel (Who Worked For Kathy Hilton) Just Weighed In On Nicky’s Lobster Drama",
+      "NCIS Officially Reveals First Look at Ziva and Gibbs High-Stakes Reunion",
+      "10 Best HBO Shows of 2026, Ranked",
+      "‘Werwulf’ Is Officially an “Unforgettable Nightmare” in First Reactions to Robert Eggers’ Latest Horror",
+      "‘The Craft’ Star’s ‘The Substance’ Replacement Unleashes Horrifying New Trailer",
+      "Denise Richards Makes Bold Sex Confession to Ex Charlie Sheen: ‘Friends With Benefits’",
+      "Jessica Lange Recalls Being Slapped in the Face by Her Co-Star: ‘None of This Was Scripted’",
+      "Hideo Kojima & Guillermo del Toro’s Reunion Has Fans Begging for Pacific Rim 3",
+      "A24 Horror Movie The Land of Nod Trailer Previews Skinamarink Director’s New Arctic Nightmare",
+      "Halle Berry Responds to ‘Sexiest Mutants’ Photos With X-Men’s Rebecca Romijn & Famke Janssen",
+      "Tomb Raider TV Show Update Reveals What Fans Should Expect From Sophie Turner’s Lara Croft",
+      "‘I’m Naked!’: Léa Seydoux Details ‘Crazy’ On-Set Incident That Left Her Yelling",
+      "Iman Vellani’s Avengers: Doomsday Return Has Marvel Fans Excited About a Bigger Team-Up",
+      "First Trailer for 'Let Love In' Relationship Film Starring Luca Marinelli",
+      "Forget 'MobLand,' Charlie Hunnam Is a Criminal in Trailer for Prime Video’s New 8-Part Thriller",
+      "Goodbye 'Reacher,' New 8-Part Action Spin-Off Is One of the Biggest Streaming Hits of the Year"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 334,
+     "detail": "384 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-10T17:52:46Z",
+    "run_id": "48609029078",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Gauri Khan's Mumbai Restaurant Torii Faces Licence Suspension Following FDA Food Safety Crackdown",
+      "The Odyssey Dominates the 2026 Austin Film Critics Association Nominations with 12 Nods",
+      "Suriya Stands as Kollywood's Leading Star Beyond Rajinikanth and Kamal Haasan, Says Producer",
+      "OMG Co-Producer Hemal Thakkar Praises Akshay Kumar and Paresh Rawal's On-Screen Chemistry"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-09T17:59:27Z",
-    "run_id": "48366548627",
-    "status": "success",
-    "checked": {
-     "candidates": 606,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 606, coming 0"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,34 +1896,27 @@
      "detail": "now 611, coming 0"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-10T17:52:46Z",
+    "run_id": "48609029078",
+    "status": "success",
+    "checked": {
+     "candidates": 611,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 611, coming 0"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-09T18:05:27Z",
-    "run_id": "48366548627",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1kejy3u",
-      "12dd6x7",
-      "1hjjb7z",
-      "1usqtyh",
-      "19d5jrf",
-      "km7h42",
-      "lqcu32"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2442,27 +2417,26 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T18:05:24Z",
-    "run_id": "48366548627",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-10T17:57:48Z",
+    "run_id": "48609029078",
     "status": "success",
     "checked": {
-     "candidates": 845,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 796 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2876,19 +2850,27 @@
      "detail": "+0 new rows, 9 updated rows, 798 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T17:57:47Z",
+    "run_id": "48609029078",
+    "status": "success",
+    "checked": {
+     "candidates": 849,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 798 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3125,32 +3107,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-09T18:57:35Z",
-    "run_id": "48378696553",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "B-Grade Studio The Asylum to Release Mockbuster 'Doomsday Avengers' in India Just Day After Marvel's Blockbuster",
-      "Rick Moranis and Bill Pullman Return in Spaceballs: The New One Trailer",
-      "Actor K Manikandan Discusses Censorship Hurdles Faced by Tamil Film Makkal Kaavalan",
-      "Sundance Film Festival Unveils 2027 Lineup for Boulder Debut"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3671,32 +3640,34 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-09T17:55:35Z",
-    "run_id": "48366548627",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-10T17:57:48Z",
+    "run_id": "48609029078",
     "status": "success",
     "checked": {
-     "candidates": 20,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 13 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Bano Ep 56",
-      "Tere Mere Darmiyan Ep 7"
+      "The Odyssey Dominates the 2026 Austin Film Critics Association Nominations with 12 Nods",
+      "Suriya Stands as Kollywood's Leading Star Beyond Rajinikanth and Kamal Haasan, Says Producer",
+      "Gauri Khan's Mumbai Restaurant Torii Faces Licence Suspension Following FDA Food Safety Crackdown",
+      "Tere Mere Darmiyan Episode 8 — Watch Online on HUM TV",
+      "Bano Episode 57 — Watch Online on Geo TV",
+      "OMG Co-Producer Hemal Thakkar Praises Akshay Kumar and Paresh Rawal's On-Screen Chemistry"
      ],
-     "updated": [
-      "Bano Ep 56",
-      "Tere Mere Darmiyan Ep 7"
-     ],
-     "count": 4
+     "updated": [],
+     "count": 6,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3951,19 +3922,32 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-10T17:52:05Z",
+    "run_id": "48609029078",
+    "status": "success",
+    "checked": {
+     "candidates": 19,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 15 new detected"
+    },
+    "changed": {
+     "added": [
+      "Tere Mere Darmiyan Ep 8",
+      "Bano Ep 57"
+     ],
+     "updated": [
+      "Bano Ep 57",
+      "Tere Mere Darmiyan Ep 8"
+     ],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4277,31 +4261,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-09T17:59:25Z",
-    "run_id": "48366548627",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 357 still unprocessed; today by category: movies 9/6, tv_dramas 13/4, episodes 0/2, box_office 13/6, celebrities_events 16/5, upcoming_releases 7/4, ott_streaming 6/4, trailers 5/3, awards 3/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Daryl Dixon Season 4 Release Date Announced, Concluding Norman Reedus's Walking Dead Legacy",
-      "Janhvi Kapoor's Pali Hill Residence Breached By Intruder Posing As Writer",
-      "DC Fans Deeply Divided Following Revelations of Creative Clashes Between Matt Reeves and James Gunn",
-      "South Asian Filmmakers Krishna Anaberi and Karan Archana Selected for TIFF Creators' Lab 2026"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4802,19 +4774,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-10T17:52:45Z",
+    "run_id": "48609029078",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 334 still unprocessed; today by category: movies 12/6, tv_dramas 11/4, episodes 2/2, box_office 8/6, celebrities_events 13/5, upcoming_releases 6/4, ott_streaming 7/4, trailers 5/3, awards 4/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Gauri Khan's Mumbai Restaurant Torii Faces Licence Suspension Following FDA Food Safety Crackdown",
+      "The Odyssey Dominates the 2026 Austin Film Critics Association Nominations with 12 Nods",
+      "Suriya Stands as Kollywood's Leading Star Beyond Rajinikanth and Kamal Haasan, Says Producer",
+      "OMG Co-Producer Hemal Thakkar Praises Akshay Kumar and Paresh Rawal's On-Screen Chemistry"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5128,19 +5112,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5450,24 +5434,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 16,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5812,19 +5791,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 19,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6074,19 +6058,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6321,19 +6305,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6616,19 +6600,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6869,19 +6853,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7111,19 +7095,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7372,6 +7356,16 @@
     "category": "Trending News",
     "run_at": "2026-12-10T17:11:42Z",
     "run_id": "48597783526",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7915,16 +7909,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-09T18:57:46Z",
     "run_id": "48378696553",
     "status": "success",
@@ -8161,19 +8145,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-09T18:05:36Z",
-    "run_id": "48366548627",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8403,8 +8387,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-10T17:57:57Z",
+    "run_id": "48609029078",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-10T17:11:42Z"
+ "updated_at": "2026-12-10T17:57:57Z"
 }

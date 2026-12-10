@@ -393758,5 +393758,464 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-10T21:26:54+05:30"
+  },
+  "5hdj7r": {
+    "id": "5hdj7r",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 8 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 8 aired on 2026-12-10 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Tere Mere Darmiyan Episode 8 aired on 2026-12-10 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=bRT2kBvsdMA"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Saina aur Sahir ki shadi ke baad ka shuruati waqt dikhaya gaya hai jahan Saina apni nayi zindagi aur ghar ke usoolon par sawal uthati hai aur Sahir se apni pasand ki zindagi jeenay ki khwahish ka izhar karti hai. Sahir usko samjhata hai ki sab theek ho jayega aur uski baatein sunkar muskurata hai. Agli subah naashtay ki table par ghar ke sabhi log maujood hote hain aur jab Sahir akela aata hai, toh dadi aur baqi sab Saina ke late uthne aur ghar ke usoolon se na-waqif hone par narazgi ka izhar karte hain. Sahir unhe samjhane ki koshish karta hai lekin dadi Sahir ko Saina ko bulane bhejti hain. Saina tayyar ho kar aati hai jahan Bari bhai sab ko ek plot gift karte hain, jisse mahol thoda behtar ho jata hai. Baad mein, Sahir aur Saina baith kar baatein karte hain jahan Saina gussa bhi hoti hai lekin phir Sahir ki baaton se maan jati hai. Ghar mein Quran khwani ka ahtimam hota hai jismein saare rishtedaar aur parosi shamil hote hain, lekin Saina wahan maujood nahi hoti balki uski tabiyat kharab hone ka bahana banaya jata hai jisse ghar walon ko aur shaq ho jata hai. Episode ka ikhtitam is cliffhanger par hota hai jab Saina ki dosti ki visitor ghar aati hai aur usko pata chalta hai ki Saina ghar par nahi hai, jisse ghar walon ke samne ek naya hungama shuru hone wala hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Tere Mere Darmiyan Episode 8 aired on 2026-12-10.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=bRT2kBvsdMA",
+      "YouTube views: 13,032.",
+      "Episode summary added 2026-12-10."
+    ],
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/bRT2kBvsdMA/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 8",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-10T17:00:22Z"
+  },
+  "19ah0nb": {
+    "id": "19ah0nb",
+    "type": "news",
+    "headline": "Bano Episode 57 — Watch Online on Geo TV",
+    "dek": "Bano episode 57 aired on 2026-12-10 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 57 aired on 2026-12-10 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=WshP6hgyWfk"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Bano apne bachay ko chup karane ki koshish kar rahi hai, jabke Shahryar wahan khara hai aur Bano kehta hai ke woh khud dekh legi. Bano bachay ko khilonay dikhati hai lekin bacha roye ja raha hai, aur Shahryar pareshan hokar apna sir pakar leta hai. Noorus aur Sharyar ki maa (Noorul Ain) milte hain aur Noor aisi baat karti hai ke Sharyar ki maa ko lagta hai Bano pagal nahi hai balkay theek hai. Noorus baqi sab ko bhi Sharyar ki maa aur Bano ke khilaf bhatkane ki koshish karti hai. Sharyar ki maa aik aurat ko (Noorus) kehti hai ke agar woh Bano ke sath yeh sab karegi toh bacha usay kabhi nahi mil sakega aur woh paagal hojayegi. Bano jab Shryar ki maa se apne bachay ko maangti hai, toh woh inkaar karti hai, jis par Bano gusse aur aziyat mein paagal ki tarah chilati hai aur usay peechay kheencti hai. Shryar aa kar unhein alag karta hai aur Bano ko samjhata hai ke bacha zinda nahi hai. Bano ye sun kar hairan reh jati hai aur apnay aap ko sambhalne ki koshish karti hai jabke Shryar usay tasalli deta hai. Episode is ghamnaak aur dil dahla dene wale manzar par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 57 aired on 2026-12-10.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=WshP6hgyWfk",
+      "YouTube views: 154,606.",
+      "Episode summary added 2026-12-10."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/WshP6hgyWfk/hqdefault.jpg",
+        "caption": "Bano Episode 57",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-10T17:00:15Z"
+  },
+  "10sd393": {
+    "id": "10sd393",
+    "type": "news",
+    "headline": "Gauri Khan's Mumbai Restaurant Torii Faces Licence Suspension Following FDA Food Safety Crackdown",
+    "dek": "The upscale Asian eatery Torii, owned by film producer Gauri Khan, has had its licence suspended by Maharashtra's Food and Drug Administration due to multiple hygiene and safety violations.",
+    "body": [
+      {
+        "h": "Licence Suspension Overview",
+        "p": [
+          "The high-profile Asian cuisine restaurant Torii, located in Union Park, Khar West and owned by film producer Gauri Khan, has run into trouble after Maharashtra's Food and Drug Administration suspended its operating licence.",
+          "This regulatory action stems from an expanded state-level inspection drive targeting dining establishments that fail to meet mandated hygiene and health standards."
+        ]
+      },
+      {
+        "h": "Inspection Findings and Violations",
+        "p": [
+          "During an official inspection on December 9, food safety authorities uncovered numerous deficiencies at the 82-seater pan-Asian venue, which first opened its doors in February 2024.",
+          "Inspectors noted severe issues including unhygienic food preparation and storage conditions, pest and ant infestations, a lack of pest control measures, and improper segregation between raw and cooked items as well as vegetarian and non-vegetarian produce."
+        ]
+      },
+      {
+        "h": "Refrigeration and Compliance Lapses",
+        "p": [
+          "Further checks revealed that food was frequently left uncovered and that refrigerators were operating outside of required temperature ranges.",
+          "The establishment also failed to produce mandatory compliance documentation such as a Food Safety Management Plan, water and food test reports, and medical examination certificates for staff members."
+        ]
+      },
+      {
+        "h": "Wider State Enforcement Drive",
+        "p": [
+          "The action against Torii forms part of a broader statewide crackdown led by Maharashtra Food Safety Commissioner Tukaram Mundhe against commercial food establishments.",
+          "Across the broader operation, authorities inspected 54 establishments, suspended 25 licences and registrations, confiscated unsafe food products worth Rs 35.77 lakh, registered two FIRs, and made two arrests."
+        ]
+      },
+      {
+        "h": "Broader Celebrity Restaurant Actions",
+        "p": [
+          "Torii is not the only celebrity-backed dining venue to face regulatory action by the state food safety authorities in recent weeks.",
+          "Earlier in the month on December 5, the FSSAI licences of Karan Johar's restaurant Neuma in Colaba and Malaika Arora's Scarlett House Cafe in Bandra West were also suspended following similar hygiene inspections."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Film producer Gauri Khan's Mumbai restaurant Torii had its licence suspended by the FDA on December 9 following inspections that revealed unhygienic conditions, pest infestations, and improper food storage. The enforcement action is part of a wider state crackdown that also targeted celebrity-owned eateries linked to Karan Johar and Malaika Arora."
+        ]
+      }
+    ],
+    "facts": [
+      "The restaurant Torii is located in Union Park, Khar West, Mumbai.",
+      "Torii is an 82-seater pan-Asian restaurant launched in February 2024.",
+      "The FDA inspection of Torii took place on December 9.",
+      "Maharashtra Food Safety Commissioner Tukaram Mundhe led the statewide operation.",
+      "Unsafe food products valued at Rs 35.77 lakh were confiscated during the crackdown.",
+      "The broader crackdown involved 54 inspected establishments and 25 suspended licences.",
+      "Karan Johar's Neuma in Colaba and Malaika Arora's Scarlett House Cafe in Bandra West faced licence suspensions on December 5."
+    ],
+    "entities": {
+      "people": [
+        "Gauri Khan",
+        "Tukaram Mundhe",
+        "Karan Johar",
+        "Malaika Arora"
+      ],
+      "titles": [
+        "Torii",
+        "Neuma",
+        "Scarlett House Cafe"
+      ]
+    },
+    "keywords": [
+      "Gauri Khan Torii restaurant",
+      "Torii Mumbai licence suspended",
+      "Gauri Khan restaurant FDA action",
+      "Karan Johar Neuma Malaika Arora Scarlett House Cafe"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-10t212035-607-37451796917842.jpg",
+        "caption": "Gauri Khan's Mumbai Restaurant Torii Faces Licence Suspension Following FDA Food Safety Crackdown",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 21:21:01 +0530"
+  },
+  "1exe6ve": {
+    "id": "1exe6ve",
+    "type": "news",
+    "headline": "The Odyssey Dominates the 2026 Austin Film Critics Association Nominations with 12 Nods",
+    "dek": "Christopher Nolan’s upcoming film leads the pack for the 2026 Austin Film Critics Association awards, followed closely by Project Hail Mary.",
+    "body": [
+      {
+        "h": "The Odyssey Leads the Field",
+        "p": [
+          "The Austin Film Critics Association has revealed its nominations for 2026, positioning Christopher Nolan's The Odyssey at the absolute front of the pack. The picture secured a massive total of 12 nominations overall.",
+          "Its presence spans across major categories including Best Picture, Best Director, Best Adapted Screenplay, Best Score, Best Editing, Best Cinematography, and multiple acting fields."
+        ]
+      },
+      {
+        "h": "Project Hail Mary Follows Close Behind",
+        "p": [
+          "Another major contender making waves in the latest nominations list is Project Hail Mary. The film pulled in a strong total of 9 nominations.",
+          "Its recognition includes nods for Best Picture, Best Score, Best Cinematography, and Best Visual Effects, establishing it as a primary competitor against the frontrunner."
+        ]
+      },
+      {
+        "h": "Multiple Nominations Across Various Films",
+        "p": [
+          "Several other cinematic projects managed to rack up multiple nods from the association's voting members. You Can See Everything secured 6 nominations.",
+          "Additionally, titles like The Debut and The Invite each earned 5 nominations across various technical and creative categories."
+        ]
+      },
+      {
+        "h": "Key Acting and Directing Contenders",
+        "p": [
+          "The acting categories feature a wide array of acclaimed performers recognized for their standout work. Nominees for lead and supporting roles include Matt Damon, Ryan Gosling, and Penélope Cruz.",
+          "The director category features notable names such as Christopher Nolan, Ryusuke Hamaguchi, and the duo Phil Lord and Christopher Miller."
+        ]
+      },
+      {
+        "h": "Spotlighting Local Austin Talent",
+        "p": [
+          "As part of its yearly voting traditions, the association highlights notable titles with local ties created by filmmakers residing in Austin. This distinct category celebrates the vibrant regional talent.",
+          "The five nominees competing for Best Austin Film 2026 are Broken Land, Deep in the Heart 2: Texas Rivers, Idiots, Papercuts, and Stolen Kingdom."
+        ]
+      },
+      {
+        "h": "Upcoming Winner Announcements",
+        "p": [
+          "With the complete list of nominations now public, anticipation builds toward the final results. The organization has scheduled the official announcement of the winners for December 17."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Austin Film Critics Association announced its 2026 nominations with Christopher Nolan’s The Odyssey leading at 12 nods and Project Hail Mary securing nine. Winners for these categories, alongside the organization's special local Austin film nominees, will be revealed on December 17."
+        ]
+      }
+    ],
+    "facts": [
+      "The Austin Film Critics Association announced its 2026 awards nominations.",
+      "Christopher Nolan’s The Odyssey leads with 12 nominations.",
+      "Project Hail Mary received 9 nominations.",
+      "You Can See Everything received 6 nominations.",
+      "The Debut and The Invite each received 5 nominations.",
+      "Winners will be announced on December 17."
+    ],
+    "entities": {
+      "people": [
+        "Christopher Nolan",
+        "Matt Damon",
+        "Ryan Gosling",
+        "Penélope Cruz"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Project Hail Mary",
+        "You Can See Everything",
+        "The Debut",
+        "The Invite",
+        "Broken Land",
+        "Deep in the Heart 2: Texas Rivers",
+        "Idiots",
+        "Papercuts",
+        "Stolen Kingdom"
+      ]
+    },
+    "keywords": [
+      "The Odyssey film",
+      "Austin Film Critics Association nominations",
+      "Project Hail Mary movie",
+      "Christopher Nolan The Odyssey"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/ody-scaled.jpg?fit=3000%2C2000&#038;ssl=1",
+        "caption": "The Odyssey Dominates the 2026 Austin Film Critics Association Nominations with 12 Nods",
+        "source": "AwardsWatch"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 16:05:20 +0000"
+  },
+  "1bt2loq": {
+    "id": "1bt2loq",
+    "type": "news",
+    "headline": "Suriya Stands as Kollywood's Leading Star Beyond Rajinikanth and Kamal Haasan, Says Producer",
+    "dek": "Producer Elred Kumar Santhanam highlights Suriya's stellar comeback in 2026 with three consecutive box office hits, predicting an even bigger milestone ahead.",
+    "body": [
+      {
+        "h": "Suriya's Remarkable Comeback in 2026",
+        "p": [
+          "Actor Suriya has rebounded strongly following a quiet period in his career, delivering three consecutive box-office successes throughout the year. This impressive streak has firmly re-established his prominent standing within the Tamil film industry.",
+          "His triumphant run began with RJ Balaji's Karuppu, followed by Venky Atluri's Vishwanath Sons and Jithu Madhavan's Scene, cementing his return to form."
+        ]
+      },
+      {
+        "h": "A Producer's Perspective on Kollywood Stardom",
+        "p": [
+          "Producer Elred Kumar Santhanam recently shared his thoughts on the Galatta Plus YouTube channel regarding the actor's current standing. When asked about top tier talent, Santhanam stated that Suriya holds the highest position in Tamil cinema, excluding veterans Rajinikanth and Kamal Haasan.",
+          "The producer emphasized that this status is well-earned, reflecting the actor's dedication and the strong audience response to his recent projects."
+        ]
+      },
+      {
+        "h": "Shifting Landscapes in Tamil Cinema",
+        "p": [
+          "Suriya's current prominence is further highlighted by shifts among other major Kollywood figures. With Vijay transitioning his focus to politics as the chief minister of Tamil Nadu and Ajith Kumar devoting significant time to his racing pursuits, Suriya occupies an especially coveted space.",
+          "Industry observers note that this unique moment allows the actor to capture an even larger share of the audience's attention."
+        ]
+      },
+      {
+        "h": "Potential for Record-Breaking Success",
+        "p": [
+          "Santhanam expressed strong confidence that Suriya's career trajectory is heading toward an even greater commercial milestone. He believes that with the right script, the actor is fully capable of achieving a ₹ 100 crore share in Tamil Nadu alone.",
+          "According to the producer, Suriya is currently in the right professional zone to deliver a film that surpasses his recent blockbusters in sheer financial return."
+        ]
+      },
+      {
+        "h": "Breakdown of the 2026 Hit Slate",
+        "p": [
+          "The actor's blockbuster year started with Karuppu, where he acted as co-creator and played a guardian deity alongside Trisha Krishnan, pulling in ₹ 310 crore globally. He then appeared in Vishwanath Sons alongside Mamitha Baiju, which grossed ₹ 209 crore worldwide with notably strong traction in the Telugu market.",
+          "He concluded the year with Scene, a project co-starring Mamitha Baiju and Naslen that achieved ₹ 270 crore at the worldwide box office."
+        ]
+      },
+      {
+        "h": "Looking Ahead to Future Collaborations",
+        "p": [
+          "Beyond his successful run this year, Suriya has lined up an upcoming project with director TJ Gnanavel. The two previously collaborated on the critically acclaimed 2021 film Jai Bhim, which premiered directly on Prime Video during the COVID-19 pandemic.",
+          "Fans and critics eagerly anticipate this reunion, hoping it will match the critical acclaim of their previous work."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Tamil producer Elred Kumar Santhanam has declared Suriya as the top superstar in Kollywood right after Rajinikanth and Kamal Haasan, pointing to his three consecutive hits in 2026. Santhanam believes that Suriya is well-positioned to secure a ₹ 100 crore share in Tamil Nadu with an upcoming script."
+        ]
+      }
+    ],
+    "facts": [
+      "Suriya delivered three hits in 2026: Karuppu, Vishwanath Sons, and Scene.",
+      "Karuppu was directed by RJ Balaji and grossed 310 crore worldwide.",
+      "Vishwanath Sons was directed by Venky Atluri and grossed 209 crore worldwide.",
+      "Scene was directed by Jithu Madhavan and grossed 270 crore worldwide.",
+      "Suriya previously worked with TJ Gnanavel on Jai Bhim in 2021."
+    ],
+    "entities": {
+      "people": [
+        "Suriya",
+        "Elred Kumar Santhanam",
+        "Rajinikanth",
+        "Kamal Haasan",
+        "RJ Balaji",
+        "Venky Atluri",
+        "Jithu Madhavan",
+        "Trisha Krishnan",
+        "Mamitha Baiju",
+        "Naslen",
+        "TJ Gnanavel",
+        "Soori",
+        "Suhas",
+        "Mathi Maran"
+      ],
+      "titles": [
+        "Karuppu",
+        "Vishwanath Sons",
+        "Scene",
+        "Mandaadi",
+        "Jai Bhim"
+      ]
+    },
+    "keywords": [
+      "Suriya",
+      "Elred Kumar Santhanam",
+      "Karuppu film",
+      "Vishwanath Sons movie",
+      "Scene movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/10/1600x900/logo/Suriya_Karuppu_2_1796907486460_7UDd_1796907493382_Pb7a_0a58070d-ea57-426f-92bc-c577bfb5f380_L4ma.jpg",
+        "caption": "Suriya Stands as Kollywood's Leading Star Beyond Rajinikanth and Kamal Haasan, Says Producer",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 21:15:45 +0530"
+  },
+  "mu7jj0": {
+    "id": "mu7jj0",
+    "type": "news",
+    "headline": "OMG Co-Producer Hemal Thakkar Praises Akshay Kumar and Paresh Rawal's On-Screen Chemistry",
+    "dek": "Hemal Thakkar opens up about the dynamic partnership between Akshay Kumar and Paresh Rawal, comparing their legendary on-screen bond to iconic romantic pairings like Shah Rukh Khan and Kajol.",
+    "body": [
+      {
+        "h": "Introduction to a Legendary Pairing",
+        "p": [
+          "The creative forces behind the OMG franchise have recently shed light on the enduring dynamic shared between Bollywood stars Akshay Kumar and Paresh Rawal. Their professional journey together spans four distinct decades of Indian cinema, establishing them as one of the most reliable and beloved actor combinations in the history of the industry."
+        ]
+      },
+      {
+        "h": "A Legacy Built Across Two Decades",
+        "p": [
+          "Having shared screen space in more than twenty feature films, Kumar and Rawal have delivered a remarkable string of cinematic classics. Their collective filmography features enduring titles such as Hera Pheri, Garam Masala, Bhool Bhulaiyaa, Welcome, Bhagam Bhag, and the original OMG: Oh My God!, all of which continue to entertain audiences with the exact same impact as their initial theatrical releases."
+        ]
+      },
+      {
+        "h": "Comparing Actor Dynamics to Iconic Romances",
+        "p": [
+          "In a recent interview, OMG co-producer Hemal Thakkar discussed the infectious rapport between the two actors, drawing a parallel to traditional hero-and-heroine pairings like Shah Rukh Khan and Kajol. While audiences typically associate powerful chemistry with romantic leads, Thakkar argued that the dynamic between Kumar and Rawal transcends conventional definitions to become one of the most formidable partnerships in cinema."
+        ]
+      },
+      {
+        "h": "The Core Reason for Casting",
+        "p": [
+          "Thakkar revealed that this exceptional working rapport served as the primary motivation behind bringing the two actors on board for the OMG project. Their seamless comedic timing and ability to naturally complement one another's performances made them the ideal choice for the production team."
+        ]
+      },
+      {
+        "h": "Audience Demand and Content-Driven Aspirations",
+        "p": [
+          "Addressing the massive anticipation surrounding potential future collaborations, including the highly discussed Hera Pheri 3, Thakkar noted that viewers are eager to see the duo reunite on screen. However, he emphasized the importance of prioritizing strong, content-driven narratives over routine casting, expressing a desire to see them featured in high-quality storytelling."
+        ]
+      },
+      {
+        "h": "Future Prospects for the OMG Franchise",
+        "p": [
+          "Alongside discussions of past classics, Thakkar also provided updates on the future of the franchise, confirming that a third installment, OMG 3, is currently in active development. As production planning moves forward, concrete details regarding whether Kumar and Rawal will reprise their roles in the upcoming sequel remain unconfirmed."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "OMG co-producer Hemal Thakkar recently discussed the legendary four-decade partnership between Akshay Kumar and Paresh Rawal, comparing their powerful on-screen chemistry to iconic pairs like Shah Rukh Khan and Kajol. Thakkar highlighted their extensive filmography of over twenty movies together and confirmed that while OMG 3 is actively in development, the involvement of the dynamic duo is yet to be officially confirmed."
+        ]
+      }
+    ],
+    "facts": [
+      "Hemal Thakkar is the co-producer of OMG.",
+      "Akshay Kumar and Paresh Rawal have worked together in more than 20 films spanning four decades.",
+      "Their collaborative films include Hera Pheri, Garam Masala, Bhool Bhulaiyaa, Welcome, Bhagam Bhag, and OMG: Oh My God!",
+      "OMG 3 is actively in the works."
+    ],
+    "entities": {
+      "people": [
+        "Hemal Thakkar",
+        "Akshay Kumar",
+        "Paresh Rawal",
+        "Shah Rukh Khan",
+        "Kajol"
+      ],
+      "titles": [
+        "OMG",
+        "Hera Pheri",
+        "Garam Masala",
+        "Bhool Bhulaiyaa",
+        "Welcome",
+        "Bhagam Bhag",
+        "OMG: Oh My God!",
+        "Hera Pheri 3",
+        "OMG 3"
+      ]
+    },
+    "keywords": [
+      "Akshay Kumar Paresh Rawal chemistry",
+      "Hemal Thakkar OMG interview",
+      "Akshay Kumar Paresh Rawal films",
+      "OMG 3 production updates"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/most-powerful-chemistry-omg-producer-on-akshay-kumar-and-paresh-rawal1796899035.jpg",
+        "caption": "OMG Co-Producer Hemal Thakkar Praises Akshay Kumar and Paresh Rawal's On-Screen Chemistry",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T16:08:06+05:30"
   }
 };
