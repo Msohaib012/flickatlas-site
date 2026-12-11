@@ -400979,5 +400979,353 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 10:12:12 GMT"
+  },
+  "jep04u": {
+    "id": "jep04u",
+    "type": "news",
+    "headline": "Why Prime Minister Narendra Modi Started His Four-Nation Tour in the Czech Republic",
+    "dek": "An exploration of PM Modi's historic visit to the Czech Republic, focusing on manufacturing, defence cooperation, and India's evolving strategic interests in Central Europe.",
+    "body": [
+      {
+        "h": "Historic Visit to Prague",
+        "p": [
+          "Prime Minister Narendra Modi commenced a seven-day, four-nation international trip on Wednesday by traveling to the Czech Republic. Upon arrival, he received a grand welcome in Prague. This journey marks a significant diplomatic milestone, as he is the first Indian Prime Minister to visit the nation since its establishment.",
+          "The visit carries considerable weight as New Delhi seeks to deepen its diplomatic and economic involvement with Central Europe. Discussions during the trip are centered around expanding cooperation in key areas such as manufacturing, defense, technology, and international trade."
+        ]
+      },
+      {
+        "h": "Economic Significance of the Czech Republic",
+        "p": [
+          "Although the Czech Republic spans a geographical region comparable to Assam and features a population of roughly one crore, its economic footprint is substantial. While it comprises only two percent of the total population within the European Union, the country contributes four percent to the bloc's overall exports.",
+          "The nation stands as a major European hub for precision engineering, a foundational technology required for producing semiconductors and microchips. It also manufactures components utilized in advanced machinery created by Dutch enterprise ASML."
+        ]
+      },
+      {
+        "h": "Semiconductor Collaboration and Supply Chains",
+        "p": [
+          "India's rising demand for electric vehicles, smart televisions, and mobile phones has amplified the need for semiconductor chips, with the domestic market estimated at approximately Rs 6 lakh crore. To tackle this demand, the Indian government established the India Semiconductor Mission.",
+          "Forging closer technological ties with the Czech Republic offers India a pathway to minimize its reliance on China for chips. Furthermore, broader engagement with the Visegrad Group—which includes the Czech Republic, Slovakia, Hungary, and Poland—helps India address supply chain vulnerabilities exacerbated by events like the Iran war."
+        ]
+      },
+      {
+        "h": "Shifting Diplomatic Priorities",
+        "p": [
+          "The decision by an Indian Prime Minister to visit the Czech Republic for the first time reflects a broader evolution in India's foreign policy. Following the dissolution of the Soviet Union, nations once categorized as communist received less diplomatic focus while Western Europe took priority.",
+          "Under the NDA administration, this perspective has shifted to revitalize ties with Central European countries. This outreach mirrors similar efforts in the Pacific and Caribbean regions, where diplomatic engagements in places like Fiji, Papua New Guinea, and Guyana helped counter external economic influence and secure support at the United Nations Security Council."
+        ]
+      },
+      {
+        "h": "Historical Wisdom on Foreign Relations",
+        "p": [
+          "The philosophy of building robust international relationships is deeply rooted in historical strategy. Acharya Chanakya's Arthashastra addresses this directly in the Dootapranidhi chapter.",
+          "According to the text, a ruler benefits significantly by cultivating friendly ties with other states. Such foreign cooperation bolsters a nation's military strength, advances its technological capabilities, and expands trade while enhancing overall national prestige."
+        ]
+      },
+      {
+        "h": "The Proposed India-EU Mega Trade Agreement",
+        "p": [
+          "Alongside bilateral talks in Prague, considerable attention remains fixed on the prospective mega trade agreement between India and the European Union, frequently termed the 'Mother of All Deals'. The framework aims to cover bilateral trade valued at roughly Rs 19,000 crore.",
+          "Under terms of the proposed arrangement, minimal tariffs would be applied to 96 percent of imports entering India from the EU, and to 99 percent of Indian exports heading to member nations. Reductions are also anticipated for imported European cars, jewellery, and leather goods."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Minister Narendra Modi's historic visit to the Czech Republic marks the first time an Indian Prime Minister has traveled to the nation since its formation. The journey emphasizes strategic cooperation in manufacturing, defence, and semiconductor technology to strengthen India's supply chains.",
+          "Together with broader diplomatic outreach and ongoing negotiations for a major trade agreement with the European Union, the visit underscores New Delhi's growing commitment to deepening ties with Central Europe."
+        ]
+      }
+    ],
+    "facts": [
+      "PM Modi began his seven-day, four-nation tour on Wednesday.",
+      "He is the first Indian Prime Minister to visit the Czech Republic.",
+      "The Czech Republic has a population of around one crore.",
+      "The Czech Republic accounts for 2 per cent of the EU population and 4 per cent of its exports.",
+      "India's semiconductor market is estimated to be worth Rs 6 lakh crore.",
+      "The proposed India-EU trade agreement covers bilateral trade worth approximately Rs 19,000 crore."
+    ],
+    "entities": {
+      "people": [
+        "Narendra Modi",
+        "Rahul Sinha",
+        "Acharya Chanakya"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "PM Modi Czech Republic visit",
+      "India semiconductor mission",
+      "India EU trade deal",
+      "Visegrad Group India cooperation"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/10/9499-your-us-air-defence-munitions-running-low-paragraph-text-2026-12-10t212146605.jpg",
+        "caption": "Why Prime Minister Narendra Modi Started His Four-Nation Tour in the Czech Republic",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T11:51:37Z"
+  },
+  "164a656": {
+    "id": "164a656",
+    "type": "news",
+    "headline": "EXO-KASE Secures Their Initial Music Show Trophy With Waking Up The City",
+    "dek": "The sub-unit featuring Kai and Sehun claimed the top spot on the Music Bank K-Chart despite the program skipping a broadcast.",
+    "body": [
+      {
+        "h": "The Victory on Music Bank",
+        "p": [
+          "The newly formed duo EXO-KASE has achieved a major milestone by securing their very first music show trophy for their unit debut track, Waking Up The City.",
+          "Even though KBS 2TV did not broadcast a new installment of Music Bank, the production team officially announced the latest chart topper directly on their website."
+        ]
+      },
+      {
+        "h": "Breaking Down the K-Chart Scores",
+        "p": [
+          "The winning unit dominated the competition on the Music Bank K-Chart by accumulating an impressive total of 7,232 points during the tracking period spanning from November 30 to December 6.",
+          "This commanding score easily outpaced all other contenders on the weekly chart, solidifying the strong popularity of the debut release."
+        ]
+      },
+      {
+        "h": "The Runners-Up on the Chart",
+        "p": [
+          "Securing the second position on the weekly ranking was ILLIT with their song You're Under Arrest, which finished with a solid tally of 5,779 points.",
+          "Meanwhile, Mark Lee rounded out the top tier by capturing third place with his track titled What's your dream?, Don't have one, pulling in a total score of 3,855 points."
+        ]
+      },
+      {
+        "h": "Meet the Duo Behind EXO-KASE",
+        "p": [
+          "EXO-KASE is a musical sub-unit formed by two prominent members of the mega-group EXO, specifically featuring the talents of Kai and Sehun.",
+          "Their latest release, Waking Up The City, marks an exciting new chapter for the performers as they venture into this unique collaborative project together."
+        ]
+      },
+      {
+        "h": "Broadcast Adjustments by KBS 2TV",
+        "p": [
+          "Fans tuning in for the usual Friday television broadcast were met with a schedule change as KBS 2TV opted not to air a fresh episode.",
+          "Despite the absence of the standard television program, chart results were fully compiled and published online for public viewing."
+        ]
+      },
+      {
+        "h": "Significance of the Milestone",
+        "p": [
+          "Claiming a first-ever win for a sub-unit debut track is an important marker of commercial and fan-driven success within the competitive K-pop industry.",
+          "The triumph underscores the enduring star power of both members and the dedicated backing of their global fanbase."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "EXO-KASE earned their first music show trophy for the track Waking Up The City on Music Bank. The duo scored 7,232 points to beat out competitors ILLIT and Mark Lee."
+        ]
+      }
+    ],
+    "facts": [
+      "EXO-KASE won their first music show trophy for Waking Up The City on Music Bank on December 11, 2026.",
+      "The winning score on the Music Bank K-Chart was 7,232 points for the tracking period from November 30 to December 6.",
+      "ILLIT ranked second with You're Under Arrest scoring 5,779 points.",
+      "Mark Lee ranked third with What's your dream?, Don't have one scoring 3,855 points."
+    ],
+    "entities": {
+      "people": [
+        "Kai",
+        "Sehun",
+        "Mark Lee",
+        "M Lim"
+      ],
+      "titles": [
+        "Waking Up The City",
+        "You're Under Arrest",
+        "What's your dream?, Don't have one",
+        "Music Bank"
+      ]
+    },
+    "keywords": [
+      "EXO-KASE Waking Up The City",
+      "Music Bank K-Chart winner",
+      "Kai Sehun unit debut",
+      "EXO-KASE Music Bank"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/11190047/exo-kase-music-bank.jpg",
+        "caption": "EXO-KASE Secures Their Initial Music Show Trophy With Waking Up The City",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 10:05:08 +0000"
+  },
+  "rzl79f": {
+    "id": "rzl79f",
+    "type": "news",
+    "headline": "Anjali Verma's Police Custody Extended in Illegal Arms Case As Mumbai Crime Branch Investigates International Contacts",
+    "dek": "Aspiring actress Anjali Verma remains in Mumbai Police custody until December 14 while authorities probe alleged foreign arms trafficking and examine suspicious international phone numbers.",
+    "body": [
+      {
+        "h": "Custody Extension Until December 14",
+        "p": [
+          "The legal proceedings surrounding aspiring actress Anjali Verma took a deeper turn after the Esplanade Court prolonged her detention under police oversight. Authorities secured additional time to interrogate the 22-year-old regarding an alleged illegal weapons trafficking scheme that has drawn intense scrutiny from law enforcement.",
+          "Investigators requested the extension as her previous remand period concluded. The Mumbai Crime Branch intends to use the extra days to interrogate her thoroughly and uncover the precise origins of the firearms allegedly seized from her possession."
+        ]
+      },
+      {
+        "h": "Details of the Initial Arrest in Sewri",
+        "p": [
+          "Law enforcement officials initially apprehended the aspiring actress near the BPT Ground located in Sewri. Acting on a specific tip-off regarding a female courier carrying illegal weaponry intended for local delivery, a coordinated team from the Crime Intelligence Unit and Crime Branch Unit-1 executed a targeted trap.",
+          "Upon arriving at the designated spot, officers intercepted and searched her bag. The search yielded four foreign-made pistols, matching magazines, and nine live cartridges, leading to her immediate detention and subsequent arrest."
+        ]
+      },
+      {
+        "h": "Probing International Phone Contacts",
+        "p": [
+          "Beyond the physical weaponry, investigators have shifted considerable focus to the digital contents of the mobile device seized from the suspect. The Crime Branch uncovered a Pakistani mobile number that logged several incoming calls, alongside two additional international phone numbers.",
+          "Cyber and intelligence experts are working to map out the true identities behind these overseas numbers. The primary objective is to ascertain if these foreign contacts form part of a broader, organized cross-border arms supply network."
+        ]
+      },
+      {
+        "h": "Tracing the Supply and Delivery Network",
+        "p": [
+          "The ongoing investigation seeks to map the entire transit route of the contraband. Law enforcement is actively working to figure out how the foreign pistols entered Mumbai and who the intended recipient was at the delivery endpoint.",
+          "Furthermore, detectives are examining whether other co-conspirators operated alongside the accused to coordinate the transportation and handover of the illegal arsenal within the city limits."
+        ]
+      },
+      {
+        "h": "Background of the Accused",
+        "p": [
+          "Prior to her arrest by the Mumbai Crime Branch on December 5, the young suspect had relocated to the metropolitan city to pursue professional aspirations in acting. Reports indicate that she holds a science graduate degree.",
+          "Her sudden transition from a newcomer chasing cinematic dreams to an individual entangled in a high-profile criminal case has shocked observers following the developing police reports."
+        ]
+      },
+      {
+        "h": "Judicial Timeline and Court Appearances",
+        "p": [
+          "Following her initial apprehension near the Sewri BPT Ground, law enforcement produced her before a local magistrate to secure preliminary questioning rights. That initial police remand expired leading up to her subsequent court appearance.",
+          "On Thursday, December 10, officials presented her before the Esplanade Court once more. The judiciary reviewed the progress of the inquiry and authorized her continued detention under police supervision until December 14."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Anjali Verma remains in Mumbai Police custody until December 14 following an extension granted by the Esplanade Court in an illegal arms case. The Crime Branch is investigating her background and analyzing international phone numbers, including a Pakistani contact found on her device."
+        ]
+      }
+    ],
+    "facts": [
+      "Anjali Verma's police custody was extended until December 14.",
+      "She was arrested by the Mumbai Crime Branch on December 5 near BPT Ground in Sewri.",
+      "The police recovered four foreign-made pistols, magazines, and nine live cartridges from her possession.",
+      "Anjali Verma is 22 years old and a science graduate who moved to Mumbai to pursue acting.",
+      "An Esplanade Court hearing took place on Thursday, December 10."
+    ],
+    "entities": {
+      "people": [
+        "Anjali Verma"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Anjali Verma",
+      "Mumbai Crime Branch",
+      "Anjali Verma arms case",
+      "Mumbai police custody"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156649991,thumbsize-37104,width-1280,height-720,resizemode-75/156649991.jpg",
+        "caption": "Anjali Verma's Police Custody Extended in Illegal Arms Case As Mumbai Crime Branch Investigates International Contacts",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T11:51:37Z"
+  },
+  "wpfktd": {
+    "id": "wpfktd",
+    "type": "news",
+    "headline": "Law Roach Details the Story Behind Dressing Zendaya and Anya Taylor-Joy for Dune",
+    "dek": "Celebrity stylist Law Roach explains how he managed to secure rare archival fashion pieces for Zendaya and Anya Taylor-Joy during the recent press tour.",
+    "body": [
+      {
+        "h": "Pulling Off a Red Carpet Coup",
+        "p": [
+          "Celebrity stylist Law Roach orchestrated a major fashion moment in London during the promotional tour for Dune: Part Three. He styled both Zendaya and Anya Taylor-Joy in rare, historic garments that quickly captured global attention.",
+          "Rather than relying on modern designs, Roach opted to dive deep into fashion history. His choices turned the red carpet event into a historic showcase of legendary couture and ready-to-wear pieces."
+        ]
+      },
+      {
+        "h": "Zendaya in Alexander McQueen's Plato's Atlantis",
+        "p": [
+          "For Zendaya, Roach selected an archival look from Alexander McQueen's spring-summer 2010 collection titled Plato's Atlantis. The ensemble featured the famous armadillo shoes and marked a poignant tribute, as it was the final collection shown before the designer's death in 2010.",
+          "The process of acquiring the outfit took about a year of persistent outreach. Roach communicated extensively with the McQueen team, culminating in conversations with the house's CEO, Gianfranco D'Attis, who ultimately recognized the cultural significance of allowing the garment to be worn."
+        ]
+      },
+      {
+        "h": "Overcoming Archival Restrictions",
+        "p": [
+          "Fashion houses often restrict historic garments to museum displays rather than allowing them on red carpets. Roach had to convince leadership that the appearance would be handled with utmost care and respect for the brand's legacy.",
+          "To ensure the safety of the archival piece, the dress arrived accompanied by a dedicated security guard and three representatives from the archivist and PR teams. Zendaya wore the shoes strictly during fittings and for the official carpet appearance."
+        ]
+      },
+      {
+        "h": "Anya Taylor-Joy's Jean-Louis Scherrer Look",
+        "p": [
+          "Anya Taylor-Joy also joined Roach's styling roster for the press tour, wearing a deep-cut haute couture gown designed by Stephane Rolland for Jean-Louis Scherrer from spring 2004. Roach discovered the piece through vintage dealer Rita Watnick at Lily et Cie in Beverly Hills.",
+          "Taylor-Joy fell in love with the garment during fittings and purchased it with her own funds. Designer Stephane Rolland was even invited to a fitting, marking a sentimental reunion with the dress he had not seen since 2003."
+        ]
+      },
+      {
+        "h": "Maintaining Individual Client Identities",
+        "p": [
+          "Despite styling two major stars for the same high-profile event, Roach focused on preserving their distinct personal aesthetics. He noted that there is no singular Law Roach look, prioritizing what makes each individual client feel confident and beautiful.",
+          "The logistics involved moving quickly between different dressing rooms, a challenge Roach compared to his experience managing multiple clients at the Met Gala. Neither actress was shown what the other was wearing beforehand, reflecting their mutual confidence."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Law Roach successfully styled Zendaya and Anya Taylor-Joy in rare archival fashion pieces during the press tour for Dune: Part Three in London. By coordinating with fashion houses and vintage archives, Roach secured historic garments from Alexander McQueen and Jean-Louis Scherrer for the red carpet."
+        ]
+      }
+    ],
+    "facts": [
+      "Law Roach styled Zendaya and Anya Taylor-Joy for the premiere of Dune: Part Three in London.",
+      "Zendaya wore an archival Alexander McQueen look from the spring-summer 2010 Plato's Atlantis collection.",
+      "Anya Taylor-Joy wore a Jean-Louis Scherrer by Stephane Rolland haute couture gown from spring 2004.",
+      "Gianfranco D'Attis is the CEO of Alexander McQueen.",
+      "Rita Watnick is the founder of Lily et Cie in Beverly Hills."
+    ],
+    "entities": {
+      "people": [
+        "Law Roach",
+        "Zendaya",
+        "Anya Taylor-Joy",
+        "Lee McQueen",
+        "Seán McGirr",
+        "Gianfranco D'Attis",
+        "Peter Brand Jr.",
+        "Rita Watnick",
+        "John Galliano",
+        "Stephane Rolland"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Dune: Part Two"
+      ]
+    },
+    "keywords": [
+      "Law Roach Dune",
+      "Zendaya Alexander McQueen Dune",
+      "Anya Taylor Joy Jean Louis Scherrer",
+      "Law Roach Zendaya Anya Taylor Joy"
+    ],
+    "images": [
+      {
+        "url": "https://media.vanityfair.com/photos/6b19c9333f366286bc863ede/16:9/w_1280,c_limit/2308467669",
+        "caption": "Law Roach Details the Story Behind Dressing Zendaya and Anya Taylor-Joy for Dune",
+        "source": "Vanity Fair"
+      }
+    ],
+    "published": "2026-12-11T11:51:37Z"
   }
 };
