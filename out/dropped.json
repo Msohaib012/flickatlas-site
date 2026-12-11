@@ -1,113 +1,1481 @@
 [
  {
-  "source": "Empire",
-  "title": "Fatherland",
-  "url": "https://www.empireonline.com/movies/reviews/fatherland/",
-  "published": "Fri, 23 Oct 2026 22:34:30 +0000",
-  "via": "rss",
+  "source": "Filmfare",
+  "title": "",
+  "url": "https://www.filmfare.com/",
+  "published": "2026-12-11T06:15:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "news",
+  "url": "https://www.filmfare.com/news",
+  "published": "2026-12-10T19:25:47+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "photos",
+  "url": "https://www.filmfare.com/photos",
+  "published": "2026-12-10T18:40:47+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "magazine",
+  "url": "https://www.filmfare.com/magazine",
+  "published": "2026-11-08T12:41:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "videos",
+  "url": "https://www.filmfare.com/videos",
+  "published": "2025-09-24T18:42:47+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "interviews",
+  "url": "https://www.filmfare.com/interviews",
+  "published": "2026-12-10T18:16:13+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "what to watch",
+  "url": "https://www.filmfare.com/what-to-watch",
+  "published": "2026-11-30T15:51:07+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "celeb lifestyle and fashion",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion",
+  "published": "2026-12-10T14:53:45+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "nostalgia",
+  "url": "https://www.filmfare.com/nostalgia",
+  "published": "2026-01-02T15:36:24+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "reviews",
+  "url": "https://www.filmfare.com/reviews",
+  "published": "2026-12-05T00:05:34+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "features",
+  "url": "https://www.filmfare.com/features",
+  "published": "2026-12-10T15:31:15+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "south",
+  "url": "https://www.filmfare.com/news/south",
+  "published": "2026-12-10T19:22:29+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "korean",
+  "url": "https://www.filmfare.com/news/korean",
+  "published": "2026-12-07T17:28:07+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "april 2020",
+  "url": "https://www.filmfare.com/magazine/april-2020",
+  "published": "2021-04-27T21:45:25+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "may 2020",
+  "url": "https://www.filmfare.com/magazine/may-2020",
+  "published": "2020-12-29T18:48:12+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "june 2020",
+  "url": "https://www.filmfare.com/magazine/june-2020",
+  "published": "2020-06-23T20:32:54+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "july 2020",
+  "url": "https://www.filmfare.com/magazine/july-2020",
+  "published": "2020-07-10T22:06:52+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "august 2020",
+  "url": "https://www.filmfare.com/magazine/august-2020",
+  "published": "2020-08-25T20:31:42+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "september 2020",
+  "url": "https://www.filmfare.com/magazine/september-2020",
+  "published": "2026-11-08T12:41:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "beauty",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/beauty",
+  "published": "2026-12-10T14:53:45+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "fashion",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/fashion",
+  "published": "2026-11-27T21:39:05+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "finance and technology",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/finance-and-technology",
+  "published": "2021-02-17T23:24:35+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "fitness",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/fitness",
+  "published": "2021-03-17T12:54:13+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "food",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/food",
+  "published": "2021-02-20T15:06:36+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "famously filmfare",
+  "url": "https://www.filmfare.com/famously-filmfare",
+  "published": "2026-12-11T06:15:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "ranveer singh movies that prove his versatility 87668.html",
+  "url": "https://www.filmfare.com/news/bollywood/ranveer-singh-movies-that-prove-his-versatility-87668.html",
+  "published": "2026-12-10T19:27:50+05:30",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "Empire",
-  "title": "Kingdom Hearts Collection \\[I-III\\]",
-  "url": "https://www.empireonline.com/gaming/reviews/kingdom-hearts-collection-i-iii/",
-  "published": "Sun, 1 Nov 2026 23:33:28 +0000",
-  "via": "rss",
+  "source": "Filmfare",
+  "title": "exclusive allu arjun to launch iconza 25000 sq ft creative collaboration space in hyderabad 87667.html",
+  "url": "https://www.filmfare.com/news/south/exclusive-allu-arjun-to-launch-iconza-25000-sq-ft-creative-collaboration-space-in-hyderabad-87667.html",
+  "published": "2026-12-10T19:22:29+05:30",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "HAR PAL GEO (YouTube)",
-  "title": "Murtaza Ke Samne Bano Ka Raaz Khul Gaya 😨 || Bano || Har Pal Geo",
-  "url": "https://www.youtube.com/watch?v=UDJycURfRYA",
-  "published": "2026-12-10T23:15:24+00:00",
-  "via": "rss",
+  "source": "Filmfare",
+  "title": "gulshan devaiah remarries ex wife kallirroi tziafeta 6 years after their divorce 87666.html",
+  "url": "https://www.filmfare.com/news/bollywood/gulshan-devaiah-remarries-ex-wife-kallirroi-tziafeta-6-years-after-their-divorce-87666.html",
+  "published": "2026-12-10T19:03:52+05:30",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "HAR PAL GEO (YouTube)",
-  "title": "Bayhiss Episode 17 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟒 | Adnan Raza  - Rabia Ali - Shabbir Jaan | HAR PAL GEO",
-  "url": "https://www.youtube.com/watch?v=2rwpBG6JiJY",
-  "published": "2026-12-10T23:00:10+00:00",
-  "via": "rss",
+  "source": "Filmfare",
+  "title": "love war trailer launch ranbir gets emotional vicky recalls his front bencher moment 87665.html",
+  "url": "https://www.filmfare.com/news/bollywood/love-war-trailer-launch-ranbir-gets-emotional-vicky-recalls-his-front-bencher-moment-87665.html",
+  "published": "2026-12-10T18:51:42+05:30",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "HUM TV (YouTube)",
-  "title": "Last Episode Best Moment's..!  #gulbahar #sanamsaeed #emmadirfani #komalmeer #humtv",
-  "url": "https://www.youtube.com/watch?v=ge6pOSDUsmo",
-  "published": "2026-12-10T23:00:17+00:00",
+  "source": "Filmfare",
+  "title": "aspect filmfare ott awards 2026 kareena kapoor khan abhishek bachchans candid moments from 2024_ 87664.html",
+  "url": "https://www.filmfare.com/news/bollywood/aspect-filmfare-ott-awards-2026-kareena-kapoor-khan-abhishek-bachchans-candid-moments-from-2024_-87664.html",
+  "published": "2026-12-10T18:40:47+05:30",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Filmfare",
+  "title": "exclusive when shraddha first saw the choreography she had tears vaibhavi merchant 87663.html",
+  "url": "https://www.filmfare.com/interviews/exclusive-when-shraddha-first-saw-the-choreography-she-had-tears-vaibhavi-merchant-87663.html",
+  "published": "2026-12-10T18:16:13+05:30",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "",
+  "url": "https://www.mid-day.com/",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "news",
+  "url": "https://www.mid-day.com/news",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "fashion",
+  "url": "https://www.mid-day.com/lifestyle/fashion",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "food",
+  "url": "https://www.mid-day.com/lifestyle/food",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/sports/cricket/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/sports/cricket/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/entertainment/bollywood-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/entertainment/bollywood-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/lifestyle/health-and-fitness/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/lifestyle/health-and-fitness/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/politics-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/politics-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/entertainment/hollywood-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/entertainment/hollywood-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report gulshan devaiah remarries kallirroi tziafeta after 6 years of divorce makes big statement on reunion new beginning asked of us 3225343",
+  "url": "https://www.dnaindia.com/bollywood/report-gulshan-devaiah-remarries-kallirroi-tziafeta-after-6-years-of-divorce-makes-big-statement-on-reunion-new-beginning-asked-of-us-3225343",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report kaun banega crorepati scam direct call with amitabh bachchan rs 1 crore lucky draw here s how scammers are looting innocents from pakistan 3225318",
+  "url": "https://www.dnaindia.com/bollywood/report-kaun-banega-crorepati-scam-direct-call-with-amitabh-bachchan-rs-1-crore-lucky-draw-here-s-how-scammers-are-looting-innocents-from-pakistan-3225318",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report love war sanjay leela bhansali compares ranbir kapoor alia bhatt vicky kaushal with raj kapoor nargis dilip kumar 3225357",
+  "url": "https://www.dnaindia.com/bollywood/report-love-war-sanjay-leela-bhansali-compares-ranbir-kapoor-alia-bhatt-vicky-kaushal-with-raj-kapoor-nargis-dilip-kumar-3225357",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report shah rukh khan s wife gauri khan in trouble tukaram mundhe s fda suspends licence of her restaurant torri due to this reason 3225354",
+  "url": "https://www.dnaindia.com/bollywood/report-shah-rukh-khan-s-wife-gauri-khan-in-trouble-tukaram-mundhe-s-fda-suspends-licence-of-her-restaurant-torri-due-to-this-reason-3225354",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report sbi hacked by pakistani hackers bank breaks its silence after cyberattack claims 3225345",
+  "url": "https://www.dnaindia.com/business/report-sbi-hacked-by-pakistani-hackers-bank-breaks-its-silence-after-cyberattack-claims-3225345",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report ishant sharma s wife slams delhi selectors over his snub in lengthy instagram post 3225331",
+  "url": "https://www.dnaindia.com/cricket/report-ishant-sharma-s-wife-slams-delhi-selectors-over-his-snub-in-lengthy-instagram-post-3225331",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report as dare e nijat grows popular in india pta writes to netflix again to ban indian shows 3225355",
+  "url": "https://www.dnaindia.com/entertainment/report-as-dare-e-nijat-grows-popular-in-india-pta-writes-to-netflix-again-to-ban-indian-shows-3225355",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report love and war trailer out ranbir kapoor vicky kaushal turn fighter pilots alia bhatt plays cabaret dancer rozy watch video 3225334",
+  "url": "https://www.dnaindia.com/entertainment/report-love-and-war-trailer-out-ranbir-kapoor-vicky-kaushal-turn-fighter-pilots-alia-bhatt-plays-cabaret-dancer-rozy-watch-video-3225334",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report amit shah shares details of india us joint operation against drug networks after 16 arrests and crypto seizures 3225358",
+  "url": "https://www.dnaindia.com/india/report-amit-shah-shares-details-of-india-us-joint-operation-against-drug-networks-after-16-arrests-and-crypto-seizures-3225358",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report cbse ctet 2026 december admit card out at ctetnicin check exam date step by step guidelines to download hall ticket 3225347",
+  "url": "https://www.dnaindia.com/india/report-cbse-ctet-2026-december-admit-card-out-at-ctetnicin-check-exam-date-step-by-step-guidelines-to-download-hall-ticket-3225347",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report he was tortured in jail laljit singh bhullar s wife makes serious allegations demands independent investigation 3225339",
+  "url": "https://www.dnaindia.com/india/report-he-was-tortured-in-jail-laljit-singh-bhullar-s-wife-makes-serious-allegations-demands-independent-investigation-3225339",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report mumbai court sends aspiring actor anjali verma to police custody till dec 14 in arms trafficking case 3225344",
+  "url": "https://www.dnaindia.com/india/report-mumbai-court-sends-aspiring-actor-anjali-verma-to-police-custody-till-dec-14-in-arms-trafficking-case-3225344",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report mumbai pollution alert 400 construction sites face stop work notices over monitor lapses 3225337",
+  "url": "https://www.dnaindia.com/mumbai/report-mumbai-pollution-alert-400-construction-sites-face-stop-work-notices-over-monitor-lapses-3225337",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report gold silver prices today december 10 2026 check city wise rates in delhi mumbai chennai kolkata and more 3225314",
+  "url": "https://www.dnaindia.com/personal-finance/report-gold-silver-prices-today-december-10-2026-check-city-wise-rates-in-delhi-mumbai-chennai-kolkata-and-more-3225314",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report ind w vs sa w one off test day 2 india eye big lead after bowling out south africa for 276 3225327",
+  "url": "https://www.dnaindia.com/sports/report-ind-w-vs-sa-w-one-off-test-day-2-india-eye-big-lead-after-bowling-out-south-africa-for-276-3225327",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report vinesh phogat suspended wfi bans star wrestler for 6 months know what happened 3225342",
+  "url": "https://www.dnaindia.com/sports/report-vinesh-phogat-suspended-wfi-bans-star-wrestler-for-6-months-know-what-happened-3225342",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report why did kapil dev call it extremely difficult to play for india is it more difficult than becoming ias explained 3225322",
+  "url": "https://www.dnaindia.com/sports/report-why-did-kapil-dev-call-it-extremely-difficult-to-play-for-india-is-it-more-difficult-than-becoming-ias-explained-3225322",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report canada warns pakistan against foreign interference harassment of families of canadian citizens 3225332",
+  "url": "https://www.dnaindia.com/world/report-canada-warns-pakistan-against-foreign-interference-harassment-of-families-of-canadian-citizens-3225332",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report netanyahu warns of end of jewish state as he attacks eisenkot s proposed israeli govt 3225356",
+  "url": "https://www.dnaindia.com/world/report-netanyahu-warns-of-end-of-jewish-state-as-he-attacks-eisenkot-s-proposed-israeli-govt-3225356",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report pakistan tension in balochistan escalates 30 militants attack police station kidnap 10 cops 3225296",
+  "url": "https://www.dnaindia.com/world/report-pakistan-tension-in-balochistan-escalates-30-militants-attack-police-station-kidnap-10-cops-3225296",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report vande bharat food not compulsory now irctc retains opt out after backlash 3225320",
+  "url": "https://www.dnaindia.com/world/report-vande-bharat-food-not-compulsory-now-irctc-retains-opt-out-after-backlash-3225320",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "DNA India — Entertainment",
+  "title": "report will guarantee his safety putin invites zelensky to moscow for talks 3225346",
+  "url": "https://www.dnaindia.com/world/report-will-guarantee-his-safety-putin-invites-zelensky-to-moscow-for-talks-3225346",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "Times Now — Entertainment",
+  "title": "feed",
+  "url": "https://www.timesnownews.com/daily-challenge/feed",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Box Office Mojo",
+  "title": "rl2154660097",
+  "url": "https://www.boxofficemojo.com/release/rl2154660097/?ref_=bo_hm_rs",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "Vulture",
+  "title": "gwyneth paltrow robert downey jr podcast mcu.html",
+  "url": "https://www.vulture.com/article/gwyneth-paltrow-robert-downey-jr-podcast-mcu.html",
+  "published": "2026-12-10T23:30:42.115Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "the corrections cast netflix jonathan franzen.html",
+  "url": "https://www.vulture.com/article/the-corrections-cast-netflix-jonathan-franzen.html",
+  "published": "2026-12-10T22:43:50.863Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "don mclean death american pie.html",
+  "url": "https://www.vulture.com/article/don-mclean-death-american-pie.html",
+  "published": "2026-12-10T22:28:37.552Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "fall tv broadcast network hits werent on netflix or youtube.html",
+  "url": "https://www.vulture.com/article/fall-tv-broadcast-network-hits-werent-on-netflix-or-youtube.html",
+  "published": "2026-12-10T20:10:19.371Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "heated rivalry movie hits theaters 2027.html",
+  "url": "https://www.vulture.com/article/heated-rivalry-movie-hits-theaters-2027.html",
+  "published": "2026-12-10T18:42:17.543Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "death scene little women beth march.html",
+  "url": "https://www.vulture.com/article/death-scene-little-women-beth-march.html",
+  "published": "2026-12-10T18:30:00.000Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "dune part three review roundup.html",
+  "url": "https://www.vulture.com/article/dune-part-three-review-roundup.html",
+  "published": "2026-12-10T18:11:07.815Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "the murder of jonbent ramsey netflix series review.html",
+  "url": "https://www.vulture.com/article/the-murder-of-jonbent-ramsey-netflix-series-review.html",
+  "published": "2026-12-10T18:11:03.578Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "satan has entered the netflix christmas movie canon.html",
+  "url": "https://www.vulture.com/article/satan-has-entered-the-netflix-christmas-movie-canon.html",
+  "published": "2026-12-10T18:00:00.000Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "rory culkin nocturne interview apple tv.html",
+  "url": "https://www.vulture.com/article/rory-culkin-nocturne-interview-apple-tv.html",
+  "published": "2026-12-10T17:46:27.143Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "tina benko elektra actor interview.html",
+  "url": "https://www.vulture.com/article/tina-benko-elektra-actor-interview.html",
+  "published": "2026-12-10T17:00:05.677Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "the murder of jonbent ramsey cast humanize victims.html",
+  "url": "https://www.vulture.com/article/the-murder-of-jonbent-ramsey-cast-humanize-victims.html",
+  "published": "2026-12-10T16:21:01.258Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "nicky hilton lobster salad nanny drama.html",
+  "url": "https://www.vulture.com/article/nicky-hilton-lobster-salad-nanny-drama.html",
+  "published": "2026-12-10T16:00:22.989Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "the anonymous grammy voter rallying against legacy slots.html",
+  "url": "https://www.vulture.com/article/the-anonymous-grammy-voter-rallying-against-legacy-slots.html",
+  "published": "2026-12-10T15:00:33.876Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "julianne moores performance in the debut is an all timer.html",
+  "url": "https://www.vulture.com/article/julianne-moores-performance-in-the-debut-is-an-all-timer.html",
+  "published": "2026-12-10T14:00:00.000Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "",
+  "url": "http://www.thefutoncritic.com/",
+  "published": "2026-12-10T17:10:53+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210espn02",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/wwe-worlds-collide-doomsday-premieres-on-the-espn-app-with-espn-unlimited-and-disneyplus-on-wednesday-dec-16-972015/20261210espn02/",
+  "published": "2026-12-10T11:46:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210espn01",
+  "url": "http://www.thefutoncritic.com/ratings/2026/12/10/espns-cfp-rankings-shows-deliver-most-watched-season-since-2017-672011/20261210espn01/",
+  "published": "2026-12-10T11:34:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210hallmark01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/hallmarkplus-greenlights-the-summer-we-met-a-new-multigenerational-drama-exclusively-for-the-streamer-778014/20261210hallmark01/",
+  "published": "2026-12-10T11:31:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210gaf01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/great-american-media-announces-ryan-paevey-signs-multi-year-multi-picture-deal-following-breakout-success-of-his-great-american-christmas-premieres-178011/20261210gaf01/",
+  "published": "2026-12-10T11:27:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210starz02",
+  "url": "http://www.thefutoncritic.com/ratings/2026/12/10/p-valley-is-back-and-one-weekend-at-the-pynk-drove-record-breaking-ott-subscriber-growth-for-starz-273013/20261210starz02/",
+  "published": "2026-12-10T11:10:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210amc01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/hell-motel-murder-at-red-mountain-starring-devon-sawa-to-premiere-tuesday-january-12-on-shudder-and-amcplus-574011/20261210amc01/",
+  "published": "2026-12-10T11:10:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210usa01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/usa-sports-announces-45plus-match-slate-for-2026-27-lovb-season-on-usa-network-and-fandango-stream-171014/20261210usa01/",
+  "published": "2026-12-10T11:00:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210netflix06",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/alden-ehrenreich-ebon-moss-bachrach-and-sarah-pidgeon-will-co-star-alongside-meryl-streep-and-kevin-kline-in-netflixs-adaptation-of-the-corrections-870113/20261210netflix06/",
+  "published": "2026-12-10T10:31:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210hbo02",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/hbo-original-documentary-theyre-here-debuts-december-29-932513/20261210hbo02/",
+  "published": "2026-12-10T10:02:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210cbs01",
+  "url": "http://www.thefutoncritic.com/video/2026/12/10/video-matthew-gray-gubler-and-melissa-fumero-are-on-the-case-in-the-official-trailer-for-new-cbs-original-series-einstein-premiering-feb-12-734510/20261210cbs01/",
+  "published": "2026-12-10T09:55:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210hulu02",
+  "url": "http://www.thefutoncritic.com/video/2026/12/10/video-trailer-and-key-art-hulus-the-spot-127410/20261210hulu02/",
+  "published": "2026-12-10T09:30:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210discovery01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/december-highlights-on-discovery-channel-125413/20261210discovery01/",
+  "published": "2026-12-10T09:05:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210abc01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/ring-in-the-joy-of-christmas-morning-with-disney-parks-magical-christmas-day-parade-premiering-friday-dec-25-on-abc-disneyplus-and-hulu-926411/20261210abc01/",
+  "published": "2026-12-10T09:04:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210amazon02",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/skates-sharpened-season-loading-prime-video-debuts-first-look-images-for-season-two-of-global-hit-series-off-campus-924412/20261210amazon02/",
+  "published": "2026-12-10T09:03:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210e01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/e-brings-back-the-iconic-series-fashion-police-and-taps-global-media-personality-tan-france-as-host-474014/20261210e01/",
+  "published": "2026-12-10T09:00:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210amazon01",
+  "url": "http://www.thefutoncritic.com/video/2026/12/10/video-prime-video-reveals-official-trailer-for-new-original-series-bloodaxe-from-the-creator-of-vikings-23415/20261210amazon01/",
+  "published": "2026-12-10T09:00:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210food01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/food-network-takes-culinary-competition-to-the-seas-in-wildcard-kitchen-high-rollers-at-sea-premiering-tuesday-january-5th-at-9pm-et-pt-912511/20261210food01/",
+  "published": "2026-12-10T08:09:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210hbo01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/season-2-of-the-hbo-original-drama-series-a-knight-of-the-seven-kingdoms-debuts-february-21-811514/20261210hbo01/",
+  "published": "2026-12-10T08:07:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210netflix05",
+  "url": "http://www.thefutoncritic.com/video/2026/12/10/video-gabriel-iglesias-lone-star-fluffy-official-trailer-netflix-112514/20261210netflix05/",
+  "published": "2026-12-10T08:01:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210starz01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/starz-reveals-first-look-at-matthew-macfadyen-and-claire-foy-in-you-are-here-david-nicholls-highly-anticipated-romance-adaptation-set-to-air-in-2027-118015/20261210starz01/",
+  "published": "2026-12-10T07:01:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210cnn01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/matty-matheson-goes-inside-the-meals-that-unite-restaurant-staff-in-cnn-original-series-from-fremantles-beach-house-pictures-576012/20261210cnn01/",
+  "published": "2026-12-10T06:32:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210bbc01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/the-loch-ness-mysteries-begins-filming-as-further-casting-announced-for-the-bbc-drama-475013/20261210bbc01/",
+  "published": "2026-12-10T06:21:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210hulu01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/first-look-hulu-original-series-am-i-being-unreasonable-third-and-final-season-17012/20261210hulu01/",
+  "published": "2026-12-10T06:02:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210netflix04",
+  "url": "http://www.thefutoncritic.com/video/2026/12/10/video-grotesqqque-official-trailer-netflix-10114/20261210netflix04/",
+  "published": "2026-12-10T06:01:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210netflix03",
+  "url": "http://www.thefutoncritic.com/video/2026/12/10/video-fight-for-84-official-teaser-netflix-410111/20261210netflix03/",
+  "published": "2026-12-10T05:01:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210netflix01",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/netflix-renews-black-doves-for-a-third-season-117015/20261210netflix01/",
+  "published": "2026-12-10T04:46:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261210netflix02",
+  "url": "http://www.thefutoncritic.com/news/2026/12/10/echoes-of-a-killer-comes-to-netflix-on-february-12-719014/20261210netflix02/",
+  "published": "2026-12-10T03:24:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261209netflix06",
+  "url": "http://www.thefutoncritic.com/video/2026/12/09/video-mission-cross-2-official-trailer-netflix-719011/20261209netflix06/",
+  "published": "2026-12-09T16:01:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261209espn04",
+  "url": "http://www.thefutoncritic.com/ratings/2026/12/09/cowboys-seahawks-deliver-espns-most-watched-week-13-mnf-game-ever-with-194m-viewers-477010/20261209espn04/",
+  "published": "2026-12-09T15:17:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "The Futon Critic",
+  "title": "20261208bet02",
+  "url": "http://www.thefutoncritic.com/news/2026/12/08/bet-to-premiere-holiday-comedy-naughty-or-nice-from-kaymouche-productions-starring-11-year-old-entertainer-and-executive-producer-king-moore-on-christmas-eve-176010/20261208bet02/",
+  "published": "2026-12-08T07:05:00+00:00",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "JustWatch",
+  "title": "jean michel",
+  "url": "https://www.justwatch.com/us/movie/jean-michel",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "JustWatch",
+  "title": "mysaa",
+  "url": "https://www.justwatch.com/us/movie/mysaa",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Rolling Stone",
+  "title": "_static",
+  "url": "https://www.rollingstone.com/_static/??-eJyVktFuwyAMRX9olCqrpu1h2rcAcRI0gxE2qfL3I2kiLeoLfQJh7uXaB31PylEUiKITltFH1ik49X8/IlmDaijRiad66PhUoBly9j3wpRbedIMjRZBcWLRhBmFti8desywIzR7AisFkN+3qgXJQPnppdhiIBPIuT8Wid83aDGMdRV16n8HJNgM0y7mhdU57odmYyfk6U55MBmXNEW/Im65v9hFKaq5QiNXcbUletjgE9WJIFVmsjZ36Q2MB24FVm7AleQ206cPawuNJI2hW8FJSLTz/OJkgAOvZpwcmQvRxZKnxVXftumdAayqKF8NLbMc/FcsqZTp8VsqKxbvfjfRP+P76+LzZzl7fbzD8AYqjR8Y=",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Dramas.pk",
+  "title": "",
+  "url": "https://dramas.pk/",
+  "published": "2026-09-26T05:48:19+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "ARY Digital (official site)",
+  "title": "",
+  "url": "https://arydigital.tv/",
+  "published": "2026-12-09T13:29:49.976Z",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694643 jaafar jackson reflects on preparing to play michael jackson",
+  "url": "https://www.geo.tv/latest/694643-jaafar-jackson-reflects-on-preparing-to-play-michael-jackson",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694651 pakistan says water scarcity major regional challenge",
+  "url": "https://www.geo.tv/latest/694651-pakistan-says-water-scarcity-major-regional-challenge",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694646 don mclean the singer songwriter behind american pie dies at 81",
+  "url": "https://www.geo.tv/latest/694646-don-mclean-the-singer-songwriter-behind-american-pie-dies-at-81",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694640 alec baldwin gushes over wife",
+  "url": "https://www.geo.tv/latest/694640-alec-baldwin-gushes-over-wife",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694641 security council set to postpone poll to select next un chief",
+  "url": "https://www.geo.tv/latest/694641-security-council-set-to-postpone-poll-to-select-next-un-chief",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694637 robert eggers on werwulf darkest film i could make",
+  "url": "https://www.geo.tv/latest/694637-robert-eggers-on-werwulf-darkest-film-i-could-make",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694638 eisenkot ousts netanyahu as israels pm in parliamentary vote",
+  "url": "https://www.geo.tv/latest/694638-eisenkot-ousts-netanyahu-as-israels-pm-in-parliamentary-vote",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694633 mark zuckerberg announces priscilla chan is pregnant with fourth child",
+  "url": "https://www.geo.tv/latest/694633-mark-zuckerberg-announces-priscilla-chan-is-pregnant-with-fourth-child",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694630 alec baldwin takes jab at michael caines oscar win days after actors death",
+  "url": "https://www.geo.tv/latest/694630-alec-baldwin-takes-jab-at-michael-caines-oscar-win-days-after-actors-death",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694629 owl suspected of attacking nearly 40 people captured in us but attacks continue",
+  "url": "https://www.geo.tv/latest/694629-owl-suspected-of-attacking-nearly-40-people-captured-in-us-but-attacks-continue",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694627 mark zuckerberg announced baby no 4 with candid instagram selfie",
+  "url": "https://www.geo.tv/latest/694627-mark-zuckerberg-announced-baby-no-4-with-candid-instagram-selfie",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694626 nasa spacecraft designed to last 30 months shuts down after 25 years",
+  "url": "https://www.geo.tv/latest/694626-nasa-spacecraft-designed-to-last-30-months-shuts-down-after-25-years",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694624 ticketmaster class action lawsuit verdict 2026 who qualifies for a payout and when",
+  "url": "https://www.geo.tv/latest/694624-ticketmaster-class-action-lawsuit-verdict-2026-who-qualifies-for-a-payout-and-when",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694621 umass amherst all clear police confirm no firearm campus operations resume",
+  "url": "https://www.geo.tv/latest/694621-umass-amherst-all-clear-police-confirm-no-firearm-campus-operations-resume",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694620 us satellites capture first ever images inside chinas secretive spaceplane",
+  "url": "https://www.geo.tv/latest/694620-us-satellites-capture-first-ever-images-inside-chinas-secretive-spaceplane",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694616 us pushes for hormuz traffic increase at industry meeting say sources",
+  "url": "https://www.geo.tv/latest/694616-us-pushes-for-hormuz-traffic-increase-at-industry-meeting-say-sources",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694619 whats museo de la moda everything to know buyer of princess dianas revenge dress",
+  "url": "https://www.geo.tv/latest/694619-whats-museo-de-la-moda-everything-to-know-buyer-of-princess-dianas-revenge-dress",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694596 timothee chalamet baffled over fans review for dune 3",
+  "url": "https://www.geo.tv/latest/694596-timothee-chalamet-baffled-over-fans-review-for-dune-3",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694618 new york judge rules luigi mangione can be prosecuted in ceo killing",
+  "url": "https://www.geo.tv/latest/694618-new-york-judge-rules-luigi-mangione-can-be-prosecuted-in-ceo-killing",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694612 pakistan charges india with weaponising water backing militant groups at un conference",
+  "url": "https://www.geo.tv/latest/694612-pakistan-charges-india-with-weaponising-water-backing-militant-groups-at-un-conference",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694617 eamonn holmes dies aged 67 ruth langsford reveals their relationships greatest gift",
+  "url": "https://www.geo.tv/latest/694617-eamonn-holmes-dies-aged-67-ruth-langsford-reveals-their-relationships-greatest-gift",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694615 putins four hour long press conference key takeaways",
+  "url": "https://www.geo.tv/latest/694615-putins-four-hour-long-press-conference-key-takeaways",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694609 princess kate excites fans with christmas magic music",
+  "url": "https://www.geo.tv/latest/694609-princess-kate-excites-fans-with-christmas-magic-music",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694614 tv legend eamonn holmes passes away at 67",
+  "url": "https://www.geo.tv/latest/694614-tv-legend-eamonn-holmes-passes-away-at-67",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694595 geminid meteor shower peaks december 13 14 how to watch years best display",
+  "url": "https://www.geo.tv/latest/694595-geminid-meteor-shower-peaks-december-13-14-how-to-watch-years-best-display",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694608 why modern movie cgi fails to match films from decades ago",
+  "url": "https://www.geo.tv/latest/694608-why-modern-movie-cgi-fails-to-match-films-from-decades-ago",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694606 watch ishowspeed tries to knock down chinese robot eventually gives up",
+  "url": "https://www.geo.tv/latest/694606-watch-ishowspeed-tries-to-knock-down-chinese-robot-eventually-gives-up",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694601 anthropic ceo dario amodei named times person of the year",
+  "url": "https://www.geo.tv/latest/694601-anthropic-ceo-dario-amodei-named-times-person-of-the-year",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694597 jacob elordi margot robbie to take over met gala 2027 as co chairs",
+  "url": "https://www.geo.tv/latest/694597-jacob-elordi-margot-robbie-to-take-over-met-gala-2027-as-co-chairs",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694604 kash patels secret visit to moscow what you need to know",
+  "url": "https://www.geo.tv/latest/694604-kash-patels-secret-visit-to-moscow-what-you-need-to-know",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694599 palce releases emotional video",
+  "url": "https://www.geo.tv/latest/694599-palce-releases-emotional-video",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694603 ai boss amodei who warned of human extinction named times 2026 person of the year",
+  "url": "https://www.geo.tv/latest/694603-ai-boss-amodei-who-warned-of-human-extinction-named-times-2026-person-of-the-year",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694581 timothee chalamet robert pattinson crossover takes over social media",
+  "url": "https://www.geo.tv/latest/694581-timothee-chalamet-robert-pattinson-crossover-takes-over-social-media",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694589 brad pitt eyes family reunion after angelina jolie agreement",
+  "url": "https://www.geo.tv/latest/694589-brad-pitt-eyes-family-reunion-after-angelina-jolie-agreement",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694591 crocodiles used to disappear victims found at ecuador cartel property official say",
+  "url": "https://www.geo.tv/latest/694591-crocodiles-used-to-disappear-victims-found-at-ecuador-cartel-property-official-say",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694584 prince harry fails to make power move against king charles camilla",
+  "url": "https://www.geo.tv/latest/694584-prince-harry-fails-to-make-power-move-against-king-charles-camilla",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694579 pm shehbaz vows to fulfil intl obligations under un human rights framework",
+  "url": "https://www.geo.tv/latest/694579-pm-shehbaz-vows-to-fulfil-intl-obligations-under-un-human-rights-framework",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694588 watch polish firefighters pull nine bison weighing over 500kg each from muddy swamp",
+  "url": "https://www.geo.tv/latest/694588-watch-polish-firefighters-pull-nine-bison-weighing-over-500kg-each-from-muddy-swamp",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694586 uk imposes blanket visa suspension on entire country for first time heres everything to know",
+  "url": "https://www.geo.tv/latest/694586-uk-imposes-blanket-visa-suspension-on-entire-country-for-first-time-heres-everything-to-know",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694575 prince harry brings princess diana back to life",
+  "url": "https://www.geo.tv/latest/694575-prince-harry-brings-princess-diana-back-to-life",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694576 taylor swift surprises longtime fan during scl event endless joy",
+  "url": "https://www.geo.tv/latest/694576-taylor-swift-surprises-longtime-fan-during-scl-event-endless-joy",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694582 star wars knights of the old republic remake leaks early trailer screenshots game pass confirmed",
+  "url": "https://www.geo.tv/latest/694582-star-wars-knights-of-the-old-republic-remake-leaks-early-trailer-screenshots-game-pass-confirmed",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694580 dar stresses sustained engagement to strengthen pakistan us partnership",
+  "url": "https://www.geo.tv/latest/694580-dar-stresses-sustained-engagement-to-strengthen-pakistan-us-partnership",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694578 kim kardashian princess dianas revenge dress mystery deepens",
+  "url": "https://www.geo.tv/latest/694578-kim-kardashian-princess-dianas-revenge-dress-mystery-deepens",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694567 iranian province closes schools universities to save energy",
+  "url": "https://www.geo.tv/latest/694567-iranian-province-closes-schools-universities-to-save-energy",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694573 princess kate mentions williams grief after harrys stance on diana",
+  "url": "https://www.geo.tv/latest/694573-princess-kate-mentions-williams-grief-after-harrys-stance-on-diana",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694568 noah kahan pens emotional reflection on tour ending",
+  "url": "https://www.geo.tv/latest/694568-noah-kahan-pens-emotional-reflection-on-tour-ending",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "Mirror — Showbiz",
+  "title": "anthony joshua tyson fury coin 37962267",
+  "url": "https://www.mirror.co.uk/sport/boxing/anthony-joshua-tyson-fury-coin-37962267",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "sports-section"
+ },
+ {
+  "source": "Mirror — Showbiz",
+  "title": "hearn white piers morgan fight 37962183",
+  "url": "https://www.mirror.co.uk/sport/boxing/hearn-white-piers-morgan-fight-37962183",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "sports-section"
+ },
+ {
+  "source": "Mirror — Showbiz",
+  "title": "tyson fury anthony joshua weight 37965352",
+  "url": "https://www.mirror.co.uk/sport/boxing/tyson-fury-anthony-joshua-weight-37965352",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "sports-section"
+ },
+ {
+  "source": "Mirror — Showbiz",
+  "title": "tyson fury brutally snubs anthony 37966154",
+  "url": "https://www.mirror.co.uk/sport/boxing/tyson-fury-brutally-snubs-anthony-37966154",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "sports-section"
+ },
+ {
+  "source": "Mirror — Showbiz",
+  "title": "chelsea emmanuel emegha penalty miss 37964060",
+  "url": "https://www.mirror.co.uk/sport/football/news/chelsea-emmanuel-emegha-penalty-miss-37964060",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "sports-section"
+ },
+ {
+  "source": "Mirror — Showbiz",
+  "title": "liverpool squad iraola florian wirtz 37965717",
+  "url": "https://www.mirror.co.uk/sport/football/news/liverpool-squad-iraola-florian-wirtz-37965717",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "sports-section"
+ },
+ {
+  "source": "Mirror — Showbiz",
+  "title": "man united january transfer window 37964244",
+  "url": "https://www.mirror.co.uk/sport/football/news/man-united-january-transfer-window-37964244",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "sports-section"
+ },
+ {
+  "source": "Mirror — Showbiz",
+  "title": "fallon sherrock luke littler win 37964350",
+  "url": "https://www.mirror.co.uk/sport/other-sports/darts/fallon-sherrock-luke-littler-win-37964350",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "sports-section"
+ },
+ {
+  "source": "Mirror — Showbiz",
+  "title": "bbc commentator ian robertson rugby 37962632",
+  "url": "https://www.mirror.co.uk/sport/rugby-union/bbc-commentator-ian-robertson-rugby-37962632",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "sports-section"
+ },
+ {
+  "source": "TMZ",
+  "title": "Dr. Fauci Offered to Share Prescription Drugs With Aide, Private Emails Reveal",
+  "url": "https://www.tmz.com/2026/12/10/anthony-fauci-offered-assistant-ambien/",
+  "published": "2026-12-10T16:45:43-08:00",
   "via": "rss",
   "reason": "not-today"
  },
  {
   "source": "TMZ",
-  "title": "Brandi Glanville Undergoes Laser Treatment as She Heals From Health Problems",
-  "url": "https://www.tmz.com/2026/12/10/brandi-glanville-laser-treatment-amid-skin-troubles/",
-  "published": "2026-12-10T15:30:20-08:00",
-  "via": "rss",
-  "reason": "not-today"
- },
- {
-  "source": "TMZ",
-  "title": "70-Year-Old Socialite Found Dead After Going Missing Following Charity Gala",
-  "url": "https://www.tmz.com/2026/12/10/linda-beall-dead/",
-  "published": "2026-12-10T15:39:44-08:00",
-  "via": "rss",
-  "reason": "not-today"
- },
- {
-  "source": "TMZ",
-  "title": "Meghan Markle's Father Thomas Arraigned on Child Porn Charges, Pleads Not Guilty",
-  "url": "https://www.tmz.com/2026/12/10/thomas-markle-pleads-not-guilty/",
-  "published": "2026-12-10T15:00:59-08:00",
+  "title": "Fyre Festival's Andy King Ready for Fiji Redemption Without Billy McFarland",
+  "url": "https://www.tmz.com/2026/12/10/andy-king-criticizes-billy-mcfarland-amid-new-fyre-festival/",
+  "published": "2026-12-10T16:10:35-08:00",
   "via": "rss",
   "reason": "not-today"
  },
  {
   "source": "Interesting Engineering",
-  "title": "US Air Force-backed startup scales 3D printing claiming 50x speed and 90% lower costs",
-  "url": "https://interestingengineering.com/innovation/us-air-force-backed-startup-3d-printing",
-  "published": "Thu, 10 Dec 2026 22:57:17 +0000",
+  "title": "Autonomous drone lands on ship moving at 12 knots using GPS-denied navigation",
+  "url": "https://interestingengineering.com/military/autonomous-drone-gps-denied-navigation",
+  "published": "Fri, 11 Dec 2026 00:49:33 +0000",
+  "via": "rss",
+  "reason": "fallback-blocked-non-entertainment"
+ },
+ {
+  "source": "Interesting Engineering",
+  "title": "Model America: Retired supercomputer maps 98% of all US buildings to save energy​",
+  "url": "https://interestingengineering.com/energy/us-supercomputer-maps-buildings",
+  "published": "Fri, 11 Dec 2026 00:12:43 +0000",
   "via": "rss",
   "reason": "fallback-blocked-non-entertainment"
  },
  {
   "source": "Bored Panda",
-  "title": "Trump’s Blunt Response To Reporter’s Story Is Being Called His Funniest Moment Ever As Video Racks Up Millions Of Views",
-  "url": "https://www.boredpanda.com/trump-blunt-response-reporter-viral-video/",
-  "published": "Thu, 10 Dec 2026 23:02:57 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
- },
- {
-  "source": "Bored Panda",
-  "title": "Woman’s Non-Negotiables For Her Fiancé Spark Heated Gender Debate, As People Say The Same Thing",
-  "url": "https://www.boredpanda.com/woman-fiance-non-negotiables-gender-debate/",
-  "published": "Thu, 10 Dec 2026 22:48:32 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
- },
- {
-  "source": "LADbible",
-  "title": "Baba Vanga's three remaining 2026 'predictions', from alien spaceship to Putin's fall",
-  "url": "https://www.ladbible.com/news/world-news/baba-vanga-three-remaining-2026-predictions-837837-20261210",
-  "published": "2026-12-10T23:41:55.552Z",
-  "via": "rss",
-  "reason": "not-today"
- },
- {
-  "source": "TechCrunch",
-  "title": "It shouldn’t be this easy to launch an online smear campaign",
-  "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-  "published": "Thu, 10 Dec 2026 23:08:36 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
- },
- {
-  "source": "TechCrunch",
-  "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-  "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
-  "published": "Thu, 10 Dec 2026 22:56:36 +0000",
+  "title": "Nicky Hilton’s ‘Groveling’ Apology Over Nanny’s Lobster Salad Order Backfires: “I See Her PR Person Stepped In”",
+  "url": "https://www.boredpanda.com/nicky-hilton-nanny-lobster-salad-apology/",
+  "published": "Fri, 11 Dec 2026 00:14:33 +0000",
   "via": "rss",
   "reason": "fallback-blocked-non-entertainment"
  }

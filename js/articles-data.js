@@ -396596,5 +396596,387 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 21:32:01 +0000"
+  },
+  "1cppm0c": {
+    "id": "1cppm0c",
+    "type": "news",
+    "headline": "Love War Trailer Unveils Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal in Sanjay Leela Bhansali Drama",
+    "dek": "The official trailer for Sanjay Leela Bhansali's upcoming movie Love War has been released, showcasing a complex love triangle set against the backdrop of the 1971 Bangladesh Liberation War.",
+    "body": [
+      {
+        "h": "First Look at the Narrative",
+        "p": [
+          "The newly launched preview for Sanjay Leela Bhansali's upcoming directorial venture offers viewers an early glimpse into a dramatic tale centering around two close companions and a single woman. Set during the 1971 Bangladesh Liberation War, the plot examines how personal affections can disrupt even the strongest of bonds.",
+          "The story brings together three prominent actors in leading roles, building anticipation for the theatrical release through high emotional stakes and wartime tension."
+        ]
+      },
+      {
+        "h": "Characters and Plot Dynamics",
+        "p": [
+          "Ranbir Kapoor takes on the role of Samar, while Vicky Kaushal appears as Karam. Both men serve as fighter pilots and share a deep, established friendship, always supporting one another.",
+          "Alia Bhatt portrays Rozy, a cabaret performer who enters the lives of both pilots. Her presence initiates a gradual shift in the dynamic between the two friends as romantic feelings complicate their prior loyalty."
+        ]
+      },
+      {
+        "h": "Battlefield Duty Versus Personal Rivalry",
+        "p": [
+          "Despite mounting personal friction over Rozy, Samar and Karam continue to perform their military duties together, flying missions amidst the conflict of the 1971 Bangladesh Liberation War. Their professional commitment on the battlefield remains unaffected by their private disagreements.",
+          "A notable dialogue exchange highlighted in the preview features Karam stating that everything is fair in love and war, to which Samar counters that such a rule does not apply to friendship. The preview also reveals intense moments, including an injured Karam grabbing Samar by the collar before letting go."
+        ]
+      },
+      {
+        "h": "Director's Signature Aesthetic",
+        "p": [
+          "The preview exhibits several distinct visual signatures associated with Sanjay Leela Bhansali, featuring elaborate sets, intricate costumes, and carefully composed dramatic frames throughout.",
+          "Musical elements also shape the atmosphere of the project, with the production banner Bhansali Productions characterizing the film as a Ballad in Motion."
+        ]
+      },
+      {
+        "h": "Collaboration History and Cast Connections",
+        "p": [
+          "This project marks another collaboration between Ranbir Kapoor and the filmmaker, following Saawariya, which served as the actor's feature film debut. Meanwhile, Alia Bhatt previously worked with the director on Gangubai Kathiawadi.",
+          "For Vicky Kaushal, this upcoming feature represents his first professional partnership with Sanjay Leela Bhansali."
+        ]
+      },
+      {
+        "h": "Release Details and Distribution",
+        "p": [
+          "The feature film is scheduled to arrive in theaters worldwide on January 21, 2027. International distribution will be managed by Marudhar Entertainment Network.",
+          "Audiences will be able to watch the movie in Hindi, Tamil, and Telugu languages, accompanied by English subtitles. The total runtime for the project is specified as two hours and 45 minutes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The trailer for Sanjay Leela Bhansali's Love War has debuted, showcasing a wartime love triangle starring Ranbir Kapoor, Vicky Kaushal, and Alia Bhatt. Set against the 1971 Bangladesh Liberation War, the film is scheduled for a worldwide cinematic release on January 21, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Love War is directed by Sanjay Leela Bhansali.",
+      "The film stars Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
+      "Ranbir Kapoor plays Samar, Vicky Kaushal plays Karam, and Alia Bhatt plays Rozy.",
+      "The story is set during the 1971 Bangladesh Liberation War.",
+      "The film releases worldwide in cinemas on January 21, 2027.",
+      "International distribution is handled by Marudhar Entertainment Network.",
+      "The movie releases in Hindi, Tamil, and Telugu with English subtitles.",
+      "The runtime is two hours and 45 minutes.",
+      "Ranbir Kapoor previously worked with the director on Saawariya.",
+      "Alia Bhatt previously worked with the director on Gangubai Kathiawadi."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal",
+        "Sanjay Leela Bhansali"
+      ],
+      "titles": [
+        "Love War",
+        "Saawariya",
+        "Gangubai Kathiawadi"
+      ]
+    },
+    "keywords": [
+      "Love War trailer",
+      "Ranbir Kapoor Love War",
+      "Alia Bhatt Vicky Kaushal",
+      "Sanjay Leela Bhansali film"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/10163741/Miss-Malini-Wordpress-Images-2026-12-10T163706.284.jpg",
+        "caption": "Love War Trailer Unveils Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal in Sanjay Leela Bhansali Drama",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-12-11T00:52:59Z"
+  },
+  "1tdz5yx": {
+    "id": "1tdz5yx",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Collection Day 7: Salman Khan Starrer Crosses Rs 46 Crore Worldwide",
+    "dek": "Salman Khan's latest cinematic outing wraps up its first week in cinemas, bringing in a worldwide gross of Rs 46.40 crore while trailing behind his previous release by a wide margin.",
+    "body": [
+      {
+        "h": "First Week Box Office Overview",
+        "p": [
+          "Salman Khan's feature film 'Maatrubhumi' has officially concluded its initial seven-day theatrical run. According to industry trackers, the movie managed to register a worldwide gross collection totaling Rs 46.40 crore by the end of its first week in theatres.",
+          "On its seventh day, which fell on Thursday, December 10, the project brought in an India net collection of Rs 1.60 crore. This latest daily figure contributed to a cumulative domestic net total of Rs 29.85 crore across the entire opening week."
+        ]
+      },
+      {
+        "h": "Domestic and International Contributions",
+        "p": [
+          "Looking closely at the domestic breakdown, the film's India gross earnings reached Rs 35.30 crore during its first seven days on the silver screen. Meanwhile, international markets provided additional support, contributing Rs 11.10 crore to the global sum.",
+          "The theatrical run was spread across thousands of screenings nationwide, though the figures indicate that the momentum slowed down considerably as the week progressed past the initial weekend."
+        ]
+      },
+      {
+        "h": "Weekday Slump and Daily Trends",
+        "p": [
+          "The project debuted on Friday, December 4, pulling in an opening day India net collection of Rs 6.75 crore. Collections saw a slight bump over the weekend, peaking on Sunday when the film added Rs 7.75 crore domestically.",
+          "However, ticket sales took a sharp downward turn once weekdays commenced. Monday numbers dropped to Rs 2.50 crore, followed by steady declines through Wednesday until reaching the Thursday collection of Rs 1.60 crore, marking an 8.6 percent drop from the previous day."
+        ]
+      },
+      {
+        "h": "Theater Occupancy and Screenings",
+        "p": [
+          "Throughout its seventh day, 'Maatrubhumi' was screened across 7,663 shows throughout the country. The overall theatre occupancy hovered at a modest 7 percent, reflecting a relatively quiet turnout from weekday audiences.",
+          "When broken down by showtimes, the Hindi 2D version recorded 4.69 percent occupancy during morning slots, which gradually improved throughout the day to peak at 8.38 percent during night screenings."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "The movie features Bollywood superstar Salman Khan in the primary protagonist role. He is joined on screen by a supporting cast that includes Chitrangada Singh, Ankur Bhatia, Zeyn Shaw, and Yashpal Sharma.",
+          "Despite boasting a prominent ensemble and crossing the Rs 46 crore global milestone, the overall box office trajectory has fallen short of expectations set by previous blockbusters starring the actor."
+        ]
+      },
+      {
+        "h": "Comparison with 'Sikandar'",
+        "p": [
+          "A comparison with Salman Khan's prior release, 'Sikandar', highlights a stark contrast in box office stamina. During its own seventh day in April 2025, 'Sikandar' actually saw a 14.3 percent increase in collections compared to the day before.",
+          "By the end of its first week, 'Sikandar' had amassed a massive worldwide gross of Rs 161.41 crore, leaving 'Maatrubhumi' trailing behind by roughly Rs 115 crore in global comparisons."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's 'Maatrubhumi' has wrapped up its first week in cinemas with a worldwide gross of Rs 46.40 crore following a noticeable weekday decline. The film's domestic performance and overall theatre occupancy trail significantly behind the opening week figures recorded by his previous project, 'Sikandar'."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi earned Rs 46.40 cr worldwide in its first week",
+      "India net earnings on Thursday, December 10 were Rs 1.60 cr",
+      "Cumulative domestic net collection reached Rs 29.85 cr",
+      "India gross stands at Rs 35.30 cr",
+      "Overseas markets contributed Rs 11.10 cr",
+      "Daily collections saw an 8.6% decline compared to Wednesday's Rs 1.75 cr",
+      "The film played across 7,663 shows on its seventh day",
+      "Opening day India net collections on Friday, December 4 were Rs 6.75 cr",
+      "Saturday collections were Rs 7 cr",
+      "Sunday collections reached Rs 7.75 cr",
+      "Monday collections fell to Rs 2.50 cr",
+      "Sikandar collected Rs 4 cr in India net earnings on its seventh day on Saturday, April 5, 2025",
+      "Sikandar's worldwide gross after seven days was Rs 161.41 cr"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Chitrangada Singh",
+        "Ankur Bhatia",
+        "Zeyn Shaw",
+        "Yashpal Sharma",
+        "AR Murugadoss"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Sikandar"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi film",
+      "Maatrubhumi day 7 earnings",
+      "Sikandar vs Maatrubhumi"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136639284,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Maatrubhumi Box Office Collection Day 7: Salman Khan Starrer Crosses Rs 46 Crore Worldwide",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T05:33:35+05:30"
+  },
+  "1ybajyv": {
+    "id": "1ybajyv",
+    "type": "news",
+    "headline": "Angelina Jolie Spotted in Varanasi in a Traditional Desi Kurta After Two Decades",
+    "dek": "Hollywood star Angelina Jolie surprised admirers during her recent trip to the holy city of Varanasi, marking her return to India nearly twenty years after her previous visit.",
+    "body": [
+      {
+        "h": "Surprise Appearance in Varanasi",
+        "p": [
+          "Global celebrity Angelina Jolie created a stir among admirers in India by making an unexpected appearance in the holy city of Varanasi. The international icon was spotted navigating through the historic bylanes of the destination, leaving locals and travelers alike completely astounded.",
+          "The reason behind the Hollywood star's sudden journey to the sacred location has not yet been officially revealed, keeping followers guessing about her current itinerary."
+        ]
+      },
+      {
+        "h": "Traditional Desi Wardrobe",
+        "p": [
+          "During her public outing, the renowned actress opted for a completely traditional look that quickly caught public attention. She donned a light pastel green long kurta paired with off-white trousers, wearing her hair completely open.",
+          "Her graceful local attire immediately drew widespread admiration from onlookers who gathered to catch a glimpse of the visiting star."
+        ]
+      },
+      {
+        "h": "Security and Social Media Buzz",
+        "p": [
+          "The high-profile visit was conducted amidst a tight security cover to ensure the safety of the celebrity while she walked through the crowded urban alleys. Her security detail closely accompanied her throughout the public excursion.",
+          "Soon after her sighting, numerous photographs and video clips documenting her presence began circulating widely across various social media platforms, capturing massive online attention."
+        ]
+      },
+      {
+        "h": "Looking Back at Her 2006 India Visit",
+        "p": [
+          "This journey marks Jolie's first known trip to the country in nearly twenty years, following her previous extensive stay back in 2006. During that earlier visit, she spent approximately five weeks shooting scenes for a specific motion picture.",
+          "At that time, her travels took her to urban centers like Mumbai and Pune, and she was accompanied by her family, including her then-husband Brad Pitt and her children."
+        ]
+      },
+      {
+        "h": "Connection to A Mighty Heart",
+        "p": [
+          "Her 2006 production work in the region was for the feature film titled A Mighty Heart. The project was directed by filmmaker Michael Winterbottom using a screenplay written by John Orloff.",
+          "The cinematic work drew its material from a 2003 memoir carrying the identical title, authored by Mariane Pearl."
+        ]
+      },
+      {
+        "h": "Portraying Mariane Pearl",
+        "p": [
+          "In that particular biographical film, the actress portrayed the lead role of journalist Mariane Pearl. The storyline centered around the tragic real-life events involving her husband, Daniel Pearl, who lost his life in Pakistan in the year 2002.",
+          "Her performance in the movie remains a notable milestone in her extensive career portfolio."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hollywood star Angelina Jolie recently surprised fans by appearing in the holy city of Varanasi wearing a traditional pastel green kurta and off-white pants. This marks her return to the country nearly twenty years after she visited Mumbai and Pune in 2006 to shoot A Mighty Heart."
+        ]
+      }
+    ],
+    "facts": [
+      "Angelina Jolie visited Varanasi on December 10, 2026",
+      "Her previous visit to India was in 2006",
+      "She stayed in India for about 5 weeks in 2006 for A Mighty Heart",
+      "A Mighty Heart was directed by Michael Winterbottom",
+      "The screenplay of A Mighty Heart was written by John Orloff",
+      "The film was based on the 2003 memoir by Mariane Pearl",
+      "Daniel Pearl was killed in Pakistan in 2002"
+    ],
+    "entities": {
+      "people": [
+        "Angelina Jolie",
+        "Michael Winterbottom",
+        "John Orloff",
+        "Mariane Pearl",
+        "Daniel Pearl",
+        "Brad Pitt"
+      ],
+      "titles": [
+        "A Mighty Heart"
+      ]
+    },
+    "keywords": [
+      "Angelina Jolie Varanasi",
+      "Angelina Jolie India visit",
+      "Angelina Jolie desi kurta",
+      "A Mighty Heart 2006"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/10/9500-angelina-jolie.jpg",
+        "caption": "Angelina Jolie Spotted in Varanasi in a Traditional Desi Kurta After Two Decades",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T00:52:59Z"
+  },
+  "1rrtu0v": {
+    "id": "1rrtu0v",
+    "type": "news",
+    "headline": "The Game Awards 2026 Delivers Massive Trailer Premieres and Major Gaming Reveals",
+    "dek": "The Game Awards 2026 brings together major publishers, highly anticipated world premieres, and exciting new titles at the Peacock Theater in Los Angeles.",
+    "body": [
+      {
+        "h": "The Annual Showcase of Major Industry Announcements",
+        "p": [
+          "The Game Awards serves as the premier annual destination where major industry publishers reserve their most important updates and announcements. While platform holders like Nintendo frequently utilize dedicated broadcasts such as Nintendo Directs or Pokémon Presents streams for their biggest properties, the December gala consistently acts as a central hub for wide-ranging world premieres.",
+          "Last year's ceremony set a high benchmark by showcasing major titles including Pragmata, Star Wars: Fate of the Old Republic, Resident Evil Requiem, and Control Resonant. Alongside these massive interactive projects, the event also accommodates cross-medium appearances, such as promotional trailers for newly launched cinematic adaptations like the Street Fighter film."
+        ]
+      },
+      {
+        "h": "Confirmed Appearances and Teased Franchises",
+        "p": [
+          "Host Geoff Keighley built significant anticipation for the event by teasing specific blockbuster appearances ahead of the broadcast. Notably, Keighley confirmed on December 3 that The Witcher would make an appearance during the main showcase, drawing intense interest from fantasy role-playing fans worldwide.",
+          "Additionally, Resident Evil Veronica was strongly teased for the presentation. Given the historic frequency with which the Resident Evil franchise appears at Keighley-branded productions—ranging from the annual gala to Summer Game Fest—its inclusion at the Peacock Theater was widely anticipated."
+        ]
+      },
+      {
+        "h": "Compact Additions, Expansions, and Industry Leaks",
+        "p": [
+          "Beyond headlining reveals, the ceremony features numerous smaller announcements tailored to ongoing communities, including downloadable content characters for fighting games and major expansions for existing live titles. Discussions around potential surprises also circulate through industry leaks, such as chatter surrounding the next project from FromSoftware.",
+          "These varied updates ensure that both casual viewers tracking major narrative franchises and hardcore enthusiasts looking for mechanical additions find substantial content throughout the live-streamed event."
+        ]
+      },
+      {
+        "h": "Grappling-Hook Mechanics in C213",
+        "p": [
+          "Among the standout reveals showcased during the proceedings was C213, a title highlighting a distinct grappling-hook traversal mechanic. The initial trailer provided a strong look at how players will navigate its environments using this dynamic movement system.",
+          "While promotional materials indicated the game is heading to personal computers and unspecified consoles, the end of the trailer explicitly highlighted Steam as the designated platform storefront."
+        ]
+      },
+      {
+        "h": "Co-Op War Machines in Besiege Together",
+        "p": [
+          "Another notable project featured at the event was Besiege Together, a medieval war-machine building experience that challenges players to construct custom weaponry to defeat swarms of approaching enemies.",
+          "Representing the next evolutionary step for the Besiege franchise, this new iteration introduces cooperative elements, allowing groups of players to engineer siege engines together against overwhelming opposition."
+        ]
+      },
+      {
+        "h": "Venue, Schedule, and Ecosystem",
+        "p": [
+          "The Game Awards 2026 takes place physically at the Peacock Theater located in Los Angeles, California. The official event date is December 10, 2026, with live updates and streaming feeds accessible via the official website thegameawards.com.",
+          "Fans unable to attend the venue in person can follow live streams across partnered platforms, including dedicated Twitch coverage, to catch every trailer and winner announcement as they premiere in real time."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Game Awards 2026 at the Peacock Theater in Los Angeles brings major publisher announcements, confirmed appearances from franchises like The Witcher, and prominent trailers for titles such as C213 and Besiege Together. The December 10, 2026 event highlights world premieres, expansions, and industry updates across multiple streaming platforms."
+        ]
+      }
+    ],
+    "facts": [
+      "The Game Awards 2026 took place on December 10, 2026.",
+      "The event was hosted at the Peacock Theater in Los Angeles, California.",
+      "Geoff Keighley teased the appearance of The Witcher on December 3.",
+      "Resident Evil Veronica was teased for an appearance at the show.",
+      "C213 features a grappling-hook traversal mechanic.",
+      "Besiege Together is a medieval war-machine building game with co-op elements."
+    ],
+    "entities": {
+      "people": [
+        "Chris Carter",
+        "Geoff Keighley"
+      ],
+      "titles": [
+        "Pragmata",
+        "Star Wars: Fate of the Old Republic",
+        "Resident Evil Requiem",
+        "Control Resonant",
+        "Street Fighter",
+        "The Witcher",
+        "Resident Evil Veronica",
+        "C213",
+        "Besiege Together",
+        "Besiege"
+      ]
+    },
+    "keywords": [
+      "The Game Awards 2026",
+      "Geoff Keighley",
+      "C213 game trailer",
+      "Besiege Together co-op"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-game-awards-soul.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Game Awards 2026 Delivers Massive Trailer Premieres and Major Gaming Reveals",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 00:20:01 GMT"
   }
 };
