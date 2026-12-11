@@ -399352,5 +399352,400 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 06:45:24 +0000"
+  },
+  "ugzy9q": {
+    "id": "ugzy9q",
+    "type": "news",
+    "headline": "Mahesh Babu's character Rudhra features on Empire magazine's 2027 cover",
+    "dek": "Mahesh Babu's character Rudhra from SS Rajamouli's upcoming film Varanasi has secured a spot on Empire magazine's February 2027 preview cover alongside major global cinematic icons.",
+    "body": [
+      {
+        "h": "Empire Magazine Cover Reveal",
+        "p": [
+          "Mahesh Babu's character Rudhra has made a striking appearance on the illustrated subscriber cover of Empire magazine's February 2027 preview issue. The artwork places the Indian cinematic character directly alongside massive global franchises and recognizable figures slated to hit theatres.",
+          "The digital illustration showcases Rudhra holding a trident while riding a white bull. This inclusion highlights the expanding international reach and high-profile anticipation surrounding upcoming projects originating from the Indian film industry."
+        ]
+      },
+      {
+        "h": "Global Icons on the Preview Issue",
+        "p": [
+          "The special 2027 preview edition features an impressive lineup of characters from across the world of entertainment. Alongside Mahesh Babu's Rudhra, the cover includes Doctor Doom, Superman, and Godzilla.",
+          "Other notable fictional figures rounding out the illustrated assembly are Daredevil, Shrek, Donkey, Gandalf, Gollum, and Ahsoka Tano. Sharing space with such legendary Hollywood names underscores the scale envisioned for the upcoming release."
+        ]
+      },
+      {
+        "h": "Makers Celebrate Global Feature",
+        "p": [
+          "Following the official reveal, the production team took to social media to celebrate the milestone with fans. They shared the artwork online alongside a statement emphasizing the global projection of the project.",
+          "The social media post explicitly stated that the character Rudhra is riding onto the prominent international publication's preview cover next to the biggest characters of the year, amplifying excitement among eager supporters."
+        ]
+      },
+      {
+        "h": "Premise and Star-Studded Cast",
+        "p": [
+          "Directed by SS Rajamouli, Varanasi is mounted as a sweeping globe-trotting action-adventure film. The narrative also incorporates distinct mythological and spiritual elements into its core premise.",
+          "The movie features a prominent ensemble cast led by Mahesh Babu portraying Rudhra. He is joined by Priyanka Chopra Jonas as Mandakini and Prithviraj Sukumaran as Kumbha, with music composed by MM Keeravani."
+        ]
+      },
+      {
+        "h": "Production Progress and Post-Production",
+        "p": [
+          "The film's core shooting schedule wrapped up in November, at which point the project officially transitioned into its post-production phase. Official updates indicated that computer-generated imagery work and re-recording are currently active.",
+          "While dubbing sessions remain pending, the extensive technical requirements highlight the immense visual effects load needed to bring the director's grand vision successfully to life on screen."
+        ]
+      },
+      {
+        "h": "Release Date Speculation and Shifts",
+        "p": [
+          "Varanasi was initially announced to premiere in theatres worldwide on April 7, 2027. However, recent reports suggest that heavy technical and visual effects workloads might cause the film to miss that targeted window.",
+          "Speculation has since pointed toward a potential release in August 2027, with specific dates like August 5 under consideration to capitalize on the Independence Day holiday window. Despite these rumors, the makers have not yet officially confirmed any schedule changes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mahesh Babu's character Rudhra from the film Varanasi has been featured on Empire magazine's February 2027 preview cover alongside major global cinematic characters. While the film was originally scheduled for an April 2027 release, ongoing post-production and heavy visual effects work have sparked speculation about a potential move to August."
+        ]
+      }
+    ],
+    "facts": [
+      "Mahesh Babu stars as Rudhra in Varanasi",
+      "Priyanka Chopra Jonas stars as Mandakini",
+      "Prithviraj Sukumaran stars as Kumbha",
+      "SS Rajamouli is the director of Varanasi",
+      "MM Keeravani is composing the music",
+      "The original release date announced for Varanasi is April 7, 2027",
+      "Filming was completed in November",
+      "Empire magazine featured Rudhra on its February 2027 preview issue cover"
+    ],
+    "entities": {
+      "people": [
+        "Mahesh Babu",
+        "SS Rajamouli",
+        "Priyanka Chopra Jonas",
+        "Prithviraj Sukumaran",
+        "MM Keeravani"
+      ],
+      "titles": [
+        "Varanasi",
+        "Rudhra"
+      ]
+    },
+    "keywords": [
+      "Mahesh Babu Varanasi",
+      "Empire magazine 2027 cover",
+      "SS Rajamouli Varanasi release date",
+      "Rudhra Varanasi movie"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/varanasi-babu-x-doom-113331874-16x9_0.jpeg?VersionId=yuEpZ23PG_TenfbVS2T51GK3arU2IjV8",
+        "caption": "Mahesh Babu's character Rudhra features on Empire magazine's 2027 cover",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 13:06:34 +0530"
+  },
+  "hc73eo": {
+    "id": "hc73eo",
+    "type": "news",
+    "headline": "Alejandro G. Iñárritu to Receive Spirit of Independence Award at 2027 Film Independent Spirit Awards",
+    "dek": "The acclaimed filmmaker will be honored at the upcoming 42nd annual ceremony, which will be hosted by Kate Berlant and John Early on March 6, 2027.",
+    "body": [
+      {
+        "h": "The Spirit of Independence Honor",
+        "p": [
+          "Renowned filmmaker Alejandro G. Iñárritu has been selected to receive a major career honor from Film Independent. The organization announced that the acclaimed director will be presented with the Spirit of Independence Award during the upcoming 2027 ceremony.",
+          "This specific accolade is being awarded at the Spirit Awards for the very first time. Previously a part of the LA Film Festival, the prize acknowledges artists and entertainment industry leaders whose professional paths showcase robust artistic integrity, complete creative freedom, and an enduring dedication to independent cinema."
+        ]
+      },
+      {
+        "h": "A Career of Defying Conventions",
+        "p": [
+          "Film Independent president Juan Devis praised the director's bold career trajectory when announcing the news. Devis highlighted Iñárritu's willingness to take creative risks regardless of financial constraints or conventional boundaries.",
+          "From early critical breakthroughs like Amores perros and 21 Grams to his latest cinematic venture Digger, the director has consistently challenged standard expectations. His filmography serves as a core representation of the creative independence that the newly integrated award seeks to celebrate."
+        ]
+      },
+      {
+        "h": "Director and Collaborator Reflections",
+        "p": [
+          "Expressing his gratitude for the upcoming tribute, Iñárritu thanked Film Independent for their ongoing support of courageous storytelling. He emphasized that true cinematic freedom remains vital for challenging audiences worldwide.",
+          "The filmmaker also noted that he shares this special recognition with all the creative collaborators who have accompanied him throughout his journey. He acknowledged the viewers who continue to make space for thought-provoking movies on the big screen."
+        ]
+      },
+      {
+        "h": "History with the Spirit Awards",
+        "p": [
+          "Iñárritu is no stranger to the Film Independent organization, having collected past accolades from the ceremony. He previously won the Best Feature prize for Birdman, alongside a Special Distinction Award for 21 Grams.",
+          "Beyond his independent circuit triumphs, the director has achieved massive commercial and critical heights, including consecutive Best Director Academy Awards for Birdman and The Revenant."
+        ]
+      },
+      {
+        "h": "Ceremony Details and Hosts",
+        "p": [
+          "The 42nd annual Film Independent Spirit Awards event is scheduled to take place on March 6, 2027. Comedians Kate Berlant and John Early have been tapped to host the high-profile ceremony.",
+          "Organizers expressed excitement over the pairing, noting that the hosts bring a brilliantly unpredictable energy to the table. The event will also feature Roman Coppola acting as a creative consultant to help shape the tone and visual layout of the broadcast."
+        ]
+      },
+      {
+        "h": "New Categories and Green Initiatives",
+        "p": [
+          "The 2027 ceremony introduces several fresh additions to the organization's lineup. Film Independent has added the Best International First Feature category and the Digital Creator Award to reflect a wider scope of global storytelling.",
+          "Additionally, the inaugural Robert Redford Environmental Vision Award will be presented to an American film or television project dealing with crucial climate and ecological themes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Alejandro G. Iñárritu will be honored with the inaugural Spirit of Independence Award at the 42nd annual Film Independent Spirit Awards on March 6, 2027. The ceremony, hosted by Kate Berlant and John Early, will also introduce brand new competitive categories and environmental honors."
+        ]
+      }
+    ],
+    "facts": [
+      "Alejandro G. Iñárritu will receive the Spirit of Independence Award at the 2027 Film Independent Spirit Awards.",
+      "The 42nd annual ceremony will take place on March 6, 2027.",
+      "Kate Berlant and John Early are hosting the ceremony.",
+      "Juan Devis is the president of Film Independent.",
+      "Roman Coppola serves as a creative consultant for the 2027 ceremony.",
+      "Iñárritu's latest film is Digger, starring Tom Cruise."
+    ],
+    "entities": {
+      "people": [
+        "Alejandro G. Iñárritu",
+        "Juan Devis",
+        "Tom Cruise",
+        "Kate Berlant",
+        "John Early",
+        "Roman Coppola",
+        "Robert Redford"
+      ],
+      "titles": [
+        "Birdman",
+        "The Revenant",
+        "Digger",
+        "Amores perros",
+        "21 Grams"
+      ]
+    },
+    "keywords": [
+      "Alejandro G. Iñárritu Spirit Awards",
+      "Spirit of Independence Award 2027",
+      "Film Independent Spirit Awards date",
+      "Kate Berlant John Early Spirit Awards"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2026/09/2296651900.jpg?w=650",
+        "caption": "Alejandro G. Iñárritu to Receive Spirit of Independence Award at 2027 Film Independent Spirit Awards",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 03:30:00 +0000"
+  },
+  "i6def2": {
+    "id": "i6def2",
+    "type": "news",
+    "headline": "Arjun Das Starrer John Doe Announces Netflix Streaming Premier",
+    "dek": "The Tamil psychological crime thriller John Doe, featuring Arjun Das and Sanchana Natarajan, is scheduled to arrive on Netflix in December.",
+    "body": [
+      {
+        "h": "Digital Premiere Details",
+        "p": [
+          "The psychological crime thriller John Doe is officially preparing for its digital rollout. Having completed its theatrical run, the movie will soon be accessible to home audiences.",
+          "Viewers across different regions can anticipate the streaming release on Netflix."
+        ]
+      },
+      {
+        "h": "Plot and Narrative Arc",
+        "p": [
+          "The story follows a police officer stationed along the geographical border separating Kerala and Tamil Nadu. Driven primarily by his instincts, the protagonist continues his pursuit despite mounting skepticism.",
+          "The narrative shifts inward when the investigation unexpectedly intersects with the officer's own history, forcing him to doubt his professional capabilities."
+        ]
+      },
+      {
+        "h": "Cast and Performances",
+        "p": [
+          "Arjun Das takes on the central role of the law enforcement officer, continuing his association with suspenseful narratives. Sanchana Natarajan stars alongside him in the lead ensemble.",
+          "The supporting cast features performances by Srishti, Anupama Kumar, Archana Chandhoke, Badava Gopi, Zaara Vineet Chandhoke, and Niirav S."
+        ]
+      },
+      {
+        "h": "Direction and Creative Team",
+        "p": [
+          "The production was written and directed by Madhumita. The foundational story and screenplay were collaboratively crafted by Madhumita and Nicholas Chevaillier.",
+          "Prasad Devineni and Shobu Yarlagadda served as producers, with Kishore Kedari and Madhumita acting as co-producers, and Sowmya Sharma functioning as creative producer."
+        ]
+      },
+      {
+        "h": "Technical and Crew Credits",
+        "p": [
+          "Preetha Jayaraman ISC managed the cinematography for the project, while the editing work was executed by Vijay Venkataramanan.",
+          "The musical background was composed by Mujeeb Majeed alongside additional music from The Artist 404, with production design handled by Ashwini Kale."
+        ]
+      },
+      {
+        "h": "Action and Design Work",
+        "p": [
+          "The high-stakes stunt sequences in the feature were choreographed jointly by Dinesh Subbarayan and Action Sandhosh.",
+          "Costume design responsibilities were managed by Priya Karan and Priya Harie."
+        ]
+      },
+      {
+        "h": "Release Timeline",
+        "p": [
+          "The film originally opened in cinemas on November 13, 2026, welcoming audiences on the big screen before transitioning to digital platforms.",
+          "The upcoming OTT launch is slated for December 11, 2026, making the title available in Tamil, Telugu, Kannada, Malayalam, and Hindi."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Tamil psychological crime thriller John Doe, starring Arjun Das and Sanchana Natarajan, is set for its digital debut on Netflix on December 11, 2026, following its November 13 theatrical release.",
+          "Directed by Madhumita and produced by Prasad Devineni and Shobu Yarlagadda, the film will stream in Tamil, Telugu, Kannada, Malayalam, and Hindi."
+        ]
+      }
+    ],
+    "facts": [
+      "John Doe released in theatres on November 13, 2026",
+      "John Doe releases on Netflix on December 11, 2026",
+      "Arjun Das and Sanchana Natarajan star in John Doe",
+      "Madhumita wrote and directed John Doe"
+    ],
+    "entities": {
+      "people": [
+        "Arjun Das",
+        "Sanchana Natarajan",
+        "Srishti",
+        "Anupama Kumar",
+        "Archana Chandhoke",
+        "Badava Gopi",
+        "Zaara Vineet Chandhoke",
+        "Niirav S",
+        "Madhumita",
+        "Nicholas Chevaillier",
+        "Prasad Devineni",
+        "Shobu Yarlagadda",
+        "Kishore Kedari",
+        "Sowmya Sharma",
+        "Preetha Jayaraman ISC",
+        "Vijay Venkataramanan",
+        "Mujeeb Majeed",
+        "Ashwini Kale",
+        "Dinesh Subbarayan",
+        "Action Sandhosh",
+        "Priya Karan",
+        "Priya Harie"
+      ],
+      "titles": [
+        "John Doe"
+      ]
+    },
+    "keywords": [
+      "John Doe OTT release date",
+      "Arjun Das John Doe Netflix",
+      "Sanchana Natarajan Tamil thriller",
+      "Madhumita John Doe movie"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/johndoe-46611796926308.jpg",
+        "caption": "Arjun Das Starrer John Doe Announces Netflix Streaming Premier",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 13:03:37 +0530"
+  },
+  "4d3jtj": {
+    "id": "4d3jtj",
+    "type": "news",
+    "headline": "Vevo to Shut Down After 17 Years of Music Video Distribution",
+    "dek": "The iconic music video platform is winding down its operations after nearly two decades, though its massive archive will remain accessible on YouTube.",
+    "body": [
+      {
+        "h": "The End of an Era for a Digital Giant",
+        "p": [
+          "Vevo, the prominent music video platform recognized globally through its frequent presence on YouTube throughout the 2010s, is officially closing its doors after a seventeen-year run. The organization has declared plans to conclude its operations, wrapping up a business model that historically assisted major record labels in distributing and monetizing authorized music videos across the internet.",
+          "The phased transition is slated to see video operations and sales fully wind down by March 30, 2027. Despite the closure of the standalone company, music enthusiasts will not lose access to their favorite visual media, as Vevo has verified that the content will stay accessible on the official YouTube channels of the respective artists."
+        ]
+      },
+      {
+        "h": "Origins and Rise of the Platform",
+        "p": [
+          "Established on December 8, 2009, Vevo originated as a collaborative partnership between Universal Music Group, Sony Music Entertainment, and EMI, with early involvement from Google. Later on, in 2016, Warner Music Group joined by licensing its roster's music videos to the network.",
+          "The primary concept behind the platform was to build a specialized hub for official music videos while providing record labels with a reliable stream of advertising revenue. As YouTube rapidly expanded into a primary destination for music consumption, Vevo successfully connected artists with an expansive digital audience."
+        ]
+      },
+      {
+        "h": "Branding and Milestone Achievements",
+        "p": [
+          "The recognizable Vevo watermark quickly became a signature element of official music releases. Viewers worldwide frequently encountered the branding on music videos produced by major global acts such as Justin Bieber, Lady Gaga, and Adele.",
+          "Additionally, the platform introduced the Vevo Certified award, a notable badge of honor assigned to music videos that surpassed the milestone of one hundred million views. Over its operational lifetime, the network compiled an archive exceeding one million videos, accumulating roughly 250 billion total views globally."
+        ]
+      },
+      {
+        "h": "Expansion Beyond YouTube",
+        "p": [
+          "Beyond its presence on YouTube, the company broadened its reach by distributing music video content across various television platforms and streaming services. It also ventured into original programming and live performance production.",
+          "Through dedicated initiatives like LIFT and DSCVR, the enterprise actively worked to introduce up-and-coming musical talent to wider audiences and new listeners."
+        ]
+      },
+      {
+        "h": "Shifting Industry Trends and Past Changes",
+        "p": [
+          "Although management has not pointed to a single isolated cause for the closure, the decision arrives following years of shifts in consumer habits and business structures. Back in 2018, the company already discontinued its independent website and mobile apps to concentrate entirely on distribution through YouTube and alternative platforms.",
+          "Furthermore, the broader music landscape has evolved significantly since the enterprise's inception. Traditional music videos hold a different place in the market today, with performers increasingly utilizing short-form applications like TikTok and Instagram to promote tracks and engage fans."
+        ]
+      },
+      {
+        "h": "Transition Plans and Label Involvement",
+        "p": [
+          "The responsibilities of distributing and monetizing music videos are increasingly managed directly by digital platforms and record labels themselves. Sony Music Entertainment and Universal Music Group will coordinate separately with Vevo and YouTube to handle the upcoming shift in advertising and video distribution procedures.",
+          "This cooperative effort aims to ensure a smooth administrative handoff as the company concludes its multi-year run in the digital music ecosystem."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Vevo is set to wind down its operations after seventeen years, with sales and video operations scheduled to close by March 30, 2027. Fans will still be able to watch the platform's extensive library of music videos directly on artists' official YouTube channels as Sony Music Entertainment and Universal Music Group manage the transition."
+        ]
+      }
+    ],
+    "facts": [
+      "Vevo is shutting down after 17 years.",
+      "Sales and video operations are scheduled to close by March 30, 2027.",
+      "Vevo was launched on December 8, 2009.",
+      "The platform was a joint venture involving Universal Music Group, Sony Music Entertainment, and EMI, with Google playing a role in its early development.",
+      "Warner Music Group began licensing music videos to Vevo in 2016.",
+      "In 2018, Vevo shut down its standalone website and mobile applications.",
+      "Vevo built a library of more than one million videos with around 250 billion views worldwide."
+    ],
+    "entities": {
+      "people": [
+        "Justin Bieber",
+        "Lady Gaga",
+        "Adele"
+      ],
+      "titles": [
+        "Vevo",
+        "YouTube",
+        "Instagram",
+        "TikTok"
+      ]
+    },
+    "keywords": [
+      "Vevo",
+      "Vevo shutdown",
+      "Sony Music Entertainment",
+      "Universal Music Group",
+      "Vevo history"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/10115306/Untitled-Design-11-1.jpg",
+        "caption": "Vevo to Shut Down After 17 Years of Music Video Distribution",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-12-11T07:53:06Z"
   }
 };

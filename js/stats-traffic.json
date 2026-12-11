@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-11T07:02:50Z",
+  "generated": "2026-12-11T07:53:18Z",
   "realtime": {
-    "active_users": 8
+    "active_users": 11
   },
   "today": {
-    "users": 618,
-    "pageviews": 611,
-    "sessions": 617,
-    "avg_session_seconds": 4.0
+    "users": 650,
+    "pageviews": 643,
+    "sessions": 650,
+    "avg_session_seconds": 3.9
   },
   "last7": {
-    "users": 3618,
-    "pageviews": 3787,
-    "sessions": 3629,
-    "avg_session_seconds": 6.7
+    "users": 3650,
+    "pageviews": 3819,
+    "sessions": 3673,
+    "avg_session_seconds": 6.6
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 1589,
+      "views": 1609,
       "avg_time_seconds": 2.7
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 875,
+      "views": 883,
       "avg_time_seconds": 4.5
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 3478,
-      "users": 3466
+      "sessions": 3507,
+      "users": 3498
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 173,
-      "users": 172
+      "sessions": 178,
+      "users": 177
     },
     {
       "source": "google",
@@ -113,11 +113,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 859
+      "users": 860
     },
     {
       "country": "Singapore",
-      "users": 806
+      "users": 810
     },
     {
       "country": "Hong Kong",
@@ -125,11 +125,11 @@
     },
     {
       "country": "Indonesia",
-      "users": 359
+      "users": 360
     },
     {
       "country": "Brazil",
-      "users": 323
+      "users": 335
     },
     {
       "country": "United Kingdom",
@@ -141,7 +141,7 @@
     },
     {
       "country": "Argentina",
-      "users": 114
+      "users": 117
     },
     {
       "country": "Germany",
@@ -155,7 +155,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 3565
+      "users": 3597
     },
     {
       "device": "mobile",
