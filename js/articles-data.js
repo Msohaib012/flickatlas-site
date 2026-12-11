@@ -398097,5 +398097,418 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 09:03:05 +0530"
+  },
+  "y6phgi": {
+    "id": "y6phgi",
+    "type": "news",
+    "headline": "Gauri Khan's Mumbai Restaurant Torii Shuttered Following Maharashtra FDA Food Safety Crackdown",
+    "dek": "The Khar West establishment co-owned by Gauri Khan is among 25 food businesses in Mumbai to face licence suspension after rigorous state regulator inspections.",
+    "body": [
+      {
+        "h": "Regulatory Crackdown in Mumbai",
+        "p": [
+          "The Maharashtra Food and Drug Administration has taken decisive enforcement action against several hospitality businesses across Greater Mumbai, resulting in the temporary closure of prominent establishments. Among the high-profile casualties of this regulatory sweep is Torii, a well-known dining venue situated in the bustling neighborhood of Khar West. State food safety officials targeted dozens of commercial kitchens to ensure public health compliance.",
+          "The sweeping enforcement operation involved comprehensive checks of multiple hotels, dining establishments, and local food operations throughout the metropolis. Inspectors evaluated operational standards to protect consumers and uphold mandatory public health guidelines across the urban center."
+        ]
+      },
+      {
+        "h": "Licence Suspensions and Deficiencies",
+        "p": [
+          "According to reports detailing the state-level operation, authorities suspended the operating permits and registrations of twenty-five distinct commercial food ventures following inspections carried out on December 9, 2026. These businesses fell short of required legal and sanitary benchmarks mandated by the state regulator.",
+          "Official findings highlighted multiple operational shortcomings uncovered during the surprise checks. Investigators documented substandard conditions related to food handling and preservation, alongside pest issues and inadequate separation practices between raw inventory and finished meals."
+        ]
+      },
+      {
+        "h": "Specific Sanitation and Safety Violations",
+        "p": [
+          "The regulatory body pointed to several recurring violations observed across the inspected sites. Inspectors noted that kitchen staff failed to properly segregate vegetarian dishes from non-vegetarian ingredients, and frequently left prepared ingredients uncovered during storage.",
+          "Furthermore, establishments struggled to maintain correct refrigeration temperatures for perishable items. Investigators also cited a lack of formal food safety management blueprints, missing water test documentation, and the absence of required medical clearance certificates for kitchen workers."
+        ]
+      },
+      {
+        "h": "Broader Impact on Greater Mumbai Businesses",
+        "p": [
+          "While twenty-five operations faced outright permit suspensions due to severe shortcomings, the state agency also extended formal improvement notices to an additional twenty-nine food businesses. This broader administrative push encompassed a wide variety of commercial eateries operating within the region.",
+          "The comprehensive sweep underscores an intensified regulatory focus on urban dining spaces, with authorities stepping up oversight to curb hygiene lapses and enforce stringent food safety protocols across all commercial kitchens."
+        ]
+      },
+      {
+        "h": "Background of the Celebrity-Backed Venture",
+        "p": [
+          "Torii represents a notable entry into the hospitality sector for its prominent co-owner and designer, Gauri Khan. First opened to the public in early 2024, the venue introduced a specialized menu featuring Japanese-inspired Asian cuisine infused with diverse global culinary influences.",
+          "The establishment derives its distinct moniker from traditional architectural gates positioned at Japanese Shinto shrines. Beyond its standard dining areas, the venue gained early public attention for incorporating exclusive features, including a private entry route tailored for family members."
+        ]
+      },
+      {
+        "h": "Part of a Wider Industry Pattern",
+        "p": [
+          "The enforcement action against this Khar West venue arrives closely on the heels of similar regulatory penalties levied against other high-profile celebrity-linked dining spots in the city. Just days prior, the regulatory board suspended operating permits for Neuma, associated with filmmaker Karan Johar.",
+          "Similarly, Scarlett House, a dining establishment linked to actor Malaika Arora, faced parallel licence suspensions over comparable hygiene and food safety infractions, reflecting a widespread enforcement wave hitting celebrity-backed ventures in Mumbai."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gauri Khan's Mumbai restaurant Torii has been shut down following licence suspension actions by the Maharashtra Food and Drug Administration over food safety and hygiene violations. The Khar West establishment was among 25 food businesses inspected on December 9, 2026, that faced regulatory penalties during a wider state crackdown on local eateries."
+        ]
+      }
+    ],
+    "facts": [
+      "Gauri Khan's restaurant Torii is located in Khar West, Mumbai.",
+      "The Maharashtra Food and Drug Administration conducted inspections on December 9, 2026.",
+      "Licences and registrations of 25 food businesses were suspended.",
+      "Torii was launched in early 2024.",
+      "Other establishments affected include Neuma, associated with Karan Johar, and Scarlett House, linked to Malaika Arora."
+    ],
+    "entities": {
+      "people": [
+        "Gauri Khan",
+        "Karan Johar",
+        "Malaika Arora"
+      ],
+      "titles": [
+        "Torii",
+        "Neuma",
+        "Scarlett House"
+      ]
+    },
+    "keywords": [
+      "Torii restaurant",
+      "Gauri Khan",
+      "Maharashtra Food and Drug Administration",
+      "Torii Mumbai",
+      "Khar West"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/Gauri-Khan-restaurant.jpeg",
+        "caption": "Gauri Khan's Mumbai Restaurant Torii Shuttered Following Maharashtra FDA Food Safety Crackdown",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 09:25:50 +0200"
+  },
+  "o21jwk": {
+    "id": "o21jwk",
+    "type": "news",
+    "headline": "Grand Theft Auto 6 Wins Game of the Year at The Game Awards 2026",
+    "dek": "Rockstar Games' open-world epic has taken home the top honor at The Game Awards 2026, just less than a month after its release.",
+    "body": [
+      {
+        "h": "The Victory at The Game Awards 2026",
+        "p": [
+          "Grand Theft Auto 6 has officially captured the most prestigious prize in the gaming industry, securing the Game of the Year title at The Game Awards 2026.",
+          "Released just under a month ago, the open-world epic from Rockstar quickly blew both players and judges away, rising above intense competition during a remarkable year for video games."
+        ]
+      },
+      {
+        "h": "Overwhelming Expectations and Critical Acclaim",
+        "p": [
+          "Given the monumental expectations built up over years of waiting, delivering on its ambitious promises stands as a massive achievement for Rockstar.",
+          "The title launched with nearly flawless critical reviews, driven by meticulous attention to detail across Leonida alongside the engaging story of Jason and Lucia."
+        ]
+      },
+      {
+        "h": "Controversy Surrounding Early Nominations",
+        "p": [
+          "The path to the trophy was not completely smooth, facing initial backlash when nominations were first announced in mid-November.",
+          "Many members of the gaming public questioned the fairness of including a title that had not yet been released to everyday players, while also leading the field with eight total nominations."
+        ]
+      },
+      {
+        "h": "Eligibility and the Voting Process",
+        "p": [
+          "Examining how the awards operate clarifies the situation, as the official eligibility window for the event closed on November 20, accommodating the game's November 19 launch date.",
+          "Furthermore, rules permit publishers to share advance copies with participating media outlets, allowing critics time to evaluate the experience ahead of time."
+        ]
+      },
+      {
+        "h": "Jury Weight and Critical Reception",
+        "p": [
+          "With critics receiving access early—resulting in a 99 out of 100 on Metacritic by November 18—the voting jury made up 90 percent of the final score.",
+          "Public voting accounted for the remaining 10 percent, meaning the triumph primarily mirrors the overwhelmingly favorable reviews from professional critics."
+        ]
+      },
+      {
+        "h": "Stiff Competition and Additional Wins",
+        "p": [
+          "The title faced formidable rivals such as Resident Evil Requiem, Phantom Blade Zero, Control Resonant, 007 First Light, and The Legend of Zelda: Ocarina of Time.",
+          "Beyond the main category, the game triumphed in other fields as well, picking up awards for best Direction, score, narrative, and best actor."
+        ]
+      },
+      {
+        "h": "Looking Forward to the Future",
+        "p": [
+          "The victory feels especially significant since players are still discovering bizarre secrets and hidden encounters throughout the region of Leonida.",
+          "With GTA 6 Online still waiting on the horizon, this Game of the Year winner is well-positioned to define the current generation of gaming for years to come."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Grand Theft Auto 6 won Game of the Year at The Game Awards 2026 despite earlier controversy regarding its pre-release nominations.",
+          "Backed by strong critical scores and additional category wins, the Rockstar title cemented its status following its November 19 release."
+        ]
+      }
+    ],
+    "facts": [
+      "Grand Theft Auto 6 won Game of the Year at The Game Awards 2026",
+      "The Game Awards 2026 nominees were unveiled on November 17, 2026",
+      "Grand Theft Auto 6 received eight nominations",
+      "The official eligibility cutoff for the awards was November 20, 2026",
+      "Grand Theft Auto 6 was released on November 19, 2026",
+      "Metacritic reviews debuted at 99/100 on November 18, 2026",
+      "The voting jury accounts for 90% of the final result",
+      "Public voting accounts for 10% of the final result"
+    ],
+    "entities": {
+      "people": [
+        "Nicholas Becher",
+        "Jason",
+        "Lucia"
+      ],
+      "titles": [
+        "Grand Theft Auto 6",
+        "Grand Theft Auto VI",
+        "Clair Obscur",
+        "Civ",
+        "Elden Ring",
+        "Halo 2",
+        "Resident Evil Requiem",
+        "Phantom Blade Zero",
+        "Control Resonant",
+        "007 First Light",
+        "The Legend of Zelda: Ocarina of Time",
+        "GTA 6 Online",
+        "The Last Of Us",
+        "Pokémon Winds Waves New Eevee Evolution"
+      ]
+    },
+    "keywords": [
+      "Grand Theft Auto 6",
+      "The Game Awards 2026",
+      "Rockstar Games",
+      "Jason and Lucia"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/gta-6-jason_and_lucia-in-car-enjoying-the-breeze.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Grand Theft Auto 6 Wins Game of the Year at The Game Awards 2026",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 04:11:29 GMT"
+  },
+  "1it1yja": {
+    "id": "1it1yja",
+    "type": "news",
+    "headline": "'Avengers: Doomsday' Advance Booking Eyes Rs 200 Crore Mark And Challenges 'Jawan' Opening Record",
+    "dek": "With six days left before its December 17 release, 'Avengers: Doomsday' starring Robert Downey Jr and Chris Evans is nearing the Rs 165 crore mark in gross advance bookings across India.",
+    "body": [
+      {
+        "h": "Surging Advance Bookings Across India",
+        "p": [
+          "The excitement surrounding 'Avengers: Doomsday' at the Indian box office shows no signs of slowing down. With only six days remaining before its scheduled theatrical debut on Thursday, December 17, the superhero feature starring Robert Downey Jr and Chris Evans continues to experience a massive surge in advance reservations.",
+          "Current tracking indicates that the gross collections for advance bookings are rapidly approaching the milestone of Rs 165 crore across the country."
+        ]
+      },
+      {
+        "h": "Detailed Ticket Sales and Gross Figures",
+        "p": [
+          "According to recent metrics provided by Sacnilk, the picture has achieved a gross advance collection of Rs 162.79 crore throughout India, a figure that accounts for blocked seats. When excluding blocked seats, the total stands at an impressive Rs 144.08 crore.",
+          "In terms of volume, the movie has successfully distributed 32.80 lakh tickets so far, with 28.89 lakh tickets accounted for when removing blocked seats. The title managed to pull in an additional Rs 10.39 crore toward its advance reservation total since the morning of Thursday."
+        ]
+      },
+      {
+        "h": "Challenging Shah Rukh Khan's Opening Day Benchmark",
+        "p": [
+          "This unprecedented level of consumer demand has driven the projected opening-day advance booking gross to reach Rs 71.76 crore with blocked seats included. Without blocked seats, that specific figure rests at an estimated Rs 65.64 crore.",
+          "Such stellar numbers position 'Doomsday' within striking distance of the massive opening achieved by Shah Rukh Khan's 'Jawan', which collected Rs 75 crore domestically on its first day. Analysts note, however, that these advance metrics differ from final opening-day earnings, which will incorporate spot bookings once the feature hits theaters."
+        ]
+      },
+      {
+        "h": "Targeting a Rs 200 Crore Debut Weekend",
+        "p": [
+          "Projections for the four-day opening weekend indicate that advance sales are steadily building toward a colossal Rs 200 crore haul. Current estimates break down this trajectory with projected figures of Rs 33.37 crore for Day 2, Rs 30.25 crore for Day 3, and Rs 27.42 crore for Day 4.",
+          "When combined with the anticipated Day 1 advance tally, the four-day aggregate rests near Rs 162.80 crore including blocked seats. Given the six-day window remaining prior to premiere, reaching the Rs 200 crore benchmark purely through advance sales remains a distinct possibility if current momentum holds."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance Breakdown",
+        "p": [
+          "An analysis of ticket sales across different regional markets reveals that the English version is spearheading the commercial momentum in India. The English prints account for an estimated Rs 115.35 crore of the overall advance earnings.",
+          "Meanwhile, the Hindi-dubbed edition has accumulated Rs 36.01 crore, while the Tamil and Telugu iterations have contributed Rs 7.14 crore and Rs 4.29 crore respectively to the grand total."
+        ]
+      },
+      {
+        "h": "Setting New Hollywood Benchmarks",
+        "p": [
+          "The project has already eclipsed several prominent releases regarding pre-release demand, securing its status as one of the strongest Hollywood launches in the Indian market. Its performance has likewise outpaced advance markers established by other major titles such as 'Ramayana'.",
+          "Comparisons have also been drawn with the four-day opening weekend of 'Spider-Man: Brand New Day', which brought in roughly Rs 257.95 crore net and Rs 308.46 crore gross across India. Whether the new ensemble picture can match those theatrical heights will ultimately depend on audience turnout and spot bookings following its midnight premiere."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "'Avengers: Doomsday' is seeing massive advance bookings in India ahead of its December 17 release, nearing Rs 165 crore in gross collections. The Robert Downey Jr and Chris Evans starrer is closing in on Shah Rukh Khan's 'Jawan' opening record and eyeing a Rs 200 crore debut weekend."
+        ]
+      }
+    ],
+    "facts": [
+      "Release date: Thursday, December 17, 2026",
+      "Total gross advance bookings including blocked seats: Rs 162.79 crore",
+      "Total advance bookings excluding blocked seats: Rs 144.08 crore",
+      "Total tickets sold including blocked seats: 32.80 lakh",
+      "Total tickets sold excluding blocked seats: 28.89 lakh",
+      "Projected opening-day advance booking gross including blocked seats: Rs 71.76 crore",
+      "Projected opening-day advance booking gross without blocked seats: Rs 65.64 crore",
+      "Shah Rukh Khan's 'Jawan' opening-day India collection: Rs 75 crore",
+      "Day 2 estimated advance booking: Rs 33.37 crore",
+      "Day 3 estimated advance booking: Rs 30.25 crore",
+      "Day 4 estimated advance booking: Rs 27.42 crore",
+      "English version advance booking contribution: Rs 115.35 crore",
+      "Hindi-dubbed version advance booking contribution: Rs 36.01 crore",
+      "Tamil version advance booking contribution: Rs 7.14 crore",
+      "Telugu version advance booking contribution: Rs 4.29 crore"
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Chris Evans",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Jawan",
+        "Ramayana",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking",
+      "Robert Downey Jr Chris Evans Doomsday",
+      "Avengers Doomsday box office India",
+      "Avengers Doomsday Jawan record"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136641872,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "'Avengers: Doomsday' Advance Booking Eyes Rs 200 Crore Mark And Challenges 'Jawan' Opening Record",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T09:13:11+05:30"
+  },
+  "16x23kw": {
+    "id": "16x23kw",
+    "type": "news",
+    "headline": "Amazon Unveils 'Secret Level' Season 2 Episode Lineup Featuring Halo, Warcraft, and Slay the Spire",
+    "dek": "The adult animated video game anthology series is returning for a 10-episode second season on Prime Video, slated for a Summer 2027 release window.",
+    "body": [
+      {
+        "h": "Season 2 Announcement and Release Window",
+        "p": [
+          "Amazon has officially pulled back the curtain on the upcoming second season of its acclaimed adult animated video game anthology series, Secret Level. Fans of the show can anticipate a planned release window in the summer of 2027.",
+          "The creative team describes the upcoming sophomore outing as a collection of original and mind-bending narratives set across the universes of legendary gaming franchises. The series promises to deliver bigger adventures while blending thrilling, hilarious, and touching journeys that span the history of video gaming."
+        ]
+      },
+      {
+        "h": "Confirmed Video Game Adaptations",
+        "p": [
+          "The sophomore run of the Prime Video anthology will consist of a total of 10 episodes. Each installment will focus on a different renowned gaming intellectual property, offering distinct visual styles and storytelling approaches.",
+          "The officially announced lineup of games being adapted for the new season includes Brawl Stars, Centipede, Halo, Little Nightmares, Metal Slug, Pong, Replaced, Slay the Spire, Warcraft, and Warhammer Age of Sigmar."
+        ]
+      },
+      {
+        "h": "First Season Success and Background",
+        "p": [
+          "The initial season of Secret Level made its debut in December 2024, quickly establishing a major milestone for the streaming platform. It shattered records to become Prime Video's most-watched animated series premiere.",
+          "Building upon that massive audience reception, the first season also earned critical recognition, securing a prestigious Primetime Emmy nomination in the category of Outstanding Sound Editing for an Animated Program."
+        ]
+      },
+      {
+        "h": "Extensive Franchise History in Season 1",
+        "p": [
+          "Before expanding into upcoming titles like Warcraft and Halo, the anthology explored a vast array of other gaming universes during its inaugural run. The first season adapted properties such as Dungeons & Dragons, Sifu, New World, Unreal Tournament, and Warhammer 40,000.",
+          "Additional adaptations featured in the premiere season included PAC-MAN, Crossfire, Armored Core, The Outer Worlds, Mega Man, Exodus, Spelunky, Concord, Honor of Kings, and PlayStation."
+        ]
+      },
+      {
+        "h": "Creative Leadership and Production Team",
+        "p": [
+          "The animated anthology is the brainchild of creator and executive producer Tim Miller, widely recognized for his work on Love, Death and Robots. His leadership is supported by Dave Wilson, who functions as both executive producer and supervising director.",
+          "Additional key figures behind the scenes include executive producers Nan Morales and JT Petty. Production on the series is handled by Blur Studio in partnership with Amazon MGM Studios."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon has announced that the adult animated video game anthology series Secret Level will return for a 10-episode second season in Summer 2027. The upcoming episodes will adapt popular titles such as Halo, Warcraft, Slay the Spire, and Pong under the creative leadership of Tim Miller and Blur Studio."
+        ]
+      }
+    ],
+    "facts": [
+      "Secret Level Season 2 has a planned Summer 2027 release window.",
+      "Season 2 will consist of 10 episodes.",
+      "Featured games for Season 2 include Brawl Stars, Centipede, Halo, Little Nightmares, Metal Slug, Pong, Replaced, Slay the Spire, Warcraft, and Warhammer Age of Sigmar.",
+      "The first season of Secret Level debuted in December 2024.",
+      "Season 1 received a Primetime Emmy nomination for Outstanding Sound Editing for an Animated Program.",
+      "Tim Miller is the creator and executive producer of the series.",
+      "Dave Wilson serves as executive producer and supervising director.",
+      "Nan Morales and JT Petty serve as executive producers.",
+      "The series is produced by Blur Studio for Amazon MGM Studios."
+    ],
+    "entities": {
+      "people": [
+        "Jennifer Maas",
+        "Tim Miller",
+        "Dave Wilson",
+        "Nan Morales",
+        "JT Petty"
+      ],
+      "titles": [
+        "Secret Level",
+        "Love, Death and Robots",
+        "Brawl Stars",
+        "Centipede",
+        "Halo",
+        "Little Nightmares",
+        "Metal Slug",
+        "Pong",
+        "Replaced",
+        "Slay the Spire",
+        "Warcraft",
+        "Warhammer Age of Sigmar",
+        "Dungeons Dragons",
+        "Sifu",
+        "New World",
+        "Unreal Tournament",
+        "Warhammer 40,000",
+        "PAC-MAN",
+        "Crossfire",
+        "Armored Core",
+        "The Outer Worlds",
+        "Mega Man",
+        "Exodus",
+        "Spelunky",
+        "Concord",
+        "Honor of Kings",
+        "PlayStation"
+      ]
+    },
+    "keywords": [
+      "Secret Level Season 2",
+      "Secret Level Halo Warcraft Slay the Spire",
+      "Amazon Secret Level animated series",
+      "Tim Miller Secret Level Prime Video"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/games.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Amazon Unveils 'Secret Level' Season 2 Episode Lineup Featuring Halo, Warcraft, and Slay the Spire",
+        "source": "Variety"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 03:51:46 +0000"
   }
 };
