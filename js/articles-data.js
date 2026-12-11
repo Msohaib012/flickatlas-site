@@ -400584,5 +400584,400 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 08:51:22 +0000"
+  },
+  "1ezbaga": {
+    "id": "1ezbaga",
+    "type": "news",
+    "headline": "MTV Roadies 21 Episode 17 Release Time: Everything You Need to Know About the Roadies Rebirth Saturday Broadcast",
+    "dek": "MTV Roadies 21 Episode 17 is set to broadcast, bringing more intense gang battles and team challenges as the reality show moves past its audition phase into the Roadies Rebirth stage.",
+    "body": [
+      {
+        "h": "Transition From Auditions to Gang Battles",
+        "p": [
+          "The journey of MTV Roadies 21 has officially wrapped up its initial audition rounds, steering the reality television competition into its next major phase. With contestants successfully selected, the focus shifts entirely to rigorous gang battles where teams face demanding obstacles and compete directly against each other for ultimate supremacy.",
+          "This fresh stage of the competition puts the spotlight on how well participants perform under pressure. Under the watchful eyes of their leaders, contestants must prove their physical endurance, mental sharpness, and ability to work cohesively as a unit."
+        ]
+      },
+      {
+        "h": "The OGs vs NewGs Format",
+        "p": [
+          "Subtitled Roadies Rebirth, the twenty-first season introduces an engaging OGs versus NewGs format that divides the leadership into two distinct factions. This unique structure pits seasoned veterans of the franchise against newer personalities, creating a fascinating clash of experience and fresh tactical approaches.",
+          "Six gang leaders take charge this season to guide their respective rosters through high-stakes tasks and eliminations. The competition explores whether seasoned mentoring can outshine the innovative strategies brought by newer figures in the Roadies universe."
+        ]
+      },
+      {
+        "h": "Meet the Gang Leaders",
+        "p": [
+          "The leadership lineup features prominent names divided neatly across the two competing factions. The OG team is represented by Nikhil Chinapa, Neha Dhupia, and Prince Narula, all of whom bring years of familiarity with the show's intense environment.",
+          "On the opposing side, the NewGs group is headed by Abhishek Malhan, also known as Fukra Insaan, alongside Bani J and Baseer Ali. Together, these six leaders steer their chosen contestants through a gauntlet of difficult challenges."
+        ]
+      },
+      {
+        "h": "Host and Franchise Familiarity",
+        "p": [
+          "Adding to the nostalgic appeal of the season, Rannvijay Singha makes his return as the host of MTV Roadies 21. His long-standing association with the franchise provides a steady anchor for both the participants and the audience.",
+          "The presence of established figures ensures that the core spirit of the competition remains intact while accommodating the dynamic twists of the Rebirth format."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Timings",
+        "p": [
+          "For dedicated followers looking to tune into the latest developments, MTV Roadies 21 follows a structured broadcast routine. Fresh episodes of Roadies Rebirth premiere on television screens every Friday and Saturday.",
+          "The broadcast time is locked at 7 PM, airing directly on the MTV channel for audiences tracking the ongoing team rivalries and physical challenges."
+        ]
+      },
+      {
+        "h": "Online Streaming Details",
+        "p": [
+          "Viewers who miss the initial television broadcast have digital options to catch up on the action. Episode 17 becomes available for online streaming on JioHotstar immediately following its premiere on TV.",
+          "This digital availability allows fans to rewatch tasks, monitor gang dynamics, and follow the unfolding drama from anywhere."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "MTV Roadies 21 has transitioned from its audition phase into competitive gang battles under the subtitle Roadies Rebirth, featuring a clash between OG and NewG leaders. Episode 17 premieres on television at 7 PM on MTV and becomes available for streaming on JioHotstar."
+        ]
+      }
+    ],
+    "facts": [
+      "MTV Roadies 21 is also known as Roadies Rebirth.",
+      "Episode 17 is scheduled to premiere on December 11.",
+      "Fresh episodes air every Friday and Saturday at 7 PM on MTV.",
+      "Rannvijay Singha returns as the host.",
+      "OG Gang Leaders include Nikhil Chinapa, Neha Dhupia, and Prince Narula.",
+      "NewG Gang Leaders include Abhishek Malhan (Fukra Insaan), Bani J, and Baseer Ali.",
+      "Episodes are available to stream on JioHotstar after their TV premiere."
+    ],
+    "entities": {
+      "people": [
+        "Rannvijay Singha",
+        "Prince Narula",
+        "Neha Dhupia",
+        "Nikhil Chinapa",
+        "Abhishek Malhan",
+        "Bani J",
+        "Baseer Ali"
+      ],
+      "titles": [
+        "MTV Roadies 21",
+        "Roadies Rebirth"
+      ]
+    },
+    "keywords": [
+      "MTV Roadies 21 Episode 17",
+      "Roadies Rebirth",
+      "Rannvijay Singha",
+      "Abhishek Malhan",
+      "Prince Narula"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/mtvroadies21rebirthep1timed1-10581796985111.jpg",
+        "caption": "MTV Roadies 21 Episode 17 Release Time: Everything You Need to Know About the Roadies Rebirth Saturday Broadcast",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 16:04:39 +0530"
+  },
+  "wqqles": {
+    "id": "wqqles",
+    "type": "news",
+    "headline": "The Legend of Zelda Trading Card Collection Set for 2027 Launch",
+    "dek": "Nintendo and Panini are teaming up to release The Legend of Zelda: Master Collection, a comprehensive trading card set spanning the entire mainline single-player series.",
+    "body": [
+      {
+        "h": "An Iconic Franchise Milestone",
+        "p": [
+          "The Legend of Zelda has marked its milestone anniversary with massive celebrations that have captured the attention of gamers worldwide. Among the biggest highlights of the year was the release of the Ocarina of Time Remake, successfully bridging the gap between a beloved 1998 classic and an entirely new generation of players.",
+          "Rather than just modernizing the software, this effort retained the unique essence and magic that made the original title unforgettable. Nintendo has ensured that the anniversary commemoration extends well beyond a single software update, offering various physical merchandise items for devoted collectors."
+        ]
+      },
+      {
+        "h": "Announcements at the Zelda Direct",
+        "p": [
+          "A dedicated Zelda Direct broadcast served as the primary staging ground for major franchise announcements. Alongside updates regarding the upcoming feature film slated for April of next year, Nintendo revealed an entirely new physical collectable initiative.",
+          "While fans initially anticipated a possible 2026 arrival for this new physical product, ongoing schedules indicate that the rollout will likely continue into 2027. This aligns with a busy period of multimedia expansion for the overarching property."
+        ]
+      },
+      {
+        "h": "Partnering With Panini",
+        "p": [
+          "The newly announced merchandise line is being developed in direct collaboration with Panini. The company is historically renowned for producing World Cup football sticker collections and other prominent physical memorabilia.",
+          "This upcoming product line has been officially titled The Legend of Zelda: Master Collection. It is designed purely as a collector's item rather than a traditional trading card game, meaning it features no points scoring, mechanics, or health stats."
+        ]
+      },
+      {
+        "h": "Celebrating Mainline Single-Player Titles",
+        "p": [
+          "The Master Collection is designed to honor every single-player entry in the franchise history to date. Characters and settings from the very beginning of the series up to modern installments will be featured on unique illustrations.",
+          "The massive roster of represented entries ranges from the original title and The Adventures of Link all the way through recent hits like Breath of the Wild, Tears of the Kingdom, and Echoes of Wisdom."
+        ]
+      },
+      {
+        "h": "A Comprehensive Lineup of Games",
+        "p": [
+          "Every corner of the franchise timeline receives representation within the upcoming collectible card set. Confirmed titles include A Link to the Past, Link's Awakening, Ocarina of Time, and Majora's Mask.",
+          "Further inclusions span Oracle of Seasons, Oracle of Ages, Four Swords, The Wind Waker, Four Swords Adventures, The Minish Cap, Twilight Princess, Phantom Hourglass, Spirit Tracks, Skyward Sword, A Link Between Worlds, and Tri Force Heroes."
+        ]
+      },
+      {
+        "h": "Anticipated Release Timeline",
+        "p": [
+          "Initial speculation pointed toward a potential launch window in 2026. However, with no further updates from either Nintendo or Panini following the initial reveal, a 2027 release has become all but certain.",
+          "Collectors and enthusiasts must continue to wait for additional details. Vital specifics regarding total card counts, rarity tiers, special editions, and individual pricing remain unannounced."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nintendo and Panini are partnering to release The Legend of Zelda: Master Collection, a non-game trading card set featuring unique illustrations from every single-player entry in the franchise. Originally hoped for a 2026 launch, the collectible series is now expected to arrive in 2027 with further details yet to be confirmed."
+        ]
+      }
+    ],
+    "facts": [
+      "The announcement was made during a dedicated Zelda Direct.",
+      "The collection is developed in conjunction with Panini.",
+      "The product is titled The Legend of Zelda: Master Collection.",
+      "The release is now expected in 2027."
+    ],
+    "entities": {
+      "people": [],
+      "titles": [
+        "The Legend of Zelda",
+        "Ocarina of Time",
+        "The Legend of Zelda: Master Collection",
+        "Breath of the Wild",
+        "Tears of the Kingdom",
+        "Echoes of Wisdom",
+        "The Adventures of Link",
+        "A Link to the Past",
+        "Link's Awakening",
+        "Majora's Mask",
+        "Oracle of Seasons",
+        "Oracle of Ages",
+        "Four Swords",
+        "The Wind Waker",
+        "Four Swords Adventures",
+        "The Minish Cap",
+        "Twilight Princess",
+        "Phantom Hourglass",
+        "Spirit Tracks",
+        "Skyward Sword",
+        "A Link Between Worlds",
+        "Tri Force Heroes"
+      ]
+    },
+    "keywords": [
+      "The Legend of Zelda Master Collection",
+      "Panini Zelda cards",
+      "Zelda Direct announcements",
+      "Zelda trading cards 2027"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/05/screenshot-2026-05-18-at-12-58-52-pm.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Legend of Zelda Trading Card Collection Set for 2027 Launch",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 10:36:54 GMT"
+  },
+  "1sn8dnm": {
+    "id": "1sn8dnm",
+    "type": "news",
+    "headline": "Vandalur Tiger Sparks Viral AI Memes and Jokes During Tense Search Operation",
+    "dek": "As authorities continue a massive multi-day search for the escaped tiger T37, social media users have turned the wildlife scare into a viral trend filled with humorous AI-generated videos.",
+    "body": [
+      {
+        "h": "The Escape of Tiger T37",
+        "p": [
+          "The escape of the 12-year-old male tiger T37 from the Arignar Anna Zoological Park in Vandalur has transformed into a major talking point across digital platforms. While ground teams race against time to locate the big cat, the unfolding situation has captured the public imagination in unexpected ways.",
+          "The animal was previously captured from Gudalur in the Nilgiris district in September following incidents where it killed two people. It was subsequently shifted to the Vandalur rehabilitation centre before managing to break out on December 5."
+        ]
+      },
+      {
+        "h": "Rise of AI Memes and Social Media Humor",
+        "p": [
+          "In the midst of a tense wildlife operation, internet users have flooded platforms like X and Instagram Reels with absurd, lighthearted content. AI-generated clips and imaginative jokes depict the big cat engaging in mundane human activities.",
+          "Social media feeds showcase humorous scenarios imagining the wild animal haggling over auto-rickshaw fares or casually dropping into a local dental clinic. These creative edits have kept the ongoing search trending online alongside serious news updates."
+        ]
+      },
+      {
+        "h": "A Chronology of Search Operations",
+        "p": [
+          "The search entered its sixth day on December 10, following numerous tracking efforts and thermal drone deployments that began in the early hours of December 6. Infrared cameras and tracking squads recorded movement inside wooded areas, prompting safety warnings for local residents.",
+          "Authorities intensified measures on December 8 after the tiger was spotted moving along the Vandalur-Kelambakkam Road and jumping over a divider into an adjoining forest. Consequently, traffic restrictions were implemented and schools and colleges in Vandalur taluk were closed."
+        ]
+      },
+      {
+        "h": "Legal Directives and High-Level Intervention",
+        "p": [
+          "As the search expanded, the Madras High Court stepped in with specific legal directives. The court ordered forest officials to capture T37 alive using tranquillisers rather than resorting to shooting the animal.",
+          "Meanwhile, the Central Zoo Authority initiated a formal inquiry into the enclosure latch failure that allowed the tiger to escape from the rehabilitation centre in the first place."
+        ]
+      },
+      {
+        "h": "Massive Deployment of Personnel and Equipment",
+        "p": [
+          "By December 9, the operation scaled up significantly with more than 300 personnel deployed on the ground. The massive team included National Security Guard and Tamil Nadu Police commandos, alongside fifty Special Task Force personnel stationed around the perimeter.",
+          "The search party also integrated specialized wildlife resources, utilizing eight veterinarians and two kumki elephants to navigate the difficult terrain and track the animal."
+        ]
+      },
+      {
+        "h": "Recent Sightings and Ongoing Search Efforts",
+        "p": [
+          "On December 10, officials reported sightings of the tiger inside the rehabilitation centre around 5:30 am and again later in the day, though search teams could not get close enough to administer a tranquilliser.",
+          "Early on Friday morning, a kumki elephant helped trace T37 around 5:30 am, and a veterinary team managed to hit the tiger with a tranquilliser dart before it vanished into nearby thickets. Despite these persistent attempts, the big cat remains missing."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The escape of tiger T37 from the Arignar Anna Zoological Park in Vandalur has sparked a widespread wave of viral AI memes and online humor while a massive multi-day search involving hundreds of personnel continues. Authorities and specialized teams are utilizing drones, commandos, and kumki elephants to track the animal following court orders to capture it alive.",
+          "Despite recent encounters where a veterinary team deployed a tranquilliser dart, the big cat remains missing as search operations persist."
+        ]
+      }
+    ],
+    "facts": [
+      "The escaped tiger is a 12-year-old male named T37.",
+      "The animal escaped from the Arignar Anna Zoological Park in Vandalur on December 5.",
+      "T37 was previously captured from Gudalur in the Nilgiris district in September after killing two people.",
+      "Thermal drones detected the tiger's heat signature around 2:40 am on December 6.",
+      "On December 8, the tiger was spotted walking along the Vandalur-Kelambakkam Road and jumping over a divider.",
+      "Over 300 personnel, including NSG commandos, Tamil Nadu Police, eight veterinarians, and two kumki elephants, joined the operation by December 9.",
+      "A kumki elephant helped trace T37 around 5:30 am, and a veterinary team hit it with a tranquilliser dart before it disappeared into thickets."
+    ],
+    "entities": {
+      "people": [
+        "Trisha Sengupta"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Vandalur tiger escape",
+      "Tiger T37 Vandalur",
+      "Vandalur tiger viral AI memes",
+      "Arignar Anna Zoological Park tiger"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/Tiger_Kumar_Vandalur_Escape_Viral_AI_Meme_1796983899351_oHRp_1796983899487_UXzJ_30905df8-a2cd-44e5-bbdf-f113343c8123_ilNG.jpg",
+        "caption": "Vandalur Tiger Sparks Viral AI Memes and Jokes During Tense Search Operation",
+        "source": "Hindustan Times — Trending"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 15:44:52 +0530"
+  },
+  "17qa0t4": {
+    "id": "17qa0t4",
+    "type": "news",
+    "headline": "Defining the Decade: The Top Ten Greatest Grunge Tracks of the 1990s",
+    "dek": "A retrospective look at the defining anthems of the grunge movement, exploring the raw angst, anti-commercial rebellion, and musical evolution that shaped a generation of rock history.",
+    "body": [
+      {
+        "h": "The Roots and Rise of Grunge",
+        "p": [
+          "Grunge emerged as a powerful cultural force during the early 1990s, drawing from a rich mosaic of preceding rock traditions. By combining the heavy guitar work of 1970s hard rock and heavy metal with the raw honesty of punk and the experimental edge of alternative music, the genre carved out a distinct identity. It was characterized by an unmistakable atmosphere of angst and rebellious spirit that had been brewing beneath the surface for years.",
+          "The cultural impact of this movement extended far beyond its Pacific Northwest origins, inspiring artists across various genres. Decades later, its enduring legacy continues to influence contemporary rock and alternative sounds, proving that the gritty ethos of the era remains as vital as ever."
+        ]
+      },
+      {
+        "h": "Dinosaur Jr. and Mudhoney Challenge the Mainstream",
+        "p": [
+          "Ranking at the tenth spot, Dinosaur Jr.'s track \"Feel The Pain\" from their 1994 album Without A Sound stands out as a melodic yet ironic exploration of emotional suffering. Formed in Massachusetts in 1984, the band combined hardcore punk roots with heavy inspirations from artists like Neil Young and Black Sabbath to shape the indie rock landscape.",
+          "Meanwhile, Mudhoney took a fiercely independent stance against the commercialization of underground music. Their track \"Suck You Dry\" channels a feverish intensity driven by a distaste for consumerism and the sudden corporate interest in alternative genres, mocking the excessive materialism surrounding the scene."
+        ]
+      },
+      {
+        "h": "Smashing Pumpkins and Foo Fighters Navigate Turmoil",
+        "p": [
+          "Billy Corgan wrote Smashing Pumpkins' \"Cherub Rock\" during a profoundly dark period marked by personal struggles with mental health and a deep aversion to the commercialization of indie rock by major record labels. The song serves as both a critique of the media and an affectionate tribute to classic rock legends.",
+          "Similarly, Dave Grohl created the Foo Fighters as a solo project following the end of Nirvana, quickly penning the hit \"Everlong\" in about forty-five minutes while experiencing a tumultuous divorce. Accompanied by a satirical music video, the track quickly became one of the band's most celebrated anthems."
+        ]
+      },
+      {
+        "h": "Stone Temple Pilots and Alice In Chains Tackle Dark Themes",
+        "p": [
+          "Initially facing skepticism from critics who viewed them as derivative, Stone Temple Pilots eventually earned widespread acclaim for \"Plush.\" The track uses the tragic real-world kidnapping and murder of a young girl as a dark metaphor to examine the severe dangers inherent in obsession and toxic relationships.",
+          "Alice In Chains brought heavy metal influences and complex vocal harmonies to the forefront with \"Man in the Box.\" Written by Jerry Cantrell and Layne Staley, the Grammy-nominated song was inspired by the grim reality of calf confinement in veal production, translating that imagery into a warning against governmental manipulation and forced media consumption."
+        ]
+      },
+      {
+        "h": "Supergroups and Collaborative Masterpieces",
+        "p": [
+          "Temple of the Dog brought together future members of Soundgarden and Pearl Jam as a tribute project organized by Chris Cornell for his late friend Andrew Wood. Their memorable track \"Hunger Strike\" famously featured the debut studio recording of Eddie Vedder, whose deep vocal register provided a striking complement to Cornell's soaring delivery.",
+          "Pearl Jam made a massive impact with \"Alive,\" the lead single from their debut studio album Ten. Built on an instrumental demo titled \"Dollar Short\" by Stone Gossard, the track features semi-autobiographical lyrics by Eddie Vedder and an extended guitar solo by Mike McCready, blending grunge intensity with stadium-ready scale."
+        ]
+      },
+      {
+        "h": "Soundgarden and Nirvana Define the Pinnacle of the Era",
+        "p": [
+          "Soundgarden played a foundational role in pioneering the genre by fusing heavy metal and punk elements into a fresh sound. As the first grunge act to sign with a major record label, they achieved a psychedelic masterpiece with \"Black Hole Sun,\" capturing a visceral sense of disillusionment through surreal lyricism and an eerie suburban music video.",
+          "Sitting at the top of the list is Nirvana's iconic anthem \"Smells Like Teen Spirit.\" Formed in Washington in 1987, the trio single-handedly pushed alternative music into the mainstream despite their own reservations, creating one of the best-selling songs in history that encapsulated the alienation and struggles of nineties youth."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "This retrospective article ranks and explores the ten greatest grunge tracks of the 1990s, highlighting legendary bands such as Nirvana, Pearl Jam, Soundgarden, and Alice In Chains. It examines the historical origins of the genre, the personal struggles behind iconic songwriting, and the complex relationship these artists maintained with mainstream commercial success."
+        ]
+      }
+    ],
+    "facts": [
+      "Dinosaur Jr. formed in Amherst, Massachusetts in 1984.",
+      "\"Feel The Pain\" is the lead single from Dinosaur Jr.'s 1994 album Without A Sound.",
+      "Dave Grohl wrote \"Everlong\" in about 45 minutes.",
+      "Temple of the Dog was formed by Chris Cornell in honor of Andrew Wood.",
+      "\"Alive\" started as an instrumental demo called \"Dollar Short\" written by Stone Gossard.",
+      "Soundgarden was the first grunge act to sign with a major label.",
+      "Nirvana was formed in Washington in 1987."
+    ],
+    "entities": {
+      "people": [
+        "Audrey Connelly",
+        "Neil Young",
+        "Billy Corgan",
+        "Dave Grohl",
+        "Jerry Cantrell",
+        "Layne Staley",
+        "Chris Cornell",
+        "Andrew Wood",
+        "Eddie Vedder",
+        "Stone Gossard",
+        "Mike McCready",
+        "Kurt Cobain"
+      ],
+      "titles": [
+        "Without A Sound",
+        "Feel The Pain",
+        "Suck You Dry",
+        "Cherub Rock",
+        "Everlong",
+        "Plush",
+        "Man in the Box",
+        "Hunger Strike",
+        "Alive",
+        "Ten",
+        "Dollar Short",
+        "Black Hole Sun",
+        "Smells Like Teen Spirit"
+      ]
+    },
+    "keywords": [
+      "greatest grunge tracks of the 90s",
+      "Smells Like Teen Spirit Nirvana",
+      "Pearl Jam Alive Ten",
+      "Soundgarden Black Hole Sun",
+      "grunge music history 1990s"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/alice-in-chains-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Defining the Decade: The Top Ten Greatest Grunge Tracks of the 1990s",
+        "source": "Collider"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 10:12:12 GMT"
   }
 };
