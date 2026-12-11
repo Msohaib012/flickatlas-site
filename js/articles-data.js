@@ -396978,5 +396978,370 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 00:20:01 GMT"
+  },
+  "9xbloo": {
+    "id": "9xbloo",
+    "type": "news",
+    "headline": "Javed Akhtar Demands Explanation From UAE After Visa Denial Cancels Dubai Events",
+    "dek": "Renowned lyricist Javed Akhtar has broken his silence after being denied entry into the UAE, which led to the cancellation of his scheduled literary and musical events in Dubai.",
+    "body": [
+      {
+        "h": "Visa Denial Leads to Event Cancellations",
+        "p": [
+          "Renowned lyricist and writer Javed Akhtar has found himself at the center of a major travel controversy after authorities in the UAE denied him an entry visa. The sudden restriction resulted in the cancellation of three prominent cultural and literary gatherings that he was scheduled to attend and address.",
+          "Organizers had planned a series of interactive sessions and stage programs celebrating literature and music. However, the visa refusal brought an abrupt halt to these preparations, forcing the cancellation of multiple public appearances that fans and organizers had anticipated for weeks."
+        ]
+      },
+      {
+        "h": "Schedule of the Canceled Dubai Events",
+        "p": [
+          "The itinerary for the writer's trip included a packed schedule of high-profile appearances across consecutive days in December 2026. Specifically, he was scheduled to participate in a prominent literature festival running from the tenth to the eleventh of the month.",
+          "Following the literary festival, two separate musical events were lined up for the twelfth and thirteenth of December. The abrupt rejection of his travel clearance entirely derailed this multi-day cultural delegation before he could board his flight."
+        ]
+      },
+      {
+        "h": "Prior Assurances Given to Authorities",
+        "p": [
+          "Before applying for travel documentation, the veteran lyricist took proactive measures to ensure compliance with local regulations and sensitivities. He provided a formal, written undertaking to the UAE government promising to refrain from making any provocative statements regarding religion or political affairs during his stay.",
+          "Despite offering these explicit written guarantees that he would strictly avoid controversial topics while abroad, his visa application was ultimately withheld, catching both him and the event coordinators entirely by surprise."
+        ]
+      },
+      {
+        "h": "Javed Akhtar Reacts to the Rejection",
+        "p": [
+          "Addressing the media fallout regarding the denied paperwork, the songwriter adopted a matter-of-fact stance when speaking to journalists. He noted that numerous media outlets and television channels had reached out for his comments, and he emphasized that whatever was meant to happen had already occurred.",
+          "He remarked that dwelling on the outcome served little purpose now, but asserted that the authorities owe the public a clear justification. He questioned why they chose to withhold entry after he had already agreed to adhere to their requested behavioral guidelines."
+        ]
+      },
+      {
+        "h": "Addressing Outspoken Reputations and Beliefs",
+        "p": [
+          "When questioned by interviewers whether his outspoken nature and candid opinions might have influenced the decision, the veteran artist expressed humility regarding the attention he receives. He noted that he was simply traveling to participate in a musical program and saw no reason to bring up local religious matters in that setting.",
+          "He also openly reiterated his personal stance as an atheist during the discussions surrounding the travel block. He observed that while such unexpected travel hurdles occasionally happen to him, someone must eventually speak up when procedural transparency is lacking."
+        ]
+      },
+      {
+        "h": "Historical Parallels in Restricted Travel",
+        "p": [
+          "This incident marks another notable instance of the lyricist facing entry barriers in an Islamic nation, drawing comparisons to a similar situation two decades prior. Back in 2006, Pakistan similarly declined to grant him a visa when he was scheduled to lead a Bollywood delegation to Karachi.",
+          "During that historical visit, he was meant to attend a special premiere of the classic film Mughal-E-Azam and participate in a telethon organized for earthquake relief. Much like the recent situation in Dubai, those administrative restrictions ultimately prevented him from completing his international travel itinerary."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Renowned lyricist Javed Akhtar has demanded an explanation from the UAE government after his entry visa was denied, resulting in the cancellation of his literary and musical events in Dubai scheduled for December 2026. Despite providing a written assurance not to discuss religion or politics, his travel clearance was withheld, drawing parallels to a similar visa denial he faced in Pakistan in 2006."
+        ]
+      }
+    ],
+    "facts": [
+      "Javed Akhtar was denied a visa to enter the UAE.",
+      "Three cultural and musical events in Dubai were canceled due to the visa denial.",
+      "The events were scheduled for December 10, 11, 12, and 13, 2026.",
+      "Javed Akhtar provided a written undertaking not to speak on religion and politics.",
+      "In 2006, Pakistan refused to grant Javed Akhtar a visa to head a Bollywood delegation for a Mughal-E-Azam premiere and an earthquake relief telethon."
+    ],
+    "entities": {
+      "people": [
+        "Javed Akhtar"
+      ],
+      "titles": [
+        "Mughal-E-Azam"
+      ]
+    },
+    "keywords": [
+      "Javed Akhtar Dubai visa",
+      "Javed Akhtar UAE denied entry",
+      "Javed Akhtar canceled events Dubai",
+      "Javed Akhtar 2006 Pakistan visa"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b18c40b7d85a-javed-akhtar-175606220-16x9.jpg",
+        "caption": "Javed Akhtar Demands Explanation From UAE After Visa Denial Cancels Dubai Events",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T01:52:32Z"
+  },
+  "1p1l9d1": {
+    "id": "1p1l9d1",
+    "type": "news",
+    "headline": "Aaryamann Sethi And Yogita Bihani Set November 2027 Wedding Date With Family-Centric Vision",
+    "dek": "Archana Puran Singh and Parmeet Sethi's son Aaryamann Sethi is set to marry actress Yogita Bihani in an intimate ceremony inspired by classic family dramas.",
+    "body": [
+      {
+        "h": "Announcing The Wedding Date",
+        "p": [
+          "Aaryamann Sethi and actress Yogita Bihani have officially locked in their wedding date, scheduling their nuptials for November 24, 2027. The couple shared the major life update through a vlog detailing their ongoing wedding preparations.",
+          "Reflecting on the announcement, Aaryamann described the moment as surreal and deeply exciting, expressing immense happiness about marrying Yogita."
+        ]
+      },
+      {
+        "h": "Prioritizing House Construction First",
+        "p": [
+          "Before diving into wedding planning, the couple chose to focus on building their home. Yogita explained that they wanted the construction of their house to be completely finished before turning their full attention to the wedding arrangements and meeting planners."
+        ]
+      },
+      {
+        "h": "Intimate Vision And Unique Rules",
+        "p": [
+          "The wedding ceremony itself is planned to be small, rustic, organic, and simple, involving only family and very close friends. Aaryamann noted a strict rule for the rituals: he wants guests to remain fully present and sober during the main ceremony, pushing the sangeet to take place only after the pheras."
+        ]
+      },
+      {
+        "h": "Multi-Day Festivities And Schedule",
+        "p": [
+          "The celebrations will span several days, commencing with the haldi ceremony on the morning of November 23, 2027, followed by the mehendi in the evening. After tying the knot on November 24, they have left November 25 completely free for everyone to relax.",
+          "The festivities will officially wrap up on November 26 with a cocktail party. Yogita noted that holding the celebration after the wedding removes any unnecessary pressure or chaotic dance rehearsals during the actual nuptials."
+        ]
+      },
+      {
+        "h": "Family Involvement And Expectations",
+        "p": [
+          "Archana Puran Singh strongly emphasized that the event planners must handle all logistics so that the couple and their parents can enjoy every single moment without stress. Meanwhile, Parmeet Sethi confirmed that he consulted auspicious wedding dates based on the couple's kundlis."
+        ]
+      },
+      {
+        "h": "Relationship Background And Timeline",
+        "p": [
+          "The couple's relationship history includes appearing together in the romantic music video Chhoti Baatein on Valentine's Day 2025, directed by Aaryamann's younger brother Ayushmaan Sethi. Aaryamann made the romance public in July 2025 via a YouTube vlog before proposing in August 2025."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Aaryamann Sethi and Yogita Bihani have announced their upcoming marriage set for November 24, 2027, following an engagement in August 2025. Their multi-day celebration will feature intimate family traditions inspired by Sooraj Barjatya films while keeping the events entirely stress-free."
+        ]
+      }
+    ],
+    "facts": [
+      "Aaryamann Sethi and Yogita Bihani will marry on November 24, 2027.",
+      "The couple got engaged in August 2025.",
+      "The relationship was made official in July 2025.",
+      "The music video Chhoti Baatein released on Valentine's Day 2025."
+    ],
+    "entities": {
+      "people": [
+        "Archana Puran Singh",
+        "Parmeet Sethi",
+        "Aaryamann Sethi",
+        "Yogita Bihani",
+        "Ayushmaan Sethi",
+        "Sooraj Barjatya"
+      ],
+      "titles": [
+        "Chhoti Baatein"
+      ]
+    },
+    "keywords": [
+      "Aaryamann Sethi",
+      "Yogita Bihani",
+      "Archana Puran Singh son wedding",
+      "Chhoti Baatein music video"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156650168,thumbsize-221051,width-1280,height-720,resizemode-75/156650168.jpg",
+        "caption": "Aaryamann Sethi And Yogita Bihani Set November 2027 Wedding Date With Family-Centric Vision",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T01:52:32Z"
+  },
+  "1wekmlf": {
+    "id": "1wekmlf",
+    "type": "news",
+    "headline": "The Witcher 4 Trailer Officially Confirms Geralt’s New Look and Star-Studded Cast",
+    "dek": "A fresh trailer for The Witcher 4 debuted at The Game Awards 2026, revealing Geralt of Rivia's new design, Ciri as the protagonist, and major Hollywood casting additions.",
+    "body": [
+      {
+        "h": "The Witcher 4 Trailer Reveal",
+        "p": [
+          "A brand new trailer for The Witcher 4 has officially dropped, giving fans a glimpse at the next major instalment in the high fantasy franchise. The footage made its debut during the live presentation at The Game Awards 2026.",
+          "The newly revealed promotional video highlights several fresh faces alongside familiar veterans, generating massive excitement across the gaming community."
+        ]
+      },
+      {
+        "h": "Geralt Returns as an NPC",
+        "p": [
+          "One of the most significant reveals from the latest footage is the official confirmation of Geralt of Rivia's appearance and his updated visual design. While it was previously established that Ciri would take over the primary protagonist role in this upcoming entry, fans had been uncertain whether the legendary monster slayer would make any sort of comeback.",
+          "The new trailer clears up that mystery, verifying that Geralt will indeed return to the franchise, though he will be stepping into a supporting non-player character role rather than leading the active campaign."
+        ]
+      },
+      {
+        "h": "Hollywood Stars Join the Cast",
+        "p": [
+          "The recent presentation also unveiled several high-profile Hollywood actors joining the voice and motion capture cast of the game. Travis Fimmel, known for his work in Vikings, has been cast as Zion, a witcher belonging to the School of the Gryphon who acts as an ally to Ciri.",
+          "Additionally, Harry Potter alum Matthew Lewis is stepping into the fantasy realm to play Tancred, the king of Kovir. The narrative details describe Tancred as exhibiting erratic behavior that is actively leading to the downfall of his kingdom."
+        ]
+      },
+      {
+        "h": "Lady Gaga as the Vampire Villain",
+        "p": [
+          "In a surprising casting announcement, musician and actor Lady Gaga was confirmed to be involved in the project. She will be portraying the main vampire villain of the game, a character named Aurelia who currently serves as the governor of Cintra.",
+          "Aurelia is expected to be a major obstacle for Ciri as players navigate the dangerous open-world environment during their playthrough."
+        ]
+      },
+      {
+        "h": "Monsters and Allies",
+        "p": [
+          "Beyond the major casting announcements, the cinematic showcase offered viewers a closer look at the various threats and companions players will encounter. The footage displayed numerous monstrous creatures that Ciri will have to battle throughout her perilous journey.",
+          "Alongside these beasts, various other allies and non-player characters were teased, setting the stage for an expansive narrative experience within the beloved fantasy universe."
+        ]
+      },
+      {
+        "h": "Bridge to the Next Game",
+        "p": [
+          "In related franchise news, fans are also looking forward to an upcoming expansion titled Songs of the Past for The Witcher 3. This DLC is officially scheduled to launch at some point in 2027, although a specific release calendar date has not yet been announced.",
+          "Developers have confirmed that this upcoming downloadable content will serve as a narrative bridge connecting the events of The Witcher 3: Wild Hunt directly to the storyline of The Witcher 4."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A newly released trailer for The Witcher 4 at The Game Awards 2026 confirmed that Geralt of Rivia will return as an NPC alongside protagonist Ciri. The footage also showcased new cast members including Travis Fimmel, Matthew Lewis, and Lady Gaga, while upcoming DLC titled Songs of the Past will bridge the story from the third game."
+        ]
+      }
+    ],
+    "facts": [
+      "The Witcher 4 trailer was revealed on Dec 10, 2026 at The Game Awards 2026.",
+      "Ciri is the protagonist of The Witcher 4.",
+      "Geralt of Rivia returns as an NPC in The Witcher 4.",
+      "Travis Fimmel plays Zion, a witcher from the School of the Gryphon.",
+      "Matthew Lewis plays Tancred, the king of Kovir.",
+      "Lady Gaga plays Aurelia, the governor of Cintra and the main vampire villain.",
+      "The Witcher 3 DLC Songs of the Past will release in 2027 as a bridge to The Witcher 4."
+    ],
+    "entities": {
+      "people": [
+        "Bruno Yonezawa",
+        "Travis Fimmel",
+        "Matthew Lewis",
+        "Lady Gaga",
+        "Zion",
+        "Tancred",
+        "Aurelia",
+        "Geralt of Rivia",
+        "Ciri"
+      ],
+      "titles": [
+        "The Witcher 4",
+        "The Witcher 3",
+        "Songs of the Past",
+        "The Witcher 3: Wild Hunt",
+        "Vikings",
+        "Harry Potter",
+        "The Witcher IV",
+        "The Witcher"
+      ]
+    },
+    "keywords": [
+      "The Witcher 4 trailer",
+      "Geralt of Rivia new look",
+      "The Game Awards 2026",
+      "The Witcher 3 Songs of the Past"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/witcher4.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Witcher 4 Trailer Officially Confirms Geralt’s New Look and Star-Studded Cast",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 01:29:32 GMT"
+  },
+  "1ssgw74": {
+    "id": "1ssgw74",
+    "type": "news",
+    "headline": "Aanchal Dubey Criticizes Qazi Touqeer Over Bigg Boss 20 Gameplay",
+    "dek": "Amrapali Dubey's sister Aanchal Dubey speaks out against Qazi Touqeer in an exclusive interview, questioning his suitability as a Bigg Boss 20 winner and calling out his double standards.",
+    "body": [
+      {
+        "h": "Controversy Surrounding Bigg Boss 20",
+        "p": [
+          "As Bigg Boss 20 approaches its highly anticipated finale, the housemates' strategies and behaviors have continued to trigger intense discussions outside the set. Contestant Qazi Touqeer has frequently grabbed headlines for his journey on the reality television program, drawing both support and sharp criticism.",
+          "While viewers and commentators closely monitor every move inside the house, opinions remain deeply divided regarding who ultimately deserves to lift the trophy at the end of the season."
+        ]
+      },
+      {
+        "h": "Aanchal Dubey Questions Qazi's Win",
+        "p": [
+          "In an exclusive interview with Telly Talk India, Aanchal Dubey—sister of contestant Amrapali Dubey—did not hold back in expressing her disapproval of Qazi Touqeer. She openly questioned his suitability as a potential winner, arguing that his actions inside the house have failed to align with public expectations or neutral audience sentiment.",
+          "Aanchal pointed out that certain remarks and behaviors displayed by Qazi have crossed boundaries. She asserted that someone who repeatedly makes personal, hurtful, or double-meaning statements cannot rightfully claim the winner's title."
+        ]
+      },
+      {
+        "h": "Calling Out Double Standards and Apologies",
+        "p": [
+          "Expanding on her critique, Aanchal brought up the Uditi controversy to illustrate what she perceives as Qazi's double standards. She claimed that while Qazi has frequently made double-meaning remarks toward female contestants, he reacts defensively when personal comments are directed back at him, citing his family and image outside.",
+          "Furthermore, she questioned his sincerity regarding accountability, noting that his rare apologies rarely feel genuine. According to Aanchal, taking full responsibility for one's mistakes is a vital trait for any individual."
+        ]
+      },
+      {
+        "h": "Narrative Building and Sympathy",
+        "p": [
+          "Aanchal also shared her observations regarding Qazi's recent shift in approach, suggesting he might be attempting to construct a specific narrative for viewers outside. She questioned his repeated expressions of loneliness following Mahi's exit from the show.",
+          "Reminding audiences that Qazi entered the house alone from day one, she argued that he should not feel isolated and would be better off returning to a solo gameplay strategy instead of focusing on family dynamics."
+        ]
+      },
+      {
+        "h": "A Genuine Side Seen With Amrapali",
+        "p": [
+          "Despite her heavy criticisms, Aanchal acknowledged that she has witnessed a more authentic side of Qazi when he interacts with her sister, Amrapali. She noted that Qazi speaks straight, listens attentively, and communicates openly around Amrapali, even sharing details like Ekta Kapoor's approach with her.",
+          "Reiterating her stance from a gaming perspective, Aanchal stated that while Qazi has played well strategically, she would ultimately prefer to see Amrapali emerge as the winner."
+        ]
+      },
+      {
+        "h": "Lakshmi Niwas Weighs In on Contestants",
+        "p": [
+          "In a separate conversation with Telly Talk India, Lakshmi Niwas offered a different perspective on Qazi Touqeer's gameplay and alliances. He praised Qazi for his consistent support of Scout following Love's eviction, contrasting it with Scout's alleged failure to maintain friendships.",
+          "Expressing his own prediction for the finale, Lakshmi Niwas named Qazi as his top contestant and stated his belief that Qazi could ultimately emerge as the winner of the season."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Aanchal Dubey recently criticized Bigg Boss 20 contestant Qazi Touqeer in an exclusive interview, labeling him an undeserving winner due to alleged double standards and boundary-crossing remarks. While contrasting his gameplay with support for her sister Amrapali Dubey, figures like Lakshmi Niwas have offered opposing predictions favoring Qazi's chances."
+        ]
+      }
+    ],
+    "facts": [
+      "Amrapali Dubey's sister is Aanchal Dubey.",
+      "The interview was given exclusively to Telly Talk India / Zoom.",
+      "Bigg Boss 20 airs everyday on JioHotstar at 9pm and Colors at 10:30pm.",
+      "The report was published on December 10, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Qazi Touqeer",
+        "Amrapali Dubey",
+        "Aanchal Dubey",
+        "Salman",
+        "Uditi",
+        "Mahi",
+        "Ekta Kapoor",
+        "Lakshmi Niwas",
+        "Scout",
+        "Love"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Qazi Touqeer Bigg Boss 20",
+      "Amrapali Dubey sister Aanchal",
+      "Qazi Touqeer undeserving winner",
+      "Bigg Boss 20 updates"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156650439,thumbsize-290611,width-1280,height-720,resizemode-75/156650439.jpg",
+        "caption": "Aanchal Dubey Criticizes Qazi Touqeer Over Bigg Boss 20 Gameplay",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T01:52:32Z"
   }
 };
