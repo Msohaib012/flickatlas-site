@@ -405519,5 +405519,407 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-11T20:52:34Z"
+  },
+  "15zyj89": {
+    "id": "15zyj89",
+    "type": "news",
+    "headline": "Shah Rukh Khan Starrer King Generates Huge Box Office Anticipation Ahead of Christmas Release",
+    "dek": "Industry expert Sumit Kadel predicts opening day earnings for the upcoming action film King, starring Shah Rukh Khan and Suhana Khan, based on its anticipated trailer impact.",
+    "body": [
+      {
+        "h": "Anticipation Surrounding King",
+        "p": [
+          "Shah Rukh Khan's forthcoming theatrical venture has rapidly emerged as one of the most eagerly anticipated cinematic events scheduled for the holiday season. The project brings the veteran star back into the high-octane action genre, generating immense curiosity among moviegoers and industry observers alike.",
+          "Produced through a collaboration between Red Chillies Entertainment and Marflix Pictures, the film benefits from a high-profile creative team determined to deliver a grand visual spectacle on the big screen."
+        ]
+      },
+      {
+        "h": "Directorial and Collaborative Setup",
+        "p": [
+          "Filmmaker Siddharth Anand has taken charge of directing the project, guiding the action-heavy narrative. The partnership between the production banners further amplifies the scale and ambitions surrounding the film's theatrical rollout.",
+          "The project also marks another significant milestone for Shah Rukh Khan by pairing him once again with Deepika Padukone, continuing a long-running professional partnership that has yielded multiple blockbusters over the years."
+        ]
+      },
+      {
+        "h": "A Milestone Family Debut",
+        "p": [
+          "Beyond the return of the lead actor to the action genre, the film attracts considerable attention for marking the theatrical debut of Suhana Khan.",
+          "This appearance represents the first time the father-daughter duo will share the screen in a feature film, creating a deeply sentimental and exciting moment for supporters of the Khan family."
+        ]
+      },
+      {
+        "h": "Stellar Ensemble Cast",
+        "p": [
+          "Trade analysts have noted that the sheer size of the supporting cast contributes significantly to the early market curiosity. The production features a diverse and notable lineup of performers.",
+          "Actors including Abhishek Bachchan, Anil Kapoor, Rani Mukerji, Jaideep Ahlawat, Jackie Shroff, Raghav Juyal, and Abhay Verma round out the large ensemble, bringing varied acting talents to the cinematic canvas."
+        ]
+      },
+      {
+        "h": "Promotional Buzz and Trailer Expectations",
+        "p": [
+          "Public engagement has steadily climbed following the release of initial promotional materials, including the first look, teaser, and the track titled Tu Mil Jaaye. Audiences and trade trackers are now closely monitoring updates regarding the official trailer.",
+          "Reports indicate that the trailer is slated for release on December 14, setting the stage for a final promotional push ahead of the worldwide theatrical opening."
+        ]
+      },
+      {
+        "h": "Box Office Projections by Experts",
+        "p": [
+          "Renowned business analyst Sumit Kadel has shared early estimates regarding the potential opening day performance of the movie. According to his analysis, the reception of the upcoming trailer will directly influence initial ticket sales.",
+          "Should the promotional clip resonate exceptionally well with viewers, the film could potentially achieve an opening day collection of Rs 60cr. Conversely, a moderate or underwhelming trailer reception might adjust day one figures to around Rs 40-45cr or Rs 35-40cr respectively."
+        ]
+      },
+      {
+        "h": "Release Schedule and Legacy Collaborations",
+        "p": [
+          "The feature is scheduled to debut globally on December 24, aiming for a lucrative Christmas box office window. This release follows a long line of successful pairings between the lead actor and Deepika Padukone.",
+          "Their prior big-screen ventures together include Om Shanti Om, Chennai Express, Happy New Year, Pathaan, and Jawan, solidifying a legendary commercial partnership that adds further historical weight to this new release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan's upcoming action film King, directed by Siddharth Anand and co-starring Suhana Khan alongside a large ensemble cast, is scheduled for a worldwide release on December 24. Film expert Sumit Kadel predicts that the film's opening day collection could reach Rs 60cr if the trailer arriving on December 14 makes an excellent impression, with lower projections estimated for average or poor trailer responses."
+        ]
+      }
+    ],
+    "facts": [
+      "King is scheduled to release on December 24 across the world.",
+      "The trailer of King is reported to release on December 14.",
+      "Sumit Kadel predicts an opening day collection of Rs 60cr for an excellent trailer, Rs 40-45cr for an average trailer, and Rs 35-40cr for a bad trailer.",
+      "King marks Shah Rukh Khan's 6th collaboration with Deepika Padukone."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jaideep Ahlawat",
+        "Jackie Shroff",
+        "Raghav Juyal",
+        "Abhay Verma",
+        "Sumit Kadel"
+      ],
+      "titles": [
+        "King",
+        "Tu Mil Jaaye",
+        "Om Shanti Om",
+        "Chennai Express",
+        "Happy New Year",
+        "Pathaan",
+        "Jawan"
+      ]
+    },
+    "keywords": [
+      "King film release date",
+      "Shah Rukh Khan King box office",
+      "Sumit Kadel King prediction",
+      "King trailer release"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/kingupdatefeature-54751797011195.jpg",
+        "caption": "Shah Rukh Khan Starrer King Generates Huge Box Office Anticipation Ahead of Christmas Release",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 02:57:51 +0530"
+  },
+  "lkmfh9": {
+    "id": "lkmfh9",
+    "type": "news",
+    "headline": "Marvel Studios Releases Exclusive Indian Anthem For Avengers: Doomsday",
+    "dek": "Shashwat Sachdev composes the promotional song Vailiyaan De Sardaar for the upcoming superhero movie, featuring vocalists Jasmine Sandlas, Token, and Ellisar.",
+    "body": [
+      {
+        "h": "Introduction of the Indian Anthem",
+        "p": [
+          "Marvel Studios has rolled out an exclusive regional promotional track for the upcoming blockbuster Avengers: Doomsday, bringing a distinct cultural flair to the superhero franchise's latest installment. Titled Vailiyaan De Sardaar, the anthem was officially revealed to Indian audiences to build anticipation ahead of the motion picture's theatrical arrival.",
+          "The studio shared the announcement across social media channels alongside a music video that blends original footage with scenes from the film. The visual companion offers fans a glimpse at the multi-verse team-ups and the central conflict against Doctor Doom."
+        ]
+      },
+      {
+        "h": "Musical Collaboration and Languages",
+        "p": [
+          "The anthem is the creative work of National Award-winning composer Shashwat Sachdev, who previously worked on the Dhurandhar films. Vocals for the track are delivered by Jasmine Sandlas, Token, and Ellisar, creating a high-energy soundscape designed to resonate with local moviegoers.",
+          "To maximize its reach across the subcontinent, the track is slated for release in three distinct Indian languages. Meanwhile, the feature film itself will premiere in English, Hindi, Tamil, and Telugu, utilizing premium screening formats such as Marvel Presented Infinity Vision."
+        ]
+      },
+      {
+        "h": "Precedent for Marvel in India",
+        "p": [
+          "Creating custom music for Indian audiences is a strategy Marvel Studios has utilized before for major franchise entries. For the preceding sequel Avengers: Endgame in 2019, the studio tapped Oscar-winning composer AR Rahman to craft a localized promotional anthem spanning Hindi, Tamil, and Telugu.",
+          "In addition to the regional track, the soundtrack also incorporates international covers. Sienna Spiro recorded a rendition of the 1962 Skeeter Davis track The End of the World for the production, working alongside producer Omer Fedi for a release accompanied by a dedicated music video."
+        ]
+      },
+      {
+        "h": "Early Theatrical Release Schedule",
+        "p": [
+          "Indian audiences will experience the narrative unfold in cinemas a day earlier than many other international territories, with a scheduled release date of Thursday, December 17. Conversely, the production was filmed in the UK, where it is scheduled to hit theaters on December 16.",
+          "Addressing the scheduling strategy, Marvel Studios head Kevin Feige explained to NDTV that the distribution team identified the date as an ideal sweet spot for the prominent Indian market. Feige also expressed confidence that local viewers would avoid distributing spoilers."
+        ]
+      },
+      {
+        "h": "Box Office and Advance Bookings",
+        "p": [
+          "The superhero venture has already demonstrated substantial commercial pull in the country prior to its official premiere. According to tracking data from Sacnilk, the title accumulated Rs 156.09 crore in gross advance ticket sales for its four-day opening weekend as of December 10, 2026.",
+          "This strong initial momentum highlights the immense anticipation surrounding the storyline, which unites various heroes across alternate realities to confront Robert Downey Jr.'s character, Doctor Doom, under the direction of the Russo brothers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios has launched an exclusive Indian anthem titled Vailiyaan De Sardaar for Avengers: Doomsday, composed by Shashwat Sachdev and featuring Jasmine Sandlas, Token, and Ellisar. The film is scheduled to release in India on December 17, 2026, backed by strong advance bookings totaling Rs 156.09 crore for its opening weekend."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases in theatres on Thursday, December 17, 2026",
+      "The Indian anthem is titled Vailiyaan De Sardaar",
+      "Shashwat Sachdev composed the anthem",
+      "Jasmine Sandlas, Token, and Ellisar sing the anthem",
+      "The film will premiere in English, Hindi, Tamil and Telugu",
+      "AR Rahman created an anthem for Avengers: Endgame in 2019",
+      "Sienna Spiro covered the song The End of the World originally sung by Skeeter Davis in 1962",
+      "Spiros track was released on December 4",
+      "UK release is set for December 16",
+      "Sacnilk reported Rs 156.09 crore in gross advance bookings for the four-day opening weekend as of December 10, 2026",
+      "Robert Downey Jr. plays Doctor Doom"
+    ],
+    "entities": {
+      "people": [
+        "Shashwat Sachdev",
+        "Jasmine Sandlas",
+        "Token",
+        "Ellisar",
+        "AR Rahman",
+        "Sienna Spiro",
+        "Skeeter Davis",
+        "Omer Fedi",
+        "Kevin Feige",
+        "Robert Downey Jr.",
+        "Russo brothers",
+        "Sonal Pandya"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dhurandhar",
+        "Avengers: Endgame",
+        "The End of the World"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Shashwat Sachdev",
+      "Jasmine Sandlas",
+      "Vailiyaan De Sardaar",
+      "Avengers Doomsday India release"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156654797,thumbsize-149091,width-1280,height-720,resizemode-75/156654797.jpg",
+        "caption": "Marvel Studios Releases Exclusive Indian Anthem For Avengers: Doomsday",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T21:52:39Z"
+  },
+  "1tgcjok": {
+    "id": "1tgcjok",
+    "type": "news",
+    "headline": "Sydney Sweeney's Sleepy Hollow Reimagining Hollow Gets 2028 Release Date",
+    "dek": "Sony Pictures has officially locked in a theatrical release date for Hollow, an upcoming supernatural thriller starring Sydney Sweeney, Belmont Cameli, and Nicholas Galitzine.",
+    "body": [
+      {
+        "h": "Official Theatrical Release Date Announced",
+        "p": [
+          "Sony Pictures has officially designated a launch date for the highly anticipated supernatural thriller Hollow. The studio scheduled the film to debut in cinemas on February 11, 2028, positioning its arrival perfectly for the Valentine's Day corridor.",
+          "The theatrical rollout means moviegoers will have the chance to experience the feature on the big screen opposite the upcoming slasher sequel Heart Eyes 2."
+        ]
+      },
+      {
+        "h": "A Star-Studded Cast Takes Center Stage",
+        "p": [
+          "The upcoming project features a prominent trio of actors whose careers have rapidly ascended through various high-profile film and television ventures. Sydney Sweeney leads the main ensemble, sharing the screen with co-stars Belmont Cameli and Nicholas Galitzine.",
+          "Sweeney takes on the iconic role of Katrina Van Tassel, while Cameli steps into the shoes of Brom Bones. Galitzine rounds out the core trio, portraying the famous schoolteacher Ichabod Crane."
+        ]
+      },
+      {
+        "h": "Familiar Faces From Film and Television",
+        "p": [
+          "The leading performers bring considerable recognition to the production from their previous acclaimed roles across streaming platforms and theatrical releases. Sydney Sweeney is widely recognized for her work in the hit television series Euphoria, the romantic comedy Anyone But You, and The Housemaid.",
+          "Belmont Cameli earned broader attention through his performance in the Prime Video series Off Campus. Meanwhile, Nicholas Galitzine built a strong following through his starring turns in Red, White & Royal Blue, The Idea of You, and Masters of the Universe."
+        ]
+      },
+      {
+        "h": "Reimagining a Classic Gothic Tale",
+        "p": [
+          "The narrative serves as a fresh take on Washington Irving's renowned 1820 short story, The Legend of Sleepy Hollow. That original literary work famously detailed the schoolteacher Ichabod Crane, his fierce rivalry with Brom Bones over Katrina Van Tassel, and the lingering terror of the Headless Horseman.",
+          "Rather than treating Katrina as merely a romantic prize within a bitter rivalry, this contemporary adaptation positions her at the center of a perilous supernatural love triangle. The resulting feature blends elements of gothic and erotic thrillers."
+        ]
+      },
+      {
+        "h": "An Unusual Journey From Page to Screen",
+        "p": [
+          "The project's path toward cinematic production required an unconventional strategy by its creator. Writer and director Lindsey Anderson Beer spent several years developing her distinct concept for the Sleepy Hollow universe.",
+          "When the film adaptation failed to advance as quickly as anticipated, Beer adapted her vision into a novel. She sold the book to Putnam, an imprint of Penguin Random House, with a publication planned for fall 2027, which ultimately helped push the movie version into active production."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Directorial Leadership",
+        "p": [
+          "Lindsey Anderson Beer serves as the creative force behind the camera as both writer and director of the picture. Beer previously made her feature directorial debut with the Stephen King adaptation Pet Sematary: Bloodlines in 2023, which premiered at Fantastic Fest before heading to Paramount+. Her prior writing credits also include the Netflix movie Sierra Burgess Is a Loser.",
+          "On the production side, Sydney Sweeney is producing the feature through her Honey Trap banner, marking the inaugural film project for her company. Production duties are shared alongside LuckyChap and Beer's own Lab Brew banner."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sony Pictures has scheduled the supernatural thriller Hollow for a theatrical release on February 11, 2028. Directed by Lindsey Anderson Beer and starring Sydney Sweeney, Belmont Cameli, and Nicholas Galitzine, the film offers a gothic and erotic reimagining of Washington Irving's classic tale."
+        ]
+      }
+    ],
+    "facts": [
+      "Sony Pictures scheduled Hollow for release on February 11, 2028",
+      "The film will arrive in theaters opposite Heart Eyes 2",
+      "Lindsey Anderson Beer wrote and directed Hollow",
+      "Sydney Sweeney plays Katrina Van Tassel",
+      "Belmont Cameli plays Brom Bones",
+      "Nicholas Galitzine plays Ichabod Crane",
+      "The film is based on Washington Irving's 1820 short story The Legend of Sleepy Hollow",
+      "Lindsey Anderson Beer's companion novel will be published by Putnam in fall 2027",
+      "Lindsey Anderson Beer directed Pet Sematary: Bloodlines in 2023",
+      "Sydney Sweeney is producing the film through her Honey Trap banner alongside LuckyChap and Lab Brew"
+    ],
+    "entities": {
+      "people": [
+        "Sydney Sweeney",
+        "Belmont Cameli",
+        "Nicholas Galitzine",
+        "Lindsey Anderson Beer",
+        "Washington Irving",
+        "Cody Hamman"
+      ],
+      "titles": [
+        "Hollow",
+        "The Legend of Sleepy Hollow",
+        "Heart Eyes 2",
+        "Euphoria",
+        "Anyone But You",
+        "The Housemaid",
+        "Off Campus",
+        "Red, White & Royal Blue",
+        "The Idea of You",
+        "Masters of the Universe",
+        "Pet Sematary: Bloodlines",
+        "Sierra Burgess Is a Loser"
+      ]
+    },
+    "keywords": [
+      "Hollow film",
+      "Sydney Sweeney Hollow",
+      "Lindsey Anderson Beer Sleepy Hollow",
+      "Nicholas Galitzine Hollow release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.joblo.com/wp-content/uploads/2025/09/the-housemaid-sydney-sweeney-featured.jpg",
+        "caption": "Sydney Sweeney's Sleepy Hollow Reimagining Hollow Gets 2028 Release Date",
+        "source": "JoBlo"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 21:19:00 +0000"
+  },
+  "12hu1dw": {
+    "id": "12hu1dw",
+    "type": "news",
+    "headline": "Pushpak Vimaan Teaser Out: Sudip Sharma Shifts to Crime-Comedy with Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti",
+    "dek": "Creator Sudip Sharma moves away from gritty dramas to helm the new Netflix crime-comedy series Pushpak Vimaan, starring a powerhouse trio.",
+    "body": [
+      {
+        "h": "Introduction to Pushpak Vimaan",
+        "p": [
+          "Creator Sudip Sharma is returning with a fresh approach through his upcoming crime-comedy series titled Pushpak Vimaan. Known previously for helming dark and gritty narratives, the filmmaker is stepping into a lighter genre that relies heavily on situational humor rather than violence.",
+          "Netflix has officially released the first teaser for the project, introducing viewers to a unique ensemble of characters whose lives spiral into chaotic and uncontrollable situations following sudden, unexpected twists."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The newly unveiled teaser highlights several distinct personalities colliding in bizarre circumstances where one awkward moment leads directly into another. As complications compound, the humor organically emerges from the mounting chaos and the characters' struggles to grasp their surroundings.",
+          "Interestingly, the title draws a direct mythological parallel to the Ramayana, referencing the flying chariot belonging to Ravana. The official teaser rollout came paired with a lighthearted promotional warning emphasizing that both minds and steering wheels are loose in this universe."
+        ]
+      },
+      {
+        "h": "Sudip Sharma's Shift to Comedy",
+        "p": [
+          "Having established a strong reputation for crafting intense and grim stories, Sharma wanted to explore an entirely different creative space with this project. By bringing together eccentric individuals caught in a web of escalating complications, he aimed to build a distinct comedic atmosphere.",
+          "During the series' preview at IFFI, the creator discussed the project's core philosophy, noting that the show thrives on unpredictable yet entertaining scenarios born entirely out of situations spinning completely out of control."
+        ]
+      },
+      {
+        "h": "The Star-Studded Trio",
+        "p": [
+          "The project's primary highlight is its acclaimed cast, featuring Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti. While Ahlawat and Banerjee reunite with Sharma following their collaboration on Paatal Lok, they navigate an entirely different emotional landscape here.",
+          "Meanwhile, Barun Sobti—who previously worked alongside the filmmaker in Kohrra—takes on a specific character named Bhoopi within this chaotic world."
+        ]
+      },
+      {
+        "h": "Cast Perspectives and World-Building",
+        "p": [
+          "Speaking about the series at IFFI last month, Barun Sobti shed light on the distinctive world the creators built. He described the narrative universe as both unique and unpredictable, praising how seamlessly the comedy is woven into the escalating confusion of the characters.",
+          "The actor expressed excitement about being part of an energetic project that brings such a diverse array of personalities together under one chaotic roof."
+        ]
+      },
+      {
+        "h": "Streaming Details and Timeline",
+        "p": [
+          "While Netflix has not yet provided an exact release date for the series, industry expectations point toward a streaming premiere in early 2027. The teaser launch has already successfully generated considerable buzz across digital platforms among fans of the lead actors."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has released the first teaser for the upcoming crime-comedy series Pushpak Vimaan, created by Sudip Sharma. The show features a main cast consisting of Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti, and is anticipated to premiere in early 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Sudip Sharma created Pushpak Vimaan.",
+      "The series stars Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti.",
+      "Barun Sobti plays a character named Bhoopi.",
+      "Netflix released the teaser on December 11, 2026.",
+      "The series is expected to stream in early 2027."
+    ],
+    "entities": {
+      "people": [
+        "Sudip Sharma",
+        "Jaideep Ahlawat",
+        "Abhishek Banerjee",
+        "Barun Sobti"
+      ],
+      "titles": [
+        "Pushpak Vimaan",
+        "Paatal Lok",
+        "Kohrra"
+      ]
+    },
+    "keywords": [
+      "Pushpak Vimaan teaser",
+      "Sudip Sharma Netflix series",
+      "Jaideep Ahlawat Abhishek Banerjee Barun Sobti",
+      "Pushpak Vimaan crime comedy"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1b9df4754a5-pushpak-vimaan-teaser-115339349-16x9.jpg",
+        "caption": "Pushpak Vimaan Teaser Out: Sudip Sharma Shifts to Crime-Comedy with Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T21:52:39Z"
   }
 };
