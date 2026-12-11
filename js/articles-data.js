@@ -398510,5 +398510,402 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 03:51:46 +0000"
+  },
+  "1ux3jui": {
+    "id": "1ux3jui",
+    "type": "news",
+    "headline": "Eetha Day 8 Box Office Collection: Tracking the Second Friday Earnings",
+    "dek": "A detailed look at the box office performance, daily collections, and theater occupancy rates for Eetha as it enters its second week.",
+    "body": [
+      {
+        "h": "Introduction to Eetha's Box Office Run",
+        "p": [
+          "The theatrical journey of Eetha has drawn significant attention from trade analysts and movie enthusiasts alike as it navigates through its initial weeks at the box office. Tracking earnings on a daily basis provides a clear picture of audience turnout and ticket sales across different regions.",
+          "As the film moves into its eighth day, industry trackers are closely monitoring whether the momentum from the first week will sustain through the upcoming weekend and what the early estimates suggest."
+        ]
+      },
+      {
+        "h": "Week 1 Cumulative Earnings",
+        "p": [
+          "During its opening week in theaters, Eetha managed to accumulate an estimated total of fifty-one crore rupees net at the domestic box office. This opening week figure establishes a benchmark for the film's theatrical run.",
+          "The gross collection for the domestic market reached an estimated sixty point two crore rupees, reflecting additional ticket sales across various cinema chains and single screens throughout the country."
+        ]
+      },
+      {
+        "h": "Breakdown of Daily Collections",
+        "p": [
+          "The opening day started with a collection of six crore rupees net, setting the stage for the theatrical release. Earnings saw an upward trajectory over the first weekend, climbing to nine point two five crore rupees on the second day and peaking at twelve point two five crore rupees on the third day.",
+          "As the weekdays progressed, collections adjusted to five point seven five crore rupees on day four, six point seven five crore rupees on day five, five point seven five crore rupees on day six, and an estimated five point two five crore rupees on day seven."
+        ]
+      },
+      {
+        "h": "Theater Occupancy Trends",
+        "p": [
+          "Audience turnout throughout the week varied across morning, afternoon, and night shows. On the opening day, overall occupancy stood at sixteen point one seven percent, with night shows drawing the highest interest at twenty-five percent.",
+          "Occupancy rates fluctuated over the subsequent days, reaching a high point on day three with an overall average of twenty-nine point one seven percent, and showing notable spikes during evening and night screenings on days like the fifth day."
+        ]
+      },
+      {
+        "h": "Day 8 Early Estimates",
+        "p": [
+          "As Eetha enters its eighth day in cinemas, early tracking and occupancy reports are currently being compiled to determine the exact trajectory for the start of the second week.",
+          "Trade analysts await final figures to understand how the film performs on this specific day compared to the weekdays of its opening week."
+        ]
+      },
+      {
+        "h": "Industry Context and Verification",
+        "p": [
+          "Box office figures for Eetha are based on trade estimates, industry reports, and various tracking sources rather than official producer statements. These numbers remain subject to potential revisions as final audits become available.",
+          "Disclaimers from reporting platforms highlight that independent estimates can occasionally differ from official figures released by the studios or producers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Eetha reached a total estimated net collection of fifty-one crore rupees in India during its first week in theaters. Daily earnings peaked on day three before gradually settling through the remainder of the first week's run."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha finished its first week with an estimated India net collection of 51 crore rupees.",
+      "The India gross collection for Eetha reached an estimated 60.2 crore rupees.",
+      "Day 1 collection was 6 crore rupees with 16.17% overall occupancy.",
+      "Day 2 collection was 9.25 crore rupees with 22.33% overall occupancy.",
+      "Day 3 collection was 12.25 crore rupees with 29.17% overall occupancy.",
+      "Day 4 collection was 5.75 crore rupees with 17.17% overall occupancy.",
+      "Day 5 collection was 6.75 crore rupees with 30% overall occupancy.",
+      "Day 6 collection was 5.75 crore rupees with 17.17% overall occupancy.",
+      "Day 7 collection was 5.25 crore rupees with 16.17% overall occupancy."
+    ],
+    "entities": {
+      "people": [
+        "Ankur Baruah"
+      ],
+      "titles": [
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Eetha day 8 collection",
+      "Eetha week 1 earnings",
+      "Eetha occupancy report"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVX52XQHBWU0JKRHnMrqw0dZe7Qjom8e9ZSKva0trBTvGAyfqF4NB2v_higgZeSdtgP2jCDhuxWIO2zPT4g8PfRW7NX85PXeCE22_zADd4Rzxf8murwlmGYGlKk1_MiSaMtMZGWyTMoPqD_Sa4naHU8T0k8z9wZJ3fFccJWOyCVIS6l-pbq2jyuL9gk5c/w1600/Eetha-day-8-box-office-collection.jpg",
+        "caption": "Eetha Day 8 Box Office Collection: Tracking the Second Friday Earnings",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-12-11T10:08:40.274+05:30"
+  },
+  "yq55te": {
+    "id": "yq55te",
+    "type": "news",
+    "headline": "James Cameron Signs Major Creative Partnership With Skydance",
+    "dek": "The acclaimed filmmaker and his Lightstorm production company have established a new home at the media conglomerate.",
+    "body": [
+      {
+        "h": "The Skydance Partnership",
+        "p": [
+          "Renowned filmmaker James Cameron and his production banner, Lightstorm, have finalized a significant partnership with Skydance. The massive media conglomerate, which completed its merger with Paramount last year, will serve as a new home for the director to create original content.",
+          "Under the terms of the agreement, Cameron will develop, write, and produce various stories spanning both film and television. Furthermore, the visionary director has committed to stepping behind the camera to direct two upcoming feature films for the company."
+        ]
+      },
+      {
+        "h": "A Shared Vision for Cinema",
+        "p": [
+          "Cameron expressed deep admiration for the leadership at Skydance, specifically highlighting his long-standing friendship and working relationship with founder David Ellison. The director noted that their discussions about setting up shop at the studio had been ongoing for quite some time.",
+          "The filmmaker praised Ellison's forward-thinking approach to modern Hollywood, which balances advanced technical innovation with timeless storytelling principles. Cameron emphasized that both creators share an unwavering commitment to theatrical movie-making and crafting deeply human stories."
+        ]
+      },
+      {
+        "h": "A Period of High Productivity",
+        "p": [
+          "Looking ahead, the director anticipates an exceptionally busy schedule for his production company over the next decade. Lightstorm intends to enter a phase of productivity that rivals the earliest and most active years of Cameron's professional career.",
+          "In addition to directing his own motion pictures, Cameron plans to write and produce projects that highlight the visions of other filmmakers. These future endeavors will target both premium cinematic releases and event streaming series."
+        ]
+      },
+      {
+        "h": "Blockbuster Track Record",
+        "p": [
+          "Over the past three decades, Cameron has maintained a selective directing schedule, helming only four feature films outside of documentaries and auxiliary projects. However, each of those motion pictures has achieved massive commercial success as a global blockbuster.",
+          "Notable historical titles from his catalog include Titanic from 1997, Avatar from 2009, and Avatar: The Way of Water from 2022, each crossing the two billion dollar mark globally. Meanwhile, his recent release, Avatar: Fire and Ash, has already accumulated one point five billion dollars."
+        ]
+      },
+      {
+        "h": "Future Projects and Industry Impact",
+        "p": [
+          "The announcement of this partnership arrives shortly after Skydance revealed a comparable first-look deal with Leonardo DiCaprio and his company, Appian Way, involving Paramount productions. Industry observers continue to evaluate how Cameron's new alliance might influence his ongoing obligations with other studios.",
+          "Specifically, Disney has previously scheduled Avatar 4 for December 2029 and Avatar 5 for 2031, leaving the exact impact of the new Skydance arrangement on those sequels currently unclear."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker James Cameron and his Lightstorm company have signed a major deal with Skydance to write, produce, and direct upcoming film and television projects. The partnership highlights a shared commitment to theatrical cinema and sets the stage for an active decade of storytelling."
+        ]
+      }
+    ],
+    "facts": [
+      "James Cameron is 72 years old",
+      "Titanic was released in 1997",
+      "Avatar was released in 2009",
+      "Avatar: The Way of Water was released in 2022",
+      "Avatar: Fire and Ash was released in 2025",
+      "Avatar 4 is slated for December 2029",
+      "Avatar 5 is slated for 2031"
+    ],
+    "entities": {
+      "people": [
+        "James Cameron",
+        "David Ellison",
+        "Leonardo DiCaprio"
+      ],
+      "titles": [
+        "Avatar",
+        "Titanic",
+        "Avatar: The Way of Water",
+        "Avatar: Fire and Ash",
+        "Avatar 4",
+        "Avatar 5"
+      ]
+    },
+    "keywords": [
+      "James Cameron Skydance deal",
+      "Lightstorm Skydance partnership",
+      "James Cameron movies",
+      "David Ellison Skydance"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/skydance-james-cameron.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900",
+        "caption": "James Cameron Signs Major Creative Partnership With Skydance",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-11T05:51:43Z"
+  },
+  "1eyv1lu": {
+    "id": "1eyv1lu",
+    "type": "news",
+    "headline": "Prime Video's New Crime Drama Criminal Combines Breaking Bad And MobLand Elements",
+    "dek": "Prime Video is set to release a gritty new comic book adaptation titled Criminal, drawing comparisons to iconic shows like Breaking Bad and MobLand.",
+    "body": [
+      {
+        "h": "Introduction To Prime Video's Criminal",
+        "p": [
+          "The crime drama genre has been dominated by monumental shows over the years. Nearly two decades after its premiere, Breaking Bad continues to stand as a pinnacle of television storytelling, while MobLand has similarly carved out a major following across its first two seasons. Now, Prime Video is preparing to enter the arena with a brand-new series titled Criminal.",
+          "Based on the acclaimed comic book series of the same name by Sean Phillips and Ed Brubaker, Criminal arrives with built-in literary pedigree. With Ed Brubaker co-showrunning the adaptation alongside Justified writer Jordan Harper, the project aims to stay faithful to the original source material while delivering high-end television."
+        ]
+      },
+      {
+        "h": "Parallels To Breaking Bad And MobLand",
+        "p": [
+          "Criminal has been described as a blend of Breaking Bad and MobLand, drawing key thematic elements from both juggernauts. From Breaking Bad, the series borrows a gritty exploration of moral decay and an obsessive pursuit of control, while MobLand contributes a focus on generational crime syndicates and familial criminal legacies.",
+          "The world of Criminal is thoroughly unforgiving, illustrating the inescapable consequences of a life in crime. No character walks away unscathed, placing the series firmly in the tradition of hard-boiled television storytelling."
+        ]
+      },
+      {
+        "h": "Characters And Cast Led By Charlie Hunnam",
+        "p": [
+          "The series features a star-studded roster led by Charlie Hunnam, who stars as Leo Patterson in the show's first part. Leo shares notable personality traits with Walter White, particularly his desire for absolute control over his criminal enterprises to avoid imprisonment, though his meticulous plans are frequently derailed by reckless individuals around him.",
+          "Alongside Hunnam, the cast includes a roster of prominent actors such as Emilia Clarke, Adria Arjona, Luke Evans, Richard Jenkins, and Better Call Saul and Breaking Bad alum Michael Mando in a leading role."
+        ]
+      },
+      {
+        "h": "Release Format And Split Structure",
+        "p": [
+          "Prime Video has structured the rollout of Criminal into two distinct parts. Part 1, titled Coward, is scheduled to premiere on January 13, 2027, followed by Part 2, titled Lawless, on January 27, 2027.",
+          "Dividing the runtime into two separate arcs allows for an engaging viewing experience. This release strategy creates anticipation between halves while keeping the show neatly bingeable for audiences."
+        ]
+      },
+      {
+        "h": "Creative Team And Comic Book Roots",
+        "p": [
+          "The adaptation was greenlit by Amazon in 2024 and brings together a formidable creative team. Ed Brubaker translates his own award-winning comic work to the screen alongside co-showrunner Jordan Harper.",
+          "The original comic series follows various interconnected characters within a sprawling criminal underworld. This multi-arc structure provides fertile ground for a complex television narrative that can span multiple seasons."
+        ]
+      },
+      {
+        "h": "Expectations And R-Rated Tone",
+        "p": [
+          "Promotional looks at Criminal confirm that the show will embrace an uncompromising, R-rated organized crime tone. It matches the high standards set by its predecessors in the genre.",
+          "As anticipation builds for its January premiere, fans of prestige crime dramas are watching closely to see if Criminal can capture the same long-term cultural impact as Breaking Bad and MobLand."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video is preparing to launch Criminal, a new R-rated crime drama series based on the comic books by Sean Phillips and Ed Brubaker. The show combines thematic elements of Breaking Bad and MobLand and features a cast led by Charlie Hunnam, with Part 1 premiering on January 13, 2027, and Part 2 on January 27, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Breaking Bad premiered nearly 20 years ago.",
+      "MobLand has completed two seasons.",
+      "Criminal is based on the comic book series by Sean Phillips and Ed Brubaker.",
+      "Criminal is divided into two parts titled Coward and Lawless.",
+      "Part 1 premieres on January 13, 2027, and Part 2 lands on January 27, 2027.",
+      "Charlie Hunnam plays the main character Leo Patterson in Part 1.",
+      "Ed Brubaker and Jordan Harper are the showrunners.",
+      "The series was greenlit by Amazon in 2024.",
+      "Cast members include Charlie Hunnam, Emilia Clarke, Adria Arjona, Luke Evans, Richard Jenkins, and Michael Mando."
+    ],
+    "entities": {
+      "people": [
+        "Dhruv Sharma",
+        "Sean Phillips",
+        "Ed Brubaker",
+        "Charlie Hunnam",
+        "Walter White",
+        "Michael Mando",
+        "Nacho Varga",
+        "Jordan Harper",
+        "Emilia Clarke",
+        "Adria Arjona",
+        "Luke Evans",
+        "Richard Jenkins",
+        "Gus Halper",
+        "Kadeem Hardison",
+        "John Hawkes",
+        "Logan Browning",
+        "Sarah Carbiener"
+      ],
+      "titles": [
+        "Breaking Bad",
+        "MobLand",
+        "Criminal",
+        "Coward",
+        "Lawless",
+        "Better Call Saul",
+        "Justified"
+      ]
+    },
+    "keywords": [
+      "Criminal Prime Video release date",
+      "Charlie Hunnam Criminal TV show",
+      "Ed Brubaker Criminal comic adaptation",
+      "Prime Video crime drama Criminal"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/3b1ee3d8-9589-4a61-9691-8d8cd3792a08.jpeg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Prime Video's New Crime Drama Criminal Combines Breaking Bad And MobLand Elements",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 04:50:29 GMT"
+  },
+  "132225c": {
+    "id": "132225c",
+    "type": "news",
+    "headline": "A Look at Venkatesh Daggubati's Reported Rs 250 Crore Wealth and Tollywood Legacy",
+    "dek": "Exploring the phenomenal wealth, properties, production banner, and highest-grossing cinematic ventures of Telugu cinema icon Victory Venkatesh.",
+    "body": [
+      {
+        "h": "Introduction to Victory Venkatesh",
+        "p": [
+          "Telugu cinema icon Venkatesh Daggubati, affectionately known by fans as Victory Venkatesh, boasts a career spanning over four decades in the film industry. Starting his journey on the big screen with the 1986 film Kaliyuga Pandavulu, he established himself as a remarkably bankable star capable of carrying diverse narratives. From intense, gritty character arcs to lighthearted family entertainers, his versatility has earned him a prominent place in the hearts of moviegoers.",
+          "Over the years, his filmography grew to include notable successes such as Kshana Kshanam, Brahma Puthrudu, and Prema. Hailing from a prominent film family, his influence extends far beyond acting, encompassing vital contributions to production and industry growth."
+        ]
+      },
+      {
+        "h": "Estimated Net Worth and Wealth Sources",
+        "p": [
+          "Media reports place the veteran actor's net worth between Rs 220 crore and Rs 250 crore. His financial standing is built on a diverse portfolio of income streams, with film remuneration remaining a core contributor alongside lucrative brand endorsements and strategic real-estate investments.",
+          "While his standard fixed acting fee varies by project, specific reports highlight notable earnings for recent high-profile ventures. He reportedly commanded a fee of Rs 10 crore for his role in the Netflix series Rana Naidu and earned Rs 6 crore for his appearance in Salman Khan's Kisi Ka Bhai Kisi Ki Jaan."
+        ]
+      },
+      {
+        "h": "Opulent Properties and Assets",
+        "p": [
+          "Beyond his earnings from cinema and endorsements, the veteran star maintains a luxurious lifestyle featuring high-end real estate investments. Reports point to his opulent primary residence situated in the Dollar Hills area of Manikonda, Hyderabad.",
+          "This expansive residential property is reportedly spread across a massive four-acre plot, reflecting the stature and success of one of Tollywood's most enduring leading men."
+        ]
+      },
+      {
+        "h": "Association with Suresh Productions",
+        "p": [
+          "The actor's ties to the entertainment business are deeply rooted through his family connection to Suresh Productions, a prominent banner founded by his late father, D. Ramanaidu. The legendary production house has backed more than 150 films across multiple decades.",
+          "Notable titles credited to the banner include Gopala Gopala, Drushyam, Nene Raju Nene Mantri, Bhimavaram Bullodu, Nenem…Chinna Pillana?, Masala, Mugguru, Aalasyam Amrutam, Bendu Apparao R.M.P, and Baladoor, cementing the family's monumental legacy in Indian cinema."
+        ]
+      },
+      {
+        "h": "Box Office Milestones and Highest Grossers",
+        "p": [
+          "The actor's cinematic ventures have achieved impressive commercial milestones at the global box office. Leading the list of his highest-grossing films is Mana Shankara Vara Prasad Garu, which pulled in a staggering global collection of Rs 301.49 crore according to Sacnilk.",
+          "Other major commercial successes rounding out his top five highest grossers include Sankranthiki Vasthunam at Rs 255.48 crore, Kisi Ka Bhai Kisi Ki Jaan at Rs 184.60 crore, F2 – Fun and Frustration at Rs 137.60 crore, and F3: Fun and Frustration at Rs 90 crore."
+        ]
+      },
+      {
+        "h": "Upcoming Projects and Career Longevity",
+        "p": [
+          "Even after decades in the spotlight, the 65-year-old actor shows no signs of slowing down and continues to take on prominent acting assignments. Fans eagerly anticipate his upcoming appearance in Vidudala, scheduled for release in January.",
+          "His enduring appeal across generations demonstrates why he remains a formidable force in the South Indian film industry, effortlessly bridging classic cinematic traditions with modern streaming and theatrical platforms."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Telugu superstar Venkatesh Daggubati holds an estimated net worth of Rs 220 crore to Rs 250 crore, supported by a four-decade career in Tollywood, real-estate assets, and his family production house, Suresh Productions. With blockbuster films like Mana Shankara Vara Prasad Garu crossing significant global box office milestones and upcoming projects on the horizon, the 65-year-old actor continues to maintain his prominent legacy in the entertainment industry."
+        ]
+      }
+    ],
+    "facts": [
+      "Venkatesh Daggubati has a reported net worth of Rs 220 crore to Rs 250 crore.",
+      "He started his career with the 1986 film Kaliyuga Pandavulu.",
+      "He charged Rs 10 crore for the Netflix series Rana Naidu.",
+      "He earned Rs 6 crore for Kisi Ka Bhai Kisi Ki Jaan.",
+      "His residence is located at Dollar Hills in Manikonda, Hyderabad, spread across four acres.",
+      "Suresh Productions was founded by his late father D. Ramanaidu and has backed over 150 films.",
+      "Mana Shankara Vara Prasad Garu is his highest-grossing film with Rs 301.49 crore globally.",
+      "He is 65 years old and set to appear in Vidudala."
+    ],
+    "entities": {
+      "people": [
+        "Venkatesh Daggubati",
+        "D. Ramanaidu",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Kaliyuga Pandavulu",
+        "Kshana Kshanam",
+        "Brahma Puthrudu",
+        "Prema",
+        "Rana Naidu",
+        "Kisi Ka Bhai Kisi Ki Jaan",
+        "Nene Raju Nene Mantri",
+        "Gopala Gopala",
+        "Drushyam",
+        "Bhimavaram Bullodu",
+        "Nenem…Chinna Pillana?",
+        "Masala",
+        "Mugguru",
+        "Aalasyam Amrutam",
+        "Bendu Apparao R.M.P",
+        "Baladoor",
+        "Mana Shankara Vara Prasad Garu",
+        "Sankranthiki Vasthunam",
+        "F2 – Fun and Frustration",
+        "F3: Fun and Frustration",
+        "Vidudala"
+      ]
+    },
+    "keywords": [
+      "Venkatesh Daggubati net worth",
+      "Victory Venkatesh wealth",
+      "Suresh Productions films",
+      "Mana Shankara Vara Prasad Garu box office"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156649829,thumbsize-1886091,width-1280,height-720,resizemode-75/156649829.jpg",
+        "caption": "A Look at Venkatesh Daggubati's Reported Rs 250 Crore Wealth and Tollywood Legacy",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T05:51:43Z"
   }
 };

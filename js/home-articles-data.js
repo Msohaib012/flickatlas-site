@@ -33,6 +33,169 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 11 Dec 2026 09:25:50 +0200"
   },
+  "132225c": {
+    "id": "132225c",
+    "type": "news",
+    "headline": "A Look at Venkatesh Daggubati's Reported Rs 250 Crore Wealth and Tollywood Legacy",
+    "dek": "Exploring the phenomenal wealth, properties, production banner, and highest-grossing cinematic ventures of Telugu cinema icon Victory Venkatesh.",
+    "entities": {
+      "people": [
+        "Venkatesh Daggubati",
+        "D. Ramanaidu",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Kaliyuga Pandavulu",
+        "Kshana Kshanam",
+        "Brahma Puthrudu",
+        "Prema",
+        "Rana Naidu",
+        "Kisi Ka Bhai Kisi Ki Jaan",
+        "Nene Raju Nene Mantri",
+        "Gopala Gopala",
+        "Drushyam",
+        "Bhimavaram Bullodu",
+        "Nenem…Chinna Pillana?",
+        "Masala",
+        "Mugguru",
+        "Aalasyam Amrutam",
+        "Bendu Apparao R.M.P",
+        "Baladoor",
+        "Mana Shankara Vara Prasad Garu",
+        "Sankranthiki Vasthunam",
+        "F2 – Fun and Frustration",
+        "F3: Fun and Frustration",
+        "Vidudala"
+      ]
+    },
+    "keywords": [
+      "Venkatesh Daggubati net worth",
+      "Victory Venkatesh wealth",
+      "Suresh Productions films",
+      "Mana Shankara Vara Prasad Garu box office"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156649829,thumbsize-1886091,width-1280,height-720,resizemode-75/156649829.jpg",
+        "caption": "A Look at Venkatesh Daggubati's Reported Rs 250 Crore Wealth and Tollywood Legacy",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T05:51:43Z"
+  },
+  "yq55te": {
+    "id": "yq55te",
+    "type": "news",
+    "headline": "James Cameron Signs Major Creative Partnership With Skydance",
+    "dek": "The acclaimed filmmaker and his Lightstorm production company have established a new home at the media conglomerate.",
+    "entities": {
+      "people": [
+        "James Cameron",
+        "David Ellison",
+        "Leonardo DiCaprio"
+      ],
+      "titles": [
+        "Avatar",
+        "Titanic",
+        "Avatar: The Way of Water",
+        "Avatar: Fire and Ash",
+        "Avatar 4",
+        "Avatar 5"
+      ]
+    },
+    "keywords": [
+      "James Cameron Skydance deal",
+      "Lightstorm Skydance partnership",
+      "James Cameron movies",
+      "David Ellison Skydance"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/skydance-james-cameron.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900",
+        "caption": "James Cameron Signs Major Creative Partnership With Skydance",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-11T05:51:43Z"
+  },
+  "1eyv1lu": {
+    "id": "1eyv1lu",
+    "type": "news",
+    "headline": "Prime Video's New Crime Drama Criminal Combines Breaking Bad And MobLand Elements",
+    "dek": "Prime Video is set to release a gritty new comic book adaptation titled Criminal, drawing comparisons to iconic shows like Breaking Bad and MobLand.",
+    "entities": {
+      "people": [
+        "Dhruv Sharma",
+        "Sean Phillips",
+        "Ed Brubaker",
+        "Charlie Hunnam",
+        "Walter White",
+        "Michael Mando",
+        "Nacho Varga",
+        "Jordan Harper",
+        "Emilia Clarke",
+        "Adria Arjona",
+        "Luke Evans",
+        "Richard Jenkins",
+        "Gus Halper",
+        "Kadeem Hardison",
+        "John Hawkes",
+        "Logan Browning",
+        "Sarah Carbiener"
+      ],
+      "titles": [
+        "Breaking Bad",
+        "MobLand",
+        "Criminal",
+        "Coward",
+        "Lawless",
+        "Better Call Saul",
+        "Justified"
+      ]
+    },
+    "keywords": [
+      "Criminal Prime Video release date",
+      "Charlie Hunnam Criminal TV show",
+      "Ed Brubaker Criminal comic adaptation",
+      "Prime Video crime drama Criminal"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/3b1ee3d8-9589-4a61-9691-8d8cd3792a08.jpeg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Prime Video's New Crime Drama Criminal Combines Breaking Bad And MobLand Elements",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 04:50:29 GMT"
+  },
+  "1ux3jui": {
+    "id": "1ux3jui",
+    "type": "news",
+    "headline": "Eetha Day 8 Box Office Collection: Tracking the Second Friday Earnings",
+    "dek": "A detailed look at the box office performance, daily collections, and theater occupancy rates for Eetha as it enters its second week.",
+    "entities": {
+      "people": [
+        "Ankur Baruah"
+      ],
+      "titles": [
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Eetha day 8 collection",
+      "Eetha week 1 earnings",
+      "Eetha occupancy report"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVX52XQHBWU0JKRHnMrqw0dZe7Qjom8e9ZSKva0trBTvGAyfqF4NB2v_higgZeSdtgP2jCDhuxWIO2zPT4g8PfRW7NX85PXeCE22_zADd4Rzxf8murwlmGYGlKk1_MiSaMtMZGWyTMoPqD_Sa4naHU8T0k8z9wZJ3fFccJWOyCVIS6l-pbq2jyuL9gk5c/w1600/Eetha-day-8-box-office-collection.jpg",
+        "caption": "Eetha Day 8 Box Office Collection: Tracking the Second Friday Earnings",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-12-11T10:08:40.274+05:30"
+  },
   "o21jwk": {
     "id": "o21jwk",
     "type": "news",
@@ -4629,167 +4792,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-10T00:52:25Z"
-  },
-  "1lfim1x": {
-    "id": "1lfim1x",
-    "type": "news",
-    "headline": "‘Avengers: Doomsday’ Advance Booking Crosses Rs 150 Crore In India, Outpaces Major Releases",
-    "dek": "The upcoming Marvel blockbuster starring Robert Downey Jr and Chris Evans has shattered pre-sales records in India, surpassing big domestic openings and eyeing a historic weekend.",
-    "entities": {
-      "people": [
-        "Robert Downey Jr",
-        "Chris Evans",
-        "Rajinikanth",
-        "Chris Hemsworth",
-        "Tom Hiddleston",
-        "Pedro Pascal",
-        "Vanessa Kirby",
-        "Anthony Mackie",
-        "Florence Pugh",
-        "Ian McKellen",
-        "Patrick Stewart"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Ramayana",
-        "Coolie",
-        "Spider-Man: Brand New Day",
-        "Jawan",
-        "Toxic",
-        "Dhurandhar: The Revenge",
-        "KGF: Chapter 2",
-        "Baahubali 2: The Conclusion",
-        "RRR",
-        "Pushpa: The Rule"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday advance booking",
-      "Avengers Doomsday box office",
-      "Robert Downey Jr Marvel film",
-      "Avengers Doomsday release date"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136607968,width-1280,height-720,imgsize-400371,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "‘Avengers: Doomsday’ Advance Booking Crosses Rs 150 Crore In India, Outpaces Major Releases",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-10T06:06:51+05:30"
-  },
-  "yf5ruy": {
-    "id": "yf5ruy",
-    "type": "news",
-    "headline": "Cha Joo Young and Yoo Yeon Seok Confirmed for New Time-Slip Romance Series 'My Troika'",
-    "dek": "The ENA network has officially locked in its lead actors for the upcoming time-slip drama focusing on a 1970s movie icon landing in modern Seoul.",
-    "entities": {
-      "people": [
-        "Cha Joo Young",
-        "Yoo Yeon Seok",
-        "Oh Hyun Jong",
-        "Choi A Il",
-        "Cheon Ha Young",
-        "Min Sa Jun"
-      ],
-      "titles": [
-        "My Troika",
-        "Doctor Slump",
-        "Weightlifting Fairy Kim Bok Joo",
-        "My Demon",
-        "The Glory",
-        "Hospital Playlist",
-        "When the Phone Rings"
-      ]
-    },
-    "keywords": [
-      "My Troika",
-      "Cha Joo Young My Troika",
-      "Yoo Yeon Seok My Troika",
-      "My Troika drama cast"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/L2EEDL_2d.jpg",
-        "caption": "Cha Joo Young and Yoo Yeon Seok Confirmed for New Time-Slip Romance Series 'My Troika'",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 00:34:26 +0000"
-  },
-  "1mdalxs": {
-    "id": "1mdalxs",
-    "type": "news",
-    "headline": "The Hunting Wives Dominates Netflix Streaming Charts with Massive Viewership",
-    "dek": "Netflix's hit crime thriller series The Hunting Wives achieved massive streaming numbers, pulling in over 80 million viewing hours across both seasons in early December.",
-    "entities": {
-      "people": [
-        "Brittany Snow",
-        "Malin Akerman",
-        "May Cobb",
-        "Rebecca Perry Cutter",
-        "Richard Madden"
-      ],
-      "titles": [
-        "The Hunting Wives",
-        "Trinity"
-      ]
-    },
-    "keywords": [
-      "The Hunting Wives",
-      "The Hunting Wives season 2",
-      "Netflix streaming hours",
-      "Brittany Snow Malin Akerman"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/netflix2.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "The Hunting Wives Dominates Netflix Streaming Charts with Massive Viewership",
-        "source": "Collider"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 00:00:12 GMT"
-  },
-  "67n2wq": {
-    "id": "67n2wq",
-    "type": "news",
-    "headline": "Maatrubhumi Vs Eetha Box Office Collection Day 6: Shraddha Kapoor Starrer Dominates Salman Khan Film",
-    "dek": "The box office face-off between Shraddha Kapoor's Eetha and Salman Khan's Maatrubhumi continues on Day 6, with Kapoor's musical drama maintaining a strong lead.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Shraddha Kapoor",
-        "Simran Khan",
-        "Randeep Hooda",
-        "Mohammed Zeeshan Ayyub",
-        "Siddharth Jadhav",
-        "Akshara Singh",
-        "Chitrangda Singh",
-        "Apoorva Lakhia",
-        "Laxman Utekar",
-        "Vithabai Bhau Mang Narayangaonkar"
-      ],
-      "titles": [
-        "Maatrubhumi",
-        "Eetha",
-        "Maatrubhumi: May War Rest In Peace",
-        "Battle of Galwan"
-      ]
-    },
-    "keywords": [
-      "Maatrubhumi box office collection",
-      "Eetha box office collection",
-      "Salman Khan Maatrubhumi",
-      "Shraddha Kapoor Eetha"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156644115,thumbsize-490042,width-1280,height-720,resizemode-75/156644115.jpg",
-        "caption": "Maatrubhumi Vs Eetha Box Office Collection Day 6: Shraddha Kapoor Starrer Dominates Salman Khan Film",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-09T22:52:57Z"
   },
   "1o5k4ca": {
     "id": "1o5k4ca",
