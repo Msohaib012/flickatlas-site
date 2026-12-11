@@ -405169,5 +405169,355 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 19:10:09 +0000"
+  },
+  "rgdtu3": {
+    "id": "rgdtu3",
+    "type": "news",
+    "headline": "Angelina Jolie Visits India After Two Decades to Experience Varanasi and Ganga Aarti",
+    "dek": "Hollywood star Angelina Jolie made a rare return to India, traveling to Varanasi to explore local culture, visit temples, and experience the iconic Ganga aarti aboard a cruise.",
+    "body": [
+      {
+        "h": "Return After Two Decades",
+        "p": [
+          "Hollywood celebrity Angelina Jolie surprised fans by making a journey to India, marking her first visit to the country in twenty years. Her arrival in the historic city of Varanasi generated immense excitement among locals and admirers alike.",
+          "The actor's previous trip occurred in 2006, when she spent over a month residing in the nation while filming her dramatic feature A Mighty Heart."
+        ]
+      },
+      {
+        "h": "Exploring the Lanes of Varanasi",
+        "p": [
+          "During her time in Uttar Pradesh, Jolie took the opportunity to immerse herself in the local atmosphere by wandering through the famous narrow alleyways of Varanasi.",
+          "Her excursion included stops at several traditional textile and Banarasi saree shops, where she observed the region's renowned craftsmanship firsthand."
+        ]
+      },
+      {
+        "h": "Spiritual Visits and Temple Stops",
+        "p": [
+          "The acclaimed performer continued her cultural immersion by paying respects at prominent local spiritual sites during her stay in the holy city.",
+          "Among her stops was a visit to the Kaal Bhairav temple, where she offered prayers before continuing her exploration of the ancient urban landscape."
+        ]
+      },
+      {
+        "h": "Experiencing the Ganga Aarti",
+        "p": [
+          "A major highlight of the trip involved boarding the Gangotri cruise to witness the renowned Ganga aarti ceremony from the river.",
+          "Photographs captured Jolie looking deeply moved as priests chanted powerful mantras, soaking in the vibrant spiritual energy and cultural ambience of Kashi."
+        ]
+      },
+      {
+        "h": "Background on Past Indian Projects",
+        "p": [
+          "Jolie's historical connection to the country is notably tied to her production work on the biographical drama A Mighty Heart, which brought her to the region for five weeks of shooting in 2006.",
+          "Her latest return highlights a personal appreciation for the nation's heritage, bringing her back to familiar territory after a long absence."
+        ]
+      },
+      {
+        "h": "Public and Media Reception",
+        "p": [
+          "Images and updates from her journey quickly circulated across media platforms, showcasing her active participation in local rituals and sightseeing.",
+          "The rare appearance drew significant attention from entertainment outlets documenting her movements across Uttar Pradesh."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hollywood star Angelina Jolie visited Varanasi, India, for the first time in twenty years, following a previous stay in 2006 for the film A Mighty Heart. During her trip, she explored local saree shops, visited the Kaal Bhairav temple, and attended the Ganga aarti aboard the Gangotri cruise."
+        ]
+      }
+    ],
+    "facts": [
+      "Angelina Jolie visited India after 20 years.",
+      "The trip took place in Varanasi, Uttar Pradesh.",
+      "Her previous visit was in 2006 for five weeks.",
+      "She shot the movie A Mighty Heart during her 2006 visit.",
+      "She visited the Kaal Bhairav temple and explored Banarasi saree shops.",
+      "She attended the Ganga aarti aboard the Gangotri cruise."
+    ],
+    "entities": {
+      "people": [
+        "Angelina Jolie",
+        "Siddharth Thampi"
+      ],
+      "titles": [
+        "A Mighty Heart"
+      ]
+    },
+    "keywords": [
+      "Angelina Jolie India visit",
+      "Angelina Jolie Varanasi",
+      "Angelina Jolie Ganga Aarti",
+      "A Mighty Heart"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/angelina-jolie-attends-ganga-aarti-visits-india-after-20-years1796975523.jpg",
+        "caption": "Angelina Jolie Visits India After Two Decades to Experience Varanasi and Ganga Aarti",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-11T13:22:14+05:30"
+  },
+  "hawupj": {
+    "id": "hawupj",
+    "type": "news",
+    "headline": "Sara Ali Khan and Aditya Roy Kapur Dating Rumors Sparked by Karan Johar",
+    "dek": "A playful prank call on Koffee with Karan 9 has ignited speculation regarding a possible romance between Sara Ali Khan and Aditya Roy Kapur.",
+    "body": [
+      {
+        "h": "The Koffee With Karan Prank Call",
+        "p": [
+          "Speculation surrounding the romantic lives of Bollywood stars often begins in unexpected places, and the latest rumor mill started spinning directly from the sets of a popular celebrity talk show. During an episode of Koffee with Karan 9, actor Sara Ali Khan appeared alongside her brother Ibrahim Ali Khan as a guest. As part of a fun segment on the program, Sara was tasked with making a prank call to a fellow celebrity.",
+          "Choosing to dial actor Aditya Roy Kapur, Sara set off a chain of witty banter and unexpected hints from the show's host that quickly caught the attention of viewers everywhere. The lighthearted phone call soon transitioned into a deeper conversation about past relationships and connections within the film industry, setting off a wave of digital gossip."
+        ]
+      },
+      {
+        "h": "Karan Johar Drops Major Hints",
+        "p": [
+          "Host Karan Johar wasted no time stirring the pot when Sara reached out to Aditya. Karan playfully noted that Ananya Panday had also previously called Aditya on the show, prompting Sara to respond that Ananya had called him first.",
+          "Not stopping there, Karan chimed in with a teasing remark suggesting that Aditya was with Ananya first. This pointed comment visibly altered Sara's tone, leading her to gesture for the host to quiet down while the camera briefly panned to a visibly confused Ibrahim sitting nearby."
+        ]
+      },
+      {
+        "h": "Connecting Past and Present Co-Stars",
+        "p": [
+          "The playful exchange on television immediately led internet users to link Sara and Aditya together romantically. The two actors previously shared screen space when they worked together on the film Metro.. In Dino, giving fans a prior professional connection to fuel the online theories.",
+          "While Sara has maintained silence regarding the nature of her relationship with Aditya, the conversation brought old and new dynamics back into the spotlight. Viewers quickly connected the dots between the show's remarks and the actors' shared cinematic history."
+        ]
+      },
+      {
+        "h": "Ananya Panday and Aditya Roy Kapur History",
+        "p": [
+          "The mention of Ananya Panday added significant context to the unfolding rumors on the talk show. Previously, Ananya had openly acknowledged her relationship with Aditya, confirming their bond publicly during her own appearances and interviews.",
+          "Aditya and Ananya were reported to have been in a relationship for two years, during which they were frequently spotted together at various events. However, their relationship reportedly came to an end with news of their breakup surfacing in May 2024."
+        ]
+      },
+      {
+        "h": "Age Gap and Public Reaction",
+        "p": [
+          "As the internet buzzed with rumors pairing Sara and netizens discussed various aspects of the rumored pairing, attention also turned to the age difference between the two actors. Reports note a ten-year age gap between them, with Aditya reported to be 41 years old and Sara at 31 years of age.",
+          "Social media platforms have since been flooded with discussions about the talk show segment, with fans dissecting every second of the interaction, Sara's defensive reaction, and Karan Johar's knowing hints about Bollywood's intertwined personal lives."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sara Ali Khan and Aditya Roy Kapur became the center of dating rumors following a prank call made during an episode of Koffee with Karan 9. Host Karan Johar fueled the speculation by referencing Aditya's past relationship with Ananya Panday, prompting a cautious reaction from Sara and intense discussion online."
+        ]
+      }
+    ],
+    "facts": [
+      "Sara Ali Khan appeared on Koffee with Karan 9 with her brother Ibrahim Ali Khan.",
+      "Sara made a prank call to Aditya Roy Kapur during the show.",
+      "Aditya Roy Kapur and Ananya Panday dated for 2 years before breaking up in May 2024.",
+      "Sara Ali Khan is 31 years old and Aditya Roy Kapur is 41 years old.",
+      "Sara Ali Khan and Aditya Roy Kapur worked together in the film Metro.. In Dino."
+    ],
+    "entities": {
+      "people": [
+        "Sara Ali Khan",
+        "Aditya Roy Kapur",
+        "Karan Johar",
+        "Ibrahim Ali Khan",
+        "Ananya Panday"
+      ],
+      "titles": [
+        "Koffee with Karan",
+        "Metro.. In Dino"
+      ]
+    },
+    "keywords": [
+      "Sara Ali Khan Aditya Roy Kapur",
+      "Koffee with Karan 9 Sara Ali Khan",
+      "Ananya Panday Aditya Roy Kapur breakup",
+      "Metro In Dino cast"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b1ab2ffdaacd-sara-ali-khan--aditya-roy-kapur-101110796-16x9.jpg",
+        "caption": "Sara Ali Khan and Aditya Roy Kapur Dating Rumors Sparked by Karan Johar",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T20:52:34Z"
+  },
+  "2ghff6": {
+    "id": "2ghff6",
+    "type": "news",
+    "headline": "New 'Avengers: Doomsday' Teaser Highlights Madvillain's 'All Caps' and Further MF DOOM Connections",
+    "dek": "Marvel drops a minute-long promotional clip for the upcoming film featuring Robert Downey Jr. as Victor von Doom, soundtracked by Madvillain.",
+    "body": [
+      {
+        "h": "The Latest Teaser Release",
+        "p": [
+          "Marvel released a new promotional clip for its upcoming film on Friday, December 11. The minute-long video was shared across social media platforms and quickly generated considerable excitement among rap enthusiasts.",
+          "The footage features a supercut of the villainous character exuding a menacing aura. Throughout the sequence, the instrumental beat to Madvillain's track plays in the background while title cards flash warnings."
+        ]
+      },
+      {
+        "h": "Musical Background and Audio Choice",
+        "p": [
+          "The newly published promotional video relies heavily on the distinct sound of Madvillain. Using the recognizable instrumental adds an unexpected layer of hip-hop culture directly into the promotional campaign.",
+          "This audio selection follows previous musical tie-ins related to the project. Other artists have also been preparing separate musical material associated with the broader soundtrack rollout."
+        ]
+      },
+      {
+        "h": "Connecting to MF DOOM",
+        "p": [
+          "The recent video marks the second clear nod to the late underground rapper within the broader promotional cycle. Eagle-eyed fans previously spotted a monument in a late November television spot dedicated to a character's late son.",
+          "That monument shared a name with the late musician's son, who passed away in 2017. Observers quickly connected the distinct naming choice to the legendary hip-hop artist."
+        ]
+      },
+      {
+        "h": "Character Trauma and Motivations",
+        "p": [
+          "Co-director Joe Russo discussed the psychological state of the primary antagonist in an interview with Empire in November. According to the filmmaker, this version of the villain carries profound personal grief.",
+          "The loss of a child serves as a primary source of trauma for the character. The director noted that audiences will find the resulting performance genuinely frightening due to how deeply damaged the individual is."
+        ]
+      },
+      {
+        "h": "Hints of Additional Hidden References",
+        "p": [
+          "Beyond the explicit musical choices and monument nods, viewers can anticipate even more hidden references. During a recent press junket interview with Cineatomy, the directing duo addressed whether further tributes would appear.",
+          "Both brothers responded with amusement when questioned about additional homages. Joe Russo teased that there may be multiple nods dedicated to the rapper who helped keep the iconic name alive since the release of Operation: Doomsday in 1999."
+        ]
+      },
+      {
+        "h": "Release Timeline and Expectations",
+        "p": [
+          "The theatrical rollout for the highly anticipated blockbuster is scheduled for December 18. Promotional materials continue to ramp up anticipation as the final week before opening day approaches.",
+          "Title cards in the recent promotional clip explicitly remind fans that the arrival is imminent. Excitement remains high across both comic book fandoms and music communities alike."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel released a new promotional teaser for the upcoming film on December 11, featuring music from Madvillain and building on previous tributes to the late rapper. The project, scheduled for theatrical release on December 18, showcases a deeply traumatized antagonist portrayed by Robert Downey Jr."
+        ]
+      }
+    ],
+    "facts": [
+      "Marvel dropped a new teaser on Friday, December 11.",
+      "The teaser features Madvillain's 'All Caps'.",
+      "The film Avengers: Doomsday hits movie theaters on Dec. 18.",
+      "The late rapper MF DOOM released Operation: Doomsday in 1999.",
+      "Malachi von Doom shares a name with MF DOOM's son, King Malachi Ezekiel Dumile, who passed away in 2017.",
+      "Joe Russo discussed the character's trauma with Empire in November."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Joe Russo",
+        "Anthony Russo",
+        "MF DOOM",
+        "Sienna Spiro",
+        "Malachi von Doom",
+        "King Malachi Ezekiel Dumile"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Mm..Food",
+        "Operation: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday teaser",
+      "Robert Downey Jr Doctor Doom",
+      "Madvillain All Caps",
+      "MF DOOM Easter egg"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/doctor-doom-avengers-doomsday-2026-billboard-1800.jpg?w=1024",
+        "caption": "New 'Avengers: Doomsday' Teaser Highlights Madvillain's 'All Caps' and Further MF DOOM Connections",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 20:32:28 +0000"
+  },
+  "s2pva2": {
+    "id": "s2pva2",
+    "type": "news",
+    "headline": "Mahhi Vij Addresses Rumors of Remarrying Ex-Husband Jay Bhanushali After Divorce",
+    "dek": "Popular television actress Mahhi Vij has clarified her current relationship status with her former husband Jay Bhanushali, addressing fans who are eager to see the divorced couple tie the knot once again following their emotional reunion on Bigg Boss.",
+    "body": [
+      {
+        "h": "The Journey of a Once-Perfect Television Couple",
+        "p": [
+          "For a long time, Mahhi Vij and Jay Bhanushali were regarded by television audiences as an ideal pair in the entertainment industry. Their separation came as a massive shock to their followers who had watched their relationship blossom over the years.",
+          "The duo originally tied the knot in 2011 and spent fourteen years together as partners before ultimately choosing to walk separate paths in life. Despite ending their marriage, they continue to remain deeply involved in co-parenting."
+        ]
+      },
+      {
+        "h": "A Memorable Reunion on Bigg Boss",
+        "p": [
+          "Excitement among supporters reached an all-time high recently when the former couple crossed paths on Bigg Boss 20. Seeing them together on screen left fans emotional and thrilled.",
+          "This unexpected meeting sparked widespread public speculation and fervent requests from admirers hoping that the two might reconcile and perhaps walk down the aisle together again."
+        ]
+      },
+      {
+        "h": "Mahhi Vij Clarifies Her Stance on Remarriage",
+        "p": [
+          "Responding directly to media inquiries regarding the public pressure to remarry, Mahhi firmly dismissed the notion of taking such a step simply to please their online audience.",
+          "In a lighthearted manner, she joked that followers might next suggest she marry Salman Khan, pointing out the absurdity of basing personal life choices purely on fan desires rather than reality."
+        ]
+      },
+      {
+        "h": "Deep Friendship and Remaining Family",
+        "p": [
+          "While ruling out a romantic remarriage, the actress emphasized that she and Jay share a wonderful bond built on strong friendship and mutual respect. She noted that they remain a constant pillar of support for one another.",
+          "Describing their current dynamic, she stated that they view each other as family, proving that separate paths do not automatically mean the total breakdown of care and connection."
+        ]
+      },
+      {
+        "h": "An Amicable Split Unlike Typical Divorces",
+        "p": [
+          "Many high-profile celebrity divorces tend to conclude on bitter terms, often resulting in complete estrangement between the former partners. However, Mahhi highlighted that their situation is distinctly different.",
+          "They have deliberately chosen to avoid the animosity that typically plagues broken marriages, prioritizing peace and cooperation for the sake of their shared lives and responsibilities."
+        ]
+      },
+      {
+        "h": "Co-Parenting Three Children Together",
+        "p": [
+          "At the center of their ongoing cooperative relationship are their three children, who receive immense love and attention from both parents. Their biological daughter is named Tara, alongside two adopted children.",
+          "Both actors remain completely devoted to raising their kids with utmost care, maintaining a cute and united family front for their children despite no longer being romantic partners."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mahhi Vij has opened up about public demands to remarry her ex-husband Jay Bhanushali following their recent reunion on Bigg Boss 20. The actress clarified that while they remain close friends, see each other as family, and amicably co-parent their three children after fourteen years of marriage, a romantic remarriage is not on the horizon."
+        ]
+      }
+    ],
+    "facts": [
+      "Mahhi Vij and Jay Bhanushali married in 2011.",
+      "They spent 14 years together before separating.",
+      "They reunited on Bigg Boss 20.",
+      "They have three children including a biological daughter named Tara and two adopted children."
+    ],
+    "entities": {
+      "people": [
+        "Mahhi Vij",
+        "Jay Bhanushali",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Bigg Boss"
+      ]
+    },
+    "keywords": [
+      "Mahhi Vij",
+      "Jay Bhanushali",
+      "Mahhi Vij Jay Bhanushali divorce",
+      "Bigg Boss 20"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b1b699e9afb0-mahi-vij-jay-bhanushali-052255891-16x9.jpg",
+        "caption": "Mahhi Vij Addresses Rumors of Remarrying Ex-Husband Jay Bhanushali After Divorce",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T20:52:34Z"
   }
 };

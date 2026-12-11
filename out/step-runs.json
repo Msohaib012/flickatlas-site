@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-10T22:51:40Z",
-    "run_id": "48666460985",
-    "status": "success",
-    "checked": {
-     "candidates": 401,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "‘American Pie’ singer Don McLean passes away at 81",
-      "Met Gala 2027: Hosts and dress code revealed",
-      "Don McLean, American Pie singer, dies at 71 from cardiac arrest linked to heart disease complications",
-      "Don McLean, who sang folk-rock epic 'American Pie', dies at 81",
-      "I Watched A Grand Biltmore Christmas A Second Time, And I Caught One Easter Egg I Missed",
-      "In A Holidaze's Ending Is Ridiculous, And  Now I Have An Idea For A More Ridiculous Sequel",
-      "SNL Has Been Giving Us Cameos From Former Cast Members, But I Need To See One Of My Favorites Host",
-      "Sydney Sweeney’s ‘Sleepy Hollow’ Remake Officially Sets Release Date",
-      "The 10 Greatest Action Movies of 2026, Ranked",
-      "21 Years Before ‘The White Lotus,’ Its Creator Wrote 3 Near-Perfect Episodes of This Cult Classic",
-      "Win Tickets to Our Early ‘Mr. Irrelevant’ Screening and Q&A With David Corenswet, Isabel May, and Jonathan Levine",
-      "Every Book in Ursula K. Le Guin's Earthsea Cycle, Ranked",
-      "8 Forgotten Thrillers Based on Books That Are Perfect From Start to Finish",
-      "The 10 Best Female Performances in Steven Spielberg Movies, Ranked",
-      "Danny Boyle’s Tabloid Drama ‘Ink’ Can’t Get Its Story Straight | Review",
-      "18 Years Later, the BBC’s 5-Season Fantasy Series Is Still a Masterclass in Worldbuilding",
-      "8 Most Violent Thriller Movies of All Time, Ranked",
-      "Lisa Kudrow & Mira Sorvino First Look for Romy & Michele 2 Comes With a Hilarious Update",
-      "Dean Cain Escalates Teri Hatcher Feud With New Fox News Comments: ‘It’s Bad’",
-      "Joe Jonas Has a Wild Wedding Crashers 2 Idea for Vince Vaughn"
-     ],
-     "updated": [],
-     "count": 351,
-     "detail": "365 stories, 2 duplicates removed, 36 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-10T23:22:45Z",
     "run_id": "48671669227",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "306 stories, 0 duplicates removed, 144 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-10T22:52:07Z",
-    "run_id": "48666460985",
+    "run_at": "2026-12-11T20:51:59Z",
+    "run_id": "48873008555",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 342,
+     "detail": "RSS/Atom items across 137 sources; 7 source(s) errored"
     },
     "changed": {
      "added": [
-      "Met Gala 2027 Announces Star-Studded Co-Chairs and 'Simply Extraordinary' Dress Code",
-      "Robert Pattinson Responds to Viral Memes About His Massive Hollywood Takeover",
-      "Sonam Kapoor Criticizes BMC Over Mumbai Air Quality",
-      "Kangana Ranaut Attends Dharmendra Pradhan Daughter Wedding Reception"
+      "Bigg Boss 20 Voting Results Week 14: Who Is In Bottom 3? Gullu, Scout, Yung, Kanika, Aamrapali Or Arishfa",
+      "Timothée Chalamet's First Post-Dune Movie Involves A Reunion I’ve Been Hoping For",
+      "Chicago Med’s Big Midseason Cliffhanger Already Worried Me, And The Showrunner’s Comments Don’t Help",
+      "Resident Evil Officially Confirms 3 New Releases for 2027",
+      "3 Best Historical War Movies To Watch on Netflix This Weekend (December 12-13)",
+      "‘Ghosts’ Just Changed Pete Forever, Richie Moriarty Explains How",
+      "Matthew McConaughey’s New ‘Interstellar’ Replacement Debuts First Official Trailer",
+      "‘BioShock’ Is Officially Back After 13 Years With Two New Games",
+      "Ghosts: Richie Moriarty Had to Unlearn Six Seasons of Pete | Set Stories",
+      "'Percy Jackson' Star Teases a Major Shake-Up After That Season 3 Finale Twist",
+      "Netflix’s ‘Big Little Lies’ Replacement Officially Cancels Season 2 Plans",
+      "Avatar 4: James Cameron Gives Clear Answer on if Franchise Will Continue After Paramount Deal",
+      "Star Wars fans just received a festive surprise from Dave Filoni and Lucasfilm",
+      "The Family Stone 2 Christmas Movie Gets Best Filming Update Possible, 5 More Join Cast",
+      "Vanessa Kirby Hints at More Fantastic 4 Sequels in Great Update About Sue Storm’s MCU Future",
+      "Timothée Chalamet & Luca Guadagnino Reunite for New World War II Movie, Details Revealed",
+      "'Percy Jackson' Season 3 Finale Dream Scene Explained by Charlie Bushnell",
+      "Netflix's New World War II Action Movie Hits 607 Million Minutes Viewed in Just 1 Week",
+      "Netflix Is Already Cutting a Near-Perfect 3-Part Fantasy Epic After Just Three Months",
+      "Netflix's New R-Rated Version Of The Hunchback Of Notre Dame Gets Official Rotten Tomatoes Audience Score"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 303,
+     "detail": "320 stories, 0 duplicates removed, 22 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,45 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-11T20:52:35Z",
+    "run_id": "48873008555",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Angelina Jolie Visits India After Two Decades to Experience Varanasi and Ganga Aarti",
+      "Sara Ali Khan and Aditya Roy Kapur Dating Rumors Sparked by Karan Johar",
+      "New 'Avengers: Doomsday' Teaser Highlights Madvillain's 'All Caps' and Further MF DOOM Connections",
+      "Mahhi Vij Addresses Rumors of Remarrying Ex-Husband Jay Bhanushali After Divorce"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-10T23:23:24Z",
-    "run_id": "48671669227",
-    "status": "success",
-    "checked": {
-     "candidates": 612,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 612, coming 0"
-    },
-    "reason": "no-new-data"
-   },
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-10T23:51:56Z",
-    "run_id": "48676182816",
-    "status": "success",
-    "checked": {
-     "candidates": 612,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 612, coming 0"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1883,45 @@
      "detail": "now 627, coming 1"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-10T22:56:45Z",
-    "run_id": "48666460985",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-11T20:52:50Z",
+    "run_id": "48873008555",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 628,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 627, coming 1"
     },
     "reason": "no-new-data"
    },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-11T20:52:50Z",
+    "run_id": "48873008555",
+    "status": "success",
+    "checked": {
+     "candidates": 628,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 627, coming 1"
+    },
+    "reason": "no-new-data"
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2408,27 +2391,26 @@
      "count": 5
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-10T22:56:43Z",
-    "run_id": "48666460985",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-11T20:55:32Z",
+    "run_id": "48873008555",
     "status": "success",
     "checked": {
-     "candidates": 849,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 798 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2842,19 +2824,27 @@
      "detail": "+0 new rows, 9 updated rows, 800 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-11T20:55:29Z",
+    "run_id": "48873008555",
+    "status": "success",
+    "checked": {
+     "candidates": 853,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 800 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3091,32 +3081,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-10T22:56:44Z",
-    "run_id": "48666460985",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Kangana Ranaut Attends Dharmendra Pradhan Daughter Wedding Reception",
-      "Met Gala 2027 Announces Star-Studded Co-Chairs and 'Simply Extraordinary' Dress Code",
-      "Robert Pattinson Responds to Viral Memes About His Massive Hollywood Takeover",
-      "Sonam Kapoor Criticizes BMC Over Mumbai Air Quality"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3645,19 +3622,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-11T20:55:31Z",
+    "run_id": "48873008555",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Sara Ali Khan and Aditya Roy Kapur Dating Rumors Sparked by Karan Johar",
+      "New 'Avengers: Doomsday' Teaser Highlights Madvillain's 'All Caps' and Further MF DOOM Connections",
+      "Mahhi Vij Addresses Rumors of Remarrying Ex-Husband Jay Bhanushali After Divorce",
+      "Angelina Jolie Visits India After Two Decades to Experience Varanasi and Ganga Aarti"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3929,19 +3919,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4262,31 +4252,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-10T22:52:06Z",
-    "run_id": "48666460985",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 351 still unprocessed; today by category: movies 15/6, tv_dramas 14/4, episodes 2/2, box_office 8/6, celebrities_events 22/5, upcoming_releases 7/4, ott_streaming 9/4, trailers 5/3, awards 6/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Met Gala 2027 Announces Star-Studded Co-Chairs and 'Simply Extraordinary' Dress Code",
-      "Robert Pattinson Responds to Viral Memes About His Massive Hollywood Takeover",
-      "Sonam Kapoor Criticizes BMC Over Mumbai Air Quality",
-      "Kangana Ranaut Attends Dharmendra Pradhan Daughter Wedding Reception"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4787,26 +4765,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-11T20:52:34Z",
+    "run_id": "48873008555",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 303 still unprocessed; today by category: movies 13/6, tv_dramas 12/4, episodes 2/2, box_office 11/6, celebrities_events 17/5, upcoming_releases 7/4, ott_streaming 11/4, trailers 6/3, awards 2/2, music_ost 4/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Angelina Jolie Visits India After Two Decades to Experience Varanasi and Ganga Aarti",
+      "Sara Ali Khan and Aditya Roy Kapur Dating Rumors Sparked by Karan Johar",
+      "New 'Avengers: Doomsday' Teaser Highlights Madvillain's 'All Caps' and Further MF DOOM Connections",
+      "Mahhi Vij Addresses Rumors of Remarrying Ex-Husband Jay Bhanushali After Divorce"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-10T22:53:31Z",
-    "run_id": "48666460985",
-    "status": "success",
-    "checked": {
-     "candidates": 75,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5113,19 +5096,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5460,24 +5443,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 26,
+     "count": 350,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5822,19 +5805,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 13,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6084,19 +6072,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6331,19 +6319,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6625,19 +6613,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6878,19 +6866,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7120,19 +7108,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7381,6 +7369,16 @@
     "category": "Trending News",
     "run_at": "2026-12-11T20:37:07Z",
     "run_id": "48862445863",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7922,16 +7920,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-10T23:28:36Z",
     "run_id": "48671669227",
     "status": "skipped",
@@ -8168,19 +8156,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-10T22:56:54Z",
-    "run_id": "48666460985",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8410,8 +8398,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-11T20:55:43Z",
+    "run_id": "48873008555",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-11T20:37:07Z"
+ "updated_at": "2026-12-11T20:55:43Z"
 }
