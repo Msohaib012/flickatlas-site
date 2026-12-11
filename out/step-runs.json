@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-10T16:51:53Z",
-    "run_id": "48597783526",
-    "status": "success",
-    "checked": {
-     "candidates": 401,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Gauri Khan Mumbai Restaurant Shut Down: TORII Under FDA Scanner; Licence Suspended Over Food Safety Violation",
-      "Suriya is Tamil cinema's biggest star after Rajinikanth and Kamal Haasan, says producer Elred",
-      "Suriya is the biggest superstar in Kollywood, barring Rajinikanth and Kamal Haasan, says Tamil producer",
-      "I Watched Chicago Med Last Night, And Was So Happy The Show Paid Tribute To Nurse Maggie",
-      "First A Knight Of The Seven Kingdoms’ Season 2 Trailer Has Plenty Of Action, But It’s Final Joke Sold Me",
-      "Survivor Fans Have Lost All Patience For One Castaway Who Is Blaming The Wrong Player",
-      "Bethenny Frankel (Who Worked For Kathy Hilton) Just Weighed In On Nicky’s Lobster Drama",
-      "NCIS Officially Reveals First Look at Ziva and Gibbs High-Stakes Reunion",
-      "10 Best HBO Shows of 2026, Ranked",
-      "Cate Blanchett Officially Returns to Berk in New ‘How to Train Your Dragon 2’ Trailer",
-      "‘Werwulf’ Is Officially an “Unforgettable Nightmare” in First Reactions to Robert Eggers’ Latest Horror",
-      "HBO’s Hit ‘Game of Thrones’ Spin-Off Officially Returns in First Season 2 Trailer",
-      "‘The Craft’ Star’s ‘The Substance’ Replacement Unleashes Horrifying New Trailer",
-      "Denise Richards Makes Bold Sex Confession to Ex Charlie Sheen: ‘Friends With Benefits’",
-      "Jessica Lange Recalls Being Slapped in the Face by Her Co-Star: ‘None of This Was Scripted’",
-      "Hideo Kojima & Guillermo del Toro’s Reunion Has Fans Begging for Pacific Rim 3",
-      "A24 Horror Movie The Land of Nod Trailer Previews Skinamarink Director’s New Arctic Nightmare",
-      "Halle Berry Responds to ‘Sexiest Mutants’ Photos With X-Men’s Rebecca Romijn & Famke Janssen",
-      "Tomb Raider TV Show Update Reveals What Fans Should Expect From Sophie Turner’s Lara Croft",
-      "‘I’m Naked!’: Léa Seydoux Details ‘Crazy’ On-Set Incident That Left Her Yelling"
-     ],
-     "updated": [],
-     "count": 384,
-     "detail": "392 stories, 1 duplicates removed, 9 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-10T17:51:11Z",
     "run_id": "48609029078",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "382 stories, 0 duplicates removed, 17 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-10T16:53:02Z",
-    "run_id": "48597783526",
+    "run_at": "2026-12-11T14:51:44Z",
+    "run_id": "48806735030",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 350,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Vijay Sethupathi Defends Baththa And Questions The Rs 100 Crore Box Office Metric",
-      "Rukmini Vasanth's First Look in Nivin Pauly's NP 51 Revealed on Her Birthday",
-      "Eamonn Holmes, Prolific British Daytime TV Host, Dies at 67",
-      "Suriya Ascends to Tamil Cinema's Top Ranks Following a Record-Breaking 2026"
+      "Dharman: As Rajinikanth turns 76 soon, team drops a vintage tribute for superstar similar to Arunachalam",
+      "‘After Rajinikanth sir and Kamal sir, it is Suriya…’: Producer hails Scene actor as biggest star in Tamil cinema",
+      "EXCLUSIVE: Salman Khan and Govinda reunite on Bigg Boss 20 for Yashvardhan Ahuja’s Hero Ki Horrorine launch",
+      "‘Dharman’ makers unveil special poster ahead of Rajinikanth’s 76th birthday",
+      "'Not too much testosterone here': Netizens SLAM Anupama Chopra for praising 'Love And War' trailer",
+      "Seema recalls son Yohan LEAVING HOME and moving in with Sohail after she cut off house WiFi",
+      "Amitabh Bachchan says heightened security by Mumbai police has created a distance with his fans, thanks well wishers for the love",
+      "Mysaa release date: Rashmika Mandanna film to hit theatres on January 1 after getting postponed in November, actor thanks fans for the patience",
+      "Subhash Ghai explains why melodies outlive catchy hooks",
+      "Full Wrestlepalooza Perth Predictions Including A Rant About Gunther",
+      "Riley Green And Kelly Clarkson’s Banter Has Been A+ On The Voice, But Get Outta Here With Those Rumors",
+      "Removed From 2,500 Theaters, Laika’s Latest Masterpiece Officially Makes Digital Debut",
+      "Greta Gerwig Officially Reveals the Moment That Sold Her on Netflix’s ‘Narnia’ Adaptation",
+      "'Wildwood' Author Colin Meloy Reveals the Biggest Challenge of Seeing His Book on the Big Screen [Exclusive]",
+      "An Agatha Christie Icon Officially Joins the Mystery in the 'Ludwig' Christmas Special",
+      "‘Spider-Society’ Writer Reveals the Formula for Capturing “Marvel Energy” in Comics",
+      "Marvel’s Next Project After Avengers: Doomsday Already Has a January Release Date",
+      "Official Trailer for French Thriller 'Storm' Set During the Storm of 1999",
+      "Forget 'I Will Find You,' Netflix Saved a 5-Part Mystery Thriller That’s Even BetterForget 'I Will Find You,' Netflix Saved a 5-Part Mystery Thriller That’s Even Better",
+      "\"Taylor Sheridan Meets Liam Neeson\" in 83-Minute Action Thriller That's Blowing Up on Streaming"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 332,
+     "detail": "339 stories, 0 duplicates removed, 11 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-11T14:52:29Z",
+    "run_id": "48806735030",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan and Govinda to Reunite on Bigg Boss 20 for Yashvardhan Ahuja’s Hero Ki Horrorine Launch",
+      "Greta Gerwig Unveils Behind-the-Scenes Look at 'Narnia: The Magician’s Nephew'",
+      "Rashmika Mandanna Starrer Mysaa Gets New Release Date for January 1",
+      "Charlie Cox Teases Multiple Filmed Conclusions for Daredevil: Born Again Season 3 Ahead of 2027 Premiere"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-10T17:52:46Z",
-    "run_id": "48609029078",
-    "status": "success",
-    "checked": {
-     "candidates": 611,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 611, coming 0"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,31 +1901,27 @@
      "detail": "now 627, coming 1"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-11T14:52:29Z",
+    "run_id": "48806735030",
+    "status": "success",
+    "checked": {
+     "candidates": 628,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 627, coming 1"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-10T17:11:29Z",
-    "run_id": "48597783526",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "140e0lw",
-      "1y77osc",
-      "802efj",
-      "1rnoz4s"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2396,27 +2374,26 @@
      "count": 7
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-10T17:11:26Z",
-    "run_id": "48597783526",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-11T14:52:33Z",
+    "run_id": "48806735030",
     "status": "success",
     "checked": {
-     "candidates": 849,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 798 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2830,19 +2807,27 @@
      "detail": "+0 new rows, 9 updated rows, 800 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-11T14:52:29Z",
+    "run_id": "48806735030",
+    "status": "success",
+    "checked": {
+     "candidates": 853,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 800 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3079,32 +3064,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-10T17:11:28Z",
-    "run_id": "48597783526",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Eamonn Holmes, Prolific British Daytime TV Host, Dies at 67",
-      "Vijay Sethupathi Defends Baththa And Questions The Rs 100 Crore Box Office Metric",
-      "Suriya Ascends to Tamil Cinema's Top Ranks Following a Record-Breaking 2026",
-      "Rukmini Vasanth's First Look in Nivin Pauly's NP 51 Revealed on Her Birthday"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3630,19 +3602,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-11T14:52:32Z",
+    "run_id": "48806735030",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan and Govinda to Reunite on Bigg Boss 20 for Yashvardhan Ahuja’s Hero Ki Horrorine Launch",
+      "Greta Gerwig Unveils Behind-the-Scenes Look at 'Narnia: The Magician’s Nephew'",
+      "Rashmika Mandanna Starrer Mysaa Gets New Release Date for January 1",
+      "Charlie Cox Teases Multiple Filmed Conclusions for Daredevil: Born Again Season 3 Ahead of 2027 Premiere"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3899,19 +3884,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4232,31 +4217,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-10T16:53:01Z",
-    "run_id": "48597783526",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 384 still unprocessed; today by category: movies 12/6, tv_dramas 11/4, episodes 2/2, box_office 8/6, celebrities_events 10/5, upcoming_releases 6/4, ott_streaming 7/4, trailers 5/3, awards 3/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Vijay Sethupathi Defends Baththa And Questions The Rs 100 Crore Box Office Metric",
-      "Rukmini Vasanth's First Look in Nivin Pauly's NP 51 Revealed on Her Birthday",
-      "Eamonn Holmes, Prolific British Daytime TV Host, Dies at 67",
-      "Suriya Ascends to Tamil Cinema's Top Ranks Following a Record-Breaking 2026"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4757,26 +4730,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-11T14:52:27Z",
+    "run_id": "48806735030",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 332 still unprocessed; today by category: movies 9/6, tv_dramas 5/4, episodes 2/2, box_office 8/6, celebrities_events 12/5, upcoming_releases 6/4, ott_streaming 9/4, trailers 5/3, awards 2/2, music_ost 3/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan and Govinda to Reunite on Bigg Boss 20 for Yashvardhan Ahuja’s Hero Ki Horrorine Launch",
+      "Greta Gerwig Unveils Behind-the-Scenes Look at 'Narnia: The Magician’s Nephew'",
+      "Rashmika Mandanna Starrer Mysaa Gets New Release Date for January 1",
+      "Charlie Cox Teases Multiple Filmed Conclusions for Daredevil: Born Again Season 3 Ahead of 2027 Premiere"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-10T16:54:55Z",
-    "run_id": "48597783526",
-    "status": "success",
-    "checked": {
-     "candidates": 75,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5083,19 +5061,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5400,24 +5378,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 26,
+     "count": 376,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5762,19 +5740,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 19,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6024,19 +6007,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6271,19 +6254,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6565,19 +6548,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6818,19 +6801,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7060,19 +7043,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7321,6 +7304,16 @@
     "category": "Trending News",
     "run_at": "2026-12-11T14:03:01Z",
     "run_id": "48796043216",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7862,16 +7855,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-10T17:57:57Z",
     "run_id": "48609029078",
     "status": "skipped",
@@ -8108,19 +8091,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-10T17:11:42Z",
-    "run_id": "48597783526",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8350,8 +8333,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-11T14:52:43Z",
+    "run_id": "48806735030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-11T14:03:01Z"
+ "updated_at": "2026-12-11T14:52:43Z"
 }

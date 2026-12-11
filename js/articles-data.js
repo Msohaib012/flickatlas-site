@@ -402559,5 +402559,381 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 13:10:39 +0000"
+  },
+  "2n479c": {
+    "id": "2n479c",
+    "type": "news",
+    "headline": "Salman Khan and Govinda to Reunite on Bigg Boss 20 for Yashvardhan Ahuja’s Hero Ki Horrorine Launch",
+    "dek": "Govinda and Salman Khan are set to share the stage on Bigg Boss 20 to unveil the trailer for Yashvardhan Ahuja's debut film, Hero Ki Horrorine.",
+    "body": [
+      {
+        "h": "A Grand Launch on Television",
+        "p": [
+          "Bollywood is buzzing with excitement as veteran stars Salman Khan and Govinda prepare for a special on-screen reunion. The iconic actors will come together on the popular reality television show Bigg Boss 20 to launch the trailer for Yashvardhan Ahuja's much-anticipated acting debut.",
+          "This high-profile television appearance is designed to give the newcomer a major promotional boost as he formally steps into the commercial Hindi film industry with a high-energy rollout."
+        ]
+      },
+      {
+        "h": "The Creative Forces Behind the Project",
+        "p": [
+          "Hero Ki Horrorine is backed by prominent producer Ektaa R. Kapoor and presented by Balaji Telefilms Ltd. The supernatural entertainer aims to blend multiple commercial genres, offering a unique mix of horror, romance, and comedy.",
+          "The project also marks the return of filmmaker Sajid Khan to the comedy genre. Known for his distinct approach to mass entertainment, Khan is directing the film with quirky storytelling elements and supernatural twists."
+        ]
+      },
+      {
+        "h": "Father-Son Duo Share the Screen",
+        "p": [
+          "One of the most anticipated highlights of the production is a special musical sequence featuring Govinda alongside his son Yashvardhan. The father-son duo will share screen space in a peppy track designed to showcase their dance chemistry.",
+          "This special number intends to bring back classic Bollywood dance energy, adding a celebratory element to the film's promotional campaign and final cut."
+        ]
+      },
+      {
+        "h": "Cast and Personal Connections",
+        "p": [
+          "Yashvardhan's debut feature introduces him in a quirky and refreshing avatar, giving audiences an early look at his persona. The ensemble cast includes Nitanshi Goel, Jamie Lever, Chunky Panday, Brijendra Kala, and Simrat Kaur Randhawa.",
+          "Adding a deeply personal touch to the project, Yashvardhan's mother, Sunita Ahuja, will portray his on-screen mother, marking a rare family collaboration within the movie."
+        ]
+      },
+      {
+        "h": "Production and Release Details",
+        "p": [
+          "The film is a collaborative effort produced by Shobha Kapoor, Ektaa R. Kapoor, and Amar Butala under the banners of Balaji Telefilms and Jai Ho Media Ventures.",
+          "Fans waiting to catch the supernatural comedy on the big screen will not have to wait much longer, as Hero Ki Horrorine is officially scheduled to arrive in cinemas on February 5, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan and Govinda are reuniting on Bigg Boss 20 to launch the trailer for Yashvardhan Ahuja's debut film, Hero Ki Horrorine. Backed by Ektaa R. Kapoor and directed by Sajid Khan, the supernatural comedy features a special dance track with Govinda and Yashvardhan and is set to release in theaters on February 5, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Govinda and Salman Khan are reuniting on Bigg Boss 20.",
+      "Yashvardhan Ahuja is making his debut with Hero Ki Horrorine.",
+      "Ektaa R. Kapoor and Balaji Telefilms Ltd. are backing the film.",
+      "Sajid Khan is directing the film.",
+      "Sunita Ahuja will play Yashvardhan's on-screen mother.",
+      "Hero Ki Horrorine is scheduled to release in cinemas on February 5, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Govinda",
+        "Yashvardhan Ahuja",
+        "Ektaa R. Kapoor",
+        "Sajid Khan",
+        "Nitanshi Goel",
+        "Jamie Lever",
+        "Chunky Panday",
+        "Brijendra Kala",
+        "Simrat Kaur Randhawa",
+        "Sunita Ahuja",
+        "Shobha Kapoor",
+        "Amar Butala"
+      ],
+      "titles": [
+        "Hero Ki Horrorine",
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Hero Ki Horrorine film",
+      "Yashvardhan Ahuja debut",
+      "Salman Khan Govinda Bigg Boss 20",
+      "Hero Ki Horrorine release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/81010484_salman-khan-and-govinda-to-launch-yashvardhan-on-bigg-boss-20.webp",
+        "caption": "Salman Khan and Govinda to Reunite on Bigg Boss 20 for Yashvardhan Ahuja’s Hero Ki Horrorine Launch",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 17:32:44 +0530"
+  },
+  "h5gt0g": {
+    "id": "h5gt0g",
+    "type": "news",
+    "headline": "Greta Gerwig Unveils Behind-the-Scenes Look at 'Narnia: The Magician’s Nephew'",
+    "dek": "The acclaimed filmmaker discusses adapting C.S. Lewis' fantasy realm in a new featurette for her upcoming feature film.",
+    "body": [
+      {
+        "h": "Bringing a Classic Fantasy Realm to the Screen",
+        "p": [
+          "Filmmaker Greta Gerwig is embarking on her next major cinematic journey following the massive global success of Barbie. Her upcoming project dives deep into the literary universe created by C.S. Lewis, offering audiences a fresh perspective on a beloved fantasy franchise.",
+          "The project stands as one of the most anticipated cinematic releases scheduled for the coming year. Fans of the source material have eagerly awaited details regarding how the director would handle the sprawling mythical landscape."
+        ]
+      },
+      {
+        "h": "Inside the New Behind-the-Scenes Featurette",
+        "p": [
+          "Netflix recently published a special promotional video highlighting the creative process behind the production. The preview offers viewers an exclusive look at the elaborate sets, artistic direction, and overarching atmosphere of the upcoming adaptation.",
+          "In the newly released material, the director elaborates on her creative inspiration drawn directly from the author's original text. She points to a specific passage where a central mystical character sings the universe into existence as her primary motivation for tackling the project."
+        ]
+      },
+      {
+        "h": "An All-Star Cast Takes on Narnia",
+        "p": [
+          "The upcoming fantasy epic boasts a remarkable roster of acclaimed performers. The ensemble cast features prominent talents including David McKenna, Beatrice Campbell, Daniel Craig, Emma Mackey, Carey Mulligan, Ciarán Hinds, and Meryl Streep.",
+          "Among the prominent cast members is Daniel Craig, who takes on the role of Uncle Andrew. In the preview footage, the actor praises the director's unique approach and extraordinary aesthetic vision for the universe."
+        ]
+      },
+      {
+        "h": "Exploring the Origins of the Magical World",
+        "p": [
+          "Rather than adapting the more widely known chronicles first, this cinematic installment focuses on the foundational beginnings of the magical domain. The narrative explores how the wondrous realm was originally conjured into being.",
+          "This narrative choice allows the creative team to establish fresh lore while paying homage to the enduring legacy of the original book series published decades ago."
+        ]
+      },
+      {
+        "h": "Anticipation and Global Release Plans",
+        "p": [
+          "Audiences around the world will not have to wait much longer to experience the magical adaptation on the big screen. The feature film is scheduled to open in theaters worldwide on February 12.",
+          "Industry analysts and moviegoers alike expect the title to draw significant crowds, continuing the director's streak of commercially and critically impactful cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Greta Gerwig is bringing C.S. Lewis' fantasy realm to life in the upcoming film Narnia: The Magician's Nephew, starring an ensemble cast that includes Daniel Craig. A new featurette released by Netflix showcases behind-the-scenes footage and highlights the film's global theatrical release on February 12."
+        ]
+      }
+    ],
+    "facts": [
+      "Release date: February 12",
+      "Director: Greta Gerwig",
+      "Cast members: David McKenna, Beatrice Campbell, Daniel Craig, Emma Mackey, Carey Mulligan, Ciarán Hinds, Meryl Streep",
+      "Daniel Craig plays Uncle Andrew"
+    ],
+    "entities": {
+      "people": [
+        "Greta Gerwig",
+        "C.S. Lewis",
+        "David McKenna",
+        "Beatrice Campbell",
+        "Daniel Craig",
+        "Emma Mackey",
+        "Carey Mulligan",
+        "Ciarán Hinds",
+        "Meryl Streep",
+        "Edward Davis"
+      ],
+      "titles": [
+        "Narnia: The Magician’s Nephew",
+        "Barbie"
+      ]
+    },
+    "keywords": [
+      "Narnia: The Magician’s Nephew",
+      "Greta Gerwig Narnia",
+      "Daniel Craig Narnia",
+      "Narnia featurette Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/10205048/OT_20250926_08060_R_V1B-1.jpg",
+        "caption": "Greta Gerwig Unveils Behind-the-Scenes Look at 'Narnia: The Magician’s Nephew'",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 14:09:50 +0000"
+  },
+  "t2degl": {
+    "id": "t2degl",
+    "type": "news",
+    "headline": "Rashmika Mandanna Starrer Mysaa Gets New Release Date for January 1",
+    "dek": "The Rawindra Pulle directorial Mysaa, starring Rashmika Mandanna as a Gond tribal woman, will now hit theatres on January 1, 2027, following a November postponement.",
+    "body": [
+      {
+        "h": "New Theatrical Debut Scheduled",
+        "p": [
+          "The upcoming action drama Mysaa has officially locked a new theatrical release date, ending weeks of speculation among fans. Producers announced that the film will arrive in cinemas on January 1, 2027. The announcement brings relief to admirers who eagerly awaited updates after the project missed its original late-autumn theatrical window.",
+          "Lead actor Rashmika Mandanna took to social media to share the fresh development with her followers. She expressed gratitude for the unwavering patience and excitement shown by her supporters while they waited for a confirmed arrival schedule."
+        ]
+      },
+      {
+        "h": "Previous Postponement Background",
+        "p": [
+          "Mysaa was initially slated to premiere in theatres on November 27. However, producers abruptly pulled the title from the calendar just five days before its scheduled opening, leaving both audiences and the lead cast in the dark regarding a revised timeline.",
+          "At the time of the sudden delay, Rashmika admitted publicly that she had no prior knowledge of when the project would eventually reschedule its premiere. The sudden shift required fans to exercise considerable patience as the team worked behind the scenes to secure a new window."
+        ]
+      },
+      {
+        "h": "Plot and Character Details",
+        "p": [
+          "Directed by debutant filmmaker Rawindra Pulle, the movie centers around a powerful emotional narrative involving a father and a daughter. At the heart of the story is the titular character Mysaa, portrayed by Rashmika as a fearless Gond tribal woman facing immense obstacles.",
+          "The narrative explores her journey as she confronts severe challenges across various landscapes. The makers describe the project as an emotional saga paired with high-stakes action sequences designed to present the lead star in an entirely unprecedented role."
+        ]
+      },
+      {
+        "h": "Physical Toll and Stunts",
+        "p": [
+          "Stepping into a physically demanding character required rigorous preparation from the lead actor. Rashmika underwent extensive training to execute the intense choreography crafted by international action director Andy Long for the feature.",
+          "The rigorous shooting schedule took a toll on the actor's physical health during production. She suffered a painful injury on set when her tendon detached during the filming of a critical action sequence, highlighting the extreme dedication poured into the physical performance."
+        ]
+      },
+      {
+        "h": "Pioneering Underwater Sequences",
+        "p": [
+          "Among the film's standout technical highlights is a groundbreaking action set piece. The makers previously highlighted that the feature includes what is claimed to be India's first female-led underwater fight sequence in cinematic history.",
+          "Rather than relying on a stunt double, Rashmika performed the demanding aquatic choreography herself. She spent nearly twenty hours submerged across two days alongside professional divers to complete the specialized underwater scenes under the director's guidance."
+        ]
+      },
+      {
+        "h": "Cast and Crew Ensemble",
+        "p": [
+          "The directorial vision of Rawindra Pulle is supported by a robust ensemble cast. Alongside Rashmika, the movie features notable actors including Eshwari Rao, Guru Somasundaram, Rao Ramesh, and Rahul Ravindran.",
+          "Additional key performances are delivered by Samuthirakani, Shiva Kandukuri, Karthik Ranjini, Tarak Ponnappa, and Nidhi Singh. Behind the camera, Shreyaas K Krishna handled the cinematography, while Jakes Bejoy composed the original soundtrack."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The action drama Mysaa, starring Rashmika Mandanna and directed by Rawindra Pulle, has been rescheduled for a theatrical release on January 1, 2027, after a sudden delay from its original November date. The film features the actor as a Gond woman in a father-daughter emotional saga that includes demanding physical stunts and a pioneering underwater action sequence performed without a double."
+        ]
+      }
+    ],
+    "facts": [
+      "Mysaa will release in theatres on January 1, 2027.",
+      "The film was originally scheduled to release on November 27.",
+      "The project was postponed five days before its original release.",
+      "Rawindra Pulle is the director of Mysaa.",
+      "Rashmika Mandanna plays a Gond woman and the titular character.",
+      "Rashmika Mandanna spent nearly 20 hours underwater over two days for a fight sequence.",
+      "Andy Long is the international action choreographer for the film."
+    ],
+    "entities": {
+      "people": [
+        "Rashmika Mandanna",
+        "Rawindra Pulle",
+        "Eshwari Rao",
+        "Guru Somasundaram",
+        "Rao Ramesh",
+        "Rahul Ravindran",
+        "Samuthirakani",
+        "Shiva Kandukuri",
+        "Karthik Ranjini",
+        "Tarak Ponnappa",
+        "Nidhi Singh",
+        "Shreyaas K Krishna",
+        "Jakes Bejoy",
+        "Andy Long"
+      ],
+      "titles": [
+        "Mysaa"
+      ]
+    },
+    "keywords": [
+      "Mysaa film release date",
+      "Rashmika Mandanna Mysaa movie",
+      "Rawindra Pulle Mysaa",
+      "Mysaa January 1 release"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/Mysaa_Rashmika_Mandanna__1796995720347_eOwG_1796995720530_2fz1_b05cb925-89fc-490d-91a5-e73c45b58207_2nmb.jpeg",
+        "caption": "Rashmika Mandanna Starrer Mysaa Gets New Release Date for January 1",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 19:26:51 +0530"
+  },
+  "aj5auv": {
+    "id": "aj5auv",
+    "type": "news",
+    "headline": "Charlie Cox Teases Multiple Filmed Conclusions for Daredevil: Born Again Season 3 Ahead of 2027 Premiere",
+    "dek": "The star of the Marvel Cinematic Universe series discusses shooting various narrative paths for the show's final season and the upcoming Defenders reunion.",
+    "body": [
+      {
+        "h": "Upcoming Conclusion for the Disney Plus Era",
+        "p": [
+          "The journey of Hell's Kitchen's premier vigilante in the Marvel Cinematic Universe is approaching another major milestone. Following a celebrated three-season run during the previous Netflix era, Matt Murdock's continuation on Disney Plus is officially planned to conclude with its third upcoming season.",
+          "Fans of the crime fighter are preparing for the final chapter of this specific iteration. The production team is positioning the upcoming release to be a defining moment for the character's modern television trajectory."
+        ]
+      },
+      {
+        "h": "Charlie Cox Discusses Alternative Filmed Paths",
+        "p": [
+          "In a recent interview with Hello Magazine, lead actor Charlie Cox offered insights into how the series wraps up. He revealed that he has not yet viewed the final cut and mentioned that the crew captured a couple of different narrative outcomes during production.",
+          "Cox clarified that these are not entirely alternate endings in the traditional sense, but rather sequences designed to play out in distinct ways. Despite not knowing which version made the final edit, the actor expressed satisfaction with the foundational ideas behind the conclusions."
+        ]
+      },
+      {
+        "h": "A Massive Defenders Reunion",
+        "p": [
+          "The third season is aiming for a grand send-off by organizing a significant reunion of the original Defenders team. Viewers can look forward to seeing several key characters return alongside the main protagonist.",
+          "Krysten Ritter and Mike Colter are set to reprise their roles as Jessica Jones and Luke Cage after appearing in the second season. Additionally, Finn Jones is slated to make his comeback to the franchise as Danny Rand."
+        ]
+      },
+      {
+        "h": "Background of the Marvel Cinematic Universe Series",
+        "p": [
+          "The continuation series builds upon a rich history of street-level superhero storytelling within the expansive Marvel Cinematic Universe. Matt Murdock's transition from the initial streaming platform to Disney Plus brought renewed attention to the gritty corner of the shared universe.",
+          "The production involves notable creative forces, with Dario Scardapane serving as showrunner. The cast features prominent performances by Charlie Cox as Matt Murdock alongside Vincent D'Onofrio as Wilson Fisk."
+        ]
+      },
+      {
+        "h": "Significance of the Final Outing",
+        "p": [
+          "Wrapping up the narrative arc with a third season signifies a planned and deliberate closure for the modern television iteration. By bringing back heroes from the broader street-level corner, the production honors the legacy established by earlier crossover projects.",
+          "The anticipation surrounding the 2027 release date reflects the enduring popularity of these characters among comic book adaptation enthusiasts."
+        ]
+      },
+      {
+        "h": "Streaming Availability and Schedule",
+        "p": [
+          "Audiences looking to catch up on the narrative can currently stream the first and second seasons on Disney Plus. The concluding third season is scheduled to premiere in the year 2027.",
+          "As production continues toward its ultimate release, followers of the franchise can expect further details regarding the final episodes to emerge closer to the premiere window."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Charlie Cox has revealed that Daredevil: Born Again season 3 filmed different ways for its conclusion ahead of its 2027 premiere on Disney Plus. The final season will also feature a major Defenders reunion with the return of Krysten Ritter, Mike Colter, and Finn Jones."
+        ]
+      }
+    ],
+    "facts": [
+      "Daredevil: Born Again season 3 premieres in 2027.",
+      "Charlie Cox plays Matt Murdock.",
+      "Krysten Ritter reprises her role as Jessica Jones.",
+      "Mike Colter reprises his role as Luke Cage.",
+      "Finn Jones returns as Danny Rand.",
+      "Seasons 1-2 are available for streaming on Disney Plus."
+    ],
+    "entities": {
+      "people": [
+        "Charlie Cox",
+        "Krysten Ritter",
+        "Mike Colter",
+        "Finn Jones",
+        "Matt Murdock",
+        "Jessica Jones",
+        "Luke Cage",
+        "Danny Rand",
+        "Vincent D'Onofrio",
+        "Wilson Fisk",
+        "Dario Scardapane"
+      ],
+      "titles": [
+        "Daredevil: Born Again",
+        "Daredevil"
+      ]
+    },
+    "keywords": [
+      "Daredevil Born Again season 3",
+      "Charlie Cox Daredevil",
+      "Daredevil Born Again 2027",
+      "Defenders reunion Daredevil"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/charlie-cox-s-daredevil-with-the-black-wearing-off-his-red-suit-in-daredevil-born-again-season-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Charlie Cox Teases Multiple Filmed Conclusions for Daredevil: Born Again Season 3 Ahead of 2027 Premiere",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 14:11:25 GMT"
   }
 };

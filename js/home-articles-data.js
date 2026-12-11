@@ -39,6 +39,124 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 11 Dec 2026 16:49:26 +0200"
   },
+  "aj5auv": {
+    "id": "aj5auv",
+    "type": "news",
+    "headline": "Charlie Cox Teases Multiple Filmed Conclusions for Daredevil: Born Again Season 3 Ahead of 2027 Premiere",
+    "dek": "The star of the Marvel Cinematic Universe series discusses shooting various narrative paths for the show's final season and the upcoming Defenders reunion.",
+    "entities": {
+      "people": [
+        "Charlie Cox",
+        "Krysten Ritter",
+        "Mike Colter",
+        "Finn Jones",
+        "Matt Murdock",
+        "Jessica Jones",
+        "Luke Cage",
+        "Danny Rand",
+        "Vincent D'Onofrio",
+        "Wilson Fisk",
+        "Dario Scardapane"
+      ],
+      "titles": [
+        "Daredevil: Born Again",
+        "Daredevil"
+      ]
+    },
+    "keywords": [
+      "Daredevil Born Again season 3",
+      "Charlie Cox Daredevil",
+      "Daredevil Born Again 2027",
+      "Defenders reunion Daredevil"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/charlie-cox-s-daredevil-with-the-black-wearing-off-his-red-suit-in-daredevil-born-again-season-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Charlie Cox Teases Multiple Filmed Conclusions for Daredevil: Born Again Season 3 Ahead of 2027 Premiere",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 14:11:25 GMT"
+  },
+  "h5gt0g": {
+    "id": "h5gt0g",
+    "type": "news",
+    "headline": "Greta Gerwig Unveils Behind-the-Scenes Look at 'Narnia: The Magician’s Nephew'",
+    "dek": "The acclaimed filmmaker discusses adapting C.S. Lewis' fantasy realm in a new featurette for her upcoming feature film.",
+    "entities": {
+      "people": [
+        "Greta Gerwig",
+        "C.S. Lewis",
+        "David McKenna",
+        "Beatrice Campbell",
+        "Daniel Craig",
+        "Emma Mackey",
+        "Carey Mulligan",
+        "Ciarán Hinds",
+        "Meryl Streep",
+        "Edward Davis"
+      ],
+      "titles": [
+        "Narnia: The Magician’s Nephew",
+        "Barbie"
+      ]
+    },
+    "keywords": [
+      "Narnia: The Magician’s Nephew",
+      "Greta Gerwig Narnia",
+      "Daniel Craig Narnia",
+      "Narnia featurette Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/10205048/OT_20250926_08060_R_V1B-1.jpg",
+        "caption": "Greta Gerwig Unveils Behind-the-Scenes Look at 'Narnia: The Magician’s Nephew'",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 14:09:50 +0000"
+  },
+  "t2degl": {
+    "id": "t2degl",
+    "type": "news",
+    "headline": "Rashmika Mandanna Starrer Mysaa Gets New Release Date for January 1",
+    "dek": "The Rawindra Pulle directorial Mysaa, starring Rashmika Mandanna as a Gond tribal woman, will now hit theatres on January 1, 2027, following a November postponement.",
+    "entities": {
+      "people": [
+        "Rashmika Mandanna",
+        "Rawindra Pulle",
+        "Eshwari Rao",
+        "Guru Somasundaram",
+        "Rao Ramesh",
+        "Rahul Ravindran",
+        "Samuthirakani",
+        "Shiva Kandukuri",
+        "Karthik Ranjini",
+        "Tarak Ponnappa",
+        "Nidhi Singh",
+        "Shreyaas K Krishna",
+        "Jakes Bejoy",
+        "Andy Long"
+      ],
+      "titles": [
+        "Mysaa"
+      ]
+    },
+    "keywords": [
+      "Mysaa film release date",
+      "Rashmika Mandanna Mysaa movie",
+      "Rawindra Pulle Mysaa",
+      "Mysaa January 1 release"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/Mysaa_Rashmika_Mandanna__1796995720347_eOwG_1796995720530_2fz1_b05cb925-89fc-490d-91a5-e73c45b58207_2nmb.jpeg",
+        "caption": "Rashmika Mandanna Starrer Mysaa Gets New Release Date for January 1",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 19:26:51 +0530"
+  },
   "1vlkhuq": {
     "id": "1vlkhuq",
     "type": "news",
@@ -224,6 +342,47 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 13:00:18 GMT"
+  },
+  "2n479c": {
+    "id": "2n479c",
+    "type": "news",
+    "headline": "Salman Khan and Govinda to Reunite on Bigg Boss 20 for Yashvardhan Ahuja’s Hero Ki Horrorine Launch",
+    "dek": "Govinda and Salman Khan are set to share the stage on Bigg Boss 20 to unveil the trailer for Yashvardhan Ahuja's debut film, Hero Ki Horrorine.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Govinda",
+        "Yashvardhan Ahuja",
+        "Ektaa R. Kapoor",
+        "Sajid Khan",
+        "Nitanshi Goel",
+        "Jamie Lever",
+        "Chunky Panday",
+        "Brijendra Kala",
+        "Simrat Kaur Randhawa",
+        "Sunita Ahuja",
+        "Shobha Kapoor",
+        "Amar Butala"
+      ],
+      "titles": [
+        "Hero Ki Horrorine",
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Hero Ki Horrorine film",
+      "Yashvardhan Ahuja debut",
+      "Salman Khan Govinda Bigg Boss 20",
+      "Hero Ki Horrorine release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/81010484_salman-khan-and-govinda-to-launch-yashvardhan-on-bigg-boss-20.webp",
+        "caption": "Salman Khan and Govinda to Reunite on Bigg Boss 20 for Yashvardhan Ahuja’s Hero Ki Horrorine Launch",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 17:32:44 +0530"
   },
   "jep04u": {
     "id": "jep04u",
@@ -4718,170 +4877,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-10T09:52:25Z"
-  },
-  "ubqp4o": {
-    "id": "ubqp4o",
-    "type": "news",
-    "headline": "Shah Rukh Khan's KING Completes Censor Screening With 3 Hours 17 Minutes Runtime",
-    "dek": "Confirming early ticketing listings, Siddharth Anand’s actioner KING becomes Shah Rukh Khan’s longest film in two decades.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Karan Johar",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Abhishek Bachchan",
-        "Rani Mukerji",
-        "Anil Kapoor",
-        "Jackie Shroff",
-        "Arshad Warsi",
-        "Jaideep Ahlawat",
-        "Raghav Juyal",
-        "Diljit Dosanjh",
-        "SS Rajamouli",
-        "Sukumar"
-      ],
-      "titles": [
-        "King",
-        "Pathaan",
-        "Jawan",
-        "Dunki",
-        "Kabhi Alvida Naa Kehna",
-        "Don",
-        "Baazigar"
-      ]
-    },
-    "keywords": [
-      "King film runtime",
-      "Shah Rukh Khan King",
-      "Siddharth Anand King censor",
-      "King cast Suhana Khan"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/shah-rukh-khan-s-king-completes-censor-screening-with-3-hours-17-minutes-runtime1796889801.jpg",
-        "caption": "Shah Rukh Khan's KING Completes Censor Screening With 3 Hours 17 Minutes Runtime",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-10T15:19:27+05:30"
-  },
-  "19osm1d": {
-    "id": "19osm1d",
-    "type": "news",
-    "headline": "Vijay Sethupathi challenges the Rs 100 crore benchmark, declares 'Baththa' a super hit",
-    "dek": "The acclaimed actor weighs in on commercial metrics, explaining why traditional box office figures do not tell the whole story of a film's success.",
-    "entities": {
-      "people": [
-        "Vijay Sethupathi",
-        "Balaji Tharaneetharan",
-        "Lijomol Jose",
-        "Sai Prithviraj",
-        "Sai Abhyankkar"
-      ],
-      "titles": [
-        "Baththa",
-        "Naduvula Konjam Pakkatha Kaanom",
-        "Seethakaathi"
-      ]
-    },
-    "keywords": [
-      "Vijay Sethupathi Baththa",
-      "Baththa box office collection",
-      "Balaji Tharaneetharan film",
-      "Vijay Sethupathi interview"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136618058,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Vijay Sethupathi challenges the Rs 100 crore benchmark, declares 'Baththa' a super hit",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-10T15:17:00+05:30"
-  },
-  "1xpqdux": {
-    "id": "1xpqdux",
-    "type": "news",
-    "headline": "Robert Pattinson Responds to Viral Memes About His Massive Hollywood Takeover",
-    "dek": "The actor laughed off internet jokes claiming he is securing every major role in town after a massive run of blockbuster castings in 2026.",
-    "entities": {
-      "people": [
-        "Robert Pattinson",
-        "Daniel Craig",
-        "Christopher Nolan",
-        "Denis Villeneuve",
-        "Matt Reeves",
-        "Ian Fleming",
-        "Callum Turner",
-        "Jack Lowden",
-        "Josh O’Connor",
-        "Nicholas Hoult",
-        "Fernando Meirelles",
-        "Khushi Mundhwa"
-      ],
-      "titles": [
-        "The Drama",
-        "Primetime",
-        "The Odyssey",
-        "Dune: Part Three",
-        "Harry Potter",
-        "Twilight",
-        "The Batman",
-        "The Take",
-        "The Batman: Part II"
-      ]
-    },
-    "keywords": [
-      "Robert Pattinson",
-      "James Bond",
-      "Dune Part Three",
-      "The Take"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/what-am-i-supposed-to-do-say-no-robert-pattinson-reacts-to-memes-about-his1796888976.jpg",
-        "caption": "Robert Pattinson Responds to Viral Memes About His Massive Hollywood Takeover",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-10T14:56:52+05:30"
-  },
-  "1q4z7ai": {
-    "id": "1q4z7ai",
-    "type": "news",
-    "headline": "Sonam Kapoor Criticizes BMC Over Mumbai Air Quality",
-    "dek": "Actress Sonam Kapoor expresses outrage on social media over Mumbai's severe air quality, directly calling out municipal authorities.",
-    "entities": {
-      "people": [
-        "Sonam Kapoor",
-        "Varun Dhawan",
-        "Juhi Chawla",
-        "Anand Ahuja",
-        "Vayu",
-        "Rudralokh",
-        "Khushi Mundhwa"
-      ],
-      "titles": [
-        "Neerja",
-        "Aisha"
-      ]
-    },
-    "keywords": [
-      "Sonam Kapoor BMC Mumbai air quality",
-      "Sonam Kapoor Instagram smog",
-      "Mumbai air quality index December",
-      "Bollywood celebrities Mumbai pollution"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/living-in-a-gas-chamber-sonam-kapoor-slams-bmc-as-mumbai-s-air-quality-worsens1796887921.jpg",
-        "caption": "Sonam Kapoor Criticizes BMC Over Mumbai Air Quality",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-10T14:53:45+05:30"
   },
   "1o5k4ca": {
     "id": "1o5k4ca",
