@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-11T03:06:08Z",
+  "generated": "2026-12-11T03:52:21Z",
   "realtime": {
-    "active_users": 28
+    "active_users": 20
   },
   "today": {
-    "users": 374,
-    "pageviews": 355,
-    "sessions": 373,
+    "users": 412,
+    "pageviews": 392,
+    "sessions": 411,
     "avg_session_seconds": 3.4
   },
   "last7": {
-    "users": 3375,
-    "pageviews": 3531,
-    "sessions": 3378,
+    "users": 3413,
+    "pageviews": 3568,
+    "sessions": 3407,
     "avg_session_seconds": 6.8
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 1440,
+      "views": 1461,
       "avg_time_seconds": 2.7
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 816,
+      "views": 828,
       "avg_time_seconds": 4.5
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 3218,
-      "users": 3226
+      "sessions": 3258,
+      "users": 3263
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 185,
-      "users": 184
+      "sessions": 187,
+      "users": 186
     },
     {
       "source": "google",
@@ -113,27 +113,27 @@
   "countries": [
     {
       "country": "Singapore",
-      "users": 771
+      "users": 783
     },
     {
       "country": "United States",
-      "users": 749
+      "users": 756
     },
     {
       "country": "Hong Kong",
-      "users": 439
+      "users": 442
     },
     {
       "country": "Indonesia",
-      "users": 354
+      "users": 359
     },
     {
       "country": "Brazil",
-      "users": 289
+      "users": 292
     },
     {
       "country": "United Kingdom",
-      "users": 198
+      "users": 203
     },
     {
       "country": "China",
@@ -149,13 +149,13 @@
     },
     {
       "country": "Japan",
-      "users": 70
+      "users": 72
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 3322
+      "users": 3360
     },
     {
       "device": "mobile",

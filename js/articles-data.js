@@ -367630,10 +367630,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana Rise of a Legend box office",
-      "Ramayana Day 33 collection",
-      "Ranbir Kapoor Yash Ramayana",
-      "Ramayana India net collection"
+      "Ramayana Rise of a Legend crosses 1,074 crore",
+      "Ranbir Kapoor and Yash Ramayana Rise of a Legend",
+      "Ramayana Rise of a Legend 33 days in theatres",
+      "Ramayana Part I India net"
     ],
     "images": [
       {
@@ -367786,10 +367786,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Coyote vs Acme film",
-      "Ketchup Entertainment Coyote vs Acme",
-      "Coyote vs Acme Golden Globe nomination",
-      "Chris DeFaria Coyote vs Acme"
+      "Coyote vs Acme secures Golden Globe nomination",
+      "Coyote vs Acme Best Animated Feature",
+      "Coyote vs Acme Warner Bros",
+      "Ketchup Entertainment Coyote vs Acme"
     ],
     "images": [
       {
@@ -367878,10 +367878,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Eetha box office collection",
-      "Shraddha Kapoor Eetha film",
-      "Eetha day 4 collection",
-      "Vithabai Narayangaonkar movie"
+      "Eetha box office collection day 4",
+      "Shraddha Kapoor Eetha film weekday drop",
+      "Shraddha Kapoor musical drama Eetha",
+      "Eetha Monday collection Rs 6 crore"
     ],
     "images": [
       {
@@ -367984,10 +367984,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Wicker film",
-      "Olivia Colman Wicker",
-      "Alexander Skarsgard Wicker",
-      "Black Bear Wicker box office"
+      "Indie hit Wicker surpasses $25 million",
+      "Wicker domestic box office",
+      "Black Bear fantasy comedic romance Wicker",
+      "Wicker film box office milestones"
     ],
     "images": [
       {
@@ -368079,10 +368079,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Aakasamlo Oka Tara",
-      "Dulquer Salmaan",
-      "Aakasamlo Oka Tara box office",
-      "Aakasamlo Oka Tara collection"
+      "Aakasamlo Oka Tara box office day 18",
+      "Dulquer Salmaan Aakasamlo Oka Tara",
+      "Aakasamlo Oka Tara worldwide collection",
+      "Dulquer Salmaan Telugu drama Aakasamlo Oka Tara"
     ],
     "images": [
       {
@@ -368171,10 +368171,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Vrushakarma box office",
-      "Naga Chaitanya Vrushakarma",
-      "OM Operation Mole box office",
-      "Dhanush OM Operation Mole"
+      "Vrushakarma weekday slowness Monday drop",
+      "Naga Chaitanya Vrushakarma box office",
+      "O.M Operation Mole crosses 135 crore",
+      "Dhanush and Mammootty O.M Operation Mole"
     ],
     "images": [
       {
@@ -368287,10 +368287,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Eetha box office day 4",
-      "Maatrubhumi vs Eetha",
-      "Salman Khan Maatrubhumi collection",
-      "Shraddha Kapoor Eetha earnings"
+      "Maatrubhumi vs Eetha day 4 box office",
+      "Shraddha Kapoor Eetha film Salman Khan war drama",
+      "Eetha and Maatrubhumi box office collection",
+      "Shraddha Kapoor Eetha Rs 30 crore nett India"
     ],
     "images": [
       {
@@ -368382,11 +368382,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Rutba Episode 19",
-      "Talha Chahour Hadi",
-      "Mehwish Hayat Rutba",
-      "ARY Digital drama Rutba",
-      "Hiba Bukhari Zahid Ahmed"
+      "Rutba Episode 19 promo drops",
+      "ARY Digital Rutba episode 19",
+      "Rutba television drama Talha Chahour Hadi",
+      "Rutba episode 19 intense plot"
     ],
     "images": [
       {
@@ -368469,10 +368468,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "The Split drama",
-      "Lee Bo Young The Split",
-      "Yoon Kye Sang The Split",
-      "Lee Bo Young Yoon Kye Sang new drama"
+      "Lee Bo Young and Yoon Kye Sang",
+      "Lee Bo Young and Yoon Kye Sang new drama The Split",
+      "The Split divorce lawyer couple series",
+      "Lee Bo Young Yoon Kye Sang in talks for The Split"
     ],
     "images": [
       {
@@ -368567,10 +368566,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ram Charan",
-      "Vaibhav Sooryavanshi",
-      "Ram Charan Vaibhav Sooryavanshi Delhi",
-      "RC17 movie Sukumar"
+      "Ram Charan and Vaibhav Sooryavanshi viral meeting",
+      "Ram Charan Vaibhav Sooryavanshi New Delhi",
+      "Ram Charan Vaibhav Sooryavanshi award ceremony",
+      "Vaibhav Sooryavanshi and actor Ram Charan"
     ],
     "images": [
       {
@@ -368663,10 +368662,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Avengers Doomsday Thor speech",
-      "Chris Hemsworth Avengers Doomsday",
-      "Joe and Anthony Russo Avengers Doomsday script",
-      "Avengers Doomsday release date December 18"
+      "Thor's pivotal speech in Avengers Doomsday",
+      "Chris Hemsworth Thor Avengers Doomsday",
+      "Chris Hemsworth Russo brothers Avengers Doomsday",
+      "Thor speech written before filming"
     ],
     "images": [
       {
@@ -368866,10 +368865,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Spider-Man Beyond the Spider-Verse",
-      "Miles Morales",
-      "Spider-Man Beyond the Spider-Verse trailer",
-      "Sony Pictures"
+      "Spider-Man Beyond the Spider-Verse trailer released",
+      "Miles Morales faces his darkest enemy yet",
+      "Sony Pictures Spider-Man Beyond the Spider-Verse",
+      "Miles Morales Miguel O'Hara Spider Society"
     ],
     "images": [
       {
@@ -369045,10 +369044,10 @@ window.FA_ARTICLES = {
       "titles": []
     },
     "keywords": [
-      "Salma Khan health update",
-      "Salman Khan mother hospitalised",
-      "Manish Malhotra birthday bash",
-      "Aishwarya Rai Abhishek Bachchan"
+      "Salma Khan recovers after surgery",
+      "Salman Khan mother Salma Khan hospitalised",
+      "Aishwarya Rai and Abhishek Bachchan",
+      "Manish Malhotra birthday celebration"
     ],
     "images": [
       {
@@ -369302,11 +369301,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Golden Globes 2027",
-      "The Odyssey film",
-      "Tom Cruise Digger",
-      "Olivia Wilde The Invite",
-      "Christopher Nolan The Odyssey"
+      "Golden Globes 2027 nominations announced",
+      "The Odyssey dominates with nine nods",
+      "Christopher Nolan film The Odyssey",
+      "Tom Cruise Golden Globe contenders circle"
     ],
     "images": [
       {
@@ -373681,9 +373679,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Below Deck Season 13 Episode 9",
-      "Below Deck Smoke and Mirrors recap",
-      "Matt Kaylee Below Deck drama",
-      "Erik Rock Below Deck charter"
+      "Below Deck Smoke and Mirrors",
+      "Matt and Kaylee Below Deck locker-room toxicity",
+      "Below Deck workplace humiliation"
     ],
     "images": [
       {
@@ -397747,5 +397745,357 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-11T02:51:58Z"
+  },
+  "6cmy55": {
+    "id": "6cmy55",
+    "type": "news",
+    "headline": "Jiiva's Thagappan Trailer Highlights Paternal Longing and Family Fractures",
+    "dek": "The newly released promotional video for the Tamil drama Thagappan focuses on a father's intense struggle to stay connected with his child amidst divorce proceedings.",
+    "body": [
+      {
+        "h": "The Trailer Release and Core Theme",
+        "p": [
+          "Actor Jiiva's upcoming Tamil film titled Thagappan has recently drawn significant attention following the debut of its official trailer. The 2.30-minute promotional video provides audiences with a deeply emotional look into a complex father-son relationship, centering its narrative on family friction, painful separation, and a parent's profound desire to bridge the distance.",
+          "Sharing the trailer across his social media platforms, Jiiva accompanied the clip with a pointed caption noting that while society frequently celebrates a mother's affection, this particular story shines a light on a father's love. The footage immediately establishes an earnest tone for an intimate dramatic feature that examines parenthood uniquely through a father's lens."
+        ]
+      },
+      {
+        "h": "Depicting Separation and Courtroom Battles",
+        "p": [
+          "Within the narrative preview, Jiiva portrays a man encountering severe obstacles in his attempts to see his son. This barrier stems directly from an ongoing separation and divorce petition initiated by his wife, forcing the protagonist to make repeated visits to the courthouse not only to navigate legal hurdles but fundamentally out of a desperate wish to catch a glimpse of his child.",
+          "These persistent efforts to secure time with his boy underscore the quiet anguish experienced by a parent locked out of their child's formative years. The storyline further touches upon how parental conflicts and ego clashes heavily reverberate onto children caught inside the reality of a broken household."
+        ]
+      },
+      {
+        "h": "Emotional Depth Without Spoilers",
+        "p": [
+          "Rather than giving away major narrative twists, the trailer leans heavily on raw emotional beats and evocative acting moments. It prompts viewers to reflect on the psychological toll that marital separation exerts on young minds and how children navigate being raised from only one side of the family.",
+          "The visual atmosphere is closely amplified by Marshall Robinson, whose background score smoothly transitions between deeply melancholic melodies and heightened dramatic swells. Based on these early previews, the project shapes up to be an exploration of why a father's consistent presence remains vital throughout a child's upbringing."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Directorial Vision",
+        "p": [
+          "Behind the camera, the film is directed by R. Venkat, who previously helmed the acclaimed feature Kida. The production brings together a diverse ensemble cast supporting Jiiva, featuring Rajisha Vijayan, Nimisha Sajayan, Lakshmi Ramakrishnan, Hariharan, and Keshav.",
+          "On the technical and financial side, the feature has been bankrolled by producer K. Kumar under the banner of Lark Studios. Additionally, the visual styling and framing of the movie were captured by cinematographer Sukumar."
+        ]
+      },
+      {
+        "h": "Theatrical Release Plans",
+        "p": [
+          "The creative team has scheduled Thagappan for a grand theatrical rollout arriving just in time for the festive Christmas holiday season on December 24. This strategic holiday window aims to welcome families into auditoriums.",
+          "By placing its core emphasis on domestic relations and the frequently overlooked emotional struggles of fathers, the film intends to deliver a resonant, tear-jerking cinematic experience for theatergoers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Jiiva's forthcoming Tamil movie Thagappan released a 2.30-minute trailer focusing on a father's emotional struggle to reunite with his son amid divorce proceedings. Directed by R. Venkat and produced by K. Kumar under Lark Studios, the drama is scheduled to hit theatres on December 24 for the Christmas holiday."
+        ]
+      }
+    ],
+    "facts": [
+      "The trailer duration is 2.30 minutes.",
+      "The film is scheduled for release on December 24, coinciding with the Christmas holiday season.",
+      "Jiiva shares the lead role alongside Rajisha Vijayan, Nimisha Sajayan, Lakshmi Ramakrishnan, Hariharan, and Keshav.",
+      "The movie is directed by R. Venkat and produced by K. Kumar under Lark Studios.",
+      "Sukumar handled the cinematography while Marshall Robinson composed the background score."
+    ],
+    "entities": {
+      "people": [
+        "Jiiva",
+        "R. Venkat",
+        "Rajisha Vijayan",
+        "Nimisha Sajayan",
+        "Lakshmi Ramakrishnan",
+        "Hariharan",
+        "Keshav",
+        "K. Kumar",
+        "Sukumar",
+        "Marshall Robinson"
+      ],
+      "titles": [
+        "Thagappan",
+        "Kida"
+      ]
+    },
+    "keywords": [
+      "Jiiva Thagappan trailer",
+      "Thagappan Tamil movie release date",
+      "R Venkat Thagappan cast",
+      "Thagappan Christmas release"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136640758,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Jiiva's Thagappan Trailer Highlights Paternal Longing and Family Fractures",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T07:56:43+05:30"
+  },
+  "1i5i3ow": {
+    "id": "1i5i3ow",
+    "type": "news",
+    "headline": "Keanu Reeves Returns as Johnny Silverhand in Netflix Series Cyberpunk: Night City Stories",
+    "dek": "Netflix expands its animated universe with an eight-episode anthology series featuring the return of Keanu Reeves as the iconic rockerboy.",
+    "body": [
+      {
+        "h": "The Return of Johnny Silverhand",
+        "p": [
+          "Netflix is officially expanding its footprint in the futuristic world of Night City by bringing back one of its most recognizable characters. Keanu Reeves is set to reprise his iconic role as Johnny Silverhand in a brand-new television project. The upcoming production marks another major collaboration between the streaming giant and the sprawling sci-fi universe.",
+          "Fans of the franchise will remember Silverhand's pivotal role in the gaming narrative, where his digitized consciousness shares space in the protagonist's mind. This new venture opens up opportunities to explore the character's rich history before the events that defined his legacy."
+        ]
+      },
+      {
+        "h": "An Eight-Episode Anthology Format",
+        "p": [
+          "The upcoming project has been officially titled Cyberpunk: Night City Stories. Structured as an eight-episode anthology, the series will dive deep into the harrowing choices and moral compromises individuals face within the sprawling metropolis.",
+          "Anthology formats allow creators to pivot away from a single linear narrative and examine various corners of the dystopian setting. Netflix hopes this multi-perspective approach will capture the unpredictable nature of survival in a high-tech society."
+        ]
+      },
+      {
+        "h": "Expanding the Cyberpunk Universe on Netflix",
+        "p": [
+          "This new series follows the streaming platform's previous animated success, Cyberpunk: Edgerunners, which ran for two seasons. The first season chronicled the journey of David Martinez as he navigated dangerous military technology, while a subsequent crew of mercenaries took center stage in October.",
+          "With Cyberpunk: Night City Stories, the platform continues its deep dive into the dangerous underworld of the franchise. The upcoming anthology is scheduled to premiere in 2027, giving audiences plenty of time to anticipate its gritty return."
+        ]
+      },
+      {
+        "h": "The Game Awards Reveal",
+        "p": [
+          "The official announcement was made during The Game Awards, where Keanu Reeves himself took the stage to present the project to fans. Footage from the upcoming series was showcased during the event, offering viewers their first glimpse at the animation style and tone.",
+          "Appearing live at the venue, Reeves expressed his enthusiasm for the project by sharing a brief message with the audience. He noted that the upcoming anthology is set to deliver an exceptional experience for viewers."
+        ]
+      },
+      {
+        "h": "Background on Johnny Silverhand",
+        "p": [
+          "Within the lore of the universe, Johnny Silverhand is a legendary figure known for his musical talent and anti-establishment ideology. Long before his consciousness became entangled with a mercenary known as V, he commanded stages with a microphone and a guitar.",
+          "His revolutionary spirit and complicated past left a permanent mark on Night City. The upcoming series aims to shed light on those formative years and the events that shaped his rebellious worldview."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Keanu Reeves is officially returning to voice Johnny Silverhand in an upcoming Netflix anthology series titled Cyberpunk: Night City Stories. The eight-episode production was announced at The Game Awards for a scheduled release in 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Keanu Reeves is reprising his role as Johnny Silverhand.",
+      "The new series is titled Cyberpunk: Night City Stories.",
+      "It is an eight-episode anthology series.",
+      "The series is coming to Netflix in 2027.",
+      "The announcement was made at The Game Awards."
+    ],
+    "entities": {
+      "people": [
+        "Keanu Reeves",
+        "Johnny Silverhand",
+        "David Martinez"
+      ],
+      "titles": [
+        "Cyberpunk: Night City Stories",
+        "Cyberpunk 2077",
+        "Cyberpunk: Edgerunners"
+      ]
+    },
+    "keywords": [
+      "Keanu Reeves Cyberpunk Night City Stories",
+      "Cyberpunk Night City Stories Netflix",
+      "Johnny Silverhand Cyberpunk series",
+      "Cyberpunk Night City Stories 2027"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-10-at-10-33-30-pm.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Keanu Reeves Returns as Johnny Silverhand in Netflix Series Cyberpunk: Night City Stories",
+        "source": "Collider"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 03:22:50 GMT"
+  },
+  "zuf648": {
+    "id": "zuf648",
+    "type": "news",
+    "headline": "Box Office Showdown: Gunmaaster G9 and Yeh Prem Mol Liya Draw Even on Day 14",
+    "dek": "Ayushmann Khurrana's romantic drama and Emraan Hashmi's action film both brought in identical daily earnings on their fourteenth day, yet contrasting international figures create a substantial overall gap in their cumulative totals.",
+    "body": [
+      {
+        "h": "The Daily Box Office Matchup",
+        "p": [
+          "Two prominent Bollywood releases experienced an identical financial return on Thursday, December 10, each pulling in Rs 18 lakh in domestic net collections. Despite matching step-for-step on their fourteenth day in theatres, their broader commercial trajectories continue to diverge significantly.",
+          "Reports from Sacnilk indicate that both films slowed down by roughly ten percent compared to their previous day's performance. However, underlying metrics such as screen count and per-screen averages reveal distinct patterns in how audiences are consuming each title during the second week of their theatrical runs."
+        ]
+      },
+      {
+        "h": "Gunmaaster G9 Performance Analysis",
+        "p": [
+          "Emraan Hashmi's action venture 'Gunmaaster G9' secured its Rs 18 lakh day 14 figure from a notably wider distribution network spanning 811 shows. This yielded an average earning of Rs 2,219 per screening across Hindi 2D formats.",
+          "Occupancy for the Emraan Hashmi-starrer peaked during night screenings at 13.83 percent, while evening shows recorded 11.33 percent. Afternoon and morning slots brought in 9.58 percent and 7.08 percent respectively, closing out a second week that accumulated Rs 2.25 cr in India net earnings from 5,760 total shows."
+        ]
+      },
+      {
+        "h": "Yeh Prem Mol Liya Screen Efficiency",
+        "p": [
+          "In contrast, Ayushmann Khurrana's 'Yeh Prem Mol Liya' matched the Rs 18 lakh domestic net mark using a tighter footprint of 659 shows. This leaner allocation resulted in a higher average collection of Rs 2,731 per show.",
+          "The Ayushmann Khurrana vehicle similarly witnessed a ten percent dip from its Day 13 figures, yet its overall domestic momentum remains sturdier than its box-office rival due to a stronger cumulative standing after two full weeks in cinemas."
+        ]
+      },
+      {
+        "h": "Domestic Totals After Two Weeks",
+        "p": [
+          "Looking at the fourteen-day domestic performance as a whole, 'Yeh Prem Mol Liya' holds a comfortable lead in India net collections with Rs 23.76 cr and a domestic gross of Rs 28.29 cr.",
+          "Meanwhile, 'Gunmaaster G9' stands at a domestic net total of Rs 23 cr alongside an India gross of Rs 27.09 cr, bringing the two films relatively close within domestic borders before factoring in international receipts."
+        ]
+      },
+      {
+        "h": "The Overseas Earnings Gap",
+        "p": [
+          "The decisive separation between the two titles stems from their respective performances in international markets. Overseas business has injected substantial momentum into the Ayushmann Khurrana-starrer, pushing its global numbers significantly higher.",
+          "While 'Gunmaaster G9' has managed an overseas contribution of Rs 1.70 cr to reach a worldwide gross of Rs 28.79 cr, 'Yeh Prem Mol Liya' boasts an international haul of Rs 13.25 cr, creating a distinct multi-crore deficit between the two releases."
+        ]
+      },
+      {
+        "h": "Global Totals and Creative Team",
+        "p": [
+          "Ultimately, the international advantage elevates the worldwide gross of 'Yeh Prem Mol Liya' to Rs 41.54 cr. The film is directed by Sooraj Barjatya and stars Ayushmann Khurrana alongside Sharvari in the leading roles.",
+          "The supporting ensemble features notable names including Anupam Kher, Supriya Pathak, Seema Pahwa, Saumya Tandon, Shaad Randhawa, and Swanand Kirkire, contributing to a project whose global reach has defined its commercial success."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Emraan Hashmi's 'Gunmaaster G9' and Ayushmann Khurrana's 'Yeh Prem Mol Liya' both recorded Rs 18 lakh on Thursday, December 10, marking their fourteenth day in theatres. While their daily domestic earnings matched, contrasting overseas contributions resulted in a worldwide total of Rs 41.54 cr for the Ayushmann Khurrana-starrer compared to Rs 28.79 cr for the Emraan Hashmi film."
+        ]
+      }
+    ],
+    "facts": [
+      "Gunmaaster G9 and Yeh Prem Mol Liya both earned Rs 18 lakh on Thursday, December 10.",
+      "Gunmaaster G9 collected its Day 14 total from 811 shows.",
+      "Gunmaaster G9 has a domestic net total of Rs 23 cr and India gross of Rs 27.09 cr.",
+      "Gunmaaster G9 earned Rs 1.70 cr from overseas markets for a worldwide gross of Rs 28.79 cr.",
+      "Gunmaaster G9 saw a 10% decline compared to its previous day collection of Rs 20 lakh.",
+      "Gunmaaster G9 second week ended with India net earnings of Rs 2.25 cr from 5,760 shows.",
+      "Yeh Prem Mol Liya earned Rs 18 lakh on Thursday from 659 shows.",
+      "Yeh Prem Mol Liya experienced a 10% decline from its Day 13 earnings of Rs 20 lakh.",
+      "Yeh Prem Mol Liya has collected Rs 23.76 cr in India net earnings after two weeks.",
+      "Yeh Prem Mol Liya domestic gross collection stands at Rs 28.29 cr.",
+      "Yeh Prem Mol Liya earned Rs 13.25 cr from overseas markets for a worldwide gross of Rs 41.54 cr."
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Ayushmann Khurrana",
+        "Sooraj Barjatya",
+        "Sharvari",
+        "Anupam Kher",
+        "Supriya Pathak",
+        "Seema Pahwa",
+        "Saumya Tandon",
+        "Shaad Randhawa",
+        "Swanand Kirkire"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 box office",
+      "Yeh Prem Mol Liya box office",
+      "Emraan Hashmi movie collection",
+      "Ayushmann Khurrana film worldwide"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136640937,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Box Office Showdown: Gunmaaster G9 and Yeh Prem Mol Liya Draw Even on Day 14",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T08:10:38+05:30"
+  },
+  "vl9jhr": {
+    "id": "vl9jhr",
+    "type": "news",
+    "headline": "Shatrughan Sinha and Zaheer Iqbal Celebrate Birthdays Together With Sonakshi Sinha",
+    "dek": "Sonakshi Sinha shared pictures from a joint birthday celebration for her father, Shatrughan Sinha, and husband, Zaheer Iqbal, calling them her heroes.",
+    "body": [
+      {
+        "h": "Joint Birthday Celebrations",
+        "p": [
+          "Family milestones took center stage recently as veteran actor Shatrughan Sinha and his son-in-law, Zaheer Iqbal, marked their birthdays in a joint celebration. Because their birth dates fall right next to each other, the family decided to bring everyone together for a shared gathering.",
+          "Shatrughan Sinha reached his 81st year on December 9, while Zaheer Iqbal celebrated turning 38 on December 10. Sonakshi Sinha documented the happy moments by posting multiple photographs and video clips on her official Instagram account."
+        ]
+      },
+      {
+        "h": "Cakes and Family Moments",
+        "p": [
+          "The festivities featured multiple cakes to accommodate several birthday honories at once. Aside from Shatrughan and Zaheer, a family friend named Aaryan Dhanani also joined the celebration, resulting in custom cakes adorned with the letters A, Z, and S.",
+          "Photographs from the event captured Poonam Sinha cutting a cake on behalf of Shatrughan Sinha. Another candid photo showed Zaheer playfully feeding a piece of cake to Poonam, prompting a humorous caption from Sonakshi about brownie points."
+        ]
+      },
+      {
+        "h": "Heartfelt Social Media Tributes",
+        "p": [
+          "Sonakshi Sinha expressed her affection for the two significant men in her life through a warm public message. She posted a loved-up picture with her husband alongside portraits featuring her father, declaring herself lucky to have them.",
+          "Referencing her father's famous nickname, she affectionately signed off as 'Shotgun Jr.' and called both men her heroes. The gathering reflected a tight-knit family atmosphere as they rang in the consecutive birthdays."
+        ]
+      },
+      {
+        "h": "Background on Past Family Support",
+        "p": [
+          "The joyous occasion follows earlier media speculation and internet trolling regarding Sonakshi and Zaheer's interfaith relationship. Rumors had previously suggested potential friction within the family prior to their wedding.",
+          "However, Shatrughan Sinha consistently dismissed those claims through public statements. In an earlier interview, the veteran star emphasized that the couple was made for each other and stressed his complete support for their union."
+        ]
+      },
+      {
+        "h": "Looking Back at the Wedding",
+        "p": [
+          "The bond between Sonakshi Sinha and Zaheer Iqbal grew over a lengthy relationship before they officially tied the knot. The pair originally crossed paths at a party hosted at Salman Khan's residence.",
+          "After dating for a span of seven years, they formalized their relationship on June 23, 2024. Their wedding took place through an intimate civil ceremony at Sonakshi's Mumbai residence under the Special Marriage Act."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shatrughan Sinha and his son-in-law Zaheer Iqbal celebrated their birthdays consecutively on December 9 and December 10, respectively. Sonakshi Sinha shared highlights of the joint family gathering on Instagram, where she affectionately referred to both men as her heroes."
+        ]
+      }
+    ],
+    "facts": [
+      "Shatrughan Sinha turned 81 on December 9",
+      "Zaheer Iqbal celebrated his 38th birthday on December 10",
+      "Sonakshi Sinha and Zaheer Iqbal married on June 23, 2024",
+      "The couple dated for seven years before getting married",
+      "The wedding took place at Sonakshi's Mumbai home under the Special Marriage Act"
+    ],
+    "entities": {
+      "people": [
+        "Shatrughan Sinha",
+        "Zaheer Iqbal",
+        "Sonakshi Sinha",
+        "Poonam Sinha",
+        "Aaryan Dhanani",
+        "Salman Khan"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Shatrughan Sinha birthday",
+      "Zaheer Iqbal birthday",
+      "Sonakshi Sinha Instagram",
+      "Shatrughan Sinha son in law Zaheer Iqbal"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/sonakshi_1796957681884_BmIB_1796957682159_gLUj_e4ae9e9a-6cd9-448e-be01-2bc0ddd8e52a_vjd5.jpg",
+        "caption": "Shatrughan Sinha and Zaheer Iqbal Celebrate Birthdays Together With Sonakshi Sinha",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 09:03:05 +0530"
   }
 };
