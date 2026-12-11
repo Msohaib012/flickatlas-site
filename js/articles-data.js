@@ -403750,5 +403750,561 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 14:40:00 +0000"
+  },
+  "rpzlli": {
+    "id": "rpzlli",
+    "type": "news",
+    "headline": "Bano Episode 58 — Watch Online on Geo TV",
+    "dek": "Bano episode 58 aired on 2026-12-11 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 58 aired on 2026-12-11 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=lYKkihNThPo"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Shahriyar ki ammi Bano ki halat aur uske mental asylum bhejne ke baare mein baat karti hain, jahan uski dekhbhal ke liye 24 ghante experts maujood hote hain. Shahriyar confuse hota hai aur unke faisle par sawaal karta hai, lekin ammi kahti hain ke yeh Bano ke liye behtar hai.\n\nBaad mein, Bano apni diaries aur divorce papers par sign karte waqt ro padti hai aur Murtaza ko phone par yaad dilati hai ke usne unke sath kya kiya. Murtaza bhi apne kiye par sharminda aur pareshan nazar aata hai.\n\nEk aur scene mein, Shahriyar aur Shahab ek dusre ke paas khade purane waqt ko yaad karte hain aur afsos karte hain ke wo Bano ko nahi bacha sake.\n\nEpisode ke aakhri hisse mein Murtaza bacha lekar Bano ke ghar aata hai aur usko bachcha wapas deta hai. Wahan Murtaza ki baaki logon se ladaai ho jati hai aur ek aadmi Murtaza ko goli maar deta hai. Murtaza zakhmi halat mein zameen par gir jata hai aur Bano ke samne apni ghaltiyon ki maafi mangte hue dum tod deta hai. Episode yahin khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 58 aired on 2026-12-11.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=lYKkihNThPo",
+      "YouTube views: 236,024.",
+      "Episode summary added 2026-12-11."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/lYKkihNThPo/hqdefault.jpg",
+        "caption": "Bano Episode 58",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-11T17:00:33Z"
+  },
+  "j7m3z6": {
+    "id": "j7m3z6",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 9 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 9 aired on 2026-12-11 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Tere Mere Darmiyan Episode 9 aired on 2026-12-11 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=VfwO49YfpLk"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Tere Mere Darmiyan ke is episode mein sab se pehle Sana aur Farwa ki baten dikhayi jati hain. Amma be-chain aur pareshan nazar aati hain kyonke unhein lagta hai ke Sana ka rawaiya theek nahi hai aur woh is ghar ke asoolon ke mutabiq nahi chal rahi. Farwa aur uski behnein Amma ki tabiyat kharab hone par fikrmand hoti hain aur usko hospital le jane ki baat karti hain, lekin Amma mana kar deti hain.\n\nBaad mein, Farwa aur Sana ke beech gari aur khane ke mauzoo par behas hoti hai. Farwa apne shohar aur ghar walon ke rawaiye se na-khush hai aur kehti hai ke yahan azadi nahi hai. Dosri taraf, Sana khush hai ke usey nayi gari mil gayi hai aur wo apni ammi se phone par iski khushi share karti hai, jabke dosri behn is baat par naraz hoti hai ke unka khyal nahi rakha ja raha.\n\nEpisode ke ek aur scene mein, office mein ek achanak emergency aati hai jab ye pata chalta hai ke company ke account mein 2 crore rupay ki badi raqam transfer ki gayi hai, aur ye transaction Sair ne ki hoti hai. Jab is baare mein baat ki jati hai to yeh saaf hota hai ke yeh raqam Sair ne Sana ki khwahish poori karne ke liye transfer ki thi.\n\nAkhir mein, Farwa aur Sair ke ghar mein ek aur jhagda hota hai jab Sair Sana ko bachane ki koshish karta hai, aur Farwa us par gussa hoti hai. Episode yahin par khatam ho jata hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Tere Mere Darmiyan Episode 9 aired on 2026-12-11.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=VfwO49YfpLk",
+      "YouTube views: 19,874.",
+      "Episode summary added 2026-12-11."
+    ],
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/VfwO49YfpLk/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 9",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-11T17:00:21Z"
+  },
+  "15sz61c": {
+    "id": "15sz61c",
+    "type": "news",
+    "headline": "Aangan Episode 21 — Watch Online on HUM TV",
+    "dek": "Aangan episode 21 aired on 2026-12-11 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Aangan Episode 21 aired on 2026-12-11 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=JlD1d2AITuQ"
+        ]
+      },
+      {
+        "h": "About Aangan",
+        "p": [
+          "Set before 1940s, a Hindustani family that was divided mercilessly before the partition of Pakistan by the unfortunate time incidents."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein dikhaya jata hai ke Chammi aur Rania apni ma ke sath kisi aur jagah par hain. Chammi khamoshi se aik khat likh rahi hoti hai aur purane dino ko yaad karti hai. Waqt guzarne ke baad, ek din Jameel wapas a jata hai jis se ghar ki khwateen bohat khush hoti hain. Jameel aur Rania ki mulaqat hoti hai, jahan woh purane waqt aur jang ke khatam hone ki baatein karte hain. Jameel batata hai ke woh chahta tha ke is ghar ka choola dobara garam ho, isliye woh wapas aya hai. Rania aur baki ghar wale Jameel ke aane par shukar ada karte hain. Episode ke ek scene mein Chammi aur Rania ke darmiyan hansi mazaq bhi hota hai jab woh kisi bachhi ki dekhbhaal ki baat karte hain. Akhir mein, Jameel aur Rania aapas mein baat karte hain jahan Jameel kehte hain ke Nazma phupho un ki shadi kara kar hi manegi, aur yehin episode khatam ho jata hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Aangan Episode 21 aired on 2026-12-11.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=JlD1d2AITuQ",
+      "YouTube views: 163,258.",
+      "TMDB: Aangan (id 90172).",
+      "Episode summary added 2026-12-11."
+    ],
+    "entities": {
+      "titles": [
+        "Aangan"
+      ],
+      "people": [
+        "Ahad Raza Mir",
+        "Sonya Husyn",
+        "Sajal Ali",
+        "Mawra Hocane",
+        "Ahsan Khan"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/JlD1d2AITuQ/hqdefault.jpg",
+        "caption": "Aangan Episode 21",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-11T16:00:07Z"
+  },
+  "g7wgwa": {
+    "id": "g7wgwa",
+    "type": "news",
+    "headline": "Nashtar Episode 42 — Watch Online on Geo TV",
+    "dek": "Nashtar episode 42 aired on 2026-12-11 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Nashtar Episode 42 aired on 2026-12-11 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=NbdHmpJYtfo"
+        ]
+      },
+      {
+        "h": "About Nashtar",
+        "p": [
+          "Shah Dawood, the arrogant heir to a powerful landowning family, clashes with Bareera Aijaz, a principled university student who refuses to bow to his authority. Forced into an unexpected marriage, their constant battles gradually give way to respect and love. But when Tamseel, Shah’s longtime admirer, refuses to accept Bareera, their fragile relationship is put to the ultimate test. Can Shah and Bareera overcome jealousy, family pressure, and their differences to find lasting love?"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Shah Daud aur Fheem ke darmiyan phone par talk hoti hai jismein Shah Daud Fheem ko dhamkata hai ke agar usne Bareera ko nuqsan pahunchane ki koshish ki toh woh uske saare arman aur zameen ke kagzat apne haath se le lega, aur Fheem ko akelay aane ko kehta hai. Fheem apne gusse par qabu rakhta hai kyunki Bareera uske paas qaid hoti hai. Dusri taraf Tamsil apne ghar mein aati hai aur uske haath mein gun dekh kar uski ammi pareshan ho jati hain aur Tamsil ko rokti hain kyunki Tamsil badla lene ke liye tayar hoti hai. Tamsil apni ammi ko samjhati hai ke usne kitna dard bardasht kiya hai aur woh Bareera ko bachane ya khatam karne ke liye nikal parti hai. Tamsil apni gaadi mein safar karti hai aur wahan pahunchti hai jahan Bareera ko bandha gaya hota hai. Tamsil aur wahan ke guard ke darmiyan baatchit hoti hai jiske baad Tamsil gun nikal kar andar dakhil hoti hai. Andar Tamsil aur Bareera ka samna hota hai jahan Tamsil Bareera ko taane deti hai aur unki purani dushmani ya mohabbat ki baatein samne aati hain. Tamsil gun se Bareera ko daraati hai aur episode ka aakhri scene yeh hota hai ke Tamsil apna gun Bareera ke sar par taan leti hai aur unka confrontation climax par pahunch kar episode yahin khatam ho jata hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Nashtar Episode 42 aired on 2026-12-11.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=NbdHmpJYtfo",
+      "YouTube views: 756,613.",
+      "TMDB: Nashtar (id 332312).",
+      "Episode summary added 2026-12-11."
+    ],
+    "entities": {
+      "titles": [
+        "Nashtar"
+      ],
+      "people": [
+        "Danish Taimoor",
+        "Anmol Baloch",
+        "Naeema Butt"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/NbdHmpJYtfo/hqdefault.jpg",
+        "caption": "Nashtar Episode 42",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-11T16:00:07Z"
+  },
+  "1dr5h4u": {
+    "id": "1dr5h4u",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Collection Day 8: Salman Khan Film Registers Its Lowest Single Day Haul Yet",
+    "dek": "Apoorva Lakhia's Maatrubhumi, starring Salman Khan and Chitrangada Singh, has experienced a challenging theatrical run, pulling in just ₹80 lakh on its second Friday.",
+    "body": [
+      {
+        "h": "Box Office Decline on Second Friday",
+        "p": [
+          "Apoorva Lakhia's directorial venture Maatrubhumi experienced a sharp drop in ticket sales as it entered its second week in theaters. According to trade tracking figures from Sacnilk, the feature earned ₹80 lakh net domestically on its second Friday. This single-day earning marks the lowest collection the film has recorded since it premiered on December 4.",
+          "The latest figures bring the domestic cumulative total of the Salman Khan-starrer to ₹30.65 crore. The collection represents a notable decrease from the previous day, when the feature brought in ₹1.60 crore. Compared to the robust numbers typically associated with the lead star's past projects, the current box office trajectory reflects a sluggish performance."
+        ]
+      },
+      {
+        "h": "Opening Week Performance",
+        "p": [
+          "The theatrical journey began with an opening day collection of ₹6.75 crore. Over the remainder of its first week, the feature accumulated a total of ₹29.85 crore. During the initial weekend, it experienced a minor upward trend, bringing in ₹7 crore on Saturday and ₹7.75 crore on Sunday.",
+          "As the weekdays progressed, ticket sales softened significantly. The collections hovered around ₹2.50 crore on both Monday and Tuesday before slipping further to ₹1.75 crore on Wednesday. These figures place the project on par with Antim, which stands as one of the lowest-grossing releases in the lead actor's filmography with a similar eight-day total."
+        ]
+      },
+      {
+        "h": "Pre-Release Changes and Controversy",
+        "p": [
+          "The journey to the big screen involved substantial alterations before the premiere. The project originally went by the title Battle of Galwan and underwent a major overhaul that included reshooting certain portions. The lead actor clarified that government interference did not dictate these revisions, though he acknowledged that the director initially envisioned a different version of the narrative.",
+          "Beyond production hurdles, the film encountered legal complications following its release. A specific track titled Madirapan faced scrutiny regarding its depiction of soldiers consuming alcohol. Following a Punjab and Haryana High Court order and a subsequent decision by the Supreme Court not to intervene, the controversial song was removed from both the feature and YouTube, alongside a making-of video."
+        ]
+      },
+      {
+        "h": "Cast and Promotional Campaign",
+        "p": [
+          "The project was heavily promoted prior to its theatrical debut. The lead actor, who also produced the feature under his banner Salman Khan Films, actively campaigned alongside co-star Chitrangada Singh to build audience anticipation. Despite these extensive promotional efforts, the project opened to lukewarm reviews from critics and audiences alike.",
+          "Alongside the main cast, the ensemble features performances by Anoop Bikram Shahi, Zeyn Shaw, and Prashant Tamang in important supporting roles. The narrative itself centers on soldiers and their families, with the lead actor portraying a military man."
+        ]
+      },
+      {
+        "h": "Box Office Comparison and Future Competition",
+        "p": [
+          "During its opening week, the feature faced direct competition from Laxman Utekar's directorial venture Eetha, which stars Shraddha Kapoor. While the Salman Khan vehicle managed modest numbers, the competing project crossed the ₹50 crore mark domestically within its first week.",
+          "Looking ahead, the theatrical run faces additional hurdles in the form of major upcoming international releases. The schedule indicates that the film will soon compete for screens and audience attention against high-profile Hollywood titles such as Avengers: Doomsday and Dune Part Three."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's Maatrubhumi recorded its lowest single-day collection of ₹80 lakh on its second Friday, bringing its domestic total to ₹30.65 crore. Directed by Apoorva Lakhia and co-starring Chitrangada Singh, the film faced pre-release alterations, lukewarm reviews, and song-related legal controversies, while lagging behind competitor Eetha at the box office."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi released on December 4.",
+      "The second Friday collection was ₹80 lakh.",
+      "The domestic total after eight days is ₹30.65 crore.",
+      "Thursday collection was ₹1.60 crore.",
+      "Opening day collection was ₹6.75 crore.",
+      "First weekend collections included ₹7 crore on Saturday and ₹7.75 crore on Sunday.",
+      "Monday and Tuesday collections were ₹2.50 crore each.",
+      "Wednesday collection was ₹1.75 crore.",
+      "First week total was ₹29.85 crore.",
+      "Antim had an eight-day total of ₹30.60 crore."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Chitrangada Singh",
+        "Apoorva Lakhia",
+        "Laxman Utekar",
+        "Shraddha Kapoor",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Prashant Tamang"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Eetha",
+        "Antim",
+        "Battle of Galwan",
+        "Avengers: Doomsday",
+        "Dune Part Three"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi film",
+      "Apoorva Lakhia Maatrubhumi",
+      "Maatrubhumi day 8 collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/maatrubhumi_1796990633183_lLEn_1796990633293_HmdH_2d938b94-6a49-4333-8d92-032e65516c86_mYIS.png",
+        "caption": "Maatrubhumi Box Office Collection Day 8: Salman Khan Film Registers Its Lowest Single Day Haul Yet",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 22:34:30 +0530"
+  },
+  "fr0b3g": {
+    "id": "fr0b3g",
+    "type": "news",
+    "headline": "Netflix Nears Multi-Billion Dollar Agreement for 2030 and 2034 FIFA World Cup Broadcast Rights",
+    "dek": "Streaming giant Netflix is reportedly closing in on a massive deal worth between $3.5 billion and $4 billion to acquire the U.S. broadcasting rights for the upcoming 2030 and 2034 men's FIFA World Cup soccer tournaments.",
+    "body": [
+      {
+        "h": "Negotiations and Deal Scope",
+        "p": [
+          "Streaming giant Netflix is reportedly on the verge of securing the United States broadcasting rights for the men's FIFA World Cup tournaments in 2030 and 2034. While neither FIFA nor Netflix officials have officially confirmed the arrangement, indications from industry competitors point heavily toward an impending finalization.",
+          "A source close to the ongoing negotiations has indicated that the financial scope of the agreement falls roughly between $3.5 billion and $4 billion. This potential acquisition marks a significant escalation in the streaming platform's aggressive push into live sports broadcasting."
+        ]
+      },
+      {
+        "h": "Expanding Sports Portfolio",
+        "p": [
+          "Should the agreement close, it will represent another major milestone for Netflix's expanding athletic programming catalogue. The platform has already secured rights for upcoming women's World Cup tournaments, building out a diverse live sports portfolio.",
+          "In addition to soccer, the streaming service has integrated major properties spanning the NFL, Major League Baseball, and sports-adjacent entertainment properties like the WWE, cementing its transition into a primary destination for live athletic events."
+        ]
+      },
+      {
+        "h": "The Competitive Landscape",
+        "p": [
+          "Fox Sports, operating in a joint bid alongside TelevisaUnivision, remained the sole traditional linear television broadcaster competing in the final stages of the rights acquisition. Other major networks, including Skydance, NBCUniversal, and Disney, ultimately chose not to pursue the bidding process.",
+          "The recent 2026 World Cup event proved to be a major ratings success across traditional broadcast formats, benefiting from viewer-friendly North American time zones and extensive coverage provided by Fox and its Spanish-language subsidiary, Telemundo."
+        ]
+      },
+      {
+        "h": "Fox Sports Reaction",
+        "p": [
+          "Following news of the impending agreement, Fox Sports released a strongly worded public statement expressing deep disappointment over FIFA's decision. The network emphasized its decade-long track record of elevating men's and women's tournaments since 2015 and driving soccer's growth in the United States.",
+          "Fox representatives argued that moving the tournament behind an exclusive streaming paywall would compromise accessibility for American consumers. The network highlighted the massive reach of traditional broadcast television, citing nearly 40 million viewers who watched the recent final on Fox."
+        ]
+      },
+      {
+        "h": "Industry and Broadcaster Pushback",
+        "p": [
+          "The National Association of Broadcasters also voiced sharp criticism regarding the anticipated partnership between FIFA and the streaming service. Carrie Healey, the chief spokesperson and vice president of communications for the NAB, characterized the decision as a severe blow to American sports fans.",
+          "The trade organization raised concerns that shifting one of the world's premier sporting events behind a paywall arrives at a time when families are already feeling burdened by the rising costs and increased complexity associated with watching live sports."
+        ]
+      },
+      {
+        "h": "Impact on Soccer Momentum",
+        "p": [
+          "Critics of the pending arrangement have expressed worry that restricting access could stall the considerable momentum soccer has established across the United States. Broadcasters pointed to record-breaking audiences delivered during previous summer tournaments as proof of the power of open-air television.",
+          "Industry observers continue to monitor the situation closely as the official confirmation from either FIFA or Netflix remains pending, leaving the future distribution model of upcoming global tournaments in question."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix is nearing a deal valued between $3.5 billion and $4 billion to secure the U.S. broadcasting rights for the 2030 and 2034 FIFA World Cup tournaments. The potential move has drawn sharp criticism from Fox Sports and the National Association of Broadcasters over concerns about moving the global event behind an exclusive paywall."
+        ]
+      }
+    ],
+    "facts": [
+      "Netflix is closing in on rights to the 2030 and 2034 FIFA World Cup soccer tournaments.",
+      "The deal is estimated to be in the range of $3.5 billion and $4 billion.",
+      "Fox Sports and the National Association of Broadcasters commented on the deal.",
+      "Nearly 40 million viewers watched the World Cup Final on Fox.",
+      "Fox's joint bid was with TelevisaUnivision."
+    ],
+    "entities": {
+      "people": [
+        "Dade Hayes",
+        "Juan Pablo Newman",
+        "Daniel Alegre",
+        "Jennifer Prince",
+        "Ferran Torres",
+        "Michael Regan",
+        "Paolo Sorrentino",
+        "Carrie Healey"
+      ],
+      "titles": [
+        "Malbaie",
+        "Everybody's Right",
+        "Seinfeld",
+        "Family Ties",
+        "Cheers",
+        "Harry Potter",
+        "Avengers: Doomsday",
+        "Spaceballs: The New One",
+        "The Families Stone",
+        "Mistletoe Murders",
+        "GTA VI"
+      ]
+    },
+    "keywords": [
+      "Netflix World Cup rights",
+      "2030 FIFA World Cup",
+      "Fox Sports World Cup",
+      "Netflix sports streaming"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/07/GettyImages-2286805563.jpg?w=1024",
+        "caption": "Netflix Nears Multi-Billion Dollar Agreement for 2030 and 2034 FIFA World Cup Broadcast Rights",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 17:46:52 +0000"
+  },
+  "1ipnqh2": {
+    "id": "1ipnqh2",
+    "type": "news",
+    "headline": "Robert Downey Jr. Unveils Doctor Doom's Return in Marvel Rivals Ahead of Avengers: Doomsday",
+    "dek": "A fresh Doctor Doom reveal delivered by Robert Downey Jr. has sparked immense excitement among Marvel fans, setting the stage for Marvel Rivals Season 12: The Emperor Returns.",
+    "body": [
+      {
+        "h": "Robert Downey Jr. Makes the Big Reveal",
+        "p": [
+          "Actor Robert Downey Jr. has personally announced the return of Doctor Doom to the popular video game Marvel Rivals. This surprise reveal has generated substantial buzz across the gaming and comic communities, bridging the gap between upcoming cinematic releases and digital entertainment.",
+          "The announcement arrived shortly before the scheduled theatrical premiere of Avengers: Doomsday, creating a dual wave of enthusiasm for fans tracking the character's presence across different media platforms."
+        ]
+      },
+      {
+        "h": "Plot Details of Season 12: The Emperor Returns",
+        "p": [
+          "In Marvel Rivals Season 12: The Emperor Returns, Doctor Doom is not initially presented as the all-powerful ruler of Latveria. Instead, the narrative follows him as he pieces himself back together after an impostor seizes the crown in Doomstadt.",
+          "Meanwhile, dark magic begins tearing through the streets of New York under a stolen cloak, forcing heroes to navigate betrayal and chaos before the entire city goes up in smoke."
+        ]
+      },
+      {
+        "h": "Doctor Doom Becomes a Playful Character",
+        "p": [
+          "Although Doctor Doom has previously appeared in Marvel Rivals, Season 12 marks a major milestone because it will feature him as a playable character for the first time. Doom 2099 previously served as a major antagonist within the game's broader storyline.",
+          "This version of the character differs significantly from his portrayal in Avengers: Doomsday, where the monarch is expected to be a profoundly formidable threat."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Social Media Buzz",
+        "p": [
+          "The promotional trailer for the new season immediately sparked widespread celebrations online. Fans took to social media platforms to express their amusement and devotion to the Latverian ruler.",
+          "One user on X wrote that the announcement made them want to vote Doom for president, while another proclaimed that Latveria's Emperor had arrived. The official Disney+ account also joined the conversation, telling followers to rise for Doom."
+        ]
+      },
+      {
+        "h": "Timeline of Upcoming Releases",
+        "p": [
+          "The excitement surrounding Doctor Doom spans multiple release dates heading into late 2026 and early 2027. Robert Downey Jr.'s Avengers: Doomsday is scheduled to arrive in theaters on December 18, 2026.",
+          "Following the film's release, Marvel Rivals Season 12: The Emperor Returns is set to launch globally on January 7, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Robert Downey Jr. personally announced Doctor Doom's upcoming playable debut in Marvel Rivals Season 12: The Emperor Returns. The storyline features Doom reclaiming his throne from an impostor while heroes contend with dark magic in New York, building anticipation alongside his theatrical appearance in Avengers: Doomsday."
+        ]
+      }
+    ],
+    "facts": [
+      "Robert Downey Jr. personally announced Doctor Doom's return to Marvel Rivals.",
+      "Marvel Rivals Season 12 is titled The Emperor Returns.",
+      "Season 12 launches on January 7, 2027.",
+      "Avengers: Doomsday arrives in theaters on December 18, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Anuraag Chatterjee",
+        "Vicktor298",
+        "MagzGurren"
+      ],
+      "titles": [
+        "Marvel Rivals",
+        "Avengers: Doomsday",
+        "Marvel Rivals Season 12: The Emperor Returns"
+      ]
+    },
+    "keywords": [
+      "Robert Downey Jr.",
+      "Doctor Doom",
+      "Marvel Rivals",
+      "Avengers: Doomsday",
+      "Marvel Rivals Season 12: The Emperor Returns"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/‘Doom-for-President-Robert-Downey-Jr.s-New-Doctor-Doom-Reveal-Has-Marvel-Fans-Going-Wild.jpg?resize=1200,630",
+        "caption": "Robert Downey Jr. Unveils Doctor Doom's Return in Marvel Rivals Ahead of Avengers: Doomsday",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 17:36:30 +0000"
+  },
+  "1c9bmew": {
+    "id": "1c9bmew",
+    "type": "news",
+    "headline": "Diljit Dosanjh Addresses Chandigarh Concert Rumours With New Social Media Post",
+    "dek": "Singer-actor Diljit Dosanjh has given fans a major update regarding his upcoming live performance in Chandigarh, easing concerns about potential delays.",
+    "body": [
+      {
+        "h": "Concert Status and Updates",
+        "p": [
+          "Diljit Dosanjh has taken steps to clear up confusion surrounding his much-anticipated performance in Chandigarh. The artist posted new photographs from the region on Instagram alongside a direct message pointing to the scheduled venue.",
+          "His online activity indicates that preparations are moving forward as planned for the performance at the PCA Stadium in Mullanpur."
+        ]
+      },
+      {
+        "h": "Administrative Hurdles and Permissions",
+        "p": [
+          "Uncertainty had previously surrounded the local leg of his Aura India Tour due to pending official paperwork. Organisers needed to secure all necessary documents within a specified window to avoid potential complications with the local administration.",
+          "Mohali Deputy Commissioner Aaditya Dachalwal noted that multiple departments had already granted their clearances while the final No Objection Certificate was being processed. The administration also stated that the court ruling would be attached to the official permission document."
+        ]
+      },
+      {
+        "h": "Content Regulations and Venue Rules",
+        "p": [
+          "Local authorities have explicitly outlined conditions for the live show, confirming that tracks glorifying firearms and illegal substances will not be permitted during the event.",
+          "These guidelines form a key part of the administrative clearance process that organisers must follow to ensure the concert proceeds without further interruption."
+        ]
+      },
+      {
+        "h": "Prior Song Restrictions and Tour Context",
+        "p": [
+          "The singer has previously encountered scrutiny regarding performance content. During his appearance in Lucknow, he addressed ongoing debates by referencing traditional poetic lines, which received an enthusiastic response from the audience.",
+          "His ongoing tour across the country has generated significant public attention, packed venues, and numerous viral moments across social media platforms."
+        ]
+      },
+      {
+        "h": "Significance of the Local Venue",
+        "p": [
+          "The upcoming performance holds special importance given the singer's deep cultural and musical roots in the region. The Mullanpur venue is expected to attract a massive turnout of enthusiastic local supporters.",
+          "Large-scale musical events typically require coordination across security, venue management, traffic control, and firefighting departments, making timely paperwork essential for avoiding public anxiety."
+        ]
+      },
+      {
+        "h": "Current Outlook for Attendees",
+        "p": [
+          "Despite earlier speculation about a possible postponement or cancellation, the recent social media update has brought reassurance to ticket holders. The event remains positioned to take place on December 12.",
+          "Authorities continue to monitor compliance with local regulations, ensuring that all event conditions and content restrictions are fully met as the date approaches."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Diljit Dosanjh posted an update on Instagram confirming preparations for his Chandigarh concert at the PCA Stadium in Mullanpur. While local authorities process the final clearance and enforce restrictions on songs about drugs and guns, the singer's message has reassured fans that the December 12 event is moving forward."
+        ]
+      }
+    ],
+    "facts": [
+      "Diljit Dosanjh's concert is scheduled for December 12",
+      "The venue is the PCA Stadium in Mullanpur",
+      "Mohali Deputy Commissioner is Aaditya Dachalwal",
+      "The story was published on Friday, December 11, 2026"
+    ],
+    "entities": {
+      "people": [
+        "Diljit Dosanjh",
+        "Aaditya Dachalwal",
+        "Rafiq Shadani"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Diljit Dosanjh Chandigarh concert",
+      "Diljit Dosanjh Aura India Tour",
+      "PCA Stadium Mullanpur concert",
+      "Diljit Dosanjh Instagram update"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/diljitconcertfeature-95811797010901.jpg",
+        "caption": "Diljit Dosanjh Addresses Chandigarh Concert Rumours With New Social Media Post",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 23:16:00 +0530"
   }
 };
