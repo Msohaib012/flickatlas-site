@@ -404729,5 +404729,445 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 17:30:00 +0000"
+  },
+  "88bdku": {
+    "id": "88bdku",
+    "type": "news",
+    "headline": "Ramayana OTT Release Date Confirmed: Extended Cut and Bhojpuri Language Debut on JioHotstar",
+    "dek": "Ranbir Kapoor and Sai Pallavi starrer mythological epic Ramayana: Part One is heading to digital streaming with an extended cut and a historic Bhojpuri language option.",
+    "body": [
+      {
+        "h": "Digital Premiere Announcement",
+        "p": [
+          "The mythological epic Ramayana: Part One is officially making its way to the digital space after a massive theatrical run. Viewers who wish to experience the grand cinematic spectacle from the comfort of their homes can mark December 17 on their calendars.",
+          "The film will land on JioHotstar, bringing the much-anticipated home viewing experience to fans worldwide. However, accessing the title will require a specific approach beyond a standard membership plan, marking a distinct operational shift for the platform."
+        ]
+      },
+      {
+        "h": "Transactional Video-on-Demand Model",
+        "p": [
+          "JioHotstar is utilizing this major title to step into the transactional video-on-demand space. Instead of a standard streaming release included with regular subscriptions, the movie will be offered as a paid rental service.",
+          "This pay-per-view strategy represents a brand new venture for the platform. It asks audiences who have already purchased theatrical tickets to open their wallets once more for home viewing access."
+        ]
+      },
+      {
+        "h": "Extended Cut Details",
+        "p": [
+          "Audiences who caught the movie on the big screen will still find compelling reasons to watch the digital version. The OTT release features an extended cut packed with previously unseen footage.",
+          "While the creators have kept exact runtime details and the nature of the newly added scenes under wraps, the promise of fresh material offers an added incentive for returning fans."
+        ]
+      },
+      {
+        "h": "Historic Bhojpuri Language Release",
+        "p": [
+          "In a groundbreaking milestone for Indian cinema distribution, the epic will be made available in the Bhojpuri language. This marks the very first time a major feature film receives a dedicated Bhojpuri language version.",
+          "Alongside Bhojpuri, the multi-lingual release encompasses a broad spectrum of languages including Hindi, English, Tamil, Telugu, Malayalam, and Kannada, ensuring wide linguistic reach."
+        ]
+      },
+      {
+        "h": "Theatrical Success and Timeline",
+        "p": [
+          "The digital debut arrives swiftly on the heels of an extraordinary theatrical run. The feature crossed the monumental threshold of 1,900 crore rupees in global box office collections.",
+          "Transitioning to digital platforms merely six weeks after premiering in theaters demonstrates the immense commercial momentum and widespread popularity the project has maintained."
+        ]
+      },
+      {
+        "h": "Producer Namit Malhotra's Vision",
+        "p": [
+          "Producer Namit Malhotra shared insights regarding the grand ambitions behind the project. He emphasized that the goal from inception was to build a cinematic franchise from India capable of standing shoulder to shoulder with the largest global franchises.",
+          "Malhotra noted that the production united top-tier Indian stars, acclaimed international academy award-winning artists, and superior technical capabilities without letting budget constraints limit the creative vision."
+        ]
+      },
+      {
+        "h": "Key Creative Personnel",
+        "p": [
+          "The monumental production is steered by director Nitesh Tiwari, who brought the massive mythological narrative to life. The creative direction focuses on celebrating a universally cherished tale.",
+          "The star-studded cast features prominent actors including Ranbir Kapoor, Yash, Sai Pallavi, and Ravi Dubey leading the ensemble charge in principal roles."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The mythological epic Ramayana: Part One is scheduled to arrive on JioHotstar on December 17 via a paid rental service. The digital version includes an extended cut and introduces a historic Bhojpuri language option alongside six other languages following its massive global theatrical run."
+        ]
+      }
+    ],
+    "facts": [
+      "December 17",
+      "1,900 crore",
+      "Ranbir Kapoor",
+      "Sai Pallavi",
+      "Yash",
+      "Ravi Dubey",
+      "Nitesh Tiwari",
+      "Namit Malhotra"
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Ravi Dubey",
+        "Nitesh Tiwari",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Ramayana: Part One",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Ramayana OTT release date",
+      "Ramayana JioHotstar rental",
+      "Ramayana Part One extended cut",
+      "Nitesh Tiwari Ramayana film"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1ba6da29183-ramayana-ott-release-date-113136779-16x9.jpg",
+        "caption": "Ramayana OTT Release Date Confirmed: Extended Cut and Bhojpuri Language Debut on JioHotstar",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T19:52:12Z"
+  },
+  "q5rhob": {
+    "id": "q5rhob",
+    "type": "news",
+    "headline": "Netflix Abandons Plans for Second Season of The Perfect Couple",
+    "dek": "The streaming platform has officially decided against moving forward with a second installment of the limited series after trying out two separate writers rooms.",
+    "body": [
+      {
+        "h": "The Decision to Halt Production",
+        "p": [
+          "Streaming giant Netflix has officially shelved its plans to develop a second season of the hit series The Perfect Couple. Despite initial discussions and multiple attempts to crack a follow-up concept, the platform has chosen to keep the original installment as a standalone limited series."
+        ]
+      },
+      {
+        "h": "Exploring Alternative Continuations",
+        "p": [
+          "Following the strong viewership numbers of the initial run, Netflix evaluated various ways to continue the narrative, a strategy it has previously applied to other limited series like Beef, Untamed, and The Beast In Me. The first potential direction involved setting up a writers room in the spring to adapt Swan Song, another novel belonging to the Nantucket series by Elin Hilderbrand.",
+          "That initial development phase was led by Joanna Calo, known for her work as an executive producer and co-showrunner on The Bear. However, the material generated by that specific creative team did not progress far enough to secure a formal series order from the network executives."
+        ]
+      },
+      {
+        "h": "A Second Creative Attempt Fails",
+        "p": [
+          "Still interested in utilizing the popular title, the streamer established a second writers room tasked with creating a completely different concept. This new team operated under the leadership of showrunner Justin Lo.",
+          "By the middle of October, Lo and his writing group requested an extension to their scheduled room term. Netflix declined to grant the extension, firmly adhering to the original timeline that concluded on October 30."
+        ]
+      },
+      {
+        "h": "Final Scripts and Creative Direction",
+        "p": [
+          "Shortly after receiving the final scripts from the second writing team, executives at the platform opted not to move the project forward. While leadership had already been leaning toward concluding the franchise, creative differences and potential budgetary considerations were key factors in the ultimate choice.",
+          "With this decision finalized, there are no ongoing or planned efforts to extend the universe of the show any further. A representative for Netflix declined to comment on the development."
+        ]
+      },
+      {
+        "h": "Background of the Original Hit",
+        "p": [
+          "The initial season was based on Elin Hilderbrand's novel of the same name and was developed and executive produced by Jenna Lamia. The star-studded cast featured prominent actors including Nicole Kidman, Liev Schreiber, Meghann Fahy, Eve Hewson, Dakota Fanning, and Billy Howle.",
+          "Upon release, the show proved to be a major ratings success for the platform. It spent a total of six weeks on the Global Top 10 list for English-language series, claiming the number one position for its first two consecutive weeks with 20.3 million and 21.9 million views respectively."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has officially canceled all plans to produce a second season of The Perfect Couple after two separate writers rooms failed to yield a greenlit concept. The platform evaluated adaptations of Elin Hilderbrand's work and alternative storylines before deciding to leave the hit limited series as a standalone project."
+        ]
+      }
+    ],
+    "facts": [
+      "Netflix dropped plans for a second season of The Perfect Couple after using two writers rooms.",
+      "The first potential season 2 room started by the spring and was based on Elin Hilderbrand's Swan Song.",
+      "Joanna Calo served as showrunner for the first attempted room.",
+      "Justin Lo led a second writers room that ended on October 30.",
+      "The original limited series was based on Elin Hilderbrand's novel and developed by Jenna Lamia.",
+      "The original cast included Nicole Kidman, Liev Schreiber, Meghann Fahy, Eve Hewson, Dakota Fanning, and Billy Howle.",
+      "The first season spent six weeks on Netflix's Global Top 10 for English-language series, hitting #1 for two weeks with 20.3 million and 21.9 million views."
+    ],
+    "entities": {
+      "people": [
+        "Nellie Andreeva",
+        "David Letterman",
+        "Conan O'Brien",
+        "Channing Dungey",
+        "Matt Thunell",
+        "Sarah Pidgeon",
+        "Meryl Streep",
+        "Elin Hilderbrand",
+        "Joanna Calo",
+        "AnnaSophia Robb",
+        "Jonah Hauer-King",
+        "Justin Lo",
+        "Jenna Lamia",
+        "Nicole Kidman",
+        "Liev Schreiber",
+        "Meghann Fahy",
+        "Eve Hewson",
+        "Dakota Fanning",
+        "Billy Howle",
+        "Timothée Chalamet",
+        "Luca Guadagnino",
+        "J.K. Rowling",
+        "Ryan Paevey",
+        "Maggie Siff"
+      ],
+      "titles": [
+        "Game Of Thrones",
+        "The Corrections",
+        "The Perfect Couple",
+        "Beef",
+        "Untamed",
+        "The Beast In Me",
+        "Swan Song",
+        "The Bear",
+        "Accidentally In Love",
+        "Zero A.D.",
+        "Reaping",
+        "Five Decembers",
+        "Seinfeld",
+        "Family Ties",
+        "Cheers",
+        "Harry Potter",
+        "Sunrise On The Reaping",
+        "Zero A.D.: The Birth Of Christ",
+        "From",
+        "The Families Stone",
+        "Percy Jackson The Olympians"
+      ]
+    },
+    "keywords": [
+      "The Perfect Couple Netflix",
+      "The Perfect Couple season 2",
+      "Nicole Kidman The Perfect Couple",
+      "Elin Hilderbrand Swan Song",
+      "Netflix limited series"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2024/04/TCDPECO_ZX005.jpg?w=1024",
+        "caption": "Netflix Abandons Plans for Second Season of The Perfect Couple",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 19:22:36 +0000"
+  },
+  "1lx0tfh": {
+    "id": "1lx0tfh",
+    "type": "news",
+    "headline": "Off Campus Season 2 First Look Reveals A Messier Romance For Mika Abdalla And Stephen Kalyn",
+    "dek": "Prime Video has shared the first look and a worldwide release date for Off Campus Season 2, shifting the romantic spotlight to Allie Hayes and Dean Di Laurentis.",
+    "body": [
+      {
+        "h": "First Look And Premiere Details",
+        "p": [
+          "Prime Video has officially unveiled the initial stills for the highly anticipated second season of its campus drama series. Fans can mark their calendars for a worldwide premiere scheduled for April 28, 2027.",
+          "The announcement arrives following the immense global popularity of the freshman run, which managed to pull in 36 million viewers during its first twelve days on the streaming platform."
+        ]
+      },
+      {
+        "h": "Shift In Central Characters",
+        "p": [
+          "While the inaugural season centered on the romantic journey of Hannah Wells and Garrett Graham, the upcoming episodes redirect the narrative focus entirely.",
+          "Mika Abdalla takes the lead role as Allie Hayes, sharing the primary spotlight with Stephen Kalyn, who portrays Dean Di Laurentis for the next chapter at Briar University."
+        ]
+      },
+      {
+        "h": "Plot Foundation And Book Origins",
+        "p": [
+          "The television narrative draws its inspiration directly from The Score, authored by Elle Kennedy as the third installment in her widely read book series.",
+          "The forthcoming season picks up right after the shocking conclusion of the first season, plunging the characters into a fresh wave of complicated situations."
+        ]
+      },
+      {
+        "h": "Allie Hayes And The Hookup Dilemma",
+        "p": [
+          "Allies storyline kicks off with an uncomfortable entanglement after she hooks up with Hunter Davenport, played by Charlie Evans.",
+          "The situation escalates because Hunter happens to be Deans former rival and his brand new teammate on the university hockey roster."
+        ]
+      },
+      {
+        "h": "Character Insights From Mika Abdalla",
+        "p": [
+          "Reflecting on her characters mental state, Mika Abdalla noted that Allie feels deeply shaken up and struggles with unwarranted guilt at the start of the season.",
+          "The actress explained that Allie enjoys observing drama but detests causing it, leaving her trapped in a confusing limbo of processing her chaotic morning after."
+        ]
+      },
+      {
+        "h": "Dean Di Laurentis Faces Vulnerability",
+        "p": [
+          "Stephen Kalyn hinted that his character's signature playboy demeanor will undergo a significant emotional challenge throughout the new episodes.",
+          "Viewers can expect to see deeper vulnerability, greater emotional depth, and new family dynamics introduced with the arrival of Deans younger sister Summer, played by Shay Rudolph."
+        ]
+      },
+      {
+        "h": "Returning Cast And New Additions",
+        "p": [
+          "A strong lineup of returning fan-favorites will maintain the core university camaraderie, including Ella Bright, Belmont Cameli, Antonio Cipriano, Jalen Thomas Brooks, and India Fowler.",
+          "Additionally, Hamilton star Phillipa Soo joins the ensemble cast, promising an even more compelling dynamic for the student body at Briar University."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video has set an April 28, 2027 premiere date for Off Campus Season 2 after its first season drew 36 million viewers in twelve days. The upcoming episodes will focus on Mika Abdalla as Allie and Stephen Kalyn as Dean amidst new romance complications and family dynamics."
+        ]
+      }
+    ],
+    "facts": [
+      "Off Campus Season 2 premieres worldwide on April 28, 2027",
+      "Season 1 drew 36 million viewers in twelve days",
+      "The series streams on Prime Video",
+      "Mika Abdalla plays Allie Hayes",
+      "Stephen Kalyn plays Dean Di Laurentis",
+      "The story is drawn from The Score by Elle Kennedy",
+      "Charlie Evans plays Hunter Davenport",
+      "Shay Rudolph plays Summer",
+      "Phillipa Soo joins the cast"
+    ],
+    "entities": {
+      "people": [
+        "Mika Abdalla",
+        "Stephen Kalyn",
+        "Hannah Wells",
+        "Garrett Graham",
+        "Elle Kennedy",
+        "Allie Hayes",
+        "Dean Di Laurentis",
+        "Hunter Davenport",
+        "Charlie Evans",
+        "Shay Rudolph",
+        "Summer",
+        "Ella Bright",
+        "Belmont Cameli",
+        "Antonio Cipriano",
+        "Jalen Thomas Brooks",
+        "India Fowler",
+        "Phillipa Soo"
+      ],
+      "titles": [
+        "Off Campus Season 2",
+        "The Score",
+        "Hamilton"
+      ]
+    },
+    "keywords": [
+      "Off Campus Season 2",
+      "Mika Abdalla Stephen Kalyn",
+      "Prime Video campus drama",
+      "Elle Kennedy The Score adaptation"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/off-campus-season-2-first-look-out-mika-abdalla-and-stephen-kalyn-lead-a1796977800.jpg",
+        "caption": "Off Campus Season 2 First Look Reveals A Messier Romance For Mika Abdalla And Stephen Kalyn",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-11T14:08:24+05:30"
+  },
+  "10huwfa": {
+    "id": "10huwfa",
+    "type": "news",
+    "headline": "Scarlett Johansson and Adam Driver’s Crime Thriller Paper Tiger Heads to Digital Platforms After Quiet Theatrical Run",
+    "dek": "James Gray's directorial effort Paper Tiger is making its way to home viewing options following a modest performance at the box office.",
+    "body": [
+      {
+        "h": "Transition to Digital Release",
+        "p": [
+          "The crime thriller Paper Tiger is preparing for its upcoming arrival on home screens. Following a theatrical run that failed to generate massive numbers, the feature is shifting its availability to digital storefronts.",
+          "Viewers will be able to purchase or rent the film across several major platforms, bringing the cinematic experience directly to living rooms."
+        ]
+      },
+      {
+        "h": "Release Details and Pricing",
+        "p": [
+          "The project is scheduled to land on digital platforms on Tuesday, December 15, 2026. Interested audiences can find it available on Apple TV, Amazon Prime Video, and Fandango at Home.",
+          "For those wanting to secure copies ahead of time, the 4KUHD version is open for pre-orders at a price of $24.99 on select platforms."
+        ]
+      },
+      {
+        "h": "Theatrical Journey and Box Office",
+        "p": [
+          "The studio Neon initially introduced Paper Tiger to select theaters on November 13, 2026. This limited rollout was followed by a broader nationwide expansion on November 20 of the same year.",
+          "Data from The Numbers indicates that the picture accumulated a worldwide gross exceeding $5.7 million during its time on the big screen."
+        ]
+      },
+      {
+        "h": "Per-Screen Record and Director's Milestone",
+        "p": [
+          "Despite the overall modest box office performance, studio representatives noted a notable silver lining for the production. The feature managed to achieve the highest per-screen average of James Gray's entire directorial career.",
+          "This metric highlighted a dedicated group of moviegoers who supported the project intensely during its initial theatrical windows."
+        ]
+      },
+      {
+        "h": "Plot and Setting",
+        "p": [
+          "Set against the backdrop of 1986 New York, the narrative focuses on a pair of brothers named Irwin and Gary. The roles of Irwin and Gary are brought to life by Miles Teller and Adam Driver, respectively.",
+          "Conflict arises when Irwin accepts a business proposition from Gary, inadvertently pulling the siblings into a dangerous confrontation with the Russian mafia."
+        ]
+      },
+      {
+        "h": "Cast and Character Dynamics",
+        "p": [
+          "Scarlett Johansson stars as Hester, Irwin's wife, who watches with mounting dread as the family's safety becomes compromised. While Irwin tries to shield his household, Gary faces heavy decisions to protect his own loved ones.",
+          "The supporting ensemble features performances from Gavin Goudey, Cindy Katz, Yavor Vesselinov, and Roman Engel."
+        ]
+      },
+      {
+        "h": "Critical Response and Reception",
+        "p": [
+          "The R-rated project earned positive attention from professional reviewers, securing an 87% Tomatometer score based on 185 critic reviews on Rotten Tomatoes.",
+          "At the same time, general audiences offered a more divided reaction, leaving the film with a 69% Popcornmeter score on the platform."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "James Gray's crime thriller Paper Tiger is transitioning to digital platforms on December 15, 2026, after bringing in over $5.7 million worldwide during its theatrical run. Despite its modest box office numbers, the R-rated feature achieved a career-high per-screen average for its director and earned an 87% Tomatometer score."
+        ]
+      }
+    ],
+    "facts": [
+      "Paper Tiger releases on digital platforms on Tuesday, December 15, 2026",
+      "The 4KUHD version is priced at $24.99 on Amazon Prime Video and Fandango at Home",
+      "Neon released the film in select theaters on November 13, 2026 and nationwide on November 20, 2026",
+      "The film grossed over $5.7 million worldwide according to The Numbers",
+      "Paper Tiger is set in 1986 New York",
+      "The film has an 87% Tomatometer score based on 185 critic reviews and a 69% Popcornmeter score"
+    ],
+    "entities": {
+      "people": [
+        "Scarlett Johansson",
+        "Adam Driver",
+        "James Gray",
+        "Miles Teller",
+        "Gavin Goudey",
+        "Cindy Katz",
+        "Yavor Vesselinov",
+        "Roman Engel",
+        "Tyler Treese",
+        "Manoj Chekkilla"
+      ],
+      "titles": [
+        "Paper Tiger"
+      ]
+    },
+    "keywords": [
+      "Paper Tiger film",
+      "Scarlett Johansson Adam Driver",
+      "James Gray Paper Tiger",
+      "Paper Tiger digital release"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/5_435922.jpg?resize=1200,630",
+        "caption": "Scarlett Johansson and Adam Driver’s Crime Thriller Paper Tiger Heads to Digital Platforms After Quiet Theatrical Run",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 19:10:09 +0000"
   }
 };

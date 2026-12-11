@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-10T21:51:09Z",
-    "run_id": "48655848405",
-    "status": "success",
-    "checked": {
-     "candidates": 354,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "The Mistletoe Murders Cast Knows Fans Want More Episodes, And They Have An A+ Idea",
-      "I Have Some Thoughts About Survivor Switching To 2-Hour Episodes, But So Does CBS’ Head Honcho",
-      "‘NCIS’ Showrunner Addresses Rumors of Wilmer Valderrama’s Exit",
-      "5 Classic American Movies Worth Watching Over and Over",
-      "‘Cross’ Won’t Return to Prime Video Until 2027",
-      "Now That It’s Returning for Season 2, You Need To Watch HBO’s Wild Mystery Thriller",
-      "‘Constantine 2’ Director Reveals Why Keanu Reeves’ Long-Awaited Sequel Still Hasn’t Happened Yet",
-      "Hunger Games Director Confirms Netflix’s ‘BioShock’ Movie Is Officially Moving Forward",
-      "10 Essential Graphic Novels for Beginners",
-      "‘Blue Bloods’ Spin-Off Gets New Look Before 4 Week Hiatus",
-      "Marvel Gives Thor’s Sister a Stunning New Look Ahead of Avengers: Doomsday",
-      "Ewan McGregor & Claire Danes Lead Hulu & A24’s Tense Murder Mystery Show in The Spot Trailer",
-      "‘Hell Yeah Baby’: How to Train Your Dragon 2 Trailer Has Fans Loving Cate Blanchett’s Costume",
-      "Josh Holloway & Avengers: Doomsday Star Face the Apocalypse in Tense One Second After Trailer",
-      "Justin Timberlake Shares Private Britney Spears Videos in New TV Show Trailer",
-      "Seth Meyers’ Kids Demand Another Emmy After His Second Win, But the Reason Will Baffle Fans",
-      "‘Heartbreaker’: A Knight of the Seven Kingdoms Season 2 Trailer Has Fans Falling for New Character",
-      "Kelsey Grammer’s Avengers: Doomsday Return Just Became Way More Controversial, Here’s Why",
-      "Sydney Sweeney Channels Corpse Bride in Daring NSFW Lingerie Photos",
-      "Chris Evans Has a Surprising MCU Team-Up in Mind for Steve Rogers After Doomsday"
-     ],
-     "updated": [],
-     "count": 339,
-     "detail": "354 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-10T22:51:40Z",
     "run_id": "48666460985",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "450 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-10T21:51:47Z",
-    "run_id": "48655848405",
+    "run_at": "2026-12-11T19:51:42Z",
+    "run_id": "48862445863",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 450,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Tamizh Padam 3 First Glimpse Teases An Intergalactic Alien Twist For Shiva",
-      "Alejandro González Iñárritu to Receive Inaugural Spirit of Independence Award",
-      "Director Gopichand Malineni Clarifies Balakrishna Performed Own Stunts in Dada",
-      "Ram Charan Dismisses Political Ambitions, Stating Career Demands High Intellect and Dedication"
+      "Adam Scott Just Made That Parks And Rec Reunion Even Better By Bringing Back My Favorite Ongoing Bit",
+      "8 Forgotten Christmas Songs That Should be Holiday Classics",
+      "Adam Driver’s R-Rated Crime Thriller Is Coming to Digital Next Week",
+      "5 Years Later, Hulu’s Near-Perfect 3-Season Series Has Zero Bad Episodes",
+      "Avatar 4 & Terminator 7 Being Next for James Cameron Is a Massive Mistake",
+      "Lamorne Morris Knows Imitating Lorenzo Music’s Garfield Would Be ‘Terrible’ | Interview",
+      "Sonic the Hedgehog 4 Already Breaks a Huge Video Game Movie Record 3 Months Before Release",
+      "Watch Doctor Doom Summon His Witches in New Video Ahead of Marvel’s Avengers: Doomsday",
+      "Scarlett Johansson & Adam Driver’s Crime Thriller Gets Digital Release Date After Quiet Box Office Run",
+      "Robert Downey Jr. Makes a Surprising Admission About His Marvel Co-Star Pedro Pascal",
+      "Why Marvel Fans Think Drew McIntyre Was Just Cast in the MCU Ahead of Avengers: Doomsday",
+      "Timothée Chalamet Leads New WWII Murder Thriller Based on Award-Winning Novel",
+      "Alexandra Daddario Suits Up As Zatanna In New DCU Art Following DC Changes",
+      "Netflix Cancels Hit Mystery Series After Initial Season 2 Renewal",
+      "3 Best Movies To Watch On Disney+ This Weekend (December 12-13)",
+      "NCIS Delays MCRT’s Best Story In Years",
+      "Walton Goggins Replacing Alan Ritchson On New Action-Thriller Had 1 Big Benefit",
+      "Prime Video's Neagley Replacement Officially Returns In Early 2027",
+      "‘Perfect Couple’ Season 2 Not Moving Forward at Netflix",
+      "‘Werwulf’ Artisans on Creating a Bleak and Emotional 13th-Century World and Music Score for Robert Eggers"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 299,
+     "detail": "306 stories, 0 duplicates removed, 144 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-11T19:52:13Z",
+    "run_id": "48862445863",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ramayana OTT Release Date Confirmed: Extended Cut and Bhojpuri Language Debut on JioHotstar",
+      "Netflix Abandons Plans for Second Season of The Perfect Couple",
+      "Off Campus Season 2 First Look Reveals A Messier Romance For Mika Abdalla And Stephen Kalyn",
+      "Scarlett Johansson and Adam Driver’s Crime Thriller Paper Tiger Heads to Digital Platforms After Quiet Theatrical Run"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-10T22:52:08Z",
-    "run_id": "48666460985",
-    "status": "success",
-    "checked": {
-     "candidates": 612,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 612, coming 0"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,30 +1901,27 @@
      "detail": "now 627, coming 1"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-11T19:52:13Z",
+    "run_id": "48862445863",
+    "status": "success",
+    "checked": {
+     "candidates": 628,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 627, coming 1"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-10T21:56:50Z",
-    "run_id": "48655848405",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "10sd393",
-      "1jbsd5y",
-      "hp4git"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2406,27 +2385,32 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-11T20:36:58Z",
+    "run_id": "48862445863",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "88bdku",
+      "fr0b3g",
+      "1jvt1u7",
+      "26pcwk",
+      "1ux3jui"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-10T21:56:47Z",
-    "run_id": "48655848405",
-    "status": "success",
-    "checked": {
-     "candidates": 849,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 798 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2840,19 +2824,27 @@
      "detail": "+0 new rows, 9 updated rows, 800 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-11T19:57:49Z",
+    "run_id": "48862445863",
+    "status": "success",
+    "checked": {
+     "candidates": 853,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 800 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3082,32 +3074,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-11T20:36:55Z",
+    "run_id": "48862445863",
+    "status": "success",
+    "checked": {
+     "candidates": 1774,
+     "detail": "released movies without a review; Tavily searches: 2082"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-10T21:56:49Z",
-    "run_id": "48655848405",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Alejandro González Iñárritu to Receive Inaugural Spirit of Independence Award",
-      "Tamizh Padam 3 First Glimpse Teases An Intergalactic Alien Twist For Shiva",
-      "Director Gopichand Malineni Clarifies Balakrishna Performed Own Stunts in Dada",
-      "Ram Charan Dismisses Political Ambitions, Stating Career Demands High Intellect and Dedication"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3636,19 +3622,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-11T20:36:57Z",
+    "run_id": "48862445863",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Scarlett Johansson and Adam Driver’s Crime Thriller Paper Tiger Heads to Digital Platforms After Quiet Theatrical Run",
+      "Ramayana OTT Release Date Confirmed: Extended Cut and Bhojpuri Language Debut on JioHotstar",
+      "Netflix Abandons Plans for Second Season of The Perfect Couple",
+      "Off Campus Season 2 First Look Reveals A Messier Romance For Mika Abdalla And Stephen Kalyn"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3913,19 +3912,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-11T19:51:46Z",
+    "run_id": "48862445863",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4246,31 +4252,19 @@
      "count": 19
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-11T20:37:07Z",
+    "run_id": "48862445863",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-10T21:51:46Z",
-    "run_id": "48655848405",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 339 still unprocessed; today by category: movies 15/6, tv_dramas 14/4, episodes 2/2, box_office 8/6, celebrities_events 18/5, upcoming_releases 7/4, ott_streaming 9/4, trailers 5/3, awards 6/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Tamizh Padam 3 First Glimpse Teases An Intergalactic Alien Twist For Shiva",
-      "Alejandro González Iñárritu to Receive Inaugural Spirit of Independence Award",
-      "Director Gopichand Malineni Clarifies Balakrishna Performed Own Stunts in Dada",
-      "Ram Charan Dismisses Political Ambitions, Stating Career Demands High Intellect and Dedication"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4771,19 +4765,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-11T19:52:12Z",
+    "run_id": "48862445863",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 299 still unprocessed; today by category: movies 13/6, tv_dramas 12/4, episodes 2/2, box_office 11/6, celebrities_events 14/5, upcoming_releases 7/4, ott_streaming 11/4, trailers 5/3, awards 2/2, music_ost 4/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Ramayana OTT Release Date Confirmed: Extended Cut and Bhojpuri Language Debut on JioHotstar",
+      "Netflix Abandons Plans for Second Season of The Perfect Couple",
+      "Off Campus Season 2 First Look Reveals A Messier Romance For Mika Abdalla And Stephen Kalyn",
+      "Scarlett Johansson and Adam Driver’s Crime Thriller Paper Tiger Heads to Digital Platforms After Quiet Theatrical Run"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5090,19 +5096,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-11T19:53:31Z",
+    "run_id": "48862445863",
+    "status": "success",
+    "checked": {
+     "candidates": 76,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5432,24 +5445,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-11T20:37:07Z",
+    "run_id": "48862445863",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 29,
+     "count": 440,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5794,19 +5807,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-11T20:37:07Z",
+    "run_id": "48862445863",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 47,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6056,19 +6074,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
+    "run_at": "2026-12-11T20:37:07Z",
+    "run_id": "48862445863",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6303,19 +6321,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-11T20:37:07Z",
+    "run_id": "48862445863",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6597,19 +6615,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-11T20:37:07Z",
+    "run_id": "48862445863",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6850,19 +6868,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-11T20:37:07Z",
+    "run_id": "48862445863",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7092,19 +7110,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-11T20:37:07Z",
+    "run_id": "48862445863",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7357,31 +7375,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-11T20:37:07Z",
+    "run_id": "48862445863",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-09T20:53:15Z",
-    "run_id": "48402259252",
-    "status": "success",
-    "checked": {
-     "candidates": 668,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 654"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7888,19 +7894,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-11T19:52:36Z",
+    "run_id": "48862445863",
+    "status": "success",
+    "checked": {
+     "candidates": 673,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 659"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8140,19 +8158,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-10T21:56:58Z",
-    "run_id": "48655848405",
+    "run_at": "2026-12-11T20:37:07Z",
+    "run_id": "48862445863",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8382,8 +8400,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-11T20:37:07Z",
+    "run_id": "48862445863",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-11T18:57:57Z"
+ "updated_at": "2026-12-11T20:37:07Z"
 }

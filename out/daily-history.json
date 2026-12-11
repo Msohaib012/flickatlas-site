@@ -1,74 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-12",
-   "fetch_new": 2219,
-   "gemini_drafts": 88,
-   "published_today": 81,
-   "posts_total": 2210,
-   "approved": null,
-   "rejected": null,
-   "per_category": {
-    "Box Office": 129,
-    "Awards": 100,
-    "Trailers": 237,
-    "Music / OST": 218,
-    "Episodes": 225,
-    "Upcoming releases": 24,
-    "OTT / Streaming": 207,
-    "TV & Dramas": 137,
-    "Celebrity news & events": 427,
-    "Movies": 6694,
-    "Entertainment viral": 53
-   },
-   "hours_fetch": {
-    "1": 0,
-    "2": 160,
-    "3": 90,
-    "4": 91,
-    "6": 64,
-    "7": 60,
-    "8": 48,
-    "9": 69,
-    "10": 46,
-    "11": 133,
-    "12": 46,
-    "13": 102,
-    "14": 108,
-    "15": 92,
-    "16": 168,
-    "17": 190,
-    "18": 109,
-    "20": 155,
-    "22": 278,
-    "23": 210,
-    "0": 0
-   },
-   "hours_gemini": {
-    "0": 4,
-    "1": 4,
-    "2": 3,
-    "5": 4,
-    "6": 4,
-    "7": 4,
-    "8": 8,
-    "9": 4,
-    "10": 4,
-    "11": 4,
-    "12": 4,
-    "13": 4,
-    "14": 4,
-    "15": 4,
-    "16": 4,
-    "17": 4,
-    "18": 4,
-    "19": 4,
-    "20": 4,
-    "22": 6,
-    "23": 3
-   }
-  },
-  {
    "date": "2026-11-13",
    "fetch_new": 2334,
    "gemini_drafts": 103,
@@ -1889,6 +1821,34 @@
     "22": 4,
     "23": 4
    }
+  },
+  {
+   "date": "2026-12-12",
+   "fetch_new": 70,
+   "gemini_drafts": 4,
+   "published_today": null,
+   "posts_total": 6221,
+   "approved": null,
+   "rejected": null,
+   "per_category": {
+    "Box Office": 2,
+    "Awards": 2,
+    "Trailers": 4,
+    "Music / OST": 6,
+    "Episodes": 3,
+    "Upcoming releases": 3,
+    "OTT / Streaming": 9,
+    "TV & Dramas": 3,
+    "Celebrity news & events": 12,
+    "Movies": 253,
+    "Entertainment viral": 2
+   },
+   "hours_fetch": {
+    "1": 70
+   },
+   "hours_gemini": {
+    "0": 4
+   }
   }
  ],
  "heatmap": {
@@ -2017,7 +1977,7 @@
    "20": 227,
    "21": 605,
    "23": 849,
-   "1": 445,
+   "1": 515,
    "22": 148,
    "0": 146,
    "13": 129
@@ -2076,8 +2036,8 @@
   }
  },
  "guards": {
-  "last_report_hash": "b7c8a1051432db8c9de0827579f00481aa4253f3",
-  "last_gemini_generated": "2026-12-11T18:52:38Z"
+  "last_report_hash": "dbfc734f36f9f90290a519f80433c0e58144f1c1",
+  "last_gemini_generated": "2026-12-11T19:52:12Z"
  },
- "updated_at": "2026-12-11T18:57:57Z"
+ "updated_at": "2026-12-11T20:37:08Z"
 }
