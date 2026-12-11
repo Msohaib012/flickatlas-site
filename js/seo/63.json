@@ -1,6 +1,6 @@
 {
  "bucket": "63",
- "count": 94,
+ "count": 95,
  "titles": {
   "movie:10063": {
    "d": "The Breed (2006): Thriller/Horror film. Story: Brothers John and Matt have inherited an island cabin… See cast and TMDB rating 5.5/10.",
@@ -2675,6 +2675,44 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Isack Hadjar, Le Facteur X (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 13 December 2026</li><li>Genres: Documentary</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Isack Hadjar as Self</li></ul>\n</article>",
    "t": "Isack Hadjar, Le Facteur X (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1863063": {
+   "d": "Chat (2026): Documentary film. See cast and release date 18 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/2GTBxFpmgNYBl98LRBFtAiddkLk.jpg",
+   "industry": "world",
+   "k": "Chat, Chat movie, Chat cast, Chat story, Chat box office collection, Chat budget, Chat review, Chat rating, Chat release date, Chat Documentary, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Rasmus Søndergaard"
+     },
+     {
+      "@type": "Person",
+      "name": "Sofie Amalie"
+     }
+    ],
+    "description": "Chat (2026): Documentary film. See cast and release date 18 December 2026.",
+    "genre": [
+     "Documentary"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/2GTBxFpmgNYBl98LRBFtAiddkLk.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1863063",
+    "name": "Chat",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-18"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1863063"
+   },
+   "modified": "",
+   "published": "2026-12-11",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Chat (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 18 December 2026</li><li>Genres: Documentary</li><li>Original language: DA</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Rasmus Søndergaard</li><li>Sofie Amalie</li></ul>\n</article>",
+   "t": "Chat (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:198663": {

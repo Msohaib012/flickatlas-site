@@ -398907,5 +398907,450 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-11T05:51:43Z"
+  },
+  "1ohlhii": {
+    "id": "1ohlhii",
+    "type": "news",
+    "headline": "Mr. Bhaarath Theatrical Release Delayed Due to Financial Dispute",
+    "dek": "The Tamil romantic comedy Mr. Bhaarath missed its morning first-day-first-show screenings on its scheduled release date following financial complications involving Passion Studios and Goldmines Telefilms.",
+    "body": [
+      {
+        "h": "Morning Screenings Cancelled On Release Day",
+        "p": [
+          "The theatrical rollout of the Tamil romantic comedy Mr. Bhaarath encountered an unexpected roadblock on December 11, 2026. Fans anticipating the morning first-day-first-show screenings were left waiting as the scheduled premieres failed to commence across theatres.",
+          "Despite an aggressive promotional campaign leading up to the scheduled debut, the film was unable to open in cinemas on Friday morning due to sudden financial complications."
+        ]
+      },
+      {
+        "h": "Industry Trackers Report Financial Dispute",
+        "p": [
+          "Prominent film industry tracker Sreedhar Pillai broke the news via a social media post on X during the morning hours of December 11. He confirmed that the small Tamil project could not roll out its morning shows because of underlying monetary hurdles.",
+          "Adding further context to the situation, fellow industry tracker Christopher Kanagaraj shared additional details later that same morning, highlighting the specific monetary figures and production houses involved in the standoff."
+        ]
+      },
+      {
+        "h": "Core Details of the Monetary Standoff",
+        "p": [
+          "According to reports shared on X, Passion Studios reportedly needs to settle an outstanding sum of approximately ₹18 crore with Goldmines Telefilms to clear the path for the theatrical release.",
+          "The dispute is linked to previous agreements involving the rights for Benz, which Goldmines had reportedly acquired for ₹12 crore. The subsequent delay in that project apparently led to a cancelled agreement with interest continuing to accumulate."
+        ]
+      },
+      {
+        "h": "Uncertainty Surrounds Revised Schedule",
+        "p": [
+          "While initial hopes from industry sources pointed toward a potential resolution by the afternoon of December 11, no official confirmation regarding a settlement materialized.",
+          "Consequently, the revised schedule for the theatrical screenings remains uncertain, leaving audiences and exhibitors waiting for concrete updates from the production teams."
+        ]
+      },
+      {
+        "h": "Cast, Crew and Production Team",
+        "p": [
+          "Mr. Bhaarath marks the directorial debut of Niranjan, who also wrote the feature. The film stars Bhaarath and Samyuktha Viswanathan in the primary lead roles, supported by a diverse cast including Bala Saravanan and Nidhi Pradeep.",
+          "The project is jointly produced by Sudhan Sundaram and Jagadish Palanisamy under Passion Studios and The Route, with filmmaker Lokesh Kanagaraj presenting it through his G Squad banner."
+        ]
+      },
+      {
+        "h": "Technical Credits and Disclaimer",
+        "p": [
+          "The technical crew comprises music composer Pranav Muniraj, cinematographer Om Narayan, editor Dhivakar Dennis, and art director Bhavna Govardan, alongside sound designers and stunt directors.",
+          "Industry trackers note that the financial details and settlement amounts stem from reports on X and have not been independently verified by the film producers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The theatrical release of the Tamil romantic comedy Mr. Bhaarath on December 11, 2026, was stalled due to financial issues that prevented morning screenings from starting. Industry trackers reported an 18 crore dispute between Passion Studios and Goldmines Telefilms tied to previous agreements, leaving the screening schedule uncertain."
+        ]
+      }
+    ],
+    "facts": [
+      "December 11, 2026",
+      "₹18 crore",
+      "₹12 crore",
+      "Bhaarath",
+      "Samyuktha Viswanathan",
+      "Sreedhar Pillai",
+      "Christopher Kanagaraj",
+      "Niranjan"
+    ],
+    "entities": {
+      "people": [
+        "Bhaarath",
+        "Samyuktha Viswanathan",
+        "Sreedhar Pillai",
+        "Christopher Kanagaraj",
+        "Niranjan",
+        "Bala Saravanan",
+        "Nidhi Pradeep",
+        "R. Sundarrajan",
+        "Aaditya Kathir",
+        "Sibi Chakravarthy",
+        "Chutti Aravind",
+        "Sudhan Sundaram",
+        "Jagadish Palanisamy",
+        "Lokesh Kanagaraj",
+        "Pranav Muniraj",
+        "Om Narayan",
+        "Dhivakar Dennis",
+        "Bhavna Govardan",
+        "Suren G",
+        "Azhagiyakoothan",
+        "Kanal V Kannan",
+        "Saravanan Guhan"
+      ],
+      "titles": [
+        "Mr. Bhaarath",
+        "Demonte Colony 3",
+        "Benz"
+      ]
+    },
+    "keywords": [
+      "Mr Bhaarath film",
+      "Mr Bhaarath release delayed",
+      "Bhaarath Samyuktha movie",
+      "Passion Studios Goldmines Telefilms"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/mrbhaarath-80721796970928.jpg",
+        "caption": "Mr. Bhaarath Theatrical Release Delayed Due to Financial Dispute",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 12:06:52 +0530"
+  },
+  "1tmznky": {
+    "id": "1tmznky",
+    "type": "news",
+    "headline": "Shahid Kapoor Dismisses Artificial Walls Between Cinema and Streaming",
+    "dek": "Mainstream actor Shahid Kapoor speaks out on crossing over between movies and digital platforms, highlighting his journey with Farzi and the realities of modern entertainment.",
+    "body": [
+      {
+        "h": "Challenging the Industry Divide",
+        "p": [
+          "For many years, performers in the Hindi film industry looked at digital platforms as a consolation prize, a medium reserved for artists who failed to secure space on the big screen. Mainstream star Shahid Kapoor recently addressed this long-standing perception, arguing that the imagined wall separating traditional cinema from streaming never actually existed.",
+          "According to the seasoned actor, this perceived boundary stems entirely from internal insecurity within the minds of performers rather than any fundamental difference in the actual craft of acting. He believes that artists should feel completely free to transition back and forth without hesitation."
+        ]
+      },
+      {
+        "h": "The Journey Into Digital With Farzi",
+        "p": [
+          "Boasting a career in Bollywood that spans more than two decades, Shahid successfully expanded his resume into the streaming space in 2023. He took on the lead role in the Prime Video India series Farzi, directed by Raj DK, which quickly captured the attention of audiences everywhere.",
+          "Speaking at the Amazon Sambhav Summit, the actor revealed that Farzi was originally developed as a feature film before the creators ultimately decided to transform it into an episodic series. This origin story highlights how fluid the boundaries between different formats can truly be when creative visions evolve."
+        ]
+      },
+      {
+        "h": "Superstars With Television Roots",
+        "p": [
+          "To support his argument about fluid career paths, Shahid pointed to some of the biggest superstars in the history of Indian cinema who crossed over from the small screen. Shah Rukh Khan famously built his early fame working in television before transitioning into feature films and making his official debut in 1992.",
+          "Similarly, veteran icon Amitabh Bachchan managed to successfully revitalize his acting career following a difficult patch in the 1990s by taking on the hosting duties for the hit game show Kaun Banega Crorepati. These historical examples illustrate that moving across mediums is a time-tested path for major talent."
+        ]
+      },
+      {
+        "h": "Comparing Web Series to Marathons",
+        "p": [
+          "The actor offered a unique perspective on the pacing of different mediums, comparing the creation of a web series to running a long-distance marathon. He noted that he wrapped up shooting for the second season of Farzi nearly five years after he initially signed on to the project.",
+          "He also pointed out that viewers typically take around half a year to fully consume a sprawling digital show, which relies on a slow-build narrative over an extended timeframe rather than the instant validation of a weekend box office run."
+        ]
+      },
+      {
+        "h": "The Short Sprint of Feature Films",
+        "p": [
+          "Contrasting the digital marathon with traditional theatrical releases, Shahid described movies as a brief fifty-metre sprint where the cast and crew know their financial standing by the very first Monday after release. He emphasized that an artist's finish line in the film industry looks entirely different from someone else's timeline.",
+          "During his summit appearance, he advised creators and performers alike not to compare their individual career trajectories to the paths of others, warning that such comparisons only lead to ongoing unhappiness."
+        ]
+      },
+      {
+        "h": "The Success and Future of Farzi Season 2",
+        "p": [
+          "The first season of Farzi emerged as one of the most-watched titles of 2023, presenting a high-stakes thriller centered on a small-scale artist who accidentally builds a notorious reputation after starting to forge currency notes. The gripping narrative and stellar performances won over a massive base of viewers.",
+          "Alongside Shahid Kapoor, the series featured Vijay Sethupathi, Kay Kay Menon, Raashi Khanna, and Bhuvan Arora. While production on season two has officially finished filming with much of the original ensemble returning, Prime Video has yet to reveal an official premiere date."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Shahid Kapoor recently stated that the supposed barrier between feature films and streaming platforms is merely an illusion born from actor insecurity. Citing historical examples like Shah Rukh Khan and Amitabh Bachchan alongside his own experience with Farzi, he emphasized that talent can easily move across different visual mediums."
+        ]
+      }
+    ],
+    "facts": [
+      "Shahid Kapoor has a career in Bollywood spanning more than two decades.",
+      "Shahid Kapoor joined streaming in 2023 with the series Farzi.",
+      "Farzi was directed by Raj DK.",
+      "Shah Rukh Khan made his film debut in 1992 after rising to fame on TV.",
+      "Amitabh Bachchan revived his career by hosting Kaun Banega Crorepati.",
+      "Farzi season 2 finished shooting nearly five years after Shahid first signed on.",
+      "Farzi stars Shahid Kapoor, Vijay Sethupathi, Kay Kay Menon, Raashi Khanna, and Bhuvan Arora."
+    ],
+    "entities": {
+      "people": [
+        "Shahid Kapoor",
+        "Raj DK",
+        "Shah Rukh Khan",
+        "Amitabh Bachchan",
+        "Vijay Sethupathi",
+        "Kay Kay Menon",
+        "Raashi Khanna",
+        "Bhuvan Arora"
+      ],
+      "titles": [
+        "Farzi",
+        "Kaun Banega Crorepati"
+      ]
+    },
+    "keywords": [
+      "Shahid Kapoor Farzi",
+      "Farzi season 2",
+      "Shahid Kapoor streaming",
+      "Raj DK Farzi"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136643533,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Shahid Kapoor Dismisses Artificial Walls Between Cinema and Streaming",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T10:41:44+05:30"
+  },
+  "jscx74": {
+    "id": "jscx74",
+    "type": "news",
+    "headline": "MBC Announces Diverse 2027 Drama Lineup Featuring Shin Min Ah, Jang Ki Yong, and Lee Sung Kyoung",
+    "dek": "The major network has revealed its ambitious upcoming schedule for the year 2027, showcasing an expansive mix of genres including romance, office politics, medical mysteries, and historical dramas.",
+    "body": [
+      {
+        "h": "Introduction to the 2027 Lineup",
+        "p": [
+          "Broadcasting network MBC has officially unveiled its comprehensive drama slate slated for the year 2027. The upcoming schedule aims to cater to diverse viewer preferences by offering a wide spectrum of genres, ranging from historical epics and intense medical series to lighthearted office comedies and action-packed crime thrillers.",
+          "With a roster boasting top-tier actors and acclaimed directors, the network intends to deliver engaging evening entertainment. Representatives from MBC emphasized that the upcoming productions will continue the channel's legacy of trusted historical storytelling while pushing into fresh narrative territories."
+        ]
+      },
+      {
+        "h": "The Rules of the Line and Wednesday, Thursday, Friday",
+        "p": [
+          "Among the prominent office projects is The Rules of the Line, starring Jang Ki Yong and Oh Jung Se under the direction of Kim Sung Yong. The narrative follows Tak Do Il, a banker who uses sharp political acumen to navigate treacherous corporate power struggles. The series is written by Eun Gi Baek.",
+          "On the romance front, Wednesday, Thursday, Friday stars Shin Min Ah, Lee Jin Wook, and Yoo Teo. Directed by Jung Dong Yoon and penned by Joo Hyun, the story centers on characters confronting long-buried feelings when a first love returns after a twelve-year absence, utilizing a unique restaurant setting as its backdrop."
+        ]
+      },
+      {
+        "h": "Mind Doctor and The Wife",
+        "p": [
+          "Medical and psychological themes take center stage in Mind Doctor, which features Kang Ha Neul, Kim Hye Jun, Huh Joon Ho, and Kim Sun Young. Directed by Wi Deuk Gyu and written by Jo Hyun Jin, the series follows a genius surgeon who abandons his former path after a traumatic event to become a psychiatric resident, exploring the depths of the human mind.",
+          "Meanwhile, The Wife is structured as a psychological human drama thriller. Headlined by Go Soo and Kim Hee Sun, with direction from Lee Dong Hyun and writing by Jung Ryeo Ju, the plot examines the darker aspects of desire and love as a woman desperately attempts to protect her hidden secrets."
+        ]
+      },
+      {
+        "h": "It's Just Business and The Palace is a Home to Dogflowers",
+        "p": [
+          "Office romantic comedy finds a place in the schedule with It's Just Business, featuring Lee Sung Kyoung and Kim Do Hoon. Directed by Park Soo Won and co-written by Baek Seon Woo and Kim Eun Joo, the story highlights the dynamic between an ambitious veteran boss lady and a Gen-Z intern connected to the company.",
+          "Stepping into historical territory, The Palace is a Home to Dogflowers is set in a fictional Goryeo era. Directed by Jung Ji Hyun and scripted by Lee Hyang Hee, it stars Park Eun Bin as an Empress Consort nicknamed the Dog Flower and Kim Jae Won as an intensely cold Emperor Wang Eon in a tale of shifting emotions."
+        ]
+      },
+      {
+        "h": "The Man Called H and White Scandal",
+        "p": [
+          "Action and crime entertainment drive The Man Called H, starring Lee Do Hyun, Jeon So Nee, and Han Sun Hwa. Directed by Shin Kyung Soo and written by Kim Won Tae, the series follows hot-headed detectives and a former elite hitman assigned to witness protection who defends victims through unconventional means.",
+          "Rounding out the slate is White Scandal, directed by Kim Chul Gyu and written by Kim Ga Eun. Starring Song Kang and Kim So Hyun, the drama depicts a third-generation chaebol heir reluctant to inherit his family's legacy who enters a fake relationship with a fallen child star to heal their past wounds."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "MBC has officially revealed its diverse drama lineup for the year 2027, featuring eight notable projects spanning romance, office politics, historical fiction, and crime action. The upcoming slate relies on prominent stars such as Shin Min Ah, Jang Ki Yong, and Lee Sung Kyoung alongside veteran directors and writers to bring the slate to life."
+        ]
+      }
+    ],
+    "facts": [
+      "MBC unveiled its 2027 drama lineup on December 11, 2026.",
+      "The Rules of the Line stars Jang Ki Yong and Oh Jung Se.",
+      "Wednesday, Thursday, Friday stars Lee Jin Wook, Shin Min Ah, and Yoo Teo.",
+      "Mind Doctor stars Kang Ha Neul, Kim Hye Jun, Huh Joon Ho, and Kim Sun Young.",
+      "The Wife stars Go Soo and Kim Hee Sun.",
+      "It's Just Business stars Lee Sung Kyoung and Kim Do Hoon.",
+      "The Palace is a Home to Dogflowers stars Park Eun Bin and Kim Jae Won.",
+      "The Man Called H stars Lee Do Hyun, Jeon So Nee, and Han Sun Hwa.",
+      "White Scandal stars Song Kang and Kim So Hyun."
+    ],
+    "entities": {
+      "people": [
+        "Shin Min Ah",
+        "Jang Ki Yong",
+        "Lee Sung Kyoung",
+        "Oh Jung Se",
+        "Kim Sung Yong",
+        "Eun Gi Baek",
+        "Lee Jin Wook",
+        "Yoo Teo",
+        "Jung Dong Yoon",
+        "Joo Hyun",
+        "Kang Ha Neul",
+        "Kim Hye Jun",
+        "Huh Joon Ho",
+        "Kim Sun Young",
+        "Wi Deuk Gyu",
+        "Jo Hyun Jin",
+        "Go Soo",
+        "Kim Hee Sun",
+        "Lee Dong Hyun",
+        "Jung Ryeo Ju",
+        "Kim Do Hoon",
+        "Park Soo Won",
+        "Baek Seon Woo",
+        "Kim Eun Joo",
+        "Park Eun Bin",
+        "Kim Jae Won",
+        "Jung Ji Hyun",
+        "Lee Hyang Hee",
+        "Lee Do Hyun",
+        "Jeon So Nee",
+        "Han Sun Hwa",
+        "Shin Kyung Soo",
+        "Kim Won Tae",
+        "Song Kang",
+        "Kim So Hyun",
+        "Kim Chul Gyu",
+        "Kim Ga Eun",
+        "Lily Alice"
+      ],
+      "titles": [
+        "The Rules of the Line",
+        "Wednesday, Thursday, Friday",
+        "Mind Doctor",
+        "The Wife",
+        "It's Just Business",
+        "The Palace is a Home to Dogflowers",
+        "The Man Called H",
+        "White Scandal",
+        "My Dearest",
+        "Hot Stove League",
+        "It's Okay to Not Be Okay",
+        "Gyeongseong Creature",
+        "The World of the Married",
+        "When the Phone Rings",
+        "Take Charge of My Heart",
+        "What's Wrong with Secretary Kim",
+        "My Roommate Is a Gumiho",
+        "Doctor Slump",
+        "Mr. Sunshine",
+        "The King: Eternal Monarch",
+        "Twenty-Five Twenty-One",
+        "Six Flying Dragons",
+        "Joseon Exorcist",
+        "The First Responders",
+        "Chicago Typewriter",
+        "Flower of Evil",
+        "Celebrity",
+        "Siren's Kiss"
+      ]
+    },
+    "keywords": [
+      "MBC 2027 drama lineup",
+      "Shin Min Ah Wednesday Thursday Friday",
+      "Jang Ki Yong The Rules of the Line",
+      "Lee Sung Kyoung It's Just Business",
+      "Park Eun Bin The Palace is a Home to Dogflowers"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/VBNJgJ_2d.jpg",
+        "caption": "MBC Announces Diverse 2027 Drama Lineup Featuring Shin Min Ah, Jang Ki Yong, and Lee Sung Kyoung",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 06:28:16 +0000"
+  },
+  "1xst6fz": {
+    "id": "1xst6fz",
+    "type": "news",
+    "headline": "Gift K-Drama 2026: Complete Guide to Release Schedule, Cast, and Supernatural Plot",
+    "dek": "Explore the full episode schedule, main cast details, and unique premise of the 2026 sports-fantasy K-drama Gift, starring Kim Woo-bin as a disgraced coach who acquires supernatural scouting abilities.",
+    "body": [
+      {
+        "h": "Introduction to the Sports-Fantasy Series",
+        "p": [
+          "Gift is a South Korean television drama released in the year 2026 that blends athletic competition with a light supernatural element. The narrative centers on a former professional baseball pitching coach whose life is upended by an unjust scandal and a subsequent accident. Adapted from a webtoon by Jung I-ri, the 12-episode program began airing on tvN and streaming internationally on Netflix in December 2026.",
+          "The story sets itself apart from conventional athletic dramas by introducing a speculative mechanic: the protagonist gains the extraordinary ability to view numerical ratings and ability stats hovering above every baseball player. Rather than utilizing this power for immediate personal gain or elite professional success, he chooses a far more challenging path at the amateur level."
+        ]
+      },
+      {
+        "h": "Release Schedule and Global Availability",
+        "p": [
+          "The 12-episode run is scheduled across six consecutive weekends, premiering on 5 December 2026 and concluding its broadcast on 10 January 2027. Domestic broadcasts air on tvN every Saturday and Sunday evening. International viewers receive access via Netflix shortly after the initial South Korean television transmission.",
+          "Regional release windows vary due to time zones, with episodes typically dropping during the early morning hours in North America, midday in parts of Europe and the United Kingdom, and late evening hours in Australia and certain Asian territories. The structured release format allows global fans to follow the narrative developments concurrently with domestic audiences."
+        ]
+      },
+      {
+        "h": "Plot and Narrative Arc",
+        "p": [
+          "Jung Min-yong finds his promising professional coaching career destroyed after being wrongfully accused of a misconduct scandal. Following a near-fatal vehicular collision, he awakens with the strange capability to perceive a player's raw potential and ceiling as explicit floating data. This supernatural perspective makes him uniquely qualified to evaluate talent across the sporting world.",
+          "Instead of returning to professional ranks, Min-yong takes charge of the struggling Deokcheon High School baseball team, which sits at the bottom of national rankings and faces potential disbandment. The plot follows his efforts to rebuild the roster using his unconventional evaluation methods, recruiting inexperienced prospects like Cha Tae-hoon while managing friction from school administrators, skeptical parents, and players resistant to his cold approach."
+        ]
+      },
+      {
+        "h": "Cast and Character Breakdown",
+        "p": [
+          "Kim Woo-bin anchors the production in the lead role of Jung Min-yong, marking his return to a prominent tvN starring vehicle following notable turns in previous series like Our Blues and Genie, Make a Wish. His performance captures both the passionate pre-accident coach and the more cynical, data-driven mentor he becomes after acquiring his supernatural insight.",
+          "Seo Eun-soo portrays Yoon Seo-jin, a dedicated physical education teacher and baseball club manager who acts as Min-yong's primary ally and emotional counterbalance. The supporting ensemble features Seo Hyun-woo as the antagonistic interim manager Ahn Gi-man, alongside younger actors such as Lim Su-bin as existing team ace Heo Seung-il and Han Si-hyun as pitching prospect Cha Tae-hoon."
+        ]
+      },
+      {
+        "h": "Early Ratings and Critical Reception",
+        "p": [
+          "The series has secured a solid initial response from both domestic television viewers and international streaming audiences. Early ratings for the second episode achieved a nationwide average of 6.4 percent with a peak of 6.9 percent, capturing the top position in its specific cable broadcast time slot.",
+          "Critical feedback has been generally mixed-positive, with aggregate index scores highlighting Kim Woo-bin's commanding lead performance and the clever implementation of the stat-sheet evaluation gimmick. While some reviewers noted predictable story beats and uneven tonal shifts between warm sports comedy and dramatic weight, the overall reception positions the show as a compelling entry in the weekend drama lineup."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 2026 sports-fantasy K-drama Gift stars Kim Woo-bin as a disgraced baseball coach who gains the supernatural ability to see player statistics following an accident. Broadcasting across 12 episodes on tvN and Netflix from December 2026 to January 2027, the series follows his journey as he takes over a struggling high school team. Early broadcasts have earned strong cable ratings and positive initial engagement from global audiences."
+        ]
+      }
+    ],
+    "facts": [
+      "Gift is a 2026 South Korean sports-fantasy drama series.",
+      "The 12-episode series premiered on 5 December 2026 on tvN and Netflix.",
+      "The series is adapted from the webtoon of the same name by Jung I-ri.",
+      "Episode 2 averaged 6.4% nationwide and peaked at 6.9% in viewership ratings."
+    ],
+    "entities": {
+      "people": [
+        "Kim Woo-bin",
+        "Jung I-ri",
+        "Seo Eun-soo",
+        "Seo Hyun-woo",
+        "Lim Su-bin",
+        "Han Si-hyun"
+      ],
+      "titles": [
+        "Gift",
+        "The Heirs",
+        "Uncontrollably Fond",
+        "Our Blues",
+        "Genie, Make a Wish",
+        "Unlock My Boss",
+        "Chief Detective 1958",
+        "Legal High",
+        "The Witch: Part 2. The Other One",
+        "On Your Wedding Day",
+        "Single's Inferno Season 5"
+      ]
+    },
+    "keywords": [
+      "Gift K-Drama",
+      "Kim Woo-bin Gift series",
+      "Gift episode schedule",
+      "Gift cast and plot"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/image-2026-12-11T103918.778.webp",
+        "caption": "Gift K-Drama 2026: Complete Guide to Release Schedule, Cast, and Supernatural Plot",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 06:45:24 +0000"
   }
 };

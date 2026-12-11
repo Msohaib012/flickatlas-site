@@ -33,6 +33,193 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 11 Dec 2026 09:25:50 +0200"
   },
+  "1xst6fz": {
+    "id": "1xst6fz",
+    "type": "news",
+    "headline": "Gift K-Drama 2026: Complete Guide to Release Schedule, Cast, and Supernatural Plot",
+    "dek": "Explore the full episode schedule, main cast details, and unique premise of the 2026 sports-fantasy K-drama Gift, starring Kim Woo-bin as a disgraced coach who acquires supernatural scouting abilities.",
+    "entities": {
+      "people": [
+        "Kim Woo-bin",
+        "Jung I-ri",
+        "Seo Eun-soo",
+        "Seo Hyun-woo",
+        "Lim Su-bin",
+        "Han Si-hyun"
+      ],
+      "titles": [
+        "Gift",
+        "The Heirs",
+        "Uncontrollably Fond",
+        "Our Blues",
+        "Genie, Make a Wish",
+        "Unlock My Boss",
+        "Chief Detective 1958",
+        "Legal High",
+        "The Witch: Part 2. The Other One",
+        "On Your Wedding Day",
+        "Single's Inferno Season 5"
+      ]
+    },
+    "keywords": [
+      "Gift K-Drama",
+      "Kim Woo-bin Gift series",
+      "Gift episode schedule",
+      "Gift cast and plot"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/image-2026-12-11T103918.778.webp",
+        "caption": "Gift K-Drama 2026: Complete Guide to Release Schedule, Cast, and Supernatural Plot",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 06:45:24 +0000"
+  },
+  "1ohlhii": {
+    "id": "1ohlhii",
+    "type": "news",
+    "headline": "Mr. Bhaarath Theatrical Release Delayed Due to Financial Dispute",
+    "dek": "The Tamil romantic comedy Mr. Bhaarath missed its morning first-day-first-show screenings on its scheduled release date following financial complications involving Passion Studios and Goldmines Telefilms.",
+    "entities": {
+      "people": [
+        "Bhaarath",
+        "Samyuktha Viswanathan",
+        "Sreedhar Pillai",
+        "Christopher Kanagaraj",
+        "Niranjan",
+        "Bala Saravanan",
+        "Nidhi Pradeep",
+        "R. Sundarrajan",
+        "Aaditya Kathir",
+        "Sibi Chakravarthy",
+        "Chutti Aravind",
+        "Sudhan Sundaram",
+        "Jagadish Palanisamy",
+        "Lokesh Kanagaraj",
+        "Pranav Muniraj",
+        "Om Narayan",
+        "Dhivakar Dennis",
+        "Bhavna Govardan",
+        "Suren G",
+        "Azhagiyakoothan",
+        "Kanal V Kannan",
+        "Saravanan Guhan"
+      ],
+      "titles": [
+        "Mr. Bhaarath",
+        "Demonte Colony 3",
+        "Benz"
+      ]
+    },
+    "keywords": [
+      "Mr Bhaarath film",
+      "Mr Bhaarath release delayed",
+      "Bhaarath Samyuktha movie",
+      "Passion Studios Goldmines Telefilms"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/mrbhaarath-80721796970928.jpg",
+        "caption": "Mr. Bhaarath Theatrical Release Delayed Due to Financial Dispute",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 12:06:52 +0530"
+  },
+  "jscx74": {
+    "id": "jscx74",
+    "type": "news",
+    "headline": "MBC Announces Diverse 2027 Drama Lineup Featuring Shin Min Ah, Jang Ki Yong, and Lee Sung Kyoung",
+    "dek": "The major network has revealed its ambitious upcoming schedule for the year 2027, showcasing an expansive mix of genres including romance, office politics, medical mysteries, and historical dramas.",
+    "entities": {
+      "people": [
+        "Shin Min Ah",
+        "Jang Ki Yong",
+        "Lee Sung Kyoung",
+        "Oh Jung Se",
+        "Kim Sung Yong",
+        "Eun Gi Baek",
+        "Lee Jin Wook",
+        "Yoo Teo",
+        "Jung Dong Yoon",
+        "Joo Hyun",
+        "Kang Ha Neul",
+        "Kim Hye Jun",
+        "Huh Joon Ho",
+        "Kim Sun Young",
+        "Wi Deuk Gyu",
+        "Jo Hyun Jin",
+        "Go Soo",
+        "Kim Hee Sun",
+        "Lee Dong Hyun",
+        "Jung Ryeo Ju",
+        "Kim Do Hoon",
+        "Park Soo Won",
+        "Baek Seon Woo",
+        "Kim Eun Joo",
+        "Park Eun Bin",
+        "Kim Jae Won",
+        "Jung Ji Hyun",
+        "Lee Hyang Hee",
+        "Lee Do Hyun",
+        "Jeon So Nee",
+        "Han Sun Hwa",
+        "Shin Kyung Soo",
+        "Kim Won Tae",
+        "Song Kang",
+        "Kim So Hyun",
+        "Kim Chul Gyu",
+        "Kim Ga Eun",
+        "Lily Alice"
+      ],
+      "titles": [
+        "The Rules of the Line",
+        "Wednesday, Thursday, Friday",
+        "Mind Doctor",
+        "The Wife",
+        "It's Just Business",
+        "The Palace is a Home to Dogflowers",
+        "The Man Called H",
+        "White Scandal",
+        "My Dearest",
+        "Hot Stove League",
+        "It's Okay to Not Be Okay",
+        "Gyeongseong Creature",
+        "The World of the Married",
+        "When the Phone Rings",
+        "Take Charge of My Heart",
+        "What's Wrong with Secretary Kim",
+        "My Roommate Is a Gumiho",
+        "Doctor Slump",
+        "Mr. Sunshine",
+        "The King: Eternal Monarch",
+        "Twenty-Five Twenty-One",
+        "Six Flying Dragons",
+        "Joseon Exorcist",
+        "The First Responders",
+        "Chicago Typewriter",
+        "Flower of Evil",
+        "Celebrity",
+        "Siren's Kiss"
+      ]
+    },
+    "keywords": [
+      "MBC 2027 drama lineup",
+      "Shin Min Ah Wednesday Thursday Friday",
+      "Jang Ki Yong The Rules of the Line",
+      "Lee Sung Kyoung It's Just Business",
+      "Park Eun Bin The Palace is a Home to Dogflowers"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/VBNJgJ_2d.jpg",
+        "caption": "MBC Announces Diverse 2027 Drama Lineup Featuring Shin Min Ah, Jang Ki Yong, and Lee Sung Kyoung",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 06:28:16 +0000"
+  },
   "132225c": {
     "id": "132225c",
     "type": "news",
@@ -117,6 +304,42 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-11T05:51:43Z"
+  },
+  "1tmznky": {
+    "id": "1tmznky",
+    "type": "news",
+    "headline": "Shahid Kapoor Dismisses Artificial Walls Between Cinema and Streaming",
+    "dek": "Mainstream actor Shahid Kapoor speaks out on crossing over between movies and digital platforms, highlighting his journey with Farzi and the realities of modern entertainment.",
+    "entities": {
+      "people": [
+        "Shahid Kapoor",
+        "Raj DK",
+        "Shah Rukh Khan",
+        "Amitabh Bachchan",
+        "Vijay Sethupathi",
+        "Kay Kay Menon",
+        "Raashi Khanna",
+        "Bhuvan Arora"
+      ],
+      "titles": [
+        "Farzi",
+        "Kaun Banega Crorepati"
+      ]
+    },
+    "keywords": [
+      "Shahid Kapoor Farzi",
+      "Farzi season 2",
+      "Shahid Kapoor streaming",
+      "Raj DK Farzi"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136643533,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Shahid Kapoor Dismisses Artificial Walls Between Cinema and Streaming",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T10:41:44+05:30"
   },
   "1eyv1lu": {
     "id": "1eyv1lu",
@@ -4614,184 +4837,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 01:44:52 +0000"
-  },
-  "1i2e879": {
-    "id": "1i2e879",
-    "type": "news",
-    "headline": "Love & War Trailer First Reviews Surface Online Ahead of Official Launch",
-    "dek": "Early reactions and critical breakdowns for Sanjay Leela Bhansali's upcoming romantic war drama Love & War highlight breathtaking visuals, intense performances, and a grand cinematic scale.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Alia Bhatt",
-        "Vicky Kaushal",
-        "Sanjay Leela Bhansali",
-        "Taran Adarsh",
-        "Umair Sandhu"
-      ],
-      "titles": [
-        "Love & War",
-        "Ramayana",
-        "Brahmastra",
-        "Saawariya"
-      ]
-    },
-    "keywords": [
-      "Love & War trailer",
-      "Ranbir Kapoor Love & War",
-      "Sanjay Leela Bhansali film",
-      "Alia Bhatt Vicky Kaushal Love & War"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/loveandwartrailerreviewfeature-48731796845956.jpg",
-        "caption": "Love & War Trailer First Reviews Surface Online Ahead of Official Launch",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 07:05:24 +0530"
-  },
-  "1ebcyma": {
-    "id": "1ebcyma",
-    "type": "news",
-    "headline": "Ben Affleck and Matt Damon Team Up for Food Network's 'Dan the Donut Man'",
-    "dek": "Longtime collaborators Ben Affleck and Matt Damon are producing a new Food Network series titled Dan the Donut Man, starring Dunkin’ Head of Donut Development Dan Cole.",
-    "entities": {
-      "people": [
-        "Ben Affleck",
-        "Matt Damon",
-        "Dan Cole",
-        "Betsy Ayala",
-        "Jill Nelson"
-      ],
-      "titles": [
-        "Dan the Donut Man",
-        "Air",
-        "The Greatest Love Story Never Told",
-        "Unstoppable",
-        "Kiss of the Spider Woman",
-        "The Accountant 2",
-        "The Rip",
-        "Animals",
-        "City on a Hill",
-        "The Runner",
-        "Project Greenlight",
-        "Incorporated",
-        "Push, Nevada"
-      ]
-    },
-    "keywords": [
-      "Ben Affleck Matt Damon Dan the Donut Man",
-      "Dan the Donut Man Food Network",
-      "Dan Cole Dunkin series",
-      "Ben Affleck Matt Damon Artists Equity"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/matt-ben-dunkin.jpg",
-        "caption": "Ben Affleck and Matt Damon Team Up for Food Network's 'Dan the Donut Man'",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 01:34:01 +0000"
-  },
-  "1b270ri": {
-    "id": "1b270ri",
-    "type": "news",
-    "headline": "Love And War Trailer Prepares For Release Alongside High Anticipation",
-    "dek": "Sanjay Leela Bhansali's upcoming romantic drama Love And War starring Ranbir Kapoor, Alia Bhatt and Vicky Kaushal is set to unveil its trailer tomorrow.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Alia Bhatt",
-        "Vicky Kaushal",
-        "Sanjay Leela Bhansali",
-        "Raj Kapoor",
-        "Ayan Mukerji"
-      ],
-      "titles": [
-        "Love And War",
-        "Sangam",
-        "Brahmastra: Part One – Shiva",
-        "Devdas",
-        "Bajirao Mastani",
-        "Gangubai Kathiawadi"
-      ]
-    },
-    "keywords": [
-      "Love And War film",
-      "Ranbir Kapoor Alia Bhatt Vicky Kaushal",
-      "Sanjay Leela Bhansali Love And War",
-      "Love And War trailer release date"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156642896,thumbsize-425658,width-1280,height-720,resizemode-75/156642896.jpg",
-        "caption": "Love And War Trailer Prepares For Release Alongside High Anticipation",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-10T00:52:25Z"
-  },
-  "4ivz7f": {
-    "id": "4ivz7f",
-    "type": "news",
-    "headline": "Dhurandhar 2 Tops Google's Most Searched Movies of 2026 List in India",
-    "dek": "Google's Year in Search 2026 has officially placed Dhurandhar 2 at the very top of its most-searched movies in India, beating heavyweights like Ramayana and Toxic.",
-    "entities": {
-      "people": [
-        "Simran Khan",
-        "Ranveer Singh",
-        "Aditya Dhar",
-        "Ranbir Kapoor",
-        "Yash",
-        "Nitesh Tiwari",
-        "Rajinikanth",
-        "Nelson Dilipkumar",
-        "S J Suryah",
-        "Ramya Krishnan",
-        "Vidya Balan",
-        "Mithun Chakraborty",
-        "Suraj Venjaramoodu",
-        "Geetu Mohandas",
-        "Nayanthara",
-        "Kiara Advani",
-        "Huma Qureshi",
-        "Tara Sutaria",
-        "Rukmini Vasanth",
-        "Christopher Nolan"
-      ],
-      "titles": [
-        "Dhurandhar 2",
-        "Ramayana",
-        "Toxic",
-        "Dhurandhar: The Revenge",
-        "Ramayana : Part One",
-        "Toxic: A Fairytale For Grown-Ups",
-        "Jailer 2",
-        "Hanuman Ansh",
-        "Obsession",
-        "Border 2",
-        "Drishyam: The Conclusion",
-        "Mirzapur: The Movie",
-        "The Odyssey"
-      ]
-    },
-    "keywords": [
-      "Dhurandhar 2",
-      "Ramayana Part One",
-      "Toxic A Fairy Tale for Grown Ups",
-      "Jailer 2",
-      "Hanuman Ansh"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156642654,thumbsize-427352,width-1280,height-720,resizemode-75/156642654.jpg",
-        "caption": "Dhurandhar 2 Tops Google's Most Searched Movies of 2026 List in India",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-10T00:52:25Z"
   },
   "1o5k4ca": {
     "id": "1o5k4ca",

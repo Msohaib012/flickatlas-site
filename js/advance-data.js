@@ -15,40 +15,5 @@ window.FA_ADVANCE = {
       "collection": 25000000,
       "scope": "Domestic pre-sales"
     }
-  ],
-  "1504630": [
-    {
-      "date": "2026-12-11",
-      "day": "Day 1",
-      "collection": 665610
-    }
-  ],
-  "1404362": [
-    {
-      "date": "2026-12-11",
-      "day": "",
-      "collection": 31907
-    }
-  ],
-  "1619638": [
-    {
-      "date": "2026-12-11",
-      "day": "",
-      "collection": 6889
-    }
-  ],
-  "1555766": [
-    {
-      "date": "2026-12-11",
-      "day": "",
-      "collection": 3888
-    }
-  ],
-  "1648189": [
-    {
-      "date": "2026-12-11",
-      "day": "",
-      "collection": 1690
-    }
   ]
 };
