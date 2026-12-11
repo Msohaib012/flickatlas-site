@@ -402935,5 +402935,447 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 14:11:25 GMT"
+  },
+  "xdt8x2": {
+    "id": "xdt8x2",
+    "type": "news",
+    "headline": "Mera Ghar Episode 25 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 25 aired on 2026-12-11 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 25 aired on 2026-12-11 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=va_yLBxvpMw"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein, Hureen jab ghar se bahar jaati hai toh car kharab ho jati hai. Us waqt Ahmed wahan aa jata hai aur uski madad karne ki koshish karta hai lekin Hureen gusse mein mana kar deti hai aur kehti hai ke use uski koi zaroorat nahi hai. Ahmed wapas chala jata hai aur baad mein Shehry ko car gift karta hai. Hureen ko jab is baat ka pata chalta hai toh woh pareshan ho jati hai kyunki woh Ahmed ki madad nahi chahti thi aur na hi uske saath koi rishta rakhna chahti thi. Hureen kisi tarah Ahmed ko phone karti hai aur usse kehti hai ke jo car ya dresses ka kaam hai woh uske saath nahi karna chahti. Woh pareshan hoti hai ke woh itni badi galti kaise kar baithi aur achanak Ahmed ko phone kar diya. Episode ka ikhtitam Hureen ki ishi pareshani aur beqaraari par hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 25 aired on 2026-12-11.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=va_yLBxvpMw",
+      "YouTube views: 2,533.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-11."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/va_yLBxvpMw/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 25",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-11T15:00:03Z"
+  },
+  "1a66cee": {
+    "id": "1a66cee",
+    "type": "news",
+    "headline": "Rashmika Mandanna’s ‘Mysaa’ Sets New Release Date for January 2027",
+    "dek": "Rashmika Mandanna's action thriller Mysaa has secured a fresh theatrical release date for early 2027, with the creative team highlighting an emotional father-daughter narrative.",
+    "body": [
+      {
+        "h": "The Announcement of a New Premiere Schedule",
+        "p": [
+          "The theatrical rollout for the highly anticipated action thriller Mysaa has officially been rescheduled. Originally planned for an earlier arrival in late November, the production will now greet audiences on New Year’s Day in 2027.",
+          "The project's official social media channels shared the update alongside a promotional poster, inviting viewers to experience a unique emotional dynamic centered on a family bond."
+        ]
+      },
+      {
+        "h": "Character Dynamics and Intense Training",
+        "p": [
+          "In the film, lead actress Rashmika Mandanna portrays a courageous Gond tribal woman navigating high-stakes situations. To bring authenticity to the intense physical confrontations, the star underwent rigorous training routines.",
+          "The demanding schedule came with physical tolls, as the performer suffered a tendon detachment during a pivotal sequence, describing the incident as an exceptionally painful hurdle during production."
+        ]
+      },
+      {
+        "h": "Reasons Behind the Schedule Shift",
+        "p": [
+          "The decision to push back the initial late November window came directly from the production banner. Creators explained that the epic scale of the project required additional time in post-production.",
+          "The team emphasized their commitment to delivering a polished cinematic spectacle without compromising technical excellence or visual storytelling standards."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "Helmed by debutant director Rawindra Pulle, the feature boasts a substantial ensemble cast. Actors such as Eshwari Rao, Guru Somasundaram, Rao Ramesh, Rahul Ravindran, and Samuthirakani take on significant supporting roles.",
+          "Additional performances come from Shiva Kandukuri, Karthik Ranjini, Tarak Ponnappa, and Nidhi Singh, rounding out a diverse cast across multiple narrative arcs."
+        ]
+      },
+      {
+        "h": "Technical Craft and Musical Highlights",
+        "p": [
+          "The technical backbone of the feature relies on the expertise of cinematographer Shreyaas K Krishna and music composer Jakes Bejoy. Meanwhile, international action choreographer Andy Long designed the elaborate fight sequences.",
+          "The promotional rollout has already introduced two tracks to the public, including 'O Mysaa Re' and a modern rendition of 'Osey Ramulamma', a well-known tune from the 1997 classic originally starring Vijayashanthi."
+        ]
+      },
+      {
+        "h": "Multilingual Distribution Plans",
+        "p": [
+          "To reach a wide demographic of moviegoers, the production is scheduled for a pan-Indian rollout. Viewers can expect prints in multiple regional languages.",
+          "The linguistic lineup includes Telugu, Tamil, Hindi, Kannada, and Malayalam versions, ensuring accessibility across different entertainment markets."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rashmika Mandanna's action thriller Mysaa has officially moved its theatrical debut to January 1, 2027, after a prior postponement to ensure high technical quality. The film stars Mandanna as a Gond tribal woman and highlights an emotional father-daughter story alongside a diverse multilingual release."
+        ]
+      }
+    ],
+    "facts": [
+      "Mysaa will release on January 1, 2027.",
+      "The film was previously scheduled for November 27.",
+      "Rawindra Pulle is the director of the film.",
+      "Rashmika Mandanna plays a Gond tribal woman.",
+      "The film features music by Jakes Bejoy and cinematography by Shreyaas K Krishna."
+    ],
+    "entities": {
+      "people": [
+        "Rashmika Mandanna",
+        "Rawindra Pulle",
+        "Shreyaas K Krishna",
+        "Jakes Bejoy",
+        "Andy Long",
+        "Eshwari Rao",
+        "Guru Somasundaram",
+        "Rao Ramesh",
+        "Rahul Ravindran",
+        "Samuthirakani",
+        "Shiva Kandukuri",
+        "Karthik Ranjini",
+        "Tarak Ponnappa",
+        "Nidhi Singh",
+        "Vijayashanthi"
+      ],
+      "titles": [
+        "Mysaa",
+        "O Mysaa Re",
+        "Osey Ramulamma"
+      ]
+    },
+    "keywords": [
+      "Mysaa release date",
+      "Rashmika Mandanna Mysaa",
+      "Rawindra Pulle",
+      "Mysaa action thriller"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136660137,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Rashmika Mandanna’s ‘Mysaa’ Sets New Release Date for January 2027",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T20:39:23+05:30"
+  },
+  "12vc368": {
+    "id": "12vc368",
+    "type": "news",
+    "headline": "Bigg Boss 20 Ticket To Finale Winner Revealed: Qazi Touqeer Becomes First Finalist",
+    "dek": "Qazi Touqeer has emerged as the first finalist of Bigg Boss 20 after winning the ticket to finale task, securing his spot in the last leg of the reality show hosted by Salman Khan.",
+    "body": [
+      {
+        "h": "Reaching the Final Leg",
+        "p": [
+          "The popular reality television program Bigg Boss 20 is rapidly approaching its conclusion, bringing immense excitement to its devoted viewers. As the competition enters its final stretch, the entire focus of the audience has shifted toward the grand finale event.",
+          "The timeline for the series has been firmly set, with the ultimate episode scheduled to air on December 20. Host Salman Khan continues to guide the contestants through the demanding phases of the game as pressures mount inside the house."
+        ]
+      },
+      {
+        "h": "Recent Double Elimination Twist",
+        "p": [
+          "A dramatic and unexpected turn of events recently altered the dynamics of the house just prior to the semi-finale week. Two participating housemates were forced to exit the program in a sudden elimination.",
+          "The departures of Mahhi Vij and Uditi Singh left both their fellow competitors and supporters deeply emotional. This major shakeup ultimately paved the way for the remaining participants to battle for the final stages."
+        ]
+      },
+      {
+        "h": "The Top Six Finalists",
+        "p": [
+          "Following the high-stakes eliminations, the reality show successfully locked in its top six contestants. The remaining housemates fighting for dominance include Qazi Touqeer, Arishfa Khan, Scout OP, Kanika Mann, Kushal Tanwar aka Gullu, Aamrapali Dubey, and Yung DSA.",
+          "Each of these individuals has navigated numerous challenges to remain in the competition, bringing distinct personalities and strategies to the forefront of the game."
+        ]
+      },
+      {
+        "h": "The Ticket to Finale Challenge",
+        "p": [
+          "Week 14 kicked off with the highly anticipated ticket to finale task, sparking an intense rivalry among the housemates. Winning this specific challenge guaranteed not only direct entry into the finale week but also immunity from upcoming eliminations.",
+          "Scout OP oversaw the proceedings as the sanchalak of the task. While Arishfa Khan was the first person eliminated from this special challenge, the ultimate showdown narrowed down to Aamrapali Dubey, Yung DSA, and Qazi Touqeer."
+        ]
+      },
+      {
+        "h": "Qazi Touqeer Claims Victory",
+        "p": [
+          "The race for the ticket to finale concluded with Qazi Touqeer securing the victory and becoming the very first finalist of the season. His triumph was sealed through a unanimous vote by the other housemates.",
+          "When asked to identify the most deserving and entertaining person in the house, the remaining participants all threw their support behind Qazi, cementing his place at the top."
+        ]
+      },
+      {
+        "h": "Remuneration and Earnings",
+        "p": [
+          "Financial details regarding the contestants' stays have also emerged from media reports surrounding the program. Qazi Touqeer has reportedly commanded a weekly fee ranging between Rs 7 to 8 lakhs for his time on the show.",
+          "With his successful advancement to the finale week, his cumulative earnings for his participation in Bigg Boss 20 reach an impressive total remuneration of Rs 1.2 crore."
+        ]
+      },
+      {
+        "h": "Looking Ahead to the Weekend",
+        "p": [
+          "As Qazi enjoys his confirmed spot in the final week, anticipation builds around who will join him. The upcoming weekend ka vaar hosted by Salman Khan promises further evictions and high drama.",
+          "Viewers remain eager to see which additional contestants will successfully punch their tickets to the finale and who will fall short of the ultimate prize."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Qazi Touqeer has secured his position as the first finalist of Bigg Boss 20 by winning the ticket to finale task through a unanimous vote from his fellow housemates. Following a recent double elimination that removed Mahhi Vij and Uditi Singh, Qazi guaranteed his safety and advance to the December 20 finale, boasting a total remuneration of Rs 1.2 crore for his journey on the Salman Khan-hosted show."
+        ]
+      }
+    ],
+    "facts": [
+      "Bigg Boss 20 grand finale is scheduled on December 20.",
+      "Mahhi Vij and Uditi Singh were eliminated ahead of the semi-finale week.",
+      "Scout OP was the sanchalak of the ticket to finale task.",
+      "Qazi Touqeer won the ticket to finale and became the first finalist.",
+      "Qazi Touqeer charges Rs 7-8 lakhs per week.",
+      "Qazi Touqeer's total remuneration for Bigg Boss 20 is Rs 1.2cr."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Mahhi Vij",
+        "Uditi Singh",
+        "Qazi Touqeer",
+        "Arishfa Khan",
+        "Scout OP",
+        "Kanika Mann",
+        "Kushal Tanwar",
+        "Gullu",
+        "Aamrapali Dubey",
+        "Yung DSA"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Qazi Touqeer",
+      "Bigg Boss 20 Ticket To Finale",
+      "Salman Khan"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/bb20ttfwinnerfeature-52251797002798.jpg",
+        "caption": "Bigg Boss 20 Ticket To Finale Winner Revealed: Qazi Touqeer Becomes First Finalist",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 21:13:15 +0530"
+  },
+  "3atj01": {
+    "id": "3atj01",
+    "type": "news",
+    "headline": "Godzilla Minus Zero Surpasses J.J. Abrams-Produced Thriller at the Global Box Office",
+    "dek": "After spending more than a month in cinemas, the blockbuster sequel continues its stellar theatrical run, crossing major milestones worldwide.",
+    "body": [
+      {
+        "h": "Box Office Milestone Achieved",
+        "p": [
+          "The theatrical run of the latest cinematic monster epic has reached a notable milestone after spending more than a month playing on the big screen. Although momentum has begun to slow down following its initial weeks in theaters, the feature has managed to pull ahead of notable Hollywood competitors in overall revenue.",
+          "Global earnings for the film have climbed past impressive figures, driven by strong interest from audiences worldwide. Its domestic haul has also contributed significantly to its commercial success, solidifying its place as a major contender in the global market."
+        ]
+      },
+      {
+        "h": "Outpacing Major Hollywood Releases",
+        "p": [
+          "During its extensive box office run, the film successfully overtook several high-profile projects. Among the casualties of its commercial climb is the J.J. Abrams-produced creature feature titled The End of Oak Street, which starred prominent actors Anne Hathaway and Ewan McGregor.",
+          "While competing against major Hollywood releases, the monster sequel outperformed expectations set for international imports. Financial records show that Oak Street concluded its theatrical run with notable domestic and worldwide figures against an estimated production budget, but ultimately fell behind the growing totals of the Godzilla feature."
+        ]
+      },
+      {
+        "h": "Theatrical Rollout and Theater Counts",
+        "p": [
+          "The commercial journey began with a massive theatrical rollout during the early days of November. Exhibitors across the country welcomed the film into thousands of locations, giving it a wide berth to capture enthusiastic audiences upon arrival.",
+          "As weeks progressed and the box office momentum naturally adjusted, theater counts experienced a steep decline by the film's fifth week in distribution. Despite playing in a much smaller footprint of locations compared to its opening weekend, the cumulative ticket sales continued to hold strong."
+        ]
+      },
+      {
+        "h": "Critical Reception and Predecessor Comparison",
+        "p": [
+          "The commercial triumph matches the widespread critical acclaim the project has garnered since its premiere. Review aggregators display high scores from both professional critics and general audiences, pointing to its ability to anchor large-scale action sequences in genuine human drama.",
+          "This latest chapter follows in the footsteps of its acclaimed predecessor, which became an unexpected word-of-mouth phenomenon years prior. That earlier film shattered expectations for international features in domestic territories and ultimately secured an Academy Award for its visual achievements."
+        ]
+      },
+      {
+        "h": "Directorial Vision and Expanding Legacy",
+        "p": [
+          "At the helm of these modern monster features is director Takashi Yamazaki, who also takes charge of the intricate visual effects supervisor duties. His distinct storytelling style has introduced mainstream Western audiences to a fresh perspective on the iconic King of Monsters.",
+          "Beyond simply beating modern sci-fi thrillers, the sequel has outperformed landmark international titles on the global stage. Its cultural footprint continues to expand as audiences respond warmly to the character-driven narrative beneath the destruction."
+        ]
+      },
+      {
+        "h": "Recent Awards Recognition",
+        "p": [
+          "Adding to its commercial and critical victories, the film recently received significant industry recognition. Award season buzz solidified when the project earned a nomination in a prominent category celebrating cinematic and box office achievement.",
+          "This acknowledgment highlights the rare crossover appeal of the feature, which managed to capture mainstream audience attention while maintaining artistic integrity. Industry observers note that such honors are fitting for a project that redefined expectations for international creature features."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The blockbuster sequel has officially surpassed the J.J. Abrams-produced thriller at the box office after a month in theaters. With strong global earnings and a recent award nomination, the film continues to solidify its legacy alongside its acclaimed predecessor."
+        ]
+      }
+    ],
+    "facts": [
+      "Godzilla Minus Zero has generated more than $125 million globally.",
+      "Godzilla Minus Zero has grossed nearly $60 million domestically.",
+      "The End of Oak Street finished its run with $54 million domestically.",
+      "The End of Oak Street finished its run with $121 million worldwide.",
+      "The End of Oak Street had a reported budget of $80 million.",
+      "Godzilla Minus Zero debuted in more than 3,200 locations in early November.",
+      "Godzilla Minus Zero dropped to less than 500 locations by its fifth week."
+    ],
+    "entities": {
+      "people": [
+        "J.J. Abrams",
+        "Anne Hathaway",
+        "Ewan McGregor",
+        "Takashi Yamazaki"
+      ],
+      "titles": [
+        "Godzilla Minus Zero",
+        "Godzilla Minus One",
+        "The End of Oak Street"
+      ]
+    },
+    "keywords": [
+      "Godzilla Minus Zero",
+      "The End of Oak Street",
+      "Godzilla Minus Zero box office",
+      "J.J. Abrams creature feature"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/godzilla-minus-zero-2026.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Godzilla Minus Zero Surpasses J.J. Abrams-Produced Thriller at the Global Box Office",
+        "source": "Collider"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 15:30:12 GMT"
+  },
+  "g766ac": {
+    "id": "g766ac",
+    "type": "news",
+    "headline": "Sai Durgha Tej Marries Childhood Friend Kiran Guttikonda in Hyderabad",
+    "dek": "Telugu star Sai Durgha Tej tied the knot with his childhood sweetheart Kiran Guttikonda at the Taj Falaknuma Palace, attended by prominent Tollywood family members and stars.",
+    "body": [
+      {
+        "h": "The Wedding Ceremony",
+        "p": [
+          "Telugu actor Sai Durgha Tej, formerly known as Sai Dharam Tej, officially married his childhood friend Kiran Guttikonda on December 10. The grand wedding ceremony took place at the luxurious Taj Falaknuma Palace located in Hyderabad.",
+          "The venue played host to a private yet star-studded gathering of close family members and notable figures from the Telugu film industry, marking a major personal milestone for the actor ahead of his professional projects."
+        ]
+      },
+      {
+        "h": "Star-Studded Guest List",
+        "p": [
+          "A host of high-profile Tollywood celebrities graced the wedding venue to bless the newlywed couple. Allu Arjun attended the celebrations alongside his family, while Ram Charan and Pawan Kalyan arrived together at the ceremony.",
+          "Prominent figures including Chiranjeevi and Pawan Kalyan, who serve as uncles to Sai Tej, were among the leading names present. Additionally, actor Varun Tej was spotted in videos circulating from the wedding venue, and the Telugu Film Producers Council shared official media extending their best wishes."
+        ]
+      },
+      {
+        "h": "Engagement and Pre-Wedding Celebrations",
+        "p": [
+          "The marriage follows an engagement ceremony held earlier on November 5 at the Hilton Hyderabad Genome Valley Resort. Sai Tej had shared the joyous news publicly by posting a picture of the couple dressed in traditional outfits.",
+          "Kiran Guttikonda hails from a business family background. Earlier in the month leading up to the wedding, the actor also shared a snapshot from their official pre-wedding photoshoot on Instagram accompanied by a dedicated caption."
+        ]
+      },
+      {
+        "h": "Upcoming Professional Ventures",
+        "p": [
+          "The wedding comes shortly before the theatrical release of the actor's much-anticipated comeback film titled SYG - Sambarala Yeti Gattu. The movie is scheduled to hit the big screens in January of the following year in the Telugu language.",
+          "The upcoming directorial venture is helmed by Rohith KP and features an ensemble cast including Aishwarya Lekshmi, Jagapati Babu, and Saikumar Pudipeddi playing important supporting roles."
+        ]
+      },
+      {
+        "h": "Past Film Performance Context",
+        "p": [
+          "Sai Tej's last leading role was in the 2023 film Virupaksha, which emerged as a major commercial superhit. That supernatural thriller pulled in approximately 63.98 crores net domestically in India and grossed 89.80 crores worldwide.",
+          "His other 2023 release, Bro, achieved a solid opening day collection of 30.05 crores net but ultimately finished its theatrical run as a flop with a total of 82.68 crores net. Industry watchers note that word of mouth will play a critical role in determining the success of his upcoming comeback."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Telugu star Sai Durgha Tej married his childhood friend Kiran Guttikonda at the Taj Falaknuma Palace on December 10, with prominent family members like Chiranjeevi, Ram Charan, Pawan Kalyan, and Allu Arjun in attendance. The wedding precedes the January release of his upcoming comeback film SYG - Sambarala Yeti Gattu."
+        ]
+      }
+    ],
+    "facts": [
+      "Sai Durgha Tej married Kiran Guttikonda on December 10, 2026",
+      "The wedding took place at the Taj Falaknuma Palace in Hyderabad",
+      "The couple got engaged on November 5 at Hilton Hyderabad Genome Valley Resort",
+      "SYG - Sambarala Yeti Gattu is directed by Rohith KP and releases in January 2027",
+      "Virupaksha collected approximately 63.98 crores net in India and 89.80 crores gross worldwide",
+      "Bro took a 30.05 crores net start and ended with 82.68 crores net"
+    ],
+    "entities": {
+      "people": [
+        "Sai Durgha Tej",
+        "Kiran Guttikonda",
+        "Allu Arjun",
+        "Ram Charan",
+        "Pawan Kalyan",
+        "Chiranjeevi",
+        "Varun Tej",
+        "Rohith KP",
+        "Aishwarya Lekshmi",
+        "Jagapati Babu",
+        "Saikumar Pudipeddi"
+      ],
+      "titles": [
+        "SYG - Sambarala Yeti Gattu",
+        "Virupaksha",
+        "Bro"
+      ]
+    },
+    "keywords": [
+      "Sai Durgha Tej",
+      "Kiran Guttikonda",
+      "SYG Sambarala Yeti Gattu",
+      "Sai Durgha Tej wedding"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029054.jpg",
+        "caption": "Sai Durgha Tej Marries Childhood Friend Kiran Guttikonda in Hyderabad",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 15:05:07 +0000"
   }
 };
