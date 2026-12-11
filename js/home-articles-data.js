@@ -92,6 +92,171 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-11T11:51:37Z"
   },
+  "1yp9nvg": {
+    "id": "1yp9nvg",
+    "type": "news",
+    "headline": "Fans Analyze Costumes and Styling for Sanjay Leela Bhansali's Love & War",
+    "dek": "Audiences have been carefully examining the costume and grooming details for Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal in Sanjay Leela Bhansali's upcoming film.",
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal",
+        "Sanjay Leela Bhansali"
+      ],
+      "titles": [
+        "Love & War",
+        "Gangubai Kathiawadi",
+        "Raazi",
+        "Bombay Velvet"
+      ]
+    },
+    "keywords": [
+      "Love and War",
+      "Ranbir Kapoor Alia Bhatt Vicky Kaushal",
+      "Sanjay Leela Bhansali movie",
+      "Love and War trailer looks"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/loveandwar-200kb-51051796986546.jpeg",
+        "caption": "Fans Analyze Costumes and Styling for Sanjay Leela Bhansali's Love & War",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 16:57:31 +0530"
+  },
+  "w3v4uw": {
+    "id": "w3v4uw",
+    "type": "news",
+    "headline": "King Box Office: Will Shah Rukh Khan Finally Conquer His Christmas Release Jinx?",
+    "dek": "As Shah Rukh Khan prepares to bring King to cinemas this December, industry watchers are looking closely at whether the star can finally overcome a history of underwhelming holiday box office returns.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Rohit Shetty",
+        "Rajkumar Hirani",
+        "Salman Khan"
+      ],
+      "titles": [
+        "King",
+        "Don 2",
+        "Dilwale",
+        "Chennai Express",
+        "Bajirao Mastani",
+        "Zero",
+        "Dunki",
+        "Salaar",
+        "Avengers: Doomsday",
+        "Pathaan",
+        "Jawan",
+        "Golmaal 5",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "King box office",
+      "Shah Rukh Khan Christmas movies",
+      "King budget 400 crore",
+      "Shah Rukh Khan King release date"
+    ],
+    "images": [],
+    "published": "Fri, 11 Dec 2026 11:27:00 +0000"
+  },
+  "1sgr3p8": {
+    "id": "1sgr3p8",
+    "type": "news",
+    "headline": "Oscar Winner Paolo Sorrentino Teams Up With Netflix For Four-Part Adaptation Of Everybody's Right",
+    "dek": "Academy Award-winning director Paolo Sorrentino is bringing his debut novel Everybody's Right to Netflix as a four-episode picaresque tragicomedy, featuring his washed-up Neapolitan crooner Tony Pagoda.",
+    "entities": {
+      "people": [
+        "Paolo Sorrentino",
+        "Tony Pagoda",
+        "Tinny Andreatta",
+        "Francesca Cualbu",
+        "Alessandro Saba",
+        "Andrea Scrosati",
+        "Stefano Sollima",
+        "Toni Servillo",
+        "Tony Pisapia",
+        "Pierfrancesco Favino"
+      ],
+      "titles": [
+        "Everybody's Right",
+        "Hanno Tutti Ragione",
+        "Tony Pagoda e i suoi amici",
+        "The Hand of God",
+        "The Young Pope",
+        "The New Pope",
+        "The Monster of Florence",
+        "The Great Beauty",
+        "Il Divo",
+        "La Grazia",
+        "L’uomo in più",
+        "One Man Up",
+        "Turn of Fate"
+      ]
+    },
+    "keywords": [
+      "Paolo Sorrentino Everybody's Right",
+      "Netflix Everybody's Right series",
+      "Tony Pagoda Netflix show",
+      "Paolo Sorrentino Netflix 2026"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/PAOLO-SORRENTINO-Sets-New-Netflix-Project.jpg",
+        "caption": "Oscar Winner Paolo Sorrentino Teams Up With Netflix For Four-Part Adaptation Of Everybody's Right",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 11:00:56 +0000"
+  },
+  "109y7hb": {
+    "id": "109y7hb",
+    "type": "news",
+    "headline": "Marine Atlan's 'La Gradiva' Dominates France's 32nd Lumière Awards Nominations",
+    "dek": "The breakout feature leads the field with seven nominations at France's equivalent to the Golden Globes, continuing an impressive global festival run.",
+    "entities": {
+      "people": [
+        "Marine Atlan",
+        "Antonin Baudry",
+        "Emmanuelle Marre",
+        "Ryūsuke Hamaguchi",
+        "Stéphane Brizé",
+        "Pierre Le Gall",
+        "Malou Khebizi"
+      ],
+      "titles": [
+        "La Gradiva",
+        "De Gaulle",
+        "A Man of His Time",
+        "All of a Sudden",
+        "A Good Little Soldier",
+        "Flesh and Fuel",
+        "Jessica Forever",
+        "The Rapture",
+        "Summer Scars",
+        "Queens of Drama",
+        "A Place to Heal",
+        "Wild Diamond"
+      ]
+    },
+    "keywords": [
+      "La Gradiva film",
+      "Marine Atlan La Gradiva",
+      "Lumiere Awards nominations",
+      "La Gradiva Lumiere Awards"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/05/1.Still_LA-GRADIVA.jpeg?w=1024",
+        "caption": "Marine Atlan's 'La Gradiva' Dominates France's 32nd Lumière Awards Nominations",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 11:00:36 +0000"
+  },
   "wqqles": {
     "id": "wqqles",
     "type": "news",
@@ -4652,209 +4817,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 10 Dec 2026 07:15:18 GMT"
   },
-  "1cpjegj": {
-    "id": "1cpjegj",
-    "type": "news",
-    "headline": "Superstar Rajinikanth Clears the Air, Rejects Rumors of Presidential Candidature",
-    "dek": "Iconic actor Rajinikanth has formally addressed widespread social media speculation, firmly denying that he is being considered for the post of President of India.",
-    "entities": {
-      "people": [
-        "Rajinikanth",
-        "Mahesh"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Rajinikanth President of India",
-      "Rajinikanth X post December 10",
-      "Rajinikanth political news",
-      "Rajinikanth presidential rumours"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/rajinikanth-73531796886026.jpg",
-        "caption": "Superstar Rajinikanth Clears the Air, Rejects Rumors of Presidential Candidature",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 12:31:38 +0530"
-  },
-  "1kxilhj": {
-    "id": "1kxilhj",
-    "type": "news",
-    "headline": "The Ultimate Guide to the Best Christmas Movies for Every Festive Mood",
-    "dek": "Discover a curated guide of holiday films tailored to every possible emotion, from sweeping romances and vintage classics to dark thrillers and family-friendly favorites.",
-    "entities": {
-      "people": [
-        "Todd Haynes",
-        "Cate Blanchett",
-        "Rooney Mara",
-        "Frank Capra",
-        "James Stewart",
-        "Lionel Barrymore",
-        "Ottessa Moshfegh",
-        "Thomasin McKenzie",
-        "Anne Hathaway",
-        "Brian Henson",
-        "Michael Caine",
-        "Raymond Briggs",
-        "Alexander Payne",
-        "Paul Giamatti",
-        "Dominic Sessa",
-        "Da'Vine Joy Randolph",
-        "Bob Clark"
-      ],
-      "titles": [
-        "Carol",
-        "It's a Wonderful Life",
-        "Eileen",
-        "The Muppet Christmas Carol",
-        "The Snowman",
-        "The Holdovers",
-        "Black Christmas",
-        "Halloween",
-        "Love Actually",
-        "The Holiday",
-        "Lady Macbeth",
-        "The Last Detail",
-        "Five Easy Pieces"
-      ]
-    },
-    "keywords": [
-      "best Christmas movies",
-      "It's a Wonderful Life",
-      "The Muppet Christmas Carol",
-      "Carol film",
-      "The Holdovers"
-    ],
-    "images": [
-      {
-        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/10122026-04ce435.jpg?resize=1200%2C630",
-        "caption": "The Ultimate Guide to the Best Christmas Movies for Every Festive Mood",
-        "source": "Radio Times"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 07:00:40 GMT"
-  },
-  "1gme8t9": {
-    "id": "1gme8t9",
-    "type": "news",
-    "headline": "Dune: Part Three Unveils Complete Cast, Global Release Dates, and Plot Details",
-    "dek": "The highly anticipated continuation of the sci-fi franchise sets its theatrical debut for December 2026, bringing back Timothée Chalamet and Zendaya under the direction of Denis Villeneuve.",
-    "entities": {
-      "people": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Jason Momoa",
-        "Isaach de Bankolé",
-        "Florence Pugh",
-        "Rebecca Ferguson",
-        "Robert Pattinson",
-        "Javier Bardem",
-        "Charlotte Rampling",
-        "Anya Taylor-Joy",
-        "Josh Brolin",
-        "Ida Brooke",
-        "Nakoa-Wolf Momoa",
-        "Denis Villeneuve",
-        "Frank Herbert",
-        "Mary Parent",
-        "Cale Boyter",
-        "Tanya Lapointe",
-        "Joseph M. Caracciolo Jr.",
-        "Joe Walker",
-        "Hans Zimmer",
-        "Linus Sandgren"
-      ],
-      "titles": [
-        "Dune: Part Three"
-      ]
-    },
-    "keywords": [
-      "Dune Part Three",
-      "Timothée Chalamet Paul Atreides",
-      "Denis Villeneuve Dune Part Three",
-      "Zendaya Chani"
-    ],
-    "images": [],
-    "published": "2026-12-10T06:52:54Z"
-  },
-  "l7p4p0": {
-    "id": "l7p4p0",
-    "type": "news",
-    "headline": "CBFC Reverses Decision on Makkal Kaavalan, Restores Dr BR Ambedkar's Name",
-    "dek": "The Central Board of Film Certification has walked back its choice to mute Dr BR Ambedkar's name in Makkal Kaavalan following intense public and political backlash.",
-    "entities": {
-      "people": [
-        "Simran Khan",
-        "Dr BR Ambedkar",
-        "K Manikandan"
-      ],
-      "titles": [
-        "Makkal Kaavalan"
-      ]
-    },
-    "keywords": [
-      "Makkal Kaavalan",
-      "K Manikandan",
-      "CBFC Makkal Kaavalan",
-      "Dr BR Ambedkar name restored",
-      "Makkal Kaavalan row"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156643386,thumbsize-350534,width-1280,height-720,resizemode-75/156643386.jpg",
-        "caption": "CBFC Reverses Decision on Makkal Kaavalan, Restores Dr BR Ambedkar's Name",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-10T06:52:54Z"
-  },
-  "1i1oo7s": {
-    "id": "1i1oo7s",
-    "type": "news",
-    "headline": "Paul McCartney Remembers Kevin Godley as a 'Supremely Creative' and Brave Artist",
-    "dek": "The Beatles legend has shared a heartfelt tribute to late 10cc co-founder and music video pioneer Kevin Godley, highlighting his courage and extensive collaborations.",
-    "entities": {
-      "people": [
-        "Paul McCartney",
-        "Kevin Godley",
-        "Lol Creme",
-        "Geoff Wonfor",
-        "Lynne Franks",
-        "Sue"
-      ],
-      "titles": [
-        "Two Tribes",
-        "Man on the Run",
-        "Freeze Frame",
-        "Get Well Soon",
-        "Only Love Remains",
-        "C'Mon People",
-        "Real Love",
-        "I'm Not In Love",
-        "Girls on Film",
-        "A View To A Kill",
-        "The Power of Love",
-        "Every Breath You Take",
-        "Cry"
-      ]
-    },
-    "keywords": [
-      "Paul McCartney Kevin Godley",
-      "Kevin Godley death",
-      "10cc band history",
-      "Godley Creme music videos"
-    ],
-    "images": [
-      {
-        "url": "https://www.billboard.com/wp-content/uploads/2026/12/1146278951-e1796875000144.jpg?w=1024",
-        "caption": "Paul McCartney Remembers Kevin Godley as a 'Supremely Creative' and Brave Artist",
-        "source": "Billboard"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 04:02:13 +0000"
-  },
   "1o5k4ca": {
     "id": "1o5k4ca",
     "type": "news",
@@ -5179,6 +5141,34 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-07T17:00:04Z"
   },
+  "bfq9tn": {
+    "id": "bfq9tn",
+    "type": "news",
+    "headline": "Imran Khan Receives Temporary Relief From Bombay High Court In Leave India Notice Case",
+    "dek": "The Bombay High Court has extended interim protection for actor Imran Khan, allowing him to stay in India while legal proceedings regarding his FRRO notice continue.",
+    "entities": {
+      "people": [
+        "Imran Khan",
+        "Venkatesh Dhond",
+        "Gyanesh Kumar"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Imran Khan Leave India notice",
+      "Bombay High Court Imran Khan",
+      "FRRO notice Imran Khan",
+      "Imran Khan January 4 hearing"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/imrankhanleaveindiacased-96231796660875.jpg",
+        "caption": "Imran Khan Receives Temporary Relief From Bombay High Court In Leave India Notice Case",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 21:59:40 +0530"
+  },
   "jw5qx0": {
     "id": "jw5qx0",
     "type": "news",
@@ -5224,6 +5214,33 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-07T15:00:12Z"
+  },
+  "7quvky": {
+    "id": "7quvky",
+    "type": "news",
+    "headline": "Imran Khan Submits Apology to Bombay High Court Over Leave India Notice",
+    "dek": "Actor Imran Khan has tendered an official apology to the Bombay High Court regarding the Leave India notice issued after his participation in an October protest in Mumbai.",
+    "entities": {
+      "people": [
+        "Imran Khan",
+        "Gyanesh Kumar"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Imran Khan Bombay High Court",
+      "Leave India notice Imran Khan",
+      "Imran Khan apology court hearing",
+      "Cockroach Janta Party protest Mumbai"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136526592,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Imran Khan Submits Apology to Bombay High Court Over Leave India Notice",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T16:35:31+05:30"
   },
   "1ovcvza": {
     "id": "1ovcvza",

@@ -401327,5 +401327,400 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-11T11:51:37Z"
+  },
+  "w3v4uw": {
+    "id": "w3v4uw",
+    "type": "news",
+    "headline": "King Box Office: Will Shah Rukh Khan Finally Conquer His Christmas Release Jinx?",
+    "dek": "As Shah Rukh Khan prepares to bring King to cinemas this December, industry watchers are looking closely at whether the star can finally overcome a history of underwhelming holiday box office returns.",
+    "body": [
+      {
+        "h": "The Holiday Ambition",
+        "p": [
+          "Shah Rukh Khan has persistently sought to capture the lucrative Christmas holiday period for his cinematic outings, yet historical returns have frequently fallen short of grand expectations. With his upcoming feature King, the actor aims to rewrite this narrative at the Indian box office and secure exceptional financial figures. Although promotional footage has not yet debuted, anticipation remains high among moviegoers."
+        ]
+      },
+      {
+        "h": "Don 2 And Early December Openings",
+        "p": [
+          "The star first ventured into the Christmas holiday window back in 2011 with the action thriller Don 2. Produced on a substantial budget of 96 crore, the project concluded its theatrical run with a net collection of 106.71 crore domestically. While considered a successful venture for its time, the final tally felt modest when measured against the massive scale and financial outlay involved."
+        ]
+      },
+      {
+        "h": "Dilwale And The Clash With Bajirao Mastani",
+        "p": [
+          "Hoping for a major holiday triumph, Dilwale arrived in theaters days prior to Christmas in 2015. Bringing together the actor and director Rohit Shetty following their massive collaboration on Chennai Express, expectations were immensely high. Unfortunately, a competitive box office clash with Bajirao Mastani hampered its momentum, resulting in a domestic lifetime net collection of 148.72 crore."
+        ]
+      },
+      {
+        "h": "Zero And Dunki Stalls",
+        "p": [
+          "The Christmas strategy faced a major setback in 2018 with Zero, which turned out to be a severe box office debacle. At the time, it stood as the actor's most expensive production, yet it managed to pull in merely 90.28 crore net domestically. Years later in 2023, Dunki arrived during the holiday window amidst a competitive face-off against Salaar. Despite finishing as a commercial success, its 232 crore net earnings did not satisfy the lofty benchmarks anticipated from a partnership between the actor and director Rajkumar Hirani."
+        ]
+      },
+      {
+        "h": "The Stakes And Competition For King",
+        "p": [
+          "Despite three out of four prior Christmas ventures being labeled successful, their overall revenues remained well below their maximum potential. For King, the landscape looks different regarding direct competition, though it will still encounter pressure from Avengers: Doomsday. Built on an estimated budget of 400 crore, the movie faces the challenge of reaching a 500 crore net target to match the lofty standards established by Pathaan and Jawan."
+        ]
+      },
+      {
+        "h": "Holiday Window And Clear Run",
+        "p": [
+          "Scheduled to premiere on December 24, King will benefit from a favorable scheduling window that grants it a 16-day uninterrupted theatrical run. The coast remains clear until the arrival of the next major Bollywood contender, Golmaal 5, on January 8. This extended breathing room gives the mass-appealing project a solid opportunity to achieve historic figures if audience reception proves strong."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan is aiming to break his historical Christmas release underperformance with his upcoming big-budget film King. Scheduled to arrive on December 24 with a production budget of 400 crore, the movie will enjoy a sixteen-day clear run at the box office before facing its next major competitor."
+        ]
+      }
+    ],
+    "facts": [
+      "King releases on December 24 with an estimated budget of 400 crore.",
+      "Don 2 released in 2011 with a budget of 96 crore and earned 106.71 crore net.",
+      "Dilwale released in 2015 and earned 148.72 crore net.",
+      "Zero released in 2018 and earned 90.28 crore net.",
+      "Dunki released in 2023 and earned 232 crore net.",
+      "Golmaal 5 releases on January 8."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Rohit Shetty",
+        "Rajkumar Hirani",
+        "Salman Khan"
+      ],
+      "titles": [
+        "King",
+        "Don 2",
+        "Dilwale",
+        "Chennai Express",
+        "Bajirao Mastani",
+        "Zero",
+        "Dunki",
+        "Salaar",
+        "Avengers: Doomsday",
+        "Pathaan",
+        "Jawan",
+        "Golmaal 5",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "King box office",
+      "Shah Rukh Khan Christmas movies",
+      "King budget 400 crore",
+      "Shah Rukh Khan King release date"
+    ],
+    "images": [],
+    "published": "Fri, 11 Dec 2026 11:27:00 +0000"
+  },
+  "1sgr3p8": {
+    "id": "1sgr3p8",
+    "type": "news",
+    "headline": "Oscar Winner Paolo Sorrentino Teams Up With Netflix For Four-Part Adaptation Of Everybody's Right",
+    "dek": "Academy Award-winning director Paolo Sorrentino is bringing his debut novel Everybody's Right to Netflix as a four-episode picaresque tragicomedy, featuring his washed-up Neapolitan crooner Tony Pagoda.",
+    "body": [
+      {
+        "h": "Introduction To The Project",
+        "p": [
+          "Academy Award-winning director Paolo Sorrentino is returning to Netflix for an ambitious new television venture. Five years following his work on The Hand of God, the acclaimed Italian filmmaker has committed to writing and directing a four-episode limited series titled Everybody’s Right.",
+          "The project brings Sorrentino's own debut novel to the screen, marking the very first time his memorable character Tony Pagoda will be portrayed in a visual medium. Netflix officially announced the greenlight on December 11th, 2026, though initial reports from Italian media outlets surfaced the previous month."
+        ]
+      },
+      {
+        "h": "Source Material And Character Background",
+        "p": [
+          "The television narrative is directly adapted from Sorrentino’s 2010 novel of the same name. Originally published in Italy by Feltrinelli, the book achieved widespread recognition and has since been translated into sixteen distinct languages. The author subsequently revisited the protagonist in a 2012 short story collection titled Tony Pagoda e i suoi amici.",
+          "Netflix classifies the upcoming adaptation as a picaresque tragicomedy centered on a distinctive antihero. Tony Pagoda begins the 1980s as a brash pop singer before reaching the dawn of the new millennium tired, disillusioned, and facing the realization that the twentieth century and its particular way of living have ended."
+        ]
+      },
+      {
+        "h": "Creative Vision And Themes",
+        "p": [
+          "Tinny Andreatta, Vice President of Content at Netflix Italy, characterized the lead figure as a Neapolitan performer capable of moving audiences to tears while simultaneously sabotaging his own life. She praised the collaboration with Fremantle and highlighted the creative freedom afforded to the director.",
+          "Sorrentino expressed enthusiasm about revisiting the character sixteen years after publishing the initial text. He noted that the protagonist views modern society—where everyone holds a rigid opinion on right and wrong—as a tragedy that ultimately galvanizes him rather than bringing him down."
+        ]
+      },
+      {
+        "h": "Production And Collaborative Team",
+        "p": [
+          "Paolo Sorrentino is taking complete creative control by writing and directing all four episodes of the miniseries. This engagement represents his formal return to serialized television following his acclaimed work on HBO and Sky productions like The Young Pope in 2016 and The New Pope in 2020.",
+          "Production duties are being handled by Francesca Cualbu for The Apartment, alongside Alessandro Saba and Andrea Scrosati for Fremantle, and Sorrentino through his own banner, Numero 10. The Apartment previously collaborated with Netflix on The Hand of God and Stefano Sollima’s four-part crime drama The Monster of Florence."
+        ]
+      },
+      {
+        "h": "Casting Speculation And Potential Stars",
+        "p": [
+          "As of the initial announcement, official casting decisions have not been finalized or announced by Netflix. However, Italian publication Open reported in November that frequent collaborator Toni Servillo is lined up to step into the lead role.",
+          "Servillo has previously partnered with Sorrentino on major projects including The Great Beauty, Il Divo, and The Hand of God. He also portrayed Tony Pisapia, a fading pop singer considered a spiritual predecessor to Pagoda, in Sorrentino's 2001 debut feature L’uomo in plus."
+        ]
+      },
+      {
+        "h": "Timeline And Release Expectations",
+        "p": [
+          "Principal photography for the series is currently scheduled to commence in the spring of 2027. Given the director's standard post-production timeline and a historical preference for major festival debuts like Venice, the show is not expected on the platform before 2028.",
+          "The series adds to an expanding Italian content slate for the streaming service, which includes the Pierfrancesco Favino thriller Turn of Fate slated for early 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Paolo Sorrentino is writing and directing a four-part Netflix series based on his 2010 novel Everybody's Right, focusing on the aging pop singer Tony Pagoda. Production is set for spring 2027 through Fremantle and The Apartment, with potential casting rumors pointing to Toni Servillo."
+        ]
+      }
+    ],
+    "facts": [
+      "Paolo Sorrentino is writing and directing a four-episode series based on Everybody's Right.",
+      "Netflix officially confirmed the project on December 11th, 2026.",
+      "The original novel was published in Italy by Feltrinelli in 2010 and translated into 16 languages.",
+      "A short story collection titled Tony Pagoda e i suoi amici followed in 2012.",
+      "Filming is expected to begin in spring 2027, with a possible release in 2028 at the earliest."
+    ],
+    "entities": {
+      "people": [
+        "Paolo Sorrentino",
+        "Tony Pagoda",
+        "Tinny Andreatta",
+        "Francesca Cualbu",
+        "Alessandro Saba",
+        "Andrea Scrosati",
+        "Stefano Sollima",
+        "Toni Servillo",
+        "Tony Pisapia",
+        "Pierfrancesco Favino"
+      ],
+      "titles": [
+        "Everybody's Right",
+        "Hanno Tutti Ragione",
+        "Tony Pagoda e i suoi amici",
+        "The Hand of God",
+        "The Young Pope",
+        "The New Pope",
+        "The Monster of Florence",
+        "The Great Beauty",
+        "Il Divo",
+        "La Grazia",
+        "L’uomo in più",
+        "One Man Up",
+        "Turn of Fate"
+      ]
+    },
+    "keywords": [
+      "Paolo Sorrentino Everybody's Right",
+      "Netflix Everybody's Right series",
+      "Tony Pagoda Netflix show",
+      "Paolo Sorrentino Netflix 2026"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/PAOLO-SORRENTINO-Sets-New-Netflix-Project.jpg",
+        "caption": "Oscar Winner Paolo Sorrentino Teams Up With Netflix For Four-Part Adaptation Of Everybody's Right",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 11:00:56 +0000"
+  },
+  "1yp9nvg": {
+    "id": "1yp9nvg",
+    "type": "news",
+    "headline": "Fans Analyze Costumes and Styling for Sanjay Leela Bhansali's Love & War",
+    "dek": "Audiences have been carefully examining the costume and grooming details for Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal in Sanjay Leela Bhansali's upcoming film.",
+    "body": [
+      {
+        "h": "Sanjay Leela Bhansali's New Project Generates Discussion",
+        "p": [
+          "Sanjay Leela Bhansali's new cinematic project has generated significant conversation among audiences, largely due to the striking wardrobe and grooming choices revealed for the main cast. Following the release of the trailer, fans and media observers have begun closely examining every aesthetic detail associated with the production.",
+          "The project brings together a prominent ensemble, featuring Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal in the lead roles. The visual presentation aligns with the director's established reputation for crafting grand and stylized cinematic worlds."
+        ]
+      },
+      {
+        "h": "Vicky Kaushal Enters a New Collaborative Space",
+        "p": [
+          "The venture marks the first time Vicky Kaushal has collaborated with Sanjay Leela Bhansali. Known for his versatility across diverse roles, the actor is stepping into a distinct environment that differs from his previous cinematic work.",
+          "Followers of the actor have expressed curiosity regarding how his established range will translate into the filmmaker's elaborate aesthetic style. This partnership represents a notable milestone in the actor's career."
+        ]
+      },
+      {
+        "h": "A Trio of Distinct Star Power",
+        "p": [
+          "The casting brings together three distinct performers, each contributing a different strength to the production. Ranbir Kapoor brings significant star pull to the ensemble, anchoring the project with his prominent screen presence.",
+          "Meanwhile, Alia Bhatt returns to work with the director following her previous collaboration on Gangubai Kathiawadi. Vicky Kaushal adds fresh energy to the collaboration while also reuniting with Alia Bhatt after their earlier work together in Raazi."
+        ]
+      },
+      {
+        "h": "Alia Bhatt's Retro Styling Sparks Debate",
+        "p": [
+          "Among the various character aesthetics revealed, Alia Bhatt's retro, stage-inspired outfit featuring a feathered headpiece has drawn the most attention from viewers. The look leans heavily into old-school glamour and offers hints about the time period in which the narrative is set.",
+          "Audience reactions to this specific costume have been somewhat divided, with some fans praising the theatrical drama while others remain uncertain. This split in opinion has helped keep the character's look trending among Bollywood fashion discussions this season."
+        ]
+      },
+      {
+        "h": "Vintage Period Details Unite the Cast",
+        "p": [
+          "The retro styling is not limited to a single character, as all three leads feature vintage-inspired costumes and grooming choices. These period details establish a cohesive mood that connects the trio to the same fictional universe.",
+          "Observers note that these celebrity looks function best when evaluated collectively as part of a shared aesthetic rather than being ranked against one another."
+        ]
+      },
+      {
+        "h": "Comparisons to Bombay Velvet",
+        "p": [
+          "Some fans and reports have drawn comparisons between the vintage styling and cast elements of this project and the earlier film Bombay Velvet. Such reactions are considered an understandable response to similar visual cues.",
+          "However, similarities in styling do not necessarily indicate a parallel story, as the projects come from entirely different filmmakers and creative teams. Audiences continue to debate these similarities while awaiting the full release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sanjay Leela Bhansali's film Love & War has sparked widespread audience discussion regarding the retro costumes and grooming of its lead cast, Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal. The project marks Vicky Kaushal's first collaboration with the director and reunites Alia Bhatt with both the filmmaker and her former co-star."
+        ]
+      }
+    ],
+    "facts": [
+      "Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal lead the film Love & War.",
+      "The project is directed by Sanjay Leela Bhansali.",
+      "This marks Vicky Kaushal's first time working with Bhansali.",
+      "Alia Bhatt previously worked with Bhansali on Gangubai Kathiawadi.",
+      "Alia Bhatt and Vicky Kaushal previously starred together in Raazi."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal",
+        "Sanjay Leela Bhansali"
+      ],
+      "titles": [
+        "Love & War",
+        "Gangubai Kathiawadi",
+        "Raazi",
+        "Bombay Velvet"
+      ]
+    },
+    "keywords": [
+      "Love and War",
+      "Ranbir Kapoor Alia Bhatt Vicky Kaushal",
+      "Sanjay Leela Bhansali movie",
+      "Love and War trailer looks"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/loveandwar-200kb-51051796986546.jpeg",
+        "caption": "Fans Analyze Costumes and Styling for Sanjay Leela Bhansali's Love & War",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 16:57:31 +0530"
+  },
+  "109y7hb": {
+    "id": "109y7hb",
+    "type": "news",
+    "headline": "Marine Atlan's 'La Gradiva' Dominates France's 32nd Lumière Awards Nominations",
+    "dek": "The breakout feature leads the field with seven nominations at France's equivalent to the Golden Globes, continuing an impressive global festival run.",
+    "body": [
+      {
+        "h": "La Gradiva Leads Nominations",
+        "p": [
+          "Marine Atlan's feature debut La Gradiva has captured the spotlight by securing seven nominations for the 32nd edition of France's Lumière Awards. The announcement, revealed on Friday, positions Atlan's film well ahead of several other prominent contenders in the French film landscape.",
+          "The project stands out as the frontrunner for the upcoming ceremony, reflecting strong backing from the voting body and establishing Atlan as a major new voice in cinema."
+        ]
+      },
+      {
+        "h": "Top Contenders and Competitors",
+        "p": [
+          "Following closely behind the leader are several notable titles competing across multiple major categories. Antonin Baudry's De Gaulle, Emmanuelle Marre's A Man of His Time, Ryūsuke Hamaguchi's All of a Sudden, and Stéphane Brizé's A Good Little Soldier each pulled in five nominations.",
+          "Additionally, Pierre Le Gall's Flesh and Fuel secured four nods, rounding out the top tier of recognized projects for the 32nd iteration of the French accolades."
+        ]
+      },
+      {
+        "h": "Understanding the Lumière Awards",
+        "p": [
+          "France's Lumière Awards serve as the nation's primary equivalent to the Golden Globes, placing a distinct emphasis on French-language cinema. The voting process is unique, relying on members of the international press based in France who hail from 32 different countries.",
+          "This international press corps brings a diverse perspective to the selection of winners, mirroring the role foreign press associations play in other major global awards ceremonies."
+        ]
+      },
+      {
+        "h": "Plot and Background of La Gradiva",
+        "p": [
+          "La Gradiva centers on a group of high school students embarking on a class trip to Naples and the charged archaeological landscape of Pompeii. Amid these historical ruins, the characters experience a dizzying sensation that overtakes them one by one.",
+          "As the narrative unfolds, the students become utterly engulfed by intense emotions including desire, anger, and despair, ultimately surrendering to those overwhelming feelings completely."
+        ]
+      },
+      {
+        "h": "Marine Atlan's Journey to Directing",
+        "p": [
+          "Before stepping into the director's chair for her feature debut, Marine Atlan built an extensive background working as a cinematographer. Her past camera work includes contributions to notable films such as Jessica Forever, The Rapture, Summer Scars, and Queens of Drama.",
+          "This extensive behind-the-camera experience paved the way for her transition to directing, culminating in the distinct visual style praised in her breakout feature."
+        ]
+      },
+      {
+        "h": "Festival Run and Global Acclaim",
+        "p": [
+          "The robust nomination haul at the Lumières represents just the latest milestone in a remarkably buzzy festival and awards season run for La Gradiva. The picture originally celebrated its world premiere during Cannes Critics' Week in May, where it took home the Cannes Critics' Week Grand Prix.",
+          "Following its Cannes success, the film was acquired for North America by 1-2 Special and went on to capture additional accolades, including Best Breakthrough Director at the Gotham Awards, Best Director in Chicago, and Best Film Not in the English Language from the Los Angeles Film Critics Association."
+        ]
+      },
+      {
+        "h": "Regulations and Eligibility Clarifications",
+        "p": [
+          "Alongside the nominations reveal, the Lumière Academy introduced several key clarifications regarding voting and eligibility rules. Under these guidelines, individuals can only receive a nomination in the Revelation category once in their career, which notably excluded actors like Malou Khebizi due to previous recognition.",
+          "Further rules dictate that debut features cannot compete in the Best Film category, making them eligible for Best First Film instead, which explains La Gradiva's placement. Strict criteria regarding French directors, casts, language, and filming locations also govern main category eligibility for French-majority and minority co-productions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marine Atlan's directorial debut La Gradiva has topped the nominations for France's 32nd Lumière Awards with seven total nods. The international press-voted ceremony recognizes French-language cinema, with La Gradiva building upon a strong festival run that previously included wins at Cannes Critics' Week and the Gotham Awards."
+        ]
+      }
+    ],
+    "facts": [
+      "Marine Atlan's La Gradiva received seven nominations at the 32nd Lumière Awards.",
+      "The 32nd Lumière Awards nominations were announced on Friday.",
+      "De Gaulle, A Man of His Time, All of a Sudden, and A Good Little Soldier each received five nominations.",
+      "Flesh and Fuel received four nominations.",
+      "La Gradiva premiered at Cannes Critics' Week in May and won the Grand Prix."
+    ],
+    "entities": {
+      "people": [
+        "Marine Atlan",
+        "Antonin Baudry",
+        "Emmanuelle Marre",
+        "Ryūsuke Hamaguchi",
+        "Stéphane Brizé",
+        "Pierre Le Gall",
+        "Malou Khebizi"
+      ],
+      "titles": [
+        "La Gradiva",
+        "De Gaulle",
+        "A Man of His Time",
+        "All of a Sudden",
+        "A Good Little Soldier",
+        "Flesh and Fuel",
+        "Jessica Forever",
+        "The Rapture",
+        "Summer Scars",
+        "Queens of Drama",
+        "A Place to Heal",
+        "Wild Diamond"
+      ]
+    },
+    "keywords": [
+      "La Gradiva film",
+      "Marine Atlan La Gradiva",
+      "Lumiere Awards nominations",
+      "La Gradiva Lumiere Awards"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/05/1.Still_LA-GRADIVA.jpeg?w=1024",
+        "caption": "Marine Atlan's 'La Gradiva' Dominates France's 32nd Lumière Awards Nominations",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 11:00:36 +0000"
   }
 };

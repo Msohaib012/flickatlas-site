@@ -1,10 +1,10 @@
 {
  "steps": {
   "trending_worldwide": {
-   "last_attempt_at": "2026-12-11T06:52:24Z",
-   "last_run": "2026-12-11T06:52:24Z",
+   "last_attempt_at": "2026-12-11T12:15:13Z",
+   "last_run": "2026-12-11T12:15:13Z",
    "last_status": "success",
-   "last_success": "2026-12-11T06:52:24Z",
+   "last_success": "2026-12-11T12:15:13Z",
    "consecutive_failures": 0,
    "detail": "valid top 20 snapshot"
   },
@@ -17,10 +17,10 @@
    "detail": "reader timed out; last-good staging retained"
   },
   "fnn_boxoffice": {
-   "last_attempt_at": "2026-12-11T08:56:33Z",
-   "last_run": "2026-12-11T08:56:33Z",
+   "last_attempt_at": "2026-12-11T12:19:45Z",
+   "last_run": "2026-12-11T12:19:45Z",
    "last_status": "success",
-   "last_success": "2026-12-11T08:56:33Z",
+   "last_success": "2026-12-11T12:19:45Z",
    "consecutive_failures": 0,
    "detail": "validated 256 rows; 1 staging files changed"
   },
@@ -33,12 +33,12 @@
    "detail": "reader timed out; last-good staging retained"
   },
   "ott_digital": {
-   "last_attempt_at": "2026-12-11T06:52:45Z",
-   "last_run": "2026-12-11T06:52:45Z",
-   "last_status": "success",
+   "last_attempt_at": "2026-12-11T12:15:57Z",
+   "last_run": "2026-12-11T12:15:57Z",
+   "last_status": "failed",
    "last_success": "2026-12-11T06:52:45Z",
-   "consecutive_failures": 0,
-   "detail": "283 digital titles; registry 884; checked 64 this run"
+   "consecutive_failures": 1,
+   "detail": "invalid release_dates response for 1843360"
   },
   "wp_boxoffice": {
    "last_attempt_at": "2026-12-11T09:57:51Z",
@@ -65,13 +65,13 @@
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollywoodhungama_boxoffice": {
-   "last_attempt_at": "2026-12-11T06:01:44Z",
-   "last_run": "2026-12-11T06:01:44Z",
+   "last_attempt_at": "2026-12-11T12:24:45Z",
+   "last_run": "2026-12-11T12:24:45Z",
    "last_status": "failed",
    "last_success": "2026-11-08T03:33:49Z",
-   "consecutive_failures": 117,
+   "consecutive_failures": 118,
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-11T11:01:08Z"
+ "updated_at": "2026-12-11T12:24:45Z"
 }
