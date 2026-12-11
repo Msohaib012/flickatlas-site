@@ -401722,5 +401722,424 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 11:00:36 +0000"
+  },
+  "5ffao4": {
+    "id": "5ffao4",
+    "type": "news",
+    "headline": "GTA 6 Stars Manni L Perez and Dylan Rourke Spark Romance Speculation at The Game Awards",
+    "dek": "Manni L Perez and Dylan Rourke, the lead actors behind Lucia and Jason in GTA 6, fueled ongoing real-life romance rumors following a public gesture at The Game Awards.",
+    "body": [
+      {
+        "h": "The Game Awards Gesture",
+        "p": [
+          "Manni L Perez captured widespread attention at The Game Awards by winning the award for Best Performer. During her acceptance speech, her co-star Dylan Rourke led the room in a standing ovation, prompting a visible emotional response from the actors.",
+          "As Perez concluded her remarks, she delivered a direct message into the crowd, appearing to mouth an extra expression of affection specifically targeted at Rourke. Camera angles captured the moment clearly, intensifying speculation regarding their relationship."
+        ]
+      },
+      {
+        "h": "Eight Years of Secrecy",
+        "p": [
+          "Before the global release of GTA 6, both Perez and Rourke spent eight years completely hidden from the public eye. They officially announced their involvement as the central characters on the very day the game launched worldwide.",
+          "The actors share a dynamic reminiscent of Bonnie and Clyde within the game. Their long-kept secrecy regarding their casting has contributed heavily to the intense fan fascination surrounding their personal lives."
+        ]
+      },
+      {
+        "h": "Prior Clues and Fan Theories",
+        "p": [
+          "Keen-eyed fans have pieced together several subtle clues hinting at a romance between the co-stars outside of work. Observers noticed that both actors shared social media posts over Thanksgiving featuring the exact same dogs.",
+          "Additionally, footage circulating from the game's launch party led many supporters to believe they shared a quick kiss. While unconfirmed, these occurrences have convinced a significant portion of the fanbase that the actors are together."
+        ]
+      },
+      {
+        "h": "Social Media and Public Support",
+        "p": [
+          "Following Perez's victory, Rourke shared the announcement of her win on Instagram alongside a GOAT emoji. This represented a rare social media post for the actor, who has generally maintained a low profile online.",
+          "Despite the growing speculation across online platforms, neither actor has officially confirmed a romantic relationship. They have largely kept their personal lives private since stepping into the spotlight."
+        ]
+      },
+      {
+        "h": "Career Breakthroughs and Stardom",
+        "p": [
+          "Before landing their career-defining roles in GTA 6, both Perez and Rourke were relative unknowns in the entertainment industry. Their previous credits included brief one-episode guest appearances on television shows such as Law and Order: SVU and Modern Family.",
+          "The massive success of GTA 6 thrust them immediately into global stardom. The title achieved a record-breaking entertainment launch, generating $3.8 billion in a single day."
+        ]
+      },
+      {
+        "h": "Representation and Legacy",
+        "p": [
+          "Following their explosive rise to fame, Rourke and Perez signed together with the United Talents Agency. UTA stands as one of Hollywood's major agencies, representing prominent figures like Timothee Chalamet, LeBron James, and Bad Bunny.",
+          "Reflecting on their journey, Rourke praised the rigorous process of game development in a rare public statement. He highlighted the dedication required to contribute to a worldwide testament of human creativity and ingenuity."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "GTA 6 actors Manni L Perez and Dylan Rourke sparked real-life dating rumors following a targeted gesture at The Game Awards. The co-stars, who spent eight years hidden from the public, have experienced a meteoric rise to stardom following the record-shattering launch of the game."
+        ]
+      }
+    ],
+    "facts": [
+      "Manni L Perez won Best Performer at The Game Awards on December 10, 2026.",
+      "Perez and Rourke were hidden from the public for eight years before the game launched.",
+      "GTA 6 pulled in $3.8 billion in a single day.",
+      "Both actors signed with United Talents Agency (UTA)."
+    ],
+    "entities": {
+      "people": [
+        "Manni L Perez",
+        "Dylan Rourke",
+        "Jason",
+        "Lucia"
+      ],
+      "titles": [
+        "GTA 6",
+        "Modern Family",
+        "Law and Order:SVU"
+      ]
+    },
+    "keywords": [
+      "GTA 6",
+      "Manni L Perez",
+      "Dylan Rourke",
+      "The Game Awards"
+    ],
+    "images": [
+      {
+        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltcd74acc1d0a99f3a/blte6883ac2924cacdd/6b1bd5e158f5c22b5fbf8462/jason_lucia_gta_6_dating_rumours.jpg",
+        "caption": "GTA 6 Stars Manni L Perez and Dylan Rourke Spark Romance Speculation at The Game Awards",
+        "source": "LADbible"
+      }
+    ],
+    "published": "2026-12-11T10:58:58.261Z"
+  },
+  "c0zn9f": {
+    "id": "c0zn9f",
+    "type": "news",
+    "headline": "Yashvardhan Ahuja Steps Into Bollywood With First Look in Sajid Khan's Hero Ki Horrorine",
+    "dek": "The debut project of Govinda's son, Yashvardhan Ahuja, has officially released its first-look poster alongside a scheduled theatrical release date.",
+    "body": [
+      {
+        "h": "Introduction of the Debutant",
+        "p": [
+          "The entertainment industry is buzzing as Yashvardhan Ahuja prepares to take his first major steps into Hindi cinema. Coming from a celebrated artistic lineage, he is officially set to headline an upcoming feature project that marks his formal entry as a leading actor.",
+          "Fans and film enthusiasts have eagerly awaited news regarding his career path, and the latest promotional rollout provides the very first glimpse of his cinematic journey. The announcement establishes a clear timeline for his arrival on the big screen."
+        ]
+      },
+      {
+        "h": "First Look Poster Details",
+        "p": [
+          "The makers unveiled the promotional poster recently, offering initial clues about the tone and aesthetic of the movie. In the visual, the newcomer is seen sporting stylish tinted sunglasses against a vibrant, tropical backdrop.",
+          "Adding an intriguing twist to the composition, a subtle reflection of a sinister facial expression appears within the lenses of his glasses. This clever visual cue hints at supernatural elements woven into the narrative of the project."
+        ]
+      },
+      {
+        "h": "Genre and Creative Blend",
+        "p": [
+          "Early descriptions of the production indicate that it will blend multiple distinct storytelling styles. The narrative is shaped to encompass elements of comedy, romance, and horror all at once.",
+          "This multifaceted approach allows the production to experiment with atmospheric suspense while maintaining lighthearted and entertaining beats throughout the unfolding plot."
+        ]
+      },
+      {
+        "h": "Director's Comeback Project",
+        "p": [
+          "The creative helm of the movie belongs to filmmaker Sajid Khan, who uses this venture to make his return to directing a comedy-oriented entertainer. His previous work includes recognizable hits such as Heyy Babyy, Housefull, and Housefull 2.",
+          "His distinct style of commercial filmmaking brings high expectations for the humor and pacing of this new cinematic endeavor."
+        ]
+      },
+      {
+        "h": "Family Background and Legacy",
+        "p": [
+          "As the son of iconic actor Govinda, the young debutant carries a significant legacy in the realm of commercial entertainment. His father established immense popularity through memorable comedy and masala hits like Coolie No. 1, Hero No. 1, and Haseena Maan Jaayegi.",
+          "This familial background places the incoming actor under a supportive spotlight as he strives to carve out his own distinct identity in the industry."
+        ]
+      },
+      {
+        "h": "Production Backing and Collaborations",
+        "p": [
+          "The film is supported by a strong team of established producers, with backing from Shobha Kapoor, Ektaa R. Kapoor, and Amar Butala. It operates as a Jai Ho Media Ventures production.",
+          "Additionally, the project is presented by Balaji Telefilms Ltd, while Tips Music has been locked in as the official music partner to handle the film's soundtrack."
+        ]
+      },
+      {
+        "h": "Release Timeline and Future Updates",
+        "p": [
+          "Audiences won't have to wait indefinitely, as the makers have confirmed a theatrical release date of February 5, 2027. This gives fans a definitive target on the calendar for the star kid's big-screen debut.",
+          "Comprehensive details concerning the rest of the supporting cast and the deeper specifics of the storyline remain under wraps and are expected to be shared closer to the premiere."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Govinda's son Yashvardhan Ahuja is making his acting debut in Hero Ki Horrorine, directed by Sajid Khan and produced by figures including Ektaa R. Kapoor and Amar Butala. The newly released first-look poster reveals a horror-comedy-romance tone and sets the theatrical release for February 5, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Yashvardhan Ahuja is making his acting debut in Hero Ki Horrorine",
+      "Hero Ki Horrorine is directed by Sajid Khan",
+      "The film is scheduled for theatrical release on February 5, 2027",
+      "The project is backed by Ektaa R. Kapoor and Amar Butala",
+      "Govinda is the father of Yashvardhan Ahuja"
+    ],
+    "entities": {
+      "people": [
+        "Yashvardhan Ahuja",
+        "Sajid Khan",
+        "Ektaa R. Kapoor",
+        "Amar Butala",
+        "Govinda",
+        "Shobha Kapoor"
+      ],
+      "titles": [
+        "Hero Ki Horrorine",
+        "Coolie No. 1",
+        "Hero No. 1",
+        "Haseena Maan Jaayegi",
+        "Heyy Babyy",
+        "Housefull",
+        "Housefull 2"
+      ]
+    },
+    "keywords": [
+      "Hero Ki Horrorine",
+      "Yashvardhan Ahuja",
+      "Sajid Khan",
+      "Hero Ki Horrorine release date"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/First-look-from-Hero-Ki-Heroine.jpeg",
+        "caption": "Yashvardhan Ahuja Steps Into Bollywood With First Look in Sajid Khan's Hero Ki Horrorine",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 16:49:26 +0200"
+  },
+  "26pcwk": {
+    "id": "26pcwk",
+    "type": "news",
+    "headline": "Ramayana: Part One Sets OTT Premiere Date On JioHotstar With Extended Cut",
+    "dek": "Namit Malhotra's blockbuster adaptation is heading to digital platforms, offering fans an extended edition and multilingual availability including Bhojpuri.",
+    "body": [
+      {
+        "h": "Digital Premiere Details",
+        "p": [
+          "The massive cinematic spectacle Ramayana: Part One is scheduled to make its digital debut on JioHotstar. Announced jointly by the streaming platform and Prime Focus Studios, the digital release is slated for December 17.",
+          "This launch also marks a significant milestone for the streaming service, serving as its inaugural transactional video-on-demand offering. Viewers will be able to rent the feature and stream it directly at home."
+        ]
+      },
+      {
+        "h": "Extended Edition And Languages",
+        "p": [
+          "Audiences choosing to stream the title at home will be treated to an exclusive extended edition. This special cut features previously unseen footage that was not part of the theatrical release.",
+          "To ensure maximum accessibility, the title will be made available across seven distinct languages. Alongside major regional tongues like Hindi, Tamil, Telugu, Kannada, Malayalam, and English, the release introduces Bhojpuri for the very first time."
+        ]
+      },
+      {
+        "h": "Expanding Reach Beyond Theatres",
+        "p": [
+          "The collaborative partnership between the studio and the streaming network is designed to push the feature far beyond traditional cinema houses. The strategy specifically targets smaller towns and villages where theatrical access may be limited.",
+          "Executives noted that this digital rollout provides much-needed flexibility for households. Families can now experience the grand cinematic adaptation directly on connected televisions or mobile devices regardless of their geographic location."
+        ]
+      },
+      {
+        "h": "Global Ambitions And Scale",
+        "p": [
+          "Producer Namit Malhotra shared that the core vision behind the project was to establish an Indian cinematic franchise capable of competing with the largest global productions. The production spared no expense, utilizing top-tier technology and world-class talent.",
+          "Despite massive theatrical success, the creators always intended for the narrative to reach every household. Partnering with a widespread digital network helps fulfill the goal of making the epic accessible to every corner of the country."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast And Crew",
+        "p": [
+          "The first instalment of this two-part adaptation is directed by Nitesh Tiwari. It is produced by Prime Focus Studios in association with DNEG and Yash's Monster Mind Creations.",
+          "The star-studded ensemble features prominent actors portraying legendary figures from the epic. The cast includes Ranbir Kapoor as Rama, Yash as Ravana, Sai Pallavi as Sita, Sunny Deol as Hanuman, and Ravie Dubey as Lakshman."
+        ]
+      },
+      {
+        "h": "Music And Action Collaboration",
+        "p": [
+          "The sonic landscape of the feature was crafted by renowned musical talents. Academy Award-winning composers Hans Zimmer and A.R. Rahman joined forces to create the film's score and soundtrack.",
+          "Additionally, the high-octane sequences were shaped by an expert action team. Notable stunt and movement coordinators Terry Notary and Guy Norris contributed their expertise to the production."
+        ]
+      },
+      {
+        "h": "Promotional Campaigns And Box Office",
+        "p": [
+          "Ahead of the digital debut, a nationwide promotional campaign was rolled out. Inspired by the homecoming of Lord Rama to Ayodhya, the campaign features the principal cast celebrating the theme of family togetherness.",
+          "The digital arrival follows a stellar theatrical run where the movie crossed massive financial milestones. The project has successfully grossed over Rs 1,900 crore globally prior to its streaming release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Part One is set to premiere on JioHotstar on December 17 as its first transactional video-on-demand offering. The streaming version will feature an extended cut with unseen footage across seven languages, including Bhojpuri, backed by its massive global theatrical success."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part One premieres on JioHotstar on December 17",
+      "The film has grossed over Rs 1,900 crore worldwide",
+      "It will be available in Hindi, Tamil, Telugu, Kannada, Malayalam, English, and Bhojpuri",
+      "The project is directed by Nitesh Tiwari",
+      "Cast includes Ranbir Kapoor, Yash, Sai Pallavi, Sunny Deol, and Ravie Dubey",
+      "Music is composed by Hans Zimmer and A.R. Rahman"
+    ],
+    "entities": {
+      "people": [
+        "Namit Malhotra",
+        "Alok Jain",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Sunny Deol",
+        "Ravie Dubey",
+        "Hans Zimmer",
+        "A.R. Rahman",
+        "Terry Notary",
+        "Guy Norris"
+      ],
+      "titles": [
+        "Ramayana: Part One",
+        "Ramayana Part 1"
+      ]
+    },
+    "keywords": [
+      "Ramayana Part 1 Jio Hotstar",
+      "Ramayana Part 1 OTT release date",
+      "Ranbir Kapoor Yash Ramayana",
+      "Namit Malhotra Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-11t163228-714-27511796986953.jpg",
+        "caption": "Ramayana: Part One Sets OTT Premiere Date On JioHotstar With Extended Cut",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 16:32:53 +0530"
+  },
+  "39bzfo": {
+    "id": "39bzfo",
+    "type": "news",
+    "headline": "Stunning Winners From The 2026 reFocus Awards World Photo Annual Showcase Global Talent",
+    "dek": "From molten lava skulls in Iceland to ancient hunting traditions in Pakistan, the latest reFocus Awards highlight breathtaking imagery captured by photographers across the globe.",
+    "body": [
+      {
+        "h": "Global Competition and Diverse Entries",
+        "p": [
+          "The 2026 reFocus Awards World Photo Annual has unveiled its winning images, featuring an extraordinary collection of global photography. Established in 2022, the competition provides a platform for photographers at all experience levels to display their talent and secure international acclaim.",
+          "This year's annual event attracted entries from 106 different countries. Participants competed across professional and non-professional divisions, submitting work in genres spanning wildlife, nature, street photography, sports, and fine art."
+        ]
+      },
+      {
+        "h": "Expert Panel and Major Winners",
+        "p": [
+          "Submissions were evaluated by a distinguished international jury comprising representatives from prominent publications and organizations. Judges included professionals from The New York Times, Condé Nast, Rizzoli, Robb Report, and the Financial Times, alongside independent journalists and photo editors.",
+          "Ukrainian photographer Yevhen Kostiuk earned the title of International Photographer of the Year for his series titled 'Shadowplay.' Utilizing overhead perspectives and vibrant color contrasts, Kostiuk transformed athletic scenes into striking geometric compositions."
+        ]
+      },
+      {
+        "h": "Documentary Excellence and Human Stories",
+        "p": [
+          "The title of International Discovery of the Year was awarded to João Coelho for his black-and-white documentary series 'The True Story of Gina.' The poignant project follows a mother in Luanda, Angola, navigating immense hardships while striving to secure a better future for her son.",
+          "Other notable winners included Petr Slavík, who captured top honors in the professional wildlife category for his image 'Last Fight,' and Daniel Viñé Garcia, who claimed a bronze award in the professional aerial category."
+        ]
+      },
+      {
+        "h": "Nature's Fleeting Masterpieces",
+        "p": [
+          "Daniel Viñé Garcia's recognized aerial piece, 'Smoking Skull,' immortalized a rare moment at Iceland's Fagradalsfjall volcano. As eruptions subsided and lava flows cooled, the volcanic cone briefly formed the unmistakable shape of a glowing, fiery skull.",
+          "In the professional underwater category, Ysabela Coll secured the top prize with 'Prehistoric Smile,' capturing an American crocodile gliding over shallow seagrass in the Caribbean, highlighting the enduring nature of these apex predators."
+        ]
+      },
+      {
+        "h": "Cultural Traditions and Unique Landscapes",
+        "p": [
+          "Mauro De Bettio earned the professional people category award for 'The Last Mohana,' documenting traditional waterfowl hunters in southern Pakistan. The series showcases generational practices utilizing trained birds as decoys across local wetlands.",
+          "Meanwhile, Derry Ainsworth won the professional architecture category with 'Dragon Gates Of Hong Kong.' The series explores unique Feng Shui design principles, highlighting structural voids built into coastal high-rises to allow spirit dragons passage from the mountains to the sea."
+        ]
+      },
+      {
+        "h": "Alternative Techniques and Fine Art",
+        "p": [
+          "Dammy Twitch received recognition in the non-professional fine art category for 'What If We Lived Among Gods?' Shot entirely on 120mm medium format analog film, the series explores themes of myth and divinity within everyday Nigerian life.",
+          "Joshua Yehenara captured the professional film and analog category with 'Zen- From Conflict To Peace.' Using an 8x10 black-and-white camera and specialized equipment without Photoshop, Yehenara created optical illusions of floating rocks and fish."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 2026 reFocus Awards World Photo Annual announced its winning images from participants across 106 countries, judged by an international jury of industry professionals. Yevhen Kostiuk won International Photographer of the Year, while João Coelho received International Discovery of the Year.",
+          "The competition celebrated diverse categories ranging from wildlife and aerial photography to documentary and fine art."
+        ]
+      }
+    ],
+    "facts": [
+      "The reFocus Awards were established in 2022.",
+      "The 2026 World Photo Annual received entries from 106 countries.",
+      "Yevhen Kostiuk was named International Photographer of the Year for his series 'Shadowplay'.",
+      "João Coelho won International Discovery of the Year for 'The True Story of Gina'."
+    ],
+    "entities": {
+      "people": [
+        "Yevhen Kostiuk",
+        "João Coelho",
+        "Petr Slavík",
+        "Daniel Viñé Garcia",
+        "Stephen Leonardi",
+        "Vlad Vasylkevych",
+        "Mauro De Bettio",
+        "Dammy Twitch",
+        "Andrew Raven Richardson",
+        "Darryl Macdonald",
+        "Mark Levin",
+        "Ysabela Coll",
+        "Dian Kurnia Rizki",
+        "Derry Ainsworth",
+        "Gabi Steiner",
+        "Lynn Rosenzweig",
+        "Joshua Yehenara",
+        "Erberto Zani",
+        "Jesper Bjarke Andersen",
+        "Juanqi Hu"
+      ],
+      "titles": [
+        "Shadowplay",
+        "The True Story of Gina",
+        "Last Fight",
+        "Smoking Skull",
+        "Let It Burn",
+        "Mother Of Mist",
+        "The Last Mohana",
+        "What If We Lived Among Gods?",
+        "Sweethearts In The Window",
+        "Shark Water",
+        "The Cost Of Courage",
+        "Prehistoric Smile",
+        "Quick Snack",
+        "Dragon Gates Of Hong Kong",
+        "Poetry Of Dust And Horn",
+        "Held",
+        "Zen- From Conflict To Peace",
+        "Hanging Divers",
+        "Mountain Still Life"
+      ]
+    },
+    "keywords": [
+      "2026 reFocus Awards World Photo Annual",
+      "Yevhen Kostiuk Shadowplay",
+      "Joao Coelho The True Story of Gina",
+      "reFocus Awards winners"
+    ],
+    "images": [
+      {
+        "url": "https://static.boredpanda.com/blog/wp-content/uploads/2026/12/winning-photos-2026-world-photo-annual-refocus-awards-fb.jpg",
+        "caption": "Stunning Winners From The 2026 reFocus Awards World Photo Annual Showcase Global Talent",
+        "source": "Bored Panda"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 11:08:14 +0000"
   }
 };
