@@ -400148,5 +400148,441 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 13:03:24 +0530"
+  },
+  "83ywn5": {
+    "id": "83ywn5",
+    "type": "news",
+    "headline": "Ramayana OTT Release Date Announced: Ranbir Kapoor and Yash Starrer Headed to JioHotstar",
+    "dek": "The blockbuster epic Ramayana: Part 1 is set to make its digital debut on JioHotstar via TVoD, bringing an extended edition and multiple language options to audiences while its theatrical run continues.",
+    "body": [
+      {
+        "h": "Digital Premiere Details",
+        "p": [
+          "The highly anticipated digital release of Ramayana: Part 1 has officially been scheduled for December 17, 2026. Arriving six weeks after its theatrical premiere, the film will make its way to Indian homes through JioHotstar.",
+          "This upcoming arrival marks a significant milestone for the streaming platform, serving as its very first transactional video-on-demand offering. Subscribers and users will be able to rent the film and enjoy it from home or on mobile devices."
+        ]
+      },
+      {
+        "h": "An Extended Cinematic Cut",
+        "p": [
+          "Viewers renting the digital version will gain access to an extended edition of the movie. This special cut features unseen footage that did not make it into the final theatrical release.",
+          "The inclusion of never-before-seen scenes provides a fresh incentive for fans who already experienced the epic on the big screen to revisit its immersive world from home."
+        ]
+      },
+      {
+        "h": "Multilingual Accessibility",
+        "p": [
+          "Ramayana: Part One will be accessible for streaming in a total of seven different languages. These include Hindi, Tamil, Telugu, Kannada, Malayalam, English, and Bhojpuri.",
+          "Significantly, the availability of a Bhojpuri version marks a first for the major cinematic project, broadening its reach across various regional audiences in India."
+        ]
+      },
+      {
+        "h": "Box Office Triumph and Global Footprint",
+        "p": [
+          "The OTT announcement arrives while the film continues a stellar run at the worldwide box office. Total collections for the epic have crossed ₹1900 crore and continue to climb.",
+          "The movie has claimed the status of the No. 1 Indian film in more than 27 countries, making it the highest-grossing Indian film of the year and the second-highest-grossing ever."
+        ]
+      },
+      {
+        "h": "Homecoming Campaign and Executive Insights",
+        "p": [
+          "To promote the digital premiere, JioHotstar rolled out a nationwide marketing campaign inspired by Lord Ram's return to Ayodhya. The promotional push highlights themes of family bonding and cultural heritage across generations.",
+          "Alok Jain, Head of Hindi English Entertainment Business at JioStar, emphasized that the platform is constantly seeking flexible ways to deliver extraordinary cinematic experiences directly to audiences and mobile screens."
+        ]
+      },
+      {
+        "h": "Cast and Production Background",
+        "p": [
+          "Directed by Nitesh Tiwari, the movie serves as the inaugural chapter of an ambitious cinematic franchise. Prime Focus Studios produced the feature alongside DNEG and Yash's Monster Mind Creations.",
+          "The star-studded cast features Ranbir Kapoor as Rama, Yash as Ravana, Sai Pallavi as Sita, and Ravie Dubey as Lakshman, supported by an international team of composers and action directors."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Part 1 is scheduled to premiere on JioHotstar on December 17, 2026, as the platform's inaugural TVoD offering with an extended cut in seven languages. The digital release coincides with the film's ongoing global box office success crossing ₹1900 crore."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana OTT release date is December 17, 2026",
+      "JioHotstar is releasing the film via its first TVoD offering",
+      "Global box office collections have crossed ₹1900 crore",
+      "The film will be available in seven languages including Hindi, Tamil, Telugu, Kannada, Malayalam, English, and Bhojpuri",
+      "The film is directed by Nitesh Tiwari and produced by Namit Malhotra",
+      "Cast members include Ranbir Kapoor as Rama, Yash as Ravana, Sai Pallavi as Sita, and Ravie Dubey as Lakshman"
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Nitesh Tiwari",
+        "Namit Malhotra",
+        "Sai Pallavi",
+        "Ravie Dubey",
+        "Alok Jain",
+        "Hans Zimmer",
+        "A.R. Rahman",
+        "Terry Notary",
+        "Guy Norris",
+        "Ravi Bansal",
+        "Ramsey Avery",
+        "Monica Yadav"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana : Part 1",
+        "Ramayana: Part One"
+      ]
+    },
+    "keywords": [
+      "Ramayana OTT release",
+      "Ramayana JioHotstar",
+      "Ranbir Kapoor Ramayana",
+      "Ramayana box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/ramayana-movie-review-quicker-001_1796975984124_L2rV_1796975988095_GX0q_675a5c47-ca40-4390-8f58-45cad643b963_9icE.jpg",
+        "caption": "Ramayana OTT Release Date Announced: Ranbir Kapoor and Yash Starrer Headed to JioHotstar",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 14:36:10 +0530"
+  },
+  "4ordjx": {
+    "id": "4ordjx",
+    "type": "news",
+    "headline": "Robert Eggers Returns With Werwulf: Early Social Media Reactions Describe the Horror Film as Unrelentingly Bleak and Gruesome",
+    "dek": "Following early screenings, critics and social media users have shared their visceral responses to Robert Eggers' upcoming horror feature Werwulf, starring Aaron-Taylor Johnson and Lily-Rose Depp.",
+    "body": [
+      {
+        "h": "First Reactions Flood Social Media",
+        "p": [
+          "A wave of initial responses has emerged following recent screenings of Robert Eggers' upcoming horror picture, Werwulf. Although the film does not open in theaters until December 25 and the official review embargo remains active until December 23, the studio permitted attendees to share brief impressions online.",
+          "Early commentators have characterized the project as a deeply unsettling and visceral experience. Viewers described the feature using intense terminology, noting its dark atmosphere and extreme tone."
+        ]
+      },
+      {
+        "h": "Setting and Premise",
+        "p": [
+          "The narrative unfolds in fourteenth-century England, focusing on a mythical beast terrorizing a modest village. Eggers drew inspiration from historical records of werewolf trials, comparing them to historical witch hunts where accused men engaged in extreme and taboo behaviors.",
+          "The project is structured around the psychological and physical horrors of its medieval setting. The plot examines heavy themes of trauma, family dynamics, and the psychological burdens carried by its characters."
+        ]
+      },
+      {
+        "h": "Cast and Crew",
+        "p": [
+          "The cast features several frequent collaborators of the director, including Aaron-Taylor Johnson as Man, Lily-Rose Depp as Woman, Willem Dafoe, and Ralph Ineson. Additional cast members include Ned Dennehy and Bodhi Rae Breathnach.",
+          "Behind the camera, Eggers co-wrote the screenplay alongside Icelandic writer and poet Sjón, marking another collaboration following their work on The Northman. Jarin Blaschke served as the cinematographer, Louise Ford managed editing, and Robin Carolan composed the music."
+        ]
+      },
+      {
+        "h": "Director's Intentions",
+        "p": [
+          "During the Los Angeles premiere, Eggers stated his explicit goal was to craft the darkest film possible. He explained that historical accounts of men accused of lycanthropy provided a suitable avenue for exploring extreme violence and taboo subjects.",
+          "The filmmaker has built a reputation for distinctive horror and historical dramas over the past decade. His previous directorial efforts include The Witch, The Lighthouse, The Northman, and Nosferatu."
+        ]
+      },
+      {
+        "h": "Critical Reception and Tone",
+        "p": [
+          "Early reviewers emphasized the uncompromising nature of the production, with several noting its intense brutality and stylistic ambition. Comments on social media highlighted the performances, production design, and cinematography as standout elements.",
+          "Some reactions compared its bleakness to other demanding cinematic works, noting that the feature leans heavily into historical grimness. Observers pointed out that the atmosphere is designed to challenge general audiences while appealing to dedicated horror fans."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "Werwulf is distributed by Focus Features and is scheduled for a wide theatrical release on Christmas Day. The timing positions the horror feature as alternative viewing against traditional holiday releases.",
+          "As anticipation builds toward the December 23 review embargo lift, these initial social media notices provide the first public glimpse into the reception of Eggers' fifth feature film."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Early social media reactions for Robert Eggers' medieval horror film Werwulf describe the Focus Features project as an exceptionally dark and visceral experience ahead of its December 25 theatrical release. The film stars Aaron-Taylor Johnson and Lily-Rose Depp, and follows a creature haunting a fourteenth-century English town."
+        ]
+      }
+    ],
+    "facts": [
+      "Werwulf is directed by Robert Eggers.",
+      "The film stars Aaron-Taylor Johnson and Lily-Rose Depp.",
+      "Werwulf is scheduled to open in theaters on December 25, 2026.",
+      "The critic review embargo lifts on December 23, 2026.",
+      "The story is set in 14th century England.",
+      "Robert Eggers co-wrote the script with Sjón."
+    ],
+    "entities": {
+      "people": [
+        "Abid Rahman",
+        "Aaron-Taylor Johnson",
+        "Lily-Rose Depp",
+        "Robert Eggers",
+        "Willem Dafoe",
+        "Ralph Ineson",
+        "Ned Dennehy",
+        "Bodhi Rae Breathnach",
+        "Sjón",
+        "Jarin Blaschke",
+        "Louise Ford",
+        "Robin Carolan",
+        "Courtney Howard",
+        "Dan Marcus",
+        "Karl Delos Santos",
+        "David Crow",
+        "David Ehrlich",
+        "Brandon Norwood",
+        "Ryan Lattanzio",
+        "Erik Davis",
+        "Erik Anderson",
+        "Kenzie",
+        "Peter Howell",
+        "Adam Patla",
+        "Matt Neglia",
+        "Greg",
+        "Jordan Raup",
+        "Dylan",
+        "Celeste",
+        "Cameron Diaz",
+        "Emily Blunt",
+        "John Krasinski",
+        "Ava DuVernay",
+        "Alec Baldwin",
+        "Sydney Sweeney",
+        "Belmont Cameli",
+        "Caleb Deschanel",
+        "Borys Kit",
+        "Aaron Couch"
+      ],
+      "titles": [
+        "Werwulf",
+        "The Northman",
+        "The Witch",
+        "The Lighthouse",
+        "Nosferatu",
+        "There Will Be Blood",
+        "Stand by Me",
+        "Rain Man",
+        "The Blair Witch Project",
+        "The Avengers",
+        "Come and See",
+        "Mother!",
+        "Bad Day",
+        "14th",
+        "Hollow",
+        "The Right Stuff",
+        "The Natural",
+        "Titanic",
+        "Wildwood"
+      ]
+    },
+    "keywords": [
+      "Werwulf movie",
+      "Robert Eggers Werwulf",
+      "Aaron Taylor Johnson Werwulf",
+      "Werwulf first reactions"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/09/WW_TP01_00997_R_rgb-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+        "caption": "Robert Eggers Returns With Werwulf: Early Social Media Reactions Describe the Horror Film as Unrelentingly Bleak and Gru",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 08:31:13 +0000"
+  },
+  "6bymbr": {
+    "id": "6bymbr",
+    "type": "news",
+    "headline": "Dune 3 North America Box Office: Outpaces Christopher Nolan's The Odyssey In Pre-Sales",
+    "dek": "Denis Villeneuve's sci-fi epic Dune 3 is tracking ahead of Christopher Nolan's The Odyssey in North American pre-sales, aiming for a record-breaking franchise launch.",
+    "body": [
+      {
+        "h": "Record-Breaking Pre-Sales Performance",
+        "p": [
+          "The highly anticipated sci-fi epic Dune 3 is generating immense excitement across North America, showcasing extraordinary traction prior to its official theatrical debut. Industry tracking indicates that the feature is outperforming competing titles in advance ticket sales, positioning itself securely for a monumental opening weekend.",
+          "With strong momentum driving ticket bookings, the film is on track to achieve a historic milestone for its respective series, captivating audiences and drawing massive attention from ticket buyers."
+        ]
+      },
+      {
+        "h": "Outpacing Christopher Nolan's Epic",
+        "p": [
+          "Advance ticketing reports confirm that the Denis Villeneuve directorial venture has successfully surpassed Christopher Nolan's high-profile project, The Odyssey, in domestic pre-sales figures. This impressive feat highlights the immense public demand and eagerness surrounding the continuation of the franchise.",
+          "The feature has already accumulated over $45 million in advance bookings across the North American market. Projections suggest that this figure could climb to $50 million by the time the film officially arrives in theaters."
+        ]
+      },
+      {
+        "h": "Chasing Milestone Figures for Warner Bros",
+        "p": [
+          "If current box office trajectories hold steady, the studio could soon celebrate its first domestic opening weekend exceeding $100 million for the year 2026. Such an achievement would provide a massive financial and celebratory boost for Warner Bros.",
+          "Additionally, the star-powered project featuring Zendaya and Timothée Chalamet is poised to become the studio's leading domestic performer of the year, breaking a streak where earlier releases failed to cross the nine-figure domestic threshold during their theatrical runs."
+        ]
+      },
+      {
+        "h": "Critical Reception and Rotten Tomatoes Score",
+        "p": [
+          "Ahead of its public rollout, the feature has undergone initial critical evaluation, securing a 77 percent rating on the Rotten Tomatoes Tomatometer based on 145 critic reviews. Early responses from reviewers have leaned positive, praising various creative elements of the production.",
+          "While critical approval is solid, the movie enters the marketplace alongside significant industry conversations regarding its reception and overall competitiveness against major seasonal rivals."
+        ]
+      },
+      {
+        "h": "Competition From Marvel Cinematic Universe",
+        "p": [
+          "Despite its strong pre-sales trajectory, the title faces stiff marketplace competition from a major Marvel Cinematic Universe release, specifically the studio's largest tentpole since Avengers: Endgame. Exhibitors have reportedly begun substituting some scheduled screenings in favor of the MCU giant, Doomsday.",
+          "Industry observers remain watchful to see how heavily this direct clash impacts overall screen counts and whether the sci-fi feature can maintain its momentum against the superhero powerhouse."
+        ]
+      },
+      {
+        "h": "Plot and Narrative Arc",
+        "p": [
+          "The storyline thrusts viewers back into the universe nearly twenty years after Paul Atreides assumes absolute control of the Imperium. Operating as a stern Emperor, he must reckon with the severe ramifications of his authoritarian rule.",
+          "As familiar faces reappear alongside new dangers and looming betrayals, the protagonist navigates a complex web involving Chani, brewing rebellion, and apocalyptic visions. This forces him to weigh the true cost of supreme authority against the safety of those closest to him."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dune 3 is performing strongly in North American advance ticket sales, surpassing $45 million and tracking ahead of Christopher Nolan's The Odyssey. The Denis Villeneuve film is aiming for a franchise-best opening weekend and could deliver Warner Bros its first $100 million domestic opener of 2026, despite facing screen competition from Marvel's Doomsday."
+        ]
+      }
+    ],
+    "facts": [
+      "Dune 3 is directed by Denis Villeneuve.",
+      "The film has surpassed $45 million in pre-sales at the North American box office.",
+      "It has received 77% on Rotten Tomatoes' Tomatometer over 145 critic reviews.",
+      "Dune 3 will be released on December 18.",
+      "The film stars Timothee Chalamet and Zendaya."
+    ],
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Timothee Chalamet",
+        "Christopher Nolan",
+        "Zendaya",
+        "Paul Atreides",
+        "Chani"
+      ],
+      "titles": [
+        "Dune 3",
+        "The Odyssey",
+        "Avengers: Endgame",
+        "Doomsday",
+        "Dune"
+      ]
+    },
+    "keywords": [
+      "Dune 3",
+      "Denis Villeneuve",
+      "The Odyssey",
+      "Timothee Chalamet",
+      "Zendaya"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/dune-3-north-america-box-office-already-outperforms-the-odyssey-in-pre-sales-01.jpg",
+        "caption": "Dune 3 North America Box Office: Outpaces Christopher Nolan's The Odyssey In Pre-Sales",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 08:34:31 +0000"
+  },
+  "10y706c": {
+    "id": "10y706c",
+    "type": "news",
+    "headline": "Fresh Avengers: Doomsday Poster Depicts Doctor Doom Crushing Avengers Tower",
+    "dek": "Marvel Studios has unveiled a striking new illustration for Avengers: Doomsday, showing Robert Downey Jr.'s formidable villain towering over the New Avengers.",
+    "body": [
+      {
+        "h": "A Towering Threat Revealed",
+        "p": [
+          "Marvel Studios recently unveiled a fresh promotional image for the upcoming blockbuster Avengers: Doomsday. Shared directly through official social media channels, the artwork highlights a chilling confrontation between the central antagonist and an assembled team of heroes.",
+          "The theatrical release is scheduled to hit cinemas next week, bringing fans closer to the much-anticipated cinematic event."
+        ]
+      },
+      {
+        "h": "Artwork Details and Scale",
+        "p": [
+          "The newly released poster was crafted by artist and illustrator Ryan Shumate. It portrays Robert Downey Jr. as Doctor Doom scaled to a colossal size, literally crushing the iconic Avengers building within his massive grasp.",
+          "Beneath the towering villain, the heroes stand on a checkered grid formation. They gaze upward at the menacing figure, visibly bracing themselves for the monumental battle ahead."
+        ]
+      },
+      {
+        "h": "The Villain's Iconic Look",
+        "p": [
+          "In this latest piece of promotional artwork, Doctor Doom appears clad in his recognizable metallic armor. He also wears his traditional green hood, maintaining the classic aesthetic known to comic book enthusiasts.",
+          "The menacing visual emphasizes the sheer power gap between the antagonist and the squad standing in his path."
+        ]
+      },
+      {
+        "h": "Meet the New Avengers Lineup",
+        "p": [
+          "The heroes squaring off against the villain are formerly known as the Thunderbolts, now operating as the New Avengers. The roster featured on the artwork includes Sebastian Stan reprising his role as Bucky Barnes, also recognized as the Winter Soldier.",
+          "Additional members depicted in the lineup are Florence Pugh portraying Yelena Belova, Wyatt Russell as US Agent or John Walker, Lewis Pullman playing Bob or Sentry, David Harbour as Red Guardian, and Hannah John-Kamen taking on the role of Ghost."
+        ]
+      },
+      {
+        "h": "Cast Insights From Comic-Con",
+        "p": [
+          "Speaking about how their unique team dynamic integrates into the overarching narrative, actor David Harbour offered some perspective during an interview at the San Diego Comic-Con. He noted that his group approaches situations differently from traditional heroes and maintains distinct philosophies on problem-solving.",
+          "Adding to those remarks, co-star Lewis Pullman described their path toward the narrative destination as an unexpected route that ultimately provides an extra layer of entertainment for viewers."
+        ]
+      },
+      {
+        "h": "Theatrical Debut Details",
+        "p": [
+          "The official caption accompanying the social media reveal confirmed that the New Avengers will make their return in the upcoming feature. Marvel Studios reminded audiences that the film will be experienced exclusively in theaters.",
+          "The countdown to the premiere reaches its final stages, with the scheduled arrival set for December 18."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios released a new Ryan Shumate-illustrated poster for Avengers: Doomsday showing Robert Downey Jr.'s Doctor Doom towering over and crushing Avengers Tower. The artwork highlights the New Avengers lineup—including Bucky Barnes, Yelena Belova, US Agent, Sentry, Red Guardian, and Ghost—preparing to face the villain when the movie arrives in theaters on December 18."
+        ]
+      }
+    ],
+    "facts": [
+      "December 11, 2026 is the date of the article",
+      "December 18 is the theatrical release date",
+      "Ryan Shumate is the artist and illustrator of the poster",
+      "Robert Downey Jr. plays Doctor Doom",
+      "Sebastian Stan plays Bucky Barnes / Winter Soldier",
+      "Florence Pugh plays Yelena Belova",
+      "Wyatt Russell plays US Agent / John Walker",
+      "Lewis Pullman plays Bob / Sentry",
+      "David Harbour plays Red Guardian",
+      "Hannah John-Kamen plays Ghost"
+    ],
+    "entities": {
+      "people": [
+        "Ishita Verma",
+        "Ryan Shumate",
+        "Robert Downey Jr.",
+        "Sebastian Stan",
+        "Florence Pugh",
+        "Wyatt Russell",
+        "Lewis Pullman",
+        "David Harbour",
+        "Hannah John-Kamen"
+      ],
+      "titles": [
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday poster",
+      "Doctor Doom Avengers Tower",
+      "New Avengers Doomsday lineup",
+      "Robert Downey Jr Doctor Doom"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-11T142009.521.webp?resize=1200,630",
+        "caption": "Fresh Avengers: Doomsday Poster Depicts Doctor Doom Crushing Avengers Tower",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 08:51:22 +0000"
   }
 };
