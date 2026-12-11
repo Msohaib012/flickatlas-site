@@ -25,6 +25,18 @@ window.FA_OTT = {
     {
       "date": "2026-12-09",
       "date_kind": "release",
+      "id": 336108,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-12-09",
+      "date_kind": "release",
       "id": 1866031,
       "providers": [
         {
@@ -4122,8 +4134,8 @@ window.FA_OTT = {
       "id": 307478,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-          "name": "Netflix"
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
         }
       ],
       "type": "tv"

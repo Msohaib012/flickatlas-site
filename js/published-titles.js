@@ -6201,9 +6201,9 @@ window.FA_PUBLISHED = {
     ],
     "providers": [
       {
-        "name": "Netflix",
-        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-        "region": "IN",
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
         "type": "flatrate"
       }
     ]
@@ -90048,7 +90048,14 @@ window.FA_PUBLISHED = {
       "Kaique Alves",
       "KondZilla"
     ],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1822049": {

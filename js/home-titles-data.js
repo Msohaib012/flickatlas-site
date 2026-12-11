@@ -3881,9 +3881,9 @@ window.FA_PUBLISHED = {
     "status": "Returning Series",
     "providers": [
       {
-        "name": "Netflix",
-        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-        "region": "IN",
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
         "type": "flatrate"
       }
     ],
@@ -55210,7 +55210,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-09",
     "popularity": 22.5924
   },

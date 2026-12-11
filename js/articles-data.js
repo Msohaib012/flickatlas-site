@@ -397343,5 +397343,409 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-11T01:52:32Z"
+  },
+  "tx2lnn": {
+    "id": "tx2lnn",
+    "type": "news",
+    "headline": "Eetha Box Office Day 7: Shraddha Kapoor Starrer Crosses Rs 50 Crore India Net",
+    "dek": "Shraddha Kapoor's latest film Eetha wraps up its first week in theatres, pulling in a worldwide gross of Rs 72.26 crore while competing with other notable releases.",
+    "body": [
+      {
+        "h": "First Week Box Office Milestone",
+        "p": [
+          "The theatrical run of Eetha has officially concluded its first week with solid numbers across global markets. The film successfully surpassed the major domestic threshold of Rs 50 crore in India net earnings, registering a total of Rs 53.75 crore within its initial seven days in cinemas.",
+          "In addition to its domestic net figures, the project accumulated a domestic gross of Rs 64.01 crore. International markets also contributed to the overall tally, adding another Rs 8.25 crore and pushing the cumulative worldwide gross collection past the Rs 72 crore mark."
+        ]
+      },
+      {
+        "h": "Day 7 Performance and Weekday Trends",
+        "p": [
+          "On Thursday, December 10, the feature added Rs 5.50 crore to its domestic net earnings. Industry trackers noted a modest 12 percent decline compared to the previous day's collection of Rs 6.25 crore.",
+          "The theatrical footprint on the seventh day spanned 8,296 screenings nationwide, yielding an average of Rs 6,630 per screening. Despite the anticipated weekday downward slope, the movie maintained steady momentum to secure its opening week goals."
+        ]
+      },
+      {
+        "h": "Daily Box Office Trajectory",
+        "p": [
+          "The film opened its box office journey on Friday, December 4, bringing in Rs 6 crore. Collections saw a notable rise on Saturday with Rs 9.75 crore, followed by the highest single-day haul of the week on Sunday at Rs 13 crore.",
+          "A sharp correction occurred on Monday as earnings dropped to Rs 6 crore, though Tuesday brought a slight recovery at Rs 7.25 crore. The final days of the opening week saw subsequent decreases leading up to Thursday's close, resulting in a total of 58,846 shows played across the country."
+        ]
+      },
+      {
+        "h": "Audience Occupancy Breakdown",
+        "p": [
+          "Audience turnout for the Hindi 2D version varied across different show timings on its seventh day, recording an overall occupancy of 16.81 percent on Thursday.",
+          "Morning screenings started at 10.23 percent occupancy, while afternoon slots climbed to 16.15 percent. Evening and night shows showed stronger engagement, with evening screenings touching 19.69 percent and night shows drawing the highest audience turnout at 21.15 percent."
+        ]
+      },
+      {
+        "h": "Subject Matter and Narrative Background",
+        "p": [
+          "Eetha focuses on the biographical narrative of Vithabai Narayangaonkar, a celebrated Marathi Tamasha and Lavani artist. The storyline charts her humble beginnings and eventual rise to prominence.",
+          "By portraying her life, the film highlights her lasting impact and contribution to the traditional performance culture and folk theatre heritage of Maharashtra."
+        ]
+      },
+      {
+        "h": "Comparison With Stree 2",
+        "p": [
+          "When evaluated against Shraddha Kapoor's prior blockbuster Stree 2, the current release trails significantly in terms of opening week scale. Stree 2 closed its first week with an immense India net collection of Rs 274.85 crore and a worldwide gross reaching Rs 388.37 crore.",
+          "On its own seventh day back in August 2024, the horror comedy earned Rs 19.50 crore net in India alone. It also commanded higher metrics, including 13,318 shows, an average revenue of Rs 14,642 per screening, and an overall theatre occupancy of roughly 31 percent."
+        ]
+      },
+      {
+        "h": "Competitive Landscape and Legacy",
+        "p": [
+          "Although Eetha falls short of the record-breaking benchmarks set by Stree 2, it establishes a respectable start for the leading actress within the current theatrical market. The film manages its box office journey alongside competing titles like Salman Khan's Maatrubhumi.",
+          "All compiled figures remain approximate and subject to updates as official studio data and international market reports are finalized."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's film Eetha concluded its first week in theatres with a worldwide gross of Rs 72.26 crore and crossed Rs 50 crore in India net collections. While it trails behind the historic opening week numbers of her previous release Stree 2, the biographical feature has secured a steady box office start."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha earned Rs 72.26 cr worldwide in its first week",
+      "India net earnings reached Rs 53.75 cr within seven days",
+      "Domestic gross collection reached Rs 64.01 cr",
+      "Overseas markets contributed Rs 8.25 cr",
+      "Day 7 collection on Thursday, December 10 was Rs 5.50 cr",
+      "Wednesday collection was Rs 6.25 cr",
+      "The film played across 8,296 shows on its seventh day",
+      "Average per screening on day 7 was Rs 6,630",
+      "Opening day on Friday, December 4 was Rs 6 cr",
+      "Saturday collection was Rs 9.75 cr",
+      "Sunday collection was Rs 13 cr",
+      "Monday collection was Rs 6 cr",
+      "Tuesday collection was Rs 7.25 cr",
+      "Total shows across the opening week were 58,846",
+      "Hindi 2D version recorded 16.81% overall occupancy on Thursday",
+      "Morning occupancy was 10.23%",
+      "Afternoon occupancy was 16.15%",
+      "Evening occupancy was 19.69%",
+      "Night occupancy was 21.15%",
+      "Stree 2 seventh day India net revenue on Wednesday, August 21, 2024 was Rs 19.50 cr",
+      "Stree 2 first week India net earnings were Rs 274.85 cr",
+      "Stree 2 worldwide gross stood at Rs 388.37 cr"
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Vithabai Narayangaonkar",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Eetha",
+        "Stree 2",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha film",
+      "Eetha first week earnings",
+      "Eetha Stree 2 box office comparison"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136639602,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Eetha Box Office Day 7: Shraddha Kapoor Starrer Crosses Rs 50 Crore India Net",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T06:23:08+05:30"
+  },
+  "jnwuik": {
+    "id": "jnwuik",
+    "type": "news",
+    "headline": "Train Box Office Collection Day 7: Vijay Sethupathi's Tamil Thriller Reaches Rs 9.40 Crore",
+    "dek": "Vijay Sethupathi and Mysskin's collaborative thriller 'Train' concludes its first week at the box office with steady weekday figures, trailing behind the actor's previous release 'Baththa'.",
+    "body": [
+      {
+        "h": "First Week Box Office Performance",
+        "p": [
+          "The Tamil thriller 'Train', starring Vijay Sethupathi and directed by Mysskin, has successfully wrapped up its first seven days in cinemas across India. According to reports from Sacnilk, the feature film accumulated a total of Rs 9.40 cr in domestic net collections during its opening week.",
+          "On its final day of the first week, the production earned Rs 67 lakh domestically on Thursday, December 10, bringing its total domestic gross earnings to an estimated Rs 10.86 cr. The seventh-day numbers reflected a minor 9.5 percent drop compared to the previous day's collection of Rs 74 lakh."
+        ]
+      },
+      {
+        "h": "Theatrical Attendance and Show Counts",
+        "p": [
+          "Throughout its seventh day in theaters, the thriller was screened across 1,406 shows nationwide. Industry trackers estimated that approximately 65,043 tickets were purchased by audiences on Thursday, pushing the cumulative ticket sales for its theatrical run to 8,44,237.",
+          "The overall audience occupancy for the film on its seventh day stood at a modest 14 percent. Across its entire first week, the project was showcased in 11,275 total screenings, maintaining steady but limited turnout numbers following a stronger opening weekend."
+        ]
+      },
+      {
+        "h": "Opening Weekend Trajectory and Weekday Trends",
+        "p": [
+          "The feature film commenced its theatrical journey on Friday, December 4, pulling in an initial Rs 1.95 cr in India net collections. Business saw an upward tick on Saturday with Rs 2.20 cr, followed closely by Sunday's earnings of Rs 2.15 cr to establish a solid opening weekend.",
+          "Following the initial weekend, the project experienced a gradual decline in daily figures. Monday numbers dropped to Rs 86 lakh, followed by Rs 83 lakh on Tuesday and Rs 74 lakh on Wednesday, before closing out the week with Thursday's Rs 67 lakh collection."
+        ]
+      },
+      {
+        "h": "Detailed Occupancy Breakdown",
+        "p": [
+          "The Tamil 2D version of the thriller recorded an overall occupancy rate of 12.60 percent on Thursday. Morning screenings opened with a 7.62 percent turnout, while afternoon shows experienced a rise to 10.92 percent.",
+          "Evening performances peaked with an occupancy of 12.62 percent, and night screenings maintained a steady 12.08 percent. These stats highlighted that viewer numbers remained relatively contained across the prominent show timings of the day."
+        ]
+      },
+      {
+        "h": "Comparison with Vijay Sethupathi's 'Baththa'",
+        "p": [
+          "In contrast to the latest release, Vijay Sethupathi's prior film 'Baththa' enjoyed a much stronger first-week run at the box office. By the conclusion of its first week, 'Baththa' had successfully amassed Rs 14.08 cr in India net collections alongside Rs 16.31 cr in domestic gross earnings.",
+          "On its seventh day in theaters, 'Baththa' brought in Rs 1.33 cr in net domestic earnings and Rs 1.53 cr in gross collections. Operating across 1,309 shows, it averaged Rs 10,160 per show with a much higher overall theater occupancy of 23 percent."
+        ]
+      },
+      {
+        "h": "Advance Booking and Market Standing",
+        "p": [
+          "Ahead of its seventh day, 'Baththa' also demonstrated a robust response in advance bookings. Final advance sales figures recorded early in the morning totaled gross bookings worth Rs 69.47 lakh spanning 1,302 shows, with 50,982 tickets secured.",
+          "With 'Baththa' maintaining a clear advantage in both seventh-day revenues and overall domestic tallies, 'Train' will need to sustain its theatrical momentum in the upcoming days to close the performance gap."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Vijay Sethupathi and Mysskin's Tamil thriller 'Train' concluded its first week in theaters with Rs 9.40 cr in India net collections, following a steady decline in weekday earnings. Despite maintaining stable daily numbers, the film trailed behind the actor's previous release 'Baththa', which posted a stronger first-week total of Rs 14.08 cr."
+        ]
+      }
+    ],
+    "facts": [
+      "Train collected Rs 9.40 cr in India net collections in its first week",
+      "Train earned Rs 67 lakh on Thursday, December 10",
+      "Train domestic gross earnings reached Rs 10.86 cr",
+      "Train seventh-day collection witnessed a 9.5% decline from Wednesday's Rs 74 lakh",
+      "Train seventh-day collection came from 1,406 shows",
+      "Train ticket sales on Thursday were 65,043, bringing total ticket sales to 8,44,237",
+      "Train overall occupancy on Thursday stood at 14%",
+      "Train opened on Friday, December 4 with Rs 1.95 cr",
+      "Train earned Rs 2.20 cr on Saturday and Rs 2.15 cr on Sunday",
+      "Train earned Rs 86 lakh on Monday, Rs 83 lakh on Tuesday, and Rs 74 lakh on Wednesday",
+      "Baththa collected Rs 14.08 cr in India net collections and Rs 16.31 cr in domestic gross earnings in its first week",
+      "Baththa seventh-day net collection was Rs 1.33 cr on Wednesday, October 7, 2026",
+      "Baththa domestic gross collection for its seventh day was Rs 1.53 cr",
+      "Baththa seventh-day collection was a 5% decline from the previous day's Rs 1.40 cr",
+      "Baththa recorded 1,309 shows with 23% overall theatre occupancy",
+      "Baththa advance bookings reached Rs 69.47 lakh across 1,302 shows with 50,982 tickets booked"
+    ],
+    "entities": {
+      "people": [
+        "Vijay Sethupathi",
+        "Mysskin"
+      ],
+      "titles": [
+        "Train",
+        "Baththa"
+      ]
+    },
+    "keywords": [
+      "Train box office collection",
+      "Vijay Sethupathi Train film",
+      "Baththa box office collection",
+      "Mysskin Tamil thriller Train"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136639975,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Train Box Office Collection Day 7: Vijay Sethupathi's Tamil Thriller Reaches Rs 9.40 Crore",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T06:53:05+05:30"
+  },
+  "s66r7r": {
+    "id": "s66r7r",
+    "type": "news",
+    "headline": "OM Chapter 1 OTT Release Date: When And Where To Watch Dhanush, Mammootty, And Sai Pallavi's Action Thriller",
+    "dek": "Discover the expected OTT release date, streaming platform, plot details, and star-studded cast for the action thriller OM Chapter 1.",
+    "body": [
+      {
+        "h": "Introduction To The Digital Debut",
+        "p": [
+          "The collaborative action thriller OM Chapter 1 is preparing for its digital premiere following a successful theatrical run. Fans who missed the cinematic release can soon stream the film from the comfort of their homes.",
+          "Reports indicate that the project will make its way to a major streaming platform, expanding its reach to a global audience."
+        ]
+      },
+      {
+        "h": "Expected Platform And Release Date",
+        "p": [
+          "Industry reports suggest that OM Chapter 1 is slated to premiere on Netflix on December 18, 2026. The platform has reportedly secured the post-theatrical digital rights for the feature.",
+          "While the streaming service and the makers are yet to officially confirm the exact date, the timeline places the digital launch roughly four weeks after the initial theatrical rollout."
+        ]
+      },
+      {
+        "h": "Theatrical Journey And Background",
+        "p": [
+          "The film officially arrived in cinemas on November 20, 2026, generating considerable excitement among moviegoers due to its high-profile cast.",
+          "Positioned as an ambitious action thriller, it lays the groundwork as the first installment of a much larger cinematic narrative."
+        ]
+      },
+      {
+        "h": "Plot And Undercover Mission",
+        "p": [
+          "Officially titled O.M: Operation Mole, the storyline follows an undercover operation designed to dismantle a vast red sandalwood smuggling network located in the Seshachalam forests.",
+          "Dhanush steps into the role of Pazhanivel, also known as Thirukumaran and Agent D-402, who assumes the identity of a woodcutter to infiltrate the criminal enterprise from within."
+        ]
+      },
+      {
+        "h": "Key Characters And Conflicts",
+        "p": [
+          "The protagonist's undercover mission places him directly in the path of Burma Karthikeyan, also known as Siya, a formidable antagonist tied to the smuggling syndicate portrayed by Mammootty.",
+          "Meanwhile, Sai Pallavi features as IPS officer Nithya Reddy, working actively to dismantle the syndicate, while Sreeleela portrays Roja, the wife of Dhanush's character."
+        ]
+      },
+      {
+        "h": "Cast, Crew, And Production",
+        "p": [
+          "OM Chapter 1 brings together Dhanush and Mammootty for their very first on-screen collaboration, supported by an expansive supporting lineup including Naseeruddin Shah, Indrans, Renu Desai, Kalairani, Lallu, and Sanjay Swaroop.",
+          "The film is written and directed by Rajkumar Periasamy, with music composed by Sai Abhyankkar, cinematography by K Ezhil Arasu, and editing handled by R Kalaivanan."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "OM Chapter 1 is expected to arrive on Netflix on December 18, 2026, following its theatrical release on November 20, 2026. The action thriller features Dhanush and Mammootty in lead roles under the direction of Rajkumar Periasamy."
+        ]
+      }
+    ],
+    "facts": [
+      "OM Chapter 1 released in theatres on November 20, 2026.",
+      "The film is expected to premiere on Netflix on December 18, 2026.",
+      "The director of the film is Rajkumar Periasamy.",
+      "Dhanush plays Pazhanivel, also known as Thirukumaran and Agent D-402.",
+      "Mammootty plays Burma Karthikeyan, also known as Siya.",
+      "Sai Pallavi plays IPS officer Nithya Reddy.",
+      "Sreeleela plays Roja."
+    ],
+    "entities": {
+      "people": [
+        "Dhanush",
+        "Mammootty",
+        "Sai Pallavi",
+        "Sreeleela",
+        "Rajkumar Periasamy",
+        "Naseeruddin Shah",
+        "Indrans",
+        "Renu Desai",
+        "Kalairani",
+        "Lallu",
+        "Sanjay Swaroop",
+        "Sai Abhyankkar",
+        "K Ezhil Arasu",
+        "R Kalaivanan",
+        "Shraddha Agarwal",
+        "Asmath Jagmag",
+        "Sivakarthikeyan"
+      ],
+      "titles": [
+        "OM Chapter 1",
+        "O.M: Operation Mole",
+        "Amaran"
+      ]
+    },
+    "keywords": [
+      "OM Chapter 1 OTT release date",
+      "Dhanush Mammootty OM Chapter 1",
+      "OM Chapter 1 Netflix streaming",
+      "Rajkumar Periasamy film"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156650342,thumbsize-135608,width-1280,height-720,resizemode-75/156650342.jpg",
+        "caption": "OM Chapter 1 OTT Release Date: When And Where To Watch Dhanush, Mammootty, And Sai Pallavi's Action Thriller",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T02:51:58Z"
+  },
+  "13kgf6n": {
+    "id": "13kgf6n",
+    "type": "news",
+    "headline": "Islamabad Escalates Demands Against Netflix Over Content Imbalances",
+    "dek": "Pakistan Telecommunication Authority pushes for an immediate ban on Indian films and shows after Netflix restricts a high-profile Pakistani original from Indian viewers.",
+    "body": [
+      {
+        "h": "The Escalation From Islamabad",
+        "p": [
+          "Pakistan has once again approached Netflix, seeking a complete suspension of Indian films, television dramas, and web series within its borders. The Pakistan Telecommunication Authority has officially escalated the matter directly to the platform's senior management following a lack of response to its previous communications."
+        ]
+      },
+      {
+        "h": "Timeline of Communications",
+        "p": [
+          "The regulatory body sent a formal communication on December 10, following an earlier letter dated November 30 that had failed to receive any acknowledgment within the stipulated timeframe. This new outreach reiterates the call to block all Indian-origin entertainment content and demands transparency regarding platform policies."
+        ]
+      },
+      {
+        "h": "The Core Contention of Reciprocity",
+        "p": [
+          "Islamabad has framed its stringent demands around the foundational principles of reciprocity and equal treatment. Because Pakistani productions face strict barriers in India, the regulator argues that Indian productions should encounter corresponding restrictions on streaming services operating inside Pakistan."
+        ]
+      },
+      {
+        "h": "The Jo Bachay Hain Sang Samait Lo Controversy",
+        "p": [
+          "This diplomatic and regulatory tug-of-war stems directly from the rollout of Jo Bachay Hain Sang Samait Lo, recognized as Netflix's very first Pakistani original series. Featuring notable stars Fawad Khan and Mahira Khan, the production was originally slated for a global premiere on December 4, 2026."
+        ]
+      },
+      {
+        "h": "Intervention by Indian Industry Bodies",
+        "p": [
+          "The proposed Indian release met immediate resistance from domestic industry groups. The All Indian Cine Workers Association formally petitioned Prime Minister Narendra Modi to intervene and prevent the series from reaching local audiences while pushing for comprehensive prohibitions on Pakistani-origin media."
+        ]
+      },
+      {
+        "h": "Government Directives and Platform Assurances",
+        "p": [
+          "In response to industry pressure, the Ministry of Information and Broadcasting reminded Netflix of a government advisory from May 8, 2025, which restricted digital intermediaries from hosting Pakistani content. Consequently, Netflix gave assurances to Indian authorities that the series would not be streamed in India."
+        ]
+      },
+      {
+        "h": "Regulatory Warnings and Future Actions",
+        "p": [
+          "The Pakistani regulator has warned that failure to address these grievances could prompt additional enforcement measures under applicable domestic laws. Netflix has not yet issued a public statement addressing this latest escalation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pakistan has approached Netflix again to demand a suspension of Indian content after the platform withheld a new Pakistani original series from Indian subscribers. The regulatory escalation highlights ongoing content restrictions and debates over reciprocity between the two nations."
+        ]
+      }
+    ],
+    "facts": [
+      "Pakistan approached Netflix on December 10, 2026",
+      "The earlier letter was dated November 30, 2026",
+      "Jo Bachay Hain Sang Samait Lo features Fawad Khan and Mahira Khan",
+      "The series was expected to premiere globally on December 4, 2026",
+      "The Ministry of Information and Broadcasting issued an advisory on May 8, 2025"
+    ],
+    "entities": {
+      "people": [
+        "Fawad Khan",
+        "Mahira Khan",
+        "Narendra Modi",
+        "Mudit Bhatnagar"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Jo Bachay Hain Sang Samait Lo",
+      "Pakistan Telecommunication Authority Netflix",
+      "Fawad Khan Mahira Khan Netflix",
+      "Netflix ban Indian content Pakistan"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156649618,thumbsize-63878,width-1280,height-720,resizemode-75/156649618.jpg",
+        "caption": "Islamabad Escalates Demands Against Netflix Over Content Imbalances",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T02:51:58Z"
   }
 };
