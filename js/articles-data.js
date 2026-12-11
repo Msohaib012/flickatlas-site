@@ -403377,5 +403377,378 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 15:05:07 +0000"
+  },
+  "12lonxk": {
+    "id": "12lonxk",
+    "type": "news",
+    "headline": "Madhuri Dixit's Marathi Quiz Show 'Kaun Honaar Crorepati' Crowns Its First Ever 1 Crore Winner",
+    "dek": "Sixty-year-old Dilip Kulkarni triumphed on Madhuri Dixit-hosted Kaun Honaar Crorepati, overcoming severe past poverty to claim the grand prize.",
+    "body": [
+      {
+        "h": "Historic Win on the Marathi Stage",
+        "p": [
+          "The popular television quiz show 'Kaun Honaar Crorepati', hosted by celebrated Bollywood actress Madhuri Dixit, has achieved a monumental milestone. For the very first time in the program's history, a contestant successfully navigated all the questions to claim the grand prize of one crore rupees.",
+          "The victorious contestant is sixty-year-old Dilip Kulkarni, a resident of Mumbai and a former employee of All India Radio. His remarkable achievement has created a wave of excitement and pride among viewers, the production team, and the charismatic host alike."
+        ]
+      },
+      {
+        "h": "Host Madhuri Dixit Expresses Joy and Nervousness",
+        "p": [
+          "Madhuri Dixit shared her intense feelings while witnessing the historic moment unfold on set. She confessed that she grew increasingly nervous as Kulkarni inched closer to the final, life-changing question.",
+          "Reflecting on the program's tagline 'Aata Khel Badalnar'—meaning the game is going to change—the actress remarked that the game genuinely transformed on that day. Declaring the show's first-ever crorepati was an immensely proud experience, and she wished Kulkarni and his family joyous celebrations."
+        ]
+      },
+      {
+        "h": "Celebratory Dance on Set",
+        "p": [
+          "The atmosphere on the game show floor turned celebratory immediately after the winning answer was confirmed. Sharing in the jubilant mood, host Madhuri Dixit joined the winner for an energetic dance performance.",
+          "The duo danced together to the popular track 'Zingaat', adding a lively and memorable cultural touch to the momentous television broadcast."
+        ]
+      },
+      {
+        "h": "A Difficult Past of Financial Hardship",
+        "p": [
+          "Behind Kulkarni's glorious victory lies a deeply emotional and challenging life story marked by severe financial distress. During his earlier years, he faced extreme hardships just to survive and continue his education.",
+          "He took on various odd jobs to make ends meet, which included holding lighting equipment during video shoots and cleaning apartments to earn modest wages. There were nights when poverty forced him to sleep on a railway station platform."
+        ]
+      },
+      {
+        "h": "Overcoming Obstacles with Compassion",
+        "p": [
+          "Kulkarni recounted a particularly poignant memory from his student days when he lacked the seventeen rupees required to pay his examination fee.",
+          "In that critical moment of despair, a kind-hearted friend stepped forward to pay the fee on his behalf, enabling him to sit for his exam and continue his academic journey despite overwhelming odds."
+        ]
+      },
+      {
+        "h": "Generous Plans for the Prize Money",
+        "p": [
+          "Rather than focusing solely on personal luxuries, the sixty-year-old winner has thoughtful plans for utilizing his newly acquired wealth. He intends to dedicate a portion of the funds toward promoting education in schools and colleges.",
+          "Additionally, he plans to allocate financial support to assist farmers across the state of Maharashtra, reflecting a deep sense of social responsibility rooted in his own humble beginnings."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dilip Kulkarni became the first person to win one crore rupees on Madhuri Dixit's quiz show Kaun Honaar Crorepati. Overcoming severe past poverty and odd jobs, the former radio employee plans to use his winnings to support education and farmers."
+        ]
+      }
+    ],
+    "facts": [
+      "Madhuri Dixit hosts the Marathi quiz show Kaun Honaar Crorepati.",
+      "Sixty-year-old Dilip Kulkarni won 1 crore rupees.",
+      "Dilip Kulkarni is a former employee of All India Radio and lives in Mumbai.",
+      "The victory occurred on December 11, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Madhuri Dixit",
+        "Dilip Kulkarni"
+      ],
+      "titles": [
+        "Kaun Honaar Crorepati"
+      ]
+    },
+    "keywords": [
+      "Madhuri Dixit Kaun Honaar Crorepati",
+      "Dilip Kulkarni 1 crore winner",
+      "Kaun Honaar Crorepati first crorepati",
+      "Dilip Kulkarni life struggle"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1bd48deb4cb-madhuri-dixit-dilip-kulkarni-114636878-16x9.jpg",
+        "caption": "Madhuri Dixit's Marathi Quiz Show 'Kaun Honaar Crorepati' Crowns Its First Ever 1 Crore Winner",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T16:52:50Z"
+  },
+  "156pri5": {
+    "id": "156pri5",
+    "type": "news",
+    "headline": "BTS Shatters Billboard Record With Massive Earnings From Arirang World Tour",
+    "dek": "The South Korean group has clinched the top spot on Billboard's year-end Top Tours chart, overtaking Beyoncé's previous high with historic numbers.",
+    "body": [
+      {
+        "h": "Breaking Billboard History",
+        "p": [
+          "The financial figures for the year have arrived, and they point to a massive victory for the global music scene. BTS has officially overtaken Beyoncé to secure the highest year-end tour gross in the history of Billboard Boxscore. During the tracking window for 2026, the South Korean ensemble pulled in an astonishing $586.3 million.",
+          "This incredible total outpaces the $570.5 million that Beyoncé earned back in 2023 with her Renaissance World Tour. What makes the achievement even more striking is that BTS reached this milestone in under six months of active touring, according to data released on December 8."
+        ]
+      },
+      {
+        "h": "Tracking Period and Tour Volume",
+        "p": [
+          "Billboard evaluated earnings generated between October 1, 2025, and September 30, 2026. In that timeframe, BTS performed 48 shows, managing to sell just under 3 million tickets to eager fans worldwide. This translated to a staggering average of $12.2 million in gross earnings and roughly 61,800 tickets sold per single concert.",
+          "The 48 dates were distributed across multiple continents, featuring seven concerts in Asia, 10 in Europe, and 31 across North America, which encompassed shows in Canada, Mexico, and the United States. Every single stop on the routing crossed the $10 million threshold, with the group performing at least two nights in every market they visited."
+        ]
+      },
+      {
+        "h": "Standout Markets and Global Reach",
+        "p": [
+          "Geographic variations in ticket pricing created fascinating contrasts across the tour schedule. The lowest-grossing stops occurred in South Korea, specifically in Busan and Goyang, where ticket prices were set significantly lower than in Western markets. Even so, those domestic shows still brought in respectable sums of $13.6 million and $16.9 million respectively.",
+          "On the higher end of the spectrum, Los Angeles and Las Vegas emerged as the most lucrative stops. Each of those cities hosted a four-night run that cleared more than $50 million. Meanwhile, mega-tours like Taylor Swift's Eras Tour were excluded from these specific Boxscore rankings because figures were not submitted to Billboard."
+        ]
+      },
+      {
+        "h": "The Road to the Arirang Era",
+        "p": [
+          "The foundation for this record-breaking run was laid with the release of the group's fifth studio album, titled Arirang, which debuted in March 2026. The accompanying world tour officially commenced the following month in Goyang, situated just outside of Seoul, establishing an unusually brisk pace for stadium productions.",
+          "Achieving the year-end record with a relatively compact count of 48 shows highlights the immense demand for the septet. Their average per-show gross stands firmly among the highest ever recorded for any touring act within a single chart year, signaling a generational shift in live entertainment dominance."
+        ]
+      },
+      {
+        "h": "Continued Momentum in South America",
+        "p": [
+          "Because the initial Billboard cutoff fell on September 30, 2026, the reported $586.3 million figure only tells part of the story. BTS continued their relentless touring schedule into the autumn, adding substantial revenue through a major stadium run across South America that wrapped up in São Paulo on October 31.",
+          "That regional leg alone contributed 14 sold-out stadium shows, drawing 853,000 attendees and injecting millions into local economies. By the close of November, the cumulative gross for the Arirang World Tour climbed to $777.4 million, pushing total ticket sales past the 4 million mark across 65 performances."
+        ]
+      },
+      {
+        "h": "Milestones for K-Pop and HYBE",
+        "p": [
+          "This historic performance marks the first time a Korean act has ever claimed the No. 1 position on Billboard's year-end Top Tours chart. It eclipses the group's previous personal best on the tally, which was a No. 3 ranking achieved back in 2019 with their Love Yourself stadium extension.",
+          "The unprecedented success also provided a major boost to HYBE, the enterprise behind the group, which landed at No. 4 on the year-end Top Promoters chart. Other notable K-pop representation on the tour rankings included girl group TWICE, who secured the No. 11 spot."
+        ]
+      },
+      {
+        "h": "Ongoing Dates and Future Routing",
+        "p": [
+          "Even with massive records already secured, the Arirang World Tour remains actively underway. Following the conclusion of their South American dates, the group shifted focus toward Asia and Australia, kicking off a new leg in Kaohsiung, Taiwan, on November 19 with dozens of additional performances planned.",
+          "The itinerary features multi-night engagements in major hubs like Singapore—accompanied by themed island-wide festivities—alongside upcoming stops stretching into early 2027 in Melbourne and Sydney, ensuring the tour's historic run will be remembered for years to come."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "BTS has broken Beyoncé's record for the highest year-end tour gross in Billboard Boxscore history by pulling in $586.3 million during the 2026 tracking period with their Arirang World Tour. Achieving the feat in less than six months across 48 shows, the group became the first Korean act to lead Billboard's year-end Top Tours chart. Subsequent international dates through the autumn and winter have continued to push their cumulative totals even higher."
+        ]
+      }
+    ],
+    "facts": [
+      "BTS grossed $586.3 million during the 2026 tracking period.",
+      "Beyoncé earned $570.5 million in 2023 with her Renaissance World Tour.",
+      "Billboard's 2026 year-end tracking period ran from October 1, 2025, to September 30, 2026.",
+      "BTS played 48 shows during the tracking window and sold just under 3 million tickets.",
+      "The Arirang album was released in March 2026.",
+      "The tour kicked off in Goyang in April 2026.",
+      "By the end of November, the total gross reached $777.4 million across 65 shows.",
+      "BTS previously ranked No. 3 on the year-end Top Tours chart in 2019."
+    ],
+    "entities": {
+      "people": [
+        "Beyoncé",
+        "Bad Bunny",
+        "The Weeknd",
+        "Usher",
+        "Chris Brown",
+        "Lady Gaga",
+        "Taylor Swift",
+        "J-Hope"
+      ],
+      "titles": [
+        "Arirang",
+        "Renaissance World Tour",
+        "Love Yourself"
+      ]
+    },
+    "keywords": [
+      "BTS Arirang tour",
+      "BTS Billboard record",
+      "BTS tour gross 2026",
+      "BTS Beyoncé record"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/nexus-image_67kb-2026-12-10T165608.841.webp",
+        "caption": "BTS Shatters Billboard Record With Massive Earnings From Arirang World Tour",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 15:01:53 +0000"
+  },
+  "1mg523q": {
+    "id": "1mg523q",
+    "type": "news",
+    "headline": "KBS Daily Drama 'Mission: Mompossible' Reaches Record High 11.9% Rating",
+    "dek": "The KBS daily series has achieved its highest viewership numbers yet, maintaining strong momentum as it moves into the second half of its broadcast run.",
+    "body": [
+      {
+        "h": "Setting a New Personal Best",
+        "p": [
+          "The popular KBS daily drama 'Mission: Mompossible' has achieved a major milestone by setting a fresh personal viewership record. According to the data provided by Nielsen Korea, the broadcast of episode 53 pulled in an impressive nationwide rating of 11.9 percent.",
+          "In addition to the nationwide success, the series also secured a strong 10.4 percent rating across the Seoul metropolitan area. Both of these figures represent the highest metrics the show has reached since its premiere, highlighting its growing popularity among television audiences."
+        ]
+      },
+      {
+        "h": "Consistent Performance and Momentum",
+        "p": [
+          "The drama has demonstrated remarkable audience retention by holding steady in the 11 percent range nationally for four consecutive episodes, starting from episode 50.",
+          "This strong performance marks a significant leap compared to its predecessor's run. For instance, the 11.7 percent rating recorded for episode 50 outperformed the previous show's numbers at the exact same juncture by 2.4 percentage points. Furthermore, 'Mission: Mompossible' managed to hit the peak nationwide rating of its predecessor a full 32 episodes earlier."
+        ]
+      },
+      {
+        "h": "Cast and Compelling Storylines",
+        "p": [
+          "The family-oriented series features a talented main cast led by Jung Min Ah and Dong Ha. They are supported by a strong lineup of veteran actors including Kim Young Ok, Kang Kyung Hun, Nam Sung Jin, Lee Han Wi, and Jo Mi Ryung.",
+          "Viewers have remained engaged through deeply emotional and suspenseful narrative threads. Key plot points include Dong Ha's character investigating the truth behind his parents' accident, alongside escalating concerns surrounding the health of Kim Young Ok's character, who has begun displaying signs of dementia."
+        ]
+      },
+      {
+        "h": "A Major Boost for Fantagio",
+        "p": [
+          "The stellar ratings serve as fantastic news for the production company Fantagio, which officially shared the milestone update. The company's leadership expressed enthusiasm regarding the continuous positive trajectory of their broadcast projects.",
+          "This latest achievement follows closely on the heels of other recent company accomplishments, reinforcing Fantagio's expanding footprint in the South Korean television and entertainment landscape."
+        ]
+      },
+      {
+        "h": "Recent Accolades and Corporate Strategy",
+        "p": [
+          "Fantagio has enjoyed a productive period of industry recognition, which includes working on SBS's 'Agent Kim Reactivated'. The production company also triumphed at the 2026 KCA Culture and Entertainment Awards, taking home the production company award in the drama category.",
+          "Reflecting on these milestones, Fantagio chairman Namgoong Gyeon noted that the back-to-back victories validate the company's content production potential. He outlined future plans to broaden their output into film production and increase international distribution through global OTT platforms."
+        ]
+      },
+      {
+        "h": "Broadcasting Schedule and Future Outlook",
+        "p": [
+          "As a traditional daily drama, 'Mission: Mompossible' broadcasts new episodes every weekday evening on KBS. This consistent weekly schedule allows the narrative to build steady momentum over time.",
+          "With the story now transitioning into its second half, industry watchers and dedicated fans alike are anticipating further records. Many are particularly eager to see if the series can cross the coveted 12 percent viewership threshold in upcoming broadcasts."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "KBS daily drama 'Mission: Mompossible' achieved a personal best nationwide rating of 11.9 percent for its 53rd episode, alongside a 10.4 percent rating in the Seoul metropolitan area. The ongoing success brings positive momentum to production company Fantagio as the series progresses into the second half of its broadcast schedule."
+        ]
+      }
+    ],
+    "facts": [
+      "Mission: Mompossible reached a nationwide rating of 11.9% on December 10, 2026.",
+      "Episode 53 recorded a Seoul metropolitan area rating of 10.4%.",
+      "Episode 50 recorded an 11.7% rating, which was 2.4 percentage points higher than its predecessor at the same point.",
+      "Fantagio shared the ratings news on December 11, 2026.",
+      "Fantagio won the production company award in the drama category at the 2026 KCA Culture and Entertainment Awards on December 2, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Jung Min Ah",
+        "Dong Ha",
+        "Kim Young Ok",
+        "Kang Kyung Hun",
+        "Nam Sung Jin",
+        "Lee Han Wi",
+        "Jo Mi Ryung",
+        "Namgoong Gyeon"
+      ],
+      "titles": [
+        "Mission: Mompossible",
+        "Agent Kim Reactivated"
+      ]
+    },
+    "keywords": [
+      "Mission Mompossible ratings",
+      "Mission Mompossible KBS drama",
+      "Jung Min Ah Dong Ha drama",
+      "Fantagio production company"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/Kn57Y8_2d.jpg",
+        "caption": "KBS Daily Drama 'Mission: Mompossible' Reaches Record High 11.9% Rating",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 15:37:33 +0000"
+  },
+  "1a9wcii": {
+    "id": "1a9wcii",
+    "type": "news",
+    "headline": "Kabhi Khushi Kabhie Gham Re-Release: Houseful Shows Spark Demand For More Screenings",
+    "dek": "Kabhi Khushi Kabhie Gham returns to cinemas for its 25th-anniversary celebrations, prompting high demand and houseful shows across India.",
+    "body": [
+      {
+        "h": "The Grand Return to Cinemas",
+        "p": [
+          "Cinemas across the country have welcomed back one of Bollywood's most celebrated family entertainers as part of its milestone anniversary. The cinematic feature has officially arrived in theaters to mark twenty-five years since its initial debut.",
+          "Audiences have shown immediate enthusiasm for the theatrical comeback, prompting cinema operators to witness rapid ticket sales and packed auditoriums at select screening locations."
+        ]
+      },
+      {
+        "h": "Growing Demand for Additional Screenings",
+        "p": [
+          "With several initial screenings completely sold out, fans and moviegoers are actively requesting an increase in showtimes. Exhibitors are facing mounting pressure to expand the film's footprint to accommodate eager crowds.",
+          "This strong turnout highlights the enduring pull of the classic feature, proving that audiences still cherish the opportunity to view grand family sagas on the big screen."
+        ]
+      },
+      {
+        "h": "Timing and Anniversary Context",
+        "p": [
+          "The theatrical return coincides with the lead-up to the official milestone of twenty-five years since the movie's premiere on December 14, 2001. Director Karan Johar previously announced the special re-release earlier in the month.",
+          "Fans have been encouraged to revisit the emotional journey of the Raichand household, bringing a wave of nostalgia back to modern box offices."
+        ]
+      },
+      {
+        "h": "An Iconic Star-Studded Cast",
+        "p": [
+          "The classic drama boasts an ensemble cast featuring legendary and prominent actors including Amitabh Bachchan, Jaya Bachchan, Shah Rukh Khan, Kajol, Hrithik Roshan, and Kareena Kapoor Khan.",
+          "Each principal performer contributed to unforgettable cinematic moments, from romantic arcs to dramatic family reconciliations that continue to resonate with viewers today."
+        ]
+      },
+      {
+        "h": "Memorable Characters and Cultural Impact",
+        "p": [
+          "Decades after its premiere, specific elements of the story remain firmly embedded in popular culture, notably Kareena Kapoor Khan's iconic portrayal of Poo.",
+          "The overarching narrative following Rahul and Anjali alongside Rohan's quest for family unity keeps drawing spectators back into theaters."
+        ]
+      },
+      {
+        "h": "Music and Legacy",
+        "p": [
+          "Beyond the dramatic performances and familial themes, the musical numbers such as Bole Chudiyan remain a vital part of the movie's enduring appeal.",
+          "The current theatrical response reinforces the film's legacy as a cornerstone of modern Indian commercial cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kabhi Khushi Kabhie Gham returned to theaters on December 11, 2026, to celebrate 25 years since its original December 14, 2001 release. The houseful shows across India have sparked high demand for additional screenings of the Karan Johar film."
+        ]
+      }
+    ],
+    "facts": [
+      "Kabhi Khushi Kabhie Gham re-released in theaters on December 11, 2026.",
+      "The film originally released on December 14, 2001.",
+      "The re-release marks 25 years of the film in cinema.",
+      "The film stars Amitabh Bachchan, Jaya Bachchan, Shah Rukh Khan, Kajol, Hrithik Roshan, and Kareena Kapoor Khan.",
+      "The film was directed by Karan Johar."
+    ],
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Shah Rukh Khan",
+        "Kajol",
+        "Amitabh Bachchan",
+        "Jaya Bachchan",
+        "Hrithik Roshan",
+        "Kareena Kapoor Khan"
+      ],
+      "titles": [
+        "Kabhi Khushi Kabhie Gham"
+      ]
+    },
+    "keywords": [
+      "Kabhi Khushi Kabhie Gham",
+      "K3G re-release",
+      "Karan Johar",
+      "Shah Rukh Khan Kajol"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2017/08/Never-miss-an-update-new-02.png",
+        "caption": "Kabhi Khushi Kabhie Gham Re-Release: Houseful Shows Spark Demand For More Screenings",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 14:40:00 +0000"
   }
 };

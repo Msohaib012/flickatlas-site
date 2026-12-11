@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-11T16:05:46Z",
+  "generated": "2026-12-11T16:56:22Z",
   "realtime": {
-    "active_users": 14
+    "active_users": 9
   },
   "today": {
-    "users": 757,
-    "pageviews": 751,
-    "sessions": 756,
-    "avg_session_seconds": 4.0
+    "users": 767,
+    "pageviews": 761,
+    "sessions": 766,
+    "avg_session_seconds": 4.1
   },
   "last7": {
-    "users": 3756,
-    "pageviews": 3927,
-    "sessions": 3773,
+    "users": 3766,
+    "pageviews": 3937,
+    "sessions": 3783,
     "avg_session_seconds": 6.6
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 1673,
+      "views": 1675,
       "avg_time_seconds": 2.7
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 907,
+      "views": 911,
       "avg_time_seconds": 4.5
     },
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 3607,
-      "users": 3603
+      "sessions": 3620,
+      "users": 3613
     },
     {
       "source": "(not set)",
@@ -113,11 +113,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 896
+      "users": 899
     },
     {
       "country": "Singapore",
-      "users": 816
+      "users": 817
     },
     {
       "country": "Hong Kong",
@@ -125,7 +125,7 @@
     },
     {
       "country": "Brazil",
-      "users": 365
+      "users": 366
     },
     {
       "country": "Indonesia",
@@ -137,11 +137,11 @@
     },
     {
       "country": "China",
-      "users": 142
+      "users": 143
     },
     {
       "country": "Argentina",
-      "users": 125
+      "users": 126
     },
     {
       "country": "Germany",
@@ -155,11 +155,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 3702
+      "users": 3711
     },
     {
       "device": "mobile",
-      "users": 52
+      "users": 53
     },
     {
       "device": "tablet",
