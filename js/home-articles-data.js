@@ -39,6 +39,192 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 11 Dec 2026 16:49:26 +0200"
   },
+  "1vlkhuq": {
+    "id": "1vlkhuq",
+    "type": "news",
+    "headline": "MrBeast Faces Backlash in Rome After Renting the Colosseum for Beast Games Season 3",
+    "dek": "Popular YouTuber Jimmy Donaldson has drawn sharp criticism from local officials and citizens following the production of his Amazon Prime Video unscripted series inside the historic Italian landmark.",
+    "entities": {
+      "people": [
+        "Jimmy Donaldson",
+        "Massimiliano Smeriglio",
+        "Simone Quilici",
+        "Emperor Domitian"
+      ],
+      "titles": [
+        "Beast Games"
+      ]
+    },
+    "keywords": [
+      "MrBeast",
+      "Beast Games",
+      "Rome Colosseum",
+      "Jimmy Donaldson"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Mr-Beast.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "MrBeast Faces Backlash in Rome After Renting the Colosseum for Beast Games Season 3",
+        "source": "Variety"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 13:10:39 +0000"
+  },
+  "1w217g5": {
+    "id": "1w217g5",
+    "type": "news",
+    "headline": "Shashwat Sachdev Partners With Marvel Studios For Avengers Doomsday India Anthem",
+    "dek": "National Award-winning composer Shashwat Sachdev has joined forces with Marvel Studios to craft an India-focused anthem titled Vailiyaan De Sardaar for Avengers: Doomsday, featuring Jasmine Sandlas, Token, and Ellisar.",
+    "entities": {
+      "people": [
+        "Shashwat Sachdev",
+        "Jasmine Sandlas",
+        "Token",
+        "Ellisar",
+        "Alok Jain",
+        "Robert Downey Jr.",
+        "Anthony Russo",
+        "Joe Russo",
+        "Stephen McFeely",
+        "Michael Waldron",
+        "Kevin Feige",
+        "Louis D'Esposito",
+        "Jonathan Schwartz",
+        "Lauren Shuler Donner",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach",
+        "Wyatt Russell",
+        "Channing Tatum",
+        "Simu Liu",
+        "Hayley Atwell",
+        "Tom Hiddleston",
+        "James Marsden",
+        "Joseph Quinn",
+        "Sebastian Stan",
+        "David Harbour",
+        "Letitia Wright",
+        "Lewis Pullman",
+        "Kelsey Grammer",
+        "Kathryn Newton",
+        "Danny Ramirez",
+        "Winston Duke",
+        "Alan Cumming",
+        "Hannah John-Kamen",
+        "Rebecca Romijn",
+        "Hailee Steinfeld",
+        "Tenoch Huerta Mejia",
+        "Mabel Cadena",
+        "Alex Livinalli",
+        "Ian McKellen",
+        "Patrick Stewart"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dhurandhar",
+        "Dhurandhar 2"
+      ]
+    },
+    "keywords": [
+      "Shashwat Sachdev Avengers Doomsday",
+      "Vailiyaan De Sardaar anthem",
+      "Avengers Doomsday India release date",
+      "Jasmine Sandlas Token Marvel song"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/Shashwat__1796990230444_gi0p_1796990239279_VdMy_42593850-faf2-43b3-929e-c8d754eae4b5_Ylty.jpg",
+        "caption": "Shashwat Sachdev Partners With Marvel Studios For Avengers Doomsday India Anthem",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 18:38:35 +0530"
+  },
+  "yf7ff4": {
+    "id": "yf7ff4",
+    "type": "news",
+    "headline": "Benedict Cumberbatch Hints at Doctor Strange Return in Upcoming Avengers Films",
+    "dek": "The Marvel actor seemingly let slip during an unusual interview context that he will reprise his role as Doctor Strange in Avengers: Doomsday and Avengers: Secret Wars.",
+    "entities": {
+      "people": [
+        "Benedict Cumberbatch",
+        "Robert Downey Jr.",
+        "Elizabeth Olsen",
+        "Kevin Feige",
+        "Terry Matalas"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Spider-Man: Brand New Day",
+        "VisionQuest"
+      ]
+    },
+    "keywords": [
+      "Benedict Cumberbatch Doctor Strange",
+      "Avengers Doomsday",
+      "Avengers Secret Wars",
+      "Kevin Feige Marvel"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/ZbJZseBwTX3a59PwSjNLQd-1920-80.jpg",
+        "caption": "Benedict Cumberbatch Hints at Doctor Strange Return in Upcoming Avengers Films",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 13:02:02 +0000"
+  },
+  "fwg6nz": {
+    "id": "fwg6nz",
+    "type": "news",
+    "headline": "Marvel Expands Avengers: Doomsday Watchlist with Late Ms. Marvel Addition",
+    "dek": "Marvel Studios has added another essential title to the preparation list for Avengers: Doomsday, bringing Iman Vellani's Ms. Marvel into the official lineup.",
+    "entities": {
+      "people": [
+        "Sean Morrison",
+        "Iman Vellani",
+        "Doctor Doom",
+        "Brie Larson",
+        "Carol Danvers",
+        "Monica Rambeau",
+        "Kate Bishop",
+        "Hailee Steinfeld",
+        "Andy Behbakht",
+        "Bisha K. Ali"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Thunderbolts",
+        "Wonder Man",
+        "Deadpool Wolverine",
+        "Ms. Marvel",
+        "The Marvels",
+        "Spider-Man: Brand New Day",
+        "Hawkeye"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Iman Vellani",
+      "Ms Marvel",
+      "The Marvels",
+      "Kamala Khan"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/loki-looking-at-steve-in-avengers-endgame-encore.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Marvel Expands Avengers: Doomsday Watchlist with Late Ms. Marvel Addition",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 13:00:18 GMT"
+  },
   "jep04u": {
     "id": "jep04u",
     "type": "news",
@@ -4697,155 +4883,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-10T14:53:45+05:30"
   },
-  "50fdcn": {
-    "id": "50fdcn",
-    "type": "news",
-    "headline": "Allahabad High Court Orders CCPA To Wrap Up Celebrity Pan Masala Probe",
-    "dek": "The Lucknow bench of the Allahabad High Court has instructed the Central Consumer Protection Authority to finalize its investigation into high-profile advertisements for gutkha and pan masala within three months.",
-    "entities": {
-      "people": [
-        "Amitabh Bachchan",
-        "Shah Rukh Khan",
-        "Salman Khan",
-        "Akshay Kumar",
-        "Ajay Devgn",
-        "Hrithik Roshan",
-        "Tiger Shroff",
-        "Saif Ali Khan",
-        "Ranveer Singh",
-        "Kapil Dev",
-        "Sunil Gavaskar",
-        "Virender Sehwag",
-        "Chris Gayle",
-        "Rajan Roy",
-        "A K Chaudhary",
-        "Motilal Yadav"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Amitabh Bachchan pan masala ads",
-      "Shah Rukh Khan pan masala investigation",
-      "Allahabad High Court CCPA probe",
-      "pan masala advertisements PIL"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136616219,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Allahabad High Court Orders CCPA To Wrap Up Celebrity Pan Masala Probe",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-10T13:59:42+05:30"
-  },
-  "1uukphv": {
-    "id": "1uukphv",
-    "type": "news",
-    "headline": "The Melody Of Love Episodes 22-23 Release: Yang Yang Faces Danger And Shao Yi Steps In",
-    "dek": "As The Melody Of Love reaches its halfway mark, episodes 22 and 23 bring new perils for Yang Yang and tense confrontations involving Master Situ.",
-    "entities": {
-      "people": [
-        "Yang Yang",
-        "Shao Yi",
-        "Li Yi Tong",
-        "Chen Xin Hai",
-        "Master Situ",
-        "A'li",
-        "Zhaoshuang",
-        "Mitu"
-      ],
-      "titles": [
-        "The Melody Of Love",
-        "Gu Le Feng Hua Lu",
-        "Feng Hua Lu"
-      ]
-    },
-    "keywords": [
-      "The Melody Of Love",
-      "Li Yi Tong",
-      "Chen Xin Hai",
-      "The Melody Of Love episodes 22 23"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-10t135242-823-31431796890967.jpg",
-        "caption": "The Melody Of Love Episodes 22-23 Release: Yang Yang Faces Danger And Shao Yi Steps In",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 13:53:09 +0530"
-  },
-  "npxdfr": {
-    "id": "npxdfr",
-    "type": "news",
-    "headline": "Rajkummar Rao and Keerthy Suresh's 'Raftaar' Postponed to February 2027",
-    "dek": "Amazon MGM Studios has delayed the theatrical arrival of Raftaar, pushing the Rajkummar Rao and Keerthy Suresh starrer from October 2026 to February 2027.",
-    "entities": {
-      "people": [
-        "Rajkummar Rao",
-        "Keerthy Suresh",
-        "Aditya Nimbalkar",
-        "Patralekhaa",
-        "Anurag Thakur",
-        "Rohan Verma",
-        "Tanya Maniktala",
-        "Rajat Kapoor",
-        "Rohan Narula",
-        "Tarun Bali",
-        "Tiger Shroff"
-      ],
-      "titles": [
-        "Raftaar",
-        "Hitman",
-        "Prahaar - The Ujjwal Nikam Story",
-        "Bhool Chuk Maaf",
-        "Stree 2"
-      ]
-    },
-    "keywords": [
-      "Rajkummar Rao Raftaar",
-      "Keerthy Suresh Raftaar",
-      "Amazon MGM Studios Raftaar",
-      "Raftaar release date"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029028.jpg",
-        "caption": "Rajkummar Rao and Keerthy Suresh's 'Raftaar' Postponed to February 2027",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 08:16:46 +0000"
-  },
-  "1aq2x6r": {
-    "id": "1aq2x6r",
-    "type": "news",
-    "headline": "Madhuri Dixit Announces First Ever ₹1 Crore Winner on Kon Honar Crorepati",
-    "dek": "Mumbai resident Dilip Kulkarni makes history as the first contestant to win ₹1 crore on the Marathi quiz show Kon Honar Crorepati during Madhuri Dixit's debut season as host.",
-    "entities": {
-      "people": [
-        "Madhuri Dixit",
-        "Dilip Kulkarni"
-      ],
-      "titles": [
-        "Kon Honar Crorepati"
-      ]
-    },
-    "keywords": [
-      "Kon Honar Crorepati",
-      "Madhuri Dixit",
-      "Dilip Kulkarni",
-      "Kon Honar Crorepati winner"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/tv1_1753008002709_1753008018560.jpeg",
-        "caption": "Madhuri Dixit Announces First Ever ₹1 Crore Winner on Kon Honar Crorepati",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 13:30:47 +0530"
-  },
   "1o5k4ca": {
     "id": "1o5k4ca",
     "type": "news",
@@ -5271,6 +5308,43 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-07T16:35:31+05:30"
   },
+  "1x7wmim": {
+    "id": "1x7wmim",
+    "type": "news",
+    "headline": "Park Eun-Bin and Kim Jae-Won to Star in MBC Period Drama Dog Flowers Live in the Palace",
+    "dek": "The acclaimed actors have been confirmed as the lead pair for a new historical romance series set in an alternate Goryeo era, directed by Jung Ji-Hyun and adapted by writer Lee Hyang-Hee.",
+    "entities": {
+      "people": [
+        "Park Eun-Bin",
+        "Kim Jae-Won",
+        "Yun Tae-Ru",
+        "Jung Ji-Hyun",
+        "Lee Hyang-Hee",
+        "Gae-Ri",
+        "Wang-Eon"
+      ],
+      "titles": [
+        "Dog Flowers Live in the Palace",
+        "Gungeneun Gaeggeuki Sanda",
+        "Dear Hyeri",
+        "Soul Mechanic"
+      ]
+    },
+    "keywords": [
+      "Park Eun-Bin Kim Jae-Won Dog Flowers Live in the Palace",
+      "Dog Flowers Live in the Palace MBC period drama",
+      "Park Eun-Bin Kim Jae-Won historical romance",
+      "Dog Flowers Live in the Palace Goryeo era"
+    ],
+    "images": [
+      {
+        "url": "https://blog.asianwiki.com/wp-content/uploads/2026/12/Dog-Flowers-Live-in-the-Palace-SM1.jpg",
+        "caption": "Park Eun-Bin and Kim Jae-Won to Star in MBC Period Drama Dog Flowers Live in the Palace",
+        "source": "AsianWiki"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 01:58:51 +0000"
+  },
   "1ovcvza": {
     "id": "1ovcvza",
     "type": "news",
@@ -5380,51 +5454,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T15:00:27Z"
-  },
-  "1pqpcb": {
-    "id": "1pqpcb",
-    "type": "news",
-    "headline": "Celine Dion Fans Slam 'Shambles' Presale for BST Hyde Park Shows",
-    "dek": "Supporters eager to secure tickets for Celine Dion's upcoming London concerts faced website crashes and payment failures during the initial American Express presale.",
-    "entities": {
-      "people": [
-        "Celine Dion",
-        "Niomi Harris",
-        "Alison Boshoff",
-        "Robert Jobson",
-        "Jana Hocking",
-        "Marlyne Barrett",
-        "Timothy Busfield",
-        "Elizabeth Holmes",
-        "Billy Evans",
-        "Troy Aikman",
-        "Joe Buck",
-        "Jesse Eisenberg",
-        "Luigi Mangione",
-        "Amanda Seyfried",
-        "Nathan Fielder",
-        "Karoline Leavitt",
-        "Trump",
-        "Pope Francis",
-        "Diana",
-        "Harry",
-        "Meghan",
-        "Charles"
-      ],
-      "titles": [
-        "My Heart Will Go On",
-        "The Power of Love",
-        "Chicago Med"
-      ]
-    },
-    "keywords": [
-      "Celine Dion BST Hyde Park",
-      "Celine Dion tickets presale shambles",
-      "Celine Dion London concerts 2027",
-      "Celine Dion American Express presale"
-    ],
-    "images": [],
-    "published": "2026-12-06T04:52:18Z"
   },
   "1yobmv": {
     "id": "1yobmv",

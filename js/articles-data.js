@@ -402141,5 +402141,423 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 11:08:14 +0000"
+  },
+  "yf7ff4": {
+    "id": "yf7ff4",
+    "type": "news",
+    "headline": "Benedict Cumberbatch Hints at Doctor Strange Return in Upcoming Avengers Films",
+    "dek": "The Marvel actor seemingly let slip during an unusual interview context that he will reprise his role as Doctor Strange in Avengers: Doomsday and Avengers: Secret Wars.",
+    "body": [
+      {
+        "h": "The Accidental Tease",
+        "p": [
+          "Marvel Cinematic Universe actor Benedict Cumberbatch recently generated immense buzz among superhero enthusiasts by appearing to confirm his return as Doctor Strange. In a rather unconventional setting, the acclaimed performer spoke during an interview with Arsenal Football Club, where his upcoming commitments became a topic of discussion.",
+          "While chatting with the club, the host introduced him by mentioning a movie titled Doomsday arriving soon, a remark that Cumberbatch chose not to dispute. When questioned about his demanding schedule, the star responded by admitting he could not discuss the project openly."
+        ]
+      },
+      {
+        "h": "Mysterious Remarks About Next Year",
+        "p": [
+          "Elaborating further on his upcoming professional calendar, the actor provided additional hints regarding his schedule for the following year. He mentioned having no professional obligations until after the New Year period.",
+          "Furthermore, he noted that he was currently preparing for a couple of projects slated for the next year, describing them as a slow burn. Specifically, he identified one as a theatrical play and another as an unspecified film he might or might not be involved in, playfully insisting he needed to maintain secrecy."
+        ]
+      },
+      {
+        "h": "Context from Previous Teasers",
+        "p": [
+          "Although the comment came from a surprising sports interview, fans already had strong reasons to suspect the character's return. A post-credits sequence featured in the Spider-Man: Brand New Day re-release previously indicated that Doctor Strange would find himself hunted down by Robert Downey Jr.'s character, Doctor Doom.",
+          "This latest slip essentially solidifies expectations that audiences will witness the master of the mystic arts across both upcoming Avengers features, especially since the second installment is scheduled to film next year."
+        ]
+      },
+      {
+        "h": "Additional Character Surprises",
+        "p": [
+          "Doctor Strange is not the only familiar face anticipated to make a major comeback in these massive crossover events. Another confirmed character return for Doomsday is Elizabeth Olsen's Wanda Maximoff, who was brought back by Doom during the post-credits scene of VisionQuest.",
+          "Marvel studio head Kevin Feige recently discussed the inclusion of Wanda, explaining that an opportunity arose during the production of Doomsday to add that specific sequence. He credited the decision to showrunner Terry Matalas, whose persistent vision aimed to deliver what viewers wanted to see."
+        ]
+      },
+      {
+        "h": "Release Timelines and Schedules",
+        "p": [
+          "The anticipation surrounding the overarching Marvel storyline continues to mount as release dates draw closer. Avengers: Doomsday is scheduled to premiere this December 16 in the United Kingdom and December 18 in the United States.",
+          "As followers await further official announcements regarding the massive multi-project arc, guides to upcoming Marvel cinematic and television releases continue to highlight everything the studio has prepared for the future."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Benedict Cumberbatch seemingly confirmed his return as Doctor Strange in Avengers: Doomsday and Avengers: Secret Wars during an interview with Arsenal Football Club. This accidental confirmation aligns with previous clues from post-credits scenes and studio statements regarding the sprawling Marvel slate."
+        ]
+      }
+    ],
+    "facts": [
+      "Benedict Cumberbatch spoke in an interview with Arsenal Football Club.",
+      "Avengers: Doomsday releases on December 16 in the UK and December 18 in the US.",
+      "Robert Downey Jr. plays Doctor Doom.",
+      "Elizabeth Olsen returns as Wanda Maximoff.",
+      "Kevin Feige and Terry Matalas discussed the Wanda sequence."
+    ],
+    "entities": {
+      "people": [
+        "Benedict Cumberbatch",
+        "Robert Downey Jr.",
+        "Elizabeth Olsen",
+        "Kevin Feige",
+        "Terry Matalas"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Spider-Man: Brand New Day",
+        "VisionQuest"
+      ]
+    },
+    "keywords": [
+      "Benedict Cumberbatch Doctor Strange",
+      "Avengers Doomsday",
+      "Avengers Secret Wars",
+      "Kevin Feige Marvel"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/ZbJZseBwTX3a59PwSjNLQd-1920-80.jpg",
+        "caption": "Benedict Cumberbatch Hints at Doctor Strange Return in Upcoming Avengers Films",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 13:02:02 +0000"
+  },
+  "1w217g5": {
+    "id": "1w217g5",
+    "type": "news",
+    "headline": "Shashwat Sachdev Partners With Marvel Studios For Avengers Doomsday India Anthem",
+    "dek": "National Award-winning composer Shashwat Sachdev has joined forces with Marvel Studios to craft an India-focused anthem titled Vailiyaan De Sardaar for Avengers: Doomsday, featuring Jasmine Sandlas, Token, and Ellisar.",
+    "body": [
+      {
+        "h": "Collaboration With Marvel Studios",
+        "p": [
+          "National Award-winning music composer Shashwat Sachdev has teamed up with Marvel Studios to produce a specialized India-centric promotional track for the upcoming blockbuster Avengers: Doomsday. This unique musical project blends traditional Indian folk traditions, notably from Punjabi and Hindi cultural roots, with contemporary global rhythms to deliver a fresh international appeal.",
+          "The newly curated anthem, titled Vailiyaan De Sardaar, has been designed specifically for the studio's extensive marketing campaign in India. To ensure a wide reach across different linguistic demographics, the track is slated for release in Hindi, Tamil, and Telugu."
+        ]
+      },
+      {
+        "h": "Featured Artists And Musical Style",
+        "p": [
+          "The anthem brings together a diverse lineup of international and domestic musical talent. Acclaimed singer Jasmine Sandlas lends her distinctive vocals alongside American hip-hop artist Token and musical collaborator Ellisar.",
+          "By merging indigenous folk motifs with modern beats, the creative team aimed to construct a sound that mirrors the rich diversity and high energy of Indian audiences while staying true to the grand scale of the Marvel Cinematic Universe."
+        ]
+      },
+      {
+        "h": "Composer Perspective",
+        "p": [
+          "Discussing the artistic vision behind the composition, Shashwat Sachdev emphasized the thematic importance of togetherness that defines the superhero ensemble. He expressed his desire to give listeners a memorable line that they could easily share and sing with one another.",
+          "The two-time National Award-winning musician noted that his favorite element in the track revolves around the sense of collective courage, drawing a parallel to how ordinary individuals find strength when standing alongside their peers."
+        ]
+      },
+      {
+        "h": "JioStar On Regional Engagement",
+        "p": [
+          "Alok Jain, Head of Hindi and English Entertainment Business for Streaming, TV, and Studios at JioStar, shared insights regarding the promotional strategy. He highlighted the phenomenal response and early excitement witnessed from fans across the nation as the release date approaches.",
+          "According to Jain, music serves as an unmatched medium to bridge geographical boundaries and unite crowds through shared emotions, allowing followers to participate directly in the cinematic event through the newly minted anthem."
+        ]
+      },
+      {
+        "h": "Recent Musical Success",
+        "p": [
+          "The announcement arrives during a particularly robust year for Sachdev, whose work on the musical scores for Dhurandhar and Dhurandhar 2 has commanded substantial attention across numerous digital streaming platforms throughout 2026.",
+          "This ongoing commercial momentum has further cemented his standing in the industry as a versatile composer capable of handling massive cinematic brands and local projects alike."
+        ]
+      },
+      {
+        "h": "Overview Of Avengers: Doomsday",
+        "p": [
+          "Avengers: Doomsday has generated massive anticipation among film enthusiasts, amplified further by robust advance ticket sales figures. A major talking point for the feature is the notable return of Robert Downey Jr. to the franchise, stepping into a brand-new role as Doctor Doom.",
+          "Directed by Anthony and Joe Russo and written by Stephen McFeely and Michael Waldron, the movie follows heroes from three distinct universes as they unite against an unprecedented existential threat."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "The feature boasts an expansive ensemble cast including Chris Evans, Chris Hemsworth, Pedro Pascal, Florence Pugh, Tom Hiddleston, and many others. Produced by Kevin Feige and his team, the feature is scheduled to premiere in Indian cinemas on December 17, 2026, arriving a day ahead of its official United States theatrical rollout.",
+          "Audiences in India will be able to experience the title in multiple languages including English, Hindi, Tamil, and Telugu, alongside premium presentation formats such as Infinity Vision."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Composer Shashwat Sachdev has collaborated with Marvel Studios to produce an India-centric anthem titled Vailiyaan De Sardaar for the upcoming film Avengers: Doomsday, featuring Jasmine Sandlas and Token. The track blends Indian folk influences with contemporary beats and will release in Hindi, Tamil, and Telugu ahead of the movie's theatrical premiere on December 17, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Shashwat Sachdev collaborated with Marvel Studios on an anthem for Avengers: Doomsday.",
+      "The anthem is titled Vailiyaan De Sardaar.",
+      "Artists featured on the track include Jasmine Sandlas, Token, and Ellisar.",
+      "The track will be released in Hindi, Tamil, and Telugu.",
+      "Alok Jain is the Head of Hindi and English Entertainment Business at JioStar.",
+      "Avengers: Doomsday releases in Indian cinemas on December 17, 2026.",
+      "Robert Downey Jr. returns to the Marvel Cinematic Universe as Doctor Doom.",
+      "The film is directed by Anthony and Joe Russo."
+    ],
+    "entities": {
+      "people": [
+        "Shashwat Sachdev",
+        "Jasmine Sandlas",
+        "Token",
+        "Ellisar",
+        "Alok Jain",
+        "Robert Downey Jr.",
+        "Anthony Russo",
+        "Joe Russo",
+        "Stephen McFeely",
+        "Michael Waldron",
+        "Kevin Feige",
+        "Louis D'Esposito",
+        "Jonathan Schwartz",
+        "Lauren Shuler Donner",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach",
+        "Wyatt Russell",
+        "Channing Tatum",
+        "Simu Liu",
+        "Hayley Atwell",
+        "Tom Hiddleston",
+        "James Marsden",
+        "Joseph Quinn",
+        "Sebastian Stan",
+        "David Harbour",
+        "Letitia Wright",
+        "Lewis Pullman",
+        "Kelsey Grammer",
+        "Kathryn Newton",
+        "Danny Ramirez",
+        "Winston Duke",
+        "Alan Cumming",
+        "Hannah John-Kamen",
+        "Rebecca Romijn",
+        "Hailee Steinfeld",
+        "Tenoch Huerta Mejia",
+        "Mabel Cadena",
+        "Alex Livinalli",
+        "Ian McKellen",
+        "Patrick Stewart"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dhurandhar",
+        "Dhurandhar 2"
+      ]
+    },
+    "keywords": [
+      "Shashwat Sachdev Avengers Doomsday",
+      "Vailiyaan De Sardaar anthem",
+      "Avengers Doomsday India release date",
+      "Jasmine Sandlas Token Marvel song"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/Shashwat__1796990230444_gi0p_1796990239279_VdMy_42593850-faf2-43b3-929e-c8d754eae4b5_Ylty.jpg",
+        "caption": "Shashwat Sachdev Partners With Marvel Studios For Avengers Doomsday India Anthem",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 18:38:35 +0530"
+  },
+  "fwg6nz": {
+    "id": "fwg6nz",
+    "type": "news",
+    "headline": "Marvel Expands Avengers: Doomsday Watchlist with Late Ms. Marvel Addition",
+    "dek": "Marvel Studios has added another essential title to the preparation list for Avengers: Doomsday, bringing Iman Vellani's Ms. Marvel into the official lineup.",
+    "body": [
+      {
+        "h": "Expanding the Watchlist",
+        "p": [
+          "Just over a week prior to its theatrical arrival, the monumental crossover project Avengers: Doomsday has seen its necessary preparatory watchlist expand once again. Fans aiming to absorb every narrative detail before the premiere must now account for additional backstory involving the wider Marvel Cinematic Universe.",
+          "With a massive ensemble featuring established heroes, team iterations, and multiversal figures facing Doctor Doom, the requirement for homework has grown significantly heavier for devoted followers."
+        ]
+      },
+      {
+        "h": "Iman Vellani Joins the Fray",
+        "p": [
+          "In a late confirmation from Marvel Studios, actress Iman Vellani has been locked in to reprise her role as Kamala Khan, also known as Ms. Marvel, within the upcoming team-up film.",
+          "This marks her inaugural live-action appearance as the character since her outing in the 2023 feature film, prompting viewers to revisit her origins before watching the main event."
+        ]
+      },
+      {
+        "h": "Why Ms. Marvel is Essential",
+        "p": [
+          "The six-episode Disney+ miniseries centering on the young hero now stands as crucial viewing to fully grasp her powers and the mysterious bangles driving her abilities.",
+          "Furthermore, the show establishes her deep fandom connection with Captain Marvel, laying foundational character traits that will influence her actions against Doctor Doom."
+        ]
+      },
+      {
+        "h": "The Connection to Carol Danvers",
+        "p": [
+          "Recent plot developments indicate that Captain Marvel has been abducted by Doctor Doom, leaving her close ally Kamala with strong motivations to participate in the rescue mission.",
+          "Given that Monica Rambeau remains stranded in an alternate reality, Kamala's role becomes pivotal in mobilizing efforts to locate and free Carol Danvers."
+        ]
+      },
+      {
+        "h": "Revisiting The Marvels",
+        "p": [
+          "Alongside her solo series, the feature film The Marvels is now established as mandatory viewing to understand the emotional core driving Kamala's quest in the new crossover.",
+          "The movie explores the initial meeting between Kamala and Carol, introduces the second quantum-entangled bangle, and depicts the early recruitment phase for a new superhero roster."
+        ]
+      },
+      {
+        "h": "Broader Implications for the Roster",
+        "p": [
+          "The narrative threads established in past streaming projects and feature films tie directly into recent casting confirmations, including Kate Bishop.",
+          "As the ensemble cast continues to solidify, understanding these interconnected character introductions ensures audiences will not miss vital context when facing the overarching threat of Doctor Doom."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios confirmed that Iman Vellani will feature as Ms. Marvel in Avengers: Doomsday, making both her Disney+ series and The Marvels essential pre-watch material. The late casting addition highlights Kamala Khan's important connection to Captain Marvel and her upcoming role in the fight against Doctor Doom."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday has a release date of December 18, 2026.",
+      "Iman Vellani plays Kamala Khan, also known as Ms. Marvel.",
+      "The Marvels was released in 2023.",
+      "Ms. Marvel is a six-episode streaming miniseries."
+    ],
+    "entities": {
+      "people": [
+        "Sean Morrison",
+        "Iman Vellani",
+        "Doctor Doom",
+        "Brie Larson",
+        "Carol Danvers",
+        "Monica Rambeau",
+        "Kate Bishop",
+        "Hailee Steinfeld",
+        "Andy Behbakht",
+        "Bisha K. Ali"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Thunderbolts",
+        "Wonder Man",
+        "Deadpool Wolverine",
+        "Ms. Marvel",
+        "The Marvels",
+        "Spider-Man: Brand New Day",
+        "Hawkeye"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Iman Vellani",
+      "Ms Marvel",
+      "The Marvels",
+      "Kamala Khan"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/loki-looking-at-steve-in-avengers-endgame-encore.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Marvel Expands Avengers: Doomsday Watchlist with Late Ms. Marvel Addition",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 13:00:18 GMT"
+  },
+  "1vlkhuq": {
+    "id": "1vlkhuq",
+    "type": "news",
+    "headline": "MrBeast Faces Backlash in Rome After Renting the Colosseum for Beast Games Season 3",
+    "dek": "Popular YouTuber Jimmy Donaldson has drawn sharp criticism from local officials and citizens following the production of his Amazon Prime Video unscripted series inside the historic Italian landmark.",
+    "body": [
+      {
+        "h": "The Controversy at the Colosseum",
+        "p": [
+          "Jimmy Donaldson, widely known as the internet personality MrBeast, has run into heavy criticism in Rome after securing the iconic Colosseum for the production of Beast Games Season 3. His company, Momentum Showdowns, reportedly spent two million euros to film the latest installment of the reality competition format inside the ancient Roman structure.",
+          "The decision to use the famous historical monument for an unscripted streaming show triggered an immediate wave of disapproval from local authorities and residents alike. The project brings the popular YouTube creator's distinct style of massive-scale entertainment directly into one of antiquity's most protected and revered archaeological sites."
+        ]
+      },
+      {
+        "h": "Scale and Platform Details",
+        "p": [
+          "Beast Games is recognized as Amazon Prime Video's most-watched unscripted series to date. For the upcoming third season, the production gathered a competitor representing each of the one hundred and ninety-six nations to battle for a grand prize of five million dollars.",
+          "The creator took to social media to highlight the unusual nature of the shoot, noting that competitive games had not been played at the venue for fifteen hundred years. The new season is scheduled to make its streaming debut globally on Prime Video."
+        ]
+      },
+      {
+        "h": "Local Political Outrage",
+        "p": [
+          "Rome's city councillor for culture, Massimiliano Smeriglio, voiced strong opposition regarding the permission granted for the shoot. He publicly argued that the Colosseum serves as the ultimate symbol of Rome across the globe and warned that featuring it in a reality program could harm the city's overall reputation.",
+          "Furthermore, Smeriglio expressed frustration that municipal authorities were kept in the dark about the production. He has formally requested that Italy's culture minister address the situation and answer questions in parliament regarding how the approval was secured."
+        ]
+      },
+      {
+        "h": "Public Reaction and Social Media Criticism",
+        "p": [
+          "Beyond official political channels, the use of the ancient landmark provoked a heavy backlash from Roman citizens on social media platforms. Many locals questioned the appropriateness of utilizing a protected archaeological heritage site for a modern digital reality competition.",
+          "The blending of ancient history with contemporary internet culture drew sharp divides, with everyday residents expressing concern over the commercialization of Rome's most treasured historical landmarks for entertainment purposes."
+        ]
+      },
+      {
+        "h": "Defense From Park Management",
+        "p": [
+          "In response to the mounting public pressure, Simone Quilici, the director of the Colosseum Archaeological Park, stepped forward to defend the decision to host the production. He explained that all filming activities took place during the summer months at night to minimize disruption.",
+          "Quilici also maintained that strict checks were implemented to guarantee the historic structure sustained zero damage. He drew a parallel to history, suggesting that the spirit of these modern games is not entirely foreign to the gladiatorial contests, animal fights, and staged naval battles that once entertained audiences there millennia ago."
+        ]
+      },
+      {
+        "h": "Allocation of the Rental Fee",
+        "p": [
+          "The substantial two million euro fee collected from the production has been officially designated for cultural preservation work. Specifically, the funds are set aside for the restoration of the nearby Palatine Museum.",
+          "The Palatine Museum focuses on the prehistoric origins of Rome and is housed within a nineteenth-century former convent built directly over Emperor Domitian's palace inside the archaeological park."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "YouTuber Jimmy Donaldson faced intense backlash in Rome after his company rented the Colosseum for two million euros to film the latest season of Amazon Prime Video's Beast Games. While city officials and citizens criticized the production and demanded answers from the culture minister, park management defended the night shoot and stated the funds will restore the Palatine Museum."
+        ]
+      }
+    ],
+    "facts": [
+      "Jimmy Donaldson is known as MrBeast",
+      "Momentum Showdowns spent 2 million euros ($2.1 million) to shoot Beast Games Season 3",
+      "The new season features one person from each of 196 nations competing for $5 million",
+      "Beast Games streams on Amazon Prime Video",
+      "Massimiliano Smeriglio is Rome's city councillor for culture",
+      "Simone Quilici is the director of the Colosseum Archaeological Park",
+      "The 2 million euro fee is set aside for the restoration of the Palatine Museum"
+    ],
+    "entities": {
+      "people": [
+        "Jimmy Donaldson",
+        "Massimiliano Smeriglio",
+        "Simone Quilici",
+        "Emperor Domitian"
+      ],
+      "titles": [
+        "Beast Games"
+      ]
+    },
+    "keywords": [
+      "MrBeast",
+      "Beast Games",
+      "Rome Colosseum",
+      "Jimmy Donaldson"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Mr-Beast.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "MrBeast Faces Backlash in Rome After Renting the Colosseum for Beast Games Season 3",
+        "source": "Variety"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 13:10:39 +0000"
   }
 };
