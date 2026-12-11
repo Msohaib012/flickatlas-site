@@ -405921,5 +405921,438 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-11T21:52:39Z"
+  },
+  "buln72": {
+    "id": "buln72",
+    "type": "news",
+    "headline": "Yashvardhan Ahuja Steps Into Bollywood With Hero Ki Horrorine",
+    "dek": "Govinda and Sunita Ahuja's son Yashvardhan Ahuja is preparing for his cinematic entry under the direction of Sajid Khan, alongside his mother's acting debut.",
+    "body": [
+      {
+        "h": "The Grand Introduction",
+        "p": [
+          "A fresh face is officially preparing to enter the Hindi film industry as Yashvardhan Ahuja launches his cinematic career. The newcomer has been confirmed as the leading actor of the upcoming movie Hero Ki Horrorine.",
+          "Producer Ektaa Kapoor recently revealed the initial promotional poster for the project, officially presenting the young actor to the public through digital platforms."
+        ]
+      },
+      {
+        "h": "First Poster Details",
+        "p": [
+          "The newly released promotional image captures the debutant dressed in a striking red outfit accompanied by sunglasses. A unique element of the look involves spooky faces reflected within the lenses of his eyewear.",
+          "This distinct visual styling offers audiences a clear hint regarding the atmospheric genre of the production, bridging elements of fear and humor."
+        ]
+      },
+      {
+        "h": "A Family Affair On Screen",
+        "p": [
+          "In addition to marking the arrival of the veteran actor's son, the project features another notable family milestone. Sunita Ahuja is stepping into the film world for the first time alongside her son.",
+          "Reports indicate that she will portray the on-screen mother of the protagonist, establishing a joint entry into cinema for the mother and son."
+        ]
+      },
+      {
+        "h": "Legacy And Expectations",
+        "p": [
+          "As the son of a celebrated performer widely recognized for decades of comedic entertainment and memorable acting, the newcomer faces considerable attention from moviegoers. Observers will be watching closely to see how he carves out his own path.",
+          "The legacy of his parents adds substantial anticipation to the project as audiences await his performance on the big screen."
+        ]
+      },
+      {
+        "h": "Behind The Camera",
+        "p": [
+          "The upcoming horror-comedy is being directed by filmmaker Sajid Khan, who is steering the creative direction of the feature. Production duties are handled collaboratively by industry figures.",
+          "The film is backed by producers including Shobha Kapoor, Ektaa R Kapoor, and Amar Butala, bringing together prominent banners for the release."
+        ]
+      },
+      {
+        "h": "Production And Distribution",
+        "p": [
+          "Hero Ki Horrorine is a Jai Ho Media Ventures production presented to audiences by Balaji Telefilms Ltd. The collaboration unites several established names in the entertainment sector.",
+          "The project combines the resources of major production houses to support the high-profile launch of the new lead actor."
+        ]
+      },
+      {
+        "h": "Release Schedule",
+        "p": [
+          "The official promotional material shared by the production team confirmed the exact theatrical timeline for the feature. Fans can expect to see the title in theaters early next year.",
+          "The theatrical premiere has been officially scheduled for February 5, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Govinda's son Yashvardhan Ahuja is making his Bollywood debut as the lead in the horror-comedy film Hero Ki Horrorine, directed by Sajid Khan and produced by Ektaa Kapoor, Shobha Kapoor, and Amar Butala. The film's first poster revealed a theatrical release date of February 5, 2027, and also features Sunita Ahuja making her acting debut as her son's on-screen mother."
+        ]
+      }
+    ],
+    "facts": [
+      "Yashvardhan Ahuja is making his Bollywood debut in Hero Ki Horrorine.",
+      "Ektaa Kapoor unveiled the first poster of the film.",
+      "Hero Ki Horrorine is scheduled to release in cinemas on 5th February 2027.",
+      "Sajid Khan is the director of the film.",
+      "Sunita Ahuja is making her Bollywood acting debut playing the on-screen mother of Yashvardhan Ahuja.",
+      "The film is a Jai Ho Media Ventures production presented by Balaji Telefilms Ltd.",
+      "The film is produced by Shobha Kapoor, Ektaa R Kapoor, and Amar Butala."
+    ],
+    "entities": {
+      "people": [
+        "Govinda",
+        "Yashvardhan Ahuja",
+        "Sajid Khan",
+        "Ektaa Kapoor",
+        "Amar Butala",
+        "Sunita Ahuja",
+        "Shobha Kapoor",
+        "Ektaa R Kapoor"
+      ],
+      "titles": [
+        "Hero Ki Horrorine"
+      ]
+    },
+    "keywords": [
+      "Hero Ki Horrorine",
+      "Yashvardhan Ahuja",
+      "Govinda son debut",
+      "Sunita Ahuja movie"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156655010,thumbsize-315844,width-1280,height-720,resizemode-75/156655010.jpg",
+        "caption": "Yashvardhan Ahuja Steps Into Bollywood With Hero Ki Horrorine",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T22:51:42Z"
+  },
+  "cm0ssc": {
+    "id": "cm0ssc",
+    "type": "news",
+    "headline": "American Pie Songwriter Don McLean Passes Away at 81 Due to Cardiac Arrest",
+    "dek": "Legendary singer-songwriter Don McLean, famous for his iconic 1971 masterpiece American Pie and the classic tribute track Vincent, has died at the age of 81 following heart complications.",
+    "body": [
+      {
+        "h": "Passing of a Musical Legend",
+        "p": [
+          "Legendary American singer-songwriter Don McLean has passed away at the age of 81. His death was confirmed through a press release issued by his public relations firm, which noted that the cause of death was cardiac arrest resulting from complications of heart disease.",
+          "The announcement brought profound grief to the global music community, as fans and industry figures alike mourned the loss of an artist whose work defined generations. His manager, Kirit Webster, officially confirmed the news, bringing an end to an era for classic folk and pop songwriting."
+        ]
+      },
+      {
+        "h": "The Legacy of American Pie",
+        "p": [
+          "McLean rose to international prominence with the release of his nearly eight-and-a-half-minute epic track American Pie in 1971. The song quickly captured the public consciousness, spending four consecutive weeks at the top of the Billboard Hot 100 in early 1972.",
+          "The thematic depth of the track was partly inspired by his childhood memory of learning about the tragic 1959 plane crash that claimed the lives of rock-and-roll pioneers Buddy Holly, Ritchie Valens, and J.P. 'Big Bopper' Richardson. McLean famously immortalized the tragedy by calling it 'the day the music died'."
+        ]
+      },
+      {
+        "h": "Capturing an Era of Upheaval",
+        "p": [
+          "Beyond its references to early rock history, American Pie resonated deeply because it reflected the turbulent socio-political climate of its time. Released during the Vietnam War and shortly after the tragic assassinations of Martin Luther King Jr. and Robert F. Kennedy, the song encapsulated the profound uncertainty and upheaval experienced across America.",
+          "Reflecting on the unexpected phenomenon during the song's 50th anniversary in 2022, McLean shared that he never anticipated the massive scale of its reception. He noted that a composition of that nature endures because it stands apart from ordinary commercial music."
+        ]
+      },
+      {
+        "h": "Tributes From Management and Loved Ones",
+        "p": [
+          "Following the announcement of his passing, brand manager Kirit Webster paid tribute to the late artist, describing him as a musical genius with an unparalleled approach to crafting songs. Webster highlighted McLean's unique stylistic methods and expressed deep personal sorrow over the loss of a dedicated client and friend.",
+          "Paris Dylan, known for her appearance on the reality television show Catfish and McLean's partner prior to his death, shared an emotional tribute on Instagram. She expressed utter devastation, describing him as her rock, safe space, and best friend whose absence has left her world completely destroyed."
+        ]
+      },
+      {
+        "h": "Early Life and Musical Beginnings",
+        "p": [
+          "Born on October 2, 1945, Don McLean developed an early passion for music during his teenage years, purchasing his first guitar and taking voice lessons with financial assistance from his sister. Heavily influenced by 1950s folk music, particularly the album The Weavers at Carnegie Hall, he formed connections with prominent folk musicians Fred Hellerman and Erik Darling.",
+          "After a brief period attending Villanova University in 1963, where he crossed paths with fellow songwriter Jim Croce, McLean spent several years performing in clubs and concert halls across New York, Washington, and Los Angeles. He continued his education through night classes at Iona College, ultimately graduating in 1968 while actively pursuing his burgeoning career."
+        ]
+      },
+      {
+        "h": "Discography and Songwriters Hall of Fame",
+        "p": [
+          "Throughout his extensive career, McLean released 22 studio albums, four live albums, and numerous compilation albums that showcased his enduring talent. His seminal 1971 album American Pie also featured Vincent, a haunting tribute to painter Vincent van Gogh that explored the artist's mental health struggles, isolation, and creative genius.",
+          "In recognition of his monumental contributions to the music industry and songwriting craft, McLean was officially inducted into the Songwriters Hall of Fame in 2004. His musical legacy was further celebrated in 2022 through the release of a documentary titled The Day the Music Died: The Story of Don McLean's 'American Pie'."
+        ]
+      },
+      {
+        "h": "Personal History and Family",
+        "p": [
+          "McLean's personal life included two marriages, beginning with Carol Sauvion in June 1969. He later married Patrisha Shnier McLean in 1987, with whom he shared two children, Wyatt and Jackie.",
+          "The marriage ended in divorce in 2016 following legal proceedings in Rockland District Court, where Patrisha obtained a temporary protection order alleging decades of physical and verbal abuse. Despite a complex personal history, McLean's professional legacy remained firmly rooted in the timeless resonance of his musical catalog."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Legendary singer-songwriter Don McLean has died at the age of 81 due to cardiac arrest caused by heart complications, as confirmed by his manager Kirit Webster. Renowned globally for timeless musical works such as American Pie and Vincent, McLean leaves behind a profound legacy that cemented his status among the most influential artists of his generation."
+        ]
+      }
+    ],
+    "facts": [
+      "Don McLean died at the age of 81 due to cardiac arrest caused by heart disease complications.",
+      "His death was confirmed by manager Kirit Webster.",
+      "American Pie was released in 1971 and spent four weeks at No. 1 on the Billboard Hot 100 in early 1972.",
+      "The song was partly inspired by the 1959 plane crash that killed Buddy Holly, Ritchie Valens, and J.P. 'Big Bopper' Richardson.",
+      "Don McLean was born on October 2, 1945.",
+      "He was inducted into the Songwriters Hall of Fame in 2004.",
+      "He released 22 studio albums, four live albums, and several compilation albums over his career.",
+      "He married Carol Sauvion in June 1969 and Patrisha Shnier McLean in 1987, with whom he had two children, Wyatt and Jackie.",
+      "A documentary titled 'The Day the Music Died: The Story of Don McLean's 'American Pie'' was released in 2022."
+    ],
+    "entities": {
+      "people": [
+        "Don McLean",
+        "Kirit Webster",
+        "Buddy Holly",
+        "Ritchie Valens",
+        "J.P. Big Bopper Richardson",
+        "Martin Luther King Jr.",
+        "Robert F. Kennedy",
+        "Fred Hellerman",
+        "Erik Darling",
+        "Jim Croce",
+        "Vincent van Gogh",
+        "Carol Sauvion",
+        "Patrisha Shnier McLean",
+        "Wyatt",
+        "Jackie",
+        "Paris Dylan"
+      ],
+      "titles": [
+        "American Pie",
+        "Vincent",
+        "The Weavers at Carnegie Hall",
+        "The Day the Music Died: The Story of Don McLean's 'American Pie'",
+        "Catfish"
+      ]
+    },
+    "keywords": [
+      "Don McLean American Pie",
+      "Don McLean death",
+      "Don McLean songwriter",
+      "Kirit Webster Don McLean"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156651708,thumbsize-700083,width-1280,height-720,resizemode-75/156651708.jpg",
+        "caption": "American Pie Songwriter Don McLean Passes Away at 81 Due to Cardiac Arrest",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T22:51:42Z"
+  },
+  "dig3xj": {
+    "id": "dig3xj",
+    "type": "news",
+    "headline": "Rashmika Mandanna Starrer Mysaa Locked For New Year Day Release In 2027",
+    "dek": "The action thriller directed by Rawindra Pulle has officially confirmed its worldwide theatrical premiere for January 1, 2027, arriving across five languages.",
+    "body": [
+      {
+        "h": "Official Release Schedule Confirmed",
+        "p": [
+          "The makers of the upcoming multilingual project have officially locked a brand new theatrical rollout schedule. The film is set to greet audiences globally at the very beginning of 2027.",
+          "Initial schedules had pointed toward a November window, followed by speculation around a Christmas holiday arrival. However, the production team finalized the premier date for the first day of the year."
+        ]
+      },
+      {
+        "h": "Character Portrayal And Narrative Arc",
+        "p": [
+          "The narrative showcases the lead actress portraying a Gond woman who faces formidable obstacles and hostile surroundings. Alongside heavy combat elements, the script weaves a poignant parental bond centering on a father and daughter.",
+          "This performance represents a distinct pivot for the lead star, moving away from past lighthearted parts into a gritty, combat-heavy setting."
+        ]
+      },
+      {
+        "h": "Intense Physical Preparation And Stunts",
+        "p": [
+          "To bring the physical demands of the script to life, the leading lady undertook rigorous stunt work without relying on a body double. This commitment unfortunately resulted in a leg injury during the filming schedule.",
+          "Production highlights include a specialized underwater combat sequence, which creators note as a pioneering feat for a female lead within Asian cinema."
+        ]
+      },
+      {
+        "h": "International Action Direction",
+        "p": [
+          "Combat sequences across the narrative were orchestrated by renowned international stunt coordinator Kecha Khamphakdee. His extensive industry credits feature prominent global blockbusters and high-profile regional epics.",
+          "The involvement of such a seasoned action director has significantly elevated the scale and visual intensity of the feature's combat set-pieces."
+        ]
+      },
+      {
+        "h": "Cast And Crew Highlights",
+        "p": [
+          "Aside from the main lead, the supporting ensemble includes prominent industry names such as Eshwari Rao, Guru Somasundaram, and Rao Ramesh.",
+          "Behind the camera, the technical crew features cinematographer Shreyaas P Krishna, music director Jakes Bejoy, editor Karthika Srinivas, and art director GM Sekhar."
+        ]
+      },
+      {
+        "h": "Production And Promotional Momentum",
+        "p": [
+          "Funding for the venture is managed by Ajay Sayyapureddy, Anil Sayyapureddy, and Veerasai Gopa under their production banner Unformula Films. The project is planned as a pan-Indian release spanning five different languages.",
+          "Prior promotional materials, including musical tracks and visual teasers, have steadily built substantial audience interest and online discussion leading up to the premiere."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The action thriller Mysaa starring Rashmika Mandanna and directed by Rawindra Pulle will launch worldwide in theaters on January 1, 2027. The multilingual project features high-octane stunts and an emotional father-daughter narrative."
+        ]
+      }
+    ],
+    "facts": [
+      "Mysaa releases on January 1, 2027.",
+      "The film is directed by Rawindra Pulle.",
+      "Rashmika Mandanna plays a Gond woman in the movie.",
+      "Kecha Khamphakdee is the stunt specialist.",
+      "Producers include Ajay Sayyapureddy, Anil Sayyapureddy, and Veerasai Gopa under Unformula Films."
+    ],
+    "entities": {
+      "people": [
+        "Rashmika Mandanna",
+        "Rawindra Pulle",
+        "Ajay Sayyapureddy",
+        "Anil Sayyapureddy",
+        "Veerasai Gopa",
+        "Nandamuri Balakrishna",
+        "Kecha Khamphakdee",
+        "Eshwari Rao",
+        "Guru Somasundaram",
+        "Rao Ramesh",
+        "Shreyaas P Krishna",
+        "Jakes Bejoy",
+        "Karthika Srinivas",
+        "GM Sekhar",
+        "Raisa Nasreen"
+      ],
+      "titles": [
+        "Mysaa",
+        "Dada",
+        "Troy",
+        "300",
+        "Ong Bak 2: The Beginning",
+        "Baahubali: The Conclusion",
+        "Jawan"
+      ]
+    },
+    "keywords": [
+      "Mysaa film",
+      "Rashmika Mandanna Mysaa",
+      "Rawindra Pulle",
+      "Mysaa release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156653167,thumbsize-371661,width-1280,height-720,resizemode-75/156653167.jpg",
+        "caption": "Rashmika Mandanna Starrer Mysaa Locked For New Year Day Release In 2027",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-11T22:51:42Z"
+  },
+  "7txony": {
+    "id": "7txony",
+    "type": "news",
+    "headline": "Uncovering Netflix's Hidden Animated Masterpiece: Orb: On the Movements of the Earth",
+    "dek": "While major blockbusters dominated the conversation, this 25-episode historical thriller quietly delivered one of the most compelling narratives on streaming.",
+    "body": [
+      {
+        "h": "An Overlooked Gem in a Crowded Season",
+        "p": [
+          "Netflix offers a massive library of gripping thriller series, yet a select few manage to completely slip past the cultural radar. Among them, Orb: On the Movements of the Earth stands out as a remarkable achievement that rarely receives the mainstream discussion it deserves.",
+          "When the series debuted in October 2024, it arrived during an exceptionally packed Fall anime season. While massive juggernauts commanded the attention of casual viewers and critics alike, this underrated masterwork quietly unfolded a deeply intricate and profound narrative."
+        ]
+      },
+      {
+        "h": "The Award-Winning Manga Origin",
+        "p": [
+          "The television series adapts an acclaimed eight-volume manga created by Uoto. Notably, this work earned its author the prestigious Tezuka Osamu Cultural Prize Grand Prize, making Uoto the youngest creator ever to receive the honor at just 24 years of age.",
+          "Spanning 25 episodes in total, the anime tells a comprehensive and self-contained story. Its source material provided a rich foundation of intellectual curiosity and historical drama that translates smoothly into the animated medium."
+        ]
+      },
+      {
+        "h": "Set Against the Backdrop of 15th-Century Europe",
+        "p": [
+          "The plot unfolds within a fictionalized setting known as the Kingdom of P during 15th-century Europe. During this historical era, the absolute authority of the Church dictates all aspects of life, treating any contradiction of religious doctrine as heresy.",
+          "Characters who dare to investigate the natural world face severe consequences, including brutal torture and public execution by the Inquisition. This oppressive atmosphere heightens the stakes for anyone brave enough to pursue scientific truth."
+        ]
+      },
+      {
+        "h": "Passing the Torch Across Generations",
+        "p": [
+          "Rather than focusing on a single traditional protagonist throughout its run, the narrative follows a dangerous concept that gets handed down from one person to the next. This generational structure emphasizes the collective pursuit of knowledge over individual heroism.",
+          "The story initially centers on Rafal, a gifted 12-year-old prodigy whose foster father encourages him to focus on theology. However, Rafal's path shifts dramatically when he encounters a heretic scholar named Hubert, who introduces him to the mathematical elegance of heliocentrism."
+        ]
+      },
+      {
+        "h": "High Stakes and Compelling Characters",
+        "p": [
+          "Despite revolving around historical astronomy and the premise that Earth orbits the Sun, the show maintains intense narrative tension. An eclectic group of outsiders, including a duelist named Oczy, a disgraced monk called Badeni, and an overlooked scholar named Jolenta, eventually join the quest to protect and advance the research.",
+          "Adding to the palpable danger is Kenjiro Tsuda's chilling voice performance as the ruthless Inquisitor Nowak. His presence turns routine scholarly discussions into harrowing encounters where a single wrong word spells doom."
+        ]
+      },
+      {
+        "h": "Thematic Depth and Legacy",
+        "p": [
+          "Fans of cerebral historical dramas and complex moral dilemmas will find strong thematic echoes of works like Vinland Saga and Monster. The series explores the immense personal cost of defying dogmatic institutions for the sake of objective reality.",
+          "Ultimately, the show leaves audiences with a lingering philosophical question long after the final credits roll. It challenges viewers to consider what it genuinely means to leave a legacy when an individual's ideas outlive their mortal existence."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 25-episode historical thriller Orb: On the Movements of the Earth debuted on Netflix in October 2024, adapting Uoto's award-winning manga about 15th-century astronomers risking execution to prove heliocentrism. Directed by Kenichi Shimizu and featuring key performances by voice actor Kenjiro Tsuda as Inquisitor Nowak, the series explores generational scientific discovery amidst intense Inquisition persecution."
+        ]
+      }
+    ],
+    "facts": [
+      "Orb: On the Movements of the Earth debuted in October 2024 on Netflix",
+      "The anime consists of 25 episodes",
+      "The source manga was written by Uoto",
+      "Uoto won the Tezuka Osamu Cultural Prize Grand Prize at age 24",
+      "The story is set in the 15th-century Kingdom of P in Europe",
+      "Rafal is a 12-year-old prodigy at the start of the story",
+      "Kenichi Shimizu directed the series",
+      "Kenjiro Tsuda voices the character Inquisitor Nowak"
+    ],
+    "entities": {
+      "people": [
+        "Umair Nakade",
+        "Uoto",
+        "Kenichi Shimizu",
+        "Rafal",
+        "Hubert",
+        "Oczy",
+        "Badeni",
+        "Jolenta",
+        "Kenjiro Tsuda",
+        "Nowak"
+      ],
+      "titles": [
+        "Orb: On the Movements of the Earth",
+        "Dan Da Dan",
+        "Dragon Ball Daima",
+        "Bleach: Thousand-Year Blood War",
+        "Vinland Saga",
+        "Monster",
+        "Parasyte: The Maxim",
+        "Attack on Titan",
+        "Jujutsu Kaisen",
+        "Chainsaw Man",
+        "Demon Slayer",
+        "Solo Leveling",
+        "Frieren: Beyond Journey's End",
+        "Fullmetal Alchemist: Brotherhood",
+        "Spy x Family",
+        "The Boy and the Heron"
+      ]
+    },
+    "keywords": [
+      "Orb On the Movements of the Earth anime",
+      "Netflix historical thriller anime",
+      "Uoto manga adaptation",
+      "Kenichi Shimizu anime series"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/netflix-orb-on-the-movements-of-the-earth-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Uncovering Netflix's Hidden Animated Masterpiece: Orb: On the Movements of the Earth",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 21:30:18 GMT"
   }
 };
