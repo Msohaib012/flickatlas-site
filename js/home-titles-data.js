@@ -56713,5 +56713,500 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-11",
     "popularity": 3.6828
+  },
+  "256726": {
+    "id": 256726,
+    "type": "tv",
+    "title": "Tantara",
+    "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+    "backdrop_path": "/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
+    "vote_average": 8.0,
+    "vote_count": 2,
+    "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-11",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-11",
+    "popularity": 10.2042
+  },
+  "1859842": {
+    "id": 1859842,
+    "type": "movie",
+    "title": "Gary Gulman: Grandiloquent",
+    "poster_path": "/4TWZGrwEQJggoeIPMOpBG70TniD.jpg",
+    "backdrop_path": "/i7nb7CE5ubne1BY5h17l4UROEri.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In his third HBO comedy special, Gary Gulman explores why he feels most comfortable in a room with thousands of strangers laughing at him.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0.5103
+  },
+  "1566920": {
+    "id": 1566920,
+    "type": "movie",
+    "title": "The Apothecary Diaries: The Late Lady's Treasure",
+    "poster_path": "/2EqHHvFwcJLG1cxJTTLwefO3dfT.jpg",
+    "backdrop_path": "/yOUg48i59CeX4Qd20ItYi8lTAW2.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The emperor gives Jinshi an order: He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they're in pristine condition. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away. On the day of the concubine's funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 5.5454
+  },
+  "1623160": {
+    "id": 1623160,
+    "type": "movie",
+    "title": "Proxies",
+    "poster_path": "/fRgomFlxYExJnCfjBmsXNoQyf6q.jpg",
+    "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "production_countries": [
+      "ES"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 2.8539
+  },
+  "1852796": {
+    "id": 1852796,
+    "type": "movie",
+    "title": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
+    "poster_path": "/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "It delves into a fraud case allegedly worth 200 Indian rupees and the network of connections involving Bollywood celebrities and politics.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0.3953
+  },
+  "1605999": {
+    "id": 1605999,
+    "type": "movie",
+    "title": "Dos + Dos",
+    "poster_path": "/5UXx14uJl8nh7k67fCWJ17mrInU.jpg",
+    "backdrop_path": "/gTWzLDbmsQhdxCdfrOeYiwQaep5.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Adrián and Julieta are a model married couple… on the surface. He’s a renowned plastic surgeon with an easily bruised ego. She’s a weather presenter who has spent years forecasting emotional storms at home. After seventeen years together, their conversations feel more like boxing matches than romantic dates. Until dinner with their best friends, Tomás and Silvia, changes the rules of the game. Over a glass of wine, their friends announce with beaming smiles that they’re swingers. They swap partners and are happier than ever. Between Adrián’s scepticism and Julieta’s dangerous curiosity, the idea starts buzzing around like a fly at the dinner table. What initially seems like immoral madness becomes an unexpected chance to rekindle the spark—or cause a short circuit.",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "production_countries": [
+      "ES"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 1.607
+  },
+  "1851940": {
+    "id": 1851940,
+    "type": "movie",
+    "title": "Children of Noorjahan",
+    "poster_path": "/sUxoDQslNvlsyKw7SwBJDH7aP0l.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Pallab (20), lives in the quarters of a tea-garden with his father, an officer there, who is a psychiatric patient who turns violent intermittently. Unable to bear the torture, Pallab's mother leaves home with his younger sister 8 years ago. Pallab refused to leave his father. 8 years later, Pallab sets out to find them. He finally finds them in a distant town, living with her new partner and two daughters. Apparently a happy family, their mutual relationships start to crack after his arrival.",
+    "industry": "bollywood",
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0.5119
+  },
+  "1433601": {
+    "id": 1433601,
+    "type": "movie",
+    "title": "Straight Circle",
+    "poster_path": "/aFrrPS7RJHkY0l36P1gXir4bP6D.jpg",
+    "backdrop_path": "/cX7F226WqkQ7Ly2GHEdIuGaai0u.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A pair of enemy soldiers stationed on a remote border in a vast featureless desert descend into a state of profound disorientation after forgetting which side of the border is which. As they grapple with their identities, loyalties, and the absurdity of their situation, their isolation slowly gives way to an unfathomable nightmare that will blur the line between friend and foe.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US",
+      "GB"
+    ],
+    "production_countries": [
+      "US",
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 1.4729
+  },
+  "1847658": {
+    "id": 1847658,
+    "type": "movie",
+    "title": "Late Afternoon",
+    "poster_path": "/ib0ij1ZQwoVEfnQQAgHNW8RdPaG.jpg",
+    "backdrop_path": "/8fLoXebnsVlRdXIUHfMublS0cLJ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On an ordinary late afternoon, a woman receives a visitor who claims to have rented the room she lives in.",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0.6402
+  },
+  "1741752": {
+    "id": 1741752,
+    "type": "movie",
+    "title": "Super Space Sheriff Gavan Infinity VS Raiya",
+    "poster_path": "/vqExTP9KJhier7emmYKTDyEmCaw.jpg",
+    "backdrop_path": "/jRVz6Q9FP7OAAgQT3oAnIlbJWZs.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Seeking the truth behind the \"Biscatonic Cluster  Incident\", which claimed an unprecedented number of victims and turned Death Gavan evil, Gavan Infinity —Reiji Doki— sets out for Planet Alkam, one of the planets where the incident took place. There, Gavan Raiya —Kunai Kazanami— who was tracking Death Gavan’s whereabouts, also appears from across dimensions…",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 1.8162
+  },
+  "1846598": {
+    "id": 1846598,
+    "type": "movie",
+    "title": "Babuji",
+    "poster_path": "/3pWFWUWRH2WiShxFrcG3KE9C5Bb.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Shot over a period of seven years until the director's father passed away in 2024.",
+    "industry": "bollywood",
+    "original_language": "bn",
+    "origin_country": [],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-11",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0.2905
+  },
+  "1841593": {
+    "id": 1841593,
+    "type": "movie",
+    "title": "Bas Malam",
+    "poster_path": "/kJk7hd2yyulLFxpN3cHix3u6pbq.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An express bus which makes multiple stops traveling from Kota Kinabalu to Tawau. The trip turns into a nightmare when the bus breaks down and becomes stranded on a deserted stretch of road. On board are six individuals who share a dark secret that links them all together. As the night deepens, a series of mysterious and terrifying events unfolds, claiming their lives one by one.",
+    "industry": "world",
+    "original_language": "ms",
+    "origin_country": [
+      "MY"
+    ],
+    "production_countries": [
+      "MY"
+    ],
+    "spoken_languages": [
+      "ms"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-09",
+    "popularity": 1.536
+  },
+  "1843436": {
+    "id": 1843436,
+    "type": "movie",
+    "title": "AQUÍ, después de todo el camino",
+    "poster_path": "/xkwE38SWnhr1GPLB32RucjrgpH0.jpg",
+    "backdrop_path": "/kEuFHeEOYJCePFnagfp1sqCAFZT.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "GT"
+    ],
+    "production_countries": [
+      "GT"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0.1909
+  },
+  "16130": {
+    "id": 16130,
+    "type": "movie",
+    "title": "La Classe américaine",
+    "poster_path": "/iQKZwYLsaJIATKeS5t4yVoKzMxV.jpg",
+    "backdrop_path": "/wD7pJC0ZpGAzBSczXnf3dHuexLq.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "George Abitbol, the classiest man in the world, dies tragically during a cruise. The director of an American newspaper, wondering about the meaning of these intriguing final words, asks his three best investigators, Dave, Peter and Steven, to solve the mystery. (Sixteen French actors dub scenes from various Warner Bros. films to create a parody of Citizen Kane, 1941.)",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 1.8829
+  },
+  "1840377": {
+    "id": 1840377,
+    "type": "movie",
+    "title": "The Cave",
+    "poster_path": "/yJdLs1PsJpfQkKNOWDPQryuYio6.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Set in a remote Sri Lankan village, it follows Thilakasiri, shaped by tradition and repression, living with his mother, sister, mute brother, and his equanimous father, Karanduhami. After marrying Kamalavathi, household tensions erupt, fueled by Ariyawathi’s jealousy and accusations. Haunted by rage and doubt, Thilakasiri murders his father. After prison, he becomes a monk seeking redemption, yet guilt and memory persist.",
+    "industry": "world",
+    "original_language": "si",
+    "origin_country": [
+      "LK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "si"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0.8128
+  },
+  "1546991": {
+    "id": 1546991,
+    "type": "movie",
+    "title": "IOU",
+    "poster_path": "/f57vc7m8n33wTlfB6u9JLp6Xi4P.jpg",
+    "backdrop_path": "/t2tUThq8UdQ7uQvHbS6F8I8QR9d.jpg",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "overview": "WU, a desperate man struggling between survival and kindness. Trying to repay his own debts by all means necessary, he blockaded the Shaanxi rural lodging of siblings LI, hoping to force their father home to repay his loan to WU. Despite causing him endless headaches, the siblings’ simple-mindedness as well as naturally-born compassion is transformative on WU. Ran away from other creditors who successfully tracked him down, WU re-appeared at the LI’s shabby lodging on Chinese New Year’s Eve and made an unexpected choice.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-05",
+    "popularity": 2.3779
+  },
+  "1840322": {
+    "id": 1840322,
+    "type": "movie",
+    "title": "If Ever You Shall Be",
+    "poster_path": "/8BgAASD8nozyUYiMYpBrmjrGO9t.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Bharath, an Indian-origin Cambodian videographer, and his sister Nikki confront their estranged father after fifteen years, a week of healing begins. Just as forgiveness seems possible, they discover he died weeks ago. In a supernatural climax, the family shares a last supper with his spirit, finding redemption through love and forgiveness.",
+    "industry": "world",
+    "original_language": "km",
+    "origin_country": [
+      "KH",
+      "HK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "km"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0.3437
+  },
+  "1799520": {
+    "id": 1799520,
+    "type": "movie",
+    "title": "Christmas from the Heart",
+    "poster_path": "/x5P6EB7D8B6S8lCmYutCw6Unv1m.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A grieving widow travels to Lisbon to meet the recipient of her late husband's heart, only to fall for the woman's brother.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-05",
+    "popularity": 2.0409
+  },
+  "1831010": {
+    "id": 1831010,
+    "type": "movie",
+    "title": "The Unbecoming",
+    "poster_path": "/8YpYI1RrRdiF2NH9Bssgx7moQSZ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Based on August Strindberg's play - The Father, the film unfolds in a quiet hill town in Uttarakhand, India. Gaurav, a former police officer shaped by a violent past, returns home after a forced resignation, carrying wounded pride and buried rage. His wife, Garima, once bound to him by love, now lives in a marriage that has slowly silenced her. Between them stands their teenage daughter, Tanvi, uncertain of her future. Gaurav is determined to shape Tanvi in his image, pushing her towards the police force, seeking redemption through her. Garima, haunted by his violence, fights to keep her daughter from inheriting his violence. Yet, in protecting her, she replaces his dream with one of her own. As their conflict deepens, Garima plants doubt about Gaurav’s fatherhood. Trust collapses. Suspicion consumes him, and reality begins to fracture for Gaurav. The truth comes too late, and silence settles where love once lived.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-11",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0.3118
   }
 };

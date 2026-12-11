@@ -1,69 +1,69 @@
 {
   "connected": true,
-  "generated": "2026-12-11T18:06:12Z",
+  "generated": "2026-12-11T18:57:54Z",
   "realtime": {
-    "active_users": 7
+    "active_users": 3
   },
   "today": {
-    "users": 792,
-    "pageviews": 786,
-    "sessions": 791,
-    "avg_session_seconds": 4.1
+    "users": 803,
+    "pageviews": 811,
+    "sessions": 803,
+    "avg_session_seconds": 4.9
   },
   "last7": {
-    "users": 3791,
-    "pageviews": 3962,
-    "sessions": 3800,
-    "avg_session_seconds": 6.6
+    "users": 3802,
+    "pageviews": 3987,
+    "sessions": 3821,
+    "avg_session_seconds": 6.8
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 1687,
+      "views": 1695,
       "avg_time_seconds": 2.7
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 916,
+      "views": 919,
       "avg_time_seconds": 4.5
     },
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 58,
-      "avg_time_seconds": 91.5
+      "views": 60,
+      "avg_time_seconds": 102.4
     },
     {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
-      "views": 28,
-      "avg_time_seconds": 64.0
+      "views": 30,
+      "avg_time_seconds": 67.0
     },
     {
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
-      "views": 28,
-      "avg_time_seconds": 43.7
+      "views": 30,
+      "avg_time_seconds": 41.2
     },
     {
       "path": "/ott/",
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
-      "views": 28,
-      "avg_time_seconds": 29.6
+      "views": 30,
+      "avg_time_seconds": 30.6
     },
     {
       "path": "/tv/",
       "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
-      "views": 26,
-      "avg_time_seconds": 15.8
+      "views": 27,
+      "avg_time_seconds": 14.9
     },
     {
       "path": "/box-office/",
       "title": "Box Office Collections: Today, 7-Day & Totals | FlickAtlas",
-      "views": 21,
-      "avg_time_seconds": 15.5
+      "views": 22,
+      "avg_time_seconds": 14.9
     },
     {
       "path": "/search",
@@ -74,16 +74,16 @@
     {
       "path": "/most-awaited/",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 16,
-      "avg_time_seconds": 21.2
+      "views": 17,
+      "avg_time_seconds": 19.9
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 3649,
-      "users": 3638
+      "sessions": 3672,
+      "users": 3649
     },
     {
       "source": "(not set)",
@@ -113,7 +113,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 903
+      "users": 905
     },
     {
       "country": "Singapore",
@@ -125,7 +125,7 @@
     },
     {
       "country": "Brazil",
-      "users": 373
+      "users": 380
     },
     {
       "country": "Indonesia",
@@ -137,11 +137,11 @@
     },
     {
       "country": "China",
-      "users": 145
+      "users": 146
     },
     {
       "country": "Argentina",
-      "users": 128
+      "users": 129
     },
     {
       "country": "Germany",
@@ -149,13 +149,13 @@
     },
     {
       "country": "Bangladesh",
-      "users": 82
+      "users": 83
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 3736
+      "users": 3747
     },
     {
       "device": "mobile",

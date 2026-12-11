@@ -107,6 +107,149 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 11 Dec 2026 17:36:30 +0000"
   },
+  "j1qrkb": {
+    "id": "j1qrkb",
+    "type": "news",
+    "headline": "MGM+ Horror Series 'From' Wraps Filming on Its Fifth and Final Season",
+    "dek": "The acclaimed mystery horror show has officially concluded production for its upcoming final run, following earlier announcements that the series will end.",
+    "entities": {
+      "people": [
+        "Joe Otterson",
+        "Chris Reardon",
+        "Harold Perrineau",
+        "Catalina Sandino Moreno",
+        "Eion Bailey",
+        "Hannah Cheramy",
+        "Simon Webster",
+        "Ricky He",
+        "Chloe Van Landschoot",
+        "Corteon Moore",
+        "Pegah Ghafoori",
+        "David Alpay",
+        "Elizabeth Saunders",
+        "Avery Konrad",
+        "Scott McCord",
+        "Nathan D. Simmons",
+        "Kaelen Ohm",
+        "Angela Moore",
+        "A.J. Simmons",
+        "Julia Doyle",
+        "Robert Joy",
+        "Samantha Brown",
+        "John Griffin",
+        "Jeff Pinkner",
+        "Jack Bender",
+        "Josh Appelbaum",
+        "André Nemec",
+        "Scott Rosenberg",
+        "Anthony Russo",
+        "Joe Russo",
+        "Mike Larocca",
+        "Lindsay Dunn",
+        "Adrienne Erickson"
+      ],
+      "titles": [
+        "From",
+        "Fallout",
+        "The Corrections"
+      ]
+    },
+    "keywords": [
+      "From final season",
+      "From MGM plus",
+      "Harold Perrineau From",
+      "From season 5 production wrap"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/FROM_S4_UT_410_251029_REACHR_06340_R_3000.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "MGM+ Horror Series 'From' Wraps Filming on Its Fifth and Final Season",
+        "source": "Variety"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 17:34:23 +0000"
+  },
+  "sqn66h": {
+    "id": "sqn66h",
+    "type": "news",
+    "headline": "Ludwig Göransson Details the Musical Journey Behind Christopher Nolan's The Odyssey",
+    "dek": "Oscar-winning composer Ludwig Göransson discusses crafting an entirely unique sonic landscape for Christopher Nolan's upcoming adaptation of the ancient Greek epic.",
+    "entities": {
+      "people": [
+        "Ludwig Göransson",
+        "Christopher Nolan",
+        "Odysseus",
+        "Callum Armstrong",
+        "Matt Damon",
+        "Tom Holland",
+        "Telemachus",
+        "James Blake",
+        "Travis Scott",
+        "Rosa Fragorapti",
+        "Ryan Coogler",
+        "Gustavo Santaolalla"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Tenet",
+        "Oppenheimer",
+        "Sinners",
+        "Brokeback Mountain",
+        "Babel",
+        "When I'm Home"
+      ]
+    },
+    "keywords": [
+      "The Odyssey film",
+      "Ludwig Goransson score",
+      "Christopher Nolan The Odyssey",
+      "The Odyssey aulos instrument"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Hitting-Railings-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+        "caption": "Ludwig Göransson Details the Musical Journey Behind Christopher Nolan's The Odyssey",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 17:30:00 +0000"
+  },
+  "10q7rse": {
+    "id": "10q7rse",
+    "type": "news",
+    "headline": "Dar E Nijaat Episode 38 Cancellation Leaves Global Viewers Frustrated and Seeking Answers",
+    "dek": "Fans experienced major disappointment when Dar E Nijaat Episode 38 failed to premiere, with broadcasters airing a repeat of Episode 37 instead while remaining silent on official reasons.",
+    "entities": {
+      "people": [
+        "Sheheryar Munawar",
+        "Dur-e-Fishan Saleem",
+        "Saqib Khan",
+        "Umera Ahmed",
+        "Fawad Khan",
+        "Mahira Khan",
+        "Hania Amir"
+      ],
+      "titles": [
+        "Dar E Nijaat",
+        "Jo Bachay Hain Sang Samait Lo",
+        "Ishq E Murshid"
+      ]
+    },
+    "keywords": [
+      "Dar E Nijaat Episode 38",
+      "Sheheryar Munawar Dar E Nijaat",
+      "Dur-e-Fishan Saleem",
+      "Dar E Nijaat cancelled"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/darenijaatep38feature-60401797006216.jpg",
+        "caption": "Dar E Nijaat Episode 38 Cancellation Leaves Global Viewers Frustrated and Seeking Answers",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 22:54:59 +0530"
+  },
   "1dr5h4u": {
     "id": "1dr5h4u",
     "type": "news",
@@ -146,6 +289,48 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 22:34:30 +0530"
+  },
+  "1jvt1u7": {
+    "id": "1jvt1u7",
+    "type": "news",
+    "headline": "Shraddha Kapoor Starrer Eetha Crosses ₹60 Crore Milestone on Day 8 at the Box Office",
+    "dek": "Laxman Utekar's musical drama Eetha, starring Shraddha Kapoor, maintains a strong theatrical run and outperforms Salman Khan's Maatrubhumi after eight days in cinemas.",
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Randeep Hooda",
+        "Nana Patekar",
+        "Mohammed Zeeshan Ayyub",
+        "Vithabai Narayangaonkar",
+        "Santanu Das"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi: May War Rest in Peace",
+        "Chhaava",
+        "Stree",
+        "Stree 2",
+        "Avengers' Doomsday",
+        "Dune 3"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha film",
+      "Eetha day 8 collection",
+      "Laxman Utekar Eetha movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/Eetha_day_6_1797006113708_lYvD_1797006113846_A0Ac_d60a1393-4800-40bf-be09-774c28bdbee7_T1lI.jpg",
+        "caption": "Shraddha Kapoor Starrer Eetha Crosses ₹60 Crore Milestone on Day 8 at the Box Office",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 22:31:53 +0530"
   },
   "rpzlli": {
     "id": "rpzlli",
@@ -4585,161 +4770,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 13:33:15 +0000"
-  },
-  "d9hj1e": {
-    "id": "d9hj1e",
-    "type": "news",
-    "headline": "Jacob Elordi and Margot Robbie Named Among Co-Chairs for the 2027 Met Gala",
-    "dek": "The upcoming Metropolitan Museum of Art Costume Institute fundraiser has announced its leadership team and dress code for the 2027 event.",
-    "entities": {
-      "people": [
-        "Jacob Elordi",
-        "Margot Robbie",
-        "Audra McDonald",
-        "Magic Johnson",
-        "Anna Wintour",
-        "Max Hollein",
-        "Andrew Bolton"
-      ],
-      "titles": [
-        "extraORDINARY: Fashion and the Poetics of the Everyday"
-      ]
-    },
-    "keywords": [
-      "Jacob Elordi Met Gala",
-      "Margot Robbie Met Gala 2027",
-      "extraORDINARY Fashion and the Poetics of the Everyday",
-      "Met Gala co chairs"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/The-Dog-Stars-World-Premiere-Arrivals-Hurlevent-Photocall-Invest-Fest-2025-The-78th-Annual-Tony-Awards-Arrivals-1000.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "Jacob Elordi and Margot Robbie Named Among Co-Chairs for the 2027 Met Gala",
-        "source": "Variety"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 13:30:00 +0000"
-  },
-  "1ebiq3e": {
-    "id": "1ebiq3e",
-    "type": "news",
-    "headline": "Iman Vellani Confirmed to Return as Ms. Marvel in Avengers: Doomsday",
-    "dek": "Marvel Studios has officially confirmed that Iman Vellani will reprise her role as Kamala Khan in the upcoming film Avengers: Doomsday.",
-    "entities": {
-      "people": [
-        "Iman Vellani",
-        "Hailee Steinfeld",
-        "Kathryn Newton",
-        "Joe Locke",
-        "Xochitl Gomez",
-        "Dominique Thorne",
-        "Elijah Richardson",
-        "Letitia Wright",
-        "Hugh Jackman",
-        "Tobey Maguire",
-        "Robert Downey Jr.",
-        "Pedro Pascal",
-        "Chris Hemsworth",
-        "Vanessa Kirby",
-        "Anthony Russo",
-        "Joe Russo",
-        "Stephen McFeely",
-        "Michael Waldron",
-        "Kevin Feige",
-        "Louis D'Esposito",
-        "Jonathan Schwartz"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "The Marvels",
-        "Countdown to Avengers: Doomsday",
-        "Spider-Man: Brand New Day",
-        "Avengers: Secret Wars"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday Iman Vellani",
-      "Ms Marvel Avengers Doomsday",
-      "Kamala Khan Avengers Doomsday",
-      "Avengers Doomsday cast"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/c-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Iman Vellani Confirmed to Return as Ms. Marvel in Avengers: Doomsday",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 13:14:54 GMT"
-  },
-  "12nffsn": {
-    "id": "12nffsn",
-    "type": "news",
-    "headline": "Siddharth Expresses Gratitude to Veer Nari Alka Ahuja After Being Honoured for Operation Safed Sagar",
-    "dek": "Actor Siddharth reflects on the profound honor of playing Squadron Leader Ajay Ahuja in Operation Safed Sagar, acknowledging the Indian Air Force and the martyr's family.",
-    "entities": {
-      "people": [
-        "Siddharth",
-        "Ajay Ahuja",
-        "Alka Ahuja",
-        "Jimmy Shergill",
-        "Abhay Verma",
-        "Dia Mirza",
-        "Bhagat Singh"
-      ],
-      "titles": [
-        "Operation Safed Sagar",
-        "Rang De Basanti",
-        "Ae Mere Watan Ke Logon"
-      ]
-    },
-    "keywords": [
-      "Siddharth Operation Safed Sagar",
-      "Squadron Leader Ajay Ahuja series",
-      "Veer Nari Alka Ahuja honour",
-      "Operation Safed Sagar cast"
-    ],
-    "images": [
-      {
-        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-1.55.24-PM.jpeg",
-        "caption": "Siddharth Expresses Gratitude to Veer Nari Alka Ahuja After Being Honoured for Operation Safed Sagar",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 15:14:50 +0200"
-  },
-  "u96smx": {
-    "id": "u96smx",
-    "type": "news",
-    "headline": "Pakistan Telecommunication Authority Writes to Netflix Again Demanding Restriction of Indian Shows",
-    "dek": "Following a lack of response to an earlier communication, the Pakistan Telecommunication Authority has escalated the matter regarding Indian content on Netflix to the platform's senior management.",
-    "entities": {
-      "people": [
-        "Fawad Khan",
-        "Mahira Khan",
-        "Sanam Saeed",
-        "Farhat Ishtiaq",
-        "Neeshita Nyayapati",
-        "Narendra Modi"
-      ],
-      "titles": [
-        "Jo Bachay Hain Sang Samait Lo"
-      ]
-    },
-    "keywords": [
-      "Pakistan Telecommunication Authority Netflix",
-      "Jo Bachay Hain Sang Samait Lo",
-      "Fawad Khan Netflix series",
-      "Netflix Indian shows Pakistan"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/10/1600x900/logo/Jo_Bachay__1796905401557_KlQn_1796905401758_VWuQ_20548c97-f4fe-426d-8b9e-4ba00d3b0232_xSQs.png",
-        "caption": "Pakistan Telecommunication Authority Writes to Netflix Again Demanding Restriction of Indian Shows",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 18:18:29 +0530"
   },
   "1i1oo7s": {
     "id": "1i1oo7s",

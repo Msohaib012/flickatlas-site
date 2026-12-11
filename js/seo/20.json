@@ -1,6 +1,6 @@
 {
  "bucket": "20",
- "count": 94,
+ "count": 96,
  "titles": {
   "movie:10020": {
    "d": "Beauty and the Beast (1991): Romance/Family film. Story: Follow the adventures of Belle, a bright young woman… See cast, budget $25M, and TMDB rating 7.7/10.",
@@ -1602,6 +1602,62 @@
    "t": "Batman: Knightfall Part 1: Knightfall (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1566920": {
+   "d": "The Apothecary Diaries: The Late Lady's Treasure (2026): Animation/Drama film. Story: The emperor gives Jinshi an order: He must grant the… See cast.",
+   "img": "https://image.tmdb.org/t/p/w780/yOUg48i59CeX4Qd20ItYi8lTAW2.jpg",
+   "industry": "world",
+   "k": "The Apothecary Diaries: The Late Lady's Treasure, The Apothecary Diaries: The Late Lady's Treasure movie, The Apothecary Diaries: The Late Lady's Treasure cast, The Apothecary Diaries: The Late Lady's Treasure story, The Apothecary Diaries: The Late Lady's Treasure box office collection, The Apothecary Diaries: The Late Lady's Treasure budget, The Apothecary Diaries: The Late Lady's Treasure review, The Apothecary Diaries: The Late Lady's Treasure rating, The Apothecary Diaries: The Late Lady's Treasure release date, The Apothecary Diaries: The Late Lady's Treasure trailer, The Apothecary Diaries: The Late Lady's Treasure Animation, The Apothecary Diaries: The Late Lady's Treasure Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Aoi Yuki"
+     },
+     {
+      "@type": "Person",
+      "name": "Takeo Otsuka"
+     },
+     {
+      "@type": "Person",
+      "name": "Katsuyuki Konishi"
+     },
+     {
+      "@type": "Person",
+      "name": "Mariya Ise"
+     },
+     {
+      "@type": "Person",
+      "name": "Nobuo Tobita"
+     }
+    ],
+    "description": "The Apothecary Diaries: The Late Lady's Treasure (2026): Animation/Drama film. Story: The emperor gives Jinshi an order: He must grant the… See cast.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Norihiro Naganuma"
+     }
+    ],
+    "genre": [
+     "Animation",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/yOUg48i59CeX4Qd20ItYi8lTAW2.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1566920",
+    "name": "The Apothecary Diaries: The Late Lady's Treasure",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-11"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1566920"
+   },
+   "modified": "",
+   "published": "2026-12-11",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Apothecary Diaries: The Late Lady&#x27;s Treasure (2026)</h1>\n<p class=\"ssr-lead\">The emperor gives Jinshi an order: He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they&#x27;re in pristine condition. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away. On the day of the concubine&#x27;s funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 11 December 2026</li><li>Director: Norihiro Naganuma</li><li>Genres: Animation, Drama, Mystery</li><li>Tagline: A hidden truth, a final wish.</li><li>Original language: Japanese</li><li>Spoken languages: Japanese</li><li>Production countries: Japan</li><li>Official trailer: Official Trailer [Subtitled]</li></ul>\n<h2>Top cast</h2>\n<ul><li>Aoi Yuki as Maomao (voice)</li><li>Takeo Otsuka as Jinshi (voice)</li><li>Katsuyuki Konishi as Gaoshun (voice)</li><li>Mariya Ise as Mu Qing (voice)</li><li>Nobuo Tobita as Birō (voice)</li><li>Kumiko Watanabe as Shūu (voice)</li><li>Hirofumi Nojima as Bisen (voice)</li><li>Kensho Ono as Suija (voice)</li><li>Ryota Takeuchi as Eishō (voice)</li><li>Jiro Saito as Kaja (voice)</li></ul>\n</article>",
+   "t": "The Apothecary Diaries: The Late Lady's Treasure (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1584720": {
    "d": "Recep Ivedik 8: On Tab (2026): Comedy film. Story: Nurullah’s coffeehouse is on the verge of closing… See cast and release date 11 December 2026.",
    "img": "https://image.tmdb.org/t/p/w780/sxQvnQCwcU6RIMkSGOPLWe3HH4g.jpg",
@@ -2542,6 +2598,63 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Tsugi (2026)</h1>\n<p class=\"ssr-lead\">A mystery thriller that starts with a disappearance but ends with mind bending twists.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 3 October 2026</li><li>Runtime: 39 minutes</li><li>Director: Ayush Pandit</li><li>Genres: Drama, Mystery, Thriller, Science Fiction, Horror</li><li>Original language: Hindi</li><li>Spoken languages: Hindi</li></ul>\n<h2>Top cast</h2>\n<ul><li>Ayush Pandit</li><li>Anmol Pandit</li><li>Kanchan Wanchoo Sharma</li></ul>\n</article>",
    "t": "Tsugi (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1799520": {
+   "d": "Christmas from the Heart (2026): TV Movie/Comedy film. Story: A grieving widow travels to Lisbon to meet the… See cast and release date 5 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/x5P6EB7D8B6S8lCmYutCw6Unv1m.jpg",
+   "industry": "world",
+   "k": "Christmas from the Heart, Christmas from the Heart movie, Christmas from the Heart cast, Christmas from the Heart story, Christmas from the Heart box office collection, Christmas from the Heart budget, Christmas from the Heart review, Christmas from the Heart rating, Christmas from the Heart release date, Christmas from the Heart TV Movie, Christmas from the Heart Comedy, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Tia Mowry"
+     },
+     {
+      "@type": "Person",
+      "name": "Henderson Wade"
+     },
+     {
+      "@type": "Person",
+      "name": "Samya De Meo"
+     },
+     {
+      "@type": "Person",
+      "name": "Natalie Gumede"
+     },
+     {
+      "@type": "Person",
+      "name": "Pedro Carvalho"
+     }
+    ],
+    "description": "Christmas from the Heart (2026): TV Movie/Comedy film. Story: A grieving widow travels to Lisbon to meet the… See cast and release date 5 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Veronica F. Nichols"
+     }
+    ],
+    "duration": "PT88M",
+    "genre": [
+     "TV Movie",
+     "Comedy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/x5P6EB7D8B6S8lCmYutCw6Unv1m.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1799520",
+    "name": "Christmas from the Heart",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-05"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1799520"
+   },
+   "modified": "",
+   "published": "2026-12-11",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Christmas from the Heart (2026)</h1>\n<p class=\"ssr-lead\">A grieving widow travels to Lisbon to meet the recipient of her late husband&#x27;s heart, only to fall for the woman&#x27;s brother.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 5 December 2026</li><li>Runtime: 88 minutes</li><li>Director: Veronica F. Nichols</li><li>Genres: TV Movie, Comedy, Romance</li><li>Original language: English</li><li>Spoken languages: English</li></ul>\n<h2>Top cast</h2>\n<ul><li>Tia Mowry as Jade</li><li>Henderson Wade as Alex</li><li>Samya De Meo as Camille</li><li>Natalie Gumede as Dionne</li><li>Pedro Carvalho as Pedro</li><li>Melissa Batchelor</li><li>Jake Bryan-Amaning</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Rent: Amazon Video, Google Play Movies, YouTube, Fandango At Home, Plex</li><li>Buy: Amazon Video, Google Play Movies, YouTube, Fandango At Home</li></ul>\n</article>",
+   "t": "Christmas from the Heart (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1803220": {

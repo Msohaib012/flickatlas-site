@@ -404306,5 +404306,428 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 23:16:00 +0530"
+  },
+  "1jvt1u7": {
+    "id": "1jvt1u7",
+    "type": "news",
+    "headline": "Shraddha Kapoor Starrer Eetha Crosses ₹60 Crore Milestone on Day 8 at the Box Office",
+    "dek": "Laxman Utekar's musical drama Eetha, starring Shraddha Kapoor, maintains a strong theatrical run and outperforms Salman Khan's Maatrubhumi after eight days in cinemas.",
+    "body": [
+      {
+        "h": "Eetha Continues Strong Box Office Run",
+        "p": [
+          "The musical drama Eetha has continued to exhibit a steady performance at the box office, successfully crossing the ₹60 crore milestone by its second Friday. Despite facing competition upon release, the film has sustained its theatrical momentum.",
+          "Reports from Sacnilk indicate that the feature brought in ₹6.50 crore on its eighth day, pushing its overall earnings past the ₹60 crore mark and showing enduring appeal among cinema audiences."
+        ]
+      },
+      {
+        "h": "Opening Weekend Performance and Trajectory",
+        "p": [
+          "Eetha began its theatrical journey with an opening collection of ₹6 crore on December 4. The film experienced a notable surge over its first weekend, pulling in ₹9.75 crore on Saturday and climbing further to ₹13 crore on Sunday.",
+          "Maintaining a resilient pull, the feature matched its opening day figures by collecting ₹6 crore on the following Monday, reflecting positive word-of-mouth engagement from viewers throughout its initial week."
+        ]
+      },
+      {
+        "h": "Box Office Clash with Maatrubhumi",
+        "p": [
+          "Released on December 4, Eetha arrived in theatres alongside Apoorva Lakhia's Salman Khan-starrer Maatrubhumi: May War Rest in Peace, setting up a high-profile box office clash.",
+          "Taking an early lead from its opening day, Eetha has maintained a significant advantage over Maatrubhumi, which reached the ₹30 crore mark by the same Friday."
+        ]
+      },
+      {
+        "h": "Comparison With Director Laxman Utekar's Past Work",
+        "p": [
+          "While Eetha has performed admirably and crossed the ₹60 crore threshold, its current figures remain behind Laxman Utekar's previous directorial hit, Chhaava, which surpassed ₹240 crore in its first eight days.",
+          "Even with this historical comparison, Eetha has carved out a solid commercial standing during its current theatrical window."
+        ]
+      },
+      {
+        "h": "Inspiration and Creative Team Behind the Film",
+        "p": [
+          "Directed by Laxman Utekar, Eetha draws inspiration from the life of legendary Marathi Lavani and Tamasha performer Vithabai Narayangaonkar. Shraddha Kapoor essays the titular role, portraying a tamasha and lavani artiste.",
+          "The supporting cast features Randeep Hooda, Nana Patekar, and Mohammed Zeeshan Ayyub. The project also marks Shraddha Kapoor's major reunion with Maddock Films following their previous collaborations on Stree and Stree 2."
+        ]
+      },
+      {
+        "h": "Shraddha Kapoor on Playing the Titular Role",
+        "p": [
+          "Discussing her involvement in the project, Shraddha Kapoor highlighted the opportunity to portray a woman defined by her courage, individuality, and relationship with her art.",
+          "In a press statement, she expressed enthusiasm about diving into the character's world, reuniting with Maddock Films, and sharing this unique biographical journey with audiences on the big screen."
+        ]
+      },
+      {
+        "h": "Upcoming Festive and Holiday Competition",
+        "p": [
+          "Eetha has a limited window to consolidate its lead before major Hollywood releases arrive during the upcoming Christmas weekend.",
+          "The entry of large international titles such as Avengers' Doomsday and Dune 3 will introduce fresh competition into the theatrical space as Eetha continues its run."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's musical drama Eetha has reached the ₹60.25 crore mark on its second Friday after clashing with Salman Khan's Maatrubhumi upon its December 4 release.",
+          "Directed by Laxman Utekar and inspired by Vithabai Narayangaonkar, the film continues its strong box office trajectory ahead of upcoming holiday competition."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha was released on December 4, 2026.",
+      "The film opened with ₹6 crore on day one.",
+      "Day 2 collection was ₹9.75 crore.",
+      "Day 3 collection was ₹13 crore.",
+      "Day 4 collection was ₹6 crore.",
+      "Second Friday collection was ₹6.50 crore.",
+      "Total collection reached ₹60.25 crore by day 8.",
+      "Maatrubhumi reached the ₹30 crore mark by Friday."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Randeep Hooda",
+        "Nana Patekar",
+        "Mohammed Zeeshan Ayyub",
+        "Vithabai Narayangaonkar",
+        "Santanu Das"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi: May War Rest in Peace",
+        "Chhaava",
+        "Stree",
+        "Stree 2",
+        "Avengers' Doomsday",
+        "Dune 3"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha film",
+      "Eetha day 8 collection",
+      "Laxman Utekar Eetha movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/Eetha_day_6_1797006113708_lYvD_1797006113846_A0Ac_d60a1393-4800-40bf-be09-774c28bdbee7_T1lI.jpg",
+        "caption": "Shraddha Kapoor Starrer Eetha Crosses ₹60 Crore Milestone on Day 8 at the Box Office",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 22:31:53 +0530"
+  },
+  "10q7rse": {
+    "id": "10q7rse",
+    "type": "news",
+    "headline": "Dar E Nijaat Episode 38 Cancellation Leaves Global Viewers Frustrated and Seeking Answers",
+    "dek": "Fans experienced major disappointment when Dar E Nijaat Episode 38 failed to premiere, with broadcasters airing a repeat of Episode 37 instead while remaining silent on official reasons.",
+    "body": [
+      {
+        "h": "Sudden Cancellation Shocks Viewers",
+        "p": [
+          "Audiences tuning in for the latest installment of the hit television series Dar E Nijaat were met with unexpected disappointment. Instead of bringing the anticipated narrative progression, the broadcasting channels chose to air episode 37 yet again across television screens and digital platforms like YouTube. This sudden change left the global fanbase bewildered, as viewers had spent the entire week waiting for the storyline to advance.",
+          "The timing of the cancellation stung particularly hard because the narrative was sitting at a crucial crossroads. Followers were anxious to discover whether the character Aman Gujjar met his demise at the hands of Zulekha. Deprived of these answers, the audience took to social media to voice their irritation over the abrupt change in schedule without any prior warning from the production team."
+        ]
+      },
+      {
+        "h": "Background and Global Popularity",
+        "p": [
+          "The Pakistani television drama Dar E Nijaat has captured international acclaim, winning millions of admirers through its engaging plot, memorable soundtrack, and stellar acting. Headlined by Sheheryar Munawar and Dur-e-Fishan Saleem, the project is helmed by director Saqib Khan and scripted by writer Umera Ahmed. Its relatable themes and emotional depth have driven massive engagement across borders.",
+          "However, this widespread fame has also brought intense scrutiny. Earlier, the show faced controversies in India over a proposed screening that required a Pakistani ensemble, which ultimately led to a cancellation. These broader regional tensions have heightened anxieties among fans about the program's long-term availability on digital networks."
+        ]
+      },
+      {
+        "h": "Community Objections and Legal Hurdles",
+        "p": [
+          "Although no official statement has been released regarding the missing broadcast, industry reports suggest that the temporary halt stems from ongoing legal disputes. Specifically, the Gujjar community raised formal objections over how their group was depicted in the narrative, leading to the withholding of fresh content.",
+          "This hurdle compounds existing challenges surrounding South Asian cross-border media. The environment has grown increasingly tense following other high-profile controversies, such as those involving Jo Bachay Hain Sang Samait Lo and subsequent government appeals to restrict certain international programming on streaming platforms."
+        ]
+      },
+      {
+        "h": "Outpouring of Fan Frustration Online",
+        "p": [
+          "Social media platforms quickly became a venting ground for disappointed followers. Many users criticized the network for taking audience loyalty for granted, arguing that a simple advance notice would have spared them considerable frustration. Comparisons were even drawn to past scheduling disappointments seen with other popular projects like Ishq E Murshid.",
+          "Viewers expressed that waiting a full week for a resolution only to watch a rerun felt unfair and disrespectful to the community supporting the series. Memes and critical commentary regarding the production team taking an unannounced break quickly gained traction online, highlighting the deep emotional investment of the viewership."
+        ]
+      },
+      {
+        "h": "Uncertainty Over Future Air Dates",
+        "p": [
+          "With the premiere skipped, speculation is rampant regarding when episode 38 will finally see the light of day. While optimistic fans hope the fresh chapter might drop the following day, December 12, 2026, other reports suggest the delay could stretch across the entire week.",
+          "Such scheduling changes have also disrupted previously communicated timelines. Followers noted prior heartbreak over announcements regarding the show's overall conclusion, making this latest hurdle another painful blow to an already jittery fanbase eager for closure."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The sudden cancellation of Dar E Nijaat Episode 38 on December 11, 2026, caused widespread disappointment among fans who were left watching a repeat of Episode 37 instead. While official reasons remain unannounced, reports connect the withholding of new content to community objections and legal scrutiny surrounding the show. Viewers now face uncertain timelines regarding when the narrative will resume."
+        ]
+      }
+    ],
+    "facts": [
+      "Dar E Nijaat Episode 38 was scheduled to air on December 11, 2026.",
+      "The show stars Sheheryar Munawar and Dur-e-Fishan Saleem.",
+      "Dar E Nijaat is directed by Saqib Khan and written by Umera Ahmed.",
+      "Instead of the new episode, episode 37 was aired again on TV and YouTube.",
+      "The Gujjar community raised objections over the portrayal of their community in the show."
+    ],
+    "entities": {
+      "people": [
+        "Sheheryar Munawar",
+        "Dur-e-Fishan Saleem",
+        "Saqib Khan",
+        "Umera Ahmed",
+        "Fawad Khan",
+        "Mahira Khan",
+        "Hania Amir"
+      ],
+      "titles": [
+        "Dar E Nijaat",
+        "Jo Bachay Hain Sang Samait Lo",
+        "Ishq E Murshid"
+      ]
+    },
+    "keywords": [
+      "Dar E Nijaat Episode 38",
+      "Sheheryar Munawar Dar E Nijaat",
+      "Dur-e-Fishan Saleem",
+      "Dar E Nijaat cancelled"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/darenijaatep38feature-60401797006216.jpg",
+        "caption": "Dar E Nijaat Episode 38 Cancellation Leaves Global Viewers Frustrated and Seeking Answers",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 22:54:59 +0530"
+  },
+  "j1qrkb": {
+    "id": "j1qrkb",
+    "type": "news",
+    "headline": "MGM+ Horror Series 'From' Wraps Filming on Its Fifth and Final Season",
+    "dek": "The acclaimed mystery horror show has officially concluded production for its upcoming final run, following earlier announcements that the series will end.",
+    "body": [
+      {
+        "h": "Production Concludes",
+        "p": [
+          "The cast and crew of the MGM+ horror series From have officially wrapped filming on the show's fifth and final season. The announcement was shared directly by the cast through an update on the official Instagram page for the series.",
+          "While principal photography has concluded, the network has not yet revealed a specific premiere date for the final batch of episodes. It was previously disclosed earlier in the year that this fifth installment would mark the definitive end of the narrative."
+        ]
+      },
+      {
+        "h": "Origins and History",
+        "p": [
+          "From originally premiered on MGM+, which was previously known as Epix, back in 2022. The program steadily built a dedicated following over the years, leading up to its fourth season which was broadcast between April and June 2026.",
+          "According to statements from MGM+, the program holds the distinction of being the most-watched television series in the history of the network, though specific viewership data or metrics were not disclosed alongside that milestone."
+        ]
+      },
+      {
+        "h": "Recent Streaming Success",
+        "p": [
+          "In addition to its home network, the show has experienced a significant surge in popularity after expanding to Netflix. The first three seasons became available on that platform in October.",
+          "Since arriving on Netflix, the program has maintained a strong position at the top of the Nielsen streaming top 10 charts. Furthermore, individual runs like the first and second seasons have consistently placed within the Netflix English language TV top 10, with the premiere season maintaining a presence there for an entire month."
+        ]
+      },
+      {
+        "h": "Premise and Cast",
+        "p": [
+          "The narrative centers around a terrifying and nightmarish town that entraps anyone who happens to cross its boundaries. Leading the ensemble cast is Harold Perrineau, who portrays a central role in unraveling the settlement's dark secrets.",
+          "The expansive supporting lineup features performers such as Catalina Sandino Moreno, Eion Bailey, Hannah Cheramy, Simon Webster, Ricky He, Chloe Van Landschoot, Corteon Moore, Pegah Ghafoori, David Alpay, Elizabeth Saunders, Avery Konrad, Scott McCord, Nathan D. Simmons, Kaelen Ohm, Angela Moore, A.J. Simmons, Julia Doyle, Robert Joy, and Samantha Brown."
+        ]
+      },
+      {
+        "h": "Creative Team and Production",
+        "p": [
+          "The series was created by John Griffin, who also takes on executive producer duties alongside showrunner Jeff Pinkner and director Jack Bender. Additional executive producers include Harold Perrineau, Josh Appelbaum, André Nemec, and Scott Rosenberg from Midnight Radio.",
+          "The production collective also involves Anthony and Joe Russo alongside Mike Larocca from AGBO, as well as Lindsay Dunn. Adrienne Erickson acts as co-executive producer for Midnight Radio, while MGM Studios handles production and Paramount Global Content Distribution oversees international distribution."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The MGM+ horror series From has officially wrapped production on its fifth and final season, with the cast announcing the milestone on Instagram. Although a premiere date is not yet set, the show has recently achieved massive streaming success on Netflix alongside its history as the most-watched program on its original network."
+        ]
+      }
+    ],
+    "facts": [
+      "From wrapped production on its fifth and final season on December 11, 2026.",
+      "The series originally debuted on MGM+ in 2022.",
+      "Season 4 aired between April and June 2026.",
+      "The first three seasons became available on Netflix in October.",
+      "Harold Perrineau stars in the series and serves as an executive producer.",
+      "John Griffin created the series."
+    ],
+    "entities": {
+      "people": [
+        "Joe Otterson",
+        "Chris Reardon",
+        "Harold Perrineau",
+        "Catalina Sandino Moreno",
+        "Eion Bailey",
+        "Hannah Cheramy",
+        "Simon Webster",
+        "Ricky He",
+        "Chloe Van Landschoot",
+        "Corteon Moore",
+        "Pegah Ghafoori",
+        "David Alpay",
+        "Elizabeth Saunders",
+        "Avery Konrad",
+        "Scott McCord",
+        "Nathan D. Simmons",
+        "Kaelen Ohm",
+        "Angela Moore",
+        "A.J. Simmons",
+        "Julia Doyle",
+        "Robert Joy",
+        "Samantha Brown",
+        "John Griffin",
+        "Jeff Pinkner",
+        "Jack Bender",
+        "Josh Appelbaum",
+        "André Nemec",
+        "Scott Rosenberg",
+        "Anthony Russo",
+        "Joe Russo",
+        "Mike Larocca",
+        "Lindsay Dunn",
+        "Adrienne Erickson"
+      ],
+      "titles": [
+        "From",
+        "Fallout",
+        "The Corrections"
+      ]
+    },
+    "keywords": [
+      "From final season",
+      "From MGM plus",
+      "Harold Perrineau From",
+      "From season 5 production wrap"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/FROM_S4_UT_410_251029_REACHR_06340_R_3000.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "MGM+ Horror Series 'From' Wraps Filming on Its Fifth and Final Season",
+        "source": "Variety"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 17:34:23 +0000"
+  },
+  "sqn66h": {
+    "id": "sqn66h",
+    "type": "news",
+    "headline": "Ludwig Göransson Details the Musical Journey Behind Christopher Nolan's The Odyssey",
+    "dek": "Oscar-winning composer Ludwig Göransson discusses crafting an entirely unique sonic landscape for Christopher Nolan's upcoming adaptation of the ancient Greek epic.",
+    "body": [
+      {
+        "h": "Crafting a Novel Sonic Identity",
+        "p": [
+          "Director Christopher Nolan set a strict creative parameter for his ambitious cinematic adaptation of the legendary Greek epic: avoid traditional Romantic-era Hollywood tropes completely. Working alongside recurring composer Ludwig Göransson, the filmmaker insisted on discovering an entirely unprecedented auditory language that would separate the production from standard sword-and-sandal historical dramas.",
+          "Instead of relying on familiar orchestral arrangements, the creative team sought out obscure textures that would completely immerse viewers in an unfamiliar world without tipping off modern expectations. This mandate sent the composer on a global quest to uncover rare instruments and acoustic properties that matched the mythic scale of the narrative."
+        ]
+      },
+      {
+        "h": "Experimenting with Bronze Gongs and Palace Acoustics",
+        "p": [
+          "The creative process initially began with a collection of thirty-five rented bronze gongs, serving as a subtle nod to the historical Bronze Age period of the original story. The composer used the strict limitations of these metallic instruments to write foundational melodies that still anchor significant moments in the final cut.",
+          "When scenes transport audiences into settings like the Megaron throne room of Odysseus, the audio environment purposefully feels as though the entire chamber is vibrating. This rumbling effect is achieved through the ominous melodies generated directly by the gongs."
+        ]
+      },
+      {
+        "h": "Reviving the Ancient Aulos",
+        "p": [
+          "In response to Nolan's interest in incorporating historical artifacts, Göransson tracked down a rare double-piped wind instrument known as the aulos, which vanished into antiquity thousands of years ago. His research eventually led him to Germany to collaborate with musician Callum Armstrong, who specializes in recreating and playing these long-lost instruments.",
+          "The aulos serves as the defining element for the prominent 'Sirens' track, replacing conventional vocals or gentle coos with haunting, deep tones. When musicians blow into the dual pipes simultaneously, the resulting air friction creates powerful overtones that emphasize the heavy emotional anguish portrayed by Matt Damon."
+        ]
+      },
+      {
+        "h": "Field Recordings and Folk Flutes",
+        "p": [
+          "Further inspiration drew the production team to Albania, where the composer explored local folk traditions such as iso-polyphony and recorded mountain shepherds playing traditional herding flutes. These unique wind elements were woven seamlessly into sequences featuring Telemachus training in Ithaca, as well as layering into the core of the 'Sirens' composition.",
+          "The natural timbre of the shepherd flutes carries a distinct quality that mimics sweeping wind patterns. This acoustic choice reinforces the environmental connection between the characters and their rugged geographical surroundings."
+        ]
+      },
+      {
+        "h": "Enlisting James Blake for Vocal Depth",
+        "p": [
+          "To supply an extra layer of raw emotional weight during dark narrative turns, the composer partnered with frequent collaborator James Blake to provide choir vocals. These layered performances appear during intense sequences, such as the crew confronting the man-eating Laestrygonians or Odysseus being pursued by his fallen comrades in Hades.",
+          "Blake's voice was multiplied into dozens of vocal stacks to produce a harrowing, screaming texture that remains hauntingly familiar to listeners. Alongside Travis Scott, Blake and the composer also co-wrote the end credits song titled 'When I'm Home'."
+        ]
+      },
+      {
+        "h": "Blending Foley and Musical Score",
+        "p": [
+          "Throughout the production, the boundary between traditional film scoring and literal sound design frequently blurs. Certain musical motifs double as practical audio effects that exist organically within the environment of the narrative.",
+          "This integration aligns closely with Christopher Nolan's screenplay directions, which explicitly called for traditional action sounds—such as the snap of a bowstring—to be reinterpreted through the distinct plucks of a lyre. After experimenting with various styles alongside Greek player Rosa Fragorapti, the team finalized the specific string arrangements for the film."
+        ]
+      },
+      {
+        "h": "Awards Trajectory and Future Projects",
+        "p": [
+          "This extensive sonic exploration could propel the composer toward further accolades during the upcoming awards season. Having secured consecutive Oscars for original score with Oppenheimer and Sinners, another victory would mark a rare back-to-back achievement not seen since Gustavo Santaolalla's wins in the mid-2000s.",
+          "Despite demanding international recording expeditions—ranging from weeks at an Albanian mosque to sessions at Real World Studios—the creative friction remains the driving force behind these ambitious undertakings. The constant search for unprecedented sonic palettes ensures that no two collaborative efforts ever share the same blueprint."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Composer Ludwig Göransson and director Christopher Nolan collaborated on the upcoming film adaptation of The Odyssey by deliberately avoiding traditional Hollywood orchestral music in favor of ancient instruments. The innovative score incorporates rare elements like bronze gongs, the revived aulos, Albanian shepherd flutes, and vocal contributions from James Blake to establish a wholly unique acoustic environment."
+        ]
+      }
+    ],
+    "facts": [
+      "Christopher Nolan directed the film adaptation of The Odyssey.",
+      "Ludwig Göransson composed the score for the film.",
+      "The composer previously collaborated with Nolan on Tenet in 2020 and Oppenheimer in 2023.",
+      "Thirty-five bronze gongs were rented to help start the score.",
+      "Callum Armstrong worked with the composer in Germany to play the ancient aulos.",
+      "Matt Damon stars in the film.",
+      "Tom Holland plays Telemachus in the movie.",
+      "James Blake and Travis Scott co-wrote the end credits track When I'm Home with the composer.",
+      "Rosa Fragorapti played the lyre for the score.",
+      "The composer won Oscars for Oppenheimer in 2024 and Sinners."
+    ],
+    "entities": {
+      "people": [
+        "Ludwig Göransson",
+        "Christopher Nolan",
+        "Odysseus",
+        "Callum Armstrong",
+        "Matt Damon",
+        "Tom Holland",
+        "Telemachus",
+        "James Blake",
+        "Travis Scott",
+        "Rosa Fragorapti",
+        "Ryan Coogler",
+        "Gustavo Santaolalla"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Tenet",
+        "Oppenheimer",
+        "Sinners",
+        "Brokeback Mountain",
+        "Babel",
+        "When I'm Home"
+      ]
+    },
+    "keywords": [
+      "The Odyssey film",
+      "Ludwig Goransson score",
+      "Christopher Nolan The Odyssey",
+      "The Odyssey aulos instrument"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Hitting-Railings-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+        "caption": "Ludwig Göransson Details the Musical Journey Behind Christopher Nolan's The Odyssey",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 17:30:00 +0000"
   }
 };
