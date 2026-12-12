@@ -12205,6 +12205,24 @@
           }
         },
         "india": false
+      },
+      "8": {
+        "date": "2026-12-11",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 23.1
+            },
+            "value": 23.1
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 1527
+            },
+            "value": 1527
+          }
+        },
+        "india": false
       }
     },
     "1400940": {

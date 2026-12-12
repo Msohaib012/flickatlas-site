@@ -377443,10 +377443,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Timothee Chalamet Kylie Jenner",
-      "Timothee Chalamet Dune Part Three",
-      "Kylie Jenner favorite meal",
-      "Timothee Chalamet Paris premiere"
+      "Timothee Chalamet Kylie Jenner favorite meal",
+      "Timothee Chalamet Paris sci-fi blockbuster",
+      "Timothee Chalamet Marty Supreme Dune",
+      "Timothee Chalamet Kylie Jenner response"
     ],
     "images": [],
     "published": "2026-12-09T00:52:06Z"
@@ -377846,10 +377846,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Harry Potter and the Philosopher's Stone series",
-      "Harry Potter HBO trailer Voldemort",
-      "Dominic McLaughlin Harry Potter cast",
-      "Harry Potter episode schedule December 25"
+      "Harry Potter and the Philosophers Stone final trailer",
+      "Lord Voldemort Harry Potter series",
+      "Harry Potter December 25 release HBO",
+      "Harry Potter and the Philosophers Stone HBO trailer"
     ],
     "images": [
       {
@@ -377943,10 +377943,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Nathan Fielder",
-      "You Can See Everything",
-      "Time Entertainer of the Year",
-      "Elizabeth Holmes documentary"
+      "Nathan Fielder Time Magazine Entertainer of the Year",
+      "Nathan Fielder You Can See Everything",
+      "Nathan Fielder 2026 Entertainer",
+      "You Can See Everything documentary"
     ],
     "images": [
       {
@@ -378136,10 +378136,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Love War film",
-      "Ranbir Kapoor Alia Bhatt Vicky Kaushal",
+      "Love War teaser Ranbir Kapoor Alia Bhatt",
       "Sanjay Leela Bhansali Love War",
-      "Love War trailer release date"
+      "Ranbir Kapoor Alia Bhatt Vicky Kaushal",
+      "Love War Its Showtime teaser"
     ],
     "images": [
       {
@@ -378258,10 +378258,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Harry Potter and the Philosophers Stone",
-      "Mark Mylod Harry Potter",
-      "Dominic McLaughlin Harry Potter",
-      "HBO Max Harry Potter series"
+      "Harry Potter and the Philosopher S Stone HBO",
+      "Harry Potter series Christmas Day trailer",
+      "Mark Mylod Harry Potter adaptation",
+      "HBO Harry Potter Philosopher Stone"
     ],
     "images": [
       {
@@ -378357,10 +378357,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana film box office",
-      "Dhurandhar 2 South India collection",
-      "Ramayana versus Dhurandhar 2",
-      "Ranbir Kapoor Yash Ramayana"
+      "Ramayana Outperforms Dhurandhar 2",
+      "Ranbir Kapoor Yash Ramayana South India",
+      "Ramayana Dhurandhar 2 box office",
+      "Ramayana Andhra Pradesh Telangana"
     ],
     "images": [
       {
@@ -378449,10 +378449,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Destroyer of Destruction drama",
-      "Lee Do Hyun Destroyer of Destruction",
-      "Jeon So Nee new drama",
-      "MBC Destroyer of Destruction 2027"
+      "Lee Do Hyun Jeon So Nee",
+      "Destroyer of Destruction MBC drama",
+      "Lee Do Hyun Jeon So Nee 2027",
+      "Destroyer of Destruction series"
     ],
     "images": [
       {
@@ -378529,10 +378529,10 @@ window.FA_ARTICLES = {
       "titles": []
     },
     "keywords": [
-      "Cindy Crawford",
-      "Presley Gerber",
-      "Rande Gerber",
-      "Kaia Gerber"
+      "Cindy Crawford Presley Gerber statement",
+      "Cindy Crawford son Presley Gerber death",
+      "Presley Gerber Santa Monica facility",
+      "Cindy Crawford emotional statement"
     ],
     "images": [
       {
@@ -378621,10 +378621,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Sonic the Hedgehog 4",
-      "Sonic the Hedgehog 4 release date",
-      "Sonic the Hedgehog 4 cast",
-      "Jeff Fowler Sonic 4"
+      "Sonic the Hedgehog 4 casting",
+      "Sonic the Hedgehog 4 March 19 2027",
+      "Jeff Fowler Sonic the Hedgehog 4",
+      "Sonic the Hedgehog 4 movie"
     ],
     "images": [
       {
@@ -378729,10 +378729,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Just Picture It film",
-      "Millie Bobby Brown Netflix rom-com",
-      "Gabriel LaBelle Just Picture It",
-      "Lee Toland Krieger movie"
+      "Millie Bobby Brown Just Picture It",
+      "Gabriel LaBelle Netflix Rom-Com",
+      "Just Picture It premiere January 29",
+      "Millie Bobby Brown Gabriel LaBelle movie"
     ],
     "images": [
       {
@@ -378830,10 +378830,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "ASAP Rocky Fkin Problems diamond",
-      "ASAP Rocky RIAA certification",
-      "Drake 2 Chainz Kendrick Lamar song",
-      "ASAP Rocky LONG LIVE ASAP"
+      "ASAP Rocky diamond certification",
+      "ASAP Rocky Drake 2 Chainz Kendrick Lamar",
+      "ASAP Rocky hit single diamond",
+      "RIAA ASAP Rocky certification"
     ],
     "images": [
       {
@@ -378920,11 +378920,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana box office",
-      "Ramayana Part One",
-      "Dangal worldwide record",
-      "Nitesh Tiwari Ramayana",
-      "Ranbir Kapoor Ramayana"
+      "Ramayana box office Day 34",
+      "Ramayana Part One Dangal record",
+      "Nitesh Tiwari Ranbir Kapoor film",
+      "Ramayana worldwide collection"
     ],
     "images": [
       {
@@ -379104,10 +379103,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Coyote Vs. Acme film",
-      "Coyote Vs. Acme Paramount plus",
-      "Dave Green Coyote Vs. Acme",
-      "Ketchup Entertainment Coyote Vs. Acme"
+      "Coyote Vs Acme Paramount Plus",
+      "Coyote Vs Acme streaming release date",
+      "Dave Green Coyote Vs Acme",
+      "Coyote Vs Acme December 18"
     ],
     "images": [
       {
@@ -379201,11 +379200,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "King film",
-      "Abhishek Bachchan King",
-      "Suhana Khan King",
-      "Shah Rukh Khan King",
-      "Siddharth Anand King"
+      "Abhishek Bachchan King Suhana Khan",
+      "Abhishek Bachchan Suhana Khan set memories",
+      "Abhishek Bachchan King action film",
+      "Suhana Khan Kabhi Khushi Kabhie Gham"
     ],
     "images": [
       {
@@ -381587,10 +381585,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "The Real Housewives of New York City",
-      "Good Vibes Only",
+      "The Real Housewives of New York City Season 16",
+      "RHONY Good Vibes Only episode",
       "Erin Lichy Dorothy Somekh",
-      "Sai Somewhere Nowhere rooftop party"
+      "The Real Housewives of New York City recap"
     ],
     "images": [
       {
@@ -407530,5 +407528,385 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 23:53:20 GMT"
+  },
+  "15g3fne": {
+    "id": "15g3fne",
+    "type": "news",
+    "headline": "Maatrubhumi vs Eetha Box Office Collection Day 8: Shraddha Kapoor film races ahead as Salman Khan starrer slows down",
+    "dek": "As both films enter their second week in theatres, Shraddha Kapoor-starrer Eetha maintains a strong lead over Salman Khan's war drama Maatrubhumi at the box office.",
+    "body": [
+      {
+        "h": "The Box Office Clash Enters Week Two",
+        "p": [
+          "The theatrical showdown between two major Bollywood titles has crossed into its second week following an initial release on December 4. The competitive landscape features Shraddha Kapoor-starrer Eetha going head-to-head against Salman Khan-starrer Maatrubhumi. As the days progress, the gap in earnings between the two competing features has expanded notably.",
+          "Industry tracking data highlights a distinct divergence in how audiences are engaging with both titles. While one release continues to pull strong numbers across thousands of shows nationwide, the other has experienced a steep deceleration in ticket sales following its first weekend in cinemas."
+        ]
+      },
+      {
+        "h": "Eetha Dominates Day 8 Collections",
+        "p": [
+          "According to industry tracker Sacnilk, Shraddha Kapoor's Eetha pulled in Rs 6.50 crore net across India on its eighth day. The film was screened across 7,555 shows domestically, maintaining a solid foothold in the market during its second week.",
+          "This strong single-day performance pushed the feature's total domestic net collection to Rs 60.25 crore, while its domestic gross reached Rs 71.76 crore. Combined with international revenues, the film's total worldwide gross touched Rs 80.76 crore."
+        ]
+      },
+      {
+        "h": "Maatrubhumi Hits a Significant Low",
+        "p": [
+          "In contrast, the Salman Khan war drama Maatrubhumi has witnessed a sharp decline in theatrical earnings since the start of the week. On Day 8, the feature managed to collect just Rs 80 lakh net within the domestic market.",
+          "The latest figures bring the film's total domestic net collection to Rs 30.65 crore, with domestic gross standing at Rs 36.25 crore. Globally, the war drama has accumulated a total worldwide gross collection of Rs 47.60 crore."
+        ]
+      },
+      {
+        "h": "Critical Reception and Audience Response",
+        "p": [
+          "The widening gap in box office collections is largely attributed to the contrasting critical and public reception received by the two projects. Salman Khan's Maatrubhumi was met with predominantly negative reviews from both critics and general audiences alike.",
+          "On the other hand, the Shraddha Kapoor vehicle Eetha has managed to secure a mixed-to-positive response, helping sustain its momentum and audience turnout as it navigates its second week in theatres."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Inspirations",
+        "p": [
+          "Eetha is backed by producers Dinesh Vijan, Laxman Utekar, and Karishma Sharma. Alongside Shraddha Kapoor, the ensemble cast features Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Akshara Singh, Anant Joshi, Ishtiyak Khan, and Nana Patekar. The narrative draws inspiration from the life of Lavani and Tamasha performer Vithabai Bhau Mang Narayangaonkar.",
+          "Meanwhile, Maatrubhumi: May War Rest in Peace is directed by Apoorva Lakhia. The war drama stars Salman Khan alongside Chitrangda Singh, Ankur Bhatia, Zeyn Shaw, and Yashpal Sharma. The storyline is inspired by the 2020 Galwan Valley clash between Indian and Chinese soldiers."
+        ]
+      },
+      {
+        "h": "Future Theatrical Challenges",
+        "p": [
+          "Looking ahead, Maatrubhumi faces an uphill battle to retain its screen count and sustain its theatrical run. Continued competition from Eetha, alongside upcoming big-ticket cinematic releases such as Avengers: Doomsday and Dune: Part Three, could further threaten its presence in cinemas.",
+          "Despite the film's struggles, team support remains visible. Chitrangda Singh recently praised Salman Khan, referring to him as the rock who stood by the Maatrubhumi team and noting how much there is to learn from him."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Entering their second week in theatres, Eetha continues to outperform Maatrubhumi at the box office. While Shraddha Kapoor's film has pushed past global milestones with strong daily numbers, Salman Khan's war drama has hit a low due to unfavorable reviews and heavy competition."
+        ]
+      }
+    ],
+    "facts": [
+      "The films clashed at the box office on December 4, 2026.",
+      "On Day 8, Eetha earned Rs 6.50 crore net across 7,555 shows in India.",
+      "Eetha's total domestic net collection stands at Rs 60.25 crore, domestic gross at Rs 71.76 crore, and worldwide gross at Rs 80.76 crore.",
+      "On Day 8, Maatrubhumi collected Rs 80 lakh net in the domestic market.",
+      "Maatrubhumi's total domestic net collection stands at Rs 30.65 crore, domestic gross at Rs 36.25 crore, and worldwide gross at Rs 47.60 crore.",
+      "Maatrubhumi is directed by Apoorva Lakhia and inspired by the 2020 Galwan Valley clash.",
+      "Eetha is backed by Dinesh Vijan, Laxman Utekar, and Karishma Sharma, and is inspired by Vithabai Bhau Mang Narayangaonkar."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Dinesh Vijan",
+        "Laxman Utekar",
+        "Karishma Sharma",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Akshara Singh",
+        "Anant Joshi",
+        "Ishtiyak Khan",
+        "Nana Patekar",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Apoorva Lakhia",
+        "Chitrangda Singh",
+        "Ankur Bhatia",
+        "Zeyn Shaw",
+        "Yashpal Sharma"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Maatrubhumi: May War Rest in Peace",
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Maatrubhumi box office collection",
+      "Shraddha Kapoor Eetha",
+      "Salman Khan Maatrubhumi"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/Maatrubhumi-and-Eetha-day-8.jpg",
+        "caption": "Maatrubhumi vs Eetha Box Office Collection Day 8: Shraddha Kapoor film races ahead as Salman Khan starrer slows down",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 02:46:21 +0000"
+  },
+  "kcpbcd": {
+    "id": "kcpbcd",
+    "type": "news",
+    "headline": "Gotye Files Lawsuit Against Doechii Demanding At Least $10 Million Over Anxiety Track",
+    "dek": "Musician Wouter De Becker has taken legal action in Los Angeles federal court against rapper Jayla Hickman and Universal Music Group over copyright infringement claims regarding a viral hit.",
+    "body": [
+      {
+        "h": "The Core Legal Conflict",
+        "p": [
+          "Australian musician Wouter De Becker, known professionally as Gotye, has initiated legal proceedings against rapper Jayla Hickman, better known as Doechii, and Universal Music Group. Filed in federal court in Los Angeles on a Friday in December 2026, the lawsuit targets Doechii's commercially successful track \"Anxiety.\"",
+          "The legal complaint alleges that the rapper's popular single unauthorizedly utilizes material from the internationally recognized track \"Somebody That I Used to Know.\" According to the legal filing, the older track serves as the complete instrumental backbone for the newer release."
+        ]
+      },
+      {
+        "h": "Background and Licensing Negotiations",
+        "p": [
+          "Before the formal litigation commenced, representatives for both artists attempted to negotiate terms to officially license the sample for \"Anxiety.\" However, those discussions ultimately collapsed over disagreements concerning proposed royalty rates.",
+          "Legal representation for the Australian artist noted that formal settlement attempts have stalled. The complaint states that defendants have allegedly stonewalled persistent efforts to resolve the disagreement amicably while failing to pay any financial compensation for the sampled material."
+        ]
+      },
+      {
+        "h": "Commercial Success of the Track",
+        "p": [
+          "Doechii originally distributed \"Anxiety\" in March 2025, after which the song quickly evolved into a viral sensation across various social media platforms. The track eventually climbed the charts to reach number 9 on the Billboard Hot 100.",
+          "The milestone marked a significant career achievement for the performer, representing her very first appearance in the top 10 tier of the United States music charts. Its widespread popularity also coincided with wider industry recognition."
+        ]
+      },
+      {
+        "h": "Grammy Recognition and Public Acknowledgement",
+        "p": [
+          "Prior to the lawsuit, the trajectory of the track included major accolades, such as securing a Grammy Award for Best Music Video in February 2026. Following that win, the rapper offered public thanks to the Australian singer for clearing the sample.",
+          "Despite earlier public expressions of gratitude, the underlying financial and copyright disputes persisted behind the scenes, culminating in the current federal lawsuit filed by the original songwriter's legal team."
+        ]
+      },
+      {
+        "h": "Demands for Financial Damages",
+        "p": [
+          "The formal court documents indicate that the plaintiffs are pursuing no less than $10 million in accumulated profits and associated monetary damages. The lawsuit asserts that not a single dollar of profit has been remitted to the creators of the foundational track.",
+          "Legal documents emphasize that the monetary claims aim to secure fair compensation and proper recognition for the contributions made by Wouter De Becker to the creation of the hit single."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gotye has filed a federal lawsuit in Los Angeles against Doechii and Universal Music Group, seeking a minimum of $10 million over copyright infringement claims related to the track \"Anxiety.\" The legal action follows failed licensing negotiations regarding the instrumental sample, despite the song's commercial success and a Grammy win."
+        ]
+      }
+    ],
+    "facts": [
+      "Wouter De Becker is Gotye's given name.",
+      "Jayla Hickman is Doechii's given name.",
+      "The lawsuit was filed in federal court in Los Angeles on Friday, December 11, 2026.",
+      "Doechii released \"Anxiety\" in March 2025.",
+      "\"Anxiety\" peaked at number 9 on the Billboard Hot 100.",
+      "Doechii won a Grammy for Best Music Video for the song in February 2026.",
+      "The lawsuit seeks at least $10 million in profits and monetary damages.",
+      "Sarah E. Moses of the law firm Manatt is Gotye's attorney."
+    ],
+    "entities": {
+      "people": [
+        "Gotye",
+        "Doechii",
+        "Wouter De Becker",
+        "Jayla Hickman",
+        "Sarah E. Moses"
+      ],
+      "titles": [
+        "Anxiety",
+        "Somebody That I Used to Know"
+      ]
+    },
+    "keywords": [
+      "Gotye Doechii lawsuit",
+      "Gotye Anxiety song sample",
+      "Doechii Universal Music Group lawsuit",
+      "Wouter De Becker Jayla Hickman"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/gotye-doechii.jpg",
+        "caption": "Gotye Files Lawsuit Against Doechii Demanding At Least $10 Million Over Anxiety Track",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 01:50:41 +0000"
+  },
+  "wxlepj": {
+    "id": "wxlepj",
+    "type": "news",
+    "headline": "Mahhi Vij Opens Up About Her Shocking Eviction From Bigg Boss 20",
+    "dek": "Mahhi Vij discusses her unexpected exit from the Bigg Boss 20 house just two weeks before the grand finale, expressing disappointment and backing Qazi Touqeer to win.",
+    "body": [
+      {
+        "h": "Unexpected Exit Before The Finale",
+        "p": [
+          "Mahhi Vij became the latest contestant to exit the Bigg Boss 20 house, leaving viewers and housemates alike in complete surprise. Her departure took place just a fortnight prior to the scheduled grand finale event.",
+          "The elimination announcement followed immediately after the emotional Family Week segment inside the house. Many participants had anticipated different names to be called out for eviction."
+        ]
+      },
+      {
+        "h": "Host Announcements And House Reactions",
+        "p": [
+          "Filmmaker Karan Johar took charge of announcing the elimination results, filling in for regular host Salman Khan. The exit decision stunned several residents who had speculated that either Gullu or Uditi would be packing their bags instead.",
+          "Despite the unexpected turn of events, Mahhi maintained her composure on stage. She accepted the outcome graciously with a warm smile and embraced every single housemate before walking out."
+        ]
+      },
+      {
+        "h": "Feelings Of Disappointment",
+        "p": [
+          "In a post-eviction media interaction with India Today, Mahhi admitted she never anticipated leaving the reality show so close to the finish line. She shared that she genuinely believed her performance warranted a spot among the final five contestants.",
+          "Furthermore, she voiced strong opinions regarding her fellow competitors who managed to stay behind. She firmly stated that she felt her overall contribution to the house was superior to that of Kanika Mann and Gullu."
+        ]
+      },
+      {
+        "h": "Strong Bond With Qazi Touqeer",
+        "p": [
+          "Throughout her tenure in the game, Mahhi found a steadfast ally in Qazi Touqeer. She identified him as her closest companion inside the house and expressed her desire to see him lift the winner's trophy.",
+          "The duo maintained a loyal relationship from the very first week of the season. Even though they encountered occasional disagreements, they consistently resolved their differences and supported one another."
+        ]
+      },
+      {
+        "h": "Gratitude Shared On Social Media",
+        "p": [
+          "Following her departure, Mahhi took to Instagram to share a video capturing moments from her exit. She reflected on her journey and emphasized that the relationships and memories she built outweighed any physical award.",
+          "She expressed heartfelt gratitude to her supporters for their continuous love and backing throughout her television run, noting that fan support felt just as rewarding as winning the competition."
+        ]
+      },
+      {
+        "h": "Current Season Status And Broadcast Details",
+        "p": [
+          "Bigg Boss 20, initially facing criticism over its casting choices, eventually gained massive traction and popularity among reality television fans. The remaining participants are now battling intensely for a spot in the final week.",
+          "Audiences can catch episodes of the show streaming on JioHotstar at 9 pm or tune in via Colors TV at 10.30 pm as the season races toward its conclusion."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mahhi Vij expressed disappointment over her recent eviction from Bigg Boss 20 just two weeks before the grand finale after receiving the fewest votes. She voiced her belief that she performed better than Kanika Mann and Gullu, while backing her closest friend Qazi Touqeer to win the trophy."
+        ]
+      }
+    ],
+    "facts": [
+      "Mahhi Vij was evicted from Bigg Boss 20 two weeks before the grand finale.",
+      "The eviction announcement was made by Karan Johar.",
+      "The exit happened shortly after Family Week.",
+      "Mahhi Vij stated she felt she was doing better than Kanika and Gullu.",
+      "Qazi Touqeer is identified as Mahhi Vij's closest friend in the house.",
+      "The grand finale is reportedly scheduled for December 20.",
+      "The show airs on JioHotstar at 9 pm and Colors TV at 10.30 pm."
+    ],
+    "entities": {
+      "people": [
+        "Mahhi Vij",
+        "Kanika Mann",
+        "Gullu",
+        "Karan Johar",
+        "Uditi",
+        "Qazi Touqeer",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Mahhi Vij Bigg Boss 20",
+      "Bigg Boss 20 eviction",
+      "Mahhi Vij Kanika Mann Gullu",
+      "Qazi Touqeer Bigg Boss 20"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/Mahhi__1797003695226_jKDH_1797003695500_w5xa_7449c9ab-faac-4d84-a941-ffa2fe96881e_6I0Q.jpg",
+        "caption": "Mahhi Vij Opens Up About Her Shocking Eviction From Bigg Boss 20",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 07:10:46 +0530"
+  },
+  "1pon49k": {
+    "id": "1pon49k",
+    "type": "news",
+    "headline": "Janhvi Kapoor Faces Frightening Trespassing Ordeal at Mumbai Residence as Intruder Claims to Be Her Husband",
+    "dek": "Bollywood actress Janhvi Kapoor experienced a terrifying security breach at her Pali Hill home when an unknown man managed to slip inside her bedroom, use her bathroom, and bizarrely refer to her as his wife upon being confronted.",
+    "body": [
+      {
+        "h": "The Unsettling Encounter at the Residence",
+        "p": [
+          "Bollywood star Janhvi Kapoor recently faced a deeply unsettling situation at her property in Mumbai. An unidentified individual unlawfully entered her residence and remained inside the premises for a duration extending nearly two hours.",
+          "The presence of the unauthorized visitor came to light when the actress spotted the unfamiliar person upon coming downstairs, subsequently discovering him inside her private living quarters."
+        ]
+      },
+      {
+        "h": "How the Intruder Breached Security",
+        "p": [
+          "The trespasser gained entry into the Pali Hill property on December 9 by falsely identifying himself as a scriptwriter in order to bypass the building's security protocols.",
+          "After successfully entering the home, he initially spent time in a guest room before managing to evade the household staff and moving directly into the actress's personal bedroom."
+        ]
+      },
+      {
+        "h": "Bizarre Actions Inside the Home",
+        "p": [
+          "During his unauthorized stay inside the residence, the intruder made himself comfortable by using the bathroom, taking a shower, and changing into designer clothing belonging to the actress.",
+          "The apparel worn by the trespasser was estimated to be valued at approximately Rs 50,000, after which he casually returned to the guest room and waited."
+        ]
+      },
+      {
+        "h": "Confrontation and Bizarre Remarks",
+        "p": [
+          "Upon discovering the unfamiliar man, Janhvi Kapoor directly questioned him regarding his unauthorized presence inside her home. Instead of offering an explanation, the intruder shocked the actress by looking at her and stating, 'My wife.'",
+          "Deeply alarmed and shaken by the unsettling encounter, the actress immediately notified law enforcement authorities to handle the situation."
+        ]
+      },
+      {
+        "h": "Police Intervention and Investigation",
+        "p": [
+          "Officers from the Mumbai Police promptly arrived at the location following the alert and detained the individual responsible for the security breach. The accused was officially identified as Nitish Sadanandan Kalarikkal.",
+          "During the course of their investigation, authorities inspected the mobile phone belonging to the suspect and discovered multiple photographs of Janhvi Kapoor, including her picture set as his wallpaper."
+        ]
+      },
+      {
+        "h": "Family Disclosures on Mental Health",
+        "p": [
+          "Following the arrest made by the Khar police, investigators reached out to the family members of the accused, including his mother and sister, to gather further background context.",
+          "The relatives informed the police officers regarding a pre-existing mental health condition that the suspect has been struggling with, alongside details about the ongoing medical treatments he has been undergoing."
+        ]
+      },
+      {
+        "h": "Current Status and Legal Proceedings",
+        "p": [
+          "The Khar police have formally recorded the official statement of Janhvi Kapoor in connection with the trespassing and security breach incident.",
+          "Nitish Sadanandan Kalarikkal is currently being held in judicial custody while the local police continue with their ongoing inquiry into the matter."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "An unfamiliar man identified as Nitish Sadanandan Kalarikkal unlawfully entered Janhvi Kapoor's Mumbai residence on December 9 by posing as a scriptwriter, spending nearly two hours inside and using her bedroom and clothes.",
+          "After Janhvi Kapoor confronted him and he bizarrely referred to her as his wife, police detained the intruder, who is now in judicial custody while investigations and inquiries into his mental health continue."
+        ]
+      }
+    ],
+    "facts": [
+      "The incident occurred at Janhvi Kapoor's Mumbai residence in Pali Hill on December 9.",
+      "The accused was identified as Nitish Sadanandan Kalarikkal.",
+      "The intruder spent nearly two hours inside the house.",
+      "The designer clothes used by the intruder were worth around Rs 50,000.",
+      "The suspect referred to Janhvi Kapoor as 'My wife' when confronted.",
+      "The Khar police placed the accused in judicial custody."
+    ],
+    "entities": {
+      "people": [
+        "Janhvi Kapoor",
+        "Nitish Sadanandan Kalarikkal"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Janhvi Kapoor trespassing case",
+      "Nitish Sadanandan Kalarikkal",
+      "Janhvi Kapoor Mumbai home",
+      "Janhvi Kapoor police case"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/11125720/Miss-Malini-Wordpress-Images-2026-12-11T125645.127.jpg",
+        "caption": "Janhvi Kapoor Faces Frightening Trespassing Ordeal at Mumbai Residence as Intruder Claims to Be Her Husband",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-12-12T03:55:00Z"
   }
 };
