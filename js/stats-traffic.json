@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-12T14:53:03Z",
+  "generated": "2026-12-12T16:06:30Z",
   "realtime": {
-    "active_users": 20
+    "active_users": 14
   },
   "today": {
-    "users": 356,
-    "pageviews": 339,
-    "sessions": 357,
+    "users": 390,
+    "pageviews": 373,
+    "sessions": 392,
     "avg_session_seconds": 3.9
   },
   "last7": {
-    "users": 3912,
-    "pageviews": 4057,
-    "sessions": 3958,
+    "users": 3946,
+    "pageviews": 4091,
+    "sessions": 3990,
     "avg_session_seconds": 6.4
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 1805,
+      "views": 1825,
       "avg_time_seconds": 2.7
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 937,
+      "views": 945,
       "avg_time_seconds": 4.5
     },
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 3796,
-      "users": 3747
+      "sessions": 3831,
+      "users": 3781
     },
     {
       "source": "(not set)",
@@ -119,19 +119,19 @@
   "countries": [
     {
       "country": "United States",
-      "users": 925
+      "users": 945
     },
     {
       "country": "Singapore",
-      "users": 833
+      "users": 836
     },
     {
       "country": "Hong Kong",
-      "users": 463
+      "users": 464
     },
     {
       "country": "Brazil",
-      "users": 403
+      "users": 405
     },
     {
       "country": "Indonesia",
@@ -139,15 +139,15 @@
     },
     {
       "country": "United Kingdom",
-      "users": 257
+      "users": 264
     },
     {
       "country": "China",
-      "users": 141
+      "users": 142
     },
     {
       "country": "Argentina",
-      "users": 137
+      "users": 138
     },
     {
       "country": "Germany",
@@ -155,13 +155,13 @@
     },
     {
       "country": "Canada",
-      "users": 89
+      "users": 92
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 3857
+      "users": 3891
     },
     {
       "device": "mobile",

@@ -412223,5 +412223,458 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 14:31:16 GMT"
+  },
+  "1ujhndr": {
+    "id": "1ujhndr",
+    "type": "news",
+    "headline": "Mera Ghar Episode 26 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 26 aired on 2026-12-12 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 26 aired on 2026-12-12 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=7A2uQJ0l4Ys"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Hurein aur Samira ke beech behas dikhayi jaati hai jahan Samira gusse mein ghar chhod kar jaane ki baat karti hai aur kehti hai ke woh apna samaan apne ghar bhijwayegi. Samira ki maa aur baaki ghar wale usko samjhane ki koshish karte hain magar woh kisi ki nahi sunti aur gusse mein wahan se chali jaati hai. Baad mein Samira apni maa ko phone karti hai aur unhe batati hai ke Shehryar ka accident ho gaya hai aur woh hospital mein hai. Yeh sunkar Samira ki maa aur baaki ghar wale furan hospital pahonchte hain jahan doctor unhe batata hai ke Shehryar abhi unconscious hai aur use under observation rakha gaya hai kyunki accident ke shock aur jerk ki wajah se woh trauma mein chala gaya hai. Episode ke aakhir mein Samira hospital ke bed par behosh pare hue Shehryar ke paas baith kar rote hue duayein maangti hai aur uski haalat dekh kar behad pareshan hoti hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 26 aired on 2026-12-12.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=7A2uQJ0l4Ys",
+      "YouTube views: 2,507.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-12."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/7A2uQJ0l4Ys/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 26",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-12T15:00:19Z"
+  },
+  "19s7048": {
+    "id": "19s7048",
+    "type": "news",
+    "headline": "Avengers Doomsday Recovers Entire Budget Before Release With Massive Global and Indian Advance Bookings",
+    "dek": "Marvel's Avengers Doomsday breaks records with 400 million dollars in global advance sales and 175 crore rupees in India alone ahead of its release.",
+    "body": [
+      {
+        "h": "Historic Advance Booking Momentum",
+        "p": [
+          "The upcoming Marvel Cinematic Universe release, Avengers Doomsday, is generating unprecedented enthusiasm at the ticket counters worldwide. Industry trackers note that the film is on track to deliver one of the largest opening weekends in cinematic history, outperforming previous benchmarks by a significant margin.",
+          "Advance booking trends indicate that audience demand has remained exceptionally high across international territories since ticket sales first commenced in mid-November."
+        ]
+      },
+      {
+        "h": "Global Pre-Sales Cross 400 Million Dollars",
+        "p": [
+          "Global data shows that by December 10, Avengers Doomsday crossed 400 million dollars in gross revenue through advance bookings alone for its opening weekend.",
+          "Remarkably, this milestone matches the reported production budget of the film, meaning the blockbuster has successfully recovered its entire baseline cost before its theatrical premiere. Trade analysts further project that the film could approach its break-even point of 1 billion dollars within its opening weekend."
+        ]
+      },
+      {
+        "h": "Unprecedented Stride in India",
+        "p": [
+          "In India, ticket windows opened on the midnight of November 17, with midnight shows selling out within hours. By Saturday, December 12, total advance bookings crossed 175 crore rupees.",
+          "This achievement marks the first time any film has crossed the 150 crore rupee mark in pre-sales within the country, excluding blocked seats."
+        ]
+      },
+      {
+        "h": "Breaking Previous Indian Records",
+        "p": [
+          "Avengers Doomsday has officially surpassed the previous pre-sales record set earlier in the year by Aditya Dhar's film Dhurandhar the Revenge, which had collected 148 crore rupees prior to its release, including paid previews.",
+          "Significantly, the Marvel title achieved its milestone without utilizing any paid preview screenings."
+        ]
+      },
+      {
+        "h": "Massive Ticket Sales and Target Openings",
+        "p": [
+          "The total ticket count for Avengers Doomsday in India has crossed 3 million, equating to over 30 lakh sold passes ahead of the official premiere.",
+          "Trade experts anticipate that the film will earn over 125 crore rupees on its opening day, positioning it as the first Hollywood title to cross the 100 crore rupee mark on day one in India."
+        ]
+      },
+      {
+        "h": "International Markets and Regional Excitement",
+        "p": [
+          "Key international markets such as China, the United Kingdom, Australia, and North America have recorded exceptional pre-sales figures, contributing heavily to the global 400 million dollar total.",
+          "The excitement spans diverse regions, setting up expectations for a record-breaking box office weekend across multiple continents."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers Doomsday has crossed 400 million dollars in global advance bookings and 175 crore rupees in India ahead of its release, successfully recovering its production budget before hitting theaters. The Marvel Cinematic Universe film has broken prior pre-sales records set by Dhurandhar the Revenge and sold over 3 million tickets in India alone."
+        ]
+      }
+    ],
+    "facts": [
+      "Advance bookings for Avengers Doomsday started globally on November 17.",
+      "Global advance bookings reached 400 million dollars by December 10.",
+      "Advance bookings in India crossed 175 crore rupees by Saturday, December 12.",
+      "Over 3 million (30 lakh) tickets have been sold in India.",
+      "Dhurandhar the Revenge previously held the Indian pre-sales record at 148 crore rupees, which included 43 crore rupees from paid previews."
+    ],
+    "entities": {
+      "people": [
+        "Aditya Dhar"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Dhurandhar the Revenge"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office",
+      "Avengers Doomsday advance booking India",
+      "Avengers Doomsday 400 million budget",
+      "Dhurandhar the Revenge record broken"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1cfc70d00b0-avengers-doomsday-box-office-advance-bookings-124903727-16x9.jpg",
+        "caption": "Avengers Doomsday Recovers Entire Budget Before Release With Massive Global and Indian Advance Bookings",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T15:53:12Z"
+  },
+  "qpaean": {
+    "id": "qpaean",
+    "type": "news",
+    "headline": "Chicago Med Honors Late Star Marlyne Barrett With Simple Fall Finale Tribute",
+    "dek": "The NBC medical drama paid respects to actress Marlyne Barrett with a quiet title card during its latest season finale following her death at age 48.",
+    "body": [
+      {
+        "h": "A Quiet Farewell on Screen",
+        "p": [
+          "The recent fall finale of Chicago Med delivered a restrained and poignant tribute to actress Marlyne Barrett, who passed away recently. Broadcast on December 9, 2026, the Season 12 episode concluded with a stark title card bearing the words In memory of Marlyne Barrett.",
+          "Choosing to let the silence speak for itself, the production team avoided lengthy speeches, montages, or altered storylines. Instead, the simple five-word message appeared at the very end of the broadcast, marking the first time the program acknowledged her passing on air."
+        ]
+      },
+      {
+        "h": "The Heart of Gaffney Medical",
+        "p": [
+          "For a decade, Barrett anchored the emergency department of Gaffney Chicago Medical Center as charge nurse Maggie Lockwood. Spanning 198 episodes from the show's launch in 2015 through its tenth season, her character served as the moral center of the hospital.",
+          "Her portrayal resonated deeply with audiences and earned her a NAMIC Vision Award nomination for Best Performance in a Drama. Beyond the primary series, she carried the role across crossovers into Chicago Fire and Chicago P.D. before stepping away ahead of the eleventh season."
+        ]
+      },
+      {
+        "h": "Remembering Her Life and Legacy",
+        "p": [
+          "Barrett passed away on December 5, 2026, at the age of 48 following a brief illness. Her representatives confirmed that the condition was entirely unrelated to her previous battle with cancer.",
+          "She is survived by her husband, Gavin Barrett, their two children, her parents, and three siblings. Her sudden loss prompted an outpouring of grief from family, fans, and colleagues alike."
+        ]
+      },
+      {
+        "h": "A Courageous Battle With Cancer",
+        "p": [
+          "In July 2022, the actress publicly disclosed her diagnosis of uterine and ovarian cancer after medical professionals discovered a large tumor. Her treatment regimen involved aggressive chemotherapy alongside a hysterectomy.",
+          "Despite undergoing 30 rounds of chemotherapy, she continued working on the medical drama, finding solace and normalcy in her daily routine. By September 2024, she joyfully announced that she had reached complete remission."
+        ]
+      },
+      {
+        "h": "Tributes From Co-Stars and Crew",
+        "p": [
+          "Colleagues across the One Chicago franchise shared heartfelt memories following the news of her passing. Colin Donnell, who returned to the medical drama for the fall finale as Dr. Connor Rhodes, expressed deep sorrow over the loss.",
+          "Other cast members, including Lorena Diaz, Courtney Rioux, Sophia Ali, and Steven Weber, posted social media tributes. Executive producer Peter Jankowski and networks NBC and Universal Television also released statements honoring her invaluable contributions."
+        ]
+      },
+      {
+        "h": "A Rich Career Before and Beyond",
+        "p": [
+          "Born Marlyne Nayokah Afflack in 1978 in Brooklyn to Haitian immigrant parents, Barrett spent part of her childhood in Canada. Prior to pursuing acting professionally, she graduated from nursing school, fulfilling a promise to her parents.",
+          "Her extensive television resume included memorable turns on The Wire, Damages, and Law & Order, alongside film roles such as Hitch. She also stepped behind the camera to direct regional theater and award-winning short films."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Chicago Med honored late actress Marlyne Barrett with a simple title card during its December 9, 2026 fall finale following her death at age 48. Co-stars, crew members, and network executives remembered her decade-long contribution as nurse Maggie Lockwood across the franchise."
+        ]
+      }
+    ],
+    "facts": [
+      "Marlyne Barrett died on December 5, 2026 at age 48.",
+      "The Chicago Med fall finale aired on December 9, 2026.",
+      "She played nurse Maggie Lockwood for 10 seasons and 198 episodes.",
+      "She was diagnosed with uterine and ovarian cancer in July 2022 and announced remission in September 2024.",
+      "She is survived by her husband Gavin Barrett and two children."
+    ],
+    "entities": {
+      "people": [
+        "Marlyne Barrett",
+        "Colin Donnell",
+        "Lorena Diaz",
+        "Courtney Rioux",
+        "Sophia Ali",
+        "Steven Weber",
+        "Holly Robinson Peete",
+        "Peter Jankowski",
+        "Gavin Barrett",
+        "Will Smith"
+      ],
+      "titles": [
+        "Chicago Med",
+        "Chicago Fire",
+        "Chicago P.D.",
+        "The Wire",
+        "Damages",
+        "Law & Order",
+        "Law & Order: SVU",
+        "Rescue Me",
+        "American Crime",
+        "Gossip Girl",
+        "Hitch",
+        "Quest",
+        "After Everything",
+        "Night Call",
+        "Haimerican"
+      ]
+    },
+    "keywords": [
+      "Chicago Med Marlyne Barrett tribute",
+      "Marlyne Barrett death age 48",
+      "Maggie Lockwood Chicago Med exit",
+      "Colin Donnell Chicago Med return"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/01/Livestream_Chicago_Med_on_NBC___Image_via_Prime_Video_46kb.webp",
+        "caption": "Chicago Med Honors Late Star Marlyne Barrett With Simple Fall Finale Tribute",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 15:47:58 +0000"
+  },
+  "1n3tspq": {
+    "id": "1n3tspq",
+    "type": "news",
+    "headline": "Jr NTR Announces Four Major Projects As Dragon Expands Into A Two-Part Cinematic Epic",
+    "dek": "Telugu superstar Jr NTR has a packed slate featuring four upcoming films, with his action thriller Dragon officially confirmed to be a two-part franchise.",
+    "body": [
+      {
+        "h": "Dragon Becomes a Two-Part Franchise",
+        "p": [
+          "The highly anticipated action thriller Dragon is officially expanding into a two-part cinematic saga. Producer Y Ravi Shankar confirmed that the ambitious project will be split into two installments, addressing previous industry speculations.",
+          "Director Prashanth Neel is helming the venture, which features an intense opium war backdrop in its initial promotional glimpse. The movie also stars Anil Kapoor and Rukmini Vasanth in significant roles."
+        ]
+      },
+      {
+        "h": "Simultaneous Production and Schedule Status",
+        "p": [
+          "Production on the first installment is nearing completion, while filming for the second part is already underway. Producer Y Ravi Shankar noted that both parts are being shot simultaneously to streamline the overall timeline.",
+          "The makers have confirmed that Dragon 1 will release on June 11, 2027, with no plans for further delays. However, a release schedule for Dragon 2 has not been established yet as substantial filming remains."
+        ]
+      },
+      {
+        "h": "Addressing Production Delays and Health Recovery",
+        "p": [
+          "The timeline for the project experienced stretches due to scheduling gaps rather than excessive production delays. The producers indicated that both parts combined require approximately 220 working days.",
+          "Production was notably impacted when the leading actor sustained an injury on set in July. Following medical advice, he underwent an arthroscopic shoulder surgery on August 12, recovered fully, and completed his rehabilitation."
+        ]
+      },
+      {
+        "h": "A Milestone Sequel for the Leading Star",
+        "p": [
+          "This expansive project marks a distinct career milestone for the lead actor. Industry reports highlight that this venture will serve as the first sequel of his career, as another potential sequel has not yet begun filming."
+        ]
+      },
+      {
+        "h": "Collaboration with Anil Ravipudi",
+        "p": [
+          "Beyond the action thriller, the star has secured additional high-profile collaborations. He is set to work with director Anil Ravipudi, who is well known for directing comedy-action and family entertainment films.",
+          "Current projections indicate that this upcoming collaboration could potentially hit theatres by the year 2028, expanding the actor's diverse cinematic slate."
+        ]
+      },
+      {
+        "h": "God of War with Director Trivikram",
+        "p": [
+          "Another major addition to the star's lineup is a project tentatively titled God of War, directed by Trivikram. According to producer S Naga Vamsi, principal photography for this venture is scheduled to begin in June 2027.",
+          "Key sequences for the film are planned to be shot over a concentrated period of three to four months following the commencement of production."
+        ]
+      },
+      {
+        "h": "A Packed Lineup of Four Films",
+        "p": [
+          "With these diverse announcements, the RRR star has officially lined up four distinct projects. The slate consists of Dragon 1, Dragon 2, the God of War project, and the upcoming film with Anil Ravipudi."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jr NTR's upcoming action thriller Dragon has been confirmed by producer Y Ravi Shankar as a two-part saga directed by Prashanth Neel, with the first part releasing on June 11, 2027. Alongside simultaneous filming for the sequel and recovery from a shoulder surgery, the actor has lined up four total films including collaborations with directors Anil Ravipudi and Trivikram."
+        ]
+      }
+    ],
+    "facts": [
+      "Published on Dec 12, 2026",
+      "Dragon 1 will release on June 11, 2027",
+      "Jr NTR underwent arthroscopic shoulder surgery on August 12",
+      "God of War begins shooting in June 2027"
+    ],
+    "entities": {
+      "people": [
+        "Jr NTR",
+        "Prashanth Neel",
+        "Y Ravi Shankar",
+        "Anil Kapoor",
+        "Rukmini Vasanth",
+        "Anil Ravipudi",
+        "S Naga Vamsi",
+        "Trivikram"
+      ],
+      "titles": [
+        "Dragon",
+        "Dragon 1",
+        "Dragon 2",
+        "Pushpa",
+        "KGF",
+        "Devara 2",
+        "God of War",
+        "RRR",
+        "Fauzi",
+        "Mysaa"
+      ]
+    },
+    "keywords": [
+      "Jr NTR Dragon",
+      "Dragon film release date",
+      "Prashanth Neel Dragon two parts",
+      "Jr NTR upcoming films"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/after-dragon-becomes-a-two-part-saga-jr-ntr-lines-up-four-films1797068867.jpg",
+        "caption": "Jr NTR Announces Four Major Projects As Dragon Expands Into A Two-Part Cinematic Epic",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-12T15:22:15+05:30"
+  },
+  "dziy2g": {
+    "id": "dziy2g",
+    "type": "news",
+    "headline": "James Cameron Slams Report That Disney Lost Him and Clarifies Relationship With Steve Asbell",
+    "dek": "The acclaimed filmmaker took to social media to push back against claims of a falling-out with Disney's production chief following his new deal with Skydance.",
+    "body": [
+      {
+        "h": "A Major Career Move And Subsequent Rumors",
+        "p": [
+          "Renowned filmmaker James Cameron recently established a significant overall agreement with Skydance. Under the terms of this new partnership, the acclaimed director will helm two upcoming motion pictures and craft original narratives spanning both film and television mediums.",
+          "Not long after this business arrangement went public, various outlets began publishing commentary regarding the current status of Cameron's long-standing partnership with Fox, which operates under the corporate umbrella of Disney. Speculation quickly mounted about what this shift meant for his future involvement with major established franchises."
+        ]
+      },
+      {
+        "h": "Addressing Claims Of Studio Friction",
+        "p": [
+          "An initial trade report alleged that Disney had effectively lost the filmmaker due to creative friction and disagreements with 20th Century Studios President of Production, Steve Asbell. The story claimed that tension arose over marketing strategies and budget constraints regarding future cinematic installments.",
+          "Furthermore, the published piece suggested that studio executives were unhappy with the heavy reliance on personnel from Cameron's own production banner, Lightstorm Entertainment. These insider claims pointed toward a significant cooling of relations between the director and top studio decision-makers."
+        ]
+      },
+      {
+        "h": "Setting The Record Straight On Social Media",
+        "p": [
+          "Unwilling to let the narrative stand without challenge, Cameron used a public social media platform to refute the core assertions of the report. He labeled the piece a fact-free screed and specifically targeted what he considered its most glaring inaccuracy regarding his supposed feud with the production executive.",
+          "The director emphasized that he would have gladly corrected the record prior to publication if reporters had reached out for comment. He made it clear that he harbors nothing but respect for the studio leadership and views past reports of industry animosity as completely fabricated."
+        ]
+      },
+      {
+        "h": "Highlighting A Positive Working History",
+        "p": [
+          "Cameron pushed back firmly against the idea of a rift by highlighting his enduring friendship and professional rapport with Steve Asbell. He noted that their collaboration dates back many years to the traditional Fox era and continues to yield successful creative outputs.",
+          "As an example of their strong partnership, Cameron pointed to their recent work together on a Hulu film titled Painter. Directed by his longtime second unit director, the project benefited heavily from a major script rewrite steered collaboratively by the filmmaker and the studio president."
+        ]
+      },
+      {
+        "h": "Clarifying The Nature Of New Opportunities",
+        "p": [
+          "The visionary director explained that transitioning to new creative ventures does not require a backdrop of hostility or burned bridges at previous studios. His enthusiasm for the Skydance agreement stands on its own merits without needing manufactured drama with corporate partners.",
+          "Amidst these industry shifts, Cameron has also previously spoken out about broader corporate maneuvers, voicing strong opposition to potential streaming-first acquisition strategies that might undermine traditional theatrical distribution models for major motion pictures."
+        ]
+      },
+      {
+        "h": "The Future Of The Avatar Franchise",
+        "p": [
+          "A central question for many moviegoers following the Skydance announcement has been the eventual fate of the massively successful Avatar series. Cameron previously noted how consuming the sprawling sci-fi universe has been over the past several decades of his life.",
+          "Despite earlier musings about eventually stepping away from the property, the director confirmed his intention to continue exploring that expansive cinematic saga. He explicitly stated that he looks forward to collaborating further with Disney and Asbell on future sequels when the appropriate moment arrives."
+        ]
+      },
+      {
+        "h": "Upcoming Projects And Directorial Focus",
+        "p": [
+          "While future trips to Pandora remain on the horizon, Cameron's immediate slate includes distinct projects outside the sci-fi franchise. Most notably, he has firmly committed to directing an adaptation of Charles Pellegrino's historical book Ghosts of Hiroshima.",
+          "Ultimately, the filmmaker's public statements served to reassure fans that his professional network remains stable. He successfully underscored that his ongoing creative endeavors with Skydance coexist peacefully with his continued dedication to his established studio relationships."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker James Cameron forcefully refuted claims that he cut ties with Disney due to a falling-out with studio executive Steve Asbell. Clarifying that he maintains a strong, collaborative friendship with Asbell, Cameron confirmed his future plans to continue working on upcoming Avatar sequels alongside his newly announced projects."
+        ]
+      }
+    ],
+    "facts": [
+      "James Cameron signed an overall deal with Skydance to develop original stories and direct two films.",
+      "Cameron called out an article titled How Disney Lost James Cameron...",
+      "Steve Asbell serves as the President of Production for 20th Century Studios.",
+      "Cameron and Asbell collaborated on a Fox film for Hulu titled Painter, directed by Garrett Warren.",
+      "Cameron set his sights on directing an adaptation of Charles Pellegrino's 2025 book Ghosts of Hiroshima."
+    ],
+    "entities": {
+      "people": [
+        "James Cameron",
+        "Steve Asbell",
+        "Garrett Warren",
+        "Charles Pellegrino",
+        "David Ellison"
+      ],
+      "titles": [
+        "Avatar: Fire and Ash",
+        "Painter",
+        "Ghosts of Hiroshima"
+      ]
+    },
+    "keywords": [
+      "James Cameron Skydance deal",
+      "James Cameron Steve Asbell",
+      "James Cameron Disney news",
+      "James Cameron Avatar Fire and Ash",
+      "James Cameron Painter Hulu"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/aqkiLh7rvi7LUJ7MTtB5AT-2000-80.jpg",
+        "caption": "James Cameron Slams Report That Disney Lost Him and Clarifies Relationship With Steve Asbell",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 15:21:09 +0000"
   }
 };
