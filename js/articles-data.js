@@ -407908,5 +407908,367 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-12T03:55:00Z"
+  },
+  "1lybjiy": {
+    "id": "1lybjiy",
+    "type": "news",
+    "headline": "Salman Khan Calls Shraddha Kapoor to Apologize for Box Office Clash",
+    "dek": "Salman Khan personally called Shraddha Kapoor to apologize after discovering that his film 'Matrubhoomi' and her film 'Eetha' were scheduled to release on the exact same date of December 4th.",
+    "body": [
+      {
+        "h": "The Unexpected Release Date Clash",
+        "p": [
+          "When two major motion pictures land on cinema screens simultaneously, industry friction usually follows. However, the scenario unfolded quite uniquely for Bollywood stars Salman Khan and Shraddha Kapoor.",
+          "Shraddha's project 'Eetha' and Salman's feature 'Matrubhoomi: May War Rest in Peace' were both initially slated to hit theaters on December 4th, setting up a high-profile box office showdown."
+        ]
+      },
+      {
+        "h": "Salman Khan Reaches Out",
+        "p": [
+          "While promoting her movie in Indore, Shraddha Kapoor revealed to the media that Salman Khan had personally telephoned her upon realizing their release dates overlapped.",
+          "According to the actress, the superstar was initially unaware that her feature was premiering on the same day, prompting him to extend a direct apology for the unintended competition."
+        ]
+      },
+      {
+        "h": "A Gracious Response From Shraddha",
+        "p": [
+          "Recalling the conversation, Shraddha shared that Salman expressed regret by saying he did not know her film was arriving then. She reassured him that an apology was entirely unnecessary.",
+          "The actress maintained a positive outlook on the situation, asserting her belief that the marketplace offers plenty of space for multiple films to coexist successfully."
+        ]
+      },
+      {
+        "h": "Room for Multiple Releases",
+        "p": [
+          "Elaborating on industry dynamics, Shraddha noted that India boasts a massive viewing audience alongside roughly 9,000 theater screens across the country.",
+          "Given this expansive footprint, she believes three or even four titles can comfortably premiere on a single day, as viewers appreciate having diverse choices."
+        ]
+      },
+      {
+        "h": "The Vision Behind 'Eetha'",
+        "p": [
+          "Directed by Laxman Utekar, 'Eetha' draws inspiration from the lives and struggles of tamasha and lavani artists from Maharashtra, specifically referencing cultural icon Vithabai Narayangaonkar.",
+          "Shraddha clarified that the project functions as an inspirational tribute rather than a strict biopic, aiming to capture the broader hardships faced by traditional performing artists."
+        ]
+      },
+      {
+        "h": "Rigorous Preparation and Physical Toll",
+        "p": [
+          "Commitment to the titular role required intense physical preparation from the lead actress, who had to master specialized dance styles and facial expressions.",
+          "The rigorous training regimen even led to a torn muscle in her leg, marking the most demanding physical preparation of her entire career thus far."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan personally called Shraddha Kapoor to apologize when he discovered that his film 'Matrubhoomi' and her film 'Eetha' were scheduled for the same release date on December 4th. Shraddha graciously accepted the gesture, noting that India's large audience and numerous theaters can easily accommodate multiple movie releases simultaneously."
+        ]
+      }
+    ],
+    "facts": [
+      "The release date for both films was set for December 4th.",
+      "Shraddha Kapoor promoted her film 'Eetha' in Indore.",
+      "Salman Khan starred in 'Matrubhoomi: May War Rest in Peace'.",
+      "Laxman Utekar directed the film 'Eetha'."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Vithabai Narayangaonkar"
+      ],
+      "titles": [
+        "Eetha",
+        "Matrubhoomi",
+        "Matrubhoomi: May War Rest in Peace",
+        "Stree"
+      ]
+    },
+    "keywords": [
+      "Salman Khan",
+      "Shraddha Kapoor",
+      "Matrubhoomi",
+      "Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1c37c649166-maatrubhumi-vs-eetha-box-office-day-5-094842892-16x9.jpg",
+        "caption": "Salman Khan Calls Shraddha Kapoor to Apologize for Box Office Clash",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T04:51:50Z"
+  },
+  "1q68uda": {
+    "id": "1q68uda",
+    "type": "news",
+    "headline": "JonBen&eacute;t Ramsey’s Father and Half-Brother Speak Out Over Netflix Series",
+    "dek": "John Bennett Ramsey and John Andrew Ramsey have revealed they were not consulted or involved in the new Netflix true-crime drama about the tragic, unsolved 1996 case.",
+    "body": [
+      {
+        "h": "Introduction to the Controversy",
+        "p": [
+          "The family of JonBen&eacute;t Ramsey has publicly addressed the release of a new television project centered around the tragic decades-old tragedy. John Bennett Ramsey, the father of JonBen&eacute;t, along with her elder half-brother, John Andrew Ramsey, voiced their frustrations regarding their complete lack of involvement in the production.",
+          "The true-crime drama series titled The Murder of JonBen&eacute;t Ramsey debuted on a Thursday, arriving just two weeks ahead of the somber 30th anniversary of the young girl's passing. Despite the major streaming release focusing on their family history, the Ramsey relatives state they were entirely bypassed during its creation."
+        ]
+      },
+      {
+        "h": "Background of the 1996 Tragedy",
+        "p": [
+          "The overarching case dates back to December 26, 1996, when six-year-old JonBen&eacute;t was discovered dead inside her family home located in Boulder, Colorado. To this day, the harrowing murder remains officially unsolved, continuing to captivate public interest across generations.",
+          "Over the past three decades, the case has spawned numerous internet rabbit holes, message board speculations, and conspiracy theories. Members of the public and online sleuths have frequently pointed fingers at various family members, narratives that the surviving relatives have repeatedly fought against."
+        ]
+      },
+      {
+        "h": "John Bennett Ramsey's Statement",
+        "p": [
+          "Addressing the streaming platform's latest dramatization, John Bennett Ramsey admitted that his household had zero awareness of the project beforehand. Because they were neither contacted nor included in any capacity, he noted they could not offer meaningful commentary on the show itself.",
+          "Contrasting this new project with his previous media choices, John Bennett recalled why he had opted to take part in the 2024 Netflix documentary Cold Case: Who Killed JonBenet Ramsey. He explained that his primary motivation was setting the record straight for a new generation of true-crime enthusiasts who kept circulating absurd theories implicating the family."
+        ]
+      },
+      {
+        "h": "John Andrew Ramsey's Reaction",
+        "p": [
+          "John Andrew Ramsey, who was 23 years old at the time of the tragedy and is one of John Bennett's children from a previous marriage to Lucinda Lou Pasch, also released a formal statement. He emphasized that his sister was merely a kindergartner when she was brutally killed nearly thirty years ago.",
+          "He criticized the streaming giant for producing another made-for-TV movie without offering advance access. According to John Andrew, when the family requested an early screening of the series, the platform refused, leaving their primary focus firmly fixed on finding the actual killer who still walks free."
+        ]
+      },
+      {
+        "h": "The Production's Perspective",
+        "p": [
+          "While the family expressed deep dissatisfaction with their exclusion, the creative team behind the series defended their intentions. Showrunner Richard LaGravenese spoke with Entertainment Weekly about the approach taken when bringing such sensitive real-life events to the screen.",
+          "LaGravenese maintained that the overarching goal for everyone involved was to act as respectfully, thoughtfully, and humanely as possible. He asserted that the production aimed to avoid exploitation and instead provide audiences with a deeper understanding of the historical events."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "JonBen&eacute;t Ramsey's father and half-brother have criticized the new Netflix true-crime series about the 1996 case, revealing they were neither consulted nor permitted to preview it. While the showrunner stated the production aimed for respectful storytelling, the family remains focused on the pursuit of justice for the unsolved murder."
+        ]
+      }
+    ],
+    "facts": [
+      "The Murder of JonBen&eacute;t Ramsey was released on Thursday, December 10, 2026.",
+      "JonBen&eacute;t Ramsey was 6 years old when she was found dead on December 26, 1996, in Boulder, Colorado.",
+      "John Bennett Ramsey previously participated in the 2024 Netflix documentary Cold Case: Who Killed JonBenet Ramsey.",
+      "John Andrew Ramsey was 23 years old when his sister was found dead."
+    ],
+    "entities": {
+      "people": [
+        "JonBen&eacute;t Ramsey",
+        "John Bennett Ramsey",
+        "John Andrew Ramsey",
+        "Lucinda Lou Pasch",
+        "Richard LaGravenese"
+      ],
+      "titles": [
+        "The Murder of JonBen&eacute;t Ramsey",
+        "Cold Case: Who Killed JonBenet Ramsey"
+      ]
+    },
+    "keywords": [
+      "The Murder of JonBenet Ramsey",
+      "John Bennett Ramsey",
+      "John Andrew Ramsey",
+      "JonBenet Ramsey Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/jonbenet-ramsey-netflix-family-response.jpg",
+        "caption": "JonBen&eacute;t Ramsey’s Father and Half-Brother Speak Out Over Netflix Series",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 03:49:00 +0000"
+  },
+  "14clfie": {
+    "id": "14clfie",
+    "type": "news",
+    "headline": "Producer Namit Malhotra Criticizes Industry's Box Office Obsession Over 'Ramayana'",
+    "dek": "As 'Ramayana: Part One' transitions from its theatrical run to digital platforms, producer Namit Malhotra expresses dissatisfaction with the constant focus on box office figures.",
+    "body": [
+      {
+        "h": "Transitioning to Digital Platforms",
+        "p": [
+          "Following a successful run in cinema halls, the cinematic adaptation 'Ramayana: Part One' is preparing to exit theatres and transition to digital streaming networks.",
+          "As its theatrical chapter wraps up, the entertainment landscape is simultaneously preparing for several high-profile back-to-back global releases."
+        ]
+      },
+      {
+        "h": "Financial Focus Disappoints Producer",
+        "p": [
+          "Despite robust financial returns, producer Namit Malhotra has voiced open disappointment regarding the industry's continuous preoccupation with monetary metrics.",
+          "In a recent interview, he emphasized that financial earnings were never the core driving force behind bringing the massive project to life."
+        ]
+      },
+      {
+        "h": "Cultural Impact Over Collections",
+        "p": [
+          "The filmmaker noted that while he acknowledges the strong monetary figures and audience support, the primary goal was always to achieve a lasting cultural impact.",
+          "He stressed that audience resonance and global messages of pride carry far more weight than simple financial milestones."
+        ]
+      },
+      {
+        "h": "Global Response and Legacy",
+        "p": [
+          "Reflecting on the international feedback, Malhotra shared that receiving heartfelt messages from people worldwide provided the most profound sense of accomplishment.",
+          "He believes that creating something genuinely memorable for humanity transcends temporary financial records, which are inevitably destined to be broken."
+        ]
+      },
+      {
+        "h": "Cast and Theatrical Background",
+        "p": [
+          "Directed by Nitesh Tiwari, the epic feature premiered in cinemas on November 5, 2026, coinciding with the festive Diwali weekend.",
+          "The star-studded cast features Ranbir Kapoor portraying Lord Rama, Sai Pallavi as Goddess Sita, Ravi Dubey as Lakshman, and Yash stepping into the role of Ravana."
+        ]
+      },
+      {
+        "h": "Upcoming OTT Release and Extended Cut",
+        "p": [
+          "The feature accumulated a massive global box office total estimated at Rs 1,929 crore during its time on the big screen.",
+          "Audiences can expect the digital premiere on December 17, 2026, featuring an extended cut complete with previously unseen footage across multiple languages."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Namit Malhotra has expressed disappointment over the heavy commercial focus on 'Ramayana: Part One', emphasizing that cultural connection matters more than box office sums. As the film approaches its digital premiere, it leaves behind a massive global earning and an extended cut for streaming audiences."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part One released in theatres on November 5, 2026",
+      "The film earned an estimated Rs 1,929 crore at the global box office",
+      "The digital premiere is scheduled for December 17, 2026",
+      "The film stars Ranbir Kapoor, Sai Pallavi, Ravi Dubey, and Yash",
+      "The film was directed by Nitesh Tiwari"
+    ],
+    "entities": {
+      "people": [
+        "Namit Malhotra",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Ravi Dubey",
+        "Yash"
+      ],
+      "titles": [
+        "Ramayana: Part One",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Ramayana Part One",
+      "Namit Malhotra Ramayana",
+      "Ramayana box office collection",
+      "Ramayana OTT release date"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136671305,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Producer Namit Malhotra Criticizes Industry's Box Office Obsession Over 'Ramayana'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T08:30:39+05:30"
+  },
+  "1edivt3": {
+    "id": "1edivt3",
+    "type": "news",
+    "headline": "The Traitors Returns for Series Five with New Trailer and Festive Teaser Ahead of January Premiere",
+    "dek": "The hit BBC reality competition is heading back to the Scottish Highlands on New Year's Day, bringing fresh episodes, companion shows, and a major format change.",
+    "body": [
+      {
+        "h": "First Look at the New Series",
+        "p": [
+          "The popular competition show is preparing to return to television screens with a brand new installment. Audiences received their initial preview of the upcoming season through a newly released trailer that sets a festive yet unsettling tone.",
+          "The promotional clip offers an eerie twist on a traditional holiday gathering. A family is shown sitting around a table for a Christmas meal, complete with suspicious glances and jumpy reactions that mirror the show's signature style of hidden deception."
+        ]
+      },
+      {
+        "h": "Setting and Prize Details",
+        "p": [
+          "Contestants will once again travel to Ardross Castle in the Scottish Highlands to participate in the ultimate psychological game. Participants will compete in various missions while navigating a web of trust, lies, and banishments.",
+          "A fresh group of players will enter the castle aiming to secure a cash prize of up to £120k. The civilian edition of the programme is scheduled to premiere on January 1."
+        ]
+      },
+      {
+        "h": "The Return of Claudia Winkleman",
+        "p": [
+          "At the heart of the deception is host Claudia Winkleman, who returns to guide the participants through the intense competition. Her signature presence will once again anchor the strategic gameplay and dramatic round-table discussions.",
+          "Before selecting who takes on the role of Faithful or Traitor, the host conducts fireside chats with the players. Unseen footage from these initial conversations will be featured in a returning companion format."
+        ]
+      },
+      {
+        "h": "Expanded Companion Programming",
+        "p": [
+          "To satisfy high viewer demand, the BBC has arranged additional companion programming to accompany the main television broadcast. Ed Gamble will return to host the official companion podcast across BBC platforms.",
+          "Viewers will also have access to exclusive iPlayer additions. These include the return of a special feature focusing on the host's choices, alongside a brand new segment where participants discuss their initial recruitment experiences."
+        ]
+      },
+      {
+        "h": "A Controversial Twist Axed",
+        "p": [
+          "Producers have decided to drop a divisive element that was introduced in the previous season. During that run, a red-cloaked secret participant operated without the initial knowledge of viewers or fellow players.",
+          "Studio executives noted that keeping identities hidden from the audience relied too heavily on the edit and did not feel entirely rewarding. Consequently, the upcoming run will abandon the secret mole concept in favor of traditional mechanics."
+        ]
+      },
+      {
+        "h": "Extended Broadcasting Future",
+        "p": [
+          "The network has secured a long-term commitment for the franchise, ensuring the format remains on air for several years. A bumper multi-year agreement guarantees both the civilian and celebrity editions will continue.",
+          "Fans can expect regular installments and celebrity spin-offs locked into television schedules up until the year 2030, reflecting strong audience interest and high viewership numbers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The civilian edition of the hit television competition is returning to screens on New Year's Day with a fresh trailer teasing psychological drama at Ardross Castle. Alongside the upcoming episodes hosted by Claudia Winkleman, viewers will see expanded companion shows and the removal of a controversial secret participant twist from the previous season."
+        ]
+      }
+    ],
+    "facts": [
+      "The Traitors series five airs on New Year's Day.",
+      "Claudia Winkleman is 54 years old.",
+      "The maximum prize money is up to £120k.",
+      "Ed Gamble hosts the official companion podcast The Traitors: Uncloaked.",
+      "Romesh Ranganathan and Sebastian 'Bash' Croft won the second series of Celebrity Traitors.",
+      "Rachel Duffy and Stephen Libby won the fourth series of the main show.",
+      "Stephen Lambert is the CEO of production company Studio Lambert.",
+      "Fiona Hughes is 62 years old.",
+      "The launch show of the regular series this year attracted 6.9 million viewers.",
+      "The celebrity version attracted 6.5 million viewers.",
+      "The last civilian series opener garnered 5.4 million views."
+    ],
+    "entities": {
+      "people": [
+        "Claudia Winkleman",
+        "Ed Gamble",
+        "Alex Doyle",
+        "Romesh Ranganathan",
+        "Sebastian 'Bash' Croft",
+        "Rachel Duffy",
+        "Stephen Libby",
+        "Fiona Hughes",
+        "Stephen Lambert"
+      ],
+      "titles": [
+        "The Traitors",
+        "Celebrity Traitors",
+        "The Traitors: Uncloaked",
+        "Traitor or Faithful? Claudia Decides",
+        "The Traitors: The Recruitment Tapes"
+      ]
+    },
+    "keywords": [
+      "The Traitors series five",
+      "Claudia Winkleman",
+      "The Traitors trailer New Years Day",
+      "Ardross Castle BBC"
+    ],
+    "images": [],
+    "published": "2026-12-12T04:51:50Z"
   }
 };

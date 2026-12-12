@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-11T05:51:11Z",
-    "run_id": "48723694535",
-    "status": "success",
-    "checked": {
-     "candidates": 260,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Eetha Day 8 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
-      "Koffee With Karan 9 - Orry RESPONDS After Sara Ali Khan Says She Wants Distance From Him: ‘Game Has Just…’",
-      "SS Rajamouli's Varanasi Joins Hollywood's Biggest Franchises on Empire Magazine's 2027 Preview Cover",
-      "Basil Joseph and LK Akshay Kumar’s ‘Raawadi’ release postponed",
-      "Rupali Ganguly improvised viral Gen Z monologue, reveals Anupamaa producer Rajan Shahi, says she added a lot as mother of a teenager",
-      "7 teams, 3 universes, one Doctor Doom: Your no-homework guide to Avengers: Doomsday",
-      "They should explain: Javed Akhtar reacts to Dubai visa rejection despite undertaking",
-      "Jon Bernthal's 112-Minute Action Thriller Is a Near-Perfect Watch From Start to Finish",
-      "Star Wars’ Biggest Reboot Officially Reveals First Footage",
-      "Alan Ritchson’s R-Rated War Thriller on Netflix Deserves a Second Chance",
-      "Hallmark’s Murder-Filled Christmas Series Renewed for Season 4",
-      "Arnold Schwarzenegger Responds to His No. 1 Christmas Movie Outshining Sylvester Stallone",
-      "‘Breaking Bad Meets MobLand’ In Prime Video’s Crime Drama Releasing In 1 Month",
-      "Crunchyroll Officially Announces Major Change And New Partnership For 2027",
-      "‘Cheers’ Reunion: Show’s Stars Return To The Bar",
-      "David Letterman, Conan O’Brien Joke About ‘Tonight Show’ Pasts at ‘NBC100’ Live Celebration",
-      "‘The Daily Show’ Ridicules Trump’s Honorary Special FBI Agent Designation",
-      "Judas, the next game from BioShock mastermind Ken Levine, is coming in 2027",
-      "The first new Ace Attorney game in a decade finally gives us the return of Phoenix Wright",
-      "BioWare is dead, but it had a huge presence at The Game Awards' best RPG category"
-     ],
-     "updated": [],
-     "count": 242,
-     "detail": "260 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-11T06:51:57Z",
     "run_id": "48731468517",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "305 stories, 0 duplicates removed, 21 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-11T05:51:44Z",
-    "run_id": "48723694535",
+    "run_at": "2026-12-12T04:51:08Z",
+    "run_id": "48932938174",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 300,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Eetha Day 8 Box Office Collection: Tracking the Second Friday Earnings",
-      "James Cameron Signs Major Creative Partnership With Skydance",
-      "Prime Video's New Crime Drama Criminal Combines Breaking Bad And MobLand Elements",
-      "A Look at Venkatesh Daggubati's Reported Rs 250 Crore Wealth and Tollywood Legacy"
+      "Namit Malhotra on obsession over 'Ramayana' collections",
+      "Rajinikanth birthday: His first love wanted to see him become a star",
+      "‘Spirit’ update: Prabhas-Sandeep Reddy Vang film to wrap by May 2027",
+      "'Bro Life’: Anil Ravipudi recreates ‘SVSC’ scene to announce ‘January 12 Vidudala’ song",
+      "Ektaa Kapoor calls Yashvardhan Ahuja's debut a full-circle moment",
+      "Nora to appear before Rouse Avenue court on December 23",
+      "Vicky Kaushal and Aneet Padda eyed for Karan Johar's next?",
+      "Quentin Tarantino is disappointed Hollywood is struggling to find ‘real men’ for lead roles, slams modern stars",
+      "Pa Ranjith refused to back down amid Makkal Kaavalan CBFC row, crew offered to restore film for free",
+      "Apple TV’s Forgotten 10/10 Thriller Miniseries Gets Under Your Skin in 3 Hours",
+      "Nearly 10 Years Later, Chris Evans’ Best Movie Officially Returns to Netflix’s Top 5",
+      "This Forgotten 2-Season DC Action-Adventure Is a Near-Perfect Weekend Binge",
+      "CBS Gives Its New Legal Thriller a New Time Slot Alongside ‘Tracker’ and ‘Marshals’",
+      "Pedro Pascal’s Action Masterclass 'The Unbearable Weight of Massive Talent' Is Still His Greatest Movie 4 Years Later",
+      "Marvel and DC Officially Receive the Same Historic Honor Just Days Before ‘Avengers: Doomsday’",
+      "Apple TV’s ‘Slow Horses’ Replacement Officially Sets 2027 Release",
+      "All 9 Episodes of Apple TV’s WWII Masterpiece Are Perfect From Start to Finish",
+      "Jim Caviezel’s New Action Thriller Officially Removed From More Than 2,000 Theaters",
+      "'Yellowstone': 10 Beth Dutton Quotes That Live Rent-Free In Our Heads",
+      "7 Lord Of The Rings Characters Who Are Much More Powerful In The Books, Including Gandlf"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 278,
+     "detail": "300 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,45 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-12T04:51:51Z",
+    "run_id": "48932938174",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Calls Shraddha Kapoor to Apologize for Box Office Clash",
+      "JonBen&eacute;t Ramsey’s Father and Half-Brother Speak Out Over Netflix Series",
+      "Producer Namit Malhotra Criticizes Industry's Box Office Obsession Over 'Ramayana'",
+      "The Traitors Returns for Series Five with New Trailer and Festive Teaser Ahead of January Premiere"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-11T08:51:55Z",
-    "run_id": "48748479445",
-    "status": "success",
-    "checked": {
-     "candidates": 628,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 627, coming 1"
-    },
-    "reason": "no-new-data"
-   },
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-11T09:52:47Z",
-    "run_id": "48757909042",
-    "status": "success",
-    "checked": {
-     "candidates": 628,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 627, coming 1"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1883,45 @@
      "detail": "now 633, coming 1"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-11T06:01:47Z",
-    "run_id": "48723694535",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-12T04:52:09Z",
+    "run_id": "48932938174",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 645,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 643, coming 2"
     },
-    "reason": "no-new-data"
+    "reason": null
    },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-12T04:52:09Z",
+    "run_id": "48932938174",
+    "status": "success",
+    "checked": {
+     "candidates": 645,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 643, coming 2"
+    },
+    "reason": null
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2440,27 +2423,26 @@
      "count": 7
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-11T06:01:45Z",
-    "run_id": "48723694535",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-12T04:54:38Z",
+    "run_id": "48932938174",
     "status": "success",
     "checked": {
-     "candidates": 853,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 800 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2874,19 +2856,27 @@
      "detail": "+0 new rows, 10 updated rows, 801 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-12T04:54:35Z",
+    "run_id": "48932938174",
+    "status": "success",
+    "checked": {
+     "candidates": 858,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 802 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3123,32 +3113,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-11T06:01:46Z",
-    "run_id": "48723694535",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "James Cameron Signs Major Creative Partnership With Skydance",
-      "Prime Video's New Crime Drama Criminal Combines Breaking Bad And MobLand Elements",
-      "A Look at Venkatesh Daggubati's Reported Rs 250 Crore Wealth and Tollywood Legacy",
-      "Eetha Day 8 Box Office Collection: Tracking the Second Friday Earnings"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3677,19 +3654,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-12T04:54:37Z",
+    "run_id": "48932938174",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Calls Shraddha Kapoor to Apologize for Box Office Clash",
+      "JonBen&eacute;t Ramsey’s Father and Half-Brother Speak Out Over Netflix Series",
+      "The Traitors Returns for Series Five with New Trailer and Festive Teaser Ahead of January Premiere",
+      "Producer Namit Malhotra Criticizes Industry's Box Office Obsession Over 'Ramayana'"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3961,19 +3951,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4294,31 +4284,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-11T05:51:43Z",
-    "run_id": "48723694535",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 242 still unprocessed; today by category: movies 1/6, tv_dramas 3/4, episodes 0/2, box_office 6/6, celebrities_events 7/5, upcoming_releases 0/4, ott_streaming 3/4, trailers 4/3, awards 0/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Eetha Day 8 Box Office Collection: Tracking the Second Friday Earnings",
-      "James Cameron Signs Major Creative Partnership With Skydance",
-      "Prime Video's New Crime Drama Criminal Combines Breaking Bad And MobLand Elements",
-      "A Look at Venkatesh Daggubati's Reported Rs 250 Crore Wealth and Tollywood Legacy"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4819,19 +4797,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-12T04:51:50Z",
+    "run_id": "48932938174",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 278 still unprocessed; today by category: movies 3/6, tv_dramas 4/4, episodes 0/2, box_office 5/6, celebrities_events 5/5, upcoming_releases 0/4, ott_streaming 0/4, trailers 0/3, awards 1/2, music_ost 2/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Calls Shraddha Kapoor to Apologize for Box Office Clash",
+      "JonBen&eacute;t Ramsey’s Father and Half-Brother Speak Out Over Netflix Series",
+      "Producer Namit Malhotra Criticizes Industry's Box Office Obsession Over 'Ramayana'",
+      "The Traitors Returns for Series Five with New Trailer and Festive Teaser Ahead of January Premiere"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5145,24 +5135,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 397,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5502,24 +5487,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 24,
+     "count": 362,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5864,19 +5849,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 25,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6126,19 +6116,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6373,19 +6363,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6667,19 +6657,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6920,19 +6910,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7162,19 +7152,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7427,6 +7417,16 @@
      "count": 15
     },
     "reason": null
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
@@ -7964,16 +7964,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-11T07:02:53Z",
     "run_id": "48731468517",
     "status": "success",
@@ -8210,19 +8200,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-11T06:02:15Z",
-    "run_id": "48723694535",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8452,8 +8442,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-12T04:54:48Z",
+    "run_id": "48932938174",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-12T04:07:06Z"
+ "updated_at": "2026-12-12T04:54:48Z"
 }

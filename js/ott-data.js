@@ -8,9 +8,83 @@ window.FA_OTT = {
       "id": 1213643,
       "providers": [],
       "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2027-01-08",
+      "date_kind": "digital",
+      "id": 1532610,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
     }
   ],
   "now": [
+    {
+      "country": "US",
+      "date": "2026-12-12",
+      "date_kind": "digital",
+      "id": 1841136,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-12",
+      "date_kind": "digital",
+      "id": 1848138,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "AT",
+      "date": "2026-12-12",
+      "date_kind": "digital",
+      "id": 1796712,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-12",
+      "date_kind": "digital",
+      "id": 1797629,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-12",
+      "date_kind": "digital",
+      "id": 1822935,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-12",
+      "date_kind": "digital",
+      "id": 1860133,
+      "providers": [
+        {
+          "logo_path": "/sCJWqnuSssjoIvfiaERv2u5YPa6.png",
+          "name": "CANAL+"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "BR",
+      "date": "2026-12-12",
+      "date_kind": "digital",
+      "id": 1709695,
+      "providers": [],
+      "type": "movie"
+    },
     {
       "country": "IL",
       "date": "2026-12-11",
@@ -24,6 +98,19 @@ window.FA_OTT = {
       "date": "2026-12-11",
       "date_kind": "digital",
       "id": 1515392,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-11",
+      "date_kind": "digital",
+      "id": 1623160,
       "providers": [
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
@@ -102,27 +189,7 @@ window.FA_OTT = {
     },
     {
       "date": "2026-12-10",
-      "date_kind": "release",
-      "id": 1386749,
-      "providers": [
-        {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-          "name": "Netflix"
-        },
-        {
-          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-          "name": "Philo"
-        },
-        {
-          "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-          "name": "Netflix Standard with Ads"
-        }
-      ],
-      "type": "movie"
-    },
-    {
-      "date": "2026-12-10",
-      "date_kind": "release",
+      "date_kind": "digital",
       "id": 1625106,
       "providers": [
         {
@@ -182,7 +249,7 @@ window.FA_OTT = {
     },
     {
       "date": "2026-12-09",
-      "date_kind": "release",
+      "date_kind": "digital",
       "id": 1866031,
       "providers": [
         {
@@ -318,6 +385,14 @@ window.FA_OTT = {
           "name": "Hulu"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-07",
+      "date_kind": "digital",
+      "id": 1856294,
+      "providers": [],
       "type": "movie"
     },
     {
@@ -5844,6 +5919,26 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-09-01",
+      "date_kind": "digital",
+      "id": 1386749,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        },
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name": "Netflix Standard with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "date": "2026-08-26",
       "date_kind": "digital",
       "id": 1516698,
@@ -5961,6 +6056,14 @@ window.FA_OTT = {
           "name": "Netflix"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "ES",
+      "date": "2026-07-31",
+      "date_kind": "digital",
+      "id": 1433601,
+      "providers": [],
       "type": "movie"
     },
     {
