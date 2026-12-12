@@ -1,10 +1,10 @@
 {
  "steps": {
   "trending_worldwide": {
-   "last_attempt_at": "2026-12-12T06:51:39Z",
-   "last_run": "2026-12-12T06:51:39Z",
+   "last_attempt_at": "2026-12-12T12:51:45Z",
+   "last_run": "2026-12-12T12:51:45Z",
    "last_status": "success",
-   "last_success": "2026-12-12T06:51:39Z",
+   "last_success": "2026-12-12T12:51:45Z",
    "consecutive_failures": 0,
    "detail": "valid top 20 snapshot"
   },
@@ -17,10 +17,10 @@
    "detail": "reader timed out; last-good staging retained"
   },
   "fnn_boxoffice": {
-   "last_attempt_at": "2026-12-12T08:54:53Z",
-   "last_run": "2026-12-12T08:54:53Z",
+   "last_attempt_at": "2026-12-12T12:54:45Z",
+   "last_run": "2026-12-12T12:54:45Z",
    "last_status": "success",
-   "last_success": "2026-12-12T08:54:53Z",
+   "last_success": "2026-12-12T12:54:45Z",
    "consecutive_failures": 0,
    "detail": "validated 259 rows; 1 staging files changed"
   },
@@ -33,35 +33,35 @@
    "detail": "reader timed out; last-good staging retained"
   },
   "ott_digital": {
-   "last_attempt_at": "2026-12-12T04:52:09Z",
-   "last_run": "2026-12-12T04:52:09Z",
-   "last_status": "success",
+   "last_attempt_at": "2026-12-12T12:52:13Z",
+   "last_run": "2026-12-12T12:52:13Z",
+   "last_status": "failed",
    "last_success": "2026-12-12T04:52:09Z",
-   "consecutive_failures": 0,
-   "detail": "297 digital titles; registry 884; checked 64 this run"
+   "consecutive_failures": 1,
+   "detail": "invalid release_dates response for 1843360"
   },
   "wp_boxoffice": {
-   "last_attempt_at": "2026-12-12T05:58:23Z",
-   "last_run": "2026-12-12T05:58:23Z",
+   "last_attempt_at": "2026-12-12T12:54:49Z",
+   "last_run": "2026-12-12T12:54:49Z",
    "last_status": "failed",
    "last_success": "2026-11-13T12:53:06Z",
-   "consecutive_failures": 104,
+   "consecutive_failures": 105,
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollybourse_boxoffice": {
-   "last_attempt_at": "2026-12-12T05:59:08Z",
-   "last_run": "2026-12-12T05:59:08Z",
+   "last_attempt_at": "2026-12-12T12:55:37Z",
+   "last_run": "2026-12-12T12:55:37Z",
    "last_status": "failed",
    "last_success": "2026-12-09T18:05:23Z",
-   "consecutive_failures": 9,
+   "consecutive_failures": 10,
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "filmibeat_boxoffice": {
-   "last_attempt_at": "2026-12-12T05:59:08Z",
-   "last_run": "2026-12-12T05:59:08Z",
+   "last_attempt_at": "2026-12-12T12:55:38Z",
+   "last_run": "2026-12-12T12:55:38Z",
    "last_status": "failed",
    "last_success": "2026-11-12T06:55:58Z",
-   "consecutive_failures": 109,
+   "consecutive_failures": 110,
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollywoodhungama_boxoffice": {
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-12T11:58:46Z"
+ "updated_at": "2026-12-12T12:55:38Z"
 }

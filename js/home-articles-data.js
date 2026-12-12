@@ -48,6 +48,130 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 12 Dec 2026 15:25:11 +0200"
   },
+  "thk7tg": {
+    "id": "thk7tg",
+    "type": "news",
+    "headline": "AI Content Flood Follows Tragic Murder of New York Subway Chef Jacky Liang",
+    "dek": "A wave of bizarre artificial intelligence videos, images, and culture war material has emerged online in the wake of the brutal killing of Jie Cai 'Jacky' Liang on a New York subway.",
+    "entities": {
+      "people": [
+        "Jie Cai Liang",
+        "Jacky Liang",
+        "Ashley Traw",
+        "Charlie Kirk",
+        "George Floyd",
+        "Iryna Zarutska",
+        "Gemma Chan",
+        "Daniel Dae Kim",
+        "Jimmy O. Yang"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Jacky Liang subway attack",
+      "Jie Cai Liang AI content",
+      "Brooklyn subway chef murder",
+      "Jacky Liang social media AI"
+    ],
+    "images": [
+      {
+        "url": "https://futurism.com/wp-content/uploads/2026/12/ai-slop-jack-liang-murdered-new-york-subway.jpg?quality=85&w=1200",
+        "caption": "AI Content Flood Follows Tragic Murder of New York Subway Chef Jacky Liang",
+        "source": "Futurism"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 07:51:00 -0500"
+  },
+  "1e5qssz": {
+    "id": "1e5qssz",
+    "type": "news",
+    "headline": "Zoe Saldaña's 2011 Action Thriller Colombiana Lands on Free Streaming Platform Tubi",
+    "dek": "Following her success in Taylor Sheridan's Lioness, Zoe Saldaña's 108-minute revenge film Colombiana has officially arrived on Tubi for free viewing.",
+    "entities": {
+      "people": [
+        "Zoe Saldaña",
+        "James Melzer",
+        "Taylor Sheridan",
+        "Olivier Megaton",
+        "Luc Besson",
+        "Cliff Curtis",
+        "Lennie James",
+        "Matthew McConaughey",
+        "Robert Mark Kamen",
+        "Pierre-Ange Le Pogam",
+        "Gareth Upton",
+        "Jon Bernthal"
+      ],
+      "titles": [
+        "Lioness",
+        "Colombiana",
+        "Léon: The Professional",
+        "Positano",
+        "Avatar"
+      ]
+    },
+    "keywords": [
+      "Colombiana",
+      "Zoe Saldaña",
+      "Colombiana streaming Tubi",
+      "Lioness Taylor Sheridan"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/zoe-saldana-as-joe-in-lioness.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Zoe Saldaña's 2011 Action Thriller Colombiana Lands on Free Streaming Platform Tubi",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 12:00:16 GMT"
+  },
+  "1rds0l6": {
+    "id": "1rds0l6",
+    "type": "news",
+    "headline": "Actor Suriya Launches Teaser For Muthaiya's Action Drama Starring Arun Vijay",
+    "dek": "The makers of the upcoming Tamil action drama Irulan have released an official teaser featuring actor Arun Vijay in dual avatars as a tribal warrior and a police officer.",
+    "entities": {
+      "people": [
+        "Arun Vijay",
+        "Muthaiya",
+        "Suriya",
+        "Shanmugavel Pandian",
+        "Mirnaa",
+        "Samuthirakani",
+        "John Kokken",
+        "Kishore",
+        "Deepa Shankar",
+        "Rashi",
+        "Ghibran",
+        "Arivazhagan"
+      ],
+      "titles": [
+        "Irulan",
+        "Kutti Puli",
+        "Komban",
+        "Marudhu",
+        "Viruman",
+        "Vanangaan",
+        "Retta Thala",
+        "Border"
+      ]
+    },
+    "keywords": [
+      "Irulan film teaser",
+      "Arun Vijay Irulan",
+      "Muthaiya director Irulan",
+      "Suriya Irulan teaser launch",
+      "Irulan cast release date"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136679618,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Actor Suriya Launches Teaser For Muthaiya's Action Drama Starring Arun Vijay",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T17:26:41+05:30"
+  },
   "1glacv2": {
     "id": "1glacv2",
     "type": "news",
@@ -906,6 +1030,39 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 12:20:08 +0530"
+  },
+  "1q0sf5k": {
+    "id": "1q0sf5k",
+    "type": "news",
+    "headline": "Ramayana Box Office: Ranbir Kapoor and Yash’s Epic Crosses Rs 1039 Crore in 37 Days",
+    "dek": "Ramayana: Part 1 maintains a steady momentum as it steps into its sixth week, registering solid collections across domestic markets.",
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi"
+      ],
+      "titles": [
+        "Ramayana: Part 1",
+        "Ramayana",
+        "Dhurandhar: The Revenge",
+        "Dhurandhar 2"
+      ]
+    },
+    "keywords": [
+      "Ramayana Box Office",
+      "Ranbir Kapoor Yash Ramayana",
+      "Ramayana 37 days collection",
+      "Ramayana Part 1 box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/295814136_209009924_ramayana-_1_.webp",
+        "caption": "Ramayana Box Office: Ranbir Kapoor and Yash’s Epic Crosses Rs 1039 Crore in 37 Days",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 11:01:02 +0530"
   },
   "7q7glp": {
     "id": "7q7glp",
@@ -4598,168 +4755,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-11T13:22:14+05:30"
-  },
-  "ugzy9q": {
-    "id": "ugzy9q",
-    "type": "news",
-    "headline": "Mahesh Babu's character Rudhra features on Empire magazine's 2027 cover",
-    "dek": "Mahesh Babu's character Rudhra from SS Rajamouli's upcoming film Varanasi has secured a spot on Empire magazine's February 2027 preview cover alongside major global cinematic icons.",
-    "entities": {
-      "people": [
-        "Mahesh Babu",
-        "SS Rajamouli",
-        "Priyanka Chopra Jonas",
-        "Prithviraj Sukumaran",
-        "MM Keeravani"
-      ],
-      "titles": [
-        "Varanasi",
-        "Rudhra"
-      ]
-    },
-    "keywords": [
-      "Mahesh Babu Varanasi",
-      "Empire magazine 2027 cover",
-      "SS Rajamouli Varanasi release date",
-      "Rudhra Varanasi movie"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/varanasi-babu-x-doom-113331874-16x9_0.jpeg?VersionId=yuEpZ23PG_TenfbVS2T51GK3arU2IjV8",
-        "caption": "Mahesh Babu's character Rudhra features on Empire magazine's 2027 cover",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Fri, 11 Dec 2026 13:06:34 +0530"
-  },
-  "i6def2": {
-    "id": "i6def2",
-    "type": "news",
-    "headline": "Arjun Das Starrer John Doe Announces Netflix Streaming Premier",
-    "dek": "The Tamil psychological crime thriller John Doe, featuring Arjun Das and Sanchana Natarajan, is scheduled to arrive on Netflix in December.",
-    "entities": {
-      "people": [
-        "Arjun Das",
-        "Sanchana Natarajan",
-        "Srishti",
-        "Anupama Kumar",
-        "Archana Chandhoke",
-        "Badava Gopi",
-        "Zaara Vineet Chandhoke",
-        "Niirav S",
-        "Madhumita",
-        "Nicholas Chevaillier",
-        "Prasad Devineni",
-        "Shobu Yarlagadda",
-        "Kishore Kedari",
-        "Sowmya Sharma",
-        "Preetha Jayaraman ISC",
-        "Vijay Venkataramanan",
-        "Mujeeb Majeed",
-        "Ashwini Kale",
-        "Dinesh Subbarayan",
-        "Action Sandhosh",
-        "Priya Karan",
-        "Priya Harie"
-      ],
-      "titles": [
-        "John Doe"
-      ]
-    },
-    "keywords": [
-      "John Doe OTT release date",
-      "Arjun Das John Doe Netflix",
-      "Sanchana Natarajan Tamil thriller",
-      "Madhumita John Doe movie"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/johndoe-46611796926308.jpg",
-        "caption": "Arjun Das Starrer John Doe Announces Netflix Streaming Premier",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Fri, 11 Dec 2026 13:03:37 +0530"
-  },
-  "1huo5t2": {
-    "id": "1huo5t2",
-    "type": "news",
-    "headline": "How Mehboob Khan's Andaz Inspired Sanjay Leela Bhansali's Love War and Shaped Bollywood's Darkest Romances",
-    "dek": "Exploring the historical significance of the 1949 classic Andaz, its status as the original dark love triangle of Hindi cinema, and how it served as a thematic blueprint for Sanjay Leela Bhansali's upcoming movie Love War.",
-    "entities": {
-      "people": [
-        "Sanjay Leela Bhansali",
-        "Mehboob Khan",
-        "Dilip Kumar",
-        "Raj Kapoor",
-        "Nargis",
-        "Shah Rukh Khan",
-        "Ranbir Kapoor",
-        "Vicky Kaushal",
-        "Alia Bhatt",
-        "Abhimanyu Mathur",
-        "Damodar Kamat",
-        "Cuckoo"
-      ],
-      "titles": [
-        "Love War",
-        "Andaz",
-        "Sangam",
-        "Aurat",
-        "Aan",
-        "Mother India",
-        "Barsaat",
-        "Darr"
-      ]
-    },
-    "keywords": [
-      "Love War film",
-      "Sanjay Leela Bhansali Love War",
-      "Andaz 1949 movie",
-      "Mehboob Khan Andaz",
-      "Ranbir Kapoor Vicky Kaushal Alia Bhatt"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/ANDAZ_1_KAMAT_1757397979316_1796970504597_nQSd_aa768c4b-9519-4b5d-a516-ea19a770e8a3_HW33.jpg",
-        "caption": "How Mehboob Khan's Andaz Inspired Sanjay Leela Bhansali's Love War and Shaped Bollywood's Darkest Romances",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Fri, 11 Dec 2026 13:03:24 +0530"
-  },
-  "y6phgi": {
-    "id": "y6phgi",
-    "type": "news",
-    "headline": "Gauri Khan's Mumbai Restaurant Torii Shuttered Following Maharashtra FDA Food Safety Crackdown",
-    "dek": "The Khar West establishment co-owned by Gauri Khan is among 25 food businesses in Mumbai to face licence suspension after rigorous state regulator inspections.",
-    "entities": {
-      "people": [
-        "Gauri Khan",
-        "Karan Johar",
-        "Malaika Arora"
-      ],
-      "titles": [
-        "Torii",
-        "Neuma",
-        "Scarlett House"
-      ]
-    },
-    "keywords": [
-      "Torii restaurant",
-      "Gauri Khan",
-      "Maharashtra Food and Drug Administration",
-      "Torii Mumbai",
-      "Khar West"
-    ],
-    "images": [
-      {
-        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/Gauri-Khan-restaurant.jpeg",
-        "caption": "Gauri Khan's Mumbai Restaurant Torii Shuttered Following Maharashtra FDA Food Safety Crackdown",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Fri, 11 Dec 2026 09:25:50 +0200"
   },
   "5hdj7r": {
     "id": "5hdj7r",

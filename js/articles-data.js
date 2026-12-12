@@ -411050,5 +411050,390 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 16:51:52 +0530"
+  },
+  "1rds0l6": {
+    "id": "1rds0l6",
+    "type": "news",
+    "headline": "Actor Suriya Launches Teaser For Muthaiya's Action Drama Starring Arun Vijay",
+    "dek": "The makers of the upcoming Tamil action drama Irulan have released an official teaser featuring actor Arun Vijay in dual avatars as a tribal warrior and a police officer.",
+    "body": [
+      {
+        "h": "Teaser Launch By Suriya",
+        "p": [
+          "Renowned actor Suriya officially unveiled the promotional teaser for the upcoming action drama project titled 'Irulan'. The release has drawn significant attention across the Tamil entertainment sphere, showcasing a distinctive visual world built around themes of community legacy, open conflict, and immense personal courage.",
+          "The newly launched preview provides audiences with a preliminary look at the narrative tone of the movie. By bringing in a prominent star like Suriya to share the first official footage, the production team has successfully heightened the pre-release anticipation surrounding the venture."
+        ]
+      },
+      {
+        "h": "Arun Vijay In Dual Roles",
+        "p": [
+          "In this upcoming cinematic outing, lead actor Arun Vijay takes on the challenge of portraying two completely distinct characters. Promotional materials and the teaser reveal him in contrasting appearances, reportedly stepping into the shoes of a traditional tribal man on one hand and a law enforcement officer on the other.",
+          "This dual-avatar setup forms a major narrative pillar for the project. The first-look promotional poster previously highlighted a tagline describing the project as a heroic history of a warrior clan, suggesting that the plot draws thematic inspiration from grounded, real-life occurrences within traditional communities."
+        ]
+      },
+      {
+        "h": "Director Muthaiya And His Creative Vision",
+        "p": [
+          "The film is written and directed by Muthaiya, a filmmaker widely recognized for crafting stories deeply rooted in rural settings and communal backgrounds. His previous directorial ventures include notable titles such as 'Kutti Puli', 'Komban', 'Marudhu', and 'Viruman'.",
+          "Muthaiya's distinct directorial style often emphasizes local traditions and intense dramatic conflicts. With 'Irulan', the director appears to be steering his characteristic narrative framework toward an action-heavy historical canvas featuring Arun Vijay."
+        ]
+      },
+      {
+        "h": "Ensemble Cast And Crew Details",
+        "p": [
+          "Alongside Arun Vijay, the movie features Mirnaa playing the female lead role. The supporting lineup includes prominent names such as Samuthirakani, John Kokken, Kishore, Deepa Shankar, and Rashi, bringing a diverse mix of talent to the screen.",
+          "On the technical front, music composer Ghibran has been entrusted with creating the background score and soundtrack for the feature. The combination of established character actors and a reliable technical crew adds further credibility to the production."
+        ]
+      },
+      {
+        "h": "Targeting A Pongal 2027 Release",
+        "p": [
+          "Production banners have indicated that they are aiming for a theatrical release in January 2027, aligning with the festive Pongal holidays. This holiday window is traditionally considered lucrative for the box office in the Tamil film industry.",
+          "The unveiling of the teaser serves as a major milestone for the project's promotional timeline, locking in expectations from trade analysts and fans alike who are tracking the actor's upcoming theatrical slate."
+        ]
+      },
+      {
+        "h": "Context Of Arun Vijay's Recent Projects",
+        "p": [
+          "The release of this new teaser arrives at a time when Arun Vijay's filmography is experiencing a varied phase. His recent cinematic outings like 'Vanangaan' and 'Retta Thala' elicited mixed responses from audiences upon their respective arrivals.",
+          "Additionally, the actor's completed film 'Border', directed by Arivazhagan, remains unreleased in theatrical venues. Amidst these developments, 'Irulan' represents another significant attempt by the actor to tackle complex, multi-layered character arcs."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Suriya launched the official teaser for the upcoming action drama 'Irulan', directed by Muthaiya and starring Arun Vijay in dual roles as a tribal warrior and a police officer. Supported by an ensemble cast including Mirnaa and Samuthirakani with music by Ghibran, the project is scheduled to target a theatrical release during the Pongal festival in January 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "The teaser for Irulan was unveiled on December 12, 2026.",
+      "Arun Vijay plays two roles in Irulan as a tribal warrior and a police officer.",
+      "Muthaiya is the director of Irulan.",
+      "Mirnaa is the female lead in Irulan.",
+      "Samuthirakani, John Kokken, Kishore, Deepa Shankar, and Rashi are part of the supporting cast.",
+      "Ghibran is the music composer for the film.",
+      "Shanmugavel Pandian is the producer of Irulan.",
+      "Irulan is targeting a release in January 2027 during the Pongal festival.",
+      "Muthaiya's previous directorial works include Kutti Puli, Komban, Marudhu, and Viruman.",
+      "Arun Vijay's other upcoming or recent films include Vanangaan, Retta Thala, and Border directed by Arivazhagan."
+    ],
+    "entities": {
+      "people": [
+        "Arun Vijay",
+        "Muthaiya",
+        "Suriya",
+        "Shanmugavel Pandian",
+        "Mirnaa",
+        "Samuthirakani",
+        "John Kokken",
+        "Kishore",
+        "Deepa Shankar",
+        "Rashi",
+        "Ghibran",
+        "Arivazhagan"
+      ],
+      "titles": [
+        "Irulan",
+        "Kutti Puli",
+        "Komban",
+        "Marudhu",
+        "Viruman",
+        "Vanangaan",
+        "Retta Thala",
+        "Border"
+      ]
+    },
+    "keywords": [
+      "Irulan film teaser",
+      "Arun Vijay Irulan",
+      "Muthaiya director Irulan",
+      "Suriya Irulan teaser launch",
+      "Irulan cast release date"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136679618,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Actor Suriya Launches Teaser For Muthaiya's Action Drama Starring Arun Vijay",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T17:26:41+05:30"
+  },
+  "thk7tg": {
+    "id": "thk7tg",
+    "type": "news",
+    "headline": "AI Content Flood Follows Tragic Murder of New York Subway Chef Jacky Liang",
+    "dek": "A wave of bizarre artificial intelligence videos, images, and culture war material has emerged online in the wake of the brutal killing of Jie Cai 'Jacky' Liang on a New York subway.",
+    "body": [
+      {
+        "h": "The Tragic Death of Jie Cai Liang",
+        "p": [
+          "Jie Cai 'Jacky' Liang, a 42-year-old Chinese immigrant and chef working in the United States, was viciously assaulted by a group of teenage attackers on a Brooklyn subway in late November. The horrific beating left Liang in a coma, and he ultimately succumbed to his injuries on December 4, just a day before he was scheduled to return to China to visit his family.",
+          "Liang left behind an aging mother and an 11-year-old son, whom he supported by sending money back home. The senseless nature of the crime, which was partially captured on camera by bystanders, has ignited intense grief and widespread public condemnation."
+        ]
+      },
+      {
+        "h": "Teen Attackers and Juvenile Justice Discourse",
+        "p": [
+          "The assault involved three teenage assailants: a 17-year-old boy, a 15-year-old girl, and a 13-year-old boy who was only 12 at the time of the incident. The young ages of the suspects, combined with the documented histories of violence associated with the two boys, have triggered sharp discussions concerning the efficacy of the youth criminal justice system.",
+          "Critics and community members have questioned whether better state intervention following the teens' prior arrests might have prevented the fatal attack. Additionally, the tragedy has amplified urgent conversations surrounding ongoing anti-Asian violence and racism that has worsened since the pandemic."
+        ]
+      },
+      {
+        "h": "A Surge of Artificial Intelligence Recreation",
+        "p": [
+          "In a surreal development following the tragedy, internet users have flooded social media platforms with a wide variety of AI-generated material depicting Liang and his death. These creations range from movie-style dramatic reenactments to photorealistic images and alternate-reality fan fiction.",
+          "One synthetic video depicts Liang on a phone call with his young son promising to return home soon, before being fatally attacked in a graffiti-marked subway car. Other clips imagine entirely different outcomes, such as martial artists intervening to save his life or the assailants being apprehended immediately after he leaves work."
+        ]
+      },
+      {
+        "h": "Culture Wars and Exploitative Content",
+        "p": [
+          "Beyond reenactments, some AI creators have leveraged Liang's death to fuel online political agendas and culture wars. Automated or synthetic political influencers have used the tragedy for commentary without disclosing their artificial origins.",
+          "Another controversial video places an AI-generated version of Liang into a conceptual 'martyr heaven' alongside other high-profile figures, utilizing the chef's recent death to draw political comparisons and provoke online debate."
+        ]
+      },
+      {
+        "h": "The Mystery of the Viral Chef Portrait",
+        "p": [
+          "A photorealistic image showing Liang working as a chef gained massive traction across the web, accumulating millions of likes and shares. High-profile celebrities including Gemma Chan, Daniel Dae Kim, and Jimmy O. Yang shared the portrait in their digital tributes, and news outlets even incorporated it into coverage.",
+          "However, technological analysis using tools like Google's SynthID watermarking feature revealed that the viral picture was heavily edited or entirely generated using artificial intelligence, highlighting the blurred lines between authentic documentation and synthetic media."
+        ]
+      },
+      {
+        "h": "A Distorted Digital Information Ecosystem",
+        "p": [
+          "While genuine images and real-life footage of the attack remain widely accessible, the preference among some internet posters for synthetic depictions underscores a troubling new normal in digital spaces. Tragedies and political events are increasingly met with rapid generation of AI slop, memes, and fabricated tributes rather than reliance on documented reality.",
+          "This trend demonstrates how quickly a real-world tragedy involving real victims and grieving families can be co-opted by algorithms, deepfakes, and automated accounts seeking attention or ideological point-scoring."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The brutal subway murder of 42-year-old chef Jie Cai 'Jacky' Liang by teenage assailants in late November has sparked national outrage and fierce debate over juvenile justice and anti-Asian violence. In the wake of his December 4 death, social media has been flooded with bizarre AI-generated videos, altered images, and culture-war content that exploit his likeness and complicate the information landscape surrounding the tragedy."
+        ]
+      }
+    ],
+    "facts": [
+      "Jie Cai 'Jacky' Liang was a 42-year-old chef and Chinese immigrant.",
+      "The attack on Liang occurred on a Brooklyn subway in late November.",
+      "Liang died of his injuries on December 4.",
+      "The attack was carried out by a 17-year-old boy, a 15-year-old girl, and a 13-year-old boy who was 12 at the time.",
+      "Liang left behind an elderly mother and an 11-year-old son.",
+      "Celebrities who shared tributes include Gemma Chan, Daniel Dae Kim, and Jimmy O. Yang."
+    ],
+    "entities": {
+      "people": [
+        "Jie Cai Liang",
+        "Jacky Liang",
+        "Ashley Traw",
+        "Charlie Kirk",
+        "George Floyd",
+        "Iryna Zarutska",
+        "Gemma Chan",
+        "Daniel Dae Kim",
+        "Jimmy O. Yang"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Jacky Liang subway attack",
+      "Jie Cai Liang AI content",
+      "Brooklyn subway chef murder",
+      "Jacky Liang social media AI"
+    ],
+    "images": [
+      {
+        "url": "https://futurism.com/wp-content/uploads/2026/12/ai-slop-jack-liang-murdered-new-york-subway.jpg?quality=85&w=1200",
+        "caption": "AI Content Flood Follows Tragic Murder of New York Subway Chef Jacky Liang",
+        "source": "Futurism"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 07:51:00 -0500"
+  },
+  "1q0sf5k": {
+    "id": "1q0sf5k",
+    "type": "news",
+    "headline": "Ramayana Box Office: Ranbir Kapoor and Yash’s Epic Crosses Rs 1039 Crore in 37 Days",
+    "dek": "Ramayana: Part 1 maintains a steady momentum as it steps into its sixth week, registering solid collections across domestic markets.",
+    "body": [
+      {
+        "h": "Entering the Sixth Week with Steady Momentum",
+        "p": [
+          "The theatrical run of Ramayana: Part 1 continues to hold strong as the epic feature steps into its sixth week in cinemas. Demonstrating notable staying power, the production managed to secure a respectable daily collection as audiences continue to turn out for screenings.",
+          "Trade analysts note that this sustained interest during the later stages of its theatrical cycle highlights the enduring appeal of the project. Even after completing five full weeks on the big screen, the title refuses to slow down entirely."
+        ]
+      },
+      {
+        "h": "Breakdown of the 37-Day Collection Milestone",
+        "p": [
+          "Over the course of thirty-seven days, the feature has accumulated a massive cumulative gross within domestic territories. The numbers achieved so far place it among the most commercially prominent releases of the current slate.",
+          "The latest single-day figures reflect consistent contributions from both primary and regional versions, keeping the overall trajectory moving upward as the feature pushes through its sixth weekend in theatres."
+        ]
+      },
+      {
+        "h": "Language-Wise Earnings and Regional Contributions",
+        "p": [
+          "The Hindi language version of the feature has driven the lion's share of the domestic revenue, accumulating a formidable total thus far. Projections suggest this segment is heading toward a notable lifetime finish in the domestic market.",
+          "Meanwhile, the dubbed versions across various regional markets have added substantial figures to the overall ledger, showcasing a wide geographic reach that extends far beyond primary Hindi-speaking circuits."
+        ]
+      },
+      {
+        "h": "Star Power and Principal Cast Dynamics",
+        "p": [
+          "At the center of this massive cinematic undertaking is a prominent principal cast featuring Ranbir Kapoor, Yash, and Sai Pallavi. Their collective screen presence has been a major driving force behind the high level of audience curiosity and sustained attendance.",
+          "The performances delivered by the lead actors have drawn significant attention from trade trackers and fans alike, anchoring the monumental narrative across its extensive theatrical journey."
+        ]
+      },
+      {
+        "h": "Tracking Records and Financial Realities",
+        "p": [
+          "While the theatrical metrics place the title in an elite tier of high grossers, industry observers point out that the financial equation involves massive production and associated expenses. Because of these steep overhead costs, the venture operates under complex economic realities despite its box office scale.",
+          "Projections indicate that the feature is on track to achieve impressive milestones in terms of overall footfalls and total gross revenue by the time its theatrical run officially concludes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Part 1 has entered its 6th week in theaters, accumulating a total of Rs 1039 crore in 37 days across India. The film continues to hold steady with contributions from both its Hindi and dubbed versions, featuring lead performances by Ranbir Kapoor, Yash, and Sai Pallavi."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part 1 entered its 6th week on December 12, 2026.",
+      "The film collected Rs 2 crore gross in India on its 6th Friday, which was Day 37.",
+      "The cumulative India gross reached Rs 1039.25 crore in 37 days.",
+      "The Hindi version collected Rs 784.65 crore, while dubbed versions contributed Rs 254.60 crore.",
+      "The cast features Ranbir Kapoor, Yash, and Sai Pallavi."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi"
+      ],
+      "titles": [
+        "Ramayana: Part 1",
+        "Ramayana",
+        "Dhurandhar: The Revenge",
+        "Dhurandhar 2"
+      ]
+    },
+    "keywords": [
+      "Ramayana Box Office",
+      "Ranbir Kapoor Yash Ramayana",
+      "Ramayana 37 days collection",
+      "Ramayana Part 1 box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/295814136_209009924_ramayana-_1_.webp",
+        "caption": "Ramayana Box Office: Ranbir Kapoor and Yash’s Epic Crosses Rs 1039 Crore in 37 Days",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 11:01:02 +0530"
+  },
+  "1e5qssz": {
+    "id": "1e5qssz",
+    "type": "news",
+    "headline": "Zoe Saldaña's 2011 Action Thriller Colombiana Lands on Free Streaming Platform Tubi",
+    "dek": "Following her success in Taylor Sheridan's Lioness, Zoe Saldaña's 108-minute revenge film Colombiana has officially arrived on Tubi for free viewing.",
+    "body": [
+      {
+        "h": "A New Home for an Action Favorite",
+        "p": [
+          "Audiences seeking more high-octane action from Zoe Saldaña can now stream her 2011 feature without any subscription costs. The project recently found a brand-new free streaming home, offering fans a chance to revisit an earlier entry in her filmography.",
+          "This development comes on the heels of her prominent role in Taylor Sheridan's streaming hit Lioness, which concluded its third season run in September."
+        ]
+      },
+      {
+        "h": "The Plot of Colombiana",
+        "p": [
+          "Directed by Olivier Megaton and co-written by Luc Besson, the story follows a young girl named Cataleya. After witnessing the murder of her parents at age nine, she escapes to the United States to live with her uncle Emilio.",
+          "Raised by her hitman uncle, she transforms into a skilled assassin. Fifteen years later, she embarks on a relentless campaign for vengeance against those responsible for her family's death, while drawing the attention of an FBI investigator named James Ross."
+        ]
+      },
+      {
+        "h": "Origins and Connections",
+        "p": [
+          "The project has an interesting background in Hollywood history, having originally been conceived as a sequel to the classic film León: The Professional. Plans for that follow-up eventually fell apart, leading the creators to pivot and craft an entirely standalone narrative.",
+          "The creative team utilized familiar revenge tropes while placing a uniquely lethal female protagonist at the absolute center of the narrative."
+        ]
+      },
+      {
+        "h": "Box Office and Critical Reception",
+        "p": [
+          "Upon its original theatrical release, the picture brought in $71.5 million at the box office against a production budget of $40 million. While it achieved modest financial success, mixed critical reviews impacted its overall theatrical momentum.",
+          "The title currently holds a 29% approval rating on Rotten Tomatoes, with critics describing it as a midrange product. However, general audiences have been much kinder, awarding it a 67% viewer score on the platform."
+        ]
+      },
+      {
+        "h": "Arriving on Tubi",
+        "p": [
+          "The feature officially landed on the free-to-stream platform Tubi on December 1, requiring only standard ad breaks for viewers. Fan reactions have praised the picture as fast, violent, and entertaining.",
+          "Some viewers have even lauded the project for being sleek and stylish without leaning into conventional genre tropes."
+        ]
+      },
+      {
+        "h": "Looking Ahead at Future Projects",
+        "p": [
+          "Beyond current streaming availability, Saldaña maintains a packed schedule of upcoming cinematic endeavors. She is slated to star in an upcoming Netflix thriller titled Positano alongside Matthew McConaughey.",
+          "Additionally, the celebrated actor is currently in the middle of filming the next two installments in the ongoing Avatar franchise, which are scheduled for release in 2029 and 2031."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Zoe Saldaña's 2011 revenge thriller Colombiana has officially arrived on the free streaming platform Tubi. The 108-minute feature, directed by Olivier Megaton, follows a trained assassin seeking vengeance for her parents' murder."
+        ]
+      }
+    ],
+    "facts": [
+      "Colombiana was released on July 27, 2011.",
+      "The runtime of Colombiana is 108 minutes.",
+      "Colombiana grossed $71.5 million at the box office against a $40 million budget.",
+      "Colombiana arrived on Tubi on Dec. 1.",
+      "Colombiana has a 29% rating on Rotten Tomatoes and a 67% viewer rating.",
+      "Avatar sequels are slated to come out in 2029 and 2031."
+    ],
+    "entities": {
+      "people": [
+        "Zoe Saldaña",
+        "James Melzer",
+        "Taylor Sheridan",
+        "Olivier Megaton",
+        "Luc Besson",
+        "Cliff Curtis",
+        "Lennie James",
+        "Matthew McConaughey",
+        "Robert Mark Kamen",
+        "Pierre-Ange Le Pogam",
+        "Gareth Upton",
+        "Jon Bernthal"
+      ],
+      "titles": [
+        "Lioness",
+        "Colombiana",
+        "Léon: The Professional",
+        "Positano",
+        "Avatar"
+      ]
+    },
+    "keywords": [
+      "Colombiana",
+      "Zoe Saldaña",
+      "Colombiana streaming Tubi",
+      "Lioness Taylor Sheridan"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/zoe-saldana-as-joe-in-lioness.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Zoe Saldaña's 2011 Action Thriller Colombiana Lands on Free Streaming Platform Tubi",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 12:00:16 GMT"
   }
 };
