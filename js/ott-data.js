@@ -91,6 +91,18 @@ window.FA_OTT = {
     {
       "date": "2026-12-10",
       "date_kind": "release",
+      "id": 270596,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-12-10",
+      "date_kind": "release",
       "id": 1386749,
       "providers": [
         {
@@ -104,6 +116,18 @@ window.FA_OTT = {
         {
           "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
           "name": "Netflix Standard with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-10",
+      "date_kind": "release",
+      "id": 1625106,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
         }
       ],
       "type": "movie"
@@ -2773,6 +2797,18 @@ window.FA_OTT = {
     {
       "date": "2026-11-13",
       "date_kind": "release",
+      "id": 1641520,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-13",
+      "date_kind": "release",
       "id": 1773350,
       "providers": [
         {
@@ -2862,6 +2898,18 @@ window.FA_OTT = {
         {
           "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
           "name": "Apple TV Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-13",
+      "date_kind": "release",
+      "id": 1655020,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
         }
       ],
       "type": "movie"
@@ -4384,8 +4432,16 @@ window.FA_OTT = {
       "id": 1800255,
       "providers": [
         {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
           "logo_path": "/1T9VcLknesOZZen9ZgLfcDdm5Ys.png",
           "name": "Sun Nxt"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
         }
       ],
       "type": "movie"
@@ -4859,6 +4915,22 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-10-22",
+      "date_kind": "release",
+      "id": 869152,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "IN",
       "date": "2026-10-22",
       "date_kind": "digital",
@@ -5063,6 +5135,34 @@ window.FA_OTT = {
         {
           "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
           "name": "Zee5"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-10-16",
+      "date_kind": "release",
+      "id": 1654581,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-10-16",
+      "date_kind": "release",
+      "id": 1081010,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
         }
       ],
       "type": "movie"
@@ -5368,11 +5468,19 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-10-06",
       "date_kind": "digital",
       "id": 1101412,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/55QivoAtXrlpjQpTFmXaGRSEsjR.png",
+          "name": "Lionsgate Play Apple TV Channel"
+        },
+        {
+          "logo_path": "/w4gcxwOsvrlWQ2nhQ3Rk6xdS4VW.png",
+          "name": "Lionsgate Play Amazon Channel"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -5498,18 +5606,6 @@ window.FA_OTT = {
       "id": 1813038,
       "providers": [],
       "type": "movie"
-    },
-    {
-      "date": "2026-09-25",
-      "date_kind": "release",
-      "id": 333483,
-      "providers": [
-        {
-          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-          "name": "Hulu"
-        }
-      ],
-      "type": "tv"
     },
     {
       "date": "2026-09-24",

@@ -407161,5 +407161,374 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 00:30:00 +0000"
+  },
+  "12d83xx": {
+    "id": "12d83xx",
+    "type": "news",
+    "headline": "'Vrushakarma' And 'O.M' Box Office Collections: Naga Chaitanya Starrer Hits Rs 54.65 Cr While Mammootty-Dhanush Feature Leads",
+    "dek": "A comprehensive box office comparison between Naga Chaitanya's latest theatrical release and the powerhouse Mammootty-Dhanush starrer.",
+    "body": [
+      {
+        "h": "The Box Office Showdown",
+        "p": [
+          "The box office race between prominent cinematic releases has captured the attention of movie enthusiasts as competing titles post contrasting numbers. Naga Chaitanya's latest film has successfully crossed the notable milestone of Rs 50 Cr at the worldwide box office during its opening week.",
+          "However, despite a strong initial start, the Telugu release has experienced a gradual slowing down in its daily numbers. It currently trails far behind the collaborative project starring Mammootty and Dhanush, which continues to hold the dominant position globally."
+        ]
+      },
+      {
+        "h": "Vrushakarma's Day 8 Performance",
+        "p": [
+          "On its eighth day in theaters, corresponding to Friday, December 11, the Naga Chaitanya vehicle brought in Rs 1.70 Cr net domestically across 1,527 shows. This single-day earning took its total domestic net collection to Rs 41.75 Cr and domestic gross to Rs 48.45 Cr.",
+          "International markets contributed an additional Rs 35 L on the same day, driving its total overseas gross to Rs 6.20 Cr and pushing the worldwide cumulative figure to Rs 54.65 Cr."
+        ]
+      },
+      {
+        "h": "Weekday Trend And Occupancy",
+        "p": [
+          "Data indicates that the domestic collection on Friday marked a 26.1% drop compared to the previous day's figures. The movie achieved an average collection of Rs 11,133 per show, maintaining an overall theatre occupancy rate of 19.34% across its screenings.",
+          "A closer look at the occupancy trends shows that evening and night screenings performed relatively better, drawing more footfall than morning and afternoon time slots."
+        ]
+      },
+      {
+        "h": "First Week Trajectory",
+        "p": [
+          "The theatrical journey began on December 4 with a domestic opening day of Rs 9.10 Cr net in India. Collections held steady on Saturday before peaking at Rs 9.85 Cr on Sunday, completing a robust opening weekend.",
+          "Once weekday screenings commenced, earnings began a steady decline. Monday brought in Rs 3.65 Cr, followed by Rs 3.40 Cr on Tuesday, Rs 2.65 Cr on Wednesday, and further reductions leading up to the end of the first week, resulting in an accumulated seven-day domestic net of Rs 40.05 Cr."
+        ]
+      },
+      {
+        "h": "Language Contribution And Regional Split",
+        "p": [
+          "The vast majority of the domestic revenue for the film originates from its Telugu version, which accounts for 99.4% of total Indian earnings at Rs 41.52 Cr net. Meanwhile, the Tamil version chipped in with Rs 23 L, making up the remaining 0.6%, while the Malayalam version failed to register significant figures.",
+          "On a broader geographical scale, the domestic market constitutes 88.7% of the total worldwide gross revenue, with overseas territories making up the remaining 11.3%."
+        ]
+      },
+      {
+        "h": "Mammootty and Dhanush's O.M Leads the Race",
+        "p": [
+          "In contrast, the Mammootty and Dhanush-led project continues to command a massive lead in the global box office race. By December 11, 2026, the film accumulated a massive worldwide gross of Rs 135.84 Cr.",
+          "Its domestic net reached Rs 85.94 Cr, with a domestic gross of Rs 99.54 Cr across all languages, while overseas markets contributed Rs 36.30 Cr. Despite this overall dominance, the film has entered a slower phase, recording Rs 5 L on its twenty-second day."
+        ]
+      },
+      {
+        "h": "Cast And Future Outlook",
+        "p": [
+          "Directed with Naga Chaitanya Akkineni anchoring the lead role, 'Vrushakarma' features an ensemble cast including Meenakshi Chaudhary, Sparsh Shrivastava, Jayaram, Zarina Wahab, and Satya Akkala.",
+          "The upcoming weekend performance will be crucial in deciding whether the film can stabilize its momentum and sustain its theatrical run against ongoing competition."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Naga Chaitanya's 'Vrushakarma' crossed the Rs 54.65 Cr mark worldwide in eight days, despite a noticeable decline in daily collections following its opening weekend. Meanwhile, the Mammootty and Dhanush starrer 'O.M' maintained a much larger lead globally with Rs 135.84 Cr, even as both titles experienced a slowdown in their respective theatrical runs."
+        ]
+      }
+    ],
+    "facts": [
+      "Vrushakarma earned Rs 54.65 Cr in 8 days worldwide.",
+      "O.M leads with Rs 135.84 Cr worldwide by December 11, 2026.",
+      "Vrushakarma collected Rs 1.70 Cr net in India on Day 8 across 1,527 shows.",
+      "The Telugu version of Vrushakarma accounts for 99.4% of its domestic earnings."
+    ],
+    "entities": {
+      "people": [
+        "Naga Chaitanya",
+        "Mammootty",
+        "Dhanush",
+        "Meenakshi Chaudhary",
+        "Sparsh Shrivastava",
+        "Jayaram",
+        "Zarina Wahab",
+        "Satya Akkala",
+        "Naga Chaitanya Akkineni"
+      ],
+      "titles": [
+        "Vrushakarma",
+        "O.M"
+      ]
+    },
+    "keywords": [
+      "Vrushakarma box office collections",
+      "Naga Chaitanya Vrushakarma",
+      "Mammootty Dhanush OM film",
+      "Vrushakarma vs OM collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136669752,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "'Vrushakarma' And 'O.M' Box Office Collections: Naga Chaitanya Starrer Hits Rs 54.65 Cr While Mammootty-Dhanush Feature ",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T05:43:56+05:30"
+  },
+  "1wswn2x": {
+    "id": "1wswn2x",
+    "type": "news",
+    "headline": "James Gray Reveals His Ideal Batman Movie Pitch and Why It Would Get Him Fired Immediately",
+    "dek": "Acclaimed filmmaker James Gray shares his unique vision for a Batman film inspired by classic noir, while discussing the realities of creative control in Hollywood blockbusters.",
+    "body": [
+      {
+        "h": "James Gray Discusses Blockbuster Ambitions",
+        "p": [
+          "Renowned director James Gray has occasionally flirted with the idea of helming large-scale studio blockbusters, though his past experiences with big budgets left much to be desired. The most expensive production of his career thus far was the science fiction epic Ad Astra, which carried a production budget of seventy-seven million dollars. Unfortunately, Gray found himself excluded from the crucial post-production phase of that project, leading him to ultimately distance himself from the final theatrical cut.",
+          "Despite those frustrations, Gray recently revealed that he holds deep admiration for the blockbuster achievements of his close friend and fellow filmmaker Matt Reeves. During a detailed interview with Josh Horowitz, Gray noted that he would enthusiastically accept an offer to direct a film centered around Gotham City's iconic vigilante. However, he accompanied that enthusiastic response with a humorous caveat, suggesting that his unconventional creative approach would likely result in studio executives terminating his contract within the first couple of days of production."
+        ]
+      },
+      {
+        "h": "A Career Rooted in Character Dramas",
+        "p": [
+          "Throughout his celebrated career, Gray has earned widespread recognition for directing intimate, highly focused character studies grounded in urban settings, particularly New York City. While he has frequently collaborated with leading Hollywood A-listers, he has notably avoided taking on top-tier studio tentpoles. The director explained that his avoidance stems from a fundamental insistence on retaining complete creative control over his work, a level of authority that modern major studios are rarely willing to grant to a single filmmaker.",
+          "Elaborating on his philosophy regarding creative leadership, Gray expressed bewilderment at how multiple corporate stakeholders can simultaneously hold final decision-making power on a single motion picture. He questioned the logic of numerous executives presuming to possess an equal understanding of what ultimately improves or damages a cinematic project. For Gray, true auteur filmmaking requires a singular vision rather than a committee-driven approach to storytelling."
+        ]
+      },
+      {
+        "h": "The Noir-Inspired Batman Vision",
+        "p": [
+          "Should he ever be handed the reins to a Dark Knight project, Gray outlined a distinctly vintage approach that honors the comic book character's earliest noir origins. He drew a conceptual comparison to classic cinema, stating that his ideal take would resemble a gritty adaptation of Sweet Smell of Success starring the Caped Crusader. Rather than leaning into modern superhero conventions, he envisioned shooting the feature entirely in black and white and pairing the visuals with a jazz score reminiscent of composer Elmer Bernstein.",
+          "This thematic direction shares some conceptual overlap with Matt Reeves' critically acclaimed 2022 film The Batman, which famously embraced a moody, atmospheric tone inspired by the procedural thrillers of filmmaker David Fincher. However, Gray believes his specific execution of such a premise would immediately alienate corporate studio backers who prioritize broad commercial appeal over uncompromising stylistic choices."
+        ]
+      },
+      {
+        "h": "Defining Creative Control",
+        "p": [
+          "Addressing what artistic autonomy actually means on a practical film set, Gray was careful to clarify that it does not equate to tyrannical behavior toward the cast and crew. Instead, he defined true control simply as having the final say on determining what works creatively and what does not. To illustrate his point, he used a culinary metaphor, explaining that just as a chef making a traditional bolognese sauce does not want dozens of people adding unexpected spices against their will, a director requires singular authority in the editing kitchen.",
+          "The filmmaker stated quite plainly that if DC executives approached him tomorrow to helm a hypothetical third installment in the current franchise under the condition of full creative oversight, he would accept instantly. He acknowledged, however, that his resulting picture would almost certainly fail to satisfy studio expectations due to its uncompromisingly specific artistic direction."
+        ]
+      },
+      {
+        "h": "The Success and Future of The Batman Franchise",
+        "p": [
+          "Matt Reeves' original 2022 release of The Batman proved to be a massive commercial and critical triumph upon its theatrical debut. Starring Robert Pattinson in the title role, the crime drama earned stellar reviews from critics worldwide and ultimately hauled in more than seven hundred seventy million dollars at the global box office. The immersive Gotham City atmosphere established in that film resonated strongly with audiences and cemented its status as a modern superhero benchmark.",
+          "Following various behind-the-scenes schedule adjustments, Reeves officially commenced principal photography on the highly anticipated sequel, The Batman Part II, earlier this year. However, due to an unexpected family emergency, Reeves had to temporarily step away from his daily responsibilities on set. Acclaimed director Steven Soderbergh generously stepped in to oversee principal photography remotely in coordination with Reeves, keeping the project on track for its scheduled theatrical release in 2028."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director James Gray recently discussed his willingness to direct a Batman movie during an interview with Josh Horowitz, noting that he would lean into black-and-white noir aesthetics and jazz music. While Gray admires the work of his friend Matt Reeves—whose 2022 film grossed over seven hundred seventy million dollars worldwide—he joked that his uncompromising vision would get him fired within days. Meanwhile, production continues on The Batman Part II for its planned 2028 release following temporary remote assistance from Steven Soderbergh."
+        ]
+      }
+    ],
+    "facts": [
+      "James Gray's highest-budget film was Ad Astra, costing $77 million.",
+      "James Gray discussed his Batman pitch in an interview with Josh Horowitz.",
+      "Matt Reeves directed The Batman, which was released in 2022 and grossed over $770 million worldwide.",
+      "The Batman Part II is scheduled for release in 2028.",
+      "Steven Soderbergh stepped in to help complete principal photography on The Batman Part II due to a family emergency."
+    ],
+    "entities": {
+      "people": [
+        "James Gray",
+        "Josh Horowitz",
+        "Matt Reeves",
+        "David Fincher",
+        "Elmer Bernstein",
+        "Robert Pattinson",
+        "Steven Soderbergh"
+      ],
+      "titles": [
+        "Ad Astra",
+        "Paper Tiger",
+        "The Batman",
+        "Sweet Smell of Success",
+        "The Batman Part II"
+      ]
+    },
+    "keywords": [
+      "James Gray Batman movie",
+      "Matt Reeves The Batman Part II",
+      "James Gray Josh Horowitz interview",
+      "Robert Pattinson Batman box office"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/the-batman-part-ii-robert-pattinson.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "James Gray Reveals His Ideal Batman Movie Pitch and Why It Would Get Him Fired Immediately",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 00:15:12 GMT"
+  },
+  "xzuyvl": {
+    "id": "xzuyvl",
+    "type": "news",
+    "headline": "Chris Hemsworth Expresses Deep Admiration for RRR Director SS Rajamouli and Desires Collaboration",
+    "dek": "Hollywood star Chris Hemsworth recently shared his fascination with Indian cinema and revealed that he has already approached SS Rajamouli about working together after being mesmerized by RRR.",
+    "body": [
+      {
+        "h": "Encounter with SS Rajamouli",
+        "p": [
+          "Hollywood actor Chris Hemsworth recently opened up about his appreciation for Indian cinema and expressed a strong desire to collaborate with renowned filmmaker SS Rajamouli. The Marvel star stated that experiencing the epic feature RRR left a profound impression on him, motivating him to reach out to the director directly.",
+          "During promotional rounds for his upcoming superhero project, Hemsworth mentioned that he managed to secure a meeting with the visionary director. He seized the moment to convey his fandom and pitch his availability for any future directorial ventures helmed by Rajamouli."
+        ]
+      },
+      {
+        "h": "Appreciation for Indian Filmmaking Style",
+        "p": [
+          "Elaborating on what draws him to the filmmaker's craft, Hemsworth highlighted the distinct artistic choices that set these pictures apart. He praised the vibrant colour palettes, compelling musical scores, and the seamless fusion of disparate cinematic genres.",
+          "Furthermore, the actor noted that the characters in these projects possess a larger-than-life quality while simultaneously radiating profound wisdom, love, and hope. He described the viewing experience as an emotional rollercoaster that transcends mere visual scale."
+        ]
+      },
+      {
+        "h": "Contrasting Hollywood and Indian Sensibilities",
+        "p": [
+          "Hemsworth also touched upon the underlying cultural variations between conventional Hollywood productions and Indian motion pictures. He acknowledged that the storytelling sensibilities differ significantly from what is typically produced in Western studios.",
+          "Despite these creative distinctions, the actor remains enthusiastic about crossing cinematic boundaries. His glowing remarks highlight a growing global appreciation for the unique narrative style prevalent in Indian cinema."
+        ]
+      },
+      {
+        "h": "Openness to Dance Sequences",
+        "p": [
+          "When questioned about whether he would participate in traditional musical dance numbers if cast in an Indian production, Hemsworth responded with cautious optimism. He admitted that he does not consider himself a skilled dancer.",
+          "However, the Hollywood icon humorously noted that he would be willing to give it a try, especially if the project involved comedic elements that justified the choreography."
+        ]
+      },
+      {
+        "h": "Upcoming Marvel Release",
+        "p": [
+          "While discussing his current professional commitments, Hemsworth is gearing up for the theatrical debut of his next major Marvel blockbuster. The high-profile film brings him back to the iconic role of Thor for eager audiences.",
+          "The superhero feature is slated to arrive in Indian cinemas on December 17, adding to the anticipation surrounding the actor's promotional tour and media interactions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hollywood actor Chris Hemsworth revealed a strong desire to work with director SS Rajamouli after being blown away by the film RRR. During promotions for Avengers: Doomsday, he praised Indian cinema's unique colors, music, and larger-than-life storytelling, while also expressing willingness to try dancing for a comedic role ahead of his Marvel film's December 17 theatrical release in India."
+        ]
+      }
+    ],
+    "facts": [
+      "Chris Hemsworth watched RRR and wants to work with SS Rajamouli.",
+      "Chris Hemsworth met SS Rajamouli to express his interest in a collaboration.",
+      "Chris Hemsworth discussed Indian cinema during promotions for Avengers: Doomsday.",
+      "Avengers: Doomsday is scheduled to release in Indian theatres on December 17.",
+      "Chris Hemsworth will return as Thor in Avengers: Doomsday."
+    ],
+    "entities": {
+      "people": [
+        "Chris Hemsworth",
+        "SS Rajamouli"
+      ],
+      "titles": [
+        "RRR",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Chris Hemsworth SS Rajamouli",
+      "Chris Hemsworth RRR",
+      "Chris Hemsworth Avengers Doomsday",
+      "Chris Hemsworth Indian Film"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/11185901/Miss-Malini-Wordpress-Images-2026-12-11T185649.247.jpg",
+        "caption": "Chris Hemsworth Expresses Deep Admiration for RRR Director SS Rajamouli and Desires Collaboration",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-12-12T02:51:37Z"
+  },
+  "1hi1u4k": {
+    "id": "1hi1u4k",
+    "type": "news",
+    "headline": "Cher Drops California Conservatorship Petition for Son Elijah Blue Allman",
+    "dek": "The legendary music icon has officially withdrawn her California legal bid regarding her son, as separate guardianship proceedings move forward in New Hampshire.",
+    "body": [
+      {
+        "h": "The California Withdrawal",
+        "p": [
+          "Legendary singer Cher has made a decisive shift in the ongoing legal proceedings surrounding her youngest son, Elijah Blue Allman. Court documents obtained by Page Six reveal that the 80-year-old artist filed a notice of withdrawal on December 4 to drop her latest conservatorship petition in California.",
+          "The legal filing explains that because separate guardianship proceedings are currently active in New Hampshire, the effort to establish a probate conservatorship of the estate in California is now considered moot. Consequently, the singer formally requested the dismissal of her petition without prejudice."
+        ]
+      },
+      {
+        "h": "Background of the Legal Battle",
+        "p": [
+          "The legal saga began in December 2023 when the Believe singer first sought a conservatorship over her son's estate. At the time, she expressed deep concerns regarding Elijah's ability to manage his finances safely while battling substance abuse and mental health struggles, pointing specifically to funds from a trust established by his late father.",
+          "Elijah strongly disputed his mother's claims, asserting that he was fully capable of handling his own affairs. By September 2024, mother and son reached a private agreement through mediation, which brought that initial legal challenge to a close and allowed both parties to focus on family healing."
+        ]
+      },
+      {
+        "h": "Renewed Efforts and Arrests",
+        "p": [
+          "The legal tension reignited in April 2026 after Elijah faced two arrests in New Hampshire, prompting Cher to renew her efforts for a court-appointed controller. Rather than seeking direct control over his finances herself, she proposed that a professional fiduciary named Jason Rubin be appointed to manage the estate.",
+          "A judge ultimately denied that emergency request. Meanwhile, Elijah was placed in a New Hampshire hospital where he began receiving necessary psychiatric treatment following his earlier arrests."
+        ]
+      },
+      {
+        "h": "Guardianship Proceedings in New Hampshire",
+        "p": [
+          "In July, the hospital providing Elijah's treatment initiated separate guardianship proceedings in New Hampshire. During these proceedings, Elijah's two half-brothers—Chaz Bono and Devon Allman—were proposed to serve as his co-guardians.",
+          "Chaz is Cher's eldest son from her marriage to the late Sonny Bono, while Devon is the son of the late Gregg Allman from his marriage to Shelley Jefts. The New Hampshire proceedings have also heavily involved Elijah's wife, Marieangela King-Allman."
+        ]
+      },
+      {
+        "h": "Conflict Over the Daughter-in-Law",
+        "p": [
+          "Cher strongly opposed Marieangela's potential appointment as a fiduciary. In an August 2026 court filing, the singer argued that her daughter-in-law's past behavior and perceived indifference toward Elijah's health disqualified her from serving in that capacity.",
+          "Marieangela fired back in her own statement that same month, defending her role as his wife of 13 years and claiming that Cher's past involvement had repeatedly blocked her husband from receiving helpful treatment and recovery support."
+        ]
+      },
+      {
+        "h": "Family Background and Musical Legacy",
+        "p": [
+          "Elijah Blue Allman was born on July 10, 1976, during Cher's four-year marriage to Allman Brothers Band musician Gregg Allman. Following in the footsteps of his famous parents, Elijah carved out his own path in the music industry as the frontman of the industrial rock band Deadsy.",
+          "His father, Gregg Allman, passed away in May 2017 at the age of 69. While Cher has stepped away from the California legal arena, the broader family matters and guardianship case in New Hampshire continue to develop."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Cher has withdrawn her California conservatorship petition concerning her son Elijah Blue Allman due to ongoing guardianship proceedings in New Hampshire. The legal journey has evolved from initial filings in 2023 and a 2024 mediation agreement to recent family disputes involving professional fiduciaries and Elijah's wife."
+        ]
+      }
+    ],
+    "facts": [
+      "Cher is 80 years old.",
+      "Elijah Blue Allman is 50 years old.",
+      "The notice of withdrawal was filed on December 4.",
+      "The initial conservatorship was first sought in December 2023.",
+      "Mother and son reached a private agreement in September 2024.",
+      "Cher renewed efforts for a conservator in April 2026.",
+      "Jason Rubin was proposed as a professional fiduciary.",
+      "Hospital guardianship proceedings in New Hampshire began in July.",
+      "Chaz Bono is 57 years old and Devon Allman is 54 years old.",
+      "Elijah was born on July 10, 1976.",
+      "Gregg Allman died in May 2017 at the age of 69.",
+      "Marieangela King-Allman has been married to Elijah for 13 years."
+    ],
+    "entities": {
+      "people": [
+        "Cher",
+        "Elijah Blue Allman",
+        "Gregg Allman",
+        "Jason Rubin",
+        "Chaz Bono",
+        "Devon Allman",
+        "Sonny Bono",
+        "Shelley Jefts",
+        "Marieangela King-Allman"
+      ],
+      "titles": [
+        "Believe",
+        "Deadsy"
+      ]
+    },
+    "keywords": [
+      "Cher conservatorship Elijah Blue Allman",
+      "Elijah Blue Allman New Hampshire guardianship",
+      "Cher withdraws legal petition California",
+      "Chaz Bono Devon Allman co-guardians"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/2db2aa3dc147-cher-main.jpg",
+        "caption": "Cher Drops California Conservatorship Petition for Son Elijah Blue Allman",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 23:53:20 GMT"
   }
 };
