@@ -406354,5 +406354,396 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 11 Dec 2026 21:30:18 GMT"
+  },
+  "1lbjubf": {
+    "id": "1lbjubf",
+    "type": "news",
+    "headline": "Gotye Sues Doechii for $10 Million Over Unpaid Sample in Hit Song 'Anxiety'",
+    "dek": "Singer Gotye has filed a lawsuit against rapper Doechii in California federal court, alleging copyright infringement and unpaid royalties for the use of his 2012 track 'Somebody That I Used to Know'.",
+    "body": [
+      {
+        "h": "The Lawsuit and Allegations",
+        "p": [
+          "Singer Gotye has initiated legal action against rapper and singer Doechii, along with her associated record labels, in a federal court located in California. The legal filing demands a minimum of $10 million in damages.",
+          "According to the court documents, the dispute centers on allegations of copyright infringement concerning the use of a musical sample from Gotye's past work without appropriate financial compensation."
+        ]
+      },
+      {
+        "h": "Disputed Sample and Track Background",
+        "p": [
+          "The track in question is Doechii's song titled 'Anxiety', which utilizes the central musical riff from Gotye's major 2012 hit 'Somebody That I Used to Know'. That original track featured a collaboration with Kimbra and achieved widespread commercial and critical success.",
+          "Gotye's original song spent eight weeks leading the Billboard Hot 100 in the United States and secured Grammy Awards for both record of the year and best pop duo/group performance."
+        ]
+      },
+      {
+        "h": "Release Timeline of 'Anxiety'",
+        "p": [
+          "Doechii initially brought 'Anxiety' to the public via YouTube back in 2019. Following increased popularity on TikTok, she re-recorded and re-released the single in March 2025 after establishing herself as a Grammy-winning artist.",
+          "The updated version climbed to No. 9 on the Hot 100 chart, earned a Grammy for best music video, and garnered four additional nominations."
+        ]
+      },
+      {
+        "h": "Negotiation Breakdown and Licensing Issues",
+        "p": [
+          "The lawsuit asserts that Capitol Records reached out to secure sample clearance merely two days prior to the March 2025 release. Capitol and Universal Music Group are named alongside Doechii as defendants.",
+          "While negotiations for limited licensing terms took place, the complaint states that no final agreement was reached. Despite the lack of an executed agreement, the song proceeded to release."
+        ]
+      },
+      {
+        "h": "Contradictory Claims Over Financial Terms",
+        "p": [
+          "The legal complaint details that a licensing agency mistakenly confirmed financial terms that had actually been rejected by the plaintiffs. Discussions continued in the following weeks, but proposed terms were deemed insufficient for Gotye's prominent musical contribution.",
+          "Plaintiffs also approached Universal Music Group attorneys months later, but claim the representatives refused to meaningfully engage while maintaining that financial terms had been successfully concluded."
+        ]
+      },
+      {
+        "h": "Prior Public Statements",
+        "p": [
+          "Back in February, while speaking to media backstage at the Grammy Awards, Doechii publicly expressed gratitude toward Gotye for clearing the sample and supporting the track.",
+          "Representatives for both Doechii and Universal Music Group did not immediately respond to emails requesting comment regarding the ongoing litigation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Singer Gotye has filed a $10 million federal lawsuit in California against Doechii and record labels including Capitol Records and Universal Music Group. The legal action claims copyright infringement and a lack of payment for the use of a sample from 'Somebody That I Used to Know' in Doechii's song 'Anxiety'."
+        ]
+      }
+    ],
+    "facts": [
+      "Gotye sued Doechii and record labels in federal court in California on Friday",
+      "The lawsuit seeks at least $10 million",
+      "Gotye had a hit in 2012 with Somebody That I Used to Know featuring Kimbra",
+      "Somebody That I Used to Know spent eight weeks atop the Billboard Hot 100 and won Grammy Awards for record of the year and best pop duo/group performance",
+      "Doechii first released Anxiety on YouTube in 2019",
+      "Doechii re-released Anxiety in March 2025",
+      "Anxiety went to No. 9 on the Hot 100",
+      "Anxiety won a Grammy for best music video and was nominated for four others",
+      "Capitol Records reached out to try to get proper clearance two days before the March 2025 release",
+      "Samples 'N' Seconds Records is a copyright holder and plaintiff in the suit"
+    ],
+    "entities": {
+      "people": [
+        "Doechii",
+        "Gotye",
+        "Kimbra"
+      ],
+      "titles": [
+        "Anxiety",
+        "Somebody That I Used to Know"
+      ]
+    },
+    "keywords": [
+      "Doechii",
+      "Gotye",
+      "Anxiety",
+      "Somebody That I Used to Know"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/music1_1753007917165_1753007947386.jpeg",
+        "caption": "Gotye Sues Doechii for $10 Million Over Unpaid Sample in Hit Song 'Anxiety'",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 04:57:41 +0530"
+  },
+  "1800oji": {
+    "id": "1800oji",
+    "type": "news",
+    "headline": "Surprising Film Might Topple The Hunger Games for Number One Box Office Spot Before Big Clashes Arrive",
+    "dek": "A new Jesus Christ feature starring Ben Mendelsohn and Sam Worthington is projected to challenge The Hunger Games prequel at the weekend box office.",
+    "body": [
+      {
+        "h": "An Unexpected Contender at the Box Office",
+        "p": [
+          "A fresh thriller centering on the life of Jesus Christ is poised to interrupt the ongoing theatrical dominance of The Hunger Games: Sunrise on the Reaping this weekend.",
+          "Industry tracking anticipates that the new arrival will capture the top spot by Sunday, introducing a fresh winner before a major upcoming collision of blockbuster titles next week."
+        ]
+      },
+      {
+        "h": "Projections for the New Release",
+        "p": [
+          "According to reports from Deadline, the feature titled Zero A.D.: The Birth of Christ is on track to debut at the number one position.",
+          "Projections indicate an opening haul of $13.5 million, which would edge out the reigning prequel in its fourth weekend of release."
+        ]
+      },
+      {
+        "h": "Performance of The Hunger Games Prequel",
+        "p": [
+          "The Hunger Games: Sunrise on the Reaping is anticipated to bring in roughly $12 million during the same weekend frame as it faces this new theatrical competition.",
+          "Since its theatrical launch on November 20, 2026, the franchise entry has accumulated over $510 million worldwide against a production budget of $150 million."
+        ]
+      },
+      {
+        "h": "Milestones and Domestic Success",
+        "p": [
+          "The prequel has crossed the half-billion-dollar threshold globally, making it the 11th movie in 2026 to achieve this specific financial milestone.",
+          "In North America alone, the film has pulled in more than $276 million, establishing itself as the fifth-highest-grossing installment within the overall Hunger Games film series."
+        ]
+      },
+      {
+        "h": "Franchise History and Creative Team",
+        "p": [
+          "The highest-grossing film in the franchise remains 2013's The Hunger Games: Catching Fire, which earned more than $864 million worldwide during its run.",
+          "The current prequel is directed by Francis Lawrence and features a large ensemble cast including Jennifer Lawrence, Josh Hutcherson, Joseph Zada, Mckenna Grace, Ben Wang, Ralph Fiennes, Glenn Close, Kieran Culkin, Elle Fanning, Maya Hawke, and Lily Taylor."
+        ]
+      },
+      {
+        "h": "Audience Reception and Ratings",
+        "p": [
+          "Strong audience sentiment and positive word-of-mouth have significantly supported the box office endurance of the franchise entry.",
+          "The film currently holds a notable 94% score on the Popcornmeter on Rotten Tomatoes, compiled from a pool of more than 5,000 individual ratings."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A new Jesus Christ movie titled Zero A.D.: The Birth of Christ is projected to edge out The Hunger Games: Sunrise on the Reaping for the number one spot at the box office this weekend. Meanwhile, the Hunger Games prequel continues a strong global run surpassing $500 million since its November release, bolstered by positive audience reception."
+        ]
+      }
+    ],
+    "facts": [
+      "Zero A.D.: The Birth of Christ is projected to open with $13.5 million.",
+      "The Hunger Games: Sunrise on the Reaping is expected to earn around $12 million in its fourth weekend.",
+      "The Hunger Games: Sunrise on the Reaping released on November 20, 2026.",
+      "The Hunger Games: Sunrise on the Reaping has earned over $510 million worldwide against a $150 million budget.",
+      "The Hunger Games: Sunrise on the Reaping has a domestic collection of more than $276 million.",
+      "The Hunger Games: Catching Fire grossed over $864 million globally in 2013."
+    ],
+    "entities": {
+      "people": [
+        "Ben Mendelsohn",
+        "Sam Worthington",
+        "Francis Lawrence",
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Joseph Zada",
+        "Mckenna Grace",
+        "Ben Wang",
+        "Ralph Fiennes",
+        "Glenn Close",
+        "Kieran Culkin",
+        "Elle Fanning",
+        "Maya Hawke",
+        "Lily Taylor",
+        "Mintu Kumar Tomar",
+        "Jim Caviezel",
+        "Alejandro Gómez Monteverde"
+      ],
+      "titles": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "Zero A.D.: The Birth of Christ",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "The Hunger Games: Catching Fire",
+        "Assassin’s Creed",
+        "Werwulf",
+        "Jumanji: Open World"
+      ]
+    },
+    "keywords": [
+      "Zero A.D.: The Birth of Christ",
+      "The Hunger Games: Sunrise on the Reaping",
+      "Ben Mendelsohn",
+      "Sam Worthington"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/The-Hunger-Games_-Sunrise-on-the-Reaping.jpg?resize=1200,630",
+        "caption": "Surprising Film Might Topple The Hunger Games for Number One Box Office Spot Before Big Clashes Arrive",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 23:01:08 +0000"
+  },
+  "146njmd": {
+    "id": "146njmd",
+    "type": "news",
+    "headline": "Bigg Boss Telugu 10 Enters Semi-Finales as Speculation Surrounds Second Finalist",
+    "dek": "As Bigg Boss Telugu 10 races toward its grand finale on December 20, new developments and viral social media reports keep viewers hooked following major double eliminations and cash bag twists.",
+    "body": [
+      {
+        "h": "Semi-Final Week Heats Up",
+        "p": [
+          "The popular reality television program Bigg Boss Telugu 10 has officially entered its intense semi-final week. With the grand finale scheduled for December 20, the competition among the remaining participants has grown exceptionally fierce following a dramatic double eviction during the weekend episodes."
+        ]
+      },
+      {
+        "h": "Recent Double Eviction Changes the Game",
+        "p": [
+          "The recent weekend installment saw the surprising exits of Shiva and Sudheer from the house. Their departure leaves the remaining participants with very little room for errors as they fight to secure their positions in the final battle."
+        ]
+      },
+      {
+        "h": "Nagarjuna Akkineni Leads the Season",
+        "p": [
+          "Hosted by the prominent actor Nagarjuna Akkineni, the current season has captivated audiences over the past four months. The journey has featured shifting alliances inside the house, unpredictable tasks, and numerous dramatic twists."
+        ]
+      },
+      {
+        "h": "Ramkrishna Secures the First Finalist Spot",
+        "p": [
+          "Among all the participants, Ramkrishna has gained the biggest advantage so far in the competition. By successfully winning the Ticket to Finale challenge, he earned the distinction of becoming the first confirmed finalist of the season."
+        ]
+      },
+      {
+        "h": "Aman Exits via Cash Bag Twist",
+        "p": [
+          "Adding to the high stakes of the semi-final week, the contestants were presented with an unexpected opportunity to walk away from the game early by accepting a cash bag. Aman chose to take the offer, leaving the house with Rs 10 lakh and bringing an abrupt end to his journey."
+        ]
+      },
+      {
+        "h": "Top Six Finalists and Naresh Rumors",
+        "p": [
+          "The top six finalists of the season are identified as Ramakrishna, Naresh, Mukesh Gowda, Debjani Modak, Thrigun, and Ram Prasad. Meanwhile, unverified reports circulating widely on social media suggest that Naresh has emerged as the second finalist, though no official confirmation has been issued yet."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bigg Boss Telugu 10 has entered its semi-final week under the hosting of Nagarjuna Akkineni, leading up to a grand finale on December 20. Following recent double eliminations and Aman's exit with a Rs 10 lakh cash bag, Ramkrishna holds the first finalist spot while viral social media reports point to Naresh as the potential second finalist."
+        ]
+      }
+    ],
+    "facts": [
+      "Bigg Boss Telugu 10 grand finale is set for December 20",
+      "Shiva and Sudheer were eliminated during the weekend episode",
+      "Nagarjuna Akkineni hosts Bigg Boss Telugu 10",
+      "Ramkrishna won the Ticket to Finale",
+      "Aman accepted a cash bag of Rs 10 lakh and walked out of the house",
+      "The top six finalists are Ramakrishna, Naresh, Mukesh Gowda, Debjani Modak, Thrigun, and Ram Prasad"
+    ],
+    "entities": {
+      "people": [
+        "Nagarjuna Akkineni",
+        "Ramkrishna",
+        "Shiva",
+        "Sudheer",
+        "Aman",
+        "Naresh",
+        "Mukesh Gowda",
+        "Debjani Modak",
+        "Thrigun",
+        "Ram Prasad",
+        "Ramakrishna"
+      ],
+      "titles": [
+        "Bigg Boss Telugu 10"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss Telugu 10",
+      "Ramkrishna Naresh",
+      "Nagarjuna Akkineni",
+      "Bigg Boss Telugu finale"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/bbtelugu10secondfinalistfeature-13941797025693.jpg",
+        "caption": "Bigg Boss Telugu 10 Enters Semi-Finales as Speculation Surrounds Second Finalist",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 03:20:12 +0530"
+  },
+  "144zepw": {
+    "id": "144zepw",
+    "type": "news",
+    "headline": "George Clooney and Susan Sarandon Meet Pope Leo XIV Ahead of Vatican Christmas Concert",
+    "dek": "Prominent Hollywood artists including George Clooney, Amal Clooney, and Susan Sarandon met with Pope Leo XIV in the Vatican ahead of the annual holiday charity concert.",
+    "body": [
+      {
+        "h": "Papal Audience at the Apostolic Palace",
+        "p": [
+          "A group of notable international artists gathered for a special audience with Pope Leo XIV inside the Apostolic Palace. The high-profile delegation featured prominent figures from the entertainment industry, including Hollywood actor George Clooney alongside his wife Amal Clooney, as well as veteran actors and musicians.",
+          "This exclusive papal meeting was arranged just prior to the staging of a major holiday musical event hosted within Vatican City. The participants used the opportunity to connect with the pontiff and discuss humanitarian concerns before shifting focus to the weekend performances."
+        ]
+      },
+      {
+        "h": "Preparation for the Vatican Christmas Concert",
+        "p": [
+          "The papal gathering served as a prelude to the annual Concerto di Natale, scheduled for taping in the spacious Paul VI Audience Hall. Organisers structured the weekend itinerary to blend artistic performances with spiritual and charitable messaging.",
+          "Global audiences will be able to experience the holiday show through a worldwide broadcast facilitated by Vatican Media. The production brings together an eclectic mix of legendary performers and speakers to celebrate the season."
+        ]
+      },
+      {
+        "h": "Honoring the Clooney Foundation for Justice",
+        "p": [
+          "In addition to their meeting with the pope, George and Amal Clooney are slated to receive a special honor in Rome. The couple will be presented with a Peace and Education award acknowledging the ongoing work of the Clooney Foundation for Justice.",
+          "The distinction will be conferred at Rome's Capitoline Hill. Representatives including Father Fabio Attard from the Salesian congregation and Rome Mayor Roberto Gualtieri will formally hand over the recognition."
+        ]
+      },
+      {
+        "h": "An Appeal for Global Peace",
+        "p": [
+          "During the Vatican Christmas Concert, George Clooney is expected to step up to the podium and deliver a significant public appeal. Event organisers, Prime Time Promotions, indicated that the speech will center heavily on international peace.",
+          "The remarks will urge global leaders and communities to prioritize education, protect fundamental human rights, and extend compassion toward vulnerable populations as necessary pillars for a better future."
+        ]
+      },
+      {
+        "h": "Star-Studded Lineup and Special Messages",
+        "p": [
+          "The festive Vatican concert boasts an impressive roster of artists and contributors from across the globe. Alongside George Clooney and Susan Sarandon, the evening features appearances and musical sets by iconic singer Joan Baez, musician Herbie Hancock, and Italian artist Angelo Branduardi.",
+          "Furthermore, entertainment icon Barbra Streisand is expected to contribute to the event by sending a specially prepared peace-themed video message to be shared with the audience and viewers."
+        ]
+      },
+      {
+        "h": "Charitable Mission in Madagascar",
+        "p": [
+          "Beyond the musical acts and speeches, the entire holiday production serves a vital philanthropic purpose. The evening is tied directly to a fundraising initiative organized by Missioni Don Bosco.",
+          "Monies raised through the campaign are designated to support the construction of a new school in Madagascar, providing educational infrastructure for children in need."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "George Clooney, Amal Clooney, and Susan Sarandon met with Pope Leo XIV at the Vatican ahead of the annual Concerto di Natale. The artists gathered for the holiday concert event, where Clooney was scheduled to deliver a speech advocating for global peace and education."
+        ]
+      }
+    ],
+    "facts": [
+      "George Clooney and Amal Clooney attended an audience with Pope Leo XIV on Friday.",
+      "Susan Sarandon and Joan Baez also attended the papal audience.",
+      "The papal audience took place in the Apostolic Palace.",
+      "The Concerto di Natale was taped in the Vatican's Paul VI Audience Hall on Saturday.",
+      "The Clooney Foundation for Justice was set to receive a Peace and Education award at Rome's Capitoline Hill.",
+      "Father Fabio Attard and Mayor Roberto Gualtieri were involved in conferring the award.",
+      "Prime Time Promotions organized the event.",
+      "Herbie Hancock and Angelo Branduardi are featured artists in the holiday show.",
+      "Barbra Streisand was expected to send a peace-themed video message.",
+      "Missioni Don Bosco launched a fundraising campaign to build a school in Madagascar."
+    ],
+    "entities": {
+      "people": [
+        "George Clooney",
+        "Amal Clooney",
+        "Susan Sarandon",
+        "Pope Leo XIV",
+        "Joan Baez",
+        "Fabio Attard",
+        "Roberto Gualtieri",
+        "Herbie Hancock",
+        "Angelo Branduardi",
+        "Barbra Streisand"
+      ],
+      "titles": [
+        "Concerto di Natale"
+      ]
+    },
+    "keywords": [
+      "George Clooney Pope Leo XIV",
+      "Vatican Christmas concert",
+      "Susan Sarandon Vatican",
+      "Clooney Foundation for Justice award"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136667375,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "George Clooney and Susan Sarandon Meet Pope Leo XIV Ahead of Vatican Christmas Concert",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T03:35:41+05:30"
   }
 };
