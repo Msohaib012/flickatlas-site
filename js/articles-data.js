@@ -409024,5 +409024,421 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-12T06:52:20Z"
+  },
+  "1wyf3z5": {
+    "id": "1wyf3z5",
+    "type": "news",
+    "headline": "Poonam Pandey Files FIR Against Kamaal R Khan Following Derogatory Video Remarks",
+    "dek": "Actress and model Poonam Pandey has lodged an official police complaint against self-proclaimed film critic Kamaal R Khan at the Oshiwara Police Station over obscene statements about women.",
+    "body": [
+      {
+        "h": "Introduction To The Legal Action",
+        "p": [
+          "Actress and model Poonam Pandey has taken major legal steps by approaching the Oshiwara Police Station to file a formal First Information Report against self-proclaimed film critic and actor Kamaal R Khan, popularly known as KRK. The controversy centers around a video released by KRK containing remarks directed at the actress.",
+          "Both public figures are no strangers to making headlines, but this escalation marks a serious shift from verbal exchanges to formal legal intervention. The police complaint has triggered widespread discussion across entertainment circles regarding online commentary and accountability."
+        ]
+      },
+      {
+        "h": "Poonam Pandey Confirms The FIR",
+        "p": [
+          "In a conversation with the news agency IANS, Poonam acknowledged that she had pursued legal measures against the individual. While choosing to keep specific details under wraps for the moment, she emphasized the gravity of the situation.",
+          "She urged respect regarding her limited public comments on the ongoing investigation, noting that circumstances surrounding the online remarks were far from ideal and required someone to take a firm stand."
+        ]
+      },
+      {
+        "h": "Encouraging Other Women To Speak Out",
+        "p": [
+          "Beyond addressing her personal case, Poonam used the platform to appeal to other women facing similar harassment. She pointed out that a specific man had been directing inappropriate commentary toward her and various other women.",
+          "Believing that someone needed to initiate a small action against such behavior, she took the step herself and publicly requested other affected women to come forward and raise their voices as well."
+        ]
+      },
+      {
+        "h": "Origin Of The Controversy",
+        "p": [
+          "The scandal reportedly ignited after KRK uploaded a video revisiting an old podcast interview. Within that video, he brought up claims concerning Poonam Pandey's historical association with businessman Vijay Mallya during her time associated with the Kingfisher Calendar.",
+          "His commentary specifically touched upon alleged late-night phone conversations and meetings connecting the actress to the businessman, setting off a chain reaction of public friction."
+        ]
+      },
+      {
+        "h": "Denial Of Allegations",
+        "p": [
+          "Poonam firmly dismissed the claims made in the video as completely fake news. She issued a categorical denial stating that she had never met Vijay Mallya.",
+          "Furthermore, she sharply criticized KRK for his broader pattern of remarks concerning women, branding his commentary as wholly offensive and inappropriate."
+        ]
+      },
+      {
+        "h": "Legal Representation Steps In",
+        "p": [
+          "Adding legal perspective to the dispute, Poonam's lawyer, Suhail Sharif, spoke on the matter. He confirmed that the ongoing situation is actively being examined by their legal team.",
+          "The legal representation indicated that more comprehensive information regarding the complaint and subsequent proceedings will be shared publicly at a later appropriate stage."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actress Poonam Pandey has filed an FIR against Kamaal R Khan at the Oshiwara Police Station over derogatory and obscene remarks made in a video. The dispute originated from claims regarding her past association with Vijay Mallya, which she has completely denied while urging other women to speak out against similar behavior."
+        ]
+      }
+    ],
+    "facts": [
+      "Poonam Pandey filed an FIR against Kamaal R Khan at the Oshiwara Police Station.",
+      "The complaint was filed on December 12, 2026.",
+      "Poonam Pandey's lawyer is Suhail Sharif.",
+      "The controversy involves claims about an association with Vijay Mallya and the Kingfisher Calendar."
+    ],
+    "entities": {
+      "people": [
+        "Poonam Pandey",
+        "Kamaal R Khan",
+        "Vijay Mallya",
+        "Suhail Sharif"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Poonam Pandey FIR against KRK",
+      "Kamaal R Khan police complaint",
+      "Poonam Pandey KRK controversy",
+      "Suhail Sharif Poonam Pandey lawyer"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-12t130058-319-12191797060676.jpg",
+        "caption": "Poonam Pandey Files FIR Against Kamaal R Khan Following Derogatory Video Remarks",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 13:02:35 +0530"
+  },
+  "1u4r808": {
+    "id": "1u4r808",
+    "type": "news",
+    "headline": "Paul Rudd's 8-Part Sci-Fi Masterpiece Is The Perfect One-Night Weekend Binge",
+    "dek": "Discover the hidden gem on Netflix starring Paul Rudd in a brilliant dual performance that makes for an ideal weekend watch.",
+    "body": [
+      {
+        "h": "An Ideal Weekend Binge",
+        "p": [
+          "Viewers searching for a compact yet engaging television experience can find a compelling option in a somewhat overlooked miniseries available on Netflix. Spanning a brief eight episodes with runtimes ranging from twenty-four to thirty-five minutes, the entire narrative clocks in at roughly three and a half hours. This concise structure allows audiences to complete the journey in a single sitting, making it an effortless choice for a weekend entertainment session.",
+          "Despite debuting several years ago, the project maintains its appeal due to the inherent star quality of its lead and its clever premise blending existential concepts with dark comedy."
+        ]
+      },
+      {
+        "h": "A Tour-de-Force Dual Performance",
+        "p": [
+          "The project relies heavily on the capabilities of its lead actor, who takes on an extraordinary dual role as a man experiencing a profound existential crisis. Searching for a fresh start, the protagonist encounters a mysterious local spa that proposes a transformative DNA-rebuilding treatment costing fifty thousand dollars. To his astonishment, the procedure successfully creates a cloned duplicate of both his mind and physical form.",
+          "Complications arise when the original individual survives the process, forcing both versions to contend with one another to maintain their daily lives. The actor successfully embodies two distinct personalities who share identical physical traits but maintain contrasting outlooks, demonstrating remarkable range."
+        ]
+      },
+      {
+        "h": "Identity and Self-Acceptance",
+        "p": [
+          "What initially appears to be a standard science-fiction gimmick soon deepens into a thoughtful character study examining identity and personal acceptance. The narrative explores the pursuit of happiness through material means before revealing that true satisfaction cannot be purchased.",
+          "The duplicate proves capable of thriving under the exact conditions that previously caused the original to struggle, shifting the focus toward psychological factors rather than materialistic ones."
+        ]
+      },
+      {
+        "h": "Questions of Human Memory and Nature",
+        "p": [
+          "Both iterations of the protagonist share identical memories and backgrounds yet possess contrasting demeanors. This divergence raises questions regarding how personal history and environmental factors shape human identity and current psychological states.",
+          "Ultimately, the original character learns to embrace his true self rather than pursuing an impossible standard of perfection, paving the way toward genuine contentment."
+        ]
+      },
+      {
+        "h": "Critical Reception and Accolades",
+        "p": [
+          "Upon its initial premiere, the project attracted favorable attention from reviewers who highlighted the lead performance as its primary strength. Critics noted that the writing balanced awkward situations with emotional depth while avoiding pretension.",
+          "The role garnered significant industry recognition, including prestigious nominations at major ceremonies such as the Golden Globes and the Critics Choice Awards, alongside a strong approval rating from audiences."
+        ]
+      },
+      {
+        "h": "Behind the Production and Creative Team",
+        "p": [
+          "Behind the scenes, the star contributed not only as the primary talent in front of the camera but also as an executive producer helping shape the project. The creative vision brought together a unique tone that blended high-concept speculative elements with grounded human flaws.",
+          "The supporting cast features talented performers who complement the central narrative, enhancing the overall exploration of modern alienation and personal transformation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Paul Rudd stars in the eight-part Netflix sci-fi miniseries Living With Yourself, playing dual roles as a man who undergoes a cloning procedure at a mysterious spa. Released in 2019, the show earned Golden Globe and Critics Choice nominations and remains a popular recommendation for a quick weekend watch."
+        ]
+      }
+    ],
+    "facts": [
+      "Paul Rudd stars in Living With Yourself, an 8-part Netflix sci-fi miniseries released in 2019.",
+      "Episodes range from 24 to 35 minutes with a total runtime of roughly 3.5 hours.",
+      "The spa treatment in the story costs $50,000.",
+      "Paul Rudd earned Best Actor nominations at the Critics Choice Awards and the Golden Globes for his performance.",
+      "The series holds an 81% Rotten Tomatoes audience score."
+    ],
+    "entities": {
+      "people": [
+        "Paul Rudd",
+        "Greg MacArthur",
+        "Jonathan Dayton",
+        "Aisling Bea",
+        "Eric Liebowitz"
+      ],
+      "titles": [
+        "Living With Yourself",
+        "Stranger Things",
+        "Agents Of SHIELD",
+        "Spider-Man: Brand New Day",
+        "Storage Wars"
+      ]
+    },
+    "keywords": [
+      "Living With Yourself",
+      "Paul Rudd Netflix show",
+      "Living With Yourself 2019",
+      "Paul Rudd sci fi series"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-rudd-looking-at-himself-in-netflix-s-looking-at-yourself.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Paul Rudd's 8-Part Sci-Fi Masterpiece Is The Perfect One-Night Weekend Binge",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 07:45:18 GMT"
+  },
+  "1mj5908": {
+    "id": "1mj5908",
+    "type": "news",
+    "headline": "Megan Fox and Michele Morrone Unite in Teaser for Short Film Odium et Amor",
+    "dek": "Transformers star Megan Fox has shared a first look at her upcoming short film Odium et Amor, featuring Italian actor Michele Morrone and directed by Cibelle Levi.",
+    "body": [
+      {
+        "h": "Introduction to the Project",
+        "p": [
+          "Hollywood star Megan Fox has recently given fans an exciting glimpse into her latest cinematic venture. The renowned actor shared a special preview on social media, showcasing a brand new short film titled Odium et Amor.",
+          "The project brings back a notable on-screen pairing, featuring Fox alongside Italian actor Michele Morrone. The initial teaser clip quickly drew attention from followers across digital platforms following its official release."
+        ]
+      },
+      {
+        "h": "Director and Social Media Debut",
+        "p": [
+          "Filmmaker Cibelle Levi took the helm as the director of this new short film project. Both Levi and Fox utilized their respective social media channels to distribute the initial preview to the public.",
+          "Fox published the promotional clip on her Instagram account on Friday, December 11, directing interested viewers to her profile for access to the complete video."
+        ]
+      },
+      {
+        "h": "Previous Collaboration in Subservience",
+        "p": [
+          "This short film marks the second time Megan Fox and Michele Morrone have worked together on screen. Their previous major project was the 2009-style science-fiction thriller Subservience, which was released in 2024.",
+          "In that feature film, directed by S.K. Dale, Fox portrayed an artificial intelligence domestic android named Alice. Meanwhile, Morrone played Nick, a father who brought the home assistant into his household while his wife recovered in the hospital."
+        ]
+      },
+      {
+        "h": "Past Rumors and Clarifications",
+        "p": [
+          "The actors' previous joint appearance generated significant media attention and sparked speculation regarding a potential off-screen romance between the two co-stars.",
+          "However, representatives for Morrone firmly addressed the rumors back in 2024, clarifying to E! News that any reported relationship extending beyond professional friendship was entirely untrue."
+        ]
+      },
+      {
+        "h": "Individual Career Backgrounds",
+        "p": [
+          "Megan Fox, age 40, achieved global fame for portraying Mikaela Banes within the Transformers action movie franchise, as well as starring in the iconic horror comedy Jennifer's Body. Her more recent credits include an appearance in the 2025 release Five Nights at Freddy's 2.",
+          "Michele Morrone, age 36, built international acclaim through his role as Massimo Torricelli in the popular 365 Days film series. Beyond Subservience, his recent acting engagements include joining the cast of The Housemaid."
+        ]
+      },
+      {
+        "h": "Recent Platform Ventures",
+        "p": [
+          "Alongside their traditional cinematic endeavors, both performers have expanded their professional portfolios into alternative digital subscription platforms.",
+          "Fox established her presence on the subscription platform Subs.com in October, with Morrone officially announcing his association with the service later that same month."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Megan Fox and Michele Morrone are collaborating once again in a new short film directed by Cibelle Levi titled Odium et Amor. The project follows their previous work together in the 2024 sci-fi thriller Subservience and has successfully generated renewed interest from fans following the release of the teaser clip."
+        ]
+      }
+    ],
+    "facts": [
+      "Megan Fox is 40 years old.",
+      "Michele Morrone is 36 years old.",
+      "The teaser for Odium et Amor was shared on Friday, December 11.",
+      "Subservience was released in 2024.",
+      "Subservience was directed by S.K. Dale."
+    ],
+    "entities": {
+      "people": [
+        "Megan Fox",
+        "Michele Morrone",
+        "Cibelle Levi",
+        "S.K. Dale",
+        "Madeline Zima",
+        "Andrew Whipp",
+        "Joseph Rittenhouse",
+        "Asmi",
+        "Vikram Chandra",
+        "Angelina Jolie"
+      ],
+      "titles": [
+        "Odium et Amor",
+        "Transformers",
+        "Jennifer's Body",
+        "Five Nights at Freddy's 2",
+        "365 Days",
+        "Subservience",
+        "The Housemaid"
+      ]
+    },
+    "keywords": [
+      "Megan Fox short film",
+      "Odium et Amor",
+      "Michele Morrone",
+      "Cibelle Levi",
+      "Megan Fox Michele Morrone"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/12/1600x900/logo/Screenshot_2026-12-12_120351_1797057240758_EMaW_1797057244501_2qnU_e7e7fdf0-07e5-4d74-bc83-6ccc8b013d0e_YXpn.png",
+        "caption": "Megan Fox and Michele Morrone Unite in Teaser for Short Film Odium et Amor",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 12:20:08 +0530"
+  },
+  "1xulc81": {
+    "id": "1xulc81",
+    "type": "news",
+    "headline": "Apple TV's Kaiju Series Sets a New Standard for Small-Screen Sci-Fi",
+    "dek": "Discover how Apple TV's Monarch: Legacy of Monsters redefines the kaiju genre by blending human drama with blockbuster monster action.",
+    "body": [
+      {
+        "h": "Apple TV Leads the Streaming Sci-Fi Revolution",
+        "p": [
+          "The streaming revolution has transformed every television genre, but the sci-fi landscape has proven to be a particularly competitive proving ground for major platforms. While rivals like Netflix and Prime Video have delivered impressive genre entries, Apple TV has consistently redefined the boundaries of small-screen science fiction over the last six years.",
+          "From Foundation and Silo to Invasion, Pluribus, Dark Matter, and Severance, the platform has cultivated an acclaimed roster of speculative fiction titles. With an upcoming cyberpunk adaptation of William Gibson's Neuromancer scheduled for early 2027, the streaming service continues to solidify its reputation as the premier digital home for speculative storytelling."
+        ]
+      },
+      {
+        "h": "A Rare Breed of Television Kaiju",
+        "p": [
+          "Among its diverse science-fiction catalog, Apple TV houses a true standout with its ambitious twenty-episode kaiju series, Monarch: Legacy of Monsters. Bringing giant monster narratives to television has historically been a challenge due to the immense financial expense required for effective sequences and the traditional focus of monster movies on large-scale action rather than character-driven drama.",
+          "Earlier attempts to explore this realm on television, such as the animated Pacific Rim: The Black or the classic 1973 tokusatsu series Zone Fighter, remained rare exceptions. However, this Apple TV series successfully bypasses historical limitations by anchoring its grand spectacle in deeply personal narratives."
+        ]
+      },
+      {
+        "h": "Humanizing the Monsterverse",
+        "p": [
+          "Set one year after Godzilla's return in the broader cinematic continuity, the story begins when half-siblings Cate and Ren Watabe embark on a desperate search for their missing father, Hiroshi Randa. This investigation pulls them directly into the orbit of Monarch, the secretive organization at the center of the Monsterverse.",
+          "By focusing on multi-generational family dynamics instead of non-stop destruction, the show provides the cinematic franchise with a grounded human heart. This thoughtful approach allows the television project to balance the varying tones of the feature films, which range from the dark realism of 2014's Godzilla to the campy, colorful adventures of subsequent installments."
+        ]
+      },
+      {
+        "h": "Brilliant Father-Son Casting Choice",
+        "p": [
+          "A major creative highlight of the series is its inspired approach to casting across two distinct timelines. Decades prior to the modern events, a younger version of Hiroshi Randa works alongside former US Army colonel Lee Shaw and Keiko Miura to establish the foundational layers of the Monarch organization.",
+          "To bring authenticity to the character of Lee Shaw across multiple decades, the production cast real-life father and son duo Kurt and Wyatt Russell. This clever casting decision establishes a seamless level of in-universe continuity that would be nearly impossible to replicate through other means."
+        ]
+      },
+      {
+        "h": "An Expanding Ensemble and Season 2 Additions",
+        "p": [
+          "Beyond its headlining performances, the series boasts a universally praised ensemble cast that elevates the sprawling narrative. The core talent is further bolstered by an impressive roster of guest stars joining for the second season.",
+          "Viewers can look forward to appearances from notable performers including Amber Midthunder, Cliff Curtis, Curtiss Cook, and Anna McGahan, expanding the scope and dramatic depth of the ongoing monster saga."
+        ]
+      },
+      {
+        "h": "Bridging Cinematic Tones",
+        "p": [
+          "The overarching success of the streaming series stems from its unique ability to reconcile the discordant tones found across the Monsterverse movies. While the cinematic outings shifted from tragic, grounded survival stories to operatic stakes and playful sci-fi action, the television format dials back the chaos.",
+          "By returning to thoughtful family drama, the program offers essential context and credibility to the films. It ensures that even as the theatrical features lean into increasingly goofy territory, the overarching monster universe retains genuine emotional resonance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Apple TV continues to cement its dominance in the science-fiction streaming space with its twenty-episode kaiju series, Monarch: Legacy of Monsters. By blending intimate family drama with the expansive lore of the cinematic Monsterverse and featuring clever casting like Kurt and Wyatt Russell, the acclaimed show redefines what giant monster storytelling can achieve on the small screen."
+        ]
+      }
+    ],
+    "facts": [
+      "Apple TV's kaiju series consists of 20 episodes.",
+      "Monarch: Legacy of Monsters is set one year after Godzilla's Monsterverse return.",
+      "Real-life father and son Kurt and Wyatt Russell play the older and younger versions of Lee Shaw.",
+      "Season 2 guest stars include Amber Midthunder, Cliff Curtis, Curtiss Cook, and Anna McGahan.",
+      "Apple TV's Neuromancer adaptation is scheduled for early 2027."
+    ],
+    "entities": {
+      "people": [
+        "Cathal Gunning",
+        "William Gibson",
+        "Anna Sawai",
+        "Ren Watabe",
+        "Hiroshi Randa",
+        "Lee Shaw",
+        "Mari Yamamoto",
+        "Keiko Miura",
+        "Kurt Russell",
+        "Wyatt Russell",
+        "Amber Midthunder",
+        "Cliff Curtis",
+        "Curtiss Cook",
+        "Anna McGahan",
+        "Chris Black",
+        "Matt Fraction",
+        "Julian Holmes",
+        "Matt Shakman",
+        "Mairzee Almas",
+        "Andy Goddard",
+        "Hiromi Kamata",
+        "Al Letson",
+        "Karl Taro Greenfeld",
+        "Mariko Tamaki",
+        "Amanda Overton",
+        "Andrew Colville",
+        "Milla Bell-Hart"
+      ],
+      "titles": [
+        "Stranger Things",
+        "Dark",
+        "3 Body Problem",
+        "Altered Carbon",
+        "Night Sky",
+        "Tales from the Loop",
+        "The Peripheral",
+        "Outer Range",
+        "Foundation",
+        "Silo",
+        "Invasion",
+        "Pluribus",
+        "Dark Matter",
+        "Severance",
+        "Neuromancer",
+        "Monarch: Legacy of Monsters",
+        "Pacific Rim",
+        "Pacific Rim: The Black",
+        "Zone Fighter",
+        "Godzilla",
+        "Godzilla: King of the Monsters",
+        "Godzilla Vs Kong",
+        "Prey",
+        "Yellowstone",
+        "Lord Of The Rings: Rings Of Power",
+        "Power",
+        "Power Book"
+      ]
+    },
+    "keywords": [
+      "Monarch Legacy of Monsters",
+      "Apple TV sci fi shows",
+      "Kurt Wyatt Russell Monarch",
+      "Monsterverse series Apple TV"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/a-giant-kaiju-in-monarch-legacy-of-monsters.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Apple TV's Kaiju Series Sets a New Standard for Small-Screen Sci-Fi",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 07:30:18 GMT"
   }
 };
