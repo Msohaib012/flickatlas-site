@@ -409440,5 +409440,415 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 07:30:18 GMT"
+  },
+  "owkkly": {
+    "id": "owkkly",
+    "type": "news",
+    "headline": "Akshay Kumar to Portray Jim Corbett-Inspired Hunter in Priyadarshan's 99th Directorial Venture",
+    "dek": "Bollywood star Akshay Kumar and filmmaker Priyadarshan are reuniting for a unique human-animal narrative slated to begin filming in January 2027.",
+    "body": [
+      {
+        "h": "Upcoming Collaboration Announcement",
+        "p": [
+          "Bollywood actor Akshay Kumar and acclaimed filmmaker Priyadarshan are joining forces once again for an eagerly anticipated yet-to-be-titled feature film. The upcoming project represents a significant milestone for the director, marking his 99th film behind the camera.",
+          "The creative team has locked in an aggressive production timeline, aiming to bring the vision to life starting early in the year 2027. Fans of the actor-director duo can expect a distinct tonal shift from their previous outings."
+        ]
+      },
+      {
+        "h": "Shooting Schedule and Locations",
+        "p": [
+          "Principal photography for the upcoming drama is scheduled to commence around January 10, 2027, with the initial phase taking place in Mumbai. Following the Mumbai schedule, the production crew will shift bases to Bhopal to capture key sequences.",
+          "The makers are maintaining a strict schedule, hoping to complete the entire primary shoot within a span of three months. According to the director's plans, filming is slated to wrap up completely by the end of March 2027."
+        ]
+      },
+      {
+        "h": "A Blend of Comedy and Emotion",
+        "p": [
+          "While Priyadarshan and Akshay Kumar have built a massive following on the back of iconic Bollywood comedies, their latest venture promises to explore new territory. The filmmaker describes the venture as hilarious and slapstick, yet deeply emotional by its conclusion.",
+          "At its core, the storyline delves into the intricate and dynamic relationship between humans and animals. This thematic focus allows the narrative to balance lighthearted moments with poignant, heartfelt elements."
+        ]
+      },
+      {
+        "h": "The Hunter and the Hunted",
+        "p": [
+          "The central plot revolves around an unusual face-off between a man and a tiger. In a thrilling twist, the dynamic shifts so that the original hunter ultimately finds himself being chased by the beast.",
+          "Elaborating on this premise, Priyadarshan noted that the dynamic feels as though Akshay Kumar is hunting the tiger while the tiger is simultaneously hunting him. This cat-and-mouse dynamic fuels both the comedic and dramatic beats of the script."
+        ]
+      },
+      {
+        "h": "Inspiration Behind the Character",
+        "p": [
+          "Reports indicate that Akshay Kumar's protagonist draws heavy inspiration from the legendary hunter-turned-conservationist Jim Corbett. The character embodies the rugged persona and deep wilderness connection associated with the historical figure.",
+          "By fusing this conservationist archetype with slapstick comedy and emotional storytelling, the film aims to deliver a multi-layered cinematic experience unlike typical Bollywood blockbusters."
+        ]
+      },
+      {
+        "h": "A Historic Directorial Milestone",
+        "p": [
+          "This upcoming project brings Priyadarshan tantalizingly close to completing a century of feature films. Choosing Akshay Kumar for this landmark 99th film further extends a storied creative partnership spanning decades.",
+          "Their extensive collaborative history includes notable Hindi comedies such as Hera Pheri, Garam Masala, Bhagam Bhag, Bhool Bhulaiyaa, De Dana Dan, Khatta Meetha, Bhooth Bangla, and Haiwaan."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Priyadarshan and actor Akshay Kumar are teaming up for an upcoming film that marks the director's 99th project, with shooting set to begin in Mumbai in January 2027. The film blends comedy with a human-animal emotional core, featuring Akshay as a Jim Corbett-inspired hunter locked in a mutual chase with a tiger."
+        ]
+      }
+    ],
+    "facts": [
+      "Akshay Kumar and Priyadarshan are teaming up for an untitled project starting in January 2027.",
+      "This film is Priyadarshan's 99th as director.",
+      "Filming begins around January 10 in Mumbai before moving to Bhopal.",
+      "The team aims to complete principal photography within three months, wrapping up by the end of March.",
+      "Akshay Kumar's character is reportedly inspired by Jim Corbett.",
+      "Their earlier eight films together include Hera Pheri, Garam Masala, Bhagam Bhag, Bhool Bhulaiyaa, De Dana Dan, Khatta Meetha, Bhooth Bangla, and Haiwaan."
+    ],
+    "entities": {
+      "people": [
+        "Akshay Kumar",
+        "Priyadarshan",
+        "Jim Corbett"
+      ],
+      "titles": [
+        "Hera Pheri",
+        "Garam Masala",
+        "Bhagam Bhag",
+        "Bhool Bhulaiyaa",
+        "De Dana Dan",
+        "Khatta Meetha",
+        "Bhooth Bangla",
+        "Haiwaan"
+      ]
+    },
+    "keywords": [
+      "Akshay Kumar Priyadarshan film",
+      "Akshay Kumar Jim Corbett hunter",
+      "Priyadarshan 99th film",
+      "Akshay Kumar upcoming movie 2027"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136675559,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Akshay Kumar to Portray Jim Corbett-Inspired Hunter in Priyadarshan's 99th Directorial Venture",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T13:24:08+05:30"
+  },
+  "177laie": {
+    "id": "177laie",
+    "type": "news",
+    "headline": "Amandaland Christmas Special Trailer Teases High Society Chaos and Romance for Amanda",
+    "dek": "Lucy Punch returns as the ambitious social climber in the upcoming BBC holiday special titled The Ghost of Christmas Past.",
+    "body": [
+      {
+        "h": "The Return of Amanda for the Holidays",
+        "p": [
+          "The festive season brings back television's most determined social climber as the first trailer for the Amandaland Christmas special is revealed. Titled The Ghost of Christmas Past, the upcoming holiday installment finds Lucy Punch reprising her role as Amanda, whose ambitions to conquer the fictional neighborhood of SoHa reach dramatic new heights.",
+          "The newly released teaser highlights Amanda's relentless pursuit of social perfection as she sets out to host a holiday gathering designed to overshadow an old school rival's party. Dressed in an eccentric seasonal outfit, the protagonist drags her loyal friend Anne into a chaotic supermarket run to gather supplies fit for West London high rollers."
+        ]
+      },
+      {
+        "h": "Familiar Faces and New Additions",
+        "p": [
+          "The holiday episode welcomes back several key members of the supporting cast, including Joanna Lumley as Amanda's critical mother Felicity, who questions whether her daughter can manage proper catering. Philippa Dunne also returns as the long-suffering Anne, while Daisy Haggard joins the ensemble as a new character named Millie, who expresses skepticism over the modest proportions of Amanda's SoHa flat.",
+          "Adding to the high-society dynamic is a special appearance by Sophie Winkleman as Imogen, an old school friend living the luxurious lifestyle that Amanda so desperately desires. The rich tapestry of characters promises a blend of sharp comedy and awkward social encounters typical of the acclaimed British series."
+        ]
+      },
+      {
+        "h": "Romance Blossoms with Neighbour Mal",
+        "p": [
+          "Beyond the party planning drama, viewers can anticipate the long-awaited progression of a romance between Amanda and her neighbor Mal, played by Samuel Anderson. Following her separation from flashy businessman Johannes, portrayed by Peter Serafinowicz, Amanda has grown increasingly close to Mal.",
+          "Promotional images and footage from the upcoming special tease intimate moments between the pair, including a photograph of them posing underneath a sprig of mistletoe. The trailer concludes with Mal expressing a desire for peace on earth while Amanda struggles with a large inflatable Santa decoration that clashes with her meticulous aesthetic."
+        ]
+      },
+      {
+        "h": "Behind the Scenes in Islington",
+        "p": [
+          "Production for the festive episode took place in October, utilizing the late-Victorian terraces of Ferntower Road in Islington to stand in for the show's fictional setting. Local residents witnessed considerable activity, including emergency service vehicles and the sight of the lead actress sprinting down the street dressed as Father Christmas.",
+          "The production team invested in a significantly larger budget and extended shoot schedule compared to previous outings. Crew members transformed the neighborhood by decorating local front gardens with fairy lights and utilizing nearby venues such as the Mildmay Club for production support."
+        ]
+      },
+      {
+        "h": "A Triumphant Run for the Comedy",
+        "p": [
+          "The holiday special arrives on the heels of a highly successful period for the comedy production. Its 2025 Christmas special drew 7.4 million viewers within twenty-eight days, securing its place as the most-watched British comedy episode of that year.",
+          "Furthermore, the second series maintained a strong average of 4.5 million viewers, while the inaugural run triumphed at the Bafta Television Awards by winning Best Scripted Comedy. Broadcasters have already commissioned a third series, with principal photography scheduled to begin early next year."
+        ]
+      },
+      {
+        "h": "Broadcast Details",
+        "p": [
+          "Fans eager to witness the holiday chaos can watch the special when it premieres. The program is scheduled to air on Christmas Day.",
+          "Audiences can catch the broadcast on BBC One or stream the episode on iPlayer as part of the network's seasonal lineup."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The BBC has released the first trailer for the upcoming Amandaland Christmas special, titled The Ghost of Christmas Past, featuring the return of Lucy Punch as the ambitious social climber Amanda. The festive episode highlights Amanda's chaotic attempts to throw an elite holiday party while teasing a budding romance with her neighbor Mal, played by Samuel Anderson. Set to air on Christmas Day, the special follows a string of ratings and awards successes for the hit comedy series."
+        ]
+      }
+    ],
+    "facts": [
+      "Lucy Punch stars as Amanda.",
+      "The episode is titled The Ghost of Christmas Past.",
+      "Philippa Dunne plays Anne.",
+      "Sophie Winkleman plays Imogen.",
+      "Joanna Lumley plays Felicity.",
+      "Daisy Haggard plays Millie.",
+      "Samuel Anderson plays Mal.",
+      "Peter Serafinowicz plays Johannes.",
+      "The 2025 Christmas special attracted 7.4 million viewers within 28 days.",
+      "The second series averaged 4.5 million viewers.",
+      "The show won Best Scripted Comedy at the Bafta Television Awards.",
+      "Filming took place in October on Ferntower Road in Islington.",
+      "The episode airs on Christmas Day at 9.10pm on BBC One and iPlayer."
+    ],
+    "entities": {
+      "people": [
+        "Lucy Punch",
+        "Philippa Dunne",
+        "Sophie Winkleman",
+        "Joanna Lumley",
+        "Daisy Haggard",
+        "Samuel Anderson",
+        "Peter Serafinowicz",
+        "Seb Barwell",
+        "Alex Doyle",
+        "Don McLean",
+        "Paris",
+        "Kim Kardashian",
+        "North West",
+        "Brittany Mahomes",
+        "Taylor Swift",
+        "Boris Johnson",
+        "Donald Trump",
+        "JD Vance",
+        "Bryan Kohberger",
+        "Madi Brooks"
+      ],
+      "titles": [
+        "Amandaland",
+        "The Ghost of Christmas Past",
+        "Peep Show",
+        "Two and a Half Men"
+      ]
+    },
+    "keywords": [
+      "Amandaland Christmas special",
+      "The Ghost of Christmas Past trailer",
+      "Lucy Punch Amandaland",
+      "Amandaland BBC One Christmas Day"
+    ],
+    "images": [],
+    "published": "2026-12-12T08:52:20Z"
+  },
+  "18kfs43": {
+    "id": "18kfs43",
+    "type": "news",
+    "headline": "Rajinikanth Unveils Striking Blood-Soaked Doctor Look in New 'Dharman' Poster for 76th Birthday",
+    "dek": "Superstar Rajinikanth celebrated his 76th birthday by giving fans a dramatic surprise, revealing a fierce and violent surgeon avatar for his upcoming film 'Dharman'.",
+    "body": [
+      {
+        "h": "Birthday Surprise for Fans",
+        "p": [
+          "Legendary actor Rajinikanth marked his 76th birthday with a special promotional reveal from his upcoming project. The team behind the film shared a striking new poster that immediately captured the attention of movie enthusiasts across the country. Known for his iconic screen presence, the veteran actor appeared in a fierce and dramatic persona that offered a stark departure from conventional character introductions.",
+          "The milestone birthday brought immense excitement to his massive fanbase, who eagerly awaited updates from the production. By releasing unexpected promotional material on a special day, the filmmakers managed to amplify anticipation for the upcoming venture, ensuring the superstar remained a prominent talking point across entertainment circles."
+        ]
+      },
+      {
+        "h": "The Deadly Doctor Persona",
+        "p": [
+          "The newly revealed promotional image features the veteran actor dressed in a surgeon's outfit heavily stained with blood. This intense visual presentation strongly hints at high-octane violence and gripping action sequences embedded within the narrative. The bloody attire has triggered extensive speculation and curiosity regarding the precise nature of his role.",
+          "Accompanying the fierce visual is the intriguing tagline 'The Deadly Doctor,' which deepens the mystery surrounding the plot and his character arc. Fans and critics alike have begun dissecting the imagery, wondering how this dark and gritty role will fit into the overarching storyline of the feature."
+        ]
+      },
+      {
+        "h": "Contrasting Promotional Campaign",
+        "p": [
+          "This gory medical look arrived just a day after the production team unveiled an entirely different poster on social media. The earlier promotional asset depicted the veteran star clad in a traditional white veshti and shirt against a backdrop of a temple. That initial reveal drew nostalgic comparisons from followers who recalled his classic appearance in the past hit 'Arunachalam'.",
+          "By presenting two drastically different aesthetics back-to-back, the marketing team successfully showcased the versatile range expected from the lead character. The contrast between a traditional temple setting and a blood-soaked surgical environment has generated intense debate and varied interpretations online."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "The project serves as Rajinikanth's 173rd feature film as a lead actor, adding another major milestone to his legendary career. Behind the camera, the film is directed by Ashwath Marimuthu, a filmmaker recognized for his work on 'Oh My Kadavule' and 'Dragon'. The collaboration between an established veteran and a younger director has already sparked considerable interest.",
+          "Furthermore, the production boasts an extensive ensemble cast featuring prominent names such as Ram Pothineni, Nayanthara, Sreeleela, Simran, Raashii Khanna, and Yogi Babu. The musical score for the venture is being crafted by acclaimed composer Anirudh Ravichander, adding further weight to the high-profile undertaking."
+        ]
+      },
+      {
+        "h": "Major Collaboration of Industry Giants",
+        "p": [
+          "A notable highlight of the production is the coming together of two monumental figures in Tamil cinema. Kamal Haasan is producing the venture, uniting two of the industry's biggest powerhouses for this grand collaboration. Their joint involvement has elevated expectations to unprecedented heights among trade analysts and cinephiles.",
+          "The alliance between these two icons bridges generations of cinematic excellence, making the project one of the most anticipated releases in regional cinema. Industry observers continue to monitor every development closely as the heavyweights pool their talents together."
+        ]
+      },
+      {
+        "h": "Production Progress and Release Expectations",
+        "p": [
+          "As production steadily advances toward its final stages, the team has maintained steady momentum by sharing periodic updates with the audience. Following the reception of the recent birthday posters, followers are actively hoping for additional teaser footage or a glimpse video to surface shortly.",
+          "The feature is widely expected to arrive in theatres during the summer of 2027. Riding on the massive success of his previous blockbuster 'Jailer 2', expectations for Rajinikanth's upcoming big-screen outing remain remarkably high."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "On the occasion of his 76th birthday, Rajinikanth's upcoming film 'Dharman' revealed a new poster featuring the actor in a blood-soaked doctor avatar with the tagline 'The Deadly Doctor'. Directed by Ashwath Marimuthu and produced by Kamal Haasan, the 173rd film of the superstar's career features a star-studded cast and is slated for a theatrical release in Summer 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Rajinikanth turned 76 on December 12, 2026.",
+      "The new poster for 'Dharman' features Rajinikanth as a blood-soaked doctor with the tagline 'The Deadly Doctor'.",
+      "'Dharman' is Rajinikanth's 173rd film as a lead actor.",
+      "Kamal Haasan is producing the film.",
+      "Ashwath Marimuthu is directing the film.",
+      "The film features Ram Pothineni, Nayanthara, Sreeleela, Simran, Raashii Khanna, and Yogi Babu.",
+      "Anirudh Ravichander is composing the music.",
+      "The film is expected to release in theatres during Summer 2027."
+    ],
+    "entities": {
+      "people": [
+        "Rajinikanth",
+        "Kamal Haasan",
+        "Ashwath Marimuthu",
+        "Ram Pothineni",
+        "Nayanthara",
+        "Sreeleela",
+        "Simran",
+        "Raashii Khanna",
+        "Yogi Babu",
+        "Anirudh Ravichander"
+      ],
+      "titles": [
+        "Dharman",
+        "Arunachalam",
+        "Oh My Kadavule",
+        "Dragon",
+        "Jailer 2"
+      ]
+    },
+    "keywords": [
+      "Rajinikanth Dharman poster",
+      "Dharman blood-soaked doctor",
+      "Rajinikanth 76th birthday",
+      "Kamal Haasan Ashwath Marimuthu film"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136674958,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Rajinikanth Unveils Striking Blood-Soaked Doctor Look in New 'Dharman' Poster for 76th Birthday",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T13:22:30+05:30"
+  },
+  "1fex4ln": {
+    "id": "1fex4ln",
+    "type": "news",
+    "headline": "Game Of Thrones: Legends Officially Releases House Of The Dragon Content",
+    "dek": "The mobile match-3 puzzle RPG Game Of Thrones: Legends sets its House Of The Dragon quest event alongside multiple December holiday updates.",
+    "body": [
+      {
+        "h": "Expanding The Westeros Universe",
+        "p": [
+          "The cultural footprint of George RR Martin's fantasy universe remains vast, drawing continuous engagement from followers worldwide even as literary and television projects navigate their own distinct timelines.",
+          "While television screens have recently been revitalized by serial adaptations and video games continue to develop new strategies, mobile platforms are carving out their own interactive space within the franchise."
+        ]
+      },
+      {
+        "h": "Mobile Gameplay And Mechanics",
+        "p": [
+          "Developed and published by Zynga, the mobile title Game Of Thrones: Legends functions as a free-to-play match-3 puzzle role-playing game featuring familiar thematic elements.",
+          "Participants take charge of their own House and navigate through specific narrative arcs designed to prevent the catastrophic arrival of The Long Night."
+        ]
+      },
+      {
+        "h": "House Of The Dragon Quest Schedule",
+        "p": [
+          "The developers have officially confirmed that the House Of The Dragon quest event will launch on Thursday, December 24, at 4 a.m. ET.",
+          "The limited-time event runs continuously until Monday, December 28, at 2 a.m. ET, placing television characters firmly at the center of the gameplay."
+        ]
+      },
+      {
+        "h": "Legendary Champions And Summons",
+        "p": [
+          "The upcoming update highlights major figures including Ormund Hightower, Viserys I Targaryen, Tyland Lannister, and Olenna Tyrell as Legendary Champions.",
+          "Additionally, three separate summons arrive throughout December, featuring characters like Leaf, Night King, Bran Stark, Osha, and Hodor, though players will require Exalted Tokens."
+        ]
+      },
+      {
+        "h": "Holiday Season Schedule",
+        "p": [
+          "Beyond the main television-themed update, the mobile title incorporates several distinct holiday season events to keep participants engaged throughout the month.",
+          "Prior events included Robb's War from Thursday, December 10, at 4 a.m. ET to Monday, December 14, at 2 a.m. ET, followed by the Battle of the Bastards."
+        ]
+      },
+      {
+        "h": "Battle Of The Bastards And December Timeline",
+        "p": [
+          "The infamous Battle of the Bastards event ran from Thursday, December 17, at 4 a.m. ET to Monday, December 21, at 2 a.m. ET.",
+          "These rolling updates form part of a broader schedule of seasonal content deployed by the publisher for the mobile community."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Zynga has announced the official December release date for the House Of The Dragon quest event within Game Of Thrones: Legends. The update brings specific television characters and multiple holiday events to the mobile puzzle game."
+        ]
+      }
+    ],
+    "facts": [
+      "Game Of Thrones: Legends is developed and published by Zynga.",
+      "The House Of The Dragon quest event runs from December 24 at 4 a.m. ET to December 28 at 2 a.m. ET.",
+      "Featured champions include Ormund Hightower, Viserys I Targaryen, Tyland Lannister, and Olenna Tyrell.",
+      "Robb's War ran from December 10 to December 14.",
+      "The Battle of the Bastards ran from December 17 to December 21."
+    ],
+    "entities": {
+      "people": [
+        "George RR Martin",
+        "Ormund Hightower",
+        "Viserys I Targaryen",
+        "Tyland Lannister",
+        "Olenna Tyrell",
+        "Leaf",
+        "Bran Stark",
+        "Osha",
+        "Hodor",
+        "Jon Snow",
+        "Mance Rayder",
+        "Maester Aemon",
+        "Renly Baratheon",
+        "Aerion Targaryen",
+        "Sandor Clegane",
+        "Joffrey Baratheon",
+        "Gendry Baratheon"
+      ],
+      "titles": [
+        "Game Of Thrones",
+        "House Of The Dragon",
+        "A Knight of the Seven Kingdoms",
+        "Game Of Thrones: War for Westeros",
+        "Game Of Thrones: Legends"
+      ]
+    },
+    "keywords": [
+      "Game Of Thrones Legends",
+      "House Of The Dragon",
+      "Zynga Game Of Thrones",
+      "Game Of Thrones Legends update"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/rhaenyra-sitting-on-the-iron-throne-in-house-of-the-dragon-season-3.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Game Of Thrones: Legends Officially Releases House Of The Dragon Content",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 08:00:18 GMT"
   }
 };
