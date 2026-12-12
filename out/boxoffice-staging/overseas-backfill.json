@@ -1265,6 +1265,7 @@
       "date": "2026-12-04",
       "day": 1,
       "occupancy_pct": 16.0,
+      "overseas_inr_cr": 1.35,
       "shows": 8727,
       "source": "overseas-backfill"
     },
@@ -1296,6 +1297,13 @@
       "day": 7,
       "occupancy_pct": 19.0,
       "shows": 8296,
+      "source": "overseas-backfill"
+    },
+    {
+      "date": "2026-12-11",
+      "day": 8,
+      "occupancy_pct": 20.0,
+      "shows": 7555,
       "source": "overseas-backfill"
     }
   ],

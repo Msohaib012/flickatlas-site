@@ -406745,5 +406745,421 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-12T03:35:41+05:30"
+  },
+  "10nmamx": {
+    "id": "10nmamx",
+    "type": "news",
+    "headline": "Mayan - Beyond The Shadows Crosses Rs 50 Crore Worldwide On Day 9",
+    "dek": "Jayasurya's supernatural thriller sees a domestic box office recovery on its second Friday while director Jithin K Jose responds to plagiarism allegations.",
+    "body": [
+      {
+        "h": "Worldwide Milestone Reached",
+        "p": [
+          "The Malayalam supernatural thriller 'Mayan – Beyond The Shadows' has successfully crossed the Rs 50 crore mark in global gross collections. Nine days into its theatrical run, the film accumulated a worldwide total of Rs 51.04 crore.",
+          "A major portion of this monetary success stems from international markets, which added substantial figures to the overall earnings and pushed the film past the major box office milestone."
+        ]
+      },
+      {
+        "h": "Domestic Recovery On Second Friday",
+        "p": [
+          "After experiencing a steady decline throughout the standard weekdays following its opening week, the film recorded a notable bounce in domestic collections on its second Friday. On Day 9, the feature earned Rs 1.63 crore net across Indian theatres.",
+          "This Friday collection marked a 12.4 percent increase compared to the previous day's earnings of Rs 1.45 crore, bringing its total domestic net collection to Rs 25.18 crore and its domestic gross to Rs 29.34 crore."
+        ]
+      },
+      {
+        "h": "Theatrical Run And Opening Trends",
+        "p": [
+          "Starring Jayasurya as police officer Jeson Varghese, the movie opened in cinemas on December 3, 2026, pulling in an initial domestic net collection of Rs 3 crore. The following day brought in a steady Rs 3.05 crore.",
+          "Momentum built further over its first weekend, with Saturday generating Rs 4.30 crore and Sunday peaking at Rs 5 crore. That Sunday figure stands as the highest single-day domestic net collection for the feature to date."
+        ]
+      },
+      {
+        "h": "Weekday Slump And Show Statistics",
+        "p": [
+          "Following its strong opening weekend, the daily box office numbers dipped as the new week commenced. Monday brought in Rs 2.65 crore, followed by Rs 2.35 crore on Tuesday, and Rs 1.75 crore and Rs 1.45 crore on Wednesday and Thursday respectively.",
+          "On its ninth day, the film played across 1,115 shows in India, maintaining an average collection of Rs 14,619 per show and contributing 6.5 percent to its overall domestic net total."
+        ]
+      },
+      {
+        "h": "Occupancy Rates Show Growing Footfall",
+        "p": [
+          "The supernatural mystery thriller recorded an overall occupancy of 27.62 percent across its Malayalam 2D screenings on Friday, improving upon the previous day's reported 25 percent average.",
+          "Audience turnout grew steadily over the course of the day, starting with 10.92 percent in the morning and 20.08 percent in the afternoon, before climbing to 26 percent in the evening and hitting a peak of 43.08 percent during night shows."
+        ]
+      },
+      {
+        "h": "Director Addresses Plagiarism Claims",
+        "p": [
+          "Amidst the box office updates, director Jithin K Jose addressed accusations that 'Mayan: Chapter 1' borrows narrative elements from existing literary works. Novelist Akhil P Dharmajan had claimed key portions of the second half mirrored his book 'Rathri 12nu Shesham', while writer T D Ramakrishnan pointed out similarities to 'Bouma' and 'Francis Itty Cora'.",
+          "Speaking to Movie World Media, Jose denied reading 'Rathri 12nu Shesham' and stated he was unaware of its existence. He acknowledged familiar comparisons regarding the concept of parakaya pravesham, or the transmigration of the soul, but questioned where else the alleged similarities originated."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jayasurya's thriller 'Mayan – Beyond The Shadows' crossed Rs 50 crore globally after nine days in theatres, boosted by overseas earnings and a Friday domestic uptick. Meanwhile, director Jithin K Jose publicly denied recent plagiarism claims concerning the film's plot."
+        ]
+      }
+    ],
+    "facts": [
+      "Mayan – Beyond The Shadows crossed Rs 50 Cr worldwide",
+      "Global gross collections reached Rs 51.04 Cr after nine days",
+      "Day 9 Friday December 11 domestic collection was Rs 1.63 Cr net",
+      "Total domestic net collection reached Rs 25.18 Cr",
+      "Total domestic gross collection reached Rs 29.34 Cr",
+      "Overseas gross collection stands at Rs 21.70 Cr",
+      "Friday domestic earnings increased by 12.4 percent compared to Thursday's Rs 1.45 Cr",
+      "Opening day collection on December 3 was Rs 3 Cr net",
+      "Day 2 collection was Rs 3.05 Cr",
+      "First Saturday collection was Rs 4.30 Cr",
+      "First Sunday collection reached Rs 5 Cr",
+      "Monday collection was Rs 2.65 Cr",
+      "Tuesday collection was Rs 2.35 Cr",
+      "Wednesday collection was Rs 1.75 Cr",
+      "Thursday collection was Rs 1.45 Cr",
+      "First eight days generated Rs 23.55 Cr net in India",
+      "The film had 1,115 shows across India on its ninth day",
+      "Friday overall occupancy was 27.62 percent",
+      "Director is Jithin K Jose",
+      "Lead actor is Jayasurya playing police officer Jeson Varghese",
+      "Novelist Akhil P Dharmajan accused the filmmaker of drawing portions from Rathri 12nu Shesham",
+      "Writer T D Ramakrishnan alleged similarities to Bouma and Francis Itty Cora"
+    ],
+    "entities": {
+      "people": [
+        "Jayasurya",
+        "Jithin K Jose",
+        "Akhil P Dharmajan",
+        "T D Ramakrishnan",
+        "Jeson Varghese"
+      ],
+      "titles": [
+        "Mayan – Beyond The Shadows",
+        "Mayan: Chapter 1",
+        "Rathri 12nu Shesham",
+        "Bouma",
+        "Francis Itty Cora",
+        "Aadu 3"
+      ]
+    },
+    "keywords": [
+      "Mayan Beyond The Shadows box office",
+      "Jayasurya Mayan movie collection",
+      "Mayan Chapter 1 Jithin K Jose",
+      "Mayan Beyond The Shadows day 9"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136670194,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Mayan - Beyond The Shadows Crosses Rs 50 Crore Worldwide On Day 9",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T06:32:43+05:30"
+  },
+  "4xm82p": {
+    "id": "4xm82p",
+    "type": "news",
+    "headline": "Denis Villeneuve Breaks Down Bold Choices for Dune 3 and Discusses Casting Robert Pattinson as James Bond",
+    "dek": "The acclaimed filmmaker shares insights on adapting Frank Herbert's Dune Messiah, aging up Timothee Chalamet and Zendaya, and selecting the next 007.",
+    "body": [
+      {
+        "h": "The Journey to Finding the Next James Bond",
+        "p": [
+          "The conversation surrounding who would inherit the iconic tuxedo of 007 finally concluded when Amazon MGM Studios selected Robert Pattinson for the coveted role. Director Denis Villeneuve noted that the decision-making procedure was extensive and thorough, with the team determined to explore every possible option before settling on a candidate.",
+          "Ultimately, the choice came down to pure creative instinct. Villeneuve remarked that there was an undeniable quality in Pattinson that signaled he was meant to play the British secret agent, reiterating that keeping the character authentically British remains an absolute necessity for the franchise."
+        ]
+      },
+      {
+        "h": "Returning to Arrakis for Dune: Part Three",
+        "p": [
+          "Before stepping into the world of espionage, Villeneuve is preparing to wrap up his monumental science fiction trilogy with Dune: Part Three. Adapted directly from Frank Herbert's 1969 novel Dune Messiah, the upcoming motion picture is scheduled to open on December 18.",
+          "Interestingly, that release date places it head-to-head with Marvel's Avengers: Doomsday. Rather than viewing the shared weekend as a cutthroat box office rivalry, Villeneuve embraces the clash as a major celebration for regular theatergoers."
+        ]
+      },
+      {
+        "h": "Deconstructing the Heroic Journey of Paul Atreides",
+        "p": [
+          "Set seventeen years after the events of the second installment, the narrative presents Timothee Chalamet's character as a profoundly troubled individual. Paul Atreides has transformed into a broken figure who has completely lost his moral compass and struggles heavily with depression and cynicism.",
+          "Villeneuve drew comparisons between Paul's tragic trajectory and that of Michael Corleone. Both characters initially resisted their familial destinies or religious pressures, only to find themselves inevitably pushed into a life of leadership and power."
+        ]
+      },
+      {
+        "h": "Reshaping Chani and Introducing New Characters",
+        "p": [
+          "Unlike the original literary source where Chani ultimately embraces Paul's political choices, Villeneuve's cinematic adaptation creates a stark ideological rift between the two lovers. This separation serves as the narrative catalyst for the third chapter, utilizing Zendaya's character as a dynamic counter-perspective.",
+          "Meanwhile, the production introduces newcomer Anya Taylor-Joy to the ensemble as Paul's sister Alia, whom the director describes in cosmic terms as resembling an entire planet. Robert Pattinson also joins the sci-fi epic in the role of the face dancer Scytale."
+        ]
+      },
+      {
+        "h": "Overcoming the Aging Challenge on Screen",
+        "p": [
+          "Because the story leaps forward by nearly two decades, the production faced the unique challenge of making youthful actors look convincing as individuals in their late thirties. Because characters of that age do not necessarily walk around with gray hair or walking sticks, the focus shifted to portraying the emotional weight of passing years.",
+          "Makeup artist Heike Merker utilized specialized techniques, but Villeneuve credits the success primarily to the performances. Both Chalamet and Zendaya successfully exude the necessary gravity, authority, and haunted maturity required for their older iterations."
+        ]
+      },
+      {
+        "h": "Reflections on Leaving the Desert Behind",
+        "p": [
+          "Having spent nearly a decade dreaming about and filming within harsh desert landscapes, Villeneuve admits that walking away from the franchise is bittersweet. Although he feels completely safe, inspired, and at peace within the dunes, he recognizes that stepping away is vital for his mental health.",
+          "The director acknowledges that he could easily remain in that creative sandbox forever, yet concludes that concluding the cinematic journey is the healthiest path forward for his career."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Denis Villeneuve discusses his upcoming film Dune: Part Three, explaining how he adapted Frank Herbert's Dune Messiah to deconstruct Paul Atreides and alter Chani's narrative arc. He also addresses the casting of Robert Pattinson as James Bond and the strategic decision to age up his lead actors for the final installment."
+        ]
+      }
+    ],
+    "facts": [
+      "Amazon MGM Studios named Robert Pattinson the next 007 on November 16.",
+      "Dune: Part Three is adapted from Frank Herbert's 1969 novel Dune Messiah.",
+      "Dune: Part Three opens on December 18.",
+      "The film is set 17 years after Dune: Part Two.",
+      "Robert Pattinson plays the face dancer Scytale.",
+      "Anya Taylor-Joy plays Paul's sister Alia.",
+      "Heike Merker is the makeup artist for the film."
+    ],
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Robert Pattinson",
+        "Frank Herbert",
+        "Timothee Chalamet",
+        "Zendaya",
+        "Anya Taylor-Joy",
+        "Heike Merker",
+        "Michael Corleone"
+      ],
+      "titles": [
+        "Dune 3",
+        "Dune: Part Three",
+        "Dune Messiah",
+        "Avengers: Doomsday",
+        "Dune: Part Two",
+        "Dune"
+      ]
+    },
+    "keywords": [
+      "Denis Villeneuve Dune 3",
+      "Robert Pattinson James Bond",
+      "Timothee Chalamet Paul Atreides",
+      "Dune Messiah adaptation"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/P1091NJA.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Denis Villeneuve Breaks Down Bold Choices for Dune 3 and Discusses Casting Robert Pattinson as James Bond",
+        "source": "Variety"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 00:25:15 +0000"
+  },
+  "lhar2d": {
+    "id": "lhar2d",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Collection Day 8: Salman Khan Starrer Nears Rs 50 Crore Worldwide Amid Lead Actor's Remarks on Paid Trolls",
+    "dek": "Salman Khan's latest theatrical outing, Maatrubhumi, records Rs 80 lakh in domestic collections on its eighth day as the lead star addresses online negativity and financial backing of social media trolls.",
+    "body": [
+      {
+        "h": "Theatrical Journey and Global Numbers",
+        "p": [
+          "Salman Khan's recent release, Maatrubhumi, has experienced a challenging theatrical run since its arrival in cinemas. Despite high anticipation surrounding the project, the feature film has struggled to maintain the momentum established during its opening weekend, noting consistent downward trends in daily ticket sales.",
+          "As the production enters its second week, its worldwide figures are approaching the notable milestone of Rs 50 crore. However, the overall performance reflects a hurdle for the leading star's latest cinematic endeavor."
+        ]
+      },
+      {
+        "h": "Day 8 Earnings Breakdown",
+        "p": [
+          "On its eighth day in theatres, which marked the second Friday of its run, Maatrubhumi pulled in Rs 80 lakh net domestically across 3,820 shows. This single-day contribution brought the total domestic net collections to Rs 30.65 crore, while the domestic gross figures reached Rs 36.25 crore.",
+          "In addition to the domestic numbers, international markets added Rs 25 lakh to the film's coffers on Friday. This pushed the cumulative overseas gross earnings to Rs 11.35 crore, culminating in a total worldwide gross collection of Rs 47.60 crore according to industry trackers."
+        ]
+      },
+      {
+        "h": "Trajectory of Daily Collections",
+        "p": [
+          "The theatrical trajectory of Maatrubhumi began strongly on its opening Friday, pulling in Rs 6.75 crore net in India. The weekend saw further growth, with Saturday generating Rs 7 crore and Sunday improving to Rs 7.75 crore.",
+          "Nevertheless, the onset of the traditional workweek brought a steep decline. Monday collections tumbled to Rs 2.50 crore, plateaued on Tuesday, and then fell further to Rs 1.75 crore on Wednesday, Rs 1.60 crore on Thursday, and finally settling at the Rs 80 lakh mark by Friday."
+        ]
+      },
+      {
+        "h": "Audience Occupancy and Screening Metrics",
+        "p": [
+          "Theatre occupancy rates for the Hindi 2D screenings remained relatively low on the eighth day, averaging under 8 percent overall. Morning shows recorded a modest 2.69 percent occupancy, which gradually grew to 5.23 percent in the afternoon and 6.46 percent in the evening.",
+          "Night screenings performed better relative to earlier slots, registering an 11.15 percent occupancy rate. Across the country, exhibitors allocated a total of 3,820 shows to the title on Friday to accommodate remaining audiences."
+        ]
+      },
+      {
+        "h": "Lead Actor Responds to Critical Reception",
+        "p": [
+          "Amid the mixed-to-negative reviews from both critics and general audiences, Salman Khan addressed the negative commentary directed at his performance. In a recent interaction with Variety India, the actor acknowledged hearing remarks concerning his acting choices in the project.",
+          "The star noted that he occasionally reviews online responses to his work. However, he maintained an indifferent stance toward the criticism, stating that such feedback fails to disrupt him personally."
+        ]
+      },
+      {
+        "h": "Warning Against Paid Social Media Trolls",
+        "p": [
+          "Expanding on his discussion of online environments, Salman Khan voiced strong disapproval regarding individuals who allegedly accept monetary compensation to manipulate social media sentiment. He pointed out that certain entities take money to endorse specific films while deliberately generating negative campaigns against rival productions.",
+          "The actor issued a stern warning to those engaging in such paid practices, suggesting that these actions would eventually backfire on them. He advised participants to avoid crossing ethical boundaries unless they found themselves completely out of alternatives."
+        ]
+      },
+      {
+        "h": "Production Credits and Background",
+        "p": [
+          "Directed by Apoorva Lakhia, Maatrubhumi features an ensemble cast that includes Salman Khan, Chitrangada Singh, Ankur Bhatia, Zeyn Shaw, and Yashpal Sharma. The project officially opened in cinemas on December 4.",
+          "Industry data regarding these box-office figures is compiled from public and entertainment sector sources, representing approximate values that remain subject to formal studio updates and finalized international tallies."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's film Maatrubhumi recorded Rs 80 lakh on its eighth day, bringing its worldwide collection close to Rs 50 crore. Alongside the cooling box office numbers, the lead actor addressed criticism of his performance and spoke out against paid social media trolls."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi is directed by Apoorva Lakhia.",
+      "The film stars Salman Khan, Chitrangada Singh, Ankur Bhatia, Zeyn Shaw, and Yashpal Sharma.",
+      "Maatrubhumi was released in theatres on December 4.",
+      "On Day 8 (Friday, December 11), the film collected Rs 80 L net in India.",
+      "The domestic total reached Rs 30.65 Cr net and Rs 36.25 Cr gross after eight days.",
+      "The film earned Rs 25 L from overseas markets on Friday, taking cumulative international gross to Rs 11.35 Cr.",
+      "The worldwide total stands at Rs 47.60 Cr.",
+      "Opening day net collections in India were Rs 6.75 Cr.",
+      "Saturday collections were Rs 7 Cr and Sunday collections were Rs 7.75 Cr.",
+      "Monday and Tuesday collections were Rs 2.50 Cr each.",
+      "Wednesday earnings were Rs 1.75 Cr and Thursday earnings were Rs 1.60 Cr.",
+      "The film had 3,820 shows across India on its eighth day."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Ankur Bhatia",
+        "Zeyn Shaw",
+        "Yashpal Sharma"
+      ],
+      "titles": [
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi",
+      "Apoorva Lakhia film",
+      "Maatrubhumi day 8 collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136669779,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Maatrubhumi Box Office Collection Day 8: Salman Khan Starrer Nears Rs 50 Crore Worldwide Amid Lead Actor's Remarks on Pa",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T05:49:56+05:30"
+  },
+  "16oaeep": {
+    "id": "16oaeep",
+    "type": "news",
+    "headline": "Oscar Ballots Arrive as International Cinema Dominates Awards Season and 'I Play Rocky' Shines",
+    "dek": "Academy members receive their first voting ballots while the awards circuit sees an unprecedented surge of foreign-language films, coinciding with insights into the making of the classic boxing drama.",
+    "body": [
+      {
+        "h": "The Kickoff of the Oscar Voting Season",
+        "p": [
+          "The race for the Academy Awards officially heats up as members receive their first official ballots of the season. With deadlines looming, voters are tasked with narrowing down selections across various shortlists while navigating a rigorous and structured review process.",
+          "The Academy has instituted specific guidelines to ensure that contending projects receive proper attention. Dedicated members must fulfill mandatory viewing quotas across multiple categories before earning their eligibility to cast a ballot."
+        ]
+      },
+      {
+        "h": "International Cinema Takes Center Stage",
+        "p": [
+          "Foreign-language and subtitled features are experiencing a massive wave of enthusiasm across major guilds and associations. Recent nominations lists have showcased a remarkable dominance of international storytelling, challenging traditional Hollywood-centric paradigms.",
+          "Groups like the Los Angeles Film Critics and major precursor bodies have heavily championed sweeping international projects. This global shift reflects the Academy's ongoing efforts to diversify its voting body by incorporating a greater number of international film professionals."
+        ]
+      },
+      {
+        "h": "Navigating the Demanding Voting Obligations",
+        "p": [
+          "Participating in the voting process is a monumental commitment that requires balancing massive watchlists of entries. From feature-length international submissions to extensive slates of live-action shorts and animated features, voters face daunting time constraints.",
+          "Prominent Academy members have shared candid experiences regarding the sheer volume of assigned viewing. Balancing family life and rigorous watch schedules highlights the dedication required from voters who refuse to skip their assigned titles."
+        ]
+      },
+      {
+        "h": "The Legacy of 'Rocky' and 'I Play Rocky'",
+        "p": [
+          "Fifty years after taking home the Best Picture Oscar, the inspiring journey behind the creation of the original boxing classic continues to resonate. The legendary underdog story has been adapted into a crowd-pleasing origin tale focusing on the early struggles of bringing the script to life.",
+          "Peter Farrelly's film captures the miraculous hurdles overcome during production. The project honors the tenacity required to champion risky scripts against industry skepticism."
+        ]
+      },
+      {
+        "h": "Bringing Legendary Producer Irwin Winkler to Screen",
+        "p": [
+          "Actor P.J. Byrne takes on the challenging role of legendary producer Irwin Winkler in the biographical feature. Through personal research, home visits, and studying the producer's memoir, Byrne captured the sharp intellect and warmth of the Hollywood icon.",
+          "Winkler expressed astonishment at being portrayed by such a talented actor. The collaboration underscores a mutual respect between the legendary producer and the performers bringing Hollywood history back to life."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Academy members have received their initial voting ballots as the awards season experiences a massive surge of recognition for international cinema. Simultaneously, discussions surrounding the production of the classic boxing underdog story highlight the enduring grit required by legendary film producers."
+        ]
+      }
+    ],
+    "facts": [
+      "Academy members received their first Oscar vote ballots.",
+      "The Golden Globes nominations list featured 26 foreign-language film nominations.",
+      "Irwin Winkler and Robert Chartoff won the Best Picture Oscar for Rocky 50 years ago.",
+      "Peter Farrelly directed I Play Rocky.",
+      "P.J. Winkler plays producer Irwin Winkler in the film."
+    ],
+    "entities": {
+      "people": [
+        "Pete Hammond",
+        "P.J. Byrne",
+        "Irwin Winkler",
+        "Sylvester Stallone",
+        "Peter Farrelly",
+        "Anthony Ippolito",
+        "Carrie Coon",
+        "Tracy Letts",
+        "Ryusuke Hamaguchi",
+        "Lee Chang-dong"
+      ],
+      "titles": [
+        "I Play Irwin",
+        "Rocky",
+        "I Play Rocky",
+        "All of a Sudden",
+        "Possible Love",
+        "La Bola Negra",
+        "Ink",
+        "The Further Mis-Adventures of Cliff Booth",
+        "Fjord",
+        "Fatherland",
+        "If We Don't Burn, How Do We Light Up The Night",
+        "Rhumba Royale",
+        "Paw Patrol: The Dino Movie",
+        "Wildwood",
+        "Toy Story 5"
+      ]
+    },
+    "keywords": [
+      "Oscar ballots",
+      "I Play Rocky",
+      "Irwin Winkler",
+      "awards season international films",
+      "P.J. Byrne"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2024/03/GettyImages-2999808.jpg?w=1024",
+        "caption": "Oscar Ballots Arrive as International Cinema Dominates Awards Season and 'I Play Rocky' Shines",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 00:30:00 +0000"
   }
 };

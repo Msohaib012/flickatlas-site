@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-12T00:54:06Z",
+  "generated": "2026-12-12T02:16:56Z",
   "realtime": {
-    "active_users": 8
+    "active_users": 10
   },
   "today": {
-    "users": 60,
-    "pageviews": 56,
-    "sessions": 60,
-    "avg_session_seconds": 5.1
+    "users": 83,
+    "pageviews": 80,
+    "sessions": 83,
+    "avg_session_seconds": 4.6
   },
   "last7": {
-    "users": 3616,
-    "pageviews": 3774,
-    "sessions": 3658,
+    "users": 3639,
+    "pageviews": 3798,
+    "sessions": 3674,
     "avg_session_seconds": 6.6
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 1635,
+      "views": 1644,
       "avg_time_seconds": 2.6
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 880,
+      "views": 886,
       "avg_time_seconds": 4.5
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 3491,
-      "users": 3465
+      "sessions": 3506,
+      "users": 3489
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 181,
-      "users": 179
+      "sessions": 182,
+      "users": 180
     },
     {
       "source": "google",
@@ -123,19 +123,19 @@
     },
     {
       "country": "Singapore",
-      "users": 793
+      "users": 798
     },
     {
       "country": "Hong Kong",
-      "users": 424
+      "users": 428
     },
     {
       "country": "Brazil",
-      "users": 358
+      "users": 368
     },
     {
       "country": "Indonesia",
-      "users": 347
+      "users": 348
     },
     {
       "country": "United Kingdom",
@@ -143,11 +143,11 @@
     },
     {
       "country": "China",
-      "users": 133
+      "users": 134
     },
     {
       "country": "Argentina",
-      "users": 128
+      "users": 130
     },
     {
       "country": "Germany",
@@ -161,7 +161,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 3562
+      "users": 3585
     },
     {
       "device": "mobile",

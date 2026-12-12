@@ -1,8 +1,854 @@
 {
  "source": "google-rss",
- "checked_at": "2026-12-12T00:02:35.011647Z",
+ "checked_at": "2026-12-12T02:16:46.822635Z",
  "status": "ok",
  "items": [
+  {
+   "q": "veronica bozza",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-12T02:00:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "How a dark comedy movie played into attempt to get away with murder",
+     "url": "https://abcnews.com/US/dark-comedy-movie-played-attempt-murder/story?id=138411781"
+    },
+    {
+     "title": "ABC's Deborah Roberts talks about latest episode with Amber Rupinta",
+     "url": "https://abc11.com/videoClip/20147800/"
+    },
+    {
+     "title": "Watch an all-new '20/20' - 'Murder in Music City'",
+     "url": "https://abc30.com/videoClip/20129668/"
+    }
+   ]
+  },
+  {
+   "q": "ufc fights",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-12T02:00:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "The Rigged Fights at the Center of the UFC Fixing Scandal",
+     "url": "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f"
+    },
+    {
+     "title": "Former UFC fighters indicted for alleged scheme of match fixing, bribery and fraudulent wagering",
+     "url": "https://abcnews.com/US/former-ufc-fighters-indicted-alleged-scheme-match-fixing/story?id=138825149"
+    },
+    {
+     "title": "Former UFC fighters charged in alleged fight-rigging scheme",
+     "url": "https://www.cbsnews.com/news/ufc-fighters-fight-rigging-scheme-charges/"
+    }
+   ]
+  },
+  {
+   "q": "ncaa volleyball",
+   "traffic": "2000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-12T02:00:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "No. 7 Badgers prepare for NCAA Regionals",
+     "url": "https://uwbadgers.com/news/2026/12/9/volleyball-no-7-badgers-prepare-for-ncaa-regionals"
+    },
+    {
+     "title": "Wisconsin volleyball eases past Indiana in Sweet 16 | Live updates, highlights",
+     "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/11/wisconsin-badgers-volleyball-vs-indiana-score-live-match-updates-ncaa-tournament-bracket-recap--live/93186309007/"
+    },
+    {
+     "title": "Indiana vs. Wisconsin: Game Highlights",
+     "url": "https://www.espn.com/video/clip/_/id/50753743/game-highlights"
+    }
+   ]
+  },
+  {
+   "q": "nebraska volleyball schedule",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-12T02:00:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "NCAA women’s volleyball tournament: Live updates, bracket, scores for regionals",
+     "url": "https://www.ncaa.com/live-updates/volleyball-women/d1/ncaa-womens-volleyball-tournament-live-updates-bracket-scores-regionals"
+    },
+    {
+     "title": "Know Before You Go: NCAA Tournament Regional Rounds",
+     "url": "https://pittsburghpanthers.com/news/2026/12/9/volleyball-know-before-you-go-ncaa-tournament-regional-rounds"
+    },
+    {
+     "title": "2026 DI women’s volleyball championship: Bracket, schedule, scores",
+     "url": "https://www.ncaa.com/news/volleyball-women/article/2026-12-11/2026-di-womens-volleyball-championship-bracket-schedule-scores"
+    }
+   ]
+  },
+  {
+   "q": "gypsy rose",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-12T02:00:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Gypsy Rose Blanchard Reveals How She’s Been Talking to Daughter Aurora, 23 Months, About Ken Urker’s Death",
+     "url": "https://people.com/gypsy-rose-blanchard-reveals-how-she-s-talked-about-ken-urker-s-death-to-their-daughter-12361013"
+    },
+    {
+     "title": "Gypsy Rose Blanchard reveals how she and daughter Aurora are honoring her late partner Ken Urker for Christmas",
+     "url": "https://pagesix.com/2026/12/05/celebrity-news/gypsy-rose-blanchard-reveals-how-she-and-daughter-aurora-are-honoring-her-late-partner-ken-urker-for-christmas/"
+    },
+    {
+     "title": "Gypsy Rose Says She’s in ‘Survival Mode’ 2 Months After Ex Ken Urker’s Shocking Death: ‘I’m Broken’",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/gypsy-rose-says-she-survival-013020928.html"
+    }
+   ]
+  },
+  {
+   "q": "adam sandler",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-12T01:50:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "AVQ&A: What other Adam Sandler movie would make a good dramedy?",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/avq-other-adam-sandler-movie-160032091.html"
+    },
+    {
+     "title": "AVQ&A: What other Adam Sandler movies would make a good dramedy?",
+     "url": "https://www.avclub.com/adam-sandler-club-kid-dramedies-pixels-leo-the-waterboy-the-wedding-singer-little-nicky"
+    },
+    {
+     "title": "Netflix Says Adam Sandler’s ‘Lazily Offensive’ Western Set Its 30-Day Viewing Record",
+     "url": "https://www.mensjournal.com/news/netflix-says-adam-sandlers-lazily-offensive-western-set-its-30-day-viewing-record"
+    }
+   ]
+  },
+  {
+   "q": "anthony joshua accident",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-12T01:50:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Here's How Anthony Joshua's Car Crash Inspired Tyson Fury",
+     "url": "https://clutchpoints.com/celebrity/anthony-joshua-car-crash-inspired-tyson-fury-boxing-comeback"
+    }
+   ]
+  },
+  {
+   "q": "is tyson fury irish",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-12T01:50:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Why Tyson Fury matters to Travellers: ‘We are a lot more accepted now’ - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7847417/2026/12/09/boxing-tyson-fury-travellers/"
+    },
+    {
+     "title": "What is Tyson Fury’s record in his professional boxing career? Wins, losses, knockouts, titles",
+     "url": "https://en.as.com/other_sports/what-is-tyson-furys-record-in-his-professional-boxing-career-wins-losses-knockouts-titles-f202612-n/"
+    },
+    {
+     "title": "Homophobic slurs, Netflix stardom and the reinvention of Tyson Fury",
+     "url": "https://inews.co.uk/sport/boxing/tyson-fury-homophobia-sexism-racism-netflix-4927005"
+    }
+   ]
+  },
+  {
+   "q": "joe mazzulla",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-12T01:50:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Emirates NBA Cup Championship: Celtics coach Joe Mazzulla Pregame Media Availability",
+     "url": "https://www.nba.com/watch/video/emirates-nba-cup-championship-celtics-coach-joe-mazzulla-pregame-media-availability?plsrc=nba&collection=emirates-nba-cup-media-availability"
+    },
+    {
+     "title": "Celtics' Joe Mazzulla Quotes 'Hamlet' in Trending Video Ahead of NBA Cup Final vs. Wemby, Spurs",
+     "url": "https://bleacherreport.com/articles/25543768-celtics-joe-mazzulla-quotes-hamlet-trending-video-ahead-nba-cup-final-vs-wemby-spurs"
+    },
+    {
+     "title": "Joe Mazzulla's Hamlet Quote, Jayson Tatum's 60-Second Banner Story Highlight Celtics' NBA Cup Final Eve",
+     "url": "https://www.si.com/nba/celtics/onsi/joe-mazzulla-s-hamlet-quote-jayson-tatum-s-60-second-banner-story-highlight-celtics-nba-cup-final-eve-01m9jz9jmrta"
+    }
+   ]
+  },
+  {
+   "q": "anthony joshua wife",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-12T01:40:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Who Is Paris Fury? Meet Tyson Fury’s Wife of 18 Years and the Mother of His 7 Children Before Tonight’s Anthony Joshua Fight",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/paris-fury-meet-tyson-fury-160014218.html"
+    },
+    {
+     "title": "Paris Fury wows in $10k glittering ensemble for husband’s fight against Anthony Joshua",
+     "url": "https://www.nine.com.au/entertainment/celebrity/paris-fury-wows-in-10k-glittering-ensemble-for-husband-s-fight-against-anthony-joshua-20261212-p61lx3.html"
+    },
+    {
+     "title": "Furys out in force! Tyson's family arrive to support boxing icon",
+     "url": "https://www.newsbreak.com/daily-mail-560402/5064859008002-furys-out-in-force-tyson-s-family-arrive-to-support-boxing-icon"
+    }
+   ]
+  },
+  {
+   "q": "ప్రామిసరీ నోటు",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-12T02:00:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "ప్రామిసరీ నోటు లేదు... డబ్బులు తిరిగొస్తాయా?",
+     "url": "https://www.eenadu.net/telugu-news/women/general/6211/126223076"
+    },
+    {
+     "title": "ప్రామిసరీ నోటు రాస్తున్నారా? మీ సొమ్ముకు రక్షణ కోసం ఈ కీలక జాగ్రత్తలు తప్పనిసరి!",
+     "url": "https://tv9telugu.com/trending/writing-a-promissory-note-6-important-precautions-to-protect-your-money-legally-1977814.html"
+    },
+    {
+     "title": "ప్రామిసరీ నోట్ రాస్తున్నారా..? ఈ తప్పులు చేస్తే చెల్లకుండా పోయే ఛాన్స్..",
+     "url": "https://prime9news.com/business-news/promissory-note-drafting-guidelines-and-legal-validity"
+    }
+   ]
+  },
+  {
+   "q": "ಗೌರಿ ಖಾನ್",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-12T02:00:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "ಗೌರಿ ಖಾನ್ ರೆಸ್ಟೋರೆಂಟ್ ಲೈಸೆನ್ಸ್ ಸಸ್ಪೆಂಡ್ ಬೆನ್ನಲ್ಲೇ ಹೈ ಕೋರ್ಟ್ ಮೊರೆ ಹೋದ ಖಾನ್; ತುಕುರಾಂ ಮುಂಡೆ ಖಡಕ್ ಉತ್ತರ",
+     "url": "https://kannada.asianetnews.com/entertainment/gauri-khan-restaurant-license-suspended-shah-rukh-khan-high-court/articleshow-w5e210i"
+    },
+    {
+     "title": "ಕಲುಷಿತ ಆಹಾರ.. ಕ್ರಿಮಿ-ಕೀಟಗಳ ಕಾಟ; ಶಾರುಖ್​ ಪತ್ನಿ ಗೌರಿ ಒಡೆತನದ ರೆಸ್ಟೋರೆಂಟ್‌ಗೆ ಬೀಗ ಜಡಿದ FDA! Gauri Khan",
+     "url": "https://www.vijayavani.net/news/uncovered-food-pest-infestation-mumbai-fda-shuts-down-gauri-khan-restaurant-torii"
+    },
+    {
+     "title": "Celebrity Cafe Suspended: ಜಿರಳೆ, ಹುಳು ಪತ್ತೆ; ಕರಣ್ ಜೋಹರ್, ಮಲೈಕಾ ಅರೋರಾ ಅವರ ಕೆಫೆ ಪರವಾನಗಿ ರದ್ದು",
+     "url": "https://www.prajavani.net/news/india-news/karan-johar-malaika-arora-cafe-license-suspended-mumbai-4442019"
+    }
+   ]
+  },
+  {
+   "q": "accuweather",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-12T01:50:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Major mid-December storm brewing: heavy rain, flooding in East; rain and accumulating snow for Midwest",
+     "url": "https://www.accuweather.com/en/winter-weather/major-mid-december-storm-brewing-heavy-rain-flooding-in-east-rain-and-accumulating-snow-for-midwest/1971956"
+    },
+    {
+     "title": "Shot of snow expected across parts of the Midwest amid historically late start to the snow season",
+     "url": "https://www.foxweather.com/watch/fmc-rnx5ddpukvau8ngo"
+    },
+    {
+     "title": "NOAA heavy snow forecast: What farmers need to know",
+     "url": "https://www.agrolatam.com/usa/weather/noaa-heavy-snow-forecast-what-farmers-need-to-know/"
+    }
+   ]
+  },
+  {
+   "q": "విరమణ",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-12T01:40:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "'ఏం జరిగినా రిటైర్‌ కావద్దు'... మాజీ ఎయిర్‌ఫోర్స్‌ చీఫ్‌",
+     "url": "https://www.sakshi.com/telugu-news/family/retired-air-chief-amar-preet-singh-aloo-paratha-making-2984439"
+    },
+    {
+     "title": "LIC Smart Pension: బెస్ట్ LIC పాలసీ.. ఒక్కసారి డబ్బులు పెడితే చాలు.. జీవితాంతం నెలకు రూ.30,000ల పెన్షన్!",
+     "url": "https://telugu.news18.com/photogallery/business/lic-smart-pension-plan-30000-monthly-pension-investment-details-kb-3280787.html"
+    },
+    {
+     "title": "ఇలా చేస్తే రిటైర్ అయ్యాక ప్రతి నెలా రూ.20 వేల పెన్షన్... ఎల్ఐసీ నుంచి అద్భుతమైన ప్లాన్",
+     "url": "https://telugu.economictimes.com/personal-finance/news/lic-smart-pension-plan-know-how-much-deposit-is-needed-to-get-rs-20000-monthly-pension/articleshow/136619916.cms"
+    }
+   ]
+  },
+  {
+   "q": "અમદાવાદ",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-12T01:40:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "અમદાવાદ-વડોદરા એક્સપ્રેસ વે પર વહેલી સવારે બે અકસ્માત: આણંદથી વડોદરા તરફ સર્જાયા બે અકસ્માત, એક્સપ્રેસ વે પ...",
+     "url": "https://www.divyabhaskar.co.in/local/gujarat/vadodara/news/anand-vadodara-expressway-accident-traffic-jam-updates-139961627.html"
+    },
+    {
+     "title": "અમદાવાદ શોપિંગ ફેસ્ટિવલ 3.0: 25 ડિસેમ્બરથી જામશે શોપિંગનો મહાકુંભ! 24 દિવસ સુધી વિશ્વની મહેમાનગતિ કરવા સજ્જ",
+     "url": "https://gujarati.news18.com/news/ahmedabad/ahmedabad-shopping-festival-2026-hosting-the-world-24-day-shopping-festival-pd-ws-b-2681521.html"
+    },
+    {
+     "title": "ગુજરાત / મુંબઈ-અમદાવાદ બુલેટ ટ્રેનમાં ક્યારથી શરૂ થશે ટિકિટ બુકિંગ અને કેટલું હશે ભાડું? ટ્રાયલ-ઉદ્ઘાટનની વિગતો સામે આવી!",
+     "url": "https://www.vtvgujarati.com/news-details/mumbai-ahmedabad-bullet-train-ticket-booking-fare-trial-launch-gujarati-news"
+    }
+   ]
+  },
+  {
+   "q": "prajavani",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-12T01:40:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Chinakuruli Cartoon: ಚಿನಕುರುಳಿ ಕಾರ್ಟೂನು: 12 ಡಿಸೆಂಬರ್ 2026",
+     "url": "https://www.prajavani.net/news/cartoons/chinakuruli-cartoon-december-4456890"
+    },
+    {
+     "title": "Mysuru: Brahmavar students sweep top two spots at Prajavani Quiz Championship",
+     "url": "https://www.deccanherald.com/india/karnataka/mysuru/mysuru-brahmavar-students-sweep-top-two-spots-at-prajavani-quiz-championship-4251174"
+    },
+    {
+     "title": "Brains, buzz and buzzer: Students shine at Prajavani Quiz",
+     "url": "https://www.deccanherald.com/india/karnataka/brains-buzz-and-buzzer-students-shine-at-prajavani-quiz-4247114"
+    }
+   ]
+  },
+  {
+   "q": "আবহাওয়া",
+   "traffic": "5000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-12T01:30:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "সপ্তাহজুড়েই বৃষ্টির পূর্বাভাস, কোথাও কোথাও ভারী বর্ষণ",
+     "url": "https://banglatv.tv/news/2026/12/118745/"
+    },
+    {
+     "title": "সাগরে নিম্নচাপ, তিন বিভাগে বৃষ্টি হতে পারে",
+     "url": "https://www.banglatribune.com/weather/985918/%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%A8%E0%A6%9A%E0%A6%BE%E0%A6%AA-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%97%E0%A7%87-%E0%A6%AC%E0%A7%83%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87"
+    },
+    {
+     "title": "ঢাকাসহ চার অঞ্চলে ভারী বৃষ্টির আভাস",
+     "url": "https://www.ittefaq.com.bd/825776/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B8%E0%A6%B9-%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%85%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A6%B2%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%AC%E0%A7%83%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%AD%E0%A6%BE%E0%A6%B8"
+    }
+   ]
+  },
+  {
+   "q": "आज शाम का मौसम",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-12T01:30:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "झारखंड में आज से छाएंगे बादल: 12 दिसंबर को तीन जिलों में बारिश की संभावना, घने कोहरे का यलो अलर्ट; 15 के बा...",
+     "url": "https://www.bhaskar.com/local/jharkhand/ranchi/news/jharkhand-weather-forecast-rain-fog-alert-december-cold-update-139951259.html"
+    },
+    {
+     "title": "सुबह कोहरे की चादर, दिन में धूप से मिलेगी राहत; रांची में 13 दिसंबर को बारिश के आसार, बोकारो में ठंड ज्यादा",
+     "url": "https://www.jagran.com/jharkhand/ranchi-ranchi-weather-forecast-foggy-mornings-sunny-days-rain-expected-40463248.html"
+    },
+    {
+     "title": "Ranchi Weather: सूर्यास्त के बाद गिरेगा पारा, रात में बढ़ेगी ठंड, मौसम पर आया ताजा अपडेट",
+     "url": "https://www.prabhatkhabar.com/state/jharkhand/ranchi/ranchi-weather-update-cold-to-increase-tonight-as-temperatures-drop-post-sunset"
+    }
+   ]
+  },
+  {
+   "q": "india national cricket team vs sri lanka national cricket team players",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-12T01:30:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
+     "url": "https://www.cricinfo.com/story/why-is-sanju-samson-dropped-again-why-ravindra-jadeja-over-axar-patel-in-odis-1565712"
+    },
+    {
+     "title": "Ishan Kishan hints at claiming No. 4 spot for ODI opener against Sri Lanka",
+     "url": "https://www.rediff.com/cricket/report/ishan-kishan-in-contention-for-no-4-spot-as-shreyas-iyer-struggles-for-form/20261211.htm"
+    },
+    {
+     "title": "Bumrah, Jadeja return for Sri Lanka ODIs",
+     "url": "https://www.cricbuzz.com/cricket-news/141163/jasprit-bumrah-ravindra-jadeja-returns-for-sri-lanka-odis-cricbuzzcom"
+    }
+   ]
+  },
+  {
+   "q": "মোহাম্মদ শামি",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-12T01:30:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": []
+  },
+  {
+   "q": "ben davison",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-12T02:00:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "The ‘traitor’ who saved Tyson Fury’s life is now plotting his downfall",
+     "url": "https://www.thetimes.com/sport/boxing/article/the-traitor-who-saved-tyson-furys-life-is-now-plotting-his-downfall-bkw525q5d"
+    },
+    {
+     "title": "Tyson Fury vs. Anthony Joshua: Who are their trainers?",
+     "url": "https://www.espn.com/boxing/story/_/id/50739358/tyson-fury-anthony-joshua-ben-davison-sugarhill-steward"
+    },
+    {
+     "title": "Don Charles names factor which may play role in Joshuas success over Fury",
+     "url": "https://www.geosuper.tv/latest/61939-don-charles-names-factor-which-may-play-role-in-joshuas-success-over-fury"
+    }
+   ]
+  },
+  {
+   "q": "an",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-12T02:00:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Trump asks White House lawyers to review presidential pardon industry",
+     "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry"
+    },
+    {
+     "title": "Trump wants to know who’s cashing in on his pardon factory: Report",
+     "url": "https://www.ms.now/all-in-with-chris-hayes/watch/trump-wants-to-know-who-s-cashing-in-on-his-pardon-factory-report-2523667011539"
+    },
+    {
+     "title": "Trump Orders Review of Pardon Industry He Helped Create",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html"
+    }
+   ]
+  },
+  {
+   "q": "tyson fury promoter",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-12T01:50:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Hearn predicts 'biggest audience ever seen in boxing' for Fury-AJ",
+     "url": "https://www.bbc.co.uk/sport/boxing/videos/c680824p1xvpo"
+    },
+    {
+     "title": "Tyson Fury camp dismiss sparring claims made by Anthony Joshua's promoter Eddie Hearn: 'I didn't see anything like that'",
+     "url": "https://www.skysports.com/boxing/news/13622139/tyson-fury-camp-dismiss-sparring-claims-made-by-anthony-joshuas-promoter-eddie-hearn-i-didnt-see-anything-like-that"
+    },
+    {
+     "title": "Live Fury vs Joshua updates: Hearn reveals heavyweight who dropped Fury in sparring",
+     "url": "https://www.independent.co.uk/sport/boxing/fury-joshua-news-weigh-in-time-netflix-undercard-b3100127.html"
+    }
+   ]
+  },
+  {
+   "q": "anthony joshua losses",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-12T01:50:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Anthony Joshua: Outburst after Oleksandr Usyk loss 'wasn't right'",
+     "url": "https://www.espn.co.uk/boxing/story/_/id/50730684/anthony-joshua-usyk-fury-diary-ceo"
+    },
+    {
+     "title": "'Ready to tear down the whole arena' - Anthony Joshua emotionally opens up on viral meltdown after Usyk rematch",
+     "url": "https://www.thesun.co.uk/sport/41318733/anthony-joshua-usyk-meltdown-tyson-fury-fight-boxing-news/"
+    },
+    {
+     "title": "Anthony Joshua has admitted for the first time why he threw a tantrum after his loss to Usyk",
+     "url": "https://www.unian.info/en/sport/anthony-joshua-has-admitted-for-the-first-time-why-he-threw-5732"
+    }
+   ]
+  },
+  {
+   "q": "turki",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-12T01:50:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Türkiye's apple exports reach $143M as favorable weather boosts harvest",
+     "url": "https://www.turkiyetoday.com/business/turkiyes-apple-exports-reach-143m-as-favorable-weather-boosts-harvest-3234322"
+    },
+    {
+     "title": "Apple Prices Mixed in India, 10 Dec 2026: EUR 4.401/kg FCA",
+     "url": "https://commodity-board.com/apple-prices-mixed-as-turkish-supply-leads-indian-import-market"
+    },
+    {
+     "title": "\"Turkey is clearly the largest apple origin in India this season\"",
+     "url": "https://www.freshplaza.com/north-america/article/9900928/turkey-is-clearly-the-largest-apple-origin-in-india-this-season/"
+    }
+   ]
+  },
+  {
+   "q": "is tyson fury irish",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-12T01:40:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Why Tyson Fury matters to Travellers: ‘We are a lot more accepted now’ - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7847417/2026/12/09/boxing-tyson-fury-travellers/"
+    },
+    {
+     "title": "What is Tyson Fury’s record in his professional boxing career? Wins, losses, knockouts, titles",
+     "url": "https://en.as.com/other_sports/what-is-tyson-furys-record-in-his-professional-boxing-career-wins-losses-knockouts-titles-f202612-n/"
+    },
+    {
+     "title": "Homophobic slurs, Netflix stardom and the reinvention of Tyson Fury",
+     "url": "https://inews.co.uk/sport/boxing/tyson-fury-homophobia-sexism-racism-netflix-4927005"
+    }
+   ]
+  },
+  {
+   "q": "tyson fury dad",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-12T01:40:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Tyson Fury Played Netball at School Despite Fathers Disapproval",
+     "url": "https://demokratis.co.id/en/tyson-fury-school-netball"
+    },
+    {
+     "title": "Tyson Fury played all-girls sport which left dad John furious",
+     "url": "https://www.aol.co.uk/articles/tyson-fury-played-girls-sport-200941000.html"
+    },
+    {
+     "title": "Tyson Fury Reveals School Netball Past Ahead of Joshua Fight",
+     "url": "https://suaragarut.id/en/tyson-fury-school-netball-joshua-fight"
+    }
+   ]
+  },
+  {
+   "q": "his excellency turki alalshikh",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-12T01:40:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Derby County: Turki Alalshikh makes visit amid effort to revive takeover",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjdx1dl4zqgno"
+    },
+    {
+     "title": "Derby back in takeover talks with Saudi government minister",
+     "url": "https://www.telegraph.co.uk/football/2026/12/04/derby-back-in-takeover-talks-with-saudi-boxing-power-broker/"
+    },
+    {
+     "title": "Cryptic message and a deadline: Al-Sheikh plans to break into English football",
+     "url": "https://twaslnews1.twaslnews.com/8881092/"
+    }
+   ]
+  },
+  {
+   "q": "watford",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-12T01:40:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Queens Park Rangers v Watford: Championship stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/cw5y1jlnrlvet"
+    },
+    {
+     "title": "Supporter info: Watford (H)",
+     "url": "https://www.qpr.co.uk/news/2026/december/11/supporter-information-watford/"
+    },
+    {
+     "title": "Where to watch QPR vs Watford: TV channel, live stream and kick-off time",
+     "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-queens-park-rangers-v-watford/blt444d252c17bf331d"
+    }
+   ]
+  },
+  {
+   "q": "betfair",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-12T01:40:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "'The ground should be ideal for him' - Paul Nicholls on his weekend team including Sans Bruit",
+     "url": "https://www.sportinglife.com/racing/news/the-ground-should-be-ideal-for-him-paul-nicholls-on-his-weekend-team-including-sans-bruit/235976"
+    },
+    {
+     "title": "Paul Nicholls: the inside track on my weekend runners",
+     "url": "https://www.racingtv.com/news/paul-nicholls-inside-track-weekend-runners-cheltenham-sans-bruit-quebecois-2026"
+    },
+    {
+     "title": "Five horses to follow at Cheltenham on Saturday",
+     "url": "https://www.racingtv.com/news/five-horses-to-follow-on-saturday-expert-tips-best-bets-cheltenham-december-2026"
+    }
+   ]
+  },
+  {
+   "q": "rosie huntington-whiteley",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-12T02:00:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Rosie Huntington-Whiteley Models Alo Plaid Activewear",
+     "url": "https://demokratis.co.id/en/rosie-alo-plaid-activewear"
+    },
+    {
+     "title": "Rosie Huntington Whiteley Shares Fitness Photos After Runway Return",
+     "url": "https://www.limapagi.id/en/rosie-huntington-whiteley-fitness-runway-return"
+    },
+    {
+     "title": "Rosie Huntington-Whiteley poses provocatively in Alo gymwear",
+     "url": "https://www.dailymail.com/tvshowbiz/article-16362695/Rosie-Huntington-Whiteley-calls-body-work-progress-poses-provocatively-ab-flashing-Alo-sports-bra-leggings.html"
+    }
+   ]
+  },
+  {
+   "q": "eddie hearn",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-12T01:50:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "'You cannot handle the heat' - Hearn & White clash",
+     "url": "https://www.bbc.com/sport/boxing/articles/c6n83p371xemo"
+    },
+    {
+     "title": "‘He has to give serious consideration whether he wants to stay in boxing’: Bob Arum says Dana White between rock and hard place",
+     "url": "https://www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026"
+    },
+    {
+     "title": "Dana White rips Eddie Hearn over Piers Morgan fiasco: ‘That guy has sort of lost his f*cking mind’",
+     "url": "https://www.mmafighting.com/ufc/525500/dana-white-rips-eddie-hearn-over-piers-morgan-fiasco-that-guy-has-sort-of-lost-his-fcking-mind"
+    }
+   ]
+  },
+  {
+   "q": "baylor scheierman",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-12T01:40:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "The ‘biggest thing' Brad Stevens wants C's to take away from tough stretch",
+     "url": "https://www.nbcsportsboston.com/nba/boston-celtics/brad-stevens-nba-cup-hinkle-fieldhouse/818987/"
+    },
+    {
+     "title": "How Celtics used NBA Cup and travel to rally and save season",
+     "url": "https://www.celticsblog.com/boston-celtics-news/152084/how-celtics-used-nba-cup-and-travel-to-rally-and-save-season"
+    },
+    {
+     "title": "Baylor Scheierman explains how Celtics got back on winning track",
+     "url": "https://sports.yahoo.com/nba/articles/baylor-scheierman-explains-celtics-got-205529640.html"
+    }
+   ]
+  },
+  {
+   "q": "maya jama",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-12T01:40:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": []
+  },
+  {
+   "q": "tommy fury",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-12T01:30:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Fury vs AJ LIVE: Jake Paul's wild $1m bet revealed as main event star's brother wins",
+     "url": "https://www.foxsports.com.au/en-AU/news/boxing/tyson-fury-vs-anthony-joshua-live-updates-results-stream-start-time-in-australia-full-card-deontay-wilder-highlights-video/w202stbnuubr1i4ug7k7sbhe6"
+    },
+    {
+     "title": "Licensable picture: Weigh-in ceremony held ahead of Adam Kolarik and Roman Fury bout",
+     "url": "https://www.reutersconnect.com/item/weigh-in-ceremony-held-ahead-of-adam-kolarik-and-roman-fury-bout/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwNVZFRFlK"
+    },
+    {
+     "title": "Tyson Fury's brother Roman Fury scores points win in first fight on Anthony Joshua undercard",
+     "url": "https://bloodyelbow.com/2026/12/11/tyson-furys-brother-roman-fury-lands-win-in-first-fight-on-anthony-joshua-undercard/"
+    }
+   ]
+  },
+  {
+   "q": "erislandy lara tim tszyu weigh-in",
+   "traffic": "1000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-12T01:20:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Erislandy Lara vs Tim Tszyu Predictions: Age and geography could be key factors",
+     "url": "https://www.badlefthook.com/boxing-predictions/120938/erislandy-lara-vs-tim-tszyu-predictions-pbc-dazn-boxing-news-2026"
+    },
+    {
+     "title": "Rolling the dice: Tim Tszyu, No Limit and the calculated gamble",
+     "url": "https://www.boxingscene.com/articles/rolling-the-dice-tim-tszyu-no-limit-and-the-calculated-gamble"
+    },
+    {
+     "title": "The heat is on in the Gold Coast 🥵",
+     "url": "https://www.boxingnews24.com/boxing-shorts/watch/vkevuczief4/"
+    }
+   ]
+  },
+  {
+   "q": "usyk",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-12T01:20:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Oleksandr Usyk rolls into Anthony Joshua-Tyson Fury match in most ridiculous way — and says he wants a rematch",
+     "url": "https://sports.yahoo.com/boxing/articles/oleksandr-usyk-rolls-anthony-joshua-003206708.html"
+    },
+    {
+     "title": "Oleksandr Usyk: Fight greedy Fury again? No problem — but never my friend AJ",
+     "url": "https://www.thetimes.com/sport/boxing/article/oleksandr-usyk-fight-tyson-fury-again-anthony-joshua-pclbc8n6v"
+    },
+    {
+     "title": "Usyk interviews media at Fury v Joshua red carpet",
+     "url": "https://www.bbc.co.uk/sport/boxing/videos/c69vw4k0x0m2o"
+    }
+   ]
+  },
+  {
+   "q": "geelong cats",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-12T01:20:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "AFL’s most successful club revealed as one powerhouse leaves rivals behind",
+     "url": "https://www.zerohanger.com/afls-most-successful-club-revealed-as-one-powerhouse-leaves-rivals-behind-188041/"
+    },
+    {
+     "title": "Geelong Tops AFL Winning Percentage Since 2000",
+     "url": "https://www.suaralandak.co.id/en/geelong-afl-winning-record"
+    },
+    {
+     "title": "The brutal honesty session that sparked 20 years of dominance",
+     "url": "https://www.geelongadvertiser.com.au/sport/rebirth-of-a-club-how-geelongs-transformation-from-2006-to-2007-sparked-20-years-of-dominance/news-story/6d92535772e96518cb24656813c687ea"
+    }
+   ]
+  },
+  {
+   "q": "lennox lewis",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-12T01:10:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "What happened with Lennox Lewis on Netflix's Fury vs Joshua broadcast?",
+     "url": "https://www.nacionale.com/en/articles/lennox-lewis-netflix-fury-vs-joshua-broadcast-role-why-viewers-talking"
+    },
+    {
+     "title": "David Haye at centre of huge blunder as boxing fans point out mistake at Fury vs Joshua",
+     "url": "https://www.mirror.co.uk/sport/boxing/fury-joshua-netflix-stream-complaint-37970435"
+    },
+    {
+     "title": "Tyson Fury vs Anthony Joshua viewers fume and make urgent complaint to Netflix",
+     "url": "https://www.manchestereveningnews.co.uk/sport/boxing/tyson-fury-vs-anthony-joshua-35046503"
+    }
+   ]
+  },
+  {
+   "q": "doechii anxiety gotye",
+   "traffic": "5000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-12T00:50:00Z",
+   "observed_at": "2026-12-12T02:16:46.822635Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Gotye Sues Doechii in Bombshell Lawsuit Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’",
+     "url": "https://www.billboard.com/pro/gotye-sues-doechii-over-anxiety-sample-from-somebody/"
+    },
+    {
+     "title": "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
+     "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety"
+    },
+    {
+     "title": "Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’",
+     "url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/"
+    }
+   ]
+  },
   {
    "q": "mercer football",
    "traffic": "500+",
@@ -1295,869 +2141,6 @@
     {
      "title": "Euromillions results live for Tuesday, December 8: Winning numbers and Thunderball",
      "url": "https://www.walesonline.co.uk/news/uk-news/euromillions-results-live-thunderball-draw-35028841"
-    }
-   ]
-  },
-  {
-   "q": "john fury",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T21:40:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "John Fury checks out canvas for AJ bout 11 years after infamous Klitschko move",
-     "url": "https://www.thesun.co.uk/sport/41355036/john-fury-inspects-ring-canvas-anthony-joshua-fight/"
-    },
-    {
-     "title": "John Fury makes shock appearance at AJ vs Fury presser after boycott after",
-     "url": "https://www.thesun.ie/sport/18040358/tyson-fury-anthony-joshua-john-fury-boycott/"
-    },
-    {
-     "title": "John Fury claims Hearn pressured Anthony Joshua into Tyson Fury fight",
-     "url": "https://www.vanguardngr.com/2026/12/john-fury-claims-hearn-pressured-anthony-joshua-into-tyson-fury-fight/"
-    }
-   ]
-  },
-  {
-   "q": "tsutsumi boxer",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T21:30:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Licensable picture: Hayato Tsutsumi v Victor Pasillas",
-     "url": "https://www.reutersconnect.com/item/hayato-tsutsumi-v-victor-pasillas/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0IxT1FUODQ"
-    },
-    {
-     "title": "Hayato Tsutsumi Ready To Challenge Foster & Cacace For Titles?",
-     "url": "https://3kingsboxing.com/hayato-tsutsumi-ready-to-challenge-foster-cacace-for-titles/"
-    },
-    {
-     "title": "Victor Pasillas | Hungry Like The Wolf",
-     "url": "https://www.ufc.com/news/victor-pasillas-hungry-wolf"
-    }
-   ]
-  },
-  {
-   "q": "pedro pascal",
-   "traffic": "2000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T21:30:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "What did Ron Howard, Sean Astin and Jeremy Renner tell US lawmakers at federal incentive hearing?",
-     "url": "https://www.screendaily.com/news/what-did-ron-howard-sean-astin-and-jeremy-renner-tell-us-lawmakers-at-federal-incentive-hearing/5223289.article"
-    },
-    {
-     "title": "Hollywood stars make case to Congress on federal film tax credit",
-     "url": "https://www.politico.com/news/2026/12/10/ron-howard-sean-astin-federal-film-tax-credit-01204759"
-    },
-    {
-     "title": "House Committee Starts Hearing On Federal Tax Incentive",
-     "url": "https://deadline.com/2026/12/film-incentive-hearing-ron-howard-jeremy-renner-1237246274/"
-    }
-   ]
-  },
-  {
-   "q": "paul mescal",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T21:20:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "'Amazing' action epic fans call one of their 'favourite movies' on BBC Two tonight",
-     "url": "https://www.walesonline.co.uk/lifestyle/tv/amazing-action-epic-fans-call-35028167"
-    },
-    {
-     "title": "'Masterpiece' action epic praised for its 'good action' and 'fun' on TV tonight",
-     "url": "https://www.express.co.uk/entertainment/films/2272581/masterpiece-action-film-tv"
-    },
-    {
-     "title": "Gladiator II Brings Paul Mescal to BBC Two",
-     "url": "https://demokratis.co.id/en/gladiator-two-bbc-two-broadcast"
-    }
-   ]
-  },
-  {
-   "q": "reito tsutsumi boxer",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T21:10:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Licensable picture: Reito Tsutsumi v Muheeb Fazeldin",
-     "url": "https://www.reutersconnect.com/item/reito-tsutsumi-v-muheeb-fazeldin/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0IxTUpXN1M"
-    },
-    {
-     "title": "Reito Tsutsumi excited for UK debut, targets 2027 title shot",
-     "url": "https://www.ringmagazine.com/news/reito-tsutsumi-excited-for-uk-debut-targets-2027-title-shot-1CDUP5WIjKD07AklJnyGMD"
-    },
-    {
-     "title": "Reito Tsutsumi vs Muheeb Fazeldin: Ring walk & fight times, how to watch, venue, full undercard & tale of the tape",
-     "url": "https://news.bet365.com/en-gb/article/reito-tsutsumi-vs-muheeb-fazeldin-all-you-need-to-know/2026120910265291121"
-    }
-   ]
-  },
-  {
-   "q": "martin clunes",
-   "traffic": "2000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T21:00:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "'Best Medicine' Sneak Peek: Martin Introduces Louisa as His Girlfriend to His Father (Exclusive)",
-     "url": "https://www.tvinsider.com/1307756/best-medicine-martin-louisa-girlfriend-robert-martin-clunes-sneak-peek/"
-    },
-    {
-     "title": "Fox’s Hit Medical Series Officially Wraps Up 2026",
-     "url": "https://collider.com/best-medicine-fall-finale-doc-martin-martin-clunes/"
-    },
-    {
-     "title": "Best Medicine’s Josh Charles Teases More Challenges for Martin After Near-Death Case, Martin Clunes’ Return",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/best-medicine-josh-charles-teases-000034725.html"
-    }
-   ]
-  },
-  {
-   "q": "bwfc",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T21:00:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "IT'S BACK: Pick Up the Retro Blackout Shirt Tonight",
-     "url": "https://www.bwfc.co.uk/news/its-back-pick-retro-blackout-shirt-tonight"
-    },
-    {
-     "title": "Car park update ahead of Wrexham",
-     "url": "https://www.bwfc.co.uk/news/car-park-update-ahead-wrexham"
-    },
-    {
-     "title": "Live text commentary - Bolton Wanderers v Wrexham in the Championship",
-     "url": "https://www.bbc.co.uk/sport/football/live/c6702d58pn2rt"
-    }
-   ]
-  },
-  {
-   "q": "commonwealth caveats sam wood homes",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-11T21:40:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Financial woes deepen for Sam Wood as Commonwealth puts its foot on his property portfolio",
-     "url": "https://www.smh.com.au/national/victoria/financial-woes-deepen-for-sam-wood-as-commonwealth-puts-its-foot-on-his-property-portfolio-20261212-p61lnt.html"
-    },
-    {
-     "title": "Financial woes deepen for Sam Wood as Commonwealth puts its foot on his property portfolio",
-     "url": "https://www.theage.com.au/national/victoria/financial-woes-deepen-for-sam-wood-as-commonwealth-puts-its-foot-on-his-property-portfolio-20261212-p61lnt.html"
-    }
-   ]
-  },
-  {
-   "q": "gotye",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-11T21:40:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Gotye Sues Doechii in Bombshell Lawsuit Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’",
-     "url": "https://www.billboard.com/pro/gotye-sues-doechii-over-anxiety-sample-from-somebody/"
-    },
-    {
-     "title": "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
-     "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety"
-    },
-    {
-     "title": "Goyte Sues Doechii Over \"Anxiety\"",
-     "url": "https://consequence.net/2026/12/goyte-sues-doechii-over-anxiety/"
-    }
-   ]
-  },
-  {
-   "q": "myefo 2026-2027 inflation impact",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-11T21:40:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Australian government slashes research funding in budget update",
-     "url": "https://www.timeshighereducation.com/news/australian-government-slashes-research-funding-budget-update"
-    },
-    {
-     "title": "Labor axes the Industry Growth Program in MYEFO update to save $89 million",
-     "url": "https://www.startupdaily.net/topic/politics-news-analysis/labor-axes-the-industry-growth-program-in-myefo-update-to-save-89-million/"
-    },
-    {
-     "title": "Academy condemns short-sighted cuts to Australia's biggest driver of productivity – its research system",
-     "url": "https://science.org.au/news-events/news-views/academy-condemns-short-sighted-cuts-australias-biggest-driver-productivity-its-research-system"
-    }
-   ]
-  },
-  {
-   "q": "f1oversteer.com",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-11T21:20:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Riccardo Patrese says Fred Vasseur was 'too soft' with Lewis Hamilton and Charles Leclerc in 2026",
-     "url": "https://m.dongqiudi.com/en/news/400580"
-    },
-    {
-     "title": "Patrese: Hamilton must stop the politics at Ferrari",
-     "url": "https://blog.f1livepulse.com/patrese-hamilton-leclerc-ferrari-politics-2027"
-    },
-    {
-     "title": "Former Ferrari boss tells Lewis Hamilton and Charles Leclerc what really ‘decides’ who’s number one",
-     "url": "https://www.f1oversteer.com/news/former-ferrari-boss-tells-lewis-hamilton-and-charles-leclerc-what-really-decides-whos-number-one/"
-    }
-   ]
-  },
-  {
-   "q": "bendigo weather",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-11T21:20:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Weather report for Bendigo",
-     "url": "https://www.heraldsun.com.au/leader/bendigo/hyperlocal/heres-what-you-can-expect-with-todays-bendigo-weather/news-story/9acbe7c3cae1337b592c292ff4758ed6"
-    },
-    {
-     "title": "Weather report for Bendigo",
-     "url": "https://www.heraldsun.com.au/leader/bendigo/hyperlocal/heres-what-you-can-expect-with-todays-bendigo-weather/news-story/f805ca27b748b8c0439e466166ebb6ad"
-    },
-    {
-     "title": "Weather report for Bendigo",
-     "url": "https://www.heraldsun.com.au/leader/bendigo/hyperlocal/heres-what-you-can-expect-with-todays-bendigo-weather/news-story/53a6d1305088d068d3b184b53c3c631d"
-    }
-   ]
-  },
-  {
-   "q": "tyson fury vs anthony joshua australia time",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-11T21:10:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Fury vs AJ LIVE: Main event star's brother scores undercard win as final predictions in for 'legacy fight'",
-     "url": "https://www.foxsports.com.au/en-AU/news/boxing/tyson-fury-vs-anthony-joshua-live-updates-results-stream-start-time-in-australia-full-card-deontay-wilder-highlights-video/w202stbnuubr1i4ug7k7sbhe6"
-    },
-    {
-     "title": "Licensable picture: Weigh-in ceremony held ahead of Adam Kolarik and Roman Fury bout",
-     "url": "https://www.reutersconnect.com/item/weigh-in-ceremony-held-ahead-of-adam-kolarik-and-roman-fury-bout/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwNVZFRFlK"
-    },
-    {
-     "title": "Tyson Fury's brother Roman Fury scores points win in first fight on Anthony Joshua undercard",
-     "url": "https://bloodyelbow.com/2026/12/11/tyson-furys-brother-roman-fury-lands-win-in-first-fight-on-anthony-joshua-undercard/"
-    }
-   ]
-  },
-  {
-   "q": "milwaukee",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-11T21:00:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Two dead, including suspected attacker, after shooting at US Islamic centre",
-     "url": "https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316"
-    },
-    {
-     "title": "Police responding to reported shooting at Milwaukee Islamic centre",
-     "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
-    },
-    {
-     "title": "'Multiple' victims shot at Wisconsin mosque: report",
-     "url": "https://www.canberratimes.com.au/story/9407833/multiple-victims-shot-at-wisconsin-mosque-report/"
-    }
-   ]
-  },
-  {
-   "q": "snake",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-11T21:00:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Man survives two tiger snake bites while cleaning chook pen",
-     "url": "https://www.abc.net.au/news/2026-12-11/snake-bite-safety-warning-increase-ambulance-victoria/107372062"
-    },
-    {
-     "title": "Snakes alive! Paramedics issue warning after bite surge",
-     "url": "https://www.canberratimes.com.au/story/9406856/snakes-alive-paramedics-issue-warning-after-bite-surge/"
-    },
-    {
-     "title": "Victoria on high alert after 56 per cent spike in snake bite cases",
-     "url": "https://www.news24.com.au/news/local/i-was-in-a-lot-of-pain-victoria-on-high-alert-after-56-per-cent-spike-in-snake-bite-cases/news-story/ee28f0d3510873b0d50fa5dc70950c93"
-    }
-   ]
-  },
-  {
-   "q": "kate arrival westminster abbey event",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-11T20:50:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Kate Middleton joined by Princess Charlotte, Prince Louis at annual Christmas carol service",
-     "url": "https://abcnews.com/GMA/Culture/kate-middleton-joined-princess-charlotte-prince-louis-annual/story?id=138821587"
-    },
-    {
-     "title": "Kate Middleton’s Christmas Carol Service Had One Very Noticeable Wales Family Absence",
-     "url": "https://www.cosmopolitan.com/entertainment/celebs/a74680612/prince-george-skips-christmas-carol-service/"
-    },
-    {
-     "title": "Catherine hosts annual royal carol service at Westminster Abbey",
-     "url": "https://www.bbc.com/news/articles/cmvg279qjj4eo"
-    }
-   ]
-  },
-  {
-   "q": "denza z9",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-11T20:50:00Z",
-   "observed_at": "2026-12-11T22:06:30.860642Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Why the Denza Z9 GT is so affordable here",
-     "url": "https://www.carsales.com.au/editorial/details/why-the-denza-z9-gt-is-so-affordable-here-153735/"
-    },
-    {
-     "title": "BYD's new 850kW Porsche smasher has arrived",
-     "url": "https://www.canberratimes.com.au/story/9407738/byds-new-850kw-porsche-smasher-has-arrived/"
-    },
-    {
-     "title": "2027 Denza Z9 GT prices: Electric sports wagon arriving in February",
-     "url": "https://www.carexpert.com.au/car-news/2027-denza-z9-gt-prices-electric-sports-wagon-arriving-in-february"
-    }
-   ]
-  },
-  {
-   "q": "naval blockade",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-11T20:20:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-     "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
-    },
-    {
-     "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-     "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target"
-    },
-    {
-     "title": "Iran faces its toughest budget in decades without oil income",
-     "url": "https://www.iranintl.com/en/202612101248"
-    }
-   ]
-  },
-  {
-   "q": "milwaukee",
-   "traffic": "5000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-11T20:10:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Milwaukee police responding to shooting with ‘multiple’ victims at Islamic center",
-     "url": "https://www.cnn.com/2026/12/11/us/milwaukee-police-islamic-center-shooting-report"
-    },
-    {
-     "title": "Live updates: Milwaukee Islamic Dawah Center shooting",
-     "url": "https://www.fox6now.com/live-blog/news/milwaukee-police-dec-11-2026"
-    },
-    {
-     "title": "Police respond to Milwaukee Islamic center shooting, mayor's office says possibly 'multiple victims'",
-     "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
-    }
-   ]
-  },
-  {
-   "q": "measles",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-11T20:10:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "After months of conflict, CDC changes US measles death total",
-     "url": "https://www.cnn.com/2026/12/11/health/cdc-measles-death-count"
-    },
-    {
-     "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
-     "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/"
-    },
-    {
-     "title": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll",
-     "url": "https://www.nbcnews.com/health/health-news/cdc-acknowledges-17-measles-deaths-reported-states-disputing-toll-rcna614113"
-    }
-   ]
-  },
-  {
-   "q": "john david baker",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-11T20:10:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Baylor set to hire Ole Miss offensive coordinator John David Baker for same role with Bears",
-     "url": "https://sports.yahoo.com/college-football/articles/baylor-set-hire-ole-miss-195839335.html"
-    },
-    {
-     "title": "Ole Miss OC John David Baker leaving for Baylor as new OC",
-     "url": "https://www.redcuprebellion.com/ole-miss-rebels-football/42179/ole-miss-oc-john-david-baker-leaving-for-baylor-as-new-oc"
-    },
-    {
-     "title": "Baylor Expected to Hire John David Baker to be its Next Offensive Coordinator",
-     "url": "https://sicem365.com/s/22603/baylor-expected-to-hire-john-david-baker-to-be-its-next-offensive-coordinator"
-    }
-   ]
-  },
-  {
-   "q": "udinese - frosinone",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-11T20:00:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": []
-  },
-  {
-   "q": "gotye",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-11T19:50:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Gotye Sues Doechii in Bombshell Lawsuit Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’",
-     "url": "https://www.billboard.com/pro/gotye-sues-doechii-over-anxiety-sample-from-somebody/"
-    },
-    {
-     "title": "Goyte Sues Doechii Over \"Anxiety\"",
-     "url": "https://consequence.net/2026/12/goyte-sues-doechii-over-anxiety/"
-    },
-    {
-     "title": "Gotye Sues Doechii, Says He Hasn't Been Paid For Sample In \"Anxiety\"",
-     "url": "https://stereogum.com/2536453/gotye-sues-doechii/news"
-    }
-   ]
-  },
-  {
-   "q": "deloitte",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-11T19:50:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Deloitte US Payroll Data Hacked in September Cyber Incident",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident"
-    },
-    {
-     "title": "Deloitte says US employee payroll data affected by cybersecurity incident",
-     "url": "https://kfgo.com/2026/12/11/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident/"
-    },
-    {
-     "title": "Deloitte Us Payroll Data Hacked In September Cyber Incident - Bloomberg News",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M14E:0-deloitte-us-payroll-data-hacked-in-september-cyber-incident-bloomberg-news/"
-    }
-   ]
-  },
-  {
-   "q": "inheritance",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-11T19:50:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "The Average Inheritance: How Much Families Really Get, and Who Misses Out",
-     "url": "https://www.investopedia.com/the-average-inheritance-revealed-here-s-how-much-most-people-receive-12362992"
-    },
-    {
-     "title": "Death of Charleston matriarch sparked $4M inheritance fight. Here's the latest.",
-     "url": "https://www.postandcourier.com/news/local_state_news/alice-patrick-contested-will-agreement/article_1c0fb564-ed7f-4a7e-ac37-6ab332abd9a8.html"
-    },
-    {
-     "title": "Charleston Estate Fight Over $4M Will Reaches Tentative Settlement",
-     "url": "https://hoodline.com/2026/12/charleston-4m-will-fight-reaches-tentative-settlement-after-mysterious-case-transfer-to-aiken/"
-    }
-   ]
-  },
-  {
-   "q": "fifa world cup draw",
-   "traffic": "10000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-11T19:40:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "2027 Women's World Cup: USWNT to face familiar foe Sweden after tough draw",
-     "url": "https://www.espn.com/soccer/story/_/id/50752386/2027-womens-world-cup-draw-usa-sweden-brazil-group-stage"
-    },
-    {
-     "title": "Canada's 2027 World Cup group stage games, opponents",
-     "url": "https://www.usatoday.com/story/sports/soccer/worldcup/2026/12/11/canada-2027-world-cup-group-schedule-soccer/93175500007/"
-    },
-    {
-     "title": "USWNT draws familiar nemesis Sweden as quest for fifth Women's World Cup title takes shape",
-     "url": "https://sports.yahoo.com/soccer/article/uswnt-learns-its-2027-womens-world-cup-opponents-as-quest-for-fifth-title-takes-shape-174413299.html"
-    }
-   ]
-  },
-  {
-   "q": "how did travis kelce react to taylor swift's star-studded suite crew at the chiefs game",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-11T19:40:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Travis Kelce Acknowledges Taylor Swift Pregnancy Rumors With a Subtle Comment",
-     "url": "https://www.billboard.com/music/music-news/taylor-swift-pregnancy-rumors-travis-kelce-reacts-post-1236403601/"
-    },
-    {
-     "title": "Taylor Swift Steps Out in $5,000 Prada Bib Dress at 2026 Society of Composers and Lyricists Holiday Dinner",
-     "url": "https://people.com/taylor-swift-appears-at-2026-society-of-composers-and-lyricists-holiday-dinner-in-prada-dress-12360399"
-    },
-    {
-     "title": "Taylor Swift has the same right to wear a sweater as rest of us | Opinion",
-     "url": "https://www.usatoday.com/story/opinion/columnist/2026/12/11/taylor-swift-pregnant-sweater-sexism/93178514007/"
-    }
-   ]
-  },
-  {
-   "q": "kiss",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-11T20:20:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Sai Durgha Tej-Kiran Guttikonda Wedding: Playful Kisses, Mega Family Reunion And Golden Ensembles",
-     "url": "https://www.ndtv.com/entertainment/sai-durgha-tej-cant-stop-kissing-bride-kiran-guttikonda-during-wedding-ceremony-videos-go-viral-12449989"
-    },
-    {
-     "title": "Sai Durgha Tej Ties the Knot With Kiranmayi",
-     "url": "https://www.deccanchronicle.com/entertainment/tollywood/sai-durgha-tej-ties-the-knot-with-kiranmayi-2012830"
-    },
-    {
-     "title": "Video : Pawan Kalyan and Ram Charan at Teja Kiran Wedding With Akira and Aadhya",
-     "url": "https://www.telugu360.com/video-pawan-kalyan-and-ram-charan-at-teja-kiran-wedding-with-akira-and-aadhya/"
-    }
-   ]
-  },
-  {
-   "q": "roadies",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-11T19:40:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Bani J breaks her silence on Fukra Insaan controversy, explains her strategy on ‘Roadies’",
-     "url": "https://tennews.in/bani-j-breaks-her-silence-on-fukra-insaan-controversy-explains-her-strategy-on-roadies/"
-    },
-    {
-     "title": "Roadies Rebirth: Baseer Ali Hits Back At Abhishek Malhan For Calling His Gameplay \"Unfair\"",
-     "url": "https://www.ndtv.com/entertainment/baseer-ali-takes-a-dig-at-abhishek-malhan-after-unfair-allegations-in-roadies-rebirth-task-12428058"
-    },
-    {
-     "title": "Roadies Rebirth: Kajal Rajput accuses Bani J and Baseer Ali of sidelining Abhishek Malhan and his gang; s",
-     "url": "https://timesofindia.indiatimes.com/tv/news/hindi/roadies-rebirth-kajal-rajput-accuses-bani-j-and-baseer-ali-of-sidelining-abhishek-malhan-and-his-gang-says-they-were-made-to-feel-unwanted/articleshow/136547771.cms"
-    }
-   ]
-  },
-  {
-   "q": "monty don",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T20:20:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Monty Don's one final job to do before Christmas for a tidier garden now and better soil next year",
-     "url": "https://www.countryliving.com/uk/homes-interiors/gardens/a74661199/monty-dons-one-final-job-before-christmas/"
-    },
-    {
-     "title": "Monty Don facing 'real issue' as he addresses change at home after Gardeners' World exit",
-     "url": "https://www.express.co.uk/life-style/garden/2273064/Monty-Don-issue-change-Gardeners-World-exit"
-    },
-    {
-     "title": "Monty Don opens up on 'issue' as he plans change after Gardeners' World exit",
-     "url": "https://www.edinburghlive.co.uk/news/celebs-tv/monty-don-opens-up-real-35038526"
-    }
-   ]
-  },
-  {
-   "q": "saudi takeover bid man utd",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T20:20:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "What impact has Saudi Arabia interest in Manchester United had on the club's stock price?",
-     "url": "https://www.skysports.com/football/video/13622020/manchester-united-what-impact-has-saudi-arabia-interest-had"
-    },
-    {
-     "title": "Saudis explore Man Utd takeover",
-     "url": "https://www.telegraph.co.uk/football/2026/12/08/saudi-interest-in-buying-manchester-united-grows/"
-    },
-    {
-     "title": "Man Utd sale to Saudi could net Ratcliffe $1.5bn in profit, and solve a headache",
-     "url": "https://www.insideworldfootball.com/2026/12/10/man-utd-sale-to-saudi-could-net-ratcliffe-1-5bn-in-profit-and-solve-a-headache/"
-    }
-   ]
-  },
-  {
-   "q": "anna samson",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T20:20:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Stars of 3 iconic BBC series share hopes for future crossover between shows",
-     "url": "https://www.theresident.co.uk/news/national/uk-today/26798589.bbc-paradise-stars-reveal-hopes-3-show-crossover/"
-    },
-    {
-     "title": "Death in Paradise, Beyond Paradise and Return to Paradise cast members reveal hopes for major crossover",
-     "url": "https://www.radiotimes.com/tv/drama/death-in-paradise-beyond-paradise-return-to-paradise-cast-crossover-interview/"
-    },
-    {
-     "title": "Stars of 3 iconic BBC series share hopes for future crossover between shows",
-     "url": "https://www.lancashiretelegraph.co.uk/news/national/uk-today/26798589.bbc-paradise-stars-reveal-hopes-3-show-crossover/"
-    }
-   ]
-  },
-  {
-   "q": "milwaukee",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T20:10:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Milwaukee police responding to shooting with ‘multiple’ victims at Islamic center",
-     "url": "https://www.cnn.com/2026/12/11/us/milwaukee-police-islamic-center-shooting-report"
-    },
-    {
-     "title": "Live updates: Milwaukee Islamic Dawah Center shooting",
-     "url": "https://www.fox6now.com/live-blog/news/milwaukee-police-dec-11-2026"
-    },
-    {
-     "title": "Police respond to Milwaukee Islamic center shooting, mayor's office says possibly 'multiple victims'",
-     "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
-    }
-   ]
-  },
-  {
-   "q": "rob brydon",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T20:10:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "The Trip to the Northern Lights review – Rob Brydon and Steve Coogan are superbly sad and strange",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/the-trip-to-the-northern-lights-review-rob-brydon-steve-coogan-sky-atlantic-now"
-    },
-    {
-     "title": "The Trip to the Northern Lights review — the bickering is all too familiar",
-     "url": "https://www.thetimes.com/culture/tv-radio/article/the-trip-to-the-northern-lights-review-5qzmzxh2s"
-    },
-    {
-     "title": "Critics deliver verdict on Rob Brydon and Steve Coogan’s Trip to the Northern Lights",
-     "url": "https://www.independent.co.uk/bulletin/culture/trip-to-northern-lights-reviews-rob-brydon-b3100364.html"
-    }
-   ]
-  },
-  {
-   "q": "astra 6.3",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T20:10:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "GPT-6.3 Astra System Card",
-     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
-    },
-    {
-     "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-     "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
-    },
-    {
-     "title": "OpenAI is adding new Persistent reasoning effort to ChatGPT",
-     "url": "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt/"
-    }
-   ]
-  },
-  {
-   "q": "nicole kidman",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T20:10:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "‘The Perfect Couple’: Netflix Scraps Plans For Season 2 Of Mystery Series",
-     "url": "https://deadline.com/2026/12/the-perfect-couple-season-2-dead-netflix-1237247012/"
-    },
-    {
-     "title": "Netflix’s ‘Big Little Lies’ Replacement Officially Cancels Season 2 Plans",
-     "url": "https://collider.com/netflix-the-perfect-couple-season-2-cancelled/"
-    },
-    {
-     "title": "Netflix Scraps Season 2 Plans for Nicole Kidman's Hit Mystery Thriller After 2 Years",
-     "url": "https://www.cbr.com/netflix-cancels-the-perfect-couple-season-2/"
-    }
-   ]
-  },
-  {
-   "q": "glasgow warriors",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T20:00:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Eight internationals return ahead of Section Paloise showdown",
-     "url": "https://glasgowwarriors.org/news-and-features/eight-internationals-return-ahead-of-section-paloise-showdown/"
-    },
-    {
-     "title": "Champions Cup: Eight internationals return to Glasgow squad for Pau visit",
-     "url": "https://www.theoffsideline.com/champions-cup-eight-internationals-return-to-glasgow-squad-for-pau-visit/"
-    },
-    {
-     "title": "Licensable picture: Glasgow Warriors v Pau European Rugby Champions Cup",
-     "url": "https://www.reutersconnect.com/item/glasgow-warriors-v-pau-european-rugby-champions-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxNDc4TlI"
-    }
-   ]
-  },
-  {
-   "q": "thunderbolts",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T20:00:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "\"This is the last chapter of this book, and there'll be a new book written\": The Russo Brothers, Robert Downey Jr., Chris Evans and more on the making of Avengers: Endgame",
-     "url": "https://www.gamesradar.com/entertainment/marvel-movies/this-is-the-last-chapter-of-this-book-and-therell-be-a-new-book-written-the-russo-brothers-robert-downey-jr-chris-evans-and-more-on-the-making-of-avengers-endgame/"
-    },
-    {
-     "title": "Move Over, Avengers: Chris Evans Wants Steve Rogers On The Thunderbolts: 'I'd Get To Fight Next To My Old Pal Bucky'",
-     "url": "https://thedirect.com/article/chris-evans-steve-rogers-thunderbolts-bucky-avengers"
-    },
-    {
-     "title": "MCU Fan-Favorite Addresses Unexpected Return 4 Years After Their Character's Death",
-     "url": "https://www.imdb.com/news/ni66143352/?ref_=nmnw_art_perm"
-    }
-   ]
-  },
-  {
-   "q": "raising chelsea",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-11T20:00:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Jamie Laing: ‘Parenting on TV? It’s like radical psychotherapy — mad!’",
-     "url": "https://www.thetimes.com/life-style/celebrity/article/jamie-laing-raising-chelsea-interview-2026-s0zm8xjvz"
-    },
-    {
-     "title": "Sophie Habboo furious as she accuses husband Jamie Laing’s mum of leaving son Ziggy crying for ‘hours’ on the floor",
-     "url": "https://www.thesun.co.uk/tv/41348856/sophie-habboo-furious-jamie-laing-mum-leaves-son-crying/"
-    },
-    {
-     "title": "Sophie Habboo: ‘I Quite Want To Go Off On My Own’",
-     "url": "https://www.countryandtownhouse.com/culture/sophie-habboo-raising-chelsea/"
-    }
-   ]
-  },
-  {
-   "q": "hana bath",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-11T20:20:00Z",
-   "observed_at": "2026-12-11T20:36:57.113400Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "This Aussie teen has made figure skating's hardest trick her signature",
-     "url": "https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736"
-    },
-    {
-     "title": "Ice Bath: Aussie teen makes figure skating history",
-     "url": "https://www.canberratimes.com.au/story/9407824/ice-bath-aussie-teen-makes-figure-skating-history/"
-    },
-    {
-     "title": "ISU Junior Grand Prix Final 2026: Hana Bath becomes first Southern Hemisphere skater to win women's title",
-     "url": "https://www.olympics.com/en/news/figure-skating-junior-grand-prix-final-2026-women-free-skating"
     }
    ]
   }
