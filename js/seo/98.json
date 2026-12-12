@@ -3096,14 +3096,21 @@
    "year": "2026"
   },
   "movie:1861498": {
-   "d": "Das Geheimnis der Jaguarmenschen (2026): Documentary film. See cast and release date 12 December 2026.",
+   "d": "Das Geheimnis der Jaguarmenschen (2026): Documentary film. See cast, TMDB rating 7.0/10, and release date 12 December 2026.",
    "img": "https://image.tmdb.org/t/p/w780/n464aIXfNRV4NHxJIWuR04nu4Vh.jpg",
    "industry": "world",
    "k": "Das Geheimnis der Jaguarmenschen, Das Geheimnis der Jaguarmenschen movie, Das Geheimnis der Jaguarmenschen cast, Das Geheimnis der Jaguarmenschen story, Das Geheimnis der Jaguarmenschen box office collection, Das Geheimnis der Jaguarmenschen budget, Das Geheimnis der Jaguarmenschen review, Das Geheimnis der Jaguarmenschen rating, Das Geheimnis der Jaguarmenschen release date, Das Geheimnis der Jaguarmenschen Documentary, international movies, FlickAtlas",
    "ld": {
     "@context": "https://schema.org",
     "@type": "Movie",
-    "description": "Das Geheimnis der Jaguarmenschen (2026): Documentary film. See cast and release date 12 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 7.0,
+     "worstRating": 0
+    },
+    "description": "Das Geheimnis der Jaguarmenschen (2026): Documentary film. See cast, TMDB rating 7.0/10, and release date 12 December 2026.",
     "director": [
      {
       "@type": "Person",
@@ -3129,7 +3136,7 @@
    "modified": "",
    "published": "2026-12-05",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Das Geheimnis der Jaguarmenschen (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 December 2026</li><li>Director: Lars Abromeit, Jochen Schmoll</li><li>Genres: Documentary</li><li>Certification: TP</li><li>Original language: German</li><li>Spoken languages: German, French</li><li>Production countries: Germany</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Das Geheimnis der Jaguarmenschen (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 December 2026</li><li>Director: Lars Abromeit, Jochen Schmoll</li><li>Genres: Documentary</li><li>Certification: TP</li><li>Original language: German</li><li>Spoken languages: German, French</li><li>Production countries: Germany</li><li>TMDB rating: 7.0/10 (1 votes)</li></ul>\n</article>",
    "t": "Das Geheimnis der Jaguarmenschen (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

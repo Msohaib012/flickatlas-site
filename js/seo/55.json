@@ -2923,7 +2923,7 @@
    "year": "2026"
   },
   "movie:1862855": {
-   "d": "Dead Weight (2026): Mystery/Thriller film. Story: A man wakes up with an empty beer bottle in his hand… See cast, budget $24, and release date 12 December 2026.",
+   "d": "Dead Weight (2026): Mystery/Thriller film. Story: A man wakes up with an empty beer bottle in his hand… See cast, budget $24, and TMDB rating 6.0/10.",
    "img": "https://image.tmdb.org/t/p/w500/nT6ov6zNg1E1oZOWbHIebXEHkRy.jpg",
    "industry": "world",
    "k": "Dead Weight, Dead Weight movie, Dead Weight cast, Dead Weight story, Dead Weight box office collection, Dead Weight budget, Dead Weight review, Dead Weight rating, Dead Weight release date, Dead Weight Mystery, Dead Weight Thriller, international movies, FlickAtlas",
@@ -2948,7 +2948,14 @@
       "name": "Benna Galman"
      }
     ],
-    "description": "Dead Weight (2026): Mystery/Thriller film. Story: A man wakes up with an empty beer bottle in his hand… See cast, budget $24, and release date 12 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 6.0,
+     "worstRating": 0
+    },
+    "description": "Dead Weight (2026): Mystery/Thriller film. Story: A man wakes up with an empty beer bottle in his hand… See cast, budget $24, and TMDB rating 6.0/10.",
     "director": [
      {
       "@type": "Person",
@@ -2971,7 +2978,7 @@
    },
    "modified": "",
    "published": "2026-12-07",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Dead Weight (2026)</h1>\n<p class=\"ssr-lead\">A man wakes up with an empty beer bottle in his hand, and a dead body in his bed. Now, he must bury the body before his roommate returns.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 December 2026</li><li>Runtime: 5 minutes</li><li>Director: Benna Galman</li><li>Genres: Mystery, Thriller, Comedy</li><li>Tagline: bury me in the leaves</li><li>Certification: PG-13</li><li>Original language: English</li><li>Spoken languages: XX</li><li>Budget: $24</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Luke Reidy as Protagonist</li><li>Remy Serbinenko as Roommate</li><li>Saoirse Daly as RA</li><li>Benna Galman as Elevatorian</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Dead Weight (2026)</h1>\n<p class=\"ssr-lead\">A man wakes up with an empty beer bottle in his hand, and a dead body in his bed. Now, he must bury the body before his roommate returns.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 December 2026</li><li>Runtime: 5 minutes</li><li>Director: Benna Galman</li><li>Genres: Mystery, Thriller, Comedy</li><li>Tagline: bury me in the leaves</li><li>Certification: PG-13</li><li>Original language: English</li><li>Spoken languages: XX</li><li>Budget: $24</li><li>TMDB rating: 6.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Luke Reidy as Protagonist</li><li>Remy Serbinenko as Roommate</li><li>Saoirse Daly as RA</li><li>Benna Galman as Elevatorian</li></ul>\n</article>",
    "t": "Dead Weight (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

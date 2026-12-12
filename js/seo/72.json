@@ -1,6 +1,6 @@
 {
  "bucket": "72",
- "count": 96,
+ "count": 97,
  "titles": {
   "movie:10372": {
    "d": "Ewoks: The Battle for Endor (1985): Adventure/Family film. Story: The army of the Marauders, led by King Terak and the… See cast and budget $5M.",
@@ -1232,6 +1232,62 @@
    "t": "Die Hard: With a Vengeance (1995) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "1995"
   },
+  "movie:1620872": {
+   "d": "Giaffa The Great (2026): Drama film. Story: Giacomo Falta is a man ignored by everyone, unable to… See cast and release date 10 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/3zIUE7lffMbo8qnxYrwvQWlF83W.jpg",
+   "industry": "world",
+   "k": "Giaffa The Great, Giaffa The Great movie, Giaffa The Great cast, Giaffa The Great story, Giaffa The Great box office collection, Giaffa The Great budget, Giaffa The Great review, Giaffa The Great rating, Giaffa The Great release date, Giaffa The Great Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Edoardo Pesce"
+     },
+     {
+      "@type": "Person",
+      "name": "Carlotta Gamba"
+     },
+     {
+      "@type": "Person",
+      "name": "Barbara Chichiarelli"
+     },
+     {
+      "@type": "Person",
+      "name": "Roberto Zibetti"
+     },
+     {
+      "@type": "Person",
+      "name": "Stefano Abbati"
+     }
+    ],
+    "description": "Giaffa The Great (2026): Drama film. Story: Giacomo Falta is a man ignored by everyone, unable to… See cast and release date 10 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Marco Santi"
+     }
+    ],
+    "duration": "PT100M",
+    "genre": [
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/3zIUE7lffMbo8qnxYrwvQWlF83W.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1620872",
+    "name": "Giaffa The Great",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-10"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1620872"
+   },
+   "modified": "",
+   "published": "2026-12-12",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Giaffa The Great (2026)</h1>\n<p class=\"ssr-lead\">Giacomo Falta is a man ignored by everyone, unable to find his place in the world. When he meets the charismatic Giason the Great, the man who embodies everything he has always wanted to be, he makes a dangerous decision, convinced that putting on a different face is all he needs to do to finally be seen. Thus begins a long night, in which the boundary between identity and illusion grows increasingly blurred, to the point where Giacomo&#x27;s very existence is put at risk.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 10 December 2026</li><li>Runtime: 100 minutes</li><li>Director: Marco Santi</li><li>Genres: Drama</li><li>Original language: IT</li><li>Spoken languages: IT</li><li>Production countries: Italy</li></ul>\n<h2>Top cast</h2>\n<ul><li>Edoardo Pesce as Giacomo Falta</li><li>Carlotta Gamba</li><li>Barbara Chichiarelli</li><li>Roberto Zibetti as Il Grande Giason</li><li>Stefano Abbati</li><li>Vincenzo Pirrotta</li><li>Dino Porzio</li><li>Alfonso Postiglione</li><li>Chiara Vinci</li></ul>\n</article>",
+   "t": "Giaffa The Great (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:168672": {
    "d": "American Hustle (2013): Drama/Crime film. Story: A conman and his seductive partner are forced to work… See cast, budget $40M, and TMDB rating 6.9/10.",
    "img": "https://image.tmdb.org/t/p/w780/3r2G1vSDf4S3Pl5lJ9BDm9FTxe6.jpg",
@@ -1994,7 +2050,7 @@
    "modified": "",
    "published": "2026-12-05",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Ginansya sa Kausaban (2026)</h1>\n<p class=\"ssr-lead\">A determined vendor fights daily struggles at Cebu&#x27;s chaotic Carbon Public Market, from endless hours and small earnings to the possibility of eviction as government modernization threatens to destroy their lifetime source of income.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 December 2026</li><li>Director: Keyce Villalon</li><li>Genres: Documentary</li><li>Original language: TL</li><li>Spoken languages: TL</li><li>Production countries: PH</li><li>Status: In Production</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Ginansya sa Kausaban (2026)</h1>\n<p class=\"ssr-lead\">A determined vendor fights daily struggles at Cebu&#x27;s chaotic Carbon Public Market, from endless hours and small earnings to the possibility of eviction as government modernization threatens to destroy their lifetime source of income.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 December 2026</li><li>Director: Keyce Villalon</li><li>Genres: Documentary</li><li>Original language: TL</li><li>Spoken languages: TL</li><li>Production countries: PH</li></ul>\n</article>",
    "t": "Ginansya sa Kausaban (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

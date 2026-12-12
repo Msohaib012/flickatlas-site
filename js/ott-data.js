@@ -36,7 +36,7 @@ window.FA_OTT = {
       "country": "US",
       "date": "2026-12-12",
       "date_kind": "digital",
-      "id": 1848138,
+      "id": 1797629,
       "providers": [],
       "type": "movie"
     },
@@ -45,22 +45,6 @@ window.FA_OTT = {
       "date": "2026-12-12",
       "date_kind": "digital",
       "id": 1796712,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "US",
-      "date": "2026-12-12",
-      "date_kind": "digital",
-      "id": 1797629,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "US",
-      "date": "2026-12-12",
-      "date_kind": "digital",
-      "id": 1822935,
       "providers": [],
       "type": "movie"
     },
@@ -75,6 +59,22 @@ window.FA_OTT = {
           "name": "CANAL+"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-12",
+      "date_kind": "digital",
+      "id": 1848138,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-12",
+      "date_kind": "digital",
+      "id": 1822935,
+      "providers": [],
       "type": "movie"
     },
     {
@@ -110,6 +110,14 @@ window.FA_OTT = {
       "country": "US",
       "date": "2026-12-11",
       "date_kind": "digital",
+      "id": 1842604,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-11",
+      "date_kind": "digital",
       "id": 1623160,
       "providers": [
         {
@@ -128,11 +136,15 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-12-11",
-      "date_kind": "digital",
-      "id": 1842604,
-      "providers": [],
+      "date_kind": "release",
+      "id": 303313,
+      "providers": [
+        {
+          "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+          "name": "VI movies and tv"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -152,18 +164,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "BB",
-      "date": "2026-12-11",
-      "date_kind": "digital",
-      "id": 1803748,
-      "providers": [],
-      "type": "movie"
-    },
-    {
       "country": "US",
       "date": "2026-12-11",
       "date_kind": "digital",
       "id": 1857257,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "BB",
+      "date": "2026-12-11",
+      "date_kind": "digital",
+      "id": 1803748,
       "providers": [],
       "type": "movie"
     },
@@ -186,6 +198,22 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-12-10",
+      "date_kind": "release",
+      "id": 1432706,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
     },
     {
       "date": "2026-12-10",
@@ -277,6 +305,26 @@ window.FA_OTT = {
       "date_kind": "digital",
       "id": 1810582,
       "providers": [],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-08",
+      "date_kind": "release",
+      "id": 1860468,
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
+          "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+          "name": "Peacock Premium"
+        },
+        {
+          "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+          "name": "Peacock Premium Plus"
+        }
+      ],
       "type": "movie"
     },
     {
