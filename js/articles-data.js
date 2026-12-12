@@ -413051,5 +413051,692 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 16:48:57 GMT"
+  },
+  "1prri9f": {
+    "id": "1prri9f",
+    "type": "news",
+    "headline": "Bano Episode 59 — Watch Online on Geo TV",
+    "dek": "Bano episode 59 aired on 2026-12-12 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 59 aired on 2026-12-12 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=vzP72llVo04"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Murtaza ka inteqal ho jata hai, jis par Bano aur ghar wale bohat rote hain aur Bano apna bacha apnay seenay se lagaye rakhti hai. Doosri taraf, Bano ka bhai Bano ko batata hai ke usne kisi se phone par baat ki hai aur woh hospital mein uss se milne ayenge.\n\nBaad mein, Bano divorce deed par sign karne lagti hai kehi phone aane par woh pareshan ho jati hai aur usse Dr. Zoya ki death ki khabar milti hai, jisse woh sadme mein aa jati hai.\n\nShariyar aur uske dost ki baat hoti hai jahan woh phone exchange karte hain. Bano apne bachay ko doodh pila rahi hoti hai ke Shariyar wahan aa jata hai aur Bano kehti hai ke woh bacha use nahi degi kyunke Shariyar use pagal khane bhej dega aur woh bachay ke sath mulk se chali jayegi. Shariyar maafi mangta hai aur kehta hai ke agar Murtaza bacha lekar na aata toh shayad woh apna bacha kho deta. Phir Shariyar Murtaza ka phone Bano ko deta hai jo use Phakeera se mila tha.\n\nNews mein dikhaya jata hai ke ek aurat ne newborn bachay chura kar farokht karne ka jurm qubool kar liya hai.\n\nAkhir mein, Bano ki saas Noor (Murtaza ki maa) Bano ke ghar aati hai aur bacho se milti hai, aur episode yahin khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 59 aired on 2026-12-12.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=vzP72llVo04",
+      "YouTube views: 237,332.",
+      "Episode summary added 2026-12-12."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/vzP72llVo04/hqdefault.jpg",
+        "caption": "Bano Episode 59",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-12T17:00:38Z"
+  },
+  "1ozaur3": {
+    "id": "1ozaur3",
+    "type": "news",
+    "headline": "Zehar-e-Mohabbat Episode 33 — Watch Online on HUM TV",
+    "dek": "Zehar-e-Mohabbat episode 33 aired on 2026-12-12 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Zehar-e-Mohabbat Episode 33 aired on 2026-12-12 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=ULxkEN8Nyj8"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein, lawyer Waqar jail mein Arham se milta hai aur kehta hai ke agar woh sahi jawab de toh usay riha kar diya jaye ga, lekin Arham in sab ilzamat se inkaar karta hai. Aatif, Malaika ke ghar jaakar usay kehta hai ke usne shaadi se inkaar nahi kiya, balkay us larke se kiya hai jis ka rishta uske walid ne dikhaya tha, aur woh kehta hai ke woh Malaika ki shaadi Faizaan se hi karwayega. Arham office mein Anzila se baat karta hai, aur phir Anzila court jaakar Waqar ko woh saboot deti hai jo uske bete ko riha karwa sakta hai. Arham beach par jaakar apna briefcase samandar mein phaik deta hai. Ghar aakar Arham, Malaika ke liye phool lata hai aur usay 15 din ki chutti ki application par sign karne ko kehta hai taake woh dono waqt guzar sakein. Yeh dekh kar Malaika gusse mein chali jati hai. Dadi, Arham ko bolti hain ke usne sab ko dhoka diya hai aur Arham afsos karta hai. Episode ke aakhir mein Malaika boutique mein kaam karte waqt apne sar mein dard mehsoos karti hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Zehar-e-Mohabbat Episode 33 aired on 2026-12-12.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=ULxkEN8Nyj8",
+      "YouTube views: 15,891.",
+      "Episode summary added 2026-12-12."
+    ],
+    "entities": {
+      "titles": [
+        "Zehar-e-Mohabbat"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/ULxkEN8Nyj8/hqdefault.jpg",
+        "caption": "Zehar-e-Mohabbat Episode 33",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-12T17:00:36Z"
+  },
+  "akt5kb": {
+    "id": "akt5kb",
+    "type": "news",
+    "headline": "Aangan Episode 22 — Watch Online on HUM TV",
+    "dek": "Aangan episode 22 aired on 2026-12-12 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Aangan Episode 22 aired on 2026-12-12 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=pKvd92RR0sg"
+        ]
+      },
+      {
+        "h": "About Aangan",
+        "p": [
+          "Set before 1940s, a Hindustani family that was divided mercilessly before the partition of Pakistan by the unfortunate time incidents."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Aaliya aur Najma apni shadi ke baray mein baat karte hain. Najma kehti hai ke agar woh shadi nahi karegi toh uske ghar ki haveli uske paas rahay gi aur woh akele wahan raaj karengi. Aaliya is baat par hairan hoti hai. Aaliya aur Jamil ki baatein hoti hain jahan Jamil Pakistan ki siyasat aur musalmano ke baray mein baatein karta hai, aur Aaliya ko lagta hai ke Jamil sirf baatein karta hai aur koi kaam nahi karta. Badi Chachi, Aaliya aur Baaji ki baatein bhi hoti hain jahan Badi Chachi kehti hain ke unka rishwat ya shadi ka koi irada nahi hai. Baaji aur Aaliya ke beech kuch gehre jazbaat aur shayari par behas hoti hai. Episode ka aakhri scene Aaliya aur Jamil ke beech hota hai jahan Aaliya apni shayari padhti hai aur Jamil use chup karata hai aur dono ek doosre ke jazbaat ko samajhte hain, aur episode yahin ek emotional note par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Aangan Episode 22 aired on 2026-12-12.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=pKvd92RR0sg",
+      "YouTube views: 131,471.",
+      "TMDB: Aangan (id 90172).",
+      "Episode summary added 2026-12-12."
+    ],
+    "entities": {
+      "titles": [
+        "Aangan"
+      ],
+      "people": [
+        "Ahad Raza Mir",
+        "Sonya Husyn",
+        "Sajal Ali",
+        "Mawra Hocane",
+        "Ahsan Khan"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/pKvd92RR0sg/hqdefault.jpg",
+        "caption": "Aangan Episode 22",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-12T16:00:18Z"
+  },
+  "3l3tit": {
+    "id": "3l3tit",
+    "type": "news",
+    "headline": "Dar-E-Nijaat Episode 38 — Watch Online on ARY Digital",
+    "dek": "Dar-E-Nijaat episode 38 aired on 2026-12-12 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Dar-E-Nijaat Episode 38 aired on 2026-12-12 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=_WgNK0Ms0Yw"
+        ]
+      },
+      {
+        "h": "About Dar-E-Nijaat",
+        "p": [
+          "Some stories begin with love. Some are tested by loss. And some are remembered for the courage it takes to forgive."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Bela aur Zulaikha ek puranay ghar mein rehti hain. Zulaikha apnay betay Aman ko yaad kar ke rotay hue kehti hai ke agar woh wapas aa jaye toh sab theek ho jayega. Phir purani yaadain dikhayi jati hain jab Aman paida hua tha aur sab khush thay. Bela Zulaikha ko samjhane ki koshish karti hai aur kehti hai ke woh dono shehar jayengi aur apnay haq ke liye larrein gi. Ek scene mein Bela apnay paraywe mein aik aurat se milne jati hai jo usay batati hai ke Aman aur uske bhai ab is duniya mein nahi hain. Zulaikha ko jab Aman ki maut ka pata chalta hai toh woh apnay hosh kho beti hai aur pagalpan ki halat mein hasne aur rone lagti hai. Bela apni saas ki dekhbhal karti hai aur usay khana khilati hai. Episode ke ek scene mein police walay aakar batate hain ke Zulaikha aur Jeda ko thanay bulaya gaya hai. Aakhir mein Bela jail jaakar aik aurat se milti hai aur unke darmiyan talkh guftagu hoti hai jahan woh poochti hai ke jab usay Aman se shadi nahi karni thi toh usne hami kyun bhari thi. Episode yahin khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Dar-E-Nijaat Episode 38 aired on 2026-12-12.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=_WgNK0Ms0Yw",
+      "YouTube views: 894,737.",
+      "TMDB: Dar-E-Nijaat (id 328722).",
+      "Episode summary added 2026-12-12."
+    ],
+    "entities": {
+      "titles": [
+        "Dar-E-Nijaat"
+      ],
+      "people": [
+        "Sheheryar Munawar Siddiqui",
+        "Dur-e-Fishan Saleem",
+        "Nameer Nawaz Khan",
+        "Nadia Afgan",
+        "Saba Hameed"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/_WgNK0Ms0Yw/hqdefault.jpg",
+        "caption": "Dar-E-Nijaat Episode 38",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-12T16:00:12Z"
+  },
+  "uwadtu": {
+    "id": "uwadtu",
+    "type": "news",
+    "headline": "Eetha box office collection day 9: Shraddha Kapoor's film earns 10 times more than Salman Khan's Maatrubhumi, crosses ₹70 crore",
+    "dek": "Shraddha Kapoor's Eetha has continued its strong box-office run. The film has left Salman Khan's Maatrubhumi far behind.",
+    "body": [
+      {
+        "h": "Box Office Milestone Reached",
+        "p": [
+          "Shraddha Kapoor's biographical drama Eetha has crossed a significant box-office milestone by pushing its total India net collection past ₹71 crore. The film's strong momentum continued through its second weekend, demonstrating robust audience turnout across theaters.",
+          "Data compiled by Sacnilk indicates that the feature added ₹11.49 crore on its second Saturday alone. This latest single-day collection marks a substantial upward trend compared to its earnings from the previous week."
+        ]
+      },
+      {
+        "h": "Second Weekend Performance and Growth",
+        "p": [
+          "The theatrical journey of Eetha has shown consistent growth patterns since its opening day. On its second Saturday, the feature surpassed its first Saturday earnings of ₹9.75 crore, highlighting enduring interest among moviegoers.",
+          "The film initially opened with ₹6 crore on its first day and experienced a 62% jump on its first Saturday. A further 33% rise on the following Sunday helped build a solid foundation, allowing the feature to wrap up its first week with ₹53.75 crore before seeing a 22% jump on its second Friday."
+        ]
+      },
+      {
+        "h": "Clash with Salman Khan's Maatrubhumi",
+        "p": [
+          "Eetha began its theatrical run in direct competition with Salman Khan's Maatrubhumi. Although Salman's film initially secured an early lead upon release, it gradually lost momentum while Shraddha Kapoor's feature gathered strength.",
+          "On the second Saturday, Maatrubhumi recorded an estimated collection of ₹1.10 crore. Consequently, Eetha outperformed the Salman Khan-starrer by earning more than ten times as much on the exact same day."
+        ]
+      },
+      {
+        "h": "Behind the Scenes of the Clash",
+        "p": [
+          "Addressing the simultaneous release of the two competing films, Shraddha Kapoor shared details of a conversation she had with Salman Khan. While promoting her project in Indore, she revealed that the senior actor reached out to her after realizing their films were slated for the same date.",
+          "According to Shraddha, Salman offered an apology regarding the clash, which she politely declined to accept. She expressed her belief that the theatrical marketplace offers enough room for multiple films to succeed simultaneously."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Subject Matter",
+        "p": [
+          "Directed by Laxman Utekar, Eetha brings the life of legendary folk artist Vithabai Bhau Mang Narayangaonkar to the big screen. The narrative explores the journey of the celebrated Lavani performer and her immense cultural contribution to Maharashtra's traditional art form.",
+          "Alongside Shraddha Kapoor in the lead role as the iconic dancer, the movie features a notable supporting cast. Randeep Hooda, Mohammed Zessedan Ayyub, Siddharth Jadhav, Ishtiyak Khan, and Anant Joshi round out the key personnel in the film."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's Eetha crossed ₹70 crore at the box office after earning ₹11.49 crore on its second Saturday. The film earned over ten times more than competing release Maatrubhumi starring Salman Khan."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha collected ₹ 11.49 crore on its second Saturday",
+      "India net collection of Eetha reached approximately ₹ 71.99 crore",
+      "Eetha first Saturday earnings were ₹ 9.75 crore",
+      "Eetha opening-day collection was ₹ 6 crore",
+      "Eetha first Sunday collection was ₹ 13 crore",
+      "Eetha first week total collection was ₹ 53.75 crore",
+      "Eetha second Friday collection was ₹ 6.75 crore",
+      "Maatrubhumi collected ₹ 1.10 crore on Saturday",
+      "Director of Eetha is Laxman Utekar",
+      "Cast of Eetha includes Shraddha Kapoor, Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan, and Anant Joshi"
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Vibha Maru",
+        "Laxman Utekar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi",
+        "Vithabai Bhau Mang Narayangaonkar"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Eetha film box office",
+      "Shraddha Kapoor Eetha",
+      "Eetha vs Maatrubhumi",
+      "Salman Khan Maatrubhumi"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/12/1600x900/logo/eetha_1797089051443_BlpW_1797089051631_bhoa_2674d62f-69eb-444c-806e-4802c9401780_SABG.jpg",
+        "caption": "Eetha box office collection day 9: Shraddha Kapoor's film earns 10 times more than Salman Khan's Maatrubhumi, crosses ₹7",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 22:19:35 +0530"
+  },
+  "ew21vl": {
+    "id": "ew21vl",
+    "type": "news",
+    "headline": "Maya Hawke and Lewis Pullman Navigate Supernatural Relationship Trouble in 'Wishful Thinking' Trailer",
+    "dek": "Graham Parkes' feature directorial debut blends romantic comedy with apocalyptic stakes as a couple's therapy session yields extraordinary, reality-bending consequences.",
+    "body": [
+      {
+        "h": "Introduction to the Trailer Release",
+        "p": [
+          "The newly released promotional footage for \"Wishful Thinking\" introduces audiences to a wildly imaginative cinematic premise where emotional volatility within a romance triggers massive external consequences. The project pairs lead actors Maya Hawke and Lewis Pullman as a struggling pair attempting to heal their bond.",
+          "Written and directed by Graham Parkes, the film positions itself at the intersection of romantic comedy and high-concept fantasy. Viewers get a clear glimpse of the extraordinary hurdles facing the main characters as their private disputes start manifesting physically in the surrounding environment."
+        ]
+      },
+      {
+        "h": "The Premise and Supernatural Stakes",
+        "p": [
+          "At the core of the narrative is an unorthodox therapeutic intervention that alters reality for the central couple. Instead of simply working through typical domestic grievances, the pair realizes their emotional climate dictates actual physical phenomena in the world.",
+          "When they experience moments of affection and happiness, miraculous events occur around them. Conversely, any bitter arguments or ugly disputes threaten to unleash truly catastrophic effects, elevating standard relationship drama into a race against literal destruction."
+        ]
+      },
+      {
+        "h": "Cast and Creative Team",
+        "p": [
+          "Maya Hawke and Lewis Pullman helm the project, bringing distinct chemistry to their roles as partners on the brink. Their performances anchor the bizarre, genre-bending narrative in relatable human emotions.",
+          "Behind the camera, Graham Parkes takes the reins for his feature directorial debut, having also penned the screenplay. Josh Halpern covers the project, highlighting its unique artistic vision."
+        ]
+      },
+      {
+        "h": "Festival Origins and Acclaim",
+        "p": [
+          "Before reaching a broader audience with the new trailer, the movie already earned significant industry validation. It captured the SXSW Grand Jury Prize, signaling strong artistic merit and critical enthusiasm.",
+          "This festival success has helped build steady momentum leading up to its commercial distribution, turning it into a notable title for cinephiles tracking original cinematic voices."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "Fans eager to witness the apocalyptic romantic comedy will not have to wait much longer. The feature is scheduled to arrive in theaters on February 12.",
+          "The upcoming theatrical launch positions it as an intriguing alternative option for moviegoers seeking fresh concepts outside of traditional franchise filmmaking."
+        ]
+      },
+      {
+        "h": "Significance and Tone",
+        "p": [
+          "By merging the intimate beats of couples therapy with cosmic, world-altering danger, the production offers a fresh spin on emotional dysfunction. It reflects a growing appetite for high-concept genre hybrids.",
+          "The project demonstrates how modern filmmakers continue to use fantastical elements as metaphors for internal psychological struggles, pushing standard relationship tropes into thrilling new territory."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The official trailer for \"Wishful Thinking\" showcases Maya Hawke and Lewis Pullman as a troubled couple whose therapy session gives their emotional states supernatural consequences. Directed by Graham Parkes, the SXSW Grand Jury Prize winner is slated for a theatrical release on February 12."
+        ]
+      }
+    ],
+    "facts": [
+      "Wishful Thinking stars Maya Hawke and Lewis Pullman",
+      "Graham Parkes is the writer and director of the film",
+      "The film won the SXSW Grand Jury Prize",
+      "The theatrical release date is February 12",
+      "Josh Halpern authored the report"
+    ],
+    "entities": {
+      "people": [
+        "Maya Hawke",
+        "Lewis Pullman",
+        "Graham Parkes",
+        "Josh Halpern"
+      ],
+      "titles": [
+        "Wishful Thinking"
+      ]
+    },
+    "keywords": [
+      "Wishful Thinking film",
+      "Maya Hawke Wishful Thinking",
+      "Lewis Pullman movie",
+      "Graham Parkes director"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/03/11113350/Wishful-Thinking.jpg",
+        "caption": "Maya Hawke and Lewis Pullman Navigate Supernatural Relationship Trouble in 'Wishful Thinking' Trailer",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 17:22:47 +0000"
+  },
+  "1998s68": {
+    "id": "1998s68",
+    "type": "news",
+    "headline": "The Odyssey Dominates the 2026 San Diego Film Critics Society Nominations",
+    "dek": "Leading the field with fifteen total nods, Christopher Nolan's film paces the competition as the San Diego Film Critics Society announces its nominees.",
+    "body": [
+      {
+        "h": "The Frontrunner Emerges",
+        "p": [
+          "The 2026 San Diego Film Critics Society nominations have officially been unveiled, placing the spotlight firmly on the cinematic landscape of the year. Leading the pack by a substantial margin is The Odyssey, securing an impressive total of fifteen nominations across various competitive categories.",
+          "This strong showing establishes the film as a major force in the ongoing awards season discussion. Following closely behind in terms of total recognition are I Play Rocky and Wild Horse Nine, both earning nine mentions each from the voting body."
+        ]
+      },
+      {
+        "h": "Top Contenders and Best Picture Race",
+        "p": [
+          "In addition to the frontrunners, several other notable titles have made a significant impact on the ballot. The Invite secured eight nominations, while La Bola Negra picked up six, and You Can See Everything earned five.",
+          "The Best Picture category highlights this diverse group of acclaimed projects. The nominees competing for the top prize include I Play Rocky, The Invite, The Odyssey, Wild Horse Nine, and You Can See Everything."
+        ]
+      },
+      {
+        "h": "Directing and Acting Categories",
+        "p": [
+          "The field for Best Director features a diverse group of filmmakers helming this year's standout projects. Nominees include Peter Farrelly for I Play Rocky, Martin McDonagh for Wild Horse Nine, Christopher Nolan for The Odyssey, the duo Lance Oppenheim and Nathan Fielder for You Can See Everything, and Olivia Wilde for The Invite.",
+          "Meanwhile, the acting categories showcase a mix of established stars and breakout talent. The Best Actor race includes Matt Damon for The Odyssey, Jordan Firstman for Club Kid, Anthony Ippolito for I Play Rocky, John Malkovich for Wild Horse Nine, and Andrew Scott for Elsinore."
+        ]
+      },
+      {
+        "h": "Leading Ladies and Supporting Talent",
+        "p": [
+          "The Best Actress category brings together powerful performances from across the cinematic spectrum. Nominees feature Olivia Colman in Wicker, Rachel McAdams in Send Help, Julianne Moore in The Debut, Inde Navarrette in Obsession, and Olivia Wilde in The Invite.",
+          "Supporting categories are equally competitive. For Best Supporting Actor, the nominees are Andrew Garfield for Artificial, Paul Giamatti for The Debut, John Leguizamo for The Odyssey, Edward Norton for The Invite, and Sam Rockwell for Wild Horse Nine."
+        ]
+      },
+      {
+        "h": "Screenplay and Genre Categories",
+        "p": [
+          "Original and adapted screenplays received robust recognition from the critics' group. The Best Original Screenplay nominees feature Curry Barker for Obsession, Kristoffer Borgli for The Drama, Jesse Eisenberg for The Debut, Peter Gamble for I Play Rocky, and Martin McDonagh for Wild Horse Nine.",
+          "The Best Adapted Screenplay category highlights works such as La Bola Negra, Project Hail Mary, All of a Sudden, The Invite, and The Odyssey. Additional categories cover animated films, foreign language cinema, and documentaries."
+        ]
+      },
+      {
+        "h": "Technical Excellence and Craft Recognition",
+        "p": [
+          "Technical achievements are heavily represented across the remaining categories, including editing, cinematography, and production design. For cinematography, nominees feature Greig Fraser for Project Hail Mary, Gris Jordana for La Bola Negra, Emmanuel Lubezki for Digger, Linus Sandgren for Dune: Part Three, and Hoyte van Hoytema for The Odyssey.",
+          "Other craft fields such as visual effects, costume design, sound design, and stunt choreography honor the intricate work behind the year's biggest productions. Ensemble casts from films like Digger, I Play Rocky, The Invite, The Odyssey, and Wild Horse Nine also received nominations."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Odyssey leads the 2026 San Diego Film Critics Society nominations with fifteen total nods. I Play Rocky and Wild Horse Nine follow with nine nominations each, setting the stage for a competitive awards season."
+        ]
+      }
+    ],
+    "facts": [
+      "The Odyssey received 15 nominations from the San Diego Film Critics Society.",
+      "I Play Rocky and Wild Horse Nine each received 9 nominations.",
+      "The Invite secured 8 nominations.",
+      "La Bola Negra received 6 nominations.",
+      "You Can See Everything earned 5 nominations."
+    ],
+    "entities": {
+      "people": [
+        "Peter Farrelly",
+        "Martin McDonagh",
+        "Christopher Nolan",
+        "Lance Oppenheim",
+        "Nathan Fielder",
+        "Olivia Wilde",
+        "Matt Damon",
+        "Jordan Firstman",
+        "Anthony Ippolito",
+        "John Malkovich",
+        "Andrew Scott",
+        "Olivia Colman",
+        "Rachel McAdams",
+        "Julianne Moore",
+        "Inde Navarrette",
+        "Andrew Garfield",
+        "Paul Giamatti",
+        "John Leguizamo",
+        "Edward Norton",
+        "Sam Rockwell",
+        "Penelope Cruz",
+        "Scarlett Johansson",
+        "Samantha Morton",
+        "AnnaSophia Robb",
+        "Amanda Seyfried",
+        "Austin Abrams",
+        "Ryan Gosling",
+        "Seth Rogen",
+        "Reggie Absolom",
+        "Katherine Mallen Kupferer",
+        "Mason Reeves",
+        "Alexa Swinton",
+        "Alfie Williams",
+        "Curry Barker",
+        "Kristoffer Borgli",
+        "Jesse Eisenberg",
+        "Peter Gamble",
+        "Javier Ambrossi",
+        "Javier Calvo",
+        "Alberto Conejero",
+        "Drew Goddard",
+        "Ryusuke Hamaguchi",
+        "Léa Le Dimna",
+        "Rashida Jones",
+        "Will McCormack",
+        "Aleshea Harris",
+        "Kane Parsons",
+        "Daniel Roher",
+        "Sophy Romvari",
+        "Daniel Garber",
+        "Jennifer Lame",
+        "Adam Locke-Norton",
+        "Mikkel E.G. Nielsen",
+        "Sam Seig",
+        "Greig Fraser",
+        "Gris Jordana",
+        "Emmanuel Lubezki",
+        "Linus Sandgren",
+        "Hoyte van Hoytema",
+        "Roger Bellés",
+        "Judit Ferer",
+        "Ruth De Jong",
+        "Larry Dias",
+        "Anthony Gasparro",
+        "Amy Beth Silver",
+        "Denis Schnegg",
+        "Dennis Gassner",
+        "Richard L. Johnson",
+        "Anna Pinnock",
+        "Jacqueline Durran",
+        "Sanja Milkovic Hays",
+        "Ellen Mirojnick",
+        "Andras Daniel Toth",
+        "Attila Godena-Juhasz",
+        "Jacqueline West",
+        "Erik Anderson"
+      ],
+      "titles": [
+        "The Odyssey",
+        "I Play Rocky",
+        "Wild Horse Nine",
+        "The Invite",
+        "La Bola Negra",
+        "You Can See Everything",
+        "Wicker",
+        "Send Help",
+        "The Debut",
+        "Obsession",
+        "Artificial",
+        "Paper Tiger",
+        "Resident Evil",
+        "Project Hail Mary",
+        "Behemoth!",
+        "Club Kid",
+        "Mouse",
+        "Josephine",
+        "28 Years Later: The Bone Temple",
+        "The Drama",
+        "All of a Sudden",
+        "Is God Is",
+        "Backrooms",
+        "Tuner",
+        "Blue Heron",
+        "The History of Concrete",
+        "Musk",
+        "Naza",
+        "Once Upon a Time in Harlem",
+        "Coyote vs Acme",
+        "Iron Boy",
+        "Ray Gunn",
+        "Toy Story 5",
+        "Wildwood",
+        "Fjord",
+        "Possible Love",
+        "Primetime",
+        "Digger",
+        "Dune: Part Three",
+        "The End of Oak Street",
+        "Wuthering Heights",
+        "Spider-Man: Brand New Day",
+        "Disclosure Day"
+      ]
+    },
+    "keywords": [
+      "The Odyssey",
+      "San Diego Film Critics Society",
+      "I Play Rocky",
+      "Wild Horse Nine",
+      "The Invite"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/i-play-rocky.png?fit=1200%2C676&#038;ssl=1",
+        "caption": "The Odyssey Dominates the 2026 San Diego Film Critics Society Nominations",
+        "source": "AwardsWatch"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 16:12:24 +0000"
+  },
+  "cbzeeg": {
+    "id": "cbzeeg",
+    "type": "news",
+    "headline": "Prabhas And Sandeep Reddy Vanga's Cop Drama Spirit Nears Halfway Mark In Production",
+    "dek": "Producer Prabhakar Reddy Vanga provides a fresh production update on the highly anticipated cop actioner Spirit, detailing shooting schedules, natural locations, and an extensive musical lineup.",
+    "body": [
+      {
+        "h": "Production Update And Schedule",
+        "p": [
+          "Filming for the upcoming action drama Spirit is progressing rapidly under the direction of Sandeep Reddy Vanga. According to producer Prabhakar Reddy Vanga, the production unit has finished forty-five percent of its shooting schedule across fifty-three days.",
+          "The remaining production requires an additional sixty to sixty-five days on set. The core team aims to officially wrap up all filming responsibilities by the end of April or sometime in May 2027."
+        ]
+      },
+      {
+        "h": "Shooting On Natural Locations",
+        "p": [
+          "Director Sandeep Reddy Vanga has chosen a grounded aesthetic for the project, favoring authentic outdoor backdrops over massive studio constructions. The production has largely utilized natural and ready locations across India.",
+          "By avoiding elaborate artificial sets, the filmmaker aims to establish a raw and realistic visual tone for the narrative, with only one or two sets constructed for specific sequences."
+        ]
+      },
+      {
+        "h": "A Massive Multi-Composer Musical Team",
+        "p": [
+          "Musical development for the project is advancing alongside the physical production. A unique collaborative approach has brought together six different composers to shape the soundtrack and background score.",
+          "Among the notable contributors is Harshavardhan Rameshwar, who previously worked with the director on Animal. The extensive musical lineup reflects contemporary industry trends in crafting diverse auditory experiences."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast And Character Roles",
+        "p": [
+          "Leading the narrative is actor Prabhas, who steps into the role of a dedicated police officer for the venture. His character forms the core of the intense cop drama.",
+          "The ensemble cast features supporting performances by Triptii Dimri, Vivek Oberoi, and Aishwarya Desai, alongside veteran actress Kanchana in a pivotal role."
+        ]
+      },
+      {
+        "h": "Release Timeline And Theatrical Window",
+        "p": [
+          "The project initially held a theatrical release target of March 5, 2027. However, the release schedule has since been revised.",
+          "The action film is now slated to arrive in theaters worldwide on October 29, 2027, positioning itself squarely within the festive Diwali window."
+        ]
+      },
+      {
+        "h": "Background And Concurrent Projects",
+        "p": [
+          "Production officially commenced when the film went on floors in November 2025, marking the first creative collaboration between Prabhas and director Sandeep Reddy Vanga.",
+          "Alongside his work on this cop drama, Prabhas has also been balancing concurrent commitments, including finishing the final days of production for his separate venture Fauzi."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Prabhakar Reddy Vanga announced that Spirit has completed forty-five percent of its shoot over fifty-three days, utilizing natural outdoor locations across India. The film stars Prabhas as a police officer alongside a multi-composer musical team and is scheduled for a worldwide theatrical release on October 29, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Prabhakar Reddy Vanga is the producer of Spirit.",
+      "Sandeep Reddy Vanga is the director of Spirit.",
+      "The shoot is forty-five percent complete in fifty-three days.",
+      "Another sixty to sixty-five days of filming remain.",
+      "Filming is expected to wrap by the end of April or in May 2027.",
+      "Six composers are working on the album.",
+      "Harshavardhan Rameshwar is one of the composers.",
+      "Spirit went on floors in November 2025.",
+      "Prabhas stars as a police officer.",
+      "Triptii Dimri, Vivek Oberoi, and Aishwarya Desai co-star.",
+      "Kanchana plays a pivotal role.",
+      "The film was first scheduled for March 5, 2027.",
+      "The new release date is October 29, 2027, in the Diwali window."
+    ],
+    "entities": {
+      "people": [
+        "Prabhas",
+        "Sandeep Reddy Vanga",
+        "Prabhakar Reddy Vanga",
+        "Harshavardhan Rameshwar",
+        "Ranbir Kapoor",
+        "Triptii Dimri",
+        "Vivek Oberoi",
+        "Aishwarya Desai",
+        "Kanchana",
+        "Mythri Ravi",
+        "Jr NTR"
+      ],
+      "titles": [
+        "Spirit",
+        "Kabir Singh",
+        "Animal",
+        "The Raja Saab",
+        "Fauzi",
+        "Dragon",
+        "Hanu-Man"
+      ]
+    },
+    "keywords": [
+      "Prabhas Spirit movie",
+      "Sandeep Reddy Vanga Spirit film",
+      "Spirit release date 2027",
+      "Prabhas police officer movie"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/spirit-shoot-prabhas-and-sandeep-reddy-vanga-s-film-nears-completion1797086143.jpg",
+        "caption": "Prabhas And Sandeep Reddy Vanga's Cop Drama Spirit Nears Halfway Mark In Production",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-12T20:08:20+05:30"
   }
 };
