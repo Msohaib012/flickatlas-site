@@ -410215,5 +410215,441 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 09:00:12 GMT"
+  },
+  "1d6jdyu": {
+    "id": "1d6jdyu",
+    "type": "news",
+    "headline": "Bigg Boss 20 Episode 97: Qazi Touqeer Secures First Finalist Spot Amid Controversy",
+    "dek": "Qazi Touqeer claims the season's first finalist position on Bigg Boss 20 following a contentious Ticket to Finale task overseen by Kanika Mann.",
+    "body": [
+      {
+        "h": "The Road to the Finale Begins",
+        "p": [
+          "Episode 97 of Bigg Boss 20 brought a significant turning point to the reality show as the race for the championship officially heated up. Housemates faced a series of high-stakes challenges designed to test their endurance, strategy, and popularity among both peers and the audience. With the grand finale fast approaching, every single move inside the compound now carries immense weight, transforming routine tasks into intense battles for survival.",
+          "The focal point of this episode centered around the coveted Ticket to Finale task, a golden opportunity that guarantees safety from upcoming eliminations and places the winner directly into the final week of the competition. As tension filled the air, contestants knew that securing this advantage would alter the entire dynamic of the game and ease the pressure of the remaining weeks."
+        ]
+      },
+      {
+        "h": "Qazi Touqeer Becomes the First Finalist",
+        "p": [
+          "In a major victory, Qazi Touqeer emerged triumphant from the grueling multi-stage challenge, earning the title of the season's very first official finalist. His journey to the top spot began when fellow inmates voted him the most deserving contestant, granting him a direct entry into the concluding round of the task. He ultimately outlasted his remaining competitors to seal his historic spot in the finale.",
+          "Overwhelmed with joy following the announcement, Qazi celebrated his landmark achievement by dancing to I Am A Rockstar Baby. Expressing gratitude to his supporters, he dedicated his win directly to his dedicated fan base, stating that he truly earned the Ticket to Finale through his perseverance."
+        ]
+      },
+      {
+        "h": "The Elimination Roster",
+        "p": [
+          "The path to the final round required navigating multiple demanding phases that steadily trimmed down the list of hopefuls. Amrapali Dubey and Yung DSA initially competed against one another for the remaining advancement spot, a battle that ultimately ended in Amrapali getting eliminated from that specific race.",
+          "Earlier in the proceedings, an initial buzzer round managed by Arishfa Khan saw ScoutOP hitting the buzzer on behalf of an injured Yung DSA. Yung answered consecutive questions and strategically stacked red blocks against Kanika Mann. This sequence left Kanika with three red blocks, resulting in her elimination from the task and setting up the final three-way contention between Qazi, Yung, and Aamrapali."
+        ]
+      },
+      {
+        "h": "Kanika Mann's Sanchalak Decision Sparks Debate",
+        "p": [
+          "Despite Qazi's celebratory mood, the conclusion of the final ball-drop round generated immediate friction and dissent within the household. According to broadcast clips, Qazi's ball appeared to drop before Yung's, yet Kanika Mann, acting as the sanchalak, declared Qazi the winner of the round.",
+          "This ruling instantly triggered intense arguments among the participants. Several housemates questioned the fairness of the judgment, arguing that the visual evidence suggested a different outcome and pointing out potential flaws in how the rules were applied."
+        ]
+      },
+      {
+        "h": "Yung DSA and Aamrapali Voice Frustration",
+        "p": [
+          "The controversial verdict hit Yung DSA particularly hard, leaving him visibly devastated and in tears following the defeat. Both Yung and Aamrapali openly labeled the final outcome unfair, echoing the grievances of viewers who watched the disputed ball-drop sequence unfold on screen.",
+          "The friction was further amplified by prior events in the game, specifically the buzzer round where Yung had actively targeted Kanika. This history prompted speculation and questioning from housemates and audiences regarding whether personal rivalries played a role in the sanchalak's contentious decision."
+        ]
+      },
+      {
+        "h": "Looking Ahead to the Grand Finale",
+        "p": [
+          "As the dust settles on Episode 97, the atmosphere inside the Bigg Boss house remains tense with alliances shifting and rivalries deepening. With Qazi Touqeer safely occupying the first finalist seat, the remaining contestants face mounting pressure to secure their own spots in the final week.",
+          "Fans can catch all the unfolding drama leading up to the climax when the Bigg Boss 20 grand finale airs on December 20, broadcasting on Colors TV and streaming on JioHotstar."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "In Bigg Boss 20 Episode 97, Qazi Touqeer won the Ticket to Finale task to become the season's first official finalist. His victory sparked controversy after sanchalak Kanika Mann declared him the winner in a disputed ball-drop round against Yung DSA, leading Yung and Aamrapali to call the result unfair. The grand finale of the season is scheduled for December 20 on JioHotstar and Colors TV."
+        ]
+      }
+    ],
+    "facts": [
+      "Qazi Touqeer became the first finalist of Bigg Boss 20.",
+      "Kanika Mann served as the sanchalak for the Ticket to Finale task.",
+      "Arishfa Khan was the sanchalak in an earlier buzzer round.",
+      "ScoutOP hit the buzzer on behalf of an injured Yung DSA.",
+      "Kanika Mann ended up with three red blocks and was eliminated from the task.",
+      "Aamrapali Dubey was eliminated before the final round.",
+      "The Bigg Boss 20 grand finale airs on December 20 on JioHotstar and Colors TV."
+    ],
+    "entities": {
+      "people": [
+        "Qazi Touqeer",
+        "Yung DSA",
+        "Kanika Mann",
+        "Arishfa Khan",
+        "ScoutOP",
+        "Aamrapali Dubey"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Qazi Touqeer",
+      "Yung DSA",
+      "Kanika Mann",
+      "Ticket to Finale"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156656604,thumbsize-186039,width-1280,height-720,resizemode-75/156656604.jpg",
+        "caption": "Bigg Boss 20 Episode 97: Qazi Touqeer Secures First Finalist Spot Amid Controversy",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T10:51:58Z"
+  },
+  "17vnob6": {
+    "id": "17vnob6",
+    "type": "news",
+    "headline": "Free League Announces Invincible: The Flaxan Foothold Tabletop RPG Adventure",
+    "dek": "The expanding tabletop roleplaying universe of Invincible welcomes a brand-new three-act adventure centering on the interdimensional Flaxans, slated for release in 2027.",
+    "body": [
+      {
+        "h": "Expansion of the Tabletop Universe",
+        "p": [
+          "Free League Publishing has officially unveiled its newest project set within the popular superhero universe, expanding its line of tabletop roleplaying materials. The upcoming release titled Invincible: The Flaxan Foothold invites participants to dive into an entirely fresh narrative involving one of the franchise's earliest recurring threats.",
+          "The announcement highlights the publisher's continued dedication to bringing the animated and comic book property to tabletop gaming tables. Fans looking to secure their copies can place pre-orders through the official online store ahead of the physical launch."
+        ]
+      },
+      {
+        "h": "Release Timeline and Early PDF Access",
+        "p": [
+          "The physical boxed set is officially scheduled to hit shelves in the second quarter of 2027. However, enthusiasts do not have to wait until next year to experience the story.",
+          "Customers who choose to pre-order directly from Free League receive immediate access to a digital PDF version of the adventure. This allows gaming groups to begin their campaigns right away."
+        ]
+      },
+      {
+        "h": "Adventure Structure and Gameplay",
+        "p": [
+          "Designed specifically for a group consisting of three to five players alongside a Gamemaster, The Flaxan Foothold functions as a complete three-act campaign. The experience is structured to take approximately two or three sessions to finish.",
+          "The plot kicks off with a familiar scenario involving a Flaxan invasion on Earth. As participants progress, they uncover a much larger and more dangerous threat lurking beneath the city streets."
+        ]
+      },
+      {
+        "h": "Included Characters and Components",
+        "p": [
+          "The boxed set comes fully equipped with ready-to-play materials to ensure groups can dive straight into the action. The package includes five pre-generated superhero character sheets featuring established heroes such as Dupli-Kate, Shrinking Ray, Bolt, Black Samson, and Claire Voyant.",
+          "In addition to the character sheets, physical contents feature a three-act adventure booklet, illustrated cardboard tokens and standees representing both heroes and enemies, custom cards with social encounter prompts, and a double-sided 34-by-22-inch action map."
+        ]
+      },
+      {
+        "h": "Expanding the Cityscape",
+        "p": [
+          "The downtown cityscape map included in the new expansion serves a dual purpose for veteran players. It physically extends the existing city map that originally shipped with the Invincible – Superhero Roleplaying Starter Set.",
+          "This addition grants returning gaming groups significantly more territory to explore, bridging the new narrative with previous gameplay materials released by the publisher."
+        ]
+      },
+      {
+        "h": "Requirements and Core Rules",
+        "p": [
+          "To properly run The Flaxan Foothold, participants will need either the Core Rulebook or the Starter Set. The Starter Set itself features an introductory adventure titled Metro Mayhem.",
+          "The broader tabletop system gives participants freedom beyond Mark Grayson's established television or comic narrative, offering flexible character creation with nearly 70 different powers, campaign tools, and solo play provisions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Free League Publishing has announced that Invincible: The Flaxan Foothold will officially release in the second quarter of 2027 as a three-act tabletop RPG adventure. Pre-orders are currently open with immediate PDF access granted to buyers, allowing groups to play using pre-generated heroes like Dupli-Kate and Black Samson."
+        ]
+      }
+    ],
+    "facts": [
+      "Invincible: The Flaxan Foothold officially releases in the second quarter of 2027.",
+      "The tabletop adventure is published by Free League Publishing.",
+      "The campaign is designed for three to five players and a Gamemaster.",
+      "The adventure takes approximately two or three sessions to complete.",
+      "Included pre-generated characters are Dupli-Kate, Shrinking Ray, Bolt, Black Samson, and Claire Voyant.",
+      "The boxed set includes a double-sided 34-by-22-inch action map."
+    ],
+    "entities": {
+      "people": [
+        "Nicholas Becher",
+        "Robert Kirkman",
+        "Mark Grayson",
+        "Steven Yeun",
+        "Sandra Oh",
+        "J.K. Simmons",
+        "Gillian Jacobs",
+        "Andrew Rannells"
+      ],
+      "titles": [
+        "Invincible",
+        "Invincible: The Flaxan Foothold",
+        "Invincible – Superhero Roleplaying Starter Set",
+        "Metro Mayhem",
+        "Invincible: Guarding the Globe",
+        "Clair Obscur",
+        "Civ",
+        "Elden Ring",
+        "Halo 2",
+        "Harry Potter: Norbert’s Transport",
+        "Game Of Thrones: Kingsroad"
+      ]
+    },
+    "keywords": [
+      "Invincible The Flaxan Foothold",
+      "Free League Invincible RPG",
+      "Invincible tabletop roleplaying",
+      "The Flaxan Foothold release date"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/invincible-flaxan-cover-art.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Free League Announces Invincible: The Flaxan Foothold Tabletop RPG Adventure",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 09:00:18 GMT"
+  },
+  "12r40er": {
+    "id": "12r40er",
+    "type": "news",
+    "headline": "France's Lumiere Awards: 'La Gradiva' and 'De Gaulle' Lead Nominations",
+    "dek": "Marine Atlan's feature debut La Gradiva and Antonin Baudry's historical epic De Gaulle have taken the lead in nominations for the 32nd Lumiere Awards, setting the stage for the French film awards season.",
+    "body": [
+      {
+        "h": "Lumiere Awards Kick Off French Film Season",
+        "p": [
+          "The prestigious Lumiere Awards have officially announced their nominations for their 32nd edition, setting the stage for the beginning of the French film awards season. Voted on by international film journalists hailing from thirty-two countries, these honors serve as France's equivalent to the Golden Globes and build immense anticipation in the months leading up to the César Awards ceremony.",
+          "This year's race is headlined by two distinct and acclaimed cinematic projects that have captured the attention of critics worldwide. As the official kickoff event for French cinema recognition, the nominees reflect a diverse and powerful array of storytelling ranging from intimate character studies to sweeping historical dramas."
+        ]
+      },
+      {
+        "h": "Frontrunners 'La Gradiva' and 'De Gaulle'",
+        "p": [
+          "Marine Atlan's feature directorial debut La Gradiva has emerged as a powerhouse, securing an impressive seven nominations. Following its recognition with the Grand Prize at Cannes' Critics' Week, the coming-of-age feature has continued to make major waves internationally, including multiple recognitions and a breakthrough director win at the Gotham Awards.",
+          "Meanwhile, Antonin Baudry's historical epic De Gaulle follows closely behind with six nominations. The film anchors its narrative around the heroic French General who successfully rallied the French Resistance during World War II, resonating deeply with voters through its grand scale and powerful historical performances."
+        ]
+      },
+      {
+        "h": "Strong Contenders in the Best Film Category",
+        "p": [
+          "The race for the coveted best film prize features several critically acclaimed cinematic achievements that have defined the year in cinema. De Gaulle and La Gradiva face formidable competition from Emmanuel Marre's A Man of His Time, Ryusuke Hamaguchi's All of a Sudden, and Stéphane Brizé's Un Bon Petit Soldat, with each of these three runner-up titles securing five nominations overall.",
+          "Rounding out the stellar lineup in the best film category is Arthur Harari's gripping feature The Unknown, which features a standout starring performance by renowned French star Léa Seydoux. Meanwhile, Pierre Le Gall's feature debut Du Fioul dans les Artères also made a strong impression by picking up four nominations across multiple categories."
+        ]
+      },
+      {
+        "h": "Star-Studded Acting Categories",
+        "p": [
+          "The best actress race showcases some of the most celebrated talents across Europe in fierce competition. Nominees include Leïla Bekhti for Changer l'Eau des Fleurs, Léa Drucker for La Vie d'une Femme, Virginie Efira for All of a Sudden, Adèle Exarchopoulos for Garance, and Alba Rohrwacher for Un Bon Petit Soldat.",
+          "On the male side, the best actor nominees highlight remarkable character work across diverse genres. The category features Simon Abkarian for De Gaulle, Swann Arlaud for À Pied d'Œuvre, Bastien Bouillon for Notre Salut, Reda Kateb for L'Affaire Bojarski, and Alexis Manenti for Du Fioul dans les Artères."
+        ]
+      },
+      {
+        "h": "International Co-Productions and Global Auteurs",
+        "p": [
+          "The international co-production category brings together some of world cinema's most revered auteurs in a single slate. Contenders include Cristian Mungiu with his Cannes Palme d'Or-winning film Fjord, Lukas Dhont with Les Braves, and Andrey Zvyagintsev with his Cannes Grand Prize-winning Russian-language feature Minotaur.",
+          "Rounding out this global lineup are Ildikó Enyedi's Silent Friend and Rafiki Fariala's Congo Boy, the latter of which also secured a prize at Cannes in the Un Certain Regard section. Despite being selected as France's official Oscar submission, Zvyagintsev's Minotaur competes within this specific international co-production bracket due to eligibility guidelines."
+        ]
+      },
+      {
+        "h": "Ceremony Details and Strict Eligibility Rules",
+        "p": [
+          "The 32nd Lumiere Awards ceremony is scheduled to take place on January 25 at the Théâtre du Rond-Point located in Paris. The event will bring together the brightest stars of European cinema to celebrate the finest achievements of the past year of filmmaking.",
+          "Unlike some more lenient international counterparts, the Lumieres enforce strict eligibility rules for contenders. Majority French productions must fulfill at least two out of four specific criteria regarding cast and director nationality, shooting location, and primary language, while separate rules apply to qualifying international co-productions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marine Atlan's feature debut La Gradiva and Antonin Baudry's historical epic De Gaulle lead the nominations for the 32nd Lumiere Awards with seven and six nods respectively. Voted on by international journalists from thirty-two countries, the ceremony will take place on January 25 at the Théâtre du Rond-Point in Paris to kick off the French film awards season."
+        ]
+      }
+    ],
+    "facts": [
+      "The 32nd Lumiere Awards ceremony will take place on January 25 at the Théâtre du Rond-Point in Paris.",
+      "La Gradiva received seven nominations, leading the field.",
+      "De Gaulle received six nominations.",
+      "A Man of His Time, All of a Sudden, and Un Bon Petit Soldat received five nominations each.",
+      "The awards are voted on by international film journalists from 32 countries."
+    ],
+    "entities": {
+      "people": [
+        "Marine Atlan",
+        "Antonin Baudry",
+        "Emmanuel Marre",
+        "Ryusuke Hamaguchi",
+        "Stéphane Brizé",
+        "Arthur Harari",
+        "Léa Seydoux",
+        "Pierre Le Gall",
+        "Leïla Bekhti",
+        "Léa Drucker",
+        "Virginie Efira",
+        "Adèle Exarchopoulos",
+        "Alba Rohrwacher",
+        "Tao Okamoto",
+        "Marie Kreutzer",
+        "Simon Abkarian",
+        "Swann Arlaud",
+        "Bastien Bouillon",
+        "Reda Kateb",
+        "Alexis Manenti",
+        "Cristian Mungiu",
+        "Lukas Dhont",
+        "Andrey Zvyagintsev",
+        "Ildikó Enyedi",
+        "Rafiki Fariala",
+        "Raoul Peck",
+        "Louis Clichy",
+        "Sébastien Laudenbach",
+        "Phuong Mai Nguyen",
+        "Momoko Seto"
+      ],
+      "titles": [
+        "La Gradiva",
+        "De Gaulle",
+        "A Man of His Time",
+        "All of a Sudden",
+        "Un Bon Petit Soldat",
+        "The Unknown",
+        "Du Fioul dans les Artères",
+        "Changer l'Eau des Fleurs",
+        "La Vie d'une Femme",
+        "Garance",
+        "Gentle Monster",
+        "La Bataille de Gaulle",
+        "Notre Salut",
+        "À Pied d'Œuvre",
+        "L'Affaire Bojarski",
+        "Fjord",
+        "Les Braves",
+        "Minotaur",
+        "Silent Friend",
+        "Congo Boy",
+        "Orwell: 2 + 2 = 5",
+        "Iron Boy",
+        "Carmen, l'Oiseau Rebelle",
+        "In Waves",
+        "Planètes"
+      ]
+    },
+    "keywords": [
+      "La Gradiva",
+      "De Gaulle",
+      "Lumiere Awards",
+      "Marine Atlan",
+      "Antonin Baudry"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/09/La-Gradiva-┬⌐-Films-du-poisson-Bibi-Film-TV-Arte-France-Cinema.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "France's Lumiere Awards: 'La Gradiva' and 'De Gaulle' Lead Nominations",
+        "source": "Variety"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 09:26:46 +0000"
+  },
+  "16gfy8i": {
+    "id": "16gfy8i",
+    "type": "news",
+    "headline": "Ali Fazal Earns Best Actor Critics Nomination at Filmfare OTT Awards 2026 for Raakh",
+    "dek": "Actor Ali Fazal expresses his appreciation and sense of validation following his Best Actor Male Critics nomination for the Prime Video series Raakh.",
+    "body": [
+      {
+        "h": "The Nomination and Initial Reaction",
+        "p": [
+          "Actor Ali Fazal has secured a nomination in the Best Actor Male Critics Drama Series category at the Aspect Filmfare OTT Awards 2026. The recognition comes for his compelling lead performance in the streaming crime thriller Raakh.",
+          "Reacting to the announcement, Fazal expressed gratitude and a strong sense of validation. He noted that the honor feels particularly special given the high volume of exceptional performances delivered across the entertainment landscape during the year."
+        ]
+      },
+      {
+        "h": "The Value of Audience and Critical Recognition",
+        "p": [
+          "Discussing the acknowledgment of his work, the actor highlighted the importance of both audience reception and critical evaluation. He emphasized that understanding how viewers and critics respond to a performance is crucial for an artist.",
+          "For Fazal, knowing that his efforts have successfully reached the audience provides a necessary measure of his work's impact, helping performers gauge what resonates with the public."
+        ]
+      },
+      {
+        "h": "Drawing Factors and Social Relevance",
+        "p": [
+          "When considering the project, Fazal pointed directly to the script and narrative structure as his primary reasons for joining. However, it was the enduring societal relevance of the plot that cemented his decision.",
+          "The actor underscored that the themes explored in the series remain applicable to contemporary reality, making the storytelling an urgent and necessary endeavor."
+        ]
+      },
+      {
+        "h": "Character Preparation and Collaboration",
+        "p": [
+          "Stepping into his role required a mindset focused on unlearning past habits to acquire new techniques. Fazal credited the extensive collaborative effort involving the creative team, directors, writers, and studio personnel in shaping his character.",
+          "He specifically acknowledged various departments, including costume designers and heads of departments, noting that their collective contributions were instrumental in building his intricate character."
+        ]
+      },
+      {
+        "h": "Category Competitors and Nominees",
+        "p": [
+          "Fazal faces notable competition in the Best Actor Male Series Critics Drama category. Fellow nominees include Barun Sobti for Kohrra Season 2 and Emraan Hashmi for Taskaree.",
+          "The remaining nominees in the category feature Mohammed Zeeshan Ayyub for Real Kashmir Football Club, Sunny Hinduja for Saare Jahan Se Accha, and Vineet Kumar Singh for Hello Bachhon."
+        ]
+      },
+      {
+        "h": "Overview of Raakh",
+        "p": [
+          "Raakh is a Hindi-language crime thriller series streaming on Prime Video. Set in Delhi in the year 1978, the eight-episode narrative draws inspiration from the historical Ranga-Billa case.",
+          "The plot centers on Sub-Inspector Jayprakash Jatav, portrayed by Ali Fazal, as he spearheads an intense investigation following the disappearance of siblings Suman and Sahil Arora. The series is created by Anusha Nandakumar and Sandeep Saket, and co-directed by Prosit Roy alongside the creators, while also featuring Sonali Bendre as Mona Arora."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ali Fazal has received a Best Actor Critics nomination at the Aspect Filmfare OTT Awards 2026 for his performance as Sub-Inspector Jayprakash Jatav in the Prime Video crime thriller series Raakh. The actor expressed gratitude for the recognition while highlighting the socially relevant themes of the 1978 Delhi-set show."
+        ]
+      }
+    ],
+    "facts": [
+      "Ali Fazal received a Best Actor Male Critics Drama Series nomination at the Aspect Filmfare OTT Awards 2026.",
+      "Raakh is a 2026 Hindi-language crime thriller series streaming on Prime Video.",
+      "The series is set in 1978 Delhi and consists of eight episodes.",
+      "The plot follows Sub-Inspector Jayprakash Jatav investigating the disappearance of siblings Suman and Sahil Arora.",
+      "Raakh was created by Anusha Nandakumar and Sandeep Saket, and directed by Prosit Roy alongside the creators.",
+      "Other nominees in the category include Barun Sobti, Emraan Hashmi, Mohammed Zeeshan Ayyub, Sunny Hinduja, and Vineet Kumar Singh."
+    ],
+    "entities": {
+      "people": [
+        "Ali Fazal",
+        "Arpita Sarkar",
+        "Barun Sobti",
+        "Emraan Hashmi",
+        "Mohammed Zeeshan Ayyub",
+        "Sunny Hinduja",
+        "Vineet Kumar Singh",
+        "Anusha Nandakumar",
+        "Sandeep Saket",
+        "Prosit Roy",
+        "Sonali Bendre"
+      ],
+      "titles": [
+        "Raakh",
+        "Kohrra: Season 2",
+        "Taskaree",
+        "Real Kashmir Football Club",
+        "Saare Jahan Se Accha",
+        "Hello Bachhon"
+      ]
+    },
+    "keywords": [
+      "Ali Fazal Raakh",
+      "Filmfare OTT Awards 2026",
+      "Raakh web series",
+      "Ali Fazal Best Actor nomination"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156655917,thumbsize-129587,width-1280,height-720,resizemode-75/156655917.jpg",
+        "caption": "Ali Fazal Earns Best Actor Critics Nomination at Filmfare OTT Awards 2026 for Raakh",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T10:51:58Z"
   }
 };
