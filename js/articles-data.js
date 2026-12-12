@@ -408270,5 +408270,402 @@ window.FA_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-12T04:51:50Z"
+  },
+  "sa2487": {
+    "id": "sa2487",
+    "type": "news",
+    "headline": "Avengers Doomsday Recovers Entire $400 Million Budget Before Release, Breaks Dhurandhar 2 Record For Advance Booking In India",
+    "dek": "Advance bookings for Avengers Doomsday are breaking records worldwide, including in India, where the film is beating pan-India blockbusters.",
+    "body": [
+      {
+        "h": "Global Box Office Phenomenon",
+        "p": [
+          "The latest instalment in the Marvel Cinematic Universe is charting a course toward a historic theatrical debut, setting unprecedented benchmarks across the globe. Pre-sale figures indicate an extraordinary level of viewer anticipation, positioning the feature for what could be the most lucrative opening weekend in cinema history.",
+          "As the theatrical rollout approaches its final week, global tracking data confirms that the superhero epic has accumulated an astonishing amount in advance ticket sales, marking a first for any motion picture."
+        ]
+      },
+      {
+        "h": "Budget Recouped Prior to Premiere",
+        "p": [
+          "Staggered global pre-sales commenced nearly a month prior to the official premiere, with major territories such as India, China, the UK, and Australia driving substantial numbers. North American markets also anticipate record-breaking weekend revenues upon the film's arrival.",
+          "Having achieved a massive pre-sale gross by December 10, the production successfully cleared its entire reported production expenditure before opening in theaters. Trade analysts project that the feature will comfortably surpass its break-even threshold during its initial weekend run."
+        ]
+      },
+      {
+        "h": "Milestone Pre-Sales in India",
+        "p": [
+          "Ticket sales for the multi-verse epic commenced at midnight in India, resulting in immediate sell-outs for multiple opening-day screenings. The momentum sustained itself over a multi-week window leading up to the theatrical debut.",
+          "By Saturday, December 12, advance collections crossed a major milestone in the region without utilizing paid previews, establishing a new benchmark for ticket pre-sales in the country."
+        ]
+      },
+      {
+        "h": "Surpassing Previous Domestic Records",
+        "p": [
+          "The Marvel release officially eclipsed the previous high-water mark established earlier in the year by the Aditya Dhar production. That previous record-holder had accumulated significant pre-release figures including paid previews.",
+          "In contrast, the MCU blockbuster surpassed that milestone entirely through standard advance ticketing, alongside selling millions of individual passes across the territory."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Direction",
+        "p": [
+          "Helmed by directors Anthony and Joe Russo, the feature brings together an expansive ensemble cast featuring numerous prominent performers from across different franchises and universes. Characters from three distinct realities converge to face a formidable existential antagonist.",
+          "This project marks the first ensemble team-up film for the franchise since a major milestone release in 2019, bringing back numerous iconic heroes and expanding the overarching narrative arc."
+        ]
+      },
+      {
+        "h": "Upcoming Release Schedule",
+        "p": [
+          "The worldwide theatrical debut is scheduled for December 18, coinciding with the launch of another major sci-fi franchise entry from Warner Bros. in a box-office clash dubbed by observers.",
+          "Audiences in India will receive access to the film a day ahead of the global schedule, experiencing the multi-verse collision event starting on December 17."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The upcoming Marvel Cinematic Universe feature has generated unprecedented pre-sale revenue globally and broken domestic advance booking milestones in India ahead of its scheduled December release. The production has successfully recouped its entire production budget through ticket pre-sales alone prior to hitting cinemas worldwide."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers Doomsday budget is $400 million",
+      "Avengers Doomsday grossed $400 million in advance bookings by December 10",
+      "Advance bookings opened on November 17",
+      "India advance bookings crossed 150 crore gross by Saturday, December 12",
+      "Dhurandhar The Revenge managed 148 crore in pre-sales including 43 crore for paid previews",
+      "Avengers Doomsday sold over 3 million tickets in India",
+      "Release date is December 18 globally and December 17 in India"
+    ],
+    "entities": {
+      "people": [
+        "Abhimanyu Mathur",
+        "Anthony Russo",
+        "Joe Russo",
+        "Aditya Dhar",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach",
+        "Wyatt Russell",
+        "Channing Tatum",
+        "Simu Liu",
+        "Ian McKellen",
+        "Hayley Atwell",
+        "Tom Hiddleston",
+        "James Marsden",
+        "Patrick Stewart",
+        "Joseph Quinn",
+        "Sebastian Stan",
+        "David Harbour",
+        "Letitia Wright",
+        "Lewis Pullman",
+        "Kelsey Grammer",
+        "Kathryn Newton",
+        "Danny Ramirez",
+        "Winston Duke",
+        "Alan Cumming",
+        "Hannah John-Kamen",
+        "Rebecca Romijn",
+        "Mabel Cadena",
+        "Tenoch Huerta Mejia"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Dhurandhar The Revenge",
+        "Dune",
+        "Endgame"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday budget",
+      "Avengers Doomsday India box office",
+      "Dhurandhar The Revenge record"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/12/1600x900/logo/Hemsworth_Doomsday_179_1797049002524_UQqL_1797049002772_54uT_5f706a44-4880-476b-90a7-bf402784d51b_o7yT.png",
+        "caption": "Avengers Doomsday Recovers Entire $400 Million Budget Before Release, Breaks Dhurandhar 2 Record For Advance Booking In ",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 10:04:42 +0530"
+  },
+  "7q7glp": {
+    "id": "7q7glp",
+    "type": "news",
+    "headline": "Brandon Sanderson's Elantris Officially Returns In 2028 With New Sourcebook",
+    "dek": "Brotherwise Games has announced the Elantris Sourcebook for Brandon Sanderson's Cosmere Roleplaying Game, slated for a Q4 2028 release.",
+    "body": [
+      {
+        "h": "Introduction to the Return of Elantris",
+        "p": [
+          "Longtime fans of Brandon Sanderson's expansive Cosmere universe are set to revisit the world that started it all. Originally published in 2005, the debut novel remains a fan-favorite standalone release that introduced readers to intricate magic systems and complex political and religious frameworks.",
+          "While Sanderson has frequently teased a return to this fictional setting over the years, conflicting commitments to massive series like Mistborn and The Stormlight Archive delayed those plans. Now, a formal announcement has confirmed that a new official return is officially scheduled for 2028."
+        ]
+      },
+      {
+        "h": "Dragonsteel Nexus Announcement",
+        "p": [
+          "The major reveal took place during the State of Games in the Cosmere panel at the Dragonsteel Nexus 2026 event. During the presentation, Brotherwise Games and Dragonsteel outlined their extensive roadmap for the tabletop roleplaying game over the coming years.",
+          "The upcoming title has been officially designated as the Elantris Sourcebook for Brandon Sanderson's Cosmere Roleplaying Game. Current projections place the retail release window in the fourth quarter of 2028."
+        ]
+      },
+      {
+        "h": "Expansion of the Cosmere RPG Franchise",
+        "p": [
+          "This upcoming project marks a significant milestone for the tabletop RPG franchise, which debuted with The Stormlight Archive campaign setting in October 2025. The game expanded further into the world of Mistborn in November 2026.",
+          "Created in active partnership with Brandon Sanderson and Dragonsteel, the system enables players to generate custom characters and embark on unique narrative adventures within the interconnected fantasy universe."
+        ]
+      },
+      {
+        "h": "Development and Secret Play-Testing",
+        "p": [
+          "Behind the scenes, the project has reportedly been in development for quite some time. A crowdfunding campaign update revealed that the production team secretly conducted play-testing for six months under the working codename Project Golden.",
+          "The sourcebook will incorporate a substantial volume of fresh lore centered around the planet of Sel. It will also outline specific character progression paths for at least four distinct magic systems native to the world."
+        ]
+      },
+      {
+        "h": "Magic Systems and Lore on Sel",
+        "p": [
+          "Players and readers can expect rules and details for AonDor, the symbol-driven magic central to Elantris, alongside ChayShan, which relies on physical movements. The book will also feature Forgery from the Hugo Award-winning novella The Emperor's Soul, plus Apothecary and a newly teased, mysterious magic form called Veneration.",
+          "These additions provide deeper mechanical and narrative context to an area of the universe that has seen limited exploration within the author's published prose fiction thus far."
+        ]
+      },
+      {
+        "h": "Publishing Details and Future Handbooks",
+        "p": [
+          "The sourcebook is set to launch under Brotherwise's newly established Worldhopper banner. This imprint is specifically dedicated to tabletop RPG expansions that venture beyond the worlds of Roshar and Scadrial.",
+          "Furthermore, the book will maintain full compatibility with the upcoming Worldhopper Handbook. That separate manual is scheduled to launch via its own crowdfunding campaign in 2029, introducing mechanics for cross-world travel and combining Invested Arts."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Brotherwise Games announced the upcoming Elantris Sourcebook for Brandon Sanderson's Cosmere Roleplaying Game during the Dragonsteel Nexus 2026 event, with a retail release planned for late 2028. Developed under the codename Project Golden, the sourcebook will introduce new lore and magic systems for the planet of Sel under the publisher's Worldhopper banner."
+        ]
+      }
+    ],
+    "facts": [
+      "Brandon Sanderson's Elantris was originally published in 2005.",
+      "The Elantris Sourcebook was announced at Dragonsteel Nexus 2026 during the State of Games in the Cosmere panel.",
+      "Brotherwise Games is slating the retail release for the fourth quarter of 2028.",
+      "The tabletop RPG launched with The Stormlight Archive campaign setting on October 29, 2025.",
+      "The Mistborn campaign setting expanded into the RPG in November 2026.",
+      "The sourcebook was play-tested secretly for six months under the codename Project Golden.",
+      "The Worldhopper Handbook is scheduled for a crowdfunding campaign in 2029."
+    ],
+    "entities": {
+      "people": [
+        "Brandon Sanderson",
+        "Nicholas Becher",
+        "Andrew Fischer",
+        "Michael Whelan"
+      ],
+      "titles": [
+        "Elantris",
+        "Mistborn",
+        "The Stormlight Archive",
+        "The Emperor's Soul",
+        "Worldhopper Handbook",
+        "Elantris Sourcebook",
+        "Cosmere Roleplaying Game"
+      ]
+    },
+    "keywords": [
+      "Elantris Sourcebook",
+      "Brandon Sanderson Cosmere RPG",
+      "Brotherwise Games",
+      "Dragonsteel Nexus 2026"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sanderson-elantris-cover.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Brandon Sanderson's Elantris Officially Returns In 2028 With New Sourcebook",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 05:00:18 GMT"
+  },
+  "lolb6z": {
+    "id": "lolb6z",
+    "type": "news",
+    "headline": "Cher Withdraws Conservatorship Petition for Son Elijah Blue Allman",
+    "dek": "The music icon has dropped her legal bid to control her son's estate, citing ongoing proceedings in New Hampshire.",
+    "body": [
+      {
+        "h": "The Withdrawal of the Petition",
+        "p": [
+          "Music legend Cher has officially chosen to withdraw her request for a conservatorship regarding her son, Elijah Blue Allman. Legal documents obtained recently reveal that the 80-year-old entertainer decided to step back from the court proceedings.",
+          "The decision to dismiss the petition was made without prejudice. This legal status means that the door remains open for the iconic singer to potentially refile the petition at a later date should circumstances change."
+        ]
+      },
+      {
+        "h": "Reasons Behind the Legal Shift",
+        "p": [
+          "According to court paperwork, the move became necessary due to existing guardianship proceedings taking place in New Hampshire. These concurrent matters rendered the current effort to establish a financial conservatorship moot.",
+          "The situation surrounding the family has involved complex legal dynamics across state lines, prompting adjustments in how the ongoing family matters are handled in court."
+        ]
+      },
+      {
+        "h": "Initial Filings and Allegations",
+        "p": [
+          "Back in April 2026, the celebrated artist had originally sought legal control over her son's estate. At that time, court filings described him as being gravely disabled and struggling deeply with severe drug dependency.",
+          "The earlier documentation also claimed that any funds he received were quickly funneled into substances, luxury hotels, and private car services. Furthermore, the filings noted substantial financial liabilities, including more than $200,000 owed in back taxes and spousal support obligations to his former wife, Marieangela King."
+        ]
+      },
+      {
+        "h": "Current Status of Elijah Blue Allman",
+        "p": [
+          "Elijah Blue Allman, who is 50 years old, is presently held in custody at a psychiatric hospital located in New Hampshire. He is facing a series of criminal charges stemming from two separate legal cases within the state.",
+          "Prior to these developments, the estate had explored alternative arrangements, suggesting that his half-brothers, Chaz Bono and Devon Allman, be appointed as co-guardians to help manage his affairs."
+        ]
+      },
+      {
+        "h": "History of Family Court Actions",
+        "p": [
+          "This year's legal efforts were not the first time the music superstar attempted to secure a conservatorship. In late 2023, she pursued a similar path to gain authority over his financial decisions.",
+          "During that earlier filing, her son contested the measure publicly, arguing that judicial intervention into his finances was entirely unnecessary at the time."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Cher has withdrawn her conservatorship petition regarding her son Elijah Blue Allman because of ongoing guardianship proceedings in New Hampshire. The 80-year-old music icon originally filed the petition in April 2026 citing severe drug dependency and financial troubles, but the current case was dismissed without prejudice while he remains in a New Hampshire psychiatric hospital facing criminal charges."
+        ]
+      }
+    ],
+    "facts": [
+      "Cher is 80 years old.",
+      "Elijah Blue Allman is 50 years old.",
+      "Cher filed for conservatorship in April 2026.",
+      "The petition was dropped in December 2026.",
+      "Elijah Blue Allman owes over $200,000 in taxes and spousal support to Marieangela King.",
+      "Elijah Blue Allman was arrested in New Hampshire in February 2026.",
+      "Cher previously filed for a conservatorship in late 2023.",
+      "Chaz Bono and Devon Allman are Elijah Blue Allman's half-brothers."
+    ],
+    "entities": {
+      "people": [
+        "Cher",
+        "Elijah Blue Allman",
+        "Marieangela King",
+        "Chaz Bono",
+        "Devon Allman"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Cher Elijah Blue Allman",
+      "Cher conservatorship petition",
+      "Elijah Blue Allman New Hampshire",
+      "Marieangela King spousal support"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/cher-drops-petition-son-conservatorship.jpg",
+        "caption": "Cher Withdraws Conservatorship Petition for Son Elijah Blue Allman",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 04:19:18 +0000"
+  },
+  "z164x7": {
+    "id": "z164x7",
+    "type": "news",
+    "headline": "Chris Hemsworth Met SS Rajamouli and Proposed a Collaboration After Being Amazed by RRR",
+    "dek": "The Hollywood actor expressed his admiration for the Indian filmmaker's distinct storytelling and style during a recent interview.",
+    "body": [
+      {
+        "h": "An Unexpected Encounter",
+        "p": [
+          "Hollywood star Chris Hemsworth recently disclosed that he has previously sat down with prominent Indian director SS Rajamouli to discuss a potential partnership. The actor, who is gearing up for his upcoming cinematic release, shared that he directly pitched a collaboration to the director after experiencing his work.",
+          "Hemsworth noted that their interaction took place following his viewing of the blockbuster feature RRR, which completely transformed his perspective on contemporary action cinema."
+        ]
+      },
+      {
+        "h": "Captivated by RRR",
+        "p": [
+          "The Thor actor admitted that the sheer magnitude of RRR left him utterly astounded. He praised the director's unique approach to crafting massive cinematic experiences that break away from conventional formulas.",
+          "Instead of just focusing on scale, Hemsworth highlighted how the filmmaker successfully weaves together distinct genres, deep emotional beats, and larger-than-life personas within a single narrative framework."
+        ]
+      },
+      {
+        "h": "A Unique Filmmaking Style",
+        "p": [
+          "In his discussion with India Today, the Marvel actor emphasized his deep appreciation for the vibrant world-building present in Rajamouli's motion pictures. He pointed out the distinct use of vivid colors, immersive soundscapes, and visual experiences.",
+          "He further remarked that these movies feature characters rich in wisdom, affection, and optimism, turning the viewing experience into an emotional rollercoaster that offers a refreshing alternative to standard Hollywood sensibilities."
+        ]
+      },
+      {
+        "h": "Future Projects for the Directors",
+        "p": [
+          "Following the tremendous international breakthrough of RRR, speculations circulated regarding whether SS Rajamouli would transition to directing major Hollywood features. However, the filmmaker chose to anchor his next project firmly within India.",
+          "His upcoming venture, titled Varanasi, features notable actors such as Mahesh Babu, Prithviraj Sukumaran, and Priyanka Chopra, with a worldwide theatrical launch slated for April 7."
+        ]
+      },
+      {
+        "h": "Avengers: Doomsday Release Details",
+        "p": [
+          "Meanwhile, Chris Hemsworth is preparing for the imminent theatrical debut of Avengers: Doomsday, where he once again portrays the iconic superhero Thor. Directed by Anthony and Joe Russo, the film features Robert Downey Jr. as Doctor Doom.",
+          "The multi-lingual project is set to hit Indian screens on December 17, arriving a full day ahead of its official premiere in the United States."
+        ]
+      },
+      {
+        "h": "Shattering Advance Booking Records",
+        "p": [
+          "Ahead of its theatrical debut, the upcoming Marvel installment has been breaking numerous pre-sale benchmarks across India. Trade tracking platforms indicate massive audience enthusiasm for the superhero feature.",
+          "Ticket sales have accumulated an impressive gross of Rs 172.02 crore, with over 35.19 lakh tickets sold across tens of thousands of shows, reflecting robust occupancy levels."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hollywood actor Chris Hemsworth revealed that he previously met Indian director SS Rajamouli to pitch a collaboration after being deeply impressed by the film RRR. While Rajamouli continues his work in India on his upcoming project Varanasi, Hemsworth is preparing for the release of his latest film, Avengers: Doomsday."
+        ]
+      }
+    ],
+    "facts": [
+      "Chris Hemsworth met SS Rajamouli and asked to collaborate after watching RRR.",
+      "SS Rajamouli's next film is titled Varanasi, starring Mahesh Babu, Prithviraj Sukumaran, and Priyanka Chopra, releasing on April 7.",
+      "Avengers: Doomsday releases in India on December 17, a day before its US debut.",
+      "Avengers: Doomsday is directed by Anthony and Joe Russo and stars Robert Downey Jr. as Doctor Doom.",
+      "Avengers: Doomsday clocked a total gross of Rs 172.02 crore in presales with over 35.19 lakh tickets booked."
+    ],
+    "entities": {
+      "people": [
+        "Chris Hemsworth",
+        "SS Rajamouli",
+        "Mahesh Babu",
+        "Prithviraj Sukumaran",
+        "Priyanka Chopra",
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr."
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "RRR",
+        "Varanasi"
+      ]
+    },
+    "keywords": [
+      "Chris Hemsworth SS Rajamouli",
+      "Avengers Doomsday release date",
+      "SS Rajamouli Varanasi film",
+      "Chris Hemsworth RRR"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/Chris-Rajamouli.jpg",
+        "caption": "Chris Hemsworth Met SS Rajamouli and Proposed a Collaboration After Being Amazed by RRR",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 03:59:30 +0000"
   }
 };
