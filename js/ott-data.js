@@ -5632,6 +5632,22 @@ window.FA_OTT = {
     },
     {
       "date": "2026-10-02",
+      "date_kind": "release",
+      "id": 324502,
+      "providers": [
+        {
+          "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "name": "Crunchyroll"
+        },
+        {
+          "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+          "name": "Crunchyroll Amazon Channel"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-10-02",
       "date_kind": "digital",
       "id": 1508168,
       "providers": [
@@ -7785,6 +7801,22 @@ window.FA_OTT = {
         {
           "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
           "name": "Hulu"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2024-05-09",
+      "date_kind": "release",
+      "id": 250670,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
         }
       ],
       "type": "tv"

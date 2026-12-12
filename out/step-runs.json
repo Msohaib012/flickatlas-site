@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-11T07:52:29Z",
-    "run_id": "48739650236",
-    "status": "success",
-    "checked": {
-     "candidates": 282,
-     "detail": "RSS/Atom items across 137 sources; 12 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "John Doe OTT Release Date And Platform: When And Where To Watch Arjun Das And Sanchana Natarajan's Film Online",
-      "Year Ender 2026: From Ram, Hamza To Munna Bhaiya; 7 Most-Loved Characters Who Made A Mark This Year",
-      "My Rival And Me Episode 10 Release Time: Will Gu Yi Lang Push Yan Zi Away Over The Hit-And-Run Leak Scandal?",
-      "Ramayana OTT Release Update: Extended Version Of Ranbir Kapoor & Yash Starrer To Begin Streaming 42 Days After Theatrical Release – See Details",
-      "Werwulf Early Reviews Out: “The Feel-Bad Movie of the Decade” – Critics Are Left Traumatized by Robert Eggers’ Latest Horror!",
-      "Merry Berry Love Ending Explained: Do Yubin & Karin Reunite After One Year?",
-      "Jumanji: Open World Premiere: Dwayne Johnson & Jack Black Share A Heartwarming Moment With An Emotional Young Fan",
-      "'Varanasi': Mahesh Babu's Rudhra joins Superman, Godzilla and more",
-      "Maatrubhumi: Mudassar on Madirapan row, recalls Salman's excitement",
-      "‘Mr Bhaarath’ release postponed at the last minute over financial issues",
-      "How Andaz, Bollywood's darkest love triangle, served as Sanjay Leela Bhansali's blueprint for Love & War, inspired SRK in Darr",
-      "Avengers: Doomsday cleared for Kerala release after single-screen owners' revenue-sharing standoff",
-      "Off Campus season 2 first look out: Mika Abdalla and Stephen Kalyn to lead new season as Allie Hayes-Dean Di Laurentis' romance gets messier",
-      "Mahesh Babu's Rudhra stands tall with Doctor Doom, Godzilla on Empire's 2027 cover",
-      "A star is born: After 2 failed films, Ibrahim wins over viewers with KWK debut",
-      "Alia Bhatt's Love & War look revealed and social media has a lot to say",
-      "General Hospital Brings Back Fan-Favorite Star After 14 Months of Absence",
-      "Kim Kardashian Flaunts Her Curves in Figure-Hugging Snow Outfit in Skiing Photos",
-      "Lizzo Roasts Timothée Chalamet Trolls With ‘Bark Like a Dog’ Dig",
-      "Rob Lowe Is Moved To Tears by a Miniature Horse in TV Bit With Chris Pratt"
-     ],
-     "updated": [],
-     "count": 269,
-     "detail": "276 stories, 0 duplicates removed, 6 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-11T08:51:13Z",
     "run_id": "48748479445",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "279 stories, 0 duplicates removed, 4 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-11T08:51:55Z",
-    "run_id": "48748479445",
+    "run_at": "2026-12-12T06:51:16Z",
+    "run_id": "48943713593",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 271,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "Alia Bhatt's Look in Love & War Trailer Sparks Heavy Social Media Criticism",
-      "Bigg Boss 20 Episode 96: ScoutOP Turns Against Amrapali Dubey and Yung DSA After Secret Conversations Are Exposed",
-      "Heated Rivalry Universe Expands With A Kingfisher Christmas Movie",
-      "How Mehboob Khan's Andaz Inspired Sanjay Leela Bhansali's Love War and Shaped Bollywood's Darkest Romances"
+      "Eetha Day 9 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
+      "Mimi-Siddhartha Wedding Reception: Dev-Subhashree Reunites Again; Ex 'Bonu' Nusrat's Absence Grabs Eyeballs",
+      "Yeh Rishta Kya Kehlata Hai Written Update December 12: Maira's New Plan For Raghav Leaves Abhira Concerned",
+      "Box Office: Here’s How Much Love And War Needs To Earn To Make Ranbir Kapoor The 2nd Highest-Grossing Bollywood Actor Post-COVID!",
+      "Vrushakarma Worldwide Box Office: Surpasses Venky Mama & Love Story To Become Naga Chaitanya’s 4th Highest Grosser",
+      "Maatrubhumi Box Office Collection Day 8: Falls Below 1 Crore, Ends Salman Khan’s 100 Crore Streak After 18 Films & 16 Years!",
+      "Emily in Paris Co-Stars’ Latest Season 6 Tease May Have Made Alfie vs. Gabriel Drama Entirely Pointless",
+      "Eetha Box Office Day 8: Shraddha Kapoor Dethrones Alpha As The Highest-Grossing Female-Led Film Of The Year, 5th Highest Post-COVID!",
+      "James Cameron Addresses Disney Fallout Reports and the Future of Avatar Franchise Following His Skydance Deal",
+      "Dhanush Sings 'FOMO', First Single Of Chiranjeevi's 'Kaaka'; Megastar Thanks Him",
+      "Shraddha Kapoor Says Salman Khan Called To Apologise For Eetha-Maatrubhumi Clash",
+      "Rashmika Mandanna's Mysaa To Release Worldwide On January 1, 2027",
+      "Rajinikanth Turns 76 As Shivaji, Chandramukhi And Annamalai Return To Theatres",
+      "Yo Yo Honey Singh denies 'Koffee With Karan 9' reunion with Badshah",
+      "Delhi HC questions Rakesh Bedi’s personality rights claim",
+      "‘Megaverse’: Akkineni family to feature in Chiranjeevi’s chat show",
+      "‘Mr Bhaarath’ director Niranjan explains how innocence drives the film’s comedy",
+      "Smriti Irani joins Sara Ali Khan's 'Chachi' conversation",
+      "Why Sharmila Tagore initially refused to have white hair in 'Aradhana'",
+      "Pranutan Bahl: I have no insecurity in auditioning because I know I am talented"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 250,
+     "detail": "271 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-12T06:52:21Z",
+    "run_id": "48943713593",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Eetha Box Office Tracking: Day 9 Collections And First Week Trends",
+      "Beyond Fest Vows to Shut Down Rather Than Showcase AI-Generated Films",
+      "Delhi High Court Questions Rakesh Bedi's Personality Rights Claim Over 'Dhurandhar' Dialogue",
+      "How to Stream the 2026 NBA Cup Championship Game Between Spurs and Celtics"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "+4 articles, +0 box-office rows, 0 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-11T11:51:38Z",
-    "run_id": "48776806730",
-    "status": "success",
-    "checked": {
-     "candidates": 628,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 627, coming 1"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,29 +1896,27 @@
      "detail": "now 643, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-12T06:52:21Z",
+    "run_id": "48943713593",
+    "status": "success",
+    "checked": {
+     "candidates": 650,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 648, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-11T09:03:36Z",
-    "run_id": "48748479445",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1il2g01",
-      "1i1oo7s"
-     ],
-     "updated": [],
-     "count": 2
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2437,27 +2417,26 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-11T07:53:07Z",
-    "run_id": "48739650236",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-12T06:52:30Z",
+    "run_id": "48943713593",
     "status": "success",
     "checked": {
-     "candidates": 853,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 800 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2871,19 +2850,27 @@
      "detail": "+0 new rows, 9 updated rows, 802 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-12T06:52:22Z",
+    "run_id": "48943713593",
+    "status": "success",
+    "checked": {
+     "candidates": 858,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 802 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3120,32 +3107,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-12T06:52:41Z",
+    "run_id": "48943713593",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-11T09:03:36Z",
-    "run_id": "48748479445",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Alia Bhatt's Look in Love & War Trailer Sparks Heavy Social Media Criticism",
-      "Bigg Boss 20 Episode 96: ScoutOP Turns Against Amrapali Dubey and Yung DSA After Secret Conversations Are Exposed",
-      "Heated Rivalry Universe Expands With A Kingfisher Christmas Movie",
-      "How Mehboob Khan's Andaz Inspired Sanjay Leela Bhansali's Love War and Shaped Bollywood's Darkest Romances"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3669,19 +3643,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-12T06:52:28Z",
+    "run_id": "48943713593",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Beyond Fest Vows to Shut Down Rather Than Showcase AI-Generated Films",
+      "How to Stream the 2026 NBA Cup Championship Game Between Spurs and Celtics",
+      "Eetha Box Office Tracking: Day 9 Collections And First Week Trends",
+      "Delhi High Court Questions Rakesh Bedi's Personality Rights Claim Over 'Dhurandhar' Dialogue"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3953,19 +3940,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-12T06:52:41Z",
+    "run_id": "48943713593",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4240,31 +4227,65 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-11T07:53:05Z",
-    "run_id": "48739650236",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-12T06:51:39Z",
+    "run_id": "48943713593",
     "status": "success",
     "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 269 still unprocessed; today by category: movies 2/6, tv_dramas 4/4, episodes 0/2, box_office 6/6, celebrities_events 7/5, upcoming_releases 2/4, ott_streaming 5/4, trailers 4/3, awards 1/2, music_ost 0/2, viral 1/2"
+     "candidates": 517,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 40,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 44,
+      "pk_movies": 13
+     },
+     "picked": 20,
+     "skipped": 0,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Mahesh Babu's character Rudhra features on Empire magazine's 2027 cover",
-      "Alejandro G. Iñárritu to Receive Spirit of Independence Award at 2027 Film Independent Spirit Awards",
-      "Arjun Das Starrer John Doe Announces Netflix Streaming Premier",
-      "Vevo to Shut Down After 17 Years of Music Video Distribution"
+      "Echoes of the Herd (1830818)",
+      "The Catstody War (1644270)",
+      "Shirley (1826877)",
+      "Festival Gorilla (1825852)",
+      "Catalogue de Stades (1815810)",
+      "2085 (1803108)",
+      "AAA Guerra de Titanes 2026 (1778509)",
+      "Barking All the Way (1773266)",
+      "Christmas Wrapped in Love (1754947)",
+      "Wet Body Parts (1665941)",
+      "Venesterio (1640315)",
+      "Dust and Pebbles (1171615)",
+      "The Beginning is the End (1873332)",
+      "Lumen (1828875)",
+      "Sonic the Hedgehog 4 (1401586)",
+      "Digger (1248832)",
+      "Maxton Hall – The World Between Us (250670)",
+      "Mehak Tere Ishq Ki (344240)",
+      "Alle elsker Rasmus (338246)",
+      "Overgeared (324502)"
      ],
      "updated": [],
-     "count": 4
+     "count": 20
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4765,19 +4786,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-12T06:52:20Z",
+    "run_id": "48943713593",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 250 still unprocessed; today by category: movies 5/6, tv_dramas 4/4, episodes 0/2, box_office 7/6, celebrities_events 8/5, upcoming_releases 1/4, ott_streaming 0/4, trailers 0/3, awards 1/2, music_ost 2/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Eetha Box Office Tracking: Day 9 Collections And First Week Trends",
+      "Beyond Fest Vows to Shut Down Rather Than Showcase AI-Generated Films",
+      "Delhi High Court Questions Rakesh Bedi's Personality Rights Claim Over 'Dhurandhar' Dialogue",
+      "How to Stream the 2026 NBA Cup Championship Game Between Spurs and Celtics"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5091,24 +5124,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-12T06:52:41Z",
+    "run_id": "48943713593",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 395,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5448,24 +5476,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-12T06:52:41Z",
+    "run_id": "48943713593",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 22,
+     "count": 357,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5810,19 +5838,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-12T06:52:41Z",
+    "run_id": "48943713593",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 27,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6067,22 +6100,27 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-12T06:52:41Z",
+    "run_id": "48943713593",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 48,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
     "run_at": "2026-12-11T09:03:43Z",
     "run_id": "48748479445",
     "status": "skipped",
@@ -6309,22 +6347,27 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-12T06:52:41Z",
+    "run_id": "48943713593",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
     "run_at": "2026-12-11T09:03:43Z",
     "run_id": "48748479445",
     "status": "skipped",
@@ -6551,19 +6594,33 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-12T06:51:57Z",
+    "run_id": "48943713593",
+    "status": "success",
+    "checked": {
+     "candidates": 50,
+     "valid": 50,
+     "failed": 0,
+     "detail": "published titles in the 90-day window, newest first; counts are valid detail responses and failed detail requests"
+    },
+    "changed": {
+     "added": [],
+     "updated": [
+      "Earnest Featherheart and the Tale of The Treasure on Tortoise Island (1828919)",
+      "Tok (1827228)",
+      "Escondites (1827794)",
+      "Birth in words (1824968)"
+     ],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "providers_backfill": [
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6804,19 +6861,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-12T06:52:41Z",
+    "run_id": "48943713593",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7046,19 +7103,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-12T06:52:41Z",
+    "run_id": "48943713593",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7307,6 +7364,16 @@
     "category": "Trending News",
     "run_at": "2026-12-12T06:02:26Z",
     "run_id": "48938358529",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-12T06:52:41Z",
+    "run_id": "48943713593",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7848,16 +7915,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-11T09:03:43Z",
     "run_id": "48748479445",
     "status": "skipped",
@@ -8089,19 +8146,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-12T06:52:41Z",
+    "run_id": "48943713593",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 75,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-11T07:53:19Z",
-    "run_id": "48739650236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8331,8 +8393,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-12T06:52:41Z",
+    "run_id": "48943713593",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-12T06:16:23Z"
+ "updated_at": "2026-12-12T06:52:41Z"
 }

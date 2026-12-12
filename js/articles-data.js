@@ -408667,5 +408667,362 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 03:59:30 +0000"
+  },
+  "gqe0mr": {
+    "id": "gqe0mr",
+    "type": "news",
+    "headline": "Eetha Box Office Tracking: Day 9 Collections And First Week Trends",
+    "dek": "An overview of the box office performance, theater occupancy rates, and overall earnings for the film Eetha through its first nine days in theaters.",
+    "body": [
+      {
+        "h": "Introduction To Eetha Box Office Performance",
+        "p": [
+          "The theatrical run of the film Eetha continues to draw attention as industry trackers monitor its daily financial progress and audience turnout. Released to cinemas, the movie has charted a steady course through its first week and into its second weekend, capturing interest from moviegoers across various regions.",
+          "Trade analysts and box office observers have closely followed the ticket sales of the feature, breaking down daily performance metrics to understand how well the title is sustaining its momentum in the current cinematic landscape."
+        ]
+      },
+      {
+        "h": "First Week Financial Milestones",
+        "p": [
+          "During its opening week in theaters, the movie accumulated a notable domestic net figure. The initial stretch was marked by a strong opening day earning of 6 crore rupees, followed by a noticeable jump during the first weekend, culminating in a total first week collection of 51 crore rupees in estimated figures.",
+          "Subsequent days in the first week experienced standard weekday fluctuations, maintaining a consistent stream of revenue before transitioning into the second weekend of exhibition."
+        ]
+      },
+      {
+        "h": "Day 8 Earnings And Recent Updates",
+        "p": [
+          "As the feature entered its eighth day of release, it managed to pull in an estimated collection of 6.5 crore rupees net within the domestic market. This addition brought the cumulative estimated total earnings to 57.5 crore rupees.",
+          "While day nine figures and occupancy statistics remain unlisted and are pending further updates, the performance through day eight demonstrates sustained audience engagement."
+        ]
+      },
+      {
+        "h": "Theater Occupancy Patterns",
+        "p": [
+          "An analysis of the occupancy reports throughout the week reveals varying trends across morning, afternoon, and night shows. The opening day saw an overall occupancy of 16.17 percent, peaking during night screenings at 25 percent.",
+          "Occupancy fluctuated over the subsequent days, hitting a high point on day three with an overall rate of 29.17 percent, and day five with an overall rate of 30 percent, reflecting strong weekend and mid-week turnouts."
+        ]
+      },
+      {
+        "h": "Gross Collections And Regional Totals",
+        "p": [
+          "In addition to the domestic net earnings, the film has recorded an estimated India gross collection of 67.85 crore rupees based on current industry trackers and reports.",
+          "The regional breakdown currently highlights the domestic performance, while overseas and worldwide metrics await formal updates from official reporting channels."
+        ]
+      },
+      {
+        "h": "Box Office Verdict And Data Context",
+        "p": [
+          "The official box office verdict for the movie is yet to be finalized and will be updated as the theatrical run progresses further toward its conclusion.",
+          "Industry figures are based on estimates and various trade reports, meaning final tallies may vary when compared against official producer statements."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Eetha reached an estimated domestic net total of 57.5 crore rupees by its eighth day in theaters, alongside a gross collection of 67.85 crore rupees. While day nine updates are still pending, the film previously completed a first week earning of 51 crore rupees with fluctuating daily theater occupancies."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha total estimated India net collection is 57.5 crore rupees",
+      "Eetha total estimated India gross collection is 67.85 crore rupees",
+      "Eetha week 1 estimated collection is 51 crore rupees",
+      "Eetha day 8 estimated collection is 6.5 crore rupees"
+    ],
+    "entities": {
+      "people": [
+        "Ankur Baruah"
+      ],
+      "titles": [
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Eetha day 9 collection",
+      "Eetha earnings",
+      "Eetha occupancy report"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrmcCpoNpXPmj_K4t_PvbK3tCr9s2eA4o2QO-8cV7B1baGwoeZbW61A65EISpjBbGMX5uH7EiQXlHHFdYUnoat3Z-k9MBFDj_VMomjl1vZdk95zwroa33WjrvmdZGoxv8gc0etqghKWU6hb5xwVhHKhDhe2POM6TBD6xbLpWcR5-OBq8pCEYthQFAPkos/w1600/Eetha-day-9-box-office-collection.jpg",
+        "caption": "Eetha Box Office Tracking: Day 9 Collections And First Week Trends",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-12-12T10:27:59.061+05:30"
+  },
+  "13hou5i": {
+    "id": "13hou5i",
+    "type": "news",
+    "headline": "Beyond Fest Vows to Shut Down Rather Than Showcase AI-Generated Films",
+    "dek": "The Los Angeles-based film festival took a fierce stance against artificial intelligence in cinema, releasing a blunt statement condemning the technology.",
+    "body": [
+      {
+        "h": "A Firm Stand Against Artificial Intelligence",
+        "p": [
+          "The Los Angeles-based film festival Beyond Fest has made headlines by declaring a strict refusal to showcase artificial intelligence-generated media. Organizers released a fiery message on the social media platform X, firmly drawing a line in the sand regarding human-created art versus machine-driven content.",
+          "Rather than accepting synthetic projects, the festival expressed a willingness to cease operations completely. The organization labeled the practice of machine generation as creative theft disguised under the label of filmmaking."
+        ]
+      },
+      {
+        "h": "Recommending Human Alternatives",
+        "p": [
+          "In place of machine-made media, the festival organizers directed audiences toward several independent human-crafted titles. They urged film enthusiasts to support projects instead of what they characterized as garbage.",
+          "The recommended features included Werwulf, Club Kid, The Debut, Elsinore, Josephine, Tender Loving Care, and Behemoth. This list served as a direct counter-programming message emphasizing traditional cinematic talent."
+        ]
+      },
+      {
+        "h": "Industry Shifts and Artistic Perspectives",
+        "p": [
+          "The festival's declaration arrives at a time when prominent industry figures have begun normalizing technological integration. Filmmaking titans such as David Fincher, Steven Soderbergh, and Martin Scorsese have increasingly explored or accepted these emerging tools.",
+          "Despite adoption by some legendary directors, widespread anxiety remains regarding copyright infringement. The unauthorized scraping of protected material has fueled severe friction across the entertainment landscape."
+        ]
+      },
+      {
+        "h": "Broader Concerns Over Employment and Safety",
+        "p": [
+          "Beyond Fest's rejection reflects deeper worries about job security for entertainment professionals in Hollywood and various other sectors. Critics continue to voice apprehensions regarding the displacement of human labor by automated systems.",
+          "Furthermore, warnings from technology experts have highlighted potential extreme hazards. Some specialists caution that unchecked development could carry existential dangers and catastrophic consequences for humanity."
+        ]
+      },
+      {
+        "h": "State-Level Regulatory Actions",
+        "p": [
+          "Government bodies have begun attempting to address the rapid expansion of advanced technology through formal legislation. California Governor Gavin Newsom signed an executive order aimed at implementing strict oversight and control measures.",
+          "That directive established a specialized group of experts tasked with developing safety frameworks. The discussions notably included proposals for an emergency kill switch to halt frontier models if necessary."
+        ]
+      },
+      {
+        "h": "Federal Perspectives and Political Reactions",
+        "p": [
+          "At the federal level, political responses have varied significantly regarding the urgency of technological regulation. Trump dismissed worries surrounding the technology as a hoax while asserting that the government maintains substantial regulatory and criminal authority over developers.",
+          "In addition to dismissing prevailing fears, recent discussions have involved attempts to rebrand artificial intelligence under the title of super intelligence."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Beyond Fest declared on X that it would rather shut down than screen artificial intelligence-generated films, which it termed creative theft. The festival instead encouraged audiences to watch human-made independent projects like Werwulf and Behemoth amidst ongoing industry and governmental debates over safety and regulation."
+        ]
+      }
+    ],
+    "facts": [
+      "Beyond Fest stated on X that it would rather fold than screen AI-generated films.",
+      "The festival recommended Werwulf, Club Kid, The Debut, Elsinore, Josephine, Tender Loving Care, and Behemoth.",
+      "David Fincher, Steven Soderbergh, and Martin Scorsese have normalized the use of AI.",
+      "California Gov. Gavin Newsom signed an executive order in September.",
+      "Trump called concerns about AI a hoax and attempted to rebrand it as super intelligence."
+    ],
+    "entities": {
+      "people": [
+        "David Fincher",
+        "Steven Soderbergh",
+        "Martin Scorsese",
+        "Gavin Newsom",
+        "Trump"
+      ],
+      "titles": [
+        "Werwulf",
+        "Club Kid",
+        "The Debut",
+        "Elsinore",
+        "Josephine",
+        "Tender Loving Care",
+        "Behemoth"
+      ]
+    },
+    "keywords": [
+      "Beyond Fest AI generated films",
+      "Beyond Fest creative theft",
+      "Beyond Fest statement AI",
+      "Werwulf film Beyond Fest"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+        "caption": "Beyond Fest Vows to Shut Down Rather Than Showcase AI-Generated Films",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 03:58:32 +0000"
+  },
+  "1x5teik": {
+    "id": "1x5teik",
+    "type": "news",
+    "headline": "Delhi High Court Questions Rakesh Bedi's Personality Rights Claim Over 'Dhurandhar' Dialogue",
+    "dek": "The Delhi High Court has sought clarification from actor Rakesh Bedi regarding his lawsuit protecting his personality rights and a specific dialogue from the film 'Dhurandhar'.",
+    "body": [
+      {
+        "h": "Court Scrutinizes Personality Rights Claim",
+        "p": [
+          "The legal discourse surrounding celebrity protection took an interesting turn when the Delhi High Court raised questions regarding veteran actor Rakesh Bedi's legal suit. The actor approached the court seeking formal protection for his personality rights, specifically targeting the commercial exploitation of his identity and a well-known dialogue linked to his cinematic persona."
+        ]
+      },
+      {
+        "h": "The Core of the Lawsuit",
+        "p": [
+          "Presiding as a single-judge bench, Justice Purushaindra Kumar Kaurav examined the grievances brought forward by Bedi's legal team. The lawsuit pointed out that the actor's identity was being commercially leveraged through specific hashtags tied to Jameel Jamali, the fictional persona he portrays in the upcoming cinematic venture 'Dhurandhar', directed by Aditya Dhar."
+        ]
+      },
+      {
+        "h": "Arguments on Commercial Value",
+        "p": [
+          "Representing the petitioner, Senior Advocate Swathi Sukumar argued before the bench that the character portrayed by Bedi had successfully garnered significant commercial traction in the public sphere. This rising popularity, according to the legal counsel, inadvertently resulted in unauthorized commercial utilization of the performer's personal name and attributes."
+        ]
+      },
+      {
+        "h": "Questions Over Dialogue Recognition",
+        "p": [
+          "A major point of contention during the hearing centered around the popular dialogue 'Bachcha Hai Tu Mera'. Justice Kaurav questioned whether general audiences had genuinely begun linking the specific phrase directly to Bedi as an individual rather than strictly to his fictional on-screen role, noting that the line might not have achieved that threshold of distinct public association yet."
+        ]
+      },
+      {
+        "h": "Distinguishing Identity From Film Rights",
+        "p": [
+          "The bench further asked for clearer parameters regarding precisely which elements of Bedi's personal identity were allegedly facing exploitation. The court emphasized that if the core dispute pertained to the feature film or its characters, the primary producers and directors would necessarily need to be incorporated as formal parties in the ongoing legal proceedings."
+        ]
+      },
+      {
+        "h": "Clarifications From Legal Counsel",
+        "p": [
+          "Responding directly to the judicial observations, Sukumar clarified that the submitted paperwork explicitly singled out Bedi's personal identity and that the desired legal remedies would strictly target unauthorized commercial appropriation of his likeness. She also explicitly noted that the actor was not claiming absolute monopoly over the phrase 'Bachcha Hai Tu Mera', acknowledging that other performers uttering the same line would not amount to an infringement."
+        ]
+      },
+      {
+        "h": "Next Steps in the Judiciary",
+        "p": [
+          "As the legal arguments unfolded, the bench reiterated that separate protections could theoretically apply to unauthorized commercial misuse of an individual's distinct identity, setting it apart from broader merchandising rights tied to a film and its fictional figures. The litigation remains active, with the court listing the matter for further hearing on December 17."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Delhi High Court has questioned Rakesh Bedi's lawsuit seeking personality rights protection for his character Jameel Jamali and dialogue from the film 'Dhurandhar'. Justice Purushaindra Kumar Kaurav asked whether the line 'Bachcha Hai Tu Mera' is strongly associated with the actor, while Bedi's counsel clarified they seek only to protect his personal identity. The matter has been listed for further proceedings on December 17."
+        ]
+      }
+    ],
+    "facts": [
+      "Rakesh Bedi filed a lawsuit in the Delhi High Court.",
+      "Justice Purushaindra Kumar Kaurav is hearing the case as a single-judge bench.",
+      "The character involved is Jameel Jamali from the film 'Dhurandhar'.",
+      "Aditya Dhar is the director of 'Dhurandhar'.",
+      "Senior Advocate Swathi Sukumar represented Rakesh Bedi.",
+      "The dialogue in question is 'Bachcha Hai Tu Mera'.",
+      "The matter is next listed before the Delhi High Court on December 17."
+    ],
+    "entities": {
+      "people": [
+        "Rakesh Bedi",
+        "Purushaindra Kumar Kaurav",
+        "Aditya Dhar",
+        "Swathi Sukumar"
+      ],
+      "titles": [
+        "Dhurandhar"
+      ]
+    },
+    "keywords": [
+      "Rakesh Bedi",
+      "Dhurandhar",
+      "Delhi High Court",
+      "Bachcha Hai Tu Mera"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136672675,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Delhi High Court Questions Rakesh Bedi's Personality Rights Claim Over 'Dhurandhar' Dialogue",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T10:20:29+05:30"
+  },
+  "6s1i6p": {
+    "id": "6s1i6p",
+    "type": "news",
+    "headline": "How to Stream the 2026 NBA Cup Championship Game Between Spurs and Celtics",
+    "dek": "Everything you need to know about watching the San Antonio Spurs face the Boston Celtics in the fourth annual NBA Cup championship game.",
+    "body": [
+      {
+        "h": "The NBA Cup Championship Matchup",
+        "p": [
+          "The fourth annual NBA Cup championship game has reached its final showdown, featuring the San Antonio Spurs and the Boston Celtics. Fans across the country are gearing up to watch these two elite teams battle for the prestigious tournament trophy.",
+          "The high-stakes event will be hosted at Hinkle Fieldhouse, located in Indianapolis, Indiana. This matchup brings together two formidable squads that have dominated tournament play."
+        ]
+      },
+      {
+        "h": "Schedule and Date",
+        "p": [
+          "The championship fixture is scheduled for Friday, December 11, 2026. Tip-off is officially set for 8 p.m. ET, which translates to 5 p.m. PT for viewers on the West Coast."
+        ]
+      },
+      {
+        "h": "Streaming and Broadcast Options",
+        "p": [
+          "Viewers wanting to watch the action live can stream the game exclusively on Prime Video. Fans who do not currently hold an active subscription can sign up for a 30-day free trial to catch the championship matchup online without paying.",
+          "Following the trial period, subscriptions for the ad-supported Prime Video plan are available at $8.99 a month, with an additional $4.99 a month required for the Prime Video Ultra add-on if viewers wish to remove ads on on-demand content."
+        ]
+      },
+      {
+        "h": "Full Amazon Prime Membership Details",
+        "p": [
+          "An alternative option for fans is to secure a full Amazon Prime membership, which is priced at $14.99 a month or $139 annually. This comprehensive subscription includes the streaming service alongside standard Prime benefits like fast free shipping and exclusive shopping deals.",
+          "Just like the standalone streaming option, the complete Amazon Prime membership also begins with a 30-day free trial for new users."
+        ]
+      },
+      {
+        "h": "San Antonio Spurs' Path to the Final",
+        "p": [
+          "The top-ranked San Antonio Spurs advanced to the championship round following a decisive 109-91 semifinal victory over the Memphis Grizzlies. Victor Wembanyama led the charge for his team, putting up an impressive 35 points.",
+          "This marks the second consecutive year that San Antonio has reached the NBA Cup championship game, following their appearance last year when they fell to the New York Knicks."
+        ]
+      },
+      {
+        "h": "Boston Celtics' Semifinal Journey",
+        "p": [
+          "The Boston Celtics punched their ticket to the finals by defeating the Atlanta Hawks 111-97 in their semifinal matchup. Jayson Tatum anchored the team's performance by contributing 33 points and 10 rebounds.",
+          "In addition to the tournament trophy, the players on the winning team will each receive a cash prize of $605,000."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The San Antonio Spurs and Boston Celtics are set to play in the fourth annual NBA Cup championship game at Hinkle Fieldhouse in Indianapolis on Friday, December 11, 2026, streaming exclusively on Prime Video. Both teams advanced through the semifinals with strong performances from Victor Wembanyama and Jayson Tatum, competing for the trophy and a $605,000 player prize."
+        ]
+      }
+    ],
+    "facts": [
+      "The 2026 NBA Cup championship game features the San Antonio Spurs and the Boston Celtics.",
+      "The game takes place on Friday, Dec. 11 at Hinkle Fieldhouse in Indianapolis, Indiana.",
+      "Tip-off is at 8 p.m. ET / 5 p.m. PT.",
+      "The game streams exclusively on Prime Video with a 30-day free trial available.",
+      "The Spurs reached the final with a 109-91 win over the Memphis Grizzlies, led by 35 points from Victor Wembanyama.",
+      "The Celtics reached the final with a 111-97 win over the Atlanta Hawks, led by Jayson Tatum with 33 points and 10 rebounds.",
+      "The winning team receives $605,000 per player plus the NBA Cup trophy."
+    ],
+    "entities": {
+      "people": [
+        "Oscar Hartzog",
+        "Victor Wembanyama",
+        "Jayson Tatum"
+      ],
+      "titles": [
+        "NBA Cup"
+      ]
+    },
+    "keywords": [
+      "Spurs vs Celtics NBA Cup championship game",
+      "Stream Spurs vs Celtics free",
+      "Victor Wembanyama Spurs semifinal",
+      "Jayson Tatum Celtics Atlanta Hawks"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/spurs-celtics-nba-cup.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "How to Stream the 2026 NBA Cup Championship Game Between Spurs and Celtics",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-12T06:52:20Z"
   }
 };

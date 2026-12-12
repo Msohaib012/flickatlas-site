@@ -50359,7 +50359,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-11",
-    "popularity": 0.649
+    "popularity": 0.5705
   },
   "1824968": {
     "id": 1824968,
@@ -50384,7 +50384,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-11",
-    "popularity": 0.2174
+    "popularity": 0.2231
   },
   "1824565": {
     "id": 1824565,
@@ -50994,7 +50994,7 @@ window.FA_PUBLISHED = {
   "1828919": {
     "id": 1828919,
     "type": "movie",
-    "title": "Earnest Featherheart and the Tale of The Treasure on Tortoise Island",
+    "title": "Ernest Featherheart and the Tale of The Treasure on Tortoise Island",
     "poster_path": "/sgdnLpMiIpCbN9xH63gHdeMg2qQ.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
@@ -51012,7 +51012,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.2981
+    "popularity": 0.3049
   },
   "1827228": {
     "id": 1827228,
@@ -51038,7 +51038,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.107
+    "popularity": 0.3941
   },
   "1337187": {
     "id": 1337187,
@@ -57880,5 +57880,564 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-05",
     "popularity": 1.4583
+  },
+  "1830818": {
+    "id": 1830818,
+    "type": "movie",
+    "title": "Echoes of the Herd",
+    "poster_path": "/yHiYCQ9C6FvLx1uYCpcSIHr2oJr.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "High in the Himalayas, Tara, an ageing Gaddi shepherd, leads his herd across perilous mountain passes during seasonal migrations, sustaining a way of life shaped by generations but now slowly fading. Far away in a remote village, his 13-year-old daughter Saiba dreams of continuing her education, though schooling ends after eighth grade. Their parallel journeys reveal two different futures shaped by the same rugged land, where tradition and aspiration quietly meet.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-12",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 0.3139
+  },
+  "1644270": {
+    "id": 1644270,
+    "type": "movie",
+    "title": "The Catstody War",
+    "poster_path": "/yVgEkX6IvYHZ0FGtWc2xvzVC9PZ.jpg",
+    "backdrop_path": "/jAmM5WmbWpCVtCfCoyxvljUcbxP.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Married couple in their 5th year of marriage, about to get divorced, and their conflict over the 'cat rights' of a cat that is like a child to them.",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-12",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-05",
+    "popularity": 1.5163
+  },
+  "1826877": {
+    "id": 1826877,
+    "type": "movie",
+    "title": "Shirley",
+    "poster_path": "/tzSLJYh4uZeDN9UCrMnPmfhy0Xq.jpg",
+    "backdrop_path": "/3NzagFwNM1pDf9G8wWjidIs2g1J.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two lifelong friends go on a camping and fishing trip in their home state of Wyoming.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-12",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 0.8131
+  },
+  "1825852": {
+    "id": 1825852,
+    "type": "movie",
+    "title": "Festival Gorilla",
+    "poster_path": "/wpVLEjzpOK29NZTnk3bjU0pMsf1.jpg",
+    "backdrop_path": "/z8iObQaEcIlzP0RzxRraZPsTrlP.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-12",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 0.0444
+  },
+  "1815810": {
+    "id": 1815810,
+    "type": "movie",
+    "title": "Catalogue de Stades",
+    "poster_path": "/f5WAdtk7wcrCpgC99dZPuJ1hEMZ.jpg",
+    "backdrop_path": "/nQNex0JZFx54f8T3oNZr2eqBxMt.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A surreal and burlesque presentation of football stadiums and the game dynamics they induce.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "BE"
+    ],
+    "production_countries": [
+      "BE"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-12",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 0.242
+  },
+  "1803108": {
+    "id": 1803108,
+    "type": "movie",
+    "title": "2085",
+    "poster_path": "/kJnJcQFe7LlZP3LKRf1uBrgYcyc.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The year is 2085. Any crime committed lands civilians in prison where they're forced to face their fate as first wave combatants in a futuristic war. Two young men must decide which of them is going to be sent as fodder first, all the while fighting to maintain their humanity.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "IE",
+      "NL"
+    ],
+    "production_countries": [
+      "IE",
+      "NL"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-12",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 0.2214
+  },
+  "1778509": {
+    "id": 1778509,
+    "type": "movie",
+    "title": "AAA Guerra de Titanes 2026",
+    "poster_path": "/dEXpU9pPb9AaHl042vHm0mCiyLa.jpg",
+    "backdrop_path": "/ySiN14PBpA663zwAW5yh6lTsKyt.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Guerra de Titanes 2026 is a professional wrestling event produced by Lucha Libre AAA Worldwide. It takes place on December 19, 2026, at Arena Guadalajara in Guadalajara, Mexico.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "MX"
+    ],
+    "production_countries": [
+      "MX"
+    ],
+    "spoken_languages": [
+      "es",
+      "en"
+    ],
+    "published_at": "2026-12-12",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 0.6473
+  },
+  "1773266": {
+    "id": 1773266,
+    "type": "movie",
+    "title": "Barking All the Way",
+    "poster_path": "/kPXPyz0SR419i4z7ow22PcPrxPp.jpg",
+    "backdrop_path": "/w6RO821LwBp8VNlulTqu2F0mJZq.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Billie is a workaholic realtor who heads home for Christmas but her journey is derailed after a loveable but chaotic canine named Yappy almost causes her car to crash. After talking to Yappy's owner, the mysterious yet oddly familiar Mrs. C, Billie agrees to watch Yappy while she visits her grandchildren for the holidays. Yappy ends up playing the role of matchmaker and new best friend, pulling Billie towards her traveling contractor ex-boyfriend from high school, Hutch. Eager to move on, she's determined to leave Hutch in the past, but when her mother hires him to work on their shed, she finds herself spending more time with him than she ever expected. As the holidays draw closer, Billie begins to question whether chasing her dream of becoming her firm's number one seller is truly what she wants. When the mysterious Mrs. C leaves her cabin for Billie and Hutch to breathe new life into, her answer may come sooner than expected.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-12",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 0.9538
+  },
+  "1754947": {
+    "id": 1754947,
+    "type": "movie",
+    "title": "Christmas Wrapped in Love",
+    "poster_path": "/7MjMF6XW3jELQpXPWthzPtPiNo2.jpg",
+    "backdrop_path": "/1sX0F2aqvPSmEYB85CRV8b7YSCb.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Natasha Lloyd has built a unique business helping clients locate thoughtful, one-of-a-kind gifts for the people they love. When overworked surgeon Ryan Bartlett finds himself tasked with purchasing meaningful Christmas gifts for his entire family, he hires Natasha for help. To uncover the perfect presents, Natasha agrees to pose as Ryan’s girlfriend and spend the holiday season getting to know his family. What begins as a professional arrangement soon becomes something much more as Natasha discovers the true meaning of family, belonging, and love at Christmas.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "CA",
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-12",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 0.738
+  },
+  "1665941": {
+    "id": 1665941,
+    "type": "movie",
+    "title": "Wet Body Parts",
+    "poster_path": "/tFYW1kRzZR2tqv7Hfnt0knSr3rE.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-12",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 0.1472
+  },
+  "1640315": {
+    "id": 1640315,
+    "type": "movie",
+    "title": "Venesterio",
+    "poster_path": "/6dgxFcRRJdquOnp24ZbVZ5AHueN.jpg",
+    "backdrop_path": "/pNrPY4doOQiUsUR36I3nxyfHIf1.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "production_countries": [
+      "ES"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-12",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 0.0915
+  },
+  "1171615": {
+    "id": 1171615,
+    "type": "movie",
+    "title": "Dust and Pebbles",
+    "poster_path": "/nNKVU3BJAH6fAGVhxaVe2zoNmyX.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "What begins as an inquiry into a journalist’s disappearance spirals into a stark confrontation with deeply rooted political manipulation and the brutal machinery of control.",
+    "industry": "bollywood",
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "published_at": "2026-12-12",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 0.2388
+  },
+  "1873332": {
+    "id": 1873332,
+    "type": "movie",
+    "title": "The Beginning is the End",
+    "poster_path": "/jBUUnG2ferx5y7GPmE2tbbDfwwp.jpg",
+    "backdrop_path": "/xd1waIpqjq5DrdNKLgC30P7ugPo.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A couple navigates the complexities of love, ambition, and heartbreak as their relationship unfolds across three different stages of their lives, revealing how the beginning of something beautiful can become the end of everything.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-12",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0.5306
+  },
+  "1828875": {
+    "id": 1828875,
+    "type": "movie",
+    "title": "Lumen",
+    "poster_path": "/9O9e1J3gFRGv6QEIESXiGkh1Tez.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-12",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0.1908
+  },
+  "1401586": {
+    "id": 1401586,
+    "type": "movie",
+    "title": "Sonic the Hedgehog 4",
+    "poster_path": "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+    "backdrop_path": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US",
+      "JP"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-12",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-03-11",
+    "popularity": 51.3684
+  },
+  "1248832": {
+    "id": 1248832,
+    "type": "movie",
+    "title": "Digger",
+    "poster_path": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+    "backdrop_path": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+    "vote_average": 7.461,
+    "vote_count": 558,
+    "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en",
+      "es",
+      "fr",
+      "zh"
+    ],
+    "published_at": "2026-12-12",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-10-02",
+    "popularity": 36.587
+  },
+  "250670": {
+    "id": 250670,
+    "type": "tv",
+    "title": "Maxton Hall – The World Between Us",
+    "poster_path": "/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+    "backdrop_path": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+    "vote_average": 8.27,
+    "vote_count": 698,
+    "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+    "industry": "world",
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "production_countries": [
+      "DE"
+    ],
+    "spoken_languages": [
+      "de"
+    ],
+    "published_at": "2026-12-12",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2024-05-09",
+    "popularity": 50.4127
+  },
+  "344240": {
+    "id": 344240,
+    "type": "tv",
+    "title": "Mehak Tere Ishq Ki",
+    "poster_path": "/6yFan0bzwZ1ibNdnqRd5FKPiNDe.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Mehak, a spirited young woman with a passion for perfumery, and Mohit, a duty-bound man supporting his family's fragrance business in Jhansi. Their growing connection navigates family expectations, personal ambitions, and a complex love triangle.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-12",
+    "status": "In Production",
+    "providers": [],
+    "first_air_date": "2026-11-30",
+    "popularity": 0.2759
+  },
+  "338246": {
+    "id": 338246,
+    "type": "tv",
+    "title": "Alle elsker Rasmus",
+    "poster_path": "/4NNUNQAfRkFWdlEI0gunKcAvKT9.jpg",
+    "backdrop_path": "/gb7c2Bq34U5lICDiLlqMN2WQslP.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Everything is staged. Everyone is playing a role. Except for Rasmus Wallbridge. He thinks he is developing a feature film with his friend Martin Johannes Larsen, but in reality, he is the protagonist of his own TV series. He just doesn’t know it himself.",
+    "industry": "world",
+    "original_language": "da",
+    "origin_country": [
+      "DK"
+    ],
+    "production_countries": [
+      "DK"
+    ],
+    "spoken_languages": [
+      "da"
+    ],
+    "published_at": "2026-12-12",
+    "status": "Ended",
+    "providers": [],
+    "first_air_date": "2026-10-26",
+    "popularity": 16.9874
+  },
+  "324502": {
+    "id": 324502,
+    "type": "tv",
+    "title": "Overgeared",
+    "poster_path": "/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
+    "backdrop_path": "/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
+    "vote_average": 7.921,
+    "vote_count": 19,
+    "overview": "Escape everyday life in SATISFY, a VR game where players earn real-world fame and fortune. One player, Grid, can't seem to catch a break in the game or in real life. That all changes when a challenging quest leads him to becoming the heir to a legendary blacksmith. His stats are reset to zero, but he's leveling up and crafting some seriously god-tier goods.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP",
+      "KR"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-12",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Crunchyroll",
+        "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-10-02",
+    "popularity": 26.782
   }
 };
