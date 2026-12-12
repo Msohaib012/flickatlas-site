@@ -410651,5 +410651,404 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-12T10:51:58Z"
+  },
+  "zzjr2": {
+    "id": "zzjr2",
+    "type": "news",
+    "headline": "Aakasamlo Oka Tara Worldwide Box Office: Enters Tollywood's Top 10 In 2026",
+    "dek": "Dulquer Salmaan's inspirational emotional drama Aakasamlo Oka Tara has officially broken into Tollywood's top 10 worldwide grossers of 2026 after a solid 22-day run.",
+    "body": [
+      {
+        "h": "Global Milestone Reached",
+        "p": [
+          "Dulquer Salmaan's latest cinematic outing has officially secured a prestigious spot among the highest-earning Tollywood features globally. Powered by steady audience appreciation, the inspirational emotional drama has climbed into the top 10 list for 2026.",
+          "The feature continues to demonstrate remarkable endurance at ticket counters worldwide, crossing significant milestones despite opening to a modest response during its initial theatrical rollout."
+        ]
+      },
+      {
+        "h": "Word of Mouth Fuels Growth",
+        "p": [
+          "Although the movie experienced a slow beginning in cinemas, it steadily gained momentum entirely driven by positive word-of-mouth promotion. Viewers responded warmly to the narrative progression and character arcs.",
+          "This organic traction allowed the feature to outlast competing holiday releases and maintain steady audience numbers well into its fourth week of exhibition."
+        ]
+      },
+      {
+        "h": "Cast and Character Highlights",
+        "p": [
+          "In the lead role, Dulquer Salmaan delivers an appreciated performance portraying a greenhorn forest officer navigating challenging circumstances. His emotional portrayal anchors the core of the storytelling.",
+          "The project also marks the acting debut of Satvika, who appears on screen as the spouse of the protagonist. Additionally, Shruti Haasan takes on a crucial and pivotal part in the narrative."
+        ]
+      },
+      {
+        "h": "Box Office Numbers and Collections",
+        "p": [
+          "Entering its fourth week of theatrical exhibition, the Telugu production has successfully weathered competition from alternative regional titles. On its fourth Friday, the film brought in 21 lakh domestically across 330 shows.",
+          "The aggregate net collection within India after 22 days stands at 51.11 crore, which scales up to 60.31 crore in gross terms. Combined with an overseas gross of 20.35 crore, the worldwide total touches 81.35 crore."
+        ]
+      },
+      {
+        "h": "Weekly Earnings Breakdown",
+        "p": [
+          "The earnings trajectory highlights a strong opening week followed by sustained legs. Week one generated 25.05 crore, while week two contributed another 19.73 crore to the tally.",
+          "Week three added 6.12 crore, leading into the fourth week where daily collections continue to add incremental value to the overall domestic net."
+        ]
+      },
+      {
+        "h": "Chasing Ranabaali",
+        "p": [
+          "Standing firmly at the tenth position among Tollywood worldwide grossers for 2026, the film is currently trailing Vijay Deverakonda's period drama Ranabaali.",
+          "The margin between the two titles is narrow, standing at just 61 lakh. Industry trackers anticipate that another strong weekend performance will enable Dulquer's film to overtake Ranabaali."
+        ]
+      },
+      {
+        "h": "Production and Release Details",
+        "p": [
+          "Aakasamlo Oka Tara is directed by Pavan Sadineni and financed by producers Sandeep Gunnam and Ramya Gunnam under the banner of Lightbox Media.",
+          "Alongside the main cast, the ensemble features performances by Satvika Veeravalli, Shruti Haasan, and Ruhani Sharma in important roles, following its theatrical debut on November 20."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dulquer Salmaan's emotional drama Aakasamlo Oka Tara has entered Tollywood's top 10 worldwide grossers for 2026 with a global total of 81.35 crore after 22 days. Fueled by positive word of mouth, the film is now narrowly trailing Vijay Deverakonda's Ranabaali and aims to surpass it soon."
+        ]
+      }
+    ],
+    "facts": [
+      "Aakasamlo Oka Tara released theatrically on November 20",
+      "Day 22 collection in India was 21 lakh",
+      "Net total after 22 days is 51.11 crore",
+      "India gross total is 60.31 crore",
+      "Overseas gross total is 20.35 crore",
+      "Worldwide total after 22 days is 81.35 crore",
+      "Week 1 collection was 25.05 crore",
+      "Week 2 collection was 19.73 crore",
+      "Week 3 collection was 6.12 crore",
+      "Ranabaali worldwide collection is 81.96 crore"
+    ],
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Satvika",
+        "Shruti Haasan",
+        "Vijay Deverakonda",
+        "Pavan Sadineni",
+        "Sandeep Gunnam",
+        "Ramya Gunnam",
+        "Satvika Veeravalli",
+        "Ruhani Sharma"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara",
+        "ENE Repeat",
+        "OM",
+        "Ranabaali",
+        "Peddi",
+        "Mana Shankara Vara Prasad Garu",
+        "Irumudi",
+        "The RajaSaab",
+        "The Paradise",
+        "Maa Inti Bangaram",
+        "Ustaad Bhagat Singh",
+        "Anaganaga Oka Raju",
+        "Alias Rukmini"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara",
+      "Dulquer Salmaan Aakasamlo Oka Tara",
+      "Aakasamlo Oka Tara box office",
+      "Tollywood top grossers 2026"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/aakasamlo-oka-tara-worldwide-box-office-enters-tollywoods-top-10-grossers-in-2026-001.jpg",
+        "caption": "Aakasamlo Oka Tara Worldwide Box Office: Enters Tollywood's Top 10 In 2026",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 10:37:38 +0000"
+  },
+  "cfegyl": {
+    "id": "cfegyl",
+    "type": "news",
+    "headline": "Prakash Jha Announces New Political Drama Janaadesh – The Broken Verdict",
+    "dek": "Renowned filmmaker Prakash Jha is returning with a brand-new socio-political feature film featuring a prominent ensemble cast, slated for a theatrical release in early 2027.",
+    "body": [
+      {
+        "h": "The Official Announcement",
+        "p": [
+          "Acclaimed filmmaker Prakash Jha has officially revealed plans for his next directorial project, titled Janaadesh – The Broken Verdict. The filmmaker is taking on multiple key responsibilities for the venture, serving as the writer, director, and producer under his own banner.",
+          "Fans and industry watchers received the news through official production channels, sparking widespread anticipation for Jha's return to the big screen with a hard-hitting narrative centred around governance and societal structures."
+        ]
+      },
+      {
+        "h": "Release Strategy and Scheduling",
+        "p": [
+          "The newly announced feature has been locked in for a theatrical debut on January 29, 2027. Distributing the movie to theatres across regions will be handled by Cinepolis as the primary release partner.",
+          "Choosing a launch window right after Republic Day was an intentional decision by the director. He noted that the timing aligns naturally with the movie's core themes, offering an opportunity to reflect on and celebrate the democratic framework of the nation."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Cast",
+        "p": [
+          "Janaadesh – The Broken Verdict boasts a diverse and talented ensemble cast featuring several recognized names from the Indian film industry. Viewers will see Ishwak Singh and Pragati Shrivastav sharing screen space alongside seasoned performers like Shekhar Suman.",
+          "Rounding out the primary lineup are notable actors Rahul Bose and Tusshar Kapoor, each expected to bring distinct depth to the intricate narrative crafted by the writer-director."
+        ]
+      },
+      {
+        "h": "Thematic Focus and Director's Vision",
+        "p": [
+          "While the director has built a celebrated career exploring various socio-political dynamics within society, he considers this upcoming venture to be his most intensely political work yet. The plot dives deep into the core mechanics of democracy, specifically examining the weight and true meaning of a people's verdict.",
+          "By questioning conventional electoral and democratic processes, the storyline aims to provoke thought and conversation among audiences regarding how civic systems operate and impact everyday citizens."
+        ]
+      },
+      {
+        "h": "Production and Creative Leadership",
+        "p": [
+          "The production is backed by PJP Films LLP, with R.K. Agrawal attached as the presenter. Behind the scenes, the creative operations are guided by creative producers Dishaa Jhaa and Madhvi Bhatt, alongside Sunil Agarwal functioning as the Group CEO of PJP Films.",
+          "Additional key personnel include Sudhirbhai Mishra as executive producer, while casting duties were managed by The SMCo team consisting of Shruti Mahajan and Chhavi Vij."
+        ]
+      },
+      {
+        "h": "Technical and Musical Crew",
+        "p": [
+          "A robust technical crew has been assembled to bring the cinematic vision to life, featuring Sachin Krishn as the director of photography and Santosh Mandal in charge of editing. The production design is helmed by Udai Prakash Singh, complemented by Priyanka Mundada's costume designs.",
+          "On the musical front, Hiral Viradia has composed the primary songs with lyrical contributions from Irshad Kamil, alongside additional tracks by Pravesh Mallick. The background score is composed by Advait Nemlekar, and Zee Music serves as the official music label."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Prakash Jha has announced his next political drama film titled Janaadesh – The Broken Verdict, which is scheduled to release in cinemas on January 29, 2027, with distribution by Cinepolis. The movie stars an ensemble cast including Ishwak Singh, Pragati Shrivastav, Shekhar Suman, Rahul Bose, and Tusshar Kapoor."
+        ]
+      }
+    ],
+    "facts": [
+      "Prakash Jha announced the political drama Janaadesh – The Broken Verdict",
+      "The film is scheduled to release in cinemas on January 29, 2027",
+      "Cinepolis will distribute the film",
+      "The cast features Ishwak Singh, Pragati Shrivastav, Shekhar Suman, Rahul Bose, and Tusshar Kapoor"
+    ],
+    "entities": {
+      "people": [
+        "Prakash Jha",
+        "Ishwak Singh",
+        "Pragati Shrivastav",
+        "Shekhar Suman",
+        "Rahul Bose",
+        "Tusshar Kapoor",
+        "R.K. Agrawal",
+        "Sachin Krishn",
+        "Santosh Mandal",
+        "Hiral Viradia",
+        "Irshad Kamil",
+        "Pravesh Mallick",
+        "Advait Nemlekar",
+        "Dishaa Jhaa",
+        "Madhvi Bhatt",
+        "Sunil Agarwal",
+        "Shruti Mahajan",
+        "Chhavi Vij",
+        "Sudhirbhai Mishra",
+        "Priyanka Mundada",
+        "Udai Prakash Singh"
+      ],
+      "titles": [
+        "Janaadesh – The Broken Verdict"
+      ]
+    },
+    "keywords": [
+      "Janaadesh – The Broken Verdict",
+      "Prakash Jha Janaadesh",
+      "Janaadesh release date",
+      "Ishwak Singh Rahul Bose film"
+    ],
+    "images": [
+      {
+        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/Prakash-Jha-announces-political-drama-Janaadesh-–-The-Broken-Verdict-news.jpeg",
+        "caption": "Prakash Jha Announces New Political Drama Janaadesh – The Broken Verdict",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 15:25:11 +0200"
+  },
+  "17njrd3": {
+    "id": "17njrd3",
+    "type": "news",
+    "headline": "Love And War Box Office: Needs To Gross 340 Crore+ To Help Alia Bhatt Unleash A Major Post-COVID Milestone",
+    "dek": "Alia Bhatt eyes a major post-COVID box office milestone as her upcoming film Love And War prepares for its theatrical run.",
+    "body": [
+      {
+        "h": "Introduction To The Post-COVID Journey",
+        "p": [
+          "Alia Bhatt entered the post-COVID theatrical landscape with encouraging momentum, though her trajectory experienced noticeable fluctuations after her initial trio of releases. Looking ahead, her participation in Sanjay Leela Bhansali's upcoming directorial venture brings fresh anticipation among trade analysts and fans alike. Sharing screen space with prominent co-stars, the project stands out as one of the most heavily anticipated arrivals in Bollywood for the year 2027.",
+          "Beyond the creative expectations, the film carries immense financial importance for the leading lady. As anticipation builds around the theatrical arrival, attention is firmly fixed on whether the upcoming venture can push her cumulative career numbers across a prestigious industry threshold."
+        ]
+      },
+      {
+        "h": "Reviewing The Post-COVID Box Office Track Record",
+        "p": [
+          "The actress has fronted five theatrical projects since the revival of regular cinema operations. Her post-COVID journey commenced with Gangubai Kathiawadi, which brought in a worldwide gross of 211.77 crore. This was followed by Brahmastra, currently standing as her highest-grossing cinematic venture globally with a collection of 431.74 crore. Her third outing, Rocky Aur Rani Kii Prem Kahaani, further solidified her commercial standing by accumulating 355.89 crore worldwide.",
+          "However, the succeeding phase brought a sharp downturn at the box office. Her next release, Jigra, faced severe challenges and managed only 56.89 crore. It was followed by Alpha, another underperforming title that closed its global run with 99.07 crore."
+        ]
+      },
+      {
+        "h": "Calculating The Cumulative Collections",
+        "p": [
+          "Combining the global earnings of all five post-COVID theatrical releases, the cumulative tally for Alia Bhatt reaches 1155.36 crore. This extensive tally demonstrates both her commercial pull and the varied box office outcomes of her recent filmography.",
+          "With her sights set on her upcoming major release, the industry is closely monitoring how much further she can advance in the competitive trade rankings."
+        ]
+      },
+      {
+        "h": "The Road To The 1500 Crore Milestone",
+        "p": [
+          "Having secured a post-COVID global total of 1155.36 crore, the actress requires an additional 344.64 crore to cross the grand 1500 crore benchmark. While reaching this figure demands exceptional performance, the scale of her next film makes the target achievable.",
+          "Love And War carries substantial pre-release momentum, bolstered by promotional material that has successfully elevated audience awareness. Given the historical track record of its director in delivering massive cinematic spectacles, the venture possesses all the right ingredients for a strong box office run."
+        ]
+      },
+      {
+        "h": "Creative Collaborations And Potential Records",
+        "p": [
+          "The upcoming movie unites a powerful ensemble cast under the visionary direction of Sanjay Leela Bhansali, a filmmaker renowned for creating lucrative box office spectacles. Alongside Alia Bhatt, the project features Ranbir Kapoor and Vicky Kaushal, heightening its commercial prospects.",
+          "If audience turnout meets expectations, the film holds a realistic opportunity to outperform Brahmastra and emerge as the highest-grossing release of her career. Securing this triumph would effortlessly secure her entry into the 1500 crore post-COVID milestone."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Alia Bhatt's post-COVID global box office total stands at 1155.36 crore across five theatrical releases, leaving her in need of over 340 crore from her upcoming film Love And War to reach a 1500 crore milestone. Backed by director Sanjay Leela Bhansali and co-stars Ranbir Kapoor and Vicky Kaushal, the highly anticipated project has strong pre-release awareness to potentially propel her career to new heights."
+        ]
+      }
+    ],
+    "facts": [
+      "Alia Bhatt's post-COVID worldwide box office total is 1155.36 crore across five releases.",
+      "Gangubai Kathiawadi grossed 211.77 crore worldwide.",
+      "Brahmastra grossed 431.74 crore worldwide.",
+      "Rocky Aur Rani Kii Prem Kahaani grossed 355.89 crore worldwide.",
+      "Jigra grossed 56.89 crore worldwide.",
+      "Alpha grossed 99.07 crore worldwide.",
+      "Alia Bhatt needs 344.64 crore more to reach the 1500 crore milestone.",
+      "Love And War is directed by Sanjay Leela Bhansali and stars Ranbir Kapoor and Vicky Kaushal."
+    ],
+    "entities": {
+      "people": [
+        "Alia Bhatt",
+        "Sanjay Leela Bhansali",
+        "Ranbir Kapoor",
+        "Vicky Kaushal"
+      ],
+      "titles": [
+        "Love And War",
+        "Gangubai Kathiawadi",
+        "Brahmastra",
+        "Rocky Aur Rani Kii Prem Kahaani",
+        "Jigra",
+        "Alpha"
+      ]
+    },
+    "keywords": [
+      "Love And War box office",
+      "Alia Bhatt post COVID milestone",
+      "Sanjay Leela Bhansali Love And War",
+      "Alia Bhatt box office collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/love-and-war-box-office-can-it-help-alia-bhatt-reach-a-major-post-covid-milestone-001.jpg",
+        "caption": "Love And War Box Office: Needs To Gross 340 Crore+ To Help Alia Bhatt Unleash A Major Post-COVID Milestone",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 10:11:57 +0000"
+  },
+  "1glacv2": {
+    "id": "1glacv2",
+    "type": "news",
+    "headline": "Dune 3 Release Date In India Explained: Decoding The December 16 And 18 Premieres",
+    "dek": "Sci-fi fans in India can catch Denis Villeneuve's Dune Part 3 in cinemas soon, but conflicting premiere and general rollout dates have sparked scheduling questions.",
+    "body": [
+      {
+        "h": "Theatrical Arrival In India",
+        "p": [
+          "The highly anticipated third installment of the science fiction epic is preparing to make its way to cinema halls across India. Directed by Denis Villeneuve, the project has generated considerable excitement among movie enthusiasts. Warner Bros. India has officially scheduled the wide release for next week, bringing the massive franchise back to the big screen.",
+          "However, scheduling logistics have created some uncertainty among fans regarding the exact day they can purchase tickets. Understanding the rollout timeline is essential for viewers eager to secure their seats for the sci-fi spectacle."
+        ]
+      },
+      {
+        "h": "Addressing The Date Confusion",
+        "p": [
+          "The primary source of confusion stems from the introduction of special paid preview screenings. While the official nationwide opening is locked in for December 18, 2026, select locations will begin showing the film two days earlier on December 16.",
+          "These early shows will be held in premium formats, including IMAX, giving dedicated followers a chance to experience the narrative ahead of the general public. Audiences looking for standard screenings should focus on the mid-week official premiere date."
+        ]
+      },
+      {
+        "h": "Languages And Formats",
+        "p": [
+          "Warner Bros. India has confirmed that the cinematic release will cater to diverse language preferences across the country. Screenings will be available in both English and Hindi versions.",
+          "In addition to traditional cinema halls, IMAX venues are slated to host both the early preview sessions and the main theatrical run. This ensures that moviegoers can enjoy the sweeping visual scale of the universe in premium presentation formats."
+        ]
+      },
+      {
+        "h": "Plot And Timeline Context",
+        "p": [
+          "The upcoming chapter unfolds nearly two decades after Paul Atreides assumes command over the Imperium. Having ascended to the role of emperor, he must navigate intricate political landscapes while confronting fresh opposition and historical alliances.",
+          "The narrative explores the heavy burdens of absolute authority, highlighting difficult choices as organized resistance begins to bubble beneath the surface against his reign."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast Lineup",
+        "p": [
+          "The cinematic event features a massive ensemble cast reprising prominent roles alongside new additions. Timothée Chalamet returns as the central figure Paul Atreides, joined by Zendaya in her role as Chani.",
+          "The expansive roster also showcases performances by Florence Pugh, Jason Momoa, Rebecca Ferguson, Anya Taylor-Joy, Robert Pattinson, and Javier Bardem."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Warner Bros. India has set the official theatrical release for Dune 3 on December 18, 2026, alongside paid preview screenings starting December 16 in select IMAX and premium formats. Directed by Denis Villeneuve and starring Timothée Chalamet as Paul Atreides, the film arrives in English and Hindi nearly twenty decades after the protagonist takes control of the Imperium."
+        ]
+      }
+    ],
+    "facts": [
+      "Dune 3 is scheduled for a theatrical release in India on December 18, 2026.",
+      "Paid preview screenings begin on December 16 in select IMAX and other premium formats.",
+      "The film is directed by Denis Villeneuve.",
+      "Warner Bros. India confirmed the film will arrive in cinemas and IMAX in English and Hindi.",
+      "The story is set nearly two decades after Paul Atreides takes control of the Imperium.",
+      "Cast members include Timothée Chalamet, Zendaya, Florence Pugh, Jason Momoa, Rebecca Ferguson, Anya Taylor-Joy, Robert Pattinson, and Javier Bardem."
+    ],
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Florence Pugh",
+        "Jason Momoa",
+        "Rebecca Ferguson",
+        "Anya Taylor-Joy",
+        "Robert Pattinson",
+        "Javier Bardem"
+      ],
+      "titles": [
+        "Dune 3",
+        "Dune Part 3",
+        "Dune Part Three"
+      ]
+    },
+    "keywords": [
+      "Dune 3",
+      "Dune Part 3 India release date",
+      "Denis Villeneuve",
+      "Timothée Chalamet Paul Atreides"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/dune3releasedateindiad1-56141797074076.jpg",
+        "caption": "Dune 3 Release Date In India Explained: Decoding The December 16 And 18 Premieres",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 16:51:52 +0530"
   }
 };
