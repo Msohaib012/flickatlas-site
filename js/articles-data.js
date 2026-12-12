@@ -409850,5 +409850,370 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 08:00:18 GMT"
+  },
+  "n68yo6": {
+    "id": "n68yo6",
+    "type": "news",
+    "headline": "Superstar Rajinikanth Turns 76: Tamil Nadu Celebrates Thalaiva's Birthday With Grand Fan Gatherings",
+    "dek": "Iconic actor Rajinikanth celebrated his 76th birthday on Saturday, with fans organizing special film screenings across Tamil Nadu and political figures offering warm wishes.",
+    "body": [
+      {
+        "h": "Grand Celebrations Across Tamil Nadu",
+        "p": [
+          "Superstar Rajinikanth marked his 76th birthday on Saturday, transforming the day into a massive celebration across Tamil Nadu. Admirers of the veteran actor gathered in large numbers to commemorate the occasion, organizing special screenings of his most popular cinematic works throughout the State.",
+          "The festive atmosphere extended directly to the actor's doorstep. Eager fans flocked to his residence in Chennai to catch a glimpse of the star and extend their personal birthday greetings in a display of enduring devotion."
+        ]
+      },
+      {
+        "h": "Early Life and Birth Date Details",
+        "p": [
+          "The legendary actor was born on December 12, 1950. Over the decades, his birth anniversary has consistently evolved into a major cultural event for his massive fan following, cementing his status as a titan of Indian cinema."
+        ]
+      },
+      {
+        "h": "Anticipation for Dharman",
+        "p": [
+          "Alongside the birthday festivities, admirers have been buzzing with excitement regarding Rajinikanth's upcoming cinematic project titled Dharman, which is being directed by Ashwath Marimuthu.",
+          "To build momentum ahead of his birthday, the production team released a special promotional poster from Dharman, further intensifying the anticipation surrounding the project among his core supporters."
+        ]
+      },
+      {
+        "h": "Political Leaders Extend Wishes",
+        "p": [
+          "Prominent political figures across the political spectrum joined the public in sending their birthday regards to the iconic performer. The widespread recognition highlighted his profound cultural footprint beyond just the silver screen."
+        ]
+      },
+      {
+        "h": "M K Stalin Praises His Dedication",
+        "p": [
+          "Former chief minister and DMK president M K Stalin connected with superstar Rajinikanth over a phone call to convey his personal birthday wishes as the actor turned 76.",
+          "Following the conversation, Stalin shared a statement on social media emphasizing that the actor's defining trait goes far beyond his famous style and charisma, attributing his legendary stardom to an unwavering passion and dedication to his craft."
+        ]
+      },
+      {
+        "h": "Greetings From Anbumani Ramadoss and K Annamalai",
+        "p": [
+          "PMK president Anbumani Ramadoss also reached out with formal greetings, issuing a statement wishing the veteran star good health and a long life spanning 100 years while expressing hope for future milestones in his career.",
+          "K Annamalai, founder of the We The Leaders movement, joined in by praising Rajinikanth's inspiring journey from a humble background to cinematic greatness, noting how his tireless hard work and unique self-confidence earned him the affection of multiple generations."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Superstar Rajinikanth celebrated his 76th birthday on Saturday as fans across Tamil Nadu marked the day with gatherings and special film screenings. Political leaders including M K Stalin, Anbumani Ramadoss, and K Annamalai extended their greetings, while the makers of his upcoming film Dharman unveiled a special poster to add to the celebrations."
+        ]
+      }
+    ],
+    "facts": [
+      "Rajinikanth turned 76 on Saturday.",
+      "He was born on December 12, 1950.",
+      "The upcoming film is titled Dharman and is directed by Ashwath Marimuthu.",
+      "M K Stalin is the former chief minister and DMK president.",
+      "Anbumani Ramadoss is the PMK president.",
+      "K Annamalai is the founder of the We The Leaders movement."
+    ],
+    "entities": {
+      "people": [
+        "Rajinikanth",
+        "Ashwath Marimuthu",
+        "M K Stalin",
+        "Anbumani Ramadoss",
+        "K Annamalai"
+      ],
+      "titles": [
+        "Dharman"
+      ]
+    },
+    "keywords": [
+      "Rajinikanth birthday",
+      "Superstar Rajinikanth 76",
+      "Dharman Ashwath Marimuthu",
+      "Rajinikanth fans Chennai"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-12t150233-634-58661797067977.jpg",
+        "caption": "Superstar Rajinikanth Turns 76: Tamil Nadu Celebrates Thalaiva's Birthday With Grand Fan Gatherings",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 15:03:21 +0530"
+  },
+  "zsvih6": {
+    "id": "zsvih6",
+    "type": "news",
+    "headline": "Karin Slaughter Adapts Hit Novel Into New Crime Thriller Series The Good Daughter",
+    "dek": "Author Karin Slaughter sees another of her bestselling books brought to screen as The Good Daughter becomes a global streaming hit on Peacock and HBO Max.",
+    "body": [
+      {
+        "h": "A Bestselling Author Returns to the Screen",
+        "p": [
+          "Karin Slaughter, recognized as the number one New York Times and Sunday Times bestselling author behind the Will Trent book series, has added another major television adaptation to her resume. Her acclaimed 2017 novel has been transformed into a twisting suspense series designed to captivate audiences who enjoy dark, character-driven storytelling.",
+          "The creative momentum surrounding Slaughter's work highlights the enduring appeal of her gritty narratives. With television platforms constantly seeking proven source material, bringing her complex literary worlds to life has become a major priority for networks and streaming services alike."
+        ]
+      },
+      {
+        "h": "Plot and Premise of The Good Daughter",
+        "p": [
+          "The gripping narrative centers on two sisters, Sam and Charlie, whose lives are profoundly altered by a horrific childhood event. Viewers watch as the siblings grapple with the lasting psychological scars of witnessing their mother get murdered during a brutal home invasion that occurred two years prior.",
+          "A fresh tragedy striking their hometown of Pikeville, Georgia, opens old wounds and forces the sisters to confront the buried past. This sudden disruption sends a massive wave of trauma flooding directly back into their daily lives, driving the core conflict of the series."
+        ]
+      },
+      {
+        "h": "An All-Star Cast Brings the Story to Life",
+        "p": [
+          "The production features a high-profile ensemble cast led by prominent actors. Rose Byrne and Meghann Fahy step into the pivotal roles of the traumatized sisters Sam and Charlie, delivering intense performances that anchor the emotional weight of the drama.",
+          "Supporting the main leads are several other recognizable names in key roles. Brendan Gleeson stars as Rusty, Olivia Williams takes on the character of Gamma, and Michael Dorman appears as Ben, rounding out the talented roster."
+        ]
+      },
+      {
+        "h": "Global Streaming Success",
+        "p": [
+          "Following its debut on Peacock in the United States, the project quickly established itself as a major draw for subscribers. The domestic popularity soon translated into international triumphs as the weeks progressed.",
+          "Almost a month after its initial premiere, the program climbed international charts to secure a spot among the ten most-streamed shows globally on HBO Max. On this competitive list, it sits alongside other major platform successes, proving its widespread international appeal."
+        ]
+      },
+      {
+        "h": "Connection to the Broader Television Landscape",
+        "p": [
+          "This television triumph arrives as another of Slaughter's literary creations continues to dominate schedules. Fans of her procedural work eagerly anticipate the return of Will Trent on ABC, starring Ramón Rodríguez as the socially awkward GBI Special Agent.",
+          "The simultaneous prominence of these different adaptations cements Slaughter's status as one of the most bankable thriller authors in modern television. Viewers have multiple avenues to enjoy her dark storytelling style across various broadcast and streaming outlets."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Karin Slaughter's bestselling novel has been successfully adapted into a new streaming series starring Rose Byrne and Meghann Fahy. The show has achieved global popularity by ranking among the top streamed programs internationally on HBO Max following its U.S. debut on Peacock."
+        ]
+      }
+    ],
+    "facts": [
+      "The Good Daughter is based on Karin Slaughter's 2017 novel.",
+      "The series premiered on Peacock on November 12.",
+      "The cast includes Rose Byrne, Meghann Fahy, Brendan Gleeson, Olivia Williams, and Michael Dorman.",
+      "The story is set in Pikeville, Georgia.",
+      "The series is among the ten most-streamed shows on HBO Max worldwide."
+    ],
+    "entities": {
+      "people": [
+        "Karin Slaughter",
+        "Rose Byrne",
+        "Meghann Fahy",
+        "Brendan Gleeson",
+        "Olivia Williams",
+        "Michael Dorman",
+        "Ramón Rodríguez",
+        "Scott Foley"
+      ],
+      "titles": [
+        "The Good Daughter",
+        "Will Trent",
+        "The Gilded Age"
+      ]
+    },
+    "keywords": [
+      "The Good Daughter",
+      "Karin Slaughter",
+      "Rose Byrne",
+      "Meghann Fahy",
+      "The Good Daughter series"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/nup_207236_02462.JPG?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Karin Slaughter Adapts Hit Novel Into New Crime Thriller Series The Good Daughter",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 09:40:12 GMT"
+  },
+  "y0lamy": {
+    "id": "y0lamy",
+    "type": "news",
+    "headline": "Tantara K-Drama Episodes 1-8 Streaming and Offline Downloads on Netflix",
+    "dek": "Discover everything you need to know about streaming and downloading the 2026 Korean drama series Tantara on Netflix, including plot details, main cast members, and a guide to watching episodes offline.",
+    "body": [
+      {
+        "h": "Introduction to Tantara Streaming",
+        "p": [
+          "Korean drama enthusiasts looking for their next major binge-watching experience can now stream Tantara on Netflix. Also known by its alternative title Slowly and Intensely, this 2026 series offers viewers the chance to explore its initial episodes through the official platform.",
+          "Fans wanting to catch up on the series can access episodes 1-8 in Full HD quality. For viewers who prefer watching content on the go or while traveling without an active internet connection, Netflix provides an official offline download option."
+        ]
+      },
+      {
+        "h": "Plot and Setting Background",
+        "p": [
+          "The historical period drama transports viewers directly into the vibrant world of South Korea's entertainment industry, tracing developments across several decades from the 1960s through the 1980s. The narrative highlights the intense environment of showbiz and the fierce determination required to achieve lasting fame.",
+          "Throughout the series, characters confront profound financial hardships, intricate professional rivalries, and complex personal relationships. It examines the emotional tolls and extreme sacrifices individuals are willing to make in pursuit of their ultimate ambitions."
+        ]
+      },
+      {
+        "h": "Main Characters and Talent Management",
+        "p": [
+          "The core storyline follows a pair of childhood friends, Min-ja and Dong-gu, who dive headfirst into the talent management business despite lacking prior experience. Their very first major professional responsibility involves guiding an aspiring singer named Min-hui as she attempts to break into the industry.",
+          "Along their journey, their paths intersect with Seok Gil-yeo, a well-established and respected composer renowned for mentoring talented artists. Additionally, Min-hui's mother, Yang-ja, tenaciously holds onto her own lifelong dream of becoming a singer despite severe financial obstacles."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast Lineup",
+        "p": [
+          "The production features a prominent ensemble cast of well-known South Korean actors portraying these complex characters. Song Hye-kyo leads the project as Min-ja, starring alongside Gong Yoo who takes on the role of her childhood friend Dong-gu.",
+          "The supporting and central cast also includes Kim Seol-hyun as the aspiring singer Min-hui, and Cha Seung-won essaying the role of the veteran composer Seok Gil-yeo. Rounding out the main roster are Lee Hanee as Yang-ja and veteran actress Na Moon-hee as Dong-gu's grandmother, Mal-soon."
+        ]
+      },
+      {
+        "h": "Step-by-Step Guide to Netflix Downloads",
+        "p": [
+          "Subscribers who want to enjoy Tantara offline can easily download supported episodes directly through the Netflix application on a smartphone, tablet, or another compatible device. The process begins by installing the official app and choosing a suitable subscription plan.",
+          "After logging in with a registered email address or mobile number, users can search for the title, select the preferred episodes that feature the download icon, and monitor progress within the app's downloads section for offline viewing."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 2026 Korean drama series Tantara is currently available for streaming and offline downloads on Netflix, featuring episodes 1-8 in Full HD. Set against the South Korean entertainment industry from the 1960s to the 1980s, the show stars Song Hye-kyo, Gong Yoo, Kim Seol-hyun, Cha Seung-won, Lee Hanee, and Na Moon-hee."
+        ]
+      }
+    ],
+    "facts": [
+      "Tantara is a 2026 K-drama streaming on Netflix.",
+      "The alternative Korean title for the series is Slowly and Intensely.",
+      "The story is set against South Korea's entertainment industry from the 1960s to the 1980s.",
+      "Song Hye-kyo plays Min-ja.",
+      "Gong Yoo plays Dong-gu.",
+      "Kim Seol-hyun plays Min-hui.",
+      "Cha Seung-won plays Seok Gil-yeo.",
+      "Lee Hanee plays Yang-ja.",
+      "Na Moon-hee plays Mal-soon."
+    ],
+    "entities": {
+      "people": [
+        "Song Hye-kyo",
+        "Gong Yoo",
+        "Kim Seol-hyun",
+        "Cha Seung-won",
+        "Lee Hanee",
+        "Na Moon-hee"
+      ],
+      "titles": [
+        "Tantara"
+      ]
+    },
+    "keywords": [
+      "Tantara kdrama netflix",
+      "Tantara episodes 1-8 download",
+      "Song Hye-kyo Tantara",
+      "Gong Yoo Tantara"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/tantarafullepisodesdownloadd1-83051797065321.jpg",
+        "caption": "Tantara K-Drama Episodes 1-8 Streaming and Offline Downloads on Netflix",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 14:21:33 +0530"
+  },
+  "huhr3w": {
+    "id": "huhr3w",
+    "type": "news",
+    "headline": "Anya Taylor-Joy and Ralph Fiennes Dark Comedy Thriller The Menu Leaves Netflix Soon",
+    "dek": "The acclaimed dark comedy thriller starring Anya Taylor-Joy and Ralph Fiennes is departing Netflix streaming in the United States at the start of January.",
+    "body": [
+      {
+        "h": "The Netflix Departure",
+        "p": [
+          "Subscribers in the United States have a limited window remaining to stream the acclaimed dark comedy thriller The Menu on Netflix. The platform has scheduled the R-rated psychological film to leave its library, meaning viewers only have until January 1 to watch it as part of their subscription.",
+          "The departure brings an end to the current streaming availability of the feature in the region. Fans of the film must catch it on the platform before the removal date takes effect."
+        ]
+      },
+      {
+        "h": "Cast and Leading Performances",
+        "p": [
+          "The 2022 movie is headlined by actress Anya Taylor-Joy, who portrays the character Margot. Her prominent role in this project arrived just after she became a household name thanks to her leading part in Netflix's critically acclaimed limited series The Queen's Gambit, and a few years before she took on her massive role in Furiosa: A Mad Max Saga.",
+          "Joining her as the primary antagonist is veteran actor Ralph Fiennes, who stars as the terrifying Chef Julian Slowik. Fiennes is widely recognized globally for portraying the infamous villain Lord Voldemort in the generation-defining Harry Potter film franchise."
+        ]
+      },
+      {
+        "h": "Behind the Camera and Direction",
+        "p": [
+          "The feature was directed by Mark Mylod, an experienced television veteran. Mylod's career reached new heights thanks to his acclaimed work directing major episodes of the hit series Succession.",
+          "Before his massive success with Succession, Mylod built a robust directing portfolio across various television shows, contributing to projects such as Entourage, Shameless, and Game of Thrones."
+        ]
+      },
+      {
+        "h": "Critical Reception and Scores",
+        "p": [
+          "Upon its release, the film garnered strong positive reviews from professional critics and audiences alike. It currently holds a Certified Fresh rating of 88 percent on the review aggregator website Rotten Tomatoes.",
+          "The critical consensus on Rotten Tomatoes highlights that while its social commentary relies on basic ingredients, the feature serves up black comedy with plenty of flavor."
+        ]
+      },
+      {
+        "h": "Box Office and Commercial Performance",
+        "p": [
+          "Financially, the production proved to be a solid earner during its theatrical run. Produced on a reported budget of thirty million dollars, the picture went on to gross approximately eighty million dollars globally.",
+          "Following this success, leading man Ralph Fiennes starred in the acclaimed mystery thriller Conclave the very next year. That subsequent film performed strongly as well, bringing in nearly one hundred thirty million dollars worldwide against a reported budget of twenty million dollars."
+        ]
+      },
+      {
+        "h": "Connections to Upcoming Television",
+        "p": [
+          "Interestingly, the project shares a notable link to the upcoming television landscape through its casting roster. Ralph Fiennes famously played Voldemort in the Harry Potter movies, tying the film directly to that legendary cinematic universe.",
+          "Additionally, actor Nicholas Hoult appeared in the film alongside Taylor-Joy. Hoult was originally cast to play the flamboyant character Gilderoy Lockhart in HBO's upcoming Harry Potter television series before scheduling conflicts forced him to exit the project, leading to his eventual replacement by Kit Harington."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The dark comedy thriller The Menu, starring Anya Taylor-Joy and Ralph Fiennes and directed by Mark Mylod, is leaving Netflix in the United States on January 1. Released in 2022, the film earned positive reviews and grossed eighty million dollars worldwide against a thirty million dollar budget."
+        ]
+      }
+    ],
+    "facts": [
+      "The Menu was released in 2022.",
+      "The film leaves Netflix on January 1.",
+      "Anya Taylor-Joy stars as Margot.",
+      "Ralph Fiennes stars as Chef Julian Slowik.",
+      "The production budget was $30 million.",
+      "The film grossed around $80 million worldwide.",
+      "Conclave made nearly $130 million worldwide against a $20 million budget.",
+      "Mark Mylod directed the movie.",
+      "The Rotten Tomatoes score is 88%."
+    ],
+    "entities": {
+      "people": [
+        "Anya Taylor-Joy",
+        "Ralph Fiennes",
+        "Mark Mylod",
+        "Nicholas Hoult",
+        "Kit Harington",
+        "J.K. Rowling"
+      ],
+      "titles": [
+        "The Menu",
+        "The Queen's Gambit",
+        "Furiosa: A Mad Max Saga",
+        "Harry Potter",
+        "Conclave",
+        "Succession",
+        "Entourage",
+        "Shameless",
+        "Game of Thrones"
+      ]
+    },
+    "keywords": [
+      "The Menu Netflix leaving",
+      "Anya Taylor-Joy The Menu",
+      "Ralph Fiennes Chef Slowik",
+      "Mark Mylod Succession"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/anya-taylor-joy-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Anya Taylor-Joy and Ralph Fiennes Dark Comedy Thriller The Menu Leaves Netflix Soon",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 09:00:12 GMT"
   }
 };
