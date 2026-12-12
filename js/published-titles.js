@@ -95415,5 +95415,323 @@ window.FA_PUBLISHED = {
         "kind": "flatrate"
       }
     ]
+  },
+  "257161": {
+    "id": 257161,
+    "type": "tv",
+    "title": "Amazing Night",
+    "poster_path": "/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
+    "backdrop_path": "/c6EKDF8mhjL60iI9ew1TXtrUNwb.jpg",
+    "vote_average": 6.1,
+    "vote_count": 8,
+    "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+    "industry": "world",
+    "popularity": 55.4412,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-12",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Reality",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "first_air_date": "2024-06-28",
+    "networks": [
+      "Tencent Video"
+    ],
+    "number_of_seasons": 3,
+    "number_of_episodes": 56,
+    "channel": "Tencent Video",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 256,
+        "air_date": "2024-06-17",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 23,
+        "air_date": "2024-06-28",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 23,
+        "air_date": "2025-09-26",
+        "name": "Season 2"
+      },
+      {
+        "season_number": 3,
+        "episode_count": 10,
+        "air_date": "2026-12-11",
+        "name": "Season 3"
+      }
+    ],
+    "created_by": [
+      "Ma Dong"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1845628": {
+    "id": 1845628,
+    "type": "movie",
+    "title": "Urum",
+    "poster_path": "/pHiq3kNn9ntysbdtNjlpva6ecFa.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In a remote Arunachal Pradesh village, a grieving father struggles to accept his daughter's death. Haunted by guilt, he faces disturbing visions as hidden truths emerge, revealing how the past affects those left behind.",
+    "industry": "bollywood",
+    "popularity": 0.1165,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-12",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-11-21",
+    "date_kind": "festival",
+    "runtime": 143,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "335332": {
+    "id": 335332,
+    "type": "tv",
+    "title": "Waiting Hai",
+    "poster_path": "/6jBdFWwgKgkcrAGaDfTC9bpudaN.jpg",
+    "backdrop_path": "/uzcQT7vywQd7owQvX7lNbwd00vU.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Sugam joins the RPF and investigates a Tatkal scam. Hamza and Mama turn booking software into a business, facing rivalry and betrayal. Sugam arrests the agents and tracks Hamza, ending the scam before his escape to Dubai.",
+    "industry": "bollywood",
+    "popularity": 2.3976,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": {
+      "key": "0o1BC2Cavxc",
+      "name": "Waiting Hai - Official Trailer | Divyenndu Sharma, Bhuvan Arora, Harshita Gaur | Prime Video",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-12",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Crime"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "first_air_date": "2026-09-16",
+    "networks": [
+      "Amazon MX Player"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 7,
+    "channel": "Amazon MX Player",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 7,
+        "air_date": "2026-09-16",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Sameer Vidwans"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "338938": {
+    "id": 338938,
+    "type": "tv",
+    "title": "I Miss You",
+    "poster_path": "/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg",
+    "backdrop_path": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
+    "vote_average": 9.0,
+    "vote_count": 2,
+    "overview": "Reunited long-time friends travel together through extreme landscapes, exploring life and rediscovering true friendship.",
+    "industry": "world",
+    "popularity": 25.7251,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-12",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Reality"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "first_air_date": "2026-10-22",
+    "networks": [
+      "Mango TV"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 12,
+    "channel": "Mango TV",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 32,
+        "air_date": "2026-10-22",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 18,
+        "air_date": "2026-10-22",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "赵文海"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "298852": {
+    "id": 298852,
+    "type": "tv",
+    "title": "WAR",
+    "poster_path": "/AtCR5LMuvwepTi1kipKq878Rbuq.jpg",
+    "backdrop_path": "/muPKymUvvBqjLCyGSacxKgjrhxN.jpg",
+    "vote_average": 7.3,
+    "vote_count": 61,
+    "overview": "An anthology series set in the elite world of London law following two rival firms, Cathcarts and Taylor & Byrne, as they face off in a different headline-making legal battle each season.",
+    "industry": "world",
+    "popularity": 22.6091,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": {
+      "key": "3pJGKhUxuNM",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-12",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "Take sides. Take everything.",
+    "status": "Returning Series",
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2026-10-02",
+    "networks": [
+      "Sky Atlantic"
+    ],
+    "number_of_seasons": 2,
+    "number_of_episodes": 8,
+    "channel": "Sky Atlantic",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 8,
+        "air_date": "2026-10-02",
+        "name": "Series 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 0,
+        "air_date": "",
+        "name": "Series 2"
+      }
+    ],
+    "created_by": [
+      "George Kay"
+    ],
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
   }
 };

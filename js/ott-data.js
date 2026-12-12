@@ -5648,6 +5648,18 @@ window.FA_OTT = {
     },
     {
       "date": "2026-10-02",
+      "date_kind": "release",
+      "id": 298852,
+      "providers": [
+        {
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-10-02",
       "date_kind": "digital",
       "id": 1508168,
       "providers": [

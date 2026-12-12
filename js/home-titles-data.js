@@ -58439,5 +58439,139 @@ window.FA_PUBLISHED = {
     ],
     "first_air_date": "2026-10-02",
     "popularity": 26.782
+  },
+  "257161": {
+    "id": 257161,
+    "type": "tv",
+    "title": "Amazing Night",
+    "poster_path": "/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
+    "backdrop_path": "/c6EKDF8mhjL60iI9ew1TXtrUNwb.jpg",
+    "vote_average": 6.1,
+    "vote_count": 8,
+    "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-12",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2024-06-28",
+    "popularity": 55.4412
+  },
+  "1845628": {
+    "id": 1845628,
+    "type": "movie",
+    "title": "Urum",
+    "poster_path": "/pHiq3kNn9ntysbdtNjlpva6ecFa.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In a remote Arunachal Pradesh village, a grieving father struggles to accept his daughter's death. Haunted by guilt, he faces disturbing visions as hidden truths emerge, revealing how the past affects those left behind.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-12",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-11-21",
+    "popularity": 0.1165
+  },
+  "335332": {
+    "id": 335332,
+    "type": "tv",
+    "title": "Waiting Hai",
+    "poster_path": "/6jBdFWwgKgkcrAGaDfTC9bpudaN.jpg",
+    "backdrop_path": "/uzcQT7vywQd7owQvX7lNbwd00vU.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Sugam joins the RPF and investigates a Tatkal scam. Hamza and Mama turn booking software into a business, facing rivalry and betrayal. Sugam arrests the agents and tracks Hamza, ending the scam before his escape to Dubai.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-12",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-09-16",
+    "popularity": 2.3976
+  },
+  "338938": {
+    "id": 338938,
+    "type": "tv",
+    "title": "I Miss You",
+    "poster_path": "/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg",
+    "backdrop_path": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
+    "vote_average": 9.0,
+    "vote_count": 2,
+    "overview": "Reunited long-time friends travel together through extreme landscapes, exploring life and rediscovering true friendship.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-12",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-10-22",
+    "popularity": 25.7251
+  },
+  "298852": {
+    "id": 298852,
+    "type": "tv",
+    "title": "WAR",
+    "poster_path": "/AtCR5LMuvwepTi1kipKq878Rbuq.jpg",
+    "backdrop_path": "/muPKymUvvBqjLCyGSacxKgjrhxN.jpg",
+    "vote_average": 7.3,
+    "vote_count": 61,
+    "overview": "An anthology series set in the elite world of London law following two rival firms, Cathcarts and Taylor & Byrne, as they face off in a different headline-making legal battle each season.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-12",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-10-02",
+    "popularity": 22.6091
   }
 };
