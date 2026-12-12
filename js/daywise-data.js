@@ -2124,9 +2124,9 @@ window.FA_DAYWISE = {
       "date": "2026-12-12",
       "day": "Day 59",
       "collection": 1057,
-      "shows": 15,
-      "occupancy": 7.6,
-      "tickets": 381
+      "shows": 18,
+      "occupancy": 5.9,
+      "tickets": 385
     }
   ],
   "1269325": [
@@ -6403,6 +6403,13 @@ window.FA_DAYWISE = {
       "date": "2026-12-11",
       "day": "Day 1",
       "collection": 11885895
+    }
+  ],
+  "1368337": [
+    {
+      "date": "2026-12-12",
+      "day": "Day 22",
+      "collection": 316957
     }
   ]
 };

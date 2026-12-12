@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-12T16:06:30Z",
+  "generated": "2026-12-12T16:54:39Z",
   "realtime": {
-    "active_users": 14
+    "active_users": 20
   },
   "today": {
-    "users": 390,
-    "pageviews": 373,
-    "sessions": 392,
+    "users": 402,
+    "pageviews": 385,
+    "sessions": 404,
     "avg_session_seconds": 3.9
   },
   "last7": {
-    "users": 3946,
-    "pageviews": 4091,
-    "sessions": 3990,
+    "users": 3958,
+    "pageviews": 4103,
+    "sessions": 4004,
     "avg_session_seconds": 6.4
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 1825,
+      "views": 1832,
       "avg_time_seconds": 2.7
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 945,
+      "views": 950,
       "avg_time_seconds": 4.5
     },
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 3831,
-      "users": 3781
+      "sessions": 3855,
+      "users": 3793
     },
     {
       "source": "(not set)",
@@ -119,11 +119,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 945
+      "users": 952
     },
     {
       "country": "Singapore",
-      "users": 836
+      "users": 837
     },
     {
       "country": "Hong Kong",
@@ -139,7 +139,7 @@
     },
     {
       "country": "United Kingdom",
-      "users": 264
+      "users": 268
     },
     {
       "country": "China",
@@ -147,7 +147,7 @@
     },
     {
       "country": "Argentina",
-      "users": 138
+      "users": 139
     },
     {
       "country": "Germany",
@@ -161,7 +161,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 3891
+      "users": 3903
     },
     {
       "device": "mobile",

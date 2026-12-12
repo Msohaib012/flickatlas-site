@@ -412676,5 +412676,380 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 15:21:09 +0000"
+  },
+  "9yscgo": {
+    "id": "9yscgo",
+    "type": "news",
+    "headline": "Rashmika Mandanna Starrer Mysaa Secures Fresh Theatrical Premiere Date",
+    "dek": "The pan-Indian action thriller Mysaa, headlined by Rashmika Mandanna, has shifted from its original November 2026 slot to ring in the New Year with a January 2027 theatrical launch.",
+    "body": [
+      {
+        "h": "Shift in the Premiere Schedule",
+        "p": [
+          "The highly anticipated action drama Mysaa, starring Rashmika Mandanna, has officially locked a new arrival date in theaters. Originally scheduled to debut on November 27, 2026, the pan-India project will now greet audiences on January 1, 2027.",
+          "This adjustment gives followers of the actress a thrilling cinematic experience to look forward to right at the start of the year, amplifying anticipation surrounding the upcoming feature."
+        ]
+      },
+      {
+        "h": "Building Anticipation and Unique Identity",
+        "p": [
+          "Helmed by director Rawindra Pulle, the feature has steadily generated strong curiosity through its unique premise, grand scale, and the lead star's remarkable visual transformation.",
+          "The narrative places heavy emphasis on edge-of-the-seat writing, intricate combat choreography, and visually striking aesthetics designed to deliver an immersive time at the movies."
+        ]
+      },
+      {
+        "h": "Stepping Into a Fierce Tribal Persona",
+        "p": [
+          "In this project, the leading lady ventures into uncharted territory by portraying a courageous Gond tribal woman. She noted that this assignment stands as one of the most physically taxing undertakings of her professional journey.",
+          "Set against a tribal backdrop, the plot follows a deeply emotional father-daughter relationship. The core of the story revolves around the protagonist's relentless quest to find her father and the discoveries she encounters along the way."
+        ]
+      },
+      {
+        "h": "Intense Physical Preparation and Stunts",
+        "p": [
+          "Embracing the demands of the script, the actress performed her own stunts, enduring strenuous filming schedules and sustaining injuries while pushing her physical limits for authenticity.",
+          "Among the most notable physical feats was a grueling underwater stunt sequence that lasted for twenty hours without the use of a body double."
+        ]
+      },
+      {
+        "h": "Extensive Combat and Weapon Training",
+        "p": [
+          "To prepare for her role as a self-trained fighter navigating harsh jungle environments, she traveled to Bangkok to practice rope work and learned foundational elements of multiple martial arts disciplines, including Kung Fu, Muay Thai, Aikido, Ju-Jitsu, and Taekwondo.",
+          "Additionally, she underwent specialized weapon handling instruction at a Police Academy to ensure her portrayal remained convincing during high-stakes action scenes."
+        ]
+      },
+      {
+        "h": "Embracing Emotional Depth and Resilience",
+        "p": [
+          "Reflecting on the grueling production process, the Pushpa star emphasized that the project required exceptional emotional strength, durability, and complete physical commitment.",
+          "Her unwavering belief in the screenplay and the intricate design of her character motivated her to invest everything into bringing the narrative to life."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rashmika Mandanna's action thriller Mysaa, directed by Rawindra Pulle, has shifted its theatrical release from November 27, 2026, to January 1, 2027. The film features the actress as a Gond tribal woman in a physically demanding role that required extensive martial arts training and performing her own stunts."
+        ]
+      }
+    ],
+    "facts": [
+      "Rashmika Mandanna stars in Mysaa",
+      "Mysaa is directed by Rawindra Pulle",
+      "The new release date for Mysaa is January 1, 2027",
+      "The film was postponed from its earlier November 27, 2026 date",
+      "Rashmika Mandanna shot an underwater action sequence for 20 hours without a body double"
+    ],
+    "entities": {
+      "people": [
+        "Rashmika Mandanna",
+        "Rawindra Pulle"
+      ],
+      "titles": [
+        "Mysaa",
+        "Pushpa"
+      ]
+    },
+    "keywords": [
+      "Rashmika Mandanna Mysaa",
+      "Mysaa release date",
+      "Rawindra Pulle Mysaa",
+      "Rashmika Mandanna action film"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/rashmika-mandanna-s-mysaa-has-a-new-release-date1797068519.jpg",
+        "caption": "Rashmika Mandanna Starrer Mysaa Secures Fresh Theatrical Premiere Date",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-12T15:14:47+05:30"
+  },
+  "ql4qwr": {
+    "id": "ql4qwr",
+    "type": "news",
+    "headline": "Crunchyroll Unveils Trailer and Promotional Materials for Witch on the Holy Night Anime Film",
+    "dek": "Crunchyroll has released the official trailer, poster, and promotional images for Witch on the Holy Night, marking the first chapter of a two-part cinematic adaptation directed by Masaru Takeuchi.",
+    "body": [
+      {
+        "h": "First Look at Witch on the Holy Night",
+        "p": [
+          "Streaming platform Crunchyroll has generated considerable excitement among anime fans by dropping the official trailer, promotional poster, and preview images for the upcoming animated feature film Witch on the Holy Night. This project represents the opening chapter in a planned two-part cinematic series that brings a beloved visual novel to the big screen.",
+          "The film is directed by Masaru Takeuchi and adapts the narrative crafted originally by Kinoko Nasu. Anticipation has steadily built around the adaptation, with the newly released promotional materials offering viewers their first comprehensive visual taste of the atmospheric world and character designs."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The narrative centers on Aoko Aozaki, a regular high school student who navigates the modern world while secretly serving as an apprentice magician. Striving to complete her training and become a fully realized practitioner of magic, she shares her daily life and living space with her housemate, Alice Kuonji.",
+          "The central plot shifts into motion when this young protagonist crosses paths with a boy named Soujyuro Sizuki. This fateful encounter sparks the beginning of a larger journey, framing the movie as the origin tale of a witch and her emergence into a mystical destiny."
+        ]
+      },
+      {
+        "h": "English Voice Cast Lineup",
+        "p": [
+          "The newly unveiled English voice cast features a roster of talented performers lending their voices to the film's central and supporting characters. Abby Trott stars as the apprentice magician Aoko Aozaki, while Emi Lo steps into the role of her housemate, Alice Kuonji.",
+          "Additional key cast members include Caleb Yen as Soujyuro Sizuki, AJ Beckles as Tobimaru Tsukiji, and Cedric Williams portraying Housuke Kinomi. The ensemble is rounded out by Tony Weaver as Kazuki Yamasiro, Dawn M. Bennett as Touko Aozaki, and Jackie Lastra as Kojika Kumari."
+        ]
+      },
+      {
+        "h": "Background and Source Material",
+        "p": [
+          "The animated feature is firmly rooted in the narrative universe established by Kinoko Nasu through his celebrated visual novel. Fans of the original source material have long awaited a faithful screen adaptation that captures the intricate world-building and character dynamics that made the written work a success.",
+          "By breaking the adaptation into a two-part film series, the creative team led by Masaru Takeuchi aims to provide sufficient depth and pacing to explore the expansive lore without rushing the core character arcs and magical elements."
+        ]
+      },
+      {
+        "h": "Release Details and Schedule",
+        "p": [
+          "Following the rollout of the trailer and promotional imagery, Crunchyroll has officially scheduled the theatrical and streaming rollout for Witch on the Holy Night. The film is officially set for release on January 29th.",
+          "Audiences eager to witness the beginning of Aoko's journey will not have to wait much longer, as marketing efforts ramp up ahead of the late-January premiere date to capture the attention of global anime enthusiasts."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Crunchyroll has released the official trailer, poster, and images for the anime film Witch on the Holy Night, directed by Masaru Takeuchi. Based on the visual novel by Kinoko Nasu, the movie features an English voice cast led by Abby Trott and is scheduled for release on January 29th."
+        ]
+      }
+    ],
+    "facts": [
+      "Witch on the Holy Night is the first instalment in a two-part film series.",
+      "The film is directed by Masaru Takeuchi.",
+      "The story is based on Kinoko Nasu's visual novel.",
+      "The film is scheduled for release on January 29th.",
+      "Abby Trott voices Aoko Aozaki.",
+      "Emi Lo voices Alice Kuonji.",
+      "Caleb Yen voices Soujyuro Sizuki."
+    ],
+    "entities": {
+      "people": [
+        "Masaru Takeuchi",
+        "Kinoko Nasu",
+        "Abby Trott",
+        "Emi Lo",
+        "Caleb Yen",
+        "AJ Beckles",
+        "Cedric Williams",
+        "Tony Weaver",
+        "Dawn M. Bennett",
+        "Jackie Lastra"
+      ],
+      "titles": [
+        "Witch on the Holy Night"
+      ]
+    },
+    "keywords": [
+      "Witch on the Holy Night film",
+      "Crunchyroll anime Witch on the Holy Night",
+      "Masaru Takeuchi Witch on the Holy Night",
+      "Kinoko Nasu visual novel adaptation",
+      "Witch on the Holy Night trailer release"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/Witch-on-the-Holy-Night-8.jpg",
+        "caption": "Crunchyroll Unveils Trailer and Promotional Materials for Witch on the Holy Night Anime Film",
+        "source": "Flickering Myth"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 16:06:06 +0000"
+  },
+  "fopw5v": {
+    "id": "fopw5v",
+    "type": "news",
+    "headline": "Diljit Dosanjh Meets Punjab Chief Minister Bhagwant Mann Ahead of Chandigarh Concert",
+    "dek": "Popular singer and actor Diljit Dosanjh met Punjab Chief Minister Bhagwant Mann ahead of his Aura India Tour concert in Chandigarh, sharing a heartfelt video on social media.",
+    "body": [
+      {
+        "h": "The Meeting in Punjab",
+        "p": [
+          "Punjabi singer and entertainer Diljit Dosanjh recently met with Punjab Chief Minister Bhagwant Singh Mann prior to his scheduled musical performance in Chandigarh. The meeting has generated significant buzz across social media platforms.",
+          "Fans of both the artist and the politician expressed immense joy upon seeing them together in the shared video clips, referring to them as a top-tier pairing."
+        ]
+      },
+      {
+        "h": "Aura India Tour 2026",
+        "p": [
+          "The singer is currently traveling across the country for his high-profile Aura India Tour 2026. Prior to arriving in Chandigarh, he performed in several major cities including Delhi, Indore, Ahmedabad, Mumbai, Bengaluru, and Lucknow.",
+          "His upcoming performance in Chandigarh is set to take place at the New PCA Stadium located in Mullanpur, drawing massive attention from local admirers."
+        ]
+      },
+      {
+        "h": "Ticket Pricing and Venue Details",
+        "p": [
+          "Music enthusiasts looking forward to attending the live event in Chandigarh can purchase tickets starting from 999 rupees, with the highest-priced passes reaching up to 19,999 rupees.",
+          "The venue selected for the massive gathering is the New PCA Stadium, where thousands of supporters are expected to assemble for the musical spectacle."
+        ]
+      },
+      {
+        "h": "Prior Administrative Concerns",
+        "p": [
+          "Earlier reports indicated that district administration officials raised concerns regarding potential security gaps and a lack of necessary event clearances, which led to speculation that the concert might face postponement.",
+          "However, administrative hurdles appear to have been cleared, allowing the event to move forward according to the planned schedule."
+        ]
+      },
+      {
+        "h": "Guidelines and Restrictions",
+        "p": [
+          "As part of the official approvals granted by the Punjab administration, specific regulatory conditions have been put in place for the live performance.",
+          "Organizers and performers must ensure that songs glorifying substances or firearms are strictly excluded from the setlist during the concert."
+        ]
+      },
+      {
+        "h": "Shared History and Mutual Praise",
+        "p": [
+          "Reflecting on their longstanding bond, Dosanjh posted a video addressing the Chief Minister as an elder brother and recalling their very first meeting during Dussehra in Ludhiana.",
+          "In return, Chief Minister Bhagwant Mann shared his admiration on Instagram, praising the performer for elevating Punjab's profile globally and serving as an inspiration for the younger generation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Diljit Dosanjh met Punjab Chief Minister Bhagwant Mann ahead of his Aura India Tour 2026 concert in Chandigarh at the New PCA Stadium. The meeting was documented in a shared social media video, highlighting their long-standing relationship and mutual respect amidst the singer's ongoing national tour."
+        ]
+      }
+    ],
+    "facts": [
+      "Diljit Dosanjh met Punjab Chief Minister Bhagwant Singh Mann on 2026-12-12.",
+      "The meeting took place ahead of the Aura India Tour 2026 concert in Chandigarh.",
+      "Concert ticket prices range from 999 rupees to 19,999 rupees.",
+      "The venue for the concert is the New PCA Stadium in Mullanpur."
+    ],
+    "entities": {
+      "people": [
+        "Diljit Dosanjh",
+        "Bhagwant Singh Mann"
+      ],
+      "titles": [
+        "Aura India Tour 2026"
+      ]
+    },
+    "keywords": [
+      "Diljit Dosanjh",
+      "Bhagwant Mann",
+      "Aura India Tour 2026",
+      "Diljit Dosanjh Chandigarh concert"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1d338d28fa5-diljit-dosanjh--bhagwant-mann-124411849-16x9.jpg",
+        "caption": "Diljit Dosanjh Meets Punjab Chief Minister Bhagwant Mann Ahead of Chandigarh Concert",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T16:51:58Z"
+  },
+  "1ktd2h5": {
+    "id": "1ktd2h5",
+    "type": "news",
+    "headline": "The Odyssey Returns To Domestic Top 5 Following Golden Globe Nominations Sweep",
+    "dek": "Christopher Nolan's adaptation of Homer's epic has bounced back into the box office charts during its twenty-second week after dominating the Golden Globe nominations.",
+    "body": [
+      {
+        "h": "A Major Return to the Charts",
+        "p": [
+          "The Odyssey has staged a remarkable comeback at the box office, surging back into the domestic Top 5 chart during its twenty-second week in theaters. Following a dominant showing at the Golden Globe nominations, where it secured nine nods, the film was re-released in theaters to capitalize on the renewed buzz. Industry projections place its three-day domestic total at $3 million across 1,607 theaters.",
+          "This impressive resurgence makes it by far the oldest title on the weekend chart, securing the fifth spot. The milestone marks a triumphant return for the feature, which had previously slipped to No. 22 by the time its initial theatrical run concluded on the weekend of October 23."
+        ]
+      },
+      {
+        "h": "Sustaining Momentum Despite Home Media Availability",
+        "p": [
+          "What makes this box office rebound particularly notable is that it is happening even though the film is already accessible to audiences at home. Viewers have been able to purchase the movie on VOD for $19.99, and it also became available on physical media formats including 4K Ultra HD and Blu-ray.",
+          "Despite home viewing options being readily accessible, fans have still chosen to return to cinemas for the big-screen experience, fueled heavily by the widespread critical and awards-season momentum surrounding the project."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Critical Acclaim",
+        "p": [
+          "Written and directed by Christopher Nolan, the 2026 adaptation of Homer's classic epic poem features an ensemble cast. The star-studded lineup includes Matt Damon, Tom Holland, Anne Hathaway, Lupita Nyong'o, Robert Pattinson, and Zendaya.",
+          "Before its recent theatrical re-release, the film earned widespread acclaim from critics, securing a Certified Fresh 94 percent rating on Rotten Tomatoes. Its nine Golden Globe nominations also gave it the distinction of receiving more nods than any other movie or television show in 2026."
+        ]
+      },
+      {
+        "h": "Historic Theatrical Records and Achievements",
+        "p": [
+          "The Odyssey has already cemented its status as an all-time box office titan following its initial release on July 17. It previously claimed the title of the highest-grossing IMAX release in history, alongside becoming Christopher Nolan's highest-grossing movie ever, both unadjusted and adjusted for inflation.",
+          "Furthermore, the epic secured its place as the 11th highest-grossing movie of all time worldwide. While its current re-release earnings push it past an impressive $1.807 billion, it remains just shy of surpassing Disney's Zootopia 2 at $1.870 billion for the 10th spot worldwide."
+        ]
+      },
+      {
+        "h": "Massive Budget and Commercial Success",
+        "p": [
+          "The film carried a reported production budget of $250 million, placing it in a tie as the 32nd most expensive movie of all time alongside titles such as Harry Potter and the Half-Blood Prince, Furious 7, The Lion King, No Time to Die, Toy Story 5, Moana, Black Panther: Wakanda Forever, Thor: Love and Thunder, and Guardians of the Galaxy Vol. 3.",
+          "With an estimated break-even point hovering around $625 million due to its massive budget, the feature comfortably outperformed expectations, nearly tripling that required milestone during its historic global run."
+        ]
+      },
+      {
+        "h": "Future Awards Prospects and Upcoming Hurdles",
+        "p": [
+          "This theatrical victory lap could potentially be repeated if the film achieves a similar sweep at the Academy Awards nominations, which are scheduled to be announced on January 21, 2027. However, its current box office resurgence is expected to be short-lived.",
+          "December 18 brings the simultaneous release of major franchise tentpoles Avengers: Doomsday and Dune: Part Three, both projected to shatter opening weekend records. Between these massive new releases and established holdovers, The Odyssey will almost certainly drop off the chart again next weekend."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Following a sweep of the Golden Globe nominations, Christopher Nolan's The Odyssey returned to theaters in its twenty-second week and is projected to land at No. 5 on the domestic chart with $3 million. Despite being available on VOD and physical media, the film drew audiences back to 1,607 theaters while maintaining its historic box office legacy."
+        ]
+      }
+    ],
+    "facts": [
+      "The Odyssey was written and directed by Christopher Nolan.",
+      "The film stars Matt Damon, Tom Holland, Anne Hathaway, Lupita Nyong'o, Robert Pattinson, and Zendaya.",
+      "The Odyssey originally debuted in theaters on July 17, 2026.",
+      "It received nine Golden Globe nominations.",
+      "The film's re-release is projected to earn a 3-day domestic total of $3 million in 1,607 theaters.",
+      "The Odyssey held a Rotten Tomatoes score of 94% Certified Fresh.",
+      "The film's reported budget was $250 million.",
+      "Academy Awards nominations will be announced on January 21, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Brennan Klein",
+        "Christopher Nolan",
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway",
+        "Lupita Nyong'o",
+        "Robert Pattinson",
+        "Zendaya",
+        "George Michael",
+        "Emma Thomas"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Zero A.D.: The Birth of Christ",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Focker-in-Law",
+        "George Michael: The Faith Tour",
+        "Zootopia 2",
+        "Harry Potter and the Half-Blood Prince",
+        "Furious 7",
+        "The Lion King",
+        "No Time to Die",
+        "Toy Story 5",
+        "Moana",
+        "Black Panther: Wakanda Forever",
+        "Thor: Love and Thunder",
+        "Guardians of the Galaxy Vol. 3",
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "The Odyssey film",
+      "Christopher Nolan The Odyssey",
+      "The Odyssey box office",
+      "The Odyssey Golden Globes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/anne-hathaway-holding-a-bow-in-the-odyssey.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Odyssey Returns To Domestic Top 5 Following Golden Globe Nominations Sweep",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 16:48:57 GMT"
   }
 };
