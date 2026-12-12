@@ -414943,5 +414943,430 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 20:27:40 +0000"
+  },
+  "1xbzilq": {
+    "id": "1xbzilq",
+    "type": "news",
+    "headline": "James Cameron Addresses Skydance Agreement And Clarifies Relationship With Disney",
+    "dek": "Visionary filmmaker James Cameron has spoken out following his new partnership with Skydance, clarifying rumors regarding his ties with Disney and giving an update on the Avatar franchise.",
+    "body": [
+      {
+        "h": "The Skydance Partnership Announcement",
+        "p": [
+          "Renowned Hollywood director James Cameron has officially finalized a brand new agreement with Skydance, a company led by chairman and CEO David Ellison. Through this major alliance, Cameron's production banner Lightstorm will venture into developing, penning, and generating fresh original content spanning both film and television formats.",
+          "Additionally, the multi-faceted accord mandates that the acclaimed filmmaker will helm two massive event-scale theatrical tentpole projects. This partnership marks an exciting expansion of the director's creative footprint in the entertainment industry."
+        ]
+      },
+      {
+        "h": "Addressing Reports And Studio Dynamics",
+        "p": [
+          "Following the announcement of the Skydance deal, media reports emerged suggesting friction between the filmmaker and Disney. Specifically, articles claimed that disagreements with Steve Asbell served as the core motivation for taking non-Avatar projects to a different studio.",
+          "Cameron took directly to his social media handle to dismiss these claims entirely. He described the speculative reports as a fact-free narrative and emphasized that he maintains a wonderful working relationship with his studio colleagues."
+        ]
+      },
+      {
+        "h": "Collaboration History With Steve Asbell",
+        "p": [
+          "The acclaimed director clarified that his professional bond with Steve Asbell dates back to the historical Fox era. He pointed out that their collaborative history goes far beyond the blockbuster sci-fi franchise, highlighting recent creative efforts together.",
+          "Among these joint ventures is a new Fox project titled Painter destined for Hulu, which features direction by longtime second unit director Garrett Warren. Cameron noted that they actively steered a significant script rewrite for that production to ensure a smooth shoot."
+        ]
+      },
+      {
+        "h": "Future Of The Avatar Franchise",
+        "p": [
+          "Amid speculation about shifting studio loyalties, the filmmaker reassured global fans regarding the continuation of his signature science-fiction series. He confirmed directly that he will return to advance the Avatar saga when the appropriate moment arrives.",
+          "The director expressed disappointment that journalists did not reach out for comments prior to publication, noting he would have swiftly cleared up any misunderstandings about his ongoing commitment to the sequels."
+        ]
+      },
+      {
+        "h": "Embracing Fresh Opportunities",
+        "p": [
+          "The visionary creator stressed that pursuing new creative avenues with Skydance does not stem from any underlying animosity or conflict with previous studio partners. He maintained that animosity is entirely unnecessary when simply exploring new industry horizons.",
+          "His genuine excitement for the upcoming Skydance arrangement remains fully aligned with the sentiments shared in the initial official press rollout."
+        ]
+      },
+      {
+        "h": "Box Office Legacy And Past Hits",
+        "p": [
+          "Cameron holds a legendary status in global cinema history, having directed multiple monumental cinematic milestones. Several of his past directorial ventures have crossed the two billion dollar threshold globally at the box office.",
+          "His extensive filmography features iconic cultural touchstones including Titanic, the original Avatar, Avatar The Way Of Water, and the recent installment Avatar Fire And Ash, which amassed one and a half billion dollars worldwide."
+        ]
+      },
+      {
+        "h": "Pioneering Sci-Fi And Action Classics",
+        "p": [
+          "Long before steering multi-billion dollar sequels, the acclaimed storyteller established his filmmaking dominance through groundbreaking action and sci-fi landmarks. His impressive resume includes cinematic classics like The Terminator, Terminator 2, and Aliens.",
+          "These foundational motion pictures cemented his reputation as one of the most visionary and commercially successful directors in Hollywood history."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "James Cameron has signed a new deal with Skydance through Lightstorm to develop original film and television projects and direct two theatrical tentpoles. He also released a statement debunking rumors of a clash with Steve Asbell and confirming he will continue the Avatar saga at the right time."
+        ]
+      }
+    ],
+    "facts": [
+      "James Cameron signed a new deal at Skydance managed by chairman and CEO David Ellison.",
+      "Lightstorm sealed the deal with Skydance to develop original stories across film and television and direct two event-scale theatrical tentpoles.",
+      "Cameron directed Titanic, Avatar, Avatar The Way Of Water, Avatar Fire And Ash, The Terminator, The Terminator 2, and Aliens.",
+      "Avatar, Avatar The Way Of Water, and Titanic earned more than USD 2 billion globally.",
+      "Avatar Fire And Ash minted USD 1.5 billion worldwide.",
+      "Steve Asbell works with Fox and collaborated with Cameron on Painter for Hulu directed by Garrett Warren."
+    ],
+    "entities": {
+      "people": [
+        "James Cameron",
+        "David Ellison",
+        "Steve Asbell",
+        "Garrett Warren"
+      ],
+      "titles": [
+        "Titanic",
+        "Avatar",
+        "Avatar The Way Of Water",
+        "Avatar Fire And Ash",
+        "Painter",
+        "The Terminator",
+        "Terminator 2",
+        "Aliens"
+      ]
+    },
+    "keywords": [
+      "James Cameron Skydance deal",
+      "James Cameron Avatar saga",
+      "James Cameron statement",
+      "David Ellison Skydance"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156658578,thumbsize-155376,width-1280,height-720,resizemode-75/156658578.jpg",
+        "caption": "James Cameron Addresses Skydance Agreement And Clarifies Relationship With Disney",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T21:52:04Z"
+  },
+  "1vnn0cd": {
+    "id": "1vnn0cd",
+    "type": "news",
+    "headline": "Oscars 2027 Best Supporting Actress Race: Amanda Seyfried, Anne Hathaway Lead Early Contenders",
+    "dek": "An early look at the 2027 Academy Awards Best Supporting Actress race highlights frontrunners like Amanda Seyfried and Anne Hathaway, along with key contenders and historic milestones.",
+    "body": [
+      {
+        "h": "The 2027 Oscar Race Begins",
+        "p": [
+          "As December arrives, awards season prognostications for the 99th Academy Awards are taking shape ahead of the ceremony scheduled for March 14, 2027. The Best Supporting Actress category traditionally favors first-time victors over previously recognized stars, though established names like Anne Hathaway and Penélope Cruz are also vying for another statue.",
+          "With upcoming film festivals and precursor ceremonies yet to unfold, the landscape is bound to evolve significantly. However, a preliminary group of performances has already emerged at the forefront of the discussion for nominations and ultimate victory."
+        ]
+      },
+      {
+        "h": "Frontrunners for the Nomination",
+        "p": [
+          "The category experienced a major shakeup when Amanda Seyfried's performance in You Can See Everything was deemed eligible for the Oscars, immediately making her a secure presence among the predicted nominees. Although her film missed out on Golden Globe movie categories, Seyfried secured a Critics' Choice Award nomination.",
+          "Additional frontrunners include Anne Hathaway and Samantha Morton from The Odyssey, with Hathaway earning praise for her emotional portrayal of Penelope and Morton delivering an electric turn as Circe. Penélope Cruz has also gained favor for her work in The Invite, alongside Tao Okamoto, who stars in Ryusuke Hamaguchi's All of a Sudden."
+        ]
+      },
+      {
+        "h": "Contenders in the Mix",
+        "p": [
+          "The fierce competition has pushed performers like Sandra Hüller into the broader mix for her work in Project Hail Mary and Fatherland, though potential dual-nomination considerations for Rose could impact her path. Meanwhile, Scarlett Johansson has garnered praise for her performance in James Gray's Paper Tiger.",
+          "Other actors holding precursor accolades include Kate O'Flynn for Tender Loving Care and Sophie Okonedo for Mouse. A broad group of additional performers, including Olivia Colman, Mariana di Girolamo, Gemma Chan, Esmé Creed-Miles, Olivia Wilde, AnnaSophia Robb, and Merritt Wever, are also hoping to secure late-season momentum."
+        ]
+      },
+      {
+        "h": "The Predicted Winner and Historic Potential",
+        "p": [
+          "Anne Hathaway initially stood as the projected winner given her powerhouse performance in a frontrunning Best Picture contender. However, the emergence of Amanda Seyfried shifted expectations toward a potentially historic outcome.",
+          "Seyfried's role in You Can See Everything involves playing Elizabeth Holmes through documentary reenactments, blurring the lines between fact and fiction. A win would make her the first person to win both an Emmy and an Oscar for portraying the same character, having previously won an Emmy for Hulu's The Dropout."
+        ]
+      },
+      {
+        "h": "Precursors and Campaign Hurdles",
+        "p": [
+          "While Seyfried holds strong prospects, her path comes with distinct challenges. Because You Can See Everything faced eligibility limitations at the Golden Globes, she lacks the broad visibility of a standard awards season run.",
+          "A win at the Critics' Choice Awards would greatly solidify her frontrunner status, but without it, her overall winning odds could see a notable decline as other contenders catch up."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Early predictions for the 99th Academy Awards Best Supporting Actress category spotlight performers like Amanda Seyfried, Anne Hathaway, and Penélope Cruz as key contenders. Seyfried's unique role could lead to a historic dual Emmy and Oscar achievement for playing Elizabeth Holmes, though precursor outcomes will ultimately shape the race."
+        ]
+      }
+    ],
+    "facts": [
+      "The 99th Academy Awards will take place on March 14, 2027.",
+      "Amanda Seyfried received a Critics' Choice Award nomination for You Can See Everything.",
+      "Anne Hathaway won a previous Oscar for Les Misérables.",
+      "Amanda Seyfried previously won an Emmy for playing Elizabeth Holmes in The Dropout."
+    ],
+    "entities": {
+      "people": [
+        "Cooper Hood",
+        "Amy Madigan",
+        "Anne Hathaway",
+        "Penélope Cruz",
+        "Amanda Seyfried",
+        "Samantha Morton",
+        "Tao Okamoto",
+        "Ryusuke Hamaguchi",
+        "Virginie Efira",
+        "Sandra Hüller",
+        "James Gray",
+        "Scarlett Johansson",
+        "Kate O'Flynn",
+        "Sophie Okonedo",
+        "Olivia Colman",
+        "Mariana di Girolamo",
+        "Gemma Chan",
+        "Esmé Creed-Miles",
+        "Olivia Wilde",
+        "AnnaSophia Robb",
+        "Merritt Wever",
+        "Elizabeth Holmes"
+      ],
+      "titles": [
+        "Weapons",
+        "You Can See Everything",
+        "The Odyssey",
+        "Les Misérables",
+        "The Invite",
+        "La Bola Negra",
+        "All of a Sudden",
+        "Project Hail Mary",
+        "Fatherland",
+        "Rose",
+        "Paper Tiger",
+        "Tender Loving Care",
+        "Mouse",
+        "Elsinore",
+        "Wild Horse Nine",
+        "Josephine",
+        "Sense and Sensibility",
+        "Behemoth!",
+        "I Play Rocky",
+        "Primetime",
+        "The Dropout"
+      ]
+    },
+    "keywords": [
+      "Oscars 2027 Best Supporting Actress",
+      "Amanda Seyfried You Can See Everything",
+      "Anne Hathaway The Odyssey",
+      "99th Academy Awards nominations"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/oscars-2027-best-supporting-actress-predictions.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Oscars 2027 Best Supporting Actress Race: Amanda Seyfried, Anne Hathaway Lead Early Contenders",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 20:55:18 GMT"
+  },
+  "16urnr9": {
+    "id": "16urnr9",
+    "type": "news",
+    "headline": "Ahaan Panday and Father Invest in Mumbai Real Estate",
+    "dek": "Actor Ahaan Panday and his father Aloke Sharad Panday have acquired two luxury apartments in Mumbai for Rs 7.5 crore.",
+    "body": [
+      {
+        "h": "Property Acquisition Details",
+        "p": [
+          "Rising star Ahaan Panday has expanded his portfolio with a brand new real estate investment in Mumbai. The actor partnered with his businessman father, Aloke Sharad Panday, better known as Chikki Panday, to secure residential units in a prime area of the city.",
+          "Official property registration files obtained through CRE Matrix confirm that the father and son invested a total of Rs 7.5 crore into the transaction. This high-profile purchase highlights the growing trend of young Bollywood personalities acquiring premium properties within the financial capital."
+        ]
+      },
+      {
+        "h": "Location and Specifications",
+        "p": [
+          "The newly bought flats are situated on the first floor of a residential building named Aangan, located at Plot No. 38, Union Park in the Pali Hill neighbourhood of Khar West. These combined units span a total carpet area of 1,015 square feet.",
+          "Along with the residential spaces, the agreement includes an adjoining terrace measuring 8.25 square metres in built-up area and provides two designated car parking spots. The paperwork officially went through on December 9, 2026."
+        ]
+      },
+      {
+        "h": "Financials and Government Levies",
+        "p": [
+          "The acquisition incurred standard regulatory fees beyond the primary property cost. Public records reveal that the buyers paid a stamp duty amounting to Rs 45 lakh.",
+          "Additionally, registration charges totalling Rs 30,000 were cleared to finalise the paperwork for the Union Park address. The completion of these payments marked the successful closure of the high-value deal."
+        ]
+      },
+      {
+        "h": "Family Background and Connections",
+        "p": [
+          "Ahaan Panday comes from a well-established background with deep ties to the entertainment and business sectors. He is the son of Aloke Sharad Panday and fitness author Deanne Panday.",
+          "His lineage also links him to notable industry figures, including his uncle Chunky Panday and his cousin, actress Ananya Panday. These family connections place him firmly within the broader sphere of Bollywood society."
+        ]
+      },
+      {
+        "h": "Debut and Career Milestones",
+        "p": [
+          "The young actor entered the Hindi film industry by taking on the lead role in the romantic drama Saiyaara in 2025. His performance in the feature marked his official entry as a leading man on the silver screen.",
+          "Before stepping in front of the camera, he gained behind-the-scenes experience by working as an assistant director. His early industry work included contributions to projects such as Freaky Ali, Rock On 2, Mardaani 2, and The Railway Men."
+        ]
+      },
+      {
+        "h": "Upcoming Film Projects",
+        "p": [
+          "Following his debut, Ahaan Panday has secured several high-profile acting assignments under major banners. He is slated to headline two upcoming Yash Raj Films productions scheduled for 2027.",
+          "The first of these is an action-romance titled Beparwah, directed by Ali Abbas Zafar and co-starring Sharvari, Bobby Deol, and Aaishvary Thackeray, set for a theatrical release on March 26, 2027. He will also collaborate once more with Saiyaara director Mohit Suri and co-star Aneet Padda for an untitled musical romance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Ahaan Panday and his father Aloke Sharad Panday jointly purchased two luxury apartments in Mumbai's Pali Hill area for Rs 7.5 crore. The property deal, registered on December 9, 2026, encompasses a combined carpet area of 1,015 sq ft along with parking and terrace spaces."
+        ]
+      }
+    ],
+    "facts": [
+      "Ahaan Panday and Aloke Sharad Panday bought two luxury apartments for Rs 7.5 crore.",
+      "The apartments are located in Aangan, Union Park, Pali Hill, Khar West, Mumbai.",
+      "The property has a combined carpet area of 1,015 sq ft along with an 8.25 square metre terrace and two car parking spaces.",
+      "The deal was registered on December 9, 2026.",
+      "Stamp duty of Rs 45 lakh and registration charges of Rs 30,000 were paid.",
+      "Ahaan Panday made his Bollywood debut with Saiyaara in 2025.",
+      "Beparwah is scheduled for release on March 26, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Ahaan Panday",
+        "Aloke Sharad Panday",
+        "Deanne Panday",
+        "Chunky Panday",
+        "Ananya Panday",
+        "Ali Abbas Zafar",
+        "Sharvari",
+        "Bobby Deol",
+        "Aaishvary Thackeray",
+        "Aneet Padda",
+        "Mohit Suri"
+      ],
+      "titles": [
+        "Saiyaara",
+        "Beparwah",
+        "Freaky Ali",
+        "Rock On 2",
+        "Mardaani 2",
+        "The Railway Men"
+      ]
+    },
+    "keywords": [
+      "Ahaan Panday",
+      "Ahaan Panday Mumbai apartment",
+      "Aloke Sharad Panday",
+      "Saiyaara actor property purchase"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156660644,thumbsize-82710,width-1280,height-720,resizemode-75/156660644.jpg",
+        "caption": "Ahaan Panday and Father Invest in Mumbai Real Estate",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T21:52:04Z"
+  },
+  "168ry7l": {
+    "id": "168ry7l",
+    "type": "news",
+    "headline": "Netflix Spy Thriller Trinity Climbs Charts Despite Critical Backlash",
+    "dek": "Jed Mercurio and Richard Madden have reunited for a new political thriller, which has quickly become a streaming success even after receiving harsh reviews from critics.",
+    "body": [
+      {
+        "h": "The Creative Duo Behind the Project",
+        "p": [
+          "Renowned writer and producer Jed Mercurio has earned a stellar reputation in British television through acclaimed projects like Line of Duty, Bodyguard, and Bodies. Recognized for his sharp storytelling, Mercurio received the Fellowship of the Royal Television Society in 2017.",
+          "His latest venture brings him back together with actor Richard Madden, marking their first major collaboration since their globally celebrated work on the hit political drama Bodyguard."
+        ]
+      },
+      {
+        "h": "Reuniting for a Political Thriller",
+        "p": [
+          "Eight years after their previous success, Mercurio and Madden have teamed up for a new seven-episode political thriller titled Trinity. The series features Madden taking on the role of Secretary of Defense Webb Preston.",
+          "Alongside Madden, the production stars Gugu Mbatha-Raw, known for her role in Loki, portraying Commander Katherine Decker in this high-stakes narrative."
+        ]
+      },
+      {
+        "h": "Critical Reception and Low Scores",
+        "p": [
+          "Despite the high-profile talent involved, Trinity has struggled significantly with critical reception. Review aggregator Rotten Tomatoes recorded an average score of just 24 percent for the series.",
+          "This percentage marks it as the lowest-rated television project in Richard Madden's career to date. Critics reviewing the show have labeled it as vacant and clunky."
+        ]
+      },
+      {
+        "h": "Dominating Global Streaming Charts",
+        "p": [
+          "Critical backlash has failed to slow down the show's momentum on digital platforms. At the time of writing, Trinity has climbed to the top of the global Netflix streaming charts.",
+          "Its strong viewership numbers prove that audience interest remains exceptionally high for political thrillers featuring recognizable stars, regardless of critical consensus."
+        ]
+      },
+      {
+        "h": "Fierce Competition on the Platform",
+        "p": [
+          "To secure the top spot on Netflix, the political thriller had to outperform other prominent titles. Among its main competitors was a newly released Pride and Prejudice adaptation.",
+          "That competing adaptation features Emma Corrin as Elizabeth Bennet alongside Slow Horses actor Jack Lowden stepping into the role of Mr. Darcy."
+        ]
+      },
+      {
+        "h": "Legacy of Previous Collaborations",
+        "p": [
+          "The creative pedigree of the team behind Trinity stems heavily from the massive cultural footprint left by Bodyguard. In that previous series, Madden starred as protection officer David Budd.",
+          "That role earned widespread critical acclaim, numerous awards and nominations, and a prestigious Golden Globe Award for Best Actor in a Television Series Drama for Madden."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jed Mercurio and Richard Madden have reunited for the seven-episode political thriller Trinity, starring Madden and Gugu Mbatha-Raw. Although the show received a low rating of 24 percent on Rotten Tomatoes, it has successfully climbed to the top of the global Netflix streaming charts."
+        ]
+      }
+    ],
+    "facts": [
+      "Jed Mercurio received the Fellowship of the Royal Television Society in 2017",
+      "Richard Madden previously starred as PS David Budd in Bodyguard",
+      "Trinity is a seven-episode political thriller",
+      "Richard Madden stars as Secretary of Defense Webb Preston",
+      "Gugu Mbatha-Raw stars as Commander Katherine Decker",
+      "Trinity scored an average of 24% on Rotten Tomatoes",
+      "Emma Corrin stars as Elizabeth Bennet in a new Pride and Prejudice adaptation",
+      "Jack Lowden stars as Mr. Darcy"
+    ],
+    "entities": {
+      "people": [
+        "Jake Hodges",
+        "Jed Mercurio",
+        "Richard Madden",
+        "Gugu Mbatha-Raw",
+        "Emma Corrin",
+        "Jack Lowden",
+        "David Morrell",
+        "Sylvester Stallone"
+      ],
+      "titles": [
+        "Line of Duty",
+        "Bodyguard",
+        "Bodies",
+        "Trinity",
+        "Loki",
+        "Pride and Prejudice",
+        "Slow Horses",
+        "Rambo"
+      ]
+    },
+    "keywords": [
+      "Trinity Netflix series",
+      "Richard Madden Trinity",
+      "Jed Mercurio Trinity",
+      "Trinity political thriller"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/netflix.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Spy Thriller Trinity Climbs Charts Despite Critical Backlash",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 21:45:12 GMT"
   }
 };
