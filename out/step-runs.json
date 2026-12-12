@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-11T20:51:59Z",
-    "run_id": "48873008555",
-    "status": "success",
-    "checked": {
-     "candidates": 342,
-     "detail": "RSS/Atom items across 137 sources; 7 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Bigg Boss 20 Voting Results Week 14: Who Is In Bottom 3? Gullu, Scout, Yung, Kanika, Aamrapali Or Arishfa",
-      "Timothée Chalamet's First Post-Dune Movie Involves A Reunion I’ve Been Hoping For",
-      "Chicago Med’s Big Midseason Cliffhanger Already Worried Me, And The Showrunner’s Comments Don’t Help",
-      "Resident Evil Officially Confirms 3 New Releases for 2027",
-      "3 Best Historical War Movies To Watch on Netflix This Weekend (December 12-13)",
-      "‘Ghosts’ Just Changed Pete Forever, Richie Moriarty Explains How",
-      "Matthew McConaughey’s New ‘Interstellar’ Replacement Debuts First Official Trailer",
-      "‘BioShock’ Is Officially Back After 13 Years With Two New Games",
-      "Ghosts: Richie Moriarty Had to Unlearn Six Seasons of Pete | Set Stories",
-      "'Percy Jackson' Star Teases a Major Shake-Up After That Season 3 Finale Twist",
-      "Netflix’s ‘Big Little Lies’ Replacement Officially Cancels Season 2 Plans",
-      "Avatar 4: James Cameron Gives Clear Answer on if Franchise Will Continue After Paramount Deal",
-      "Star Wars fans just received a festive surprise from Dave Filoni and Lucasfilm",
-      "The Family Stone 2 Christmas Movie Gets Best Filming Update Possible, 5 More Join Cast",
-      "Vanessa Kirby Hints at More Fantastic 4 Sequels in Great Update About Sue Storm’s MCU Future",
-      "Timothée Chalamet & Luca Guadagnino Reunite for New World War II Movie, Details Revealed",
-      "'Percy Jackson' Season 3 Finale Dream Scene Explained by Charlie Bushnell",
-      "Netflix's New World War II Action Movie Hits 607 Million Minutes Viewed in Just 1 Week",
-      "Netflix Is Already Cutting a Near-Perfect 3-Part Fantasy Epic After Just Three Months",
-      "Netflix's New R-Rated Version Of The Hunchback Of Notre Dame Gets Official Rotten Tomatoes Audience Score"
-     ],
-     "updated": [],
-     "count": 303,
-     "detail": "320 stories, 0 duplicates removed, 22 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-11T21:51:56Z",
     "run_id": "48883212720",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "265 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-11T21:52:40Z",
-    "run_id": "48883212720",
+    "run_at": "2026-12-12T20:51:44Z",
+    "run_id": "49024672599",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 289,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Shah Rukh Khan Starrer King Generates Huge Box Office Anticipation Ahead of Christmas Release",
-      "Marvel Studios Releases Exclusive Indian Anthem For Avengers: Doomsday",
-      "Sydney Sweeney's Sleepy Hollow Reimagining Hollow Gets 2028 Release Date",
-      "Pushpak Vimaan Teaser Out: Sudip Sharma Shifts to Crime-Comedy with Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti"
+      "Maatrubhumi | Salman Reacts To His War Drama's Box Office Failure: Wo Jo Business Karne Wali Thi Wo Nahi Kia",
+      "'Die Hard' actor and martial artist Al Leong dies at 74",
+      "Shraddha's 'Eetha' crosses Rs 70 net on day 9, 122 percent more than 'Maatrubhumi'",
+      "Salman reacts to ‘Maatrubhumi’'s disappointing box office run",
+      "Sydney Sweeney & Scooter Braun Are Literally Attached At The Hip To Celebrate Hanukkah In A Silly Onesie",
+      "60 Minutes Sources Have A Bleak Take On How The Show Has Been Impacted By Recent CBS News Buyouts",
+      "Michael Weatherly Weighed In On THAT Kiss In The NCIS Fall Finale, And Now I Have A Theory",
+      "An Exec Just Dropped A Big Frozen III Update, And It’s Getting Me Pumped",
+      "Sonic 4 Looks Nothing Like I Imagined It Would Be, But Now I'm Super Pumped",
+      "25 Years Later, the First ‘Harry Potter’ Movie Is Officially a Streaming Hit Ahead of HBO’s Reboot",
+      "The 6 Best Wizard School Books That Aren't Harry Potter",
+      "Jason Statham’s Must-Watch Action Sequel Officially Arrives in 1 Month",
+      "'Lost' Meets 'The 4400' in Netflix's 4-Season Sci-Fi Hit That's Officially Getting a Spin-Off",
+      "Netflix Is Removing the Sci-Fi Western That Taylor Sheridan Called Very “Dumb”",
+      "Netflix’s 2-Season Western Romance Turned a Slow Burn Into a 279.7M-Hour Streaming Hit",
+      "2026's Biggest Video Game Movie Is Officially Taking Over Streaming",
+      "Jason Statham’s $89M R-Rated Action Thriller Will Stream for Free Soon",
+      "Supernatural Romance 'Wishful Thinking' Trailer w/ Pullman & Hawke",
+      "Idris Elba's Hard Sci-Fi Action Thriller Officially Exits 600+ Theaters After All-time Box Office Record",
+      "Netflix Scores New Streaming Sensation With Near-Perfect 105-Minute Action Fantasy Hit"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 242,
+     "detail": "252 stories, 0 duplicates removed, 37 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-12T20:52:06Z",
+    "run_id": "49024672599",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Addresses The Underwhelming Box Office Journey Of Maatrubhumi",
+      "New Fan-Made Game Pokémon Twilight Introduces Darker Mechanics Inspired by Shin Megami Tensei",
+      "Rupali Ganguly's Anupamaa 'Prank My Foot' Video Sparks Memes and Internet Reactions",
+      "Netflix Unveils Trailer for Olympic Boxing Drama Fight for '84 Starring Jamie Foxx"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-11T23:52:11Z",
-    "run_id": "48901156069",
-    "status": "success",
-    "checked": {
-     "candidates": 628,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 627, coming 1"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,34 +1896,27 @@
      "detail": "now 649, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-12T20:52:07Z",
+    "run_id": "49024672599",
+    "status": "success",
+    "checked": {
+     "candidates": 651,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 649, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-11T22:06:33Z",
-    "run_id": "48883212720",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "88bdku",
-      "fr0b3g",
-      "1jvt1u7",
-      "26pcwk",
-      "1ux3jui",
-      "716slr",
-      "1se6qwt"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2398,27 +2373,35 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-12T20:54:44Z",
+    "run_id": "49024672599",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "3l3tit",
+      "88bdku",
+      "10q7rse",
+      "26pcwk",
+      "1ezbaga",
+      "rgdtu3",
+      "1ybajyv",
+      "177ybgq"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-11T20:55:29Z",
-    "run_id": "48873008555",
-    "status": "success",
-    "checked": {
-     "candidates": 853,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 800 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2832,19 +2815,27 @@
      "detail": "+0 new rows, 9 updated rows, 804 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-12T20:54:41Z",
+    "run_id": "49024672599",
+    "status": "success",
+    "checked": {
+     "candidates": 859,
+     "detail": "721 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 804 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3074,32 +3065,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-11T22:06:31Z",
-    "run_id": "48883212720",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan Starrer King Generates Huge Box Office Anticipation Ahead of Christmas Release",
-      "Marvel Studios Releases Exclusive Indian Anthem For Avengers: Doomsday",
-      "Sydney Sweeney's Sleepy Hollow Reimagining Hollow Gets 2028 Release Date",
-      "Pushpak Vimaan Teaser Out: Sudip Sharma Shifts to Crime-Comedy with Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3611,19 +3589,36 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-12T20:54:43Z",
+    "run_id": "49024672599",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "New Fan-Made Game Pokémon Twilight Introduces Darker Mechanics Inspired by Shin Megami Tensei",
+      "Rupali Ganguly's Anupamaa 'Prank My Foot' Video Sparks Memes and Internet Reactions",
+      "Netflix Unveils Trailer for Olympic Boxing Drama Fight for '84 Starring Jamie Foxx",
+      "Salman Khan Addresses The Underwhelming Box Office Journey Of Maatrubhumi",
+      "The Rings of Power Season 3 Surpasses 2.5 Billion Viewing Minutes on Prime Video",
+      "How NCIS: New York Can Secure Its Long-Term Future After Season 2 Renewal",
+      "Jackson Wang Hospitalized After Sudden Cancellation of Chengdu Concert",
+      "Parwaana Release Date Confirmed With Aditya Roy Kapur and Tara Sutaria Starring"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3895,19 +3890,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4214,31 +4209,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-11T20:52:34Z",
-    "run_id": "48873008555",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 303 still unprocessed; today by category: movies 13/6, tv_dramas 12/4, episodes 2/2, box_office 11/6, celebrities_events 17/5, upcoming_releases 7/4, ott_streaming 11/4, trailers 6/3, awards 2/2, music_ost 4/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Angelina Jolie Visits India After Two Decades to Experience Varanasi and Ganga Aarti",
-      "Sara Ali Khan and Aditya Roy Kapur Dating Rumors Sparked by Karan Johar",
-      "New 'Avengers: Doomsday' Teaser Highlights Madvillain's 'All Caps' and Further MF DOOM Connections",
-      "Mahhi Vij Addresses Rumors of Remarrying Ex-Husband Jay Bhanushali After Divorce"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4739,19 +4722,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-12T20:52:05Z",
+    "run_id": "49024672599",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 242 still unprocessed; today by category: movies 10/6, tv_dramas 8/4, episodes 2/2, box_office 16/6, celebrities_events 15/5, upcoming_releases 10/4, ott_streaming 9/4, trailers 3/3, awards 5/2, music_ost 2/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Addresses The Underwhelming Box Office Journey Of Maatrubhumi",
+      "New Fan-Made Game Pokémon Twilight Introduces Darker Mechanics Inspired by Shin Megami Tensei",
+      "Rupali Ganguly's Anupamaa 'Prank My Foot' Video Sparks Memes and Internet Reactions",
+      "Netflix Unveils Trailer for Olympic Boxing Drama Fight for '84 Starring Jamie Foxx"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5065,24 +5060,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 350,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5422,24 +5412,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 13,
+     "count": 387,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5779,19 +5769,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 53,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6041,19 +6036,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6288,19 +6283,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6544,19 +6539,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6797,19 +6792,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7039,19 +7034,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7300,6 +7295,16 @@
     "category": "Trending News",
     "run_at": "2026-12-12T20:40:48Z",
     "run_id": "49018583157",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7841,16 +7846,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-11T22:06:42Z",
     "run_id": "48883212720",
     "status": "skipped",
@@ -8087,19 +8082,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-11T20:55:43Z",
-    "run_id": "48873008555",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8329,8 +8324,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-12T20:54:52Z",
+    "run_id": "49024672599",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-12T20:40:48Z"
+ "updated_at": "2026-12-12T20:54:52Z"
 }
