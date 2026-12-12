@@ -411811,5 +411811,417 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 17:18:23 +0530"
+  },
+  "s5a4ni": {
+    "id": "s5a4ni",
+    "type": "news",
+    "headline": "Mohit Raina Transforms Into a Ruthless Gangster in Rangbaaz: Khauf Ka Khel Trailer",
+    "dek": "The makers of Rangbaaz Season 4 have released the official trailer, showcasing Mohit Raina as Jigar Shahi and his intense face-off with Vijay Raaz's character.",
+    "body": [
+      {
+        "h": "The Return of a Popular Franchise",
+        "p": [
+          "The popular Indian crime-drama anthology franchise is expanding with a brand new installment, titled Rangbaaz: Khauf Ka Khel. Following previous outings in past years, the fourth season brings an entirely fresh narrative centering around the dark corners of the criminal underworld. Fans of the episodic anthology have eagerly awaited further details regarding the plot and cast.",
+          "The upcoming release continues the tradition of exploring different geographic regions and distinct criminal figures across India. Each chapter in the anthology brings a standalone storyline, maintaining the core themes of power, crime, and politics that made the previous entries popular among viewers of digital content."
+        ]
+      },
+      {
+        "h": "Plot and Setting",
+        "p": [
+          "The narrative is set against the gritty backdrop of the Allahabad railway scrap trade during the 1980s and 1990s. This period setting plunges audiences straight into the ruthless environment of Gulnar Mandi, where a powerful figure named Baba Hazur commands absolute authority. The plot details the arduous and violent path taken by the protagonist to carve out an identity for himself.",
+          "At the heart of the story is Jitendra Shahi, who eventually transforms into the menacing gangster known as Jigar Shahi. The trailer outlines his initial struggles, his quest for survival, and the tactical moves he makes to establish dominance within a heavily guarded criminal syndicate."
+        ]
+      },
+      {
+        "h": "Character Dynamics and Conflict",
+        "p": [
+          "Mohit Raina stars as Jigar Shahi, a man driven by a desperate need for power, acceptance, and social standing. The preview clips illustrate a pivotal moment where Jigar humbles himself before Baba Hazur, leading to the syndicate leader taking the newcomer under his protective wing.",
+          "However, this alliance shatters as Jigar's ambitions expand beyond subordinate roles. He ultimately turns against his mentor, setting his sights on the ultimate leadership of the syndicate. This betrayal sparks a massive rivalry, forcing other players in the underworld to pick sides in an escalating war."
+        ]
+      },
+      {
+        "h": "Underlying Vulnerabilities",
+        "p": [
+          "Beneath the violent exterior and the pursuit of absolute control, the protagonist carries deep-seated emotional needs. The series aims to explore the personal contradictions within Jigar, highlighting his yearning for love, family, and genuine human belonging.",
+          "These internal vulnerabilities shape his decisions just as much as his external environment does. The narrative examines the heavy personal costs associated with rising through the ranks of organized crime, showing that dominance comes with profound emotional isolation."
+        ]
+      },
+      {
+        "h": "Cast and Crew Insights",
+        "p": [
+          "Director Ranjan Chandel noted that the fourth season focuses on the psychological making of a man who views power as the sole escape from his difficult upbringing. He emphasized that Jigar's motivations stretch beyond simple greed, encompassing a fundamental desire for acceptance and protection.",
+          "Lead actor Mohit Raina expressed pride in joining the established franchise, calling Jigar Shahi a fascinating individual shaped by distinct circumstances. The series is produced by Ajay G Rai and Alan McAlex under the banner of JAR Pictures, featuring a diverse ensemble cast."
+        ]
+      },
+      {
+        "h": "Ensemble Cast and Premiere Details",
+        "p": [
+          "Alongside the main rivalry, the web series features a notable supporting lineup. Actors including Rahul Dev, Kanikka Kapur, and Manu Rishi Chadha join Mohit Raina and Vijay Raaz to flesh out the sprawling world of Gulnar Mandi.",
+          "Viewers will not have to wait long to watch the full narrative unfold. The platform has scheduled the official premiere of Rangbaaz: Khauf Ka Khel for December 18."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The streaming platform has released the official trailer for Rangbaaz: Khauf Ka Khel, starring Mohit Raina as a rising gangster who clashes with Vijay Raaz's character in Allahabad. Directed by Ranjan Chandel and produced by JAR Pictures, the fourth season of the crime-drama anthology is scheduled to premiere on December 18."
+        ]
+      }
+    ],
+    "facts": [
+      "Mohit Raina stars as Jigar Shahi in Rangbaaz: Khauf Ka Khel.",
+      "Vijay Raaz plays Baba Hazur in the series.",
+      "The series is set against the backdrop of Allahabad's railway scrap trade in the 1980s and 1990s.",
+      "Rangbaaz: Khauf Ka Khel will premiere on Zee5 on December 18.",
+      "The show is directed by Ranjan Chandel.",
+      "The series is produced by Ajay G Rai and Alan McAlex under JAR Pictures.",
+      "The ensemble cast includes Rahul Dev, Kanikka Kapur, and Manu Rishi Chadha."
+    ],
+    "entities": {
+      "people": [
+        "Mohit Raina",
+        "Vijay Raaz",
+        "Ranjan Chandel",
+        "Ajay G Rai",
+        "Alan McAlex",
+        "Rahul Dev",
+        "Kanikka Kapur",
+        "Manu Rishi Chadha",
+        "Vibha Maru"
+      ],
+      "titles": [
+        "Rangbaaz",
+        "Rangbaaz Khauf Ka Khel",
+        "Rangbaaz Phirse",
+        "Rangbaaz: Darr Ki Rajneeti"
+      ]
+    },
+    "keywords": [
+      "Rangbaaz Khauf Ka Khel",
+      "Mohit Raina Rangbaaz",
+      "Vijay Raaz Rangbaaz Season 4",
+      "Rangbaaz Khauf Ka Khel trailer"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/12/1600x900/logo/Mohit_1797083690952_Dx7a_1797083691107_5u2x_e872802b-714e-4670-9dcc-33cebb0a817a_s8Yh.jpg",
+        "caption": "Mohit Raina Transforms Into a Ruthless Gangster in Rangbaaz: Khauf Ka Khel Trailer",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 19:26:39 +0530"
+  },
+  "15nwrky": {
+    "id": "15nwrky",
+    "type": "news",
+    "headline": "5 Unveils Trailer and Details for All Creatures Great and Small Christmas Special",
+    "dek": "Fans can look forward to a festive double bill on 5 this December, featuring a brand-new holiday episode and a retrospective companion documentary.",
+    "body": [
+      {
+        "h": "Return to Darrowby for Christmas 1946",
+        "p": [
+          "Viewers are preparing to head back to the Yorkshire Dales as 5 releases the trailer for the upcoming holiday episode. Titled 'Whilst Shepherds Watched their Flocks', the story takes place in December 1946 following the events of the seventh season which aired earlier in the autumn.",
+          "As expected at Skeldale House, the holiday preparations do not proceed entirely without interruption. James anticipates a visit from his father, James Herriot Senior, while young Jimmy prepares his Christmas wishlist."
+        ]
+      },
+      {
+        "h": "Complications and Community Spirit",
+        "p": [
+          "Elsewhere in the village, Siegfried and Mrs Hall navigate a shift in their friendship following Dorothy's departure, though Helen steps in with a different perspective. A mysterious phone call soon pulls Siegfried toward an isolated farm where a local resident faces trouble.",
+          "Meanwhile, Mrs Pumphrey encounters domestic drama at Pumphrey Manor when her animals fail to get along, prompting James to investigate another Tricki-related mystery. When a power cut plunges Darrowby into darkness close to Christmas Day, the community unites to preserve the holiday cheer."
+        ]
+      },
+      {
+        "h": "A Nostalgic Companion Documentary",
+        "p": [
+          "Before the festive episode airs, audiences can watch 'Christmas in Darrowby: An All Creatures Great Small Special'. This retrospective documentary looks back at the previous six holiday specials ranging from 1937 to the peacetime Christmas of 1945.",
+          "The special includes cast interviews, behind-the-scenes footage, and a look at how the production team crafts snowy Yorkshire landscapes in the middle of June. It also revisits memorable moments like the nativity play and Father Christmas in his green suit, concluding with an exclusive sneak peek of the new episode."
+        ]
+      },
+      {
+        "h": "Broadcast Details and Schedule",
+        "p": [
+          "The companion documentary 'Christmas in Darrowby: An All Creatures Great Small Special' is scheduled to broadcast on Thursday, 24th December 2026 at 8pm on 5. Following that, the main holiday episode will premiere on the exact same evening at 9pm on 5.",
+          "Fans wishing to catch up on earlier instalments can stream all previous seasons on 5 right now."
+        ]
+      },
+      {
+        "h": "Production Background and Adaptations",
+        "p": [
+          "Based on the beloved collection of stories by James Herriot, the television drama is produced by Playground alongside MASTERPIECE on PBS, in association with Banijay Rights. Playground's credits include other notable productions such as 'Wolf Hall: The Mirror and the Light', 'The Hardacres', and 'The Undeclared War'.",
+          "The holiday episode itself is written by Debbie O’Malley, directed by Andy Hay, and produced by Yvonne Francas."
+        ]
+      },
+      {
+        "h": "Future Renewals for the Drama",
+        "p": [
+          "Viewers do not need to worry about the series ending anytime soon. The drama secured a double-season renewal in November 2025, ensuring that an eighth season will arrive on 5 in 2027.",
+          "This guarantees that trips to Darrowby will continue for seasons to come, much to the delight of the show's dedicated following."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "5 has released a trailer for the All Creatures Great and Small Christmas Special titled 'Whilst Shepherds Watched their Flocks', set to air on 24th December 2026 alongside a companion documentary. The festive episode follows the residents of Darrowby in December 1946 as they handle holiday complications and community gatherings. Production comes from Playground and MASTERPIECE on PBS, with the series already secured for future seasons."
+        ]
+      }
+    ],
+    "facts": [
+      "The Christmas Special is titled 'Whilst Shepherds Watched their Flocks'.",
+      "The episode is set in December 1946.",
+      "The companion documentary is titled 'Christmas in Darrowby: An All Creatures Great Small Special'.",
+      "Both programmes air on Thursday, 24th December 2026 on 5, with the documentary at 8pm and the special at 9pm.",
+      "The show received a double-season renewal in November 2025, with season eight arriving in 2027.",
+      "The special is written by Debbie O’Malley, directed by Andy Hay, and produced by Yvonne Francas."
+    ],
+    "entities": {
+      "people": [
+        "Nicholas Ralph",
+        "Drew Cain",
+        "Thomas Riches",
+        "Samuel West",
+        "Anna Madeley",
+        "Rachel Shenton",
+        "Patricia Hodge",
+        "Debbie O’Malley",
+        "Andy Hay",
+        "Yvonne Francas",
+        "James Herriot",
+        "Dorothy"
+      ],
+      "titles": [
+        "All Creatures Great and Small",
+        "Christmas in Darrowby: An All Creatures Great Small Special",
+        "Wolf Hall: The Mirror and the Light",
+        "The Hardacres",
+        "The Undeclared War"
+      ]
+    },
+    "keywords": [
+      "All Creatures Great and Small Christmas Special",
+      "Christmas in Darrowby An All Creatures Great Small Special",
+      "Whilst Shepherds Watched their Flocks",
+      "Nicholas Ralph All Creatures Great and Small"
+    ],
+    "images": [
+      {
+        "url": "https://www.geektown.co.uk/wp-content/uploads/2026/12/allcreat.jpg",
+        "caption": "5 Unveils Trailer and Details for All Creatures Great and Small Christmas Special",
+        "source": "Geektown"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 14:21:43 +0000"
+  },
+  "1hcmn4x": {
+    "id": "1hcmn4x",
+    "type": "news",
+    "headline": "Godzilla Minus Zero Box Office: How Far Has It Gone Beyond The Break-Even Line In North America?",
+    "dek": "Godzilla Minus Zero continues its phenomenal theatrical run, crossing significant financial milestones and surpassing its break-even target by a massive margin in North America.",
+    "body": [
+      {
+        "h": "Introduction to the North American Success",
+        "p": [
+          "Godzilla Minus Zero may no longer dominate headlines on a daily basis, but its commercial run in North America has quietly secured an extraordinary triumph. Built on a modest production budget, the Japanese feature has generated substantial returns purely from its theatrical earnings in the region, establishing itself as an undeniable box-office success.",
+          "Fans of the franchise eagerly awaited the arrival of the movie in North American theaters following the popularity of its predecessor. Upon release, it immediately captured attention by setting new opening benchmarks for live-action foreign-language features and briefly claiming the top spot on regional charts."
+        ]
+      },
+      {
+        "h": "Opening Weekend and Weekly Milestones",
+        "p": [
+          "Data from Box Office Mojo highlights the sheer strength of the release, showing an opening weekend haul of $30.6 million across North American screens. The feature recently completed five weeks in release, demonstrating impressive late-stage stamina.",
+          "On its fifth Thursday, the movie brought in $100.3k, marking a surprising 23.7 percent jump compared to the same day in the previous week. Over a span of thirty-five days, the cumulative domestic gross reached $59.1 million, with projections indicating a final regional finish around $60 million."
+        ]
+      },
+      {
+        "h": "Breaking Even and Profit Margins",
+        "p": [
+          "Financial reports indicate that the production cost for the feature stood at $15 million. Applying the industry standard multiplier of 2.5x for theatrical recovery, the title required approximately $37.5 million in ticket sales to reach its financial break-even point.",
+          "Surpassing expectations, the regional earnings alone have pushed well past that target. The movie has achieved roughly 59 percent more than its required break-even threshold solely within North America, marking a rare and significant financial feat for an international release."
+        ]
+      },
+      {
+        "h": "Global Box Office Totals",
+        "p": [
+          "Beyond its domestic performance, the project has accumulated impressive numbers internationally. The global tally currently stands at an impressive $122.3 million.",
+          "A breakdown of the overall commercial earnings shows $59.1 million coming from domestic territories, paired with $63.2 million from international markets, cementing its status as a worldwide hit."
+        ]
+      },
+      {
+        "h": "Surpassing Predecessor Records",
+        "p": [
+          "The theatrical run has also allowed the title to eclipse previous franchise milestones. It has officially overtaken Godzilla Minus One to become the highest-grossing live-action Japanese movie within the region.",
+          "Such achievements highlight a growing appetite for foreign-language spectacles among mainstream audiences, expanding the global footprint of the legendary monster franchise."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "Set two years after the catastrophic events of war and an initial monster assault, the narrative follows Japan as it attempts to recover and rebuild a sense of normalcy.",
+          "Just as society begins to embrace a hard-earned period of peace, an unexpected danger arises, threatening to shatter all hopes of survival and plunging the nation into another desperate struggle."
+        ]
+      },
+      {
+        "h": "Release Timeline",
+        "p": [
+          "The film officially made its way to audiences on November 6, kicking off a strong theatrical journey.",
+          "Its sustained presence in cinemas weeks after debut demonstrates strong word-of-mouth appeal and enduring viewer interest."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Godzilla Minus Zero has achieved remarkable commercial success in North America, earning $59.1 million over thirty-five days and surpassing its $37.5 million break-even requirement by nearly 59 percent. With a global collection of $122.3 million and a strong opening weekend of $30.6 million following its November 6 release, the film has outperformed its predecessor to become a major international hit."
+        ]
+      }
+    ],
+    "facts": [
+      "Godzilla Minus Zero earned $30.6 million in its opening weekend in North America.",
+      "The film completed 5 weeks in North America as of Thursday.",
+      "The 5th Thursday collection was $100.3k, representing a 23.7% jump.",
+      "The 35-day box office total in North America is $59.1 million.",
+      "The film is expected to finish its North American run with $60 million.",
+      "The production budget was $15 million.",
+      "The break-even target based on the 2.5x multiplier rule was $37.5 million.",
+      "The international box office collection is $63.2 million.",
+      "The worldwide total stands at $122.3 million.",
+      "The film was released on November 6."
+    ],
+    "entities": {
+      "people": [],
+      "titles": [
+        "Godzilla Minus Zero",
+        "Godzilla Minus One"
+      ]
+    },
+    "keywords": [
+      "Godzilla Minus Zero",
+      "Godzilla Minus Zero box office",
+      "Godzilla Minus Zero North America",
+      "Godzilla Minus One"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/godzilla-minus-zero-box-office-its-north-american-run-has-a-pleasant-surprise-001.jpg",
+        "caption": "Godzilla Minus Zero Box Office: How Far Has It Gone Beyond The Break-Even Line In North America?",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 14:45:45 +0000"
+  },
+  "196jl3t": {
+    "id": "196jl3t",
+    "type": "news",
+    "headline": "Alan Ritchson and Arnold Schwarzenegger Lead The Man with the Bag to Global Streaming Success",
+    "dek": "Despite negative reviews from critics, the holiday action comedy featuring Alan Ritchson and Arnold Schwarzenegger has claimed the number one spot on Prime Video.",
+    "body": [
+      {
+        "h": "A New Streaming Phenomenon on Prime Video",
+        "p": [
+          "Alan Ritchson has quickly transitioned from his explosive television role to secure another major streaming triumph. Following the conclusion of Season 4 of his hit series, the prominent actor has captured global audiences with a brand new project on Prime Video.",
+          "The feature made its official debut on December 2, 2026, instantly drawing massive viewership numbers across the globe. Within days of its release, the project surged past competing titles to claim the primary position on digital charts."
+        ]
+      },
+      {
+        "h": "Plot and Premise of the Holiday Feature",
+        "p": [
+          "Directed by Adam Shankman, the 114-minute feature follows a character named Vance. As a career criminal recently released from a stint in prison, Vance attempts to mend his fractured relationship with his young daughter.",
+          "Complications arise when a jewel heist alongside his former crew goes entirely wrong. This leads him to cross paths with an unexpected client who offers him a lucrative mission with a very unusual employer."
+        ]
+      },
+      {
+        "h": "A Legendary Encounter with Santa Claus",
+        "p": [
+          "The unusual employer turns out to be a cheerful man in a red suit named Kris, better known as Santa Claus. The magical red sack belonging to jolly old St. Nick has been stolen by a disgruntled elf holding a grudge against the North Pole.",
+          "Santa recruits Vance to track down the stolen item, promising a substantial financial reward in return. This narrative brings together the action-hero persona of Arnold Schwarzenegger and the imposing physical presence of Alan Ritchson for the first time."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Familiar Holiday Tropes",
+        "p": [
+          "Arnold Schwarzenegger steps into the role of Kris, while Awkwafina portrays the mischievous elf named Swizzle. The production also features Michael Cyril Creighton as Tinker, rounding out the principal cast.",
+          "The project blends elements of comedy, action, and fantasy into a festive narrative. It joins the ranks of other seasonal films focused on second chances, complete with a bizarre musical sequence that features Schwarzenegger singing."
+        ]
+      },
+      {
+        "h": "Dominating the Global Charts",
+        "p": [
+          "Audience interest has translated into massive streaming metrics for the platform. During the tracking week of November 30 to December 6, the holiday action comedy secured the top spot among Prime Original offerings.",
+          "Nearly two weeks after its initial premiere, the feature continues to hold the number one position on both worldwide and domestic daily charts, outpacing numerous other holiday releases."
+        ]
+      },
+      {
+        "h": "Critical Reception Versus Viewer Response",
+        "p": [
+          "Despite its undeniable popularity with streaming audiences, the feature has faced severe pushback from professional reviewers. It currently maintains a low rating on Rotten Tomatoes, with multiple critics dismissing it as an empty and forgettable addition to the holiday genre.",
+          "Viewers have offered a slightly warmer response, though opinions remain somewhat divided. While some describe the runtime as slow for adults, others praise the project as an enjoyable and fun option for family viewing."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Alan Ritchson and Arnold Schwarzenegger star in a holiday action comedy that has become a global streaming hit on Prime Video. Despite receiving poor reviews from critics, the feature continues to dominate the daily charts as the number one movie worldwide."
+        ]
+      }
+    ],
+    "facts": [
+      "The film premiered on December 2, 2026.",
+      "The runtime is 114 minutes.",
+      "The director is Adam Shankman.",
+      "Arnold Schwarzenegger plays Santa Claus.",
+      "Alan Ritchson plays Vance.",
+      "Awkwafina plays Swizzle.",
+      "Michael Cyril Creighton plays Tinker.",
+      "The film is streaming on Prime Video.",
+      "It ranked first on the Top 10 Prime Original films list for the week of November 30 to December 6.",
+      "It holds a 24% rating on Rotten Tomatoes and a 53% rating on the Popcornmeter."
+    ],
+    "entities": {
+      "people": [
+        "Alan Ritchson",
+        "James Melzer",
+        "Arnold Schwarzenegger",
+        "Adam Shankman",
+        "Awkwafina",
+        "Allan Rice",
+        "Ben Everard",
+        "Dan Spilo",
+        "Lawrence Grey",
+        "Reg Tigerman",
+        "Michael Cyril Creighton",
+        "Korey Coleman",
+        "Phil Walsh"
+      ],
+      "titles": [
+        "Reacher",
+        "The Man with the Bag",
+        "A Walk to Remember",
+        "Rock of Ages",
+        "Jingle All the Way",
+        "Red One",
+        "The Christmas Chronicles",
+        "Clashing Through the Snow",
+        "The Mongoose",
+        "Perfect Liars",
+        "Candy Cane Lane",
+        "Madden",
+        "The Love Hypothesis",
+        "Drive - The Pretenders",
+        "Project Hail Mary"
+      ]
+    },
+    "keywords": [
+      "The Man with the Bag",
+      "Alan Ritchson",
+      "Arnold Schwarzenegger",
+      "Awkwafina",
+      "Prime Video"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/reacher.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Alan Ritchson and Arnold Schwarzenegger Lead The Man with the Bag to Global Streaming Success",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 14:31:16 GMT"
   }
 };

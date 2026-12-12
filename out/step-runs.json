@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-11T14:51:44Z",
-    "run_id": "48806735030",
-    "status": "success",
-    "checked": {
-     "candidates": 350,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Dharman: As Rajinikanth turns 76 soon, team drops a vintage tribute for superstar similar to Arunachalam",
-      "‘After Rajinikanth sir and Kamal sir, it is Suriya…’: Producer hails Scene actor as biggest star in Tamil cinema",
-      "EXCLUSIVE: Salman Khan and Govinda reunite on Bigg Boss 20 for Yashvardhan Ahuja’s Hero Ki Horrorine launch",
-      "‘Dharman’ makers unveil special poster ahead of Rajinikanth’s 76th birthday",
-      "'Not too much testosterone here': Netizens SLAM Anupama Chopra for praising 'Love And War' trailer",
-      "Seema recalls son Yohan LEAVING HOME and moving in with Sohail after she cut off house WiFi",
-      "Amitabh Bachchan says heightened security by Mumbai police has created a distance with his fans, thanks well wishers for the love",
-      "Mysaa release date: Rashmika Mandanna film to hit theatres on January 1 after getting postponed in November, actor thanks fans for the patience",
-      "Subhash Ghai explains why melodies outlive catchy hooks",
-      "Full Wrestlepalooza Perth Predictions Including A Rant About Gunther",
-      "Riley Green And Kelly Clarkson’s Banter Has Been A+ On The Voice, But Get Outta Here With Those Rumors",
-      "Removed From 2,500 Theaters, Laika’s Latest Masterpiece Officially Makes Digital Debut",
-      "Greta Gerwig Officially Reveals the Moment That Sold Her on Netflix’s ‘Narnia’ Adaptation",
-      "'Wildwood' Author Colin Meloy Reveals the Biggest Challenge of Seeing His Book on the Big Screen [Exclusive]",
-      "An Agatha Christie Icon Officially Joins the Mystery in the 'Ludwig' Christmas Special",
-      "‘Spider-Society’ Writer Reveals the Formula for Capturing “Marvel Energy” in Comics",
-      "Marvel’s Next Project After Avengers: Doomsday Already Has a January Release Date",
-      "Official Trailer for French Thriller 'Storm' Set During the Storm of 1999",
-      "Forget 'I Will Find You,' Netflix Saved a 5-Part Mystery Thriller That’s Even BetterForget 'I Will Find You,' Netflix Saved a 5-Part Mystery Thriller That’s Even Better",
-      "\"Taylor Sheridan Meets Liam Neeson\" in 83-Minute Action Thriller That's Blowing Up on Streaming"
-     ],
-     "updated": [],
-     "count": 332,
-     "detail": "339 stories, 0 duplicates removed, 11 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-11T15:52:00Z",
     "run_id": "48818128858",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "245 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-11T15:53:38Z",
-    "run_id": "48818128858",
+    "run_at": "2026-12-12T14:51:47Z",
+    "run_id": "48987769003",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 315,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Rashmika Mandanna’s ‘Mysaa’ Sets New Release Date for January 2027",
-      "Bigg Boss 20 Ticket To Finale Winner Revealed: Qazi Touqeer Becomes First Finalist",
-      "Godzilla Minus Zero Surpasses J.J. Abrams-Produced Thriller at the Global Box Office",
-      "Sai Durgha Tej Marries Childhood Friend Kiran Guttikonda in Hyderabad"
+      "Ahaan Panday buys two apartments along with father Chikki Panday in Mumbai’s Pali Hill for Rs. 7.5 crores",
+      "The Great Indian Kapil Show 5 Nitin Gadkari Episode Dailymotion: Where To Watch Kapil Sharma Ep 12 Free",
+      "Sacred Jewel Episode 3 Release Time Today: When Will New Episode Premiere Online In India? What To Expect?",
+      "Godzilla Minus Zero Box Office: How Far Has It Gone Beyond The Break-Even Line In North America?",
+      "Sonic The Hedgehog 4 Worldwide Box Office: Could Become The First Film In The Franchise To Cross This Major Milestone!",
+      "Eetha Worldwide Box Office: Only 10 Crore Away From Entering The Top 10 Highest Grossers Of Maddock Films Post-COVID!",
+      "'Lavani dancers didn't have zero figure,' says 'Eetha' director on not casting Kriti",
+      "Diljit Dosanjh meets Punjab CM Bhagwant Mann ahead of Chandigarh concert, recalls their first show together",
+      "Rangbaaz Khauf Ka Khel trailer: Mohit Raina turns ruthless gangster, locks horns with Vijay Raaz",
+      "Suriya announces 49th film with intense first poster, reunites with Anirudh Ravichander after 8 years",
+      "Nathan Fielder Felt ‘More Fake’ Off Camera Than On While Making You Can See Everything. I Get Why",
+      "CBS Is Open To A Marshals Spinoff (And I Have An Idea)",
+      "10 Western Movies That Dominated at the Oscars",
+      "‘Yellowjackets’ Meets ‘The White Lotus’ in Netflix’s 8-Episode Psychological Thriller",
+      "Taylor Sheridan’s Crime Hit Officially Beats Ridley Scott’s Sci-Fi Franchise on Streaming",
+      "6 Elite Fantasy Books That Defined the 1980s",
+      "Ridley Scott’s Post-Apocalyptic Sci-Fi Thriller Is a No. 1 Streaming Hit",
+      "We Officially Ranked the 8 Best Network TV Sitcoms of All Time",
+      "Steven Spielberg’s Military Sci-Fi Series Is Making a Streaming Comeback",
+      "5 Highest-Rated Stephen King Books Under 400 Pages, According to Goodreads"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 285,
+     "detail": "298 stories, 1 duplicates removed, 17 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-12T14:52:53Z",
+    "run_id": "48987769003",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Mohit Raina Transforms Into a Ruthless Gangster in Rangbaaz: Khauf Ka Khel Trailer",
+      "5 Unveils Trailer and Details for All Creatures Great and Small Christmas Special",
+      "Godzilla Minus Zero Box Office: How Far Has It Gone Beyond The Break-Even Line In North America?",
+      "Alan Ritchson and Arnold Schwarzenegger Lead The Man with the Bag to Global Streaming Success"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-11T18:52:39Z",
-    "run_id": "48851712191",
-    "status": "success",
-    "checked": {
-     "candidates": 628,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 627, coming 1"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,34 +1896,27 @@
      "detail": "now 648, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-12T14:52:53Z",
+    "run_id": "48987769003",
+    "status": "success",
+    "checked": {
+     "candidates": 650,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 648, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-11T16:05:39Z",
-    "run_id": "48818128858",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1w217g5",
-      "fwg6nz",
-      "1i1oo7s",
-      "hp4git",
-      "bfq9tn",
-      "7quvky",
-      "1x7wmim"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2424,27 +2399,26 @@
      "count": 0
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-11T14:52:29Z",
-    "run_id": "48806735030",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-12T14:52:56Z",
+    "run_id": "48987769003",
     "status": "success",
     "checked": {
-     "candidates": 853,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 800 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2858,19 +2832,27 @@
      "detail": "+0 new rows, 10 updated rows, 803 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-12T14:52:53Z",
+    "run_id": "48987769003",
+    "status": "success",
+    "checked": {
+     "candidates": 859,
+     "detail": "721 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 804 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3107,33 +3089,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-11T16:05:39Z",
-    "run_id": "48818128858",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Bigg Boss 20 Ticket To Finale Winner Revealed: Qazi Touqeer Becomes First Finalist",
-      "Godzilla Minus Zero Surpasses J.J. Abrams-Produced Thriller at the Global Box Office",
-      "Sai Durgha Tej Marries Childhood Friend Kiran Guttikonda in Hyderabad",
-      "Rashmika Mandanna’s ‘Mysaa’ Sets New Release Date for January 2027",
-      "Mera Ghar Episode 25 — Watch Online on ARY Digital"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3656,19 +3624,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-12T14:52:55Z",
+    "run_id": "48987769003",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Mohit Raina Transforms Into a Ruthless Gangster in Rangbaaz: Khauf Ka Khel Trailer",
+      "5 Unveils Trailer and Details for All Creatures Great and Small Christmas Special",
+      "Godzilla Minus Zero Box Office: How Far Has It Gone Beyond The Break-Even Line In North America?",
+      "Alan Ritchson and Arnold Schwarzenegger Lead The Man with the Bag to Global Streaming Success"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3940,19 +3921,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4273,31 +4254,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-11T14:52:27Z",
-    "run_id": "48806735030",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 332 still unprocessed; today by category: movies 9/6, tv_dramas 5/4, episodes 2/2, box_office 8/6, celebrities_events 12/5, upcoming_releases 6/4, ott_streaming 9/4, trailers 5/3, awards 2/2, music_ost 3/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan and Govinda to Reunite on Bigg Boss 20 for Yashvardhan Ahuja’s Hero Ki Horrorine Launch",
-      "Greta Gerwig Unveils Behind-the-Scenes Look at 'Narnia: The Magician’s Nephew'",
-      "Rashmika Mandanna Starrer Mysaa Gets New Release Date for January 1",
-      "Charlie Cox Teases Multiple Filmed Conclusions for Daredevil: Born Again Season 3 Ahead of 2027 Premiere"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4798,19 +4767,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-12T14:52:51Z",
+    "run_id": "48987769003",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 285 still unprocessed; today by category: movies 8/6, tv_dramas 6/4, episodes 2/2, box_office 12/6, celebrities_events 11/5, upcoming_releases 5/4, ott_streaming 8/4, trailers 1/3, awards 3/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Mohit Raina Transforms Into a Ruthless Gangster in Rangbaaz: Khauf Ka Khel Trailer",
+      "5 Unveils Trailer and Details for All Creatures Great and Small Christmas Special",
+      "Godzilla Minus Zero Box Office: How Far Has It Gone Beyond The Break-Even Line In North America?",
+      "Alan Ritchson and Arnold Schwarzenegger Lead The Man with the Bag to Global Streaming Success"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5124,24 +5105,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 376,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5481,24 +5457,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 19,
+     "count": 412,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5843,19 +5819,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 23,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6105,19 +6086,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6352,19 +6333,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6608,19 +6589,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6861,19 +6842,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7103,19 +7084,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7364,6 +7345,16 @@
     "category": "Trending News",
     "run_at": "2026-12-12T14:02:41Z",
     "run_id": "48981933409",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7905,16 +7896,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-11T16:05:47Z",
     "run_id": "48818128858",
     "status": "skipped",
@@ -8151,19 +8132,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-11T14:52:43Z",
-    "run_id": "48806735030",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8393,8 +8374,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-12T14:53:04Z",
+    "run_id": "48987769003",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-12T14:02:41Z"
+ "updated_at": "2026-12-12T14:53:04Z"
 }
