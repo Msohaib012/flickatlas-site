@@ -411435,5 +411435,381 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 12:00:16 GMT"
+  },
+  "urde07": {
+    "id": "urde07",
+    "type": "news",
+    "headline": "Punch the Japanese Macaque and Internet Sensation Dies at One Year Old",
+    "dek": "Punch, the beloved Japanese macaque from Ichikawa City Zoo who captured global hearts with his attachment to a stuffed orangutan, has passed away at the age of one.",
+    "body": [
+      {
+        "h": "The Passing of an Internet Icon",
+        "p": [
+          "Punch, a young Japanese macaque who achieved worldwide fame through viral social media videos, has died at the age of one. Residing at the Ichikawa City Zoo in Japan, the baby monkey became a prominent online personality due to his endearing reliance on a plush orangutan toy.",
+          "His unexpected passing has devastated animal lovers and followers across the globe who routinely checked for updates regarding his life at the zoo. The institution officially announced his death on Friday, December 11, 2026, plunging his global fan base into mourning."
+        ]
+      },
+      {
+        "h": "Illness and Medical Struggles",
+        "p": [
+          "The young macaque began showing signs of declining health earlier in the week, exhibiting noticeable weakness and a severe loss of appetite starting on Wednesday. Zoo authorities promptly moved him to the veterinary facility for intensive medical care, administering treatments that included medication and intravenous fluids.",
+          "Despite the dedicated efforts of the veterinary staff, his condition deteriorated rapidly. He passed away shortly after noon on Friday, with Ichikawa Mayor Ko Tanaka noting that the young monkey died right beside the stuffed orangutan toy that had comforted him since he was an infant."
+        ]
+      },
+      {
+        "h": "Medical Findings and Cause of Death",
+        "p": [
+          "Initial medical examinations following his passing revealed that Punch had contracted balantidiasis, an intestinal infection that severely compromised his health. Additionally, his heart had weakened significantly during his illness.",
+          "Veterinary teams attempted emergency resuscitation measures, but these efforts proved unsuccessful. Authorities noted that further investigations are ongoing to determine the exact circumstances surrounding his untimely death."
+        ]
+      },
+      {
+        "h": "Early Life and Maternal Abandonment",
+        "p": [
+          "Punch was born on July 26, 2025, but faced a difficult start in life when his mother abandoned him shortly after birth. Stepping in to ensure his survival, the zoo staff assumed full responsibility for his day-to-day care and upbringing.",
+          "To help the infant develop essential motor skills—specifically the ability to cling, which is critical for young macaques—the staff introduced a large stuffed orangutan toy into his enclosure. What started as a developmental tool quickly evolved into an emotional anchor for the baby monkey."
+        ]
+      },
+      {
+        "h": "Rise to Global Stardom",
+        "p": [
+          "The little macaque captured international attention when videos circulated online showing him dragging the plush toy everywhere, hugging it tightly, and seeking refuge in it when social interactions with other monkeys proved difficult. Footage of older macaques occasionally pushing him away deepened the emotional connection viewers felt toward his plight.",
+          "Despite these early social hurdles, Punch gradually made strides in integrating with the broader troop. Observers frequently spotted him playing alongside other monkeys, sitting near them, and even experiencing grooming from adult troop members."
+        ]
+      },
+      {
+        "h": "Resilience and Lasting Legacy",
+        "p": [
+          "Even as he integrated more comfortably with the other animals, Punch maintained his deep attachment to his surrogate companion, continuing to sleep beside the stuffed toy every night. His journey from an abandoned infant to a resilient community member served as a poignant reminder of the power of perseverance and companionship.",
+          "Although his life was cut tragically short at just one year of age, Punch succeeded in touching millions of hearts worldwide, leaving behind an indelible mark on animal lovers and internet culture alike."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Punch, the viral Japanese macaque at Ichikawa City Zoo who won millions of hearts through his bond with a stuffed orangutan, has died at the age of one after battling an intestinal infection and a weakened heart. Born on July 26, 2025, and abandoned by his mother, the young monkey became a global sensation while learning to navigate life and troop interactions alongside his plush companion until his passing on December 11, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Punch died at the age of one on Friday, December 11, 2026.",
+      "He lived at Ichikawa City Zoo in Japan.",
+      "Punch was born on July 26, 2025.",
+      "Ichikawa Mayor Ko Tanaka stated Punch passed away beside his stuffed orangutan toy.",
+      "Initial examinations indicated he contracted balantidiasis and had a weakened heart."
+    ],
+    "entities": {
+      "people": [
+        "Punch",
+        "Ko Tanaka"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Punch the monkey",
+      "Punch dies",
+      "Ichikawa City Zoo",
+      "Japanese macaque"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/11181535/Untitled-Design-16-1.jpg",
+        "caption": "Punch the Japanese Macaque and Internet Sensation Dies at One Year Old",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-12-12T13:51:55Z"
+  },
+  "1tg2b06": {
+    "id": "1tg2b06",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Collections: Salman Khan Starrer Registers Rs 28 Crore in 8 Days",
+    "dek": "Salman Khan's latest cinematic outing faces an uphill battle at the box office, pulling in muted numbers as it steps into its second week of theatrical release.",
+    "body": [
+      {
+        "h": "The Current Box Office Standing",
+        "p": [
+          "The theatrical journey of Maatrubhumi has hit significant headwinds, recording modest numbers as it enters its second week in cinemas across the country. Industry trackers note that the movie has failed to gather major momentum since its initial weekend, resulting in a subdued box office trajectory.",
+          "With a collection of Rs 1 crore nett recorded on its second Friday, the cumulative domestic earnings for the Salman Khan starrer reached Rs 28.75 crore after eight days in theaters. The lack of a substantial bounce on Friday suggests that audience footfalls continue to remain restrained."
+        ]
+      },
+      {
+        "h": "Day-by-Day Earnings Breakdown",
+        "p": [
+          "A closer examination of the daily figures reveals a sharp decline following the opening weekend. The feature opened to Rs 6.50 crore on its first day and matched that figure on day two, before peaking slightly at Rs 7.25 crore on day three.",
+          "However, weekday collections saw a noticeable drop, with earnings sliding to Rs 2.25 crore on both day four and day five. The downward trend persisted through the rest of the first week, pulling in Rs 1.50 crore on day six and day seven, leading into the recent Rs 1 crore single-day collection on day eight."
+        ]
+      },
+      {
+        "h": "Plot and Character Background",
+        "p": [
+          "Directed with a focus on dramatic tension, the narrative centers on Sandeep, an officer stationed at a volatile border region in Ladakh. As diplomatic efforts collapse and tensions escalate into a direct confrontation, he faces the heavy burden of protecting his unit while grappling with the harsh human realities of war.",
+          "The storyline delves into deep themes of personal sacrifice, human resilience, and the relentless pursuit of peace amidst chaos. Through these elements, the film attempts to highlight the profound emotional toll that military conflict exerts on individuals."
+        ]
+      },
+      {
+        "h": "Starring Cast and Creative Force",
+        "p": [
+          "Headlined by Bollywood superstar Salman Khan, the project carries immense anticipation purely due to its leading man's massive fan following. Known for pulling massive crowds during opening weeks, Khan's casting in a gritty military drama brought high expectations from trade analysts and moviegoers alike.",
+          "Backed by Salman Khan Films, the production aimed to blend large-scale emotional stakes with intense geopolitical drama, though audience reception in theaters has ultimately diverged from initial projections."
+        ]
+      },
+      {
+        "h": "Market Sentiment and Trade Analysis",
+        "p": [
+          "Trade trackers emphasize that the current figures are compiled from commercial parameters, advance trends, and market sentiment rather than finalized accounting statements. These analytical tracking metrics serve to offer a window into how films perform dynamically across domestic circuits.",
+          "Given the current trajectory and the stiff competition at the ticket counters, a dramatic turnaround during the remainder of the theatrical run appears increasingly challenging for the production."
+        ]
+      },
+      {
+        "h": "Outlook for the Theatrical Run",
+        "p": [
+          "As the feature moves deeper into its second week, exhibitors and distributors are monitoring daily occupancies to gauge its final lifetime potential. With footfalls slowing down significantly on weekdays, the window for maximizing theatrical returns is narrowing rapidly.",
+          "The overall performance underscores the unpredictable nature of audience preferences at the box office, where even major star power must contend with shifting viewer trends and competing releases."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's Maatrubhumi collected Rs 1 crore on its second Friday, bringing its total eight-day collection to Rs 28.75 crore. The film has faced a continuous struggle with poor trends and weak weekday footfalls following its opening weekend.",
+          "Trade analysts note that a major turnaround is unlikely as the film enters the latter stages of its theatrical run."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi collected Rs 1 crore nett on its second Friday.",
+      "The total eight-day India nett collection stands at Rs 28.75 crore.",
+      "Day 1 collection was Rs 6.50 crore.",
+      "Day 2 collection was Rs 6.50 crore.",
+      "Day 3 collection was Rs 7.25 crore.",
+      "Day 4 collection was Rs 2.25 crore.",
+      "Day 5 collection was Rs 2.25 crore.",
+      "Day 6 collection was Rs 1.50 crore.",
+      "Day 7 collection was Rs 1.50 crore.",
+      "Day 8 collection was Rs 1 crore."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Sandeep"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Maatrubhumi: May W*r Rest in Peace"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office",
+      "Salman Khan Maatrubhumi collections",
+      "Maatrubhumi 8 day collection",
+      "Salman Khan film box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/238383271_maatrubhumi-pic-webp.webp",
+        "caption": "Maatrubhumi Box Office Collections: Salman Khan Starrer Registers Rs 28 Crore in 8 Days",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 10:01:02 +0530"
+  },
+  "8vdb23": {
+    "id": "8vdb23",
+    "type": "news",
+    "headline": "MrBeast Sparks Controversy in Rome After Filming 'Beast Games' Season Three Finale at the Colosseum",
+    "dek": "Jimmy Donaldson brought his massive reality series to the 2,000-year-old amphitheater, triggering a clash between city officials and Italy's Culture Ministry.",
+    "body": [
+      {
+        "h": "The Colosseum Shoot",
+        "p": [
+          "YouTuber Jimmy Donaldson, widely known as MrBeast, has taken his production overseas to the historic Colosseum in Rome. The content creator utilized the ancient 2,000-year-old amphitheater to film the season three finale of his reality competition show, Beast Games.",
+          "Donaldson shared the news publicly on X, noting that no games had been played at the venue for 1,500 years until now. He described the location shoot as arguably the most ambitious and extreme undertaking his production team has ever pursued."
+        ]
+      },
+      {
+        "h": "Clash Between City Officials and Culture Ministry",
+        "p": [
+          "The decision to grant filming access has ignited a fierce political dispute in Italy. Rome's culture councillor, Massimiliano Smeriglio, expressed public frustration after discovering the shoot through external sources, declaring that such choices should have at least been discussed with the municipal administration.",
+          "Smeriglio criticized the arrangement as highly questionable and demanded that Culture Minister Alessandro Giuli provide explanations in parliament. Meanwhile, the culture ministry defended the production, classifying it as an expression of contemporary global popular culture rather than a standard commercial enterprise."
+        ]
+      },
+      {
+        "h": "Defense From Heritage Authorities",
+        "p": [
+          "Colosseum Archaeological Park director Simone Quilici supported the ministry's stance. Quilici drew a historical parallel, arguing that the underlying spirit of these modern games is not fundamentally different from the ancient gladiator contests and animal fights that Romans historically attended.",
+          "According to park officials, the recording sessions took place strictly after hours in June and caused zero disruption to regular visitor access. Representatives for both Amazon and Beast Industries did not immediately respond to requests for comment regarding the controversy."
+        ]
+      },
+      {
+        "h": "Financial Agreements and Audit Concerns",
+        "p": [
+          "Financial records indicate that Donaldson's company, Momentum Showdowns, compensated the archaeological park with two million euros, translating to roughly $2.17 million. These funds were specifically earmarked to support the Palatine Museum.",
+          "Reports from the Italian news agency Alanews revealed that the agreement reportedly restricts the park from issuing public statements that could negatively impact the sponsor. Additionally, Italy's Court of Audit raised preliminary concerns during a review held in May, though the final outcome of that assessment remains unpublished."
+        ]
+      },
+      {
+        "h": "Background on Beast Games",
+        "p": [
+          "The upcoming release follows earlier production hurdles during the first season of the show. Season one previously drew safety complaints alongside a contestant lawsuit, events that were covered by Rolling Stone in 2024.",
+          "Addressing the past criticism, Beast Industries CEO Jeffrey Housenbold acknowledged that mistakes were made during early operations while maintaining that the majority of published reports were inaccurate."
+        ]
+      },
+      {
+        "h": "Upcoming Release Details",
+        "p": [
+          "The current iteration of the series features contestants representing 196 different nations competing for a grand prize of $5 million. The upcoming season is titled Beast Games: World Champions.",
+          "Fans will not have to wait long to view the footage, as the season finale and related episodes are scheduled to drop on December 16 on Prime Video."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "MrBeast filmed the season three finale of Beast Games inside the Colosseum in Rome, sparking a political clash between municipal leaders and Italy's Culture Ministry. The production company paid two million euros for the after-hours shoot, which precedes the upcoming December 16 premiere on Prime Video."
+        ]
+      }
+    ],
+    "facts": [
+      "Jimmy Donaldson filmed the season three finale of Beast Games at the Colosseum in Rome.",
+      "The shoot took place after hours in June.",
+      "Momentum Showdowns paid the Colosseum Archaeological Park 2 million euros ($2.17 million).",
+      "Beast Games: World Champions premieres on December 16 on Prime Video with a $5 million prize."
+    ],
+    "entities": {
+      "people": [
+        "Jimmy Donaldson",
+        "Sarah Grant",
+        "Massimiliano Smeriglio",
+        "Alessandro Giuli",
+        "Simone Quilici",
+        "Jeffrey Housenbold"
+      ],
+      "titles": [
+        "Beast Games",
+        "Beast Games: World Champions"
+      ]
+    },
+    "keywords": [
+      "MrBeast Beast Games Colosseum",
+      "Jimmy Donaldson Rome Colosseum",
+      "Beast Games World Champions Prime Video",
+      "Massimiliano Smeriglio Colosseum film"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/mrbeast-italy-troubles.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "MrBeast Sparks Controversy in Rome After Filming 'Beast Games' Season Three Finale at the Colosseum",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-12T13:51:55Z"
+  },
+  "4gdxsj": {
+    "id": "4gdxsj",
+    "type": "news",
+    "headline": "Suriya Announces New Action Project Titled S49 With Arun Matheswaran and Anirudh Ravichander",
+    "dek": "The actor has officially revealed his upcoming film under the tentative title S49, featuring direction by Arun Matheswaran and music by Anirudh Ravichander.",
+    "body": [
+      {
+        "h": "The Official Announcement and First Look",
+        "p": [
+          "Actor Suriya has officially announced his next starring vehicle, generating considerable excitement across the entertainment industry. The project has been tentatively titled S49 and promises to deliver a gritty cinematic experience.",
+          "To mark the announcement, the creative team released an intense and raw promotional poster that strongly hints at a visceral story. The initial reveal sets a high-octane tone for what is expected to be a heavily stylized action drama."
+        ]
+      },
+      {
+        "h": "A High-Stakes Tagline and Narrative Vibe",
+        "p": [
+          "Accompanying the poster reveal, the makers shared a striking tagline on social media that reads, Family is a bond, blood is the price. This phrasing suggests the narrative may explore deep familial ties entangled with intense conflict.",
+          "While specific plot details remain under wraps, the overall aesthetic points toward an unvarnished and fierce presentation. The style aligns closely with the filmmaker's previous cinematic sensibilities."
+        ]
+      },
+      {
+        "h": "Creative Collaboration: Arun Matheswaran and Anirudh Ravichander",
+        "p": [
+          "The upcoming venture brings together notable creative forces, notably director Arun Matheswaran, recognized for his work on the movie DC. His involvement guarantees a distinct visual and narrative approach to the action genre.",
+          "In addition, popular composer Anirudh Ravichander has been locked in to provide the musical score for the project. This marks the second time Matheswaran and Ravichander have teamed up for a film."
+        ]
+      },
+      {
+        "h": "Anirudh and Suriya's Past Musical Partnerships",
+        "p": [
+          "The collaboration between the lead actor and the music director is not entirely new territory. They previously worked together on the Vignesh Shivan directorial venture titled Thaanaa Serndha Koottam.",
+          "Furthermore, Ravichander composed the soundtrack for Kamal Haasan’s film Vikram, which featured Suriya in a memorable cameo appearance. Fans anticipate another compelling musical output from this established pairing."
+        ]
+      },
+      {
+        "h": "Looking Back at Suriya's Recent Release Scene",
+        "p": [
+          "Before diving into S49, Suriya was seen headlining the movie Scene, directed by Jithu Madhavan. In that feature, he portrayed Inbaraj, a visually impaired officer tasked with reopening a dormant case alongside a problematic support crew.",
+          "That film featured an ensemble cast including Nazriya Nazim Fahadh, Naslen, Anandaraj, Lal, Rajpriyan, and Suresh Mathiyalagan. It also included special appearances by Jyotika and Tovino Thomas, and is currently available for streaming on Netflix."
+        ]
+      },
+      {
+        "h": "Current Schedule and Upcoming Projects",
+        "p": [
+          "Suriya is presently occupied with filming his tentative project SuriyaxHombale, also referred to as Suriya48. Helmed by director TJ Gnanavel, the movie draws inspiration from a real-life incident and centers on a doctor.",
+          "That ongoing production co-stars Kayadu Lohar and Yogi Babu, with shooting schedules currently taking place in Japan. Industry reports also indicate potential future collaborations with director Mathimaaran for a coastal action film."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Suriya has officially announced his next action feature under the tentative title S49, partnering with director Arun Matheswaran and composer Anirudh Ravichander. The project follows his recent work in the film Scene and runs alongside his ongoing commitments for Suriya48."
+        ]
+      }
+    ],
+    "facts": [
+      "S49 is the tentative title of Suriya's new film.",
+      "Arun Matheswaran is the director of S49.",
+      "Anirudh Ravichander is the music composer for S49.",
+      "Scene was directed by Jithu Madhavan and stars Suriya.",
+      "Scene is available to stream on Netflix.",
+      "Suriya48 is directed by TJ Gnanavel and is filming in Japan."
+    ],
+    "entities": {
+      "people": [
+        "Suriya",
+        "Arun Matheswaran",
+        "Anirudh Ravichander",
+        "Vignesh Shivan",
+        "Kamal Haasan",
+        "Jithu Madhavan",
+        "Nazriya Nazim Fahadh",
+        "Naslen",
+        "Anandaraj",
+        "Lal",
+        "Rajpriyan",
+        "Suresh Mathiyalagan",
+        "Jyotika",
+        "Tovino Thomas",
+        "TJ Gnanavel",
+        "Kayadu Lohar",
+        "Yogi Babu",
+        "Mathimaaran"
+      ],
+      "titles": [
+        "S49",
+        "DC",
+        "Thaanaa Serndha Koottam",
+        "Vikram",
+        "Scene",
+        "SuriyaxHombale",
+        "Suriya48"
+      ]
+    },
+    "keywords": [
+      "Suriya S49 film",
+      "Arun Matheswaran director",
+      "Anirudh Ravichander composer",
+      "Suriya new action movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/1518091992_suriya-s49-webp.webp",
+        "caption": "Suriya Announces New Action Project Titled S49 With Arun Matheswaran and Anirudh Ravichander",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 17:18:23 +0530"
   }
 };
