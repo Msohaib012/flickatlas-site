@@ -422291,5 +422291,579 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 16:30:17 GMT"
+  },
+  "fjdn7n": {
+    "id": "fjdn7n",
+    "type": "news",
+    "headline": "Bano Episode 60 — Watch Online on Geo TV",
+    "dek": "Bano episode 60 aired on 2026-12-13 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 60 aired on 2026-12-13 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=_jZvFQB8nB4"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Shahryar apni ammi se milne aata hai aur kehta hai ke Bano ki halat abhi theek nahi hai, is liye woh thora intezaar karein jab tak Bano theek ho jaye. Ammi ro parti hain aur kehti hain ke jab Bano theek ho jaye gi to kya woh Bano aur apne pote se milne dein ge. Shahryar kehta hai ke us ne itna intezaar kiya hai to thora aur intezaar kar lein. Woh ammi ke haath ko choom kar chala jata hai. Bano apne bachay ko doodh ki bottle se feed kar rahi hoti hai jab Khala wahan aati hain aur bachay ko godh mein lene ki koshish karti hai lekin Bano mana kar deti hai. Khala wahan se chali jati hain. Phir Rumi, Khala aur Roohi wahan aate hain aur Bano se baat karte hain ke woh masoom bachay ko un se alag na karein lekin Bano chup rehti hai. Doctor Zoya wahan aati hai aur Bano se akele mein baat karna chahti hai. Doctor Zoya Bano ko batati hai ke woh Noor aur Noman Qureshi ke plan mein shamil thi, unhon ne hi fake reports aur fake beemari banayi thi taake Bano ko pagal sabit kiya ja sake aur Shahryar ko khabar na ho. Bano yeh sun kar shock ho jati hai. Yeh sab jaan kar Bano ke dimaag par gehra asar hota hai aur woh pagalpan ki halat mein ammi ka gala pakar leti hai taake bacha waapas mil sake. Ammi ghabra jati hain aur Shahryar wahan aa kar unhein chhudata hai. Shahryar gusse mein kehta hai ke woh kya kar rahi hain. Phir ye sab aik khawab nikalta hai aur Bano apne bachay ke sath theek hoti hai. Episode ke aakhir mein Shahryar bachay ko godh mein liye hue ghar aata hai aur Bano ke sath ammi bhi wahan hoti hain. Shahryar bachay ko ammi ki godh mein deta hai aur ammi apne pote ko dekh kar bohot khush hoti hain aur pyaar karti hain. Episode yahan khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 60 aired on 2026-12-13.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=_jZvFQB8nB4",
+      "YouTube views: 201,661.",
+      "Episode summary added 2026-12-13."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/_jZvFQB8nB4/hqdefault.jpg",
+        "caption": "Bano Episode 60",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-13T17:00:37Z"
+  },
+  "jy3o27": {
+    "id": "jy3o27",
+    "type": "news",
+    "headline": "Zehar-e-Mohabbat Episode 34 — Watch Online on HUM TV",
+    "dek": "Zehar-e-Mohabbat episode 34 aired on 2026-12-13 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Zehar-e-Mohabbat Episode 34 aired on 2026-12-13 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=dbSx1fO7lb8"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Anila ki tabiyat kharab ho jati hai aur usay hospital le jaya jata hai, jahan doctor batati hai ke woh umeed se hai, yeh khabar sun kar sab bohat khush hote hain. Dusri taraf Dua aur Malaika ke ghar walon ke beech rishtay ke hawalay se ghalat fehmi paida ho jati hai, kyunke Shazeb ki ammi Dua ke ghar ja kar unhay shadi ki galat khabar de deti hain. Dua apne ghar walon ko batane ki koshish karti hai ke Shazeb se koi galat fehmi hui hai aur woh shadi nahi kar raha, lekin koi uski baat sunne ko tayar nahi hota. Is douran Arham aur Shazeb ke darmiyan recording aur blackmailing ke maslay par aik bar phir talkhi hoti hai, aur aik laraai ke dauran Shazeb gussay mein Arham ka gala daba deta hai jis se Arham be-hosh ho kar zameen par gir jata hai aur uske munh se khoon behne lagta hai, aur episode isi khatarnak cliffhanger par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Zehar-e-Mohabbat Episode 34 aired on 2026-12-13.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=dbSx1fO7lb8",
+      "YouTube views: 19,166.",
+      "Episode summary added 2026-12-13."
+    ],
+    "entities": {
+      "titles": [
+        "Zehar-e-Mohabbat"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/dbSx1fO7lb8/hqdefault.jpg",
+        "caption": "Zehar-e-Mohabbat Episode 34",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-13T17:00:11Z"
+  },
+  "1paor8g": {
+    "id": "1paor8g",
+    "type": "news",
+    "headline": "Mohabbat Mukhtasir Episode 12 — Watch Online on HUM TV",
+    "dek": "Mohabbat Mukhtasir episode 12 aired on 2026-12-13 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mohabbat Mukhtasir Episode 12 aired on 2026-12-13 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=nskTt6wA7kg"
+        ]
+      },
+      {
+        "h": "About Mohabbat Mukhtasir",
+        "p": [
+          "Some stories are written by fate, while others are shaped by love, sacrifice, and the choices we make. ❤️✨\n\nPresenting Mohabbat Mukhtasir, a captivating drama serial that explores the complexities of relationships, the power of emotions, and the unexpected turns of life."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Merha aur Maaz ki kahani aage barhti hai. Merha Maaz se milti hai aur usay shaadi ke liye propose karti hai, lekin Maaz hairaan reh jata hai aur kuch keh nahi paata. Merha udas ho kar wapas chali jati hai aur Maaz ko samajh nahi aata ke kya kare. Merha ki tabiyat theek nahi hoti, isliye uski ammi subah office nahi jana chahti lekin Merha zid karti hai ke woh bhi saath chalegi. Woh ek bade ghar mein kaam karne jaati hain jahan ammi kaam karti hain, aur wahan Merha ko pata chalta hai ke woh ghar Maaz ka hai. Maaz ki fiancé wahan maujood hoti hai aur Maaz ke baare mein baatein karti hai. Aakhir mein, jab Maaz ghar wapas aata hai, woh ammi aur Merha ko dekh kar hairaan reh jata hai aur episode yahi khatam ho jata hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Mohabbat Mukhtasir Episode 12 aired on 2026-12-13.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=nskTt6wA7kg",
+      "YouTube views: 125,379.",
+      "TMDB: Mohabbat Mukhtasir (id 337079).",
+      "Episode summary added 2026-12-13."
+    ],
+    "entities": {
+      "titles": [
+        "Mohabbat Mukhtasir"
+      ],
+      "people": [
+        "Usama Khan",
+        "Syeda Madiha Imam",
+        "Atiqa Odho",
+        "Alyy Khan"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/nskTt6wA7kg/hqdefault.jpg",
+        "caption": "Mohabbat Mukhtasir Episode 12",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-13T16:00:34Z"
+  },
+  "1pknd2k": {
+    "id": "1pknd2k",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Collection Day 10: Salman Khan's Film Struggles Through 2nd Weekend, Earns ₹1.34 Crore",
+    "dek": "Salman Khan's Maatrubhumi opened ahead of Eetha but could not sustain its lead, earning ₹33.34 crore in India over 10 days.",
+    "body": [
+      {
+        "h": "Second Weekend Struggles",
+        "p": [
+          "Salman Khan's latest theatrical release continues to experience a difficult run at the box office during its second weekend in cinemas. Despite arriving with considerable anticipation, the project has failed to generate momentum following a sharp decline in daily ticket sales.",
+          "Trade tracking figures indicate that the movie has struggled to attract audiences back to theatres after a weak first week, showing no visible signs of a turnaround as it enters its second week of exhibition."
+        ]
+      },
+      {
+        "h": "Day 10 Earnings and Total Collections",
+        "p": [
+          "According to tracking data from Sacnilk, the Salman Khan-starrer brought in ₹1.34 crore on its second Sunday up until late evening. This modest addition brings the total domestic net earnings of the film to ₹33.34 crore over its ten-day theatrical run.",
+          "The feature had wrapped up its first week with a total collection of ₹29.85 crore before hitting a major roadblock during the weekdays that followed."
+        ]
+      },
+      {
+        "h": "Opening Day Lead and Subsequent Drop",
+        "p": [
+          "When it debuted in theatres on December 4, the project managed a promising start by pulling in ₹6.75 crore on its opening day, which put it ahead of its box office competitor released on the exact same date. The momentum continued briefly through its first weekend with collections of ₹7 crore on Saturday and ₹7.75 crore on Sunday.",
+          "However, that initial advantage quickly evaporated as weekday numbers fell sharply, and the second weekend failed to provide any relief with identical single-day collections of ₹1.25 crore on both Saturday and Sunday."
+        ]
+      },
+      {
+        "h": "Box Office Rivalry",
+        "p": [
+          "The underperformance of the Salman Khan vehicle has been further magnified by the strong theatrical run of Shraddha Kapoor's competing film, which debuted alongside it. Although initially trailing on day one, the opposing release has surged far ahead in overall earnings.",
+          "While the Salman Khan-starrer sits at ₹33.34 crore after ten days, the competing title pulled in ₹13.08 crore on Sunday alone, pushing its cumulative domestic net collection to ₹85.58 crore as it eyes the milestone ₹100 crore mark."
+        ]
+      },
+      {
+        "h": "Star's Public Reaction",
+        "p": [
+          "Addressing the underwhelming theatrical performance directly, Salman Khan spoke candidly during a Weekend Ka Vaar episode of Bigg Boss 20 while interacting with a contestant. He acknowledged the mixed responses coming from viewers, noting that while some loved various portions of the narrative, others reacted very differently.",
+          "The actor expressed gratitude for the immense effort poured into the production by everyone involved, admitting that although the final box office figures did not match expectations, the dedication of the team remained unwavering despite the unfavorable commercial outcome."
+        ]
+      },
+      {
+        "h": "Cast and Creative Background",
+        "p": [
+          "Helmed by director Apoorva Lakhia and backed by Salman Khan Films, the feature is officially titled Maatrubhumi: May War Rest In Peace. The storyline draws inspiration from the 2020 military confrontation between Indian and Chinese troops in the Galwan Valley, focusing on the harsh realities faced by soldiers on duty and the personal battles of their families.",
+          "Alongside Salman Khan, the movie features an ensemble cast that includes Chitrangada Singh, Anoop Bikram Shahi, Zeyn Shaw, and Prashant Tamang in prominent roles."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's Maatrubhumi earned ₹1.34 crore on its tenth day, bringing its total India net collection to ₹33.34 crore after struggling through its second weekend. While the film initially opened ahead of Shraddha Kapoor's Eetha, it failed to sustain its momentum and faced stiff competition at the box office."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi released in theatres on December 4.",
+      "The film earned ₹1.34 crore on its second Sunday.",
+      "The total India net collection reached ₹33.34 crore in 10 days.",
+      "First day opening collection was ₹6.75 crore.",
+      "First week collection stood at ₹29.85 crore.",
+      "Shraddha Kapoor's Eetha collected ₹85.58 crore in total over the same period.",
+      "Maatrubhumi is directed by Apoorva Lakhia."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Vibha Maru",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Prashant Tamang"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Eetha",
+        "Bigg Boss 20",
+        "Maatrubhumi: May War Rest In Peace"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi day 10 earnings",
+      "Shraddha Kapoor Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/salman_khan_1769436573180_1769436578237_1797178976936_hSMT_e8552a4a-9e60-47e6-932a-667405d06c6c_mbZZ.jpeg",
+        "caption": "Maatrubhumi Box Office Collection Day 10: Salman Khan's Film Struggles Through 2nd Weekend, Earns ₹1.34 Crore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 22:23:10 +0530"
+  },
+  "fyqe9t": {
+    "id": "fyqe9t",
+    "type": "news",
+    "headline": "The VelociPastor 2 Drops Trailer Ahead of February Theatrical Debut",
+    "dek": "The sequel to the cult horror-comedy classic has revealed a new trailer, poster, and promotional images ahead of its theatrical premiere.",
+    "body": [
+      {
+        "h": "The Return of the Dinosaur Priest",
+        "p": [
+          "The upcoming comedic horror sequel brings back the beloved protagonist Doug Jones, a clergyman who acquires the strange power to transform into a dinosaur after interacting with an ancient artifact. Following the events of the original 2017 feature, the narrative tracks his ongoing crusade of brutal justice against local criminal elements and drug rings.",
+          "Rather than shying away from its delightfully absurd premise, the franchise embraces its wildly unique identity with heightened action and over-the-top practical effects. The newly debuted promotional materials promise an escalation of the martial arts battles, creature transformations, and B-movie charm that defined the initial outing."
+        ]
+      },
+      {
+        "h": "Cast and Creative Team",
+        "p": [
+          "Gregory James Cohan reprises his signature role as the conflicted priest Doug Jones, alongside Alyssa Kempinski returning as Carol, who is described as a multifaceted character working as a conscientious hooker, doctor, and lawyer. Their dynamic remains at the core of the storyline as they navigate bizarre perils and violent encounters together.",
+          "Behind the camera, Jesse Gouldsbury takes over the directorial reins for this installment. The expanded supporting ensemble features John DiMino, Frankie Kevich, Jon Collin Barclay, Lily Talevski, Sajda Waite, Daniel Steere, Shahaub Roudbari, Michael Wilson Morgan, Jake Cannavale, and Remi Baker."
+        ]
+      },
+      {
+        "h": "Plot and Premise Details",
+        "p": [
+          "The continuation picks up the narrative threads of its predecessor, blending low-budget exploitation tropes with deadpan comedy. Doug's mission of righteous violence sees him hunting down regional crime lords and drug-smuggling ninja clans using his newfound reptilian abilities.",
+          "The tonal balance continues to rely heavily on self-aware humor, paying homage to classic martial arts cinema and cheesy monster features while carving out a distinct niche within modern independent horror-comedy filmmaking."
+        ]
+      },
+      {
+        "h": "Promotional Rollout and Visuals",
+        "p": [
+          "Alongside the official trailer, the production has shared a brand new poster and a fresh batch of production stills across the internet. These promotional assets give fans an early look at the upgraded creature design and the stylistic visual choices guiding the sequel.",
+          "The marketing push aims to capture the attention of the dedicated cult following that rallied around the original release, generating significant online discussion leading up to the scheduled theatrical rollout."
+        ]
+      },
+      {
+        "h": "Release Schedule",
+        "p": [
+          "Audiences won't have to wait much longer to experience the cinematic chaos, as the picture is officially slated to hit screens on February 4th.",
+          "The planned theatrical distribution gives supporters of the indie franchise a chance to experience the movie collectively, turning what started as a viral internet sensation into a shared theatrical event."
+        ]
+      },
+      {
+        "h": "Background on the Cult Original",
+        "p": [
+          "The 2017 predecessor steadily grew a passionate fanbase through word-of-mouth recommendations and streaming platforms, eventually achieving legendary status in midnight movie circles.",
+          "That unexpected grassroots success paved the way for this continuation, allowing the creators to return with a larger scope while retaining the signature DIY aesthetic that made the first film a viral talking point."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A brand new trailer, poster, and promotional images have been released for The VelociPastor 2 ahead of its February 4th theatrical premiere. Directed by Jesse Gouldsbury, the sequel features returning stars Gregory James Cohan and Alyssa Kempinski as they continue the story of a dinosaur-shifting priest battling criminals."
+        ]
+      }
+    ],
+    "facts": [
+      "The VelociPastor 2 is the sequel to a 2017 horror comedy.",
+      "Gregory James Cohan plays Doug Jones, a priest who can turn into a dinosaur.",
+      "Alyssa Kempinski plays Carol, described as a conscientious hooker, doctor, and lawyer.",
+      "The film is directed by Jesse Gouldsbury.",
+      "The film is scheduled for release on February 4th."
+    ],
+    "entities": {
+      "people": [
+        "Gregory James Cohan",
+        "Jesse Gouldsbury",
+        "Alyssa Kempinski",
+        "John DiMino",
+        "Frankie Kevich",
+        "Jon Collin Barclay",
+        "Lily Talevski",
+        "Sajda Waite",
+        "Daniel Steere",
+        "Shahaub Roudbari",
+        "Michael Wilson Morgan",
+        "Jake Cannavale",
+        "Remi Baker",
+        "Doug Jones",
+        "Carol"
+      ],
+      "titles": [
+        "The VelociPastor 2",
+        "The VelociPastor"
+      ]
+    },
+    "keywords": [
+      "The VelociPastor 2",
+      "The VelociPastor 2 trailer",
+      "Gregory James Cohan",
+      "Jesse Gouldsbury"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/TheVelociPastor2_Screenshot_1.jpg",
+        "caption": "The VelociPastor 2 Drops Trailer Ahead of February Theatrical Debut",
+        "source": "Flickering Myth"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 17:26:30 +0000"
+  },
+  "1gt6mid": {
+    "id": "1gt6mid",
+    "type": "news",
+    "headline": "Salman Khan Opens Up About Mother's Hospital Stay and Father Salim's Inspiring Recovery",
+    "dek": "During a recent episode of Bigg Boss 20, host Salman Khan shared details regarding his mother Salma Khan's medical treatment and praised his 91-year-old father Salim Khan for his resilience following health battles.",
+    "body": [
+      {
+        "h": "Addressing Personal Struggles on Television",
+        "p": [
+          "While hosting the reality television program Bigg Boss 20, Bollywood actor Salman Khan opened up to the audience about recent health challenges within his family. Known for guiding and mentoring contestants through the competitive season, the host took a moment to reflect on personal resilience during the Weekend Ka Vaar episode leading up to the finale week.",
+          "Using his family's experiences to motivate contestants like Kushal Tanwar, also known as Gullu, Salman emphasized the importance of hard work and appreciating every moment. His emotional vulnerability on stage brought attention to the quiet strength required when dealing with medical emergencies behind the scenes of high-profile entertainment careers."
+        ]
+      },
+      {
+        "h": "Salma Khan's Recent Medical Treatment",
+        "p": [
+          "During the broadcast, Salman revealed that his mother, Salma Khan—also known by her maiden name Sushila Charak—had recently been admitted to a hospital in Mumbai. Although he did not elaborate extensively on her specific medical condition during the episode, he noted that she spent two weeks receiving care before returning home on a Friday.",
+          "According to reports from Bollywood Hungama, her hospitalization stemmed from a stone-related complication. Medical professionals in South Mumbai performed a minor surgery to address the issue, which ultimately turned out to be successful, allowing her to recover safely in the comfort of her home."
+        ]
+      },
+      {
+        "h": "Salim Khan's Battle and Recovery",
+        "p": [
+          "In addition to discussing his mother, Salman shared profound admiration for his 91-year-old father, veteran writer Salim Khan. The senior Khan faced severe health hurdles earlier, spending nearly a month and a half on a ventilator following a minor brain haemorrhage that required hospitalization at Lilavati Hospital in February.",
+          "Medical teams including Dr Jalil Parkar and neurosurgeon Dr Nitin Dange managed his treatment using Digital Subtraction Angiography, ultimately ruling out the need for surgical intervention. Despite initial difficulties with speech and mobility upon returning home, Salim's steadfast commitment to recovery through daily physiotherapy has allowed him to walk and talk again."
+        ]
+      },
+      {
+        "h": "Balancing Work and Family Commitments",
+        "p": [
+          "The demanding nature of the film industry often forces actors to navigate professional obligations during personal crises. When Salim Khan was first admitted to the hospital, Salman was actively filming for a project titled Maatrubhumi, which was previously known as Battle Of Galwan.",
+          "Demonstrating his dedication to his family, Salman paused his shooting schedule to remain by his father's side throughout the ordeal. The family's perseverance was later celebrated publicly when Salim made his first appearance on the balcony of Galaxy Apartment during Eid to greet well-wishers amidst his ongoing recovery."
+        ]
+      },
+      {
+        "h": "Generational Inspiration and Resilience",
+        "p": [
+          "Highlighting his father's remarkable turnaround, Salman marveled at how someone at ninety-one years of age could serve as such a powerful source of strength. He noted that witnessing his father's arduous journey back to health provided profound motivation, proving that determination can overcome immense physical obstacles at any stage of life.",
+          "This display of familial endurance resonated deeply with viewers and fans alike. By sharing these intimate details on national television, Salman underscored the values of perseverance, familial duty, and emotional fortitude that have defined his personal life away from the camera's glare."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan spoke about his mother Salma Khan's recent two-week hospital stay and successful medical procedure during an episode of Bigg Boss 20. He also praised his 91-year-old father Salim Khan for overcoming a severe health battle involving ventilator support and intensive physiotherapy to regain his mobility and speech."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan hosted Bigg Boss 20.",
+      "Salma Khan was hospitalized in Mumbai for two weeks.",
+      "Salim Khan is 91 years old.",
+      "Salim Khan was hospitalized at Lilavati Hospital in February due to a minor brain haemorrhage.",
+      "Salma Khan's maiden name is Sushila Charak."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Salma Khan",
+        "Salim Khan",
+        "Kushal Tanwar",
+        "Jalil Parkar",
+        "Nitin Dange",
+        "Sushila Charak"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Maatrubhumi",
+        "Battle Of Galwan"
+      ]
+    },
+    "keywords": [
+      "Salman Khan",
+      "Salma Khan hospitalisation",
+      "Salim Khan health",
+      "Bigg Boss 20"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156663076,thumbsize-416110,width-1280,height-720,resizemode-75/156663076.jpg",
+        "caption": "Salman Khan Opens Up About Mother's Hospital Stay and Father Salim's Inspiring Recovery",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T18:01:55Z"
+  },
+  "cyt242": {
+    "id": "cyt242",
+    "type": "news",
+    "headline": "Julianne Moore Emerges as the Clear Oscar Frontrunner for Jesse Eisenberg's The Debut",
+    "dek": "With an acclaimed performance in Jesse Eisenberg's upcoming feature, Julianne Moore is positioning herself for a potential second Academy Award in a race featuring notable international contenders.",
+    "body": [
+      {
+        "h": "The Frontrunner in the Best Actress Race",
+        "p": [
+          "As the current awards season develops with several uncertainties, industry observers increasingly point to Julianne Moore as the definitive leader for the best actress category. Her celebrated work in Jesse Eisenberg's latest directorial project has generated widespread praise, positioning her as the candidate to beat. Observers attribute her frontrunner status primarily to the immense breadth and daring nature of her character work.",
+          "In the film, she embodies Mona, a gentle suburban homemaker residing in New Jersey during the year 1990. Upon joining a local community theater group for a satirical production titled Nosy Neighbors, her character undergoes a profound transformation. What begins as a revitalizing artistic outlet eventually spirals into a consuming obsession with perfecting a minor supporting role, allowing Moore to showcase a vast emotional range."
+        ]
+      },
+      {
+        "h": "A Multifaceted Tour de Force on Screen",
+        "p": [
+          "The demanding character requires the acclaimed performer to navigate intense comedic and dramatic territory, encompassing musical numbers, vocal outbursts, and deeply emotional sequences. Her standout moments have already prompted mid-screening applause during international film festival screenings. This reception highlights the sheer impact of her transformation from a meek housewife driven to psychological extremes by her theatrical pursuits.",
+          "Her extensive filmography provides a strong foundation for this latest achievement, drawing upon a legacy of playing complex women on the edge. Her history with theater-focused storytelling dates back to Louis Malle's 1994 feature Vanya on 42nd Street. Furthermore, her ability to deliver bold, uninhibited performances echoes across decades through projects like 1999's Magnolia and 2023's May December."
+        ]
+      },
+      {
+        "h": "The Competitive Landscape",
+        "p": [
+          "While Moore dominates discussions, the broader competitive field features several critically acclaimed performances from international cinema. Standouts include Jeon Do-yeon for Possible Love and Sandra Hüller for Rose. However, historically, actors leading non-English-language features face an uphill battle when attempting to secure wins in the Academy's primary acting categories.",
+          "Other notable names currently circulating in the conversation include Olivia Wilde for The Invite, Inde Navarrette for Obsession, and Ruth Madeley for Being Heumann. While these performers are heavily discussed for potential nominations, each would be marking an initial appearance among Oscar contenders, contrasting with Moore's established status as an industry veteran."
+        ]
+      },
+      {
+        "h": "Reflecting on Past Academy Recognition",
+        "p": [
+          "An intriguing narrative underpinning Moore's campaign involves her previous Academy Award victory for Still Alice. While that 2015 drama earned her the best actress statue for portraying a linguistics professor facing early-onset familial Alzheimer's disease, many critics feel the modest indie film did not fully capture the entirety of her immense cinematic capabilities.",
+          "Despite holding an 85 percent rating on Rotten Tomatoes, the project primarily serves as a vehicle for her acclaimed performance. In fact, it holds the unusual distinction of being the sole best-actress-winning picture over a 21-year span to secure zero additional nominations from the Academy, having been acquired late by Sony Pictures Classics following its premiere at TIFF."
+        ]
+      },
+      {
+        "h": "The Phenomenon of Corrective Oscars",
+        "p": [
+          "The concept of awarding legendary artists for work that may not represent their absolute finest hour is a well-established Hollywood tradition. Prominent examples include Al Pacino winning for Scent of a Woman and Leonardo DiCaprio securing his statue for The Revenant following long careers filled with widely praised alternatives. Often driven by the sentiment that a major star's time has simply arrived, these accolades frequently function as overdue acknowledgments.",
+          "Securing a second competitive statuette that genuinely aligns with a star's highest caliber of work remains relatively rare. Notable historical precedents include Elizabeth Taylor, who transitioned from her win for the sex-worker melodrama BUtterfield 8 to a career-defining triumph six years later in Who's Afraid of Virginia Woolf?."
+        ]
+      },
+      {
+        "h": "Legacy and Historical Parallels",
+        "p": [
+          "The Academy's history with second-time winners displays various patterns across generations. While figures like Meryl Streep delivered monumental work in Sophie's Choice prior to later wins, and Frances McDormand maintained distinct eras of victory across Fargo, Three Billboards Outside Ebbing, Missouri, and Nomadland, others achieved rapid double victories early in their careers.",
+          "Performers such as Emma Stone and Jodie Foster secured their second trophies before reaching age forty, solidifying their generational impact. Meanwhile, classic screen icons like Marlon Brando, Tom Hanks, and Vivien Leigh earned successive golden statuettes amidst some of cinematic history's most celebrated character portrayals."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Julianne Moore has emerged as the leading contender for the best actress Oscar due to her widely praised performance as a suburban housewife in Jesse Eisenberg's film. Reviewers and industry observers have highlighted the breadth of her character work, drawing parallels to her celebrated history of complex performances. This potential second victory is viewed by many as a more fitting showcase of her talents compared to her previous win for Still Alice."
+        ]
+      }
+    ],
+    "facts": [
+      "Julianne Moore is the frontrunner for best actress for The Debut.",
+      "The Debut was directed by Jesse Eisenberg.",
+      "Julianne Moore plays Mona, a New Jersey housewife circa 1990.",
+      "The fictitious musical featured in the film is called Nosy Neighbors.",
+      "Jeon Do-yeon stars in Possible Love.",
+      "Sandra Hüller stars in Rose.",
+      "Olivia Wilde stars in The Invite.",
+      "Inde Navarrette stars in Obsession.",
+      "Ruth Madeley stars in Being Heumann.",
+      "Julianne Moore previously won an Oscar for Still Alice.",
+      "Still Alice premiered as a sales title at TIFF before being acquired by Sony Pictures Classics.",
+      "Still Alice holds an 85 percent rating on Rotten Tomatoes.",
+      "Al Pacino won an Oscar for Scent of a Woman.",
+      "Leonardo DiCaprio won an Oscar for The Revenant.",
+      "Bette Davis won an Oscar for Jezebel and Dangerous.",
+      "Elizabeth Taylor won Oscars for BUtterfield 8 and Who's Afraid of Virginia Woolf?.",
+      "Meryl Streep won an Oscar for The Iron Lady and Sophie's Choice.",
+      "Frances McDormand has won three Oscars for Fargo, Three Billboards Outside Ebbing, Missouri, and Nomadland.",
+      "Louis Malle directed Vanya on 42nd Street in 1994.",
+      "Julianne Moore starred in Magnolia in 1999 and May December in 2023.",
+      "Todd Haynes directed Safe in 1995 and Far From Heaven in 2002."
+    ],
+    "entities": {
+      "people": [
+        "Julianne Moore",
+        "Jesse Eisenberg",
+        "Jeon Do-yeon",
+        "Sandra Hüller",
+        "Olivia Wilde",
+        "Inde Navarrette",
+        "Ruth Madeley",
+        "Al Pacino",
+        "Leonardo DiCaprio",
+        "Kate Winslet",
+        "Bette Davis",
+        "Elizabeth Taylor",
+        "Shirley MacLaine",
+        "Meryl Streep",
+        "Frances McDormand",
+        "Katharine Hepburn",
+        "Emma Stone",
+        "Jodie Foster",
+        "Marlon Brando",
+        "Tom Hanks",
+        "Vivien Leigh",
+        "Louis Malle",
+        "Todd Haynes"
+      ],
+      "titles": [
+        "The Debut",
+        "Nosy Neighbors",
+        "Possible Love",
+        "Rose",
+        "The Invite",
+        "Obsession",
+        "Being Heumann",
+        "Still Alice",
+        "Scent of a Woman",
+        "The Godfather",
+        "Dog Day Afternoon",
+        "The Revenant",
+        "The Reader",
+        "Jezebel",
+        "Dangerous",
+        "BUtterfield 8",
+        "The Apartment",
+        "Who's Afraid of Virginia Woolf?",
+        "The Iron Lady",
+        "Sophie's Choice",
+        "Fargo",
+        "Three Billboards Outside Ebbing, Missouri",
+        "Nomadland",
+        "On the Waterfront",
+        "Philadelphia",
+        "Gone With the Wind",
+        "Vanya on 42nd Street",
+        "Magnolia",
+        "May December",
+        "Safe",
+        "Far From Heaven"
+      ]
+    },
+    "keywords": [
+      "Julianne Moore The Debut",
+      "Jesse Eisenberg film",
+      "Julianne Moore Oscar frontrunner",
+      "Still Alice Oscar history"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/HUGHES_JulianneMoore_SOLO_FLAT-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+        "caption": "Julianne Moore Emerges as the Clear Oscar Frontrunner for Jesse Eisenberg's The Debut",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 17:30:00 +0000"
   }
 };
