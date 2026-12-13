@@ -106,15 +106,30 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "IL",
       "date": "2026-12-11",
       "date_kind": "digital",
       "id": 1584720,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        }
+      ],
       "type": "movie"
     },
     {
-      "country": "US",
+      "date": "2026-12-11",
+      "date_kind": "release",
+      "id": 256726,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2026-12-11",
       "date_kind": "digital",
       "id": 1515392,
@@ -127,15 +142,22 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-12-11",
       "date_kind": "digital",
       "id": 1842604,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+          "name": "Peacock Premium"
+        },
+        {
+          "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+          "name": "Peacock Premium Plus"
+        }
+      ],
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-12-11",
       "date_kind": "digital",
       "id": 1623160,
@@ -2361,6 +2383,22 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-11-20",
+      "date_kind": "release",
+      "id": 1015887,
+      "providers": [
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/58O6yqUFM6qoOiBNAddJs7xNKc.png",
+          "name": "Shudder"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "date": "2026-11-19",
       "date_kind": "release",
       "id": 308007,
@@ -2952,6 +2990,18 @@ window.FA_OTT = {
     {
       "date": "2026-11-13",
       "date_kind": "release",
+      "id": 1440539,
+      "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-13",
+      "date_kind": "release",
       "id": 1773350,
       "providers": [
         {
@@ -3416,6 +3466,22 @@ window.FA_OTT = {
         {
           "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
           "name": "Zee5"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-11",
+      "date_kind": "release",
+      "id": 1808411,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
         }
       ],
       "type": "movie"
@@ -5777,6 +5843,18 @@ window.FA_OTT = {
       "id": 1813038,
       "providers": [],
       "type": "movie"
+    },
+    {
+      "date": "2026-09-25",
+      "date_kind": "release",
+      "id": 333483,
+      "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        }
+      ],
+      "type": "tv"
     },
     {
       "date": "2026-09-24",

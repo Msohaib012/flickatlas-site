@@ -416571,5 +416571,434 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 00:18:58 +0000"
+  },
+  "14bbkhb": {
+    "id": "14bbkhb",
+    "type": "news",
+    "headline": "Box Office Updates For Dulquer Salmaan And Nithiin Films",
+    "dek": "Two prominent Telugu feature films continue their theatrical runs, registering steady collections during the weekend.",
+    "body": [
+      {
+        "h": "Theatrical Journey Continues",
+        "p": [
+          "Both feature films maintained their presence in cinema halls, drawing steady numbers from audiences during their respective runs. Industry tracking figures highlighted notable activity across multiple screenings on Saturday as patrons continued to purchase tickets.",
+          "The ongoing box office performances of these two distinct projects showcase sustained interest from regional moviegoers well past their initial opening weekends."
+        ]
+      },
+      {
+        "h": "Aakasamlo Oka Tara Performance",
+        "p": [
+          "Dulquer Salmaan's vehicle recorded a notable surge in daily figures, pulling in a net collection of Rs. 36 lakh across 342 shows on its twenty-third day in theaters. Trade analyst tracking data indicated a significant 71.4% increase compared to preceding metrics, averaging Rs. 10,526 per show.",
+          "The cumulative totals for this production have reached impressive milestones, with the India net collection touching Rs. 51.82 crore and the India gross standing at Rs. 60.06 crore. International markets contributed an additional Rs. 20.70 crore, pushing the worldwide gross to a robust Rs. 80.76 crore."
+        ]
+      },
+      {
+        "h": "Audience Occupancy And Show Spread",
+        "p": [
+          "The Telugu 2D version of the Dulquer Salmaan project maintained an overall occupancy rate of 31.86% throughout Saturday. Viewer turnout varied across time slots, beginning with 8.73% for morning screenings and climbing to 26% during the afternoon.",
+          "Evening slots recorded a steady 19.36% occupancy, while the night shows witnessed the highest engagement of the day, reaching 33.09% across participating locations."
+        ]
+      },
+      {
+        "h": "Alias Rukmini Box Office Run",
+        "p": [
+          "Nithiin's starrer brought in a net collection of Rs. 44 lakh across 545 shows on its ninth day in cinemas, according to industry reports. An estimated 40,016 tickets were purchased by patrons on Saturday alone.",
+          "This latest single-day boost brings the total ticket sales over the course of its theatrical journey to 1,227,915 admissions, reflecting continued local patronage."
+        ]
+      },
+      {
+        "h": "Earnings And Worldwide Totals",
+        "p": [
+          "The cumulative box office standing for the Nithiin-led project reflects steady mid-run numbers. Its domestic net earnings reached Rs. 13.21 crore, while the India gross stands at Rs. 15.29 crore.",
+          "Overseas territories added Rs. 4.05 crore to the overall tally, culminating in a worldwide gross collection of Rs. 19.34 crore since its theatrical debut."
+        ]
+      },
+      {
+        "h": "Occupancy Rates For Nithiin Starrer",
+        "p": [
+          "The Telugu 2D version of the second feature film registered an overall audience occupancy of 24.97% on Saturday. Morning screenings started with a 9.70% turnout, followed by a strong 26.20% rate during afternoon slots.",
+          "Evening viewings accounted for 14.80% occupancy, whereas night shows saw an uptick, concluding the day with 27.70% viewer presence."
+        ]
+      },
+      {
+        "h": "Cast And Creative Personnel",
+        "p": [
+          "Pavan Sadineni directed 'Aakasamlo Oka Tara', which features Dulquer Salmaan portraying Krishna and Satvika Veeravalli as Kalpana. Shruti Haasan takes on the role of aerospace engineer Rohini, alongside supporting performances by Ruhani Sharma, Swasika, and Murali Sharma.",
+          "Meanwhile, 'Alias Rukmini' was written and directed by Muralikanth Devasoth and presented by Nani. The main cast features Nithiin and Aafiya Sayed, supported by Sai Kumar, Harsha Vardhan, Aparshakti Khurana, Nikhil Vijay, and Rakesh Bedi."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dulquer Salmaan's film and Nithiin's movie both recorded notable single-day earnings during their ongoing theatrical runs. The box office figures reflect continuing audience engagement for both regional releases across domestic and international markets."
+        ]
+      }
+    ],
+    "facts": [
+      "Aakasamlo Oka Tara earned Rs. 36 lakh on Day 23 across 342 shows",
+      "Aakasamlo Oka Tara saw a 71.4% rise, collecting Rs. 21 lakh on Day 23 according to Sacnilk",
+      "Aakasamlo Oka Tara India gross collection stands at Rs. 60.06 crore",
+      "Aakasamlo Oka Tara India net collection has reached Rs. 51.82 crore",
+      "Aakasamlo Oka Tara overseas gross is Rs. 20.70 crore",
+      "Aakasamlo Oka Tara worldwide gross collection is Rs. 80.76 crore",
+      "Aakasamlo Oka Tara averaged Rs. 10,526 per show on Saturday",
+      "Alias Rukmini collected a net of Rs. 44 lakh on Day 9 across 545 shows",
+      "Alias Rukmini India gross collection stands at Rs. 15.29 crore",
+      "Alias Rukmini India net collection has reached Rs. 13.21 crore",
+      "Alias Rukmini overseas earnings stand at Rs. 4.05 crore",
+      "Alias Rukmini worldwide gross collection is Rs. 19.34 crore",
+      "Alias Rukmini sold 40,016 tickets on Day 9",
+      "Alias Rukmini total ticket sales across its run reached 1,227,915"
+    ],
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Nithiin",
+        "Pavan Sadineni",
+        "Satvika Veeravalli",
+        "Kalpana",
+        "Rohini",
+        "Shruti Haasan",
+        "Ruhani Sharma",
+        "Swasika",
+        "Murali Sharma",
+        "Muralikanth Devasoth",
+        "Nani",
+        "Aafiya Sayed",
+        "Sai Kumar",
+        "Harsha Vardhan",
+        "Aparshakti Khurana",
+        "Nikhil Vijay",
+        "Rakesh Bedi"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara",
+        "Alias Rukmini"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara box office",
+      "Alias Rukmini collection",
+      "Dulquer Salmaan film",
+      "Nithiin movie day 9"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136692901,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Box Office Updates For Dulquer Salmaan And Nithiin Films",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T08:02:48+05:30"
+  },
+  "faso9o": {
+    "id": "faso9o",
+    "type": "news",
+    "headline": "Good Partner 2 Reaches New Heights as Weekend K-Dramas Set Records",
+    "dek": "SBS hit series Good Partner 2 concludes the first half of its broadcast with a personal best in viewership, while rival programs GIFT and Sacred Jewel capture new Saturday highs.",
+    "body": [
+      {
+        "h": "The Weekend Ratings Landscape",
+        "p": [
+          "The current weekend television schedule is witnessing an intense battle for viewership supremacy across multiple major networks. Broadcasters are seeing notable shifts in audience numbers as several prominent titles air crucial episodes. The fierce competition highlights the dynamic nature of current television programming and viewer engagement.",
+          "As various shows air key instalments, the overall landscape reflects a diverse mix of legal dramas, romantic series, and period projects capturing public attention. Networks are continuously evaluating their lineup strengths to maintain momentum through the current broadcast cycle."
+        ]
+      },
+      {
+        "h": "Good Partner 2 Reaches New Peak",
+        "p": [
+          "SBS legal drama Good Partner 2 successfully concluded the initial half of its scheduled run by achieving its highest viewership figures to date. Nielsen Korea data indicates that the recent broadcast climbed to an impressive average nationwide rating of 16.0 percent.",
+          "This strong performance elevated the program to become the most-watched television broadcast of any genre throughout the entire week. The milestone marks a significant achievement for the production as it transitions into the second half of its broadcast run."
+        ]
+      },
+      {
+        "h": "Milestones for GIFT and Sacred Jewel",
+        "p": [
+          "Cable networks also experienced successful outings on Saturday, with two distinct programs setting personal best records. Both tvN series GIFT and JTBC drama Sacred Jewel achieved their highest ratings yet for their respective third episodes.",
+          "GIFT captured the leading position within its designated time slot across all cable channels, securing a nationwide average of 5.8 percent. Simultaneously, Sacred Jewel pulled in a solid nationwide average of 4.0 percent."
+        ]
+      },
+      {
+        "h": "Strong Performances From KBS 2TV",
+        "p": [
+          "KBS 2TV maintained a strong presence in the weekend ratings race with multiple stable entries. The network series Love on the Menu secured the top spot in its specific time slot across all broadcast channels, reaching a nationwide average of 15.5 percent.",
+          "Additionally, KBS 2TV broadcast Sword Silence, which managed to hold steady throughout the evening with a nationwide average rating of 5.1 percent. Both programs continue to retain loyal audience segments amid heavy competition."
+        ]
+      },
+      {
+        "h": "Significance of the Midpoint Milestone",
+        "p": [
+          "Reaching a ratings peak at the midpoint of a series run often sets a positive trajectory for upcoming episodes. For Good Partner 2, crossing the 16 percent threshold underlines sustained interest from regular viewers and strong word-of-mouth appeal.",
+          "Similarly, early records for newer titles like GIFT and Sacred Jewel demonstrate that audiences are actively exploring alternative network offerings during the weekend prime-time slots."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "SBS series Good Partner 2 finished the first half of its broadcast on December 12 with a nationwide rating of 16.0 percent, making it the most-watched show of the week. At the same time, tvN show GIFT and JTBC program Sacred Jewel achieved Saturday highs for their third episodes with ratings of 5.8 percent and 4.0 percent respectively."
+        ]
+      }
+    ],
+    "facts": [
+      "Good Partner 2 achieved a nationwide rating of 16.0 percent on December 12",
+      "GIFT scored a nationwide average rating of 5.8 percent for its third episode",
+      "Sacred Jewel scored a nationwide average of 4.0 percent for its third episode",
+      "Love on the Menu achieved a nationwide average rating of 15.5 percent",
+      "Sword Silence recorded a nationwide average rating of 5.1 percent"
+    ],
+    "entities": {
+      "people": [
+        "E Cha"
+      ],
+      "titles": [
+        "Good Partner 2",
+        "GIFT",
+        "Sacred Jewel",
+        "Love on the Menu",
+        "Sword Silence"
+      ]
+    },
+    "keywords": [
+      "Good Partner 2 ratings",
+      "GIFT kdrama Saturday highs",
+      "Sacred Jewel tvN JTBC",
+      "Love on the Menu KBS"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/13110951/Good-Partner-GIFT-Sacred-Jewel.jpg",
+        "caption": "Good Partner 2 Reaches New Heights as Weekend K-Dramas Set Records",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 02:11:52 +0000"
+  },
+  "1swj8u4": {
+    "id": "1swj8u4",
+    "type": "news",
+    "headline": "Pawan Kalyan and Anna Lezhneva Reunite for Nephew Sai Durgha Tej's Wedding Months After Separation",
+    "dek": "Actor-politician Pawan Kalyan and his former wife Anna Lezhneva made headlines by attending the wedding celebrations of his nephew Sai Durgha Tej in Hyderabad alongside their children, despite their recent split.",
+    "body": [
+      {
+        "h": "Family Nuptials in Hyderabad",
+        "p": [
+          "The extended Tollywood family recently gathered in Hyderabad for the grand wedding celebrations of actor Sai Durgha Tej and Kiranmayi. Among the prominent attendees was actor-politician Pawan Kalyan, who arrived at the venue alongside his former wife Anna Lezhneva and their children.",
+          "The high-profile presence of the family members immediately drew widespread attention from fans and media outlets alike, especially considering that the couple had announced their separation only months prior. The gathering marked a significant family milestone for the prominent cinema clan."
+        ]
+      },
+      {
+        "h": "Viral Social Media Appearances",
+        "p": [
+          "Footage capturing the arrival of Pawan Kalyan and Anna Lezhneva at the wedding venue quickly spread across online platforms. Dedicated fan handles shared video clips on X showing the family participating in the festivities and blessing the newlywed couple.",
+          "In addition to the arrival footage, a heartwarming selfie featuring Pawan Kalyan, Anna, and their children circulated widely on social media. The images showcased a surprisingly relaxed atmosphere during the high-profile family gathering."
+        ]
+      },
+      {
+        "h": "Warm Bonds Across Families",
+        "p": [
+          "The celebrations also provided a platform for blended family interactions, notably between Anna Lezhneva and Pawan Kalyan's children from his previous marriage to Renu Desai. Akira Nandan and Aadhya were spotted sharing a notably warm and cordial bond with Anna throughout the event.",
+          "Observers noted that the children appeared comfortable and happy interacting with Anna, further highlighting the amicable nature maintained within the broader family circle despite previous life changes."
+        ]
+      },
+      {
+        "h": "Commitment to Mutual Understanding",
+        "p": [
+          "According to reports from Cinema Express, there has been no disruption in the mutual understanding shared between Pawan Kalyan and Anna Lezhneva. Both individuals have consciously chosen to maintain a friendly and respectful dynamic.",
+          "Sources close to the family indicated that the former partners are firmly committed to remaining good friends and prioritizing their parental responsibilities for important family occasions and daily life."
+        ]
+      },
+      {
+        "h": "Background on Their Marriage and Separation",
+        "p": [
+          "The public appearance comes just months after Pawan Kalyan and Anna Lezhneva officially announced the end of their 13-year marriage in November. The separation was communicated publicly through a formal statement issued by Pawan Kalyan's political party, Jana Sena.",
+          "The joint statement emphasized that while their marital chapter had concluded, they remained dedicated parents to their children. They reiterated that the happiness and well-being of their kids would permanently remain their primary shared focus."
+        ]
+      },
+      {
+        "h": "Family History and Children",
+        "p": [
+          "Pawan Kalyan married Anna Lezhneva, a Russian citizen, back in 2013, making her his third wife following previous marriages to Nandini and Renu Desai. Together, Pawan and Anna share two children: a daughter named Polena Anjana Pawanova and a son named Mark Shankar Pawanovich.",
+          "Their shared history as a couple spanned over a decade before their mutual decision to part ways respectfully late last year, making their recent joint appearance at a family function all the more notable."
+        ]
+      },
+      {
+        "h": "Presence of the Mega Family",
+        "p": [
+          "The wedding festivities served as a major gathering point for numerous prominent figures from the Telugu film industry's well-known Mega family. Megastar Chiranjeevi attended the celebrations alongside his wife Surekha.",
+          "Other notable industry personalities present at the venue included Allu Aravind, Allu Arjun, and Varun Tej accompanied by his wife Lavanya Tripathi, turning the wedding into a star-studded family affair."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor-politician Pawan Kalyan and his former wife Anna Lezhneva attended the wedding of his nephew Sai Durgha Tej in Hyderabad alongside their children. The appearance comes months after their November separation announcement following 13 years of marriage, with sources emphasizing their continued commitment to remaining good friends and devoted parents.",
+          "The star-studded family event also brought together members of the Mega family, including Chiranjeevi and Allu Arjun, while viral photos highlighted warm interactions among the children."
+        ]
+      }
+    ],
+    "facts": [
+      "Pawan Kalyan and Anna Lezhneva attended Sai Durgha Tej's wedding in Hyderabad.",
+      "The couple announced their separation in November after 13 years of marriage.",
+      "Pawan Kalyan married Anna Lezhneva, a Russian citizen, in 2013.",
+      "They have two children together: Polena Anjana Pawanova and Mark Shankar Pawanovich.",
+      "Other attendees included Chiranjeevi, Surekha, Allu Aravind, Allu Arjun, Varun Tej, and Lavanya Tripathi."
+    ],
+    "entities": {
+      "people": [
+        "Sai Durgha Tej",
+        "Pawan Kalyan",
+        "Anna Lezhneva",
+        "Kiranmayi",
+        "Akira Nandan",
+        "Aadhya",
+        "Renu Desai",
+        "Polena Anjana Pawanova",
+        "Mark Shankar Pawanovich",
+        "Nandini",
+        "Chiranjeevi",
+        "Surekha",
+        "Allu Aravind",
+        "Allu Arjun",
+        "Varun Tej",
+        "Lavanya Tripathi"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Sai Durgha Tej wedding",
+      "Pawan Kalyan Anna Lezhneva",
+      "Sai Durgha Tej Kiranmayi",
+      "Mega family wedding Hyderabad"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136692865,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Pawan Kalyan and Anna Lezhneva Reunite for Nephew Sai Durgha Tej's Wedding Months After Separation",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T07:57:41+05:30"
+  },
+  "rcqio8": {
+    "id": "rcqio8",
+    "type": "news",
+    "headline": "Marvel Hints Spider-Man May Break His Sacred No-Killing Rule",
+    "dek": "Recent comic events in The Amazing Spider-Man reveal a dangerous new power upgrade that threatens Peter Parker's strict moral code.",
+    "body": [
+      {
+        "h": "Introduction to the Ultra Spider-Sense",
+        "p": [
+          "For generations, Peter Parker has operated under a strict and sacred moral code rooted in great responsibility. However, recent developments in Marvel Comics have introduced a startling twist to the iconic wall-crawler's abilities. In the pages of The Amazing Spider-Man, the web-slinger has unlocked a terrifying new state of being known as the Ultra Spider-Sense.",
+          "This newly awakened power drastically alters Peter's physiology, making him significantly stronger, faster, and more reactive than ever before. Yet, this formidable enhancement comes with a heavy psychological and moral toll, forcing the hero to lean harder into his animalistic spider traits while shedding vital aspects of his human consciousness."
+        ]
+      },
+      {
+        "h": "The Clash With Itsy Bitsy",
+        "p": [
+          "The dangers of this enhanced state were recently put on full display in The Amazing Spider-Man #1005. Crafted by creators Joe Kelly, Stefano Caselli, and Javier Garron, the issue features a tense team-up between Spider-Man and Wolverine as they fight to rescue J. Jonah Jameson. Their target is Itsy Bitsy, a dangerous mutant created from the genetic material of both Deadpool and Spider-Man.",
+          "As the battle intensifies and the heroes struggle to contain the threat, Peter resorts to tapping into his Ultra Spider-Sense to gain an immediate advantage. While the surge of power easily overwhelms the opponent, it simultaneously triggers a predatory killer instinct within Peter, making it exceedingly difficult for even his allies to pull him back from the brink."
+        ]
+      },
+      {
+        "h": "Wolverine's Grim Warning",
+        "p": [
+          "Following the harrowing encounter with Itsy Bitsy, Spider-Man and Wolverine sit down for a candid conversation over drinks regarding Peter's escalating abilities. Peter acknowledges that the new upgrade has offered a convenient edge, especially while navigating recent personal hardships, such as Aunt May forgetting their shared history due to the emergence of Cormac and the villainous Ravage.",
+          "Despite Peter's confidence that he can manage the risks and maintain mastery over his transformation, Wolverine offers a stark counter-perspective. Drawing from his own intimate experiences with the uncontrolled fury of his berserker rage, Logan cautions that relying on such an instinctual state inevitably leads to tragedy, noting that it is only a matter of time before Peter unintentionally takes a life."
+        ]
+      },
+      {
+        "h": "The Temptation of Predator Instincts",
+        "p": [
+          "The core conflict of this narrative arc centers on the psychological friction between man and beast within Peter Parker. By amplifying his spider biology, the hero gains incredible efficiency in combat but sacrifices the restraint that has long defined his legacy. This shift raises profound questions about what happens when the heroic restraint falters under immense pressure.",
+          "Logan's ominous prediction highlights the illusion of control when dealing with lethal instincts. Even as Peter expresses his commitment to harnessing the power responsibly, the comic establishes a tense atmosphere where a single miscalculation could shatter the hero's most fundamental moral boundary."
+        ]
+      },
+      {
+        "h": "Significance for the Spider-Man Mythos",
+        "p": [
+          "Should Marvel follow through on the heavy narrative foreshadowing, this storyline could mark a monumental turning point for the character. Spider-Man's refusal to cross the ultimate line has remained a cornerstone of his heroic identity across decades of storytelling, distinguishing him from many of his peers.",
+          "The prospect of the webslinger accidentally breaking his sacred rule introduces unprecedented stakes to the comic run. Readers are left to ponder the irreversible consequences should Peter eventually fail to suppress the lethal nature hidden within his latest upgrade."
+        ]
+      },
+      {
+        "h": "Availability and Creators",
+        "p": [
+          "The pivotal events driving this storyline are chronicled in The Amazing Spider-Man #1005, which is currently available for readers through Marvel Comics. The issue brings together an acclaimed creative team consisting of writer Joe Kelly and artists Stefano Caselli and Javier Garron.",
+          "This creative collaboration sets the stage for what promises to be a deeply consequential chapter in Peter Parker's ongoing comic book journey, emphasizing high-stakes action alongside psychological drama."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Comics has teased a potential shift in Spider-Man's strict no-killing rule following the introduction of a dangerous new ability called the Ultra Spider-Sense in The Amazing Spider-Man #1005. During a battle alongside Wolverine against Itsy Bitsy, Peter Parker taps into these enhanced, predatory instincts to save J. Jonah Jameson, prompting Wolverine to warn him that this power will inevitably lead to someone dying.",
+          "Despite facing personal turmoil involving Aunt May and Cormac, Peter remains determined to harness the upgrade, creating mounting tension around his future as a responsible hero."
+        ]
+      }
+    ],
+    "facts": [
+      "The Amazing Spider-Man #1005 was created by Joe Kelly, Stefano Caselli, and Javier Garron.",
+      "Spider-Man teamed up with Wolverine to save J. Jonah Jameson from Itsy Bitsy.",
+      "Itsy Bitsy is a woman mutated from genetic samples of Deadpool and Spider-Man.",
+      "Peter Parker unlocked a new ability called the Ultra Spider-Sense.",
+      "Aunt May forgot about her life with Peter due to the return of her and Uncle Ben's biological son, Cormac, known as the villain Ravage."
+    ],
+    "entities": {
+      "people": [
+        "Kevin Erdmann",
+        "Joe Kelly",
+        "Stefano Caselli",
+        "Javier Garron",
+        "Peter Parker",
+        "J. Jonah Jameson",
+        "Itsy Bitsy",
+        "Deadpool",
+        "Wolverine",
+        "Logan",
+        "Aunt May",
+        "Uncle Ben",
+        "Cormac",
+        "Ravage"
+      ],
+      "titles": [
+        "The Amazing Spider-Man",
+        "The Amazing Spider-Man #1005",
+        "Spider-Man",
+        "Spider-Man Strikes Back",
+        "Spider-Man: The Dragon's Challenge",
+        "Spider-Man 2",
+        "Spider-Man 3",
+        "The Amazing Spider-Man 2",
+        "Spider-Man: Homecoming",
+        "Spider-Man: Into The Spider-Verse",
+        "Spider-Man: Far from Home",
+        "Spider-Man: No Way Home",
+        "Spider-Man: Across the Spider-Verse",
+        "Spider-Man: Brand New Day",
+        "Spider-Man: Beyond the Spider-Verse",
+        "Spider-Man and His Amazing Friends",
+        "Spider-Man: The Animated Series",
+        "Spider-Man Unlimited",
+        "Spider-Man: The New Animated Series",
+        "The Spectacular Spider-Man",
+        "Ultimate Spider-Man",
+        "Your Friendly Neighborhood Spider-Man",
+        "Spider-Noir"
+      ]
+    },
+    "keywords": [
+      "The Amazing Spider-Man",
+      "Ultra Spider-Sense",
+      "Itsy Bitsy",
+      "Joe Kelly",
+      "Wolverine"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/spider-man-in-shadow-marco-checcetto.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Marvel Hints Spider-Man May Break His Sacred No-Killing Rule",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 02:30:17 GMT"
   }
 };
