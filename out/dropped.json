@@ -1,58 +1,906 @@
 [
  {
-  "source": "Dramas.pk",
+  "source": "Filmfare",
   "title": "",
-  "url": "https://dramas.pk/",
-  "published": "2026-09-26T05:48:19+00:00",
+  "url": "https://www.filmfare.com/",
+  "published": "2026-12-14T00:15:02+05:30",
   "via": "sitemap",
   "reason": "section-page"
  },
  {
-  "source": "Bored Panda",
-  "title": "Patrick Stewart’s Alleged Behind-The-Scenes Behavior On “Star Trek” Comes Under Scrutiny As Details Of His Relationship With Co-Star Emerge",
-  "url": "https://www.boredpanda.com/patrick-stewart-star-trek-set-behavior-co-star-simu-liu/",
-  "published": "Sun, 13 Dec 2026 17:15:21 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Filmfare",
+  "title": "news",
+  "url": "https://www.filmfare.com/news",
+  "published": "2026-12-13T19:13:07+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
  },
  {
-  "source": "LADbible",
-  "title": "What happened to the Love Actually ‘octopus boy’ as godparent Kathy Burke shares photo that makes us feel very old",
-  "url": "https://www.ladbible.com/entertainment/film/what-happened-love-actually-octopus-kid-famous-godparent-picture-020377-20261213",
-  "published": "2026-12-13T17:36:25.756Z",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Filmfare",
+  "title": "photos",
+  "url": "https://www.filmfare.com/photos",
+  "published": "2026-12-13T13:27:48+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
  },
  {
-  "source": "LADbible",
-  "title": "Brendan O’Carroll fears Mrs Brown’s Boys led to his son Danny’s cocaine addiction",
-  "url": "https://www.ladbible.com/entertainment/celebrity/brendan-ocarroll-brs-browns-boys-blame-son-drugs-532141-20261213",
-  "published": "2026-12-13T16:59:24.931Z",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Filmfare",
+  "title": "magazine",
+  "url": "https://www.filmfare.com/magazine",
+  "published": "2026-11-08T12:41:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
  },
  {
-  "source": "UNILAD",
-  "title": "Prison chaplain reveals the unsettling way he can tell he's in 'the presence of evil'",
-  "url": "https://www.unilad.com/news/crime/prison-chaplain-reveals-how-he-can-tell-hes-in-presence-of-evil-510328-20261213",
-  "published": "2026-12-13T17:21:20.124Z",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Filmfare",
+  "title": "videos",
+  "url": "https://www.filmfare.com/videos",
+  "published": "2025-09-24T18:42:47+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
  },
  {
-  "source": "UNILAD",
-  "title": "JonBenét Ramsey investigators were left puzzled by detail about a cobweb near broken basement window",
-  "url": "https://www.unilad.com/news/crime/jonbenet-ramsey-investigators-were-left-puzzled-by-cobweb-558357-20261213",
-  "published": "2026-12-13T17:00:04.109Z",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Filmfare",
+  "title": "interviews",
+  "url": "https://www.filmfare.com/interviews",
+  "published": "2026-12-13T14:03:24+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
  },
  {
-  "source": "TechCrunch",
-  "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-  "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-  "published": "Sun, 13 Dec 2026 17:05:00 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Filmfare",
+  "title": "what to watch",
+  "url": "https://www.filmfare.com/what-to-watch",
+  "published": "2026-11-30T15:51:07+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "celeb lifestyle and fashion",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion",
+  "published": "2026-12-10T14:53:45+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "nostalgia",
+  "url": "https://www.filmfare.com/nostalgia",
+  "published": "2026-12-11T10:43:43+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "reviews",
+  "url": "https://www.filmfare.com/reviews",
+  "published": "2026-12-11T19:03:39+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "features",
+  "url": "https://www.filmfare.com/features",
+  "published": "2026-12-12T19:07:52+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "south",
+  "url": "https://www.filmfare.com/news/south",
+  "published": "2026-12-12T20:08:20+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "korean",
+  "url": "https://www.filmfare.com/news/korean",
+  "published": "2026-12-11T19:19:17+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "april 2020",
+  "url": "https://www.filmfare.com/magazine/april-2020",
+  "published": "2021-04-27T21:45:25+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "may 2020",
+  "url": "https://www.filmfare.com/magazine/may-2020",
+  "published": "2020-12-29T18:48:12+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "june 2020",
+  "url": "https://www.filmfare.com/magazine/june-2020",
+  "published": "2020-06-23T20:32:54+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "july 2020",
+  "url": "https://www.filmfare.com/magazine/july-2020",
+  "published": "2020-07-10T22:06:52+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "august 2020",
+  "url": "https://www.filmfare.com/magazine/august-2020",
+  "published": "2020-08-25T20:31:42+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "september 2020",
+  "url": "https://www.filmfare.com/magazine/september-2020",
+  "published": "2026-11-08T12:41:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "beauty",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/beauty",
+  "published": "2026-12-10T14:53:45+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "fashion",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/fashion",
+  "published": "2026-11-27T21:39:05+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "finance and technology",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/finance-and-technology",
+  "published": "2021-02-17T23:24:35+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "fitness",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/fitness",
+  "published": "2021-03-17T12:54:13+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "food",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/food",
+  "published": "2021-02-20T15:06:36+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "famously filmfare",
+  "url": "https://www.filmfare.com/famously-filmfare",
+  "published": "2026-12-14T00:15:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "",
+  "url": "https://www.mid-day.com/",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "news",
+  "url": "https://www.mid-day.com/news",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "fashion",
+  "url": "https://www.mid-day.com/lifestyle/fashion",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "food",
+  "url": "https://www.mid-day.com/lifestyle/food",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/sports/cricket/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/sports/cricket/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/entertainment/bollywood-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/entertainment/bollywood-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/lifestyle/health-and-fitness/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/lifestyle/health-and-fitness/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/politics-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/politics-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/entertainment/hollywood-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/entertainment/hollywood-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Box Office Mojo",
+  "title": "rl3076358401",
+  "url": "https://www.boxofficemojo.com/release/rl3076358401/?ref_=bo_hm_rs",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "Vulture",
+  "title": "daily movie grid trivia game cinematrix 991.html",
+  "url": "https://www.vulture.com/article/daily-movie-grid-trivia-game-cinematrix-991.html",
+  "published": "2026-12-12T10:00:00.000Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "ARY Digital (official site)",
+  "title": "",
+  "url": "https://arydigital.tv/",
+  "published": "2026-12-09T13:29:49.976Z",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694941 olivia attwood reveals what she is manifesting for 2027",
+  "url": "https://www.geo.tv/latest/694941-olivia-attwood-reveals-what-she-is-manifesting-for-2027",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694965 chris pratt says chris pratt says hed be utterly lost without his wife in sweet birthday post be utterly lost without his wife in sweet birthday tribute",
+  "url": "https://www.geo.tv/latest/694965-chris-pratt-says-chris-pratt-says-hed-be-utterly-lost-without-his-wife-in-sweet-birthday-post-be-utterly-lost-without-his-wife-in-sweet-birthday-tribute",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694936 john leguizamo shares disturbing claims about steven seagal",
+  "url": "https://www.geo.tv/latest/694936-john-leguizamo-shares-disturbing-claims-about-steven-seagal",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694964 pete davidson and elsie hewitt reunite to celebrate daughters 1st birthday",
+  "url": "https://www.geo.tv/latest/694964-pete-davidson-and-elsie-hewitt-reunite-to-celebrate-daughters-1st-birthday",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694961 mendis rathnayake star as sri lanka thrash india in first odi",
+  "url": "https://www.geo.tv/latest/694961-mendis-rathnayake-star-as-sri-lanka-thrash-india-in-first-odi",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694960 miquita oliver reveals confidence struggles as she prepares to end miss me",
+  "url": "https://www.geo.tv/latest/694960-miquita-oliver-reveals-confidence-struggles-as-she-prepares-to-end-miss-me",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694959 lacey turner",
+  "url": "https://www.geo.tv/latest/694959-lacey-turner",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694951 usher chris brown crown each other kings of rb at tour finale",
+  "url": "https://www.geo.tv/latest/694951-usher-chris-brown-crown-each-other-kings-of-rb-at-tour-finale",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694958 dick van dykes wife arlene silver 55 leads tributes as actor turns 101",
+  "url": "https://www.geo.tv/latest/694958-dick-van-dykes-wife-arlene-silver-55-leads-tributes-as-actor-turns-101",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694957 the chases mark labbett remains in hospital after diabetes related collapse",
+  "url": "https://www.geo.tv/latest/694957-the-chases-mark-labbett-remains-in-hospital-after-diabetes-related-collapse",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694953 new israel fm reaches out to world vows to address palestinian suffering",
+  "url": "https://www.geo.tv/latest/694953-new-israel-fm-reaches-out-to-world-vows-to-address-palestinian-suffering",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694956 king charles expresses deep sadness over serbia factory explosion",
+  "url": "https://www.geo.tv/latest/694956-king-charles-expresses-deep-sadness-over-serbia-factory-explosion",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694942 prince william sends stern message to harry its time to pay back",
+  "url": "https://www.geo.tv/latest/694942-prince-william-sends-stern-message-to-harry-its-time-to-pay-back",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694954 paris fury stands by tyson fury with touching post after anthony joshua fight",
+  "url": "https://www.geo.tv/latest/694954-paris-fury-stands-by-tyson-fury-with-touching-post-after-anthony-joshua-fight",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694945 hook cast tragic deaths hollywood success and career changes",
+  "url": "https://www.geo.tv/latest/694945-hook-cast-tragic-deaths-hollywood-success-and-career-changes",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694947 naqvi raises doubts over acc future without meaningful purpose",
+  "url": "https://www.geo.tv/latest/694947-naqvi-raises-doubts-over-acc-future-without-meaningful-purpose",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694955 frankie vallis rep shares update after singers sudden hospitalisation",
+  "url": "https://www.geo.tv/latest/694955-frankie-vallis-rep-shares-update-after-singers-sudden-hospitalisation",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694952 nicole scherzingers grandfather passes away",
+  "url": "https://www.geo.tv/latest/694952-nicole-scherzingers-grandfather-passes-away",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694949 harry styles takes fiance zo kravitz on musical date in sydney",
+  "url": "https://www.geo.tv/latest/694949-harry-styles-takes-fiance-zo-kravitz-on-musical-date-in-sydney",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694948 pakistan suffer defeat as india maintain unbeaten run in womens u19 asia cup",
+  "url": "https://www.geo.tv/latest/694948-pakistan-suffer-defeat-as-india-maintain-unbeaten-run-in-womens-u19-asia-cup",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694950 hec introduces online portal for degree attestation services",
+  "url": "https://www.geo.tv/latest/694950-hec-introduces-online-portal-for-degree-attestation-services",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694944 elsa patakys latest appearance raises eyebrows amid separation rumours",
+  "url": "https://www.geo.tv/latest/694944-elsa-patakys-latest-appearance-raises-eyebrows-amid-separation-rumours",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694946 lee majors dies six million dollar man and the fall guy star was 87",
+  "url": "https://www.geo.tv/latest/694946-lee-majors-dies-six-million-dollar-man-and-the-fall-guy-star-was-87",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694943 walt disneys mysterious final letter about hollywood resurfaces",
+  "url": "https://www.geo.tv/latest/694943-walt-disneys-mysterious-final-letter-about-hollywood-resurfaces",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694940 harry styles reveals one thing he dislikes about australia",
+  "url": "https://www.geo.tv/latest/694940-harry-styles-reveals-one-thing-he-dislikes-about-australia",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694937 pml n ppp reaffirm coalition ties despite trading barbs",
+  "url": "https://www.geo.tv/latest/694937-pml-n-ppp-reaffirm-coalition-ties-despite-trading-barbs",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694938 prince harry meghan melt hearts with kids photos and impactful message",
+  "url": "https://www.geo.tv/latest/694938-prince-harry-meghan-melt-hearts-with-kids-photos-and-impactful-message",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694939 britney spears shares her side after justin timberlakes documentary",
+  "url": "https://www.geo.tv/latest/694939-britney-spears-shares-her-side-after-justin-timberlakes-documentary",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694933 netflix to remove leonardo dicaprio film on new years day",
+  "url": "https://www.geo.tv/latest/694933-netflix-to-remove-leonardo-dicaprio-film-on-new-years-day",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694932 jk rowling mocks critics ahead of harry potter premiere",
+  "url": "https://www.geo.tv/latest/694932-jk-rowling-mocks-critics-ahead-of-harry-potter-premiere",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694935 dubai approves record dh4035bn budget for 2027 2029",
+  "url": "https://www.geo.tv/latest/694935-dubai-approves-record-dh4035bn-budget-for-2027-2029",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694923 snl pays tribute to longtime crew member stephen demaria",
+  "url": "https://www.geo.tv/latest/694923-snl-pays-tribute-to-longtime-crew-member-stephen-demaria",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694929 death toll from serbian blasts rises to 13 government seeks cause",
+  "url": "https://www.geo.tv/latest/694929-death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694928 snl slammed over controversial robert de niro sketch",
+  "url": "https://www.geo.tv/latest/694928-snl-slammed-over-controversial-robert-de-niro-sketch",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694925 who is emma watsons mystery man real truth revealed",
+  "url": "https://www.geo.tv/latest/694925-who-is-emma-watsons-mystery-man-real-truth-revealed",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694924 queen camilla reminds william and harry who the real boss is",
+  "url": "https://www.geo.tv/latest/694924-queen-camilla-reminds-william-and-harry-who-the-real-boss-is",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694927 on eve of g20 summit trump urges zelenskiy to agree to peace deal",
+  "url": "https://www.geo.tv/latest/694927-on-eve-of-g20-summit-trump-urges-zelenskiy-to-agree-to-peace-deal",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694918 prince harry efforts fail as royals decide no reconciliation in 2026",
+  "url": "https://www.geo.tv/latest/694918-prince-harry-efforts-fail-as-royals-decide-no-reconciliation-in-2026",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694922 jason bateman accused of bullying by former little house co star",
+  "url": "https://www.geo.tv/latest/694922-jason-bateman-accused-of-bullying-by-former-little-house-co-star",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694916 survivor guatemala alum jamie newton passes away at 45",
+  "url": "https://www.geo.tv/latest/694916-survivor-guatemala-alum-jamie-newton-passes-away-at-45",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694917 richard montgomery replaces jane marriott as uk envoy to pakistan",
+  "url": "https://www.geo.tv/latest/694917-richard-montgomery-replaces-jane-marriott-as-uk-envoy-to-pakistan",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694919 west indies women clinch t20i series with three wicket win over pakistan",
+  "url": "https://www.geo.tv/latest/694919-west-indies-women-clinch-t20i-series-with-three-wicket-win-over-pakistan",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694915 taylor swifts reported plan for upcoming album unleashed",
+  "url": "https://www.geo.tv/latest/694915-taylor-swifts-reported-plan-for-upcoming-album-unleashed",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694912 blake lively makes statement amid fallout after justin baldoni legal battle",
+  "url": "https://www.geo.tv/latest/694912-blake-lively-makes-statement-amid-fallout-after-justin-baldoni-legal-battle",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694914 canada india clinch trade deal with farm tariff concessions investment pledges",
+  "url": "https://www.geo.tv/latest/694914-canada-india-clinch-trade-deal-with-farm-tariff-concessions-investment-pledges",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694913 meghan markle shocks king charles with peace memoir update",
+  "url": "https://www.geo.tv/latest/694913-meghan-markle-shocks-king-charles-with-peace-memoir-update",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694910 helen skelton",
+  "url": "https://www.geo.tv/latest/694910-helen-skelton",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694911 vanessa kirbys interview blunder sparks avengers doomsday buzz",
+  "url": "https://www.geo.tv/latest/694911-vanessa-kirbys-interview-blunder-sparks-avengers-doomsday-buzz",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694909 joel madden celebrates 16 years of marriage with nicole richie",
+  "url": "https://www.geo.tv/latest/694909-joel-madden-celebrates-16-years-of-marriage-with-nicole-richie",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694908 meghan markles big plans for as ever backfires hugely disappointing",
+  "url": "https://www.geo.tv/latest/694908-meghan-markles-big-plans-for-as-ever-backfires-hugely-disappointing",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694906 m",
+  "url": "https://www.geo.tv/latest/694906-m",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694900 australias mitchell marsh quits ipl takes up psl opportunity",
+  "url": "https://www.geo.tv/latest/694900-australias-mitchell-marsh-quits-ipl-takes-up-psl-opportunity",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694907 blake lively seeks anna wintours help amid hollywood comeback",
+  "url": "https://www.geo.tv/latest/694907-blake-lively-seeks-anna-wintours-help-amid-hollywood-comeback",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694905 republicans win final runoffs to cap us midterms results",
+  "url": "https://www.geo.tv/latest/694905-republicans-win-final-runoffs-to-cap-us-midterms-results",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694904 christine reveals separate floor arrangement with ex paddy is working wonders",
+  "url": "https://www.geo.tv/latest/694904-christine-reveals-separate-floor-arrangement-with-ex-paddy-is-working-wonders",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694903 palace responds to prince harrys demand with brutal warning from king",
+  "url": "https://www.geo.tv/latest/694903-palace-responds-to-prince-harrys-demand-with-brutal-warning-from-king",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694902 megan fox sets record straight on michele morrone romance",
+  "url": "https://www.geo.tv/latest/694902-megan-fox-sets-record-straight-on-michele-morrone-romance",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694898 prince harry meghan markle lose perfect uk home as william enters scene",
+  "url": "https://www.geo.tv/latest/694898-prince-harry-meghan-markle-lose-perfect-uk-home-as-william-enters-scene",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "694899 mariska hargitay shares advice that helped her conquer her fears",
+  "url": "https://www.geo.tv/latest/694899-mariska-hargitay-shares-advice-that-helped-her-conquer-her-fears",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "amy lee.html",
+  "url": "https://www.famousbirthdays.com/people/amy-lee.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "benji krol.html",
+  "url": "https://www.famousbirthdays.com/people/benji-krol.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "j.y. park.html",
+  "url": "https://www.famousbirthdays.com/people/j.y.-park.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "jamie foxx.html",
+  "url": "https://www.famousbirthdays.com/people/jamie-foxx.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "jasmine mir.html",
+  "url": "https://www.famousbirthdays.com/people/jasmine-mir.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "joseph garrett.html",
+  "url": "https://www.famousbirthdays.com/people/joseph-garrett.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "maddox batson.html",
+  "url": "https://www.famousbirthdays.com/people/maddox-batson.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "nathanael mihut.html",
+  "url": "https://www.famousbirthdays.com/people/nathanael-mihut.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
  }
 ]

@@ -422865,5 +422865,407 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 17:30:00 +0000"
+  },
+  "nqr6qb": {
+    "id": "nqr6qb",
+    "type": "news",
+    "headline": "Karan Johar Announces End of Koffee With Karan After Season 9 Due to PR Concerns",
+    "dek": "Filmmaker Karan Johar has revealed that his iconic celebrity chat show, Koffee With Karan, will conclude permanently after its ninth season, citing intense social media scrutiny and overly cautious celebrity PR teams.",
+    "body": [
+      {
+        "h": "The End of an Era for Bollywood's Most Famous Couch",
+        "p": [
+          "After entertaining audiences for over two decades, the popular celebrity chat show Koffee With Karan is preparing to bid farewell. Hosted by renowned filmmaker Karan Johar, the programme has remained a prominent fixture of Bollywood pop culture, bringing together the biggest names from the film industry for candid conversations and personal revelations.",
+          "Despite its long-running success, the ninth season will mark the absolute end of the road for the series. Johar recently reflected on why he believes it is the right time to move on and how the core format of the show has shifted over the years."
+        ]
+      },
+      {
+        "h": "Social Media Scrutiny and the Loss of Candidness",
+        "p": [
+          "Speaking to the BBC, Karan Johar explained that he wanted to conclude the series while it was still peaking. A major catalyst for his decision is the growing anxiety surrounding online reactions and public scrutiny.",
+          "The filmmaker observed that guests have grown increasingly conscious of how their remarks might be interpreted once an episode goes live. He admitted that the constant fear of digital controversies and public relations troubles has taken a heavy toll on the original, unfiltered spirit of the show."
+        ]
+      },
+      {
+        "h": "The Evolution of Celebrity Image Management",
+        "p": [
+          "Johar also reflected on how the broader entertainment industry has transformed since the show first premiered in 2004. According to him, modern actors operate with an entire infrastructure of professional publicists, image managers, and agents.",
+          "These professionals carefully train performers in how to speak and present themselves. Johar noted that most individuals appearing on the programme arrive worried about potential public relations nightmares taking over the news cycle the very next day."
+        ]
+      },
+      {
+        "h": "Understanding the Caution of Modern Stars",
+        "p": [
+          "Rather than blaming celebrities for being overly cautious, the filmmaker expressed sympathy for their situation. He acknowledged that given the severe online repercussions stars can face, it makes sense why they hesitate before sharing spontaneous experiences.",
+          "Johar emphasized that if performers are going to suffer immediate fallout from public relations backlash, they have little incentive to open their hearts up on a television platform."
+        ]
+      },
+      {
+        "h": "High Viewership Despite the Decision to Wrap Up",
+        "p": [
+          "Interestingly, the choice to conclude the show stems from creative and cultural shifts rather than a decline in popularity. Johar revealed that the programme continues to pull in massive viewership numbers alongside high audience excitement.",
+          "Rather than milking the format until interest fades, he decided that the current run should serve as one final cup of coffee before permanently retiring the iconic couch."
+        ]
+      },
+      {
+        "h": "Future Plans and the Farewell Format",
+        "p": [
+          "Looking ahead, Johar made it clear that he has no intention of ever returning with another season of this specific celebrity chat show. While he remains open to exploring different formats within a similar domain, a comeback to the classic setup remains unlikely.",
+          "The ninth season officially premiered on JioHotstar on October 14, 2026, featuring Salman Khan as its very first guest. The farewell installment continues to stream new episodes every Wednesday."
+        ]
+      },
+      {
+        "h": "Controversial Moments in Season 9",
+        "p": [
+          "The final season has already delivered its share of headlines, notably in an episode featuring siblings Sara Ali Khan and Ibrahim Ali Khan. Sara sparked online debates by referring to Alia Bhatt as Ibrahim's chachi, leading some netizens to demand apologies.",
+          "Additionally, the siblings opened up about a fallout with social media personality Orry, whom Ibrahim dismissed as irrelevant. Orry later responded online, warning that the game had only just begun."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Karan Johar has announced that Koffee With Karan will permanently end after Season 9 due to changing celebrity culture and intense social media PR concerns. Despite maintaining massive viewership numbers on JioHotstar, the filmmaker prefers to conclude the series rather than compromise its original candidness. Johar confirmed he will not return to the format after the current run concludes."
+        ]
+      }
+    ],
+    "facts": [
+      "Koffee With Karan will end after Season 9.",
+      "Karan Johar discussed the decision in an interview with the BBC.",
+      "The show first premiered in 2004.",
+      "Season 9 premiered on JioHotstar on October 14, 2026.",
+      "Salman Khan appeared as the first guest of Season 9.",
+      "Episode 9 featured Sara Ali Khan and Ibrahim Ali Khan."
+    ],
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Sara Ali Khan",
+        "Ibrahim Ali Khan",
+        "Alia Bhatt",
+        "Orry",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Koffee With Karan"
+      ]
+    },
+    "keywords": [
+      "Koffee With Karan ending",
+      "Karan Johar Koffee With Karan Season 9",
+      "Koffee With Karan JioHotstar",
+      "Sara Ali Khan Ibrahim Ali Khan Koffee With Karan"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156665820,thumbsize-166542,width-1280,height-720,resizemode-75/156665820.jpg",
+        "caption": "Karan Johar Announces End of Koffee With Karan After Season 9 Due to PR Concerns",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T18:52:38Z"
+  },
+  "6zogoz": {
+    "id": "6zogoz",
+    "type": "news",
+    "headline": "Will Trent Soars Past 600 Million Minutes Watched on Nielsen Charts Following Netflix Release",
+    "dek": "Karin Slaughter's hit television adaptation gains massive streaming traction, climbing the Nielsen acquired programs chart after arriving on Netflix.",
+    "body": [
+      {
+        "h": "Streaming Milestone on Nielsen Charts",
+        "p": [
+          "Nielsen has published its official streaming ratings for the tracking window of November 23-29, 2026. During this period, the ABC procedural drama Will Trent secured the seventh position among acquired programs.",
+          "The series accumulated an impressive 642 million minutes watched across its streaming home, improving upon its previous performance from earlier in the month."
+        ]
+      },
+      {
+        "h": "The Netflix Effect and Licensing Agreement",
+        "p": [
+          "The surge in viewership follows a significant licensing agreement between Disney and Netflix, which brought the first four seasons of the drama to the massive platform on November 3, 2026.",
+          "While new episodes typically debut on ABC and become available on Hulu the following day, the exposure on Netflix has introduced the program to a much broader audience, driving up its overall metrics."
+        ]
+      },
+      {
+        "h": "Literary Origins and Author Context",
+        "p": [
+          "Will Trent is based on the popular mystery and thriller books written by acclaimed author Karin Slaughter. The source material centers on a distinctive Special Agent with the Georgia Bureau of Investigation.",
+          "Slaughter joins a select group of thriller writers whose literary creations have successfully transitioned to television, alongside authors like Harlan Coben, whose adaptations have also found prominent homes on streaming services."
+        ]
+      },
+      {
+        "h": "Character Background and Cast",
+        "p": [
+          "The television adaptation stars Ramón Rodríguez in the titular role of Will Trent, a deeply observant investigator who struggles with dyslexia and unresolved childhood trauma from the foster care system.",
+          "The series blends standalone criminal investigations with serialized character arcs, tracking the protagonist as he uncovers truths about his past and navigates complex romantic relationships alongside a talented ensemble cast."
+        ]
+      },
+      {
+        "h": "Competitive Streaming Landscape",
+        "p": [
+          "Even with its strong viewership numbers, Will Trent shared the weekly Nielsen acquired chart with several other heavy-hitting titles, including popular acquisitions and children's favorites.",
+          "Programs like The Big Bang Theory, Grey's Anatomy, and the MGM+ horror series From also dominated the streaming metrics during the same late-November tracking window."
+        ]
+      },
+      {
+        "h": "Upcoming Season Five Details",
+        "p": [
+          "Buoyed by its growing popularity, Will Trent has already been officially renewed for a fifth season on ABC. The new season is scheduled to premiere on January 5, 2027.",
+          "Upcoming storylines will feature the protagonist managing professional GBI duties alongside co-parenting a baby girl with his ex-girlfriend Angie, played by Erika Christensen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The ABC crime drama Will Trent climbed to seventh place on the Nielsen acquired programs chart for November 23-29, 2026, pulling in 642 million minutes watched. This viewership boost follows the arrival of its first four seasons on Netflix via a Disney licensing deal. As the series heads toward its fifth season premiere in January 2027, it continues to prove its strong appeal among audiences."
+        ]
+      }
+    ],
+    "facts": [
+      "Nielsen streaming ratings covered the period of November 23-29, 2026.",
+      "Will Trent placed seventh on the acquired programs list with 642 million minutes watched.",
+      "The first four seasons of Will Trent became available on Netflix on November 3, 2026.",
+      "Season 5 of Will Trent premieres on ABC on January 5, 2027, at 8 p.m. ET."
+    ],
+    "entities": {
+      "people": [
+        "Karin Slaughter",
+        "Harlan Coben",
+        "Ramón Rodríguez",
+        "Erika Christensen",
+        "Scott Foley"
+      ],
+      "titles": [
+        "Will Trent",
+        "From",
+        "The Big Bang Theory",
+        "Bluey",
+        "Bob's Burgers",
+        "Grey's Anatomy",
+        "SpongeBob SquarePants",
+        "The Neighborhood",
+        "Family Guy",
+        "The First 48",
+        "I Will Find You",
+        "Run Away",
+        "Fool Me Once",
+        "The Good Daughter",
+        "Pieces Of Her"
+      ]
+    },
+    "keywords": [
+      "Will Trent",
+      "Will Trent Netflix streaming",
+      "Will Trent season 5 release date",
+      "Karin Slaughter Will Trent"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/will-trent.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Will Trent Soars Past 600 Million Minutes Watched on Nielsen Charts Following Netflix Release",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 17:25:10 GMT"
+  },
+  "e425ob": {
+    "id": "e425ob",
+    "type": "news",
+    "headline": "Fire Country Sets the Stage for CBS Medical Spinoff Edgewater Medical",
+    "dek": "As CBS prepares to expand its growing television universe, Fire Country is actively laying the narrative groundwork to introduce the upcoming medical drama Edgewater Medical.",
+    "body": [
+      {
+        "h": "Expanding the Edgewater Universe",
+        "p": [
+          "The television landscape in the fictional Northern California town of Edgewater is growing once again as CBS moves forward with its latest franchise expansion. Following the massive success of the original series Fire Country and its subsequent law enforcement spinoff Sheriff Country, the network is officially branching out into the medical side of the community.",
+          "For years, discussions surrounding a potential medical spinoff have circulated among viewers. With the official greenlight given to Edgewater Medical in December 2026, the network is systematically positioning its existing shows to support the newest addition to the television lineup."
+        ]
+      },
+      {
+        "h": "The Journey From Fire Country to Sheriff Country",
+        "p": [
+          "The expansion strategy began when Fire Country debuted in 2022 and quickly established a dedicated audience. This initial momentum paved the way for Sheriff Country, which premiered in 2025 and showcased the Edgewater sheriff's department led by Mickey Fox, portrayed by Morena Baccarin.",
+          "Airing concurrently with Fire Country season 4, the first season of Sheriff Country proved that maintaining independent series within the same universe was a viable and successful approach for CBS, validating the decision to keep building out the shared town dynamics."
+        ]
+      },
+      {
+        "h": "Alternate Paths Not Taken",
+        "p": [
+          "Before the network settled on a medical theme, other possibilities were considered for the franchise. Early rumors pointed toward a potential firefighting series that would have starred Jared Padalecki as Southern California firefighter Camden Casey, following his guest appearances on the main show.",
+          "Ultimately, the franchise chose to move in a completely different direction by prioritizing healthcare over a geographic shift. This creative pivot led directly to the development of Edgewater Medical, effectively sidelining the Southern California firefighter concept."
+        ]
+      },
+      {
+        "h": "Camille Thurston as the Narrative Bridge",
+        "p": [
+          "As the television universe prepares for its latest show, established characters are being utilized to create seamless crossovers. A primary entry point into the new medical series is emergency room physician Camille Thurston, played by Natalie Zea, who was introduced during the fourth season of Fire Country.",
+          "After meeting Manny, played by Kevin Alejandro, on a dating app, Camille became an integral part of the narrative. Given the high-stress, disaster-prone nature of Edgewater, her professional background uniquely positions her to bridge the gap between the existing dramas and the upcoming hospital-set series."
+        ]
+      },
+      {
+        "h": "What to Expect From Edgewater Medical",
+        "p": [
+          "Slated to premiere in the fall of 2027, Edgewater Medical has officially been ordered to series by CBS. The upcoming program will feature Noah Reid in a main role as Dr. Hudson Henshaw, shifting the primary setting to a hospital environment while maintaining the intense, disaster-driven stakes characteristic of the franchise.",
+          "The new show is expected to round out a cohesive three-hour programming block on the network. By threading longer narrative arcs across all three shows, the franchise aims to offer a deeply interconnected viewing experience for its audience."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Fire Country is actively laying the foundation for the upcoming CBS spinoff Edgewater Medical by utilizing established characters like Dr. Camille Thurston to bridge the gap between series. Scheduled to premiere in the fall of 2027, the medical drama will star Noah Reid and expand the existing Edgewater universe alongside Fire Country and Sheriff Country."
+        ]
+      }
+    ],
+    "facts": [
+      "Fire Country debuted in 2022.",
+      "Sheriff Country premiered in 2025.",
+      "Sheriff Country stars Morena Baccarin as Mickey Fox.",
+      "Jared Padalecki guest starred on the series as Camden Casey.",
+      "Edgewater Medical was ordered to series by CBS in December 2026.",
+      "Edgewater Medical is set to star Noah Reid as Dr. Hudson Henshaw.",
+      "Edgewater Medical is scheduled to air in the Fall of 2027.",
+      "Kevin Alejandro plays Manny.",
+      "Natalie Zea plays Camille Thurston."
+    ],
+    "entities": {
+      "people": [
+        "Cher Thompson",
+        "Morena Baccarin",
+        "Jared Padalecki",
+        "Camden Casey",
+        "Kevin Alejandro",
+        "Natalie Zea",
+        "Noah Reid",
+        "Hudson Henshaw",
+        "Max Thieriot",
+        "Tony Phelan",
+        "Jordan Calloway",
+        "Stephanie Arcila",
+        "Jules Latimer",
+        "Diane Farr",
+        "Billy Burke",
+        "W. Earl Brown",
+        "Michele Weaver",
+        "Christopher Gorham",
+        "Matt Lauria",
+        "Mickey Fox"
+      ],
+      "titles": [
+        "Fire Country",
+        "Sheriff Country",
+        "Edgewater Medical"
+      ]
+    },
+    "keywords": [
+      "Fire Country",
+      "Sheriff Country",
+      "Edgewater Medical",
+      "Morena Baccarin",
+      "Noah Reid"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/3247042_ficy_s5_0485b.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Fire Country Sets the Stage for CBS Medical Spinoff Edgewater Medical",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 17:15:17 GMT"
+  },
+  "ge7bqd": {
+    "id": "ge7bqd",
+    "type": "news",
+    "headline": "King Trailer Launch: Will Aryan Khan Make a Special Appearance in Shah Rukh Khan's Action Movie Preview?",
+    "dek": "Fresh reports and online rumours suggest that Aryan Khan might appear in the highly anticipated trailer and film of Shah Rukh Khan's upcoming actioner King.",
+    "body": [
+      {
+        "h": "High Anticipation Surrounding the King Trailer",
+        "p": [
+          "Followers of Bollywood superstar Shah Rukh Khan are currently experiencing a wave of immense excitement as the release date of his upcoming movie draws near. The upcoming project has consistently remained a major talking point across entertainment platforms, with fans counting down every single day leading up to its premiere.",
+          "Amid this electric atmosphere, fresh speculations and online whispers have begun circulating. Speculation suggests that viewers might get an unexpected surprise when the preview finally drops, adding an extra layer of intrigue for the audience."
+        ]
+      },
+      {
+        "h": "Rumours of Aryan Khan's Cameo Appearance",
+        "p": [
+          "According to emerging reports, Shah Rukh Khan's son, Aryan Khan, could potentially feature in the forthcoming promotional video. Word on the street is that the young director might make a special cameo appearance, possibly in the preview's post-credit scene to tease his character.",
+          "Further gossip indicates that Aryan Khan might even have a substantial length cameo in the main feature itself, running between seven and ten minutes. Sources suggest he could be seen performing high-octane action sequences alongside his legendary father."
+        ]
+      },
+      {
+        "h": "Lack of Official Confirmation From the Makers",
+        "p": [
+          "Despite the heavy circulation of these rumors across the digital landscape, independent verification of these claims has proven elusive. The creative team behind the project has maintained complete silence on the matter.",
+          "No official statement or confirmation regarding the alleged cameo has been released by the studio or the core production unit. Consequently, audiences will simply have to wait for the preview to premiere in order to discover the truth."
+        ]
+      },
+      {
+        "h": "Release Schedule and Anticipated Duration",
+        "p": [
+          "The promotional preview is officially scheduled to land on December 14, 2026, arriving just ten days ahead of the feature's theatrical debut. Director Siddharth Anand had previously been leaving subtle clues about this launch through countdown posts on X.",
+          "A prominent trade report indicates that the upcoming video will likely run for approximately three to three-and-a-half minutes. Insiders claim the editing team intentionally kept it concise to avoid revealing any major plot spoilers to the public."
+        ]
+      },
+      {
+        "h": "What Audiences Can Expect From the Preview",
+        "p": [
+          "Those tracking the promotional campaign can anticipate plenty of high-octane action sequences packed into the three-minute footage. In addition to thrilling stunts, the video is expected to showcase grand visual aesthetics and catchy commercial tracks.",
+          "The creative strategy aims to build maximum theatrical hype without giving away crucial narrative twists. Fans are hoping the preview delivers a striking first proper look at the cinematic universe constructed by the director."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Musical Lead-Up",
+        "p": [
+          "The upcoming action flick boasts an expansive ensemble cast featuring major names such as Deepika Padukone, Rani Mukerji, Abhishek Bachchan, Anil Kapoor, and Jaideep Ahlawat, alongside Raghav Juyal and others. The project also introduces Suhana Khan to the big screen.",
+          "This venture marks Shah Rukh Khan's return to cinema screens following his previous outing in Dunki. Earlier musical releases tied to the project, specifically the tracks Tu Mil Jaaye and Daddy Cool, have already managed to secure a positive reception from listeners."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Reports indicate that Aryan Khan might make a cameo appearance in the upcoming trailer and feature film of Shah Rukh Khan's action movie King. The preview is scheduled to release on December 14, 2026, ahead of the movie's theatrical premiere on December 24, 2026, though no official confirmation regarding the cameo has been provided."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan's King trailer releases on December 14, 2026.",
+      "The film King is scheduled to release in theatres on December 24, 2026.",
+      "Director Siddharth Anand helms the film.",
+      "Aryan Khan is rumoured to make a cameo in the trailer and film.",
+      "The cast includes Deepika Padukone, Rani Mukerji, Abhishek Bachchan, Anil Kapoor, Jaideep Ahlawat, and Raghav Juyal.",
+      "Songs released earlier include Tu Mil Jaaye and Daddy Cool."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Aryan Khan",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Rani Mukerji",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Jaideep Ahlawat",
+        "Raghav Juyal"
+      ],
+      "titles": [
+        "King",
+        "Dunki",
+        "Tu Mil Jaaye",
+        "Daddy Cool"
+      ]
+    },
+    "keywords": [
+      "King trailer",
+      "Shah Rukh Khan King",
+      "Aryan Khan King cameo",
+      "Siddharth Anand King"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156667317,thumbsize-685618,width-1280,height-720,resizemode-75/156667317.jpg",
+        "caption": "King Trailer Launch: Will Aryan Khan Make a Special Appearance in Shah Rukh Khan's Action Movie Preview?",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T18:52:38Z"
   }
 };

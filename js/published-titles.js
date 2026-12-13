@@ -96762,5 +96762,821 @@ window.FA_PUBLISHED = {
     "runtime": 15,
     "providers": [],
     "providers_wtw": []
+  },
+  "1609560": {
+    "id": 1609560,
+    "type": "movie",
+    "title": "Hidden Love",
+    "poster_path": "/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
+    "backdrop_path": "/2xbcQOwsef0CXToyoKozDB4Y9hc.jpg",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "overview": "Sang Zhi quietly falls for Duan Jiaxu, her older brother’s college roommate. Years later, a chance reunion allows their once-hidden feelings to resurface, gradually turning an unspoken crush into a heartfelt romance.",
+    "industry": "world",
+    "popularity": 1.6693,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "release_date": "2026-12-12",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1799525": {
+    "id": 1799525,
+    "type": "movie",
+    "title": "A Very Merry Detour",
+    "poster_path": "/tlBijitmfdnzc1NAJaPsqIEOyDh.jpg",
+    "backdrop_path": "/vtupAXiKWG7BrKuwQe66AlWMGD0.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two lifelong friends embark on a hometown holiday walking tour that leads to unexpected romantic possibilities with a former travel crush and a recently divorced neighbor.",
+    "industry": "world",
+    "popularity": 1.6285,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "TV Movie",
+      "Comedy",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CA",
+      "US"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-12",
+    "date_kind": "release",
+    "runtime": 88,
+    "providers": [],
+    "providers_wtw": [
+      {
+        "name": "Plex",
+        "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+        "region": "US",
+        "kind": "rent"
+      }
+    ]
+  },
+  "1550863": {
+    "id": 1550863,
+    "type": "movie",
+    "title": "KUMLAN",
+    "poster_path": "/jurDlYvNxtINIdpSoSG45fvUDzW.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "This is footage recorded in 2005 and released years later. It concerns a low-budget paranormal show that was investigating the possible existence of a mysterious creature from local folklore in the forests of Thailand.",
+    "industry": "world",
+    "popularity": 0.8465,
+    "original_language": "th",
+    "origin_country": [
+      "TH"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Drama",
+      "Mystery"
+    ],
+    "tagline": "This is the last footage",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "th"
+    ],
+    "certification": "13",
+    "release_date": "2026-12-20",
+    "date_kind": "festival",
+    "runtime": 60,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1733866": {
+    "id": 1733866,
+    "type": "movie",
+    "title": "Christmas in Canterbury",
+    "poster_path": "/dvjDkxaXwXiZ9UjDJcZZ7kLlUDD.jpg",
+    "backdrop_path": "/5WvfyGiYqKimgEF6kFBQeBnb1Qh.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "Rose arrives in Canterbury, England eager to spend the holidays with her childhood friend Asha as she leaves behind her hometown of Vienna, OH following the passing of her beloved Grandma Bud. Having first met in a children’s choir they went on to pursue careers as choir masters. choir master who has an unwavering allegiance to history and precedents. The boys’ choir always performs at the annual Christmas Eve concert in Canterbury Cathedral but Rose questions why the girls don’t have the opportunity. When the school’s headmistress decides the two choirs should compete against each other for the honor, they get to work to prepare their students. Along the way, their rivalry sparks a romance and these two seemingly opposites from opposite sides of the pond discover they may not be so different after all.",
+    "industry": "world",
+    "popularity": 2.4656,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "TV Movie",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CA",
+      "GB"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Amazon Channel",
+        "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Apple TV channel",
+        "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark TV Amazon Channel",
+        "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Amazon Channel",
+        "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Apple TV channel",
+        "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Hallmark TV Amazon Channel",
+        "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+        "region": "US",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1361538": {
+    "id": 1361538,
+    "type": "movie",
+    "title": "Sophia",
+    "poster_path": "/6Q1b2vgnxq0ZtetvwHgvsjDwqN.jpg",
+    "backdrop_path": "/bNLMJgKKzkTk1Y9yHq8xPiBlnWK.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2731,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "12",
+    "release_date": "2026-12-20",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1876373": {
+    "id": 1876373,
+    "type": "movie",
+    "title": "Marvel's Doctor Doom vs. Avengers",
+    "poster_path": "/8DBvNEIrieDpRiOJnHD7VIDgHIw.jpg",
+    "backdrop_path": "/iqEDOvhCJsdfR56UbmonUUsz868.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "The Avengers – Hulk, Iron Man, Captain America, Thor, and Black Panther – go up against one of their most powerful foes yet: Doctor Doom! After mysterious run-ins with dinosaurs across New York City and robotic Doombots in Avengers Tower, the Fantastic Four's Invisible Woman reveals the culprit and explains Victor Von Doom's backstory. An epic superhero-vs-villain battle ensues in Latveria! Can the Avengers defeat Doctor Doom or are they... doomed?",
+    "industry": "world",
+    "popularity": 2.096,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Action",
+      "Science Fiction"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "PG",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 10,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1323611": {
+    "id": 1323611,
+    "type": "movie",
+    "title": "Detrás de la máscara",
+    "poster_path": "/iL5SApnLL6HdNs9w65zoUdz9MDZ.jpg",
+    "backdrop_path": "/zr8URsbIm2sl5vNpAuuBMfwbKl6.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2078,
+    "original_language": "es",
+    "origin_country": [
+      "MX"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 3727,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "MX"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1874806": {
+    "id": 1874806,
+    "type": "movie",
+    "title": "Murder, He Wrote",
+    "poster_path": "/riAaoZQBEGcW6Wjl29WJmJgqtgj.jpg",
+    "backdrop_path": "/z6PSGrumKkzwEYoWJ9CjeFfKztC.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A newly single ER doctor falls for a bestselling thriller novelist as murders mirror his books. She suspects someone close is hiding a deadly obsession.",
+    "industry": "world",
+    "popularity": 2.0164,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 90,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1769717": {
+    "id": 1769717,
+    "type": "movie",
+    "title": "M.I.S.S.I.O.N. Opera Undercover Agent",
+    "poster_path": "/r7xJyiB1tinL6NlukwaurIHKMBD.jpg",
+    "backdrop_path": "/2bBakSsFpnu6W8IKg6B1RJuDNeU.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Matsumi Kanata, a brilliant but antisocial Tokyo police detective, is tasked with a secret mission: infiltrate Tsubakino University of the Arts to identify the culprit behind a series of drone bombings. Because the institution was recently an all-women's university and remains predominantly female, Kanata is forced to disguise himself as a woman to blend in.  During his undercover assignment, he crosses paths with three distinct students: Haruna, the vocal department's star performer; Misuzu, who grows hostile after losing a musical role to Kanata; and Riko, who discovers his true identity but becomes his investigative partner.  As Kanata immerses himself in student life, he gets so swept up in rehearsals for the upcoming musical production that he begins neglecting his mission. Everything comes to a head on the day of the performance when a sudden dramatic turn forces Kanata to balance saving the musical with finally uncovering the bomber's true identity.",
+    "industry": "world",
+    "popularity": 1.5838,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 127,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1877044": {
+    "id": 1877044,
+    "type": "movie",
+    "title": "HEAVEN",
+    "poster_path": "/zqQ5zcyqugYtZjpP83FVlHrVWod.jpg",
+    "backdrop_path": "/jW2zVmDj5qQNZXjIYpGrSwBjX4B.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Sera is a lonely young woman whose stagnant life revolves around her roommate Iris. When their co-dependent friendship starts to fall apart, Sera is forced to face the life she’s been avoiding and the possibility that Iris might be the problem.",
+    "industry": "world",
+    "popularity": 0,
+    "original_language": "en",
+    "origin_country": [
+      "BE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-19",
+    "date_kind": "festival",
+    "runtime": 19,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "124364": {
+    "id": 124364,
+    "type": "tv",
+    "title": "FROM",
+    "poster_path": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+    "backdrop_path": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+    "vote_average": 8.5,
+    "vote_count": 4526,
+    "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+    "industry": "world",
+    "popularity": 171.9371,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Mystery",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "tagline": "Every road leads here. No road leads out.",
+    "status": "Returning Series",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2022-02-20",
+    "networks": [
+      "Epix",
+      "MGM+"
+    ],
+    "number_of_seasons": 4,
+    "number_of_episodes": 40,
+    "channel": "Epix",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 10,
+        "air_date": "2022-02-20",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 10,
+        "air_date": "2023-04-23",
+        "name": "Season 2"
+      },
+      {
+        "season_number": 3,
+        "episode_count": 10,
+        "air_date": "2024-09-22",
+        "name": "Season 3"
+      },
+      {
+        "season_number": 4,
+        "episode_count": 10,
+        "air_date": "2026-04-19",
+        "name": "Season 4"
+      }
+    ],
+    "created_by": [
+      "John Griffin"
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1572033": {
+    "id": 1572033,
+    "type": "movie",
+    "title": "An Old Hag Spins Wheel on the Moon",
+    "poster_path": "/25dEBX2GWAykSiroieALiXgoCOJ.jpg",
+    "backdrop_path": "/ofOTmzbXxb1ToFV79BiCDVPAIPE.jpg",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "overview": "On a planet close to extermination, a lone boy develops a bond with an unexpected friend.",
+    "industry": "pakistani",
+    "popularity": 0.7634,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 2202,
+    "revenue": 0,
+    "genres": [
+      "Science Fiction",
+      "Drama",
+      "Fantasy"
+    ],
+    "tagline": "Some distances bring you closer.",
+    "status": "Released",
+    "production_countries": [
+      "PK"
+    ],
+    "spoken_languages": [
+      "en",
+      "ur"
+    ],
+    "certification": "",
+    "release_date": "2026-10-01",
+    "date_kind": "festival",
+    "runtime": 44,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1727033": {
+    "id": 1727033,
+    "type": "movie",
+    "title": "BOMBAY STORIES",
+    "poster_path": "/7SeNqtIi5lpVzs9GAcErgXqkmkU.jpg",
+    "backdrop_path": "/m6TSPZj4rH8KJGCrIYyAw5467wH.jpg",
+    "vote_average": 4.0,
+    "vote_count": 1,
+    "overview": "Adapted from the short stories of Pakistani writer Saadat Hasan Manto, the film interweaves the lives of three sex workers and their pimps.",
+    "industry": "bollywood",
+    "popularity": 3.7539,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "A",
+    "release_date": "2026-09-28",
+    "date_kind": "release",
+    "runtime": 124,
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1624274": {
+    "id": 1624274,
+    "type": "movie",
+    "title": "Aaram",
+    "poster_path": "/iH2huh620QFUEfOr1UYE4IMkLCR.jpg",
+    "backdrop_path": "/7hyI0nRJWAEhNeE0a314q4LRzo3.jpg",
+    "vote_average": 6.5,
+    "vote_count": 2,
+    "overview": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide.",
+    "industry": "bollywood",
+    "popularity": 13.2933,
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": {
+      "key": "H3dGr4NUFvw",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "certification": "U/A 16+",
+    "release_date": "2026-09-25",
+    "date_kind": "release",
+    "runtime": 150,
+    "providers": [
+      {
+        "name": "Sony Liv",
+        "logo_path": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Sonyliv Amazon Channel",
+        "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Sony Liv",
+        "logo_path": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Sonyliv Amazon Channel",
+        "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "336416": {
+    "id": 336416,
+    "type": "tv",
+    "title": "Madaar",
+    "poster_path": "/8CRYPB7qh1TjMskR4uKrcS3WAQE.jpg",
+    "backdrop_path": "/pAhmbuxUKEcWbArAFOYyhaiS8Cp.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After the father’s death, Sammar takes on responsibility for his family includes his mother, brothers and sisters, using his growing IT business to support them. But generosity turns into pressure, as relatives grow increasingly dependent and entitled. Amid the chaos, Sammar meets Zoya, an independent, guarded young woman who’s wary of marriage. Their initial suspicion turns into real love, even as greed and jealousy tear at his own family. The drama follows Sammar’s struggle to balance loyalty to his family with self-respect and genuine love, ending in the schemers’ exposure, family reconciliation and Sammar along with Zoya building a life together.",
+    "industry": "pakistani",
+    "popularity": 4.7784,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "PK"
+    ],
+    "spoken_languages": [
+      "ur"
+    ],
+    "certification": "",
+    "first_air_date": "2026-09-23",
+    "networks": [],
+    "number_of_seasons": 1,
+    "number_of_episodes": 3,
+    "channel": "",
+    "episode_run_time": [
+      40
+    ],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 56,
+        "air_date": "2026-09-23",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Faisal Bukhari"
+    ],
+    "providers": [],
+    "providers_wtw": []
   }
 };
