@@ -416172,5 +416172,404 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 00:31:25 GMT"
+  },
+  "1d1oosu": {
+    "id": "1d1oosu",
+    "type": "news",
+    "headline": "From Bigg Boss 20 Drama to Viral Biryani Jokes: The Biggest Indian Television Controversies of 2026",
+    "dek": "As 2026 comes to a close, we look back at the most shocking scandals, public breakups, and unexpected rows that kept the Indian television industry and its biggest stars in the headlines all year long.",
+    "body": [
+      {
+        "h": "Introduction to a Turbulent Year in Television",
+        "p": [
+          "The Indian television industry experienced an unusually turbulent year in 2026, marked by high-profile scandals, explosive social media feuds, and startling revelations from popular reality stars and actors. From controversial moments inside locked-down reality sets to public fallout among veteran artists, the entertainment sphere provided endless talking points for viewers.",
+          "As the year draws to a close, examining these major incidents reveals how easily public figures can find themselves at the center of massive storms. These six distinct episodes defined the landscape of television drama over the past twelve months."
+        ]
+      },
+      {
+        "h": "The Bigg Boss 20 Sibling Dynamic That Turned Sour",
+        "p": [
+          "One of the most talked-about storylines inside the Bigg Boss 20 house involved contestants Love Gill and ScoutOP, who initially entered the game claiming a platonic sibling bond. However, their interactions quickly drew intense scrutiny from housemates and viewers alike when questions were raised regarding personal boundaries and physical comfort within the house.",
+          "The situation escalated dramatically during a Weekend Ka Vaar episode hosted by Salman Khan, followed by an intervention from Scout's fiancée, Kaashvi Hiranandani. Ultimately, the controversy culminated in severe backlash and Love Gill's subsequent eviction from the reality show."
+        ]
+      },
+      {
+        "h": "Pranit More and the Gurugram Biryani Crowdwork Row",
+        "p": [
+          "Stand-up comedian Pranit More found himself embroiled in severe legal and public trouble following a live comedy show in Gurugram. During an interaction with an audience member named Himanshu Jangra, a controversial remark was made regarding transactional expectations on a date involving a modest meal purchase, which the comedian encouraged on stage.",
+          "The resulting viral clip sparked widespread outrage across digital platforms, leading to severe online condemnation, the loss of employment for the audience member, formal police FIRs registered in Maharashtra and Haryana, and an official summons from the National Commission for Women."
+        ]
+      },
+      {
+        "h": "Asim Riaz Clashes With Veteran Reality Stars",
+        "p": [
+          "Asim Riaz continued his streak of generating headlines through confrontational remarks directed at fellow industry figures. Known for his appearances on previous reality formats, Riaz locked horns with well-known television personalities Hina Khan and Rubina Dilaik after they criticized his claims regarding reality show viewership and television ratings.",
+          " Reacting sharply to their commentary, Riaz took to social media to dismiss the veteran stars, utilizing pointed language that reignited ongoing debates regarding ego, respect, and seniority within the Indian television ecosystem."
+        ]
+      },
+      {
+        "h": "Rohit Chandel Arrest and Replacement on Sairaab",
+        "p": [
+          "Television actor Rohit Chandel faced severe legal jeopardy when he was arrested by Ghatkopar Police under the Protection of Children from Sexual Offences Act following allegations brought forward by a minor. The sudden arrest forced his immediate exit from the ongoing television drama Sairaab.",
+          "Following his departure, Chandel was replaced in the series by Krishna Kaul before the show ultimately concluded its run. After spending roughly two months in custody, Chandel secured bail and subsequently received supportive statements from certain former co-stars."
+        ]
+      },
+      {
+        "h": "High-Profile Splits: Avinash Mishra-Eisha Singh and Gaurav Khanna-Akanksha Chamola",
+        "p": [
+          "Romantic relationships among prominent television stars also suffered public collapses, most notably with Avinash Mishra and Eisha Singh parting ways after dating for several years following their time on reality television. Eisha's decision to scrub digital footprints of their relationship triggered severe online harassment directed at her, prompting Avinash to issue a public apology urging fans to leave their families out of the matter.",
+          "Simultaneously, the entertainment community reeled from the revelation that Gaurav Khanna and Akanksha Chamola were pursuing a divorce due to compatibility issues. Akanksha disclosed the separation during a reality show appearance, addressing public skepticism surrounding their marriage and confirming they were living separately."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Indian television industry experienced a highly controversial year in 2026, driven by dramatic reality show clashes, viral stand-up comedy remarks, legal troubles, and high-profile celebrity breakups. These six major incidents captured widespread public attention and dominated entertainment headlines throughout the year."
+        ]
+      }
+    ],
+    "facts": [
+      "Year 2026",
+      "Salman Khan hosted Weekend Ka Vaar on Bigg Boss 20",
+      "Kaashvi Hiranandani is Scout's fiancée",
+      "Pranit More performed a stand-up act in Gurugram",
+      "Himanshu Jangra was the audience member in the comedy clip",
+      "National Commission for Women (NCW) summoned Pranit More",
+      "Asim Riaz was a Bigg Boss 13 finalist",
+      "Rohit Chandel was arrested by Ghatkopar Police under the POCSO Act",
+      "Krishna Kaul replaced Rohit Chandel in Sairaab",
+      "Madirakshi Mundle is a Sairaab co-star",
+      "Avinash Mishra and Eisha Singh dated after Bigg Boss 18",
+      "Gaurav Khanna and Akanksha Chamola announced their divorce on Lock Upp – Sach Ya Sazaa"
+    ],
+    "entities": {
+      "people": [
+        "Love Gill",
+        "ScoutOP",
+        "Salman Khan",
+        "Kaashvi Hiranandani",
+        "Pranit More",
+        "Himanshu Jangra",
+        "Asim Riaz",
+        "Hina Khan",
+        "Rubina Dilaik",
+        "Rohit Chandel",
+        "Krishna Kaul",
+        "Madirakshi Mundle",
+        "Avinash Mishra",
+        "Eisha Singh",
+        "Gaurav Khanna",
+        "Akanksha Chamola"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Bigg Boss 13",
+        "Khatron Ke Khiladi 14",
+        "Sairaab",
+        "Pati Patni Aur Panga 2",
+        "Khatron Ke Khiladi 15",
+        "Lock Upp – Sach Ya Sazaa",
+        "Bigg Boss 18"
+      ]
+    },
+    "keywords": [
+      "Love Gill ScoutOP Bigg Boss 20",
+      "Pranit More Gurugram biryani controversy",
+      "Asim Riaz Hina Khan Rubina Dilaik",
+      "Rohit Chandel Sairaab arrest",
+      "Avinash Mishra Eisha Singh breakup"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156659316,thumbsize-271891,width-1280,height-720,resizemode-75/156659316.jpg",
+        "caption": "From Bigg Boss 20 Drama to Viral Biryani Jokes: The Biggest Indian Television Controversies of 2026",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T01:51:48Z"
+  },
+  "iftdyc": {
+    "id": "iftdyc",
+    "type": "news",
+    "headline": "Taylor Swift Sparks Major Pregnancy Speculation Among Fans With Unique Prada Dress And Baggy Sweaters",
+    "dek": "Devoted followers of the global pop icon are convinced her recent choice of a bib-styled designer outfit is a subtle clue about an expected child.",
+    "body": [
+      {
+        "h": "The Prada Dress That Triggered Fan Theories",
+        "p": [
+          "Global music icon Taylor Swift has once again sent her massive fanbase into a frenzy of speculation regarding her personal life. Following weeks of swirling whispers about a potential pregnancy, the award-winning singer made a striking appearance at the Society of Composers Lyricists’ 37th Annual Holiday Dinner on Wednesday.",
+          "Dressed in a billowy black mini-silhouette paired with an embellished white, shirt-style bib, the five-thousand-dollar Prada outfit immediately caught the attention of onlookers. Devoted supporters quickly took to social media platforms to debate whether the unique garment was a deliberate hidden message."
+        ]
+      },
+      {
+        "h": "Social Media Reactions And Swiftie Speculation",
+        "p": [
+          "Known widely for her history of dropping cryptic clues and hidden messages in her music and fashion choices, followers flooded online platforms to share their thoughts. One observer on X remarked that the star was clearly playing with her supporters' expectations through the unique wardrobe choice.",
+          "Other commentators echoed similar sentiments, arguing that the outfit was too specific to be a coincidence. While some debated the likelihood of another classic hidden clue, many firmly believed it pointed directly toward her expecting her first child with husband Travis Kelce."
+        ]
+      },
+      {
+        "h": "A History Of Clever Clues",
+        "p": [
+          "The pop star has long established herself as a master of leaving cryptic hints for her audience to decode. In a past interview with Entertainment Weekly, she openly discussed her love for communicating through fashion accessories, jewelry, and music videos.",
+          "From famous outfits bearing humorous slogans at major award shows to intricately planned visual projects, she has consistently used her platform to interact directly with her fanbase without relying on traditional interviews or direct announcements."
+        ]
+      },
+      {
+        "h": "Prior Athletic Event Appearances Fuel Whispers",
+        "p": [
+          "The recent speculation gained significant traction shortly after she was spotted attending a football game featuring the Kansas City Chiefs and the Los Angeles Rams to support Travis Kelce. Eschewing her usual form-fitting designer wardrobe, she opted for an unusually oversized knitted sweater.",
+          "Broadcaster Michele Tafoya publicly noted the noticeable shift in attire on social media, questioning if the baggy apparel was chosen to conceal a baby bump. Additional observations from attendees noted that she chose water over alcoholic beverages during the outing."
+        ]
+      },
+      {
+        "h": "Industry Insiders And Recent Comments",
+        "p": [
+          "Adding further fuel to the ongoing rumors, a fashion industry insider revealed to reporters that a stylist representing the singer had recently requested garments in a larger size than usual. According to the source, requests shifted from a standard size two to a size four.",
+          "Additionally, during a published conversation with actress Julia Roberts, the discussion touched on various relaxing hobbies. While talking about domestic activities, the singer casually mentioned that she was currently sewing a baby blanket."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Taylor Swift's recent fashion choices and public appearances have sparked widespread speculation among fans regarding a potential pregnancy. Observers point to her recent designer dress featuring a shirt-style bib, oversized clothing at a sporting event, and comments about sewing a baby blanket as potential clues.",
+          "While representatives have not officially responded to inquiries, the ongoing rumors continue to capture significant public attention across social media and entertainment news."
+        ]
+      }
+    ],
+    "facts": [
+      "Taylor Swift attended the Society of Composers Lyricists’ 37th Annual Holiday Dinner on Wednesday.",
+      "The Prada dress worn by Taylor Swift cost $5,000 (£3,860).",
+      "Taylor Swift married Travis Kelce in the summer.",
+      "Taylor Swift was spotted watching Travis Kelce and the Kansas City Chiefs play against the Los Angeles Rams.",
+      "Broadcaster Michele Tafoya posted on X about Taylor Swift's baggy sweater at the Chiefs v Rams game.",
+      "A fashion industry insider stated Taylor Swift was a size 2, but a stylist recently asked for a size 4.",
+      "Taylor Swift appeared in a sleek black dress at a Q&A following a screening of Toy Story 5.",
+      "Taylor Swift contributed the original song I Knew It, I Knew You to Toy Story 5.",
+      "A conversation between Taylor Swift and Julia Roberts was published on December 2 in The Hollywood Reporter.",
+      "Taylor Swift released her 12th studio album 'The Life of a Showgirl' on October 3, 2025."
+    ],
+    "entities": {
+      "people": [
+        "Taylor Swift",
+        "Travis Kelce",
+        "Michele Tafoya",
+        "Julia Roberts"
+      ],
+      "titles": [
+        "Toy Story 5",
+        "I Knew It, I Knew You",
+        "The Life of a Showgirl",
+        "The End of an Era",
+        "Look What You Made Me Do",
+        "Shake It Off",
+        "1989"
+      ]
+    },
+    "keywords": [
+      "Taylor Swift Prada dress",
+      "Taylor Swift pregnancy rumors",
+      "Taylor Swift Travis Kelce",
+      "Society of Composers Lyricists Annual Holiday Dinner"
+    ],
+    "images": [],
+    "published": "2026-12-13T01:51:48Z"
+  },
+  "a9fo5f": {
+    "id": "a9fo5f",
+    "type": "news",
+    "headline": "Amit Sial Reflects on OTT Reviving His Career and His Desire to Return to Cinema",
+    "dek": "At the Times Network India Economic Conclave 2026, actor Amit Sial discussed how digital platforms breathed new life into his professional journey while expressing his deep-rooted desire to return to the big screen.",
+    "body": [
+      {
+        "h": "Insights from the Conclave",
+        "p": [
+          "During the recent Times Network India Economic Conclave 2026, well-known actor Amit Sial sat down for an exclusive conversation. He spoke at length about his transition through various mediums of entertainment, highlighting the dramatic shifts in his professional path over the years.",
+          "The discussion centered heavily on how the rise of digital streaming has altered the landscape for performing artists. Sial shared detailed perspectives regarding the shifting priorities of the entertainment industry and the unique ecosystem that web platforms have created."
+        ]
+      },
+      {
+        "h": "How OTT Platforms Revived His Career",
+        "p": [
+          "Answering questions posed by Ritwika Gupta, Anchor and Editor of Leaders of Tomorrow at ET Now, Sial acknowledged that digital services initially provided him with crucial work opportunities. Any performing artist requires a platform to display their talent, and streaming networks served that exact purpose for him.",
+          "As audiences warmed up to his performances, he gained the freedom to select projects aligned with his personal preferences. Around four to five years ago, digital platforms began experimenting heavily with fresh storytelling formats, distinctive narratives, and emerging talent that traditional cinema often overlooked."
+        ]
+      },
+      {
+        "h": "A Strong Portfolio Across Streaming Networks",
+        "p": [
+          "Over the years, Sial has built an impressive resume featuring numerous acclaimed streaming series. He earned significant recognition for portraying IPS officer Ram Sharan Maurya in the hit series Mirzapur and stepped into the role of Devender Mishra in Inside Edge.",
+          "His widespread digital credits further include playing Brajesh Bhan in Jamtara – Sabka Number Ayega and Chief Minister Navin Kumar in Maharani. Additionally, he has lent his talent to projects like Kathmandu Connection, Hostages, Avrodh: The Siege Within, Jeet Ki Zid, Duranga, and Inspector Avinash."
+        ]
+      },
+      {
+        "h": "The Unmatched Appeal of Traditional Cinema",
+        "p": [
+          "Despite achieving immense success on digital mediums, Sial made it clear that theatrical cinema maintains a distinct and irreplaceable place in his heart. The actor emphasized his ongoing desire to perform directly for audiences seated inside movie theatres.",
+          "He stressed that theatrical movies possess a unique atmosphere that cannot be entirely replicated elsewhere. For Sial, returning to the big screen remains a passionate goal as he looks toward future acting opportunities."
+        ]
+      },
+      {
+        "h": "Belief That Cinema Is Back in the Game",
+        "p": [
+          "Reflecting on the broader industry trends, Sial noted that while web platforms successfully revived his career and gave it a fresh takeoff, theatrical cinema is reclaiming its prominent position. In his view, the big screen has successfully re-entered the competitive arena.",
+          "He reiterated his enthusiasm for stepping back into feature films, showing equal dedication to both cinematic experiences and digital storytelling formats as the industry continues to evolve."
+        ]
+      },
+      {
+        "h": "Early Film Beginnings and Major Releases",
+        "p": [
+          "Before finding widespread acclaim across streaming networks, Sial established his footing in the feature film space. He made his official feature film debut in the 2006 English-language drama titled Hope and a Little Sugar.",
+          "Following his debut, he took on roles in several notable movies including Love Sex Aur Dhokha, Phas Gaye Re Obama, Titli, Guddu Rangeela, Raid, and Sonchiriya, steadily building his acting credentials over two decades."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Amit Sial spoke at the Times Network India Economic Conclave 2026 about how digital streaming platforms provided him with vital work and helped revive his professional career. While expressing gratitude for the opportunities found in web series, he also voiced a strong desire to return to theatrical cinema, believing that big-screen movies are firmly back in the game."
+        ]
+      }
+    ],
+    "facts": [
+      "The Times Network India Economic Conclave 2026 took place on December 12, 2026.",
+      "Amit Sial played IPS officer Ram Sharan Maurya in Mirzapur.",
+      "Amit Sial played Devender Mishra in Inside Edge.",
+      "Amit Sial played Brajesh Bhan in Jamtara – Sabka Number Ayega.",
+      "Amit Sial played Chief Minister Navin Kumar in Maharani.",
+      "Amit Sial made his feature film debut in the 2006 English-language drama Hope and a Little Sugar."
+    ],
+    "entities": {
+      "people": [
+        "Amit Sial",
+        "Ritwika Gupta"
+      ],
+      "titles": [
+        "Mirzapur",
+        "Maharani",
+        "Jamtara",
+        "Inside Edge",
+        "Kathmandu Connection",
+        "Hostages",
+        "Avrodh: The Siege Within",
+        "Jeet Ki Zid",
+        "Duranga",
+        "Inspector Avinash",
+        "Hope and a Little Sugar",
+        "Love Sex Aur Dhokha",
+        "Phas Gaye Re Obama",
+        "Titli",
+        "Guddu Rangeela",
+        "Raid",
+        "Sonchiriya"
+      ]
+    },
+    "keywords": [
+      "Amit Sial",
+      "Amit Sial OTT career",
+      "Mirzapur",
+      "Maharani",
+      "Times Network India Economic Conclave 2026"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156659904,thumbsize-279472,width-1280,height-720,resizemode-75/156659904.jpg",
+        "caption": "Amit Sial Reflects on OTT Reviving His Career and His Desire to Return to Cinema",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T01:51:48Z"
+  },
+  "1ea0jfd": {
+    "id": "1ea0jfd",
+    "type": "news",
+    "headline": "Joe Carnahan Defends Using AI to Draft 'Bad Boys 5' in Record Time",
+    "dek": "Filmmaker Joe Carnahan reveals he utilized artificial intelligence to complete a script for the fifth installment of the action franchise in less than a month, sparking renewed industry debate over technology and job security.",
+    "body": [
+      {
+        "h": "Accelerating the Writing Process",
+        "p": [
+          "Filmmaker Joe Carnahan recently revealed that he leaned heavily on artificial intelligence to draft a script for the upcoming fifth movie in a popular action franchise. By employing the Claude system as a virtual assistant, the writer was able to finish a complete version of the screenplay in just three and a half weeks.",
+          "The creator explained that the technology served as a practical engine for pacing and creative generation, allowing him to speed up his workflow significantly without sacrificing the overall standard of his draft."
+        ]
+      },
+      {
+        "h": "Specific Uses for Artificial Intelligence",
+        "p": [
+          "Rather than letting the software generate entire scenes from scratch, Carnahan restricted its role to specific tasks such as brainstorming niche details, like finding a weapon that an obnoxious billionaire might own.",
+          "He maintained strict boundaries for the tool, forbidding it from writing prose or offering unsolicited comments. Instead, he utilized it as a research assistant to verify if his established plot setups were being paid off effectively in the narrative."
+        ]
+      },
+      {
+        "h": "Franchise History and Background",
+        "p": [
+          "This latest development follows earlier entries in the successful series, including the 2020 third installment which Carnahan co-wrote. Conversations regarding a fifth film gathered momentum following the performance of 2024's cinematic release in theaters.",
+          "Producer Jerry Bruckheimer previously noted that discussions for another sequel were actively happening, though studio executives wanted to evaluate the box office turnout of the fourth movie before moving forward."
+        ]
+      },
+      {
+        "h": "Broader Industry Implications and VFX Impacts",
+        "p": [
+          "Beyond writing, the filmmaker pointed out that AI tools are drastically reshaping visual effects departments, pointing to tasks that previously took three months being compressed into a three-week window.",
+          "While acknowledging the impressive efficiency of these digital advancements, he cautioned that such rapid compression threatens to render numerous behind-the-scenes positions obsolete within the studio system."
+        ]
+      },
+      {
+        "h": "Weighing Benefits Against Job Security",
+        "p": [
+          "The writer admitted a complex stance on the technology, describing it simultaneously as invaluable to his personal creative process and as a clear danger to the livelihoods of many industry professionals.",
+          "He argued that because the technology is here to stay, it is ultimately incumbent upon creators to figure out how to coexist and work alongside it rather than pretending it does not exist."
+        ]
+      },
+      {
+        "h": "Wider Regulatory and Legal Concerns",
+        "p": [
+          "These remarks emerge amid a climate of intense scrutiny regarding copyright infringement, intellectual property theft, and existential risks tied to rapid technological progress. Political figures and government officials have increasingly weighed in on oversight.",
+          "California Governor Gavin Newsom previously signed an executive order to establish stricter controls and safety plans for frontier models, while federal viewpoints continue to vary widely on how much regulatory power the government holds over tech companies."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Joe Carnahan revealed he used artificial intelligence to help write a script for the fifth movie in an action franchise in under a month. While praising the technology as a valuable research and continuity tool, he acknowledged the severe risks it poses to jobs and the studio system."
+        ]
+      }
+    ],
+    "facts": [
+      "Joe Carnahan co-wrote the 2020 third installment Bad Boys for Life.",
+      "Joe Carnahan wrote a version of Bad Boys 5 in three and a half weeks.",
+      "Jerry Bruckheimer discussed potential plans for a fifth film following 2024's Bad Boys: Ride or Die.",
+      "California Gov. Gavin Newsom signed an executive order in September regarding AI oversight."
+    ],
+    "entities": {
+      "people": [
+        "Joe Carnahan",
+        "Will Smith",
+        "Martin Lawrence",
+        "Jerry Bruckheimer",
+        "David Fincher",
+        "Gavin Newsom"
+      ],
+      "titles": [
+        "Bad Boys 5",
+        "Bad Boys for Life",
+        "Bad Boys: Ride or Die",
+        "Top Gun 3",
+        "The Odyssey"
+      ]
+    },
+    "keywords": [
+      "Joe Carnahan Bad Boys 5",
+      "Bad Boys 5 artificial intelligence",
+      "Joe Carnahan Claude AI",
+      "Bad Boys franchise movie updates"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+        "caption": "Joe Carnahan Defends Using AI to Draft 'Bad Boys 5' in Record Time",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 00:18:58 +0000"
   }
 };
