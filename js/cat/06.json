@@ -1,6 +1,6 @@
 {
  "bucket": "06",
- "count": 80,
+ "count": 79,
  "titles": {
   "movie:10206": {
    "backdrop_path": "/qMf1MuY9u6BfBYTscEjWbIlWMrg.jpg",
@@ -2728,103 +2728,6 @@
    "type": "movie",
    "vote_average": 6.47,
    "vote_count": 930
-  },
-  "movie:1432706": {
-   "backdrop_path": "/lWVnUBYG7nIb84gxa3tSeP8CghA.jpg",
-   "budget": 0,
-   "cast": [
-    {
-     "c": "Julia",
-     "n": "Emmanuelle Lussier Martinez"
-    },
-    {
-     "c": "Randall",
-     "n": "Bill Rowat"
-    },
-    {
-     "c": "Father Thierry",
-     "n": "Mark Antony Krupa"
-    },
-    {
-     "c": "Evelyn",
-     "n": "Dawn Ford"
-    }
-   ],
-   "catalogue": true,
-   "catalogue_stage": 1,
-   "categories": [
-    "catalogue"
-   ],
-   "certification": "R",
-   "date_kind": "release",
-   "director": [
-    "Adam O'Brien"
-   ],
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "id": 1432706,
-   "industry": "world",
-   "origin_country": [
-    "CA",
-    "US"
-   ],
-   "original_language": "en",
-   "overview": "When a hospice nurse finds herself trapped with a dementia patient, she begins to suspect something else is wrong with the woman, something otherworldly, and must fight to survive the night.",
-   "popularity": 7.6719,
-   "poster_path": "/yQ3GeVsebrhOPIBhIdoSslbndEv.jpg",
-   "production_countries": [
-    "CA",
-    "US"
-   ],
-   "providers": [
-    {
-     "name": "Amazon Prime Video"
-    },
-    {
-     "name": "Amazon Prime Video with Ads"
-    }
-   ],
-   "providers_wtw": [
-    {
-     "kind": "flatrate",
-     "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-     "name": "Amazon Prime Video",
-     "region": "IN"
-    },
-    {
-     "kind": "flatrate",
-     "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
-     "name": "Amazon Prime Video with Ads",
-     "region": "IN"
-    },
-    {
-     "kind": "rent",
-     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-     "name": "Amazon Video",
-     "region": "IN"
-    }
-   ],
-   "published_at": "2026-11-14",
-   "release_date": "2026-03-06",
-   "revenue": 0,
-   "runtime": 84,
-   "source": "catalogue",
-   "spoken_languages": [
-    "en"
-   ],
-   "status": "Released",
-   "tagline": "Nothing stays buried forever.",
-   "title": "Bury the Devil",
-   "trailer": {
-    "key": "yHyzU7YMMIU",
-    "name": "Official Trailer",
-    "site": "YouTube"
-   },
-   "type": "movie",
-   "vote_average": 5.7,
-   "vote_count": 34
   },
   "movie:1517606": {
    "backdrop_path": "/wOkBd4oxrMjjrVczY0ycyH6FWr7.jpg",
