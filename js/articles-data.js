@@ -415368,5 +415368,393 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 21:45:12 GMT"
+  },
+  "vd64ii": {
+    "id": "vd64ii",
+    "type": "news",
+    "headline": "A Peek Inside Bimal Roy's 150-Year-Old Mumbai Residence Where His Son Lives with Sixteen Cats",
+    "dek": "Discover the 150-year-old Bandra bungalow of legendary filmmaker Bimal Roy, currently maintained by his son Joy Bimal Roy alongside sixteen cats and a dog.",
+    "body": [
+      {
+        "h": "Legacy of a Master Filmmaker",
+        "p": [
+          "Bimal Roy remains one of the most celebrated and iconic filmmakers in the history of Indian cinema. His visionary work continues to inspire generations of directors and cinephiles alike.",
+          "Film enthusiasts remember him fondly for directing timeless classics such as Do Bigha Zamin, Devdas, and Parineeta, which left an indelible mark on the cultural landscape."
+        ]
+      },
+      {
+        "h": "A Historic Sanctuary in Bandra",
+        "p": [
+          "Amidst a rapidly changing urban landscape in Mumbai where heritage bungalows are frequently replaced by modern apartment complexes, one unique property stands firmly rooted in the past.",
+          "Located in Bandra, this remarkable structure spans an impressive age of 150 years, serving as a physical archive that keeps the monumental cinematic legacy alive."
+        ]
+      },
+      {
+        "h": "Meet Joy Bimal Roy and His Pets",
+        "p": [
+          "The historic residence is currently inhabited by the filmmaker's son, Joy Bimal Roy, who shares the expansive space with a canine companion and a feline family of sixteen cats.",
+          "Joy frequently shares glimpses of his peaceful daily routine, his beloved pets, and the estate's charming environment through pictures and videos on social media platforms."
+        ]
+      },
+      {
+        "h": "Architectural Marvel and Interiors",
+        "p": [
+          "Known affectionately as the 'House of Joy', the property boasts magnificent high ceilings, weathered vintage walls, and exquisite wooden antique furniture collected over decades.",
+          "The premises also feature a serene garden complete with a distinctive green gazebo, transporting visitors instantly to a bygone era of elegance and tranquility."
+        ]
+      },
+      {
+        "h": "A Recent House Tour and Recognition",
+        "p": [
+          "Joy Bimal Roy recently offered a detailed digital tour of the dwelling to Humans of Bombay, granting viewers a rare glimpse into the unique interiors and distinct character of every room.",
+          "Further cementing its architectural value, Architectural Digest India listed this captivating residence among the top ten most beautiful homes in the country for August 2026."
+        ]
+      },
+      {
+        "h": "Tracing the Property's Timeline",
+        "p": [
+          "The estate's historical roots stretch far deeper than the Roy family connection, having originally belonged to Parsi families by the names of Papas and Katrak.",
+          "Bimal Roy acquired the property in the year 1962. Although the filmmaker and his wife Manobina Roy never personally resided here, the house eventually evolved into a treasured repository for family history."
+        ]
+      },
+      {
+        "h": "Preserving Family Memories",
+        "p": [
+          "Joy has spent the last 24 years living in the bungalow, gradually curating and refining the space to reflect his own artistic sensibilities and personal taste.",
+          "Today, the interiors safeguard invaluable remnants of the filmmaker's life, including vintage photographs, rare artworks, prestigious awards, and deeply personal memorabilia."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 150-year-old Bandra bungalow once acquired by legendary filmmaker Bimal Roy in 1962 is currently home to his son, Joy Bimal Roy, who lives there with sixteen cats and a dog.",
+          "Recently featured among the top ten most beautiful homes in India by Architectural Digest, the historic property preserves a rich collection of family memorabilia, antique furniture, and cinematic history."
+        ]
+      }
+    ],
+    "facts": [
+      "Bimal Roy directed Do Bigha Zamin, Devdas, and Parineeta.",
+      "The house in Bandra, Mumbai is 150 years old.",
+      "Joy Bimal Roy lives with 16 cats and a dog.",
+      "The property is known as 'House of Joy'.",
+      "Bimal Roy bought the house in 1962.",
+      "Joy Bimal Roy gave a house tour to Humans of Bombay.",
+      "Architectural Digest India included the home in India's 10 most beautiful homes for August 2026.",
+      "The house previously belonged to Parsi families named Papas and Katrak.",
+      "Bimal Roy and his wife Manobina Roy never actually lived in the house.",
+      "Joy has been living in the house for 24 years."
+    ],
+    "entities": {
+      "people": [
+        "Bimal Roy",
+        "Joy Bimal Roy",
+        "Manobina Roy"
+      ],
+      "titles": [
+        "Do Bigha Zamin",
+        "Devdas",
+        "Parineeta"
+      ]
+    },
+    "keywords": [
+      "Bimal Roy house",
+      "Joy Bimal Roy cats",
+      "Bandra 150 year old home",
+      "Bimal Roy home tour"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b154784345cb-bimal-roy-home-063114908-16x9.jpg",
+        "caption": "A Peek Inside Bimal Roy's 150-Year-Old Mumbai Residence Where His Son Lives with Sixteen Cats",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T23:52:13Z"
+  },
+  "5ulk34": {
+    "id": "5ulk34",
+    "type": "news",
+    "headline": "Director Brad Bird Sets Launch Date for New Sci-Fi Epic",
+    "dek": "Acclaimed filmmaker Brad Bird is preparing to release his long-awaited animated sci-fi feature Ray Gunn on Netflix next week.",
+    "body": [
+      {
+        "h": "An Anticipated Sci-Fi Arrival",
+        "p": [
+          "Audiences are preparing for the upcoming arrival of Ray Gunn, a massive new science-fiction project directed by acclaimed filmmaker Brad Bird. The production has spent years in development, becoming one of the more closely watched animated ventures on the horizon.",
+          "The project comes from a celebrated director whose previous work includes beloved classics like The Incredibles films, creating substantial anticipation among animation fans and general moviegoers alike as the launch date approaches."
+        ]
+      },
+      {
+        "h": "Netflix Gears Up for Global Release",
+        "p": [
+          "The streaming platform has officially scheduled the worldwide premiere of Ray Gunn for December 18, 2026. Viewers around the globe will be able to access the feature directly through the service on that day.",
+          "The timing places the streaming launch right at the end of the year, serving as a major year-end offering for the platform as it seeks to capture worldwide audiences during the busy holiday stretch."
+        ]
+      },
+      {
+        "h": "Facing Major Box Office Competition",
+        "p": [
+          "The release date places the streaming movie in direct competition with massive theatrical blockbusters. On the exact same day, high-profile features like Avengers: Doomsday and Dune: Part Three are scheduled to hit movie theaters.",
+          "Choosing to debut against such hefty theatrical competition indicates strong confidence from the platform regarding the appeal and potential performance of the upcoming sci-fi feature."
+        ]
+      },
+      {
+        "h": "Building on Platform Success",
+        "p": [
+          "The streaming service has previously demonstrated its ability to turn direct-to-platform movies into massive global cultural events. A notable recent example was the 2026 premiere of War Machine, a high-budget thriller starring Alan Ritchson.",
+          "That particular feature pulled in over 135 million views during its initial ninety days on the service, cementing its place among the top ten most-watched platform films in history and establishing strong momentum for future big-budget releases."
+        ]
+      },
+      {
+        "h": "Expanding Streaming Strategies",
+        "p": [
+          "While digital platforms have traditionally focused exclusively on home viewing, recent months have seen experiments with limited theatrical runs for select movies. This includes the recent release of Quentin Tarantino's The Further Mis-Adventures of Cliff Booth.",
+          "These evolving distribution strategies show how the streaming giant continues to experiment with bridging the gap between traditional cinema releases and home viewing options for major auteur-driven projects."
+        ]
+      },
+      {
+        "h": "The Creative Legacy of Brad Bird",
+        "p": [
+          "Director Brad Bird has built a legendary reputation through his past cinematic achievements, most notably capturing global audiences with his work on the iconic superhero franchise The Incredibles.",
+          "His distinct storytelling style and visual flair bring high expectations to this new venture, as followers of his career anticipate how his unique perspective will translate into a brand new science-fiction universe."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Brad Bird is launching his long-awaited sci-fi feature Ray Gunn globally on Netflix on December 18, 2026. The movie enters a crowded release window alongside major theatrical titles like Avengers: Doomsday and Dune: Part Three, building on the platform's history of high-profile genre projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Brad Bird is the director of Ray Gunn.",
+      "Ray Gunn premieres globally on Netflix on December 18, 2026.",
+      "Avengers: Doomsday and Dune: Part Three release in theaters on December 18, 2026.",
+      "War Machine earned over 135 million views in its first 90 days on Netflix.",
+      "Alan Ritchson starred in War Machine.",
+      "The Further Mis-Adventures of Cliff Booth is Quentin Tarantino's first film since 2019."
+    ],
+    "entities": {
+      "people": [
+        "Brad Bird",
+        "Alan Ritchson",
+        "Quentin Tarantino"
+      ],
+      "titles": [
+        "Ray Gunn",
+        "The Incredibles",
+        "War Machine",
+        "Reacher",
+        "The Further Mis-Adventures of Cliff Booth",
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Ray Gunn Netflix release date",
+      "Brad Bird Ray Gunn movie",
+      "War Machine Netflix views Alan Ritchson",
+      "Ray Gunn December 18 2026"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/netfilx-tv.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Director Brad Bird Sets Launch Date for New Sci-Fi Epic",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 23:45:12 GMT"
+  },
+  "8uknu1": {
+    "id": "8uknu1",
+    "type": "news",
+    "headline": "Jasmat Khan, Manganiyar Folk Singer and The Voice India Kids Contestant, Shot Dead at Jodhpur Wedding",
+    "dek": "Popular Rajasthani folk artist Jasmat Khan was tragically killed at a wedding in Jodhpur following a dispute over a song request and loud DJ music.",
+    "body": [
+      {
+        "h": "Tragic Incident at a Jodhpur Wedding",
+        "p": [
+          "A celebration turned into tragedy when Jasmat Khan, widely known as Jassu, was shot dead during a wedding performance in the Balesar area of Jodhpur. The Manganiyar folk singer was performing alongside his artist group when the horrific shooting took place.",
+          "According to police reports and accounts from the venue, the fatal incident occurred after midnight. The perpetrator, identified as Richhpal Singh, allegedly opened fire on the singer, resulting in his immediate death at the scene from a gunshot wound to the chest."
+        ]
+      },
+      {
+        "h": "Motive Behind the Fatal Shooting",
+        "p": [
+          "The confrontation began when a guest demanded a specific song and insisted that the folk musicians accompany the playing DJ system. As Jasmat attempted to perform alongside the recorded music, the loud audio made it exceedingly difficult for the acoustic artists to maintain their rhythm and timing.",
+          "When the singer politely requested the DJ to be turned off so the live performance could continue smoothly, the accused grew enraged. Following the objection, Richhpal Singh allegedly drew a weapon and shot the young musician before fleeing the location."
+        ]
+      },
+      {
+        "h": "Background of the Late Singer",
+        "p": [
+          "Jasmat Khan was a 25-year-old traditional folk musician belonging to the esteemed Manganiyar community from Hadwa village in the Barmer district. He possessed deep expertise in regional Rajasthani folk music, traditional Sufi kalam, and creative fusion tracks.",
+          "Beyond his vocal talents, Jassu was skilled at performing on various traditional instruments, including the morchang, khatral, and dholak. He earned national recognition during his childhood after participating in the popular reality television singing competition The Voice India Kids."
+        ]
+      },
+      {
+        "h": "Family and Personal Life",
+        "p": [
+          "The young musician came from a deeply musical family and was the younger brother of Moti Khan, a well-known folk artist who previously reached the finals of Indian Idol Junior 2. Jasmat was the primary financial provider for his household.",
+          "In a heartbreaking turn of events, the singer had tied the knot just two months prior to the incident and is survived by his grieving wife, leaving his family devastated by the sudden loss."
+        ]
+      },
+      {
+        "h": "Hostile Aftermath at the Venue",
+        "p": [
+          "The victim's uncle, Jamal Khan, detailed the terrifying ordeal that followed the shooting to law enforcement authorities. He stated that members of the host family aggressively prevented the terrified performance group from leaving the venue for nearly an hour.",
+          "During this time, the artists were allegedly threatened by hosts before they were finally able to transport the mortal remains of the deceased singer away from the area and toward Jodhpur."
+        ]
+      },
+      {
+        "h": "Public Outrage and Demands for Justice",
+        "p": [
+          "Following the attack, Jasmat's body was moved to the mortuary at MDH Hospital in Jodhpur. Grieving family members, local residents, and fellow musicians gathered outside the facility on Friday morning to protest as police arrived for the post-mortem examination.",
+          "The demonstrators firmly demanded the immediate arrest of the shooter, the groom, and the groom's father. Additionally, they called for official compensation of Rs 1 crore and a government job for a member of the victim's family, while local law enforcement assured them that all measures were being taken to capture the suspects."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Manganiyar folk singer Jasmat Khan was shot and killed at a wedding in Jodhpur after asking for loud DJ music to be turned off. The 25-year-old artist, known for his appearance on The Voice India Kids, leaves behind his recently wed wife as his family and fellow musicians demand justice and the arrest of the accused."
+        ]
+      }
+    ],
+    "facts": [
+      "Jasmat Khan was a 25-year-old Manganiyar folk singer from Rajasthan.",
+      "He was shot dead on December 10, 2026, during a wedding in the Balesar area of Jodhpur.",
+      "The accused in the shooting has been identified as Richhpal Singh.",
+      "Jasmat previously gained national recognition by participating in The Voice India Kids.",
+      "He was the younger brother of Indian Idol Junior 2 finalist Moti Khan.",
+      "The victim had gotten married just two months prior to the incident."
+    ],
+    "entities": {
+      "people": [
+        "Jasmat Khan",
+        "Richhpal Singh",
+        "Jamal Khan",
+        "Moti Khan"
+      ],
+      "titles": [
+        "The Voice India Kids",
+        "Indian Idol Junior 2"
+      ]
+    },
+    "keywords": [
+      "Jasmat Khan",
+      "Jasmat Khan Jodhpur wedding",
+      "Manganiyar folk singer shot dead",
+      "Richhpal Singh Jodhpur",
+      "The Voice India Kids Jasmat Khan"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156658202,thumbsize-239625,width-1280,height-720,resizemode-75/156658202.jpg",
+        "caption": "Jasmat Khan, Manganiyar Folk Singer and The Voice India Kids Contestant, Shot Dead at Jodhpur Wedding",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-12T23:52:13Z"
+  },
+  "1utkpbt": {
+    "id": "1utkpbt",
+    "type": "news",
+    "headline": "Good Partner 2 Smashes Personal Best With Episode 8 Ratings",
+    "dek": "The SBS drama continues its unstoppable streak, climbing to a remarkable 16.0 percent nationwide with its latest broadcast.",
+    "body": [
+      {
+        "h": "A New Milestone for the Hit Drama",
+        "p": [
+          "The popular television series Good Partner 2 has achieved another major milestone, setting a brand new personal best for the fourth consecutive episode. Viewership figures released by Nielsen Korea indicate that the eighth episode pulled in impressive numbers, capturing the attention of audiences across the nation.",
+          "The drama has steadily built momentum over recent weeks, solidifying its place as a must-watch program. Fans and casual viewers alike continue to tune in as the narrative develops, pushing the show to heights that few other current broadcasts are managing to reach."
+        ]
+      },
+      {
+        "h": "Breaking Down the Impressive Ratings",
+        "p": [
+          "According to Nielsen Korea data, episode 8 of Good Partner 2 pulled in a nationwide rating of 16.0 percent. Meanwhile, the numbers were even higher within the Seoul metropolitan area, where the show logged a solid 16.1 percent during its broadcast.",
+          "Furthermore, the episode experienced a dramatic peak of 18.4 percent at its highest point of viewership. This strong performance represents a noticeable 1.2 point increase compared to the 14.8 percent rating recorded by the previous seventh episode."
+        ]
+      },
+      {
+        "h": "Dominating the Weekly Television Landscape",
+        "p": [
+          "The impressive run of Good Partner 2 is not limited to mere percentage growth. The broadcast secured the number one position in its specific time slot across every available channel, leaving competing programs behind.",
+          "In addition to winning its immediate time slot, the series claimed the overall number one spot among all television programs airing throughout the entire week, demonstrating its massive and broad appeal."
+        ]
+      },
+      {
+        "h": "Strong Traction Among Key Demographics",
+        "p": [
+          "Beyond overall household figures, Good Partner 2 is also performing exceptionally well with the crucial 20 to 49 age demographic. This particular group of viewers averaged a solid 5.7 percent for the eighth episode.",
+          "Engagement remained intense throughout the broadcast, with the demographic ratings peaking at an impressive 6.46 percent, proving that the series commands strong loyalty among younger adult audiences."
+        ]
+      },
+      {
+        "h": "Dramatic Plot Developments Drive Engagement",
+        "p": [
+          "The record-breaking episode featured intense narrative twists that kept audiences glued to their screens. A central storyline focused on Kim Hye Yoon's character, who makes a devastating discovery about a figure she has long admired.",
+          "The character learns that this respected individual, portrayed by Kwon Hae Hyo, has been engaging in an affair. This emotional revelation added significant dramatic weight to the episode, directly fueling the intense viewer engagement and subsequent ratings surge."
+        ]
+      },
+      {
+        "h": "Consistent Growth Across the Season",
+        "p": [
+          "The trajectory of Good Partner 2 throughout its run highlights a remarkably steady upward trend. Following its premiere episode which started at 8.4 percent, the series experienced minor fluctuations before embarking on an unbroken climb.",
+          "From episode 3 onwards, the ratings have risen consistently, moving from 9.8 percent through 10.5 percent and 14.6 percent, culminating in the current series high of 16.0 percent."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Platform",
+        "p": [
+          "Viewers wishing to follow the ongoing narrative of Good Partner 2 can catch new episodes weekly. The series maintains a consistent broadcast schedule, airing on both Fridays and Saturdays.",
+          "The drama is broadcast through SBS, serving as a primary weekend fixture for K-drama fans tracking the unfolding legal and personal dramas depicted in the series."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Good Partner 2 broke its own viewership record for the fourth consecutive week, with episode 8 achieving a nationwide rating of 16.0 percent and ranking number one in its time slot and among all weekly programs. The episode featured a major plotline involving Kim Hye Yoon and Kwon Hae Hyo, contributing to a series high that also captured a peak rating of 18.4 percent."
+        ]
+      }
+    ],
+    "facts": [
+      "Good Partner 2 episode 8 aired on December 12, 2026.",
+      "Episode 8 recorded 16.0 percent nationwide.",
+      "Episode 8 recorded 16.1 percent in the Seoul metropolitan area.",
+      "Episode 8 peaked at 18.4 percent.",
+      "Episode 7 recorded 14.8 percent.",
+      "Viewers aged 20 to 49 averaged 5.7 percent with a peak of 6.46 percent.",
+      "Episode 1 premiere rating was 8.4 percent.",
+      "Episode 2 rating was 7.7 percent.",
+      "Episode 3 rating was 9.8 percent.",
+      "Episode 4 rating was 8.9 percent.",
+      "Episode 5 rating was 10.5 percent.",
+      "Episode 6 rating was 14.6 percent."
+    ],
+    "entities": {
+      "people": [
+        "Kim Hye Yoon",
+        "Kwon Hae Hyo"
+      ],
+      "titles": [
+        "Good Partner 2"
+      ]
+    },
+    "keywords": [
+      "Good Partner 2 episode 8 ratings",
+      "Good Partner 2 ratings record",
+      "Kim Hye Yoon Good Partner 2",
+      "Kwon Hae Hyo Good Partner 2",
+      "Good Partner 2 SBS drama"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/bvB21w_2d.jpg",
+        "caption": "Good Partner 2 Smashes Personal Best With Episode 8 Ratings",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 22:46:47 +0000"
   }
 };
