@@ -21,9 +21,29 @@ window.FA_OTT = {
         }
       ],
       "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2027-01-12",
+      "date_kind": "digital",
+      "id": 1505424,
+      "providers": [],
+      "type": "movie"
     }
   ],
   "now": [
+    {
+      "date": "2026-12-13",
+      "date_kind": "release",
+      "id": 1702318,
+      "providers": [
+        {
+          "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+          "name": "Pure Flix"
+        }
+      ],
+      "type": "movie"
+    },
     {
       "country": "US",
       "date": "2026-12-12",

@@ -415756,5 +415756,421 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 12 Dec 2026 22:46:47 +0000"
+  },
+  "1717zsk": {
+    "id": "1717zsk",
+    "type": "news",
+    "headline": "Madhuri Dixit Surprises Fans by Singing Khal Nayak Song at Subhash Ghai's 50-Year Celebration",
+    "dek": "Madhuri Dixit delighted attendees at filmmaker Subhash Ghai's 50 years in films celebration in Mumbai by unexpectedly taking the microphone to sing, while co-star Sanjay Dutt also took the stage to pay tribute.",
+    "body": [
+      {
+        "h": "An Unexpected Musical Moment",
+        "p": [
+          "A celebration of iconic cinema turned into a magical musical evening when Madhuri Dixit surprised everyone in attendance. The acclaimed actress took the microphone during a milestone event honoring filmmaker Subhash Ghai and delivered an impromptu vocal performance.",
+          "Rather than just celebrating from the audience, Dixit treated those present to a rendition of a classic tune. Her surprise singing offered a rare glimpse into a lesser-known talent that thrilled both the gathered crowd and fans watching online."
+        ]
+      },
+      {
+        "h": "Revisiting Khal Nayak",
+        "p": [
+          "The song chosen for the special moment was Palkhi Mein Hoke Sawar Chali Re from the 1993 film Khal Nayak. The original track was sung by Alka Yagnik and remains one of the most memorable pieces from the cult classic.",
+          "Dixit's performance instantly transported fans back to the 1990s, recreating the cinematic magic of the Subhash Ghai directorial. The unexpected throwback became one of the standout highlights of the entire evening."
+        ]
+      },
+      {
+        "h": "Subhash Ghai's Revelation",
+        "p": [
+          "The spontaneous performance happened after the filmmaker himself revealed Dixit's hidden talent to the audience. While speaking at the event, Ghai mentioned that the actress possessed several skills that people were still discovering, including being a good singer.",
+          "Inviting her onto the stage, the director handed her the microphone and requested her to sing a few lines. Dixit graciously obliged, turning a routine speech segment into an unforgettable interactive memory."
+        ]
+      },
+      {
+        "h": "Sanjay Dutt Joins the Festivities",
+        "p": [
+          "The nostalgia-filled evening featured another major star from the 1993 hit film. Sanjay Dutt was also present at the celebration and later took to the stage to perform the title track of Khal Nayak.",
+          "Dutt shared his appreciation for the filmmaker, acknowledging that while he was not someone who delivered long speeches or sang, he held deep respect for Ghai. He thanked the director for giving him major career opportunities in Vidhata and Khalnayak."
+        ]
+      },
+      {
+        "h": "Kya Zamaana Tha Musical Night",
+        "p": [
+          "The star-studded gathering was officially titled Kya Zamaana Tha: Subhash Ghai's Musical Legacy Reimagined by Mithoon. Held in Mumbai on December 11, the event celebrated the legendary director's extensive cinematic journey.",
+          "Music composer Mithoon presented fresh versions of iconic tracks from Ghai's filmography, including songs from Karz, Hero, Ram Lakhan, Khalnayak, Pardes, Taal, and Yaadein, accompanied by a 70-member live orchestra."
+        ]
+      },
+      {
+        "h": "Star-Studded Musical Lineup",
+        "p": [
+          "The grand musical evening brought together numerous notable playback singers and performers. Artists such as Anuradha Paudwal, Kavita Krishnamurti, Asees Kaur, Sukhwinder Singh, and Ila Arun lent their voices to the celebrations.",
+          "Additional performances featured Bhoomi Trivedi, Nakash Aziz, Shabbir Kumar, Abhay Jodhpurkar, Hansika Pareek, and Nitesh Aher, ensuring a rich auditory tribute to Ghai's cinematic milestones."
+        ]
+      },
+      {
+        "h": "Legacy and Future of Khal Nayak",
+        "p": [
+          "The celebration also brought renewed attention to the ongoing legacy of the Khal Nayak franchise. Earlier in April, Sanjay Dutt announced Khalnayak Returns, aiming to bring back the iconic character that defined the original film.",
+          "While reports have circulated about Salman Khan potentially joining the project as a police officer, Subhash Ghai clarified that it is still too early to confirm details. Ghai also noted that he will not be directing the upcoming sequel."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Madhuri Dixit surprised attendees at Subhash Ghai's 50 years in films celebration in Mumbai by singing a track from their 1993 film Khal Nayak. Co-star Sanjay Dutt also performed at the event, which featured musical tributes from various artists honoring the filmmaker's legacy."
+        ]
+      }
+    ],
+    "facts": [
+      "Madhuri Dixit sang Palkhi Mein Hoke Sawar Chali Re from Khal Nayak at Subhash Ghai's 50 years in films celebration.",
+      "The original song was sung by Alka Yagnik.",
+      "Khal Nayak was released in 1993.",
+      "The event was titled Kya Zamaana Tha: Subhash Ghai's Musical Legacy Reimagined by Mithoon and took place in Mumbai on December 11.",
+      "Sanjay Dutt announced Khalnayak Returns in April."
+    ],
+    "entities": {
+      "people": [
+        "Madhuri Dixit",
+        "Subhash Ghai",
+        "Sanjay Dutt",
+        "Alka Yagnik",
+        "Mithoon",
+        "Anuradha Paudwal",
+        "Kavita Krishnamurti",
+        "Asees Kaur",
+        "Sukhwinder Singh",
+        "Ila Arun",
+        "Bhoomi Trivedi",
+        "Nakash Aziz",
+        "Shabbir Kumar",
+        "Abhay Jodhpurkar",
+        "Hansika Pareek",
+        "Nitesh Aher",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Khal Nayak",
+        "Vidhata",
+        "Karz",
+        "Hero",
+        "Ram Lakhan",
+        "Pardes",
+        "Taal",
+        "Yaadein",
+        "Khalnayak Returns"
+      ]
+    },
+    "keywords": [
+      "Madhuri Dixit Khal Nayak",
+      "Subhash Ghai 50 years celebration",
+      "Sanjay Dutt Khalnayak Returns",
+      "Kya Zamaana Tha Mithoon"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156660877,thumbsize-172217,width-1280,height-720,resizemode-75/156660877.jpg",
+        "caption": "Madhuri Dixit Surprises Fans by Singing Khal Nayak Song at Subhash Ghai's 50-Year Celebration",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T00:52:11Z"
+  },
+  "781v91": {
+    "id": "781v91",
+    "type": "news",
+    "headline": "Rosé and Bruno Mars Hit 2.8 Billion Views on YouTube With APT.",
+    "dek": "The viral track APT. by BLACKPINK member Rosé and Bruno Mars continues its historic run on YouTube, becoming the fastest music video by a female artist to cross 2.8 billion views.",
+    "body": [
+      {
+        "h": "A Historic Milestone",
+        "p": [
+          "The massive musical collaboration between BLACKPINK member Rosé and global pop star Bruno Mars has reached another astonishing threshold on the internet. Early this morning, the official music video for their chart-dominating track officially cleared 2.8 billion views on YouTube. This achievement cements the ongoing dominance of the release across international digital platforms.",
+          "The rapid accumulation of views highlights the immense global appetite for the collaborative single. Fans from across the globe have repeatedly streamed the video since its debut, pushing it into rarefied air among the most-watched visual media products in the history of the platform."
+        ]
+      },
+      {
+        "h": "Release Timeline",
+        "p": [
+          "The viral track was initially launched for global audiences on October 18, 2024. The release occurred at 1 p.m. KST, instantly sparking a massive wave of engagement and online interaction that showed no signs of slowing down in the months and years that followed.",
+          "Calculating the exact timeframe from its launch date to its latest milestone, it took the video just over two years, one month, and twenty-four days to climb from its debut to the staggering 2.8 billion view count."
+        ]
+      },
+      {
+        "h": "Breaking Female and Asian Records",
+        "p": [
+          "With this newly minted benchmark, the track has shattered previous boundaries on YouTube. It now officially holds the title of the fastest music video by any female artist in the history of the platform to reach the 2.8 billion view mark.",
+          "In addition to claiming the record for female soloists and collaborations involving women, the visual has also captured the distinction of being the fastest music video by any Asian artist to achieve this monumental milestone."
+        ]
+      },
+      {
+        "h": "Global All-Time Standings",
+        "p": [
+          "Beyond gender and regional categories, the collaborative hit holds an elite position on the overall all-time leaderboards. It currently stands as the fourth fastest music video in YouTube history to hit the 2.8 billion view threshold.",
+          "This puts the track in extremely rare company alongside some of the biggest streaming phenomena of the past decade, demonstrating its unprecedented holding power in the modern digital music landscape."
+        ]
+      },
+      {
+        "h": "Elite Company on YouTube",
+        "p": [
+          "To put the achievement into perspective, the three music videos that surpassed 2.8 billion views faster overall are absolute cultural titans. The list of faster videos is led by Luis Fonsi featuring Daddy Yankee with Despacito.",
+          "The remaining tracks ahead of it on the all-time speed list are Ed Sheeran with Shape of You and Justin Bieber with Sorry, placing Rosé and Bruno Mars alongside some of the most streamed songs ever recorded."
+        ]
+      },
+      {
+        "h": "The Creative Forces Behind the Success",
+        "p": [
+          "The international triumph of the single relies heavily on the star power of its primary performers. Rosé, widely known as a core member of the legendary K-pop group BLACKPINK, blended her distinct vocal stylings seamlessly with the signature pop sensibilities of Bruno Mars.",
+          "Their combined star power created an infectious cultural moment that resonated far beyond traditional listening demographics, turning the accompanying music video into a repeating daily habit for millions of viewers worldwide."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The music video for APT. by BLACKPINK member Rosé and Bruno Mars crossed 2.8 billion views on YouTube just over two years, one month, and 24 days after its October 18, 2024 release. This feat makes it the fastest music video by any female or Asian artist to reach the milestone, as well as the fourth fastest overall behind Despacito, Shape of You, and Sorry."
+        ]
+      }
+    ],
+    "facts": [
+      "The music video for APT. surpassed 2.8 billion views on YouTube.",
+      "The song was originally released on October 18, 2024 at 1 p.m. KST.",
+      "It took the video just over two years, one month, and 24 days to achieve the feat.",
+      "APT. is the fastest music video by any female artist or Asian artist to surpass 2.8 billion views.",
+      "It is the fourth fastest music video to reach the milestone overall.",
+      "The three faster videos are Despacito by Luis Fonsi featuring Daddy Yankee, Shape of You by Ed Sheeran, and Sorry by Justin Bieber."
+    ],
+    "entities": {
+      "people": [
+        "Rosé",
+        "Bruno Mars",
+        "Luis Fonsi",
+        "Daddy Yankee",
+        "Ed Sheeran",
+        "Justin Bieber"
+      ],
+      "titles": [
+        "APT.",
+        "Despacito",
+        "Shape of You",
+        "Sorry"
+      ]
+    },
+    "keywords": [
+      "Rosé APT video",
+      "Bruno Mars APT",
+      "BLACKPINK Rosé YouTube record",
+      "APT 2.8 billion views"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/13093624/Rose.jpg",
+        "caption": "Rosé and Bruno Mars Hit 2.8 Billion Views on YouTube With APT.",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 00:49:28 +0000"
+  },
+  "hxzvu9": {
+    "id": "hxzvu9",
+    "type": "news",
+    "headline": "AICWA Fires Back at Mishi Khan Over Pakistani Netflix Series Ban Controversy",
+    "dek": "Cine body hits back after Pakistani actress Mishi Khan criticises its demand to block Jo Bachay Hain Sang Samait Lo in India, maintaining that it is unfazed by cross-border noise.",
+    "body": [
+      {
+        "h": "The Controversy Deepens",
+        "p": [
+          "The war of words between Pakistani actress Mishi Khan and the All Indian Cine Workers Association has escalated following a public clash over a prominent streaming project. The friction began when the cine body sought to block the release of a major cross-border television project within the country.",
+          "This latest development brings attention back to the complex intersection of entertainment policy, international tensions, and digital broadcasting platforms operating across multiple territories."
+        ]
+      },
+      {
+        "h": "Mishi Khan's Critique on Social Media",
+        "p": [
+          "Taking to Instagram, Mishi Khan released a video message expressing outrage at the association's formal letter addressed to Prime Minister Narendra Modi. She questioned the group's selective objections, pointing out that various ongoing domestic productions on the same platform feature explicit language and intense violence.",
+          "The actress accused the organisation of having a narrow mindset and taking issue with a Pakistani project achieving a global streaming milestone while ignoring other gritty content already accessible to viewers."
+        ]
+      },
+      {
+        "h": "AICWA's Firm Response",
+        "p": [
+          "The cine body did not take the remarks lying down and quickly issued a sharp reply through a post on X, formerly Twitter. Representatives made it clear that external criticism would not alter their protective stance toward domestic entertainment professionals.",
+          "The association emphasized that its primary duty remains centered on looking after the welfare of Indian artists, technicians, and local audiences, asserting that foreign commentators would not dictate its operational priorities."
+        ]
+      },
+      {
+        "h": "Origins of the Streaming Ban",
+        "p": [
+          "The dispute traces back to actions taken ahead of the global premiere of the series on December 4. AICWA president Suresh Shyamlal Gupta officially wrote to Prime Minister Narendra Modi urging authorities to keep the title off Indian screens.",
+          "Furthermore, the association appealed to Netflix India and other digital distributors to refrain from hosting Pakistani films, series, and musical content, citing prior government advisories and past anti-India statements by certain actors."
+        ]
+      },
+      {
+        "h": "Platform Compliance and Advisory",
+        "p": [
+          "In line with local regulatory frameworks and official communications, streaming platforms navigated the sensitive release carefully. Netflix had previously informed the Ministry of Information and Broadcasting about its compliance plans.",
+          "Consequently, the title was ultimately withheld from Indian subscribers, ensuring adherence to guidelines that govern content originating from across the border during periods of bilateral strain."
+        ]
+      },
+      {
+        "h": "About the Series and Its Star-Studded Cast",
+        "p": [
+          "Directed by Momina Duraid, the series is an adaptation of an Urdu novel written by Farhat Ishtiaq. The romantic drama explores themes of love, grief, and emotional healing spanning multiple countries and generations.",
+          "The production boasts an extensive ensemble cast featuring well-known performers such as Fawad Khan, Mahira Khan, Sanam Saeed, Hania Aamir, Ahad Raza Mir, Iqra Aziz, and Hamza Ali Abbasi."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pakistani actress Mishi Khan criticised the All Indian Cine Workers Association for lobbying against the streaming of Jo Bachay Hain Sang Samait Lo in India. In response, the cine body stated it was unafraid of the criticism and remained dedicated to protecting Indian artists and audiences. The series ultimately did not air in India following appeals by the association and adherence to regulatory advisories."
+        ]
+      }
+    ],
+    "facts": [
+      "Mishi Khan criticised AICWA for demanding a ban on Netflix's Jo Bachay Hain Sang Samait Lo in India.",
+      "AICWA wrote to Prime Minister Narendra Modi to stop the streaming of the show.",
+      "The series premiered globally on December 4.",
+      "AICWA president Suresh Shyamlal Gupta led the demand against the show.",
+      "The Ministry of Information and Broadcasting issued an advisory on May 8, 2025, regarding Pakistan-origin content on OTT platforms.",
+      "Jo Bachay Hain Sang Samait Lo is directed by Momina Duraid and adapted from Farhat Ishtiaq's novel.",
+      "The cast includes Fawad Khan, Mahira Khan, Sanam Saeed, Hania Aamir, Ahad Raza Mir, Iqra Aziz, and Hamza Ali Abbasi."
+    ],
+    "entities": {
+      "people": [
+        "Mishi Khan",
+        "Suresh Shyamlal Gupta",
+        "Narendra Modi",
+        "Momina Duraid",
+        "Farhat Ishtiaq",
+        "Fawad Khan",
+        "Mahira Khan",
+        "Sanam Saeed",
+        "Hania Aamir",
+        "Ahad Raza Mir",
+        "Iqra Aziz",
+        "Hamza Ali Abbasi"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Jo Bachay Hain Sang Samait Lo",
+      "Mishi Khan AICWA",
+      "AICWA Netflix Pakistan show",
+      "Fawad Khan Mahira Khan Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156661016,thumbsize-876417,width-1280,height-720,resizemode-75/156661016.jpg",
+        "caption": "AICWA Fires Back at Mishi Khan Over Pakistani Netflix Series Ban Controversy",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T00:52:11Z"
+  },
+  "s5m2tf": {
+    "id": "s5m2tf",
+    "type": "news",
+    "headline": "Star Wars Original 1977 Audio Mixes Confirmed to Return for Anniversary Theatrical Run",
+    "dek": "Sound designer Ben Burtt confirms that the upcoming theatrical re-release of A New Hope will feature the exact 1977 audio mixes without modern digital alterations.",
+    "body": [
+      {
+        "h": "The Golden Anniversary Plans",
+        "p": [
+          "In recognition of the half-century milestone of the iconic franchise, Lucasfilm and Disney have scheduled a heavily anticipated theatrical re-release for the original 1977 cinematic masterpiece. Fans of the pioneering space adventure will soon be able to experience the film back on the big screen in early 2027.",
+          "The upcoming screenings will utilize various premium formats, including Digital, 4DX, D-BOX, and notably IMAX 70mm, marking a historic first for the original picture on ultra-large screens."
+        ]
+      },
+      {
+        "h": "Preserving Original Audio Mixes",
+        "p": [
+          "Despite decades of digital upgrades and special edition alterations applied to the franchise over the years, the creative team has chosen to honor the authentic theatrical cut for this landmark anniversary. This dedication to preservation extends directly to the auditory experience provided to viewers.",
+          "Renowned sound designer Ben Burtt confirmed that both primary original mixes from the initial theatrical run will be utilized. Audiences will hear the authentic sounds exactly as they were experienced by moviegoers in the late seventies."
+        ]
+      },
+      {
+        "h": "No Modern Digital Restoration",
+        "p": [
+          "In an era where modern post-production tools allow creators to polish and alter historical media effortlessly, the decision to leave imperfections intact stands out. Burtt noted that the team avoided applying any new digital audio restoration techniques to fix historical flaws.",
+          "By refusing to add or remove elements from the historic tracks, the production aims to transport modern audiences directly into the raw, nostalgic atmosphere of how motion pictures were mixed during that decade."
+        ]
+      },
+      {
+        "h": "Classic Sound Design Details",
+        "p": [
+          "The forthcoming theatrical presentation will prominently feature all the celebrated acoustic elements that defined the blockbuster from day one. Iconic effects like the deep breathing of Darth Vader and the distinctive hum of lightsabers remain untouched.",
+          "These foundational audio elements helped establish a new standard for blockbuster cinema, showcasing groundbreaking techniques that earned critical acclaim upon the film's initial debut."
+        ]
+      },
+      {
+        "h": "Ben Burtt's Industry Legacy",
+        "p": [
+          "The success of the 1977 classic served as a major breakthrough for Ben Burtt, cementing his status as one of the most celebrated sound artists in the film industry. His innovative work on the project paved the way for legendary contributions to other cinematic classics.",
+          "Following his breakout success with the space epic, Burtt went on to shape the auditory landscapes of major franchises and acclaimed titles such as the Indiana Jones series, WALL-E, and E.T. the Extra-Terrestrial."
+        ]
+      },
+      {
+        "h": "Broader Anniversary Celebrations",
+        "p": [
+          "The return of the classic film to cinemas is just one component of a massive year-long celebration planned for the franchise throughout 2027. Special commemorative posters paying homage to the original 1977 artwork have also been revealed by the studio.",
+          "Additional commemorative events slated for the anniversary include a behind-the-scenes documentary titled The Hero Awakens, Ryan Gosling's space opera project Star Wars: Starfighter, and various limited-edition merchandise releases."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Lucasfilm and Disney are bringing the original 1977 version of A New Hope back to theaters on February 19, 2027, for its 50th anniversary in multiple formats including IMAX 70mm. Sound designer Ben Burtt confirmed that the screenings will feature the original six-track 70mm and monaural mixes without any modern digital audio restoration."
+        ]
+      }
+    ],
+    "facts": [
+      "Lucasfilm and Disney are releasing a newly restored version of A New Hope for its 50th anniversary.",
+      "The theatrical re-release is scheduled for February 19, 2027.",
+      "Screenings will be available in IMAX 70mm, Digital, 4DX, and D-BOX formats.",
+      "A new orchestral piece by John Williams will play before the film.",
+      "Ben Burtt confirmed that both the six-track 70mm mix and monaural mix from 1977 will return without added restoration.",
+      "The anniversary celebrations include a documentary titled The Hero Awakens and Star Wars: Starfighter starring Ryan Gosling."
+    ],
+    "entities": {
+      "people": [
+        "Ben Burtt",
+        "Joe Deckelmeier",
+        "John Williams",
+        "Ryan Gosling",
+        "George Lucas",
+        "Mark Hamill",
+        "Harrison Ford"
+      ],
+      "titles": [
+        "Star Wars",
+        "A New Hope",
+        "WALL-E",
+        "Indiana Jones",
+        "E.T. the Extra-Terrestrial",
+        "The Hero Awakens",
+        "Star Wars: Starfighter",
+        "Star Wars: Episode I - The Phantom Menace",
+        "Star Wars: Episode II - Attack of the Clones",
+        "Star Wars: Episode III - Revenge of the Sith",
+        "Solo: A Star Wars Story",
+        "Rogue One: A Star Wars Story",
+        "Star Wars: Episode V - The Empire Strikes Back",
+        "Star Wars: Episode VI - Return of the Jedi",
+        "Star Wars: Episode VII - The Force Awakens",
+        "Star Wars: Episode VIII - The Last Jedi",
+        "Star Wars: Episode IX - The Rise of Skywalker"
+      ]
+    },
+    "keywords": [
+      "Star Wars 50th anniversary re-release",
+      "Ben Burtt original 1977 audio mix",
+      "Star Wars A New Hope IMAX 2027",
+      "Star Wars The Hero Awakens documentary"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/05/harrison-ford-carrie-fisher-and-mark-hamill-in-a-new-hope.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Star Wars Original 1977 Audio Mixes Confirmed to Return for Anniversary Theatrical Run",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 00:31:25 GMT"
   }
 };
