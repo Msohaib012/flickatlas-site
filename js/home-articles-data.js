@@ -33,6 +33,199 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 13 Dec 2026 16:30:24 +0200"
   },
+  "1mjf2ib": {
+    "id": "1mjf2ib",
+    "type": "news",
+    "headline": "Netflix Officially Sets Release Date for Its Highly Anticipated Historical Drama Series Kennedy",
+    "dek": "Netflix has announced the official premiere date for its upcoming sweeping historical drama series Kennedy, exploring the complex legacy of America's most famous political dynasty.",
+    "entities": {
+      "people": [
+        "Denis Kimathi",
+        "William Shakespeare",
+        "Ryan Murphy",
+        "John F. Kennedy Jr.",
+        "Carolyn Bessette",
+        "Joshuah Melnick",
+        "Nick Robinson",
+        "Saura Lightfoot-Leon",
+        "Lydia Peckham",
+        "Charles Lindbergh",
+        "Michael Fassbender",
+        "Laura Donnelly",
+        "Sam Shaw",
+        "Jack Kennedy",
+        "Joe Kennedy Jr.",
+        "Kick Kennedy",
+        "Rosemary Kennedy",
+        "Joe Kennedy Sr.",
+        "Rose Kennedy"
+      ],
+      "titles": [
+        "The Crown",
+        "Succession",
+        "Yellowstone",
+        "The Kennedys",
+        "Jackie",
+        "Love Story",
+        "Kennedy",
+        "Stranger Things",
+        "Emily in Paris",
+        "Wednesday",
+        "Squid Game",
+        "Castle Rock"
+      ]
+    },
+    "keywords": [
+      "Kennedy Netflix series",
+      "Michael Fassbender Kennedy",
+      "Sam Shaw Kennedy show",
+      "Kennedy release date"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/joshuah-melnick-kennedy-netflix.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Officially Sets Release Date for Its Highly Anticipated Historical Drama Series Kennedy",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 13:45:12 GMT"
+  },
+  "atcr48": {
+    "id": "atcr48",
+    "type": "news",
+    "headline": "Keerthy Suresh's Sathyavan Savithiri Sets ZEE5 Digital Premiere Date",
+    "dek": "The Tamil courtroom drama Sathyavan Savithiri starring Keerthy Suresh and Mysskin is making its transition to digital streaming after concluding its theatrical run.",
+    "entities": {
+      "people": [
+        "Keerthy Suresh",
+        "Mysskin",
+        "Charukesh",
+        "Bala Saravanan",
+        "Praveen S. Vijaay",
+        "Sam CS"
+      ],
+      "titles": [
+        "Sathyavan Savithiri",
+        "Dorothy",
+        "Revolver Rita"
+      ]
+    },
+    "keywords": [
+      "Sathyavan Savithiri",
+      "Keerthy Suresh Sathyavan Savithiri",
+      "Sathyavan Savithiri ZEE5",
+      "Praveen S Vijaay"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029081.jpg",
+        "caption": "Keerthy Suresh's Sathyavan Savithiri Sets ZEE5 Digital Premiere Date",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 13:31:43 +0000"
+  },
+  "pc40au": {
+    "id": "pc40au",
+    "type": "news",
+    "headline": "Harlan Coben's Riveting Mystery Series The Innocent Continues to Captivate Audiences",
+    "dek": "Exploring the gripping Spanish Netflix adaptation of Harlan Coben's acclaimed novel, featuring complex characters, shifting perspectives, and shocking narrative twists.",
+    "entities": {
+      "people": [
+        "Harlan Coben",
+        "Oriol Paulo",
+        "Mario Casas",
+        "Aura Garrido",
+        "Alexandra Jiménez",
+        "Juana Acosta"
+      ],
+      "titles": [
+        "The Innocent"
+      ]
+    },
+    "keywords": [
+      "The Innocent Netflix series",
+      "Harlan Coben adaptation",
+      "Mario Casas The Innocent",
+      "Oriol Paulo mystery thriller"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/the-innocent-mario-casas-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Harlan Coben's Riveting Mystery Series The Innocent Continues to Captivate Audiences",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 12:57:12 GMT"
+  },
+  "qu5xlz": {
+    "id": "qu5xlz",
+    "type": "news",
+    "headline": "Classic Legal Drama To Kill a Mockingbird Returning to Theaters for 65th Anniversary",
+    "dek": "Fathom Entertainment has announced that the 1962 cinematic masterpiece will head back to the big screen in 4K as part of its Big Screen Classics series.",
+    "entities": {
+      "people": [
+        "Ryan O'Rourke",
+        "Mike Flanagan",
+        "Markiplier",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Leonard Maltin",
+        "Harper Lee",
+        "Atticus Finch",
+        "Gregory Peck",
+        "Mary Badham",
+        "Phillip Alford",
+        "Tom Robinson",
+        "Brock Peters",
+        "Robert Mulligan",
+        "Horton Foote",
+        "Robert Duvall",
+        "Boo Radley",
+        "David Lean",
+        "Jason Brenek"
+      ],
+      "titles": [
+        "Futurama",
+        "Elsbeth",
+        "Night Court",
+        "Spider-Man: Brand New Day",
+        "The Odyssey",
+        "Toy Story 5",
+        "The Super Mario Galaxy Movie",
+        "Michael",
+        "Project Hail Mary",
+        "Iron Lung",
+        "Obsession",
+        "Backrooms",
+        "You Can See Everything",
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "Casablanca",
+        "Singin' in the Rain",
+        "The Godfather",
+        "Star Trek II: The Wrath of Khan",
+        "Bonnie and Clyde",
+        "To Kill a Mockingbird",
+        "Lawrence of Arabia",
+        "Poltergeist"
+      ]
+    },
+    "keywords": [
+      "To Kill a Mockingbird Fathom events",
+      "To Kill a Mockingbird 65th anniversary",
+      "To Kill a Mockingbird 4K theaters",
+      "Gregory Peck To Kill a Mockingbird"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/to-kill-a-mockingbird-paul-fix-as-judge-john-taylor.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Classic Legal Drama To Kill a Mockingbird Returning to Theaters for 65th Anniversary",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 12:00:12 GMT"
+  },
   "1sbfp28": {
     "id": "1sbfp28",
     "type": "news",
@@ -4813,138 +5006,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-12T12:07:15+05:30"
-  },
-  "1q0sf5k": {
-    "id": "1q0sf5k",
-    "type": "news",
-    "headline": "Ramayana Box Office: Ranbir Kapoor and Yash’s Epic Crosses Rs 1039 Crore in 37 Days",
-    "dek": "Ramayana: Part 1 maintains a steady momentum as it steps into its sixth week, registering solid collections across domestic markets.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Yash",
-        "Sai Pallavi"
-      ],
-      "titles": [
-        "Ramayana: Part 1",
-        "Ramayana",
-        "Dhurandhar: The Revenge",
-        "Dhurandhar 2"
-      ]
-    },
-    "keywords": [
-      "Ramayana Box Office",
-      "Ranbir Kapoor Yash Ramayana",
-      "Ramayana 37 days collection",
-      "Ramayana Part 1 box office"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2026-12/295814136_209009924_ramayana-_1_.webp",
-        "caption": "Ramayana Box Office: Ranbir Kapoor and Yash’s Epic Crosses Rs 1039 Crore in 37 Days",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Sat, 12 Dec 2026 11:01:02 +0530"
-  },
-  "7q7glp": {
-    "id": "7q7glp",
-    "type": "news",
-    "headline": "Brandon Sanderson's Elantris Officially Returns In 2028 With New Sourcebook",
-    "dek": "Brotherwise Games has announced the Elantris Sourcebook for Brandon Sanderson's Cosmere Roleplaying Game, slated for a Q4 2028 release.",
-    "entities": {
-      "people": [
-        "Brandon Sanderson",
-        "Nicholas Becher",
-        "Andrew Fischer",
-        "Michael Whelan"
-      ],
-      "titles": [
-        "Elantris",
-        "Mistborn",
-        "The Stormlight Archive",
-        "The Emperor's Soul",
-        "Worldhopper Handbook",
-        "Elantris Sourcebook",
-        "Cosmere Roleplaying Game"
-      ]
-    },
-    "keywords": [
-      "Elantris Sourcebook",
-      "Brandon Sanderson Cosmere RPG",
-      "Brotherwise Games",
-      "Dragonsteel Nexus 2026"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sanderson-elantris-cover.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Brandon Sanderson's Elantris Officially Returns In 2028 With New Sourcebook",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sat, 12 Dec 2026 05:00:18 GMT"
-  },
-  "gqe0mr": {
-    "id": "gqe0mr",
-    "type": "news",
-    "headline": "Eetha Box Office Tracking: Day 9 Collections And First Week Trends",
-    "dek": "An overview of the box office performance, theater occupancy rates, and overall earnings for the film Eetha through its first nine days in theaters.",
-    "entities": {
-      "people": [
-        "Ankur Baruah"
-      ],
-      "titles": [
-        "Eetha"
-      ]
-    },
-    "keywords": [
-      "Eetha box office collection",
-      "Eetha day 9 collection",
-      "Eetha earnings",
-      "Eetha occupancy report"
-    ],
-    "images": [
-      {
-        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrmcCpoNpXPmj_K4t_PvbK3tCr9s2eA4o2QO-8cV7B1baGwoeZbW61A65EISpjBbGMX5uH7EiQXlHHFdYUnoat3Z-k9MBFDj_VMomjl1vZdk95zwroa33WjrvmdZGoxv8gc0etqghKWU6hb5xwVhHKhDhe2POM6TBD6xbLpWcR5-OBq8pCEYthQFAPkos/w1600/Eetha-day-9-box-office-collection.jpg",
-        "caption": "Eetha Box Office Tracking: Day 9 Collections And First Week Trends",
-        "source": "AddaToday"
-      }
-    ],
-    "published": "2026-12-12T10:27:59.061+05:30"
-  },
-  "1edivt3": {
-    "id": "1edivt3",
-    "type": "news",
-    "headline": "The Traitors Returns for Series Five with New Trailer and Festive Teaser Ahead of January Premiere",
-    "dek": "The hit BBC reality competition is heading back to the Scottish Highlands on New Year's Day, bringing fresh episodes, companion shows, and a major format change.",
-    "entities": {
-      "people": [
-        "Claudia Winkleman",
-        "Ed Gamble",
-        "Alex Doyle",
-        "Romesh Ranganathan",
-        "Sebastian 'Bash' Croft",
-        "Rachel Duffy",
-        "Stephen Libby",
-        "Fiona Hughes",
-        "Stephen Lambert"
-      ],
-      "titles": [
-        "The Traitors",
-        "Celebrity Traitors",
-        "The Traitors: Uncloaked",
-        "Traitor or Faithful? Claudia Decides",
-        "The Traitors: The Recruitment Tapes"
-      ]
-    },
-    "keywords": [
-      "The Traitors series five",
-      "Claudia Winkleman",
-      "The Traitors trailer New Years Day",
-      "Ardross Castle BBC"
-    ],
-    "images": [],
-    "published": "2026-12-12T04:51:50Z"
   },
   "15zyj89": {
     "id": "15zyj89",
