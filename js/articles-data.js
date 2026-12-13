@@ -417000,5 +417000,418 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 02:30:17 GMT"
+  },
+  "1msiy6p": {
+    "id": "1msiy6p",
+    "type": "news",
+    "headline": "Jo Bachay Hain Sang Samait Lo Barred From Streaming in India Following AICWA Appeal",
+    "dek": "The All Indian Cine Workers Association has thanked Prime Minister Narendra Modi and the Indian government after Netflix's Pakistani series Jo Bachay Hain Sang Samait Lo was blocked from releasing in the country.",
+    "body": [
+      {
+        "h": "Streaming Block Imposed in India",
+        "p": [
+          "The All Indian Cine Workers Association successfully halted the release of a high-profile foreign production within Indian borders. The organization confirmed that the streaming of the Pakistani project on digital platforms has been restricted following formal representations made to the national leadership.",
+          "Trade bodies had previously raised strong objections regarding the availability of the show to domestic audiences. The intervention ultimately led to official measures preventing the platform from broadcasting the title in the region."
+        ]
+      },
+      {
+        "h": "Gratitude Expressed to Prime Minister Narendra Modi",
+        "p": [
+          "Leadership from the trade association publicly acknowledged the decisive action taken by the central administration. A formal statement issued on social media expressed deep appreciation to Prime Minister Narendra Modi and the Government of India for respecting local sentiments.",
+          "The association emphasized that the administration's response aligned directly with the feelings of the nation regarding foreign media broadcasting within the domestic market."
+        ]
+      },
+      {
+        "h": "Stance on Domestic Interests and Foreign Critics",
+        "p": [
+          "In their public statements, the union addressed negative commentary originating from across the border with a firm tone. Representatives stated that the organization remains completely unfazed by external criticism and prioritizes domestic professionals above all else.",
+          "The overarching mission of the group was highlighted as safeguarding the livelihoods of local artists, technicians, and workers. Officials reinforced the principle that digital platforms profiting from local viewers must demonstrate due regard for national sentiment."
+        ]
+      },
+      {
+        "h": "Cast and Production Background",
+        "p": [
+          "The restricted title is an adaptation of a literary work authored by Farhat Ishtiaq. The production holds the distinction of being a prominent Pakistan-themed streaming venture for the service provider.",
+          "The ensemble lineup features several well-known performers from across the border, including prominent figures such as Fawad Khan, Mahira Khan, and Hania Aamir, which generated significant early attention prior to the broadcast restrictions."
+        ]
+      },
+      {
+        "h": "Historical Context of Cross-Border Tensions",
+        "p": [
+          "Disputes concerning artistic collaborations across the border have a documented history marked by heightened friction during major geopolitical events. Previous security incidents have regularly triggered strict calls for boycotts from domestic industry associations.",
+          "Milestones such as the 2016 Uri incident, the 2019 Pulwama event, and the April 2025 Pahalgam incident have consistently intensified demands from trade unions like AICWA and FWICE to restrict foreign artists and media productions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The All Indian Cine Workers Association successfully urged the Indian government to block the streaming of the Pakistani series Jo Bachay Hain Sang Samait Lo. The organization subsequently thanked Prime Minister Narendra Modi for addressing domestic sentiments regarding foreign entertainment content."
+        ]
+      }
+    ],
+    "facts": [
+      "The All Indian Cine Workers Association thanked Prime Minister Narendra Modi and the Government of India.",
+      "Jo Bachay Hain Sang Samait Lo is a Netflix Pakistani series starring Fawad Khan, Mahira Khan, and Hania Aamir.",
+      "The series is based on Farhat Ishtiaq's Urdu novel of the same name.",
+      "Security flashpoints mentioned include the 2016 Uri attack, the 2019 Pulwama attack, and the April 2025 Pahalgam attack."
+    ],
+    "entities": {
+      "people": [
+        "Fawad Khan",
+        "Mahira Khan",
+        "Hania Aamir",
+        "Narendra Modi",
+        "Farhat Ishtiaq"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Jo Bachay Hain Sang Samait Lo",
+      "Fawad Khan Mahira Khan",
+      "AICWA Netflix India",
+      "Jo Bachay Hain Sang Samait Lo banned"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/26/7769-jo-bachay-hai-sang-samait-lo.png",
+        "caption": "Jo Bachay Hain Sang Samait Lo Barred From Streaming in India Following AICWA Appeal",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T03:51:47Z"
+  },
+  "17lfklt": {
+    "id": "17lfklt",
+    "type": "news",
+    "headline": "JK Rowling Announces She Will Skip the Premiere of the New Harry Potter Television Series",
+    "dek": "The author behind the beloved book series revealed she will not walk the red carpet for the upcoming television adaptation launch, citing personal reasons and a general dislike for high-profile industry events.",
+    "body": [
+      {
+        "h": "Author Opts Out of Major Television Premiere",
+        "p": [
+          "The creative mind behind the world of wizardry has officially confirmed her absence from the upcoming launch event for the brand-new television adaptation. While the author has historically made appearances at major cinematic adaptations of her literary works, she decided to step back from this specific debut.",
+          "The announcement came directly through her social media channels on a Friday, where she offered her best wishes to everyone participating in the ambitious new small-screen project."
+        ]
+      },
+      {
+        "h": "Clarifying the Reasons Behind the Absence",
+        "p": [
+          "Following widespread media attention regarding her missing presence, the writer returned to social media the following day to clear up any confusion. She noted that personal family commitments and a personal dislike for red carpet environments contributed to her decision.",
+          "Despite skipping the festivities, she expressed genuine enthusiasm for the episodic project and stated her hope that audiences will embrace the new adaptation with the same passion she feels for it."
+        ]
+      },
+      {
+        "h": "Addressing Online Commentary and Backlash",
+        "p": [
+          "During her statements, the author also touched upon ongoing public discourse and criticisms directed at her. She added a touch of dark humor regarding critics who frequently forecast negative outcomes for her career.",
+          "Her remarks acknowledged the heavy public scrutiny she often faces across digital platforms, demonstrating her awareness of the polarized reactions surrounding her name in recent years."
+        ]
+      },
+      {
+        "h": "Past Red Carpet Appearances",
+        "p": [
+          "Prior to this decision, the creator's most recent major red carpet appearance took place in the year 2022. At that time, she attended the high-profile London opening for the cinematic feature release within her extended magical universe.",
+          "Her gradual withdrawal from high-profile public gatherings marks a notable shift from her routine during the height of the original feature film releases."
+        ]
+      },
+      {
+        "h": "Recent Controversies and Protests",
+        "p": [
+          "The author's public profile continues to be heavily influenced by her vocal stances on transgender rights, which she opposes. These controversial viewpoints have consistently sparked intense public debate and vocal opposition.",
+          "Just a month prior to the television premiere announcement, transgender rights advocates organized protests outside the grand opening of a new themed retail establishment in London."
+        ]
+      },
+      {
+        "h": "Context Within the Franchise",
+        "p": [
+          "The upcoming episodic adaptation has faced its own unique set of discussions intersecting with the author's public controversies. Behind-the-scenes glimpses from the production have occasionally highlighted the cultural tensions surrounding the brand.",
+          "Even as the creative universe expands onto television screens, the real-world friction involving its creator remains a persistent backdrop for the franchise."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "JK Rowling announced she will not attend the upcoming premiere of the new Harry Potter television series due to family commitments and a dislike for red carpet events. The author, who last walked a red carpet in 2022, also addressed ongoing backlash related to her controversial views on trans rights, which recently sparked protests at a London store opening."
+        ]
+      }
+    ],
+    "facts": [
+      "JK Rowling is 61 years old.",
+      "JK Rowling posted on Twitter/X on Friday, December 11, 2026.",
+      "JK Rowling posted a second explanation on Saturday, December 12, 2026.",
+      "JK Rowling last attended a red carpet at the London premiere for Fantastic Beasts: The Secrets of Dumbledore in 2022.",
+      "Trans rights supporters protested at the opening of the new Harry Potter store in London last month."
+    ],
+    "entities": {
+      "people": [
+        "JK Rowling"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Philosopher Stone",
+        "Fantastic Beasts: The Secrets of Dumbledore"
+      ]
+    },
+    "keywords": [
+      "JK Rowling Harry Potter TV show premiere",
+      "JK Rowling skipping Harry Potter premiere",
+      "Harry Potter TV series adaptation",
+      "JK Rowling Fantastic Beasts London premiere"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/jk-premiere.jpg",
+        "caption": "JK Rowling Announces She Will Skip the Premiere of the New Harry Potter Television Series",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 01:28:22 +0000"
+  },
+  "7rqee6": {
+    "id": "7rqee6",
+    "type": "news",
+    "headline": "Avengers: Doomsday Grosses Rs 183.42 Cr in India Advance Booking With Four Days Left",
+    "dek": "Robert Downey Jr, Chris Evans, and Chris Hemsworth's upcoming Marvel Cinematic Universe film has sold 38.41 lakh tickets in advance bookings across India.",
+    "body": [
+      {
+        "h": "Massive Advance Booking Response",
+        "p": [
+          "The highly anticipated Marvel Cinematic Universe release 'Avengers: Doomsday' has created an enormous wave of excitement across India's ticket-booking landscape. With four full days remaining before its official theatrical debut, the film has already crossed an impressive milestone in advance sales.",
+          "Data compiled from ticketing platforms indicates that total gross collections have touched Rs 183.42 crore. This staggering figure reflects high audience enthusiasm for the upcoming superhero spectacle."
+        ]
+      },
+      {
+        "h": "Breakdown of Ticket Sales and Occupancy",
+        "p": [
+          "When analyzing the numbers further, the production has successfully sold approximately 38.41 lakh tickets nationwide, inclusive of block bookings. Even when removing blocked seats from the calculation, the advance gross comfortably stands at Rs 163.39 crore alongside 34.09 lakh sold tickets.",
+          "Market trackers like Sacnilk note that screenings have been secured across 49,882 shows spanning 556 cities. Out of these, 1,303 entries are listed as housefull, with 497 shows completely sold out and an overall occupancy rate resting at 28 percent."
+        ]
+      },
+      {
+        "h": "Opening Day Dominates Sales",
+        "p": [
+          "A major share of the pre-release revenue is being driven by the opening day itself. Scheduled for December 17 in India, the first day alone accounts for Rs 80.15 crore in gross bookings including blocked seats, or Rs 73.62 crore without them.",
+          "This initial day has already moved 17.57 lakh tickets across 16,599 shows, driving an occupancy rate of 39 percent. Meanwhile, subsequent days have also recorded strong traction with Friday, Saturday, and Sunday pulling in heavy pre-sales."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance Breakdown",
+        "p": [
+          "The English version of the movie has emerged as the definitive leader in the Indian advance booking market. It single-handedly accounts for Rs 127.33 crore, which translates to roughly 69 percent of all total pre-release collections.",
+          "Regional dubs are also making a notable impact. The Hindi version follows as the second-largest contributor with Rs 41.87 crore, while Tamil and Telugu screenings have brought in Rs 8.55 crore and Rs 5.67 crore respectively."
+        ]
+      },
+      {
+        "h": "Expanding Show Counts and Screen Availability",
+        "p": [
+          "Exhibitors across the country have continuously expanded their screen allocations to match the overwhelming demand. The total number of shows on sale grew from 45,364 to 49,882 following a recent surge in buyer activity.",
+          "This ongoing expansion in screen count aligns directly with the steady rise in ticket sales and gross earnings, pointing to a potentially historic box office opening run."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Cinematic Universe Context",
+        "p": [
+          "Directed by Anthony Russo and Joe Russo, 'Avengers: Doomsday' serves as a crucial installment in Phase Six of the Marvel Cinematic Universe. The plot unites heroes from various franchises including the Avengers, Wakandans, Fantastic Four, and X-Men.",
+          "The massive ensemble cast features returning favorites such as Robert Downey Jr. as Doctor Doom, alongside Chris Evans, Chris Hemsworth, Anthony Mackie, Paul Rudd, and many others, alongside the newly introduced Fantastic Four and classic X-Men actors."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "'Avengers: Doomsday' has sold 38.41 lakh tickets and grossed Rs 183.42 crore in India through advance bookings with four days left until release. The English version leads the collection figures, while the opening day alone accounts for over Rs 80 crore across thousands of shows."
+        ]
+      }
+    ],
+    "facts": [
+      "Gross collections reached Rs 183.42 cr with four days remaining before release",
+      "Sold approximately 38.41 lakh tickets across the country",
+      "Advance gross stands at Rs 163.39 cr excluding blocked seats, with 34.09 lakh tickets sold",
+      "Secured bookings across 49,882 shows in 556 cities",
+      "Includes 1,303 housefull entries with 497 shows completely sold out",
+      "Overall occupancy currently stands at 28 percent",
+      "Opening day December 17 release date generated Rs 80.15 cr in gross bookings",
+      "English version accounts for Rs 127.33 cr representing 69 percent of total bookings",
+      "Hindi version follows with Rs 41.87 cr contributing 23 percent",
+      "Tamil screenings generated Rs 8.55 cr",
+      "Telugu version added Rs 5.67 cr",
+      "Directed by Anthony Russo and Joe Russo",
+      "Scheduled to release in the United States on December 18, 2026",
+      "Premiere at the Intuit Dome in Los Angeles on December 14"
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Anthony Russo",
+        "Joe Russo",
+        "Anthony Mackie",
+        "Paul Rudd",
+        "Simu Liu",
+        "Tom Hiddleston",
+        "Hayley Atwell",
+        "Letitia Wright",
+        "Sebastian Stan",
+        "Florence Pugh",
+        "Wyatt Russell",
+        "David Harbour",
+        "Lewis Pullman",
+        "Danny Ramirez",
+        "Kathryn Newton",
+        "Winston Duke",
+        "Tenoch Huerta Mej2a",
+        "Mabel Cadena",
+        "Hailee Steinfeld",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Joseph Quinn",
+        "Ebon Moss-Bachrach",
+        "Patrick Stewart",
+        "Ian McKellen",
+        "Kelsey Grammer",
+        "Alan Cumming",
+        "Rebecca Romijn",
+        "James Marsden",
+        "Channing Tatum"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Fantastic Four"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday box office India",
+      "Robert Downey Jr Doctor Doom film",
+      "Avengers Doomsday ticket sales"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136692436,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Avengers: Doomsday Grosses Rs 183.42 Cr in India Advance Booking With Four Days Left",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T06:42:31+05:30"
+  },
+  "9vxkq9": {
+    "id": "9vxkq9",
+    "type": "news",
+    "headline": "Kevin Feige Addresses Miles Morales Mystery For Avengers Doomsday",
+    "dek": "Marvel Studios president Kevin Feige clears up speculation regarding the appearance of Miles Morales in Avengers: Doomsday.",
+    "body": [
+      {
+        "h": "Addressing The Spider-Man Mystery",
+        "p": [
+          "Marvel Studios president Kevin Feige has directly responded to a major narrative mystery surrounding the upcoming blockbuster Avengers: Doomsday and its missing Spider-Man connections. While the movie features a massive, sprawling ensemble cast anchored by Robert Downey Jr. as Doctor Doom, several notable heroes are visibly absent from the initial lineup. Among these is Tom Holland’s Peter Parker, whose whereabouts were last teased in the post-credits scene of Spider-Man: Brand New Day as being mysteriously back in outer space.",
+          "Beyond Tom Holland's character, fans have naturally wondered whether other iterations of the wall-crawler might cross over into the live-action event. Specifically, speculation ran high regarding whether a live-action version of Miles Morales would make his long-awaited debut in Avengers: Doomsday. This ongoing curiosity prompted direct questions during media appearances as enthusiasts combed through every detail for hints about the film's roster."
+        ]
+      },
+      {
+        "h": "Kevin Feige On Miles Morales In Doomsday",
+        "p": [
+          "During a recent appearance on Kai Cenat Live's Avengers: Doomsday-focused livestream, Kevin Feige was directly asked whether a live-action version of Miles Morales would pop up in the upcoming Marvel feature. Feige’s definitive answer indicated that this crossover will not happen in the upcoming film. Instead, the Marvel executive pointed fans toward the animated space, noting that next summer's release will serve as the character's immediate home.",
+          "Elaborating on where the audience can expect to see the hero next, Feige directed attention toward the animated trilogy. He asked the livestream audience if they had seen the trailer for the new Spider-Verse movie, confirming that is precisely where Miles will appear next while expressing his own excitement to watch the film."
+        ]
+      },
+      {
+        "h": "The Journey Of Miles Morales",
+        "p": [
+          "Miles Morales was originally introduced to comic readers in Ultimate Fallout #4, published seven years after his creation by Brian Michael Bendis and Sara Pichelli. The character's mainstream popularity skyrocketed following his role as the main protagonist in 2018’s acclaimed animated feature Spider-Man: Into the Spider-Verse. Sony Pictures had already begun developing a sequel prior to the wide release of that critically and commercially successful first installment.",
+          "The continuation, Across the Spider-Verse, followed in 2023, while the upcoming Beyond the Spider-Verse is scheduled to wrap up the acclaimed trilogy in June 2027. Voice actor Shameik Moore voices the main iteration of Miles across these animated projects, cementing the character's cinematic footprint outside of the live-action Marvel Cinematic Universe."
+        ]
+      },
+      {
+        "h": "MCU Future And Past Teases",
+        "p": [
+          "Back in July 2026, Kevin Feige publicly stated that there are indeed plans to incorporate Miles into the live-action Marvel Cinematic Universe, though that development would not occur until after the conclusion of the broader Spider-Verse saga. Combined with his latest livestream comments, it remains clear-cut that Miles Morales will not feature in Avengers: Doomsday when it arrives in theaters.",
+          "However, because Avengers: Secret Wars is slated for release in December 2027, arriving just six months after Beyond the Spider-Verse, an opening potentially remains for Miles to eventually enter the MCU before the conclusion of the Multiverse Saga. The character's existence in this franchise was previously established during Spider-Man: Homecoming when Donald Glover’s Aaron Pierce mentioned having a nephew, and was further alluded to in Spider-Man: No Way Home by Jamie Foxx’s Electro."
+        ]
+      },
+      {
+        "h": "Context Of Avengers Doomsday",
+        "p": [
+          "Serving as the penultimate movie of the MCU’s Phase Six, Avengers: Doomsday revolves around Doctor Doom hatching a mysterious plan that poses an existential threat to the entire multiverse. This impending catastrophe forces the Avengers, New Avengers, and Wakandans from Earth-616 to join forces with Earth-828’s Fantastic Four and Earth-10005’s X-Men to combat him.",
+          "Alongside his presumed absence in Doomsday, it also remains unconfirmed whether Tom Holland will make an appearance in the subsequent Avengers: Secret Wars. As production details continue to unfold, the boundaries between the live-action MCU and Sony's animated spider-tales remain carefully managed by studio leadership."
+        ]
+      },
+      {
+        "h": "Release Details And Legacy",
+        "p": [
+          "Avengers: Doomsday is scheduled to open in theaters on December 18, carrying a PG-13 rating for superhero action, sci-fi, and adventure across a runtime of 165 minutes. The feature is directed by Anthony and Joe Russo, with a script written by Stephen McFeely and Michael Waldron, and produced by Anthony Russo, Joe Russo, Kevin Feige, Louis D'Esposito, and Jonathan Schwartz.",
+          "Meanwhile, the animated counterpart Spider-Man: Beyond the Spider-Verse is slated to release on June 18, 2027. Together, these projects highlight the expansive multi-studio legacy of the Spider-Man franchise, which has seen eleven films produced in the 21st century spanning both live-action adventures and animation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios president Kevin Feige has clarified that Miles Morales will not appear in the upcoming film Avengers: Doomsday, directing fans instead to the animated Spider-Man: Beyond the Spider-Verse releasing in June 2027. While Feige has previously confirmed intentions to eventually bring Miles into the live-action MCU once the Spider-Verse saga concludes, his immediate cinematic future remains confined to animation."
+        ]
+      }
+    ],
+    "facts": [
+      "Kevin Feige addressed the Miles Morales mystery during an appearance on Kai Cenat Live's Avengers: Doomsday-focused livestream.",
+      "Spider-Man: Beyond the Spider-Verse is scheduled to be released on June 18, 2027.",
+      "Avengers: Doomsday opens in theaters on December 18.",
+      "Miles Morales was introduced in Ultimate Fallout #4 by Brian Michael Bendis and Sara Pichelli.",
+      "Spider-Man: Into the Spider-Verse was released in 2018 and Across the Spider-Verse followed in 2023.",
+      "Shameik Moore voices the main iteration of Miles Morales in the animated films.",
+      "Avengers: Doomsday has a runtime of 165 minutes and is rated PG-13.",
+      "Anthony and Joe Russo are directing Avengers: Doomsday, with Stephen McFeely and Michael Waldron as writers."
+    ],
+    "entities": {
+      "people": [
+        "Kevin Feige",
+        "Robert Downey Jr.",
+        "Tom Holland",
+        "Brian Michael Bendis",
+        "Sara Pichelli",
+        "Shameik Moore",
+        "Donald Glover",
+        "Jamie Foxx",
+        "Andrew Garfield",
+        "Anthony Russo",
+        "Joe Russo",
+        "Stephen McFeely",
+        "Michael Waldron",
+        "Louis D'Esposito",
+        "Jonathan Schwartz",
+        "Kai Cenat",
+        "Pedro Pascal",
+        "Chris Hemsworth",
+        "Vanessa Kirby"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Spider-Man: Brand New Day",
+        "Spider-Man: Beyond the Spider-Verse",
+        "Spider-Man: Into the Spider-Verse",
+        "Spider-Man: Across the Spider-Verse",
+        "Ultimate Fallout",
+        "Avengers: Secret Wars",
+        "Spider-Man: Homecoming",
+        "Spider-Man: No Way Home",
+        "Fantastic Four",
+        "X-Men",
+        "Black Panther",
+        "Thor"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Miles Morales",
+      "Kevin Feige Miles Morales",
+      "Spider-Man Beyond the Spider-Verse",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/tom-hollands-spider-man-close-up.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Kevin Feige Addresses Miles Morales Mystery For Avengers Doomsday",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 01:08:29 GMT"
   }
 };
