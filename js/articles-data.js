@@ -417829,5 +417829,409 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 09:23:31 +0530"
+  },
+  "14d1bwb": {
+    "id": "14d1bwb",
+    "type": "news",
+    "headline": "Jailer 2 North America Box Office Closing Report: Rajinikanth's Franchise Sets Historic Records",
+    "dek": "Superstar Rajinikanth and director Nelson Dilipkumar's action-comedy blockbuster Jailer 2 has officially concluded its theatrical run in the USA and Canada with $8.01 million.",
+    "body": [
+      {
+        "h": "The North American Theatrical Run Wraps Up",
+        "p": [
+          "Superstar Rajinikanth and director Nelson Dilipkumar have officially brought the theatrical run of their action-comedy blockbuster Jailer 2 to a close in the North American market, spanning both the United States and Canada. The magnum opus pushed past expectations by crossing the coveted milestone of $8 million, ultimately finishing its lifetime run at an extraordinary $8.01 million.",
+          "Having already shattered Kollywood's all-time territorial record within its initial two weeks, the film refused to conclude its journey without setting new benchmarks. The successful run delivered healthy distributor profits and etched multiple historic records for the legendary actor in the overseas territory."
+        ]
+      },
+      {
+        "h": "Surpassing the Predecessor and Franchise Growth",
+        "p": [
+          "Jailer 2 successfully outpaced its 2023 predecessor, Jailer, which had finished its run at $7.25 million. The sequel managed to outperform the original film by $760K, marking a 10.48% increase.",
+          "This growth pushed the combined total of the Jailer franchise to an impressive $15.26 million in North America. Consequently, it established the property as the highest-grossing Tamil franchise of all time within the territory."
+        ]
+      },
+      {
+        "h": "Record One: Six Spots in the Top Ten",
+        "p": [
+          "Rajinikanth now commands a staggering six out of the top ten spots in Kollywood's all-time North American leaderboard. This dominance is bolstered by Jailer 2 at $8.01 million, Jailer at $7.25 million, Coolie at $6.95 million, 2.0 at $5.50 million, Kabali at $4.58 million, and Enthiran at $3.12 million.",
+          "This unprecedented spread highlights the enduring appeal and massive box office pull the superstar enjoys among overseas audiences over multiple cinematic eras."
+        ]
+      },
+      {
+        "h": "Record Two: Two Complete Franchises in the Top Ten",
+        "p": [
+          "In addition to holding individual spots, Rajinikanth stands alone as the sole star in Tamil cinema history to place two complete franchises entirely inside North America's top ten rankings.",
+          "Both the Jailer franchise and the Enthiran or Robot franchise have managed this rare feat, underscoring the consistency of his multi-film properties."
+        ]
+      },
+      {
+        "h": "Record Three: Holding the Top Three Positions",
+        "p": [
+          "By occupying the top three spots simultaneously on the leaderboard, Rajinikanth achieved a rare box office hat-trick in the region.",
+          "This milestone makes him the only actor to hold the top three all-time positions in a major Indian film language territory in North America."
+        ]
+      },
+      {
+        "h": "Breakeven and Return on Investment",
+        "p": [
+          "Jailer 2 chased a $6.50 million breakeven target in North America, a threshold it successfully crossed inside its first ten days in theaters.",
+          "Following this, the film added $1.51 million in pure profit to close its theatrical journey with a healthy 23.23% return on investment."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jailer 2 has officially completed its North American box office run with a lifetime collection of $8.01 million, outperforming its predecessor and generating a 23.23% return on investment. The film's success allowed Rajinikanth to secure three major historic records, including holding six spots in the top ten highest-grossing Tamil films in the region."
+        ]
+      }
+    ],
+    "facts": [
+      "Jailer 2 lifetime run in North America finished at $8.01 million.",
+      "Jailer finished its run at $7.25 million.",
+      "The combined total of the Jailer franchise in North America is $15.26 million.",
+      "Coolie grossed $6.95 million in North America.",
+      "2.0 grossed $5.50 million in North America.",
+      "Kabali grossed $4.58 million in North America.",
+      "Enthiran grossed $3.12 million in North America.",
+      "Ponniyin Selvan 1 grossed $6.7 million.",
+      "Leo grossed $5.69 million.",
+      "Ponniyin Selvan 2 grossed $5.27 million.",
+      "The Greatest Of All Time grossed $4.37 million.",
+      "Jailer 2 breakeven target in North America was $6.50 million.",
+      "Jailer 2 profit in North America was $1.51 million.",
+      "Jailer 2 ROI was 23.23%."
+    ],
+    "entities": {
+      "people": [
+        "Rajinikanth",
+        "Nelson Dilipkumar",
+        "Keerthy Suresh"
+      ],
+      "titles": [
+        "Jailer 2",
+        "Jailer",
+        "Coolie",
+        "2.0",
+        "Kabali",
+        "Enthiran",
+        "Ponniyin Selvan: Part 1",
+        "Leo",
+        "Ponniyin Selvan 2",
+        "The Greatest Of All Time",
+        "Sathyavan Savithiri",
+        "Pushpa 2",
+        "Avengers Doomsday",
+        "Aakasamlo Oka Tara",
+        "Ranabaali"
+      ]
+    },
+    "keywords": [
+      "Jailer 2 North America box office",
+      "Rajinikanth Jailer 2 collection",
+      "highest grossing Tamil franchise North America",
+      "Jailer 2 closing report"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/Rajinikanths-Jailer-2-ends-its-glorious-run-in-the-USA-and-Canada-with-good-profits-and-3-records-North-America-box-office-closing-report.-01.jpg",
+        "caption": "Jailer 2 North America Box Office Closing Report: Rajinikanth's Franchise Sets Historic Records",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 05:37:42 +0000"
+  },
+  "vtjsxo": {
+    "id": "vtjsxo",
+    "type": "news",
+    "headline": "Disney’s Hexed Leads Weekend Theater Counts Amid Multiple New Releases",
+    "dek": "As The Hunger Games: Sunrise on the Reaping trims screens, Disney's Hexed takes the top theater count spot while a variety of new films enter the box office arena.",
+    "body": [
+      {
+        "h": "The Box Office Landscape",
+        "p": [
+          "The domestic box office is experiencing a significant shift in theater allocation as major studios adjust their distribution footprints for the upcoming weekend. While holiday holdovers continue to draw steady audiences, fresh cinematic entries are carving out substantial spaces across North American cinemas. Exhibition numbers reveal a dynamic weekend ahead, highlighted by major adjustments from leading distributors.",
+          "Disney's Hexed is set to anchor the weekend by capturing the widest distribution footprint among all competing titles. Meanwhile, other established blockbusters are stepping back to accommodate fresh content entering the marketplace."
+        ]
+      },
+      {
+        "h": "Hunger Games Continues Strong Run",
+        "p": [
+          "Lionsgate's The Hunger Games: Sunrise on the Reaping has maintained its dominant position following a lucrative holiday frame. The feature pulled in $56.22 million during its second weekend, propelling its 10-day domestic gross to an impressive $231.2 million. By Wednesday, the cumulative gross for the film had climbed to $243.16 million.",
+          "Having occupied 4,018 theaters since its November 20 debut, the blockbuster is scheduled to relinquish 426 screens this weekend, bringing its new theater count to 3,592. Despite the minor contraction in screens, the film remains a powerful force at the box office."
+        ]
+      },
+      {
+        "h": "Violent Night 2 Brings Holiday Action",
+        "p": [
+          "Universal Pictures is bringing back holiday action with the wide release of Violent Night 2, landing in 3,025 cinemas. The sequel reunites viewers with David Harbour as a battle-ready Saint Nick who must defend the merchants of Silver Bell Mall against a dangerous gangster.",
+          "The original film opened with upwards of $13.4 million across 3,682 theaters, eventually accumulating just over $50 million domestically throughout its 20-week theatrical run."
+        ]
+      },
+      {
+        "h": "Behemoth! and Musical Drama",
+        "p": [
+          "Searchlight Pictures is launching Behemoth!, a classical music drama directed by Tony Gilroy, across 2,135 theaters. Pedro Pascal leads the cast as a talented cellist who returns to Los Angeles after spending two decades travelling.",
+          "The narrative follows his reconnection with the past and a transformative journey defined by music. The ensemble cast features Olivia Wilde, Eva Victor, and Will Arnett."
+        ]
+      },
+      {
+        "h": "Historical Drama in November 1963",
+        "p": [
+          "Ketchup Entertainment is introducing November 1963 to 1,060 theaters. Directed by Roland Joffé, the 1960s biographical crime drama focuses on the 48 hours surrounding the assassination of President John F. Kennedy.",
+          "The film explores a controversial theory involving the Chicago Outfit and the tragic aftermath. Its star-studded ensemble includes John Travolta, Dermot Mulroney, Mandy Patinkin, and Robert Carlyle."
+        ]
+      },
+      {
+        "h": "Sci-Fi Thriller Above the Below",
+        "p": [
+          "Lionsgate Premiere is releasing the sci-fi thriller Above the Below in 811 theaters. The story centers on three astronauts returning to Earth who realize their fight for survival is far from finished.",
+          "The feature stars Idris Elba, Caitlin FitzGerald, and Hero Fiennes Tiffin. Idris Elba also shares directing duties with Martin Owen."
+        ]
+      },
+      {
+        "h": "Spider-Man Returns in Extended Cut",
+        "p": [
+          "Sony Pictures is welcoming back the summer blockbuster Spider-Man: Brand New Day via an extended re-release titled Spider-Man: [Brand New] Brand New Day.",
+          "This special cut includes previously unseen footage and is scheduled to play in 2,239 theaters across North America."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney’s Hexed claims the top theater count for the weekend as The Hunger Games: Sunrise on the Reaping adjusts its screen allocation following a strong holiday performance. Multiple new titles, including Violent Night 2, Behemoth!, November 1963, and Above the Below, join returning favorites like Spider-Man: [Brand New] Brand New Day in wide release."
+        ]
+      }
+    ],
+    "facts": [
+      "The Hunger Games: Sunrise on the Reaping earned $56.22 million in its second frame.",
+      "The 10-day total for The Hunger Games: Sunrise on the Reaping reached $231.2 million.",
+      "The cumulative gross for The Hunger Games: Sunrise on the Reaping stood at $243.16 million as of Wednesday.",
+      "The Hunger Games: Sunrise on the Reaping debuted on November 20.",
+      "Violent Night 2 debuts in 3,025 cinemas.",
+      "The original Violent Night opened with more than $13.4 million from 3,682 theaters.",
+      "Behemoth! debuts in 2,135 theaters.",
+      "November 1963 debuts in 1,060 theaters.",
+      "Above the Below launches in 811 theaters.",
+      "Spider-Man: [Brand New] Brand New Day plays in 2,239 theaters."
+    ],
+    "entities": {
+      "people": [
+        "David Harbour",
+        "Pedro Pascal",
+        "Olivia Wilde",
+        "Eva Victor",
+        "Will Arnett",
+        "Tony Gilroy",
+        "Roland Joffé",
+        "John Travolta",
+        "Dermot Mulroney",
+        "Mandy Patinkin",
+        "Robert Carlyle",
+        "Idris Elba",
+        "Caitlin FitzGerald",
+        "Hero Fiennes Tiffin",
+        "Martin Owen"
+      ],
+      "titles": [
+        "Hexed",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Violent Night 2",
+        "Violent Night",
+        "Behemoth!",
+        "November 1963",
+        "Above the Below",
+        "Spider-Man: Brand New Day",
+        "Spider-Man: [Brand New] Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Disney Hexed theater count",
+      "The Hunger Games Sunrise on the Reaping box office",
+      "Violent Night 2 release",
+      "Behemoth film Pedro Pascal"
+    ],
+    "images": [
+      {
+        "url": "https://media.the-numbers.com/images/movie-stills/Hexed-(2026)-3-News.jpg",
+        "caption": "Disney’s Hexed Leads Weekend Theater Counts Amid Multiple New Releases",
+        "source": "The Numbers"
+      }
+    ],
+    "published": "2026-12-13T05:53:00Z"
+  },
+  "tw6xay": {
+    "id": "tw6xay",
+    "type": "news",
+    "headline": "Robert Downey Jr. Rivals Prabhas and Rajinikanth as Doctor Doom Gets Massive 100-Foot Cutout in Hyderabad",
+    "dek": "Ahead of the release of Avengers Doomsday, fans in Hyderabad installed a giant 100-foot cutout of Robert Downey Jr. as Doctor Doom, matching the massive fanfare typically reserved for regional superstars.",
+    "body": [
+      {
+        "h": "Fanfare in Hyderabad",
+        "p": [
+          "The excitement surrounding the upcoming release of Avengers Doomsday reached extraordinary heights in India when fans erected a staggering 100-foot installation in Hyderabad. Traditionally, such monumental cutouts have been exclusively reserved for homegrown megastars like Rajinikanth, Prabhas, Chiranjeevi, Mahesh Babu, and Vijay. By receiving this grand treatment, Hollywood star Robert Downey Jr. has officially entered the upper echelon of Indian fandom scale.",
+          "The impressive structure was set up near HITEX in Madhapur. Hundreds of passionate enthusiasts gathered at the location to witness the unveiling, which culminated in a spectacular light and sound spectacle featuring cosplayers dressed as various characters from the expansive Marvel universe."
+        ]
+      },
+      {
+        "h": "Unprecedented Box Office and Advance Bookings",
+        "p": [
+          "Avengers Doomsday serves as the very first installment in the Avengers franchise in seven years, following the historic run of Avengers Endgame in 2019. Anticipation for the new movie has translated into staggering commercial metrics across India, where advance bookings have shattered previous industry benchmarks.",
+          "The feature accumulated a phenomenal ₹ 170 crore in pre-sales four days prior to its official premiere. This figure easily outstripped the previous all-time advance booking record held by Dhurandhar The Revenge, which sat at ₹ 148 crore. Industry analysts note that India has established itself as the fourth-biggest global market for the film."
+        ]
+      },
+      {
+        "h": "Robert Downey Jr.'s Return to the Marvel Cinematic Universe",
+        "p": [
+          "Best recognized globally for defining the Marvel Cinematic Universe as Tony Stark and Iron Man, Robert Downey Jr. is stepping back into the sprawling franchise under a completely different guise. Instead of portraying a beloved hero, the acclaimed actor takes on the role of the formidable villain Doctor Doom.",
+          "This narrative arc brings together iconic factions including the Avengers, the X-Men, and the Fantastic Four as they unite to confront the massive multiversal threat posed by Doctor Doom. It stands as the most ambitious project ever undertaken by the studio."
+        ]
+      },
+      {
+        "h": "Reviving the Franchise Fortunes",
+        "p": [
+          "Following a golden era of box office dominance between 2008 and 2019, the Marvel Cinematic Universe experienced declining fortunes in the wake of the pandemic and the departure of the original core Avengers. Studio executives and enthusiasts alike are placing high hopes on this feature to revitalize the superhero brand.",
+          "The inclusion of Robert Downey Jr. in a villainous capacity is widely considered a pivotal catalyst in generating renewed global interest and driving audiences back to cinema theaters in droves."
+        ]
+      },
+      {
+        "h": "Global Clash and Release Schedule",
+        "p": [
+          "The highly anticipated Marvel production is officially scheduled to debut in theaters across India on December 17, 2026, ahead of its broader worldwide rollout on December 18, 2026.",
+          "On an international scale, the movie is set for a major box office showdown against Denis Villeneuve's Dune Part III, a cinematic coincidence that pop culture commentators and fans have playfully dubbed Dunesday."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Fans in Hyderabad erected a 100-foot cutout of Robert Downey Jr. as Doctor Doom ahead of the release of Avengers Doomsday, matching the traditional scale of regional Indian superstars. The film has broken advance booking records in India with ₹ 170 crore in pre-sales and is scheduled to open on December 17, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Robert Downey Jr. received a 100-foot cutout in Hyderabad as Doctor Doom.",
+      "Avengers Doomsday is the first Avengers film in seven years since Avengers Endgame in 2019.",
+      "Advance bookings in India reached ₹ 170 crore four days before release.",
+      "Dhurandhar The Revenge previously held the record with ₹ 148 crore in advance bookings.",
+      "The film releases in India on December 17, 2026, and globally on December 18, 2026.",
+      "The film clashes globally with Denis Villeneuve's Dune Part III."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Prabhas",
+        "Rajinikanth",
+        "Shah Rukh Khan",
+        "Chiranjeevi",
+        "Mahesh Babu",
+        "Vijay",
+        "Denis Villeneuve",
+        "Abhimanyu Mathur"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Avengers Endgame",
+        "Dhurandhar The Revenge",
+        "Dune Part III"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Robert Downey Jr.",
+      "Doctor Doom Hyderabad cutout",
+      "Avengers Doomsday advance bookings India"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/ANI-20261212821-0_1797134917313_0TjQ_1797134937110_bQnv_991604bf-6d19-4505-ad1c-f6f8753f7e6a_vvqH.jpg",
+        "caption": "Robert Downey Jr. Rivals Prabhas and Rajinikanth as Doctor Doom Gets Massive 100-Foot Cutout in Hyderabad",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 09:57:45 +0530"
+  },
+  "784dn8": {
+    "id": "784dn8",
+    "type": "news",
+    "headline": "Abbey Clancy and Peter Crouch Film New Reality Series for Prime Video",
+    "dek": "Model Abbey Clancy and former footballer Peter Crouch were spotted filming scenes for their upcoming reality docuseries alongside their children in Liverpool.",
+    "body": [
+      {
+        "h": "Filming Underway in Liverpool",
+        "p": [
+          "Model Abbey Clancy was recently spotted in Liverpool wearing a striking black minidress and a furry black coat as she joined her husband, former professional football player Peter Crouch, for production work on their upcoming television project. The couple was seen stepping out of a local hotel before traveling to visit Abbey's parents' home.",
+          "The public outing offered a glimpse into the family's busy schedule as camera crews document their daily lives for the upcoming television venture. Later during the outing, Abbey switched her outerwear and trousers to adapt to the changing weather while continuing to film exterior scenes with her family."
+        ]
+      },
+      {
+        "h": "A Family Affair on Camera",
+        "p": [
+          "The upcoming programme will feature the couple's four children: Sophia Ruby, Liberty Rose, Johnny, and Jack. During the recent filming session in Liverpool, Peter demonstrated his paternal side by carrying his tired seven-year-old son, Jack, in his arms as the family departed from their hotel.",
+          "Unlike projects that maintain a strict boundary between public careers and private family dynamics, this series intends to place the entire household front and centre. The children are expected to appear regularly as the family navigates various transitions and milestones together on screen."
+        ]
+      },
+      {
+        "h": "Navigating Major Life Changes",
+        "p": [
+          "The premise of the new show captures a period of significant transition for the family, including major birthday milestones, upcoming weddings, and shifting priorities as their older children begin to grow up and look toward independence. A central storyline involves leaving their current bespoke residence.",
+          "Having already accepted an offer on their current house—which was meticulously designed from scratch to accommodate Peter's tall frame with custom eight-foot doors—the household faces an imminent move. This sets the stage for a brand-new home renovation project helmed primarily by Abbey."
+        ]
+      },
+      {
+        "h": "Balancing Renovation and the World Cup",
+        "p": [
+          "As the family prepares to pack up and embark on their fresh redesign venture, additional logistical hurdles loom large. While Abbey dives headfirst into the demands of the upcoming building site and managing household pets, Peter is scheduled to depart for the World Cup.",
+          "This split responsibility leaves Abbey juggling multiple domestic duties on her own. The cameras are set to capture the resulting chaos, documenting how the television personalities manage the pressures of a major property overhaul while juggling demanding individual schedules."
+        ]
+      },
+      {
+        "h": "A Warts-and-All Approach",
+        "p": [
+          "Both participants have described the forthcoming show as an unfiltered look at their routine existence, warning viewers that it will feature candid situations and potential moments of embarrassment. They have humorously suggested that the project aims to rival prominent reality dynasties like The Kardashians.",
+          "Peter previously worked on 'That Peter Crouch Film' and expressed enthusiasm about expanding the format to include his entire family. Despite acknowledging that some captured moments might spark regret, the couple remains committed to presenting an authentic depiction of their household."
+        ]
+      },
+      {
+        "h": "Platform and Expected Launch",
+        "p": [
+          "The yet-to-be-titled docuseries has been picked up by Prime Video and is scheduled to premiere next year. Fans of the couple will be able to stream the multi-episode release directly on the platform as part of its growing slate of personality-driven non-fiction content.",
+          "Production activities continue to ramp up ahead of the official release window, with cameras tracking the family through various domestic developments, property changes, and everyday challenges leading up to the eventual broadcast."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Abbey Clancy and Peter Crouch were seen filming their upcoming Prime Video reality series in Liverpool alongside their four children. The show will document the family leaving their custom-built home for a new renovation project while balancing personal milestones and professional commitments ahead of its 2027 launch."
+        ]
+      }
+    ],
+    "facts": [
+      "Abbey Clancy is 40 years old.",
+      "Peter Crouch is 45 years old.",
+      "The couple has four children: Sophia Ruby (15), Liberty Rose (11), Johnny (8), and Jack (7).",
+      "The reality series will be released on Prime Video in 2027.",
+      "The family was seen filming in Liverpool on Friday, December 12, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Abbey Clancy",
+        "Peter Crouch",
+        "Sophia Ruby",
+        "Liberty Rose",
+        "Johnny",
+        "Jack"
+      ],
+      "titles": [
+        "That Peter Crouch Film",
+        "The Crouches"
+      ]
+    },
+    "keywords": [
+      "Abbey Clancy reality show",
+      "Peter Crouch Prime Video",
+      "The Crouches TV series",
+      "Abbey Clancy Peter Crouch children"
+    ],
+    "images": [],
+    "published": "2026-12-13T05:53:00Z"
   }
 };
