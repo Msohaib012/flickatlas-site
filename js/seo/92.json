@@ -1,6 +1,6 @@
 {
  "bucket": "92",
- "count": 81,
+ "count": 82,
  "titles": {
   "movie:1008392": {
    "d": "The Blackening (2023): Horror/Comedy film. Story: Seven black friends go away for the weekend, only to… See cast, budget $5M, and TMDB rating 5.8/10.",
@@ -1354,6 +1354,63 @@
    "t": "Baththa (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1614592": {
+   "d": "Bolão da Firma (2026): TV Movie/Comedy film. Story: Six employees at a mattress store pool their money… See cast and release date 11 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/euSQ0mPO8shGe4hJRVL2MTxUaz1.jpg",
+   "industry": "world",
+   "k": "Bolão da Firma, Bolão da Firma movie, Bolão da Firma cast, Bolão da Firma story, Bolão da Firma box office collection, Bolão da Firma budget, Bolão da Firma review, Bolão da Firma rating, Bolão da Firma release date, Bolão da Firma TV Movie, Bolão da Firma Comedy, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "João Pimenta"
+     },
+     {
+      "@type": "Person",
+      "name": "Renata Gaspar"
+     },
+     {
+      "@type": "Person",
+      "name": "Vilma Melo"
+     },
+     {
+      "@type": "Person",
+      "name": "Rafael Saraiva"
+     },
+     {
+      "@type": "Person",
+      "name": "Luisa Perissé"
+     }
+    ],
+    "description": "Bolão da Firma (2026): TV Movie/Comedy film. Story: Six employees at a mattress store pool their money… See cast and release date 11 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "João Gomez"
+     }
+    ],
+    "duration": "PT70M",
+    "genre": [
+     "TV Movie",
+     "Comedy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/euSQ0mPO8shGe4hJRVL2MTxUaz1.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1614592",
+    "name": "Bolão da Firma",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-11"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1614592"
+   },
+   "modified": "",
+   "published": "2026-12-13",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Bolão da Firma (2026)</h1>\n<p class=\"ssr-lead\">Six employees at a mattress store pool their money for a lottery ticket and win the jackpot. But when the ticket goes missing at the workplace, the search for it triggers total chaos among the group.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 11 December 2026</li><li>Runtime: 70 minutes</li><li>Director: João Gomez</li><li>Genres: TV Movie, Comedy</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>Production countries: Brazil</li></ul>\n<h2>Top cast</h2>\n<ul><li>João Pimenta as Betão</li><li>Renata Gaspar as Priscila</li><li>Vilma Melo as Hanriete</li><li>Rafael Saraiva as Ricardinho</li><li>Luisa Perissé as Mirela</li><li>Leandro Ramos as Salvatore</li><li>Marcelo Adnet as Ariel</li><li>Pedroca Monteiro as Lima</li><li>Ed Gama as Rossi</li><li>Gillray Coutinho as Ildefonso</li></ul>\n</article>",
+   "t": "Bolão da Firma (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1665092": {
    "d": "Swallowed Star The Movie - Battle on Primal Star (2026): Animation/Adventure film. Story: During his training on the Original Star, Luo Feng… See cast.",
    "img": "https://image.tmdb.org/t/p/w780/tKHaRVudYbGlO78UrjkWUtguB8N.jpg",
@@ -2073,7 +2130,7 @@
    "modified": "",
    "published": "2026-12-06",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Mulherzinha (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 13 December 2026</li><li>Director: Bárbara Tinoco, Carlos Marta, Sebas Ferreira</li><li>Certification: M/12</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>Production countries: PT</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Bárbara Tinoco as Self</li><li>Feodor Bivol as Self</li><li>Masha as Self</li><li>Carolina Deslandes as Self</li><li>João Rato as Self</li><li>Miguel Casais as Self</li><li>Eduardo Cardinho as Self</li><li>João Gaspar as Self</li><li>Inês Lucas as Self</li><li>Rita Rice as Self</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Mulherzinha (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 13 December 2026</li><li>Director: Bárbara Tinoco, Carlos Marta, Sebas Ferreira</li><li>Certification: M/12</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>Production countries: PT</li></ul>\n<h2>Top cast</h2>\n<ul><li>Bárbara Tinoco as Self</li><li>Feodor Bivol as Self</li><li>Masha as Self</li><li>Carolina Deslandes as Self</li><li>João Rato as Self</li><li>Miguel Casais as Self</li><li>Eduardo Cardinho as Self</li><li>João Gaspar as Self</li><li>Inês Lucas as Self</li><li>Rita Rice as Self</li></ul>\n</article>",
    "t": "Mulherzinha (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

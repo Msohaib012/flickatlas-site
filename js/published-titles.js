@@ -80016,7 +80016,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.501,
+    "popularity": 0.3378,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -80156,7 +80156,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "When a bizarre crisis traps two police officers, a Hindu monk, and a traditional Muslim man together, their unlikely alliance sparks a chain of humorous misadventures as they try to escape.",
     "industry": "bollywood",
-    "popularity": 2.7211,
+    "popularity": 2.6387,
     "original_language": "ml",
     "origin_country": [
       "IN"
@@ -80198,7 +80198,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.5361,
+    "popularity": 0.4658,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -80297,7 +80297,7 @@ window.FA_PUBLISHED = {
     "vote_count": 1,
     "overview": "",
     "industry": "bollywood",
-    "popularity": 3.0942,
+    "popularity": 5.9007,
     "original_language": "te",
     "origin_country": [
       "IN"
@@ -80429,7 +80429,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Beneath the surface of Chahat and Manav’s marriage lies a world of desire, obsession and secrets. As love turns into a dangerous game, the line between what’s right and what’s wrong begins to blur.  Because in their world, nothing is black or white. Everything is Grey.",
     "industry": "bollywood",
-    "popularity": 2.2988,
+    "popularity": 2.3102,
     "original_language": "hi",
     "origin_country": [
       "IN"
@@ -80458,7 +80458,7 @@ window.FA_PUBLISHED = {
     "certification": "",
     "release_date": "2026-12-11",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 111,
     "providers": [],
     "providers_wtw": []
   },
@@ -81711,7 +81711,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A determined vendor fights daily struggles at Cebu's chaotic Carbon Public Market, from endless hours and small earnings to the possibility of eviction as government modernization threatens to destroy their lifetime source of income.",
     "industry": "world",
-    "popularity": 0.0751,
+    "popularity": 0.1315,
     "original_language": "tl",
     "origin_country": [
       "PH"
@@ -81820,7 +81820,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4104,
+    "popularity": 0.3232,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -81916,7 +81916,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Paralyzed by the void left by André’s death, Lino spends his days isolated in his apartment, unable to accept the loss. Everything changes when a black box mysteriously appears on his living room table, holding an album of blurred photographs, a guitar pick, and a camera. As he looks through the viewfinder and hits record, the device breaks the barriers of time and plunges him into a dreamlike space where his memories become tangible. Watching past conversations and everyday moments with André from afar, Lino desperately tries to immortalize every instant through his photographs until he realizes the true challenge isn't preventing the goodbye, but learning to carry that memory without ceasing to live.",
     "industry": "world",
-    "popularity": 0.2939,
+    "popularity": 0.4921,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -81999,7 +81999,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.6747,
+    "popularity": 0.7805,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -82132,7 +82132,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two self proclaimed ghost hunters check out the home of a couple being haunted.",
     "industry": "world",
-    "popularity": 0.3995,
+    "popularity": 0.512,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -82214,7 +82214,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "I wandered through the forest, following the sunlight. As light filtered through gaps in the leaves and shadows shifted from moment to moment, the forest gradually revealed itself.",
     "industry": "world",
-    "popularity": 0.9746,
+    "popularity": 0.7259,
     "original_language": "xx",
     "origin_country": [
       "KR"
@@ -82316,7 +82316,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4334,
+    "popularity": 0.5178,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -82349,13 +82349,13 @@ window.FA_PUBLISHED = {
     "id": 1841136,
     "type": "movie",
     "title": "the eternal sunshine tour",
-    "poster_path": "/1wt4OrNcwtZnrYx0iC7jTZ2kH3o.jpg",
+    "poster_path": "/o3tdDiS2Fkvs0Ci54ZZph2e5vNt.jpg",
     "backdrop_path": "/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
-    "vote_average": 10.0,
-    "vote_count": 1,
+    "vote_average": 8.9,
+    "vote_count": 5,
     "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
     "industry": "world",
-    "popularity": 5.7195,
+    "popularity": 18.0647,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -82371,18 +82371,18 @@ window.FA_PUBLISHED = {
     "genres": [
       "Music"
     ],
-    "tagline": "",
+    "tagline": "eternal summer.",
     "status": "Released",
     "production_countries": [
-      "US"
+      "GB"
     ],
     "spoken_languages": [
       "en"
     ],
-    "certification": "",
+    "certification": "R",
     "release_date": "2026-12-12",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 102,
     "providers": [],
     "providers_wtw": []
   },
@@ -82396,7 +82396,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "As the apocalypse unfolds, a film crew desperately try to shoot their final live show in a TV studio.",
     "industry": "world",
-    "popularity": 0.4766,
+    "popularity": 0.5645,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -82435,7 +82435,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Lisa wants to get away and see the ocean. With her last bit of savings, she buys an old car that she fixes up on her own, hoping to finally escape her monotonous life. But just as she’s about to leave, the radio mysteriously turns on. A voice speaks to her from inside the car and offers to make her wishes come true. Lisa then discovers that this old car hides a secret far more extraordinary than she could ever have imagined...",
     "industry": "world",
-    "popularity": 0.86,
+    "popularity": 0.8648,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -82474,7 +82474,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two activist sisters break into a powerful businessman’s penthouse to find evidence of his involvement in protected-species trafficking.Trapped in an elevator with him and a mysterious cage, they face chaos when a rare and aggressive monkey escapes.",
     "industry": "world",
-    "popularity": 1.5817,
+    "popularity": 1.7496,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -82515,7 +82515,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A swashbuckling romp with romance, treasure and adventure.",
     "industry": "world",
-    "popularity": 0.3049,
+    "popularity": 0.3775,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -82820,7 +82820,7 @@ window.FA_PUBLISHED = {
     "vote_count": 1,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4123,
+    "popularity": 0.4659,
     "original_language": "de",
     "origin_country": [
       "DE"
@@ -82957,7 +82957,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.563,
+    "popularity": 0.7453,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -83069,7 +83069,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Finding themselves haunted by a similar monster, three New Mexicans reckon with the complexities of calling a place home.",
     "industry": "world",
-    "popularity": 1.0834,
+    "popularity": 1.1125,
     "original_language": "xx",
     "origin_country": [
       "US"
@@ -83098,13 +83098,13 @@ window.FA_PUBLISHED = {
     "id": 1822935,
     "type": "movie",
     "title": "Picture Show",
-    "poster_path": "/ePUYmi7tL8SXSay2PdlEkGgJxbU.jpg",
-    "backdrop_path": null,
+    "poster_path": "/vjzPYM4myd0WMD6lbcizdNlJRma.jpg",
+    "backdrop_path": "/8CteKvNRlbhNAkmcCVRfzxZJCfG.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Barnaby Walters, an aspiring screenwriter, gets into the office of film producer Mr. Brockman. Hoping to sell a script, Barnaby has three minutes to pitch his best ideas and launch his career.",
     "industry": "world",
-    "popularity": 0.3869,
+    "popularity": 0.5857,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -83117,7 +83117,9 @@ window.FA_PUBLISHED = {
     "source": "tmdb",
     "budget": 0,
     "revenue": 0,
-    "genres": [],
+    "genres": [
+      "Comedy"
+    ],
     "tagline": "",
     "status": "Released",
     "production_countries": [],
@@ -83174,7 +83176,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After years away from home, Pedro returns to the small town where he grew up to visit his gravely ill father. As he struggles to mend a relationship long defined by silence, he finds himself reunited with his first love, confronting the memories and feelings he left behind. In the process, he comes to realize that the past is not a place we can return to, but something we carry with us, shaping who we become.",
     "industry": "world",
-    "popularity": 0.5205,
+    "popularity": 0.5277,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -83215,7 +83217,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Conductor Yutaka Sado joins a junior and senior high school orchestra in Fukuoka to take on Beethoven's Ninth Symphony. This documentary follows six years of preparation, pandemic setbacks and a renewed effort that brings students, alumni and local singers together.",
     "industry": "world",
-    "popularity": 0.4555,
+    "popularity": 0.4233,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -83257,7 +83259,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Charlie finds himself caught in a time loop inside a dream, reliving an awkward encounter again and again, each time hoping for a different outcome.",
     "industry": "world",
-    "popularity": 0.622,
+    "popularity": 0.6922,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -83300,7 +83302,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Trapped between her reflection and her digital counterpart, a young fashion designer loses control over her own identity, whilst a disturbing presence threatens to replace her. A tale of dehumanization in the age of social media and AI.",
     "industry": "world",
-    "popularity": 0.6143,
+    "popularity": 0.7542,
     "original_language": "en",
     "origin_country": [
       "AR"
@@ -83343,7 +83345,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Emily Church joins her sister Zoe and Zoe’s longtime boyfriend on a Christmas getaway to Pine Grove, a town famous for its romantic holiday traditions. While helping with Zoe’s proposal plans, Emily is paired with skeptical journalist Bert Baxter. As they are drawn into the town’s festive celebrations, unexpected feelings begin to challenge what they both thought they knew about love, family and Christmas.",
     "industry": "world",
-    "popularity": 1.0782,
+    "popularity": 1.6295,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -83382,7 +83384,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A car makes its way through the pitch black on a snowy night, into a village deep in the mountains. Okugawa, nestled in the mountains of Fukushima, is the man's hometown. The village is slowly disappearing, its population dwindled down to just 500 elderly residents, yet the man begins building a new house.",
     "industry": "world",
-    "popularity": 0.4206,
+    "popularity": 0.3424,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -83424,7 +83426,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0559,
+    "popularity": 0.0941,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -83643,13 +83645,13 @@ window.FA_PUBLISHED = {
     "id": 1855273,
     "type": "movie",
     "title": "Karry Wang’s Concert: The Tide, Endlessly",
-    "poster_path": "/3isQVJJkqrcFFIs2vJTdakWl0p0.jpg",
+    "poster_path": "/cJmCtd9HPXFXDoLCDpV8hGi9q12.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "The tidal music universe personally constructed by Wang Junkai is conceptualized around the stages of sunrise, moonset, and tidal surges. The intricately curated new song list, intertwined with lighting and melodies, sets the heartbeat spinning in the paradise. Wang Junkai unleashes his boundless musical charm, bringing the heat of the stage to the screen.",
     "industry": "world",
-    "popularity": 0.1613,
+    "popularity": 0.5875,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -83667,7 +83669,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "CN"
     ],
@@ -83675,8 +83677,8 @@ window.FA_PUBLISHED = {
       "zh"
     ],
     "certification": "",
-    "release_date": "2026-12-13",
-    "date_kind": "festival",
+    "release_date": "2026-12-12",
+    "date_kind": "release",
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
@@ -83742,7 +83744,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "On Sunday, December 13, 2026, at 5 PM, APC CATCH invites you to Studio Jenny in Nanterre for one final show to end the year in style!  NATE PRINCE, the new APC Champion, and RHIO, the new APC Women's Champion, will both be there to kick off a new chapter in their reigns.  Joining them is a very special guest: NICK WAYNE! The AEW star is coming to Nanterre!  A unique opportunity to see him up close and personal, right by the ring, in the incredible atmosphere of Studio Jenny.  Who will end the year with a bang at DOOMSDAY?",
     "industry": "world",
-    "popularity": 0.1017,
+    "popularity": 0.2229,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -83757,7 +83759,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -83814,14 +83816,14 @@ window.FA_PUBLISHED = {
   "1832527": {
     "id": 1832527,
     "type": "movie",
-    "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
+    "title": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.",
     "poster_path": "/5V5VEgSGH3rg5eMwfNseirCCiZI.jpg",
     "backdrop_path": "/7pkilXj86HOR7IIbsyOeb25DseM.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "RAYE brings her acclaimed album THIS MUSIC MAY CONTAIN HOPE. to the big screen in a breathtaking orchestral experience filmed at London’s Royal Albert Hall. Joined by 117 musicians, she reimagines the album in a powerful four-act journey through love, loss, faith, joy and the complexities of being human. Blending cinematic grandeur with intimate, heartfelt moments, this extraordinary performance celebrates family, resilience and the healing power of music.",
     "industry": "world",
-    "popularity": 1.2182,
+    "popularity": 2.0327,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -83838,7 +83840,7 @@ window.FA_PUBLISHED = {
       "Music"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "GB"
     ],
@@ -83904,7 +83906,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1829,
+    "popularity": 0.392,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -83921,7 +83923,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "it"
@@ -83998,7 +84000,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0853,
+    "popularity": 0.0528,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -84015,7 +84017,7 @@ window.FA_PUBLISHED = {
       "Music"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "nl"
@@ -84077,7 +84079,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1842,
+    "popularity": 1.2724,
     "original_language": "pt",
     "origin_country": [
       "PT"
@@ -84092,7 +84094,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "PT"
     ],
@@ -84157,9 +84159,9 @@ window.FA_PUBLISHED = {
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "A Documentary about Lenny Tweedy set over a few weeks in late November early December 2026",
+    "overview": "A Documentary about Lenny Tweedly set over a few weeks in late November early December 2026. He goes to 4 different concerts and has many memorable experiences.",
     "industry": "world",
-    "popularity": 0.0553,
+    "popularity": 0.0313,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -84182,7 +84184,7 @@ window.FA_PUBLISHED = {
     ],
     "spoken_languages": [],
     "certification": "",
-    "release_date": "2026-12-13",
+    "release_date": "2027-02-14",
     "date_kind": "release",
     "runtime": 0,
     "providers": [],
@@ -84198,7 +84200,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Four homeless teenagers live one day at a time, stealing, sharing, and waiting for a meaning that never answers. Miguel invents a hero to fill the silence. Nowhere-Man is a Rebellion, freedom, belonging, and the out of nowhere absurdity of simply carrying on.",
     "industry": "world",
-    "popularity": 0.0657,
+    "popularity": 0.1861,
     "original_language": "en",
     "origin_country": [
       "ID"
@@ -84216,13 +84218,13 @@ window.FA_PUBLISHED = {
       "Crime"
     ],
     "tagline": "Nowhere to go. Nowhere to belong. Nowhere-Man.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "id"
     ],
     "certification": "",
-    "release_date": "2026-12-13",
+    "release_date": "2026-12-09",
     "date_kind": "release",
     "runtime": 25,
     "providers": [],
@@ -84232,13 +84234,13 @@ window.FA_PUBLISHED = {
     "id": 1773275,
     "type": "movie",
     "title": "Noelle Nomads",
-    "poster_path": "/jWXZs6YcObUcUWaYuifulDxzI6W.jpg",
-    "backdrop_path": null,
+    "poster_path": "/v4fqMKihifRi2u428Thqotjjbj3.jpg",
+    "backdrop_path": "/56RSp0EwMzjVBKeQ8WszMQgMaRy.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Before they can embark on their luxurious Hawaiian holiday, uptight sports medicine physician Joseph and his daughter Annie must first begrudgingly make a pit stop at a remote campground and deliver a package from his late father to a mysterious person named Birdie. Their plans are derailed when Joseph accidentally crashes into free-spirited Nora's RV at a rest stop. Things go from bad to worse when they not only fail to find the elusive Birdie, but their ancient Winnebago breaks down as well. Forced to spend the next few days at the campground while they wait for replacement parts, Nora introduces Joseph and Annie to the eccentric campers who lovingly dub themselves the Nomads. The embers of romance begin to glow as Nora shows Joseph how to embrace the freedom of camp life. When the mystery of who Birdie is becomes clearer and the much-awaited parts arrive, allowing Joseph and Annie to finally make their Hawaiian getaway,",
     "industry": "world",
-    "popularity": 0.6913,
+    "popularity": 1.4336,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -84256,7 +84258,7 @@ window.FA_PUBLISHED = {
       "TV Movie"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "CA"
     ],
@@ -84280,7 +84282,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Mira is a determined twelve-year-old whose ultimate dream is to secure a spot in the Silver Haven Mermaids, an elite artistic synchronised swimming team. However, navigating intense competitive trials, insecurities, and shifting family dynamics takes an unexpected turn when a secret wish manifests into unexpected, life-changing consequences, forcing Mira to balance her sporting goals and everyday life with an extraordinary new reality.",
     "industry": "world",
-    "popularity": 0.589,
+    "popularity": 0.8146,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -84303,7 +84305,7 @@ window.FA_PUBLISHED = {
       "Fantasy"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "AU"
     ],
@@ -84327,7 +84329,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Abby inherits her aunt's tree farm under the condition she spends two weeks working there. With the help from Ethan, the farm's longtime caretaker and Abby's best childhood friend, Abby learns that the farm is much more than just a place.",
     "industry": "world",
-    "popularity": 0.9555,
+    "popularity": 2.2289,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -84346,7 +84348,7 @@ window.FA_PUBLISHED = {
       "Romance"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -84363,9 +84365,28 @@ window.FA_PUBLISHED = {
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
         "region": "US",
         "type": "flatrate"
+      },
+      {
+        "name": "Great American Pure Flix Amazon Channel",
+        "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+        "region": "US",
+        "type": "flatrate"
       }
     ],
-    "providers_wtw": []
+    "providers_wtw": [
+      {
+        "name": "Pure Flix",
+        "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Great American Pure Flix Amazon Channel",
+        "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+        "region": "US",
+        "kind": "flatrate"
+      }
+    ]
   },
   "1842621": {
     "id": 1842621,
@@ -84472,7 +84493,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3299,
+    "popularity": 0.4219,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -84489,7 +84510,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -84513,7 +84534,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1431,
+    "popularity": 0.2995,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -84530,7 +84551,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "pt"
@@ -84552,7 +84573,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.9922,
+    "popularity": 0.9464,
     "original_language": "zh",
     "origin_country": [
       "TW"
@@ -84570,7 +84591,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "TW"
     ],
@@ -84594,7 +84615,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An expedition through the clash and symbiosis between civilization and its surroundings.",
     "industry": "world",
-    "popularity": 0.0854,
+    "popularity": 0.1508,
     "original_language": "es",
     "origin_country": [
       "ES"
@@ -84611,7 +84632,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "es"
@@ -84633,7 +84654,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Both teams were undefeated for the game. With a national title at stake, it ended in a 21-21 tie. Of the players on the field that day, 28 went on to become generals and admirals. Adding to the meaning of the showdown is that it was the first-ever sporting event at Chicago's Soldier Field, which was dedicated as a memorial to those who died in World War I.  By diving into archival footage, historical archives and personal accounts, the film presents a fresh view on the historic game and enduring legacy of the Army-Navy series. Many of the players in the 1926 game went on to serve in World War II. Many did not return home from the battlefields of Europe and the Pacific Theater.  But on that day 100 years ago at Soldier Field, they were college football players in pursuit of a championship, honoring those who came before them and embarking on a future of service to their nation that, for many, would require the ultimate sacrifice.",
     "industry": "world",
-    "popularity": 0.1418,
+    "popularity": 0.1647,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -84671,7 +84692,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In the moments when trains pull into stations and fireworks fade into darkness, people use the camera shutter to measure the wrinkled edges of the world. All passing time falls asleep into a black hole, becoming a still, monochromatic mural. This film is composed entirely of still photographs. Through re-photographing a series of photos taken by chance, it traces the reappearance of light across their material surfaces, revisiting the memories held within the images.",
     "industry": "world",
-    "popularity": 0.1646,
+    "popularity": 0.0595,
     "original_language": "zh",
     "origin_country": [
       "TW"
@@ -85707,7 +85728,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0,
+    "popularity": 0.2755,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -85724,7 +85745,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -85748,7 +85769,7 @@ window.FA_PUBLISHED = {
     "vote_count": 1,
     "overview": "A man wakes up with an empty beer bottle in his hand, and a dead body in his bed. Now, he must bury the body before his roommate returns.",
     "industry": "world",
-    "popularity": 0.2302,
+    "popularity": 0.2468,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -95814,5 +95835,932 @@ window.FA_PUBLISHED = {
         "kind": "flatrate"
       }
     ]
+  },
+  "1569461": {
+    "id": 1569461,
+    "type": "movie",
+    "title": "Take Me Home",
+    "poster_path": "/vLvH6OOiwu027KF0RXzwMOKHWaw.jpg",
+    "backdrop_path": "/rNn6YfRDP0e8iiH8ZlByjWLvqvs.jpg",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "overview": "Anna, a middle-aged Korean adoptee with a cognitive disability, cares for her aging parents in a fragile balance of meeting one another’s needs. Alongside her sister Emily and her father, they must confront challenging questions about the future, but Anna remains determined to build a life where all of them can thrive.",
+    "industry": "world",
+    "popularity": 1.0166,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "YeVLfvn7cLk",
+      "name": "TAKE ME HOME | Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-09-23",
+    "date_kind": "release",
+    "runtime": 91,
+    "providers": [],
+    "providers_wtw": [
+      {
+        "name": "Amazon Video",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Apple TV Store",
+        "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Google Play Movies",
+        "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "YouTube",
+        "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Amazon Video",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "Apple TV Store",
+        "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "Google Play Movies",
+        "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "YouTube",
+        "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+        "region": "US",
+        "kind": "buy"
+      }
+    ]
+  },
+  "1874645": {
+    "id": 1874645,
+    "type": "movie",
+    "title": "abigail 2 // i wish the world would end so we could all have dance music",
+    "poster_path": "/g6arrXvpVQmcU97E9HgLZaOYzRX.jpg",
+    "backdrop_path": "/iHmNIyaoImVBpoZw6eKsfuxUzHd.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A thinly veiled attempt at autofiction that spirals into an abstract mess of colour, music and self pity. Abigail no longer has a grasp on her reality as she turns toward her anticinematic tendencies, completely detached from the world outside her bedroom. If the first installment was about her coming to terms with her existence only within her own art, abigail 2 is about her embracing this newfound perspective as a concept rather than a real human being.",
+    "industry": "world",
+    "popularity": 0.1292,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Horror"
+    ],
+    "tagline": "UGLY GIRLS DIE... NOT ME",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 62,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1614592": {
+    "id": 1614592,
+    "type": "movie",
+    "title": "Bolão da Firma",
+    "poster_path": "/3B4ZFKHIPWeTR33DgOVd8bBhd8a.jpg",
+    "backdrop_path": "/euSQ0mPO8shGe4hJRVL2MTxUaz1.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Six employees at a mattress store pool their money for a lottery ticket and win the jackpot. But when the ticket goes missing at the workplace, the search for it triggers total chaos among the group.",
+    "industry": "world",
+    "popularity": 1.5113,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "TV Movie",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 70,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1870335": {
+    "id": 1870335,
+    "type": "movie",
+    "title": "The Brothers Who Broke Bread",
+    "poster_path": "/rbh5E2hrZSYAJoRpzYmtkPSdhoK.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The Brothers Who Broke Bread, is a short jazz documentary that captures the story of saxophonist Joshua Peeler, as he finds his voice in the Philadelphia jazz scene with the guidance of Yesseh Furaha-Ali.",
+    "industry": "world",
+    "popularity": 0.1487,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 10,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1770811": {
+    "id": 1770811,
+    "type": "movie",
+    "title": "A Mother For An Hour",
+    "poster_path": "/a1731cfkN7OHxDCKd9bQlV3miWO.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A lonely young girl forms an unexpected bond with a woman who agrees to pretend to be her mother for one hour. What begins as a simple lie evolves into a powerful emotional journey about love, identity, and sacrifice.",
+    "industry": "world",
+    "popularity": 1.2059,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "a42e840507I",
+      "name": "A Mother For An Hour | Official Trailer | Drama",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 82,
+    "providers": [],
+    "providers_wtw": [
+      {
+        "name": "Amazon Video",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Fandango At Home",
+        "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Amazon Video",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "Fandango At Home",
+        "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+        "region": "US",
+        "kind": "buy"
+      }
+    ]
+  },
+  "1863588": {
+    "id": 1863588,
+    "type": "movie",
+    "title": "Project Threshold",
+    "poster_path": "/j7Maw9I4S07BSLaSQmAI6W7iefl.jpg",
+    "backdrop_path": "/aaZcuXlvwvMUX15WTB4C298W8Qz.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Finn Morton discovers a mysterious line in the heart of Toronto promising everything he desires, his curiosity forces him to confront his fear of uncertainty and the invisible barriers keeping him from moving forward.",
+    "industry": "world",
+    "popularity": 0.2106,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "EVERYTHING YOU WANT IS ON THE OTHER SIDE",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "G",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 7,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1829507": {
+    "id": 1829507,
+    "type": "movie",
+    "title": "NBC100: The Live Celebration",
+    "poster_path": "/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg",
+    "backdrop_path": "/oXGoHzcsSlmneDXLknQj698mzAX.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Spanning generations of entertainment, news and sports, \"NBC100: The Live Celebration\" will bring together the stars and casts that have helped make NBC a part of American culture for the past century.",
+    "industry": "world",
+    "popularity": 2.0515,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "TV Movie"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 140,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1831285": {
+    "id": 1831285,
+    "type": "movie",
+    "title": "Wild Animals",
+    "poster_path": "/3F5UQpwbE28SQGJDPFWXaBhBvFE.jpg",
+    "backdrop_path": "/bt61wLkKUPv22EHeJTNgSWfb0ef.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Set in the unforgiving, arid borderlands of Chittoor, the narrative centers on Raja, a resilient local whose life is inextricably tied to the harsh realities of his environment. When a fragile peace is shattered by escalating friction between rival factions vying for control over the region's borders, Raja is violently dragged into the crossfire. Pitted against a formidable and ruthless adversary, Gnanendra, the conflict quickly spirals from a localized dispute over territory into a deeply personal, inescapable blood feud. As the violence escalates, Raja must navigate a treacherous landscape of moral ambiguity, fighting not just for dominance, but for fundamental survival.",
+    "industry": "bollywood",
+    "popularity": 0.0543,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "ta",
+      "te"
+    ],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "festival",
+    "runtime": 105,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1873133": {
+    "id": 1873133,
+    "type": "movie",
+    "title": "A Divina Comédia: Inferno",
+    "poster_path": "/f8RoxARtZqIDFHKFsFKLZ9vvcU0.jpg",
+    "backdrop_path": null,
+    "vote_average": 8.0,
+    "vote_count": 2,
+    "overview": "Dante Alighieri leads the reader through one of the most remarkable journeys in Western literature. His journey begins in Hell, a universe divided into circles where different souls face the consequences of their actions. Guided by the Roman poet Virgil, Dante traverses this world and encounters historical characters, mythological figures, and old acquaintances. Each encounter reveals a story marked by choices, passions, ambitions, weaknesses, and regrets.",
+    "industry": "world",
+    "popularity": 1.1006,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "",
+    "release_date": "2026-12-07",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1830838": {
+    "id": 1830838,
+    "type": "movie",
+    "title": "Pilgrims of Beauty",
+    "poster_path": "/2qrUgnH8Z3NMyWvvsGL8iphKdlF.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "inspired by Syed Abdul Malik’s acclaimed bio-fiction novel, the film traces the life and legacy of Assam's first filmmaker - Jyoti Prasad Agarwala. Returning from Germany after studying filmmaking, Jyotiprasad aspires to make his debut film 'Joymoti' despite Assam’s lack of filmmaking infrastructure and his family’s opposition. The film also explores the women who shape his personal and creative life, including Miranda, Sili, Rachana, and his wife Devajani, while examining the personal sacrifices demanded by his unwavering devotion to art. As the freedom movement grows,  Jyoti Prasad turns to resistance, composing songs and living underground. His life ends early, but his vision endures through his art, ideals, and legacy.",
+    "industry": "bollywood",
+    "popularity": 0.8731,
+    "original_language": "as",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "as"
+    ],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "festival",
+    "runtime": 168,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1300926": {
+    "id": 1300926,
+    "type": "movie",
+    "title": "The Angry Birds Movie 3",
+    "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "industry": "world",
+    "popularity": 20.2538,
+    "original_language": "en",
+    "origin_country": [
+      "FI",
+      "US"
+    ],
+    "trailer": {
+      "key": "FjYzudbOzlY",
+      "name": "Official Trailer 2",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "tagline": "One big angry family.",
+    "status": "Released",
+    "production_countries": [
+      "FI",
+      "JP",
+      "US",
+      "IN",
+      "HK",
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "PG",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 96,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1826423": {
+    "id": 1826423,
+    "type": "movie",
+    "title": "The Hang Out",
+    "poster_path": "/xUxKxULx1fxvl9r3T4VxCM4YWGE.jpg",
+    "backdrop_path": "/dm5gODqnhWOxMZ0C7cMnhdzt2J0.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A group of painfully self-absorbed friends travel to a remote cabin for a weekend getaway, only to find themselves stalked by a mysterious local legend.",
+    "industry": "world",
+    "popularity": 0.2489,
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1825223": {
+    "id": 1825223,
+    "type": "movie",
+    "title": "Urmi",
+    "poster_path": "/wx3uNosSbW1MrOoslKt6OSRzjiQ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Set along the fragile coast of Odisha ravaged by the 1999 Super Cyclone, the story follows Urmi, whose husband and children were swept away during the storm surge. Years later, as rising sea levels and coastal erosion threaten her village, she battles bureaucratic apathy after being denied government cyclone relief due to a lack of official disaster records. Alongside her desperate fight for compensation, the film follows Dada, an aging fisherman forced by depleting marine resources to give up his rusted trawler and work as a net weaver.",
+    "industry": "bollywood",
+    "popularity": 0.4246,
+    "original_language": "or",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "The Voice of the Sea",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "or"
+    ],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "festival",
+    "runtime": 80,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1817161": {
+    "id": 1817161,
+    "type": "movie",
+    "title": "Punk Rock Kids",
+    "poster_path": "/aOTLr9Ol98pB9oRglsCj1NFFN3.jpg",
+    "backdrop_path": "/exOq15jAVx6WL9CN1k12w9wIG2Q.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two wannabe musicians navigate the road to discovery on Christmas Eve.",
+    "industry": "world",
+    "popularity": 0.2835,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 100,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "WRAPAROUND PORCH FOREVER.",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 16,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1791771": {
+    "id": 1791771,
+    "type": "movie",
+    "title": "Amateur Hour",
+    "poster_path": "/2zOdQXZ9RaBzirrmIvHWjIdakFm.jpg",
+    "backdrop_path": "/A6N3l890CGYfBYtxu4quvP3P2bo.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Bharles Billiam and Sam Jones set out to make their very own movie, they learn that it might not be as easy as it seems. Together, the two entirely unqualified \"filmmakers\" struggle to find a cast, a budget, and any competency at all, putting them through a series of absurd misadventures along the way.",
+    "industry": "world",
+    "popularity": 0.1218,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 300,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "Scorsese. Kubrick. Kurosawa. These two fucks.",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "NR",
+    "release_date": "2026-12-20",
+    "date_kind": "festival",
+    "runtime": 62,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1773265": {
+    "id": 1773265,
+    "type": "movie",
+    "title": "Save the Date for Christmas",
+    "poster_path": "/u0umSuAH4a94lcpWaXdmJHZK8yZ.jpg",
+    "backdrop_path": "/uzF4Lb0UuucbRyNb0UauSSqyvIG.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Susie has checked out on dating while Alec is a hopeless romantic, and these longtime friends have both struck out in the love department after failing to meet the right man. After being each other's plus-one to what feels like the twentieth wedding this year, they vow to take a break from attending weddings and looking for their respective prince charming. That break doesn't last long. The next day, Susie's sister announces a last-minute Christmas wedding... and Susie convinces Alec to tag along. The objective for the week? Survive as the two lone single people and avoid family matchmaking. Over time, the Christmas wedding duties and time with family during the holidays force these two best friends to forge a new appreciation for love and marriage. Susie finds herself turning over a new leaf in pursuing romance while Alec discovers love can walk into your life when you least expect it.",
+    "industry": "world",
+    "popularity": 0.9396,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1772690": {
+    "id": 1772690,
+    "type": "movie",
+    "title": "Lessons in Stagnance",
+    "poster_path": "/sEVpikmCyxFdWq4mxAOhq7cdszJ.jpg",
+    "backdrop_path": "/lmrI8fWakSLscoDN357e9e9b3iq.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Over the course of one stagnant day in a small town, two directionless, codependent dorks stumble through friendship, insecurity, and love while doing everything they can to avoid growing up.",
+    "industry": "world",
+    "popularity": 0.3826,
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 1600,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Drama"
+    ],
+    "tagline": "They'll grow up another day",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "14A",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 16,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1709696": {
+    "id": 1709696,
+    "type": "movie",
+    "title": "Crossroads",
+    "poster_path": "/2JnN3ZiGoWt9ZNMBqlvphTW3kHv.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Lyubo is having a rough day. Lyubov believes some meetings are bound by destiny. Together they encounter a tricky challenge and the outcome prompts Lyubo to look at chance encounters differently.",
+    "industry": "world",
+    "popularity": 0.2507,
+    "original_language": "bg",
+    "origin_country": [
+      "BG"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "bg"
+    ],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 12,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1656137": {
+    "id": 1656137,
+    "type": "movie",
+    "title": "VIKTOR",
+    "poster_path": "/p6x6Wf4Aw9Lcp0wg4qnrpmuFNCA.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.036,
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [
+      {
+        "name": "MUBI",
+        "logo_path": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "MUBI Amazon Channel",
+        "logo_path": "/w1hl8HszsPf5aAGT0mVY0O6LYP4.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Film Movement Plus",
+        "logo_path": "/c8H4Jp8qInInqkPSryR80rb7jYO.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Film Movement Plus Amazon Channel",
+        "logo_path": "/zy8e5KYnkpB8qbLJUvzMnaynBSZ.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "MUBI",
+        "logo_path": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "MUBI Amazon Channel",
+        "logo_path": "/w1hl8HszsPf5aAGT0mVY0O6LYP4.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Film Movement Plus",
+        "logo_path": "/c8H4Jp8qInInqkPSryR80rb7jYO.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Film Movement Plus Amazon Channel",
+        "logo_path": "/zy8e5KYnkpB8qbLJUvzMnaynBSZ.png",
+        "region": "US",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1629285": {
+    "id": 1629285,
+    "type": "movie",
+    "title": "Classified",
+    "poster_path": "/dSwQAsgxSvCg9mU2nzqZq9kpUem.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "\"I can’t put words to you, I can’t put labels to you; but what I can put are a whole ton of emotions and feelings to you, and even then I can’t put words to those.\"",
+    "industry": "world",
+    "popularity": 0.1234,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-13",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Science Fiction",
+      "Drama"
+    ],
+    "tagline": "Be F.R.I.E.N.Ds again.",
+    "status": "Planned",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 15,
+    "providers": [],
+    "providers_wtw": []
   }
 };

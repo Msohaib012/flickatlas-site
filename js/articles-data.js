@@ -388165,10 +388165,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "King Shah Rukh Khan",
-      "Siddharth Anand King trailer",
-      "Suhana Khan King movie",
-      "Tu Mil Jaaye King track"
+      "Shah Rukh Khan King trailer speculation",
+      "Siddharth Anand King Shah Rukh Khan",
+      "Shah Rukh Khan King December 2026",
+      "Siddharth Anand cryptic post King"
     ],
     "images": [
       {
@@ -388274,10 +388274,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana box office",
-      "Ramayana Part One collections",
-      "Ranbir Kapoor Yash Ramayana",
-      "Nitesh Tiwari Ramayana earnings"
+      "Ramayana Part One Day 35 box office",
+      "Ramayana Nitesh Tiwari worldwide earnings",
+      "Ramayana Ranbir Kapoor Rs 3 crore",
+      "Ramayana Part One box office run"
     ],
     "images": [
       {
@@ -388466,10 +388466,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Maatrubhumi film",
-      "Salman Khan Maatrubhumi",
-      "Madirapan song removed",
-      "Apoorva Lakhia Maatrubhumi"
+      "Salman Khan Maatrubhumi song Madirapan",
+      "Maatrubhumi movie YouTube taken down",
+      "Salman Khan war film Maatrubhumi legal setback",
+      "Maatrubhumi May War Rest in Peace"
     ],
     "images": [
       {
@@ -388562,10 +388562,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana film box office",
-      "Jailer 2 South India collection",
-      "Ramayana and Jailer 2 record",
-      "Namit Malhotra Ramayana gross"
+      "Ramayana box office South India",
+      "Namit Malhotra Ramayana Jailer 2 club",
+      "Ramayana Tamil Nadu collection December 2026",
+      "Ramayana Nitesh Tiwari box office"
     ],
     "images": [
       {
@@ -388661,10 +388661,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "The Amazing Race",
-      "Erin Taylor and Javi Vintimilla",
-      "Ali Krieger and Joanna Lohman",
-      "Conner Wilson and Garrett McGuire"
+      "The Amazing Race Season 39 finale",
+      "The Amazing Race Season 39 winners",
+      "The Amazing Race $1 million prize",
+      "The Amazing Race CBS finale"
     ],
     "images": [
       {
@@ -388752,10 +388752,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana South India box office",
-      "Ramayana sixth weekend collection",
-      "Namit Malhotra Ramayana",
-      "Ramayana Rs 450 crore milestone"
+      "Ramayana Rs 450 crore milestone",
+      "Namit Malhotra Ramayana South India box office",
+      "Ramayana versus Avengers Doomsday",
+      "Ramayana five southern states collection"
     ],
     "images": [
       {
@@ -388856,10 +388856,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Marshals TV show",
-      "Kayce Dutton romance",
-      "Shelby Gaines Marshals",
-      "Luke Grimes Marshals season 2"
+      "Marshals Kayce Dutton Shelby Gaines romance",
+      "Luke Grimes Marshals TV show",
+      "Kayce Dutton Yellowstone Marshals",
+      "Marshals mid-season finale Off the Rails"
     ],
     "images": [
       {
@@ -388988,10 +388988,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Avengers Doomsday",
-      "Avengers Doomsday advance booking",
-      "Robert Downey Jr.",
-      "Ramayana and Dhurandhar 2"
+      "Avengers Doomsday advance bookings India",
+      "Avengers Doomsday release December 2026",
+      "Avengers Doomsday ticket bookings",
+      "Avengers Doomsday Anthony and Joe Russo"
     ],
     "images": [
       {
@@ -389087,10 +389087,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Melissa McCarthy Carol Burnett Award",
-      "Golden Globes 2027",
+      "Melissa McCarthy Carol Burnett Award 2027",
+      "Melissa McCarthy Golden Globes",
       "Sylvester Stallone Cecil B DeMille Award",
-      "Golden Eve special"
+      "Melissa McCarthy Bridesmaids Gilmore Girls"
     ],
     "images": [
       {
@@ -389180,10 +389180,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Vought Rising",
-      "The Boys",
-      "Jensen Ackles",
-      "Soldier Boy"
+      "Vought Rising Prime Video prequel",
+      "The Boys Vought Rising universe",
+      "Vought Rising supes prequel series",
+      "The Boys Season 5"
     ],
     "images": [
       {
@@ -389300,10 +389300,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Robert Pattinson",
-      "James Bond casting",
-      "Robert Pattinson job stealing meme",
-      "Dune Part 3 London premiere"
+      "Robert Pattinson James Bond casting memes",
+      "Robert Pattinson stealing roles",
+      "Robert Pattinson James Bond internet jokes",
+      "Robert Pattinson The Batman Part II"
     ],
     "images": [
       {
@@ -389406,10 +389406,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Dune Part Three",
-      "Timothée Chalamet Paul Atreides",
-      "Denis Villeneuve Dune Part Three",
-      "Zendaya Chani"
+      "Dune Part Three release date",
+      "Timothée Chalamet Dune Part Three cast",
+      "Dune Part Three plot details",
+      "Denis Villeneuve Dune Part Three December 2026"
     ],
     "images": [],
     "published": "2026-12-10T06:52:54Z"
@@ -389486,11 +389486,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Makkal Kaavalan",
-      "K Manikandan",
-      "CBFC Makkal Kaavalan",
-      "Dr BR Ambedkar name restored",
-      "Makkal Kaavalan row"
+      "Makkal Kaavalan Dr BR Ambedkar name",
+      "CBFC Makkal Kaavalan decision",
+      "K Manikandan Makkal Kaavalan police officer",
+      "Makkal Kaavalan sensor board"
     ],
     "images": [
       {
@@ -389600,10 +389599,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Paul McCartney Kevin Godley",
-      "Kevin Godley death",
-      "10cc band history",
-      "Godley Creme music videos"
+      "Paul McCartney Kevin Godley tribute",
+      "Kevin Godley 10cc co-founder",
+      "Paul McCartney supremely creative artist",
+      "Kevin Godley music video pioneer"
     ],
     "images": [
       {
@@ -389687,11 +389686,10 @@ window.FA_ARTICLES = {
       "titles": []
     },
     "keywords": [
-      "Diljit Dosanjh Concert",
-      "Karan Aujla Concert",
-      "Arijit Singh Concert",
-      "Sunidhi Chauhan Concert",
-      "Shakira Concert"
+      "Diljit Dosanjh search trends India 2026",
+      "Sunidhi Chauhan concert search trends",
+      "Arijit Singh Google Year In Search 2026",
+      "Diljit Dosanjh concert tour Indore Mumbai Bengaluru"
     ],
     "images": [
       {
@@ -418233,5 +418231,389 @@ window.FA_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-13T05:53:00Z"
+  },
+  "hm4bga": {
+    "id": "hm4bga",
+    "type": "news",
+    "headline": "Avengers: Doomsday Smashes Indian Box Office Records With Historic Day 1 Advance Booking",
+    "dek": "Marvel Studios’ upcoming blockbuster Avengers: Doomsday has rewritten Indian box office history by securing the largest Hollywood opening pre-sales of all time, several days ahead of its official release.",
+    "body": [
+      {
+        "h": "Setting A New Pre-Sales Benchmark In India",
+        "p": [
+          "Marvel Studios has once again demonstrated its massive popularity across India as Avengers: Doomsday shatters all previous advance booking records for a Hollywood release. Even with four full days remaining before the theatrical debut, the film has generated unprecedented excitement among moviegoers nationwide. Fans have rushed to secure their seats well in advance, resulting in staggering pre-sales numbers that outpace any prior Hollywood title in the region.",
+          "The unstoppable momentum highlights the deep cultural footprint of the Marvel Cinematic Universe in the country. Exhibitors and trade analysts alike have been taken aback by the sheer velocity of the ticket sales, proving that franchise enthusiasm remains as high as ever."
+        ]
+      },
+      {
+        "h": "Staggering Gross And Net Collection Figures",
+        "p": [
+          "According to advance booking metrics recorded by December 13 at 10 AM, the film has accumulated a phenomenal 75.55 crore in gross revenue. This translates to an impressive 64.02 crore in India net collection purely from pre-sales. With 15.78 lakh tickets sold at a robust average ticket price of Rs 458, the monetary scale of these advance sales signals a historic commercial triumph.",
+          "These extraordinary numbers have been fueled by immense demand across multiple language versions, including English, Hindi, Tamil, and Telugu. Furthermore, cinephiles have eagerly opted for premium formatting choices such as IMAX, Dolby 3D, 4DX, and ScreenX."
+        ]
+      },
+      {
+        "h": "Regional Dominance And Houseful Screenings",
+        "p": [
+          "The pre-sales surge has displayed strong regional performance across different Indian territories. Maharashtra leads the total opening-day revenue charts with an extraordinary 13.80 crore gross. Karnataka follows closely behind with 9.80 crore, while Delhi-NCR contributes another robust 9.46 crore to the tally.",
+          "In terms of physical occupancy and sold-out screenings, Tamil Nadu has emerged as a major hotspot. The region accounts for 355 houseful shows out of a grand total of 729 houseful shows recorded nationwide for Day 1 alone."
+        ]
+      },
+      {
+        "h": "Dethroning Previous Hollywood Titans",
+        "p": [
+          "By crossing the 64.02 crore net threshold from pre-sales alone, Avengers: Doomsday has successfully surpassed previous record holders at the Indian box office. It has officially overtaken Spider-Man: Brand New Day by a margin of 3.02 crore. Additionally, it has left behind Avengers: Endgame by 10.92 crore to claim the top spot.",
+          "This milestone establishes the feature as the definitive biggest Hollywood opener of all time in India through pre-sales alone, setting a high bar that future international releases will struggle to match."
+        ]
+      },
+      {
+        "h": "The All-Time Hollywood Opening Rankings",
+        "p": [
+          "The historic pre-sales position Avengers: Doomsday comfortably at number one among all Hollywood releases in Indian box office history based on net collection figures recorded prior to release. The chart of top openings features Spider-Man: Brand New Day at the second position with 61 crore, followed by Avengers: Endgame at 53.10 crore.",
+          "Further down the list are Avatar: The Way Of Water with 40 crore, Spider-Man: No Way Home with 32.67 crore, and Avengers: Infinity War with 31.30 crore. The rankings continue with Doctor Strange in the Multiverse of Madness at 27.5 crore, Deadpool & Wolverine at 21 crore, Thor: Love And Thunder at 18.20 crore, and Avatar: Fire And Ash rounding out the top ten with 18 crore."
+        ]
+      },
+      {
+        "h": "Cast, Crew, And Release Schedule",
+        "p": [
+          "The massive cinematic event is directed by Anthony and Joe Russo, who return to helm the high-stakes narrative. The star-studded cast features Robert Downey Jr. in a highly anticipated return to the MCU as Doctor Doom, alongside franchise veterans Chris Evans and Chris Hemsworth.",
+          "Audiences will finally be able to experience the spectacle when the movie officially hits theatres across India on Thursday, December 17, 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has achieved the biggest Hollywood advance booking record in Indian box office history, registering 64.02 crore in net collections ahead of its December 17, 2026 release. Directed by Anthony and Joe Russo and starring Robert Downey Jr., Chris Evans, and Chris Hemsworth, the film easily surpassed previous records held by Spider-Man: Brand New Day and Avengers: Endgame. With 729 houseful shows and 15.78 lakh tickets sold, the blockbuster is positioned for a historic theatrical opening."
+        ]
+      }
+    ],
+    "facts": [
+      "Release date is Thursday, December 17, 2026.",
+      "Directed by Anthony and Joe Russo.",
+      "Stars Robert Downey Jr. as Doctor Doom, Chris Evans, and Chris Hemsworth.",
+      "Maharashtra gross collection is 13.80 crore.",
+      "Karnataka gross collection is 9.80 crore.",
+      "Delhi-NCR gross collection is 9.46 crore.",
+      "Tamil Nadu has 355 houseful shows out of 729 total houseful shows.",
+      "Advance booking gross stands at 75.55 crore.",
+      "India net collection from advance booking is 64.02 crore as of December 13, 10 AM.",
+      "Total tickets sold in advance booking equal 15.78 lakh.",
+      "Average ticket price is Rs 458.",
+      "Spider-Man: Brand New Day collected 61 crore in pre-sales.",
+      "Avengers: Endgame collected 53.10 crore in pre-sales."
+    ],
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Tom Holland"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Spider-Man: Brand New Day",
+        "Avengers: Endgame",
+        "Avatar: The Way Of Water",
+        "Spider-Man: No Way Home",
+        "Avengers: Infinity War",
+        "Doctor Strange in the Multiverse of Madness",
+        "Deadpool & Wolverine",
+        "Thor: Love And Thunder",
+        "Avatar: Fire And Ash"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday India box office",
+      "Avengers Doomsday advance booking",
+      "Robert Downey Jr Doctor Doom",
+      "Anthony and Joe Russo film"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/avengers-doomsday-india-box-office-day-1-advance-booking-officially-biggest-hollywood-opener-of-all-time-01.jpg",
+        "caption": "Avengers: Doomsday Smashes Indian Box Office Records With Historic Day 1 Advance Booking",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 06:12:26 +0000"
+  },
+  "5acakc": {
+    "id": "5acakc",
+    "type": "news",
+    "headline": "Brian Thompson’s Family Shares Pain of Grieving While Public Celebrated His Murder",
+    "dek": "Newly released court filings reveal heartbreaking victim impact statements from the family of slain UnitedHealthcare CEO Brian Thompson, detailing the agony of mourning in the public eye.",
+    "body": [
+      {
+        "h": "Prosecutors Seek Life Without Parole",
+        "p": [
+          "Federal prosecutors have officially submitted legal paperwork asking U.S. District Judge Margaret Garnett to sentence Luigi Mangione to life in prison without parole. The upcoming sentencing hearing is scheduled to take place on December 18.",
+          "Included in the recent court filings are extensive victim impact statements from friends, colleagues, and members of Brian Thompson’s family. These documents offer a deeper look into the personal life of the late UnitedHealthcare executive."
+        ]
+      },
+      {
+        "h": "The Agony of Public Scrutiny",
+        "p": [
+          "In her emotional court letter, Thompson’s widow Paulette opened up about the cruel reality of processing a sudden tragedy while strangers debated her husband's worth online. Although they were amicably separated at the time of his death on December 4, 2024, he remained the anchor of their family.",
+          "Their sons also suffered immensely from seeing strangers online praise the perpetrator. One son recounted sitting at his school desk, forced to listen to a classmate refer to the killer as a savior while attempting to finish his schoolwork."
+        ]
+      },
+      {
+        "h": "Remembering a Devoted Father",
+        "p": [
+          "The newly published letters paint a vivid portrait of a hardworking, thoughtful man grounded by the Iowa values he wanted to pass down to his children. Relatives described him as a deeply dedicated father who was immensely involved in the lives of his two sons.",
+          "Paulette shared memories of the family's final weekend together on December 1, noting that they spent time watching football and eating pizza in Midtown Manhattan just days before the shooting occurred."
+        ]
+      },
+      {
+        "h": "Security and Private Mourning",
+        "p": [
+          "Due to the intense media attention surrounding the high-profile case, the family was forced to hold a small, private funeral service. Armed snipers and private security guards secured the gathering to ensure safety.",
+          "The eldest son noted in his statement that losing a parent suddenly is difficult enough without it becoming a relentless national headline for months on end. The family faced threats and had to take cybersecurity precautions to protect themselves."
+        ]
+      },
+      {
+        "h": "Rejection of the Killer's Apology",
+        "p": [
+          "Following his guilty plea in August to stalking charges leading to death, Mangione sent a handwritten letter of apology to the family. However, relatives largely rejected the gesture as insincere and calculated.",
+          "Thompson’s sister-in-law, Kelly Thompson, pointed out that the note focused primarily on the impact the crime had on the family rather than showing true remorse for the murder itself. The family maintains that true accountability requires a maximum sentence."
+        ]
+      },
+      {
+        "h": "A Call for Permanent Accountability",
+        "p": [
+          "Both sons formally requested that Judge Garnett impose a sentence of life imprisonment to reflect the absolute permanence of what was stolen from them. They expressed that no apology can ever restore the time lost with their father.",
+          "Defense lawyers previously requested a maximum term of twenty-five years based on mental health considerations, but the family firmly insists that the punishment must match the severity of the crime."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Federal prosecutors have asked Judge Margaret Garnett to sentence Luigi Mangione to life in prison without parole for the murder of UnitedHealthcare CEO Brian Thompson. Newly filed victim impact statements from Thompson's family detail their immense grief and the additional trauma of watching the public celebrate the crime."
+        ]
+      }
+    ],
+    "facts": [
+      "Brian Thompson was killed on December 4, 2024.",
+      "Luigi Mangione pled guilty to two counts of stalking leading to death in August.",
+      "Federal prosecutors filed paperwork asking for life in prison without parole on Friday night.",
+      "Luigi Mangione's sentencing hearing is scheduled for December 18.",
+      "Mangione is 28 years old."
+    ],
+    "entities": {
+      "people": [
+        "Brian Thompson",
+        "Luigi Mangione",
+        "Margaret Garnett",
+        "Paulette Thompson",
+        "Kelly Thompson",
+        "Lorena O'Neil"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Brian Thompson family statements",
+      "Luigi Mangione sentencing life imprisonment",
+      "Paulette Thompson court letter",
+      "UnitedHealthcare CEO murder case"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2190601209.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Brian Thompson’s Family Shares Pain of Grieving While Public Celebrated His Murder",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-13T06:53:52Z"
+  },
+  "1gywcaq": {
+    "id": "1gywcaq",
+    "type": "news",
+    "headline": "Bigg Boss Malayalam Season 8 Grand Finale Set for December 13, 2026",
+    "dek": "The eighth edition of the popular Malayalam reality show concludes with its final five contestants competing for the winning title under the hosting of Mohanlal.",
+    "body": [
+      {
+        "h": "The Grand Conclusion of Season 8",
+        "p": [
+          "The eighth installment of the Malayalam reality television phenomenon is finally wrapping up its eventful run. Audiences have eagerly anticipated the concluding event after months of dramatic developments.",
+          "The eighth season reaches its definitive end following weeks filled with intense strategy, weekly hurdles, and surprising twists."
+        ]
+      },
+      {
+        "h": "Schedule and Streaming Details",
+        "p": [
+          "Viewers wishing to catch the concluding episode can tune in on Sunday, December 13, 2026. The final broadcast is scheduled to commence at 7 PM.",
+          "The streaming platform JioHotstar officially confirmed the timings through its social media channels on the morning of the finale, urging fans not to miss out on the final showdown."
+        ]
+      },
+      {
+        "h": "Where to Watch on TV and Digital",
+        "p": [
+          "The reality series broadcasts its primary television coverage through Asianet, which serves as the original network for the Malayalam edition.",
+          "Simultaneously, digital audiences can stream the final episode live via JioHotstar, ensuring widespread access for fans across different devices."
+        ]
+      },
+      {
+        "h": "Host and Initial Contestant Lineup",
+        "p": [
+          "Megastar Mohanlal has successfully anchored this eighth edition, marking his continued association as the host for the eighth consecutive time.",
+          "When the season officially launched on September 6, 2026, it introduced an initial group of 21 housemates consisting of both well-known celebrities and commoner participants."
+        ]
+      },
+      {
+        "h": "Wildcards and Agnipareeksha Pre-Show",
+        "p": [
+          "The participant roster grew further as unexpected wild-card entries entered the house, bringing the ultimate count of individuals who competed to 28.",
+          "Additionally, a preliminary competition known as Bigg Boss Agnipareeksha began airing on August 15, 2026, across Asianet and JioHotstar to handpick commoner contestants for the main house."
+        ]
+      },
+      {
+        "h": "The Final Five Contenders",
+        "p": [
+          "After enduring multiple rounds of public nominations and rigorous eviction challenges, five individuals have secured their spots in the concluding stage.",
+          "Shijin, Azif, Neha, Sreeraj, and Noby comprise the final roster of contestants fighting for the ultimate championship trophy."
+        ]
+      },
+      {
+        "h": "Tasks, Challenges, and Journey",
+        "p": [
+          "The journey to the final episode involved navigating numerous weekly assignments and crucial tasks that tested the patience and endurance of the participants.",
+          "The Ticket to Finale competition proved especially pivotal, granting one fortunate housemate direct entry into the final group of contenders."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bigg Boss Malayalam Season 8 concludes its run on December 13, 2026, with the grand finale streaming on JioHotstar and broadcasting on Asianet at 7 PM under the hosting of Mohanlal. The final five contestants—Shijin, Azif, Neha, Sreeraj, and Noby—will discover who takes home the winning title after a three-month journey that began with 28 total participants."
+        ]
+      }
+    ],
+    "facts": [
+      "Bigg Boss Malayalam Season 8 grand finale takes place on Sunday, December 13, 2026",
+      "The grand finale starts at 7 PM on JioHotstar and Asianet",
+      "Mohanlal hosts the eighth consecutive edition",
+      "The season premiered on September 6, 2026",
+      "The show initially welcomed 21 contestants and expanded to 28 total participants",
+      "Bigg Boss Agnipareeksha premiered on August 15, 2026",
+      "The final five contestants are Shijin, Azif, Neha, Sreeraj, and Noby"
+    ],
+    "entities": {
+      "people": [
+        "Mohanlal",
+        "Shijin",
+        "Azif",
+        "Neha",
+        "Sreeraj",
+        "Noby"
+      ],
+      "titles": [
+        "Bigg Boss Malayalam Season 8",
+        "Bigg Boss Agnipareeksha"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss Malayalam Season 8",
+      "Mohanlal",
+      "Bigg Boss Malayalam grand finale",
+      "JioHotstar"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/biggbossmalayalam8-76061797143984.jpg",
+        "caption": "Bigg Boss Malayalam Season 8 Grand Finale Set for December 13, 2026",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 12:14:34 +0530"
+  },
+  "taoeyx": {
+    "id": "taoeyx",
+    "type": "news",
+    "headline": "Cast of Oh! My Guard Bids Emotional Farewell Ahead of Series Finale",
+    "dek": "Leading actors Jung Yong Hwa and Hong Seung Hee share their final thoughts, gratitude, and cherished memories as the romance series concludes its broadcast run.",
+    "body": [
+      {
+        "h": "Reaching the End of the Journey",
+        "p": [
+          "The cast members of the television series \"Oh! My Guard\" have stepped forward to offer their final goodbyes as the program reaches its highly anticipated series finale. Viewers tuning in for the concluding broadcast will see the resolution of a unique romance story that has captured audience attention. Both main performers utilized the closing moments before the final transmission to reflect on their experiences throughout the production process."
+        ]
+      },
+      {
+        "h": "Premise of the Romance Series",
+        "p": [
+          "The plot centers around an unpredictable romance involving an A-list actor who struggles with a severe flaw, portrayed by Jung Yong Hwa. Alongside him is a mysterious woman, played by Hong Seung Hee, who is convinced she is the fictional female lead character named Cha Hong Doo from his television project. This quirky premise forms the core narrative that has driven the show forward until its final episode."
+        ]
+      },
+      {
+        "h": "Jung Yong Hwa Reflects on His Role",
+        "p": [
+          "Portraying the main character Uhm Tae Bong brought immense joy and numerous positive memories for the actor working alongside a talented team. He noted that bringing these moments to the audience through the broadcast enhanced his fulfillment during the filming schedule. Although his character could occasionally display a prickly and arrogant demeanor, the actor expressed hope that the underlying warmth managed to connect with and touch the hearts of watchers."
+        ]
+      },
+      {
+        "h": "Making 2026 a Memorable Year",
+        "p": [
+          "Looking back at the broadcast run, Jung Yong Hwa credited the project for making the year 2026 a genuinely delightful period for him personally. He urged fans of the program to hold onto their fondness for the story and continue cherishing it long after the broadcast concludes. His heartfelt remarks emphasized the deep connection formed between the cast and the overarching storyline throughout production."
+        ]
+      },
+      {
+        "h": "Hong Seung Hee Shares Her Gratitude",
+        "p": [
+          "Sharing her perspective on the journey, Hong Seung Hee expressed profound happiness upon learning she would headline the project during the year. She remarked on how swiftly time had passed, bringing the broadcast schedule to its conclusion much faster than anticipated. Despite feeling a sense of sorrow regarding the finality of the project, she emphasized her overwhelming gratitude for the opportunity to portray her dual-layered character after a lengthy wait."
+        ]
+      },
+      {
+        "h": "Looking Forward and Thanking Fans",
+        "p": [
+          "As the series wraps up, Hong Seung Hee promised to return in future projects with entirely different portrayals and facets of her acting ability. She directed her final remarks toward the devoted audience members who remained steadfast by tuning in through every installment until the very end. Her appreciation highlighted the loyal community that supported the program through its entire broadcast run."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule for the Finale",
+        "p": [
+          "The definitive final episode of the romance drama is scheduled to air on December 13 at 10:50 p.m. KST. This transmission marks the official conclusion of the television series, bringing the narrative arcs of the main characters to a close. Fans preparing to watch the conclusion are advised to tune in at the specified time to catch the final moments."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The principal actors of \"Oh! My Guard,\" Jung Yong Hwa and Hong Seung Hee, expressed their final farewells and gratitude to viewers ahead of the series finale airing on December 13 at 10:50 p.m. KST. Both performers reflected on their time working on the romance drama, highlighting their fond memories and encouraging fans to remember the project long after it concludes."
+        ]
+      }
+    ],
+    "facts": [
+      "Oh! My Guard is a romance drama.",
+      "Jung Yong Hwa plays Uhm Tae Bong.",
+      "Hong Seung Hee plays Oh Hae Ra and Cha Hong Doo.",
+      "The final episode airs on December 13 at 10:50 p.m. KST.",
+      "The year of the broadcast is 2026."
+    ],
+    "entities": {
+      "people": [
+        "Jung Yong Hwa",
+        "Hong Seung Hee"
+      ],
+      "titles": [
+        "Oh! My Guard",
+        "Sell Your Haunted House",
+        "The Moon"
+      ]
+    },
+    "keywords": [
+      "Oh! My Guard",
+      "Jung Yong Hwa",
+      "Hong Seung Hee",
+      "Oh! My Guard finale",
+      "Uhm Tae Bong"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/13151724/Oh-My-Guard-3.jpg",
+        "caption": "Cast of Oh! My Guard Bids Emotional Farewell Ahead of Series Finale",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 06:19:35 +0000"
   }
 };

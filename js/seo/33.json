@@ -1,6 +1,6 @@
 {
  "bucket": "33",
- "count": 83,
+ "count": 84,
  "titles": {
   "movie:10333": {
    "d": "The Prince of Tides (1991): Drama/Romance film. Story: A troubled Southern man talks to his suicidal… See cast, budget $30M, and TMDB rating 6.6/10.",
@@ -2216,6 +2216,52 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Groland, un dernier conseil (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 December 2026</li><li>Director: Sylvain Fusée</li><li>Genres: Comedy, TV Movie</li><li>Certification: 12</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li></ul>\n<h2>Top cast</h2>\n<ul><li>Raphaël Jimenez as Emmanuel Micron</li><li>Benoît Delépine as Michael Kael</li><li>Kafka as Kafka</li><li>Doully as Presenter</li><li>Frank Bellocq as Franki Ki</li><li>Karine Angeli as Sandra Dra</li><li>Thaz as Plaquatte</li><li>Oumou Balde Diallo</li><li>Christophe Fluder as Nano Sarko</li><li>Jean-Louis Barcelona</li></ul>\n</article>",
    "t": "Groland, un dernier conseil (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1873133": {
+   "d": "A Divina Comédia: Inferno (2026): Animation film. Story: Dante Alighieri leads the reader through one of the… See cast and TMDB rating 8.0/10.",
+   "img": "https://image.tmdb.org/t/p/w500/f8RoxARtZqIDFHKFsFKLZ9vvcU0.jpg",
+   "industry": "world",
+   "k": "A Divina Comédia: Inferno, A Divina Comédia: Inferno movie, A Divina Comédia: Inferno cast, A Divina Comédia: Inferno story, A Divina Comédia: Inferno box office collection, A Divina Comédia: Inferno budget, A Divina Comédia: Inferno review, A Divina Comédia: Inferno rating, A Divina Comédia: Inferno release date, A Divina Comédia: Inferno Animation, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Guilherme Briggs"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 2,
+     "ratingValue": 8.0,
+     "worstRating": 0
+    },
+    "description": "A Divina Comédia: Inferno (2026): Animation film. Story: Dante Alighieri leads the reader through one of the… See cast and TMDB rating 8.0/10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Asaph Hiroto"
+     }
+    ],
+    "genre": [
+     "Animation"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/f8RoxARtZqIDFHKFsFKLZ9vvcU0.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1873133",
+    "name": "A Divina Comédia: Inferno",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-07"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1873133"
+   },
+   "modified": "",
+   "published": "2026-12-13",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>A Divina Comédia: Inferno (2026)</h1>\n<p class=\"ssr-lead\">Dante Alighieri leads the reader through one of the most remarkable journeys in Western literature. His journey begins in Hell, a universe divided into circles where different souls face the consequences of their actions. Guided by the Roman poet Virgil, Dante traverses this world and encounters historical characters, mythological figures, and old acquaintances. Each encounter reveals a story marked by choices, passions, ambitions, weaknesses, and regrets.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 7 December 2026</li><li>Director: Asaph Hiroto</li><li>Genres: Animation</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>TMDB rating: 8.0/10 (2 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Guilherme Briggs as Dante Alighieri</li></ul>\n</article>",
+   "t": "A Divina Comédia: Inferno (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1933": {

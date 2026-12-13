@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-12T06:52:39Z",
+  "generated": "2026-12-13T06:54:21Z",
   "deploy": {
     "status": "not checked",
     "detail": "VERCEL_TOKEN secret not set"
   },
   "pipeline": {
     "status": "degraded",
-    "fetch": "failure",
-    "gemini": "failure",
-    "publish": "failure",
-    "generated": "2026-12-12T06:52:37Z"
+    "fetch": "cancelled",
+    "gemini": "cancelled",
+    "publish": "cancelled",
+    "generated": "2026-12-13T06:54:19Z"
   },
   "dmca": {
     "status": "ok",

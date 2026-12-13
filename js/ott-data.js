@@ -40,6 +40,10 @@ window.FA_OTT = {
         {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
+        },
+        {
+          "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+          "name": "Great American Pure Flix Amazon Channel"
         }
       ],
       "type": "movie"
@@ -49,14 +53,6 @@ window.FA_OTT = {
       "date": "2026-12-12",
       "date_kind": "digital",
       "id": 1841136,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "US",
-      "date": "2026-12-12",
-      "date_kind": "digital",
-      "id": 1797629,
       "providers": [],
       "type": "movie"
     },
@@ -85,7 +81,7 @@ window.FA_OTT = {
       "country": "US",
       "date": "2026-12-12",
       "date_kind": "digital",
-      "id": 1848138,
+      "id": 1797629,
       "providers": [],
       "type": "movie"
     },
@@ -94,6 +90,14 @@ window.FA_OTT = {
       "date": "2026-12-12",
       "date_kind": "digital",
       "id": 1822935,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-12",
+      "date_kind": "digital",
+      "id": 1848138,
       "providers": [],
       "type": "movie"
     },
