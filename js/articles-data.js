@@ -420992,5 +420992,427 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 13:31:43 +0000"
+  },
+  "cnaq9m": {
+    "id": "cnaq9m",
+    "type": "news",
+    "headline": "Gift Episode 4 Release: How and Where to Watch the Korean Drama on OTT and Dailymotion",
+    "dek": "Find out where to legally stream the fourth episode of the sports fantasy K-drama Gift in India, featuring Kim Woo-bin and Seo Eun-soo.",
+    "body": [
+      {
+        "h": "Introduction to Episode 4",
+        "p": [
+          "The Korean drama Gift returns with its fourth episode, bringing another chapter to the story of a baseball coach who develops an unusual ability following an accident. Viewers in India looking for ways to watch Episode 4 online with English subtitles have increasingly turned their attention toward official streaming availability and unofficial platforms alike.",
+          "As the series progresses, audience interest continues to grow regarding where they can legally stream the latest installment. This installment drops on Sunday, December 13, continuing the weekend broadcast pattern of the sports-themed fantasy series."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "Based on a popular webtoon of the same name, Gift blends elements of sports, fantasy, and personal struggles. The plot centers on Jung Min-yong, a professional baseball coach who gains a special power after surviving an accident.",
+          "This unique gift allows him to identify hidden talents in players, offering him a fresh purpose in his professional life. His journey takes him to Deokcheon High School, where he assumes charge of a struggling amateur baseball team currently sitting at the bottom of the rankings."
+        ]
+      },
+      {
+        "h": "Team Dynamics and Challenges",
+        "p": [
+          "Taking over a last-place team presents immense difficulties for Min-yong. During his initial assessment, he spots untapped potential in Cha Tae-hun and designates him as the first-team pitcher.",
+          "However, this decision immediately sparks tension within the squad, as several players remain hesitant to accept his leadership. Overcoming these internal conflicts and uniting the team forms the emotional core of the narrative."
+        ]
+      },
+      {
+        "h": "Cast and Characters",
+        "p": [
+          "Kim Woo-bin leads the cast as the protagonist Jung Min-yong, bringing depth to the role of the struggling coach. He is joined by Seo Eun-soo, who essays the character Yun Seo-jin, and Seo Hyun-woo, who plays An Gi-man.",
+          "The supporting ensemble features Lim Su-bin as Heo Seung-il and Han Si-hyun as Cha Tae-hun. Additional cast members include Yang Hyun-min, Hyun Bong-sik, Park Sang-nam, and Park Jin-ah, alongside younger actors portraying the high school players."
+        ]
+      },
+      {
+        "h": "Official OTT Streaming in India",
+        "p": [
+          "Indian viewers can officially stream Episode 4 of Gift on Netflix. The episode becomes available on the platform on December 13 at 5:40 PM IST, complete with English subtitles.",
+          "In its home country of South Korea, the series broadcasts on tvN in accordance with Korean Standard Time. The complete run consists of 12 episodes following a regular Saturday and Sunday release schedule."
+        ]
+      },
+      {
+        "h": "Dailymotion Availability and Steps",
+        "p": [
+          "Many viewers search for the episode on Dailymotion by looking up terms like 'Gift Episode 4 English Subtitles' or 'Gift Ep 4 Eng Sub'. Interested users typically open the platform or app, review search results for correct titles, and check video playback settings for subtitle support.",
+          "Despite these searches, uploads on Dailymotion may often be unofficial, incomplete, or subject to removal due to copyright restrictions. For a consistent viewing experience, streaming through Netflix remains the recommended method."
+        ]
+      },
+      {
+        "h": "Schedule and Legacy",
+        "p": [
+          "Maintaining its weekend broadcast pattern, the 12-episode sports fantasy series is scheduled to conclude with its final episode on January 10, 2027, barring any alterations to the calendar.",
+          "The drama's unique blend of athletic struggles and supernatural elements has carved out a distinct space for itself among ongoing Korean television broadcasts."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The fourth episode of the K-drama Gift arrives on Sunday, December 13, continuing the journey of a baseball coach with a supernatural ability to spot hidden talent. Viewers in India can stream the latest installment legally on Netflix with English subtitles, while unofficial uploads may occasionally appear on Dailymotion."
+        ]
+      }
+    ],
+    "facts": [
+      "Gift Episode 4 releases on Sunday, December 13, 2026.",
+      "The episode is available on Netflix in India at 5:40 PM IST.",
+      "The series consists of 12 episodes in total.",
+      "The final episode is scheduled for January 10, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Kim Woo-bin",
+        "Seo Eun-soo",
+        "Seo Hyun-woo",
+        "Lim Su-bin",
+        "Han Si-hyun",
+        "Yang Hyun-min",
+        "Hyun Bong-sik",
+        "Park Sang-nam",
+        "Park Jin-ah",
+        "Han Tae-ha",
+        "Park Seong-hyeon",
+        "Kim Gun-woo",
+        "Cheon Ju-an"
+      ],
+      "titles": [
+        "Gift"
+      ]
+    },
+    "keywords": [
+      "Gift Episode 4",
+      "Kim Woo-bin Gift kdrama",
+      "Gift Netflix India",
+      "Gift Dailymotion eng sub"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/gamekdramaep1timeindiad-92631797169651.jpg",
+        "caption": "Gift Episode 4 Release: How and Where to Watch the Korean Drama on OTT and Dailymotion",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 19:21:17 +0530"
+  },
+  "17rk6em": {
+    "id": "17rk6em",
+    "type": "news",
+    "headline": "Astarion Steps Out of the Shadows in Dark Horse's New Baldur's Gate 3 Comic Series",
+    "dek": "More than three years after the launch of Baldur's Gate 3, fan-favorite companion Astarion is getting his own solo story in a new ongoing comic book series from Dark Horse Comics.",
+    "body": [
+      {
+        "h": "A New Solo Chapter For The Vampire Spawn",
+        "p": [
+          "More than three years after Baldur's Gate 3 introduced players to its unforgettable band of adventurers, one of the game's most popular companions is finally getting a story of his own. Astarion Ancunín will lead the opening arc of Dark Horse Comics' new Baldur's Gate 3 series, bringing the iconic vampire spawn into the world of comics for the first time.",
+          "Rather than continuing the game as another playable adventure, the upcoming series expands its Forgotten Realms setting through stories centered on familiar companions. Astarion's opening mystery will span six issues, giving the character plenty of room to take center stage away from the party dynamic."
+        ]
+      },
+      {
+        "h": "A Gruesome Murder Mystery In Waterdeep",
+        "p": [
+          "Astarion's life after escaping Cazador Szarr serves as the starting point for the first arc. The vampire spawn is finally free from the control of the master who tormented him, but freedom does not automatically mean a quiet existence.",
+          "His next chapter begins in Waterdeep, where a series of disturbing ritual murders pulls him into a dangerous investigation. The case quickly becomes personal when Astarion finds himself pursuing a killer who may also be hunting him."
+        ]
+      },
+      {
+        "h": "A Shift In Tension And Setting",
+        "p": [
+          "This reversal gives the story a different kind of tension from the party-driven quests of the game. Astarion is no longer simply one member of a larger group, but the main figure forced to survive a threat closing in around him.",
+          "Waterdeep also offers a fresh backdrop for a character whose history has been shaped by captivity, manipulation, and the struggle to reclaim his independence. The preview keeps the murderer's identity and motives under wraps, leaving the mystery itself as the main hook."
+        ]
+      },
+      {
+        "h": "An Acclaimed Creative Team Takes The Helm",
+        "p": [
+          "The comic brings back an acclaimed creative team, reuniting writer Alyssa Wong and artist Vincenzo Carratù, who previously worked together on Marvel's Psylocke in 2025. Wong's extensive credits include Star Wars: Doctor Aphra and Deadpool, while Carratù has illustrated titles such as Hulk: Smash Everything and Dracula: Blood Hunt.",
+          "Elisabetta D'Amico joins Carratù on the art, with previous work including Star Wars: Hyperspace Stories: The Bad Batch and Kill All Immortals II. Meanwhile, the first issue's cover is illustrated by Gerald Parel, alongside additional variants credited to Scott Fischer, Angela Wu, and Tyler Walpole, plus a blank Character Creation edition."
+        ]
+      },
+      {
+        "h": "Issue Details And Reader Accessibility",
+        "p": [
+          "Baldur's Gate 3 #1 is listed as a 32-page comic book with a $4.99 cover price. Its standard dimensions measure 6-5/8 by 10-13/16 inches.",
+          "The issue is intended to welcome both longtime players and readers unfamiliar with the game. The publisher's pitch makes Astarion's murder investigation the ideal entry point for new readers looking to dive into the universe."
+        ]
+      },
+      {
+        "h": "Wider Plans For The Ongoing Series",
+        "p": [
+          "Although Astarion headlines the launch, the comic is planned as a wider ongoing series rather than a one-character project. The first six issues focus on his Waterdeep case, while later story arcs are set to turn the spotlight toward other members of the game's party.",
+          "That structure gives Dark Horse room to explore several perspectives across the franchise. The announced follow-up arc, spanning issues #7 through #18, will follow Karlach into the Nine Hells with Becky Cloonan writing and Francesco Scimonelli providing the art, while future arcs are expected to feature Wyll, Shadowheart, Gale, and Lae'zel."
+        ]
+      },
+      {
+        "h": "Franchise Legacy And Release Schedule",
+        "p": [
+          "For now, Astarion gets the first chance to carry the franchise beyond the original video game release. Baldur's Gate 3 #1 is scheduled to arrive in comic shops on February 24, 2027.",
+          "This release comes more than three years after Baldur's Gate 3's initial August 2023 launch, combining a familiar character, a fresh setting, and a murder mystery to offer fans another way back into the Forgotten Realms."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Astarion from Baldur's Gate 3 is leading Dark Horse Comics' new ongoing series in a six-issue murder mystery arc set in Waterdeep. Written by Alyssa Wong and illustrated by Vincenzo Carratù, the first issue arrives on February 24, 2027, paving the way for future arcs focusing on other companions like Karlach."
+        ]
+      }
+    ],
+    "facts": [
+      "Astarion Ancunín leads the opening arc of Dark Horse Comics' new Baldur's Gate 3 series.",
+      "Baldur's Gate 3 #1 arrives in comic shops on February 24, 2027.",
+      "Astarion's opening mystery spans six issues and is set in Waterdeep.",
+      "The creative team features writer Alyssa Wong and artist Vincenzo Carratù.",
+      "Elisabetta D'Amico joins Carratù on art.",
+      "Cover options include work by Gerald Parel, Scott Fischer, Angela Wu, and Tyler Walpole, plus a blank Character Creation edition.",
+      "Baldur's Gate 3 #1 is a 32-page comic priced at $4.99.",
+      "Issues #7 through #18 will follow Karlach into the Nine Hells, written by Becky Cloonan with art by Francesco Scimonelli.",
+      "Future arcs are expected to feature Wyll, Shadowheart, Gale, and Lae'zel.",
+      "Baldur's Gate 3 originally launched on August 3, 2023."
+    ],
+    "entities": {
+      "people": [
+        "Hannah Diffey",
+        "Astarion Ancunín",
+        "Cazador Szarr",
+        "Alyssa Wong",
+        "Vincenzo Carratù",
+        "Elisabetta D'Amico",
+        "Gerald Parel",
+        "Scott Fischer",
+        "Angela Wu",
+        "Tyler Walpole",
+        "Karlach",
+        "Becky Cloonan",
+        "Francesco Scimonelli",
+        "Wyll",
+        "Shadowheart",
+        "Gale",
+        "Lae'zel"
+      ],
+      "titles": [
+        "Baldur's Gate III",
+        "Baldur's Gate 3",
+        "Baldur's Gate 3 #1",
+        "Psylocke",
+        "Star Wars: Doctor Aphra",
+        "Deadpool",
+        "Hulk: Smash Everything",
+        "Dracula: Blood Hunt",
+        "Star Wars: Hyperspace Stories: The Bad Batch",
+        "Kill All Immortals II"
+      ]
+    },
+    "keywords": [
+      "Astarion Baldur's Gate 3 comic",
+      "Dark Horse Baldur's Gate 3 #1",
+      "Alyssa Wong Vincenzo Carratù",
+      "Baldur's Gate 3 February 2027"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/fea54636-baldurs-gate-3-astarion.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Astarion Steps Out of the Shadows in Dark Horse's New Baldur's Gate 3 Comic Series",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 14:30:17 GMT"
+  },
+  "1h0ze8o": {
+    "id": "1h0ze8o",
+    "type": "news",
+    "headline": "How Netflix's BNA: Brand New Animal Beat Pixar's Turning Red to the Screen",
+    "dek": "While Pixar explored adolescent transformation with Turning Red on Disney+, Studio Trigger delivered a similar animal-metamorphosis premise two years earlier on Netflix.",
+    "body": [
+      {
+        "h": "An Animation Milestone on Netflix",
+        "p": [
+          "Long before Pixar dominated streaming headlines with projects that skipped traditional theatrical windows, Studio Trigger introduced audiences to a strikingly similar concept. While major animated features found massive audiences on Disney+ after pandemic-era shifts, Netflix offered its own unique take on a child-to-animal transformation story several years prior.",
+          "The 12-episode anime series BNA: Brand New Animal arrived on Netflix in 2020, capturing the imagination of viewers who appreciated imaginative fantasy worlds. Its arrival predated Domee Shi’s acclaimed Pixar feature by a full two years, establishing a fascinating parallel in modern animated storytelling."
+        ]
+      },
+      {
+        "h": "Comparing Two Unique Transformations",
+        "p": [
+          "Both narratives center on a teenage girl who suddenly transforms into an anthropomorphic red-furred creature while hiding her new form from an unsuspecting public. In Pixar's production, protagonist Mei Lee navigates the challenges of growing up in Toronto while occasionally turning into a fluffy red panda.",
+          "Conversely, Studio Trigger's protagonist, high schooler Michiru Kagemori, morphs into a vibrant tanuki beastman in modern Japan. Both characters experience the sudden, shocking onset of a furry mutation that forces them to conceal their true appearances from a society unprepared for such changes."
+        ]
+      },
+      {
+        "h": "Contrasting Tones and Themes",
+        "p": [
+          "Despite their similar core concepts, the two titles approach their premises through very different lenses. Pixar's feature focuses heavily on family dynamics, maternal expectations, and the awkward comedic realities of puberty.",
+          "On the other hand, the Netflix anime leans into urban fantasy and thriller elements. It addresses systemic discrimination, political conspiracies, and features high-octane action sequences where the main character can shape-shift her body into a weapon."
+        ]
+      },
+      {
+        "h": "Navigating the World of Anima-City",
+        "p": [
+          "After escaping anti-beastman prejudice, Michiru seeks refuge in Anima-City, a metropolis populated by beastmen. There, she teams up with a stoic wolf investigator named Shirou Ogami.",
+          "Together, they work to uncover the mystery behind her sudden mutation while dealing with the escalating political tensions simmering between ordinary humans and the beastman population."
+        ]
+      },
+      {
+        "h": "Expanding the Lore with Tie-Ins",
+        "p": [
+          "Although the animated show wraps up its main narrative in twelve brisk episodes, the urban fantasy universe extends further through official print media. A prequel light novel titled BNA Zero: Massara ni Narenai Kemono-tachi was published in April 2020.",
+          "Written by Nekise Ise under the supervision of Kazuki Nakashima, the novel explores the chaotic founding years of the beastman sanctuary approximately a decade before Michiru arrives in Anima-City, focusing on Shirou Ogami and Mayor Barbary Rose."
+        ]
+      },
+      {
+        "h": "Manga Adaptations and Slice-of-Life Moments",
+        "p": [
+          "The property also received a manga adaptation illustrated by Asano and serialized on Shueisha’s Tonari no Young Jump platform starting in May 2020. This adaptation was subsequently compiled into a single tankōbon volume.",
+          "The manga slows down the pacing to emphasize everyday slice-of-life moments within Anima-City. It showcases Michiru's daily routine at the Beastman Co-op, her interactions with Marie Itami and Gem Horner, and various neighborhood mysteries left out of the broadcast run."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Studio Trigger released the 12-episode anime series BNA: Brand New Animal on Netflix in 2020, beating Pixar's Turning Red to the animal-transformation concept by two years. While the Pixar film focused on family comedy and puberty in Toronto, the Netflix series offered an urban fantasy thriller set in Anima-City, later expanding its universe through a prequel light novel and a manga adaptation."
+        ]
+      }
+    ],
+    "facts": [
+      "BNA: Brand New Animal is a 12-episode anime series.",
+      "BNA debuted on Netflix in 2020.",
+      "Turning Red released on Disney+ in 2022 on a $175 million budget.",
+      "Turning Red was directed by Domee Shi.",
+      "BNA was written by Kazuki Nakashima and directed by Yoh Yoshinari.",
+      "The prequel light novel BNA Zero was published in April 2020.",
+      "The BNA manga adaptation began serialization in May 2020."
+    ],
+    "entities": {
+      "people": [
+        "Domee Shi",
+        "Kazuki Nakashima",
+        "Yoh Yoshinari",
+        "Nekise Ise",
+        "Asano",
+        "Shirou Ogami",
+        "Michiru Kagemori"
+      ],
+      "titles": [
+        "Turning Red",
+        "BNA: Brand New Animal",
+        "BNA Zero: Massara ni Narenai Kemono-tachi",
+        "Inside Out 2",
+        "Toy Story 4",
+        "Soul",
+        "Coco",
+        "Luca",
+        "Elemental"
+      ]
+    },
+    "keywords": [
+      "BNA Brand New Animal Netflix",
+      "Turning Red Pixar Disney Plus",
+      "Michiru Kagemori Shirou Ogami",
+      "Studio Trigger anime"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/pixar-s-most-famous-characters-gather-in-disney-infinity-art.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How Netflix's BNA: Brand New Animal Beat Pixar's Turning Red to the Screen",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 14:00:17 GMT"
+  },
+  "tzvm92": {
+    "id": "tzvm92",
+    "type": "news",
+    "headline": "Govinda and Salman Khan Reunite on Bigg Boss 20 to Promote Yashvardhan Ahuja's Debut",
+    "dek": "Veteran actor Govinda appeared on Bigg Boss 20 alongside his son Yashvardhan Ahuja to promote the upcoming film Hero Ki Horrorine, sharing the stage with Salman Khan.",
+    "body": [
+      {
+        "h": "Reunion on the Bigg Boss Stage",
+        "p": [
+          "The recent episode of Bigg Boss 20 featured a special appearance by veteran actor Govinda, who arrived on the show alongside his son, Yashvardhan Ahuja. The primary purpose of their visit was to promote Yashvardhan's upcoming debut film, Hero Ki Horrorine.",
+          "The appearance also marked a major televised reunion between Govinda and Salman Khan. Sharing the stage after a considerable hiatus, the two iconic actors immediately generated immense excitement among their long-time fans and television viewers."
+        ]
+      },
+      {
+        "h": "Yashvardhan Ahuja's Big Screen Debut",
+        "p": [
+          "Yashvardhan Ahuja is stepping into the film industry with Hero Ki Horrorine, marking his formal entry as a leading actor on the big screen. The family project holds special significance as it features several members in distinct capacities.",
+          "Alongside Yashvardhan's leading role, Govinda will appear in a special musical track alongside his son. Additionally, Sunita Ahuja is set to play the role of Yashvardhan's mother within the narrative of the movie."
+        ]
+      },
+      {
+        "h": "Warm Welcomes and Star Support",
+        "p": [
+          "Host Salman Khan welcomed Govinda warmly to the stage, greeting him with a heartfelt hug. This gesture provided substantial backing for the debutant, offering Yashvardhan valuable exposure alongside one of Bollywood's biggest stars during his initial promotional run.",
+          "Viewers and fans who had anticipated seeing the famous on-screen and off-screen chemistry between Salman and Govinda for years expressed great joy at witnessing the two interact together once again."
+        ]
+      },
+      {
+        "h": "Musical Performances Inside the House",
+        "p": [
+          "During the episode, contestant Arishfa Khan showcased her vocal talents by singing for the guests. Govinda engaged in playful banter with her, noting her singing ability and sparking agreement from Salman Khan.",
+          "Arishfa proceeded to perform a dance to the classic track 'Hero No. 1' directly in front of Govinda. Both Govinda and Yashvardhan appeared thoroughly impressed by her performance and overall artistic talent during the segment."
+        ]
+      },
+      {
+        "h": "Teasing and House Developments",
+        "p": [
+          "In a lighthearted moment, Salman gently teased Arishfa regarding an upcoming photo album featuring numerous pictures of her, drawing amusement from fellow housemates like Amrapali.",
+          "Beyond the promotional segments, the episode also addressed ongoing game developments. Housemate Kanika Mann has officially exited the house, while Qazi Touqeer secured his position as the first finalist of Bigg Boss 20."
+        ]
+      },
+      {
+        "h": "Social Media Buzz and Viewer Response",
+        "p": [
+          "The promotional video clips released ahead of the episode quickly created a significant stir across social media platforms. Fans flooded online forums expressing nostalgia and excitement over the Govinda and Salman Khan reunion.",
+          "Discussions online highlighted high expectations for the weekend television ratings, with many viewers tuning in specifically to observe the real-life dynamics between Govinda and his son."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Govinda visited the Bigg Boss 20 stage with his son Yashvardhan Ahuja to promote the upcoming film Hero Ki Horrorine, reuniting with host Salman Khan. The appearance featured musical performances, lighthearted interactions with contestants like Arishfa Khan, and generated widespread excitement among fans across social media."
+        ]
+      }
+    ],
+    "facts": [
+      "Govinda and Yashvardhan Ahuja appeared on Bigg Boss 20",
+      "They promoted the debut film Hero Ki Horrorine",
+      "Sunita Ahuja plays Yashvardhan's mother in the film",
+      "Govinda features in a special song with his son in the movie",
+      "Arishfa Khan sang and danced to Hero No. 1 on the show",
+      "Kanika Mann was eliminated from the house",
+      "Qazi Touqeer became the first finalist of Bigg Boss 20"
+    ],
+    "entities": {
+      "people": [
+        "Govinda",
+        "Salman Khan",
+        "Yashvardhan Ahuja",
+        "Sunita Ahuja",
+        "Arishfa Khan",
+        "Amrapali",
+        "Kanika Mann",
+        "Qazi Touqeer"
+      ],
+      "titles": [
+        "Hero Ki Horrorine",
+        "Bigg Boss 20",
+        "Hero No. 1"
+      ]
+    },
+    "keywords": [
+      "Govinda Salman Khan Bigg Boss",
+      "Yashvardhan Ahuja Hero Ki Horrorine",
+      "Bigg Boss 20 weekend ka vaar",
+      "Govinda son debut movie"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1d8df592e93-salman-khan--govinda-120956484-16x9.jpg",
+        "caption": "Govinda and Salman Khan Reunite on Bigg Boss 20 to Promote Yashvardhan Ahuja's Debut",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T14:52:20Z"
   }
 };
