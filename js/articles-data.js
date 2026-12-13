@@ -424454,5 +424454,425 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 20:30:12 GMT"
+  },
+  "eer1q": {
+    "id": "eer1q",
+    "type": "news",
+    "headline": "Avengers: Doomsday and Dune: Part Three Clash to Rake in Over USD 1 Billion at Box Office; Theatres Prepare for Record-Breaking Dunesday Weekend",
+    "dek": "The December 18 release of Avengers: Doomsday and Dune: Part Three is shaping up to be one of the biggest box-office weekends in cinema history, with projections tipping it to hit a USD 1 billion opening.",
+    "body": [
+      {
+        "h": "The Historic Box-Office Clash",
+        "p": [
+          "The upcoming release scheduled for December 18 has created an unprecedented buzz across the global film industry. Two major titles, Avengers: Doomsday and Dune: Part Three, are set to debut simultaneously, creating a monumental theatrical event.",
+          "Industry figures and talent alike have embraced the phenomenon, with Robert Downey Jr and Timothee Chalamet officially dubbing the shared opening weekend Dunesday. Exhibitors anticipate that this massive showdown will shatter previous earnings benchmarks."
+        ]
+      },
+      {
+        "h": "Exhibitor Preparations and Projections",
+        "p": [
+          "Cinema operators have spent months getting ready for the immense influx of moviegoers. Plans include round-the-clock screenings and stocking up on exclusive collectable merchandise to satisfy eager fans.",
+          "Executives representing major theatre chains calculate that more than ten percent of their total yearly ticket sales for 2026 will originate exclusively from this single weekend. A national exhibitor representative noted that it is effectively poised to become the largest box-office weekend ever recorded."
+        ]
+      },
+      {
+        "h": "Global Revenue Forecasts",
+        "p": [
+          "Financial projections compiled by tracking agencies estimate that the twin releases could achieve a combined worldwide haul of around USD 1.07 billion during their opening frame. This massive sum relies heavily on substantial international and domestic contributions.",
+          "Avengers: Doomsday carries a low-end global projection of USD 876 million, which includes a USD 300 million domestic estimate. Meanwhile, Dune: Part Three is forecasted to pull in USD 195 million globally, featuring an anticipated USD 90 million from domestic ticket buyers."
+        ]
+      },
+      {
+        "h": "Comparison to Past Phenoms",
+        "p": [
+          "The anticipated combined opening figures easily overshadow the legendary Barbenheimer phenomenon of 2023. During that summer, Barbie and Oppenheimer jointly grossed approximately USD 244.5 million in North America during their opening weekend.",
+          "Furthermore, early tracking places Avengers: Doomsday on a direct path toward a standalone USD 1 billion global opening weekend. If achieved, it would make it only the second film in history to reach that milestone."
+        ]
+      },
+      {
+        "h": "International Advance Sales in Asia",
+        "p": [
+          "Directed by Anthony and Joe Russo, Avengers: Doomsday is drawing staggering pre-sale numbers across key international territories. In China, the production accumulated USD 33 million in advance ticket sales ahead of its debut.",
+          "In South Korea, the picture sold 1.25 million advance tickets, generating roughly USD 10.7 million or 14 billion won. This milestone marks the market's highest advance ticket tally of the year and makes it the first release since the Covid-19 pandemic to cross one million advance sales within its first five days."
+        ]
+      },
+      {
+        "h": "Historical Records and Standings",
+        "p": [
+          "Despite the towering expectations for Dunesday, the all-time global opening record remains firmly with Avengers: Endgame, which hauled approximately USD 1.22 billion worldwide upon release. Endgame also previously captured a massive global opening milestone.",
+          "In the United States, Spider-Man: Brand New Day holds the highest opening-weekend record with USD 360 million, narrowly staying ahead of Endgame's North American debut of USD 357.1 million."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The simultaneous December 18 release of Avengers: Doomsday and Dune: Part Three is projected to generate over USD 1 billion in worldwide box-office receipts during an event dubbed Dunesday. Exhibitors worldwide have prepared round-the-clock screenings to manage massive advance ticket sales in markets like China and South Korea, challenging historical benchmarks set by past blockbusters."
+        ]
+      }
+    ],
+    "facts": [
+      "The release date for Avengers: Doomsday and Dune: Part Three is December 18, 2026.",
+      "The combined opening weekend is projected to generate around USD 1.07 billion worldwide.",
+      "Avengers: Doomsday has a low-end global estimate of USD 876 million, including USD 300 million domestically.",
+      "Dune: Part Three is projected to earn USD 195 million globally, including USD 90 million domestically.",
+      "Barbie and Oppenheimer collectively earned USD 244.5 million in North America during their 2023 opening weekend.",
+      "Avengers: Endgame holds the global opening record with approximately USD 1.22 billion worldwide.",
+      "Spider-Man: Brand New Day recorded a US opening-weekend record of USD 360 million.",
+      "Avengers: Doomsday recorded USD 33 million in advance ticket sales in China.",
+      "Avengers: Doomsday sold 1.25 million tickets in advance in South Korea, generating around USD 10.7 million."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Timothee Chalamet",
+        "Anthony Russo",
+        "Joe Russo",
+        "Denis Villeneuve",
+        "Frank Herbert"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Avengers: Endgame",
+        "Barbie",
+        "Oppenheimer",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Dune Part Three",
+      "Dunesday weekend box office",
+      "Avengers Doomsday box office collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136712173,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Avengers: Doomsday and Dune: Part Three Clash to Rake in Over USD 1 Billion at Box Office; Theatres Prepare for Record-B",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T04:04:25+05:30"
+  },
+  "lb12of": {
+    "id": "lb12of",
+    "type": "news",
+    "headline": "Cate Blanchett and Andrew Upton Step Out Together for Rare Public Appearance",
+    "dek": "Academy Award winner Cate Blanchett and playwright Andrew Upton made their first joint appearance in over two years at a London holiday event, while their teenage son Ignatius also recently made headlines.",
+    "body": [
+      {
+        "h": "A Rare Joint Outing in London",
+        "p": [
+          "Academy Award-winning actress Cate Blanchett and her husband, playwright Andrew Upton, recently stepped out together for a rare joint public appearance. The couple attended Kate Middleton's Together at Christmas carol service held at Westminster Abbey in London on December 11.",
+          "This notable outing marked the first time the couple has been seen publicly together in more than two years. Their previous public appearance together took place in March 2024 at a London dinner celebrating Blanchett's creative director role for a Japanese saké brand."
+        ]
+      },
+      {
+        "h": "Classic Fashion Choices for the Occasion",
+        "p": [
+          "For the festive Westminster Abbey gathering, Blanchett chose a sophisticated gray skirt suit, layering a single-breasted jacket over a classic black turtleneck. She accessorized her ensemble with black leather boots, matching gloves, and understated dainty earrings.",
+          "The 57-year-old actress styled her blonde locks in a wavy bob that highlighted her smokey eye makeup and dewy base. Alongside her, the 60-year-old Upton wore a darker shade of gray suit paired with a burgundy turtleneck and black dress shoes."
+        ]
+      },
+      {
+        "h": "Family Milestones and Paris Fashion Week",
+        "p": [
+          "The couple's recent joint appearance follows another major family milestone involving their youngest son, Ignatius. The 18-year-old made his own rare public appearance at the Giorgio Armani Privé Haute Couture Fall/Winter 2026 show during Paris Fashion Week.",
+          "Ignatius's red carpet appearance marked a seven-year hiatus from public events for the teenager. Alongside Ignatius, Blanchett and Upton share three other children: Dashiell, Roman, and Edith."
+        ]
+      },
+      {
+        "h": "A Strong Creative and Personal Partnership",
+        "p": [
+          "While Blanchett and Upton generally maintain a low profile regarding their private life, they have frequently collaborated professionally. Together, they own the production company Dirty Films, working on notable projects such as the 2015 film Carol and the 2025 film The New Boy.",
+          "Blanchett has previously praised their professional collaboration, describing it as both a wonderful creative partnership and a great love affair. The couple is fast approaching their 30th wedding anniversary."
+        ]
+      },
+      {
+        "h": "Lasting Hollywood Romances",
+        "p": [
+          "The milestone comes amid a broader look at some of Hollywood's most enduring relationships, including couples like Mariska Hargitay and Peter Hermann, who focus on humor and grace in their marriage. Other long-standing pairs, such as Kevin Bacon and Kyra Sedgwick, emphasize keeping arguments constructive and resolving conflicts quickly.",
+          "Additional long-term partnerships featured include Michael J. Fox and Tracy Pollan, Jamie Lee Curtis and Christopher Guest, and Neil Patrick Harris and David Burtka. Each couple navigates decades of marriage through communication, shared laughter, and mutual respect."
+        ]
+      },
+      {
+        "h": "Insights from Long-Term Couples",
+        "p": [
+          "Other notable duos share similar secrets to longevity, such as Chip and Joanna Gaines prioritizing weekly date nights and avoiding major distractions like television. Melissa McCarthy and Ben Falcone incorporate humor into their daily lives while letting go of late-night arguments.",
+          "Ted Danson and Mary Steenburgen focus on acting as supportive friends rather than disciplinarians, while Elton John and David Furnish exchange handwritten notes every week. Meanwhile, Dr. Mehmet Oz and Lisa Oz, alongside Al Roker and Deborah Roberts, continue to prioritize their bonds amidst demanding careers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Cate Blanchett and Andrew Upton made their first joint public appearance in over two years at a London carol service at Westminster Abbey. The couple, who are approaching 30 years of marriage, also recently saw their son Ignatius make a rare public appearance at Paris Fashion Week."
+        ]
+      }
+    ],
+    "facts": [
+      "Cate Blanchett and Andrew Upton attended a carol service at Westminster Abbey on December 11.",
+      "The outing marked Blanchett and Upton's first joint public appearance in more than two years.",
+      "Cate Blanchett is 57 years old and Andrew Upton is 60 years old.",
+      "Their son Ignatius is 18 years old and made a red carpet appearance at Paris Fashion Week on July 7.",
+      "Blanchett and Upton share four children: Dashiell, Roman, Ignatius, and Edith."
+    ],
+    "entities": {
+      "people": [
+        "Cate Blanchett",
+        "Andrew Upton",
+        "Ignatius",
+        "Kate Middleton",
+        "Dashiell",
+        "Roman",
+        "Edith",
+        "Mariska Hargitay",
+        "Peter Hermann",
+        "Chip Gaines",
+        "Joanna Gaines",
+        "Kyra Sedgwick",
+        "Kevin Bacon",
+        "Michael J. Fox",
+        "Tracy Pollan",
+        "Jamie Lee Curtis",
+        "Christopher Guest",
+        "Neil Patrick Harris",
+        "David Burtka",
+        "Melissa McCarthy",
+        "Ben Falcone",
+        "Ted Danson",
+        "Mary Steenburgen",
+        "Elton John",
+        "David Furnish",
+        "Dr. Mehmet Oz",
+        "Lisa Oz",
+        "Al Roker",
+        "Deborah Roberts"
+      ],
+      "titles": [
+        "Ocean’s 8",
+        "Lord of the Rings",
+        "Carol",
+        "The New Boy",
+        "Law Order: SVU",
+        "Family Ties",
+        "Waiting for Guffman",
+        "How I Met Your Mother",
+        "Life Is a Party",
+        "Can You Ever Forgive Me?",
+        "Zoey’s Extraordinary Playlist",
+        "Cheers"
+      ]
+    },
+    "keywords": [
+      "Cate Blanchett Andrew Upton",
+      "Cate Blanchett Westminster Abbey",
+      "Cate Blanchett son Ignatius Paris Fashion Week",
+      "Cate Blanchett husband Andrew Upton"
+    ],
+    "images": [
+      {
+        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261213/016981f5-37d8-4061-9727-d786a3bf531f_1797194936.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "caption": "Cate Blanchett and Andrew Upton Step Out Together for Rare Public Appearance",
+        "source": "E! News"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 21:01:53 GMT"
+  },
+  "lbpqfq": {
+    "id": "lbpqfq",
+    "type": "news",
+    "headline": "Why Moviegoers Are Staying Behind For Post-Credit Scenes in 2026",
+    "dek": "From Dhurandhar: The Revenge and Ramayana to Spider-Man: Brand New Day, post-credit sequences have transformed into vital tools for franchise building and audience engagement.",
+    "body": [
+      {
+        "h": "The Evolution of Post-Credit Sequences",
+        "p": [
+          "In contemporary cinema, the theatrical experience no longer concludes when the main narrative stops and the credits begin. Across various major releases, filmmakers are increasingly relying on post-credit sequences to provide bonus content, character teases, and unexpected cameos. This cinematic tradition has grown from a simple fan easter egg into a structured mechanism for building expansive franchises.",
+          "During 2026, high-profile projects like Dhurandhar: The Revenge, Ramayana: Part 1, and Hollywood's Spider-Man: Brand New Day have demonstrated how these brief bonus scenes keep audiences anchored to their seats. Rather than serving as mere afterthoughts, these stingers generate ongoing post-release discussions and set expectations for future instalments."
+        ]
+      },
+      {
+        "h": "Character Context in Dhurandhar: The Revenge",
+        "p": [
+          "Aditya Dhar's action feature Dhurandhar: The Revenge utilized its end-credits space to enrich its central protagonist rather than simply advertising a sequel. Starring Ranveer Singh, the movie featured two distinct credit sequences. A rolling montage charted Jaskirat Singh Rangi's evolution into Hamza Ali Mazari, detailing the rigorous training he underwent after recruitment by Ajay Sanyal, played by R Madhavan.",
+          "A second, shorter sequence depicted General Shahnawaz, portrayed by Raj Zutshi, losing his temper following Hamza's release. Interestingly, these moments bypassed direct confirmation of a third chapter, choosing instead to furnish viewers with deeper narrative context to chew on after the curtain fell."
+        ]
+      },
+      {
+        "h": "Epic Character Reveals in Ramayana: Part 1",
+        "p": [
+          "Director Nitesh Tiwari reserved one of his most significant reveals for the conclusion of Ramayana: Part 1. The mythological epic stars Ranbir Kapoor as Rama, Sai Pallavi as Sita, and Yash as Ravana, yet the post-credits offered the very first glimpse of Sunny Deol as Lord Hanuman.",
+          "The scene kept the character's face concealed while showing him flying with his gada against the backdrop of the Hanuman Chalisa. This tactical tease effectively established his anticipated role in the second instalment, which is slated for release in 2028, giving moviegoers a compelling reason to remain in the auditorium."
+        ]
+      },
+      {
+        "h": "Direct Promotional Announcements in Dhamaal 4",
+        "p": [
+          "While some films use credits for narrative expansion, comedies like Indra Kumar's Dhamaal 4 turned the convention into a direct promotional tool. Featuring a cast that includes Ajay Devgn, Riteish Deshmukh, Arshad Warsi, and Jaaved Jaaferi, the film's post-credit scene skipped intricate twists to officially announce Dhamaal 5.",
+          "The sequence confirmed that Farhad Samji will helm the upcoming chapter. This creative choice transformed the conclusion of one theatrical release straight into marketing collateral for the next, immediately sparking online conversations across social media platforms."
+        ]
+      },
+      {
+        "h": "Multi-Scene Experiences in Kattalan",
+        "p": [
+          "The Malayalam action thriller Kattalan elevated the concept further by incorporating multiple sequences across the credits. Directed towards Antony Varghese's fans, the makers explicitly advised audiences ahead of time to stay put, promising three distinct post-credit scenes.",
+          "Two of these scenes unfolded during the title cards, while the final segment was held until after the rolling credits ended completely. Reinforced by the teasing tagline warning that the hunt was not over yet, the sequences formed an integrated part of the overall theatrical outing."
+        ]
+      },
+      {
+        "h": "Expanding Cinematic Universes in Spider-Man: Brand New Day",
+        "p": [
+          "Hollywood continues to utilize post-credits to bind individual stories to larger universes, exemplified by Tom Holland's Spider-Man: Brand New Day. The initial cut featured a scene using Ned's Spidey tracker app to hint at future appearances. Furthermore, a December re-release subtitled (Brand New) Brand New Day added two extra credits sequences.",
+          "These additions teased an X-Men-connected character's return and integrated Doctor Strange and Wong into the broader Avengers: Doomsday narrative, underscoring Doctor Doom's mounting threat and keeping audiences aligned with the overarching franchise roadmap."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Post-credit scenes have transformed into powerful storytelling and marketing tools for major 2026 films like Dhurandhar: The Revenge, Ramayana: Part 1, Dhamaal 4, Kattalan, and Spider-Man: Brand New Day. By offering surprise character reveals, sequel announcements, and universe connections, these sequences keep audiences in their seats and sustain public conversation long after the main story concludes."
+        ]
+      }
+    ],
+    "facts": [
+      "Dhurandhar: The Revenge was directed by Aditya Dhar and starred Ranveer Singh and R Madhavan.",
+      "Ramayana: Part 1 was directed by Nitesh Tiwari and starred Ranbir Kapoor, Sai Pallavi, Yash, and Sunny Deol as Lord Hanuman.",
+      "Ramayana: Part 2 is scheduled for 2028.",
+      "Dhamaal 4 starred Ajay Devgn, Riteish Deshmukh, Arshad Warsi, and Jaaved Jaaferi.",
+      "Farhad Samji is set to direct Dhamaal 5.",
+      "Kattalan is a Malayalam action thriller starring Antony Varghese.",
+      "Spider-Man: Brand New Day stars Tom Holland."
+    ],
+    "entities": {
+      "people": [
+        "Arpita Sarkar",
+        "Aditya Dhar",
+        "Ranveer Singh",
+        "R Madhavan",
+        "Raj Zutshi",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Sunny Deol",
+        "Indra Kumar",
+        "Ajay Devgn",
+        "Riteish Deshmukh",
+        "Arshad Warsi",
+        "Jaaved Jaaferi",
+        "Farhad Samji",
+        "Antony Varghese",
+        "Tom Holland"
+      ],
+      "titles": [
+        "Dhurandhar 2",
+        "Ramayana",
+        "Spider-Man: Brand New Day",
+        "Dhurandhar: The Revenge",
+        "Ramayana: Part 1",
+        "Dhamaal 4",
+        "Dhamaal 5",
+        "Kattalan",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Ramayana Part 1 post credits",
+      "Dhurandhar The Revenge ending scene",
+      "Spider Man Brand New Day post credits",
+      "Dhamaal 4 sequel announcement"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156668522,thumbsize-236033,width-1280,height-720,resizemode-75/156668522.jpg",
+        "caption": "Why Moviegoers Are Staying Behind For Post-Credit Scenes in 2026",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T22:51:59Z"
+  },
+  "myakjc": {
+    "id": "myakjc",
+    "type": "news",
+    "headline": "India's Record-Breaking Mythological Epic Prepares For Digital Premiere",
+    "dek": "After completing a robust theatrical run that smashed multiple benchmarks, the ambitious fantasy feature is transitioning to premium video-on-demand platforms.",
+    "body": [
+      {
+        "h": "Heading Toward Digital Platforms",
+        "p": [
+          "The mythological fantasy feature Ramayana: Rise of a Legend is getting ready for its premium video-on-demand streaming debut following a strong five-week theatrical run. The big-budget project has successfully captured audience attention and achieved significant commercial success during its time on the big screen.",
+          "As the theatrical window wraps up, the production team is shifting focus to digital distribution. Viewers who missed the theatrical screenings will soon have the opportunity to experience the epic narrative from the comfort of their homes."
+        ]
+      },
+      {
+        "h": "Unprecedented Production Budget",
+        "p": [
+          "Carrying a staggering price tag of $200 million, the movie stands as the most expensive Indian cinematic venture ever produced. This massive financial investment pushed industry boundaries regarding scale, visual effects, and overall production value.",
+          "While such a high cost naturally sparks conversations regarding theatrical recoupment, industry analysts note that the financial models governing domestic and international markets operate under vastly different rules."
+        ]
+      },
+      {
+        "h": "A Revered Cultural Foundation",
+        "p": [
+          "The narrative is rooted in ancient mythology that holds deep spiritual significance for Hindu communities across the globe. Themes and storylines from the text serve as the underlying foundation for major cultural celebrations such as Diwali and Dussehra.",
+          "Capitalizing on this cultural resonance, the filmmakers scheduled the theatrical rollout directly during a peak holiday period in India, a strategic timing choice that significantly enhanced its ticket sales."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Storyline",
+        "p": [
+          "Prominent Bollywood star Ranbir Kapoor anchors the project by taking on the role of Lord Rama, the exiled prince of Ayodhya forced to leave his home kingdom alongside his wife and brother. Their arduous journey brings them into contact with various figures.",
+          "Among those encountered is the formidable antagonist Ravana, portrayed by Yash, who eventually abducts Lord Rama's wife. This pivotal conflict sets the stage for the narrative arc that will continue in the upcoming second installment."
+        ]
+      },
+      {
+        "h": "Domestic and International Milestones",
+        "p": [
+          "India serves as the primary revenue generator for the production, though it has also performed notably well in North American territories. Handled by Sony for domestic distribution, the film has climbed the charts to become the highest-grossing domestic release of its kind.",
+          "The current domestic gross sits at $32 million, placing it ahead of several prominent titles including Lee Cronin's The Mummy, the award contender The Invite, and the well-received romance Wicker."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Rise of a Legend is preparing for its upcoming PVOD release following a successful five-week theatrical run that made it the highest-grossing domestic Indian movie of all time. The feature stars Ranbir Kapoor and Yash, and it carries a production budget of $200 million while pulling in a domestic haul of $32 million."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Rise of a Legend ran in theaters for five weeks.",
+      "The production budget for the film is reported at $200 million.",
+      "Ranbir Kapoor plays Lord Rama in the film.",
+      "Yash plays the villainous Ravana in the film.",
+      "Sony distributes the film domestically.",
+      "The domestic box office haul for the film stands at $32 million."
+    ],
+    "entities": {
+      "people": [
+        "Rohan Naahar",
+        "Lee Cronin",
+        "Ranbir Kapoor",
+        "Yash"
+      ],
+      "titles": [
+        "Ramayana: Rise of a Legend",
+        "The Mummy",
+        "The Invite",
+        "Wicker"
+      ]
+    },
+    "keywords": [
+      "Ramayana Rise of a Legend",
+      "Ranbir Kapoor Ramayana film",
+      "Yash Ravana movie",
+      "Ramayana digital release"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/world-of-ramayana-4.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "India's Record-Breaking Mythological Epic Prepares For Digital Premiere",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 22:00:12 GMT"
   }
 };
