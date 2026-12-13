@@ -421414,5 +421414,472 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-13T14:52:20Z"
+  },
+  "1i8hfz4": {
+    "id": "1i8hfz4",
+    "type": "news",
+    "headline": "Mera Ghar Episode 27 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 27 aired on 2026-12-13 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 27 aired on 2026-12-13 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=DR94mgPN6OU"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Fareed aur Maryam pareshan hain kyunki unhe lagta hai ke Shehryar gayab hai aur uski phone call miss ho gayi hai. Phir pata chalta hai ke Shehryar ka accident hua tha aur woh hospital mein admit hai, lekin ab woh theek hai aur hosh mein a gaya hai. Maryam aur baki ghar wale hospital pahunchte hain aur sab khushi aur sukoon mehsoos karte hain. Samira jo apne kapron ka advance return karne gayi thi, wahan use lagta hai ke yeh sab Kuch Shehryar ki wajah se hua hai. Ghar aakar Fareed aur Maryam sab ko batate hain ke Shehryar theek ho raha hai aur subah tak discharge ho jayega. Agle din Shehryar ghar aata hai aur sab uski khairiyat par khush hote hain. Episode ke end mein, ghar mein ek choti si celebration hoti hai jahan sab milte hain aur Shehryar ki sehatmandi ki khushi manate hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 27 aired on 2026-12-13.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=DR94mgPN6OU",
+      "YouTube views: 2,430.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-13."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/DR94mgPN6OU/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 27",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-13T15:00:29Z"
+  },
+  "d029qp": {
+    "id": "d029qp",
+    "type": "news",
+    "headline": "Unpacking the Hidden Details in the Love & War Trailer",
+    "dek": "A closer look at the trailer for Sanjay Leela Bhansali's upcoming film reveals subtle visual motifs, character dynamics, and potential cinematic nods.",
+    "body": [
+      {
+        "h": "Introduction to Bhansali's Vision",
+        "p": [
+          "Sanjay Leela Bhansali returns with a sweeping cinematic experience titled Love & War, bringing together a powerhouse cast featuring Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
+          "The newly released trailer introduces viewers to a dramatic landscape defined by romance, loyalty, rivalry, and aerial combat, showcasing the filmmaker's trademark visual grandeur."
+        ]
+      },
+      {
+        "h": "Vicky Kaushal and the Symbolism of Yellow Flowers",
+        "p": [
+          "Among the striking visual elements in the promotional footage is Vicky Kaushal's character, Karam, frequently associated with yellow flowers.",
+          "Traditionally symbolizing warmth, admiration, and friendship, these floral props may hint at Karam's gentler side before tensions flare over shared affection for Rozy."
+        ]
+      },
+      {
+        "h": "Ranbir Kapoor's Cigarettes as a Character Motif",
+        "p": [
+          "Ranbir Kapoor portrays Samar, a pilot whose swagger and rebelliousness are visually underscored by his recurring habit of smoking.",
+          "This prop serves as an external manifestation of Samar's restless and impulsive personality, establishing a stark contrast against Karam's more measured demeanor."
+        ]
+      },
+      {
+        "h": "Echoes of Classic Cinema Through Alia Bhatt's Rozy",
+        "p": [
+          "Alia Bhatt stars as Rozy, a character whose name immediately evokes memories of Waheeda Rehman's iconic dancer from the 1965 classic Guide.",
+          "While no direct inspiration has been officially confirmed, the thematic focus on a captivating performer seeking autonomy makes for a compelling parallel."
+        ]
+      },
+      {
+        "h": "The Deceptive Playfulness of the Finger-Gun Gesture",
+        "p": [
+          "A seemingly lighthearted exchange occurs when Samar responds to a confrontation from Karam using a finger-gun gesture alongside the phrase 'Same to same.'",
+          "Beneath the surface banter lies a darker omen, foreshadowing how deep camaraderie between lifelong companions eventually degrades into fierce rivalry."
+        ]
+      },
+      {
+        "h": "Grand Aesthetics and the Dual Worlds of Cabaret and Combat",
+        "p": [
+          "The trailer establishes two distinct visual realms, shifting between the glittering, old-world glamour of cabaret sequences and the tense, gritty atmosphere of fighter pilots.",
+          "Vintage automobiles, elaborate indoor sets, and dramatic costumes center Rozy as the gravitational force pulling the narrative's emotional universe together."
+        ]
+      },
+      {
+        "h": "Beyond the Conventional Love Triangle",
+        "p": [
+          "The core conflict transcends a simple romantic entanglement, framing Samar and Karam as professionals whose lives are inextricably linked in the skies and on the ground.",
+          "A telling line from the trailer highlights that rules of fairness may apply to love and war, but broken bonds of friendship form the true emotional core of the film."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The trailer for Sanjay Leela Bhansali's Love & War highlights intricate visual clues, character dynamics, and dramatic motifs involving Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
+          "These hidden details showcase the filmmaker's signature aesthetic while setting the stage for a complex story of friendship, rivalry, and romance."
+        ]
+      }
+    ],
+    "facts": [
+      "Love & War is directed by Sanjay Leela Bhansali.",
+      "The film stars Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
+      "Ranbir Kapoor plays the character Samar.",
+      "Vicky Kaushal plays the character Karam.",
+      "Alia Bhatt plays the character Rozy."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal",
+        "Sanjay Leela Bhansali",
+        "Waheeda Rehman",
+        "Vijay Anand"
+      ],
+      "titles": [
+        "Love & War",
+        "Guide"
+      ]
+    },
+    "keywords": [
+      "Love & War trailer",
+      "Ranbir Kapoor Love War",
+      "Sanjay Leela Bhansali movie",
+      "Alia Bhatt Rozy",
+      "Vicky Kaushal Karam"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/12/12/2763383-love-and-war.jpg",
+        "caption": "Unpacking the Hidden Details in the Love & War Trailer",
+        "source": "DNA India — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T15:51:48Z"
+  },
+  "1r6xgyw": {
+    "id": "1r6xgyw",
+    "type": "news",
+    "headline": "Vivica A. Fox’s Holiday Comedy Dognapped: Hound for the Holidays Arrives on Peacock",
+    "dek": "Peacock expands its holiday streaming catalog with a festive romantic comedy starring Vivica A. Fox, focusing on a missing pet mystery and an unexpected romance.",
+    "body": [
+      {
+        "h": "Peacock Expands Holiday Streaming Lineup",
+        "p": [
+          "The streaming platform Peacock has added a fresh holiday-themed comedy featuring prominent actress Vivica A. Fox to its library. The release introduces viewers to a festive blend of seasonal celebrations, an urgent search for a stolen animal, and an unexpected love story. This pet-themed feature provides audiences with an additional seasonal option for their December watchlists.",
+          "The picture officially became available for streaming on Peacock on December 13, 2026. It brings together elements of a holiday mystery with a heartwarming narrative about family connections, affection, and the unique bond that people share with their animal companions."
+        ]
+      },
+      {
+        "h": "Plot and Character Dynamics",
+        "p": [
+          "In the holiday feature, Vivica A. Fox portrays DD Ward, a well-known social media influencer whose beloved dog is suddenly kidnapped just before the Christmas holiday. The unexpected disappearance threatens to ruin her seasonal festivities and prompts her to launch a desperate mission to bring her companion back home safely.",
+          "To track down the pet, DD’s assistant Emily teams up with a local veterinarian named Jonathan. As the pair work together to solve the mystery of the missing dog, they navigate various obstacles and gradually develop romantic feelings for one another while trying to crack the case before Christmas day."
+        ]
+      },
+      {
+        "h": "Starring Cast and Crew",
+        "p": [
+          "The festive romantic comedy features a lead cast that includes Vivica A. Fox alongside Sara Ball and Noah Fearnley. The narrative was brought to the screen under the direction of filmmaker Fred Olen Ray, who directed the feature from a screenplay written by Danny Salles.",
+          "In addition to his directing duties, Fred Olen Ray also served as a producer alongside Brian Nolan and Peter Sullivan, who took on the role of co-producers. The production's executive team featured Barry Barnholtz, David Hudson, Zelma Kiwi, and Jeffrey Schenck."
+        ]
+      },
+      {
+        "h": "Supporting Performances",
+        "p": [
+          "Alongside the main trio of actors, the project features a diverse supporting ensemble. Performers rounding out the cast include Kimberly Dawn Guerrero, Natalie Daniels, and Jenny Tran.",
+          "The additional supporting roles are filled out by Chuck Ramage, Casey Grimm, and Michael Joseph Pierce, who collectively contribute to the various community and holiday subplots within the narrative."
+        ]
+      },
+      {
+        "h": "Release Background and Ratings",
+        "p": [
+          "Originally released as a 2022 film, the holiday comedy carries an official runtime of 86 minutes and holds a TV-14 rating for viewers. On audience metric platforms, the movie has accumulated an IMDb rating of 4.5 out of 10, based on feedback from more than 350 individual user ratings.",
+          "Despite its initial release year, the film's arrival on Peacock gives subscribers a fresh avenue to experience its specific blend of seasonal comedy, amateur sleuthing, and budding romance during the winter holiday season."
+        ]
+      },
+      {
+        "h": "Significance for Holiday Viewers",
+        "p": [
+          "Seasonal pet mysteries and romantic comedies have carved out a distinct niche for audiences seeking lighthearted holiday entertainment. By adding this title to its platform, the streaming service offers a combination of familiar holiday tropes and a distinct pet-napping storyline.",
+          "The feature bridges lighthearted mystery tropes with traditional holiday romance, giving fans of the genre another narrative centered around community rescue efforts and cheerful seasonal resolutions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Peacock has added the holiday comedy Dognapped: Hound for the Holidays, starring Vivica A. Fox, Sara Ball, and Noah Fearnley, to its streaming lineup on December 13, 2026. Directed by Fred Olen Ray, the 2022 film follows an assistant and a veterinarian as they investigate the kidnapping of an influencer's pet while developing a romance."
+        ]
+      }
+    ],
+    "facts": [
+      "Dognapped: Hound for the Holidays began streaming on Peacock on December 13, 2026.",
+      "The film stars Vivica A. Fox, Sara Ball, and Noah Fearnley.",
+      "Fred Olen Ray directed the film from a screenplay by Danny Salles.",
+      "The 2022 film has a runtime of 86 minutes and a TV-14 rating.",
+      "The movie holds an IMDb rating of 4.5/10 based on more than 350 user ratings."
+    ],
+    "entities": {
+      "people": [
+        "Vivica A. Fox",
+        "Sara Ball",
+        "Noah Fearnley",
+        "Fred Olen Ray",
+        "Danny Salles",
+        "Brian Nolan",
+        "Peter Sullivan",
+        "Barry Barnholtz",
+        "David Hudson",
+        "Zelma Kiwi",
+        "Jeffrey Schenck",
+        "Kimberly Dawn Guerrero",
+        "Natalie Daniels",
+        "Jenny Tran",
+        "Chuck Ramage",
+        "Casey Grimm",
+        "Michael Joseph Pierce",
+        "Isha Sharma",
+        "Justin Timberlake",
+        "Jessica Biel",
+        "Ian McKellen",
+        "Simu Liu",
+        "Patton Oswalt",
+        "Rob Lowe",
+        "Julia Fox",
+        "Maya Hawke",
+        "Paris Hilton"
+      ],
+      "titles": [
+        "Dognapped: Hound for the Holidays",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Avengers: Doomsday",
+        "Bob’s Burgers"
+      ]
+    },
+    "keywords": [
+      "Dognapped Hound for the Holidays",
+      "Vivica A. Fox Peacock movie",
+      "Fred Olen Ray Christmas film",
+      "Sara Ball Noah Fearnley"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/ee.jpg?resize=1200,630",
+        "caption": "Vivica A. Fox’s Holiday Comedy Dognapped: Hound for the Holidays Arrives on Peacock",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 14:00:00 +0000"
+  },
+  "15lrfrc": {
+    "id": "15lrfrc",
+    "type": "news",
+    "headline": "Akshay Kumar to Headline Priyadarshan's Shelved Creature Thriller",
+    "dek": "Priyadarshan is reportedly reviving his long-shelved 2009 creature thriller Grrr, reimagining it as a comic thriller starring Akshay Kumar after budget constraints halted the original Amitabh Bachchan project.",
+    "body": [
+      {
+        "h": "Project Revival After Seventeen Years",
+        "p": [
+          "Filmmaker Priyadarshan has reportedly decided to breathe new life into Grrr, an ambitious creature thriller that was originally conceptualized nearly two decades ago. The project, which was initially locked in development back in 2009, faced major financial roadblocks that prevented it from ever reaching the production stage.",
+          "Instead of keeping the venture permanently shelved, the director has thoroughly reworked the narrative framework. The updated undertaking shifts away from a purely terrifying tone, transforming into a comic thriller that will feature Akshay Kumar in the primary role."
+        ]
+      },
+      {
+        "h": "Origins With Amitabh Bachchan in 2009",
+        "p": [
+          "Back when the venture was first conceived, Priyadarshan intended to cast Amitabh Bachchan as the lead in what was heavily promoted as India's very first creature feature. The character design drew clear inspiration from Steven Spielberg's classic suspense film Jaws.",
+          "The leading role was structured around the likeness of the renowned hunter and conservationist Jim Corbett. Extensive early-stage development took place alongside art director Sabu Cyril, laying groundwork that ultimately went unused for many years."
+        ]
+      },
+      {
+        "h": "Why the Original Vision Was Shelved",
+        "p": [
+          "Despite months of dedicated pre-production work, the film encountered insurmountable economic barriers. The soaring expenses associated with early animatronics, advanced special effects, and high star remunerations quickly piled up.",
+          "These compounding financial pressures inflated the projected budget to approximately thirty crore rupees. Given the market conditions and commercial realities of that era, the producers deemed the endeavor unviable, leading to its indefinite suspension."
+        ]
+      },
+      {
+        "h": "Shifting Tones Into Comedy and Emotion",
+        "p": [
+          "Journalist Rahul Raut revealed that the newly reimagined version departs significantly from its horror origins. The revised screenplay introduces generous doses of comedy and heartfelt emotional beats while retaining the core premise.",
+          "Set against the backdrop of the 1960s, the story follows a dangerous Royal Bengal tiger hailing from the Sundarbans alongside a fearless hunter turned conservationist portrayed by Akshay Kumar. The narrative will explore the dynamic between humans and wildlife alongside the director's trademark humor."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Production Details",
+        "p": [
+          "The revived venture is backed by producer Ramesh Taurani, with a screenplay penned jointly by Priyadarshan and Rohan Shankar. Alongside the lead star, the cast features actor Rajpal Yadav in a supporting capacity.",
+          "Principal photography is officially slated to kick off around January 10, 2027, starting in Mumbai before the production unit transitions to shoot subsequent schedules in Bhopal."
+        ]
+      },
+      {
+        "h": "Broader Context and Actor Lineup",
+        "p": [
+          "This upcoming undertaking marks the ninth time that Akshay Kumar and Priyadarshan have joined forces for a feature film. It remains unconfirmed whether the makers will officially retain the original title, Grrr, for this modern adaptation.",
+          "The timing coincides with a broader shift in Indian cinema as filmmakers embrace unconventional genres driven by modern visual effects. Kumar is also attached to an alien survival thriller titled Samuk, which is scheduled for a release in May 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Priyadarshan is reviving his shelved 2009 creature thriller Grrr, transforming it into a comic thriller starring Akshay Kumar after financial issues stopped the original Amitabh Bachchan project. Set in the 1960s, the film follows a Royal Bengal tiger and a conservationist, with shooting set to begin on January 10, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Priyadarshan originally planned Grrr in 2009 with Amitabh Bachchan.",
+      "The budget in 2009 reached nearly 30 crore rupees.",
+      "The revised film stars Akshay Kumar and Rajpal Yadav.",
+      "Ramesh Taurani is producing the film.",
+      "Rohan Shankar and Priyadarshan wrote the script.",
+      "Shooting begins around January 10, 2027, in Mumbai and Bhopal."
+    ],
+    "entities": {
+      "people": [
+        "Akshay Kumar",
+        "Priyadarshan",
+        "Amitabh Bachchan",
+        "Rahul Raut",
+        "Sabu Cyril",
+        "Steven Spielberg",
+        "Jim Corbett",
+        "Ramesh Taurani",
+        "Rohan Shankar",
+        "Rajpal Yadav"
+      ],
+      "titles": [
+        "Grrr",
+        "Jaws",
+        "Samuk"
+      ]
+    },
+    "keywords": [
+      "Akshay Kumar Priyadarshan",
+      "Grrr creature thriller",
+      "Priyadarshan Grrr movie",
+      "Amitabh Bachchan 2009 film"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029082.jpg",
+        "caption": "Akshay Kumar to Headline Priyadarshan's Shelved Creature Thriller",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 14:02:28 +0000"
+  },
+  "lyn1h6": {
+    "id": "lyn1h6",
+    "type": "news",
+    "headline": "Amandaland Christmas Special First Look Features Daisy Haggard",
+    "dek": "The BBC has released the first trailer for the upcoming Amandaland Christmas special, revealing guest star Daisy Haggard alongside returning cast members.",
+    "body": [
+      {
+        "h": "First Look at the Holiday Special",
+        "p": [
+          "The BBC has officially unveiled the first look at the forthcoming holiday special for the comedy series Amandaland. The special one-hour episode is scheduled to broadcast on Christmas Day at 9:10 pm on BBC One.",
+          "Fans waiting to catch a glimpse of the festive installment can also stream the new trailer, which sets up the chaos and comedy expected from the upcoming holiday broadcast."
+        ]
+      },
+      {
+        "h": "Plot and storyline details",
+        "p": [
+          "The holiday narrative centers on the main character, Amanda, as she hastily organizes a festive gathering. Her primary motivation is to impress a former school friend named Millie, leading her to skip important family plans.",
+          "Naturally, proceedings do not go according to plan for Amanda. The newly released footage showcases harsh reality checks, including Millie remarking that Amanda's home is smaller than anticipated."
+        ]
+      },
+      {
+        "h": "Daisy Haggard Joins the Cast",
+        "p": [
+          "Acclaimed performer Daisy Haggard joins the ensemble for the special episode as Millie, the former school friend whom Amanda attempts to impress. Haggard is widely recognized for co-writing and starring in BBC Three's dark comedy Back to Life, as well as her work on Breeders.",
+          "Speaking about joining the project, Haggard expressed great enthusiasm, noting that she is a massive fan of the series and an extremely Christmassy person. She also shared that her children love the show, making it a project they can finally watch."
+        ]
+      },
+      {
+        "h": "Returning Cast Members",
+        "p": [
+          "Lucy Punch returns to lead the cast as the titular character, Amanda. Viewers will also see several familiar faces reprising their supporting roles throughout the hour-long festive episode.",
+          "The returning ensemble features Samuel Anderson as Mal, Rochenda Sandall as Fi, Ekow Quartey as JJ, Harriet Webb as Abs, and Cavan Clerkin as Daniel."
+        ]
+      },
+      {
+        "h": "More Familiar Faces and Crew",
+        "p": [
+          "Alongside the adult cast, the young SoHa characters return for the Christmas special. These include Alexander Shaw as Manus, Miley Locke as Georgie, Anya McKenna-Bruce as Morten, and Archie Smith as Ned.",
+          "Additionally, Rosie Cavaliero returns to reprise her role as the ditsy make-up artist Claire, rounding out the familiar television neighborhood."
+        ]
+      },
+      {
+        "h": "Broadcasting Information",
+        "p": [
+          "The Amandaland Christmas special is set to air on television and will also be accessible to viewers via digital platforms. Fans can watch the episode on BBC One and stream it through BBC iPlayer.",
+          "The release adds to the network's seasonal comedy lineup, giving audiences another festive offering to watch over the holiday period."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The BBC has released the first trailer and details for the upcoming Amandaland Christmas special airing on Christmas Day. The hour-long episode features guest star Daisy Haggard alongside series lead Lucy Punch and the returning cast."
+        ]
+      }
+    ],
+    "facts": [
+      "The Amandaland Christmas special airs on Christmas Day (25 December) at 9.10pm on BBC One.",
+      "The episode runs for one hour.",
+      "Daisy Haggard guest stars as Millie.",
+      "Lucy Punch stars as Amanda.",
+      "The cast includes Samuel Anderson, Rochenda Sandall, Ekow Quartey, Harriet Webb, and Cavan Clerkin.",
+      "Young cast members include Alexander Shaw, Miley Locke, Anya McKenna-Bruce, and Archie Smith.",
+      "Rosie Cavaliero returns as Claire."
+    ],
+    "entities": {
+      "people": [
+        "Daisy Haggard",
+        "Lucy Punch",
+        "Samuel Anderson",
+        "Rochenda Sandall",
+        "Ekow Quartey",
+        "Harriet Webb",
+        "Cavan Clerkin",
+        "Alexander Shaw",
+        "Miley Locke",
+        "Anya McKenna-Bruce",
+        "Archie Smith",
+        "Rosie Cavaliero",
+        "Molly Moss"
+      ],
+      "titles": [
+        "Amandaland",
+        "Back to Life",
+        "Breeders"
+      ]
+    },
+    "keywords": [
+      "Amandaland Christmas special",
+      "Daisy Haggard Amandaland",
+      "Amandaland trailer BBC",
+      "Lucy Punch Amandaland"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/11/49amandaland-christmas-2026-lucy-punch-3292ef0-ae32183.jpg?resize=1200%2C630",
+        "caption": "Amandaland Christmas Special First Look Features Daisy Haggard",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 12:40:06 GMT"
   }
 };
