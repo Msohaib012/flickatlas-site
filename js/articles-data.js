@@ -423267,5 +423267,426 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-13T18:52:38Z"
+  },
+  "195e0sv": {
+    "id": "195e0sv",
+    "type": "news",
+    "headline": "Mr Bhaarath Box Office Collection Day 2: Lokesh Kanagaraj's Film Sees 50 Percent Jump, Earns Rs 2.65 Crore",
+    "dek": "The romantic comedy Mr Bhaarath, starring debutants Bhaarath and Samyuktha Viswanathan and backed by Lokesh Kanagaraj, witnessed a massive growth in collections on its second day.",
+    "body": [
+      {
+        "h": "The Box Office Leap on Day Two",
+        "p": [
+          "The romantic comedy drama Mr Bhaarath demonstrated an impressive performance at the ticket counters during its second day in cinemas, registering a notable surge in revenue. According to reports from Sacnilk, the feature film achieved a fifty percent increase in its daily earnings compared to its opening day figures.",
+          "This upward trajectory on Saturday brought a much-needed boost to the romantic comedy, establishing a stronger footing in theatres after a complicated theatrical launch week."
+        ]
+      },
+      {
+        "h": "Breaking Down the Numbers",
+        "p": [
+          "On its second day, the movie brought in Rs 1.59 crore in gross collections alongside Rs 1.35 crore in net collections within the domestic market. In comparison, the opening day had closed with a gross collection of Rs 1.06 crore and a net total of Rs 90 lakh.",
+          "Cumulatively, across the first two days of its theatrical run, the feature has accumulated a total domestic box office tally of Rs 2.65 crore gross and Rs 2.25 crore net."
+        ]
+      },
+      {
+        "h": "Overcoming Launch Day Obstacles",
+        "p": [
+          "The recent financial growth comes as a relief given that the film's opening day was marred by sudden disruptions and hurdles. On December 11, morning screenings were abruptly cancelled across multiple exhibition venues, leaving ticket holders scrambling for refunds.",
+          "These initial cancellations were reportedly triggered by financial complications faced by the producer, which allegedly resulted in a court stay concerning the theatrical release licence. Additionally, international plans faced setbacks with the cancellation of US premieres due to delayed KDMs."
+        ]
+      },
+      {
+        "h": "Producer Lokesh Kanagaraj Steps In",
+        "p": [
+          "Amidst the mounting uncertainty surrounding the morning shows, prominent filmmaker and producer Lokesh Kanagaraj intervened to clarify the situation to eager fans. He utilized his account on X to inform the public that screenings would successfully resume starting at noon.",
+          "Addressing the audience directly, he expressed gratitude and enthusiasm, writing that the feature belonged to the viewers from that point onward and wishing everyone enjoyment comparable to the team's experience during production."
+        ]
+      },
+      {
+        "h": "Cast and Creative Crew",
+        "p": [
+          "The film marks a significant milestone as the feature film acting debut for its lead actors, Bhaarath and Samyuktha Viswanathan, who shoulder the romantic comedy narrative under the direction of debutant filmmaker Niranjan.",
+          "Supporting the main leads is an ensemble cast featuring Bala Saravanan, Nidhi Pradeep, R Sundarrajan, Adithya Kathir, Sibi Chakravarthy, and Chutti Aravind, contributing to the comedic and dramatic elements of the story."
+        ]
+      },
+      {
+        "h": "Production Backing and Collaborations",
+        "p": [
+          "The project is heavily backed by filmmaker Lokesh Kanagaraj operating under his dedicated production banner, G Squad. His creative vision for the feature is further strengthened by notable co-producers.",
+          "The collaborative effort includes Jagadish Palanisamy representing The Route and Sudhan Sundaram representing Passion Studios, who together steered the logistical rollout of the film."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mr Bhaarath bounced back on its second day in theatres with a fifty percent surge in daily earnings, reaching a two-day total of Rs 2.65 crore gross in India. This financial recovery follows morning show cancellations on its release day due to licensing and financial hurdles that were subsequently resolved by producer Lokesh Kanagaraj."
+        ]
+      }
+    ],
+    "facts": [
+      "Mr Bhaarath released on December 11, 2026",
+      "Day 2 gross collection was Rs 1.59 crore",
+      "Day 2 net collection was Rs 1.35 crore",
+      "Day 1 gross collection was Rs 1.06 crore",
+      "Day 1 net collection was Rs 90 lakh",
+      "Total two-day gross collection was Rs 2.65 crore",
+      "Total two-day net collection was Rs 2.25 crore"
+    ],
+    "entities": {
+      "people": [
+        "Bhaarath",
+        "Samyuktha Viswanathan",
+        "Lokesh Kanagaraj",
+        "Niranjan",
+        "Bala Saravanan",
+        "Nidhi Pradeep",
+        "R Sundarrajan",
+        "Adithya Kathir",
+        "Sibi Chakravarthy",
+        "Chutti Aravind",
+        "Jagadish Palanisamy",
+        "Sudhan Sundaram",
+        "Raisa Nasreen"
+      ],
+      "titles": [
+        "Mr Bhaarath"
+      ]
+    },
+    "keywords": [
+      "Mr Bhaarath box office",
+      "Lokesh Kanagaraj film",
+      "Bhaarath Samyuktha Viswanathan",
+      "Mr Bhaarath Day 2 collection"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156664218,thumbsize-634923,width-1280,height-720,resizemode-75/156664218.jpg",
+        "caption": "Mr Bhaarath Box Office Collection Day 2: Lokesh Kanagaraj's Film Sees 50 Percent Jump, Earns Rs 2.65 Crore",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T19:53:37Z"
+  },
+  "x7df5o": {
+    "id": "x7df5o",
+    "type": "news",
+    "headline": "The Top Television Episodes of 2026 Ranked by Critics",
+    "dek": "An exploration of the standout television chapters from 2026, featuring major series like Silo, Wonder Man, and The Lord of the Rings: The Rings of Power.",
+    "body": [
+      {
+        "h": "Introduction to the Best TV Episodes of 2026",
+        "p": [
+          "Television storytelling often experiences peaks and valleys, yet even shows that struggle to maintain consistent momentum can occasionally deliver a single, unforgettable chapter that redefines the entire viewing experience. While many of the finest individual segments of television correlate closely with overarching lists of top series, others achieve greatness as standalone hours or narrative turning points.",
+          "Compiled by the editorial team at GamesRadar+, this retrospective looks at the most impactful television installments of the year. Although these highlights are accompanied by necessary spoilers regarding plot developments and character fates, they demonstrate the remarkable creative heights achieved across various streaming and broadcast platforms during the past twelve months."
+        ]
+      },
+      {
+        "h": "Silo Reaches a Turning Point in Season 3",
+        "p": [
+          "After coasting through much of its third season, Apple's dystopian drama Silo delivered a game-changing finale with episode 10, titled 'Troy.' Operating as a nearly standalone hour, the installment fast-forwards through decades or potentially centuries to reveal the terrifying reality behind Silo 1, neatly connecting season-long flashbacks with the ongoing rebellion in Silo 18.",
+          "The episode successfully resolves several multi-year mysteries while introducing an entirely new batch of compelling questions for the audience. Anchored by Ashley Zuckerman as former Senator Daniel Keene—now a pivotal figure within Silo 1—the narrative leaves viewers reassured that these plot threads will find resolution since a fourth season has already been filmed."
+        ]
+      },
+      {
+        "h": "Wonder Man Explores Hollywood Stardom and Superpowers",
+        "p": [
+          "Disney and Marvel Studios' Wonder Man leaned into a surprisingly dark and dramatic history with episode 4, titled 'Doorman.' The narrative charts the meteoric rise and subsequent fall of DeMarr Davis after he acquires extraordinary abilities that allow him to phase through physical matter, serving as a clever commentary on the fleeting nature of viral fame.",
+          "Furthermore, the installment explores the grim justification behind why superheroes are barred from operating on film production sets in Los Angeles. Featuring a standout performance by Josh Gad, the half-hour entry stands as both a humorous, creative endeavor and a potential new high watermark for television productions within the Marvel Cinematic Universe."
+        ]
+      },
+      {
+        "h": "Honor and Tragedy in A Knight of the Seven Kingdoms",
+        "p": [
+          "HBO's A Knight of the Seven Kingdoms transitioned from lighthearted adventures featuring Dunk and his young squire Egg into an intense examination of chivalry within a harsh world. Episode 5, titled 'In the Name of the Mother,' serves as the dramatic lynchpin for this tonal shift as Dunk confronts his daunting Trial of Seven.",
+          "Weaving together crucial backstory and visceral action sequences, the chapter deepens the emotional ties between Dunk and his cantankerous mentor, Ser Arlan. The culminating victory swiftly gives way to kingdom-changing tragedy, punctuated by a memorable emotional outburst from young Egg that encapsulates the audience's investment."
+        ]
+      },
+      {
+        "h": "Uncovering the Past in Lanterns",
+        "p": [
+          "The penultimate episode of HBO Max's superhero drama Lanterns, titled 'The Jordan Boys' Legacy,' delves deeply into the history of Hal Jordan to explain his complex personality. The chapter's most striking moment occurs when Kerry comes face to face with a hologram of Hal, who expresses understandable distress upon discovering his real-life counterpart has been killed.",
+          "This emotional exchange triggers a realization for Holo-Hal regarding the true identity of the killer, setting up a surprising finale twist. The poignant interaction between the characters resonates deeply, earning praise as one of the most affecting moments in recent superhero television."
+        ]
+      },
+      {
+        "h": "Forging the One Ring in The Rings of Power",
+        "p": [
+          "Amazon's The Lord of the Rings: The Rings of Power reached a dramatic peak in season 3, episode 7, titled 'Orodruin,' which depicted the historic crafting of the One Ring. According to director Stefan Schwartz, bringing this foundational moment from J.R.R. Tolkien's mythology to the screen for the first time involved immense pressure.",
+          "The resulting sequence spans nearly fifteen minutes of dialogue-free storytelling as Sauron pours his entire being into creating the ultimate weapon. Directorially driven details—ranging from shifting aspect ratios as characters enter Mount Doom to the strategic use of silence and a soaring musical score—helped forge the series' most impressive sequence to date."
+        ]
+      },
+      {
+        "h": "Widow's Bay Delivers Horror and Dark Humor",
+        "p": [
+          "Apple TV's horror series Widow's Bay established its unique identity with its fourth episode, titled 'Beach Reads.' Shifting focus away from the broader ensemble cast, the episode centers entirely on Tom's eccentric assistant Patricia, brought to life through a star-making performance by Kate O'Flynn.",
+          "After being shunned by former high school peers who doubted her childhood brush with an infamous island serial killer, Patricia attempts to elevate her social standing using what she believes is a self-help book. The text turns out to be a grimoire, transforming the gathering into a sad, funny, scary, and wildly unexpected hour of television."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Critics and editors have highlighted the most impactful television episodes of 2026, recognizing standout chapters across various major streaming and premium networks. These selected installments range from game-changing finales and dramatic Marvel explorations to pivotal fantasy sequences and surprising horror narratives."
+        ]
+      }
+    ],
+    "facts": [
+      "Ashley Zuckerman stars as former Senator Daniel Keene in Silo.",
+      "Josh Gad appears in episode 4 of Wonder Man.",
+      "Stefan Schwartz directed episode 7 of The Lord of the Rings: The Rings of Power.",
+      "Kate O'Flynn plays Patricia in Widow's Bay."
+    ],
+    "entities": {
+      "people": [
+        "Ashley Zuckerman",
+        "Daniel Keene",
+        "Jordan Farley",
+        "DeMarr Davis",
+        "Josh Gad",
+        "Bradley Russell",
+        "Dunk",
+        "Egg",
+        "Ser Arlan",
+        "Molly Edwards",
+        "Hal Jordan",
+        "Kerry",
+        "Lauren Milici",
+        "Stefan Schwartz",
+        "Sauron",
+        "Fay Watson",
+        "Tom",
+        "Patricia",
+        "Kate O'Flynn",
+        "Chris Mundy"
+      ],
+      "titles": [
+        "Silo",
+        "Wonder Man",
+        "A Knight of the Seven Kingdoms",
+        "Lanterns",
+        "The Lord of the Rings: The Rings of Power",
+        "Widow's Bay",
+        "The Rings of Power"
+      ]
+    },
+    "keywords": [
+      "Silo season 3 episode 10 Troy",
+      "Wonder Man episode 4 Doorman",
+      "A Knight of the Seven Kingdoms episode 5",
+      "The Rings of Power season 3 episode 7",
+      "Widow's Bay episode 4 Beach Reads"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/oe9cG7fkzANYwJebwiqvHY-1920-80.jpg",
+        "caption": "The Top Television Episodes of 2026 Ranked by Critics",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 19:00:00 +0000"
+  },
+  "8vo5ag": {
+    "id": "8vo5ag",
+    "type": "news",
+    "headline": "Why There Is No New Episode of Marshals Tonight on December 13",
+    "dek": "Fans of the CBS drama will have to wait for the next chapter as the series enters its scheduled winter break.",
+    "body": [
+      {
+        "h": "The Schedule Update",
+        "p": [
+          "Viewers tuning in on December 13 will not find a fresh installment of Marshals. The drama series has paused its weekly broadcast schedule, leaving a gap in the television lineup for the night.",
+          "This break arrives directly following the midseason point of the current run, bringing a temporary halt to the narrative momentum that has built up over recent weeks."
+        ]
+      },
+      {
+        "h": "Background of the Series",
+        "p": [
+          "Marshals serves as a continuation within the broader television universe following the conclusion of Yellowstone and the Dutton Ranch storylines. The show centres on Luke Grimes portraying Kayce Dutton as he navigates a fresh chapter of life.",
+          "Following the acquisition of Dutton Ranch by Broken Rock and the passing of his wife Monica, Kayce finds himself raising his son Tate as a widower."
+        ]
+      },
+      {
+        "h": "Evolution of Season 2",
+        "p": [
+          "During its initial stretch, the CBS drama faced challenges in finding a distinct identity while blending franchise elements with standard procedural formats. However, the second season has introduced a more balanced narrative approach.",
+          "With nine episodes completed, the characters have evolved alongside the broader US Marshals team, escalating tensions leading directly into the midseason break."
+        ]
+      },
+      {
+        "h": "Midseason Finale Cliffhanger",
+        "p": [
+          "The ninth episode, titled \"Off the Rails,\" left the main characters in a perilous situation after Kayce and fellow marshals came under attack during a routine transport operation.",
+          "This intense cliffhanger has heightened fan anticipation for the show's return, making the current waiting period particularly difficult for dedicated followers."
+        ]
+      },
+      {
+        "h": "Extended Episode Order",
+        "p": [
+          "Following a shorter first season consisting of 13 episodes, the second season has received an extended order totaling 20 episodes. This means viewers still have a significant portion of the season left to experience.",
+          "Upon the program's return, fans can look forward to 11 remaining episodes that will continue exploring the evolving dynamics among the central cast."
+        ]
+      },
+      {
+        "h": "Character Arcs and Personal Struggles",
+        "p": [
+          "Beyond the professional dangers, the series has placed substantial focus on the personal lives of the characters. Kayce has been managing a strained relationship with Tate alongside a potential new romance with Shelby Gaines.",
+          "Other team members face their own complex obstacles, including Peter \"Cal\" Calvin battling cancer, Andrea dealing with PTSD, and Belle navigating a messy divorce while supporting Cal."
+        ]
+      },
+      {
+        "h": "What to Expect Next",
+        "p": [
+          "The hiatus will not last indefinitely, as the program is scheduled to return to CBS in January. Season 2 episode 10 is set to broadcast on Sunday, January 17, following a six-week holiday break.",
+          "Upcoming storylines will address the tense dynamic between Kayce and his nearly 18-year-old son, development of the equine therapy program with Shelby, and an upcoming franchise reunion featuring Jimmy Hurdstrom."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marshals is currently on a midseason hiatus with no new episode airing on December 13, following the dramatic events of episode 9. The CBS drama will return with its remaining episodes of season 2 on January 17, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "No new episode of Marshals is airing on December 13.",
+      "Marshals season 2 has 20 episodes in total.",
+      "Marshals season 2 episode 9 is titled \"Off the Rails\".",
+      "Marshals season 2 episode 10 will air on Sunday, January 17.",
+      "Luke Grimes plays Kayce Dutton."
+    ],
+    "entities": {
+      "people": [
+        "Cher Thompson",
+        "Luke Grimes",
+        "Brecken Merrill",
+        "Shelby Gaines",
+        "Peter Calvin",
+        "Logan Marshall-Green",
+        "Andrea",
+        "Ash Santos",
+        "Belle",
+        "Arielle Kebbel",
+        "Spencer Hudnut",
+        "Jimmy Hurdstrom",
+        "Jefferson White"
+      ],
+      "titles": [
+        "Marshals",
+        "Yellowstone"
+      ]
+    },
+    "keywords": [
+      "Marshals season 2 episode 10 release date",
+      "Marshals CBS show",
+      "Luke Grimes Kayce Dutton",
+      "Marshals midseason hiatus"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/3244551_ymar_s2_1067bc.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why There Is No New Episode of Marshals Tonight on December 13",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 19:15:18 GMT"
+  },
+  "pvd8bh": {
+    "id": "pvd8bh",
+    "type": "news",
+    "headline": "Complaint Filed Against Actor Prakash Raj Following AILU Meeting Speech and Alleged BJP Worker Altercation",
+    "dek": "A formal legal complaint has been registered against actor Prakash Raj in Kothagudem following his controversial address at an All India Lawyers Union meeting, which reportedly included provocative remarks against senior political figures and an ensuing physical altercation.",
+    "body": [
+      {
+        "h": "Legal Action Initiated Over Controversial Remarks",
+        "p": [
+          "Actor Prakash Raj finds himself at the center of a mounting legal controversy following an address delivered earlier this month at a meeting organized by the All India Lawyers Union. A formal petition has been lodged against the performer in the Court of I Additional JFCM, Kothagudem.",
+          "The grievance alleges that the actor made provocative and anti-national statements during the gathering. Furthermore, the petition points to alleged abusive language directed toward prominent political leaders during the course of the discourse."
+        ]
+      },
+      {
+        "h": "Political Figures Targeted in Speech Allegations",
+        "p": [
+          "According to details outlined in the complaint filed by the District Secretary of the BJP, the actor's commentary featured derogatory and sarcastic remarks aimed at several high-profile individuals.",
+          "The listed figures reportedly include Prime Minister Narendra Modi, Union Home Minister Amit Shah, Andhra Pradesh Chief Minister N Chandrababu Naidu, and Deputy Chief Minister Pawan Kalyan. The petitioner claims these statements were designed to generate public hostility."
+        ]
+      },
+      {
+        "h": "Belittling of Traditional Attire and Religious Sentiments",
+        "p": [
+          "Beyond direct political criticisms, the legal filing asserts that Prakash Raj targeted specific cultural and religious practices. The petition claims he insulted the traditional attire worn by Prime Minister Narendra Modi during a visit to seek blessings from Lord Sri Venkateswara Swamy.",
+          "Additionally, the remarks allegedly belittled the religious beliefs and sentiments of Deputy Chief Minister Pawan Kalyan, specifically referencing his tonsure while observing the Subrahmanya Deeksha."
+        ]
+      },
+      {
+        "h": "Alleged Verbal and Physical Altercation Outside Venue",
+        "p": [
+          "The controversy escalated outside the Kothagudem Club venue when BJP workers gathered near a bus stand to inquire about the actor's speech. Reports indicate that Prakash Raj stopped his car to confront the group wearing saffron scarves.",
+          "During this roadside encounter, he allegedly threatened and abused the individuals while provoking his own companions to launch an attack. The situation quickly turned physical, resulting in notable injuries to one of the political workers present."
+        ]
+      },
+      {
+        "h": "Hospitalization of Injured BJP Functionary",
+        "p": [
+          "Chapalamadugu Rakesh Babu, who serves as the BJP District Dalit Morcha President, reportedly sustained serious injuries during the ensuing clash. Bystanders intervened to shift him to a local hospital for urgent medical attention.",
+          "Medical evaluations at the facility revealed that he suffered fractures to his ribs as a consequence of the altercation. Local law enforcement authorities have officially taken the complaint on record and initiated a formal inquiry into the incident."
+        ]
+      },
+      {
+        "h": "Overview of Upcoming Film Projects",
+        "p": [
+          "Amid these off-screen developments, Prakash Raj maintains an active professional schedule in the entertainment industry. Having last been seen in Drishyam: The Conclusion, the actor has several high-profile cinematic releases lined up for the coming year.",
+          "His upcoming slate for the first quarter includes roles in Adivi Sesh's G2 and SS Rajamouli's Varanasi. Additionally, he is participating in the Kannada film Father, the Tamil project Miracle, and making a cameo appearance in the Telugu film Tatvamasi."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A complaint has been filed against actor Prakash Raj in Kothagudem following his speech at an All India Lawyers Union meeting that allegedly featured abusive and provocative remarks against senior political leaders. The filing also details an ensuing roadside altercation with BJP workers that left a party functionary hospitalized with rib fractures. Police have officially recorded the complaint and are conducting further inquiries while the actor continues work on his upcoming 2027 film projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Date of update: Dec 13, 2026",
+      "Actor involved: Prakash Raj",
+      "Event: All India Lawyers Union (AILU) meeting at Kothagudem Club",
+      "Court location: Court of I Additional JFCM, Kothagudem",
+      "Injured party: BJP District Dalit Morcha President Chapalamadugu Rakesh Babu",
+      "Upcoming projects: G2, Varanasi, Father, Miracle, and Tatvamasi"
+    ],
+    "entities": {
+      "people": [
+        "Prakash Raj",
+        "Sonal Pandya",
+        "Narendra Modi",
+        "Amit Shah",
+        "N Chandrababu Naidu",
+        "Pawan Kalyan",
+        "Chapalamadugu Rakesh Babu",
+        "Adivi Sesh",
+        "SS Rajamouli"
+      ],
+      "titles": [
+        "Drishyam: The Conclusion",
+        "Drishyam 3",
+        "G2",
+        "Varanasi",
+        "Father",
+        "Miracle",
+        "Tatvamasi"
+      ]
+    },
+    "keywords": [
+      "Prakash Raj complaint",
+      "Prakash Raj AILU speech",
+      "Kothagudem BJP worker attack",
+      "Chapalamadugu Rakesh Babu injury"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156666895,thumbsize-49190,width-1280,height-720,resizemode-75/156666895.jpg",
+        "caption": "Complaint Filed Against Actor Prakash Raj Following AILU Meeting Speech and Alleged BJP Worker Altercation",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T19:53:37Z"
   }
 };
