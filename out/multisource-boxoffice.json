@@ -3269,21 +3269,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 26.6
+              "filmynewsnetwork": 6.9
             },
-            "value": 26.6
+            "value": 6.9
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 1
+              "filmynewsnetwork": 4
             },
-            "value": 1
+            "value": 4
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 30
+              "filmynewsnetwork": 25
             },
-            "value": 30
+            "value": 25
           }
         },
         "india": false
@@ -9708,6 +9708,30 @@
               "filmynewsnetwork": 135
             },
             "value": 135
+          }
+        },
+        "india": false
+      },
+      "52": {
+        "date": "2026-12-13",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 8.7
+            },
+            "value": 8.7
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 2
+            },
+            "value": 2
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 14
+            },
+            "value": 14
           }
         },
         "india": false

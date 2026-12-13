@@ -417413,5 +417413,421 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 01:08:29 GMT"
+  },
+  "1gciudu": {
+    "id": "1gciudu",
+    "type": "news",
+    "headline": "Mayan - Beyond The Shadows Sees A Second Saturday Box Office Jump",
+    "dek": "The Malayalam action fantasy thriller starring Jayasurya experienced a notable surge in domestic earnings and ticket sales on its tenth day in theatres.",
+    "body": [
+      {
+        "h": "Second Saturday Surge",
+        "p": [
+          "The Malayalam action fantasy thriller Mayan - Beyond The Shadows experienced a welcome rebound in its box office performance during its second weekend. After enduring a steady slide in ticket sales throughout the weekdays, the feature registered a pronounced domestic improvement on Saturday, December 12. This uptick brought renewed momentum to the cinematic run and pushed the overall global metrics closer to significant milestones.",
+          "Tracking data provided by Sacnilk highlighted this positive shift, showing that audience engagement picked up noticeably as the weekend began. The domestic numbers reflected a sharp bounce back from the preceding weekday lows, offering a strong signal that theatrical interest remained active among regional moviegoers."
+        ]
+      },
+      {
+        "h": "Domestic Collections And Growth",
+        "p": [
+          "On its tenth day in cinemas, the feature pulled in an estimated net collection of Rs 2.35 crore across India. This figure represented a substantial 42.4 percent increase compared to the previous day, when the film brought in Rs 1.65 crore.",
+          "The cumulative domestic net earnings for the Jayasurya-starrer reached Rs 27.55 crore following this weekend growth spurt. Meanwhile, the corresponding domestic gross earnings climbed to a total of Rs 32.12 crore after ten full days of exhibition."
+        ]
+      },
+      {
+        "h": "Global Reach And Overseas Performance",
+        "p": [
+          "In addition to domestic gains, the project continued to draw contributions from international territories. Overseas markets added an estimated Rs 2 crore to the ledger on Day 10 alone.",
+          "This international influx brought the cumulative overseas gross total to a robust Rs 24.70 crore. Combined with domestic returns, the worldwide gross earnings moved closer to the Rs 60 crore threshold, sitting at an estimated Rs 56.82 crore."
+        ]
+      },
+      {
+        "h": "Audience Turnout And Admissions",
+        "p": [
+          "The theatrical footprint also benefited from the Saturday demographic bump, with thousands of patrons returning to cinema halls. Approximately 1,69,814 tickets were purchased nationwide on December 12.",
+          "These recent admissions pushed the cumulative ticket sales past the twenty-lakh mark, reaching roughly 20.47 lakh total admissions since the film's initial debut in early December."
+        ]
+      },
+      {
+        "h": "Theatrical Trajectory And Weekday Slump",
+        "p": [
+          "The cinematic journey began on December 3 with an opening day net collection of Rs 3 crore, followed by a minor rise on the second day. Momentum peaked during the first Sunday with a high of Rs 5 crore net, which remains the single highest daily domestic haul for the picture.",
+          "However, entering the first working week saw an inevitable cooling off period. Figures steadily drifted downward over subsequent days, touching a low of Rs 1.45 crore by the following Thursday before finding stabilization and the subsequent weekend recovery."
+        ]
+      },
+      {
+        "h": "Cast And Production Background",
+        "p": [
+          "Directed by Jithin K Jose, the narrative follows a police Sub-Inspector named Jeyson Valavath, played by Jayasurya, as he investigates a complex case involving reverse worshippers. The screenplay was co-written by Raffi and Jithin K Jose.",
+          "The supporting cast features Nyla Usha, Aiswarya Raj, Gibin Gopinath, Aarsha Chandini Baiju, Niranjana Anoop, and Vijay Babu. Rajeev Govindan served as producer, backed by the cinematography of Faisal Ali, editing by Praveen Prabhakar, and musical compositions by Mujeeb Majeed."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mayan - Beyond The Shadows saw a 42.4 percent increase in domestic net collections on its second Saturday, bringing its India net total to Rs 27.55 crore. With overseas contributions pushing the global gross to Rs 56.82 crore, the film continues its theatrical run heading into its second Sunday."
+        ]
+      }
+    ],
+    "facts": [
+      "Mayan - Beyond The Shadows collected Rs 2.35 crore net in India on Day 10, December 12.",
+      "The film earned Rs 1.65 crore on Friday, December 11.",
+      "The domestic net collection reached Rs 27.55 crore after ten days.",
+      "Worldwide gross collection reached Rs 56.82 crore.",
+      "Approximately 20.47 lakh total tickets have been sold during the theatrical run."
+    ],
+    "entities": {
+      "people": [
+        "Jayasurya",
+        "Nyla Usha",
+        "Aiswarya Raj",
+        "Gibin Gopinath",
+        "Aarsha Chandini Baiju",
+        "Niranjana Anoop",
+        "Vijay Babu",
+        "Jithin K Jose",
+        "Raffi",
+        "Rajeev Govindan",
+        "Faisal Ali",
+        "Praveen Prabhakar",
+        "Mujeeb Majeed"
+      ],
+      "titles": [
+        "Mayan - Beyond The Shadows"
+      ]
+    },
+    "keywords": [
+      "Mayan Beyond The Shadows",
+      "Mayan box office collection",
+      "Jayasurya Malayalam movie",
+      "Mayan Day 10 collection"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/mayan-60921797136980.jpg",
+        "caption": "Mayan - Beyond The Shadows Sees A Second Saturday Box Office Jump",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 10:13:37 +0530"
+  },
+  "mm1ss2": {
+    "id": "mm1ss2",
+    "type": "news",
+    "headline": "Robert De Niro Returns to Studio 8H to Host Saturday Night Live for the Fourth Time",
+    "dek": "The legendary actor brought his signature intensity and method preparation to Studio 8H, headlining the eighth episode of Saturday Night Live's 52nd season alongside musical guest Slayyyter.",
+    "body": [
+      {
+        "h": "Robert De Niro Makes Grand Return to SNL",
+        "p": [
+          "Legendary silver screen icon Robert De Niro made his triumphant return to Studio 8H on December 12, stepping up to host Saturday Night Live for the fourth time in his illustrious career. The seasoned actor, whose latest cinematic venture is titled Focker In-Law, was joined on the iconic stage by musical guest Slayyyter for the eighth episode of the sketch comedy show's 52nd season.",
+          "De Niro's previous hosting stints took place during seasons 28, 30, and 36, spanning across 2002, 2004, and 2010. Beyond hosting, the acclaimed performer has made numerous memorable cameos on the program, most notably portraying Special Counsel Robert Mueller, a role that brought him a Primetime Emmy Award nomination for Best Comedy Guest Actor back in 2019."
+        ]
+      },
+      {
+        "h": "A Bucket List Collaboration with Mikey Day",
+        "p": [
+          "During his preparations for the live broadcast, the celebrated two-time Academy Award winner shared that one of his primary motivations for returning to the Studio 8H stage was the chance to collaborate closely with cast member Mikey Day, who had long been at the very top of his professional bucket list.",
+          "Day, known for his clever writing and versatile sketch performances, found himself directly involved in De Niro's intense preparation style when the veteran actor decided to apply his renowned method acting techniques directly to live television comedy."
+        ]
+      },
+      {
+        "h": "Method Acting Meets Studio 8H Comedy",
+        "p": [
+          "In his opening remarks on the main stage, the celebrated star of classic cinema let the audience know he planned to bring the exact same level of dedicated method acting to his comedy sketches that he famously applied to cinematic masterpieces like Taxi Driver and Raging Bull.",
+          "This dedication was put to the test during the sketch titled 'Annoying Customer,' where Mikey Day played an eccentric waiter while Sarah Sherman portrayed De Niro's frustrated spouse. Day reportedly expressed some astonishment at just how far the veteran actor was willing to push his character preparation for the live comedic bit."
+        ]
+      },
+      {
+        "h": "White House Christmas Party Cold Open",
+        "p": [
+          "The evening kicked off with a festive cold open depicting a holiday celebration at the White House hosted by Marco Rubio, portrayed by Marcello Hernández, who welcomed guests with a lively rendition of 'Feliz Navidad' while the president was away.",
+          "The satirical sketch featured several notable political figures, including Jeremy Culhane as Vice President J.D. Vance handing out hors d'oeuvres, James Austin Johnson as Robert F. Kennedy Jr. carrying a freshly grilled Grinch, Colin Jost as Pete Hegseth drinking the entire punch bowl, and Aziz Ansari as Kash Patel."
+        ]
+      },
+      {
+        "h": "An Illustrious Film Career and Accolades",
+        "p": [
+          "Best known for his iconic, long-standing creative partnerships with legendary filmmaker Martin Scorsese, Robert De Niro has built an extraordinary cinematic legacy defined by memorable characters and critical acclaim spanning multiple decades.",
+          "He secured Academy Awards for his unforgettable work in The Godfather: Part II as Best Supporting Actor in 1974 and Raging Bull as Best Actor in 1980. Furthermore, he garnered additional Oscar nominations for his roles in Taxi Driver, The Deer Hunter, Awakenings, Cape Fear, Silver Linings Playbook, and Killers of the Flower Moon."
+        ]
+      },
+      {
+        "h": "Season 52 Shifts and Surrounding Schedule",
+        "p": [
+          "De Niro's hosting engagement forms part of a star-studded 52nd season for Saturday Night Live, which previously featured hosts such as Jalen Brunson, Dakota Johnson, Shane Gillis, Inde Navarrette, Druski, John Mulaney, and Amanda Seyfried.",
+          "The legendary late-night program also continues to make history, having secured its 114th Emmy Award in September to further extend its incredible record, alongside welcoming new featured players Saidah Belo-Osagie and Grace Reiter to the cast for the current season."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Robert De Niro returned to host Saturday Night Live for his fourth time on December 12 alongside musical guest Slayyyter, bringing his trademark method acting style to sketches alongside cast member Mikey Day. The episode featured a White House Christmas party cold open and celebrated the legendary actor's extensive history of film awards and iconic television cameos."
+        ]
+      }
+    ],
+    "facts": [
+      "Robert De Niro hosted Saturday Night Live on December 12 for his fourth time.",
+      "Slayyyter served as the musical guest for the episode.",
+      "Robert De Niro won Oscars for The Godfather: Part II in 1974 and Raging Bull in 1980.",
+      "Saturday Night Live won its 114th Emmy in September."
+    ],
+    "entities": {
+      "people": [
+        "Robert De Niro",
+        "Slayyyter",
+        "Kenan Thompson",
+        "Mikey Day",
+        "Martin Scorsese",
+        "Marcello Hernández",
+        "Jeremy Culhane",
+        "James Austin Johnson",
+        "Colin Jost",
+        "Aziz Ansari",
+        "Sarah Sherman",
+        "Jalen Brunson",
+        "Katseye",
+        "Dakota Johnson",
+        "Turnstile",
+        "Shane Gillis",
+        "Rosalía",
+        "Inde Navarrette",
+        "Gracie Abrams",
+        "Druski",
+        "The Strokes",
+        "John Mulaney",
+        "Phoebe Bridgers",
+        "Amanda Seyfried",
+        "Don Toliver",
+        "Timothée Chalamet",
+        "Charli XCX",
+        "Saidah Belo-Osagie",
+        "Grace Reiter",
+        "Bowen Yang",
+        "Chloe Fineman",
+        "Ashley Padilla",
+        "Jane Wickline"
+      ],
+      "titles": [
+        "Saturday Night Live",
+        "Focker In-Law",
+        "The Godfather: Part II",
+        "Raging Bull",
+        "Taxi Driver",
+        "The Deer Hunter",
+        "Awakenings",
+        "Cape Fear",
+        "Silver Linings Playbook",
+        "Killers of the Flower Moon",
+        "The Wizard of Lies",
+        "When They See Us"
+      ]
+    },
+    "keywords": [
+      "Robert De Niro Saturday Night Live",
+      "Robert De Niro SNL December 12",
+      "Saturday Night Live Season 52",
+      "Focker In-Law Robert De Niro"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2026/12/P108V9FM.jpg?w=650",
+        "caption": "Robert De Niro Returns to Studio 8H to Host Saturday Night Live for the Fourth Time",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 04:30:14 +0000"
+  },
+  "1e2myxp": {
+    "id": "1e2myxp",
+    "type": "news",
+    "headline": "Tamil Actor And Filmmaker Bharath JS Passes Away At 43 Due To Suspected Cardiac Arrest",
+    "dek": "The artist, best known for his recent directorial debut Mythri - Soul of Manifest, suffered a medical emergency while watching a film in a Bengaluru theatre.",
+    "body": [
+      {
+        "h": "Sudden Passing of Bharath JS",
+        "p": [
+          "Tamil actor and filmmaker Bharath JS has passed away at the age of 43 following a suspected cardiac arrest. The artist experienced a sudden health emergency while seated inside a cinema hall.",
+          "His death has brought immense shock and grief to his family, friends, and colleagues within the regional film community who remember his dedication to cinema."
+        ]
+      },
+      {
+        "h": "Incident at the Bengaluru Theatre",
+        "p": [
+          "According to reports from the news agency PTI, the tragic incident unfolded on a Friday evening. Bharath was viewing a movie at a theatre located in Shettihalli near Bengaluru.",
+          "During the screening, he began experiencing severe chest discomfort. This prompted an immediate decision to transfer him from the venue to a medical facility for urgent care."
+        ]
+      },
+      {
+        "h": "Hospital Admission and Confirmation",
+        "p": [
+          "The filmmaker was initially rushed to Eskay Hospital situated in Shettihalli. Unfortunately, medical professionals confirmed that he passed away while transit was underway.",
+          "Hospital representatives later verified that he was subsequently moved to Ramaiah Hospital. An autopsy procedure was later carried out at the Ramaiah facility to determine the exact circumstances of his passing."
+        ]
+      },
+      {
+        "h": "Background in the Film Industry",
+        "p": [
+          "Originally hailing from Tamil Nadu, Bharath was carving out his path as a multi-hyphenate talent in the entertainment sector. He worked diligently to establish a presence across both Tamil and Telugu film spheres as an actor and director.",
+          "His career reflected a passionate pursuit of storytelling, taking on diverse creative roles to bring his artistic visions to the screen through independent efforts."
+        ]
+      },
+      {
+        "h": "Directorial Debut With Mythri - Soul of Manifest",
+        "p": [
+          "Earlier in the year, Bharath achieved a major milestone by launching his directorial debut titled Mythri - Soul of Manifest. The Tamil period drama is uniquely set against the backdrop of the 1980s.",
+          "Alongside steering the project behind the camera, he also took on the primary lead role in the feature. The film hit the big screen in November without receiving extensive promotional fanfare."
+        ]
+      },
+      {
+        "h": "Cast and Upcoming Kannada Release Plans",
+        "p": [
+          "The period project featured an ensemble cast including Gayathri Shan, Nandan, Ravi Ezhumalai, Sridhar, and Shivangi alongside Bharath himself.",
+          "At the time of his passing, Bharath was actively working in Karnataka to coordinate and promote a scheduled Kannada dubbed version of the movie intended for regional release later in the month."
+        ]
+      },
+      {
+        "h": "Legacy and Surviving Family",
+        "p": [
+          "The sudden loss of the young creator has left the entertainment fraternity in profound sorrow. He is survived by his grieving family members who are coping with the unexpected tragedy.",
+          "His pioneering spirit on his debut feature remains a testament to his ambition as an emerging voice in regional Tamil cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Tamil actor and filmmaker Bharath JS died at the age of 43 due to a suspected cardiac arrest while watching a movie in a Bengaluru theatre. Best known for directing and starring in the period drama Mythri - Soul of Manifest, his sudden passing occurred while he was in Karnataka preparing for the film's regional language release."
+        ]
+      }
+    ],
+    "facts": [
+      "Bharath JS was 43 years old.",
+      "He died of a suspected cardiac arrest.",
+      "The incident occurred on a Friday at a theatre in Shettihalli near Bengaluru.",
+      "He was taken to Eskay Hospital and later Ramaiah Hospital.",
+      "His debut film was Mythri - Soul of Manifest.",
+      "Mythri - Soul of Manifest is a Tamil period drama set in the 80s."
+    ],
+    "entities": {
+      "people": [
+        "Bharath JS",
+        "Gayathri Shan",
+        "Nandan",
+        "Ravi Ezhumalai",
+        "Sridhar",
+        "Shivangi",
+        "Abhimanyu Mathur"
+      ],
+      "titles": [
+        "Mythri - Soul of Manifest"
+      ]
+    },
+    "keywords": [
+      "Bharath JS",
+      "Mythri - Soul of Manifest",
+      "Bharath JS actor filmmaker",
+      "Mythri Soul of Manifest film"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/Bharath_JS_1797130363641_BXeO_1797130372401_8qRk_3e0baa17-547f-49b1-b319-b545dab1fb7e_kQ7M.jpg",
+        "caption": "Tamil Actor And Filmmaker Bharath JS Passes Away At 43 Due To Suspected Cardiac Arrest",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 08:25:37 +0530"
+  },
+  "1wn17i9": {
+    "id": "1wn17i9",
+    "type": "news",
+    "headline": "Salman Khan Addresses Scathing Reactions and Box Office Struggles of Maatrubhumi",
+    "dek": "Salman Khan breaks his silence on the harsh audience reactions and underperformance of his latest theatrical release, Maatrubhumi.",
+    "body": [
+      {
+        "h": "Addressing the Box Office Underperformance",
+        "p": [
+          "Bollywood superstar Salman Khan has openly addressed the underwhelming theatrical performance of his recent release, Maatrubhumi. The film has struggled significantly at the box office, bringing to light discussions regarding the actor's current box office pull.",
+          "Despite falling short of financial expectations, the actor has maintained a grounded outlook. He emphasized that commercial failure does not diminish the value of sincere effort or deter him from continuing his professional endeavors."
+        ]
+      },
+      {
+        "h": "Polarizing Audience Reactions",
+        "p": [
+          "During a recent episode of Bigg Boss Weekend Ka Vaar, Salman interacted with contestant Kushal Tanwar, also known as Gullu, and spoke candidly about the extreme divide in audience feedback. He noted that viewers experienced a wide range of emotions while watching the feature.",
+          "Recalling the polarized responses, the actor mentioned that reactions varied from deep emotional distress to outright anger. While some patrons appreciated segments of the narrative, others voiced severe dissatisfaction upon leaving the auditorium."
+        ]
+      },
+      {
+        "h": "Production Delays and Title Changes",
+        "p": [
+          "The journey of Maatrubhumi to the silver screen was fraught with multiple obstacles and schedule adjustments. Initially known under the working title Battle of Galwan, the project faced several setbacks prior to finally reaching audiences.",
+          "Scheduled initially for an April premiere, the venture was pushed back repeatedly, prompting rumors that it might be shelved entirely before securing its eventual December theatrical rollout."
+        ]
+      },
+      {
+        "h": "Inspiration and Controversy",
+        "p": [
+          "Directed by Apoorva Lakhia, the cinematic project draws loose inspiration from the 2020 military skirmish between India and China along the Line of Actual Control in the Galwan Valley of Ladakh. The storyline depicts an Indian Army officer leading personnel against opposing forces.",
+          "The project also encountered legal and public scrutiny prior to and following its premiere. Notably, the Delhi High Court intervened to ban a specific musical track titled Madirapan, citing concerns over how the film portrayed military personnel."
+        ]
+      },
+      {
+        "h": "Disappointing Financial Numbers",
+        "p": [
+          "Commercially, Maatrubhumi registered a remarkably low collection during its initial days in cinemas. Industry trackers noted that the opening week figures stood at a modest sum, marking a stark contrast to typical openings for the leading man.",
+          "After completing nine days in theatrical distribution, the cumulative domestic net collections reached approximately thirty crore rupees, establishing it as one of the lowest-grossing properties for the star in two decades."
+        ]
+      },
+      {
+        "h": "Resilience in the Face of Criticism",
+        "p": [
+          "Addressing the gap between expected and actual commercial returns, Salman reaffirmed his commitment to his craft. He stressed that negative reception and poor monetary yield must not discourage creators from pushing forward.",
+          "By returning directly to his professional commitments on television and film sets, the actor demonstrated that he remains focused on future work rather than dwelling on past setbacks."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan acknowledged the scathing audience reactions and poor box office returns of his latest film, Maatrubhumi, during a television appearance. Despite the project earning just thirty crore rupees after nine days and facing controversies surrounding its content, the actor stated that he remains dedicated to his hard work and future projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi released on December 4.",
+      "The film earned ₹28 crore net in its first week.",
+      "After nine days, the film earned ₹30 crore net in India.",
+      "The film was originally titled Battle of Galwan.",
+      "Apoorva Lakhia directed the film.",
+      "Salman Khan plays an Indian Army officer in the film."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Kushal Tanwar",
+        "Gullu",
+        "Apoorva Lakhia",
+        "Abhimanyu Mathur"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Battle of Galwan",
+        "Madirapan",
+        "Bigg Boss Weekend Ka Vaar"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi box office collection",
+      "Apoorva Lakhia Battle of Galwan",
+      "Salman Khan Bigg Boss Weekend Ka Vaar"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/Madirapan_153411_XfQU_4c_1797133968741_yWae_1797133969162_GSYl_cf3788d7-ead5-4aeb-9935-761db5b35cf5_kXgd.jpg",
+        "caption": "Salman Khan Addresses Scathing Reactions and Box Office Struggles of Maatrubhumi",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 09:23:31 +0530"
   }
 };
