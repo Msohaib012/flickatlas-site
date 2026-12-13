@@ -424076,5 +424076,383 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-13T19:13:07+05:30"
+  },
+  "1ozo7w6": {
+    "id": "1ozo7w6",
+    "type": "news",
+    "headline": "Avengers Doomsday Mania Sweeps India With A Massive 100-Foot Cutout And Record-Breaking Pre-Sales",
+    "dek": "Robert Downey Jr.'s return as Doctor Doom in Avengers Doomsday has ignited unprecedented excitement in India, featuring a towering 100-foot cutout in Hyderabad and staggering advance bookings.",
+    "body": [
+      {
+        "h": "Hyderabad Honors Robert Downey Jr. With A 100-Foot Monument",
+        "p": [
+          "The excitement for the upcoming Hollywood blockbuster reached extraordinary heights in India as fans in Hyderabad erected a staggering 100-foot cutout of Robert Downey Jr. portrayed as the villain Doctor Doom. Situated near HITEX in Madhapur, this larger-than-life display places the Hollywood star alongside legendary regional icons like Chiranjeevi, Prabhas, Rajinikanth, Mahesh Babu, and Vijay in terms of local fandom scale.",
+          "Hundreds of enthusiastic supporters gathered at the location to witness the unveiling of the monument. The grand reveal featured a spectacular light and sound show during the evening hours, accompanied by costumed cosplayers dressed as various beloved Marvel characters who took to the stage to celebrate the momentous occasion."
+        ]
+      },
+      {
+        "h": "A Landmark Return To The Marvel Cinematic Universe",
+        "p": [
+          "This highly anticipated feature marks Robert Downey Jr.'s official return to the Marvel Cinematic Universe in an entirely fresh and unexpected capacity. Having previously captured global adoration and massive popularity through his iconic portrayal of Tony Stark, also known as Iron Man, the actor is now stepping into the shoes of Doctor Doom.",
+          "His transition from the beloved hero to a formidable antagonist has generated immense curiosity worldwide. This casting choice, coupled with phenomenal advance ticket sales across India, has significantly amplified the anticipation surrounding the first Avengers film in seven years."
+        ]
+      },
+      {
+        "h": "Staggering Advance Booking Records In India",
+        "p": [
+          "Anticipation translates directly into commercial milestones, with the film achieving a phenomenal pre-sale figure of 200 crore rupees in India well before its official theatrical debut. By crossing this monumental threshold ahead of its release, the project successfully surpassed the previous benchmark set by Dhurandhar The Revenge, which stood at 148 crore rupees.",
+          "With multiple days still remaining until its grand premiere, India has firmly established itself as the fourth largest global market for the movie. Industry analysts and fans alike are closely monitoring these figures as the title races toward what is expected to be a historic theatrical run."
+        ]
+      },
+      {
+        "h": "Global Significance And The Legacy Of Endgame",
+        "p": [
+          "As the direct continuation following the monumental success of Avengers: Endgame in 2019, expectations for the new installment are exceptionally high. Endgame previously secured its place in history as the highest-earning film of its time, setting a towering standard for future cinematic outings.",
+          "Industry observers note that the upcoming chapter is strongly positioned to challenge even the monumental records set by its predecessor. The franchise previously experienced a period of shifting momentum following the pandemic and the departure of original team members, making this upcoming release a vital catalyst for revitalizing the series."
+        ]
+      },
+      {
+        "h": "An Ambitious Crossover Event Of Epic Proportions",
+        "p": [
+          "The narrative scale of the new project is described as the most ambitious undertaking in the history of the connected superhero franchise. The storyline brings together heroes from the Avengers, the X-Men, and the Fantastic Four to collectively confront the catastrophic multiverse threats unleashed by Doctor Doom.",
+          "This massive convergence of legendary comic book properties is designed to deliver a cinematic spectacle unlike any seen before. The combination of beloved returning characters and high-stakes multi-universe storytelling aims to captivate both longtime loyalists and new viewers alike."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ahead of its global premiere and Indian theatrical release on December 17, 2026, Avengers Doomsday has sparked immense enthusiasm nationwide, highlighted by a 100-foot cutout of Robert Downey Jr. as Doctor Doom in Hyderabad. The feature has already accumulated 200 crore rupees in advance bookings across the country, outperforming previous domestic pre-sale records.",
+          "The project unites the Avengers, X-Men, and Fantastic Four to combat a severe multiverse threat, marking a major turning point for the franchise following the 2019 release of Avengers: Endgame."
+        ]
+      }
+    ],
+    "facts": [
+      "Robert Downey Jr. is featured as Doctor Doom in Avengers Doomsday.",
+      "A 100-foot cutout of the actor was erected near HITEX in Madhapur, Hyderabad.",
+      "The film is scheduled to arrive in Indian cinemas on December 17, 2026.",
+      "Advance bookings in India crossed 200 crore rupees.",
+      "The pre-sales surpassed the previous record held by Dhurandhar The Revenge at 148 crore rupees.",
+      "India is currently the fourth largest market for the film.",
+      "Avengers: Endgame was released in 2019."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Chiranjeevi",
+        "Prabhas",
+        "Rajinikanth",
+        "Mahesh Babu",
+        "Vijay"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Avengers Endgame",
+        "Dhurandhar The Revenge"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Robert Downey Jr Doctor Doom",
+      "Avengers Doomsday Hyderabad cutout",
+      "Avengers Doomsday advance booking India"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1e9c1f73a36-robert-downey-jr-132238415-16x9.jpg",
+        "caption": "Avengers Doomsday Mania Sweeps India With A Massive 100-Foot Cutout And Record-Breaking Pre-Sales",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T21:51:32Z"
+  },
+  "yhaiex": {
+    "id": "yhaiex",
+    "type": "news",
+    "headline": "Zendaya, Timothée Chalamet, and Anya Taylor-Joy Headline Futuristic London Photocall for Dune: Part Three",
+    "dek": "The cast of Dune: Part Three turned heads in London with high-fashion archival pieces and custom couture ahead of the film's theatrical release.",
+    "body": [
+      {
+        "h": "Futuristic Fashion Takes Center Stage in London",
+        "p": [
+          "The stars of the upcoming blockbuster Dune: Part Three gathered against the striking backdrop of the city skyline for a high-profile promotional event. Cast members showcased bold aesthetic choices that mirrored the science-fiction themes of their cinematic universe.",
+          "The gathering served as a major media stop, drawing massive attention from entertainment journalists and style enthusiasts alike as the theatrical release date approaches rapidly."
+        ]
+      },
+      {
+        "h": "Archival Statements and Designer Ensembles",
+        "p": [
+          "Zendaya collaborated with her long-time stylist to select a striking vintage creation from the spring collection of a prominent British designer, complete with sculptural elements and dramatic footwear. Her co-star coordinated in a sleek, glossy dark designer ensemble.",
+          "Meanwhile, Anya Taylor-Joy appeared in a bespoke metallic-accented top paired with a light-colored skirt, accessorized with high-end jewelry and designer shoes."
+        ]
+      },
+      {
+        "h": "A Sweet Tribute and Generational Fashion Moments",
+        "p": [
+          "A particularly heartwarming interaction occurred between Zendaya and young cast member Ida Brooke, who portrays her on-screen daughter in the narrative.",
+          "Ida wore a distinct white couture gown featuring cutouts and gold details, which was famously worn by Zendaya herself at a previous franchise premiere in New York City."
+        ]
+      },
+      {
+        "h": "Family Ties and On-Screen Dynamics",
+        "p": [
+          "The upcoming motion picture introduces key familial dynamics, with Ida playing one half of a twin sibling pair alongside another young actor portraying her brother.",
+          "Other notable cast members joined the group session, including the returning star who portrays their fictional father and the visionary director steering the franchise."
+        ]
+      },
+      {
+        "h": "Red Carpet Precedents Leading Up to Release",
+        "p": [
+          "Ahead of the outdoor portrait session, the promotional tour featured additional standout wardrobe choices, including an archival music-video-inspired look worn by the lead actress at a major premiere.",
+          "These sartorial milestones have continuously generated widespread buzz across global entertainment platforms as anticipation builds for the cinematic rollout."
+        ]
+      },
+      {
+        "h": "Theatrical Arrival Details",
+        "p": [
+          "The highly anticipated feature film is scheduled to arrive in traditional theaters and large-format screens across North America just days after the promotional activities.",
+          "Fans have eagerly tracked every development of the press tour as the countdown to the official premiere concludes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The cast of Dune: Part Three gathered in London on December 12, 2026, for a promotional photocall featuring futuristic fashion statements by Zendaya, Timothée Chalamet, and Anya Taylor-Joy. The event also highlighted a touching fashion tribute involving young co-star Ida Brooke ahead of the film's December 18 North American theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Zendaya, Timothee Chalamet, and Anya Taylor-Joy attended a photocall for Dune: Part Three on Saturday, December 12, 2026, in London, England.",
+      "Jason Momoa, Ida Brooke, and director Denis Villeneuve also joined the photo session.",
+      "Zendaya wore a look from Gareth Pugh's Spring/Summer 2012 collection with Christian Louboutin shoes.",
+      "Anya Taylor-Joy wore a custom Pucci creation by Camille Miceli with Tiffany Co. jewelry and Paris Texas shoes.",
+      "Timothee Chalamet wore a Prada ensemble.",
+      "Ida Brooke wore a Stephane Rolland Couture gown previously worn by Zendaya at the Dune: Part Two premiere in New York City on February 25, 2024.",
+      "Ida Brooke plays Ghanima, the daughter of Chani and Paul Atreides.",
+      "Nakoa-Wolf Momoa plays Leto II, the twin brother of Ghanima.",
+      "Dune: Part Three hits theaters and IMAX across North America on December 18."
+    ],
+    "entities": {
+      "people": [
+        "Zendaya",
+        "Timothee Chalamet",
+        "Anya Taylor-Joy",
+        "Jason Momoa",
+        "Ida Brooke",
+        "Denis Villeneuve",
+        "Law Roach",
+        "Gareth Pugh",
+        "Camille Miceli",
+        "Stephane Rolland",
+        "Lady Gaga",
+        "Nakoa-Wolf Momoa"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Dune: Part Two",
+        "Bad Romance"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three London photocall",
+      "Zendaya Gareth Pugh outfit",
+      "Timothee Chalamet Dune Part Three",
+      "Anya Taylor Joy Pucci",
+      "Ida Brooke Dune Part Three"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/zendaya-london-photo-call.jpg",
+        "caption": "Zendaya, Timothée Chalamet, and Anya Taylor-Joy Headline Futuristic London Photocall for Dune: Part Three",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 20:29:21 +0000"
+  },
+  "vckfa6": {
+    "id": "vckfa6",
+    "type": "news",
+    "headline": "Kevin Feige Hopes to Film Future MCU Project in India After Meeting SS Rajamouli",
+    "dek": "Marvel studio head Kevin Feige has expressed his desire to bring an MCU project to India and discussed local production methods with RRR director SS Rajamouli.",
+    "body": [
+      {
+        "h": "Marvel Head Eyes India for Future Projects",
+        "p": [
+          "The head of Marvel Studios recently shared his enthusiasm for eventually producing a cinematic project within India. As anticipation builds for the release of the upcoming superhero event, the studio executive noted that the region boasts some of the most passionate cinema enthusiasts in the world.",
+          "Acknowledging the immense popularity of the franchise locally, the producer indicated that expanding the studio footprint to engage further with the local fanbase remains an appealing prospect for the team."
+        ]
+      },
+      {
+        "h": "Discussion With RRR Director SS Rajamouli",
+        "p": [
+          "During a discussion with a digital content creator, the Marvel chief revealed details regarding a prior conversation he held with acclaimed filmmaker SS Rajamouli. The two directors spoke extensively about how films are manufactured locally and the capabilities of regional production crews.",
+          "The studio boss admitted that trying to replicate the cinematic scale and style of blockbuster hits like RRR serves as a major source of inspiration for Hollywood productions moving forward."
+        ]
+      },
+      {
+        "h": "Growth of Regional Films in North America",
+        "p": [
+          "The studio executive also highlighted the changing landscape of global box office markets, specifically pointing out how recent Indian titles such as Dhurandhar and Ramayana have achieved notable commercial success in North America.",
+          "This cross-cultural performance underscores the expanding global appetite for diverse storytelling and strengthens the connection between Hollywood executives and regional Indian filmmakers."
+        ]
+      },
+      {
+        "h": "Teasing the Tone of Avengers: Doomsday",
+        "p": [
+          "Shifting focus to the upcoming slate, the producer offered insight into the narrative atmosphere of the soon-to-be-released superhero event. While previous franchise entries featured somber stretches, the new picture introduces a different kind of darkness driven by a specific antagonist.",
+          "The filmmakers deliberately embraced the Gothic elements associated with Victor von Doom in the original comic books, incorporating those characteristics into the villain's portrayal on screen."
+        ]
+      },
+      {
+        "h": "Massive Ensemble and Returning Stars",
+        "p": [
+          "The forthcoming blockbuster brings together a sprawling cast of multiverse superheroes alongside familiar faces returning for significant franchise milestones. Longtime performers are stepping back into major roles under new contexts for the narrative.",
+          "This entry precedes an already scheduled sequel titled Secret Wars, which is slated to arrive in theaters in late December of the following year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel studio head Kevin Feige discussed a past meeting with director SS Rajamouli and expressed interest in filming an MCU project in India. Meanwhile, anticipation remains high for the December 17 release of Avengers: Doomsday, which features a darker tone driven by Victor von Doom."
+        ]
+      }
+    ],
+    "facts": [
+      "Kevin Feige spoke with YouTuber Ashish Chanchlani.",
+      "Avengers: Doomsday releases in India on December 17.",
+      "Secret Wars is scheduled to be released on December 18, 2027.",
+      "Chris Evans returns for his 12th Marvel appearance.",
+      "Robert Downey Jr makes his 11th MCU appearance playing Victor von Doom."
+    ],
+    "entities": {
+      "people": [
+        "Kevin Feige",
+        "SS Rajamouli",
+        "Ashish Chanchlani",
+        "Joe Russo",
+        "Anthony Russo",
+        "Chris Evans",
+        "Robert Downey Jr",
+        "Victor von Doom"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "RRR",
+        "Dhurandhar",
+        "Ramayana",
+        "Avengers: Infinity War",
+        "Avengers: Endgame",
+        "Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Kevin Feige SS Rajamouli",
+      "Avengers Doomsday India release",
+      "Marvel Cinematic Universe India",
+      "Kevin Feige interview Ashish Chanchlani"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156666382,thumbsize-908796,width-1280,height-720,resizemode-75/156666382.jpg",
+        "caption": "Kevin Feige Hopes to Film Future MCU Project in India After Meeting SS Rajamouli",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T21:51:32Z"
+  },
+  "105eigk": {
+    "id": "105eigk",
+    "type": "news",
+    "headline": "The Hunger Games Prequel Surpasses Harry Potter Film at Box Office",
+    "dek": "The latest installment in the dystopian sci-fi franchise has outpaced a classic fantasy movie in domestic lifetime earnings.",
+    "body": [
+      {
+        "h": "Box Office Milestone for The Hunger Games",
+        "p": [
+          "The latest dystopian sci-fi film has achieved a major commercial milestone by entering the list of the top-grossing movies in domestic box-office history. After dominating domestic charts for three consecutive weeks, the newest installment has proven to be a strong rebound for the franchise.",
+          "The previous movie in the series brought in $360 million globally against its production budget of $100 million. In contrast, the current prequel has scaled new heights much faster, crossing a major earnings threshold in a matter of days."
+        ]
+      },
+      {
+        "h": "Overtaking a Fantasy Classic",
+        "p": [
+          "During its theatrical run, the prequel officially surpassed the lifetime domestic haul of an early entry in the iconic Harry Potter film series. The fantasy franchise famously set a new standard for young-adult book adaptations over its decade-long run.",
+          "The first film in the dystopian series originally debuted a year after the conclusion of the final Harry Potter feature. Now, the new prequel has managed to clear domestic benchmarks set by those earlier fantasy blockbusters."
+        ]
+      },
+      {
+        "h": "Global and Domestic Earnings Breakdown",
+        "p": [
+          "The franchise veteran directing the new picture has helped push worldwide ticket sales past the $500 million mark. Of this global total, domestic theaters alone have contributed $274 million to the running tally.",
+          "This domestic figure allowed the film to pass the lifetime haul of the second-lowest-grossing Harry Potter movie, which was originally released in 2002 under the direction of Chris Columbus."
+        ]
+      },
+      {
+        "h": "Comparing Franchise Highs and Lows",
+        "p": [
+          "While the new prequel has bested specific early installments, other entries in both franchises still hold formidable records. For the magical fantasy series, the highest-grossing domestic release remains the final part of the saga, which earned over $380 million domestically.",
+          "Meanwhile, the highest-earning picture within the dystopian series itself is Catching Fire, which reached a domestic total of $425 million during its theatrical run."
+        ]
+      },
+      {
+        "h": "Upcoming Fantasy Adaptations",
+        "p": [
+          "While the older fantasy series concluded its theatrical journey years ago, the intellectual property is currently being revived for television. An upcoming HBO series is scheduled to premiere its first season with two episodes.",
+          "Production on the second season of the television project is already underway as part of an ambitious multi-year plan to adapt all the books in the original series by J.K. Rowling."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Hunger Games prequel has achieved strong box office success, surpassing the domestic lifetime haul of an early Harry Potter movie. The film has grossed over $500 million worldwide, outperforming previous franchise entries while classic fantasy adaptations prepare for upcoming television reboots."
+        ]
+      }
+    ],
+    "facts": [
+      "The Hunger Games: Sunrise on the Reaping is the sixth installment of the dystopian sci-fi series.",
+      "The Hunger Games: The Ballad of Songbirds and Snakes grossed $360 million worldwide against a $100 million budget.",
+      "The Hunger Games: Sunrise on the Reaping has grossed more than $500 million worldwide.",
+      "Domestic earnings for The Hunger Games: Sunrise on the Reaping stand at $274 million.",
+      "Harry Potter and the Chamber of Secrets made $250 million in 2004.",
+      "Harry Potter and the Deathly Hallows — Part 2 made more than $380 million domestically.",
+      "The Hunger Games: Catching Fire grossed $425 million domestically.",
+      "The upcoming Harry Potter show will premiere with two episodes on December 25."
+    ],
+    "entities": {
+      "people": [
+        "Rohan Naahar",
+        "J.K. Rowling",
+        "Chris Columbus",
+        "Francis Lawrence"
+      ],
+      "titles": [
+        "The Hunger Games",
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Hunger Games: The Ballad of Songbirds and Snakes",
+        "Harry Potter",
+        "Twilight",
+        "Harry Potter and the Chamber of Secrets",
+        "Harry Potter and the Prisoner of Azkaban",
+        "Harry Potter and the Deathly Hallows — Part 2",
+        "The Hunger Games: Catching Fire",
+        "The Rings of Power",
+        "One Piece",
+        "The Witcher",
+        "Percy Jackson"
+      ]
+    },
+    "keywords": [
+      "The Hunger Games Sunrise on the Reaping",
+      "Harry Potter Chamber of Secrets",
+      "box office collection",
+      "Francis Lawrence"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-hunger-games-sunrise-on-the-reaping-joseph-zada.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Hunger Games Prequel Surpasses Harry Potter Film at Box Office",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 20:30:12 GMT"
   }
 };
