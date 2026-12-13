@@ -421881,5 +421881,415 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 12:40:06 GMT"
+  },
+  "uwunut": {
+    "id": "uwunut",
+    "type": "news",
+    "headline": "Blade Runner 2099 Hits 400 Million Streaming Minutes on Prime Video",
+    "dek": "The eight-part sci-fi series starring Michelle Yeoh and Hunter Schafer pulls in strong viewership numbers during its opening week on Prime Video.",
+    "body": [
+      {
+        "h": "Strong Debut on Streaming Charts",
+        "p": [
+          "The latest extension of a legendary science fiction franchise is making waves on digital platforms. Prime Video's new eight-part television series has captured significant viewership during its opening window.",
+          "Nielsen streaming figures for the final week of November indicate that the show accumulated more than 400 million minutes of watch time across its first five days of availability."
+        ]
+      },
+      {
+        "h": "Franchise Background and Timeline",
+        "p": [
+          "The property originated over four decades ago with Ridley Scott's influential cyberpunk feature film, which initially saw modest box office returns before becoming a cinematic benchmark. Denis Villeneuve later directed a critically acclaimed feature continuation in 2017.",
+          "Set half a century after the events of the 2017 film, the current television project serves as the franchise's first live-action small-screen adaptation, expanding the dystopian cyberpunk lore further into the future."
+        ]
+      },
+      {
+        "h": "Cast and Creative Team",
+        "p": [
+          "Academy Award winner Michelle Yeoh and Euphoria breakout star Hunter Schafer lead the ensemble cast of the limited series. The narrative centers on a fugitive named Cora who adopts a new identity, and Olwen, a Replicant nearing the end of her life span.",
+          "Silka Luisa serves as the showrunner for the project, while original director Ridley Scott remains involved as an executive producer overseeing the expansion of the universe."
+        ]
+      },
+      {
+        "h": "Release Strategy and Viewer Numbers",
+        "p": [
+          "Prime Video made the entire eight-episode season available to viewers simultaneously on November 25. This binge-friendly drop strategy fueled the fast accumulation of viewing hours right out of the gate.",
+          "The project secured the ninth position on the streaming originals chart for the week of November 23 to November 29, totaling 403 million minutes, which translates to roughly 6.7 million hours consumed by subscribers."
+        ]
+      },
+      {
+        "h": "Critical Reception and Reviews",
+        "p": [
+          "Unlike the universal praise garnered by some of its predecessors, the television adaptation has experienced a more mixed critical response. Rotten Tomatoes records a critics' score of 66 percent alongside a 63 percent audience score.",
+          "Reviewers have generally lauded the atmospheric production design and Hunter Schafer's central performance, though pacing choices and familiar thematic territory have generated debate among viewers."
+        ]
+      },
+      {
+        "h": "Platform Standing and Competitors",
+        "p": [
+          "On the competitive weekly streaming chart, the sci-fi thriller landed just behind Tulsa King, a series created by Taylor Sheridan and starring Sylvester Stallone, which pulled in 465 million minutes.",
+          "Among Prime Video projects, the title stood out as one of only two platform originals to break into the streaming chart, sharing space with the high-profile fantasy series The Lord of the Rings: The Rings of Power."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video's eight-part series Blade Runner 2099 debuted with 403 million viewing minutes in its first five days. Created by Silka Luisa and executive produced by Ridley Scott, the show stars Michelle Yeoh and Hunter Schafer in a dystopian setting set 50 years after the previous film."
+        ]
+      }
+    ],
+    "facts": [
+      "Blade Runner 2099 premiered on Prime Video on Nov. 25.",
+      "The series generated 403 million minutes of viewership in its first five days.",
+      "The show stars Michelle Yeoh and Hunter Schafer.",
+      "The series is an eight-part limited show created by Silka Luisa.",
+      "Ridley Scott serves as an executive producer.",
+      "The show takes place 50 years after the events of Blade Runner 2049.",
+      "The series holds a 66% critics' score on Rotten Tomatoes and a 63% audience score."
+    ],
+    "entities": {
+      "people": [
+        "Ridley Scott",
+        "Denis Villeneuve",
+        "Michelle Yeoh",
+        "Hunter Schafer",
+        "Silka Luisa",
+        "Taylor Sheridan",
+        "Sylvester Stallone",
+        "Harrison Ford",
+        "Ryan Gosling",
+        "Cora",
+        "Olwen",
+        "Dimitri Abold",
+        "Lewis Gribben"
+      ],
+      "titles": [
+        "Blade Runner 2099",
+        "Blade Runner",
+        "Blade Runner 2049",
+        "Tulsa King",
+        "The Lord of the Rings: The Rings of Power",
+        "Shining Girls",
+        "Euphoria",
+        "Mortal Kombat II"
+      ]
+    },
+    "keywords": [
+      "Blade Runner 2099",
+      "Michelle Yeoh Blade Runner",
+      "Hunter Schafer Prime Video",
+      "Silka Luisa series",
+      "Blade Runner 2099 streaming numbers"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/movieweb-featured-image-template-2026-11-25t101039-640.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Blade Runner 2099 Hits 400 Million Streaming Minutes on Prime Video",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 15:15:42 GMT"
+  },
+  "1a2ahl": {
+    "id": "1a2ahl",
+    "type": "news",
+    "headline": "Cha Joo Young Attends Star-Studded Wedding After Health Recovery",
+    "dek": "Actress Cha Joo Young stepped out looking healthy and energetic at the wedding of Ha Jung Woo and Cha Jung Won following her recent surgery for persistent nosebleeds.",
+    "body": [
+      {
+        "h": "Appearance at Shilla Hotel Wedding",
+        "p": [
+          "Actress Cha Joo Young brought comfort and joy to her supporters by stepping out in high spirits at the recent wedding of Ha Jung Woo and Cha Jung Won.",
+          "The ceremony took place privately at the Shilla Hotel in Seoul on December 13, 2026, drawing a massive gathering of industry colleagues and well-wishers."
+        ]
+      },
+      {
+        "h": "Chic Guest Style and Lively Demeanor",
+        "p": [
+          "Turning heads as she arrived at the venue, Cha showcased a polished and fashionable guest ensemble.",
+          "Her outfit featured a stylish black jacket paired with a matching mini skirt, accentuated by a velvet scarf and finished with a clean updo that added to her vibrant aura."
+        ]
+      },
+      {
+        "h": "Reassurance for Worried Fans",
+        "p": [
+          "Stepping gracefully out of her vehicle and walking into the hotel, the actress radiated health and vitality, instantly easing concerns from followers.",
+          "Her bright and energetic display at the event provided a welcome update for fans who had been following her recent health journey closely."
+        ]
+      },
+      {
+        "h": "Background on Recent Health Challenges",
+        "p": [
+          "Prior to this public appearance, Cha had taken a step back from certain professional commitments to address ongoing health concerns related to repeated nosebleeds.",
+          "Her management agency previously clarified that she required specialized ear, nose, and throat medical procedures after experiencing prolonged symptoms that necessitated immediate surgical intervention."
+        ]
+      },
+      {
+        "h": "Impact on Promotional Activities",
+        "p": [
+          "The necessary medical treatment caused the actress to miss several scheduled promotional engagements, including mandatory stage greetings for her film project titled Sister.",
+          "Despite the temporary setback in her work schedule, she later offered reassuring updates to her fanbase by posting snapshots of her downtime and golfing activities in Okinawa."
+        ]
+      },
+      {
+        "h": "Star-Studded Guest List and Ceremony Highlights",
+        "p": [
+          "The nuptials of Ha Jung Woo and Cha Jung Won brought together numerous prominent figures from the entertainment industry to celebrate the couple.",
+          "The event featured notable names such as Kim Nam Gil and Joo Ji Hoon serving as co-hosts, alongside musical performances from vocalist Sung Si Kyung and the band Jannabi."
+        ]
+      },
+      {
+        "h": "Upcoming Projects on the Horizon",
+        "p": [
+          "Having fully returned to her active lifestyle and public appearances, Cha is gearing up for her next major television role.",
+          "She is officially slated to headline the upcoming ENA drama series titled My Troika alongside fellow actor Yoo Yeon Seok."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Cha Joo Young appeared healthy and energetic at the wedding of Ha Jung Woo and Cha Jung Won on December 13, 2026, following her recent ear, nose, and throat surgery for persistent nosebleeds.",
+          "Her appearance at the Shilla Hotel in Seoul reassured fans after she previously missed promotions for her film Sister due to her medical recovery."
+        ]
+      }
+    ],
+    "facts": [
+      "Cha Joo Young attended the wedding on December 13, 2026.",
+      "The wedding took place at the Shilla Hotel in Seoul.",
+      "Ha Jung Woo and Cha Jung Won got married.",
+      "Kim Nam Gil and Joo Ji Hoon co-hosted the wedding.",
+      "Sung Si Kyung and the band Jannabi sang congratulatory songs.",
+      "Cha Joo Young underwent ear, nose and throat surgery due to nosebleeds.",
+      "Cha Joo Young missed promotional events and stage greetings for her film Sister.",
+      "Cha Joo Young will star in the ENA drama My Troika with Yoo Yeon Seok."
+    ],
+    "entities": {
+      "people": [
+        "Cha Joo Young",
+        "Ha Jung Woo",
+        "Cha Jung Won",
+        "Kim Nam Gil",
+        "Joo Ji Hoon",
+        "Sung Si Kyung",
+        "Yoo Yeon Seok"
+      ],
+      "titles": [
+        "Sister",
+        "My Troika"
+      ]
+    },
+    "keywords": [
+      "Cha Joo Young",
+      "Ha Jung Woo wedding",
+      "Cha Joo Young nosebleed surgery",
+      "Sister film",
+      "My Troika drama"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/Kn5Az0_2d.jpg",
+        "caption": "Cha Joo Young Attends Star-Studded Wedding After Health Recovery",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 15:36:45 +0000"
+  },
+  "9wlfzs": {
+    "id": "9wlfzs",
+    "type": "news",
+    "headline": "Aryan Khan Sparks Speculation Over Possible Appearance In Shah Rukh Khan's Action Thriller King",
+    "dek": "Recent online discussions suggest that superstar Shah Rukh Khan's elder son might make a surprise appearance or cameo in the upcoming film King, alongside his father and sister.",
+    "body": [
+      {
+        "h": "The Rumors Surrounding Aryan Khan",
+        "p": [
+          "Speculation has intensified across social media regarding a potential surprise appearance by Aryan Khan in the upcoming movie King. Fans have begun discussing whether the elder son of superstar Shah Rukh Khan will join his family members as part of the highly anticipated project.",
+          "While multiple online claims point toward his involvement, the filmmakers have not issued any official statement to verify these rumors. Audiences continue to monitor digital platforms closely for any concrete updates from the production team."
+        ]
+      },
+      {
+        "h": "Details Of Potential Cameo Scenarios",
+        "p": [
+          "Various reports originating from sources like Yotainment suggest different ways Aryan Khan might feature in the project. Some theories propose a special moment at the conclusion of the upcoming promotional preview, while others point to a possible post-credit sequence involving both Shah Rukh Khan and Suhana Khan.",
+          "Additional unverified claims mention a longer sequence lasting seven to ten minutes, which would supposedly feature an action-packed segment starring Aryan alongside his father. At this point, none of these specific cameo details carry official confirmation."
+        ]
+      },
+      {
+        "h": "Anticipation For The Promotional Preview",
+        "p": [
+          "Online discussions have also focused heavily on the expected promotional preview for King, which rumors claim could run for an extended duration of four minutes and thirty seconds. If true, this would make it one of the longest previews seen in contemporary Bollywood releases.",
+          "The rumored preview is said to showcase high-octane action sequences, an intense musical score, and early introductions to numerous major characters within the narrative framework of the upcoming cinematic release."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Cast",
+        "p": [
+          "Director Siddharth Anand has assembled a massive ensemble cast for the action entertainer. Alongside Shah Rukh Khan and Suhana Khan, the film features prominent performers such as Abhishek Bachchan, Deepika Padukone, Anil Kapoor, and Jackie Shroff.",
+          "The extensive star lineup also includes Abhay Verma, Raghav Juyal, and Arshad Warsi, bringing together a diverse mix of talent to support the core narrative of the high-profile project."
+        ]
+      },
+      {
+        "h": "Release Timeline And Box Office Clash",
+        "p": [
+          "King is officially scheduled to hit cinema screens on December 24, inviting audiences into its action-oriented cinematic universe. The theatrical rollout carries significant importance for fans and the principal actors involved.",
+          "Furthermore, the film is projected to encounter a major box-office showdown upon its arrival, as it is lined up to clash directly with Avengers: Doomsday during the holiday release window."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Unverified social media speculation suggests that Aryan Khan might make a special appearance or cameo in the upcoming film King, which stars Shah Rukh Khan and Suhana Khan. Directed by Siddharth Anand with a large ensemble cast, the action entertainer is slated for release on December 24."
+        ]
+      }
+    ],
+    "facts": [
+      "King is directed by Siddharth Anand.",
+      "King is scheduled to release on December 24.",
+      "The film's cast includes Shah Rukh Khan, Suhana Khan, Abhishek Bachchan, Deepika Padukone, Anil Kapoor, Jackie Shroff, Abhay Verma, Raghav Juyal, and Arshad Warsi.",
+      "King is expected to face a box-office clash with Avengers: Doomsday."
+    ],
+    "entities": {
+      "people": [
+        "Aryan Khan",
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Siddharth Anand",
+        "Abhishek Bachchan",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Abhay Verma",
+        "Raghav Juyal",
+        "Arshad Warsi"
+      ],
+      "titles": [
+        "King",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "King film",
+      "Aryan Khan King",
+      "Shah Rukh Khan King",
+      "Suhana Khan King",
+      "Siddharth Anand King"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/kingaryankhancameosrkd1-36881797176322.jpg",
+        "caption": "Aryan Khan Sparks Speculation Over Possible Appearance In Shah Rukh Khan's Action Thriller King",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 21:09:52 +0530"
+  },
+  "1k2cy8j": {
+    "id": "1k2cy8j",
+    "type": "news",
+    "headline": "A Acclaimed 1972 Crime Classic Is Leaving Paramount+ This Month",
+    "dek": "One of the most celebrated and influential films in cinematic history is about to exit its current streaming home before the turn of the new year.",
+    "body": [
+      {
+        "h": "The Impending Departure From Paramount+",
+        "p": [
+          "Audiences who enjoy watching classic cinema at home are running out of time to stream one of the most famous mafia movies ever produced. The celebrated picture is scheduled to leave the Paramount+ platform as its licensing window closes at the conclusion of the month.",
+          "Viewers aiming to watch the feature before it disappears must finish it prior to New Year's Day, meaning December 31 marks the absolute final opportunity for subscribers to stream it directly on that service."
+        ]
+      },
+      {
+        "h": "Alternative Ways to Watch",
+        "p": [
+          "While the movie is exiting its primary subscription streaming home alongside several other notable titles, fans still have at least one alternative digital avenue remaining for the time being.",
+          "The feature remains accessible to stream for free with commercial breaks on Pluto TV, though the exact duration of its availability on that platform has not been firmly specified."
+        ]
+      },
+      {
+        "h": "Legacy and Historical Impact",
+        "p": [
+          "Released initially in the spring of 1972, the acclaimed crime drama stands as director Francis Ford Coppola's cinematic translation of Mario Puzo's widely read novel. The narrative chronicles the Corleone family, tracing their operations within a prominent New York City Mafia organization.",
+          "Upon its original theatrical run, the picture became a massive financial success that accumulated over $243 million globally without adjusting for inflation. In doing so, it surpassed the long-standing box office record previously established by The Sound of Music."
+        ]
+      },
+      {
+        "h": "Critical Reception and Accolades",
+        "p": [
+          "The monumental production earned widespread critical praise and secured ten Academy Award nominations during its competitive run. It ultimately triumphed in three major categories, taking home trophies for Best Picture, Best Actor for Marlon Brando, and Best Adapted Screenplay.",
+          "An initial nomination for Best Original Dramatic Score granted to Nino Rota was later rescinded after organizers discovered he utilized elements from an earlier Italian comedy. Rota later achieved redemption by winning the award alongside Carmine Coppola for the sequel's musical score."
+        ]
+      },
+      {
+        "h": "IMDb Standings and Rankings",
+        "p": [
+          "Within the digital community, the iconic film holds a prominent reputation among user-voted rankings. On the IMDb Top 250 Movies list, it maintains a stellar 9.2 rating and has comfortably occupied the second-best position for several years.",
+          "The feature sits directly behind The Shawshank Redemption, which holds the top spot with a 9.3 rating. Furthermore, the acclaimed follow-up installment occupies the fourth position on the same registry with a strong 9.0 rating."
+        ]
+      },
+      {
+        "h": "Broader Platform Departures",
+        "p": [
+          "The removal of this cinematic masterpiece coincides with a larger wave of expiring licenses affecting the streaming service at the start of the year. Several other widely recognized motion pictures are similarly facing removal from the catalog as their respective streaming windows lapse.",
+          "Titles slated for exit alongside the mafia epic include Ridley Scott's historical epic Gladiator, Mel Gibson's historical drama Braveheart, the romantic drama The English Patient, and Leonardo DiCaprio's biographical drama The Aviator."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The acclaimed 1972 mafia drama directed by Francis Ford Coppola is scheduled to leave Paramount+ by December 31 as its licensing agreement expires. Despite its legendary box office success, multiple Academy Awards, and high user ratings, fans will need to utilize alternative free platforms like Pluto TV once it departs."
+        ]
+      }
+    ],
+    "facts": [
+      "Released on March 24, 1972",
+      "Directed by Francis Ford Coppola",
+      "Based on Mario Puzo's bestselling novel",
+      "Grossed more than $243 million worldwide during its original release",
+      "Nominated for 10 Oscars and won three",
+      "Holds a 9.2 rating on IMDb",
+      "Scheduled to be removed from Paramount+ on January 1"
+    ],
+    "entities": {
+      "people": [
+        "James Melzer",
+        "Francis Ford Coppola",
+        "Mario Puzo",
+        "Marlon Brando",
+        "Al Pacino",
+        "Diane Keaton",
+        "James Caan",
+        "Robert Duvall",
+        "Nino Rota",
+        "Carmine Coppola",
+        "Albert S. Ruddy",
+        "Robert Evans",
+        "Ridley Scott",
+        "Mel Gibson",
+        "Ralph Fiennes",
+        "Leonardo DiCaprio"
+      ],
+      "titles": [
+        "The Godfather",
+        "The Sound of Music",
+        "The Godfather Part II",
+        "The Godfather Part III",
+        "The Shawshank Redemption",
+        "Gladiator",
+        "Braveheart",
+        "The English Patient",
+        "The Aviator"
+      ]
+    },
+    "keywords": [
+      "The Godfather",
+      "The Godfather streaming Paramount Plus",
+      "Francis Ford Coppola The Godfather",
+      "The Godfather leaving streaming"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/the-godfather.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "A Acclaimed 1972 Crime Classic Is Leaving Paramount+ This Month",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 16:30:17 GMT"
   }
 };
