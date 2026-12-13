@@ -419751,5 +419751,380 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 08:30:17 GMT"
+  },
+  "1k71owk": {
+    "id": "1k71owk",
+    "type": "news",
+    "headline": "Sanjay Leela Bhansali's Secret Strategy For Love And War Unveiled",
+    "dek": "Discover the hidden details behind Sanjay Leela Bhansali's upcoming directorial venture, featuring exclusive insights into Alia Bhatt's mysterious character and promotional plans.",
+    "body": [
+      {
+        "h": "The Grand Vision of Love And War",
+        "p": [
+          "In the ever-evolving landscape of digital entertainment discussions, few feature films generate as much conversation as Sanjay Leela Bhansali's upcoming project. The celebrated auteur has managed a remarkable casting coup by bringing together three prominent names in contemporary Indian cinema for a single cinematic universe.",
+          "Fans and critics alike have closely monitored every development surrounding the production. As one of the most anticipated big-screen spectacles on the horizon, the project continues to dominate digital spaces and industry speculation."
+        ]
+      },
+      {
+        "h": "An Iconic Trio on Screen",
+        "p": [
+          "The collaborative effort unites Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal, positioning them together in prominent roles. Each performer brings distinct star power and critical acclaim to the venture, raising expectations for their collective screen presence.",
+          "Bringing these three accomplished artists under the direction of a visionary filmmaker marks a significant milestone for modern cinema, ensuring immense viewer interest across all demographics."
+        ]
+      },
+      {
+        "h": "Alia Bhatt's Hidden Transformation",
+        "p": [
+          "Recent industry insights reveal that the creative team has carefully guarded specific aspects of Alia Bhatt's physical appearance and character arc. While she portrays a cabaret dancer within the narrative, insiders hint at a much more complex trajectory.",
+          "A deliberately concealed darker side to her persona is expected to catch moviegoers completely off guard. Observers who have caught early glimpses describe her performance as a major narrative twist that will redefine audience expectations."
+        ]
+      },
+      {
+        "h": "A Calculated Promotional Strategy",
+        "p": [
+          "The promotional rollout for the project has followed an unconventional path designed by the director himself. Rather than a standard introductory clip, the initial promotional asset focused heavily on musical rhythms rather than conventional dialogue.",
+          "This extended teaser cut served as a deliberate mood setter instead of a traditional theatrical trailer. Industry insiders emphasize that this methodical pacing aligns perfectly with the filmmaker's overarching vision."
+        ]
+      },
+      {
+        "h": "Upcoming Promotional Milestones",
+        "p": [
+          "Audiences won't have to wait indefinitely for high-octane previews, as a dialogue-heavy and action-packed trailer is scheduled for release in January. This upcoming promotional material will arrive closer to the actual theatrical debut.",
+          "The initial teaser already demonstrated massive digital reach, crossing substantial view counts across online platforms within its first twenty-four hours of availability, prompting expressions of gratitude from the creators."
+        ]
+      },
+      {
+        "h": "Cinematic Heritage and Expectations",
+        "p": [
+          "The narrative is understood to serve as a modern creative re-imagination of Raj Kapoor's classic film Sangam. This connection to cinematic history adds an extra layer of nostalgia and prestige to the production.",
+          "Positioned as one of the premier feature films slated for the year 2027, the production carries immense commercial and artistic weight as it prepares for its wide theatrical rollout."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sanjay Leela Bhansali's upcoming feature Love And War unites Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal for a major theatrical release set for January 21, 2027. The production features a secret promotional strategy that keeps Alia Bhatt's deglammed look and darker character traits under wraps ahead of a dialogue-heavy trailer dropping in January."
+        ]
+      }
+    ],
+    "facts": [
+      "Love And War is directed by Sanjay Leela Bhansali.",
+      "The film stars Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
+      "Alia Bhatt plays a cabaret dancer with a darker, hidden side in the film.",
+      "A dialogue-heavy trailer is scheduled to drop in January.",
+      "The film is a re-imagination of Raj Kapoor's Sangam.",
+      "The theatrical release date is set for January 21, 2027.",
+      "The initial promotional trailer crossed 100 million views across platforms within 24 hours."
+    ],
+    "entities": {
+      "people": [
+        "Sanjay Leela Bhansali",
+        "Alia Bhatt",
+        "Ranbir Kapoor",
+        "Vicky Kaushal",
+        "Raj Kapoor"
+      ],
+      "titles": [
+        "Love And War",
+        "Sangam"
+      ]
+    },
+    "keywords": [
+      "Love And War film",
+      "Sanjay Leela Bhansali Love And War",
+      "Alia Bhatt Love And War",
+      "Ranbir Kapoor Vicky Kaushal Love And War"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/EXCLUSIVE-Sanjay-Leela-Bhansalis-SECRET-strategy-for-Love-And-War-REVEALED-Alia-Bhatts-deglammed-look-and-darker-side-under-wraps-dialogue-heavy-trailer-to-drop-in-January.jpeg",
+        "caption": "Sanjay Leela Bhansali's Secret Strategy For Love And War Unveiled",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 16:30:24 +0200"
+  },
+  "5o6zpp": {
+    "id": "5o6zpp",
+    "type": "news",
+    "headline": "How Directors Javier Calvo and Javier Ambrossi Expanded Four Pages into the Netflix Epic La Bola Negra",
+    "dek": "The filmmaking duo known as Los Javis discuss the creative process, massive assembly cuts, and honoring Federico García Lorca in their award-winning historical drama.",
+    "body": [
+      {
+        "h": "Bringing Lost Pages to the Screen",
+        "p": [
+          "Filmmakers Javier Calvo and Javier Ambrossi, widely recognized as Los Javis, have captured global attention with their romantic drama La Bola Negra. The ambitious streaming feature takes just four pages of an unfinished work by renowned 20th-century poet and playwright Federico García Lorca and expands them into a sweeping cinematic journey.",
+          "Rather than possessing a complete script to follow, the directors acted as narrative detectives. They pieced together character lists, a solitary scene featuring a character and a piano, and thematic hints left behind by Lorca to construct a sprawling triptych that honors his legacy."
+        ]
+      },
+      {
+        "h": "A Multi-Timeline Exploration",
+        "p": [
+          "The narrative of La Bola Negra spans across three distinct temporal settings, exploring intricate webs of connection, emotion, and historical context. The storytelling begins in Granada in 1932, shifts to the turbulent backdrop of the Spanish Civil War in 1937, and concludes in the modern era of 2017.",
+          "By weaving these three distinct periods together, the directors sought to examine the echoes of history upon personal relationships. The film offers a unique structure that relies on visual motifs and thematic symmetry to transition viewers smoothly from one era to another."
+        ]
+      },
+      {
+        "h": "Elevating LGBTQ+ Storytelling",
+        "p": [
+          "A driving force behind the production was the desire to give LGBTQ+ narratives the grand cinematic scope typically reserved for mainstream historical epics. Los Javis noted that marginalized communities are rarely afforded large-scale cinematic treatments that match the ambition of traditional blockbuster filmmaking.",
+          "While writing the initial drafts, the creative scope expanded organically as the directors focused intensely on the emotional core of their subjects. They ultimately aimed to deliver a universally resonant film that proves queer stories deserve epic representation on the global stage."
+        ]
+      },
+      {
+        "h": "The Massive Assembly Cut Challenge",
+        "p": [
+          "Crafting a seamless flow out of three separate timelines required extensive work in the editing room alongside longtime collaborator Alberto Gutiérrez. Initially, the directors faced a daunting assembly cut that clocked in at four and a half hours in length.",
+          "Recognizing that the initial runtime was far too demanding for audiences, the team focused on trusting visual silences, character gazes, and imagery over heavy dialogue. Through careful trimming, the final runtime was refined down to two hours and thirty-five minutes."
+        ]
+      },
+      {
+        "h": "Uncertainty Over High-Risk Scenes",
+        "p": [
+          "Taking creative risks during production left the filmmakers uncertain about certain key sequences until they saw the finalized footage. A primary point of anxiety involved a complex, lengthy interaction between historical figures Rafael and Sebastián, which required meticulous direction on a demanding shoot day.",
+          "Additionally, the inclusion of Lorca himself alongside Rafael hung in the balance depending on screen chemistry. After casting Alberto Cortés in the role, the resulting footage proved magical enough to secure its place in the finished movie."
+        ]
+      },
+      {
+        "h": "Festivals, Cast, and Streaming Debut",
+        "p": [
+          "Before its arrival on Netflix, La Bola Negra established strong momentum through a successful festival run. The film earned a prestigious Best Director honor at the Cannes Film Festival and received a nomination for the coveted Palme d’Or.",
+          "The ensemble cast features performances from Milo Quifes, Carlos González, Miguel Bernardeau, and singer Guitarricadelafuente in his screen debut, alongside notable cameo appearances by veteran actors Glenn Close and Penélope Cruz."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmakers Javier Calvo and Javier Ambrossi adapted four pages of an unfinished Federico García Lorca play into the multi-timeline Netflix epic La Bola Negra. The acclaimed romantic drama required paring down a four-and-a-half-hour assembly cut and follows a successful festival run that included a Best Director win at Cannes."
+        ]
+      }
+    ],
+    "facts": [
+      "La Bola Negra was adapted from four pages of an unfinished play by Federico García Lorca.",
+      "The film's initial assembly cut was four and a half hours long.",
+      "The final runtime of La Bola Negra is two hours and thirty-five minutes.",
+      "The story spans across three timelines set in 1932, 1937, and 2017.",
+      "Javier Calvo and Javier Ambrossi won the Best Director award at the Cannes Film Festival for the movie.",
+      "The film stars Milo Quifes, Carlos González, Guitarricadelafuente, and Miguel Bernardeau, with cameos from Glenn Close and Penélope Cruz."
+    ],
+    "entities": {
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Federico García Lorca",
+        "Milo Quifes",
+        "Carlos González",
+        "Guitarricadelafuente",
+        "Miguel Bernardeau",
+        "Glenn Close",
+        "Penélope Cruz",
+        "Alberto Gutiérrez",
+        "Alberto Cortés",
+        "Steve Weintraub"
+      ],
+      "titles": [
+        "La Bola Negra"
+      ]
+    },
+    "keywords": [
+      "La Bola Negra",
+      "Javier Calvo Javier Ambrossi",
+      "Federico García Lorca play adaptation",
+      "La Bola Negra Netflix release"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/guitarricadelafuente-standing-on-statue-in-la-bola-negra.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How Directors Javier Calvo and Javier Ambrossi Expanded Four Pages into the Netflix Epic La Bola Negra",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 11:10:12 GMT"
+  },
+  "x8rpqy": {
+    "id": "x8rpqy",
+    "type": "news",
+    "headline": "Sacred Jewel Episode 4 Release Schedule and OTT Streaming Details for Indian Audiences",
+    "dek": "Everything you need to know about watching the latest episode of the historical Korean drama starring Ahn Bo-hyun and Lee Sung-min on Prime Video.",
+    "body": [
+      {
+        "h": "Prime Video Premiere Timing in India",
+        "p": [
+          "Followers of the historical Korean drama Sacred Jewel can tune in for the fourth instalment today, December 13. The series has captured significant interest since its debut, leading many viewers across the country to look forward to the upcoming portion.",
+          "Indian fans planning to watch the program online can stream the fourth episode on Prime Video at 7:10 PM IST. The title maintains a weekend release pattern, bringing fresh chapters over Saturday and Sunday."
+        ]
+      },
+      {
+        "h": "Setting the Scene in the Goryeo Dynasty",
+        "p": [
+          "The narrative unfolds during the year 1258 amidst the Goryeo Dynasty, placing the characters inside a high-stakes scenario. Following three decades of conflict against Mongolia, the kingdom faces the threat of imminent collapse.",
+          "To avert total defeat, authorities dispatch a specialized team on a perilous quest to retrieve the Avalokitesvara Bead. This treasured artifact is believed to hold the mystical capacity to safeguard the entire realm from ruin."
+        ]
+      },
+      {
+        "h": "Characters and Dangerous Expeditions",
+        "p": [
+          "Young commander and former royal guard Baek Gyeol spearheads the crucial expedition. He aligns himself with the Yabyeolcho warriors, partnering alongside veteran leader Choi Gu and tactical guide Geol Seung.",
+          "Navigating this journey presents severe hurdles for Baek Gyeol. He must successfully manage hazardous terrain while simultaneously earning the confidence of seasoned combatants who possess far greater battlefield exposure."
+        ]
+      },
+      {
+        "h": "Royal Romance Amidst Political Strife",
+        "p": [
+          "Beyond the high-intensity military campaigns and historical tensions, the plot weaves a distinct romantic thread. Baek Gyeol develops growing romantic feelings toward Princess Wang Hui, the emperor's youngest daughter.",
+          "Their emerging bond deepens against a complicated backdrop of heavy royal duties, delicate political pressures, and the overarching struggle for national survival."
+        ]
+      },
+      {
+        "h": "Cast Members and Preparations",
+        "p": [
+          "Ahn Bo-hyun steps into the shoes of Baek Gyeol, marking his inaugural lead performance inside a historical drama project. To prepare effectively for rigorous fight scenes, the actor engaged in specialized training for swordsmanship and archery.",
+          "Lee Sung-min portrays Choi Gu as the veteran head of the Yabyeolcho unit, where clashing viewpoints between his character and Baek Gyeol build dramatic tension. Claudia Kim takes on her first historical television role as Princess Wang Hui, also referred to as Princess Gyeonghwa, following her prior appearance in Avengers: Age of Ultron."
+        ]
+      },
+      {
+        "h": "Supporting Performers and Episode Count",
+        "p": [
+          "Ha Yoon-kyung features as Geolseung, transitioning from a former tavern hostess to the team's directional guide. Additional cast members include Yoon Kyun-sang, Jung Jin-young, Bae Jung-nam, Hyun Bong-sik, Kim Do-hyun, Son Woo-hyun, and Ahn Do-gyu.",
+          "The historical television project spans a total of 14 episodes. Provided the broadcasting schedule stays on track without interruptions, the series anticipates airing its final episode on January 17, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sacred Jewel Episode 4 becomes available for streaming in India on Prime Video today, December 13, at 7:10 PM IST. The historical K-drama stars Ahn Bo-hyun and Lee Sung-min, following a 14-episode run expected to conclude on January 17, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Sacred Jewel Episode 4 releases on December 13, 2026",
+      "Indian release time is 7:10 PM IST",
+      "Streaming platform is Prime Video",
+      "Total number of episodes is 14",
+      "Expected finale date is January 17, 2027",
+      "Setting is the year 1258 during the Goryeo Dynasty"
+    ],
+    "entities": {
+      "people": [
+        "Ahn Bo-hyun",
+        "Lee Sung-min",
+        "Claudia Kim",
+        "Ha Yoon-kyung",
+        "Yoon Kyun-sang",
+        "Jung Jin-young",
+        "Bae Jung-nam",
+        "Hyun Bong-sik",
+        "Kim Do-hyun",
+        "Son Woo-hyun",
+        "Ahn Do-gyu",
+        "Baek Gyeol",
+        "Choi Gu",
+        "Geol Seung",
+        "Wang Hui"
+      ],
+      "titles": [
+        "Sacred Jewel",
+        "Avengers: Age of Ultron"
+      ]
+    },
+    "keywords": [
+      "Sacred Jewel Episode 4",
+      "Sacred Jewel kdrama prime video",
+      "Ahn Bo-hyun Sacred Jewel",
+      "Sacred Jewel release time India"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/sacredjewelep4timed-50311797159041.jpg",
+        "caption": "Sacred Jewel Episode 4 Release Schedule and OTT Streaming Details for Indian Audiences",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 16:23:24 +0530"
+  },
+  "16qn4yv": {
+    "id": "16qn4yv",
+    "type": "news",
+    "headline": "A24 Debuts Creepy Teaser Trailer for Kyle Edward Ball's New Horror The Land of Nod",
+    "dek": "The director of Skinamarink returns with a new chilling horror feature set in a remote Arctic town experiencing shared nightmares, slated for a Sundance premiere.",
+    "body": [
+      {
+        "h": "First Look at The Land of Nod",
+        "p": [
+          "A24 has officially released a disturbing new teaser trailer and promotional poster for the upcoming horror film The Land of Nod. This project marks the latest cinematic endeavor from writer and director Kyle Edward Ball, who previously captured global attention with his 2022 viral sensation Skinamarink.",
+          "The newly unveiled footage offers audiences a glimpse into the unsettling atmosphere that Ball is crafting for his sophomore feature. True to the director's signature style, the teaser leans heavily into dread and atmospheric tension, establishing a foreboding tone right from the start."
+        ]
+      },
+      {
+        "h": "Premise and Setting",
+        "p": [
+          "The narrative is transported to the winter of 1967 in a secluded Arctic settlement known as Bedoven. In this isolated community, the local residents inexplicably find themselves plagued by the exact same terrifying night terrors.",
+          "The premise explores the psychological breakdown of an entire town as their sleeping hours become invaded by a shared, malevolent force. This unique survival and psychological horror hook sets the stage for a deeply claustrophobic experience."
+        ]
+      },
+      {
+        "h": "Cast and Ensemble",
+        "p": [
+          "To bring this chilling tale to life, the production has assembled a diverse ensemble cast. The roster of actors includes Clare Coulter, Huxley Fisher, and Pamela Matthews.",
+          "Rounding out the main cast are Duane Howard, Edward Simon, Phillip Forest Lewitski, and Aviva Mongillo. These performers portray the inhabitants of Bedoven trapped within the escalating nightmare."
+        ]
+      },
+      {
+        "h": "From Skinamarink to a New Nightmare",
+        "p": [
+          "Kyle Edward Ball earned widespread acclaim and internet notoriety following the release of Skinamarink in 2022. That micro-budget independent feature relied heavily on experimental visuals and liminal spaces to terrify viewers.",
+          "With The Land of Nod, Ball transitions to a broader canvas while maintaining his distinct horror sensibilities. The backing of A24 provides the filmmaker with a prominent platform to expand his haunting aesthetic."
+        ]
+      },
+      {
+        "h": "Festival Debut Plans",
+        "p": [
+          "Anticipation is already building for the film's initial public screening. The Land of Nod is officially scheduled to premiere at Sundance in 2027.",
+          "This prestigious festival launch will serve as the first major testing ground for the feature before it rolls out to wider audiences."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A24 has released a teaser trailer and poster for The Land of Nod, directed by Skinamarink helmer Kyle Edward Ball. The 1967-set Arctic horror film stars a large ensemble cast and is scheduled to premiere at Sundance in 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Kyle Edward Ball directed Skinamarink in 2022.",
+      "The Land of Nod is set in the winter of 1967 in an Arctic town named Bedoven.",
+      "The cast includes Clare Coulter, Huxley Fisher, Pamela Matthews, Duane Howard, Edward Simon, Phillip Forest Lewitski, and Aviva Mongillo.",
+      "The film is scheduled to premiere at Sundance 2027."
+    ],
+    "entities": {
+      "people": [
+        "Kyle Edward Ball",
+        "Clare Coulter",
+        "Huxley Fisher",
+        "Pamela Matthews",
+        "Duane Howard",
+        "Edward Simon",
+        "Phillip Forest Lewitski",
+        "Aviva Mongillo"
+      ],
+      "titles": [
+        "The Land of Nod",
+        "Skinamarink"
+      ]
+    },
+    "keywords": [
+      "The Land of Nod",
+      "Kyle Edward Ball",
+      "Skinamarink director",
+      "A24 horror trailer"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/the-land-of-nod-1.jpg",
+        "caption": "A24 Debuts Creepy Teaser Trailer for Kyle Edward Ball's New Horror The Land of Nod",
+        "source": "Flickering Myth"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 10:43:04 +0000"
   }
 };
