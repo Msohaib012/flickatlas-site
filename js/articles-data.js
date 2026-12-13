@@ -419346,5 +419346,410 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-13T08:51:41Z"
+  },
+  "avxdg6": {
+    "id": "avxdg6",
+    "type": "news",
+    "headline": "Ramayana Box Office Collection Day 38: Jumps By 112%, Registers Bollywood’s 3rd Biggest Sixth Saturday!",
+    "dek": "Ranbir Kapoor, Yash, and Sai Pallavi starrer Ramayana experiences a massive 112% surge on its 38th day, crossing the 1115 crore net milestone at the Indian box office.",
+    "body": [
+      {
+        "h": "Magnificent Box Office Momentum on Day 38",
+        "p": [
+          "The theatrical run of Ramayana continues to defy conventional box office curves as it enters deep into its sixth weekend at the Indian box office. Starring a prominent ensemble cast including Ranbir Kapoor, Yash, and Sai Pallavi, the magnum opus witnessed a staggering surge in ticket sales on its sixth Saturday.",
+          "Demonstrating that audiences still hold immense enthusiasm for the epic drama, the feature grew by more than one hundred percent compared to its previous weekday figures, positioning itself strongly against competing releases."
+        ]
+      },
+      {
+        "h": "Detailed Collection Breakdown of Day 37 and Day 38",
+        "p": [
+          "Focusing closely on the exact monetary figures, the film amassed an impressive 4.35 crore net on its thirty-eighth day. This marked a remarkable 112.19 percent increase when measured against the 2.05 crore net collected on day 37.",
+          "These recent gains have elevated the total domestic net earnings to 1115.97 crore, which translates to a phenomenal gross total of 1316.87 crore across India."
+        ]
+      },
+      {
+        "h": "Week-Wise Earnings Trajectory",
+        "p": [
+          "A look back at the historical performance of the production reveals an exceptionally strong trajectory across multiple weeks. In its initial eight-day week one, the project raked in 580.98 crore, followed by 318 crore in week two.",
+          "Subsequent weeks saw steady declines typical of blockbusters, with week three contributing 122.88 crore, week four bringing in 59.81 crore, and week five adding 27.9 crore to the monumental cumulative ledger."
+        ]
+      },
+      {
+        "h": "Entering Bollywood's Record Books for Sixth Saturdays",
+        "p": [
+          "By pulling in 4.35 crore on day 38, the feature successfully etched its name into the history books by securing Bollywood's third-biggest sixth Saturday of all time. In doing so, it surpassed the 3.8 crore collection of Stree 2.",
+          "While it sits comfortably above Stree 2 and Chhaava, which earned 3.77 crore, it remains behind Dhurandhar at 6.1 crore and the leading spot held by Hanuman Ansh with an extraordinary 18.5 crore."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Creative Leadership",
+        "p": [
+          "The sweeping cinematic vision is brought to life under the direction of Nitesh Tiwari, while production duties are handled jointly by Namit Malhotra and Yash under banner names such as Prime Focus Studios, Monster Mind Creations, and DNEG.",
+          "Alongside the lead trio, the expansive cast features notable performances from Ravi Dubey, Arun Govil, Lara Dutta, Indira Krishnan, Rakul Preet Singh, Sonal Jha, and Vivek Oberoi, contributing to its grand scale."
+        ]
+      },
+      {
+        "h": "Upcoming Weekend Projections and Digital Debut",
+        "p": [
+          "Trade analysts expect the momentum to persist, projecting a strong finish for the weekend in the range of 11.5 to 12.5 crore net as the film approaches day 39.",
+          "Additionally, audiences looking forward to home viewing will not have to wait much longer, as the project is scheduled for an exclusive digital OTT premiere on JioHotstar on December 17, exactly six weeks after its theatrical debut."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana recorded a massive 112% jump on its 38th day at the Indian box office, earning 4.35 crore and pushing its total net collections past 1115 crore. This performance earned the film Bollywood's third-biggest sixth Saturday, surpassing Stree 2.",
+          "Directed by Nitesh Tiwari and starring Ranbir Kapoor, Yash, and Sai Pallavi, the blockbuster is also preparing for its digital streaming release on JioHotstar."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana earned 4.35 crore net on day 38 (sixth Saturday).",
+      "Day 37 collection was 2.05 crore net.",
+      "Total Indian net collection reached 1115.97 crore (1316.87 crore gross).",
+      "Week 1 collection (8 days) was 580.98 crore.",
+      "Week 2 collection was 318 crore.",
+      "Week 3 collection was 122.88 crore.",
+      "Week 4 collection was 59.81 crore.",
+      "Week 5 collection was 27.9 crore.",
+      "Top 6th Saturdays: Hanuman Ansh (18.5 crore), Dhurandhar (6.1 crore), Ramayana (4.35 crore), Stree 2 (3.8 crore), Chhaava (3.77 crore).",
+      "The film released theatrically on November 5, 2026.",
+      "Digital streaming begins on JioHotstar on December 17, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Nitesh Tiwari",
+        "Namit Malhotra",
+        "Ravi Dubey",
+        "Arun Govil",
+        "Lara Dutta",
+        "Indira Krishnan",
+        "Rakul Preet Singh",
+        "Sonal Jha",
+        "Vivek Oberoi"
+      ],
+      "titles": [
+        "Ramayana",
+        "Eetha",
+        "Stree 2",
+        "Dhurandhar",
+        "Hanuman Ansh",
+        "Chhaava"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ranbir Kapoor Ramayana collection",
+      "Ramayana day 38 collection",
+      "Ramayana sixth Saturday"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/ramayana-box-office-collection-day-38-grows-by-112-on-its-6th-saturday-01.jpg",
+        "caption": "Ramayana Box Office Collection Day 38: Jumps By 112%, Registers Bollywood’s 3rd Biggest Sixth Saturday!",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 08:07:31 +0000"
+  },
+  "10kibs0": {
+    "id": "10kibs0",
+    "type": "news",
+    "headline": "Viral Misinformation Threatens Women's Health Amid Mounting NHS Service Cuts",
+    "dek": "Britain's leading sexual health authorities prepare to tackle dangerous social media myths as NHS waiting lists and funding gaps drive vulnerable women toward unverified online guidance.",
+    "body": [
+      {
+        "h": "The Rising Tide of Digital Health Myths",
+        "p": [
+          "A growing wave of unverified health advice across social media platforms like TikTok and Instagram is putting women at serious risk of womb cancer and unplanned pregnancies. Britain's leading sexual health experts warn that qualified medical professionals are increasingly being drowned out online by viral falsehoods and sensationalised claims.",
+          "The College of Sexual and Reproductive Healthcare plans to establish a dedicated working group to combat this spread of misinformation. Investigations reveal that certain creators have been pushing unlabelled advertisements for US-based lawsuit websites, spreading misleading claims about tampons, fertility, and period-tracking applications."
+        ]
+      },
+      {
+        "h": "Exploiting Class Action Lawsuits for Engagement",
+        "p": [
+          "Platforms like Claimedmoney.app have previously offered young adults paid opportunities to promote American class action lawsuits through videos. While the underlying US legal actions against companies like Tampax and Flo are genuine, influencers frequently exaggerate details to maximise clicks and drive engagement.",
+          "In one instance, a creator warned that tampons contain dangerous heavy metals that enter the bloodstream directly, encouraging viewers to join litigation against Tampax. Representatives for Tampax have strongly defended their product safety, noting that millions of women rely on them daily and that consumers deserve scientifically backed facts rather than online panic."
+        ]
+      },
+      {
+        "h": "Contraception Hesitancy and NHS Pressures",
+        "p": [
+          "The spread of online myths coincides with a significant surge in abortions across England and Wales, alongside a noticeable decline in hormonal contraception uptake. NHS figures indicate that general practice pill prescriptions fell substantially between 2016 and 2022, as online narratives fuel hormonal hesitancy among young women.",
+          "Polling by the British Pregnancy Advisory Service highlights widespread systemic barriers, with many women facing lengthy delays or difficulties in securing their preferred contraceptive methods. Consequently, patients find themselves stuck on waiting lists, with some turning away from reliable medical options entirely due to a combination of service gaps and digital fear-mongering."
+        ]
+      },
+      {
+        "h": "Personal Toll of Dismissed Symptoms",
+        "p": [
+          "Many patients turn to social media out of frustration after experiencing medical dismissal within primary care settings. Simran Kaur Gill, a 34-year-old education inclusion officer from West London, sought answers online after her early health symptoms were repeatedly brushed off by doctors.",
+          "Following persistent pain and severe symptoms, Simran ultimately pushed for further investigation and was diagnosed with early-stage womb cancer at age 33. The condition subsequently progressed, forcing her to undergo both IVF and a life-altering hysterectomy at 34."
+        ]
+      },
+      {
+        "h": "Platform Censorship and Verified Creators",
+        "p": [
+          "Frontline medical professionals attempting to provide accurate guidance often face algorithmic hurdles and censorship on social media. Dr Aziza Sesay revealed that Instagram previously placed sensitivity warnings on her educational videos featuring a crochet model of a vulva, mistakenly flagging clinical content under adult nudity policies.",
+          "Despite boasting tens of thousands of followers, Dr Sesay notes that patients are increasingly refusing essential hormone treatments due to social media fears. Both TikTok and Meta have since stated that they are taking steps to address flagged accounts, add proper partnership labels, and remove content that risks imminent physical harm."
+        ]
+      },
+      {
+        "h": "The Need for Real-World Reform",
+        "p": [
+          "Experts emphasise that tackling digital misinformation cannot succeed unless systemic issues within healthcare delivery are resolved. When patients feel rushed or dismissed by primary care providers, the information vacuum they experience is readily filled by unverified online sources.",
+          "Charities and advocates stress that individuals require clear, evidence-based guidance to make informed decisions alongside their doctors. Without addressing the underlying reasons why people seek help online, the cycle of misinformation and compromised health outcomes is likely to persist."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Britain's leading sexual health authorities are launching new initiatives to combat dangerous viral health myths spreading across social media platforms like TikTok and Instagram. Driven by NHS service cuts, waiting list delays, and instances of medical dismissal, many women are turning to unverified online advice regarding contraception and cancer symptoms, prompting calls for both better digital moderation and improved real-world care."
+        ]
+      }
+    ],
+    "facts": [
+      "Simran Kaur Gill is 34 years old from Hounslow, West London.",
+      "Simran Kaur Gill was diagnosed with womb cancer aged 33 in March 2024.",
+      "Abortions in England and Wales reached a record 291,440.",
+      "Dr Aziza Sesay has more than 50,000 followers across TikTok and Instagram."
+    ],
+    "entities": {
+      "people": [
+        "Dr Aziza Sesay",
+        "Simran Kaur Gill",
+        "Tyson Fury",
+        "Anthony Joshua",
+        "Dr Zara Haider",
+        "Rachel Morman",
+        "Clio Wood"
+      ],
+      "titles": [
+        "Tampax",
+        "Flo"
+      ]
+    },
+    "keywords": [
+      "Simran Kaur Gill womb cancer",
+      "Dr Aziza Sesay social media",
+      "NHS contraception cuts",
+      "viral health misinformation UK"
+    ],
+    "images": [],
+    "published": "2026-12-13T09:53:00Z"
+  },
+  "or9loh": {
+    "id": "or9loh",
+    "type": "news",
+    "headline": "Nandamuri Balakrishna Wraps Up Filming For 'Dada' Ahead Of Christmas Release",
+    "dek": "The Nandamuri Balakrishna starrer 'Dada', directed by Gopichand Malineni, has officially concluded principal photography. Unseen videos from the wrap-up celebrations have surfaced online as the team transitions to post-production work.",
+    "body": [
+      {
+        "h": "Production Wrap And Viral Celebrations",
+        "p": [
+          "The anticipated Telugu action film 'Dada', starring Nandamuri Balakrishna and directed by Gopichand Malineni, has officially wrapped up its shooting schedule. With the theatrical release locked in for the festive season, enthusiasm among supporters has peaked following the emergence of unseen clips from the final day of production.",
+          "Fan handles on X shared exclusive footage capturing the core team marking the end of the long filming journey. The clips highlight customary celebrations on set, including the traditional pumpkin-breaking ritual, alongside candid group photographs featuring the cast and crew."
+        ]
+      },
+      {
+        "h": "Cast Members Join Wrap Festivities",
+        "p": [
+          "Among those spotted celebrating the culmination of the shoot was actor Manoj Manchu, who joined the core team on set. Dressed in a casual black ensemble, he was seen interacting with colleagues as they commemorated the final moments of production.",
+          "The presence of various cast members in the viral videos underscores the collaborative spirit on set as the unit brings months of hard work to a successful close."
+        ]
+      },
+      {
+        "h": "Overcoming Production Hurdles",
+        "p": [
+          "The journey to the final wrap was not without obstacles, as the production schedule previously encountered unforeseen delays. Principal photography hit a temporary roadblock after lead star Nandamuri Balakrishna suffered an injury during filming.",
+          "The actor required a scheduled break to undergo surgery and recover properly before returning to the sets. Despite this production setback, the dedicated crew managed to complete all remaining sequences just in time for the planned festive rollout."
+        ]
+      },
+      {
+        "h": "Character Reveals And First Looks",
+        "p": [
+          "Makers of the project recently heightened anticipation by unveiling distinctive first-look character posters for key members of the ensemble cast. Kajal Aggarwal was introduced as Suryadevara Nandini Varma, a character teased as a senior government official holding significant gravity in the narrative.",
+          "Additionally, the studio revealed Manoj Manchu's appearance as Ajay Vardhan Kalinga. His stylized look features a striking burgundy suit, layered gold chains, tinted sunglasses, long wavy hair, and a rugged beard."
+        ]
+      },
+      {
+        "h": "Technical Crew And Creative Forces",
+        "p": [
+          "The project boasts a robust technical team assembled to elevate its cinematic scale and auditory experience. Arvind S Kashyap has served as the cinematographer, capturing the film's distinct visual tone, while S Thaman has composed the musical score.",
+          "The behind-the-scenes framework is further strengthened by production designer AS Prakash and editor Navin Nooli. Meanwhile, the sharp dialogue writing has been penned by Sai Madhav Burra."
+        ]
+      },
+      {
+        "h": "Box Office Clash And Release Details",
+        "p": [
+          "'Dada' is scheduled to hit cinema halls globally on December 24, 2026. The film is set to face a major box-office showdown upon arrival, going head-to-head with Nagarjuna's milestone 100th feature, 'King100'.",
+          "Furthermore, the cinematic outing features notable additions to its cast dynamics, including a prominent reunion with Tabu, who takes on a pivotal role in the storyline."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nandamuri Balakrishna's upcoming film 'Dada' has completed its shooting schedule and is preparing for a theatrical release on December 24, 2026. Unseen wrap-up videos and character looks for Kajal Aggarwal and Manoj Manchu have recently generated significant online buzz. The film will clash at the box office with Nagarjuna's 'King100'."
+        ]
+      }
+    ],
+    "facts": [
+      "Nandamuri Balakrishna stars in 'Dada'.",
+      "Gopichand Malineni is the director of 'Dada'.",
+      "The film is scheduled for release on December 24, 2026.",
+      "Manoj Manchu plays Ajay Vardhan Kalinga.",
+      "Kajal Aggarwal plays Suryadevara Nandini Varma.",
+      "Arvind S Kashyap is the cinematographer.",
+      "S Thaman is the music composer.",
+      "AS Prakash handles production design.",
+      "Navin Nooli is the editor.",
+      "Sai Madhav Burra wrote the dialogues.",
+      "The film clashes with Nagarjuna's 'King100'."
+    ],
+    "entities": {
+      "people": [
+        "Nandamuri Balakrishna",
+        "Gopichand Malineni",
+        "Manoj Manchu",
+        "Kajal Aggarwal",
+        "Arvind S Kashyap",
+        "S Thaman",
+        "AS Prakash",
+        "Navin Nooli",
+        "Sai Madhav Burra",
+        "Nagarjuna",
+        "Tabu"
+      ],
+      "titles": [
+        "Dada",
+        "King100"
+      ]
+    },
+    "keywords": [
+      "Nandamuri Balakrishna Dada film",
+      "Dada release date",
+      "Manoj Manchu Dada",
+      "Kajal Aggarwal Dada movie"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136698157,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Nandamuri Balakrishna Wraps Up Filming For 'Dada' Ahead Of Christmas Release",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T15:09:01+05:30"
+  },
+  "yiqxli": {
+    "id": "yiqxli",
+    "type": "news",
+    "headline": "Iconic Television Props That Command Massive Prices at Auction",
+    "dek": "Explore the most memorable memorabilia and set pieces from legendary television shows that have fetched astonishing sums when put up for public sale.",
+    "body": [
+      {
+        "h": "The Evolution of Television Prop Collecting",
+        "p": [
+          "While feature-film costumes and set pieces frequently transition from production sets into lucrative private collections, television items have historically carried less perceived prestige. Because the small screen was often viewed as secondary to cinema, fewer objects used in episodic series made their way to public auctions or captured mainstream attention.",
+          "However, as television evolved into a dominant storytelling medium, certain shows achieved enduring cultural significance. This cultural impact transformed ordinary set items into prized collector's items, proving that television memorabilia can command eye-watering prices on the open market."
+        ]
+      },
+      {
+        "h": "Classic Coffee Shops and Sitcom Hangouts",
+        "p": [
+          "Sitcoms have provided some of the most recognizable backdrops in television history, anchoring decades of pop culture. The beloved hangout spot from Friends remains a touchstone for multiple generations, and when items related to the famous cafe go to market, they attract intense bidder interest.",
+          "During a milestone anniversary auction, a replica of the famous orange sofa from the Central Perk coffee shop vastly outperformed its initial projections, pulling in nearly fifteen times its expected estimate and demonstrating the enduring financial power of 1990s sitcom nostalgia."
+        ]
+      },
+      {
+        "h": "Crime Dramas and Suspenseful Artifacts",
+        "p": [
+          "Gripping narrative dramas often rely on specific physical objects to drive their plots forward, creating immense emotional resonance for viewers. In the final season of Breaking Bad, an inscribed copy of Walt Whitman's poetry collection served as the ultimate catalyst for the downfall of Walter White, exposing his true identity as Heisenberg to his brother-in-law Hank Schrader.",
+          "When that exact signed volume went to auction shortly after the series concluded its historic run, it achieved the highest sale price of the day. Similarly, the diner booth where Tony Soprano and his family gathered ahead of the famous series finale of The Sopranos became a sought-after piece of television history."
+        ]
+      },
+      {
+        "h": "Sci-Fi Weaponry and Scale Models",
+        "p": [
+          "Science fiction television has consistently pushed boundaries, generating futuristic hardware and spacecraft that capture the imaginations of fans worldwide. Star Trek: The Original Series introduced audiences to Captain James T. Kirk, whose iconic Type-2 Phaser became a defining symbol of 1960s space exploration and later commanded a six-figure sum at a Los Angeles auction.",
+          "Years later, the television franchise expanded with Star Trek: The Next Generation, which featured a meticulously crafted scale model of the USS Enterprise-D. Built by Industrial Light and Magic for the opening credits and production use, the six-and-a-half-foot model shattered expectations at auction, reinforcing the high value of quality sci-fi models."
+        ]
+      },
+      {
+        "h": "Fantasy Swords and Throne Room Relics",
+        "p": [
+          "Epic fantasy adaptations have brought sprawling literary worlds to the television screen with cinematic budgets and unforgettable weaponry. HBO's fantasy epic Game of Thrones captivated global audiences through complex characters like Jon Snow, whose trusted Valyrian steel sword, Longclaw, proved to be an exceptionally valuable item when offered to collectors.",
+          "Beyond individual weapons, grander set centerpieces from the same fantasy series commanded even higher bids. The iconic Iron Throne itself fetched a spectacular sum during the same auction event, reflecting the intense demand for physical artifacts tied to modern television phenomena."
+        ]
+      },
+      {
+        "h": "Neighborhood Bars and Legendary Vehicles",
+        "p": [
+          "Long-running broadcast hits have also left an indelible mark on television history through their signature physical environments. The famous wooden bar counter that served as the gathering place for patrons throughout the entire run of Cheers brought in a massive winning bid when it was offered by Heritage Auctions.",
+          "Standing completely alone at the pinnacle of television memorabilia sales is the custom vehicle from the 1960s live-action Batman series. Driven by Adam West, the original Batmobile holds the ultimate record for the highest price ever paid for a television prop at a public auction."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A selection of iconic television props and set pieces from famous series have achieved extraordinary prices at public auctions over the years. From classic sitcom furniture and crime drama clues to legendary sci-fi spaceships and the ultimate 1960s Batmobile, these items highlight the growing monetary and cultural value of television memorabilia."
+        ]
+      }
+    ],
+    "facts": [
+      "Friends debuted in 1994.",
+      "Breaking Bad ended its run in 2013 with season 5.",
+      "The Central Perk sofa replica sold in 2024.",
+      "The Breaking Bad inscribed copy of Leaves of Grass sold for $65,500 in 2013.",
+      "The Sopranos diner booth sold for $82,600 in 2024.",
+      "Captain Kirk's phaser from Star Trek: TOS sold for $231,000 in 2013.",
+      "Jon Snow's sword Longclaw from Game of Thrones sold for $400,000 in 2024.",
+      "The Iron Throne from Game of Thrones sold for $1.49 million.",
+      "The USS Enterprise-D model from Star Trek: TNG sold for $576,000 in 2006.",
+      "The Cheers bar counter sold for $675,000 in 2023.",
+      "The 1966 Batmobile sold for $4.62 million in 2013."
+    ],
+    "entities": {
+      "people": [
+        "Ben Gibbons",
+        "Matt LeBlanc",
+        "Lisa Kudrow",
+        "Walter White",
+        "Hank Schrader",
+        "James Gandolfini",
+        "Edie Falco",
+        "Robert Iler",
+        "William Shatner",
+        "George R. R. Martin",
+        "Kit Harrington",
+        "Adam West"
+      ],
+      "titles": [
+        "Friends",
+        "Breaking Bad",
+        "The Sopranos",
+        "Star Trek",
+        "Game of Thrones",
+        "Star Trek: The Next Generation",
+        "Cheers",
+        "Batman"
+      ]
+    },
+    "keywords": [
+      "Friends Central Perk sofa auction",
+      "Breaking Bad Leaves of Grass book",
+      "The Sopranos diner booth sale",
+      "Game of Thrones Longclaw sword",
+      "1966 Batmobile auction price"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tony-soprano-and-carmela-in-the-sopranos.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Iconic Television Props That Command Massive Prices at Auction",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 08:30:17 GMT"
   }
 };
