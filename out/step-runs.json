@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-12T10:51:59Z",
-    "run_id": "48965308331",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Bigg Boss 20 Episode 97: Qazi Touqeer Secures First Finalist Spot Amid Controversy",
-      "Free League Announces Invincible: The Flaxan Foothold Tabletop RPG Adventure",
-      "France's Lumiere Awards: 'La Gradiva' and 'De Gaulle' Lead Nominations",
-      "Ali Fazal Earns Best Actor Critics Nomination at Filmfare OTT Awards 2026 for Raakh"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-12T11:52:34Z",
     "run_id": "48970772319",
     "status": "success",
@@ -1483,6 +1460,24 @@
      "updated": [],
      "count": 8,
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+    },
+    "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-13T11:31:33Z",
+    "run_id": "49096830965",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
    }
@@ -8248,5 +8243,5 @@
    }
   ]
  },
- "updated_at": "2026-12-13T10:40:49Z"
+ "updated_at": "2026-12-13T11:31:33Z"
 }
