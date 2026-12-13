@@ -33,6 +33,116 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 13 Dec 2026 16:30:24 +0200"
   },
+  "1sbfp28": {
+    "id": "1sbfp28",
+    "type": "news",
+    "headline": "ENA Announces 2027 K-Drama Schedule With First Look Teaser",
+    "dek": "Network reveals an expansive roster of upcoming series slated to air throughout 2027, highlighting major casting details and plot premises.",
+    "entities": {
+      "people": [
+        "S Nam",
+        "Na Yi Jun",
+        "Jung Kyung Ho",
+        "Seo Hae Yoon",
+        "Jeon Yeo Been",
+        "Hong Mal Geum",
+        "Lee Bo Young",
+        "Charles Kim",
+        "Kang Tae Oh",
+        "Ma Ji Yong",
+        "Kim Young Kwang",
+        "Jo Woo Ri",
+        "Lee Ju Myoung",
+        "Ja Young",
+        "Hyeri",
+        "Geon Woo",
+        "Na In Woo",
+        "Kang Tae Yang",
+        "Choi Hyun Wook",
+        "Song Ji Woo",
+        "Jung Chaeyeon",
+        "Min Sa Joon",
+        "Yoo Yeon Seok",
+        "Cheon Ha Young",
+        "Cha Joo Young",
+        "Jang Do Young",
+        "Kim Nam Gil",
+        "Cha Ha Gyeong",
+        "Lee Joo Bin",
+        "Baek Seon Ho",
+        "Hwang In Youp",
+        "Go Eun Young",
+        "Nam Ji Hyun"
+      ],
+      "titles": [
+        "Unshakable Forties' Romance",
+        "Divorce Investigator Hong Mal Geum",
+        "The Queen of Taming",
+        "Handle Her With Care",
+        "Green Light",
+        "My Troika",
+        "The Sham Lawyer",
+        "A Hearty Confession: 183Hz",
+        "Crash 2"
+      ]
+    },
+    "keywords": [
+      "ENA 2027 K drama lineup",
+      "Unshakable Forties Romance",
+      "Divorce Investigator Hong Mal Geum",
+      "The Sham Lawyer",
+      "A Hearty Confession 183Hz"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/13185610/ena-1-.png",
+        "caption": "ENA Announces 2027 K-Drama Schedule With First Look Teaser",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 11:29:59 +0000"
+  },
+  "1cwtcf4": {
+    "id": "1cwtcf4",
+    "type": "news",
+    "headline": "Karan Johar Defends Bollywood Over Silence on CJP Protests",
+    "dek": "Filmmaker Karan Johar has spoken out against the constant scrutiny Bollywood faces, arguing that the film industry serves as an easy target while powerful industrialists and other figures avoid similar questioning.",
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Dharmendra Pradhan",
+        "Shabana Azmi",
+        "Prakash Raj",
+        "Naseeruddin Shah",
+        "Ratna Pathak Shah",
+        "Sonu Sood",
+        "Dia Mirza",
+        "Swara Bhasker",
+        "Sonakshi Sinha",
+        "Imran Khan",
+        "Huma Qureshi",
+        "Alia Bhatt",
+        "Salman Khan",
+        "Narendra Modi",
+        "Vibha Maru"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Karan Johar Operation Sindoor",
+      "CJP protests Bollywood",
+      "Karan Johar BBC News",
+      "NEET protests Bollywood silence"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/Karan_1797159208922_FMrA_1797159209044_ngaV_3255db08-943f-4955-8ccd-a25a9db5d56a_xMu9.jpeg",
+        "caption": "Karan Johar Defends Bollywood Over Silence on CJP Protests",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 16:59:04 +0530"
+  },
   "5o6zpp": {
     "id": "5o6zpp",
     "type": "news",
@@ -71,6 +181,47 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 11:10:12 GMT"
+  },
+  "1e9e087": {
+    "id": "1e9e087",
+    "type": "news",
+    "headline": "Grand Theft Auto 6 Players Find Hidden Clues Pointing Toward Liberty City in GTA 7",
+    "dek": "Even though Grand Theft Auto 6 has only been available for a few weeks, devoted fans are already dissecting the open world for hints about the next major franchise entry.",
+    "entities": {
+      "people": [
+        "Nicholas Becher",
+        "Jason",
+        "Lucia",
+        "Michael Hollick",
+        "Rob Nelson",
+        "Niko Bellic",
+        "Tommy"
+      ],
+      "titles": [
+        "Grand Theft Auto 6",
+        "Grand Theft Auto 7",
+        "Clair Obscur",
+        "Civ",
+        "Elden Ring",
+        "Halo 2",
+        "Grand Theft Auto 4",
+        "Street Trash III: Dezombifier"
+      ]
+    },
+    "keywords": [
+      "Grand Theft Auto 6",
+      "Grand Theft Auto 7",
+      "Niko Bellic",
+      "Starlet Motel"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/gta-6-niko-bellic-return-chapter-4.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Grand Theft Auto 6 Players Find Hidden Clues Pointing Toward Liberty City in GTA 7",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 11:00:18 GMT"
   },
   "x8rpqy": {
     "id": "x8rpqy",
@@ -150,6 +301,47 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 10:43:04 +0000"
+  },
+  "vndw0n": {
+    "id": "vndw0n",
+    "type": "news",
+    "headline": "Robert De Niro Blasts Donald Trump During Saturday Night Live Hosting Stint",
+    "dek": "Hollywood icon Robert De Niro delivered a fiery critique of Donald Trump while hosting Saturday Night Live, setting a historic age milestone for the long-running comedy series.",
+    "entities": {
+      "people": [
+        "Robert De Niro",
+        "Donald Trump",
+        "Adam Driver",
+        "Ice Cube",
+        "James Austin Johnson",
+        "Mikey Day",
+        "Caitlin Clark",
+        "Jane Wickline",
+        "Kenan Thompson",
+        "Martin Scorsese",
+        "Robert Mueller",
+        "Barack Obama"
+      ],
+      "titles": [
+        "Saturday Night Live",
+        "Paper Tiger",
+        "Dirty Grandpa"
+      ]
+    },
+    "keywords": [
+      "Robert De Niro Saturday Night Live",
+      "Robert De Niro Donald Trump",
+      "Robert De Niro SNL host",
+      "Donald Trump Saturday Night Live"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/De_Niro_1797156823527_0WXv_1797156823666_fjy2_72e1e953-6dcc-42dd-8f13-b0dfe988fa9b_nTal.jpg",
+        "caption": "Robert De Niro Blasts Donald Trump During Saturday Night Live Hosting Stint",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 15:49:42 +0530"
   },
   "10kibs0": {
     "id": "10kibs0",
@@ -4754,165 +4946,50 @@ window.FA_HOME_ARTICLES = {
     "images": [],
     "published": "2026-12-12T04:51:50Z"
   },
-  "1lybjiy": {
-    "id": "1lybjiy",
+  "15zyj89": {
+    "id": "15zyj89",
     "type": "news",
-    "headline": "Salman Khan Calls Shraddha Kapoor to Apologize for Box Office Clash",
-    "dek": "Salman Khan personally called Shraddha Kapoor to apologize after discovering that his film 'Matrubhoomi' and her film 'Eetha' were scheduled to release on the exact same date of December 4th.",
+    "headline": "Shah Rukh Khan Starrer King Generates Huge Box Office Anticipation Ahead of Christmas Release",
+    "dek": "Industry expert Sumit Kadel predicts opening day earnings for the upcoming action film King, starring Shah Rukh Khan and Suhana Khan, based on its anticipated trailer impact.",
     "entities": {
       "people": [
-        "Salman Khan",
-        "Shraddha Kapoor",
-        "Laxman Utekar",
-        "Vithabai Narayangaonkar"
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jaideep Ahlawat",
+        "Jackie Shroff",
+        "Raghav Juyal",
+        "Abhay Verma",
+        "Sumit Kadel"
       ],
       "titles": [
-        "Eetha",
-        "Matrubhoomi",
-        "Matrubhoomi: May War Rest in Peace",
-        "Stree"
+        "King",
+        "Tu Mil Jaaye",
+        "Om Shanti Om",
+        "Chennai Express",
+        "Happy New Year",
+        "Pathaan",
+        "Jawan"
       ]
     },
     "keywords": [
-      "Salman Khan",
-      "Shraddha Kapoor",
-      "Matrubhoomi",
-      "Eetha"
+      "King film release date",
+      "Shah Rukh Khan King box office",
+      "Sumit Kadel King prediction",
+      "King trailer release"
     ],
     "images": [
       {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1c37c649166-maatrubhumi-vs-eetha-box-office-day-5-094842892-16x9.jpg",
-        "caption": "Salman Khan Calls Shraddha Kapoor to Apologize for Box Office Clash",
-        "source": "Aaj Tak — Entertainment"
+        "url": "https://images.filmibeat.com/img/2026/12/kingupdatefeature-54751797011195.jpg",
+        "caption": "Shah Rukh Khan Starrer King Generates Huge Box Office Anticipation Ahead of Christmas Release",
+        "source": "FilmiBeat"
       }
     ],
-    "published": "2026-12-12T04:51:50Z"
-  },
-  "1x5teik": {
-    "id": "1x5teik",
-    "type": "news",
-    "headline": "Delhi High Court Questions Rakesh Bedi's Personality Rights Claim Over 'Dhurandhar' Dialogue",
-    "dek": "The Delhi High Court has sought clarification from actor Rakesh Bedi regarding his lawsuit protecting his personality rights and a specific dialogue from the film 'Dhurandhar'.",
-    "entities": {
-      "people": [
-        "Rakesh Bedi",
-        "Purushaindra Kumar Kaurav",
-        "Aditya Dhar",
-        "Swathi Sukumar"
-      ],
-      "titles": [
-        "Dhurandhar"
-      ]
-    },
-    "keywords": [
-      "Rakesh Bedi",
-      "Dhurandhar",
-      "Delhi High Court",
-      "Bachcha Hai Tu Mera"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136672675,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Delhi High Court Questions Rakesh Bedi's Personality Rights Claim Over 'Dhurandhar' Dialogue",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-12T10:20:29+05:30"
-  },
-  "sa2487": {
-    "id": "sa2487",
-    "type": "news",
-    "headline": "Avengers Doomsday Recovers Entire $400 Million Budget Before Release, Breaks Dhurandhar 2 Record For Advance Booking In India",
-    "dek": "Advance bookings for Avengers Doomsday are breaking records worldwide, including in India, where the film is beating pan-India blockbusters.",
-    "entities": {
-      "people": [
-        "Abhimanyu Mathur",
-        "Anthony Russo",
-        "Joe Russo",
-        "Aditya Dhar",
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Pedro Pascal",
-        "Paul Rudd",
-        "Anthony Mackie",
-        "Florence Pugh",
-        "Vanessa Kirby",
-        "Ebon Moss-Bachrach",
-        "Wyatt Russell",
-        "Channing Tatum",
-        "Simu Liu",
-        "Ian McKellen",
-        "Hayley Atwell",
-        "Tom Hiddleston",
-        "James Marsden",
-        "Patrick Stewart",
-        "Joseph Quinn",
-        "Sebastian Stan",
-        "David Harbour",
-        "Letitia Wright",
-        "Lewis Pullman",
-        "Kelsey Grammer",
-        "Kathryn Newton",
-        "Danny Ramirez",
-        "Winston Duke",
-        "Alan Cumming",
-        "Hannah John-Kamen",
-        "Rebecca Romijn",
-        "Mabel Cadena",
-        "Tenoch Huerta Mejia"
-      ],
-      "titles": [
-        "Avengers Doomsday",
-        "Dhurandhar The Revenge",
-        "Dune",
-        "Endgame"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday advance booking",
-      "Avengers Doomsday budget",
-      "Avengers Doomsday India box office",
-      "Dhurandhar The Revenge record"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/12/1600x900/logo/Hemsworth_Doomsday_179_1797049002524_UQqL_1797049002772_54uT_5f706a44-4880-476b-90a7-bf402784d51b_o7yT.png",
-        "caption": "Avengers Doomsday Recovers Entire $400 Million Budget Before Release, Breaks Dhurandhar 2 Record For Advance Booking In ",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sat, 12 Dec 2026 10:04:42 +0530"
-  },
-  "1tg2b06": {
-    "id": "1tg2b06",
-    "type": "news",
-    "headline": "Maatrubhumi Box Office Collections: Salman Khan Starrer Registers Rs 28 Crore in 8 Days",
-    "dek": "Salman Khan's latest cinematic outing faces an uphill battle at the box office, pulling in muted numbers as it steps into its second week of theatrical release.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Sandeep"
-      ],
-      "titles": [
-        "Maatrubhumi",
-        "Maatrubhumi: May W*r Rest in Peace"
-      ]
-    },
-    "keywords": [
-      "Maatrubhumi box office",
-      "Salman Khan Maatrubhumi collections",
-      "Maatrubhumi 8 day collection",
-      "Salman Khan film box office"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2026-12/238383271_maatrubhumi-pic-webp.webp",
-        "caption": "Maatrubhumi Box Office Collections: Salman Khan Starrer Registers Rs 28 Crore in 8 Days",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Sat, 12 Dec 2026 10:01:02 +0530"
+    "published": "Sat, 12 Dec 2026 02:57:51 +0530"
   },
   "hawupj": {
     "id": "hawupj",
@@ -5063,6 +5140,43 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-11T15:00:03Z"
   },
+  "w3v4uw": {
+    "id": "w3v4uw",
+    "type": "news",
+    "headline": "King Box Office: Will Shah Rukh Khan Finally Conquer His Christmas Release Jinx?",
+    "dek": "As Shah Rukh Khan prepares to bring King to cinemas this December, industry watchers are looking closely at whether the star can finally overcome a history of underwhelming holiday box office returns.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Rohit Shetty",
+        "Rajkumar Hirani",
+        "Salman Khan"
+      ],
+      "titles": [
+        "King",
+        "Don 2",
+        "Dilwale",
+        "Chennai Express",
+        "Bajirao Mastani",
+        "Zero",
+        "Dunki",
+        "Salaar",
+        "Avengers: Doomsday",
+        "Pathaan",
+        "Jawan",
+        "Golmaal 5",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "King box office",
+      "Shah Rukh Khan Christmas movies",
+      "King budget 400 crore",
+      "Shah Rukh Khan King release date"
+    ],
+    "images": [],
+    "published": "Fri, 11 Dec 2026 11:27:00 +0000"
+  },
   "5hdj7r": {
     "id": "5hdj7r",
     "type": "news",
@@ -5168,51 +5282,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-09T17:00:16Z"
-  },
-  "11punmn": {
-    "id": "11punmn",
-    "type": "news",
-    "headline": "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
-    "dek": "During a recent appearance on Koffee With Karan Season 9, filmmaker Karan Johar publicly apologised to Ibrahim Ali Khan for how his initial movies fared.",
-    "entities": {
-      "people": [
-        "Karan Johar",
-        "Ibrahim Ali Khan",
-        "Sara Ali Khan",
-        "Ranveer Singh",
-        "Alia Bhatt",
-        "Shauna Gautam",
-        "Khushi Kapoor",
-        "Kayoze Irani",
-        "Kajol",
-        "Prithviraj Sukumaran",
-        "Kunal Deshmukh",
-        "Sreeleela"
-      ],
-      "titles": [
-        "Koffee With Karan",
-        "Tashan",
-        "Rocky Aur Rani Kii Prem Kahaani",
-        "Nadaaniyan",
-        "Sarzameen",
-        "Diler"
-      ]
-    },
-    "keywords": [
-      "Karan Johar Ibrahim Ali Khan",
-      "Koffee With Karan Season 9",
-      "Nadaaniyan Sarzameen",
-      "Ibrahim Ali Khan debut",
-      "Diler film 2027"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Karan_Johar_Ibrahim_Ali_Khan_1796826618179_5elI_1796826624736_dGfe_d4169ae3-ba13-440b-9a16-32399b26d36c_85VV.jpg",
-        "caption": "Karan Johar Apologises To Ibrahim Ali Khan For The Rough Start To His Acting Career",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 20:32:42 +0530"
   },
   "1p57avu": {
     "id": "1p57avu",

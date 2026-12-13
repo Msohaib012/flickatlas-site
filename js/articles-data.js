@@ -420126,5 +420126,430 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 10:43:04 +0000"
+  },
+  "1sbfp28": {
+    "id": "1sbfp28",
+    "type": "news",
+    "headline": "ENA Announces 2027 K-Drama Schedule With First Look Teaser",
+    "dek": "Network reveals an expansive roster of upcoming series slated to air throughout 2027, highlighting major casting details and plot premises.",
+    "body": [
+      {
+        "h": "Introduction to ENA's 2027 Roster",
+        "p": [
+          "Network ENA has officially shared its broadcast plans for the coming year, providing viewers with an extensive look at the television projects scheduled for 2027. Released on December 12, the announcement highlights various upcoming stories across multiple genres, giving audiences plenty to anticipate.",
+          "Alongside the initial details, the network published a teaser video offering first looks at the shows and laying out a chronological release timeline spanning through the entirety of 2027."
+        ]
+      },
+      {
+        "h": "Unshakable Forties' Romance",
+        "p": [
+          "Set for a January 2027 premiere, this narrative centers on a man and a woman in their forties who unexpectedly catch feelings despite their age group typically being described as immune to temptation.",
+          "Jung Kyung Ho stars as Na Yi Jun, a star anchor dealing with early andropause, while Jeon Yeo Been portrays Seo Hae Yoon, a third-rate writer who previously served as his enemy. Together, they attempt to salvage a struggling program and inadvertently reignite their own romance cells."
+        ]
+      },
+      {
+        "h": "Divorce Investigator Hong Mal Geum",
+        "p": [
+          "Slated for March 2027, this comedy legal family drama follows Hong Mal Geum, a single mother of three who experiences a personal divorce and subsequently steps into a role as a family court investigator managing domestic cases.",
+          "Lee Bo Young takes on the lead role, acting alongside Kang Tae Oh as Charles Kim, a lawyer with a flawless win rate who holds a complicated history with Mal Geum after representing her ex-husband during her prior legal proceedings."
+        ]
+      },
+      {
+        "h": "The Queen of Taming and Handle Her With Care",
+        "p": [
+          "Expected to arrive in April 2027, The Queen of Taming is a romantic comedy featuring Kim Young Kwang as hedge fund manager Ma Ji Yong and Lee Ju Myoung as Jo Woo Ri, a contract veterinarian at a zoo he acquires.",
+          "Meanwhile, Handle Her With Care is an action romance targeting a May 2027 release. Hyeri stars as an undercover spy codenamed J9 posing as a housewife, alongside Na In Woo as a former National Intelligence Service agent and veterinarian who acts as her temporary guardian."
+        ]
+      },
+      {
+        "h": "Green Light and My Troika",
+        "p": [
+          "Green Light is positioned for July 2027 and is set in 1997. Choi Hyun Wook plays star high school baseball pitcher Kang Tae Yang, who enters law school to pursue his first love, Song Ji Woo, portrayed by Jung Chaeyeon.",
+          "Following in August 2027, My Troika introduces a time slip romance starring Yoo Yeon Seok as closed-off bodyguard Min Sa Joon, whose reality shifts when Cha Joo Young appears before him as Cheon Ha Young, a 1970s leading actress who leaps fifty years forward in time."
+        ]
+      },
+      {
+        "h": "The Sham Lawyer and A Hearty Confession: 183Hz",
+        "p": [
+          "The Sham Lawyer is an October 2027 courtroom action-comedy following con artists who collect payment for sins in cash. Kim Nam Gil stars as lawyer impersonator Jang Do Young, paired with Lee Joo Bin as silver-spoon attorney Cha Ha Gyeong.",
+          "Rounding out the schedule in November 2027 is A Hearty Confession: 183Hz, an office romance starring Hwang In Youp as menswear team leader Baek Seon Ho and Nam Ji Hyun as womenswear team leader Go Eun Young, who reunite years after their initial mentor-employee relationship."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "On December 12, ENA released its official 2027 K-drama lineup accompanied by a first look teaser and broadcast timeline. The slate features a diverse array of upcoming series starring prominent actors across multiple genres scheduled to air throughout the year."
+        ]
+      }
+    ],
+    "facts": [
+      "ENA unveiled its 2027 K-drama lineup on December 12, 2026.",
+      "Unshakable Forties' Romance is scheduled for January 2027.",
+      "Divorce Investigator Hong Mal Geum is scheduled for March 2027.",
+      "The Queen of Taming is expected to air in April 2027.",
+      "Handle Her With Care is slated for May 2027.",
+      "Green Light is expected to air in July 2027.",
+      "My Troika will air in August 2027.",
+      "The Sham Lawyer is slated to air in October 2027.",
+      "A Hearty Confession: 183Hz will premiere November 2027."
+    ],
+    "entities": {
+      "people": [
+        "S Nam",
+        "Na Yi Jun",
+        "Jung Kyung Ho",
+        "Seo Hae Yoon",
+        "Jeon Yeo Been",
+        "Hong Mal Geum",
+        "Lee Bo Young",
+        "Charles Kim",
+        "Kang Tae Oh",
+        "Ma Ji Yong",
+        "Kim Young Kwang",
+        "Jo Woo Ri",
+        "Lee Ju Myoung",
+        "Ja Young",
+        "Hyeri",
+        "Geon Woo",
+        "Na In Woo",
+        "Kang Tae Yang",
+        "Choi Hyun Wook",
+        "Song Ji Woo",
+        "Jung Chaeyeon",
+        "Min Sa Joon",
+        "Yoo Yeon Seok",
+        "Cheon Ha Young",
+        "Cha Joo Young",
+        "Jang Do Young",
+        "Kim Nam Gil",
+        "Cha Ha Gyeong",
+        "Lee Joo Bin",
+        "Baek Seon Ho",
+        "Hwang In Youp",
+        "Go Eun Young",
+        "Nam Ji Hyun"
+      ],
+      "titles": [
+        "Unshakable Forties' Romance",
+        "Divorce Investigator Hong Mal Geum",
+        "The Queen of Taming",
+        "Handle Her With Care",
+        "Green Light",
+        "My Troika",
+        "The Sham Lawyer",
+        "A Hearty Confession: 183Hz",
+        "Crash 2"
+      ]
+    },
+    "keywords": [
+      "ENA 2027 K drama lineup",
+      "Unshakable Forties Romance",
+      "Divorce Investigator Hong Mal Geum",
+      "The Sham Lawyer",
+      "A Hearty Confession 183Hz"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/13185610/ena-1-.png",
+        "caption": "ENA Announces 2027 K-Drama Schedule With First Look Teaser",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 11:29:59 +0000"
+  },
+  "1cwtcf4": {
+    "id": "1cwtcf4",
+    "type": "news",
+    "headline": "Karan Johar Defends Bollywood Over Silence on CJP Protests",
+    "dek": "Filmmaker Karan Johar has spoken out against the constant scrutiny Bollywood faces, arguing that the film industry serves as an easy target while powerful industrialists and other figures avoid similar questioning.",
+    "body": [
+      {
+        "h": "Addressing the Expectations Placed on Bollywood",
+        "p": [
+          "Filmmaker Karan Johar has publicly defended the Hindi film industry regarding the recurring criticism it faces over social and political silence. According to Johar, the entertainment sector is frequently placed under a microscope whenever major national events occur, with social media users and critics immediately demanding public statements from prominent stars.",
+          "During a recent interview with BBC News, Johar discussed the persistent demands made of actors and directors to take a stand on every complex issue. He expressed frustration that the public and media often overlook actual industry participation, choosing instead to focus solely on the absence of mainstream A-list celebrities."
+        ]
+      },
+      {
+        "h": "The Controversy Surrounding CJP Protests",
+        "p": [
+          "The debate intensified earlier this year when Bollywood stars faced heavy backlash for their perceived quietness during demonstrations organized by the Cockroach Janata Party. The protests, which took place at Delhi's Jantar Mantar during June and July 2026, were sparked by allegations of a paper leak in the NEET-UG examination and demanded the resignation of then Union Education Minister Dharmendra Pradhan.",
+          "Critics on social media pointed fingers at the fraternity for not using their massive platforms to amplify the voices of protesting students. Johar, however, noted that this narrative ignores the numerous individuals from the film community who actively engaged with the movement and supported the demonstrators."
+        ]
+      },
+      {
+        "h": "Industry Voices and Supporters",
+        "p": [
+          "While some major superstars were absent from the forefront of the demonstrations, several notable figures from Indian cinema did step forward to back the student movement. Veteran actors Shabana Azmi and Prakash Raj made physical appearances at Jantar Mantar to show their solidarity with the participants.",
+          "Additionally, artists such as Naseeruddin Shah, Ratna Pathak Shah, Sonu Sood, Dia Mirza, Swara Bhasker, Sonakshi Sinha, Imran Khan, and Huma Qureshi voiced their support through various platforms. Alia Bhatt shared a digital note expressing deep respect for the courage of the students, while Salman Khan also offered solidarity before urging students to return home following assurances of strict action from Prime Minister Narendra Modi."
+        ]
+      },
+      {
+        "h": "Why Bollywood Becomes a Soft Target",
+        "p": [
+          "Johar highlighted a double standard in how public figures are held accountable in contemporary society. He emphasized that the film industry is routinely singled out as an easy punching bag for any social grievance, while other influential sectors manage to escape public scrutiny entirely.",
+          "The filmmaker raised questions about the selective nature of public outrage, pointing out that famous personalities in cinema are heavily chastised while powerful industrialists and leaders across different fields face no similar demands for public commentary or justification."
+        ]
+      },
+      {
+        "h": "Questioning Other Powerful Figures",
+        "p": [
+          "Expounding on the disparity in public expectations, Johar asked why citizens and commentators refuse to question the thousands of powerful individuals operating within the nation. He stressed that wealth and influence exist in many other domains outside of entertainment, yet those figures are rarely asked to account for their stances.",
+          "By shifting the spotlight onto these untouched powerful figures, Johar underscored his belief that criticizing Bollywood has simply become an effortless habit for commentators looking for quick attention without challenging actual centers of systemic influence."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Karan Johar defended Bollywood against criticism over its silence during the CJP protests, stating that the film industry is treated as an easy target. He noted that many industry members did support the movement and questioned why powerful industrialists and other influential figures are never held to the same expectations."
+        ]
+      }
+    ],
+    "facts": [
+      "Karan Johar spoke to BBC News.",
+      "The CJP protests took place at Delhi's Jantar Mantar in June and July 2026.",
+      "Protests were held following allegations of a NEET-UG exam paper leak and called for the resignation of Union Education Minister Dharmendra Pradhan.",
+      "Shabana Azmi and Prakash Raj joined protesters at Jantar Mantar.",
+      "Alia Bhatt and Salman Khan expressed solidarity with students."
+    ],
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Dharmendra Pradhan",
+        "Shabana Azmi",
+        "Prakash Raj",
+        "Naseeruddin Shah",
+        "Ratna Pathak Shah",
+        "Sonu Sood",
+        "Dia Mirza",
+        "Swara Bhasker",
+        "Sonakshi Sinha",
+        "Imran Khan",
+        "Huma Qureshi",
+        "Alia Bhatt",
+        "Salman Khan",
+        "Narendra Modi",
+        "Vibha Maru"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Karan Johar Operation Sindoor",
+      "CJP protests Bollywood",
+      "Karan Johar BBC News",
+      "NEET protests Bollywood silence"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/Karan_1797159208922_FMrA_1797159209044_ngaV_3255db08-943f-4955-8ccd-a25a9db5d56a_xMu9.jpeg",
+        "caption": "Karan Johar Defends Bollywood Over Silence on CJP Protests",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 16:59:04 +0530"
+  },
+  "vndw0n": {
+    "id": "vndw0n",
+    "type": "news",
+    "headline": "Robert De Niro Blasts Donald Trump During Saturday Night Live Hosting Stint",
+    "dek": "Hollywood icon Robert De Niro delivered a fiery critique of Donald Trump while hosting Saturday Night Live, setting a historic age milestone for the long-running comedy series.",
+    "body": [
+      {
+        "h": "Historic Hosting Appearance",
+        "p": [
+          "Hollywood veteran Robert De Niro made headlines by stepping onto the stage as the host of Saturday Night Live. At eighty-three years of age, his appearance on the iconic sketch comedy program marked a notable milestone, making him the oldest person to ever host the show.",
+          "The milestone appearance immediately drew massive attention from fans and media outlets alike, showcasing the enduring cultural relevance of the legendary actor as he took charge of the live broadcast."
+        ]
+      },
+      {
+        "h": "The Sketch and Monologue",
+        "p": [
+          "During the live episode, De Niro participated in a comedy sketch titled You Talkin’ to Me? which playfully parodied his own famously guarded and intense public persona.",
+          "The segment began with James Austin Johnson portraying Adam Driver as the initial guest on a mock talk-show format. While Driver attempted to steer the discussion toward promoting his new film, Paper Tiger, De Niro displayed clear disinterest in the promotional chat."
+        ]
+      },
+      {
+        "h": "Political Outburst on Air",
+        "p": [
+          "Instead of keeping to the comedic script, De Niro abruptly shifted the conversation toward politics. He targeted the sitting US President with a sharp and unexpected condemnation, criticizing him directly on live television.",
+          "The unscripted political jab prompted an intervention from the show's fictional producer, played by cast member Mikey Day, who cautioned the veteran actor to steer clear of contentious political commentary."
+        ]
+      },
+      {
+        "h": "Guest Appearances and Parodies",
+        "p": [
+          "The chaotic comedy sketch also featured several other guest impressions. Comedian Jane Wickline made a brief appearance portraying WNBA star Caitlin Clark.",
+          "Additionally, Kenan Thompson stepped in to play Ice Cube. Rather than focusing on professional projects like Ice Cube's podcast or musical callbacks, the sketch quickly looped back to political frustration."
+        ]
+      },
+      {
+        "h": "A History of Political Criticism",
+        "p": [
+          "De Niro's remarks on the comedy stage formed part of a long and well-documented history of outspoken opposition toward Donald Trump. The actor has consistently used his public platform to voice harsh disapproval of the politician over the years.",
+          "His previous political satire on the same program included an Emmy-nominated performance portraying former FBI special counsel Robert Mueller, proving his comfort with blending high-profile politics and comedy."
+        ]
+      },
+      {
+        "h": "Longstanding Public Animosity",
+        "p": [
+          "The tensions between the Hollywood legend and the political figure date back well over a decade. Historical context shows that De Niro began publicly mocking Trump as early as 2011.",
+          "During that period, the actor dismissed the former reality television personality publicly, establishing a bitter feud that has persisted through successive political cycles."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hollywood icon Robert De Niro became the oldest person to host Saturday Night Live at age eighty-three. During a comedy sketch on the program, he delivered a fiery verbal attack against Donald Trump, continuing a long-standing history of public criticism dating back to 2011."
+        ]
+      }
+    ],
+    "facts": [
+      "Robert De Niro is 83 years old.",
+      "The event occurred on December 13, 2026.",
+      "Robert De Niro became the oldest person to host Saturday Night Live.",
+      "James Austin Johnson impersonated Adam Driver.",
+      "Jane Wickline portrayed Caitlin Clark.",
+      "Kenan Thompson portrayed Ice Cube.",
+      "De Niro's criticism of Trump dates back to 2011."
+    ],
+    "entities": {
+      "people": [
+        "Robert De Niro",
+        "Donald Trump",
+        "Adam Driver",
+        "Ice Cube",
+        "James Austin Johnson",
+        "Mikey Day",
+        "Caitlin Clark",
+        "Jane Wickline",
+        "Kenan Thompson",
+        "Martin Scorsese",
+        "Robert Mueller",
+        "Barack Obama"
+      ],
+      "titles": [
+        "Saturday Night Live",
+        "Paper Tiger",
+        "Dirty Grandpa"
+      ]
+    },
+    "keywords": [
+      "Robert De Niro Saturday Night Live",
+      "Robert De Niro Donald Trump",
+      "Robert De Niro SNL host",
+      "Donald Trump Saturday Night Live"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/De_Niro_1797156823527_0WXv_1797156823666_fjy2_72e1e953-6dcc-42dd-8f13-b0dfe988fa9b_nTal.jpg",
+        "caption": "Robert De Niro Blasts Donald Trump During Saturday Night Live Hosting Stint",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 15:49:42 +0530"
+  },
+  "1e9e087": {
+    "id": "1e9e087",
+    "type": "news",
+    "headline": "Grand Theft Auto 6 Players Find Hidden Clues Pointing Toward Liberty City in GTA 7",
+    "dek": "Even though Grand Theft Auto 6 has only been available for a few weeks, devoted fans are already dissecting the open world for hints about the next major franchise entry.",
+    "body": [
+      {
+        "h": "Early Speculation Begins",
+        "p": [
+          "Even though Grand Theft Auto 6 has only been available for a few weeks, devoted fans are already dissecting the open world for hints about the next major franchise entry. Given that a span of thirteen years separated previous titles, starting discussions about Grand Theft Auto 7 might seem premature.",
+          "However, enthusiasts believe Rockstar Games has intentionally hidden subtle breadcrumbs throughout the expansive fictional region of Leonida. These discoveries suggest that planning for the distant future of the franchise is already underway."
+        ]
+      },
+      {
+        "h": "The History of Rockstar Secrets",
+        "p": [
+          "Rockstar Games has a long-standing tradition of planting obscure Easter eggs across its detailed virtual environments. Players scouring Leonida every day continue to unearth hidden references that pay homage to earlier releases in the studio's catalog.",
+          "While many of these finds are merely nostalgic nods, a cluster of recent clues has formed a distinct pattern. If these environmental details are deliberate teasers, veterans of the franchise could experience a massive homecoming in the years ahead."
+        ]
+      },
+      {
+        "h": "Clues Hidden Within the Starlet Motel",
+        "p": [
+          "One of the most discussed discoveries occurs during the main story when protagonists Jason and Lucia stay at the Starlet Motel in Chapter 2. Fans noticed a postcard displaying Liberty City tucked behind the front desk reception area.",
+          "Significantly, this specific postcard is placed inside the seventh slot of a mail rack numbered 107. While skeptics might dismiss this as a mere coincidence, it aligns with several other unexpected nods to the developer's virtual version of New York City."
+        ]
+      },
+      {
+        "h": "The Return of Niko Bellic",
+        "p": [
+          "Perhaps the most substantial connection to the past is the unexpected reappearance of Grand Theft Auto 4 protagonist Niko Bellic during Chapter 5. Original voice actor Michael Hollick returns to voice the character in the mission titled Taking Liberties.",
+          "Rockstar head of production Rob Nelson verified that Niko travels back to Liberty City following his business dealings in Leonida. Nelson specifically noted that the beloved character remains active in the game's broader continuity."
+        ]
+      },
+      {
+        "h": "Shipping References and Mini-Game Details",
+        "p": [
+          "Further fueling the speculation is a massive cargo vessel anchored in Millport named the Platypus IV. This watercraft directly mirrors the original ship that transported Niko Bellic to Liberty City years ago.",
+          "Inscribed near the words Liberty City on the stern is the sequence 290428, which points directly to April 29, 2028. This date marks the twentieth anniversary of Grand Theft Auto 4."
+        ]
+      },
+      {
+        "h": "Mini-Games and Character Connections",
+        "p": [
+          "Additional clues have surfaced within the Street Trash III: Dezombifier mini-game, which features an intricate urban layout heavily resembling Liberty City. Furthermore, Lucia possesses a personal history tied directly to the metropolis.",
+          "With supplementary references appearing throughout the epilogues of the game, a return to the iconic eastern setting feels increasingly plausible to the community."
+        ]
+      },
+      {
+        "h": "Alternative Theories and Remasters",
+        "p": [
+          "Of course, it remains entirely possible that these intricate details are laying the foundation for a potential Grand Theft Auto 4 remaster. Alternatively, the clues might be hinting at a massive map expansion for the current title tied to the upcoming anniversary.",
+          "Nevertheless, the franchise has a rich history of completely reinventing its most celebrated settings with every generational hardware leap. This legacy keeps the dream of a fully modernized Liberty City alive for future releases."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Grand Theft Auto 6 players are already uncovering hidden Easter eggs in Leonida that hint toward a future return to Liberty City. Discoveries ranging from motel postcards and cargo ships to the return of Niko Bellic have sparked intense fan theories about what Rockstar Games has planned next."
+        ]
+      }
+    ],
+    "facts": [
+      "Grand Theft Auto 6 released on November 19, 2026.",
+      "Grand Theft Auto 4 released on April 29, 2008.",
+      "Michael Hollick reprised his role as Niko Bellic for a mission in Chapter 5 titled Taking Liberties.",
+      "Rob Nelson is the head of production at Rockstar Games."
+    ],
+    "entities": {
+      "people": [
+        "Nicholas Becher",
+        "Jason",
+        "Lucia",
+        "Michael Hollick",
+        "Rob Nelson",
+        "Niko Bellic",
+        "Tommy"
+      ],
+      "titles": [
+        "Grand Theft Auto 6",
+        "Grand Theft Auto 7",
+        "Clair Obscur",
+        "Civ",
+        "Elden Ring",
+        "Halo 2",
+        "Grand Theft Auto 4",
+        "Street Trash III: Dezombifier"
+      ]
+    },
+    "keywords": [
+      "Grand Theft Auto 6",
+      "Grand Theft Auto 7",
+      "Niko Bellic",
+      "Starlet Motel"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/gta-6-niko-bellic-return-chapter-4.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Grand Theft Auto 6 Players Find Hidden Clues Pointing Toward Liberty City in GTA 7",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 11:00:18 GMT"
   }
 };
