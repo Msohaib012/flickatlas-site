@@ -423688,5 +423688,393 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-13T19:53:37Z"
+  },
+  "3pmmcq": {
+    "id": "3pmmcq",
+    "type": "news",
+    "headline": "Eetha Day 11 Box Office Collection Updates and Early Estimates",
+    "dek": "An overview of the box office performance, occupancy trends, and total earnings for the film Eetha on its eleventh day in theaters.",
+    "body": [
+      {
+        "h": "Introduction to Eetha's Box Office Run",
+        "p": [
+          "The theatrical journey of the film Eetha continues to draw attention as industry trackers monitor its daily financial progress. Following its initial rollout, the feature has progressed through its second week in cinemas, recording steady metrics across various screening slots.",
+          "Analyses of the ticket sales and viewer turnout provide a clear picture of how the title is faring among audiences. Observers have been closely following the numbers to see how the project sustains its momentum over time."
+        ]
+      },
+      {
+        "h": "Early Estimates for Day 11",
+        "p": [
+          "As the feature entered its eleventh day in theaters, specific collection and occupancy data for the date were slated for updates. Industry estimates help bridge the gap while final tallies are compiled by tracking agencies.",
+          "The ongoing reporting provides a continuous stream of figures, giving stakeholders an idea of how weekday footfall compares to the robust numbers seen during earlier weekends."
+        ]
+      },
+      {
+        "h": "First Weekend and Initial Earnings",
+        "p": [
+          "The theatrical run kicked off with strong indicators on its opening day, bringing in six crore rupees net. Earnings climbed steadily over the first Saturday and Sunday, reaching 9.25 crore rupees and 12.25 crore rupees respectively.",
+          "Following the opening weekend, the film concluded its first week with an estimated total of 51 crore rupees net. These figures established a solid foundation for the title as it transitioned into its second week of screenings."
+        ]
+      },
+      {
+        "h": "Second Week Progression and Day 10 Peak",
+        "p": [
+          "Entering the second week, performance remained resilient with day eight pulling in 6.5 crore rupees and day nine seeing a notable jump to 11.5 crore rupees net. The upward trend continued into day ten, which recorded an estimated 13 crore rupees net.",
+          "Overall cumulative earnings up to day ten stood at an estimated 82 crore rupees net for the domestic market. Gross collections within India reached an estimated 96.8 crore rupees during the same timeframe."
+        ]
+      },
+      {
+        "h": "Occupancy Rate Fluctuations",
+        "p": [
+          "Audience turnout varied across morning, afternoon, and night shows throughout the theatrical deployment. Opening day saw an overall occupancy of 16.17 percent, peaking during evening screenings.",
+          "As word of mouth spread, the engagement peaked notably on specific days. Day ten recorded the highest overall occupancy rate at 35 percent, bolstered by strong afternoon numbers reaching up to 50 percent."
+        ]
+      },
+      {
+        "h": "Commercial Verdict and Regional Totals",
+        "p": [
+          "Based on the financial trajectory and earnings milestones achieved so far, industry assessments have categorized the cinematic release as a super hit. The domestic net collection stands at an estimated 82 crore rupees.",
+          "While overseas and worldwide tallies remain pending, the domestic gross has touched an estimated 96.8 crore rupees. These figures reflect solid audience reception across regions where the feature is currently playing."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Eetha maintains a strong box office performance with estimated domestic net earnings reaching 82 crore rupees by day ten. The film holds a super hit verdict backed by steady occupancy rates and robust weekend turnouts."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha earned 6 crore rupees net on Day 1.",
+      "Eetha earned 9.25 crore rupees net on Day 2.",
+      "Eetha earned 12.25 crore rupees net on Day 3.",
+      "Eetha earned 5.75 crore rupees net on Day 4.",
+      "Eetha earned 6.75 crore rupees net on Day 5.",
+      "Eetha earned 5.75 crore rupees net on Day 6.",
+      "Eetha earned 5.25 crore rupees net on Day 7.",
+      "Week 1 total collection for Eetha was 51 crore rupees.",
+      "Eetha earned 6.5 crore rupees net on Day 8.",
+      "Eetha earned 11.5 crore rupees net on Day 9.",
+      "Eetha earned 13 crore rupees net on Day 10.",
+      "Total India net collection reached 82 crore rupees.",
+      "India gross collection reached 96.8 crore rupees.",
+      "The box office verdict for Eetha is SUPER HIT."
+    ],
+    "entities": {
+      "people": [
+        "Ankur Baruah"
+      ],
+      "titles": [
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Eetha film",
+      "Eetha box office collection",
+      "Eetha Day 11 collection",
+      "Eetha occupancy report"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOGsNUG6M-W1xfZDwkb_Y81f3cnXVZgQyirY4rXEk4x7hquOR4lvGcsc3JQQIWRjiCtANgSp-MFxfawss-W_8HNm7l68GeoZ1iDNzr2ULfj4bE9zAai_6wgZ2cpFY1f-zo4KCZYCWwB5_eNCYEMInYowKSj519hen85a1uejfq5zL18STOYBueREBnZuc/w1600/Eetha-day-11-box-office-collection.jpg",
+        "caption": "Eetha Day 11 Box Office Collection Updates and Early Estimates",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-12-14T01:33:48.589+05:30"
+  },
+  "6ctcey": {
+    "id": "6ctcey",
+    "type": "news",
+    "headline": "Maatrubhumi Day 11 Box Office Collection: Earnings Reach 33 Crore",
+    "dek": "An analysis of the box office performance of Maatrubhumi on its eleventh theatrical day, featuring earnings figures, regional totals, and occupancy data.",
+    "body": [
+      {
+        "h": "Introduction to Maatrubhumi Box Office Run",
+        "p": [
+          "The theatrical journey of the film Maatrubhumi continues to draw tracking attention as industry trackers monitor its daily financial progress. Observers have closely followed the cinematic release since its opening weekend, evaluating how the feature holds up during the weekdays.",
+          "As the feature progresses through its box office cycle, reports provide detailed insights into its theatrical performance across different territories and show timings."
+        ]
+      },
+      {
+        "h": "Day 11 Earnings and Early Estimates",
+        "p": [
+          "Financial figures for the eleventh day of release reflect the ongoing box office trajectory of the feature. Early estimates for this specific date indicate how ticket sales are stabilizing as the title moves further away from its opening weekend.",
+          "Industry trackers compile these numbers from various regional reports to determine the updated cumulative earnings for the theatrical run."
+        ]
+      },
+      {
+        "h": "First Week Financial Summary",
+        "p": [
+          "During its opening week, the film accumulated a notable net total in the domestic market before entering its second week of screenings. The initial seven days established a baseline for the feature's commercial performance.",
+          "Daily figures during that first week fluctuated between opening highs and weekday drops, culminating in a combined domestic net collection of twenty-nine point seven crore rupees by the end of day seven."
+        ]
+      },
+      {
+        "h": "Second Week Progression and Day 10 Figures",
+        "p": [
+          "Entering the second week, the feature recorded collection figures such as zero point seventy-five crore rupees on day eight and one point two crore rupees on day nine. Day ten saw an estimated collection of one point three-five crore rupees.",
+          "These subsequent daily earnings contributed to pushing the overall domestic net total to approximately thirty-three crore rupees by the completion of the tenth day."
+        ]
+      },
+      {
+        "h": "Regional and Worldwide Collection Breakdown",
+        "p": [
+          "In addition to domestic net earnings, the film has generated a domestic gross collection estimated at thirty-eight point nine-five crore rupees. Overseas territories added another seven crore rupees, which translates to approximately zero point seven-five million dollars.",
+          "Combining the domestic gross and overseas numbers brings the worldwide cumulative collection of the feature to an estimated forty-five point nine-five crore rupees."
+        ]
+      },
+      {
+        "h": "Occupancy Trends Across Show Timings",
+        "p": [
+          "Theater occupancy rates for Maatrubhumi varied significantly between morning, afternoon, and night shows across its initial days in cinemas. Opening day registered an overall occupancy of sixteen point five percent, with night shows drawing the highest engagement.",
+          "Subsequent days saw varying attendance patterns, with weekend days generally showing higher overall occupancy compared to mid-week screenings where footfalls decreased."
+        ]
+      },
+      {
+        "h": "Commercial Verdict and Analysis",
+        "p": [
+          "Based on its overall financial performance and budget expectations, industry analysts have declared the theatrical run of the feature a box office disaster.",
+          "Such verdicts rely on the comparison between total earnings and estimated production or distribution investments, highlighting the challenges faced by the title during its exhibition period."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Maatrubhumi reached a total domestic net collection of thirty-three crore rupees by its tenth day, with worldwide earnings touching forty-five point nine-five crore rupees. The feature experienced fluctuating daily occupancies and collections, ultimately receiving a box office disaster verdict based on industry estimates."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi total domestic net collection is 33 crore rupees.",
+      "Maatrubhumi domestic gross is 38.95 crore rupees.",
+      "Maatrubhumi overseas collection is 7 crore rupees or 0.75 million dollars.",
+      "Maatrubhumi worldwide collection is 45.95 crore rupees.",
+      "Week 1 collection for Maatrubhumi was 29.7 crore rupees.",
+      "Day 10 collection for Maatrubhumi was 1.35 crore rupees.",
+      "Maatrubhumi received a box office disaster verdict."
+    ],
+    "entities": {
+      "people": [
+        "Ankur Baruah"
+      ],
+      "titles": [
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Maatrubhumi day 11 collection",
+      "Maatrubhumi occupancy report",
+      "Maatrubhumi total earnings"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgguXfJao_qlvOd7Y6r_NGm0LQbCXOWyXyp4W213iJgGhCtmr7n4NGrhXeF21IANVO7TJwDzXZ1-aqq7oJ0w7u8LMTi1tyOypr7SWcXkZ_bSu46VBtSbfyenc_ODotXUybqnR5e_rMIS-mLeV8kJk3964FMBaFL5TTImltGyMvWJoYpHoSMVUEmpZpCG0U/w1600/Maatrubhumi-day-11-box-office-collection.jpg",
+        "caption": "Maatrubhumi Day 11 Box Office Collection: Earnings Reach 33 Crore",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-12-14T01:28:41.274+05:30"
+  },
+  "1duv86g": {
+    "id": "1duv86g",
+    "type": "news",
+    "headline": "Why Reacher Season 5 Needs a Narrative Reset to Fix the Show's Formula",
+    "dek": "Following a weaker fourth installment, the Prime Video hit series Reacher has a prime opportunity to return its titular hero to his sharp, investigative roots in Season 5.",
+    "body": [
+      {
+        "h": "The Appeal of a Cerebral Detective",
+        "p": [
+          "One of the defining traits that made the Prime Video adaptation resonate with audiences is that the main character is far more than a typical brute force brawler. Rather than relying solely on raw physical power, he has consistently functioned as a brilliant investigator equipped with a remarkably sharp and deductive mind.",
+          "Viewers have witnessed this intelligence in action across earlier chapters, such as when he famously used his wits to outsmart and defeat a much larger opponent named Paulie during Season 3. This intellectual edge distinguishes him from standard action heroes, making his tactical approach to mysteries a primary draw for fans."
+        ]
+      },
+      {
+        "h": "Missteps in the Fourth Chapter",
+        "p": [
+          "Despite adapting one of author Lee Child's most acclaimed books, Gone Tomorrow, the fourth chapter of the show struggled to maintain the high narrative standards set by its predecessors. Many critics and viewers felt that the storytelling fell short, even allowing its related spin-off series, Neagley, to capture more viewer acclaim.",
+          "A major point of criticism was how the narrative drifted away from showcasing the protagonist's analytical prowess. Instead of instantly recognizing inconsistencies and suspicious motives, the main character frequently missed obvious red flags and required external help to piece together basic clues."
+        ]
+      },
+      {
+        "h": "Departing From the Source Material",
+        "p": [
+          "In the original literary version of Gone Tomorrow, the protagonist maintains a deep sense of suspicion from the very first moment he encounters the Hoths. His immediate distrust establishes his vigilance and sharp instincts right out of the gate.",
+          "Conversely, the screen adaptation altered this dynamic significantly. Even though the character later admits to misreading the situation—a detail meant to inject a sense of fallibility and realism—it ultimately created noticeable logic gaps and diminished his investigative authority."
+        ]
+      },
+      {
+        "h": "The Impact of Second-Screen Viewing Habits",
+        "p": [
+          "Broader industry trends may be largely to blame for the creative downturn observed in the recent chapter. Modern streaming television often caters to passive audiences who consume media while simultaneously scrolling through phones or tablets.",
+          "To accommodate this style of viewing, series writers frequently lean toward heavy exposition and hand-holding. In this case, constant repetition of plot points undermined the main character's agency, turning a traditionally proactive investigator into a much more passive participant."
+        ]
+      },
+      {
+        "h": "Looking Forward to Season 5",
+        "p": [
+          "With a fifth chapter officially confirmed by the platform, the production team faces an ideal moment to recalibrate its approach. Fans are hoping for a definitive narrative reset that strips away the passive tropes and brings back the cerebral puzzle-solving that defined the early episodes.",
+          "Getting back to basics means letting the protagonist do the heavy lifting mentally rather than relying on other characters to explain the mystery. Realigning the show with the tone of its source material will be essential for recapturing the magic of the initial seasons."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Following criticisms of its fourth season and the success of the Neagley spin-off, the Prime Video series Reacher is under pressure to reform its storytelling formula for its upcoming fifth chapter. Analysts point to passive streaming viewing habits and a departure from the character's intellectual roots in Gone Tomorrow as key factors that need addressing.",
+          "With a formal confirmation for Season 5 already secured, creators have a clear pathway to return the protagonist to his origins as a sharp detective rather than relying on heavy exposition."
+        ]
+      }
+    ],
+    "facts": [
+      "Reacher Season 5 has been confirmed to return on Prime Video.",
+      "Season 4 adapted Lee Child's book Gone Tomorrow.",
+      "Alan Ritchson plays Reacher.",
+      "Olivier Richters played Paulie in Season 3.",
+      "Agnez Mo and Anggun played the Hoths in Season 4.",
+      "Karen Kwong-Chip portrayed Anna Merrick."
+    ],
+    "entities": {
+      "people": [
+        "Jeffrey Harris",
+        "Lee Child",
+        "Alan Ritchson",
+        "Olivier Richters",
+        "Agnez Mo",
+        "Anggun",
+        "Chris McPherson",
+        "Karen Kwong-Chip"
+      ],
+      "titles": [
+        "Reacher",
+        "Neagley",
+        "Gone Tomorrow",
+        "John Wick",
+        "The Fast and the Furious",
+        "Fast X",
+        "Mission: Impossible",
+        "The Final Reckoning",
+        "Die Hard",
+        "A Good Day to Die Hard"
+      ]
+    },
+    "keywords": [
+      "Reacher Season 5",
+      "Lee Child Gone Tomorrow",
+      "Alan Ritchson Reacher Prime Video",
+      "Neagley spin off series"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/reacher-season-4-trailer-6.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why Reacher Season 5 Needs a Narrative Reset to Fix the Show's Formula",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 20:41:12 GMT"
+  },
+  "1f7a21": {
+    "id": "1f7a21",
+    "type": "news",
+    "headline": "Anushka Sharma Praises Virat Kohli Following Historic Century Against Sri Lanka",
+    "dek": "Actor Anushka Sharma shared a heartfelt message on social media to honor her husband Virat Kohli after he surpassed multiple records held by Sachin Tendulkar during an ODI match.",
+    "body": [
+      {
+        "h": "Historic Sporting Achievement",
+        "p": [
+          "Virat Kohli delivered a remarkable performance during the opening One Day International against Sri Lanka in Visakhapatnam. The star batsman established new milestones by rewriting record books previously dominated by Sachin Tendulkar.",
+          "His stellar innings on Sunday captivated fans worldwide and drew immediate praise from his spouse, prominent Bollywood actor Anushka Sharma, who celebrated the momentous occasion publicly."
+        ]
+      },
+      {
+        "h": "Social Media Celebration",
+        "p": [
+          "Following the remarkable innings, Anushka Sharma took to her official Instagram Stories to express her admiration. She posted a photograph of the cricketer accompanied by a concise yet appreciative caption.",
+          "Her message simply stated that class remains permanent, highlighting her continuous support for her husband's legendary sporting career and his ability to perform at the highest levels."
+        ]
+      },
+      {
+        "h": "Breaking Records on the Field",
+        "p": [
+          "During the match at the ACA-VDCA Cricket Stadium, Kohli accumulated 136 runs from 96 deliveries. He reached his hundred in 83 balls by hitting a maximum.",
+          "This achievement marked his 56th ODI century overall and his 11th against Sri Lanka, strengthening his record for the most ODI hundreds against a single opponent in international cricket."
+        ]
+      },
+      {
+        "h": "Surpassing Sachin Tendulkar",
+        "p": [
+          "The incredible knock pushed Kohli's total List A centuries to 61, allowing him to edge past Sachin Tendulkar's long-standing tally of 60.",
+          "Additionally, he claimed the record for the most international centuries scored on home soil, raising his total within India to 43 and surpassing Tendulkar's previous milestone of 42."
+        ]
+      },
+      {
+        "h": "Milestone Anniversary Context",
+        "p": [
+          "The record-breaking century arrived closely on the heels of another major personal milestone for the celebrity couple. They marked their ninth wedding anniversary just two days prior to the match.",
+          "The pair initially crossed paths in 2013 on the set of a commercial shoot and eventually married in an intimate ceremony held in Tuscany, Italy, on December 11, 2017."
+        ]
+      },
+      {
+        "h": "Family Life and Personal Background",
+        "p": [
+          "Outside of their respective high-profile careers in sport and cinema, the couple shares two children. They welcomed their daughter Vamika in January 2021 and their son Akaay in February 2024.",
+          "The family generally maintains a private lifestyle, keeping their children largely away from public scrutiny while continuously supporting each other through demanding professional schedules."
+        ]
+      },
+      {
+        "h": "Recent Professional Endeavors",
+        "p": [
+          "Anushka Sharma was last seen on the silver screen in Aanand L Rai's Zero, which released in 2018 and also starred Shah Rukh Khan alongside Katrina Kaif.",
+          "She later made a cameo appearance in the 2022 Netflix film Qala, a project produced by her brother Karnesh Ssharma."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Anushka Sharma celebrated Virat Kohli's record-breaking 56th ODI century against Sri Lanka with a supportive social media post. The historic innings allowed Kohli to surpass multiple records previously held by Sachin Tendulkar."
+        ]
+      }
+    ],
+    "facts": [
+      "Published on Dec 13, 2026",
+      "Virat Kohli scored 136 off 96 deliveries against Sri Lanka",
+      "The match took place at the ACA-VDCA Cricket Stadium in Visakhapatnam",
+      "Kohli scored his 56th ODI hundred and 11th against Sri Lanka",
+      "List A century tally moved to 61",
+      "International centuries in India reached 43",
+      "Anushka and Virat married on December 11, 2017, in Tuscany, Italy",
+      "Daughter Vamika born in January 2021",
+      "Son Akaay born in February 2024",
+      "Anushka was last seen in Zero in 2018"
+    ],
+    "entities": {
+      "people": [
+        "Anushka Sharma",
+        "Virat Kohli",
+        "Sachin Tendulkar",
+        "Aanand L Rai",
+        "Shah Rukh Khan",
+        "Katrina Kaif",
+        "Karnesh Ssharma"
+      ],
+      "titles": [
+        "Zero",
+        "Qala"
+      ]
+    },
+    "keywords": [
+      "Virat Kohli century Sri Lanka",
+      "Anushka Sharma Virat Kohli",
+      "Virat Kohli ODI record",
+      "Anushka Sharma Instagram message"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/anushka-sharma-celebrates-virat-kohli-s-record-breaking-century-with-a-sweet1797169278.jpg",
+        "caption": "Anushka Sharma Praises Virat Kohli Following Historic Century Against Sri Lanka",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-13T19:13:07+05:30"
   }
 };

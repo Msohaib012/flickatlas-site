@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-12T18:51:57Z",
-    "run_id": "49012429936",
-    "status": "success",
-    "checked": {
-     "candidates": 282,
-     "detail": "RSS/Atom items across 137 sources; 10 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Tom Cruise 2026 Box Office Report Card: His $180M Gamble Turns Into A Costly Misfire, Leaving His Success Ratio At 0%",
-      "Dia Mirza recalls son’s premature birth after she developed sepsis: ‘Fighting for our lives’",
-      "Upasana Konidela gained financial freedom at 38: ‘Women making candles were more empowered’",
-      "Love Gill reveals why she won’t watch Bigg Boss 20, recalls battling anxiety after eviction",
-      "Vikram Bhatt’s father, veteran cinematographer Pravin Bhatt, dies at 90",
-      "Arjun Kanungo recalls being bedridden for 8 months, gaining 30 kg after injury: ‘I was miserable’",
-      "Before Maatrubhumi, Hollywood films that faced restrictions because of China",
-      "Express at IFFK 2026 | A Duck Tale: When two boys’ craving for a special lunch exposes the cracks in society",
-      "Inside Sai Durgha Tej-Kiran’s wedding: Couple shares first photos, Ram Charan showers love",
-      "Why was Dar-e-Nijaat episode 38 delayed? Fans await Amaan’s fate as finale moves to January 1",
-      "Swanand Kirkire recalls his early struggle days in Mumbai: ‘Theatre gives minimal money’",
-      "We've Reached The Point In The Nicky Hilton Lobster Salad Controversy Where Etiquette Experts Are Weighing In",
-      "Danny Boyle Has One Big Question for Rupert Murdoch About His Influence on the World",
-      "‘Logan’ Meets ‘The Last of Us’ in Mel Gibson’s Latest Streaming Sensation",
-      "8 Greatest Classic American Movies To Watch in the Winter",
-      "6 Classic Adventure Novels That Are 10/10 Masterpieces",
-      "The 10 Greatest TV Dramas of 2026, Ranked",
-      "Indiana Jones Officially Returns Next Spring With a Dark New Adventure",
-      "Alan Ritchson Movie That’s Totally Opposite of Reacher Is About To Leave Netflix",
-      "Prime Video's (Very) Expensive Fantasy Epic Officially Surpasses 2.5 Billion Minutes in Just 3 Weeks"
-     ],
-     "updated": [],
-     "count": 265,
-     "detail": "276 stories, 0 duplicates removed, 6 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-12T19:51:11Z",
     "run_id": "49018583157",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "208 stories, 0 duplicates removed, 79 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-12T20:52:06Z",
-    "run_id": "49024672599",
+    "run_at": "2026-12-13T20:51:55Z",
+    "run_id": "49162152117",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 209,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Salman Khan Addresses The Underwhelming Box Office Journey Of Maatrubhumi",
-      "New Fan-Made Game Pokémon Twilight Introduces Darker Mechanics Inspired by Shin Megami Tensei",
-      "Rupali Ganguly's Anupamaa 'Prank My Foot' Video Sparks Memes and Internet Reactions",
-      "Netflix Unveils Trailer for Olympic Boxing Drama Fight for '84 Starring Jamie Foxx"
+      "Eetha Day 11 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
+      "Maatrubhumi Day 11 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
+      "My Favorite Jesse Eisenberg Movie Is Also My Favorite Noah Baumbach Flick. Here's Why",
+      "'Reacher' Season 5 Is the Perfect Chance to Fix the Show's Formula",
+      "‘The Hunger Games’ Officially Scores Another Box Office Victory Over ‘Harry Potter’",
+      "Idris Elba’s New Sci-Fi Thriller Officially Removed From 617 Theaters After 1 Week",
+      "Goofy Kiwi Sheep-Shearing Comedy Film 'Shearing the Love' Trailer",
+      "Scarlett Johansson's New R-Rated Thriller Officially Exits 700+ Theatres After Box Office Flop",
+      "6 Best Thriller Series to Binge on Paramount+ That Aren’t Taylor Sheridan",
+      "7 Months After Series Finale, Black Clover’s Creator Breaks Silence On Asta’s Official Romantic Future",
+      "Jenna Ortega & Natalie Portman’s New Movie Gets Official Rotten Tomatoes Audience Verdict",
+      "15 Years Later, Marvel Is Officially Resurrecting Its Best Forgotten Universe",
+      "It's Officially The End Of The Walking Dead's 'Rick Grimes Replacement' Era",
+      "KPop Demon Hunters' Original Plan Would've Killed Netflix's Franchise Before It Started",
+      "Best New Sci-Fi Books of 2026, According to Goodreads",
+      "Pokémon Winds & Waves Starter Evolutions Leaked Online",
+      "The Boys Officially Returns & Immediately Replaces Homelander",
+      "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
+      "Bruce Campbell, William Shatner, Rob Lowe and More Remember Lee Majors: “The Man Earned His Stripes”",
+      "What time does ‘The Gilded Age’ come out?"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 182,
+     "detail": "195 stories, 0 duplicates removed, 14 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-13T20:53:16Z",
+    "run_id": "49162152117",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Eetha Day 11 Box Office Collection Updates and Early Estimates",
+      "Maatrubhumi Day 11 Box Office Collection: Earnings Reach 33 Crore",
+      "Why Reacher Season 5 Needs a Narrative Reset to Fix the Show's Formula",
+      "Anushka Sharma Praises Virat Kohli Following Historic Century Against Sri Lanka"
+     ],
+     "updated": [],
+     "count": 9,
+     "detail": "+4 articles, +1 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-12T19:52:02Z",
-    "run_id": "49018583157",
-    "status": "success",
-    "checked": {
-     "candidates": 651,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 649, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,26 +1896,27 @@
      "detail": "now 659, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-12T18:52:57Z",
-    "run_id": "49012429936",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-13T20:53:17Z",
+    "run_id": "49162152117",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 662,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 659, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2296,27 +2279,32 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-13T20:56:04Z",
+    "run_id": "49162152117",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "hm4bga",
+      "7rqee6",
+      "12vc368",
+      "wn4tbp",
+      "vvyhzf"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-12T18:52:52Z",
-    "run_id": "49012429936",
-    "status": "success",
-    "checked": {
-     "candidates": 859,
-     "detail": "721 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 804 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2730,19 +2718,27 @@
      "detail": "+0 new rows, 11 updated rows, 813 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-13T20:56:01Z",
+    "run_id": "49162152117",
+    "status": "success",
+    "checked": {
+     "candidates": 864,
+     "detail": "729 collected staging rows from readers; 282 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 10,
+     "detail": "+0 new rows, 10 updated rows, 814 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -2972,32 +2968,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-12T18:52:56Z",
-    "run_id": "49012429936",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "The Dreamed Adventure Dominates Hainan Island Film Festival as Trine Dyrholm Wins Acting Accolade",
-      "Sai Durgha Tej and Kiran Guttikonda Tie the Knot in Hyderabad",
-      "Mark Wahlberg Shares Update on Status of Uncharted Sequel",
-      "Hanu-Man Sequels Controversy: Hyderabad Court Halts HanuMan 2 Amid Franchise Rights Dispute"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3409,19 +3392,36 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-13T20:56:03Z",
+    "run_id": "49162152117",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Why Reacher Season 5 Needs a Narrative Reset to Fix the Show's Formula",
+      "Eetha Day 11 Box Office Collection Updates and Early Estimates",
+      "Maatrubhumi Day 11 Box Office Collection: Earnings Reach 33 Crore",
+      "Mr Bhaarath Box Office Collection Day 2: Lokesh Kanagaraj's Film Sees 50 Percent Jump, Earns Rs 2.65 Crore",
+      "Complaint Filed Against Actor Prakash Raj Following AILU Meeting Speech and Alleged BJP Worker Altercation",
+      "Why There Is No New Episode of Marshals Tonight on December 13",
+      "The Top Television Episodes of 2026 Ranked by Critics",
+      "Anushka Sharma Praises Virat Kohli Following Historic Century Against Sri Lanka"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3698,50 +3698,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-12T18:52:20Z",
-    "run_id": "49012429936",
-    "status": "success",
-    "checked": {
-     "candidates": 517,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 40,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 44,
-      "pk_movies": 13
-     },
-     "picked": 5,
-     "skipped": 0,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
-    },
-    "changed": {
-     "added": [
-      "Amazing Night (257161)",
-      "Urum (1845628)",
-      "Waiting Hai (335332)",
-      "I Miss You (338938)",
-      "WAR (298852)"
-     ],
-     "updated": [],
-     "count": 5
-    },
-    "reason": null
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4058,31 +4027,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-12T18:52:46Z",
-    "run_id": "49012429936",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 265 still unprocessed; today by category: movies 10/6, tv_dramas 7/4, episodes 2/2, box_office 15/6, celebrities_events 14/5, upcoming_releases 9/4, ott_streaming 8/4, trailers 2/3, awards 5/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "The Dreamed Adventure Dominates Hainan Island Film Festival as Trine Dyrholm Wins Acting Accolade",
-      "Hanu-Man Sequels Controversy: Hyderabad Court Halts HanuMan 2 Amid Franchise Rights Dispute",
-      "Sai Durgha Tej and Kiran Guttikonda Tie the Knot in Hyderabad",
-      "Mark Wahlberg Shares Update on Status of Uncharted Sequel"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4588,19 +4545,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-13T20:53:15Z",
+    "run_id": "49162152117",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 182 still unprocessed; today by category: movies 9/6, tv_dramas 15/4, episodes 1/2, box_office 12/6, celebrities_events 16/5, upcoming_releases 4/4, ott_streaming 12/4, trailers 4/3, awards 1/2, music_ost 2/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Eetha Day 11 Box Office Collection Updates and Early Estimates",
+      "Maatrubhumi Day 11 Box Office Collection: Earnings Reach 33 Crore",
+      "Why Reacher Season 5 Needs a Narrative Reset to Fix the Show's Formula",
+      "Anushka Sharma Praises Virat Kohli Following Historic Century Against Sri Lanka"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4921,24 +4890,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 427,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5283,24 +5247,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 38,
+     "count": 388,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5580,24 +5544,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 81,
+     "count": 46,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5847,19 +5811,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6094,19 +6058,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6393,19 +6357,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6646,19 +6610,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6888,19 +6852,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7159,6 +7123,16 @@
     "category": "Trending News",
     "run_at": "2026-12-13T20:40:47Z",
     "run_id": "49155745755",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7702,21 +7676,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 30,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-12T20:40:48Z",
     "run_id": "49018583157",
     "status": "skipped",
@@ -7953,19 +7912,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-12T18:53:08Z",
-    "run_id": "49012429936",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8195,8 +8154,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-13T20:56:13Z",
+    "run_id": "49162152117",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-13T20:40:47Z"
+ "updated_at": "2026-12-13T20:56:13Z"
 }
