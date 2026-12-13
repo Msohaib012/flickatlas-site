@@ -418615,5 +418615,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 06:19:35 +0000"
+  },
+  "128b93j": {
+    "id": "128b93j",
+    "type": "news",
+    "headline": "Diljit Dosanjh Addresses NOC Controversy During Chandigarh Concert",
+    "dek": "Punjabi singer Diljit Dosanjh finally broke his silence regarding the No Objection Certificate controversy surrounding his recent Chandigarh tour stop.",
+    "body": [
+      {
+        "h": "Addressing the NOC Controversy",
+        "p": [
+          "During his live performance at the Maharaja Yadavindra Singh International Cricket Stadium in Chandigarh, renowned Punjabi singer Diljit Dosanjh took a moment to address the recent No Objection Certificate controversy directly. The event followed weeks of discussions and administrative hurdles regarding final approvals.",
+          "Rather than avoiding the topic, the artist chose to approach the issue with humor while speaking to his audience. He lightly mocked the situation on stage, mentioning the complications he faced just to secure permission to entertain his fans in the region."
+        ]
+      },
+      {
+        "h": "Background of the Chandigarh Tour Stop",
+        "p": [
+          "The journey to the Chandigarh stage was far from straightforward for the performer, who has been traveling across the country for his ongoing tour. Before the concert could be confirmed, local district administration officials raised significant safety concerns and warned organizers that permissions might be revoked entirely.",
+          "Obtaining the final No Objection Certificate proved to be the ultimate hurdle in the clearance process. Authorities scrutinized the event closely, ensuring all local guidelines were met before allowing the massive musical gathering to proceed at the new PCA stadium."
+        ]
+      },
+      {
+        "h": "Official Stance and Restrictions",
+        "p": [
+          "Ahead of the concert, Mohali Deputy Commissioner Aaditya Dachalwal outlined specific conditions regarding the event's content. Officials made it clear that tracks glorifying drugs and weapons would strictly be prohibited from being performed during the show.",
+          "The administration also warned organizers that failure to submit required documents and clearances by the strict deadline would result in the immediate denial of the concert permit. Departmental clearances eventually paved the way for the event to happen."
+        ]
+      },
+      {
+        "h": "Heavy Security and Police Deployment",
+        "p": [
+          "To manage the massive influx of fans arriving for the musical night, extensive security measures were put into place around the stadium. More than 2,000 police personnel were deployed throughout the venue to maintain law and order.",
+          "Mohali Senior Superintendent of Police Varun Sharma confirmed that additional forces from the law and order wing were requisitioned to guarantee adequate safety arrangements for everyone in attendance."
+        ]
+      },
+      {
+        "h": "Broader Support and Industry Stance",
+        "p": [
+          "The recent administrative scrutiny follows similar events where artists have spoken out about restrictions placed on domestic performers. Earlier during his Lucknow tour stop, Diljit voiced support for fellow artist Sunidhi Chauhan regarding double standards in concert regulations.",
+          "He criticized uneven rules, arguing that external artists often perform without facing similar roadblocks, whereas local musicians frequently encounter heavy restrictions and bureaucratic hurdles."
+        ]
+      },
+      {
+        "h": "Overview of the Aura India Tour",
+        "p": [
+          "The massive tour officially commenced in Delhi on October 2, bringing energetic performances to multiple major cities across the nation. Stops along the way included Indore, Ahmedabad, Mumbai, Bengaluru, and Lucknow.",
+          "Following the successful Chandigarh event on December 12, the tour schedule moves toward its grand finale, which is scheduled to take place in Kolkata on December 19."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Diljit Dosanjh addressed the No Objection Certificate controversy on stage during his Chandigarh concert after overcoming various administrative hurdles and safety warnings. With heavy security deployed at the venue, the singer laughed off the clearance issues while continuing his ongoing multi-city tour."
+        ]
+      }
+    ],
+    "facts": [
+      "Diljit Dosanjh performed in Chandigarh on December 12, 2026",
+      "The venue was Maharaja Yadavindra Singh International Cricket Stadium",
+      "Mohali Deputy Commissioner is Aaditya Dachalwal",
+      "More than 2,000 police personnel were deployed for security",
+      "Mohali Senior Superintendent of Police is Varun Sharma",
+      "The Aura India Tour started in Delhi on October 2",
+      "The final concert of the tour will take place on December 19 in Kolkata"
+    ],
+    "entities": {
+      "people": [
+        "Diljit Dosanjh",
+        "Aaditya Dachalwal",
+        "Varun Sharma",
+        "Sunidhi Chauhan"
+      ],
+      "titles": [
+        "Aura India Tour"
+      ]
+    },
+    "keywords": [
+      "Diljit Dosanjh Chandigarh concert",
+      "Diljit Dosanjh NOC controversy",
+      "Aura India Tour dates",
+      "Diljit Dosanjh concert security"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156663382,thumbsize-1333272,width-1280,height-720,resizemode-75/156663382.jpg",
+        "caption": "Diljit Dosanjh Addresses NOC Controversy During Chandigarh Concert",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T07:52:26Z"
+  },
+  "fboo3i": {
+    "id": "fboo3i",
+    "type": "news",
+    "headline": "Why The 8-Episode HBO Thriller Still Deserves Its Masterpiece Status",
+    "dek": "A decade after its original run, HBO's acclaimed eight-part crime drama continues to captivate audiences with its gritty examination of the legal and prison systems.",
+    "body": [
+      {
+        "h": "HBO's Rich History of Prestige Crime Thrillers",
+        "p": [
+          "HBO has long established itself as the premier destination for high-end television, maintaining a reputation built upon prestige series spanning diverse genres. Among these, the network's crime thrillers have consistently captured public attention through dark atmospheres and shocking plot twists.",
+          "From foundational hits like The Sopranos and The Wire to more recent additions such as True Detective, Mare of Easttown, and The Penguin, HBO continues to demonstrate the enduring staying power of the genre."
+        ]
+      },
+      {
+        "h": "The Creative Minds Behind The Night Of",
+        "p": [
+          "Among the network's distinguished lineup of crime dramas, the eight-episode miniseries The Night Of stands out as an exceptional achievement. The project benefited immensely from top-tier talent working behind the scenes during its initial broadcast between July 10, 2016, and August 28, 2016.",
+          "The show was co-created by Richard Price, known for writing Martin Scorsese's The Color of Money and contributing to The Wire, alongside Steven Zaillian, who penned screenplays for Schindler's List and The Irishman."
+        ]
+      },
+      {
+        "h": "A Compelling Premise Driven By Stellar Performances",
+        "p": [
+          "The gripping narrative pairs its prestigious creative pedigree with remarkable on-screen talent, anchored by memorable lead performances. Riz Ahmed stars as Nasir, a college student who finds himself accused of murdering a woman in New York City after blacking out from heavy drinking and drug use.",
+          "John Turturro portrays John Stone, the lawyer tasked with defending Nasir as the young student faces an uncertain future and a daunting murder charge."
+        ]
+      },
+      {
+        "h": "Deconstructing The Flaws In The Judicial System",
+        "p": [
+          "Beyond standard crime fiction, the narrative offers a mature and intense exploration of the legal framework. John Stone imparts a sobering perspective to his client, explaining that trials are rarely about uncovering absolute truth.",
+          "Instead, courtrooms operate as battlegrounds where opposing sides selectively assemble facts to construct winning narratives that suit their specific goals."
+        ]
+      },
+      {
+        "h": "The Brutal Reality Of Rikers Island",
+        "p": [
+          "While awaiting prosecution, Nasir is sent to Rikers Island, where the college environment feels worlds away. Surviving the harsh prison conditions forces the young student to make morally complex choices.",
+          "These survival tactics ultimately transform him into a fundamentally different person, ensuring that the consequences of his incarceration linger regardless of the trial's legal outcome."
+        ]
+      },
+      {
+        "h": "Streaming Accessibility A Decade Later",
+        "p": [
+          "Ten years after its original weekly rollout, modern viewers have the advantage of binging the complete eight-episode arc without interruption. The availability of the series on HBO Max allows new audiences to discover its tightly wound storytelling.",
+          "The production remains celebrated for dialogue-heavy sequences and courtroom drama that generate just as much tension as traditional action blockbusters."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "HBO's acclaimed eight-episode crime thriller The Night Of continues to be recognized for its gripping exploration of the legal and prison systems. Co-created by Richard Price and Steven Zaillian and starring Riz Ahmed and John Turturro, the 2016 miniseries remains an enduring masterpiece available for streaming on HBO Max."
+        ]
+      }
+    ],
+    "facts": [
+      "The Night Of ran for eight episodes between July 10, 2016, and August 28, 2016.",
+      "The series was co-created by Richard Price and Steven Zaillian.",
+      "Riz Ahmed stars as Nasir, and John Turturro stars as John Stone.",
+      "The show streams on HBO Max."
+    ],
+    "entities": {
+      "people": [
+        "Felipe Rangel",
+        "Richard Price",
+        "Martin Scorsese",
+        "Steven Zaillian",
+        "Steven Spielberg",
+        "Kate Winslet",
+        "John Turturro",
+        "Riz Ahmed",
+        "James Marsh",
+        "Xavier Cadeau"
+      ],
+      "titles": [
+        "The Sopranos",
+        "The Wire",
+        "True Detective",
+        "The Penguin",
+        "Mare of Easttown",
+        "The Night Of",
+        "The Color of Money",
+        "The Irishman",
+        "Schindler's List",
+        "Severance",
+        "Digger",
+        "John Wick"
+      ]
+    },
+    "keywords": [
+      "The Night Of HBO series",
+      "Riz Ahmed John Turturro The Night Of",
+      "Richard Price Steven Zaillian show",
+      "HBO crime thriller The Night Of"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/the-night-of-hbo.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why The 8-Episode HBO Thriller Still Deserves Its Masterpiece Status",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 07:30:18 GMT"
+  },
+  "u9efqu": {
+    "id": "u9efqu",
+    "type": "news",
+    "headline": "Kanika Mann Exits Bigg Boss 20 Just Days Ahead of the Grand Finale",
+    "dek": "Kanika Mann's journey on Bigg Boss 20 came to an end during the Weekend Ka Vaar episode, while Qazi Touqeer secured his spot as the season's first finalist.",
+    "body": [
+      {
+        "h": "The Shocking Eviction",
+        "p": [
+          "Kanika Mann has officially exited Bigg Boss 20, bringing a sudden halt to her journey in the reality television house. Her elimination took place during the Weekend Ka Vaar episode, leaving her out of the running just eight days prior to the scheduled grand finale.",
+          "The departure followed her failure to secure victory in the Ticket To Finale race earlier in the week, particularly after losing out during the crucial buzzer round."
+        ]
+      },
+      {
+        "h": "Salman Khan's Intervention",
+        "p": [
+          "Host Salman Khan addressed the housemates during the weekend segment, focusing heavily on Kanika's behavior and tone inside the house. During the episode, the host reprimanded her and asked her to lower her voice while speaking to him.",
+          "The interaction also touched upon her shifted strategy and overall gameplay approach as the competition narrowed down to its final stages."
+        ]
+      },
+      {
+        "h": "Conflicts and House Arguments",
+        "p": [
+          "Prior to her elimination, Kanika was involved in a heated disagreement with Aamrapali Dubey. The dispute centered around differing stances regarding fellow contestants Qazi Touqeer and Love Gill, prompting the host to step in.",
+          "In addition to addressing Kanika, Salman Khan also critiqued Aamrapali Dubey for perceived double standards in her gameplay and interactions within the house."
+        ]
+      },
+      {
+        "h": "Reality Checks for Other Contestants",
+        "p": [
+          "The Weekend Ka Vaar episode brought tough questions and reality checks for other participants as well. Contestant Gullu faced scrutiny from the host, who pointed out that his contributions had not yet left a strong enough impression on the season.",
+          "Similarly, Scout OP received guidance from Salman Khan, who advised him to stay focused on his game and prevent his emotions and anger from clouding his strategic decisions."
+        ]
+      },
+      {
+        "h": "Qazi Touqeer's Early Victory",
+        "p": [
+          "While multiple contestants continue fighting for remaining finalist spots, Qazi Touqeer has already gained a massive advantage. He successfully progressed through the Ticket To Finale rounds to become the very first official finalist of Bigg Boss 20.",
+          "His qualification puts him one step closer to lifting the winner's trophy, while the rest of the housemates must keep battling for their survival in the game."
+        ]
+      },
+      {
+        "h": "Upcoming Schedule and Finale",
+        "p": [
+          "Following the weekend evictions, the host announced that there will be no elimination taking place on December 13, giving the remaining housemates a brief reprieve.",
+          "The countdown to the end of the season continues rapidly, with the highly anticipated Bigg Boss 20 grand finale scheduled for December 20, available for viewers to watch on Colors TV and JioHotstar."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kanika Mann was eliminated from Bigg Boss 20 during Weekend Ka Vaar after losing the Ticket To Finale race, just days before the December 20 grand finale hosted by Salman Khan. Meanwhile, Qazi Touqeer became the season's first finalist, and Salman addressed various housemates regarding their behavior and gameplay."
+        ]
+      }
+    ],
+    "facts": [
+      "Kanika Mann was eliminated from Bigg Boss 20 on December 12, 2026.",
+      "The grand finale of Bigg Boss 20 is scheduled for December 20.",
+      "Qazi Touqeer became the first finalist of the season after clearing the Ticket To Finale rounds on December 11.",
+      "Salman Khan hosts the reality show Bigg Boss 20.",
+      "There will be no elimination on December 13."
+    ],
+    "entities": {
+      "people": [
+        "Kanika Mann",
+        "Qazi Touqeer",
+        "Salman Khan",
+        "Aamrapali Dubey",
+        "Love Gill",
+        "Gullu",
+        "Scout OP",
+        "Arpita Sarkar"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Kanika Mann Bigg Boss 20",
+      "Qazi Touqeer finalist",
+      "Bigg Boss 20 grand finale",
+      "Salman Khan Weekend Ka Vaar"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156661845,thumbsize-236327,width-1280,height-720,resizemode-75/156661845.jpg",
+        "caption": "Kanika Mann Exits Bigg Boss 20 Just Days Ahead of the Grand Finale",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T07:52:26Z"
+  },
+  "1eezs45": {
+    "id": "1eezs45",
+    "type": "news",
+    "headline": "PlayStation Plus Adds Critically Acclaimed Game of the Year Winner for Free in December 2026",
+    "dek": "Sony wraps up the year by bringing a 10/10 Game of the Year winner and multiple other hit titles to the PlayStation Plus Extra library.",
+    "body": [
+      {
+        "h": "Year-End Additions to PlayStation Plus",
+        "p": [
+          "As the year 2026 comes close to its final weeks, the gaming landscape has experienced a remarkable twelve months filled with major titles and critical darlings. Alongside chart-topping juggernauts like Grand Theft Auto VI, players have enjoyed standout releases such as The Legend of Zelda: Ocarina of Time Remake, Resident Evil: Requiem, and Control: Resonant earning major award recognition.",
+          "To conclude the year strongly, Sony has officially unveiled the final batch of video games joining the PlayStation Plus library for December. Subscribers have a fresh selection of eleven titles to explore as they wrap up their gaming sessions for the year."
+        ]
+      },
+      {
+        "h": "Welcoming a Game of the Year Winner",
+        "p": [
+          "Among the newly added titles is a prominent 10/10 game that previously secured the ultimate industry accolade by winning Game of the Year. Subscribers who hold a PlayStation Plus Extra membership can now access and play this celebrated title entirely at no extra cost.",
+          "The game in question is Astro Bot, which originally claimed the prestigious Game of the Year title back in December 2024. In addition to the top honor, it also triumphed in categories for Best Game Direction, Best Action/Adventure Game, and Best Family Game."
+        ]
+      },
+      {
+        "h": "Critical Acclaim and Reviewer Praise",
+        "p": [
+          "Critics and reviewers have historically showered the platformer with immense praise, highlighting its distinct blend of nostalgia and fresh mechanics. Reviewer Jason Hon described the title as a charming platformer filled with exciting surprises and lasting emotional resonance.",
+          "Further commentary noted that future speedrunning tools teased by developer Team Asobi could extend the title's lifespan even further. While some players noted its brief run time, overall sentiment emphasized that any complaints stemmed simply from wanting even more of its top-tier gameplay."
+        ]
+      },
+      {
+        "h": "Origins and Milestone Celebrations",
+        "p": [
+          "Originally launched on the PlayStation 5 in September 2024, the platformer served as a vibrant celebration of the brand's thirtieth anniversary. It quickly surged to popularity on the charts upon its initial debut.",
+          "As the fifth installment within its franchise—following 2020's Astro's Playroom—the adventure centers on the titular character rescuing lost robots, gathering components for the PS5 mothership, and battling the antagonist Space Bully Nebulax."
+        ]
+      },
+      {
+        "h": "Metacritic Legacy and User Reception",
+        "p": [
+          "During its launch window, the game established itself as the highest-rated release of 2024 on Metacritic. It continues to maintain a stellar reputation among players, holding an impressive 8.9 User Score.",
+          "For gamers who initially skipped the release or only recently acquired a PlayStation 5 console, this inclusion offers an ideal chance to experience the acclaimed experience without spending any additional money."
+        ]
+      },
+      {
+        "h": "Accompanying December Lineup Titles",
+        "p": [
+          "The headlining platformer does not arrive alone in the December update, as Sony has bundled several other notable video games into the subscription tier. Members can also dive into titles such as Dynasty Warriors: Origins, LEGO Party, Mass Effect Legendary Edition, and Tales of the Shire: A Lord of the Rings Game.",
+          "This diverse grouping ensures that players with various genre preferences will find something engaging to finish out the gaming calendar."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sony has expanded the PlayStation Plus library for December with eleven new games, headlined by the addition of the 2024 Game of the Year winner Astro Bot for Extra subscribers. The critically acclaimed platformer, originally released in September 2024, is now accessible at no additional cost alongside other titles like Mass Effect Legendary Edition and Dynasty Warriors: Origins."
+        ]
+      }
+    ],
+    "facts": [
+      "December 2024 Game of the Year winner is Astro Bot",
+      "Astro Bot released on PlayStation 5 on September 6, 2024",
+      "Astro Bot holds an 8.9 User Score on Metacritic",
+      "Astro Bot is the fifth entry in the Astro Bot series following 2020's Astro Playground"
+    ],
+    "entities": {
+      "people": [
+        "Angharad Redden",
+        "Jason Hon"
+      ],
+      "titles": [
+        "Cyberpunk 2077",
+        "Grand Theft Auto VI",
+        "The Legend of Zelda: Ocarina of Time Remake",
+        "Resident Evil: Requiem",
+        "Control: Resonant",
+        "Astro Bot",
+        "Astro Playground",
+        "Dynasty Warriors: Origins",
+        "LEGO Party",
+        "Mass Effect Legendary Edition",
+        "Tales of the Shire: A Lord of the Rings Game"
+      ]
+    },
+    "keywords": [
+      "PlayStation Plus December 2026",
+      "Astro Bot PlayStation Plus",
+      "Team Asobi Astro Bot",
+      "PlayStation Plus Extra games"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/playstation-plus-free-march-bonus-download.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "PlayStation Plus Adds Critically Acclaimed Game of the Year Winner for Free in December 2026",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 07:30:18 GMT"
   }
 };
