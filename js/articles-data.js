@@ -418996,5 +418996,355 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 07:30:18 GMT"
+  },
+  "19eqecr": {
+    "id": "19eqecr",
+    "type": "news",
+    "headline": "Fool In Love Episode 20 Finale: Streaming Timings, Dailymotion Details and What to Expect",
+    "dek": "As the Thai BL drama Fool In Love prepares for its final episode, fans in Thailand and India are eager to catch the conclusion of Ing and Yok's romance on iQIYI and Dailymotion.",
+    "body": [
+      {
+        "h": "The Journey to the Finale",
+        "p": [
+          "The Thai BL drama Fool In Love is reaching its conclusion, leaving its dedicated fanbase in both Thailand and India preparing to say goodbye to the series. The show has developed a strong following through its compelling narrative, unexpected plot turns, and the dynamic connection between its lead actors.",
+          "Based on the Chinese web novel My Beloved Fool, the production has captured the attention of viewers seeking emotional depth and romance. As the narrative approaches its final chapter, excitement among the audience has reached its peak."
+        ]
+      },
+      {
+        "h": "Recap of the Previous Episode",
+        "p": [
+          "In the events leading up to the final chapter, characters Ing, played by Bank Artit, and Yok, played by Copter Nuntapong, managed to reunite after navigating a challenging period filled with misunderstandings, heartbreak, and betrayal.",
+          "However, the previous chapter concluded on a tense note with an awkward family introduction. Ing met Yok's parents for the first time in the capacity of a boyfriend, and the situation escalated when Yok's father referred to Ing as the person who had kidnapped his son."
+        ]
+      },
+      {
+        "h": "Teaser Silence and Fan Expectations",
+        "p": [
+          "Keeping fans in intense suspense, the production team chose not to release an official preview for Episode 20. Major plot developments for the finale have been kept tightly under wraps.",
+          "Without an official teaser, followers of the series and readers of the original source material have been left to speculate about how the storyline will resolve. The primary question on viewers' minds is whether Yok's father will ultimately accept the relationship."
+        ]
+      },
+      {
+        "h": "Anticipating the Final Resolution",
+        "p": [
+          "The family meeting is expected to commence with a stern and uncomfortable atmosphere as Yok's father initially shows reluctance to accept the romance. Yet, viewers anticipate a gradual shift in his perspective as he witnesses the sincerity and depth of the couple's feelings.",
+          "Should the television adaptation remain faithful to the original web novel, the narrative could wrap up with a heartwarming, feel-good ending designed to leave the audience smiling."
+        ]
+      },
+      {
+        "h": "Release Timings and Schedule",
+        "p": [
+          "The highly anticipated finale of the series is scheduled to premiere on iQIYI at 8:00 PM ICT for viewers in Thailand. For the audience in India, the final chapter starring Bank Artit and Copter Nuntapong will become available with English subtitles starting at 6:30 PM IST.",
+          "Following the initial broadcast on the primary streaming service, the episode is also expected to find its way onto Dailymotion for alternative viewing, though fans may encounter a brief delay before those uploads appear."
+        ]
+      },
+      {
+        "h": "Where and How to Stream Online",
+        "p": [
+          "Subscribers holding an active iQIYI VIP membership can access the final episode directly through their existing accounts without incurring any extra charges. This provides a straightforward pathway to watch the conclusion as soon as it drops.",
+          "Alternatively, audiences without an iQIYI account can search Dailymotion for free-to-stream uploads featuring English subtitles by entering specific search terms into the platform."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Thai BL drama Fool In Love is airing its final episode, bringing the story of Ing and Yok to a conclusion after a tense previous chapter involving an awkward family introduction. Fans can watch the finale with English subtitles on iQIYI and look for subsequent uploads on Dailymotion."
+        ]
+      }
+    ],
+    "facts": [
+      "Fool In Love is a Thai BL drama based on the Chinese web novel My Beloved Fool.",
+      "The series stars Bank Artit as Ing and Copter Nuntapong as Yok.",
+      "Episode 20 is the final episode of the series.",
+      "The finale premieres on iQIYI at 8:00 PM ICT in Thailand and 6:30 PM IST in India on Sunday, December 13, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Bank Artit",
+        "Copter Nuntapong",
+        "Ing",
+        "Yok"
+      ],
+      "titles": [
+        "Fool In Love",
+        "My Beloved Fool"
+      ]
+    },
+    "keywords": [
+      "Fool In Love Episode 20",
+      "Fool In Love finale Dailymotion",
+      "Bank Artit Copter Nuntapong",
+      "Fool In Love iQIYI timings"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-12t183904-146-29251797080949.jpg",
+        "caption": "Fool In Love Episode 20 Finale: Streaming Timings, Dailymotion Details and What to Expect",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 13:15:11 +0530"
+  },
+  "1c50wfi": {
+    "id": "1c50wfi",
+    "type": "news",
+    "headline": "Lemmy Kilmister's Ashes Find a Permanent Home at Melbourne's Cherry Bar",
+    "dek": "Ten years after opening early for his funeral, Melbourne rock venue Cherry Bar will enshrine a portion of the late Motörhead frontman's ashes as part of the Lemmy Forever initiative.",
+    "body": [
+      {
+        "h": "A Decade of Remembrance",
+        "p": [
+          "A decade following the morning Cherry Bar opened its doors on a Sunday so fans could gather for Lemmy Kilmister's funeral service, the rock venue is preparing to become a permanent resting place for a portion of his remains. The Motörhead frontman's ashes will be officially enshrined at the venue during a special ceremony scheduled for January 9. This date marks exactly ten years to the day since his funeral took place in Los Angeles.",
+          "Band representatives confirmed the arrangement, noting in a public statement that there are no final calls for legends. The ceremony will introduce a miniature replica of the musician's iconic ornamental urn, housed inside a custom display crafted by a local artisan."
+        ]
+      },
+      {
+        "h": "Celebration and Memorabilia",
+        "p": [
+          "The launch event will feature a surprise all-star band alongside dedicated storytelling and jam sessions to honor the late rock icon. Following the unveiling, the permanent installation will remain open for public viewing.",
+          "In addition to the custom urn display, visitors will be able to view a special selection of Kilmister's personal memorabilia, though this collection will only be on display for a limited time."
+        ]
+      },
+      {
+        "h": "A Historic Connection to Melbourne",
+        "p": [
+          "The choice of Cherry Bar as the Australian home for the ashes holds deep historical significance for fans in the region. When the funeral was held at Forest Lawn in Hollywood on January 9, 2016, Cherry Bar was situated on the city's AC/DC Lane.",
+          "At the specific request of Motörhead management, the venue opened its doors at 8:30 a.m. local time so that Australian supporters could bid farewell in real time alongside mourners in the United States. Although the bar has since moved a few blocks away to Little Collins Street, its connection to the band remains unbroken."
+        ]
+      },
+      {
+        "h": "The Lemmy Forever Initiative",
+        "p": [
+          "Melbourne serves as the very first Australian stop for the Lemmy Forever initiative, a global project dedicated to placing portions of Kilmister's ashes in locations that held deep personal importance to him. Similar memorial ceremonies have previously taken place across the United Kingdom, France, Germany, and the United States, creating perpetual gathering places for fans.",
+          "Surviving band members previously placed a portion of the ashes in Germany at Wacken Open Air inside a glass case alongside his boots, hat, bass guitar, and Marshall stack. Another notable ceremony occurred at the U.K. Download Festival, where musician Duff McKagan placed ashes inside a classic fruit machine as a nod to the frontman's famous passions before they moved to Manchester's O2 Apollo."
+        ]
+      },
+      {
+        "h": "Reflecting on a Legacy",
+        "p": [
+          "Lemmy Kilmister passed away on December 28, 2015, following a brief battle with an aggressive form of cancer that he had discovered only two days prior. His loss profoundly impacted the global rock community, leading to ongoing tributes from fans and collaborators alike.",
+          "During his decades with Motörhead, the group achieved significant chart success, including their 2013 studio album Aftershock reaching No. 22 on the Billboard 200. Their final studio release, Bad Magic, arrived just months before his passing in September 2015 and debuted at No. 35."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Melbourne's Cherry Bar is set to enshrine a portion of Lemmy Kilmister's ashes on January 9, exactly ten years after opening early for his funeral. The installation is part of the global Lemmy Forever initiative and will feature a custom display, memorabilia, and a surprise all-star band for the launch event."
+        ]
+      }
+    ],
+    "facts": [
+      "Lemmy Kilmister died on December 28, 2015.",
+      "The enshrinement ceremony at Cherry Bar is scheduled for January 9.",
+      "Cherry Bar was previously located on AC/DC Lane and has since relocated to Little Collins Street.",
+      "Motörhead's album Aftershock peaked at No. 22 on the Billboard 200 in 2013.",
+      "The final studio album Bad Magic debuted at No. 35 in September 2015."
+    ],
+    "entities": {
+      "people": [
+        "Lemmy Kilmister",
+        "Phil Campbell",
+        "Mikkey Dee",
+        "Duff McKagan"
+      ],
+      "titles": [
+        "Motörhead",
+        "Aftershock",
+        "Bad Magic"
+      ]
+    },
+    "keywords": [
+      "Lemmy Kilmister ashes Melbourne",
+      "Cherry Bar Lemmy Forever",
+      "Motörhead news",
+      "Lemmy Kilmister Cherry Bar"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/98341701-e1797145941757.jpg?w=1024",
+        "caption": "Lemmy Kilmister's Ashes Find a Permanent Home at Melbourne's Cherry Bar",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 07:16:50 +0000"
+  },
+  "r94lcm": {
+    "id": "r94lcm",
+    "type": "news",
+    "headline": "Tragic Serbia Factory Blasts Leave Eleven Dead And Nearly Eight Hundred Injured As Sabotage Remains Under Investigation",
+    "dek": "Authorities declare three days of national mourning following a devastating series of explosions at an industrial site near Belgrade, prompting extensive medical interventions and ongoing probes.",
+    "body": [
+      {
+        "h": "Explosions Shake Belgrade Industrial Complex",
+        "p": [
+          "A devastating sequence of explosions at an explosives production plant situated close to the capital city of Belgrade resulted in profound tragedy, claiming multiple lives and causing widespread devastation. Drone imagery captured plumes of thick smoke and intense flames billowing from heavily impacted structures within the industrial zone located in Baric.",
+          "Emergency response mechanisms swung into action immediately following the disaster, as rescue personnel battled intense fire conditions and worked to secure the surrounding area against further hazards."
+        ]
+      },
+      {
+        "h": "Casualties And Medical Impact",
+        "p": [
+          "The catastrophic incident led to a significant loss of life, with the official death toll climbing to eleven individuals by Saturday. Furthermore, the scale of the disaster overwhelmed local healthcare systems as nearly eighteen hundred people sought medical attention for various injuries sustained during the blasts.",
+          "Medical professionals across the region mobilized rapidly to provide urgent care to the immense influx of affected citizens, addressing trauma and injuries resulting from the powerful shockwaves."
+        ]
+      },
+      {
+        "h": "National Mourning And Government Response",
+        "p": [
+          "In the wake of the catastrophe, the government officially declared a three-day period of national mourning commencing on Sunday to honor the victims and support the grieving populace. Authorities simultaneously coordinated relief efforts to assist families who were displaced from their homes due to the severe structural damage caused by the explosions.",
+          "State officials emphasized a commitment to transparency and support, ensuring that all impacted households received necessary aid and temporary shelter during this unprecedented crisis."
+        ]
+      },
+      {
+        "h": "Sabotage Investigation Underway",
+        "p": [
+          "While forensic teams and investigators continue to comb through the wreckage, the precise trigger behind the catastrophic blasts remains undetermined. Acting Defence Minister Bratislav Gasic addressed the ongoing inquiry, stating that authorities have not entirely ruled out the possibility of sabotage.",
+          "Specialized investigators are meticulously analyzing debris and technical logs from the facility to piece together the sequence of events that precipitated the fatal industrial disaster."
+        ]
+      },
+      {
+        "h": "Significance And Global Attention",
+        "p": [
+          "The catastrophic event has drawn international concern regarding industrial safety protocols and the secure handling of hazardous materials within manufacturing complexes. The extensive scale of the injuries and structural destruction underscores the vulnerability of densely populated industrial peripheries near major metropolitan centers.",
+          "Observers and international safety organizations are closely monitoring the developments emerging from the official inquiry in Belgrade."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A series of explosions at an explosives factory near Belgrade resulted in eleven deaths and nearly eighteen hundred injuries, prompting three days of national mourning. Acting Defence Minister Bratislav Gasic has not ruled out sabotage while investigators continue to determine the exact cause of the blasts."
+        ]
+      }
+    ],
+    "facts": [
+      "Eleven people died in the Serbia factory blast.",
+      "Nearly 1,800 people were injured.",
+      "The government announced three days of national mourning.",
+      "Acting Defence Minister Bratislav Gasic has not ruled out sabotage.",
+      "The explosions occurred at a factory in Baric, near Belgrade, Serbia.",
+      "Published date: December 13, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Subhrajit Roy",
+        "Bratislav Gasic"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Serbia factory blast",
+      "Bratislav Gasic",
+      "Belgrade explosion",
+      "Baric factory disaster"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/13/9659-1280-x-720-2026-12-13t073250277.jpg",
+        "caption": "Tragic Serbia Factory Blasts Leave Eleven Dead And Nearly Eight Hundred Injured As Sabotage Remains Under Investigation",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-13T08:51:41Z"
+  },
+  "yq8gyo": {
+    "id": "yq8gyo",
+    "type": "news",
+    "headline": "Sunrise on the Reaping Crosses $500 Million Globally Amid a Post-Holiday Box Office Slowdown",
+    "dek": "The global box office encounters a post-Thanksgiving slump, though Lionsgate's Sunrise on the Reaping manages to achieve a major milestone by crossing the half-billion mark worldwide.",
+    "body": [
+      {
+        "h": "Global Milestone for Sunrise on the Reaping",
+        "p": [
+          "Lionsgate's major release, Sunrise on the Reaping, continues to dominate global charts despite a broader market slowdown following the Thanksgiving holiday period. Studio projections indicate the film will secure the number one spot at the box office for a third consecutive weekend.",
+          "With strong international contributions and steady domestic figures, the feature has officially cleared the $500 million threshold in worldwide ticket sales. IMAX screenings and overseas markets have played a vital role in maintaining this upward trajectory."
+        ]
+      },
+      {
+        "h": "Holiday Hangover Slows Domestic Markets",
+        "p": [
+          "The wider domestic theatrical landscape is experiencing a noticeable post-holiday dip, with overall ticket sales falling significantly compared to previous weekends. Several major studio holds and new entries are facing steep percentage drops as audiences catch their breath.",
+          "While titles like Universal's Violent Night 2 and Searchlight's Behemoth! entered the conversation with varying degrees of success, the overarching box office figures reflect a transitional period before the upcoming Christmas releases."
+        ]
+      },
+      {
+        "h": "Sequels and Family Features Navigate Holds",
+        "p": [
+          "Universal's comedy sequel Focker In-Law is experiencing a sharp decline domestically after heavy holiday viewing, though international markets continue to provide steady support. Meanwhile, Disney's animated release Hexed is seeing steep drops on its second weekend, matching historical patterns for holiday family fare.",
+          "Universal's holiday action sequel Violent Night 2 is skewing toward an older demographic compared to its predecessor. Despite softer audience recommendations and a B+ CinemaScore, the film is maintaining a noticeable presence in theaters."
+        ]
+      },
+      {
+        "h": "Milestones for Spider-Man and Ramayana",
+        "p": [
+          "Sony's extended cut of Spider-Man: Brand New Day continues its historic run, pushing its monumental domestic total higher while contributing to a massive global cumulative sum that places it high on all-time charts.",
+          "In international milestones, Sony's Ramayana: Rise of a Legend continues to pull substantial numbers, particularly within its home market in India, cementing its status among the highest-grossing Indian features of all time."
+        ]
+      },
+      {
+        "h": "Limited Releases and Awards Contenders",
+        "p": [
+          "Searchlight's adult drama Behemoth! is looking toward upcoming awards season recognition, backed by strong critical notices and multiple Critics Choice nominations despite a modest opening weekend. Specialized releases are also finding dedicated audiences.",
+          "Projects such as Cameron Winter at Carnegie Hall are driving impressive per-theater averages through limited 35mm tour screenings, while MUBI's Minotaur enjoys fresh acclaim following recognition from the National Board of Review."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The global box office experienced a post-Thanksgiving slowdown, though Lionsgate's Sunrise on the Reaping surpassed $500 million worldwide. Meanwhile, holdovers and new releases navigated steep drops across domestic and international theaters."
+        ]
+      }
+    ],
+    "facts": [
+      "Sunrise on the Reaping passes $500 million worldwide.",
+      "Sunrise on the Reaping wins for a third straight weekend with $21.75 million domestically.",
+      "Spider-Man: Brand New Day reaches $2.641 billion worldwide.",
+      "Ramayana: Rise of a Legend earns $137.6 million from India.",
+      "Behemoth! opens with $2.7 million."
+    ],
+    "entities": {
+      "people": [
+        "Bruce Nash",
+        "Jane Elliott"
+      ],
+      "titles": [
+        "Sunrise on the Reaping",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Violent Night 2",
+        "Behemoth!",
+        "Mockingjay—Part 2",
+        "Focker In-Law",
+        "Violent Night",
+        "Hexed",
+        "Moana 2",
+        "Spider-Man: Brand New Day",
+        "Ebenezer",
+        "The Cat in the Hat",
+        "The Further Mis-Adventures of Cliff Booth",
+        "Club Kid",
+        "Elsinore",
+        "November 1963",
+        "Wildwood",
+        "Ramayana: Rise of a Legend",
+        "Cameron Winter at Carnegie Hall",
+        "Minotaur",
+        "Jane Elliott Against the World",
+        "The Friend's House Is Here",
+        "Five Nights at Freddy's 2"
+      ]
+    },
+    "keywords": [
+      "Sunrise on the Reaping box office",
+      "Spider-Man Brand New Day global total",
+      "Ramayana Rise of a Legend collection",
+      "Violent Night 2 weekend projection"
+    ],
+    "images": [
+      {
+        "url": "https://media.the-numbers.com/images/movie-stills/Hunger-Games-The-Sunrise-on-the-Reaping-(2026)-4-News.jpg",
+        "caption": "Sunrise on the Reaping Crosses $500 Million Globally Amid a Post-Holiday Box Office Slowdown",
+        "source": "The Numbers"
+      }
+    ],
+    "published": "2026-12-13T08:51:41Z"
   }
 };

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-12T07:51:35Z",
-    "run_id": "48949076839",
-    "status": "success",
-    "checked": {
-     "candidates": 269,
-     "detail": "RSS/Atom items across 137 sources; 9 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Poonam Pandey Vs KRK: Actress Files FIR Against Kamaal R Khan? What Is The Controversy All About?",
-      "MTV Roadies 21 Episode 18 Dailymotion: Who Got Eliminated? Raghu Ram Adds Twist, Abhishek Vs Baseer",
-      "Dar E Nijaat Episode 38 Release Time Today: When Will New Epi Premiere On YouTube In India? Where To Watch?",
-      "Not Yours Episode 12 (Finale) Timings: Will P'Eng, Paobei, Milan & Pong EXPOSE The Child Trafficking Racket?",
-      "Zero AD: The Birth Of Christ North America Box Office: Set To Dethrone The Hunger Games: Sunrise On The Reaping & Claim The #1 Spot",
-      "Love And War Box Office: Can It Dethrone Shah Rukh Khan’s Pathaan To Score Highest Collection On Republic Day?",
-      "Alias Rukmini Worldwide Box Office: Doubles Nithiin’s Previous Film’s Earnings, But Is Still Far From A Hit",
-      "Box Office: Pushpa 2 To Remain #1 Opener Of December In India Despite Avengers: Doomsday’s Madness!",
-      "The Hunger Games: Sunrise On The Reaping North America Box Office: Set To Beat Mockingjay – Part 2 This Weekend, Eyes Another Franchise Milestone!",
-      "Eetha vs Maatrubhumi Box Office: Shraddha Kapoor Starrer Earns Over Eight Times More Than Salman Khan's Film on Second Friday",
-      "Shashi Tharoor says he may watch 'Ramayana: Part 1' during Christmas week",
-      "Quentin Tarantino says new actors lack old-school masculinity: 'Bring something from...'",
-      "Rishab Shetty urges filmmakers to tell stories rooted in Indian culture",
-      "Jimmy Shergill says Hirani said NO to 'Munna Bhai 3' in front of him: 'There is no confirmation'",
-      "Nidhhi Agerwal to make Malayalam debut",
-      "Kamal Haasan calls Rajinikanth 'a superhuman' in his birthday tribute",
-      "‘God of War’: Jr NTR and Trivikram’s film to begin shooting in July 2027",
-      "'Doomsday' crosses Rs 175 cr; eyes 'Dhurandhar' day 1 record",
-      "Shraddha reveals Salman called to APOLOGISE over the 'Eetha' and 'Maatrubhumi' clash",
-      "Anupam Kher on winning an international honour for 'Calorie'"
-     ],
-     "updated": [],
-     "count": 251,
-     "detail": "260 stories, 0 duplicates removed, 9 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-12T08:51:44Z",
     "run_id": "48954415771",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "201 stories, 2 duplicates removed, 7 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-12T08:52:21Z",
-    "run_id": "48954415771",
+    "run_at": "2026-12-13T08:51:06Z",
+    "run_id": "49089272079",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 188,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Akshay Kumar to Portray Jim Corbett-Inspired Hunter in Priyadarshan's 99th Directorial Venture",
-      "Amandaland Christmas Special Trailer Teases High Society Chaos and Romance for Amanda",
-      "Rajinikanth Unveils Striking Blood-Soaked Doctor Look in New 'Dharman' Poster for 76th Birthday",
-      "Game Of Thrones: Legends Officially Releases House Of The Dragon Content"
+      "Fool In Love Episode 20 Dailymotion Release Time TODAY: Will Ing-Yok's Romance Follow Novel's Original Ending?",
+      "Alias Rukmini Box Office Day 9: Nithiin’s Film Recovers Less Than 30% Of Its Budget, Headed For A Flop",
+      "Christmas Carol Ending Explained: Who Really Killed Joo Wol-woo?",
+      "Eternal Return Ending Explained: Does Cass Travel Back In Time To Save Julian?",
+      "The Odyssey Re-Release North America Box Office: Christopher Nolan’s Epic Makes A Strong Comeback Across 1,607 Theatres",
+      "'Mayan Chapter 2' announced as first part earns Rs 2.40 Cr",
+      "Mohit Raina's cryptic response to rumours of playing Lord Shiva in Ramayana Part 2 has fans intrigued",
+      "‘They eat into India’: Netizens feel Guru Randhwa ‘cooked’ Diljit Dosanjh at his concert",
+      "Adoor Gopalakrishnan calls IFFK delegates ‘street crowd’ over applause for Mammootty",
+      "Leo Thaddeus’ Chevittorma competes with Padayaatra at IFFK 2026: The story behind his pivot",
+      "Angelina Jolie attends Time100 Next India Gala with Nayanthara, Alia Bhatt, Aryan Khan. Watch",
+      "Why the screening of Mammootty’s Padayaatra was stalled for nearly an hour at IFFK",
+      "Padayaatra movie review: Mammootty is unimpressive in Adoor Gopalakrishnan’s weakest film yet",
+      "HBO’s 9-Part Crime Thriller With 94% Rotten Tomatoes Score Masterfully Reinvents The Heist Genre",
+      "Syfy's One-Of-A-Kind Space Series Is 61 Episodes Of Genre-Bending Perfection",
+      "The Goonies: Under The Goondocks Is The Next Chapter Fans Have Been Waiting For",
+      "Americans show solidarity with Muslims as Milwaukee mosque shooting, rising threats compound fears",
+      "West Indies women beat Pakistan by three wickets to clinch T20I series 2-1",
+      "On G20 sidelines, Trump and Xi to seek stability ahead of rockier 2027",
+      "SMOKERS’ CORNER: CONTRADICTIONS AS IDEOLOGY"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 179,
+     "detail": "188 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-13T08:51:42Z",
+    "run_id": "49089272079",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Fool In Love Episode 20 Finale: Streaming Timings, Dailymotion Details and What to Expect",
+      "Lemmy Kilmister's Ashes Find a Permanent Home at Melbourne's Cherry Bar",
+      "Tragic Serbia Factory Blasts Leave Eleven Dead And Nearly Eight Hundred Injured As Sabotage Remains Under Investigation",
+      "Sunrise on the Reaping Crosses $500 Million Globally Amid a Post-Holiday Box Office Slowdown"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-12T10:51:59Z",
-    "run_id": "48965308331",
-    "status": "success",
-    "checked": {
-     "candidates": 650,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 648, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,33 +1901,27 @@
      "detail": "now 655, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-13T08:51:43Z",
+    "run_id": "49089272079",
+    "status": "success",
+    "checked": {
+     "candidates": 658,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 655, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-12T07:57:24Z",
-    "run_id": "48949076839",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "15zyj89",
-      "w3v4uw",
-      "1rnoz4s",
-      "1r64c06",
-      "140c7lg",
-      "zep175"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2341,27 +2317,33 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-13T08:54:59Z",
+    "run_id": "49089272079",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "mm1ss2",
+      "hawupj",
+      "11punmn",
+      "fk7few",
+      "fsiv4g",
+      "16xzdsw"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-12T07:57:21Z",
-    "run_id": "48949076839",
-    "status": "success",
-    "checked": {
-     "candidates": 858,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 802 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2775,19 +2757,27 @@
      "detail": "+0 new rows, 10 updated rows, 805 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-13T08:54:56Z",
+    "run_id": "49089272079",
+    "status": "success",
+    "checked": {
+     "candidates": 863,
+     "detail": "729 collected staging rows from readers; 282 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 33,
+     "detail": "+8 new rows, 25 updated rows, 790 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3017,32 +3007,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-12T07:57:23Z",
-    "run_id": "48949076839",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Poonam Pandey Files FIR Against Kamaal R Khan Following Derogatory Video Remarks",
-      "Paul Rudd's 8-Part Sci-Fi Masterpiece Is The Perfect One-Night Weekend Binge",
-      "Megan Fox and Michele Morrone Unite in Teaser for Short Film Odium et Amor",
-      "Apple TV's Kaiju Series Sets a New Standard for Small-Screen Sci-Fi"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3510,19 +3487,36 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-13T08:54:57Z",
+    "run_id": "49089272079",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Sunrise on the Reaping Crosses $500 Million Globally Amid a Post-Holiday Box Office Slowdown",
+      "Fool In Love Episode 20 Finale: Streaming Timings, Dailymotion Details and What to Expect",
+      "Lemmy Kilmister's Ashes Find a Permanent Home at Melbourne's Cherry Bar",
+      "Tragic Serbia Factory Blasts Leave Eleven Dead And Nearly Eight Hundred Injured As Sabotage Remains Under Investigation",
+      "Diljit Dosanjh Addresses NOC Controversy During Chandigarh Concert",
+      "Kanika Mann Exits Bigg Boss 20 Just Days Ahead of the Grand Finale",
+      "Why The 8-Episode HBO Thriller Still Deserves Its Masterpiece Status",
+      "PlayStation Plus Adds Critically Acclaimed Game of the Year Winner for Free in December 2026"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3794,19 +3788,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4113,31 +4107,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-12T07:51:56Z",
-    "run_id": "48949076839",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 251 still unprocessed; today by category: movies 5/6, tv_dramas 4/4, episodes 0/2, box_office 7/6, celebrities_events 9/5, upcoming_releases 1/4, ott_streaming 2/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Poonam Pandey Files FIR Against Kamaal R Khan Following Derogatory Video Remarks",
-      "Paul Rudd's 8-Part Sci-Fi Masterpiece Is The Perfect One-Night Weekend Binge",
-      "Megan Fox and Michele Morrone Unite in Teaser for Short Film Odium et Amor",
-      "Apple TV's Kaiju Series Sets a New Standard for Small-Screen Sci-Fi"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4643,26 +4625,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-13T08:51:41Z",
+    "run_id": "49089272079",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 179 still unprocessed; today by category: movies 6/6, tv_dramas 5/4, episodes 1/2, box_office 7/6, celebrities_events 10/5, upcoming_releases 0/4, ott_streaming 4/4, trailers 0/3, awards 0/2, music_ost 2/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Fool In Love Episode 20 Finale: Streaming Timings, Dailymotion Details and What to Expect",
+      "Lemmy Kilmister's Ashes Find a Permanent Home at Melbourne's Cherry Bar",
+      "Tragic Serbia Factory Blasts Leave Eleven Dead And Nearly Eight Hundred Injured As Sabotage Remains Under Investigation",
+      "Sunrise on the Reaping Crosses $500 Million Globally Amid a Post-Holiday Box Office Slowdown"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-12T07:53:13Z",
-    "run_id": "48949076839",
-    "status": "success",
-    "checked": {
-     "candidates": 77,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4976,24 +4963,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 416,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5338,24 +5320,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 21,
+     "count": 350,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5665,19 +5647,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 26,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5927,19 +5914,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6174,19 +6161,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6473,19 +6460,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6726,19 +6713,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6968,19 +6955,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7239,6 +7226,16 @@
     "category": "Trending News",
     "run_at": "2026-12-13T08:40:48Z",
     "run_id": "49083888059",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7782,16 +7779,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-12T09:00:06Z",
     "run_id": "48954415771",
     "status": "skipped",
@@ -8028,19 +8015,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-12T07:57:33Z",
-    "run_id": "48949076839",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8270,8 +8257,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-13T08:55:08Z",
+    "run_id": "49089272079",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-13T08:40:48Z"
+ "updated_at": "2026-12-13T08:55:08Z"
 }
