@@ -1,6 +1,6 @@
 {
  "bucket": "53",
- "count": 62,
+ "count": 63,
  "titles": {
   "movie:1008953": {
    "backdrop_path": "/1XmbgjIpqpdnSBaEzN0YaaaZObd.jpg",
@@ -2411,6 +2411,211 @@
    "type": "movie",
    "vote_average": 7.525,
    "vote_count": 929
+  },
+  "movie:25053": {
+   "backdrop_path": "/jKSW2xryZoR2yVYbHubkd1z5wgF.jpg",
+   "budget": 125000,
+   "cast": [
+    {
+     "c": "Nozomi",
+     "n": "Bae Doona"
+    },
+    {
+     "c": "Junichi",
+     "n": "Arata Iura"
+    },
+    {
+     "c": "Hideo",
+     "n": "Itsuji Itao"
+    },
+    {
+     "c": "Sonoda",
+     "n": "Joe Odagiri"
+    },
+    {
+     "c": "Chiyoko",
+     "n": "Sumiko Fuji"
+    },
+    {
+     "c": "Keiichi",
+     "n": "Masaya Takahashi"
+    },
+    {
+     "c": "Receptionist Yoshiko",
+     "n": "Kimiko Yo"
+    },
+    {
+     "c": "Video Shop Owner",
+     "n": "Ryo Iwamatsu"
+    },
+    {
+     "c": "Shinji",
+     "n": "Tomomi Maruyama"
+    },
+    {
+     "c": "Moe",
+     "n": "Miu Naraki"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Hirokazu Kore-eda"
+   ],
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ],
+   "id": 25053,
+   "industry": "world",
+   "origin_country": [
+    "JP"
+   ],
+   "original_language": "ja",
+   "overview": "A life-size, inflatable sex doll suddenly comes to life one day. Without her owner knowing, she goes for a walk around town and falls in love with Junichi. She starts to date Junichi and gets a job at the same store where he works. Everything seems to be going perfectly for her until something unexpected happens.",
+   "popularity": 2.4133,
+   "poster_path": "/kLTNYdKFkH5kANF8QnVvLZNeWeN.jpg",
+   "production_countries": [
+    "JP"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Night Flight Plus"
+    },
+    {
+     "name": "OVID"
+    },
+    {
+     "name": "Eternal Family"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    },
+    {
+     "name": "BFI Player"
+    },
+    {
+     "name": "BFI Player Amazon Channel"
+    },
+    {
+     "name": "BFI Player Apple TV Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+     "name": "Amazon Prime Video",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/acUxuVlP96MVPbUdxdGu0pUHTht.png",
+     "name": "Night Flight Plus",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/g4C5BqC8EC0xcBY57C4Mnm5Ht8k.png",
+     "name": "OVID",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/2IHcGZUPqxy4HhWWN57AGEIKcCW.png",
+     "name": "Eternal Family",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+     "name": "Amazon Prime Video with Ads",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-14",
+   "release_date": "2009-09-26",
+   "revenue": 1208769,
+   "runtime": 116,
+   "source": "catalogue",
+   "spoken_languages": [
+    "ja"
+   ],
+   "status": "Released",
+   "tagline": "A very \"human\" story.",
+   "title": "Air Doll",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.9,
+   "vote_count": 300
   },
   "movie:25853": {
    "backdrop_path": "/bypraAsU9NdFm3HXWYLBKPlipke.jpg",

@@ -1,6 +1,6 @@
 {
  "bucket": "62",
- "count": 81,
+ "count": 82,
  "titles": {
   "movie:1000862": {
    "backdrop_path": "/1SO3YnpeZB4kSBpv4IgT88dBiE8.jpg",
@@ -1830,6 +1830,116 @@
    "type": "movie",
    "vote_average": 6.016,
    "vote_count": 32
+  },
+  "movie:1218762": {
+   "backdrop_path": "/x8gV0MUZVWkikNZElaBk13vW5f4.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Sophia",
+     "n": "Olivia Holt"
+    },
+    {
+     "c": "Nick",
+     "n": "Connor Swindells"
+    },
+    {
+     "c": "Cynthia Sterling",
+     "n": "Lucy Punch"
+    },
+    {
+     "c": "Maxwell Sterling",
+     "n": "Peter Serafinowicz"
+    },
+    {
+     "c": "Rita",
+     "n": "Natasha Joseph"
+    },
+    {
+     "c": "Brianna",
+     "n": "Poppy Drayton"
+    },
+    {
+     "c": "Ralph",
+     "n": "Michael Salami"
+    },
+    {
+     "c": "Ali Zafar",
+     "n": "Belal Sabir"
+    },
+    {
+     "c": "Lulu",
+     "n": "Jess Lloyd-Jones"
+    },
+    {
+     "c": "Lori",
+     "n": "Mariah Louca"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "U/A 13+",
+   "date_kind": "release",
+   "director": [
+    "Michael Fimognari"
+   ],
+   "genres": [
+    "Romance",
+    "Crime",
+    "Comedy"
+   ],
+   "id": 1218762,
+   "industry": "world",
+   "origin_country": [
+    "GB",
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Two down-on-their-luck hourly workers team up to rob a posh London department store on Christmas Eve. Will they steal each other's hearts along the way?",
+   "popularity": 4.6227,
+   "poster_path": "/rVOQF2Ucekug1B80A9crVx7Jn90.jpg",
+   "production_countries": [
+    "US",
+    "GB"
+   ],
+   "providers": [
+    {
+     "name": "Netflix"
+    },
+    {
+     "name": "Netflix Standard with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+     "name": "Netflix",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-14",
+   "release_date": "2025-11-25",
+   "revenue": 0,
+   "runtime": 96,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "'Tis the season to give. And take.",
+   "title": "Jingle Bell Heist",
+   "trailer": {
+    "key": "AAEzB2LzFfM",
+    "name": "Official Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.053,
+   "vote_count": 300
   },
   "movie:12662": {
    "backdrop_path": "/ysMyMqg1HCMjltGbEoptzrheZy4.jpg",
