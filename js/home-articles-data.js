@@ -65,6 +65,156 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 14 Dec 2026 18:07:37 +0200"
   },
+  "sv4fw0": {
+    "id": "sv4fw0",
+    "type": "news",
+    "headline": "Delnaaz Irani Highlights Evolving Roles for Older Women in Television",
+    "dek": "Actress Delnaaz Irani discusses the transformation of the entertainment industry, the rising visibility of female leads over 45, the importance of actively seeking work, and her inspiring personal journey spanning over thirty years.",
+    "entities": {
+      "people": [
+        "Delnaaz Irani"
+      ],
+      "titles": [
+        "Yes Boss",
+        "Kabhi Kabhie Ittefaq Sey",
+        "Mannat",
+        "Kal Ho Naa Ho",
+        "Bhoothnath",
+        "The Archies",
+        "Chumbak",
+        "Anupamaa"
+      ]
+    },
+    "keywords": [
+      "Delnaaz Irani",
+      "Delnaaz Irani television",
+      "Anupamaa television show",
+      "Delnaaz Irani career interview"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/delnaaziranid1-68081797253767.jpg",
+        "caption": "Delnaaz Irani Highlights Evolving Roles for Older Women in Television",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 18:41:20 +0530"
+  },
+  "7o5ywi": {
+    "id": "7o5ywi",
+    "type": "news",
+    "headline": "Inside Nick Reiner's Life Behind Bars on the First Anniversary of Parents Rob and Michele's Slayings",
+    "dek": "One year after the tragic murders of legendary filmmaker Rob Reiner and his wife Michele, their son Nick marks the grim anniversary incarcerated without bail at the Twin Towers Correctional Facility.",
+    "entities": {
+      "people": [
+        "Nick Reiner",
+        "Rob Reiner",
+        "Michele Reiner",
+        "Romy Reiner",
+        "Jake Reiner",
+        "Nathan Hochman",
+        "Kimberly Greene",
+        "Jodi Pais Montgomery",
+        "Penny Marshall",
+        "Tracy Reiner"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Nick Reiner",
+      "Rob Reiner",
+      "Michele Reiner",
+      "Twin Towers Correctional Facility",
+      "Romy Reiner"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/151546079.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Inside Nick Reiner's Life Behind Bars on the First Anniversary of Parents Rob and Michele's Slayings",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 08:02:00 -0500"
+  },
+  "h3ffas": {
+    "id": "h3ffas",
+    "type": "news",
+    "headline": "The 2026 Martial Arts Epic The Furious Lands on Free Streaming",
+    "dek": "Kenji Tanigaki's acclaimed action film, starring Xie Miao and Joe Taslim, brings classic Hong Kong fight choreography to the streaming platform Philo without requiring any additional purchase fees.",
+    "entities": {
+      "people": [
+        "George Bate",
+        "Kenji Tanigaki",
+        "Xie Miao",
+        "Joe Taslim",
+        "Brian Le",
+        "Wang Wei",
+        "Navin",
+        "Mak Tin-Shu",
+        "Shum Kwan-sin",
+        "Frank Hui",
+        "Lei Zhilong"
+      ],
+      "titles": [
+        "The Furious",
+        "John Wick",
+        "Mission: Impossible - Fallout",
+        "Mad Max: Fury Road",
+        "Furious 7"
+      ]
+    },
+    "keywords": [
+      "The Furious film",
+      "Kenji Tanigaki",
+      "Xie Miao",
+      "Joe Taslim",
+      "Philo streaming"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/xie-miao-s-wang-wei-and-joe-taslim-s-navin-holding-a-palette-as-an-enemy-kicks-against-it-in-the-furiuos.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The 2026 Martial Arts Epic The Furious Lands on Free Streaming",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 13:00:19 GMT"
+  },
+  "1e6c2sp": {
+    "id": "1e6c2sp",
+    "type": "news",
+    "headline": "Chitrangda Singh Opens Up on Maatrubhumi Box Office Struggles and Audience Expectations",
+    "dek": "Actress Chitrangda Singh addresses the underperformance of Maatrubhumi: May War Rest In Peace, noting that viewers looked for traditional Salman Khan-style entertainment in a serious war drama.",
+    "entities": {
+      "people": [
+        "Chitrangda Singh",
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Ankur Bhatia",
+        "Zeyn Shaw",
+        "Yashpal Sharma",
+        "Shraddha Kapoor"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest In Peace",
+        "Eetha",
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Chitrangda Singh Maatrubhumi",
+      "Salman Khan Maatrubhumi box office",
+      "Maatrubhumi collection 33.40 crore"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136728961,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Chitrangda Singh Opens Up on Maatrubhumi Box Office Struggles and Audience Expectations",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T18:17:29+05:30"
+  },
   "spimq3": {
     "id": "spimq3",
     "type": "news",
@@ -4900,145 +5050,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 13 Dec 2026 07:16:50 +0000"
   },
-  "5acakc": {
-    "id": "5acakc",
-    "type": "news",
-    "headline": "Brian Thompson’s Family Shares Pain of Grieving While Public Celebrated His Murder",
-    "dek": "Newly released court filings reveal heartbreaking victim impact statements from the family of slain UnitedHealthcare CEO Brian Thompson, detailing the agony of mourning in the public eye.",
-    "entities": {
-      "people": [
-        "Brian Thompson",
-        "Luigi Mangione",
-        "Margaret Garnett",
-        "Paulette Thompson",
-        "Kelly Thompson",
-        "Lorena O'Neil"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Brian Thompson family statements",
-      "Luigi Mangione sentencing life imprisonment",
-      "Paulette Thompson court letter",
-      "UnitedHealthcare CEO murder case"
-    ],
-    "images": [
-      {
-        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2190601209.jpg?w=1600&#038;h=900&#038;crop=1",
-        "caption": "Brian Thompson’s Family Shares Pain of Grieving While Public Celebrated His Murder",
-        "source": "Rolling Stone"
-      }
-    ],
-    "published": "2026-12-13T06:53:52Z"
-  },
-  "1gywcaq": {
-    "id": "1gywcaq",
-    "type": "news",
-    "headline": "Bigg Boss Malayalam Season 8 Grand Finale Set for December 13, 2026",
-    "dek": "The eighth edition of the popular Malayalam reality show concludes with its final five contestants competing for the winning title under the hosting of Mohanlal.",
-    "entities": {
-      "people": [
-        "Mohanlal",
-        "Shijin",
-        "Azif",
-        "Neha",
-        "Sreeraj",
-        "Noby"
-      ],
-      "titles": [
-        "Bigg Boss Malayalam Season 8",
-        "Bigg Boss Agnipareeksha"
-      ]
-    },
-    "keywords": [
-      "Bigg Boss Malayalam Season 8",
-      "Mohanlal",
-      "Bigg Boss Malayalam grand finale",
-      "JioHotstar"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/biggbossmalayalam8-76061797143984.jpg",
-        "caption": "Bigg Boss Malayalam Season 8 Grand Finale Set for December 13, 2026",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 12:14:34 +0530"
-  },
-  "taoeyx": {
-    "id": "taoeyx",
-    "type": "news",
-    "headline": "Cast of Oh! My Guard Bids Emotional Farewell Ahead of Series Finale",
-    "dek": "Leading actors Jung Yong Hwa and Hong Seung Hee share their final thoughts, gratitude, and cherished memories as the romance series concludes its broadcast run.",
-    "entities": {
-      "people": [
-        "Jung Yong Hwa",
-        "Hong Seung Hee"
-      ],
-      "titles": [
-        "Oh! My Guard",
-        "Sell Your Haunted House",
-        "The Moon"
-      ]
-    },
-    "keywords": [
-      "Oh! My Guard",
-      "Jung Yong Hwa",
-      "Hong Seung Hee",
-      "Oh! My Guard finale",
-      "Uhm Tae Bong"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/12/13151724/Oh-My-Guard-3.jpg",
-        "caption": "Cast of Oh! My Guard Bids Emotional Farewell Ahead of Series Finale",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 06:19:35 +0000"
-  },
-  "hm4bga": {
-    "id": "hm4bga",
-    "type": "news",
-    "headline": "Avengers: Doomsday Smashes Indian Box Office Records With Historic Day 1 Advance Booking",
-    "dek": "Marvel Studios’ upcoming blockbuster Avengers: Doomsday has rewritten Indian box office history by securing the largest Hollywood opening pre-sales of all time, several days ahead of its official release.",
-    "entities": {
-      "people": [
-        "Anthony Russo",
-        "Joe Russo",
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Tom Holland"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Spider-Man: Brand New Day",
-        "Avengers: Endgame",
-        "Avatar: The Way Of Water",
-        "Spider-Man: No Way Home",
-        "Avengers: Infinity War",
-        "Doctor Strange in the Multiverse of Madness",
-        "Deadpool & Wolverine",
-        "Thor: Love And Thunder",
-        "Avatar: Fire And Ash"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday India box office",
-      "Avengers Doomsday advance booking",
-      "Robert Downey Jr Doctor Doom",
-      "Anthony and Joe Russo film"
-    ],
-    "images": [
-      {
-        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/avengers-doomsday-india-box-office-day-1-advance-booking-officially-biggest-hollywood-opener-of-all-time-01.jpg",
-        "caption": "Avengers: Doomsday Smashes Indian Box Office Records With Historic Day 1 Advance Booking",
-        "source": "Koimoi"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 06:12:26 +0000"
-  },
   "1prri9f": {
     "id": "1prri9f",
     "type": "news",
@@ -5157,38 +5168,45 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-12T15:00:19Z"
   },
-  "12hu1dw": {
-    "id": "12hu1dw",
+  "4xm82p": {
+    "id": "4xm82p",
     "type": "news",
-    "headline": "Pushpak Vimaan Teaser Out: Sudip Sharma Shifts to Crime-Comedy with Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti",
-    "dek": "Creator Sudip Sharma moves away from gritty dramas to helm the new Netflix crime-comedy series Pushpak Vimaan, starring a powerhouse trio.",
+    "headline": "Denis Villeneuve Breaks Down Bold Choices for Dune 3 and Discusses Casting Robert Pattinson as James Bond",
+    "dek": "The acclaimed filmmaker shares insights on adapting Frank Herbert's Dune Messiah, aging up Timothee Chalamet and Zendaya, and selecting the next 007.",
     "entities": {
       "people": [
-        "Sudip Sharma",
-        "Jaideep Ahlawat",
-        "Abhishek Banerjee",
-        "Barun Sobti"
+        "Denis Villeneuve",
+        "Robert Pattinson",
+        "Frank Herbert",
+        "Timothee Chalamet",
+        "Zendaya",
+        "Anya Taylor-Joy",
+        "Heike Merker",
+        "Michael Corleone"
       ],
       "titles": [
-        "Pushpak Vimaan",
-        "Paatal Lok",
-        "Kohrra"
+        "Dune 3",
+        "Dune: Part Three",
+        "Dune Messiah",
+        "Avengers: Doomsday",
+        "Dune: Part Two",
+        "Dune"
       ]
     },
     "keywords": [
-      "Pushpak Vimaan teaser",
-      "Sudip Sharma Netflix series",
-      "Jaideep Ahlawat Abhishek Banerjee Barun Sobti",
-      "Pushpak Vimaan crime comedy"
+      "Denis Villeneuve Dune 3",
+      "Robert Pattinson James Bond",
+      "Timothee Chalamet Paul Atreides",
+      "Dune Messiah adaptation"
     ],
     "images": [
       {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1b9df4754a5-pushpak-vimaan-teaser-115339349-16x9.jpg",
-        "caption": "Pushpak Vimaan Teaser Out: Sudip Sharma Shifts to Crime-Comedy with Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti",
-        "source": "Aaj Tak — Entertainment"
+        "url": "https://variety.com/wp-content/uploads/2026/12/P1091NJA.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Denis Villeneuve Breaks Down Bold Choices for Dune 3 and Discusses Casting Robert Pattinson as James Bond",
+        "source": "Variety"
       }
     ],
-    "published": "2026-12-11T21:52:39Z"
+    "published": "Sat, 12 Dec 2026 00:25:15 +0000"
   },
   "rpzlli": {
     "id": "rpzlli",
@@ -5405,6 +5423,53 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-10T15:00:39Z"
   },
+  "1xpqdux": {
+    "id": "1xpqdux",
+    "type": "news",
+    "headline": "Robert Pattinson Responds to Viral Memes About His Massive Hollywood Takeover",
+    "dek": "The actor laughed off internet jokes claiming he is securing every major role in town after a massive run of blockbuster castings in 2026.",
+    "entities": {
+      "people": [
+        "Robert Pattinson",
+        "Daniel Craig",
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "Matt Reeves",
+        "Ian Fleming",
+        "Callum Turner",
+        "Jack Lowden",
+        "Josh O’Connor",
+        "Nicholas Hoult",
+        "Fernando Meirelles",
+        "Khushi Mundhwa"
+      ],
+      "titles": [
+        "The Drama",
+        "Primetime",
+        "The Odyssey",
+        "Dune: Part Three",
+        "Harry Potter",
+        "Twilight",
+        "The Batman",
+        "The Take",
+        "The Batman: Part II"
+      ]
+    },
+    "keywords": [
+      "Robert Pattinson",
+      "James Bond",
+      "Dune Part Three",
+      "The Take"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/what-am-i-supposed-to-do-say-no-robert-pattinson-reacts-to-memes-about-his1796888976.jpg",
+        "caption": "Robert Pattinson Responds to Viral Memes About His Massive Hollywood Takeover",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-10T14:56:52+05:30"
+  },
   "3r5czg": {
     "id": "3r5czg",
     "type": "news",
@@ -5482,6 +5547,45 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 10 Dec 2026 01:34:01 +0000"
+  },
+  "13re5wk": {
+    "id": "13re5wk",
+    "type": "news",
+    "headline": "Daryl Dixon Season 4 Release Date Announced, Concluding Norman Reedus's Walking Dead Legacy",
+    "dek": "AMC has confirmed the release date for the final season of The Walking Dead: Daryl Dixon, marking the approaching conclusion of Norman Reedus's long-running tenure in the zombie franchise.",
+    "entities": {
+      "people": [
+        "Norman Reedus",
+        "Rick Grimes",
+        "Robert Kirkman",
+        "Melissa McBride",
+        "Carol Peletier",
+        "Laurent",
+        "Isabelle",
+        "Felipe Rangel",
+        "Dan Harmon"
+      ],
+      "titles": [
+        "The Walking Dead",
+        "The Walking Dead: Daryl Dixon",
+        "Yellowstone",
+        "Rick Morty"
+      ]
+    },
+    "keywords": [
+      "The Walking Dead Daryl Dixon season 4",
+      "Norman Reedus Daryl Dixon release date",
+      "The Walking Dead Daryl Dixon final season",
+      "Melissa McBride Carol Peletier"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/untitled-design-2026-09-03t142309-683.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Daryl Dixon Season 4 Release Date Announced, Concluding Norman Reedus's Walking Dead Legacy",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 17:27:35 GMT"
   },
   "1o5k4ca": {
     "id": "1o5k4ca",

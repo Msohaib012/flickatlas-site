@@ -430157,5 +430157,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 12:02:18 GMT"
+  },
+  "sv4fw0": {
+    "id": "sv4fw0",
+    "type": "news",
+    "headline": "Delnaaz Irani Highlights Evolving Roles for Older Women in Television",
+    "dek": "Actress Delnaaz Irani discusses the transformation of the entertainment industry, the rising visibility of female leads over 45, the importance of actively seeking work, and her inspiring personal journey spanning over thirty years.",
+    "body": [
+      {
+        "h": "Evolving Portrayals of Women on Television",
+        "p": [
+          "Veteran actress Delnaaz Irani has observed a gradual yet meaningful transformation in the entertainment sector, noting that television is slowly opening its doors to a wider variety of narratives and characters.",
+          "Having spent over three decades working in the medium, she points out that television is undergoing a distinct shift in female representation, allowing older actresses to step into central roles rather than sticking strictly to conventional younger casting norms."
+        ]
+      },
+      {
+        "h": "The Impact of Shows Like Anupamaa",
+        "p": [
+          "Discussing the changing landscape of small-screen programming, Irani highlights successful projects like Anupamaa as clear proof of this positive industry shift.",
+          "She notes that traditionally, primary leads were predominantly young women between the ages of 18 and 20, but the success of mature female protagonists demonstrates that audiences are ready to embrace diverse stories once a bold precedent is set."
+        ]
+      },
+      {
+        "h": "Overcoming Hesitation to Request Opportunities",
+        "p": [
+          "Addressing the professional realities faced by artists, Irani emphasizes that reaching out for work should never be viewed as an uncomfortable or shameful task.",
+          "She observes that both men and women frequently struggle with approaching people due to personal hesitation or ego, reminding peers that sitting quietly at home will rarely bring new professional opportunities."
+        ]
+      },
+      {
+        "h": "Drawing Inspiration From Her 83-Year-Old Mother",
+        "p": [
+          "When reflecting on the most influential figures in her life, the actress instantly credits her 83-year-old mother, who maintains an active, independent, and vibrant lifestyle.",
+          "She admires how her mother successfully balances family responsibilities while actively enjoying social outings, traveling, maintaining a fitness routine, and savoring the smaller pleasures of daily life."
+        ]
+      },
+      {
+        "h": "Embracing Personal History Without Regrets",
+        "p": [
+          "Looking back at her extensive personal and professional trajectory, Irani maintains a strong sense of ownership and pride regarding every decision she has made.",
+          "She candidly shares her evolution from a shy and introverted young girl to a resilient individual who chose her own path through marriage, divorce, and professional ups and downs without holding any regrets."
+        ]
+      },
+      {
+        "h": "A Philosophy of Passion and Resilience",
+        "p": [
+          "Concluding with advice for anyone navigating difficult moments, the actress advocates for maintaining a positive attitude through relentless passion and conviction in one's daily endeavors.",
+          "She encourages people to remember that transient hardships will eventually pass, making it essential to keep smiling and approach life with enthusiasm."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Veteran actress Delnaaz Irani reflects on her three-decade career while discussing how television is increasingly featuring women over 45 in central protagonist roles. She also shares personal insights on asking for work, drawing inspiration from her mother, and embracing her own life journey without regret."
+        ]
+      }
+    ],
+    "facts": [
+      "Delnaaz Irani has spent over three decades in the entertainment industry.",
+      "Delnaaz Irani's mother is 83 years old.",
+      "Shows mentioned include Yes Boss, Kabhi Kabhie Ittefaq Sey, Mannat, and Anupamaa.",
+      "Films and digital projects mentioned include Kal Ho Naa Ho, Bhoothnath, The Archies, and Chumbak."
+    ],
+    "entities": {
+      "people": [
+        "Delnaaz Irani"
+      ],
+      "titles": [
+        "Yes Boss",
+        "Kabhi Kabhie Ittefaq Sey",
+        "Mannat",
+        "Kal Ho Naa Ho",
+        "Bhoothnath",
+        "The Archies",
+        "Chumbak",
+        "Anupamaa"
+      ]
+    },
+    "keywords": [
+      "Delnaaz Irani",
+      "Delnaaz Irani television",
+      "Anupamaa television show",
+      "Delnaaz Irani career interview"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/delnaaziranid1-68081797253767.jpg",
+        "caption": "Delnaaz Irani Highlights Evolving Roles for Older Women in Television",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 18:41:20 +0530"
+  },
+  "7o5ywi": {
+    "id": "7o5ywi",
+    "type": "news",
+    "headline": "Inside Nick Reiner's Life Behind Bars on the First Anniversary of Parents Rob and Michele's Slayings",
+    "dek": "One year after the tragic murders of legendary filmmaker Rob Reiner and his wife Michele, their son Nick marks the grim anniversary incarcerated without bail at the Twin Towers Correctional Facility.",
+    "body": [
+      {
+        "h": "The Grim Anniversary Behind Bars",
+        "p": [
+          "One year following the brutal deaths of legendary filmmaker Rob Reiner and his photographer wife Michele inside their Los Angeles residence, their son Nick Reiner is spending the solemn anniversary incarcerated. The 33-year-old remains detained without bail at the Twin Towers Correctional Facility located in downtown Los Angeles. Rob Reiner, aged 78, and Michele Reiner, aged 70, were discovered deceased within their Brentwood property on December 14, 2025.",
+          "The anniversary arrives amid ongoing legal proceedings and brings renewed attention to the high-profile case. While the facility operates under standard daily routines, the weight of the date brings a somber reality to the downtown jail where Nick awaits trial for the killings of his parents."
+        ]
+      },
+      {
+        "h": "Daily Life and Routine at Twin Towers",
+        "p": [
+          "Jail operations at Twin Towers follow a structured schedule administered under the Los Angeles County Sheriff’s Department custody manual. Inmates are provided three meals daily, with breakfast carts rolling out around 5:30 a.m. at the correctional treatment center, followed by lunch at 11 a.m. and dinner at 4:30 p.m. At least one meal provided during the day must consist of hot food items.",
+          "Beyond standard mealtimes, inmates have access to structured periods for recreation, television viewing, and showers scheduled at least every other day. Correspondence sent through letters and cards is subject to thorough inspection by facility personnel to maintain jail security protocols."
+        ]
+      },
+      {
+        "h": "Mental Health Support and Counseling Services",
+        "p": [
+          "Inmates seeking emotional or psychological assistance on difficult days can utilize the comprehensive mental health counseling services available within the county jail system. Professional support is accessible through county psychologists, psychiatrists, social workers, and specialized mental health counselors.",
+          "Additionally, facility chaplains offer individual counseling sessions addressing personal, spiritual, and family matters. It remains unconfirmed whether Nick opted to utilize these counseling resources on the anniversary of his parents' tragic deaths."
+        ]
+      },
+      {
+        "h": "Visitation Procedures and Regulations",
+        "p": [
+          "The anniversary date aligns with a designated visitation day at the correctional facility, featuring visiting hours from 8 a.m. to noon and again from 2:30 p.m. to 3:30 p.m. Facility guidelines generally permit inmates two 30-minute visits each week, restricted to a maximum of two visitors per session and requiring advance scheduling since walk-ins are strictly prohibited.",
+          "Under facility procedures, visiting inmates and incarcerated individuals must adhere to strict dress codes, wearing county-issued clothing. Security rules also outline potential restraint measures during visits, such as handcuffs attached to a chain on the seating stool. Phone calls and video visits are also permitted during designated operational hours."
+        ]
+      },
+      {
+        "h": "Trust Funds and Commissary Allowances",
+        "p": [
+          "Financial management for incarcerated individuals involves trust accounts used to cover commissary expenses ranging from basic hygiene products to snacks. In October, a judge authorized periodic nominal distributions from Nick's personal trust into his jail commissary account specifically for basic hygiene and support items, with defense attorneys noting a strict $300 balance cap enforced by the jail.",
+          "Available commissary catalog options include ramen noodles, Cheetos, chocolate chip cookies, cupcakes, donuts, and peanut butter cups, alongside personal care necessities like shampoo and deodorant. The exact amount currently available in Nick's account has not been publicly disclosed."
+        ]
+      },
+      {
+        "h": "Legal Charges and Ongoing Court Battles",
+        "p": [
+          "Nick continues to face two formal counts of first-degree murder accompanied by special circumstance allegations of multiple murders and lying in wait. The tragic discovery of the victims was initially made by Nick's younger sister, Romy, who found their father's body before learning her mother had also been killed by multiple sharp force injuries according to the Los Angeles County medical examiner.",
+          "Following his arrest on the same day his parents were discovered, Nick pleaded not guilty. Los Angeles County District Attorney Nathan Hochman announced that prosecutors will not seek the death penalty, meaning Nick faces life in prison without parole if convicted. Concurrently, a separate legal battle over Nick's trust involves ongoing mediation and probate hearings."
+        ]
+      },
+      {
+        "h": "Support for Surviving Family Members",
+        "p": [
+          "In the wake of the tragedy, close Hollywood friends of Rob and Michele have stepped forward to support the couple's other children, Jake and Romy. Sources close to the family indicate that these close friends have essentially formed an extended support network for Jake and Romy over the past year.",
+          "A conscious community effort has been made to ensure both siblings are surrounded by love and support, particularly given the immense emotional difficulty of navigating the anniversary of the tragedy."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "One year after Rob and Michele Reiner were found stabbed to death in their Brentwood home, their son Nick remains incarcerated without bail at the Twin Towers Correctional Facility facing first-degree murder charges. As the anniversary passes, Nick navigates daily jail routines, visitation rules, and trust fund commissary limits while legal proceedings and family support efforts continue."
+        ]
+      }
+    ],
+    "facts": [
+      "Rob Reiner was 78 years old when he died.",
+      "Michele Reiner was 70 years old when she died.",
+      "Rob and Michele Reiner were found dead on December 14, 2025.",
+      "Nick Reiner is 33 years old.",
+      "Nick Reiner is incarcerated at Los Angeles' Twin Towers Correctional Facility.",
+      "Nick Reiner faces two counts of first-degree murder.",
+      "Los Angeles County District Attorney Nathan Hochman announced his office would not seek the death penalty.",
+      "Romy Reiner is 28 years old.",
+      "Jake Reiner is 35 years old."
+    ],
+    "entities": {
+      "people": [
+        "Nick Reiner",
+        "Rob Reiner",
+        "Michele Reiner",
+        "Romy Reiner",
+        "Jake Reiner",
+        "Nathan Hochman",
+        "Kimberly Greene",
+        "Jodi Pais Montgomery",
+        "Penny Marshall",
+        "Tracy Reiner"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Nick Reiner",
+      "Rob Reiner",
+      "Michele Reiner",
+      "Twin Towers Correctional Facility",
+      "Romy Reiner"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/151546079.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Inside Nick Reiner's Life Behind Bars on the First Anniversary of Parents Rob and Michele's Slayings",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 08:02:00 -0500"
+  },
+  "1e6c2sp": {
+    "id": "1e6c2sp",
+    "type": "news",
+    "headline": "Chitrangda Singh Opens Up on Maatrubhumi Box Office Struggles and Audience Expectations",
+    "dek": "Actress Chitrangda Singh addresses the underperformance of Maatrubhumi: May War Rest In Peace, noting that viewers looked for traditional Salman Khan-style entertainment in a serious war drama.",
+    "body": [
+      {
+        "h": "Addressing the Box Office Reality",
+        "p": [
+          "The recent war drama Maatrubhumi: May War Rest In Peace has faced challenges at the box office, a fact openly acknowledged by its leading cast members. Following lead actor Salman Khan, co-star Chitrangda Singh has spoken candidly about the film failing to meet commercial expectations upon its release.",
+          "While discussing the theatrical run, Singh maintained that despite the underwhelming box office figures, the cast and crew approached the project with complete sincerity, putting their hearts into every frame of the storytelling."
+        ]
+      },
+      {
+        "h": "Award Win and Reflections from Chitrangda Singh",
+        "p": [
+          "Chitrangda Singh accepted the Best Actress trophy for her role in the war drama at the 32nd SOL Lions Gold Awards. Following her victory, she shared her thoughts with the media regarding how audiences and critics received the project.",
+          "She expressed deep affection for the project, admitting that while the critical and commercial reception fell short of their initial hopes, the team remains proud of creating an emotional and deeply honest motion picture."
+        ]
+      },
+      {
+        "h": "Audience Expectations Versus Reality",
+        "p": [
+          "Singh offered insight into why the film struggled to connect with wider audiences, suggesting that viewers often approach a project starring a major superstar with specific preconceived notions.",
+          "She noted that audiences likely anticipated the heavy drama and high-octane commercial entertainment typically associated with a Salman Khan film, whereas Maatrubhumi was designed as a restrained, emotional war narrative."
+        ]
+      },
+      {
+        "h": "Working Experience with Salman Khan",
+        "p": [
+          "Sharing her experience of working alongside Salman Khan, Singh described the collaboration as wonderful and entirely positive, contrasting it with any preconceived notions she might have heard prior to filming.",
+          "She highlighted that the primary lesson from the production was the importance of honoring commitments, pointing out that Salman remained dedicated to the film throughout its entire journey despite the eventual commercial outcome."
+        ]
+      },
+      {
+        "h": "Salman Khan Addresses the Underwhelming Performance",
+        "p": [
+          "Salman Khan previously addressed the film's lukewarm theatrical performance during a Weekend Ka Vaar episode of Bigg Boss 20 while chatting with a contestant. He acknowledged the polarized reactions from viewers who watched the movie in theaters.",
+          "The superstar noted that while some audience members were moved to tears or appreciated specific portions, the project ultimately failed to generate the required box office business, though he emphasized that nobody should ever regret giving their hardest effort to a creative endeavor."
+        ]
+      },
+      {
+        "h": "Background and Box Office Numbers",
+        "p": [
+          "Directed by Apoorva Lakhia, Maatrubhumi draws its core inspiration from the 2020 Galwan Valley military clash between Indian and Chinese forces. The film features Salman Khan portraying Colonel B Santosh Babu alongside a supporting cast including Chitrangda Singh, Ankur Bhatia, Zeyn Shaw, and Yashpal Sharma.",
+          "The feature opened in cinemas on December 4, clashing directly with Shraddha Kapoor's Eetha. According to Sacnilk data, the war drama brought in Rs 1.40 crore on its second Sunday, pushing its cumulative 10-day India net collection to Rs 33.40 crore."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actress Chitrangda Singh and co-star Salman Khan have publicly acknowledged that the war drama Maatrubhumi: May War Rest In Peace did not achieve its expected box office success. Singh attributed the lukewarm reception to audiences expecting traditional commercial entertainment rather than the emotional war narrative delivered by the team."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi: May War Rest In Peace opened in theatres on December 4, 2026.",
+      "Chitrangda Singh won Best Actress at the 32nd SOL Lions Gold Awards.",
+      "Salman Khan plays Colonel B Santosh Babu in the film.",
+      "The film is directed by Apoorva Lakhia.",
+      "Maatrubhumi earned Rs 1.40 crore on its second Sunday.",
+      "The 10-day India net collection reached Rs 33.40 crore according to Sacnilk."
+    ],
+    "entities": {
+      "people": [
+        "Chitrangda Singh",
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Ankur Bhatia",
+        "Zeyn Shaw",
+        "Yashpal Sharma",
+        "Shraddha Kapoor"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest In Peace",
+        "Eetha",
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Chitrangda Singh Maatrubhumi",
+      "Salman Khan Maatrubhumi box office",
+      "Maatrubhumi collection 33.40 crore"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136728961,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Chitrangda Singh Opens Up on Maatrubhumi Box Office Struggles and Audience Expectations",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T18:17:29+05:30"
+  },
+  "h3ffas": {
+    "id": "h3ffas",
+    "type": "news",
+    "headline": "The 2026 Martial Arts Epic The Furious Lands on Free Streaming",
+    "dek": "Kenji Tanigaki's acclaimed action film, starring Xie Miao and Joe Taslim, brings classic Hong Kong fight choreography to the streaming platform Philo without requiring any additional purchase fees.",
+    "body": [
+      {
+        "h": "A New Benchmark for the Action Genre",
+        "p": [
+          "Modern action cinema is frequently saturated with routine blockbusters that rely heavily on digital effects and chaotic editing. However, exceptional entries in the genre continue to emerge by prioritizing authentic craftsmanship, physical dedication, and distinct creative identities. Productions like John Wick, Mission: Impossible - Fallout, and Mad Max: Fury Road previously demonstrated how deliberate pacing and practical stunts can redefine audience expectations.",
+          "The year 2026 has officially added another major contender to this prestigious lineage. This latest cinematic offering rejects the prevailing trend of rapid-fire cuts and computer-generated spectacles, choosing instead to place performers directly in the spotlight."
+        ]
+      },
+      {
+        "h": "Plot and Character Dynamics",
+        "p": [
+          "Directed by filmmaker Kenji Tanigaki, the feature centers on a protective father named Wang Wei. When a dangerous sex trafficking syndicate abducts his daughter, local law enforcement authorities refuse to assist, prompting Wei to launch a desperate rescue mission on his own.",
+          "During his perilous journey, Wei allies with Navin, a journalist whose own wife has vanished while investigating the identical criminal enterprise. Together, the pair navigates a relentless series of brutal confrontations in their pursuit of justice."
+        ]
+      },
+      {
+        "h": "Mastering Classical Martial Arts Choreography",
+        "p": [
+          "The production distinguishes itself through a deliberate return to the traditions of classic Hong Kong martial arts cinema. Director Tanigaki avoids tight close-ups and excessive CGI enhancement, utilizing wide shots and extended takes that let viewers appreciate every intricate movement.",
+          "The dynamic fight sequences integrate a diverse blend of martial arts disciplines, including MMA, wushu, judo, Taekwondo, and Muay Thai. Every actor delivers remarkable physical commitment, with performer Brian Le providing several standout moments during the intense altercations."
+        ]
+      },
+      {
+        "h": "Visceral Sound and Outstanding Highlights",
+        "p": [
+          "Beyond its visual choreography, the film features exceptional sound design that heightens every punch, kick, and physical impact. These auditory details amplify the brutality on screen, making the confrontations feel remarkably immediate and grounded.",
+          "A particular highlight of the runtime is a climactic multi-person showdown that delivers innovative martial arts spectacle. Although the narrative relies on a straightforward revenge template accompanied by some awkward dialogue and overdubbing, these minor flaws do not detract from the core action."
+        ]
+      },
+      {
+        "h": "Free Access on Philo",
+        "p": [
+          "Viewers who missed the theatrical run of the martial arts epic now have a convenient method to watch the feature from home. The release has officially arrived on the streaming platform Philo within the United States.",
+          "Philo operates an ad-supported free tier that grants users entry to numerous live channels and vast libraries of on-demand content. This availability allows fans to experience one of the year's top action features without incurring extra rental fees or purchase costs."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The martial arts action film The Furious, directed by Kenji Tanigaki and starring Xie Miao and Joe Taslim, is now accessible to stream for free on Philo in the United States. Following a father's dangerous mission to rescue his kidnapped daughter alongside a journalist, the movie has drawn praise for its practical choreography and long takes."
+        ]
+      }
+    ],
+    "facts": [
+      "The Furious is a 2026 martial arts action film directed by Kenji Tanigaki.",
+      "The film stars Xie Miao, Joe Taslim, and Brian Le.",
+      "The story follows Wang Wei rescuing his kidnapped daughter with the help of a journalist named Navin.",
+      "The film is now streaming on Philo in the United States."
+    ],
+    "entities": {
+      "people": [
+        "George Bate",
+        "Kenji Tanigaki",
+        "Xie Miao",
+        "Joe Taslim",
+        "Brian Le",
+        "Wang Wei",
+        "Navin",
+        "Mak Tin-Shu",
+        "Shum Kwan-sin",
+        "Frank Hui",
+        "Lei Zhilong"
+      ],
+      "titles": [
+        "The Furious",
+        "John Wick",
+        "Mission: Impossible - Fallout",
+        "Mad Max: Fury Road",
+        "Furious 7"
+      ]
+    },
+    "keywords": [
+      "The Furious film",
+      "Kenji Tanigaki",
+      "Xie Miao",
+      "Joe Taslim",
+      "Philo streaming"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/xie-miao-s-wang-wei-and-joe-taslim-s-navin-holding-a-palette-as-an-enemy-kicks-against-it-in-the-furiuos.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The 2026 Martial Arts Epic The Furious Lands on Free Streaming",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 13:00:19 GMT"
   }
 };
