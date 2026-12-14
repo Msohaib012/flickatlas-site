@@ -180,7 +180,7 @@
    ],
    "interval_hours": 3,
    "last_success": "2026-11-08T11:57:48Z",
-   "last_attempt": "2026-12-14T01:59:37Z",
+   "last_attempt": "2026-12-14T05:59:02Z",
    "status": "failed"
   },
   "fnn_boxoffice": {
@@ -201,8 +201,8 @@
     1
    ],
    "interval_hours": 4,
-   "last_success": "2026-12-14T00:54:36Z",
-   "last_attempt": "2026-12-14T00:54:36Z",
+   "last_success": "2026-12-14T06:01:38Z",
+   "last_attempt": "2026-12-14T06:01:38Z",
    "status": "success"
   },
   "wp_boxoffice": {
@@ -237,8 +237,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2026-12-14T00:55:27Z",
-   "last_attempt": "2026-12-14T00:55:27Z",
+   "last_success": "2026-12-14T06:02:21Z",
+   "last_attempt": "2026-12-14T06:02:21Z",
    "status": "success"
   },
   "filmibeat_boxoffice": {
@@ -343,8 +343,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2026-12-14T04:40:48Z",
-   "last_attempt": "2026-12-14T04:40:48Z",
+   "last_success": "2026-12-14T06:40:51Z",
+   "last_attempt": "2026-12-14T06:40:51Z",
    "status": "success"
   },
   "home_boxoffice_worldwide": {
@@ -370,7 +370,7 @@
    ],
    "interval_hours": 3,
    "last_success": "2026-11-27T06:53:58Z",
-   "last_attempt": "2026-12-14T04:40:48Z",
+   "last_attempt": "2026-12-14T06:40:51Z",
    "status": "failure"
   },
   "gemini_reviews": {
@@ -382,7 +382,7 @@
    ],
    "interval_hours": 24,
    "last_success": "2026-12-11T20:37:07Z",
-   "last_attempt": "2026-12-14T04:40:48Z",
+   "last_attempt": "2026-12-14T06:40:51Z",
    "status": "cancelled"
   },
   "trending_weekly": {
@@ -497,8 +497,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2026-12-14T04:40:48Z",
-   "last_attempt": "2026-12-14T04:40:48Z",
+   "last_success": "2026-12-14T06:40:51Z",
+   "last_attempt": "2026-12-14T06:40:51Z",
    "status": "success"
   },
   "advance_booking": {

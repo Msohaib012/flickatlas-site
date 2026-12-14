@@ -3078,7 +3078,13 @@
         }
       },
       "55": {
+        "ai_first": false,
+        "collection_currency": "USD",
+        "collection_inr_cr": 0.01,
+        "collection_scope": "india_net",
+        "collection_usd": 1057,
         "date": "2026-12-08",
+        "date_disagreed": false,
         "extras": {
           "occupancy": {
             "sources": {
@@ -3099,10 +3105,19 @@
             "value": 120
           }
         },
-        "india": false
+        "india": true,
+        "sources": {
+          "bollybourse": 0.01
+        }
       },
       "56": {
+        "ai_first": false,
+        "collection_currency": "USD",
+        "collection_inr_cr": 0.01,
+        "collection_scope": "india_net",
+        "collection_usd": 1057,
         "date": "2026-12-09",
+        "date_disagreed": false,
         "extras": {
           "occupancy": {
             "sources": {
@@ -3123,10 +3138,19 @@
             "value": 93
           }
         },
-        "india": false
+        "india": true,
+        "sources": {
+          "bollybourse": 0.01
+        }
       },
       "57": {
+        "ai_first": false,
+        "collection_currency": "USD",
+        "collection_inr_cr": 0.01,
+        "collection_scope": "india_net",
+        "collection_usd": 1057,
         "date": "2026-12-10",
+        "date_disagreed": false,
         "extras": {
           "occupancy": {
             "sources": {
@@ -3147,10 +3171,19 @@
             "value": 108
           }
         },
-        "india": false
+        "india": true,
+        "sources": {
+          "bollybourse": 0.01
+        }
       },
       "58": {
+        "ai_first": false,
+        "collection_currency": "USD",
+        "collection_inr_cr": 0.01,
+        "collection_scope": "india_net",
+        "collection_usd": 1057,
         "date": "2026-12-11",
+        "date_disagreed": false,
         "extras": {
           "occupancy": {
             "sources": {
@@ -3171,7 +3204,10 @@
             "value": 267
           }
         },
-        "india": false
+        "india": true,
+        "sources": {
+          "bollybourse": 0.01
+        }
       },
       "59": {
         "ai_first": false,
@@ -3203,6 +3239,7 @@
         },
         "india": true,
         "sources": {
+          "bollybourse": 0.01,
           "filmynewsnetwork": 0.01
         }
       },
@@ -9847,6 +9884,30 @@
               "filmynewsnetwork": 153
             },
             "value": 153
+          }
+        },
+        "india": false
+      },
+      "53": {
+        "date": "2026-12-14",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 5.0
+            },
+            "value": 5.0
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 2
+            },
+            "value": 2
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 8
+            },
+            "value": 8
           }
         },
         "india": false
@@ -26197,6 +26258,35 @@
               "overseas-backfill": 3000
             },
             "value": 3000
+          }
+        },
+        "india": false
+      },
+      "39": {
+        "date": "2026-12-13",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 30.3
+            },
+            "value": 30.3
+          },
+          "overseas": {
+            "crore": 1.5,
+            "currency": "USD",
+            "date": "2026-12-13",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-backfill": 1.5
+            },
+            "value": 158479
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 3113
+            },
+            "value": 3113
           }
         },
         "india": false

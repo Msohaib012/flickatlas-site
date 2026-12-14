@@ -2177,6 +2177,38 @@ window.FA_DAYWISE = {
       "tickets": 130
     },
     {
+      "date": "2026-12-08",
+      "day": "Day 55",
+      "collection": 1057,
+      "shows": 17,
+      "occupancy": 3.6,
+      "tickets": 120
+    },
+    {
+      "date": "2026-12-09",
+      "day": "Day 56",
+      "collection": 1057,
+      "shows": 19,
+      "occupancy": 2.4,
+      "tickets": 93
+    },
+    {
+      "date": "2026-12-10",
+      "day": "Day 57",
+      "collection": 1057,
+      "shows": 19,
+      "occupancy": 2.7,
+      "tickets": 108
+    },
+    {
+      "date": "2026-12-11",
+      "day": "Day 58",
+      "collection": 1057,
+      "shows": 15,
+      "occupancy": 5.9,
+      "tickets": 267
+    },
+    {
       "date": "2026-12-12",
       "day": "Day 59",
       "collection": 1057,
@@ -5293,7 +5325,10 @@ window.FA_DAYWISE = {
     {
       "date": "2026-12-13",
       "day": "Day 39",
-      "collection": 538827
+      "collection": 538827,
+      "overseas": 158479,
+      "shows": 3113,
+      "occupancy": 30.3
     }
   ],
   "1607833": [

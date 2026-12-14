@@ -426958,5 +426958,398 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 02:35:10 +0000"
+  },
+  "ojwwtz": {
+    "id": "ojwwtz",
+    "type": "news",
+    "headline": "Avengers: Doomsday Crosses Rs 120 Crore in National Chain Advances Ahead of Release",
+    "dek": "Marvel Studios' upcoming tentpole approaches historical ticket sales benchmarks across major multiplex chains in India.",
+    "body": [
+      {
+        "h": "Phenomenal Advance Bookings Across National Chains",
+        "p": [
+          "Marvel Studios' highly anticipated superhero epic has generated massive pre-release figures across the country's prominent multiplex networks. With several days still remaining before its scheduled premiere, the film's ticket sales have crossed significant financial milestones.",
+          "Major exhibition chains including PVR, INOX, and Cinepolis have reported staggering figures, demonstrating intense enthusiasm from moviegoers eager to secure their seats for the opening shows."
+        ]
+      },
+      {
+        "h": "Challenging Historical Benchmarks",
+        "p": [
+          "The current pre-sales trajectory places the title within striking distance of long-standing records established by past cinematic blockbusters. Industry analysts are closely monitoring whether the new Marvel release can eclipse the monumental benchmarks set years prior.",
+          "The extensive booking window provided a strong head start, allowing ticket purchases to accumulate at an exceptional pace and putting historical attendance figures under direct pressure."
+        ]
+      },
+      {
+        "h": "Multiplex Share Versus Wider Exhibition Markets",
+        "p": [
+          "A detailed breakdown of the pre-sale metrics highlights distinct patterns in how audiences are reserving their admissions. The primary multiplex networks account for a substantial majority of the tracked advance revenue.",
+          "While first-day demand tends to spread more evenly across various territories and single-screen venues throughout the nation, subsequent days show a heavier concentration of bookings within the major corporate chains."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance and Revenue Breakdown",
+        "p": [
+          "Ticket demand varies notably across different linguistic versions being offered to domestic viewers. The English language variant leads the advance earnings by a wide margin, commanding a significantly higher average ticket price.",
+          "Meanwhile, regional language versions contribute notably to overall admission volumes, though their aggregate revenue shares differ due to varying regional pricing structures and local market dynamics."
+        ]
+      },
+      {
+        "h": "Comparison With Recent Major Releases",
+        "p": [
+          "When evaluated alongside other prominent theatrical arrivals of the year, the superhero tentpole demonstrates superior pre-sale momentum within corporate multiplex circuits.",
+          "Its performance in national chains has outpaced several high-profile competitors at equivalent points in their pre-release cycles, signaling robust anticipation among urban demographics."
+        ]
+      },
+      {
+        "h": "Final Preparations Prior to Premiere",
+        "p": [
+          "As the theatrical rollout approaches, additional screening allocations and final booking phases will play a critical role in determining the final pre-release tally.",
+          "Exhibition stakeholders and studio trackers continue to observe these trends closely as the countdown to opening day enters its final stage."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has accumulated massive advance ticket sales across major Indian multiplex chains ahead of its scheduled release. The impressive pre-release figures place historical box-office benchmarks under direct threat as multiplex revenue shares outpace several previous theatrical titles."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases on December 17, 2026.",
+      "National-chain advance bookings crossed Rs 120.48 crore excluding block seats.",
+      "Total gross including blocks reached Rs 133.47 crore across PVR, INOX, and Cinepolis.",
+      "A total of 18.25 lakh tickets were booked excluding blocks across 19,977 scheduled shows.",
+      "The English version generated Rs 94.69 crore with 12.41 lakh tickets sold."
+    ],
+    "entities": {
+      "people": [],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "Dhurandhar 2: The Revenge",
+        "Baahubali 2: The Conclusion",
+        "Spider-Man: Brand New Day",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office",
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday national chain",
+      "Avengers Doomsday ticket sales"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029088.jpg",
+        "caption": "Avengers: Doomsday Crosses Rs 120 Crore in National Chain Advances Ahead of Release",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 05:31:12 +0000"
+  },
+  "rbt4vk": {
+    "id": "rbt4vk",
+    "type": "news",
+    "headline": "Song Hye Kyo And Gong Yoo Chase Ambition In Tantara Part 2 Teasers",
+    "dek": "Netflix drama Tantara has unveiled new preview stills and a teaser video for its upcoming Part 2, highlighting the high-stakes journey of characters navigating the Korean entertainment industry.",
+    "body": [
+      {
+        "h": "Introduction To Part 2",
+        "p": [
+          "Netflix has unveiled fresh promotional materials for the continuation of its historical drama series, showcasing new stills and an engaging teaser video for the upcoming episodes. The narrative dives deeper into the relentless and cutthroat landscape of the Korean entertainment sector spanning from the 1960s to the 1980s.",
+          "The plot centers on individuals who started with virtually empty hands yet chose to risk everything for the ultimate pursuit of extraordinary achievement. Following the emotional groundwork laid in the initial batch of episodes, the story now shifts toward rapid ascension and colliding ambitions."
+        ]
+      },
+      {
+        "h": "Recap And Background",
+        "p": [
+          "The first part of the series established the complex personal histories and deep-seated vulnerabilities of the principal figures. Viewers witnessed the formative early years of characters such as Min Ja, Dong Gu, and Jae Gwan, alongside the aspirations of singer-hopeful Yang Ja and young Min Hee.",
+          "Those early chapters ultimately culminated in a pivotal turning point when the grown versions of Min Ja and Dong Gu experienced an unexpected reunion. This chance encounter led them to secure employment at a local club, setting the stage for the dramatic escalations featured in the upcoming release."
+        ]
+      },
+      {
+        "h": "Teaser Highlights And Plot Dynamics",
+        "p": [
+          "The newly published preview video opens with Min Ja remarking on the substantial financial potential surrounding Jane Kim, hinting at a lucrative opportunity for herself and her partner. Upon taking on managerial duties for the singer, the duo encounters a bag filled with performance fees that sparks their realization of the industry's immense profitability.",
+          "Driven by newfound ambition, Min Ja resolves to transform Min Hee into a prominent musical artist. This endeavor leads the characters to approach Seok Gil Yeo, recognized as the era's leading composer, to help facilitate their entry into the upper echelons of the business."
+        ]
+      },
+      {
+        "h": "Character Connections And Returning Faces",
+        "p": [
+          "Complicating the professional pursuits are lingering emotional ties from the characters' shared pasts. Jae Gwan reappears in the narrative having established himself as a radio producer, introducing fresh narrative tension.",
+          "A striking remark directed at Min Ja regarding their history as childhood companions signals an evolving dynamic among the trio who grew up together, blending personal history with current professional rivalries."
+        ]
+      },
+      {
+        "h": "Visual Stills And Industry Ambitions",
+        "p": [
+          "Accompanying the video preview, newly released photography captures Min Ja and Dong Gu completely immersed in their aggressive pursuit of upward mobility. Additional frames highlight Min Hee displaying her characteristic confidence and the composer pouring intense creative energy into his studio work.",
+          "Conversely, images of Jae Gwan depict the character caught in a persistent struggle between his personal ideals and the harsh realities of his profession, grounding the dramatic stakes in genuine conflict."
+        ]
+      },
+      {
+        "h": "Scale And Transition",
+        "p": [
+          "While the initial episodes focused heavily on personal deficiencies and emotional healing, the upcoming installment broadens its scope significantly. The focal point shifts from basic survival to unbridled individual desire within the entertainment sector.",
+          "Audiences are now poised to observe the critical decisions these individuals make as they transition from merely enduring their hardships to actively claiming their desired fortunes."
+        ]
+      },
+      {
+        "h": "Creative Team And Release Details",
+        "p": [
+          "The production benefits from a notable collaboration between acclaimed industry talents, bringing together the writing expertise behind That Winter, The Wind Blows and the directorial vision responsible for Coffee Prince.",
+          "Fans eagerly anticipating the continuation won't have to wait long, as the second part of the series is scheduled to premiere globally on December 18."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has released new teasers and stills for Part 2 of the historical drama Tantara, showcasing characters pursuing success in the entertainment industry from the 1960s to the 1980s. The upcoming episodes, premiering on December 18, follow Min Ja and Dong Gu as they manage singer Jane Kim and collaborate with composer Seok Gil Yeo."
+        ]
+      }
+    ],
+    "facts": [
+      "Tantara Part 2 is set to be released on December 18.",
+      "The drama is set in the Korean entertainment industry of the 1960s through the 1980s.",
+      "The series is a collaboration between writer Noh Hee Kyung and director Lee Yoon Jung.",
+      "Min Ja is played by Song Hye Kyo.",
+      "Dong Gu is played by Gong Yoo.",
+      "Jae Gwan is played by Kim Jeong Woo.",
+      "Yang Ja is played by Lee Ha Nee.",
+      "Young Min Hee is played by Seolhyun.",
+      "Mal Soon is played by Na Moon Hee.",
+      "Jane Kim is played by Kim Gook Hee.",
+      "Seok Gil Yeo is played by Cha Seung Won."
+    ],
+    "entities": {
+      "people": [
+        "Song Hye Kyo",
+        "Gong Yoo",
+        "Kim Jeong Woo",
+        "Lee Ha Nee",
+        "Na Moon Hee",
+        "Seolhyun",
+        "Kim Gook Hee",
+        "Cha Seung Won",
+        "Noh Hee Kyung",
+        "Lee Yoon Jung"
+      ],
+      "titles": [
+        "Tantara",
+        "That Winter, The Wind Blows",
+        "Coffee Prince"
+      ]
+    },
+    "keywords": [
+      "Tantara Part 2",
+      "Song Hye Kyo Tantara",
+      "Gong Yoo Tantara",
+      "Netflix Tantara release date"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/14131048/tantara-pt2-01-1.jpeg",
+        "caption": "Song Hye Kyo And Gong Yoo Chase Ambition In Tantara Part 2 Teasers",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 05:31:11 +0000"
+  },
+  "1jkcenf": {
+    "id": "1jkcenf",
+    "type": "news",
+    "headline": "Shah Rukh Khan's King to Open Advance Bookings on December 17 With Premium Pricing Strategy",
+    "dek": "The makers of the upcoming action entertainer King are reportedly gearing up for a seven-day pre-sales window starting the same day Avengers: Doomsday hits theatres, adopting a Super Blockbuster ticket pricing model similar to Dhurandhar 2 and Ramayana.",
+    "body": [
+      {
+        "h": "Advance Bookings and Launch Timeline",
+        "p": [
+          "Shah Rukh Khan is preparing for his return to the big screen with the upcoming theatrical release King, directed by Siddharth Anand. Industry reports indicate that full-scale advance bookings for the film are scheduled to commence in India on December 17. This setup gives the action title a seven-day booking window ahead of its official release date.",
+          "Interestingly, the pre-sales launch coincides directly with the arrival of Avengers: Doomsday in Indian cinemas. Furthermore, with the film's theatrical trailer slated for an unveiling on December 14, the distribution and production teams will have a three-day span to gauge and build upon initial audience reactions before domestic tickets officially go on sale."
+        ]
+      },
+      {
+        "h": "Adopting the Super Blockbuster Pricing Model",
+        "p": [
+          "According to industry sources, the makers have chosen the 'Super Blockbuster' ticket pricing category for King. This financial approach mirrors the strategies previously deployed earlier in the year by major titles such as Dhurandhar 2 and Ramayana. While specific ticket rates have not been fully disclosed, this elevated pricing structure is expected to have a notable impact on the movie's opening-day collections.",
+          "Comparative data shows that past releases experienced varying results under different pricing models. For instance, Dhurandhar 2 achieved an opening-day advance gross of Rs 52.35 crore with an average ticket price of Rs 372, while Ramayana brought in Rs 42.96 crore with an average rate of Rs 354. In comparison, Shah Rukh Khan's 2023 release Jawan secured Rs 40.75 crore with a lower average ticket price of Rs 258."
+        ]
+      },
+      {
+        "h": "Revenue Potential Versus Volume",
+        "p": [
+          "Although Jawan managed to sell a higher volume of opening-day advance tickets than both Dhurandhar 2 and Ramayana, it finished behind them in total revenue due to its more affordable ticket pricing. The average advance ticket price for Dhurandhar 2 was approximately 44% higher than that of Jawan, highlighting how elevated rates can boost financial returns even with comparable or lower ticket counts.",
+          "For King, the proposed pricing strategy offers an opportunity to generate substantial revenue from a similar volume of sales. However, maintaining steady audience turnout at these higher price points remains a crucial challenge, particularly given the competitive and crowded nature of the Christmas box office market."
+        ]
+      },
+      {
+        "h": "Navigating a Seven-Day Booking Window",
+        "p": [
+          "King faces a unique hurdle regarding its pre-sales duration. Unlike Avengers: Doomsday, which benefited from a month-long advance booking campaign, Shah Rukh Khan's vehicle has a much shorter seven-day window to convert pre-release interest into confirmed ticket purchases.",
+          "Despite the compressed timeframe, a week-long booking period aligns with proven past momentum. Jawan successfully demonstrated this capability in September 2023 by generating over Rs 10 crore gross in opening-day advances within its first 24 hours of availability, offering a promising historical precedent for King's initial sales velocity."
+        ]
+      },
+      {
+        "h": "Exhibitor Discussions and Showcasing Strategy",
+        "p": [
+          "Beyond pricing and pre-sales timelines, the makers are actively engaging with exhibitors to secure favorable screen allocation across the country. A dedicated gathering of exhibitors is reportedly planned prior to the launch of bookings to finalize the distribution footprint.",
+          "Securing sufficient screenings will prove vital, as King arrives while high-profile titles like Avengers: Doomsday and Dune: Part Three enter their second weekend in theatres. The film's scheduled Thursday release, followed immediately by the Christmas holiday and the standard weekend, provides a crucial four-day stretch to maximize festive demand."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan's upcoming film King is set to open its advance bookings on December 17 with premium ticket pricing inspired by Dhurandhar 2 and Ramayana. The movie aims to leverage a seven-day window and a strategic Thursday Christmas release date to maximize its box office potential."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan stars in King",
+      "King is directed by Siddharth Anand",
+      "Advance bookings for King reportedly open on December 17, 2026",
+      "The theatrical trailer for King is scheduled to be unveiled on December 14, 2026",
+      "King is scheduled for release on December 24, 2026",
+      "Dhurandhar 2 achieved an opening-day advance gross of Rs 52.35 crore with an average ticket price of Rs 372",
+      "Ramayana achieved an opening-day advance gross of Rs 42.96 crore with an average ticket price of Rs 354",
+      "Jawan achieved an opening-day advance gross of Rs 40.75 crore with an average ticket price of Rs 258",
+      "Pathaan achieved an opening-day advance gross of Rs 32.01 crore with an average ticket price of Rs 296",
+      "Jawan generated over Rs 10 crore gross in opening-day advances within its first 24 hours in September 2023"
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand"
+      ],
+      "titles": [
+        "King",
+        "Avengers: Doomsday",
+        "Dhurandhar 2",
+        "Ramayana",
+        "Jawan",
+        "Pathaan",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan King",
+      "King advance booking",
+      "King ticket pricing",
+      "Siddharth Anand King",
+      "King release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029086.jpg",
+        "caption": "Shah Rukh Khan's King to Open Advance Bookings on December 17 With Premium Pricing Strategy",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 05:05:26 +0000"
+  },
+  "1nrozqr": {
+    "id": "1nrozqr",
+    "type": "news",
+    "headline": "Netflix Adapts Philip K. Dick's The World Jones Made Into New Sci-Fi Series",
+    "dek": "Netflix is bringing Philip K. Dick's story to the screen with The Future Is Ours, mirroring the dark prescience trap seen in Dune.",
+    "body": [
+      {
+        "h": "Exploring Precognition and Sci-Fi Themes",
+        "p": [
+          "In the realm of science fiction, narratives often explore the complex intersection of destiny and free will. Stories like Dune and Arrival demonstrate how the past, present, and future can collide, leaving characters trapped by futures they are powerless to alter. This thematic territory serves as the foundation for a fascinating project currently in development at Netflix.",
+          "The streaming service is adapting Philip K. Dick's work into a high-profile non-English series. Following in the footsteps of previous adaptations like The Minority Report, this new project dives deep into the unsettling psychological consequences of foreseeing events before they occur."
+        ]
+      },
+      {
+        "h": "The Prescience Trap in Literature",
+        "p": [
+          "The upcoming Netflix project shares striking thematic similarities with Frank Herbert's iconic universe. In both source materials, prescience is portrayed as a heavy burden rather than a gift, ensnaring characters in a relentless loop where foresight strips away personal agency.",
+          "Protagonists like Paul Atreides and Floyd Jones find themselves locked into predetermined timelines. Every triumph and tragedy is experienced twice, first in prophetic visions and later in painful reality, making them helpless spectators to their own suffering."
+        ]
+      },
+      {
+        "h": "Parallels Between Floyd Jones and Paul Atreides",
+        "p": [
+          "Floyd Jones possesses the ability to see precisely one year into the future. Despite this extraordinary foresight, he uses his visions to cultivate a dedicated following and initiate a destructive crusade, fully aware of the immense harm it will cause yet unable to halt its momentum.",
+          "Similarly, Paul Atreides triggers an unstoppable engine of galactic slaughter across Dune and Dune Messiah. Both narratives demonstrate how possessing knowledge of upcoming catastrophes does not grant the power to prevent them."
+        ]
+      },
+      {
+        "h": "Adapting the Source Material for Television",
+        "p": [
+          "While Philip K. Dick's original story features various elements including an alien species, the creative team behind the television adaptation is reportedly omitting those specific arcs. Instead, the focus will remain firmly anchored on human-centric drama and ideological conflict.",
+          "Titled The Future Is Ours, the ambitious series aims to stand out within Netflix's science fiction catalog, bringing a unique perspective to the screen while honoring the psychological depth of its literary origins."
+        ]
+      },
+      {
+        "h": "Expanding Netflix's Sci-Fi Portfolio",
+        "p": [
+          "Netflix has occasionally adopted a cautious approach to its science fiction slate in recent years. However, high-profile titles demonstrate the platform's commitment to competing with major rivals in the streaming landscape through sophisticated storytelling.",
+          "The upcoming adaptation is expected to join the ranks of prominent genre entries upon release. Its arrival highlights a continued interest in complex, thought-provoking speculative fiction for television audiences globally."
+        ]
+      },
+      {
+        "h": "Creative Team and Production Details",
+        "p": [
+          "Production on the series is currently well underway. The creative vision is guided by showrunner Mateo Gill, alongside a directorial team consisting of Vicente Amorim, Daniel Rezende, and Jesús Braceras.",
+          "The ensemble cast features notable talents such as Emiliano Zurita, Enzo Vogrincic, Delfina Chaves, Marleyda Soto, and Marco Antonio Caponi, with an anticipated premiere window slated for 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix is developing The Future Is Ours, a series adapting Philip K. Dick's story The World Jones Made. The project explores themes of prescience similar to those found in Dune, featuring a cast led by Emiliano Zurita and a scheduled premiere in 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Netflix is adapting Philip K. Dick's The World Jones Made into a non-English series titled The Future Is Ours.",
+      "The showrunner for the series is Mateo Gill.",
+      "The directorial duties are split between Vicente Amorim, Daniel Rezende, and Jesús Braceras.",
+      "The cast features Emiliano Zurita, Enzo Vogrincic, Delfina Chaves, Marleyda Soto, and Marco Antonio Caponi.",
+      "The series is expected to premiere sometime in 2027."
+    ],
+    "entities": {
+      "people": [
+        "Philip K. Dick",
+        "Frank Herbert",
+        "Paul Atreides",
+        "Floyd Jones",
+        "Mateo Gill",
+        "Vicente Amorim",
+        "Daniel Rezende",
+        "Jesús Braceras",
+        "Emiliano Zurita",
+        "Enzo Vogrincic",
+        "Delfina Chaves",
+        "Marleyda Soto",
+        "Marco Antonio Caponi"
+      ],
+      "titles": [
+        "Dune",
+        "Arrival",
+        "The Minority Report",
+        "The World Jones Made",
+        "The Future Is Ours",
+        "Dune Messiah",
+        "3 Body Problem",
+        "The Eternaut",
+        "Dune: Prophecy"
+      ]
+    },
+    "keywords": [
+      "Philip K Dick Netflix series",
+      "The Future Is Ours Netflix",
+      "The World Jones Made adaptation",
+      "Mateo Gill The Future Is Ours"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/timothee-chalamet-as-paul-atreides-in-dune-3.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Adapts Philip K. Dick's The World Jones Made Into New Sci-Fi Series",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 04:52:08 GMT"
   }
 };
