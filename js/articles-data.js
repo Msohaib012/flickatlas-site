@@ -432702,5 +432702,407 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 18:37:18 +0000"
+  },
+  "vlxunf": {
+    "id": "vlxunf",
+    "type": "news",
+    "headline": "Avinash Tiwary Reflects on Laila Majnu's Resurrection and Record-Breaking Re-Release Success",
+    "dek": "Actor Avinash Tiwary opens up about the miraculous theatrical journey of Laila Majnu, detailing how public demand transformed a box-office failure into a historic re-release phenomenon.",
+    "body": [
+      {
+        "h": "Initial Theatrical Stumble",
+        "p": [
+          "When Laila Majnu first premiered in 2018, it faced an ice-cold reception at the box office. Due to a dismal initial response from audiences and poor ticket sales, the theatrical run was cut short abruptly. Within just three days of hitting the silver screen, the project was completely pulled from cinemas.",
+          "Both lead actors, Avinash Tiwary and Tripti Dimri, were relatively fresh faces in the Hindi film industry at the time. Despite the immense hard work poured into the production, the romantic drama failed to find its footing commercially during its maiden theatrical window, leading many to write it off as a major commercial setback."
+        ]
+      },
+      {
+        "h": "Finding Cult Status on OTT",
+        "p": [
+          "Although the theatrical venture was a short-lived disaster, the film refused to fade into total obscurity. Over the following months and years, the story steadily found a dedicated following through digital streaming platforms and viral social media discussions.",
+          "Viewers who discovered the movie online began championing its artistic merits, helping it slowly accumulate a robust cult following. This passionate online advocacy laid the vital groundwork for an unexpected resurgence that few industry insiders could have anticipated."
+        ]
+      },
+      {
+        "h": "The Spark in Srinagar",
+        "p": [
+          "The momentum for a theatrical comeback truly began in Srinagar, the beautiful city where the narrative is primarily set. Local residents took to social media platforms, directly tagging cinema chains like PVR INOX to request a screening of a film that prominently represented their home region.",
+          "Answering these earnest local appeals, theater management initially assigned a single screen to the movie on a Friday. The overwhelming response quickly forced a dramatic change in programming, leading theater operators to clear out other titles and replace them with screenings of Laila Majnu across all available screens."
+        ]
+      },
+      {
+        "h": "Explosive Re-Release Expansion",
+        "p": [
+          "Following the localized grassroots triumph in Srinagar, the makers took a chance on a wider theatrical re-release. Initially launched on a modest 75 screens, word-of-mouth enthusiasm caused the show count to skyrocket exponentially across the country.",
+          "Within just three days of the re-release rollout, the screen count expanded to roughly 700 screens nationwide. Nearly every show ran entirely housefull, establishing an extraordinary box office legacy that stunned trade analysts and filmmakers alike."
+        ]
+      },
+      {
+        "h": "Actor and Host Commentary",
+        "p": [
+          "The unique trajectory of the romantic drama became a major topic of conversation during an appearance on veteran actor Shekhar Suman's talk show. During the interview, Suman vividly described the picture as a project that had essentially been buried in a graveyard, only to rise from the dead and prove public misjudgments wrong.",
+          "Reacting to these emotional remarks, Avinash Tiwary expressed deep humility regarding the incredible turnaround. The actor credited the dedicated core audience who championed the movie and kept its legacy alive, noting that the ultimate credit for the historic resurrection belongs entirely to the viewers."
+        ]
+      },
+      {
+        "h": "Stsolidified Stardom and Legacy",
+        "p": [
+          "Today, Avinash Tiwary stands on firm ground within the Hindi film industry, boasting a powerful and loyal fan following. The unforgettable journey of his breakout project remains a testament to the unpredictable nature of cinema and the enduring power of passionate audience support.",
+          "While the journey began with heartbreak and early theater withdrawals, the modern legacy of the film serves as a rare industry milestone. It demonstrates how genuine artistic resonance can eventually overcome poor initial openings through the power of collective audience demand."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Avinash Tiwary discussed the remarkable theatrical revival of his 2018 film Laila Majnu during a talk show appearance with Shekhar Suman. After initially failing at the box office and being pulled within three days, grassroots fan demand sparked a massive re-release that expanded from 75 to 700 screens amid housefull shows."
+        ]
+      }
+    ],
+    "facts": [
+      "Laila Majnu was released in the year 2018.",
+      "The film was pulled from cinemas within three days of its original release.",
+      "The re-release began with 75 screens on the first day.",
+      "By the third day of the re-release, the film was playing on 700 screens."
+    ],
+    "entities": {
+      "people": [
+        "Avinash Tiwary",
+        "Tripti Dimri",
+        "Shekhar Suman"
+      ],
+      "titles": [
+        "Laila Majnu"
+      ]
+    },
+    "keywords": [
+      "Avinash Tiwary Laila Majnu",
+      "Laila Majnu re release box office",
+      "Tripti Dimri Laila Majnu",
+      "Shekhar Suman Avinash Tiwary"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1f9291a0d0f-avinash-tiwary-on-laila-majnu-145408338-16x9.jpg",
+        "caption": "Avinash Tiwary Reflects on Laila Majnu's Resurrection and Record-Breaking Re-Release Success",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T19:51:58Z"
+  },
+  "a6ppem": {
+    "id": "a6ppem",
+    "type": "news",
+    "headline": "Beyond the Gates Secures Record Viewership and Nudges Past General Hospital",
+    "dek": "CBS's new daytime soap opera achieves its highest ratings to date, narrowly surpassing General Hospital for the first time in a major milestone for the network.",
+    "body": [
+      {
+        "h": "Record-Breaking Numbers for a New Daytime Soap",
+        "p": [
+          "The newly established CBS daytime drama Beyond the Gates has achieved a significant milestone by recording its highest viewership numbers yet. During the week spanning from November 30 to December 4, the program pulled in an average audience of 1.864 million viewers.",
+          "This achievement marks a major turning point for the production, which launched last year as the first brand-new daytime soap opera to debut on a broadcast network in over a quarter of a century."
+        ]
+      },
+      {
+        "h": "Narrow Victory Over a Daytime Veteran",
+        "p": [
+          "In a razor-thin margin, Beyond the Gates managed to edge out ABC's long-running staple General Hospital during the same weekly tracking period. General Hospital pulled in 1.861 million viewers, placing it just slightly behind the rising newcomer.",
+          "While the victory is extremely close, industry observers note that surpassing an established competitor is a massive accomplishment for a freshman series still finding its footing in the competitive daytime television landscape."
+        ]
+      },
+      {
+        "h": "Audience Growth Across Key Demographics",
+        "p": [
+          "According to internal network analysis utilizing Nielsen data, the dramatic surge in viewership represents a notable 17 percent increase in total viewers compared to the same period last year. Gains were similarly pronounced among specific demographic groups.",
+          "The program experienced a 17 percent growth in female viewers aged 25 to 54, alongside an even more substantial 28 percent increase among women aged 55 and older, indicating a broadening appeal across older and core daytime segments."
+        ]
+      },
+      {
+        "h": "Explosive Storylines Drive Viewership Spikes",
+        "p": [
+          "A major factor contributing to the sudden ratings jump was a high-stakes narrative arc culminating in Friday's broadcast. That specific episode managed to cross the two-million-viewer threshold, marking only the third time in the show's history that it achieved this milestone.",
+          "The dramatic sequence involved multiple characters converging as authorities closed in on a dangerous suspect, keeping viewers glued to their screens for the thrilling conclusion."
+        ]
+      },
+      {
+        "h": "Inside the Dramatic Confrontation",
+        "p": [
+          "The driving narrative of the week featured character Jacob, played by Jibre Hordges, piecing together clues to identify Heather, portrayed by Ashley Jones, as the Impaler. Despite discovering the truth, Elon, played by Malachi Malik, urged caution while awaiting an official warrant.",
+          "Sensing that law enforcement was closing the gap, Heather drew Vanessa and Dani, played by Lauren Buglioli and Karla Mosley respectively, into Uptown to hold them hostage, leading to a dramatic takedown and arrest by Jacob and Marcel, played by Darryl W. Handy."
+        ]
+      },
+      {
+        "h": "Season-to-Date Performance and Overall Lineup",
+        "p": [
+          "When factoring in live-plus-seven playback data for the current season, Beyond the Gates maintains a strong average of 1.92 million viewers, reflecting a 14 percent rise from the previous year. Meanwhile, the broader CBS daytime lineup averages 3.17 million viewers.",
+          "Despite losing the weekly head-to-head battle, General Hospital continues to perform strongly overall, maintaining its lead in season-to-date metrics and dominating streaming viewership across ABC, Hulu, and Hulu on Disney+."
+        ]
+      },
+      {
+        "h": "Production Backing and Distinguished Cast",
+        "p": [
+          "The series is produced through a collaboration involving CBS Studios, the CBS Studios/NAACP Venture, and P G Studios, which operates as a division of Procter & Gamble. The show was created by head writer Michele Val Jean.",
+          "The expansive ensemble cast features notable talents such as Tamara Tunie, Clifton Davis, Daphnee Duplaix, and Karla Mosley, alongside numerous other performers contributing to the daily drama."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "CBS soap opera Beyond the Gates achieved its highest-ever weekly ratings by averaging 1.864 million viewers, narrowly edging out ABC's General Hospital for the first time. The ratings surge was fueled by an explosive storyline involving characters Jacob, Heather, Vanessa, and Dani, contributing to strong season-to-date growth for the network."
+        ]
+      }
+    ],
+    "facts": [
+      "Beyond the Gates averaged 1.864 million viewers the week of Nov. 30 to Dec. 4.",
+      "General Hospital averaged 1.861 million viewers for the same week.",
+      "Beyond the Gates debuted last year as the first new daytime soap on a broadcast network in over 25 years.",
+      "Total viewers for Beyond the Gates were up 17% from last year.",
+      "Women 25-54 viewership was up 17% and women 55+ was up 28%.",
+      "Season to date, Beyond the Gates is averaging 1.92 million viewers.",
+      "The CBS daytime lineup averages 3.17 million viewers season to date.",
+      "Beyond the Gates is created by head writer Michele Val Jean."
+    ],
+    "entities": {
+      "people": [
+        "Michael Schneider",
+        "Jibre Hordges",
+        "Ashley Jones",
+        "Malachi Malik",
+        "Lauren Buglioli",
+        "Karla Mosley",
+        "Darryl W. Handy",
+        "Michele Val Jean",
+        "Sheila Ducksworth",
+        "Julie Carruthers",
+        "Tracey Thomson",
+        "Leon W. Russell",
+        "Derrick Johnson",
+        "Anna Saalfeld",
+        "Lela Coffey",
+        "Tamara Tunie",
+        "Clifton Davis",
+        "Daphnee Duplaix",
+        "Alex Alegria",
+        "Brandon Claybon",
+        "Timon Kyle Durrett",
+        "Sean Freeman",
+        "Marquita Goings",
+        "Jen Jacob",
+        "Lami",
+        "Jon Lindstrom",
+        "Trisha Mann-Grant",
+        "Mike Manning",
+        "RhonniRose Mantilla",
+        "Ambyr Michelle",
+        "Colby Nixon",
+        "Arielle Prepetit",
+        "Keith D. Robinson"
+      ],
+      "titles": [
+        "Beyond the Gates",
+        "General Hospital",
+        "The Price Is Right",
+        "The Voice",
+        "Zero A.D.: The Birth of Christ",
+        "Fjord",
+        "R.M.N.",
+        "Ringleader: Vince McMahon and the Dark World of Wrestling",
+        "Lord of the Rings: Hunt for Gollum",
+        "Young Sheldon",
+        "Where Is My Husband!",
+        "La Bola Negra"
+      ]
+    },
+    "keywords": [
+      "Beyond the Gates",
+      "General Hospital",
+      "Michele Val Jean",
+      "Jibre Hordges",
+      "Ashley Jones"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/BTGS_424_SG_0001b.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Beyond the Gates Secures Record Viewership and Nudges Past General Hospital",
+        "source": "Variety"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 18:30:38 +0000"
+  },
+  "1nciduc": {
+    "id": "1nciduc",
+    "type": "news",
+    "headline": "Meta Platforms Experience Global Outage Impacting Instagram, WhatsApp, and Facebook",
+    "dek": "Popular social media applications under the Meta umbrella faced a massive worldwide disruption, leaving thousands of users unable to access feeds, exchange messages, or use core functions.",
+    "body": [
+      {
+        "h": "Global Disruption Hits Major Meta Platforms",
+        "p": [
+          "A sudden and widespread technical failure struck several of the world's most popular digital communication and social networking channels. Users across India and multiple international locations found themselves unable to use their accounts properly.",
+          "The unexpected disruption affected several core services operated by the parent company, preventing normal daily interactions and digital communication for thousands of individuals worldwide."
+        ]
+      },
+      {
+        "h": "Tracking the Extent of the Technical Issues",
+        "p": [
+          "According to real-time outage monitoring platforms, thousands of individuals logged complaints concerning operational failures on WhatsApp and Instagram. The data revealed that messaging capabilities and app accessibility took the heaviest hit.",
+          "Specific breakdown metrics indicated that a significant portion of platform visitors struggled with core messaging functions, while others experienced complete application freezes, feed loading errors, and difficulties publishing new content."
+        ]
+      },
+      {
+        "h": "Absence of Official Explanation from Meta",
+        "p": [
+          "As the technological glitch persisted, the parent company maintained silence regarding the root cause of the server collapse. Representatives did not issue an immediate statement or clarification explaining what triggered the system failure.",
+          "Without an official explanation or estimated restoration timeline, affected individuals relied entirely on third-party tracking services to monitor whether the digital networks were slowly recovering."
+        ]
+      },
+      {
+        "h": "Users Migrate to Rival Networks with Humor",
+        "p": [
+          "Faced with the sudden breakdown of their favorite communication tools, frustrated users quickly migrated to alternative digital spaces. Microblogging platforms rapidly filled up with humorous commentary and witty observations about the tech failure.",
+          "Many individuals shared lighthearted jokes about repeatedly tapping refresh buttons or switching endlessly between different applications to check if connectivity had finally been restored."
+        ]
+      },
+      {
+        "h": "Highlighting Modern Reliance on Instant Messaging",
+        "p": [
+          "The sudden halt in service brought renewed attention to how deeply integrated these digital networks have become in everyday life. For millions of people, these platforms serve as the primary lifeline for professional and personal coordination.",
+          "Humorous posts and public commentary underscored the mild panic that sets in when instant messaging and social sharing tools abruptly stop working together in unison."
+        ]
+      },
+      {
+        "h": "Public Appeals for Rapid Server Restoration",
+        "p": [
+          "Frustrated customers utilized alternative networks to directly voice their grievances and tag official support accounts. Many emphasized how the inability to send audio files and text messages caused considerable inconvenience.",
+          "Public appeals urged technical teams to expedite server maintenance efforts so that normal sharing and messaging capabilities could resume without further delay."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Meta platforms including Instagram, WhatsApp, and Facebook suffered a massive global outage affecting thousands of users in India and worldwide. While official causes remain unannounced, users flooded alternative networks with memes and complaints while awaiting service restoration."
+        ]
+      }
+    ],
+    "facts": [
+      "Meta experienced a massive outage affecting Instagram, WhatsApp, and Facebook globally and in India.",
+      "More than 3700 users reported issues with WhatsApp.",
+      "Over 2100 users reported problems with Instagram.",
+      "42 per cent of Instagram users could not use the app, 31 per cent had feed issues, and 16 per cent could not post.",
+      "63 per cent of WhatsApp users faced messaging issues, 29 per cent had app problems, and 5 per cent could not log in.",
+      "The outage date was Dec 14, 2026, 10:59 IST."
+    ],
+    "entities": {
+      "people": [
+        "Govind Choudhary"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Meta apps outage",
+      "Instagram WhatsApp Facebook down",
+      "Meta server down",
+      "WhatsApp outage India"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156670239,thumbsize-1204901,width-1280,height-720,resizemode-75/156670239.jpg",
+        "caption": "Meta Platforms Experience Global Outage Impacting Instagram, WhatsApp, and Facebook",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T19:51:58Z"
+  },
+  "15ydsu5": {
+    "id": "15ydsu5",
+    "type": "news",
+    "headline": "Christopher Nolan's The Prestige Gets 20th Anniversary Theatrical Re-Release Trailer",
+    "dek": "Disney has revealed the official promotional trailer and theatrical plans for the upcoming 20th anniversary return of Christopher Nolan's classic thriller, featuring special IMAX 70mm screenings.",
+    "body": [
+      {
+        "h": "The Return of a Magical Classic",
+        "p": [
+          "Fans of mind-bending cinema have reason to celebrate as Disney rolls out promotional materials for a special 20th anniversary theatrical re-release of the acclaimed 2006 film. The picture, which explores the dark and competitive world of stage illusionists, is heading back to cinema marquees to captivate a new generation of moviegoers.",
+          "The newly debuted promotional video reminds audiences of the intense psychological warfare at the heart of the story. With memorable lines echoing the obsessive nature of the craft, the preview sets the stage for the upcoming theatrical run scheduled for early next year."
+        ]
+      },
+      {
+        "h": "Theatrical Details and IMAX 70mm Screenings",
+        "p": [
+          "The anniversary screenings are locked in to begin on January 29th, 2027. For the first time ever, audiences will have the unique opportunity to experience the visually striking feature on IMAX screens and through 70mm film projections.",
+          "Director Christopher Nolan expressed immense enthusiasm regarding the upcoming revival. He highlighted the rare chance for viewers to witness the movie in these premium formats, bringing a new dimension to the historical thriller on the big screen."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "Set in the late 1800s, the narrative follows two young and passionate magicians who start out as friends and partners. Following a tragic accident during a major performance, their professional relationship shatters into a bitter rivalry defined by deceit and sabotage.",
+          "The duo travels from London to Colorado and back, dismantling each other's lives while risking their sanity and safety to master the ultimate teleportation illusion. Their relentless obsession pushes them to the absolute brink in their quest to become the greatest magician of all time."
+        ]
+      },
+      {
+        "h": "Stellar Cast and Crew Behind the Masterpiece",
+        "p": [
+          "The feature boasts an illustrious ensemble cast led by Hugh Jackman as the charismatic showman Robert Angier and Christian Bale as the gifted illusionist Alfred Borden. They are joined by Michael Caine, Scarlett Johansson, Rebecca Hall, and Andy Serkis, alongside music icon David Bowie in a memorable appearance as Nikola Tesla.",
+          "Behind the camera, the film was directed by acclaimed British filmmaker Christopher Nolan as his fifth movie, arriving just after Batman Begins and right before The Dark Knight. The screenplay was co-written by Jonathan Nolan and Christopher Nolan, adapting the original book by Christopher Priest, with production handled by Christopher Nolan, Aaron Ryder, and Emma Thomas, cinematography by Wally Pfister, and a musical score by David Julyan."
+        ]
+      },
+      {
+        "h": "Legacy and Historical Box Office",
+        "p": [
+          "Originally opening in theaters in October 2006 under the Buena Vista Pictures label in the United States and distributed by Warner Bros. worldwide, the picture established itself as a modern classic. During its initial theatrical run, it brought in an impressive 106 million dollars at the box office.",
+          "Over the years, the twisting and turning narrative has maintained a dedicated following. Its intricate structure and themes of illusion continue to resonate deeply with audiences long after the final cinematic reveal."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney has released an official trailer for the 20th anniversary theatrical re-release of Christopher Nolan's 2006 thriller, scheduled for January 29th, 2027. The special run will feature IMAX 70mm screenings, allowing audiences to experience the acclaimed rivalry between magicians Robert Angier and Alfred Borden back on the big screen."
+        ]
+      }
+    ],
+    "facts": [
+      "The Prestige is a 2006 film directed by Christopher Nolan.",
+      "The 20th anniversary re-release is scheduled for January 29th, 2027.",
+      "The film stars Hugh Jackman, Christian Bale, Michael Caine, Scarlett Johansson, Rebecca Hall, Andy Serkis, and David Bowie.",
+      "The original release grossed 106 million dollars at the box office.",
+      "The screenplay was written by Jonathan Nolan and Christopher Nolan based on the book by Christopher Priest."
+    ],
+    "entities": {
+      "people": [
+        "Christopher Nolan",
+        "Hugh Jackman",
+        "Christian Bale",
+        "Michael Caine",
+        "Scarlett Johansson",
+        "Rebecca Hall",
+        "Andy Serkis",
+        "David Bowie",
+        "Jonathan Nolan",
+        "Christopher Priest",
+        "Aaron Ryder",
+        "Emma Thomas",
+        "Wally Pfister",
+        "David Julyan"
+      ],
+      "titles": [
+        "The Prestige",
+        "Batman Begins",
+        "The Dark Knight"
+      ]
+    },
+    "keywords": [
+      "The Prestige",
+      "Christopher Nolan",
+      "Hugh Jackman",
+      "Christian Bale"
+    ],
+    "images": [
+      {
+        "url": "https://media2.firstshowing.net/firstshowing/img18/theprestigeposterartbigimgtw1.jpg",
+        "caption": "Christopher Nolan's The Prestige Gets 20th Anniversary Theatrical Re-Release Trailer",
+        "source": "FirstShowing.net"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 18:25:12 +0000"
   }
 };
