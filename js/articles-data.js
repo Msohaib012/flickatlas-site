@@ -433551,5 +433551,550 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 19:51:26 +0000"
+  },
+  "hjn7pg": {
+    "id": "hjn7pg",
+    "type": "news",
+    "headline": "Five Things Netflix Got Wrong in The Murder of JonBenet Ramsey",
+    "dek": "A closer look at how Netflix's true crime documentary series altered or fabricated several key details regarding the infamous JonBenet Ramsey investigation.",
+    "body": [
+      {
+        "h": "Introduction to True Crime Adaptations",
+        "p": [
+          "True crime projects often walk a fine line between maintaining a compelling narrative and staying entirely faithful to real-world events. Netflix's documentary exploring a famous historical case is no exception to this balancing act.",
+          "Due to considerable gaps in the public record and the passage of time, the creators faced the challenge of bridging missing pieces with creative storytelling choices."
+        ]
+      },
+      {
+        "h": "The Fictional Final Confrontation",
+        "p": [
+          "The Netflix series concludes with a dramatic time jump taking place nearly twenty years after the tragic event, featuring an individual who approaches John Ramsey about renewed media attention and suggests visiting the former Boulder home.",
+          "In reality, this character was entirely fictional, meaning the entire concluding exchange was fabricated by the show's writers rather than reflecting a documented real-life meeting."
+        ]
+      },
+      {
+        "h": "Clarifying Suspicions About the Whites",
+        "p": [
+          "While the documentary depicts John directing suspicion toward certain acquaintances, there is no public record showing he ever accused Fleet White or Priscilla White of wrongdoing.",
+          "Despite limited involvement in the core events, the Whites faced intense public scrutiny before the Boulder Police Department officially cleared them on three separate occasions, with a former police chief later emphasizing they were always viewed purely as witnesses."
+        ]
+      },
+      {
+        "h": "The Ransom Note Authorization Dispute",
+        "p": [
+          "One controversial sequence in the streaming project focuses on a detective allegedly sharing a copy of the ransom note with legal representation without proper departmental approval from superiors.",
+          "However, the officer involved actively disputed those claims through written correspondence to the police chief and later testified in a 2001 trial that she had indeed received the necessary clearance."
+        ]
+      },
+      {
+        "h": "Recreating the Memorial Eulogy",
+        "p": [
+          "The project attempts to capture an emotional scene where a parent delivers a eulogy mentioning a cherished memory involving a specific pageant medal.",
+          "Although the background story surrounding the medal is grounded in truth, the speech itself was reconstructed because the memorial service was private and lacked public records or recordings."
+        ]
+      },
+      {
+        "h": "The Initial Police Response",
+        "p": [
+          "Early developments from the emergency call received on December 26, 1996, are portrayed with certain dramatic liberties within the television format.",
+          "Two responding officers conducted the initial preliminary assessment and noted no obvious signs of forced entry, while several other evidentiary items highlighted on screen were actually documented during later stages of the ongoing investigation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix's documentary about a famous historical case introduced several fictionalized elements, including a fabricated final confrontation and a dramatized eulogy, while misrepresenting certain police procedures and suspect accusations.",
+          "Official records and statements from former investigators clarify these discrepancies, highlighting the differences between dramatic true crime storytelling and documented historical reality."
+        ]
+      }
+    ],
+    "facts": [
+      "The streaming documentary is titled The Murder of JonBenet Ramsey.",
+      "The emergency call took place on December 26, 1996.",
+      "Karl Veitch and Rick French were the first two Boulder police officers who responded to the family's emergency call.",
+      "Mark Beckner served as the Boulder police chief in 2014.",
+      "Linda Arndt addressed the ransom note allegations in a letter to then-police chief Tom Koby and in a 2001 trial."
+    ],
+    "entities": {
+      "people": [
+        "JonBenet Ramsey",
+        "John Ramsey",
+        "Shane Edwards",
+        "Amelia Hunt",
+        "Fleet White",
+        "Priscilla White",
+        "Mark Beckner",
+        "Linda Arndt",
+        "Patsy",
+        "Tom Koby",
+        "Bill McReynolds",
+        "Karl Veitch",
+        "Rick French"
+      ],
+      "titles": [
+        "The Murder of JonBenet Ramsey"
+      ]
+    },
+    "keywords": [
+      "The Murder of JonBenet Ramsey",
+      "JonBenet Ramsey Netflix documentary",
+      "John Ramsey Boulder home",
+      "Linda Arndt ransom note"
+    ],
+    "images": [],
+    "published": "Mon, 14 Dec 2026 20:41:40 +0000"
+  },
+  "1lp0a1u": {
+    "id": "1lp0a1u",
+    "type": "news",
+    "headline": "Daisy Toye Teases Historic Final Episode and Intense Reunion for 'The Real Housewives of New York City'",
+    "dek": "The reality star opens up about the dramatic conclusion of season 16, upcoming reunion confrontations, and what fans can expect from the fallout.",
+    "body": [
+      {
+        "h": "A Historic Conclusion to Season 16",
+        "p": [
+          "The latest installment of 'The Real Housewives of New York City' has reached its climax, leaving cast members amazed by the sheer intensity of the drama. Reality television personality Daisy Toye recently shared her candid thoughts regarding the final episode of season 16, declaring that the broadcast will undoubtedly go down in history.",
+          "Speaking exclusively at a high-profile public appearance, Daisy noted that the production truly exceeded expectations this year. The intense nature of the final episode has already left a lasting impression on viewers and participants alike, cementing this particular chapter as a standout milestone in the long-running reality television franchise."
+        ]
+      },
+      {
+        "h": "Family Reactions and Memorable Quotes",
+        "p": [
+          "The dramatic moments of the season have clearly resonated beyond the television screen, sparking playful reactions within the cast's households. Daisy revealed that her son, Quinton—whom she shares with her husband, Eugene Toye—frequently repeats iconic lines from the show, specifically quoting Jessel Taank.",
+          "Among the household favorites is the sharp jab regarding a departed cast member, alongside other memorable phrases that have become etched into the family's daily routine. At the same time, Daisy admitted that certain recurring arguments and callouts from the season are things she would prefer never to hear again."
+        ]
+      },
+      {
+        "h": "A Star-Studded Cast and Returning Favorites",
+        "p": [
+          "Bravo officially kicked off production for the sixteenth season earlier in the year, bringing a vibrant mix of fresh faces and returning veterans back to the Big Apple. Alongside Daisy, the latest installment welcomed new additions such as Hailey Glassman and Erika Hammond, who joined forces with returning staples Sai De Silva, Erin Lichy, and Jessel Taank.",
+          "Adding to the excitement of the season was the highly anticipated return of fan-favorite original cast member Carole Radziwill. The blend of seasoned personalities and enthusiastic newcomers generated an unpredictable environment, ensuring that the drama remained front and center throughout filming."
+        ]
+      },
+      {
+        "h": "Executive Producer Enthusiasm",
+        "p": [
+          "The revamped ensemble quickly earned enthusiastic backing from network leadership, most notably executive producer Andy Cohen. Speaking on his radio broadcast, the prominent television figure expressed genuine excitement about the fresh direction and dynamic energy of the newly assembled cast.",
+          "The extensive preparations and behind-the-scenes efforts by production clearly paid off, laying the groundwork for a broadcast season filled with unfiltered emotions and unscripted confrontations that ultimately delivered exceptional television."
+        ]
+      },
+      {
+        "h": "Navigating Intense Arguments on Vacation",
+        "p": [
+          "The road to the finale was paved with volatile exchanges, particularly during cast trips where tensions boiled over. An exclusive preview highlighted a fiery dispute between Sai De Silva and Daisy Toye during a getaway, where harsh words were exchanged over behavioral expectations.",
+          "Sai openly questioned Daisy's authority during the confrontation, showcasing the raw friction that defined much of the group's travels. These high-stress environments ensured that interpersonal conflicts remained a central theme of the season's narrative arc."
+        ]
+      },
+      {
+        "h": "Preparing for the Ultimate Reunion Showdown",
+        "p": [
+          "With the regular episodes concluded, the cast has shifted focus toward the upcoming reunion special, where accountability takes center stage. Daisy confessed that she expects to find herself directly in the hot seat alongside fellow castmates Erika Hammond and friend of the franchise Devyn Simone.",
+          "The reunion promises to unpack the most stressful and emotional moments of the season, forcing the women to address lingering grievances. When questioned about the current status of their complex friendships, Daisy offered an ominous yet candid confirmation that viewers might be genuinely surprised."
+        ]
+      },
+      {
+        "h": "Looking Ahead to the New Year",
+        "p": [
+          "Amid the whirlwind of television fame, public appearances, and demanding filming schedules, the reality star is keeping her personal goals grounded as the year comes to a close. Reflecting on her aspirations for the upcoming months, Daisy kept her New Year resolution remarkably simple.",
+          "Rather than focusing on major lifestyle overhauls, her primary goal for the transition into the new year is straightforward and necessary: getting better sleep after a remarkably busy and high-profile run on television."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Daisy Toye described the final episode of season 16 of 'The Real Housewives of New York City' as historic while previewing an intense upcoming reunion. She noted that she, Erika Hammond, and Devyn Simone faced significant accountability in the hot seat as the cast unpacked their dramatic adventures.",
+          "The season featured a mix of returning stars and newcomers like Hailey Glassman, drawing strong early praise from executive producer Andy Cohen."
+        ]
+      }
+    ],
+    "facts": [
+      "Daisy Toye attended Z100's iHeartRadio Jingle Ball at Madison Square Garden on Friday, December 11.",
+      "Daisy shares her son Quinton with her husband, Eugene Toye.",
+      "Bravo revealed in March that filming for Season 16 would begin that same week.",
+      "Sai De Silva, Erin Lichy, and Jessel returned for Season 16 alongside newcomers Daisy Toye, Hailey Glassman, and Erika Hammond.",
+      "Carole Radziwill returned to the franchise for Season 16.",
+      "Andy Cohen is 57 years old.",
+      "Andy Cohen discussed the cast on the Wednesday, March 4 broadcast of SiriusXM's Radio Andy.",
+      "Sai De Silva is 45 years old.",
+      "Daisy Toye is 39 years old.",
+      "Sai De Silva and Daisy Toye had a confrontation featured in a sneak peek of the Tuesday, October 13 episode."
+    ],
+    "entities": {
+      "people": [
+        "Daisy Toye",
+        "Quinton",
+        "Eugene Toye",
+        "Jessel Taank",
+        "Carole Radziwill",
+        "Sai De Silva",
+        "Erin Lichy",
+        "Hailey Glassman",
+        "Erika Hammond",
+        "Andy Cohen",
+        "Devyn Simone"
+      ],
+      "titles": [
+        "The Real Housewives of New York City",
+        "Radio Andy"
+      ]
+    },
+    "keywords": [
+      "Daisy Toye Real Housewives of New York City",
+      "RHONY season 16 final episode",
+      "Andy Cohen RHONY cast",
+      "Daisy Toye interview RHONY reunion"
+    ],
+    "images": [
+      {
+        "url": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2309432218daisytoyeexclusive.jpg?crop=201px%2C23px%2C1524px%2C799px&#038;resize=1200%2C630&#038;quality=86&#038;strip=all",
+        "caption": "Daisy Toye Teases Historic Final Episode and Intense Reunion for 'The Real Housewives of New York City'",
+        "source": "US Weekly"
+      }
+    ],
+    "published": "2026-12-14T21:51:54Z"
+  },
+  "ndoudl": {
+    "id": "ndoudl",
+    "type": "news",
+    "headline": "Love And War Cast Ranbir Kapoor Vicky Kaushal And Alia Bhatt Spotted On The Great Indian Kapil Show",
+    "dek": "The star cast of the upcoming film Love And War visited the sets of Netflix show The Great Indian Kapil Show to promote their movie, drawing immense attention for their appearances.",
+    "body": [
+      {
+        "h": "Star Cast Spotted On Set",
+        "p": [
+          "The primary cast members of the highly anticipated film Love And War were recently seen together on the production sets for a special promotional appearance. Actors Ranbir Kapoor, Vicky Kaushal, and Alia Bhatt arrived to tape an episode for the popular streaming series.",
+          "Their joint appearance marks a major promotional push for their upcoming cinematic project, generating significant buzz across entertainment media and among eager fans following the release of the official trailer just four days prior."
+        ]
+      },
+      {
+        "h": "Alia Bhatt Captivates Attention",
+        "p": [
+          "Among the prominent trio, actress Alia Bhatt drew the most attention from photographers and onlookers on location. She arrived wearing a striking black slit bodycon dress that immediately commanded the spotlight.",
+          "Her glamorous ensemble quickly became a major talking point among admirers and digital audiences, successfully stealing the scene and building excitement for her role in the upcoming romantic drama."
+        ]
+      },
+      {
+        "h": "Ranbir Kapoor And Vicky Kaushal Interactions",
+        "p": [
+          "Actor Ranbir Kapoor kept his style casually sophisticated for the studio visit. He greeted the surrounding paparazzi warmly by forming a hand heart gesture to express his affection.",
+          "Meanwhile, Ranbir Kapoor and Vicky Kaushal were photographed standing closely together on the set, displaying visible camaraderie and off-screen chemistry that highlighted their friendly dynamic ahead of the film release."
+        ]
+      },
+      {
+        "h": "Netflix Promotional Platform",
+        "p": [
+          "The actors chose the sets of the widely watched Netflix program The Great Indian Kapil Show to engage with viewers and market their feature film. The appearance offers fans a fun preview of the banter and entertainment expected from the upcoming episode.",
+          "Streaming platforms continue to serve as vital stages for major cinematic promotions, allowing high-profile casts to connect directly with their fanbase through comedy and candid interviews."
+        ]
+      },
+      {
+        "h": "Film Background And Expectations",
+        "p": [
+          "Love And War marks the first time that Ranbir Kapoor, Vicky Kaushal, and Alia Bhatt are sharing the screen together in a major feature film. The recently dropped trailer has already elicited mixed feelings and diverse reactions from the audience.",
+          "The theatrical project is helmed by renowned director Sanjay Leela Bhansali, leaving moviegoers eager to see whether the filmmaker will successfully captivate audiences once again with his signature cinematic grandeur."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "Audiences will not have to wait much longer to watch the trio share screen space, as the theatrical release is officially locked for January 21, 2027.",
+          "With the promotional campaign now underway on popular television and streaming formats, anticipation surrounding the film trajectory continues to escalate steadily across the country."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ranbir Kapoor, Vicky Kaushal, and Alia Bhatt appeared on the sets of Netflix show The Great Indian Kapil Show to promote their upcoming film Love And War, directed by Sanjay Leela Bhansali. Alia Bhatt grabbed headlines in a black slit bodycon dress while the cast gears up for the theatrical release on January 21, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Ranbir Kapoor, Vicky Kaushal, and Alia Bhatt were spotted on the sets of The Great Indian Kapil Show.",
+      "The film Love And War is directed by Sanjay Leela Bhansali.",
+      "The official trailer for the movie came out four days before their set appearance.",
+      "Alia Bhatt wore a black slit bodycon dress on the show.",
+      "The film Love And War is scheduled to release on January 21, 2027.",
+      "The promotional episode is slated for Netflix."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Vicky Kaushal",
+        "Alia Bhatt",
+        "Sanjay Leela Bhansali",
+        "Kapil Sharma"
+      ],
+      "titles": [
+        "Love And War",
+        "The Great Indian Kapil Show"
+      ]
+    },
+    "keywords": [
+      "Love And War film",
+      "Ranbir Kapoor Alia Bhatt Vicky Kaushal",
+      "The Great Indian Kapil Show Netflix",
+      "Love And War release date"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b1fe8fcc8222-ranbir-alia-vicky-at-kapil-sharma-show-140251606-16x9.jpg",
+        "caption": "Love And War Cast Ranbir Kapoor Vicky Kaushal And Alia Bhatt Spotted On The Great Indian Kapil Show",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T21:51:54Z"
+  },
+  "35lzh2": {
+    "id": "35lzh2",
+    "type": "news",
+    "headline": "Oscars 2027 Shortlist Predictions: Major Contenders Emerge Across 12 Categories",
+    "dek": "As the Academy prepares to reveal its early contenders for the 99th Academy Awards, high-profile projects like The Odyssey and La Bola Negra lead the pack alongside a massive field of hopefuls.",
+    "body": [
+      {
+        "h": "The Academy Shortlists Arrive",
+        "p": [
+          "Studios and awards strategists are about to receive their first official progress report of the season. The Academy is scheduled to unveil its shortlists across twelve different categories, marking the earliest concrete evidence of how various film campaigns are resonating with actual Oscar voters.",
+          "Although numerous critics groups have already doled out their respective prizes and televised precursors like the Golden Globes and Critics Choice Awards have rolled out nominations, none of those organizations share voting members with the Academy, rendering this upcoming announcement immensely consequential."
+        ]
+      },
+      {
+        "h": "Frontrunners Leading the Pack",
+        "p": [
+          "Netflix's La Bola Negra is positioned to lead the day with potential appearances in as many as seven distinct categories, spanning international feature, casting, score, song, and sound design. Meanwhile, Christopher Nolan's epic The Odyssey is tracking to match that seven-category tally by sweeping every eligible race, particularly in the artisan fields where Nolan's projects historically thrive.",
+          "Other notable contenders include Denis Villeneuve's Dune: Part Three, which is tracking for five categories, while titles like Project Hail Mary, Digger, Disclosure Day, Wildwood, and Werwulf are each projected to secure four spots on the various shortlists."
+        ]
+      },
+      {
+        "h": "Overcoming the Obstacle of Volume",
+        "p": [
+          "The sheer volume of contending titles has created a unique obstacle for voters and campaigners alike this season. The international feature race alone drew a staggering and record-breaking 104 eligible films, while the live-action short category reached a remarkable 230 qualifying entries, heightening the necessity for visibility and name recognition.",
+          "This dense competitive landscape could ultimately provide an advantage for recognizable Hollywood figures who have shorts in contention, including Academy Award nominee Maggie Gyllenhaal for Flesh Impact, four-time Oscar-nominated actor Saoirse Ronan for Paper Plane, and four-time Oscar winner Sean Baker."
+        ]
+      },
+      {
+        "h": "Intriguing Questions in Craft Categories",
+        "p": [
+          "Beyond the major studio heavyweights, several fascinating questions linger regarding how branch members will vote in specialized fields. Documentaries like You Can See Everything are looking to break through in traditional fiction strongholds like cinematography and score, two areas where nonfiction films rarely gain much traction.",
+          "Additionally, observers are watching to see if the music branch will make room for first-time contenders such as Damon Albarn and Raúl Refree, or if they will lean back on familiar veteran names like John Williams, Hans Zimmer, and Alexandre Desplat."
+        ]
+      },
+      {
+        "h": "Casting and Cinematography Races",
+        "p": [
+          "The casting branch will ultimately advance ten films for the 99th Academy Awards following member votes. Shortlisted films and pre-recorded interviews with casting directors like John Papsidera for The Odyssey and Eva Leira and Yolanda Serrano for La Bola Negra will be showcased during bake-off screenings.",
+          "In the cinematography race, twenty films are set to advance under the purview of the Cinematographers Branch, featuring prominent lensers like Hoyte van Hoytema for The Odyssey and Greig Fraser for Project Hail Mary competing for coveted finalist slots."
+        ]
+      },
+      {
+        "h": "Documentary and International Contenders",
+        "p": [
+          "Fifteen films will advance to the next round out of 190 eligible contenders in the documentary feature category, with members of the Documentary Branch determining the final five nominees. A similar reduction from 104 eligible titles will narrow down the international feature lineup.",
+          "The international feature race features high-profile submissions from around the globe, including Japan's All of a Sudden directed by Ryusuke Hamaguchi, Spain's La Bola Negra, and South Korea's Possible Love directed by Lee Chang-dong."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Academy is unveiling its highly anticipated shortlists across twelve categories, providing the first definitive look at how films are performing with Oscar voters ahead of the holiday break. Major projects like The Odyssey and La Bola Negra lead the predictions alongside a massive slate of international and documentary contenders. Following these announcements, official nominations will be revealed on January 21, leading up to the 99th Academy Awards ceremony on March 14."
+        ]
+      }
+    ],
+    "facts": [
+      "The Academy unveils its shortlists in 12 categories on Tuesday, Dec. 15.",
+      "Oscar nominations will be announced Jan. 21.",
+      "The 99th Academy Awards are set for March 14.",
+      "International feature drew a record 104 eligible films.",
+      "Live action short reached 230 qualifiers."
+    ],
+    "entities": {
+      "people": [
+        "Taylor Swift",
+        "Saoirse Ronan",
+        "Denis Villeneuve",
+        "Phil Lord",
+        "Chris Miller",
+        "Alejandro González Iñárritu",
+        "Steven Spielberg",
+        "Travis Knight",
+        "Robert Eggers",
+        "Damon Albarn",
+        "Raúl Refree",
+        "John Williams",
+        "Hans Zimmer",
+        "Alexandre Desplat",
+        "Maggie Gyllenhaal",
+        "Sean Baker",
+        "Coralie Amédeo",
+        "Adam Caldwell",
+        "Bernard Telsey",
+        "Carmen Cuba",
+        "Douglas Aibel",
+        "Jessica Ronane",
+        "Rick Montgomery",
+        "Eva Leira",
+        "Yolanda Serrano",
+        "John Papsidera",
+        "Francine Maisler",
+        "Sarah Finn",
+        "Victoria Thomas",
+        "Alan Guichaoua",
+        "Malik Hassan Sayeed",
+        "Drew Daniels",
+        "Emmanuel Lubezki",
+        "Janusz Kaminski",
+        "Linus Sandgren",
+        "Łukasz Żal",
+        "Erik Messerschmidt",
+        "Alwin H. Küchler",
+        "Adam Newport-Berra",
+        "Gris Jordana",
+        "Dion Beebe",
+        "Hoyte van Hoytema",
+        "Kim Ji-yong",
+        "Greig Fraser",
+        "Gerald Kerkletz",
+        "Jarin Blaschke",
+        "Ben Davis",
+        "Caleb Deschanel",
+        "David Bolen",
+        "Tudor Vladimir Panduru",
+        "Mauro Fiore",
+        "Nathan Fielder",
+        "Elizabeth Holmes",
+        "Fadi Al Halabi",
+        "Hasan Kattan",
+        "Stephen Curry",
+        "Ben Proudfoot",
+        "Ali Mahir Aksu",
+        "Lia Beltrami",
+        "Ricki Stern",
+        "Jesse Sweet",
+        "Jean-François Bouchard",
+        "Olivier Côté",
+        "Julia Jänsch",
+        "Lauren DeFilippo",
+        "Sam Soko",
+        "Joshua Oppenheimer",
+        "Dana Nachman",
+        "Pawo Choyning Dorji",
+        "Kleber Mendonça Filho",
+        "Rachel Lauren Mueller",
+        "Laura Poitras",
+        "Julie Cohen",
+        "Betsy West",
+        "Paweł Piotr Chorzepa",
+        "Amélie Hardy",
+        "Pola Rapaport",
+        "Ryusuke Hamaguchi",
+        "Lukas Dhont",
+        "Paweł Pawlikowski",
+        "Rafael Manuel",
+        "Cristian Mungiu",
+        "Allan Deberton",
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Andrey Zvyagintsev",
+        "Lee Chang-dong",
+        "Markus Schleinzer",
+        "Paolo Strippoli",
+        "Markus Lehmusruusu",
+        "Alisa Kovalenko",
+        "May el-Toukhy",
+        "İlker Çatak",
+        "Christopher Nolan"
+      ],
+      "titles": [
+        "The Odyssey",
+        "La Bola Negra",
+        "Dune: Part Three",
+        "Project Hail Mary",
+        "Digger",
+        "Disclosure Day",
+        "Wildwood",
+        "Werwulf",
+        "You Can See Everything",
+        "Toy Story 5",
+        "Flesh Impact",
+        "Paper Plane",
+        "All of a Sudden",
+        "Being Heumann",
+        "Club Kid",
+        "The Debut",
+        "Elsinore",
+        "I Play Rocky",
+        "Primetime",
+        "Wild Horse Nine",
+        "Michael",
+        "Artificial",
+        "Fatherland",
+        "The Further Mis-Adventures of Cliff Booth",
+        "Ink",
+        "The Invite",
+        "Possible Love",
+        "Rose",
+        "Fjord",
+        "Heart of the Beast",
+        "14th",
+        "American Doctor",
+        "Everybody to Kenmure Street",
+        "A Fox Under a Pink Moon",
+        "Give Me the Ball!",
+        "The History of Concrete",
+        "Musk",
+        "Naza",
+        "Nuisance Bear",
+        "Once Upon a Time in Harlem",
+        "One in a Million",
+        "Rehearsals for a Revolution",
+        "To Hold a Mountain",
+        "Union Town",
+        "The AI Doc: Or How I Became an Apocaloptimist",
+        "Everest: The Other Side",
+        "Allies in Exile",
+        "The Baddest Speechwriter of All",
+        "Green Lava",
+        "The Hotline",
+        "La Retaguardia (The Ones Who Stay)",
+        "Musk. Check One Two.",
+        "One Last Order",
+        "The Revolution Against Death",
+        "The Second Life of Freddie Nole",
+        "A Song for the Snow Lion",
+        "South of Tehran",
+        "They’re Here",
+        "Top of the World",
+        "The Tuners",
+        "A Wolf in the Suburbs",
+        "The Buffalo Miracle",
+        "Panoramic View: Portrait of the Artist Francine Tint",
+        "Coward",
+        "Filipiñana",
+        "Gugu’s World",
+        "Minotaur",
+        "The Spiral",
+        "The Squirrel",
+        "Traces",
+        "Woman Unknown",
+        "Yellow Letters",
+        "Child",
+        "Gondhal",
+        "Clayface",
+        "The Hunger Games: Sunrise on the Reaping"
+      ]
+    },
+    "keywords": [
+      "Oscars shortlist predictions 2027",
+      "The Odyssey Oscar predictions",
+      "La Bola Negra Academy Awards",
+      "99th Academy Awards shortlists"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Oscars-shortlist.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Oscars 2027 Shortlist Predictions: Major Contenders Emerge Across 12 Categories",
+        "source": "Variety"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 20:43:10 +0000"
   }
 };
