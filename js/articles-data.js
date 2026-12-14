@@ -424874,5 +424874,399 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 22:00:12 GMT"
+  },
+  "a3133k": {
+    "id": "a3133k",
+    "type": "news",
+    "headline": "Salman Khan Addresses Underwhelming Box Office Numbers for Maatrubhumi",
+    "dek": "Superstar Salman Khan openly discusses the mixed audience response and lower-than-expected commercial returns of his recent war drama during a reality TV appearance.",
+    "body": [
+      {
+        "h": "Addressing Box Office Realities",
+        "p": [
+          "Bollywood superstar Salman Khan recently opened up about the commercial performance of his latest theatrical release, Maatrubhumi: May War Rest in Peace. The actor addressed the movie's struggle at the box office during an episode of Bigg Boss 20: Weekend Ka Vaar, acknowledging that the project failed to achieve the financial returns his team had anticipated.",
+          "The film experienced a divided reception from ticket buyers, prompting the actor to speak candidly about how audiences engaged with the storytelling. Despite the disappointing revenue figures, Khan emphasized his commitment to maintaining a strong work ethic regardless of a specific release's commercial outcome."
+        ]
+      },
+      {
+        "h": "Mixed Audience Reactions",
+        "p": [
+          "Detailing the polarized feedback, Khan described the extreme variations in how viewers responded inside the cinema halls. While certain patrons emotionally connected with the narrative and praised the first half, others expressed frustration or dissatisfaction as they exited the auditoriums.",
+          "The actor noted that the wide spectrum of viewer sentiment highlighted how differently individuals perceived the motion picture. He accepted that the final box office tallies fell well short of what the production team had initially projected for the theatrical run."
+        ]
+      },
+      {
+        "h": "Commitment to Hard Work",
+        "p": [
+          "Reflecting on the immense effort poured into the project, Khan stressed that an unfavorable reception should never deter creators from giving their absolute best. He pointed out that the cast and crew invested a tremendous amount of labor into making the feature, even if the wider public did not fully appreciate the final product.",
+          "Reiterating his dedication to his craft, the actor made it clear that setbacks on the financial front would not stop him from returning to work. He noted his presence back on the set as proof of his ongoing resolve to push forward."
+        ]
+      },
+      {
+        "h": "Background of the Film",
+        "p": [
+          "Maatrubhumi: May War Rest in Peace draws its creative inspiration from the 2020 Galwan Valley military clash involving Indian and Chinese armed forces. Directed by Apoorva Lakhia and backed by producer Salma Khan, the war drama focuses on the sacrifices and personal lives of military personnel.",
+          "The project featured a star-studded main cast including Salman Khan alongside Chitrangda Singh. Following various adjustments made to its theatrical deployment calendar, the film ultimately reached cinemas on December 4, 2026."
+        ]
+      },
+      {
+        "h": "Upcoming Projects and Future Lineup",
+        "p": [
+          "Even as he navigates the aftermath of his latest release, Khan is already preparing for his next major cinematic venture. He has teamed up with director Vamshi Paidipally for an upcoming feature that will also star actor Nayanthara.",
+          "Produced by Dil Raju, the untitled enterprise is slated to hit the silver screen during the Eid 2027 holiday window. This upcoming release signifies the star's much-anticipated return to the traditional festive slot and pairs him alongside Nayanthara for the very first time."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Salman Khan publicly acknowledged the disappointing box office performance of his recent war drama, Maatrubhumi: May War Rest in Peace, during an appearance on Bigg Boss 20: Weekend Ka Vaar. Despite mixed audience reactions and financial returns falling below expectations, Khan stressed the importance of hard work and is already looking ahead to his next film with director Vamshi Paidipally and Nayanthara."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan addressed Maatrubhumi's box office performance on Bigg Boss 20: Weekend KaVaar.",
+      "Maatrubhumi: May War Rest in Peace was released in theatres on December 4, 2026.",
+      "The film is inspired by the 2020 Galwan Valley clash between Indian and Chinese troops.",
+      "Maatrubhumi is directed by Apoorva Lakhia and produced by Salma Khan.",
+      "The cast includes Salman Khan and Chitrangda Singh.",
+      "Salman Khan's next film is directed by Vamshi Paidipally, produced by Dil Raju, stars Nayanthara, and is scheduled for an Eid 2027 release."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Srijita Sen",
+        "Apoorva Lakhia",
+        "Salma Khan",
+        "Chitrangda Singh",
+        "Vamshi Paidipally",
+        "Nayanthara",
+        "Dil Raju",
+        "Ravi Kishan",
+        "Aditya Roy Kapur"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Maatrubhumi: May War Rest in Peace",
+        "Bigg Boss 20",
+        "Weekend Ka Vaar",
+        "Eetha",
+        "Parwaana"
+      ]
+    },
+    "keywords": [
+      "Salman Khan",
+      "Maatrubhumi film",
+      "Maatrubhumi box office",
+      "Apoorva Lakhia",
+      "Salman Khan Nayanthara movie"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/salman-khan-reacts-to-maatrubhumi-s-box-office-performance-says-he-won-t-give1797147697.jpg",
+        "caption": "Salman Khan Addresses Underwhelming Box Office Numbers for Maatrubhumi",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-13T13:13:01+05:30"
+  },
+  "1rxyot4": {
+    "id": "1rxyot4",
+    "type": "news",
+    "headline": "Zero A.D.: The Birth of Christ Projected to Lead Weekend Box Office with $14 Million Opening",
+    "dek": "Angel Studios' faith-based feature aims to dethrone The Hunger Games: Sunrise on the Reaping, while Universal achieves a major milestone for 2026.",
+    "body": [
+      {
+        "h": "Zero A.D. Takes the Top Spot",
+        "p": [
+          "Angel Studios is poised to claim the weekend crown with its faith-based release, Zero A.D.: The Birth of Christ. Industry projections point to a $14 million opening weekend, which would interrupt the three-weekend dominance held by The Hunger Games: Sunrise on the Reaping.",
+          "The film's trajectory started with $6.38 million on Friday, followed by a 37% decline on Saturday to bring in $4.00 million. Studio expectations for Sunday anticipate a minor 9% drop to $3.64 million, marking a front-loaded pattern similar to other faith-based projects."
+        ]
+      },
+      {
+        "h": "Strong Hold for Previous Chart Toppers",
+        "p": [
+          "Lionsgate estimates $13.18 million for Sunrise on the Reaping, keeping it closely matched with the weekend leader before Monday actuals arrive. This brings the domestic total for the film to $289.9 million, successfully surpassing Mockingjay—Part 2.",
+          "Meanwhile, Universal's Focker In-Law projects $6.0 million for the weekend, bringing its domestic total to $63.9 million. The film continues to perform strongly in international markets, contributing to a worldwide sum of approximately $111.6 million."
+        ]
+      },
+      {
+        "h": "Universal Crosses Major Domestic Milestone",
+        "p": [
+          "The current weekend grosses have successfully pushed Universal past the $2 billion domestic threshold for the year. This milestone marks the studio as the first to reach the mark in 2026, and the first time Universal has achieved the feat since 2015.",
+          "Other notable titles contributing to the studio's portfolio include Violent Night 2, which dropped 54% in its sophomore weekend to earn $3.5 million, alongside continued strong showings from its other repertory and holiday offerings."
+        ]
+      },
+      {
+        "h": "Family and Holiday Releases Hold Steady",
+        "p": [
+          "Disney's Hexed projects $4.5 million for the weekend, reflecting a 36% decrease and bringing its domestic total to $47.8 million. The family feature benefits from a clear calendar ahead of upcoming holiday family animations.",
+          "Paramount's Ebenezer recorded the strongest hold among the top ten films, dipping only 16% to reach $3.58 million. The holiday title has achieved strong international momentum, particularly across the United Kingdom and Germany."
+        ]
+      },
+      {
+        "h": "Re-releases and Limited Screen Successes",
+        "p": [
+          "Universal's re-release of The Odyssey brought in an estimated $3.25 million, heavily bolstered by IMAX and 70mm screenings. IMAX reported that the film's format box office has now climbed to $562 million, setting an all-time record.",
+          "Limited releases also made waves, with A24's The Debut opening across five theaters in New York and Los Angeles to an estimated $538,867. Backed by six Golden Globe nominations, the Jesse Eisenberg film achieved a substantial per-theater average ahead of its Christmas expansion."
+        ]
+      },
+      {
+        "h": "Overall Market Performance",
+        "p": [
+          "The collective top ten films are expected to generate approximately $55.0 million for the weekend. This total represents a 14% decline from the previous weekend's $63.8 million and sits 18% behind the comparable weekend from 2025.",
+          "Industry observers view the current slowdown as a brief lull before major holiday releases like Dune: Part Three and Avengers: Doomsday arrive in theaters on Thursday."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Angel Studios' Zero A.D.: The Birth of Christ is projected to open at $14 million and take the number one spot at the box office, ending the streak of The Hunger Games: Sunrise on the Reaping. At the same time, Universal crossed the $2 billion domestic mark for 2026 while overall weekend totals reached an estimated $55.0 million ahead of upcoming major holiday releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Zero A.D.: The Birth of Christ is projected to open with $14 million.",
+      "The Hunger Games: Sunrise on the Reaping held the top spot for three weekends.",
+      "Lionsgate projects $13.18 million for Sunrise on the Reaping.",
+      "Zero A.D. made $6.38 million on Friday and $4.00 million on Saturday.",
+      "Sunrise on the Reaping has reached $289.9 million domestically.",
+      "Universal surpassed $2 billion domestically for the year 2026.",
+      "The top ten films should total about $55.0 million for the weekend."
+    ],
+    "entities": {
+      "people": [
+        "Jesse Eisenberg",
+        "Julianne Moore",
+        "Paul Giamatti",
+        "Andrew Scott",
+        "Sandra Hüller",
+        "Cameron Winter",
+        "Mike Leigh"
+      ],
+      "titles": [
+        "Zero A.D.: The Birth of Christ",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Mockingjay—Part 2",
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "I Can Only Imagine 2",
+        "Unsung Hero",
+        "Focker In-Law",
+        "Hexed",
+        "Ebenezer",
+        "Violent Night 2",
+        "The Odyssey",
+        "Project Hail Mary",
+        "I Play Rocky",
+        "George Michael: The Faith Tour",
+        "Spider-Man: Brand New Day",
+        "Elsinore",
+        "Godzilla Minus Zero",
+        "Wildwood",
+        "The Debut",
+        "Tender Loving Care",
+        "Rose",
+        "Cameron Winter at Carnegie Hall",
+        "Zootopia 2"
+      ]
+    },
+    "keywords": [
+      "Zero A.D.",
+      "Zero A.D. Angel Studios",
+      "Sunrise on the Reaping box office",
+      "Universal 2 billion 2026"
+    ],
+    "images": [
+      {
+        "url": "https://media.the-numbers.com/images/movie-stills/Zero-A-D-The-Birth-of-Christ-(2026)-3-News.jpg",
+        "caption": "Zero A.D.: The Birth of Christ Projected to Lead Weekend Box Office with $14 Million Opening",
+        "source": "The Numbers"
+      }
+    ],
+    "published": "2026-12-13T23:52:21Z"
+  },
+  "1myd3i4": {
+    "id": "1myd3i4",
+    "type": "news",
+    "headline": "Angelina Jolie Wears Custom Anamika Khanna Outfit During Mumbai Visit",
+    "dek": "Hollywood star Angelina Jolie stepped out in Mumbai wearing a custom ivory-and-gold Chanderi silk kaftan designed by Anamika Khanna and styled by Anaita Shroff Adajania.",
+    "body": [
+      {
+        "h": "Hollywood Star Visits India",
+        "p": [
+          "Hollywood star Angelina Jolie recently traveled to India, where her presence and public appearances in Mumbai drew significant attention from fans and media outlets alike. Photographs from her outing circulated rapidly across various social media platforms, with particular focus directed toward her distinctive style choice for the evening.",
+          "During her time in the city, the acclaimed actor was spotted alongside Nita Ambani at a prominent event held on Saturday evening, marking a notable highlight of her current journey through the country."
+        ]
+      },
+      {
+        "h": "Anamika Khanna Ensemble",
+        "p": [
+          "For the occasion, Jolie was styled by Anaita Shroff Adajania, who curated a custom outfit created by designer Anamika Khanna. The ensemble showcased traditional Indian craftsmanship through a fluid and relaxed silhouette.",
+          "The standout outfit featured a kaftan made from handwoven ivory-and-gold Chanderi silk. The garment was further embellished with delicate tone-on-tone Mukaish and Dori embroidery, highlighting intricate local textile artistry."
+        ]
+      },
+      {
+        "h": "Stylist Vision",
+        "p": [
+          "Stylist Anaita Shroff Adajania shared insight into the creative direction behind the appearance on social media. She emphasized that the primary objective was to allow traditional Indian handwork to take center stage.",
+          "Describing the final look, the stylist noted that the combination of the exquisite handwoven material, detailed embroidery, and an effortless, flowing silhouette resulted in a truly sublime visual presentation."
+        ]
+      },
+      {
+        "h": "Cultural Exploration in Varanasi",
+        "p": [
+          "Beyond her engagements in Mumbai, Jolie's itinerary included a trip to the historic city of Varanasi. While there, she immersed herself in local traditions by attending the famous Ganga Aarti.",
+          "Her visit to Varanasi offered her an opportunity to experience and explore the rich cultural heritage deeply rooted in the ancient city along the banks of the Ganges."
+        ]
+      },
+      {
+        "h": "Historical Stops in Mumbai",
+        "p": [
+          "In addition to her high-profile event appearances, the actor dedicated time to explore historical landmarks within Mumbai. She made a visit to Mani Bhavan, the museum dedicated to Mahatma Gandhi.",
+          "During her time at the heritage site, she was captured by photographers departing the premises while carrying several books detailing the life and legacy of the Indian freedom leader."
+        ]
+      },
+      {
+        "h": "Extensive City Exploration",
+        "p": [
+          "Jolie's ongoing visit has involved extensive exploration of different neighborhoods and areas across Mumbai. Her varied outings have consistently attracted public interest and widespread media coverage.",
+          "Each stop on her itinerary, from cultural landmarks to social gatherings, has contributed to a highly publicized and memorable journey through the country."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Angelina Jolie recently captured public attention during her trip to India by wearing a custom ivory-and-gold Chanderi silk kaftan by Anamika Khanna while attending a Saturday evening event in Mumbai with Nita Ambani. Her travels also included cultural and historical explorations in Varanasi and Mumbai, featuring visits to the Ganga Aarti and Mani Bhavan."
+        ]
+      }
+    ],
+    "facts": [
+      "Angelina Jolie visited India and Mumbai in December 2026.",
+      "She was photographed alongside Nita Ambani at an event on Saturday evening.",
+      "Her outfit was a custom Anamika Khanna ensemble styled by Anaita Shroff Adajania.",
+      "The kaftan was crafted from handwoven ivory-and-gold Chanderi silk with Mukaish and Dori embroidery.",
+      "She traveled to Varanasi to attend the Ganga Aarti.",
+      "She visited Mumbai's Mani Bhavan museum dedicated to Mahatma Gandhi and left with books on the freedom leader."
+    ],
+    "entities": {
+      "people": [
+        "Angelina Jolie",
+        "Nita Ambani",
+        "Anaita Shroff Adajania",
+        "Anamika Khanna",
+        "Mahatma Gandhi"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Angelina Jolie Mumbai visit",
+      "Angelina Jolie Anamika Khanna outfit",
+      "Angelina Jolie India trip",
+      "Anaita Shroff Adajania styling"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/pics-angelina-jolie-embraces-indian-craftsmanship-in-a-custom-ivory-and-gold1797148547.jpg",
+        "caption": "Angelina Jolie Wears Custom Anamika Khanna Outfit During Mumbai Visit",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-13T13:27:48+05:30"
+  },
+  "1s7zydn": {
+    "id": "1s7zydn",
+    "type": "news",
+    "headline": "Spider-Man: Brand New Day Pulled From Theaters Ahead of Major Cinematic Clash",
+    "dek": "Recent box office shifts see Spider-Man: Brand New Day stepping back from numerous locations as the entertainment industry prepares for the arrival of Avengers: Doomsday.",
+    "body": [
+      {
+        "h": "Theater Count Adjustments for Marvel Release",
+        "p": [
+          "The theatrical footprint for Spider-Man: Brand New Day is experiencing a noticeable contraction across multiple locations. Exhibitors have begun pulling the feature from a significant number of screens to make room for upcoming blockbuster titles.",
+          "This adjustment comes shortly after the film received an expanded re-issue featuring extra footage, which briefly boosted its presence across thousands of screens nationwide before the current reduction took place."
+        ]
+      },
+      {
+        "h": "The Looming Shadow of Avengers: Doomsday",
+        "p": [
+          "The primary catalyst for these theater reallocations is the imminent arrival of Avengers: Doomsday. As superhero enthusiasts and casual moviegoers alike prepare for the massive ensemble event, theater owners are clearing out older inventory to maximize capacity for the new premiere.",
+          "Industry analysts note that major tentpole releases frequently demand widespread screen adoption, leaving older re-releases and extended cuts with significantly reduced room to maintain their previous theatrical counts."
+        ]
+      },
+      {
+        "h": "A Historic December Box Office Face-Off",
+        "p": [
+          "The launch of Avengers: Doomsday is timed alongside Dune: Part Three, setting up a massive cinematic weekend. Market watchers are comparing this high-profile scheduling to the historic Barbenheimer phenomenon from a previous year.",
+          "During that memorable 2023 frame, two entirely different major films opened on the exact same date and mutually propelled each other to extraordinary global financial heights, establishing a high benchmark for simultaneous blockbuster debuts."
+        ]
+      },
+      {
+        "h": "Simultaneous Re-Releases and Oscar Contenders",
+        "p": [
+          "The current theatrical landscape is crowded with multiple high-profile titles returning to the big screen. Christopher Nolan's acclaimed epic The Odyssey and Phil Lord alongside Christopher Miller's Project Hail Mary are both playing in numerous locations as part of targeted re-issues.",
+          "These specific re-releases are strategically timed to capture the attention of Academy voters during an active voting season, given that both titles stand as prominent contenders for upcoming industry awards."
+        ]
+      },
+      {
+        "h": "Commercial Performance and Milestones",
+        "p": [
+          "Financial metrics for recent cinematic outings highlight varying degrees of commercial success across the board. The Odyssey achieved monumental status by becoming the highest-grossing film of its director's career, pulling in massive worldwide figures.",
+          "Meanwhile, Project Hail Mary secured strong global returns against its initial production budget, while Spider-Man: Brand New Day maintained a formidable financial run as a fourth solo outing for the character within the connected universe."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Spider-Man: Brand New Day has been removed from a notable number of theaters as exhibitors shift their focus toward upcoming major releases. This theatrical adjustment coincides with a crowded release calendar that features awards-season re-issues and major blockbusters."
+        ]
+      }
+    ],
+    "facts": [
+      "Spider-Man: Brand New Day was officially removed from 175 theaters.",
+      "Avengers: Doomsday is scheduled to open on December 18 alongside Dune: Part Three.",
+      "The Odyssey was re-issued in 1,000 theaters.",
+      "Project Hail Mary was re-issued in around 1,500 locations.",
+      "The Odyssey grossed $1.8 billion globally.",
+      "Project Hail Mary grossed nearly $700 million worldwide against a $200 million budget."
+    ],
+    "entities": {
+      "people": [
+        "Christopher Nolan",
+        "Phil Lord",
+        "Christopher Miller",
+        "Greta Gerwig",
+        "Tom Holland",
+        "Charlie Cox",
+        "Vincent D'Onofrio"
+      ],
+      "titles": [
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday",
+        "The Odyssey",
+        "Project Hail Mary",
+        "Dune: Part Three",
+        "Oppenheimer",
+        "Barbie",
+        "Civil War",
+        "No Way Home",
+        "Hawkeye",
+        "Echo",
+        "Daredevil: Born Again"
+      ]
+    },
+    "keywords": [
+      "Spider-Man Brand New Day",
+      "Avengers Doomsday",
+      "The Odyssey",
+      "Project Hail Mary"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/spider-man_-brand-new-day-2026-5.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Spider-Man: Brand New Day Pulled From Theaters Ahead of Major Cinematic Clash",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 23:45:12 GMT"
   }
 };
