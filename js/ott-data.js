@@ -272,6 +272,22 @@ window.FA_OTT = {
     {
       "date": "2026-12-10",
       "date_kind": "release",
+      "id": 1829507,
+      "providers": [
+        {
+          "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+          "name": "Peacock Premium"
+        },
+        {
+          "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+          "name": "Peacock Premium Plus"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-10",
+      "date_kind": "release",
       "id": 1432706,
       "providers": [
         {
@@ -1470,6 +1486,10 @@ window.FA_OTT = {
         {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
+        },
+        {
+          "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+          "name": "Great American Pure Flix Amazon Channel"
         }
       ],
       "type": "movie"
@@ -1611,6 +1631,10 @@ window.FA_OTT = {
         {
           "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
           "name": "Paramount+ Amazon Channel"
+        },
+        {
+          "logo_path": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name": "Paramount+ Roku Premium Channel"
         }
       ],
       "type": "movie"
@@ -1802,6 +1826,18 @@ window.FA_OTT = {
       "id": 1773727,
       "providers": [
         {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
+          "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name": "Paramount Plus Premium"
+        },
+        {
+          "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name": "Paramount Plus Essential"
+        },
+        {
           "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
           "name": "Paramount+ Amazon Channel"
         }
@@ -1820,6 +1856,10 @@ window.FA_OTT = {
         {
           "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
           "name": "Paramount Plus Essential"
+        },
+        {
+          "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name": "Paramount+ Amazon Channel"
         }
       ],
       "type": "movie"
@@ -1830,8 +1870,8 @@ window.FA_OTT = {
       "id": 1715686,
       "providers": [
         {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "name": "fuboTV"
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
         }
       ],
       "type": "movie"
@@ -1854,8 +1894,20 @@ window.FA_OTT = {
       "id": 1773322,
       "providers": [
         {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
           "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
           "name": "Philo"
+        },
+        {
+          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "name": "Hallmark+ Amazon Channel"
+        },
+        {
+          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "name": "Hallmark+ Apple TV channel"
         },
         {
           "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
@@ -2856,10 +2908,6 @@ window.FA_OTT = {
       "date_kind": "release",
       "id": 1665375,
       "providers": [
-        {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "name": "fuboTV"
-        },
         {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"

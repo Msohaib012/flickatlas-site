@@ -48725,12 +48725,6 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [
       {
-        "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
-        "type": "flatrate"
-      },
-      {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
         "region": "US",
@@ -66894,9 +66888,9 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [
       {
-        "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
         "type": "flatrate"
       }
     ],
@@ -70257,6 +70251,12 @@ window.FA_PUBLISHED = {
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
         "region": "US",
         "type": "flatrate"
+      },
+      {
+        "name": "Great American Pure Flix Amazon Channel",
+        "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+        "region": "US",
+        "type": "flatrate"
       }
     ],
     "providers_wtw": [
@@ -70926,6 +70926,12 @@ window.FA_PUBLISHED = {
         "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
         "region": "US",
         "type": "flatrate"
+      },
+      {
+        "name": "Paramount+ Roku Premium Channel",
+        "logo_path": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+        "region": "US",
+        "type": "flatrate"
       }
     ],
     "providers_wtw": [
@@ -71174,6 +71180,24 @@ window.FA_PUBLISHED = {
     "runtime": 110,
     "providers": [
       {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount Plus Premium",
+        "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount Plus Essential",
+        "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Paramount+ Amazon Channel",
         "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
         "region": "US",
@@ -71280,6 +71304,12 @@ window.FA_PUBLISHED = {
         "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
         "region": "US",
         "type": "flatrate"
+      },
+      {
+        "name": "Paramount+ Amazon Channel",
+        "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+        "region": "US",
+        "type": "flatrate"
       }
     ],
     "providers_wtw": [
@@ -71378,8 +71408,26 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [
       {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Philo",
         "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Amazon Channel",
+        "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Apple TV channel",
+        "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
         "region": "US",
         "type": "flatrate"
       },
@@ -96189,7 +96237,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-10",
     "date_kind": "release",
     "runtime": 140,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Peacock Premium",
+        "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Peacock Premium Plus",
+        "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1831285": {

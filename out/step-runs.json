@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-13T02:52:09Z",
-    "run_id": "49058425652",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Box Office Updates For Dulquer Salmaan And Nithiin Films",
-      "Good Partner 2 Reaches New Heights as Weekend K-Dramas Set Records",
-      "Pawan Kalyan and Anna Lezhneva Reunite for Nephew Sai Durgha Tej's Wedding Months After Separation",
-      "Marvel Hints Spider-Man May Break His Sacred No-Killing Rule"
-     ],
-     "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-13T03:51:47Z",
     "run_id": "49063566148",
     "status": "success",
@@ -1483,6 +1460,24 @@
      "updated": [],
      "count": 9,
      "detail": "+4 articles, +1 box-office rows, 4 rows updated"
+    },
+    "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-14T03:31:36Z",
+    "run_id": "49196190309",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
    }
@@ -8159,5 +8154,5 @@
    }
   ]
  },
- "updated_at": "2026-12-14T02:40:48Z"
+ "updated_at": "2026-12-14T03:31:36Z"
 }
