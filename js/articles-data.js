@@ -430538,5 +430538,332 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 13:00:19 GMT"
+  },
+  "8uvlz9": {
+    "id": "8uvlz9",
+    "type": "news",
+    "headline": "Gold Rate Today on December 14, 2026: Bullion Prices Under Pressure Following Decline",
+    "dek": "Gold prices remain under pressure across major Indian cities after a downward movement, with the Multi Commodity Exchange seeing a decline.",
+    "body": [
+      {
+        "h": "Current Market Trends and MCX Openings",
+        "p": [
+          "Gold valuations continued to face downward pressure following a recent drop, causing market participants to closely monitor domestic bullion numbers across multiple urban centers. On the Multi Commodity Exchange, the precious metal experienced a downward shift of 0.5 percent during its opening session.",
+          "Trading activity began with the commodity registering at 1.27 lakh per 10 grams. Investors and market watchers are keeping a close watch on these shifting financial metrics as broader economic factors impact commodity trading."
+        ]
+      },
+      {
+        "h": "National Benchmark Rates for Purity Categories",
+        "p": [
+          "Data provided by goodreturns.in outlines the prevailing value of the yellow metal across different purities within the country. For 24 karat gold, which maintains a 99.9 percent purity level, the price sits at Rs 12,846 per gram.",
+          "Meanwhile, consumers purchasing 22 karat gold at 91.6 percent purity can expect to pay Rs 11,775 per gram. For the more affordable 18 karat variant featuring 75 percent purity, the cost is established at Rs 9,634 per gram."
+        ]
+      },
+      {
+        "h": "Metropolitan Pricing Overview",
+        "p": [
+          "Major metropolitan areas showcase varying rates reflecting local market conditions. In financial hubs like Mumbai, Kolkata, and Chennai, 24 karat gold is valued at Rs 12,846 per gram, while 22 karat trades at Rs 11,775 and 18 karat at Rs 9,634.",
+          "The national capital of Delhi records slightly different figures, with 24 karat gold priced at Rs 12,861 per gram, 22 karat at Rs 11,790 per gram, and 18 karat reaching Rs 9,649 per gram."
+        ]
+      },
+      {
+        "h": "Regional Variations Across Other Cities",
+        "p": [
+          "Looking beyond the primary metros, different regions exhibit unique pricing structures for buyers. Cities like Bangalore, Hyderabad, Kerala, and Pune align with the standard metropolitan rates of Rs 12,846 for 24K, Rs 11,775 for 22K, and Rs 9,634 for 18K.",
+          "Conversely, locations such as Jaipur, Lucknow, Chandigarh, Ayodhya, and Gurgaon report higher rates, where 24 karat gold touches Rs 12,952 per gram, 22 karat stands at Rs 11,874 per gram, and 18 karat is priced at Rs 9,718 per gram."
+        ]
+      },
+      {
+        "h": "Tracking Values in Western and Southern Markets",
+        "p": [
+          "In western regions like Ahmedabad and Vadodara, 24 karat gold is priced slightly higher at Rs 12,851 per gram, with 22 karat at Rs 11,780 and 18 karat at Rs 9,639. Meanwhile, cities like Nashik, Vasai-Virar, and Bhiwandi maintain a rate of Rs 12,940 for 24K gold.",
+          "Southern and eastern areas such as Vijayawada, Coimbatore, Madurai, and Bhubaneswar show distinct pricing tiers. In these regions, 24 karat gold is commonly valued around Rs 12,937 per gram, with corresponding adjustments for 22 karat and 18 karat varieties."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gold prices remain under downward pressure on the Multi Commodity Exchange following a 0.5 percent decline. Benchmark rates across major Indian cities vary by purity and location, reflecting current market conditions."
+        ]
+      }
+    ],
+    "facts": [
+      "Gold prices declined by 0.5 percent on the Multi Commodity Exchange.",
+      "24 karat gold is priced at Rs 12,846 per gram according to goodreturns.in.",
+      "22 karat gold is priced at Rs 11,775 per gram.",
+      "18 karat gold is priced at Rs 9,634 per gram.",
+      "Delhi 24K gold price stands at Rs 12,861 per gram."
+    ],
+    "entities": {
+      "people": [
+        "Sakshi Bajaj"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Gold Rate Today",
+      "December 14 2026 Gold Prices",
+      "24K 22K 18K Gold Rates",
+      "Gold Price in Delhi Mumbai"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156669892,thumbsize-2168432,width-1280,height-720,resizemode-75/156669892.jpg",
+        "caption": "Gold Rate Today on December 14, 2026: Bullion Prices Under Pressure Following Decline",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T14:54:21Z"
+  },
+  "1tde5pb": {
+    "id": "1tde5pb",
+    "type": "news",
+    "headline": "Two New Harry Potter House Book and Pin Sets Headed to Stores in Early 2027",
+    "dek": "Insight Editions prepares to launch new collectible book and pin sets dedicated to Hufflepuff and Ravenclaw, giving fans fresh merchandise ahead of 2027.",
+    "body": [
+      {
+        "h": "Focusing on Hufflepuff and Ravenclaw",
+        "p": [
+          "Fans of the Wizarding World who identify with the yellow and blue houses are finally getting fresh merchandise to add to their personal shelves. While Gryffindor and Slytherin frequently dominate the spotlight across cinematic adaptations and media tie-ins, the alternative houses often receive far less attention.",
+          "The original film series famously left out major explorations of common rooms outside of the primary houses, leaving enthusiasts eager for deeper dives. Upcoming collectible releases aim to bridge that gap by highlighting characters and locations unique to these often-overlooked factions."
+        ]
+      },
+      {
+        "h": "Insight Editions Pre-Orders Open",
+        "p": [
+          "Insight Editions has officially launched pre-order availability for two dedicated volumes celebrating specific Hogwarts factions. The upcoming products cater directly to collectors looking to expand their libraries with specialized Wizarding World items.",
+          "Both physical packages are scheduled to ship out to eager buyers beginning on February 9, 2027. Each release offers a targeted look into the lore, backgrounds, and aesthetic details associated with its respective Hogwarts house."
+        ]
+      },
+      {
+        "h": "Inside the Tiny Book and Pin Sets",
+        "p": [
+          "The newly offered editions include Harry Potter: Hufflepuff Tiny Book and Pin Set and Harry Potter: Ravenclaw Tiny Book and Pin Set. Each of the miniature volumes spans a total of 192 pages.",
+          "Inside these pages, readers can explore exclusive artwork alongside background information detailing various figures and settings tied to the movies. Additionally, each set comes bundled with an enamel pin showcasing the official house crest."
+        ]
+      },
+      {
+        "h": "Pricing and Availability",
+        "p": [
+          "Collectors interested in acquiring the upcoming merchandise can purchase each set individually for $12.99. While these books originally saw standalone publication earlier in August, the newly bundled format provides an alternative option for dedicated fans.",
+          "The added incentive of an enamel pin makes these packages particularly appealing for individuals seeking to display their house pride. Pre-orders remain active through Insight Editions ahead of the official shipment date in early 2027."
+        ]
+      },
+      {
+        "h": "Celebrating Underserved Houses",
+        "p": [
+          "Outside of notable figures like Luna Lovegood representing Ravenclaw and Cedric Diggory standing for Hufflepuff, screen time for these two houses remained limited throughout the cinematic adaptations. Merchandising efforts that spotlight these specific groups help balance out overall franchise representation.",
+          "By offering detailed content centered exclusively on yellow and blue aesthetics, publishers continue to satisfy a dedicated segment of the fandom that appreciates the quieter corners of the magical universe."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Insight Editions has opened pre-orders for two collectible book and pin sets focusing on Hufflepuff and Ravenclaw, scheduled to ship on February 9, 2027. Each 192-page set costs $12.99 and includes house artwork along with an enamel pin featuring the respective crest."
+        ]
+      }
+    ],
+    "facts": [
+      "Insight Editions has opened pre-orders for two new collectible Harry Potter book sets.",
+      "The sets are titled Harry Potter: Hufflepuff Tiny Book and Pin Set and Harry Potter: Ravenclaw Tiny Book and Pin Set.",
+      "The sets are scheduled to ship from February 9, 2027.",
+      "Both books run for 192 pages.",
+      "Each set costs $12.99.",
+      "The books feature artwork and details about characters and locations from the original movies.",
+      "Each set comes with an enamel pin featuring the house crest."
+    ],
+    "entities": {
+      "people": [
+        "Luna Lovegood",
+        "Cedric Diggory"
+      ],
+      "titles": [
+        "Harry Potter: Hufflepuff Tiny Book and Pin Set",
+        "Harry Potter: Ravenclaw Tiny Book and Pin Set",
+        "Harry Potter"
+      ]
+    },
+    "keywords": [
+      "Harry Potter Hufflepuff Tiny Book and Pin Set",
+      "Harry Potter Ravenclaw Tiny Book and Pin Set",
+      "Insight Editions Harry Potter books",
+      "Harry Potter collectible book and pin sets"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/harry-potter-book-cover-the-half-blood-prince.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "Two New Harry Potter House Book and Pin Sets Headed to Stores in Early 2027",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 13:45:12 GMT"
+  },
+  "13rbayg": {
+    "id": "13rbayg",
+    "type": "news",
+    "headline": "IndiGo Flight Operations Disrupted Nationwide Following Major Microsoft Azure Network Outage",
+    "dek": "A worldwide technology failure originating from Microsoft systems has forced major schedule changes and cancellations at IndiGo, prompting urgent passenger advisories.",
+    "body": [
+      {
+        "h": "Global Tech Failure Hits Airline",
+        "p": [
+          "Travelers across the country faced significant itinerary disruptions after a massive technical glitch rippled through aviation networks. The widespread technological failure originated from Microsoft systems, severely hampering normal digital operations for commercial carriers.",
+          "Among the hardest hit locally was IndiGo, which reported that its core systems and digital platforms were compromised by the sudden failure. The carrier was compelled to implement emergency schedule revisions to maintain operational safety."
+        ]
+      },
+      {
+        "h": "Active Schedule Revisions and Cancellations",
+        "p": [
+          "In response to the technological breakdown, management announced that numerous routes would experience alterations or complete termination. Passengers were strongly encouraged to verify their departure statuses before leaving for the terminal.",
+          "The organization established regular updates through an online cancellation directory. Affected individuals were also being contacted directly via the phone numbers and email addresses submitted during their initial booking process."
+        ]
+      },
+      {
+        "h": "Relief Measures for Affected Travelers",
+        "p": [
+          "To mitigate passenger frustration, the airline rolled out compensatory options for customers whose journeys were hindered on Sunday. Affected flyers were given the choice between a complete financial reimbursement or a complimentary schedule modification on their original route.",
+          "These proactive steps were designed to ease the burden on stranded travellers while technical teams worked to restore normalcy across the booking and ticketing infrastructure."
+        ]
+      },
+      {
+        "h": "Civil Aviation Ministry Intervenes",
+        "p": [
+          "Government oversight bodies quickly stepped in to address the growing travel crisis. The Ministry of Civil Aviation confirmed that the software failure within Microsoft Azure had directly triggered the rescheduling wave and flight deletions.",
+          "Officials announced continuous round-the-clock supervision of the situation. Representatives are actively liaising with both airport authorities and airline executives to provide on-ground assistance to stranded passengers."
+        ]
+      },
+      {
+        "h": "Microsoft Investigates Underlying Causes",
+        "p": [
+          "Tech engineers traced the root cause to malfunctions within a specific software component known as the Host Agent, or RDAgent, which oversees servers connected to Azure Storage. These component failures left servers unable to properly process incoming data requests.",
+          "Corporate spokespersons verified that preliminary checks revealed zero indicators of a deliberate cybersecurity breach. While restoration procedures have successfully brought some servers back online, complete stabilization remains underway."
+        ]
+      },
+      {
+        "h": "Ongoing Recovery and Network Stability",
+        "p": [
+          "Although a portion of the user base has reported operational improvements, complete system recovery is not yet universal. Certain dependent storage resources and specialized Azure services continue to experience intermittent connectivity failures.",
+          "Industry experts note that until the underlying software infrastructure achieves total repair, intermittent schedule adjustments may remain a possibility for major commercial carriers relying on cloud networks."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A worldwide Microsoft Azure technology outage caused significant flight schedule disruptions and cancellations for IndiGo. Both the airline and the Ministry of Civil Aviation implemented passenger relief measures while technical teams investigated the Host Agent software failures."
+        ]
+      }
+    ],
+    "facts": [
+      "IndiGo announced changes to its flight schedule due to the global Microsoft Azure outage.",
+      "The Ministry of Civil Aviation stated that the Microsoft Azure service disruption affected IndiGo's systems.",
+      "Microsoft's initial investigation identified failures involving a software component known as the Host Agent (RDAgent).",
+      "Microsoft confirmed there was no evidence of a cybersecurity incident."
+    ],
+    "entities": {
+      "people": [
+        "Ananya Varma"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "IndiGo Microsoft Azure outage",
+      "IndiGo flight cancellations",
+      "global Microsoft service outage",
+      "Ministry of Civil Aviation IndiGo"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156669428,thumbsize-1125261,width-1280,height-720,resizemode-75/156669428.jpg",
+        "caption": "IndiGo Flight Operations Disrupted Nationwide Following Major Microsoft Azure Network Outage",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T14:54:21Z"
+  },
+  "1sgpmcg": {
+    "id": "1sgpmcg",
+    "type": "news",
+    "headline": "Salman Khan Crosses 900 Crore Worldwide Post-COVID Despite Maatrubhumi Struggle",
+    "dek": "Superstar Salman Khan reaches a cumulative worldwide box office milestone of 900 crore across four post-pandemic theatrical releases, even as his latest movie faces a challenging theatrical run.",
+    "body": [
+      {
+        "h": "Reaching the Post-COVID Milestone",
+        "p": [
+          "Bollywood superstar Salman Khan has achieved a notable personal box office milestone by pushing his cumulative earnings past the 900-crore mark in the post-pandemic era. Despite experiencing a difficult phase in his theatrical career, the actor's collective worldwide numbers have climbed past expectations through a series of four major releases.",
+          "While individual titles have faced mixed fortunes at the ticket counters, this combined gross highlights the actor's sustained pulling power across different cinematic outings in recent years."
+        ]
+      },
+      {
+        "h": "Breakdown of Recent Theatrical Releases",
+        "p": [
+          "The journey toward the 900-crore milestone began with Kisi Ka Bhai Kisi Ki Jaan, which pulled in a worldwide gross of 182.4 crore. This was followed by the action-packed Tiger 3, which emerged as the strongest performer of the lot, accumulating an impressive 462.53 crore globally.",
+          "Later, Sikandar added another 211.34 crore to his tally. His most recent cinematic outing, Maatrubhumi, has managed to bring in 51.66 crore over its first ten days in theatres, bringing the overall combined total to an aggregate of 907.93 crore worldwide."
+        ]
+      },
+      {
+        "h": "The Box Office Run of Maatrubhumi",
+        "p": [
+          "The disappointing theatrical trend for the star has unfortunately continued with his latest release, Maatrubhumi. Struggling to pull crowds consistently, the film barely managed to cross the 50-crore threshold globally and is projected to conclude its entire box office run well under the 75-crore mark.",
+          "Although crossing the 900-crore cumulative milestone provides a reason for fans to cheer, the underwhelming performance of this latest venture underscores a persistent struggle to recapture his historic blockbuster heights."
+        ]
+      },
+      {
+        "h": "Looking Ahead to Vamshi Paidipally Collaboration",
+        "p": [
+          "With Maatrubhumi failing to ignite the box office, attention is already shifting toward Salman Khan's upcoming collaboration with director Vamshi Paidipally. Industry reports indicate that the project, tentatively titled Monster, is being mounted on a massive scale as a commercial mass entertainer.",
+          "Produced by Dil Raju, the venture aims to bring back the quintessential action-heavy formula that audiences have long associated with the actor. Specific details regarding the plot and character looks remain strictly confidential to preserve anticipation."
+        ]
+      },
+      {
+        "h": "Potential for a Major Comeback",
+        "p": [
+          "The upcoming film with Vamshi Paidipally is viewed by industry observers as a crucial turning point for the superstar. Given the extensive hype surrounding the project, it carries the potential to completely revitalize his box office standing.",
+          "If the commercial entertainer manages to strike the right chord with viewers upon release, it could easily propel Salman Khan past the coveted 1000-crore worldwide club in the post-pandemic era."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan has surpassed a cumulative worldwide box office total of 900 crore across four post-COVID theatrical releases, despite his latest film Maatrubhumi underperforming commercially. He is now looking forward to a major upcoming project directed by Vamshi Paidipally and produced by Dil Raju to achieve his next big milestones."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan's post-COVID cumulative worldwide collection stands at 907.93 crore.",
+      "Kisi Ka Bhai Kisi Ki Jaan grossed 182.4 crore worldwide.",
+      "Tiger 3 grossed 462.53 crore worldwide.",
+      "Sikandar grossed 211.34 crore worldwide.",
+      "Maatrubhumi earned 51.66 crore in 10 days.",
+      "Vamshi Paidipally is directing Salman Khan's next film, reported to be titled Monster.",
+      "Dil Raju is producing the upcoming film."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Vamshi Paidipally",
+        "Dil Raju"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Kisi Ka Bhai Kisi Ki Jaan",
+        "Tiger 3",
+        "Sikandar",
+        "Monster"
+      ]
+    },
+    "keywords": [
+      "Salman Khan",
+      "Maatrubhumi box office",
+      "Salman Khan 900 crore post covid",
+      "Salman Khan Vamshi Paidipally movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/box-office-salman-khan-enters-900-crore-post-covid-club-0001.jpg",
+        "caption": "Salman Khan Crosses 900 Crore Worldwide Post-COVID Despite Maatrubhumi Struggle",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 13:24:45 +0000"
   }
 };

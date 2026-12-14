@@ -65,6 +65,123 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 14 Dec 2026 18:07:37 +0200"
   },
+  "13rbayg": {
+    "id": "13rbayg",
+    "type": "news",
+    "headline": "IndiGo Flight Operations Disrupted Nationwide Following Major Microsoft Azure Network Outage",
+    "dek": "A worldwide technology failure originating from Microsoft systems has forced major schedule changes and cancellations at IndiGo, prompting urgent passenger advisories.",
+    "entities": {
+      "people": [
+        "Ananya Varma"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "IndiGo Microsoft Azure outage",
+      "IndiGo flight cancellations",
+      "global Microsoft service outage",
+      "Ministry of Civil Aviation IndiGo"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156669428,thumbsize-1125261,width-1280,height-720,resizemode-75/156669428.jpg",
+        "caption": "IndiGo Flight Operations Disrupted Nationwide Following Major Microsoft Azure Network Outage",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T14:54:21Z"
+  },
+  "8uvlz9": {
+    "id": "8uvlz9",
+    "type": "news",
+    "headline": "Gold Rate Today on December 14, 2026: Bullion Prices Under Pressure Following Decline",
+    "dek": "Gold prices remain under pressure across major Indian cities after a downward movement, with the Multi Commodity Exchange seeing a decline.",
+    "entities": {
+      "people": [
+        "Sakshi Bajaj"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Gold Rate Today",
+      "December 14 2026 Gold Prices",
+      "24K 22K 18K Gold Rates",
+      "Gold Price in Delhi Mumbai"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156669892,thumbsize-2168432,width-1280,height-720,resizemode-75/156669892.jpg",
+        "caption": "Gold Rate Today on December 14, 2026: Bullion Prices Under Pressure Following Decline",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T14:54:21Z"
+  },
+  "1tde5pb": {
+    "id": "1tde5pb",
+    "type": "news",
+    "headline": "Two New Harry Potter House Book and Pin Sets Headed to Stores in Early 2027",
+    "dek": "Insight Editions prepares to launch new collectible book and pin sets dedicated to Hufflepuff and Ravenclaw, giving fans fresh merchandise ahead of 2027.",
+    "entities": {
+      "people": [
+        "Luna Lovegood",
+        "Cedric Diggory"
+      ],
+      "titles": [
+        "Harry Potter: Hufflepuff Tiny Book and Pin Set",
+        "Harry Potter: Ravenclaw Tiny Book and Pin Set",
+        "Harry Potter"
+      ]
+    },
+    "keywords": [
+      "Harry Potter Hufflepuff Tiny Book and Pin Set",
+      "Harry Potter Ravenclaw Tiny Book and Pin Set",
+      "Insight Editions Harry Potter books",
+      "Harry Potter collectible book and pin sets"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/harry-potter-book-cover-the-half-blood-prince.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "Two New Harry Potter House Book and Pin Sets Headed to Stores in Early 2027",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 13:45:12 GMT"
+  },
+  "1sgpmcg": {
+    "id": "1sgpmcg",
+    "type": "news",
+    "headline": "Salman Khan Crosses 900 Crore Worldwide Post-COVID Despite Maatrubhumi Struggle",
+    "dek": "Superstar Salman Khan reaches a cumulative worldwide box office milestone of 900 crore across four post-pandemic theatrical releases, even as his latest movie faces a challenging theatrical run.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Vamshi Paidipally",
+        "Dil Raju"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Kisi Ka Bhai Kisi Ki Jaan",
+        "Tiger 3",
+        "Sikandar",
+        "Monster"
+      ]
+    },
+    "keywords": [
+      "Salman Khan",
+      "Maatrubhumi box office",
+      "Salman Khan 900 crore post covid",
+      "Salman Khan Vamshi Paidipally movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/box-office-salman-khan-enters-900-crore-post-covid-club-0001.jpg",
+        "caption": "Salman Khan Crosses 900 Crore Worldwide Post-COVID Despite Maatrubhumi Struggle",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 13:24:45 +0000"
+  },
   "sv4fw0": {
     "id": "sv4fw0",
     "type": "news",
@@ -4886,169 +5003,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 13:15:11 +0530"
-  },
-  "a3133k": {
-    "id": "a3133k",
-    "type": "news",
-    "headline": "Salman Khan Addresses Underwhelming Box Office Numbers for Maatrubhumi",
-    "dek": "Superstar Salman Khan openly discusses the mixed audience response and lower-than-expected commercial returns of his recent war drama during a reality TV appearance.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Srijita Sen",
-        "Apoorva Lakhia",
-        "Salma Khan",
-        "Chitrangda Singh",
-        "Vamshi Paidipally",
-        "Nayanthara",
-        "Dil Raju",
-        "Ravi Kishan",
-        "Aditya Roy Kapur"
-      ],
-      "titles": [
-        "Maatrubhumi",
-        "Maatrubhumi: May War Rest in Peace",
-        "Bigg Boss 20",
-        "Weekend Ka Vaar",
-        "Eetha",
-        "Parwaana"
-      ]
-    },
-    "keywords": [
-      "Salman Khan",
-      "Maatrubhumi film",
-      "Maatrubhumi box office",
-      "Apoorva Lakhia",
-      "Salman Khan Nayanthara movie"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/salman-khan-reacts-to-maatrubhumi-s-box-office-performance-says-he-won-t-give1797147697.jpg",
-        "caption": "Salman Khan Addresses Underwhelming Box Office Numbers for Maatrubhumi",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-13T13:13:01+05:30"
-  },
-  "1eezs45": {
-    "id": "1eezs45",
-    "type": "news",
-    "headline": "PlayStation Plus Adds Critically Acclaimed Game of the Year Winner for Free in December 2026",
-    "dek": "Sony wraps up the year by bringing a 10/10 Game of the Year winner and multiple other hit titles to the PlayStation Plus Extra library.",
-    "entities": {
-      "people": [
-        "Angharad Redden",
-        "Jason Hon"
-      ],
-      "titles": [
-        "Cyberpunk 2077",
-        "Grand Theft Auto VI",
-        "The Legend of Zelda: Ocarina of Time Remake",
-        "Resident Evil: Requiem",
-        "Control: Resonant",
-        "Astro Bot",
-        "Astro Playground",
-        "Dynasty Warriors: Origins",
-        "LEGO Party",
-        "Mass Effect Legendary Edition",
-        "Tales of the Shire: A Lord of the Rings Game"
-      ]
-    },
-    "keywords": [
-      "PlayStation Plus December 2026",
-      "Astro Bot PlayStation Plus",
-      "Team Asobi Astro Bot",
-      "PlayStation Plus Extra games"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/playstation-plus-free-march-bonus-download.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "PlayStation Plus Adds Critically Acclaimed Game of the Year Winner for Free in December 2026",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 07:30:18 GMT"
-  },
-  "fboo3i": {
-    "id": "fboo3i",
-    "type": "news",
-    "headline": "Why The 8-Episode HBO Thriller Still Deserves Its Masterpiece Status",
-    "dek": "A decade after its original run, HBO's acclaimed eight-part crime drama continues to captivate audiences with its gritty examination of the legal and prison systems.",
-    "entities": {
-      "people": [
-        "Felipe Rangel",
-        "Richard Price",
-        "Martin Scorsese",
-        "Steven Zaillian",
-        "Steven Spielberg",
-        "Kate Winslet",
-        "John Turturro",
-        "Riz Ahmed",
-        "James Marsh",
-        "Xavier Cadeau"
-      ],
-      "titles": [
-        "The Sopranos",
-        "The Wire",
-        "True Detective",
-        "The Penguin",
-        "Mare of Easttown",
-        "The Night Of",
-        "The Color of Money",
-        "The Irishman",
-        "Schindler's List",
-        "Severance",
-        "Digger",
-        "John Wick"
-      ]
-    },
-    "keywords": [
-      "The Night Of HBO series",
-      "Riz Ahmed John Turturro The Night Of",
-      "Richard Price Steven Zaillian show",
-      "HBO crime thriller The Night Of"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/the-night-of-hbo.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Why The 8-Episode HBO Thriller Still Deserves Its Masterpiece Status",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 07:30:18 GMT"
-  },
-  "1c50wfi": {
-    "id": "1c50wfi",
-    "type": "news",
-    "headline": "Lemmy Kilmister's Ashes Find a Permanent Home at Melbourne's Cherry Bar",
-    "dek": "Ten years after opening early for his funeral, Melbourne rock venue Cherry Bar will enshrine a portion of the late Motörhead frontman's ashes as part of the Lemmy Forever initiative.",
-    "entities": {
-      "people": [
-        "Lemmy Kilmister",
-        "Phil Campbell",
-        "Mikkey Dee",
-        "Duff McKagan"
-      ],
-      "titles": [
-        "Motörhead",
-        "Aftershock",
-        "Bad Magic"
-      ]
-    },
-    "keywords": [
-      "Lemmy Kilmister ashes Melbourne",
-      "Cherry Bar Lemmy Forever",
-      "Motörhead news",
-      "Lemmy Kilmister Cherry Bar"
-    ],
-    "images": [
-      {
-        "url": "https://www.billboard.com/wp-content/uploads/2026/12/98341701-e1797145941757.jpg?w=1024",
-        "caption": "Lemmy Kilmister's Ashes Find a Permanent Home at Melbourne's Cherry Bar",
-        "source": "Billboard"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 07:16:50 +0000"
   },
   "1prri9f": {
     "id": "1prri9f",
