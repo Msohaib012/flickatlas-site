@@ -425268,5 +425268,449 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 23:45:12 GMT"
+  },
+  "hmrz65": {
+    "id": "hmrz65",
+    "type": "news",
+    "headline": "Rajinikanth Expresses Gratitude to Fans, Political Leaders, and Film Fraternity After 76th Birthday Celebration",
+    "dek": "Superstar Rajinikanth took to social media to thank well-wishers, political figures, and cinematic peers following his 76th birthday on December 12, 2026.",
+    "body": [
+      {
+        "h": "Expressing Gratitude After Milestone Birthday",
+        "p": [
+          "Superstar Rajinikanth recently marked his 76th birthday, prompting an outpouring of congratulatory messages from across the country. Following the celebrations, the veteran actor took to the platform X to share a comprehensive thank-you note directed at everyone who reached out with greetings.",
+          "The heartfelt message highlighted the wide-reaching network of supporters who remembered the iconic star on his special day. Rajinikanth made sure to individually acknowledge various sectors, including governmental bodies, media organizations, and his massive global fanbase."
+        ]
+      },
+      {
+        "h": "Political Figures and Notable Mentions",
+        "p": [
+          "In his public statement, Rajinikanth specifically named several high-profile political personalities from both state and central levels. Among those thanked were M K Stalin, Edappadi K Palaniswami, Nainar Nagendran, and Chandrababu Naidu, who extended their wishes through phone calls or social media.",
+          "The note also generated discussion due to specific political inclusions and omissions. While Tamil Nadu's Health and Family Welfare Minister and TVK member Dr. K G Arunraj was acknowledged, the absence of Tamil Nadu Chief Minister Vijay from the specific named list drew attention from observers."
+        ]
+      },
+      {
+        "h": "Film Fraternity and Industry Ties",
+        "p": [
+          "The cinematic community played a massive role in birthday celebrations, with many industry heavyweights sending their regards. Rajinikanth publicly thanked fellow actors and close friends Kamal Haasan and Mohanlal for their warm wishes.",
+          "Longtime friend and collaborator Kamal Haasan even shared a photograph featuring the two actors together from the production sets of their upcoming cinematic collaboration. In addition to peer actors, the veteran star recognized television networks such as Doordarshan and members of the press for their continuous support."
+        ]
+      },
+      {
+        "h": "The Unwavering Support of Fans",
+        "p": [
+          "A central theme in Rajinikanth's message was a special, dedicated mention reserved strictly for his devoted followers. The actor explicitly described his fan base as the primary force responsible for shaping his identity and professional existence.",
+          "Throughout his legendary career, these supporters have stood as the bedrock of his cinematic journey. By calling them the people who make him who he is, the superstar reaffirmed the deep bond he shares with his admirers."
+        ]
+      },
+      {
+        "h": "Dismissing Presidential Rumours",
+        "p": [
+          "Ahead of his birthday, political circles were abuzz with speculative reports regarding the actor's future. Social media posts had heavily circulated claims suggesting Rajinikanth might be considered for the position of President of India following President Droupadi Murmu's term completion in 2027.",
+          "However, these rumours were quickly put to rest. The superstar firmly dismissed the speculation, clarifying beyond doubt that he is not being considered for the high-profile governmental office."
+        ]
+      },
+      {
+        "h": "Professional Front and Upcoming Releases",
+        "p": [
+          "Away from personal milestones and political chatter, Rajinikanth continues to dominate the entertainment space professionally. His recent theatrical action entertainer, Jailer 2, directed by Nelson Dilipkumar and released on October 15, 2026, has enjoyed a massive run at the box office.",
+          "Fans are also eagerly anticipating his next silver-screen appearance. His upcoming film Dharman is officially scheduled to hit theatres in January 2027, perfectly coinciding with the festive Pongal celebrations."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Superstar Rajinikanth expressed his gratitude to fans, political leaders, and film industry peers following his 76th birthday celebrations on December 12, 2026. While dismissing rumours about potential presidential candidacy, he also looked ahead to his upcoming film Dharman slated for a Pongal 2027 release."
+        ]
+      }
+    ],
+    "facts": [
+      "Rajinikanth celebrated his 76th birthday on December 12, 2026.",
+      "Jailer 2 was released in theatres on October 15, 2026.",
+      "Dharman is scheduled for release in January 2027 during the Pongal festival.",
+      "President Droupadi Murmu's term ends in 2027."
+    ],
+    "entities": {
+      "people": [
+        "Rajinikanth",
+        "MK Stalin",
+        "Kamal Haasan",
+        "Edappadi K Palaniswami",
+        "Nainar Nagendran",
+        "Chandrababu Naidu",
+        "Mohanlal",
+        "Vijay",
+        "K G Arunraj",
+        "Nelson Dilipkumar",
+        "Droupadi Murmu"
+      ],
+      "titles": [
+        "Dharman",
+        "Jailer 2"
+      ]
+    },
+    "keywords": [
+      "Rajinikanth",
+      "Rajinikanth 76th birthday",
+      "Dharman film",
+      "Jailer 2 box office",
+      "Kamal Haasan"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156665098,thumbsize-252484,width-1280,height-720,resizemode-75/156665098.jpg",
+        "caption": "Rajinikanth Expresses Gratitude to Fans, Political Leaders, and Film Fraternity After 76th Birthday Celebration",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T00:51:59Z"
+  },
+  "mw4f0f": {
+    "id": "mw4f0f",
+    "type": "news",
+    "headline": "Elizabeth Olsen's Scarlet Witch Set for Marvel Cinematic Universe Return in Avengers: Doomsday",
+    "dek": "Vanessa Kirby highlights Wanda Maximoff's anticipated comeback as a major highlight for the upcoming crossover event following a surprise post-credits reveal.",
+    "body": [
+      {
+        "h": "The Scarlet Witch Returns to the MCU",
+        "p": [
+          "The popular comic book character Wanda Maximoff, also known as the Scarlet Witch and portrayed by Elizabeth Olsen, is officially slated to make her return to the Marvel Cinematic Universe. This comeback has generated significant excitement among both loyal followers and fellow actors within the franchise.",
+          "Olsen originally debuted in the role during the 2015 blockbuster Avengers: Age of Ultron. She subsequently evolved into an integral component of the cinematic universe through appearances in features like Captain America: Civil War, Avengers: Infinity War, and Avengers: Endgame."
+        ]
+      },
+      {
+        "h": "Tracing Wanda's Journey Through the Multiverse",
+        "p": [
+          "In 2021, the actor expanded her role by co-headlining the Disney+ series WandaVision alongside Paul Bettany, who portrayed her companion Vision. Although her character appeared to meet her demise in Doctor Strange in the Multiverse of Madness, her narrative footprint remained persistent throughout the franchise.",
+          "Her lingering impact was especially prominent through the presence of her powerful sons with Vision, identified as Speed or Tommy Maximoff, played by Ruaridh Mollica, and Wiccan, played by Joe Locke."
+        ]
+      },
+      {
+        "h": "The VisionQuest Post-Credits Reveal",
+        "p": [
+          "A recent post-credits sequence featured in the series VisionQuest revealed that Robert Downey Jr.'s character, Doctor Doom, collected the Scarlet Witch. This development firmly establishes her upcoming appearance on the big screen in Avengers: Doomsday.",
+          "While the series heavily involved her husband and sons, her physical presence was initially unexpected beyond flashbacks. This fresh scene explicitly establishes that she managed to survive her previous ordeal."
+        ]
+      },
+      {
+        "h": "Cast Reactions and Casting Slips",
+        "p": [
+          "During an interview with Sheer Luxe, cast member Vanessa Kirby, who plays Sue Storm or the Invisible Woman, pointed to Olsen's return as the most thrilling casting reveal tied to the crossover project. During the discussion, Kirby accidentally slipped by asking if they were permitted to mention Wanda.",
+          "Fellow actor Letitia Wright quickly interjected with a negative response, prompting Kirby to playfully adjust her statement by pointing to the return of Captain America as another special secret that was difficult to keep under wraps."
+        ]
+      },
+      {
+        "h": "Navigating Marvel's Strict Spoiler Culture",
+        "p": [
+          "The interaction highlighted the notoriously strict protocols Marvel Studios maintains regarding plot secrecy. Wright reminisced about earlier times during the production of Infinity War when actors merely received individual pages of the script.",
+          "When a lighthearted joke was made regarding Tom Holland's well-documented history of accidentally leaking details, Wright defended her colleague by noting that he carries the weight of the franchise on his shoulders."
+        ]
+      },
+      {
+        "h": "Implications for Future Crossovers",
+        "p": [
+          "Although specific plot details regarding her next appearance remain under wraps, her recruitment by Doctor Doom suggests she will play a vital role in both Avengers: Doomsday and its successor, Avengers: Secret Wars. This positioning also opens up narrative pathways for characters like Vision, Wiccan, and Speed to unite with the heroic faction.",
+          "When questioned about the potential for a family reunion, Joe Locke remained mysterious, pointing out that Marvel frequently revives characters. Kirby's remarks essentially validated Wanda's inclusion, creating intense curiosity regarding her alliance with Doctor Doom."
+        ]
+      },
+      {
+        "h": "Production Details and Release Information",
+        "p": [
+          "Avengers: Doomsday is scheduled to arrive in theaters on December 18, 2026. The superhero action adventure carries a PG-13 rating and boasts a runtime of 165 minutes.",
+          "The film is directed by Anthony Russo and Joe Russo, with a script penned by Stephen McFeely and Michael Waldron, featuring a sprawling ensemble cast."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Elizabeth Olsen's Scarlet Witch is set to return to the Marvel Cinematic Universe in Avengers: Doomsday, following a surprise post-credits reveal in VisionQuest where she is collected by Doctor Doom. Cast members like Vanessa Kirby and Letitia Wright discussed the exciting reveal and the studio's strict spoiler policies ahead of the film's December 18, 2026 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Elizabeth Olsen played Wanda Maximoff/Scarlet Witch starting in 2015's Avengers: Age of Ultron.",
+      "WandaVision premiered in 2021 starring Elizabeth Olsen and Paul Bettany.",
+      "A post-credits scene in VisionQuest showed Doctor Doom collecting Scarlet Witch.",
+      "Avengers: Doomsday releases in theaters on December 18, 2026.",
+      "Avengers: Doomsday has a runtime of 165 minutes and a PG-13 rating.",
+      "Anthony Russo and Joe Russo direct Avengers: Doomsday, with writers Stephen McFeely and Michael Waldron."
+    ],
+    "entities": {
+      "people": [
+        "Wanda Maximoff",
+        "Elizabeth Olsen",
+        "Allison Hambrick",
+        "Paul Bettany",
+        "Speed",
+        "Tommy Maximoff",
+        "Ruaridh Mollica",
+        "Wiccan",
+        "Joe Locke",
+        "Doctor Doom",
+        "Robert Downey Jr.",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Joseph Quinn",
+        "Ebon Moss-Bachrach",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Anthony Mackie",
+        "Simu Liu",
+        "Letitia Wright",
+        "Winston Duke",
+        "Sebastian Stan",
+        "Florence Pugh",
+        "David Harbour",
+        "Lewis Pullman",
+        "James Marsden",
+        "Rebecca Romijn",
+        "Ian McKellen",
+        "Alan Cumming",
+        "Kelsey Grammer",
+        "Channing Tatum",
+        "Patrick Stewart",
+        "Sue Storm",
+        "Invisible Woman",
+        "Tom Holland",
+        "Reed Richards",
+        "Mr. Fantastic",
+        "Thor",
+        "Anthony Russo",
+        "Joe Russo",
+        "Stephen McFeely",
+        "Michael Waldron",
+        "Victor von Doom"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Age of Ultron",
+        "Captain America: Civil War",
+        "Avengers: Infinity War",
+        "Avengers: Endgame",
+        "WandaVision",
+        "Doctor Strange in the Multiverse of Madness",
+        "VisionQuest",
+        "Avengers: Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Wanda Maximoff",
+      "Elizabeth Olsen Scarlet Witch Marvel",
+      "VisionQuest post credits scene",
+      "Vanessa Kirby Avengers Doomsday"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/scarlet-witch-wandavision-ending.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Elizabeth Olsen's Scarlet Witch Set for Marvel Cinematic Universe Return in Avengers: Doomsday",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 23:43:18 GMT"
+  },
+  "1qsfi25": {
+    "id": "1qsfi25",
+    "type": "news",
+    "headline": "BTS Expands ARIRANG World Tour 2027 With Nine New Japan Shows as Indian Fans Demand Concert Dates",
+    "dek": "The seven-member group BTS has added nine additional concerts in Sapporo and Tokyo for their upcoming 2027 tour, igniting excitement among local followers while prompting Indian ARMYs to voice their long-standing wait on social media.",
+    "body": [
+      {
+        "h": "Expanding the 2027 Japan Schedule",
+        "p": [
+          "The globally acclaimed septet BTS has officially increased the number of live performances for their upcoming itinerary, introducing nine additional concerts across Japan. This development adds substantial scale to the regional leg of their extensive international tour, giving followers in the country multiple opportunities to experience the group on stage. The newly confirmed dates span across two major metropolitan areas, ensuring a high-profile presence in the region during the spring season.",
+          "The expanded run follows previous performances held in the country, maintaining a strong connection with regional audiences. With an entire series of stadium and dome bookings secured, the collective is preparing for a robust itinerary that highlights their enduring popularity and drawing power in the local market."
+        ]
+      },
+      {
+        "h": "Sapporo and Tokyo Venue Details",
+        "p": [
+          "The newly announced itinerary kicks off with two initial performances at the Daiwa House Premist Dome, also referred to as the Sapporo Dome, located in Hokkaido. These opening shows are scheduled for March 27 and March 28, with specific afternoon door times and evening start schedules configured to accommodate large crowds.",
+          "Following the Hokkaido opening, the group will travel to the capital for an extended seven-concert residency at MUFG Stadium, widely known as the Japan National Stadium. The Tokyo schedule is divided into multiple blocks, featuring performances on April 8, 10, 11, 24, 25, 27, and concluding with a final evening on April 28."
+        ]
+      },
+      {
+        "h": "Ticketing and Weverse Raffle Information",
+        "p": [
+          "Securing entry to these high-demand stadium shows requires adherence to a structured lottery application system managed through official channels. According to the published guidelines on Weverse, advance ticketing lotteries are restricted to eligible participants holding valid credentials.",
+          "Eligible applicants include members of the BTS Global Official ARMY Membership, alongside participants registered with the Japan Official Fanclub and Japan Official Mobile Fanclub. The registration window via Weverse is set for mid-February, followed by secondary vendor applications and final result announcements in early March."
+        ]
+      },
+      {
+        "h": "Anticipated Japanese Discography Highlights",
+        "p": [
+          "The announcement has generated discussions regarding potential setlists, with followers eager to hear beloved regional tracks performed live. The septet possesses an extensive catalog of notable Japanese releases that have resonated deeply with supporters over the years.",
+          "Catalog highlights frequently mentioned by the community include emotional numbers like Film Out and Your Eyes Tell, alongside upbeat favourites such as Stay Gold and Lights. Additional potential setlist inclusions like Crystal Snow, Let Go, Don't Leave Me, and For You contribute to the growing anticipation surrounding the live performances."
+        ]
+      },
+      {
+        "h": "Indian ARMY Reactions and Social Media Outcry",
+        "p": [
+          "While local supporters celebrate the expanded schedule, the extensive roster has sparked contrasting reactions from the fanbase in other regions. In particular, Indian ARMYs took to digital platforms to express a mixture of longing and frustration regarding the ongoing absence of local tour dates.",
+          "Many users flooded social media networks with pointed queries and emotional commentary, questioning when the collective might extend their international itinerary to the subcontinent. Comments highlighting a full year of waiting and noting the scale of the Tokyo residency underscored a widespread desire for direct representation on the tour map."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "BTS has added nine additional Japan concerts in Sapporo and Tokyo to their 2027 ARIRANG World Tour schedule, prompting excitement among local attendees and ticket lottery procedures via Weverse. Simultaneously, the extensive expansion has triggered widespread inquiries and emotional pleas from Indian fans demanding tour updates for their region."
+        ]
+      }
+    ],
+    "facts": [
+      "BTS added nine more Japan concerts to the ARIRANG World Tour 2027 on December 13, 2026.",
+      "Shows are scheduled in Sapporo and Tokyo.",
+      "Sapporo shows take place at Daiwa House Premist Dome on March 27 and 28, 2027.",
+      "Tokyo shows take place at MUFG Stadium on April 8, 10, 11, 24, 25, 27, and 28, 2027.",
+      "Weverse raffle sign-up runs from February 15 to February 18, 2027.",
+      "Lottery results are scheduled to be announced on March 4, 2027."
+    ],
+    "entities": {
+      "people": [
+        "V",
+        "Jimin",
+        "RM",
+        "Jungkook",
+        "J-Hope",
+        "Jin",
+        "Suga"
+      ],
+      "titles": [
+        "ARIRANG World Tour 2027",
+        "Film Out",
+        "Your Eyes Tell",
+        "Stay Gold",
+        "Lights",
+        "Crystal Snow",
+        "Let Go",
+        "Don't Leave Me",
+        "For You"
+      ]
+    },
+    "keywords": [
+      "BTS ARIRANG World Tour 2027",
+      "BTS Japan concerts 2027",
+      "BTS India tour",
+      "BTS Weverse ticket lottery"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156668311,thumbsize-244678,width-1280,height-720,resizemode-75/156668311.jpg",
+        "caption": "BTS Expands ARIRANG World Tour 2027 With Nine New Japan Shows as Indian Fans Demand Concert Dates",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T00:51:59Z"
+  },
+  "lymsyw": {
+    "id": "lymsyw",
+    "type": "news",
+    "headline": "Jon Bernthal's $2.5 Billion Action Epic Hits Netflix Charts",
+    "dek": "Spider-Man: Brand New Day achieves massive streaming success on Netflix following an extraordinary theatrical run that crossed $2.5 billion globally.",
+    "body": [
+      {
+        "h": "Jon Bernthal's Major 2026 Run",
+        "p": [
+          "Jon Bernthal has experienced an exceptionally busy year across film and television in 2026. Following appearances in projects such as The Accountant 2, The Amateur, His Hers, and the final season of The Bear, the actor has also taken part in major blockbusters including Christopher Nolan's The Odyssey.",
+          "However, his return to the role of Frank Castle has generated some of the biggest headlines of the year. After starring in the one-shot special The Punisher: One Last Kill, Bernthal transitioned seamlessly into the Marvel Cinematic Universe on the big screen."
+        ]
+      },
+      {
+        "h": "The Box Office Phenomenon",
+        "p": [
+          "Bringing Frank Castle into the orbit of Tom Holland's Peter Parker proved to be a massive commercial triumph. Spider-Man: Brand New Day became an international sensation, dominating global box offices and grossing over $2.5 billion worldwide.",
+          "The film's theatrical dominance established it as one of the highest-grossing movies of all time, giving the Marvel Cinematic Universe a historic win and proving the enduring popularity of its central heroes."
+        ]
+      },
+      {
+        "h": "Streaming Debut on Netflix",
+        "p": [
+          "The blockbuster action epic has now found a second life on digital platforms. Spider-Man: Brand New Day was officially added to Netflix in select international regions on December 1.",
+          "Despite its limited initial regional availability, it took only a few days for the movie to chart on the streaming service, landing at the eighth most popular spot on the platform according to FlixPatrol."
+        ]
+      },
+      {
+        "h": "Upcoming Regional Releases",
+        "p": [
+          "While international audiences are already enjoying the film at home, viewers in major markets like the United States and the United Kingdom still have to wait for the platform rollout.",
+          "Those regional audiences can expect to stream Spider-Man: Brand New Day starting December 26. Industry observers anticipate that the movie will immediately claim the number one spot on Netflix once it becomes available globally."
+        ]
+      },
+      {
+        "h": "Revitalizing the Marvel Cinematic Universe",
+        "p": [
+          "The massive success of Spider-Man: Brand New Day arrived at a crucial moment for Marvel Studios, serving as a much-needed return to form after a period of perceived decline following Avengers: Endgame.",
+          "Alongside its staggering box office returns, the film earned critical and audience acclaim, securing a 90% Rotten Tomatoes rating and a near-perfect 97% audience score."
+        ]
+      },
+      {
+        "h": "Leading Into Avengers: Doomsday",
+        "p": [
+          "The timing of the film's streaming momentum aligns closely with Marvel's broader theatrical schedule. Avengers: Doomsday is slated to release in theaters on December 18.",
+          "With hype surrounding recent Marvel projects having experienced a slump, Brand New Day has functioned as an effective starter course to build anticipation for the upcoming Avengers release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jon Bernthal's role as Frank Castle in Spider-Man: Brand New Day has propelled the film to over $2.5 billion at the global box office and into the Netflix charts following its international debut on December 1. The movie's strong reception provides a vital boost for Marvel Studios ahead of the theatrical release of Avengers: Doomsday on December 18."
+        ]
+      }
+    ],
+    "facts": [
+      "Jon Bernthal starred in The Accountant 2, The Amateur, His Hers, The Bear final season, Christopher Nolan's The Odyssey, The Punisher: One Last Kill, and Spider-Man: Brand New Day in 2026.",
+      "Spider-Man: Brand New Day grossed over $2.5 billion worldwide.",
+      "Spider-Man: Brand New Day was added to Netflix in select regions on December 1, 2026.",
+      "Spider-Man: Brand New Day is scheduled for US and UK Netflix release on December 26, 2026.",
+      "Spider-Man: Brand New Day holds a 90% Rotten Tomatoes rating and a 97% RT audience score.",
+      "Avengers: Doomsday releases in theaters on December 18, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Jon Bernthal",
+        "Christopher Nolan",
+        "Tom Holland",
+        "Peter Parker",
+        "Frank Castle",
+        "Destin Daniel Cretton",
+        "Sadie Sink",
+        "Chris McKenna",
+        "Erik Sommers",
+        "Amy Pascal",
+        "Avi Arad",
+        "Kevin Feige",
+        "Rachel O'Connor"
+      ],
+      "titles": [
+        "The Accountant 2",
+        "The Amateur",
+        "His Hers",
+        "The Bear",
+        "The Odyssey",
+        "The Punisher: One Last Kill",
+        "Spider-Man: Brand New Day",
+        "Avengers: Endgame",
+        "Fantastic Four: First Steps",
+        "Thor: Love and Thunder",
+        "Avengers: Doomsday",
+        "Spider-Man: Homecoming",
+        "Spider-Man: Far From Home",
+        "Spider-Man: No Way Home",
+        "Marvel Cinematic Universe"
+      ]
+    },
+    "keywords": [
+      "Spider-Man Brand New Day Netflix",
+      "Jon Bernthal Frank Castle",
+      "Spider-Man Brand New Day streaming",
+      "Tom Holland Spider-Man Brand New Day"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/jon-bernthal.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Jon Bernthal's $2.5 Billion Action Epic Hits Netflix Charts",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 23:30:16 GMT"
   }
 };
