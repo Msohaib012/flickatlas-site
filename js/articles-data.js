@@ -427789,5 +427789,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 11:21:47 +0530"
+  },
+  "17z0vtd": {
+    "id": "17z0vtd",
+    "type": "news",
+    "headline": "Alia Bhatt Shares Sweet Story of Daughter Raha Directing Grandfather Mahesh Bhatt at School Annual Day",
+    "dek": "Alia Bhatt recalled a heartwarming incident where her four-year-old daughter Raha directed her grandfather Mahesh Bhatt to clap during a school performance.",
+    "body": [
+      {
+        "h": "A Memorable School Annual Day",
+        "p": [
+          "Bollywood actor Alia Bhatt recently shared a charming anecdote involving her four-year-old daughter, Raha Kapoor, and her father, veteran filmmaker Mahesh Bhatt. Speaking at an event, Alia described a delightful moment that took place during Raha's school annual day function.",
+          "The young girl was participating in a school performance where she had to dance and deliver a single line. Her parents, Alia Bhatt and Ranbir Kapoor, along with her grandfather Mahesh Bhatt, were present in the audience to support and cheer for her."
+        ]
+      },
+      {
+        "h": "When the Little One Directed the Director",
+        "p": [
+          "As the routine drew to a close and the audience began to applaud, Mahesh Bhatt continued waving enthusiastically without realizing the performance was finishing. Noticing this from the stage, little Raha started gesturing directly at her grandfather, signaling him to clap.",
+          "Confused by the gestures, the veteran filmmaker failed to understand what the child wanted initially. Alia then gently prompted her father to follow the young performer's cue, leading him to finally clap and immediately burst into laughter at the amusing situation."
+        ]
+      },
+      {
+        "h": "A Unique Dynamic Between Generations",
+        "p": [
+          "The incident highlighted a playful role reversal between the toddler and the veteran director. Alia noted the irony of her daughter playfully directing someone who has spent his entire professional life behind the camera as a director.",
+          "Beyond the humor, the moment left a profound emotional impact on the family. The sheer joy on the filmmaker's face underscored the deep bond he shares with his granddaughter."
+        ]
+      },
+      {
+        "h": "A New Kind of Happiness at 78",
+        "p": [
+          "Mahesh Bhatt later expressed to Alia that experiencing this moment at the age of 78 brought him a unique kind of happiness he had never known before. Watching her father discover such simple and profound joy filled Alia with immense hope.",
+          "The actor reflected on how life continually reveals unexpected ways to find happiness. The interaction added yet another cherished memory to the family's shared experiences."
+        ]
+      },
+      {
+        "h": "Deep Familial Bonds",
+        "p": [
+          "The filmmaker has previously spoken about his granddaughter with great warmth, often describing her arrival as a divine blessing that brought immense light into their lives. He has shared that even simple conversations with the child are enough to brighten his entire day.",
+          "Observing Alia navigate motherhood has also given the veteran director a renewed appreciation for the natural continuity of life. The family frequently shares glimpses of these close-knit relationships with their admirers."
+        ]
+      },
+      {
+        "h": "Alia Bhatt's Upcoming Projects",
+        "p": [
+          "Aside from family moments making headlines, Alia Bhatt is currently preparing for the release of her upcoming feature film, Love War. Directed by Sanjay Leela Bhansali, the project also stars Ranbir Kapoor and Vicky Kaushal.",
+          "The movie features Vicky and Ranbir as Indian Air Force pilots whose friendship turns into rivalry over a shared romantic interest. Alia portrays a cabaret dancer named Rozy, with the theatrical release planned in Hindi, Tamil, and Telugu."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Alia Bhatt shared a sweet incident from her daughter Raha's school annual day where the four-year-old playfully gestured for her grandfather Mahesh Bhatt to clap. The heartwarming moment deeply moved the veteran filmmaker, who expressed finding a new level of joy at age 78."
+        ]
+      }
+    ],
+    "facts": [
+      "Alia Bhatt and Ranbir Kapoor's daughter is named Raha Kapoor.",
+      "Mahesh Bhatt is 78 years old.",
+      "Alia Bhatt's upcoming film is titled Love War.",
+      "Love War is directed by Sanjay Leela Bhansali."
+    ],
+    "entities": {
+      "people": [
+        "Alia Bhatt",
+        "Raha Kapoor",
+        "Mahesh Bhatt",
+        "Ranbir Kapoor",
+        "Vicky Kaushal",
+        "Sanjay Leela Bhansali",
+        "Prerna Singh",
+        "Riya Sharma"
+      ],
+      "titles": [
+        "Love War"
+      ]
+    },
+    "keywords": [
+      "Alia Bhatt Raha Kapoor",
+      "Mahesh Bhatt school annual day",
+      "Raha Kapoor school performance",
+      "Alia Bhatt Love War"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/Mahesh_Bhatt_Raaha_1797227470809_HgRU_1797227476137_NQcO_519b60b2-4cf3-489f-85a1-e2fee2def32a_E5qF.jpg",
+        "caption": "Alia Bhatt Shares Sweet Story of Daughter Raha Directing Grandfather Mahesh Bhatt at School Annual Day",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 11:49:47 +0530"
+  },
+  "1vaez56": {
+    "id": "1vaez56",
+    "type": "news",
+    "headline": "Shraddha Kapoor calls Rahul Modi her secret ingredient at IIT Bombay event",
+    "dek": "Actress Shraddha Kapoor opened up about Rahul Modi during an appearance at IIT Bombay, calling him her secret ingredient and someone very close to her heart, while her film Etha continues its strong box office run.",
+    "body": [
+      {
+        "h": "Shraddha Kapoor makes headlines for both career and personal life",
+        "p": [
+          "Bollywood actress Shraddha Kapoor has been generating significant buzz lately, balancing the strong theatrical performance of her movie Etha alongside ongoing discussions regarding her personal life. Even as other major releases like Matrubhoomi struggle at the box office, Etha has enjoyed robust numbers, drawing audiences in large numbers and outperforming its opening weekend during its second weekend.",
+          "Amid this professional success, attention has increasingly turned toward her equation with Rahul Modi. Speculation regarding their relationship has circulated for quite some time, fueled by multiple public appearances together after Etha hit the theatres."
+        ]
+      },
+      {
+        "h": "A public revelation at IIT Bombay",
+        "p": [
+          "The conversation around their bond took center stage when the actress appeared at an event hosted at IIT Bombay. During the interaction, she publicly named Rahul Modi as a vital presence in her life, referring to him as someone extremely close to her heart.",
+          "Amid cheers and warm responses from the audience, she beamed and blushed as she addressed the crowd, confirming details about his involvement in her professional projects and creative direction."
+        ]
+      },
+      {
+        "h": "Crediting Rahul Modi for creative contributions",
+        "p": [
+          "Shedding light on his role behind the scenes, the actress credited Rahul Modi for the success of her recent projects, specifically highlighting his exceptional writing talent and creative vision. She remarked that they share a secret ingredient in their workflow, and that ingredient is Rahul Modi.",
+          "She elaborated that he manages branding and the creative side of things, noting that he is responsible for writing numerous scripts, including the advertisements featuring Amrita Rao."
+        ]
+      },
+      {
+        "h": "Directorial skills and dedication to the craft",
+        "p": [
+          "Continuing her praise for her close collaborator, she pointed out that he also directs various projects and functions as an indispensable pillar of the team. According to her statements at the gathering, he dedicates entire days to reading books and brainstorming fresh concepts.",
+          "She expressed deep appreciation for having him by her side, considering his presence a major asset for their entire team and stating that he deserves full credit for his hard work."
+        ]
+      },
+      {
+        "h": "Public interpretation of the relationship remarks",
+        "p": [
+          "Following her candid admissions at the academic institution, observers and fans quickly began interpreting her remarks as a subtle yet clear confirmation of their romance. Her affectionate words have only intensified the widespread speculation that has surrounded the pair for months.",
+          "Because the two have frequently been spotted in each other's company on multiple public occasions, these latest comments have added significant weight to ongoing rumors in entertainment circles."
+        ]
+      },
+      {
+        "h": "Box office success of Etha",
+        "p": [
+          "While her personal life remains a hot topic of conversation, the actress is simultaneously celebrating the stellar theatrical run of Etha. Ten days after its theatrical debut, the film continues to command a powerful presence at the ticket counters.",
+          "According to tracking data from Sacnilk, the domestic net collections for the movie have climbed to 86 crore rupees, while its worldwide gross stands at an impressive 114.39 crore rupees, fueled by a strong single-day haul of 13.50 crore rupees on its tenth day."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor addressed her relationship rumors by referring to Rahul Modi as her secret ingredient and someone very close to her heart during an event at IIT Bombay. Meanwhile, her film Etha continues its strong box office journey, crossing significant collection milestones ten days after its release."
+        ]
+      }
+    ],
+    "facts": [
+      "Shraddha Kapoor referred to Rahul Modi as her secret ingredient at an IIT Bombay event.",
+      "Etha achieved a domestic net collection of 86 crore rupees after 10 days.",
+      "Etha earned a worldwide gross collection of 114.39 crore rupees.",
+      "On the 10th day of release, Etha collected 13.50 crore rupees.",
+      "The date of the report is December 14, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Rahul Modi",
+        "Amrita Rao",
+        "Salman"
+      ],
+      "titles": [
+        "Etha",
+        "Matrubhoomi",
+        "Stree"
+      ]
+    },
+    "keywords": [
+      "Shraddha Kapoor Rahul Modi",
+      "Shraddha Kapoor relationship",
+      "Etha box office collection",
+      "Shraddha Kapoor IIT Bombay",
+      "Etha movie collection"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1ee9b96bc27-shraddha-kapoor-boyfriend-rahul-modi-13534468-16x9.jpg",
+        "caption": "Shraddha Kapoor calls Rahul Modi her secret ingredient at IIT Bombay event",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T07:52:07Z"
+  },
+  "1fzcrzr": {
+    "id": "1fzcrzr",
+    "type": "news",
+    "headline": "Megan Fox and Michele Morrone Reunite in Teaser for Erotic Short Film Odium et Amor",
+    "dek": "Megan Fox has shared the first teaser for her upcoming erotic short film Odium et Amor, featuring her and Michele Morrone in their second on-screen collaboration.",
+    "body": [
+      {
+        "h": "First Look at Odium et Amor",
+        "p": [
+          "A brand new cinematic project has captured the attention of internet audiences as actor Megan Fox revealed the first preview of her upcoming venture. The star shared a short clip on her official Instagram account, showcasing herself alongside fellow actor Michele Morrone.",
+          "The newly teased production carries the title Odium et Amor. Directed by filmmaker Cibelle Levi, the brief promotional clip gave enthusiasts an early peek at the artistic atmosphere of the short film without disclosing extensive plot details."
+        ]
+      },
+      {
+        "h": "Collaboration History and Subservience",
+        "p": [
+          "This project marks the second time Fox and Morrone have shared the screen together. Their initial professional partnership occurred in the 2024 sci-fi thriller Subservience.",
+          "That feature film was directed by S.K. Dale and featured Fox portraying an advanced android named Alice. Morrone took on the role of Nick, a father who introduces the machine into his household while his partner remains hospitalized."
+        ]
+      },
+      {
+        "h": "Addressing Past Dating Rumors",
+        "p": [
+          "The duo's previous working relationship sparked considerable speculation and romance rumors across social media platforms. However, representatives for Morrone moved quickly to extinguish those whispers in 2024.",
+          "A spokesperson clarified to the media that the performers maintained strictly professional ties. The representative emphasized that any claims beyond a standard work friendship were completely false."
+        ]
+      },
+      {
+        "h": "Backgrounds of the Leading Stars",
+        "p": [
+          "Megan Fox achieved international stardom following her breakout role as Mikaela Banes in the Transformers film franchise. Her subsequent acting credits include prominent parts in Jennifer's Body and Teenage Mutant Ninja Turtles.",
+          "Meanwhile, Michele Morrone gained global recognition through his portrayal of Massimo Torricelli in the popular 365 Days film series. His more recent cinematic appearances extend to Subservience and The Housemaid."
+        ]
+      },
+      {
+        "h": "Recent Digital Platform Ventures",
+        "p": [
+          "Beyond traditional film projects, both leads expanded their digital presence late in the year. Fox made her official debut on the subscription platform Subs.com during October.",
+          "Morrone followed shortly after, joining the exact same subscription service later that very same month to connect further with his supporters."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Megan Fox and Michele Morrone are pairing up once again for an erotic short film titled Odium et Amor, directed by Cibelle Levi and teased on Instagram. This marks their second collaboration following the 2024 thriller Subservience, which previously sparked unfounded dating rumors that representatives quickly put to rest."
+        ]
+      }
+    ],
+    "facts": [
+      "Megan Fox shared a teaser for Odium et Amor on Instagram on December 13, 2026",
+      "Odium et Amor is directed by Cibelle Levi",
+      "Megan Fox and Michele Morrone previously starred together in the 2024 sci-fi thriller Subservience",
+      "Subservience was directed by S.K. Dale",
+      "Morrone's representative denied dating rumors between Fox and Morrone in 2024",
+      "Megan Fox is 40 years old",
+      "Michele Morrone is 36 years old",
+      "Both actors joined Subs.com in October"
+    ],
+    "entities": {
+      "people": [
+        "Megan Fox",
+        "Michele Morrone",
+        "Cibelle Levi",
+        "S.K. Dale",
+        "Madeline Zima",
+        "Andrew Whipp"
+      ],
+      "titles": [
+        "Odium et Amor",
+        "Subservience",
+        "Transformers",
+        "Jennifer's Body",
+        "Teenage Mutant Ninja Turtles",
+        "365 Days",
+        "The Housemaid"
+      ]
+    },
+    "keywords": [
+      "Odium et Amor short film",
+      "Megan Fox Michele Morrone",
+      "Cibelle Levi Odium et Amor",
+      "Megan Fox Odium et Amor teaser"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-85.jpg?resize=1200,630",
+        "caption": "Megan Fox and Michele Morrone Reunite in Teaser for Erotic Short Film Odium et Amor",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 06:08:32 +0000"
+  },
+  "1k8au6u": {
+    "id": "1k8au6u",
+    "type": "news",
+    "headline": "How Netflix Turned A Real-World Adaptation Into A Masterclass Of Fantasy Worldbuilding",
+    "dek": "Running for 25 episodes across three seasons, Lemony Snicket's television adaptation successfully transformed everyday reality into an immersive fantasy realm without relying on magic.",
+    "body": [
+      {
+        "h": "The Challenge Of Grounded Fantasy Worldbuilding",
+        "p": [
+          "In traditional fantasy television, series often depend on expansive magical kingdoms, ancient prophecies, and supernatural creatures to captivate viewers. High-budget productions easily draw audiences into realms of high fantasy through visible spectacles and overt sorcery.",
+          "Conversely, projects rooted closely in everyday reality face a much steeper obstacle. They must establish a distinctive, memorable atmosphere without utilizing magical crutches, making any grounded production that achieves this feat exceptionally rare."
+        ]
+      },
+      {
+        "h": "Surreal Aesthetics And Gothic Atmosphere",
+        "p": [
+          "A Series of Unfortunate Events aired on Netflix from 2017 to 2019, spanning 25 distinct episodes. Rather than capturing a standard historical or modern environment, the production presents a surreal landscape akin to a prolonged nightmare.",
+          "The visual design defies traditional aesthetic logic by blending different eras within the same frames. Characters clad in Victorian attire might speak into walkie-talkies while operating mid-century vehicles, fostering an unignorably alien viewing experience."
+        ]
+      },
+      {
+        "h": "The Threatening Visual Language Of Set Pieces",
+        "p": [
+          "Every location in the series is meticulously arranged to look intimidating, deceptive, or unsettling. Pastel tones interrupt gloomy backgrounds, and unusually proportioned rooms mirror the eccentric personalities of their inhabitants.",
+          "Filtered primarily through the viewpoint of the three frightened Baudelaire orphans, these stylistic choices impart a sense of fairytale cruelty. The surroundings feel deliberately arranged against the children, mirroring the menacing aura of classic enchanted forests."
+        ]
+      },
+      {
+        "h": "Lemony Snicket And The Power Of Narration",
+        "p": [
+          "A crucial pillar of the show's worldbuilding is the author himself functioning as an on-screen narrator. Portrayed by Patrick Warburton, Lemony Snicket treats bizarre local customs and catastrophic disasters as established, documented facts.",
+          "His solemn delivery and underlying grief expand the scope of the narrative. This presentation implies that the tragic journey of the orphans belongs to a much larger, pre-existing historical canvas."
+        ]
+      },
+      {
+        "h": "Expanding Lore Through The Volunteer Fire Department",
+        "p": [
+          "The introduction of the secret organization known as V.F.D., or the Volunteer Fire Department, provides the surreal setting with substantial narrative depth. Glimpses of wider activity beyond the direct perspective of the Baudelaire siblings create a sprawling labyrinth of mystery.",
+          "These hidden connections ensure the streaming adaptation functions as a genuine fantasy experience despite the complete absence of spells, sorcery, or supernatural forces."
+        ]
+      },
+      {
+        "h": "Elevating The Source Material Beyond The Novels",
+        "p": [
+          "While Lemony Snicket's original 13 children's books successfully established an alien reality, the television adaptation rearranged these ingredients to make overarching connections far more prominent. The sprawling conspiracy of V.F.D. is introduced much earlier in the show.",
+          "Furthermore, television creators brought supporting players into the spotlight. Characters like Jacquelyn Scieszka, played by Sara Canning, and Olivia Caliban, played by Sara Rue, received expanded journeys that kept the wider world moving even when the orphans were elsewhere."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix's adaptation of A Series of Unfortunate Events successfully transformed 25 episodes of literary material into an immersive fantasy setting without utilizing magical elements. Through surreal visual aesthetics, on-screen narration by Patrick Warburton as Lemony Snicket, and an expanded focus on V.F.D. lore, the series built a richer and more cohesive world than its source novels."
+        ]
+      }
+    ],
+    "facts": [
+      "A Series of Unfortunate Events ran for 25 episodes across three seasons on Netflix.",
+      "The series was released from 2017 to 2019.",
+      "Neil Patrick Harris starred as Count Olaf.",
+      "Patrick Warburton played the narrator, Lemony Snicket.",
+      "Sara Canning portrayed the character Jacquelyn Scieszka.",
+      "Sara Rue played Olivia Caliban."
+    ],
+    "entities": {
+      "people": [
+        "Tom Russell",
+        "Lemony Snicket",
+        "Neil Patrick Harris",
+        "Patrick Warburton",
+        "Barry Sonnenfeld",
+        "Bo Welch",
+        "Mark Palansky",
+        "Allan Arkush",
+        "Loni Peristere",
+        "Liza Johnson",
+        "Jonathan Teplitzky",
+        "Joe Tracz",
+        "Joshua Conkel",
+        "Sigrid Gilmer",
+        "Emily Fox",
+        "Tatiana Suarez-Pico",
+        "Daniel Handler",
+        "Sara Canning",
+        "Sara Rue"
+      ],
+      "titles": [
+        "Game of Thrones",
+        "The Lord of the Rings: The Rings of Power",
+        "A Series of Unfortunate Events"
+      ]
+    },
+    "keywords": [
+      "A Series of Unfortunate Events",
+      "Netflix A Series of Unfortunate Events",
+      "Lemony Snicket",
+      "Count Olaf",
+      "Neil Patrick Harris"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/morena-baccarin-as-beatrice-in-a-series-of-unfortunate-events.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How Netflix Turned A Real-World Adaptation Into A Masterclass Of Fantasy Worldbuilding",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 06:30:18 GMT"
   }
 };
