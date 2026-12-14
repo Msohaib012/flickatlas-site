@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-13T15:51:06Z",
-    "run_id": "49130208319",
-    "status": "success",
-    "checked": {
-     "candidates": 199,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Akshay Kumar to Headline Priyadarshan's 17-Year-Old Shelved Creature Thriller Originally Planned With Amitabh Bachchan",
-      "Amaal Mallik cancels Live session after 25-year-old Rajasthani folk singer Jassu Khan's murder",
-      "I Fell Down The Rabbit Hole With One Unhinged Home Alone Theory",
-      "Two Decades After Dick In A Box, SNL Just Gave Us A New Christmas Banger",
-      "7 Movies Like 'Home Alone,' but Better",
-      "6 Classic Novels Where the Villain Is the Best Character",
-      "HBO’s ‘Harry Potter’ Is Going Further Than the Movies in One Surprising Way",
-      "‘The Godfather’ Officially Returns to Theaters With a 5-Day Event",
-      "Vivica A. Fox’s New Christmas Movie Dog Lovers Need to See Hits Peacock Streaming Today",
-      "Denzel Washington's 115-Minute \"Bourne Meets Jack Ryan\" Action Thriller Is Being Cut From Netflix",
-      "The 13 Most Powerful Monsters In Lord of the Rings Canon, Officially Ranked",
-      "Longlegs Is Now On Netflix, But Its Sequel Remains A Mystery",
-      "10 Powerful Movie And TV Characters Who Could Defeat Doctor Doom In Avengers: Doomsday",
-      "The Boys Meets The MCU In Netflix’s Near-Perfect 4 Part Fantasy Show",
-      "Dumbledore’s Harry Potter Season 1 Story Changes Genre In HBO Series",
-      "7 Most Unwatchable Movie Sequels Ever Made",
-      "Today's Wordle Hints & Answer - December 13, 2026 (Puzzle #2003)",
-      "8 Historical Fiction Books That Read Like Thrillers",
-      "Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year’",
-      "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”"
-     ],
-     "updated": [],
-     "count": 194,
-     "detail": "199 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-13T16:51:33Z",
     "run_id": "49136602164",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "383 stories, 1 duplicates removed, 19 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-13T16:52:02Z",
-    "run_id": "49136602164",
+    "run_at": "2026-12-14T16:52:08Z",
+    "run_id": "49339997812",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 337,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Blade Runner 2099 Hits 400 Million Streaming Minutes on Prime Video",
-      "Cha Joo Young Attends Star-Studded Wedding After Health Recovery",
-      "Aryan Khan Sparks Speculation Over Possible Appearance In Shah Rukh Khan's Action Thriller King",
-      "A Acclaimed 1972 Crime Classic Is Leaving Paramount+ This Month"
+      "Taylor Sheridan’s 3-Season Spy Thriller Is A Netflix Fav – But It’s Bad News For Native Viewers!",
+      "Aaryamann Sethi buys 3BHK in Mumbai with Youtube money, was in debt two years ago",
+      "'Maatrubhumi' director Apoorva Lakhia compares Salman and Sanjay: 'Both live life king size'",
+      "SRK's 'King' trailer finally gets a new date: Release moved from December 14 to December 15",
+      "Jyotika says Jithu Madhavan broke all the norms of stereotypical Tamil film with Suriya in Scene, points out it had no songs and very little action",
+      "Aneet Padda-Led Shakti Shalini To Release On Eid 2027",
+      "FWICE Writes To PM Modi, Demands Probe Into Murder Of Folk Singer Jassu Khan In Rajasthani",
+      "25 Years Of Kabhi Khushi Kabhie Gham! Brand New Bollywood Experience Opens At Madame Tussauds London",
+      "Laxman Utekar Calls Salman Khan A ‘Superstar’; Says, “There’s No Such Thing As Eetha Beats Maatrubhumi”",
+      "“Lesbian With No Ribs,” Disha Patani Reveals The Weirdest Rumour She Heard About Herself",
+      "Did Shraddha Kapoor Just Confirm Relationship With Rahul Mody? Eetha Actress Reveals Rumoured Boyfriend Is “Indeed Close To My Heart”",
+      "Jennifer Garner And Ben Affleck Spend Holidays Together. How Does Her New Beau Feel?",
+      "The Family Who Runs The Ivy Shared A Touching Story About The Infamous Lobster Salad After Nicky Hilton Incident",
+      "'The Gilded Age' Season 4 Finally Addresses Its Biggest Marian Problem",
+      "‘The Orville’ Creator Seth MacFarlane Has News About Season 4, but There’s a Catch",
+      "Peter Parker Gets Venom’s Symbiote Suit in Your Friendly Neighborhood Spider-Man Season 2 Trailer",
+      "Walker Scobell Eyes a Fan-Favorite Marvel Hero for His MCU Debut",
+      "Kevin Feige Reveals Why Marvel Couldn’t Keep the X-Men Moment a Secret",
+      "Bad Boys 5 Writer Reveals the Surprising Role AI Played in His Script",
+      "RDJ Brings Three Chilling Elements to His Doctor Doom Performance, Kevin Feige Reveals"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 291,
+     "detail": "298 stories, 1 duplicates removed, 39 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-14T16:53:15Z",
+    "run_id": "49339997812",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Taylor Sheridan's Hit Spy Thriller Lioness Climbs Netflix Charts Internationally",
+      "How Jennifer Garner's Partner John C. Miller Navigates Her Holiday Traditions with Ben Affleck",
+      "Aaryamann Sethi Purchases New 3BHK Flat in Mumbai Following Financial Struggles and YouTube Success",
+      "The Gilded Age Season 4 Tackles Marian's Major Decision"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-13T15:51:49Z",
-    "run_id": "49130208319",
-    "status": "success",
-    "checked": {
-     "candidates": 658,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 655, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,19 +1901,27 @@
      "detail": "now 662, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-14T16:53:15Z",
+    "run_id": "49339997812",
+    "status": "success",
+    "checked": {
+     "candidates": 665,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 662, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2329,27 +2319,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-14T17:00:56Z",
+    "run_id": "49339997812",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "ct1tp1",
+      "1e9e087",
+      "1e2myxp",
+      "n68yo6",
+      "4xm82p",
+      "5ffao4",
+      "1xpqdux",
+      "3r5czg"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-13T16:00:37Z",
-    "run_id": "49130208319",
-    "status": "success",
-    "checked": {
-     "candidates": 863,
-     "detail": "729 collected staging rows from readers; 282 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 10,
-     "detail": "+0 new rows, 10 updated rows, 813 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2763,19 +2761,27 @@
      "detail": "+0 new rows, 11 updated rows, 822 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-14T17:00:54Z",
+    "run_id": "49339997812",
+    "status": "success",
+    "checked": {
+     "candidates": 871,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 822 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3012,19 +3018,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3472,30 +3478,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-13T15:51:25Z",
-    "run_id": "49130208319",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-14T17:00:55Z",
+    "run_id": "49339997812",
     "status": "success",
     "checked": {
-     "candidates": 17,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Mera Ghar Ep 27"
+      "Taylor Sheridan's Hit Spy Thriller Lioness Climbs Netflix Charts Internationally",
+      "How Jennifer Garner's Partner John C. Miller Navigates Her Holiday Traditions with Ben Affleck",
+      "The Gilded Age Season 4 Tackles Marian's Major Decision",
+      "Aaryamann Sethi Purchases New 3BHK Flat in Mumbai Following Financial Struggles and YouTube Success"
      ],
-     "updated": [
-      "Mera Ghar Ep 27"
-     ],
-     "count": 2
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3765,19 +3773,19 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4092,31 +4100,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-13T15:51:48Z",
-    "run_id": "49130208319",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 194 still unprocessed; today by category: movies 8/6, tv_dramas 9/4, episodes 1/2, box_office 8/6, celebrities_events 12/5, upcoming_releases 4/4, ott_streaming 10/4, trailers 2/3, awards 0/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Unpacking the Hidden Details in the Love & War Trailer",
-      "Vivica A. Fox’s Holiday Comedy Dognapped: Hound for the Holidays Arrives on Peacock",
-      "Akshay Kumar to Headline Priyadarshan's Shelved Creature Thriller",
-      "Amandaland Christmas Special First Look Features Daisy Haggard"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4622,26 +4618,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-14T16:53:14Z",
+    "run_id": "49339997812",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 291 still unprocessed; today by category: movies 10/6, tv_dramas 9/4, episodes 0/2, box_office 9/6, celebrities_events 10/5, upcoming_releases 8/4, ott_streaming 7/4, trailers 3/3, awards 3/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Taylor Sheridan's Hit Spy Thriller Lioness Climbs Netflix Charts Internationally",
+      "How Jennifer Garner's Partner John C. Miller Navigates Her Holiday Traditions with Ben Affleck",
+      "Aaryamann Sethi Purchases New 3BHK Flat in Mumbai Following Financial Struggles and YouTube Success",
+      "The Gilded Age Season 4 Tackles Marian's Major Decision"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-13T15:53:11Z",
-    "run_id": "49130208319",
-    "status": "success",
-    "checked": {
-     "candidates": 78,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4955,24 +4956,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 467,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5317,19 +5313,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 357,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5624,19 +5625,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 21,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5886,19 +5892,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6133,19 +6139,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6431,19 +6437,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6684,19 +6690,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6926,19 +6932,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7192,6 +7198,16 @@
     "category": "Trending News",
     "run_at": "2026-12-14T16:02:30Z",
     "run_id": "49326920155",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7738,16 +7754,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-13T16:54:38Z",
     "run_id": "49136602164",
     "status": "skipped",
@@ -7984,19 +7990,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-13T16:40:47Z",
-    "run_id": "49130208319",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8226,8 +8232,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-14T16:02:30Z"
+ "updated_at": "2026-12-14T17:01:06Z"
 }

@@ -73,6 +73,111 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 14 Dec 2026 20:04:17 +0200"
   },
+  "1w4p7b8": {
+    "id": "1w4p7b8",
+    "type": "news",
+    "headline": "Aaryamann Sethi Purchases New 3BHK Flat in Mumbai Following Financial Struggles and YouTube Success",
+    "dek": "Aaryamann Sethi, son of actors Archana Puran Singh and Parmeet Sethi, has achieved a major personal milestone by purchasing a 3BHK apartment on the 34th floor in Mumbai using his own earnings from YouTube and brand collaborations.",
+    "entities": {
+      "people": [
+        "Aaryamann Sethi",
+        "Archana Puran Singh",
+        "Parmeet Sethi",
+        "Yogita Bihani"
+      ],
+      "titles": [
+        "Aary Vlogs"
+      ]
+    },
+    "keywords": [
+      "Aaryamann Sethi",
+      "Archana Puran Singh",
+      "Parmeet Sethi",
+      "Aaryamann Sethi flat Mumbai",
+      "Aary Vlogs YouTube"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136734918,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Aaryamann Sethi Purchases New 3BHK Flat in Mumbai Following Financial Struggles and YouTube Success",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T22:01:37+05:30"
+  },
+  "11tjenw": {
+    "id": "11tjenw",
+    "type": "news",
+    "headline": "The Gilded Age Season 4 Tackles Marian's Major Decision",
+    "dek": "As Season 4 of The Gilded Age reaches its penultimate episode, Marian confronts a massive turning point regarding her unplanned pregnancy and future.",
+    "entities": {
+      "people": [
+        "Kendall Myers",
+        "Ben Ahlers",
+        "Morgan Spector",
+        "Jim Gaffigan",
+        "Louisa Jacobson",
+        "Harry Richardson",
+        "Christine Baranski",
+        "Cynthia Nixon",
+        "Denée Benton",
+        "Elizabeth Marvel",
+        "Rachel Reid"
+      ],
+      "titles": [
+        "The Gilded Age",
+        "When Harry Met Sally",
+        "Love Basketball",
+        "Heated Rivalry",
+        "Titanic"
+      ]
+    },
+    "keywords": [
+      "The Gilded Age Season 4",
+      "Marian pregnancy Gilded Age",
+      "Louisa Jacobson Gilded Age",
+      "The Gilded Age Episode 7"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-gilded-age-season-4-episode-5-louisa-jacobson.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Gilded Age Season 4 Tackles Marian's Major Decision",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 16:28:13 GMT"
+  },
+  "ct1tp1": {
+    "id": "ct1tp1",
+    "type": "news",
+    "headline": "How Jennifer Garner's Partner John C. Miller Navigates Her Holiday Traditions with Ben Affleck",
+    "dek": "Insiders share how Cali Group chairman John C. Miller handles his girlfriend Jennifer Garner spending holidays and family time with her former spouse, Ben Affleck.",
+    "entities": {
+      "people": [
+        "Jennifer Garner",
+        "Ben Affleck",
+        "John C. Miller",
+        "Violet",
+        "Fin",
+        "Samuel"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Jennifer Garner",
+      "Ben Affleck",
+      "John C. Miller",
+      "Jennifer Garner Ben Affleck holidays"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/a6chN7EqLEvi5Y3XLtgETm-2000-80.jpg",
+        "caption": "How Jennifer Garner's Partner John C. Miller Navigates Her Holiday Traditions with Ben Affleck",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 16:20:46 +0000"
+  },
   "1thieq5": {
     "id": "1thieq5",
     "type": "news",
@@ -137,6 +242,40 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 18:07:37 +0200"
+  },
+  "ozt3ef": {
+    "id": "ozt3ef",
+    "type": "news",
+    "headline": "Taylor Sheridan's Hit Spy Thriller Lioness Climbs Netflix Charts Internationally",
+    "dek": "Taylor Sheridan's espionage drama Lioness is drawing massive viewership on Netflix across multiple countries, though it presents streaming limitations for American subscribers.",
+    "entities": {
+      "people": [
+        "Taylor Sheridan",
+        "Zoe Saldaña",
+        "Nicole Kidman",
+        "Morgan Freeman",
+        "Michael Kelly",
+        "Laysla De Oliveira"
+      ],
+      "titles": [
+        "Lioness",
+        "Yellowstone"
+      ]
+    },
+    "keywords": [
+      "Taylor Sheridan Lioness",
+      "Lioness Netflix streaming",
+      "Zoe Saldana Lioness",
+      "Lioness seasons Paramount"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/taylor-sheridans-3-season-spy-thriller-is-a-netflix-fav-but-its-bad-news-for-native-viewers-01.jpg",
+        "caption": "Taylor Sheridan's Hit Spy Thriller Lioness Climbs Netflix Charts Internationally",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 15:57:13 +0000"
   },
   "zucllf": {
     "id": "zucllf",
@@ -4882,170 +5021,6 @@ window.FA_HOME_ARTICLES = {
     "images": [],
     "published": "2026-12-13T09:53:00Z"
   },
-  "or9loh": {
-    "id": "or9loh",
-    "type": "news",
-    "headline": "Nandamuri Balakrishna Wraps Up Filming For 'Dada' Ahead Of Christmas Release",
-    "dek": "The Nandamuri Balakrishna starrer 'Dada', directed by Gopichand Malineni, has officially concluded principal photography. Unseen videos from the wrap-up celebrations have surfaced online as the team transitions to post-production work.",
-    "entities": {
-      "people": [
-        "Nandamuri Balakrishna",
-        "Gopichand Malineni",
-        "Manoj Manchu",
-        "Kajal Aggarwal",
-        "Arvind S Kashyap",
-        "S Thaman",
-        "AS Prakash",
-        "Navin Nooli",
-        "Sai Madhav Burra",
-        "Nagarjuna",
-        "Tabu"
-      ],
-      "titles": [
-        "Dada",
-        "King100"
-      ]
-    },
-    "keywords": [
-      "Nandamuri Balakrishna Dada film",
-      "Dada release date",
-      "Manoj Manchu Dada",
-      "Kajal Aggarwal Dada movie"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136698157,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Nandamuri Balakrishna Wraps Up Filming For 'Dada' Ahead Of Christmas Release",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-13T15:09:01+05:30"
-  },
-  "r94lcm": {
-    "id": "r94lcm",
-    "type": "news",
-    "headline": "Tragic Serbia Factory Blasts Leave Eleven Dead And Nearly Eight Hundred Injured As Sabotage Remains Under Investigation",
-    "dek": "Authorities declare three days of national mourning following a devastating series of explosions at an industrial site near Belgrade, prompting extensive medical interventions and ongoing probes.",
-    "entities": {
-      "people": [
-        "Subhrajit Roy",
-        "Bratislav Gasic"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Serbia factory blast",
-      "Bratislav Gasic",
-      "Belgrade explosion",
-      "Baric factory disaster"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/13/9659-1280-x-720-2026-12-13t073250277.jpg",
-        "caption": "Tragic Serbia Factory Blasts Leave Eleven Dead And Nearly Eight Hundred Injured As Sabotage Remains Under Investigation",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-13T08:51:41Z"
-  },
-  "yq8gyo": {
-    "id": "yq8gyo",
-    "type": "news",
-    "headline": "Sunrise on the Reaping Crosses $500 Million Globally Amid a Post-Holiday Box Office Slowdown",
-    "dek": "The global box office encounters a post-Thanksgiving slump, though Lionsgate's Sunrise on the Reaping manages to achieve a major milestone by crossing the half-billion mark worldwide.",
-    "entities": {
-      "people": [
-        "Bruce Nash",
-        "Jane Elliott"
-      ],
-      "titles": [
-        "Sunrise on the Reaping",
-        "The Hunger Games: Sunrise on the Reaping",
-        "Violent Night 2",
-        "Behemoth!",
-        "Mockingjay—Part 2",
-        "Focker In-Law",
-        "Violent Night",
-        "Hexed",
-        "Moana 2",
-        "Spider-Man: Brand New Day",
-        "Ebenezer",
-        "The Cat in the Hat",
-        "The Further Mis-Adventures of Cliff Booth",
-        "Club Kid",
-        "Elsinore",
-        "November 1963",
-        "Wildwood",
-        "Ramayana: Rise of a Legend",
-        "Cameron Winter at Carnegie Hall",
-        "Minotaur",
-        "Jane Elliott Against the World",
-        "The Friend's House Is Here",
-        "Five Nights at Freddy's 2"
-      ]
-    },
-    "keywords": [
-      "Sunrise on the Reaping box office",
-      "Spider-Man Brand New Day global total",
-      "Ramayana Rise of a Legend collection",
-      "Violent Night 2 weekend projection"
-    ],
-    "images": [
-      {
-        "url": "https://media.the-numbers.com/images/movie-stills/Hunger-Games-The-Sunrise-on-the-Reaping-(2026)-4-News.jpg",
-        "caption": "Sunrise on the Reaping Crosses $500 Million Globally Amid a Post-Holiday Box Office Slowdown",
-        "source": "The Numbers"
-      }
-    ],
-    "published": "2026-12-13T08:51:41Z"
-  },
-  "yiqxli": {
-    "id": "yiqxli",
-    "type": "news",
-    "headline": "Iconic Television Props That Command Massive Prices at Auction",
-    "dek": "Explore the most memorable memorabilia and set pieces from legendary television shows that have fetched astonishing sums when put up for public sale.",
-    "entities": {
-      "people": [
-        "Ben Gibbons",
-        "Matt LeBlanc",
-        "Lisa Kudrow",
-        "Walter White",
-        "Hank Schrader",
-        "James Gandolfini",
-        "Edie Falco",
-        "Robert Iler",
-        "William Shatner",
-        "George R. R. Martin",
-        "Kit Harrington",
-        "Adam West"
-      ],
-      "titles": [
-        "Friends",
-        "Breaking Bad",
-        "The Sopranos",
-        "Star Trek",
-        "Game of Thrones",
-        "Star Trek: The Next Generation",
-        "Cheers",
-        "Batman"
-      ]
-    },
-    "keywords": [
-      "Friends Central Perk sofa auction",
-      "Breaking Bad Leaves of Grass book",
-      "The Sopranos diner booth sale",
-      "Game of Thrones Longclaw sword",
-      "1966 Batmobile auction price"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tony-soprano-and-carmela-in-the-sopranos.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Iconic Television Props That Command Massive Prices at Auction",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 08:30:17 GMT"
-  },
   "1e2myxp": {
     "id": "1e2myxp",
     "type": "news",
@@ -5565,50 +5540,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-10T02:51:34Z"
-  },
-  "1ebcyma": {
-    "id": "1ebcyma",
-    "type": "news",
-    "headline": "Ben Affleck and Matt Damon Team Up for Food Network's 'Dan the Donut Man'",
-    "dek": "Longtime collaborators Ben Affleck and Matt Damon are producing a new Food Network series titled Dan the Donut Man, starring Dunkin’ Head of Donut Development Dan Cole.",
-    "entities": {
-      "people": [
-        "Ben Affleck",
-        "Matt Damon",
-        "Dan Cole",
-        "Betsy Ayala",
-        "Jill Nelson"
-      ],
-      "titles": [
-        "Dan the Donut Man",
-        "Air",
-        "The Greatest Love Story Never Told",
-        "Unstoppable",
-        "Kiss of the Spider Woman",
-        "The Accountant 2",
-        "The Rip",
-        "Animals",
-        "City on a Hill",
-        "The Runner",
-        "Project Greenlight",
-        "Incorporated",
-        "Push, Nevada"
-      ]
-    },
-    "keywords": [
-      "Ben Affleck Matt Damon Dan the Donut Man",
-      "Dan the Donut Man Food Network",
-      "Dan Cole Dunkin series",
-      "Ben Affleck Matt Damon Artists Equity"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/matt-ben-dunkin.jpg",
-        "caption": "Ben Affleck and Matt Damon Team Up for Food Network's 'Dan the Donut Man'",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 01:34:01 +0000"
   },
   "1o5k4ca": {
     "id": "1o5k4ca",

@@ -431346,5 +431346,362 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 20:07:39 +0200"
+  },
+  "ozt3ef": {
+    "id": "ozt3ef",
+    "type": "news",
+    "headline": "Taylor Sheridan's Hit Spy Thriller Lioness Climbs Netflix Charts Internationally",
+    "dek": "Taylor Sheridan's espionage drama Lioness is drawing massive viewership on Netflix across multiple countries, though it presents streaming limitations for American subscribers.",
+    "body": [
+      {
+        "h": "Global Streaming Success",
+        "p": [
+          "Taylor Sheridan's espionage series Lioness has quickly climbed the streaming charts on Netflix, pulling in impressive international numbers. Within days of arriving on the platform, the espionage drama secured the top spot in seven countries and entered the charts in more than 20 additional regions.",
+          "The surging viewership pushed the series into the sixth position on the global streaming chart. Along the way, the program managed to surpass one of Netflix's own original thrillers in overall audience engagement."
+        ]
+      },
+      {
+        "h": "Background and Context",
+        "p": [
+          "The strong performance on Netflix comes as a surprise given that the program is not a brand new release. Originally debuting in July 2023, the production has already completed three seasons on its original home network.",
+          "When the espionage project first premiered, critics offered a lukewarm reception. However, public sentiment shifted as the narrative progressed, eventually earning a 77 percent audience approval rating on Rotten Tomatoes."
+        ]
+      },
+      {
+        "h": "Cast and Characters",
+        "p": [
+          "The series features a high-profile ensemble cast led by Zoe Saldaña as CIA officer Joe McNamara. Her character oversees a secretive program utilizing female operatives for high-stakes missions.",
+          "Veteran actor Nicole Kidman stars alongside Saldaña as senior CIA official Kaitlyn Meade. The supporting cast also includes Morgan Freeman, Michael Kelly, and Laysla De Oliveira."
+        ]
+      },
+      {
+        "h": "Regional Availability Limitations",
+        "p": [
+          "Despite the international success, American Netflix users will not find the program in their local library. The broadcasting rights keep the thriller exclusive to Paramount+ within the United States.",
+          "Even international viewers face restrictions, as the platform currently streams only the first two seasons. Fans wishing to watch the third installment must access Paramount+ depending on regional availability."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Taylor Sheridan's spy thriller Lioness has climbed to the sixth position on Netflix's global chart and reached the top spot in seven countries following its international release. While international subscribers can currently stream the first two seasons, viewers in the United States and those seeking the third installment must still rely on Paramount+."
+        ]
+      }
+    ],
+    "facts": [
+      "Lioness debuted in July 2023.",
+      "The series has completed three seasons on Paramount+.",
+      "It reached the No. 1 spot on Netflix in seven countries.",
+      "It secured the sixth position on the global streaming chart.",
+      "Zoe Saldaña plays CIA officer Joe McNamara.",
+      "Nicole Kidman plays senior CIA official Kaitlyn Meade.",
+      "The first season received a 77% audience approval rating on Rotten Tomatoes."
+    ],
+    "entities": {
+      "people": [
+        "Taylor Sheridan",
+        "Zoe Saldaña",
+        "Nicole Kidman",
+        "Morgan Freeman",
+        "Michael Kelly",
+        "Laysla De Oliveira"
+      ],
+      "titles": [
+        "Lioness",
+        "Yellowstone"
+      ]
+    },
+    "keywords": [
+      "Taylor Sheridan Lioness",
+      "Lioness Netflix streaming",
+      "Zoe Saldana Lioness",
+      "Lioness seasons Paramount"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/taylor-sheridans-3-season-spy-thriller-is-a-netflix-fav-but-its-bad-news-for-native-viewers-01.jpg",
+        "caption": "Taylor Sheridan's Hit Spy Thriller Lioness Climbs Netflix Charts Internationally",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 15:57:13 +0000"
+  },
+  "ct1tp1": {
+    "id": "ct1tp1",
+    "type": "news",
+    "headline": "How Jennifer Garner's Partner John C. Miller Navigates Her Holiday Traditions with Ben Affleck",
+    "dek": "Insiders share how Cali Group chairman John C. Miller handles his girlfriend Jennifer Garner spending holidays and family time with her former spouse, Ben Affleck.",
+    "body": [
+      {
+        "h": "Co-Parenting and Continuing Holiday Traditions",
+        "p": [
+          "More than eight years have passed since Jennifer Garner and Ben Affleck finalized their divorce, yet the two high-profile actors frequently demonstrate a strong commitment to maintaining a united front for their family. As parents to three children—Violet, Fin, and Samuel—the former spouses have consistently made it a priority to share major seasonal celebrations and holidays together alongside their kids.",
+          "Over recent years, this routine has included spending Thanksgiving and Christmas in shared family settings. While such close ties between ex-spouses could complicate new relationships, the ongoing dynamic has become a normal part of their lives as they navigate post-divorce family life."
+        ]
+      },
+      {
+        "h": "John C. Miller's Perspective on the Family Dynamic",
+        "p": [
+          "For several years, Jennifer Garner has been in a relationship with Cali Group chairman John C. Miller. While the couple has largely kept their romance out of the public spotlight, sources close to the situation have shed light on how Miller views Affleck's continuous presence in Garner's life.",
+          "According to insiders speaking with media outlets, Miller has fully accepted that Affleck remains an essential and permanent figure in Garner's world. Rather than attempting to alter a well-established family routine, Miller reportedly chooses to respect the existing boundaries."
+        ]
+      },
+      {
+        "h": "Choosing Boundaries Over Forced Integration",
+        "p": [
+          "While reports indicate that Garner would gladly welcome Miller into their holiday gatherings, the businessman prefers to maintain a degree of separation regarding certain family events. Sources suggest that while there is no personal animosity, Miller simply chooses to avoid inserting himself directly into the former couple's co-parenting dynamic.",
+          "Instead of forcing full integration during every holiday milestone, Miller typically pursues his own plans during those specific times. He reportedly prefers to reunite with Garner after the seasonal festivities have concluded, allowing everyone involved to enjoy their respective time without unnecessary friction."
+        ]
+      },
+      {
+        "h": "A History of Dating and Relationship Evolution",
+        "p": [
+          "The romance between Garner and Miller dates back to around 2018, followed by a reported separation early in 2020 before they ultimately rekindled their relationship in 2021. Throughout these shifting timelines, public curiosity and speculation have frequently surrounded how the trio balances their personal lives.",
+          "Earlier rumors occasionally painted Miller as feeling sidelined by the close-knit family structure, but more recent insider accounts point toward a much more stable and accepting reality. Observers note that Miller appears entirely comfortable supporting Garner's dedication to her children above all else."
+        ]
+      },
+      {
+        "h": "Prioritizing the Children Above All Else",
+        "p": [
+          "At the heart of the ongoing holiday arrangements is the shared agreement that Violet, Fin, and Samuel remain the absolute priority for both Garner and Affleck. Miller's reported willingness to step back during family-centric holidays highlights an understanding of this parental obligation.",
+          "By supporting Garner's focus on her children, Miller demonstrates a mature approach to navigating a blended family environment. Observers close to the couple view this as a healthy compromise that allows each person involved to maintain their boundaries and personal peace."
+        ]
+      },
+      {
+        "h": "Looking Ahead at Future Holiday Plans",
+        "p": [
+          "As the holiday season approaches once again, specific details regarding the exact locations and schedules of all parties involved remain private. Both Garner and Affleck continue to balance their individual careers alongside their ongoing co-parenting responsibilities.",
+          "Meanwhile, Miller's quiet acceptance of the situation suggests that the current arrangement works smoothly for everyone. The unique dynamic appears to offer a workable blueprint for modern celebrity co-parenting and romantic partnerships."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jennifer Garner and Ben Affleck continue to spend holidays together alongside their children, a routine that has persisted years after their divorce. Reports indicate that Garner's current partner, John C. Miller, fully accepts Affleck's ongoing presence in her life and comfortably navigates the situation by maintaining healthy personal boundaries."
+        ]
+      }
+    ],
+    "facts": [
+      "Jennifer Garner and Ben Affleck have been divorced for over eight years.",
+      "Jennifer Garner is 54 years old.",
+      "John C. Miller is 48 years old and serves as the Cali Group chairman.",
+      "Jennifer Garner and Ben Affleck share three children: Violet (21), Fin (17), and Samuel (13).",
+      "Jennifer Garner and John C. Miller began dating around 2018, broke up in early 2020, and restarted their relationship in 2021."
+    ],
+    "entities": {
+      "people": [
+        "Jennifer Garner",
+        "Ben Affleck",
+        "John C. Miller",
+        "Violet",
+        "Fin",
+        "Samuel"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Jennifer Garner",
+      "Ben Affleck",
+      "John C. Miller",
+      "Jennifer Garner Ben Affleck holidays"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/a6chN7EqLEvi5Y3XLtgETm-2000-80.jpg",
+        "caption": "How Jennifer Garner's Partner John C. Miller Navigates Her Holiday Traditions with Ben Affleck",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 16:20:46 +0000"
+  },
+  "1w4p7b8": {
+    "id": "1w4p7b8",
+    "type": "news",
+    "headline": "Aaryamann Sethi Purchases New 3BHK Flat in Mumbai Following Financial Struggles and YouTube Success",
+    "dek": "Aaryamann Sethi, son of actors Archana Puran Singh and Parmeet Sethi, has achieved a major personal milestone by purchasing a 3BHK apartment on the 34th floor in Mumbai using his own earnings from YouTube and brand collaborations.",
+    "body": [
+      {
+        "h": "A Major Milestone on the 34th Floor",
+        "p": [
+          "Aaryamann Sethi, actor, content creator, and elder son of well-known entertainment personalities Archana Puran Singh and Parmeet Sethi, has secured his own residential property in Mumbai. Documenting the milestone in a video blog, Aaryamann shared that he was heading out to register a new flat located in Madh Island.",
+          "The newly acquired residence occupies the top floor of a high-rise building, specifically situated on the 34th floor. According to the creator, the home boasts expansive balconies, with one providing a direct vista of Madh beach and another under-construction balcony oriented toward the city view stretching out toward the sea link."
+        ]
+      },
+      {
+        "h": "From Financial Distress to Independent Homeownership",
+        "p": [
+          "The journey to property ownership marks a drastic turnaround from circumstances just two years prior. Aaryamann candidly reflected on a period when his bank balance stood at zero and he was carrying debt, facing a complete lack of savings and personal funds.",
+          "He explained that realizing a goal like purchasing an independent investment property entirely through one's own efforts without relying on outside financial aid felt surreal given his financial standing not too long ago."
+        ]
+      },
+      {
+        "h": "Overcoming Early Professional Rejections",
+        "p": [
+          "Before finding stability and income through digital content creation, Aaryamann pursued traditional acting avenues. He has previously spoken about enduring nearly one hundred auditions without securing any acting roles.",
+          "Unable to break into the industry through standard casting calls, he pivoted toward digital platforms, which ultimately transformed his career trajectory and paved the way for lucrative brand partnerships and independent revenue streams."
+        ]
+      },
+      {
+        "h": "Stepping Into the World of Vlogging",
+        "p": [
+          "Aaryamann's digital career gained traction after his mother, Archana Puran Singh, began chronicling her daily life through vlogs in 2024. Initially appearing frequently alongside his parents in their recorded videos, he eventually branched out to establish his own independent channel named Aary Vlogs.",
+          "Through consistent content creation on the platform, he built a dedicated following that not only supported his professional growth but also generated the financial means required to buy high-value real estate."
+        ]
+      },
+      {
+        "h": "Proud Reactions from Family",
+        "p": [
+          "Parmeet Sethi accompanied his son to the registration office and shared visible pride and emotion over the achievement. Recalling his earlier thoughts from two years prior, Parmeet admitted he had worried about how his son would establish himself and even contemplated purchasing property himself to secure a rental income stream for him.",
+          "Instead, witnessing Aaryamann build his career through YouTube and brand work left the veteran actor deeply impressed. Parmeet congratulated his son affectionately, noting that acquiring such a valuable home at this age through self-made success is remarkable."
+        ]
+      },
+      {
+        "h": "Upcoming Possession and Living Arrangements",
+        "p": [
+          "The registration formalities completed, the father-son duo made a visit to the under-construction site to inspect the premises and give viewers a sneak peek. Aaryamann indicated that official possession of the flat is scheduled for April, at which point he will release a comprehensive home tour for his audience.",
+          "In the meantime, the creator has also navigated other living arrangements, having moved out of his parents' house previously to reside in a nearby residence with his partner Yogita Bihani, in a home gifted by Archana and Parmeet located right next door."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Aaryamann Sethi has purchased a 3BHK apartment on the 34th floor in Mumbai's Madh Island using earnings from his YouTube channel and brand collaborations. The acquisition comes after a period of financial hardship two years ago that involved debt and zero bank balance, as well as encountering numerous audition rejections. Both his father Parmeet Sethi and mother Archana Puran Singh have expressed immense pride in his self-made journey and property registration."
+        ]
+      }
+    ],
+    "facts": [
+      "Aaryamann Sethi is the elder son of Archana Puran Singh and Parmeet Sethi.",
+      "He bought a 3BHK flat on the 34th floor in Madh Island, Mumbai.",
+      "He was in debt with zero bank balance two years prior to the purchase.",
+      "He faced nearly 100 rejections at auditions before finding success.",
+      "He started his YouTube channel after his mother began vlogging in 2024.",
+      "Possession of the new apartment is expected in April.",
+      "He previously moved into a residence with partner Yogita Bihani located next to his parents' home."
+    ],
+    "entities": {
+      "people": [
+        "Aaryamann Sethi",
+        "Archana Puran Singh",
+        "Parmeet Sethi",
+        "Yogita Bihani"
+      ],
+      "titles": [
+        "Aary Vlogs"
+      ]
+    },
+    "keywords": [
+      "Aaryamann Sethi",
+      "Archana Puran Singh",
+      "Parmeet Sethi",
+      "Aaryamann Sethi flat Mumbai",
+      "Aary Vlogs YouTube"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136734918,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Aaryamann Sethi Purchases New 3BHK Flat in Mumbai Following Financial Struggles and YouTube Success",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T22:01:37+05:30"
+  },
+  "11tjenw": {
+    "id": "11tjenw",
+    "type": "news",
+    "headline": "The Gilded Age Season 4 Tackles Marian's Major Decision",
+    "dek": "As Season 4 of The Gilded Age reaches its penultimate episode, Marian confronts a massive turning point regarding her unplanned pregnancy and future.",
+    "body": [
+      {
+        "h": "An Unexpected Turn of Events",
+        "p": [
+          "The fourth season of The Gilded Age has introduced various high-stakes plots, ranging from Jack's new romance to George's ongoing struggles and the echoes of President Cleveland's dinner. Yet, among all these dramatic arcs, Marian's personal situation stands out as one of the most shocking developments.",
+          "With only one episode left in the season, the narrative has placed her dilemma front and center, forcing her to confront a difficult reality that has been brewing since the very first episode."
+        ]
+      },
+      {
+        "h": "Origins of the Season 4 Romance",
+        "p": [
+          "The storyline took root in the opening episode of the season when Marian and Larry consummated their romance in an unexpected twist. Rather than immediately resolving the consequences, the plot stagnated for weeks as Marian avoided making a definitive choice about her condition.",
+          "Her hesitation frustrated viewers who were eager for a resolution, especially given that her aunts repeatedly reminded her of the ticking clock and the shrinking window of time to address her situation."
+        ]
+      },
+      {
+        "h": "Confronting the Truth With Family",
+        "p": [
+          "After initially feigning illness to conceal the reality of her pregnancy in Episode 4, Marian's secret eventually comes to light when Agnes and Ada discover what has transpired. True to form, Agnes immediately shifts into a pragmatic mindset to protect the family name and spare her niece from social ruin.",
+          "Agnes presents Marian with two stark options: marry Larry or travel to Europe to give the child up for adoption. Though pressed into selecting the European trip, Marian makes it explicitly clear that she dreads the entire ordeal."
+        ]
+      },
+      {
+        "h": "Wisdom From Shared Experience",
+        "p": [
+          "Fortunately, her aunts are not the only voices influencing her choices during this difficult period. Marian ultimately confesses the truth to Peggy, who listens and offers valuable perspective based on her own past.",
+          "Although Peggy's background and circumstances were entirely different, she understands the profound heartbreak of not being able to raise her own child. Her empathetic guidance helps Marian clarify what she genuinely desires despite the apparent impossibility of her choices."
+        ]
+      },
+      {
+        "h": "A Risky New Path Forward",
+        "p": [
+          "Rebelling against the prescribed paths laid out by her family, Marian plots a completely different direction in Episode 7. Seeking assistance from her friend Virginia Saville at the settlement house, she formulates a plan to run away rather than depart for Europe.",
+          "This bold move carries heavy financial risks, particularly because Agnes has made it abundantly clear that her niece cannot return home with a baby. Unsure of where she stands with Larry due to their complicated history, Marian sees this as her only viable route to raise her child independently."
+        ]
+      },
+      {
+        "h": "A Decisive Shift in Character",
+        "p": [
+          "For a character who has historically been sheltered from the harsher realities of the outside world, setting this risky plan into motion marks a monumental departure. It demonstrates a newfound willingness to take charge of her destiny.",
+          "This decisive action injects a refreshing momentum into Marian's Season 4 arc, elevating the tension and setting the stage for an explosive season finale."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "In the seventh episode of The Gilded Age Season 4, Marian finally faces her unplanned pregnancy head-on after months of hesitation. Rejecting her aunts' plans for an overseas adoption, she chooses a risky path of escape with the help of Virginia Saville.",
+          "This pivotal decision brings a dramatic shift to her character arc as the season approaches its final episode."
+        ]
+      }
+    ],
+    "facts": [
+      "The Gilded Age Season 4 Episode 7 features Marian's major decision regarding her pregnancy.",
+      "Marian and Larry consummated their romance in the first episode of Season 4.",
+      "Agnes and Ada discovered Marian's pregnancy after she initially claimed to be sick in Episode 4.",
+      "Marian confides in Peggy and seeks help from Virginia Saville at the settlement house."
+    ],
+    "entities": {
+      "people": [
+        "Kendall Myers",
+        "Ben Ahlers",
+        "Morgan Spector",
+        "Jim Gaffigan",
+        "Louisa Jacobson",
+        "Harry Richardson",
+        "Christine Baranski",
+        "Cynthia Nixon",
+        "Denée Benton",
+        "Elizabeth Marvel",
+        "Rachel Reid"
+      ],
+      "titles": [
+        "The Gilded Age",
+        "When Harry Met Sally",
+        "Love Basketball",
+        "Heated Rivalry",
+        "Titanic"
+      ]
+    },
+    "keywords": [
+      "The Gilded Age Season 4",
+      "Marian pregnancy Gilded Age",
+      "Louisa Jacobson Gilded Age",
+      "The Gilded Age Episode 7"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-gilded-age-season-4-episode-5-louisa-jacobson.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Gilded Age Season 4 Tackles Marian's Major Decision",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 16:28:13 GMT"
   }
 };
