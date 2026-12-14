@@ -1452,12 +1452,8 @@ window.FA_OTT = {
       "id": 1810889,
       "providers": [
         {
-          "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-          "name": "Disney Plus"
-        },
-        {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "name": "fuboTV"
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
         }
       ],
       "type": "movie"

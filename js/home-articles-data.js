@@ -64,6 +64,93 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 14 Dec 2026 03:37:49 +0000"
   },
+  "kosob6": {
+    "id": "kosob6",
+    "type": "news",
+    "headline": "Ramayana Box Office: Nitesh Tiwari's Film Nears Rs 1,950 Crore Worldwide After Sixth Weekend",
+    "dek": "Director Nitesh Tiwari's mythological epic Ramayana continues its theatrical run into its sixth week, collecting Rs 11.50 crore over the weekend and closing in on massive global milestones.",
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Sunny Deol",
+        "Ravi Dubey",
+        "Lara Dutta",
+        "Arun Govil",
+        "Kajal Aggarwal",
+        "Rakul Preet Singh",
+        "Vivek Oberoi"
+      ],
+      "titles": [
+        "Ramayana",
+        "Pushpa 2: The Rule",
+        "Dhurandhar 2: The Revenge",
+        "Dhurandhar",
+        "Stree 2",
+        "Chhaava",
+        "Jawan"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ramayana Day 39 collection",
+      "Nitesh Tiwari Ramayana film",
+      "Ranbir Kapoor Yash Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ramayana-ott-release-114051118-16x9.jpg?VersionId=2xZ62V4GWUM.B9tPtfLZkPZl8xZT5N43",
+        "caption": "Ramayana Box Office: Nitesh Tiwari's Film Nears Rs 1,950 Crore Worldwide After Sixth Weekend",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 08:53:00 +0530"
+  },
+  "1s4q42o": {
+    "id": "1s4q42o",
+    "type": "news",
+    "headline": "Amitabh Bachchan Gave The Melody For Shava Shava, Reveals Karan Johar As Kabhi Khushi Kabhie Gham Marks 25 Years",
+    "dek": "As Karan Johar's iconic family drama returns to theatres for its silver jubilee, the filmmaker shares lesser-known details about the creation of its hit soundtrack and his early life inspiration.",
+    "entities": {
+      "people": [
+        "Amitabh Bachchan",
+        "Karan Johar",
+        "Aadesh Shrivastava",
+        "Shah Rukh Khan",
+        "Rani Mukerji",
+        "Kajol",
+        "Jaya Bachchan",
+        "Lata Mangeshkar",
+        "Kishore Kumar",
+        "Mohammed Rafi",
+        "Asha Bhosle",
+        "Hrithik Roshan",
+        " Kareena Kapoor Khan"
+      ],
+      "titles": [
+        "Kabhi Khushi Kabhie Gham",
+        "Shava Shava",
+        "Bole Chudiyan",
+        "Suraj Hua Maddham"
+      ]
+    },
+    "keywords": [
+      "Kabhi Khushi Kabhie Gham",
+      "Karan Johar",
+      "Amitabh Bachchan Shava Shava",
+      "Kabhi Khushi Kabhie Gham 25 years"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/Amitabh_SRK_1797217918650_eUuW_1797217927947_tAtr_286f1db8-b575-4f7b-8a3b-791598ba376b_6n9I.jpg",
+        "caption": "Amitabh Bachchan Gave The Melody For Shava Shava, Reveals Karan Johar As Kabhi Khushi Kabhie Gham Marks 25 Years",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 08:41:02 +0530"
+  },
   "1x3ge9k": {
     "id": "1x3ge9k",
     "type": "news",
@@ -94,6 +181,76 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 02:54:17 GMT"
+  },
+  "1wrzn0u": {
+    "id": "1wrzn0u",
+    "type": "news",
+    "headline": "Tale Of The Nine-Tailed Prequel Animation Sets December Premiere",
+    "dek": "TVING confirms a four-episode animated prequel exploring the Goryeo Dynasty origins of the hit fantasy universe.",
+    "entities": {
+      "people": [
+        "S Nam",
+        "Lee Dong Wook",
+        "Kim So Yeon",
+        "Ryu Kyung Soo"
+      ],
+      "titles": [
+        "Tale of the Nine-Tailed",
+        "Tale of the Nine-Tailed 1938",
+        "Tale of the Nine-Tailed : The Start of Fate"
+      ]
+    },
+    "keywords": [
+      "Tale of the Nine-Tailed The Start of Fate",
+      "Tale of the Nine-Tailed animation prequel",
+      "TVING Tale of the Nine-Tailed animation",
+      "Lee Dong Wook Kim So Yeon Ryu Kyung Soo"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/14113413/tale-of-the-nine-tailed-.png",
+        "caption": "Tale Of The Nine-Tailed Prequel Animation Sets December Premiere",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 02:44:24 +0000"
+  },
+  "1f9h46h": {
+    "id": "1f9h46h",
+    "type": "news",
+    "headline": "DAY6's Wonpil Lends His Voice to 'The Second Signal' Soundtrack",
+    "dek": "The talented vocalist and keyboardist joins the lineup for the highly anticipated tvN series with the emotional track 'I Hear Your Voice.'",
+    "entities": {
+      "people": [
+        "Wonpil",
+        "Kim Hye Soo",
+        "Lee Je Hoon",
+        "Kim Eun Hee",
+        "Ahn Tae Jin",
+        "Hwang Sang Jun"
+      ],
+      "titles": [
+        "The Second Signal",
+        "Signal",
+        "The Owl",
+        "Unpiltered",
+        "Midnight Sun"
+      ]
+    },
+    "keywords": [
+      "DAY6 Wonpil The Second Signal",
+      "Wonpil I Hear Your Voice OST",
+      "The Second Signal tvN drama",
+      "Kim Hye Soo Lee Je Hoon Signal"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/Kn5rqq_2d.jpg",
+        "caption": "DAY6's Wonpil Lends His Voice to 'The Second Signal' Soundtrack",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 02:35:10 +0000"
   },
   "1cg0366": {
     "id": "1cg0366",
@@ -4885,167 +5042,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 12 Dec 2026 20:55:18 GMT"
   },
-  "uu3sna": {
-    "id": "uu3sna",
-    "type": "news",
-    "headline": "Rupali Ganguly's Anupamaa 'Prank My Foot' Video Sparks Memes and Internet Reactions",
-    "dek": "A new video clip featuring Rupali Ganguly delivering a fiery 'Prank my foot' lecture as Anupamaa takes social media by storm, following her previous viral Gen Z slang monologue.",
-    "entities": {
-      "people": [
-        "Rupali Ganguly",
-        "Shawn",
-        "Vinita",
-        "Ganesh",
-        "Rajan Shahi"
-      ],
-      "titles": [
-        "Anupamaa"
-      ]
-    },
-    "keywords": [
-      "Anupamaa Prank My Foot video",
-      "Rupali Ganguly viral video",
-      "Anupamaa aura farming",
-      "Rajan Shahi Anupamaa"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156660277,thumbsize-488908,width-1280,height-720,resizemode-75/156660277.jpg",
-        "caption": "Rupali Ganguly's Anupamaa 'Prank My Foot' Video Sparks Memes and Internet Reactions",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-12T20:52:06Z"
-  },
-  "cpigan": {
-    "id": "cpigan",
-    "type": "news",
-    "headline": "New Fan-Made Game Pokémon Twilight Introduces Darker Mechanics Inspired by Shin Megami Tensei",
-    "dek": "A newly revealed trailer for the fan project Pokémon Twilight showcases a gloomier approach to the franchise, bridging classic monster-catching gameplay with heavy atmospheric influences.",
-    "entities": {
-      "people": [
-        "Austin King",
-        "Aurum Blaze",
-        "Edgar Allan Poe",
-        "Satoshi Tajiri",
-        "Ken Sugimori"
-      ],
-      "titles": [
-        "Pokémon Twilight",
-        "FireRed",
-        "LeafGreen",
-        "Pokémon Champions",
-        "The Legend of Zelda: Twilight Princess",
-        "Pokémon Black and White",
-        "Pokémon HeartGold and SoulSilver",
-        "Pokémon Winds and Waves",
-        "Pokémon Legends: Z-A",
-        "Pokemon Red and Blue",
-        "Pokemon Yellow",
-        "Pokemon Gold and Silver",
-        "Pokémon Crystal",
-        "Pokemon Ruby and Sapphire",
-        "Pokemon Sapphire",
-        "Pokemon Diamond and Pearl",
-        "Pokemon Platinum",
-        "Pokemon Black and White 2",
-        "Pokemon X and Y",
-        "Pokemon Sun and Moon",
-        "Pokemon Sword and Shield",
-        "Pokemon Scarlet and Violet",
-        "Pokemon Legends Arceus",
-        "Pokemon: The First Movie",
-        "Pokémon"
-      ]
-    },
-    "keywords": [
-      "Pokémon Twilight",
-      "Aurum Blaze Pokémon Twilight",
-      "Pokémon Winds and Waves",
-      "Pokémon Legends Z-A"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-08-102213.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "New Fan-Made Game Pokémon Twilight Introduces Darker Mechanics Inspired by Shin Megami Tensei",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sat, 12 Dec 2026 20:30:18 GMT"
-  },
-  "1q31f55": {
-    "id": "1q31f55",
-    "type": "news",
-    "headline": "Netflix Unveils Trailer for Olympic Boxing Drama Fight for '84 Starring Jamie Foxx",
-    "dek": "Netflix has launched the official trailer for Andrés Baiz's sports drama Fight for '84, featuring Jamie Foxx as the coach tasked with rebuilding a tragic US Olympic boxing team.",
-    "entities": {
-      "people": [
-        "Jamie Foxx",
-        "Andrés Baiz",
-        "Malachi Beasley",
-        "Shea Whigham",
-        "Dan Perrault",
-        "Will Chase",
-        "Algee Smith",
-        "Jamir Cope",
-        "Mitchell Edwards",
-        "Al-Shabazz Jabateh",
-        "Tre McBride",
-        "Xavier Mills",
-        "Adrian Martinez",
-        "Javier Bolaños"
-      ],
-      "titles": [
-        "Fight for '84"
-      ]
-    },
-    "keywords": [
-      "Fight for '84",
-      "Jamie Foxx Fight for '84",
-      "Andrés Baiz Netflix movie",
-      "Fight for '84 trailer"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/Fight-for-84-4.jpg",
-        "caption": "Netflix Unveils Trailer for Olympic Boxing Drama Fight for '84 Starring Jamie Foxx",
-        "source": "Flickering Myth"
-      }
-    ],
-    "published": "Sat, 12 Dec 2026 20:27:40 +0000"
-  },
-  "1u2s7w3": {
-    "id": "1u2s7w3",
-    "type": "news",
-    "headline": "Salman Khan Addresses The Underwhelming Box Office Journey Of Maatrubhumi",
-    "dek": "During a recent reality television appearance, Bollywood star Salman Khan spoke candidly about the theatrical struggles and mixed public reactions surrounding his latest film.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Apoorva Lakhia",
-        "Kushal Tanwar",
-        "Gullu"
-      ],
-      "titles": [
-        "Maatrubhumi: May War Rest In Peace",
-        "Bigg Boss 20"
-      ]
-    },
-    "keywords": [
-      "Salman Khan Maatrubhumi",
-      "Maatrubhumi box office collection",
-      "Maatrubhumi May War Rest In Peace",
-      "Apoorva Lakhia Maatrubhumi"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136688683,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Salman Khan Addresses The Underwhelming Box Office Journey Of Maatrubhumi",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-13T00:37:52+05:30"
-  },
   "1prri9f": {
     "id": "1prri9f",
     "type": "news",
@@ -5280,6 +5276,90 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-11T15:00:03Z"
   },
+  "4ordjx": {
+    "id": "4ordjx",
+    "type": "news",
+    "headline": "Robert Eggers Returns With Werwulf: Early Social Media Reactions Describe the Horror Film as Unrelentingly Bleak and Gruesome",
+    "dek": "Following early screenings, critics and social media users have shared their visceral responses to Robert Eggers' upcoming horror feature Werwulf, starring Aaron-Taylor Johnson and Lily-Rose Depp.",
+    "entities": {
+      "people": [
+        "Abid Rahman",
+        "Aaron-Taylor Johnson",
+        "Lily-Rose Depp",
+        "Robert Eggers",
+        "Willem Dafoe",
+        "Ralph Ineson",
+        "Ned Dennehy",
+        "Bodhi Rae Breathnach",
+        "Sjón",
+        "Jarin Blaschke",
+        "Louise Ford",
+        "Robin Carolan",
+        "Courtney Howard",
+        "Dan Marcus",
+        "Karl Delos Santos",
+        "David Crow",
+        "David Ehrlich",
+        "Brandon Norwood",
+        "Ryan Lattanzio",
+        "Erik Davis",
+        "Erik Anderson",
+        "Kenzie",
+        "Peter Howell",
+        "Adam Patla",
+        "Matt Neglia",
+        "Greg",
+        "Jordan Raup",
+        "Dylan",
+        "Celeste",
+        "Cameron Diaz",
+        "Emily Blunt",
+        "John Krasinski",
+        "Ava DuVernay",
+        "Alec Baldwin",
+        "Sydney Sweeney",
+        "Belmont Cameli",
+        "Caleb Deschanel",
+        "Borys Kit",
+        "Aaron Couch"
+      ],
+      "titles": [
+        "Werwulf",
+        "The Northman",
+        "The Witch",
+        "The Lighthouse",
+        "Nosferatu",
+        "There Will Be Blood",
+        "Stand by Me",
+        "Rain Man",
+        "The Blair Witch Project",
+        "The Avengers",
+        "Come and See",
+        "Mother!",
+        "Bad Day",
+        "14th",
+        "Hollow",
+        "The Right Stuff",
+        "The Natural",
+        "Titanic",
+        "Wildwood"
+      ]
+    },
+    "keywords": [
+      "Werwulf movie",
+      "Robert Eggers Werwulf",
+      "Aaron Taylor Johnson Werwulf",
+      "Werwulf first reactions"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/09/WW_TP01_00997_R_rgb-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+        "caption": "Robert Eggers Returns With Werwulf: Early Social Media Reactions Describe the Horror Film as Unrelentingly Bleak and Gru",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 08:31:13 +0000"
+  },
   "5hdj7r": {
     "id": "5hdj7r",
     "type": "news",
@@ -5346,73 +5426,39 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-10T15:00:39Z"
   },
-  "wn4tbp": {
-    "id": "wn4tbp",
+  "jtaj35": {
+    "id": "jtaj35",
     "type": "news",
-    "headline": "Samay Raina Set To Voice Kevin Hart In Jumanji: Open World",
-    "dek": "Popular comedian Samay Raina joins the Hindi voice cast for the upcoming Hollywood adventure film Jumanji: Open World.",
+    "headline": "Robert Downey Jr. and Simu Liu Video Sparks Online Debate Over London Fan Event",
+    "dek": "A viral clip from the London promotional event for Avengers: Doomsday has ignited intense social media discussion regarding an alleged snub between Robert Downey Jr. and Simu Liu.",
     "entities": {
       "people": [
-        "Samay Raina",
-        "Kevin Hart",
-        "Dwayne Johnson",
-        "Jack Black",
-        "Karen Gillan",
-        "Siddharth Thampi"
+        "Robert Downey Jr.",
+        "Simu Liu",
+        "Kathryn Newton",
+        "Sebastian Stan",
+        "Ke Huy Quan"
       ],
       "titles": [
-        "Jumanji: Open World",
-        "Jaane Jaan"
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Shang-Chi"
       ]
     },
     "keywords": [
-      "Samay Raina Jumanji Open World",
-      "Kevin Hart Jumanji Open World",
-      "Samay Raina voice Kevin Hart",
-      "Jumanji Open World release date"
+      "Avengers Doomsday London premiere",
+      "Robert Downey Jr Simu Liu video",
+      "Simu Liu Avengers Doomsday controversy",
+      "Robert Downey Jr Victor von Doom"
     ],
     "images": [
       {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/samay-raina-will-voice-kevin-hart-in-the-upcoming-jumanji-open-world1796839968.jpg",
-        "caption": "Samay Raina Set To Voice Kevin Hart In Jumanji: Open World",
-        "source": "Filmfare"
+        "url": "https://images.timesnownews.com/thumb/msid-156643335,thumbsize-217397,width-1280,height-720,resizemode-75/156643335.jpg",
+        "caption": "Robert Downey Jr. and Simu Liu Video Sparks Online Debate Over London Fan Event",
+        "source": "Times Now — Entertainment"
       }
     ],
-    "published": "2026-12-10T08:24:55+05:30"
-  },
-  "vvyhzf": {
-    "id": "vvyhzf",
-    "type": "news",
-    "headline": "Jumanji: Open World Shifts Release Date in India to Avoid Christmas Box Office Clash with Shah Rukh Khan’s King",
-    "dek": "The Hollywood adventure franchise Jumanji: Open World has officially moved away from its Christmas slot, rescheduling its Indian theatrical debut to late December while announcing a major local voice cast addition.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Samay Raina",
-        "Kevin Hart",
-        "Dwayne Johnson",
-        "Jack Black",
-        "Karen Gillan"
-      ],
-      "titles": [
-        "Jumanji: Open World",
-        "King"
-      ]
-    },
-    "keywords": [
-      "Jumanji: Open World",
-      "Shah Rukh Khan King",
-      "Samay Raina Kevin Hart",
-      "Jumanji Open World release date"
-    ],
-    "images": [
-      {
-        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.13.09.jpeg",
-        "caption": "Jumanji: Open World Shifts Release Date in India to Avoid Christmas Box Office Clash with Shah Rukh Khan’s King",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Wed, 09 Dec 2026 19:21:45 +0200"
+    "published": "2026-12-09T22:52:57Z"
   },
   "1o5k4ca": {
     "id": "1o5k4ca",

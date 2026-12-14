@@ -426553,5 +426553,410 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 03:37:49 +0000"
+  },
+  "kosob6": {
+    "id": "kosob6",
+    "type": "news",
+    "headline": "Ramayana Box Office: Nitesh Tiwari's Film Nears Rs 1,950 Crore Worldwide After Sixth Weekend",
+    "dek": "Director Nitesh Tiwari's mythological epic Ramayana continues its theatrical run into its sixth week, collecting Rs 11.50 crore over the weekend and closing in on massive global milestones.",
+    "body": [
+      {
+        "h": "Sixth Weekend Box Office Performance",
+        "p": [
+          "Director Nitesh Tiwari's mythological feature Ramayana maintained an impressive theatrical presence during its sixth weekend. The production brought in an additional Rs 11.50 crore in India nett across Friday, Saturday, and Sunday, demonstrating remarkable staying power at the box office weeks after its initial release.",
+          "According to data from trade tracker Sacnilk, the feature experienced a significant upward trajectory throughout the weekend. Collections more than doubled from Friday to Sunday, highlighting sustained audience interest even during the sixth week of its run in cinemas nationwide."
+        ]
+      },
+      {
+        "h": "Breakdown of Weekend Collections",
+        "p": [
+          "The weekend kicked off on Day 37, Friday, December 11, with the feature earning Rs 2.05 crore nett domestically. Momentum picked up on Day 38, Saturday, December 12, when ticket sales rose to Rs 4.35 crore nett.",
+          "On Day 39, Sunday, December 13, the film achieved its highest single-day collection since December 6 by bringing in Rs 5.10 crore nett. This Sunday surge contributed to a weekend total of Rs 11.50 crore nett, alongside an India gross of Rs 13.73 crore for the same three-day period."
+        ]
+      },
+      {
+        "h": "Milestones and Global Totals",
+        "p": [
+          "Following the conclusion of its sixth weekend, the 39-day domestic net total for the feature stands at an impressive Rs 1,093.65 crore. Meanwhile, the domestic gross has reached Rs 1,305.60 crore, complemented by an overseas gross of Rs 638.50 crore.",
+          "Combined, these figures push the worldwide gross total to Rs 1,944.10 crore. The cinematic project now stands just Rs 5.90 crore away from crossing the monumental Rs 1,950 crore global milestone and remains within striking distance of the Rs 1,100 crore India nett mark."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance and Occupancy",
+        "p": [
+          "The Hindi version remains the primary driver of domestic revenue, contributing Rs 3.50 crore nett on Day 39 across 2,370 shows with a 27.6 percent occupancy rate. Regional versions also added steadily to the overall tally, led by Kannada, Tamil, Malayalam, and Telugu screenings.",
+          "On Sunday, the Tamil version recorded the highest occupancy among all language variants at 45.7 percent, followed by Kannada at 38.4 percent, and Malayalam at 35.9 percent. Cumulatively across 39 days, the Hindi version has amassed Rs 819 crore, while the Kannada version stands at Rs 88.50 crore, Malayalam at Rs 65.09 crore, Tamil at Rs 61.41 crore, and Telugu at Rs 59.65 crore."
+        ]
+      },
+      {
+        "h": "Climbing the All-Time Hindi Charts",
+        "p": [
+          "During its sixth week, the feature crossed a major domestic record by surpassing the lifetime earnings of Pushpa 2: The Rule in Hindi net collections. This achievement elevated the film to the third position on the all-time list of highest-grossing Hindi films.",
+          "With its Hindi nett total having reached Rs 819 crore by Day 39, the project sits behind only Dhurandhar and Dhurandhar 2: The Revenge on the historic chart, outperforming prominent blockbusters like Stree 2, Chhaava, and Jawan."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Release Context",
+        "p": [
+          "Helmed by filmmaker Nitesh Tiwari, the epic feature boasts a prominent principal cast featuring Ranbir Kapoor as Lord Ram, Sai Pallavi as Sita, and Yash as Ravana. The expansive ensemble also includes Sunny Deol, Ravi Dubey, Lara Dutta, Arun Govil, Kajal Aggarwal, Rakul Preet Singh, and Vivek Oberoi.",
+          "The theatrical rollout began on November 5, 2026, launching simultaneously across Hindi, Tamil, Telugu, Kannada, and Malayalam versions to wide audiences."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Nitesh Tiwari's Ramayana collected Rs 11.50 crore nett during its sixth weekend, bringing its 39-day worldwide gross to Rs 1,944.10 crore. The feature also surpassed Pushpa 2: The Rule in Hindi earnings to claim the third position among the highest-grossing Hindi films of all time."
+        ]
+      }
+    ],
+    "facts": [
+      "Director: Nitesh Tiwari",
+      "Cast: Ranbir Kapoor, Sai Pallavi, Yash, Sunny Deol, Ravi Dubey, Lara Dutta, Arun Govil, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi",
+      "Release date: November 5, 2026",
+      "Day 37 (Friday, December 11, 2026) India nett: Rs 2.05 crore",
+      "Day 38 (Saturday, December 12, 2026) India nett: Rs 4.35 crore",
+      "Day 39 (Sunday, December 13, 2026) India nett: Rs 5.10 crore",
+      "Sixth weekend total: Rs 11.50 crore",
+      "39-day India nett total: Rs 1,093.65 crore",
+      "Worldwide gross total: Rs 1,944.10 crore",
+      "Hindi 39-day nett total: Rs 819 crore"
+    ],
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Sunny Deol",
+        "Ravi Dubey",
+        "Lara Dutta",
+        "Arun Govil",
+        "Kajal Aggarwal",
+        "Rakul Preet Singh",
+        "Vivek Oberoi"
+      ],
+      "titles": [
+        "Ramayana",
+        "Pushpa 2: The Rule",
+        "Dhurandhar 2: The Revenge",
+        "Dhurandhar",
+        "Stree 2",
+        "Chhaava",
+        "Jawan"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ramayana Day 39 collection",
+      "Nitesh Tiwari Ramayana film",
+      "Ranbir Kapoor Yash Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ramayana-ott-release-114051118-16x9.jpg?VersionId=2xZ62V4GWUM.B9tPtfLZkPZl8xZT5N43",
+        "caption": "Ramayana Box Office: Nitesh Tiwari's Film Nears Rs 1,950 Crore Worldwide After Sixth Weekend",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 08:53:00 +0530"
+  },
+  "1wrzn0u": {
+    "id": "1wrzn0u",
+    "type": "news",
+    "headline": "Tale Of The Nine-Tailed Prequel Animation Sets December Premiere",
+    "dek": "TVING confirms a four-episode animated prequel exploring the Goryeo Dynasty origins of the hit fantasy universe.",
+    "body": [
+      {
+        "h": "Expanding the Fantasy Universe",
+        "p": [
+          "The popular fantasy franchise is set to grow with a brand new format. Fans of the established screen universe will soon be able to experience the story in an animated medium.",
+          "TVING has officially confirmed the upcoming release of a prequel project titled Tale of the Nine-Tailed : The Start of Fate."
+        ]
+      },
+      {
+        "h": "Premiere Date and Format",
+        "p": [
+          "The streaming platform made the official announcement alongside a promotional poster revealing the release schedule.",
+          "Viewers will be able to stream all four episodes of the animated prequel on December 28."
+        ]
+      },
+      {
+        "h": "Prequel Background and Setting",
+        "p": [
+          "The narrative travels back roughly 1,000 years into the Goryeo Dynasty. This historical period portrays a time when humans, mystical entities, and monsters lived alongside one another.",
+          "The plot delves into the early days and growth of prominent mountain spirits, shedding light on their shared history long before the events of the live-action series."
+        ]
+      },
+      {
+        "h": "Origins of the Characters",
+        "p": [
+          "Young nine-tailed fox Yi Yeon enters an institution named Podosa to train as a mountain god after suffering the loss of his mother and kindred in a mysterious attack.",
+          "Inside Podosa, he crosses paths with Ryu Hong Joo of the great horn owl clan and Cheon Moo Young of the Baekdudaegan tiger clan."
+        ]
+      },
+      {
+        "h": "Friendship and Conflict",
+        "p": [
+          "Enduring rigorous training and perilous trials together, the trio forms a strong bond and close friendship.",
+          "Their lives and destinies take different turns upon the arrival of an evil nine-tailed fox named Eun Cho."
+        ]
+      },
+      {
+        "h": "Poster Reveals Youthful Dynamics",
+        "p": [
+          "The newly unveiled promotional poster captures the characters during their younger years on the steps leading up to the Podosa institution.",
+          "Visual details show Yi Yeon offering a confident smile, Cheon Moo Young displaying a gentle gaze, and Ryu Hong Joo waving brightly."
+        ]
+      },
+      {
+        "h": "Franchise Connections",
+        "p": [
+          "This animated project builds directly upon the foundational world established by the 2020 live-action drama Tale of the Nine-Tailed.",
+          "It also follows the continuation established by the 2023 sequel series titled Tale of the Nine-Tailed 1938."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "TVING has announced that a four-episode animation prequel titled Tale of the Nine-Tailed : The Start of Fate will premiere on December 28. The series explores the Goryeo Dynasty origins, training, and early friendships of characters like Yi Yeon, Ryu Hong Joo, and Cheon Moo Young."
+        ]
+      }
+    ],
+    "facts": [
+      "TVING confirmed the release on December 14, 2026",
+      "The premiere date is December 28",
+      "The project is titled Tale of the Nine-Tailed : The Start of Fate",
+      "The original drama aired in 2020",
+      "The sequel series Tale of the Nine-Tailed 1938 aired in 2023",
+      "The story takes place roughly 1,000 years ago during the Goryeo Dynasty",
+      "The animated series consists of four episodes",
+      "Characters include Yi Yeon, Ryu Hong Joo, Cheon Moo Young, and Eun Cho"
+    ],
+    "entities": {
+      "people": [
+        "S Nam",
+        "Lee Dong Wook",
+        "Kim So Yeon",
+        "Ryu Kyung Soo"
+      ],
+      "titles": [
+        "Tale of the Nine-Tailed",
+        "Tale of the Nine-Tailed 1938",
+        "Tale of the Nine-Tailed : The Start of Fate"
+      ]
+    },
+    "keywords": [
+      "Tale of the Nine-Tailed The Start of Fate",
+      "Tale of the Nine-Tailed animation prequel",
+      "TVING Tale of the Nine-Tailed animation",
+      "Lee Dong Wook Kim So Yeon Ryu Kyung Soo"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/14113413/tale-of-the-nine-tailed-.png",
+        "caption": "Tale Of The Nine-Tailed Prequel Animation Sets December Premiere",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 02:44:24 +0000"
+  },
+  "1s4q42o": {
+    "id": "1s4q42o",
+    "type": "news",
+    "headline": "Amitabh Bachchan Gave The Melody For Shava Shava, Reveals Karan Johar As Kabhi Khushi Kabhie Gham Marks 25 Years",
+    "dek": "As Karan Johar's iconic family drama returns to theatres for its silver jubilee, the filmmaker shares lesser-known details about the creation of its hit soundtrack and his early life inspiration.",
+    "body": [
+      {
+        "h": "Milestone Anniversary And Theatrical Re-Release",
+        "p": [
+          "The celebrated family drama Kabhi Khushi Kabhie Gham is currently marking its 25th anniversary with a special theatrical re-release across India. Released originally in 2001, the movie continues to hold a significant place in popular culture, maintaining a strong connection with audiences through its emotional storyline and memorable moments.",
+          "As part of the silver jubilee celebrations, special screenings have been organized, including an event held at the British Academy of Film and Television Arts in London. These screenings offer fans an opportunity to experience the classic drama on the big screen once again, two and a half decades after its initial debut."
+        ]
+      },
+      {
+        "h": "Amitabh Bachchan's Hidden Contribution To Shava Shava",
+        "p": [
+          "During a post-screening conversation at the BAFTA in London, director Karan Johar shared a fascinating behind-the-scenes story regarding one of the film's most energetic tracks, Shava Shava. He revealed that the melody for the popular dance number was actually suggested by veteran actor Amitabh Bachchan, who portrayed the patriarch Yashvardhan Raichand in the feature.",
+          "Karan explained that after the actor recommended the tune, he went to listen to it, leading to its inclusion in the project. The track was ultimately composed by Aadesh Shrivastava and has since become a staple at weddings and celebratory gatherings."
+        ]
+      },
+      {
+        "h": "An All-Star Ensemble Cast",
+        "p": [
+          "Written and directed by Karan Johar, the 2001 release is widely remembered for bringing together some of the biggest names in the Hindi film industry. The massive ensemble cast featured Amitabh Bachchan alongside Jaya Bachchan, Shah Rukh Khan, Kajol, Hrithik Roshan, and Kareena Kapoor Khan.",
+          "The narrative revolved around the affluent Raichand family, focusing on the friction between a strict father and his adopted son, while exploring core themes of familial expectations, emotional separation, and eventual reconciliation."
+        ]
+      },
+      {
+        "h": "Lasting Cultural Impact And Iconic Characters",
+        "p": [
+          "Over the past twenty-five years, several elements of the movie have transcended the screen to become enduring pop culture phenomena. Kareena Kapoor Khan's portrayal of Poo, characterized by distinct fashion choices and memorable dialogues, continues to inspire references and internet memes.",
+          "Additionally, the romance between Shah Rukh Khan's character Rahul and Kajol's character Anjali remains a fan favorite. Along with Shava Shava, other tracks from the soundtrack like Bole Chudiyan and Suraj Hua Maddham remain deeply embedded in public memory."
+        ]
+      },
+      {
+        "h": "Karan Johar And His Lifelong Passion For Music",
+        "p": [
+          "The filmmaker's deep affection for song and dance is rooted in his childhood experiences. He recalled listening to the radio alongside his mother when he was just four years old, an activity that sparked his lifelong fascination with Indian film music and ultimately guided his career path into cinema.",
+          "Expressing his absolute admiration for the medium, Karan described music as the soul of his films. He also named legendary playback artists Lata Mangeshkar, Kishore Kumar, Mohammed Rafi, and Asha Bhosle as the voices that shaped his musical sensibilities, noting that he considers himself the biggest fan of Lata Mangeshkar."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "As Kabhi Khushi Kabhie Gham marks its 25th anniversary with re-releases in India and a screening at BAFTA in London, filmmaker Karan Johar has shared unique insights into the movie's legacy. He revealed that lead actor Amitabh Bachchan suggested the melody for the hit song Shava Shava, while also reflecting on how his own childhood exposure to classic Indian film music inspired his career as a director."
+        ]
+      }
+    ],
+    "facts": [
+      "Kabhi Khushi Kabhie Gham was released in 2001.",
+      "The film is celebrating its 25th anniversary.",
+      "Re-released in Indian theatres on December 11.",
+      "A special screening took place at BAFTA in London on Saturday, December 12.",
+      "Amitabh Bachchan suggested the melody for the song Shava Shava.",
+      "Aadesh Shrivastava composed Shava Shava."
+    ],
+    "entities": {
+      "people": [
+        "Amitabh Bachchan",
+        "Karan Johar",
+        "Aadesh Shrivastava",
+        "Shah Rukh Khan",
+        "Rani Mukerji",
+        "Kajol",
+        "Jaya Bachchan",
+        "Lata Mangeshkar",
+        "Kishore Kumar",
+        "Mohammed Rafi",
+        "Asha Bhosle",
+        "Hrithik Roshan",
+        " Kareena Kapoor Khan"
+      ],
+      "titles": [
+        "Kabhi Khushi Kabhie Gham",
+        "Shava Shava",
+        "Bole Chudiyan",
+        "Suraj Hua Maddham"
+      ]
+    },
+    "keywords": [
+      "Kabhi Khushi Kabhie Gham",
+      "Karan Johar",
+      "Amitabh Bachchan Shava Shava",
+      "Kabhi Khushi Kabhie Gham 25 years"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/Amitabh_SRK_1797217918650_eUuW_1797217927947_tAtr_286f1db8-b575-4f7b-8a3b-791598ba376b_6n9I.jpg",
+        "caption": "Amitabh Bachchan Gave The Melody For Shava Shava, Reveals Karan Johar As Kabhi Khushi Kabhie Gham Marks 25 Years",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 08:41:02 +0530"
+  },
+  "1f9h46h": {
+    "id": "1f9h46h",
+    "type": "news",
+    "headline": "DAY6's Wonpil Lends His Voice to 'The Second Signal' Soundtrack",
+    "dek": "The talented vocalist and keyboardist joins the lineup for the highly anticipated tvN series with the emotional track 'I Hear Your Voice.'",
+    "body": [
+      {
+        "h": "A New Addition to the Soundtrack",
+        "p": [
+          "Music fans and drama enthusiasts have plenty to celebrate as DAY6 member Wonpil joins the lineup for an upcoming series soundtrack. The artist is lending his distinctive vocals to a brand new track created for the television production.",
+          "The song serves as a prominent musical addition for the project, drawing attention from both K-pop followers and television viewers alike."
+        ]
+      },
+      {
+        "h": "Release Details and Schedule",
+        "p": [
+          "The track, titled 'I Hear Your Voice,' is scheduled to become available to the public on December 14 at 6 p.m. KST. It marks the second original soundtrack release for the series.",
+          "Production teams Studio Dragon and TOON STUDIO have collaborated to bring both the television project and its accompanying musical pieces to audiences."
+        ]
+      },
+      {
+        "h": "The Message Behind the Song",
+        "p": [
+          "According to the production companies, the newly released track focuses on themes of personal resilience. It addresses the emotional moment someone finds the strength to move forward after feeling stuck and forgotten.",
+          "Wonpil utilizes his warm and delicate vocal delivery to offer listeners courage. The music aims to encourage individuals to continue walking down unfinished paths while blending seamlessly with the experiences of the main characters."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "The television series features a powerhouse main cast including well-known actors Kim Hye Soo and Lee Je Hoon. Their performances anchor the dramatic narrative of the show.",
+          "Behind the scenes, the project benefits from experienced creators. Writer Kim Eun Hee penned the script, director Ahn Tae Jin oversees the production, and music director Hwang Sang Jun manages the score."
+        ]
+      },
+      {
+        "h": "Connection to a Beloved Predecessor",
+        "p": [
+          "The current broadcast is the long-awaited follow-up to a critically acclaimed predecessor that originally aired in 2016. That original series captured audiences with a premise involving detectives connected across different time periods through a mysterious walkie-talkie.",
+          "Following the legacy of that celebrated crime drama, the new season premiered on December 7 and maintains a regular schedule broadcasting every Monday and Tuesday at 10 p.m. KST."
+        ]
+      },
+      {
+        "h": "Wonpil's Musical Background",
+        "p": [
+          "Wonpil originally debuted as a vocalist and keyboardist for the band DAY6 on September 7, 2015. Over more than a decade in the industry, he has established himself as a prolific singer-songwriter.",
+          "In addition to his work with his band, he has contributed to other notable projects, including a musical and a Pokémon song, while also building a successful solo discography."
+        ]
+      },
+      {
+        "h": "A Productive Solo Year",
+        "p": [
+          "The year 2026 proved to be exceptionally busy and successful for the artist. His first mini album, featuring seven self-written songs, arrived on March 30.",
+          "That release achieved significant commercial milestones by topping music charts, placing every track into the Melon Top 100, and establishing a new personal peak in album sales."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "DAY6 member Wonpil is singing the second original soundtrack for the tvN drama 'The Second Signal,' titled 'I Hear Your Voice.' The track releases on December 14 at 6 p.m. KST with backing from Studio Dragon and TOON STUDIO.",
+          "The series stars Kim Hye Soo and Lee Je Hoon, continuing the legacy of the 2016 original show with scripts by Kim Eun Hee and direction by Ahn Tae Jin."
+        ]
+      }
+    ],
+    "facts": [
+      "Wonpil is a member of DAY6 who debuted on September 7, 2015.",
+      "The song is titled 'I Hear Your Voice' and is the second OST for 'The Second Signal.'",
+      "The OST releases on December 14 at 6 p.m. KST.",
+      "'The Second Signal' stars Kim Hye Soo and Lee Je Hoon.",
+      "The production companies for the drama are Studio Dragon and TOON STUDIO.",
+      "'The Second Signal' premiered on December 7 as a follow-up to 'Signal' from 2016.",
+      "Kim Eun Hee wrote the script for the drama, Ahn Tae Jin directed it, and Hwang Sang Jun handled the score.",
+      "Wonpil released his first mini album titled 'Unpiltered' on March 30, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Wonpil",
+        "Kim Hye Soo",
+        "Lee Je Hoon",
+        "Kim Eun Hee",
+        "Ahn Tae Jin",
+        "Hwang Sang Jun"
+      ],
+      "titles": [
+        "The Second Signal",
+        "Signal",
+        "The Owl",
+        "Unpiltered",
+        "Midnight Sun"
+      ]
+    },
+    "keywords": [
+      "DAY6 Wonpil The Second Signal",
+      "Wonpil I Hear Your Voice OST",
+      "The Second Signal tvN drama",
+      "Kim Hye Soo Lee Je Hoon Signal"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/Kn5rqq_2d.jpg",
+        "caption": "DAY6's Wonpil Lends His Voice to 'The Second Signal' Soundtrack",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 02:35:10 +0000"
   }
 };
