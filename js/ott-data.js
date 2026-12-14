@@ -6089,6 +6089,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-09-17",
+      "date_kind": "release",
+      "id": 299939,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2026-09-11",
       "date_kind": "release",
       "id": 1616419,
@@ -6452,6 +6464,18 @@ window.FA_OTT = {
         {
           "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
           "name": "JioHotstar"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-07-01",
+      "date_kind": "release",
+      "id": 947502,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
         }
       ],
       "type": "movie"

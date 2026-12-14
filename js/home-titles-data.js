@@ -60202,5 +60202,259 @@ window.FA_PUBLISHED = {
     ],
     "release_date": "2026-09-18",
     "popularity": 7.1555
+  },
+  "1878597": {
+    "id": 1878597,
+    "type": "movie",
+    "title": "Ghar No.666",
+    "poster_path": "/9iPx3vZV0WK5T6o1FAidFcjK2gU.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A group of strangers, each hiding a dark secret, becomes trapped in a remote colonial bungalow after a violent storm.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0
+  },
+  "947502": {
+    "id": 947502,
+    "type": "movie",
+    "title": "In Waves",
+    "poster_path": "/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
+    "backdrop_path": "/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
+    "vote_average": 7.3,
+    "vote_count": 45,
+    "overview": "Amid the sun-soaked surf culture of Southern California, two lovestruck teens face a tragic twist of fate but find strength in friends and the ocean.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR",
+      "BE",
+      "US"
+    ],
+    "spoken_languages": [
+      "fr",
+      "es",
+      "tl"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-07-01",
+    "popularity": 13.3343
+  },
+  "1799524": {
+    "id": 1799524,
+    "type": "movie",
+    "title": "Mistletoe in Mexico",
+    "poster_path": "/2MEm4Q8GJpdBaflca3K859jpu6w.jpg",
+    "backdrop_path": "/8CTBptUc3m5iGIYx7CKw2pdwRTa.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A widowed sociology professor travels to Mexico following her son's surprise elopement and falls for the bride's godfather, a tech CEO who moonlights as a Lucha Libre wrestler.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 2.0202
+  },
+  "1622471": {
+    "id": 1622471,
+    "type": "movie",
+    "title": "Hubballi Hunters",
+    "poster_path": "/w931ZPg9v3cjUJpICeuN9KeZxQP.jpg",
+    "backdrop_path": "/zTVRUjbkyuC6V39EeTMgk6UUOUs.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The Hubballi Hunters movie, which is set in the North Karnataka, has now made great progress in the post-production stage. The shooting of the film  has already been completed and the dubbing work has now been completed.",
+    "industry": "bollywood",
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 1.2883
+  },
+  "1879356": {
+    "id": 1879356,
+    "type": "movie",
+    "title": "Šťastný Nový",
+    "poster_path": "/3qOPz9KNL91YjiAbfk6DuLojZXp.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Petr and Míša are best friends whose paths unexpectedly diverge. The bond between them faces a severe test, brought about by changes in their lives, relationships, and identities…  We see them at three New Year’s Eve celebrations, where, on each occasion, they meet as somewhat different people—forced to come to terms with these changes.",
+    "industry": "world",
+    "original_language": "cs",
+    "origin_country": [
+      "CZ"
+    ],
+    "production_countries": [
+      "CZ"
+    ],
+    "spoken_languages": [
+      "cs"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-20",
+    "popularity": 0
+  },
+  "1605164": {
+    "id": 1605164,
+    "type": "movie",
+    "title": "Beyond the Wetlands",
+    "poster_path": "/27KoYI1YZXDgDt6dHcuI5DTr0bR.jpg",
+    "backdrop_path": "/A4VHAyUqT9b8pfkto7EsnjBLXPB.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two researchers from Karachi arrive at Hushe Valley near the K2 mountain for a research project on global warming. When one of the researcher vanishes into the cold and treacherous valley, a search and rescue mission is organized to find the missing person.",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [
+      "PK"
+    ],
+    "spoken_languages": [
+      "ur"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-09-18",
+    "popularity": 0.3088
+  },
+  "335398": {
+    "id": 335398,
+    "type": "tv",
+    "title": "Hey Fam",
+    "poster_path": "/oZmpLANeDqSPy665Rd26g1oUdDh.jpg",
+    "backdrop_path": "/qvfVP67uZyG36DEmCXCZtjP4omo.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Hey Fam is a relatable take on overnight fame, following Seerat, a simple middle-class girl whose social media video unexpectedly turns her into a viral sensation. As fame, attention, and opportunities come rushing into her life, she is also faced with the challenges that come with being in the spotlight.\n\nThe drama explores how sudden fame can change a person’s world, testing Seerat’s relationships, choices, and sense of identity while reminding her of the importance of family, self-worth, and staying grounded.",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [
+      "PK"
+    ],
+    "spoken_languages": [
+      "ur"
+    ],
+    "published_at": "2026-12-14",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-09-17",
+    "popularity": 0.955
+  },
+  "299939": {
+    "id": 299939,
+    "type": "tv",
+    "title": "Monster: The Lizzie Borden Story",
+    "poster_path": "/57XScX1aYtKi1LvHYFQLPUxVhTG.jpg",
+    "backdrop_path": "/gaew60NXUxok3Vmls7gkAT7lYW0.jpg",
+    "vote_average": 7.1,
+    "vote_count": 280,
+    "overview": "Trapped in a cruel Victorian-era household, Lizzie Borden kills her parents in a gory ax murder that shocks the nation.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-14",
+    "status": "Ended",
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-09-17",
+    "popularity": 21.6292
+  },
+  "335414": {
+    "id": 335414,
+    "type": "tv",
+    "title": "Gulbahar",
+    "poster_path": "/cRTkpEspgKhcveBJl023gKyXDk.jpg",
+    "backdrop_path": "/nnd3VQELJJYUq84rzeU4Y7F38R0.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Featuring Sanam Saeed, Emmad Irfani & Komal Meer",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [
+      "PK"
+    ],
+    "spoken_languages": [
+      "ur"
+    ],
+    "published_at": "2026-12-14",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-09-16",
+    "popularity": 1.1022
   }
 };

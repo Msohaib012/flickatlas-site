@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-13T18:52:39Z",
-    "run_id": "49149357582",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Karan Johar Announces End of Koffee With Karan After Season 9 Due to PR Concerns",
-      "Will Trent Soars Past 600 Million Minutes Watched on Nielsen Charts Following Netflix Release",
-      "Fire Country Sets the Stage for CBS Medical Spinoff Edgewater Medical",
-      "King Trailer Launch: Will Aryan Khan Make a Special Appearance in Shah Rukh Khan's Action Movie Preview?"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-13T19:53:38Z",
     "run_id": "49155745755",
     "status": "success",
@@ -1485,6 +1462,24 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-14T18:34:09Z",
+    "run_id": "49353323994",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
@@ -1925,16 +1920,6 @@
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
     "run_at": "2026-12-13T18:52:48Z",
     "run_id": "49149357582",
     "status": "success",
@@ -2351,6 +2336,23 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-14T18:34:10Z",
+    "run_id": "49353323994",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
@@ -3040,16 +3042,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-13T18:52:47Z",
     "run_id": "49149357582",
     "status": "success",
@@ -3505,6 +3497,24 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-14T18:34:09Z",
+    "run_id": "49353323994",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": "no-new-data"
    }
   ],
   "episode_guides": [
@@ -8271,5 +8281,5 @@
    }
   ]
  },
- "updated_at": "2026-12-14T18:11:33Z"
+ "updated_at": "2026-12-14T18:34:10Z"
 }

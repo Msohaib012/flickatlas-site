@@ -98479,5 +98479,490 @@ window.FA_PUBLISHED = {
         "kind": "flatrate"
       }
     ]
+  },
+  "1878597": {
+    "id": 1878597,
+    "type": "movie",
+    "title": "Ghar No.666",
+    "poster_path": "/9iPx3vZV0WK5T6o1FAidFcjK2gU.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A group of strangers, each hiding a dark secret, becomes trapped in a remote colonial bungalow after a violent storm.",
+    "industry": "bollywood",
+    "popularity": 0,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 105,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "947502": {
+    "id": 947502,
+    "type": "movie",
+    "title": "In Waves",
+    "poster_path": "/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
+    "backdrop_path": "/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
+    "vote_average": 7.3,
+    "vote_count": 45,
+    "overview": "Amid the sun-soaked surf culture of Southern California, two lovestruck teens face a tragic twist of fate but find strength in friends and the ocean.",
+    "industry": "world",
+    "popularity": 13.3343,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": {
+      "key": "pzg0OkKku2M",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 7000000,
+    "revenue": 1053403,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Romance"
+    ],
+    "tagline": "Like a storm, grief comes in waves.",
+    "status": "Released",
+    "production_countries": [
+      "FR",
+      "BE",
+      "US"
+    ],
+    "spoken_languages": [
+      "fr",
+      "es",
+      "tl"
+    ],
+    "certification": "PG-13",
+    "release_date": "2026-07-01",
+    "date_kind": "release",
+    "runtime": 91,
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1799524": {
+    "id": 1799524,
+    "type": "movie",
+    "title": "Mistletoe in Mexico",
+    "poster_path": "/2MEm4Q8GJpdBaflca3K859jpu6w.jpg",
+    "backdrop_path": "/8CTBptUc3m5iGIYx7CKw2pdwRTa.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A widowed sociology professor travels to Mexico following her son's surprise elopement and falls for the bride's godfather, a tech CEO who moonlights as a Lucha Libre wrestler.",
+    "industry": "world",
+    "popularity": 2.0202,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "TV Movie",
+      "Comedy",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-12",
+    "date_kind": "release",
+    "runtime": 88,
+    "providers": [],
+    "providers_wtw": [
+      {
+        "name": "Amazon Video",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Plex",
+        "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Amazon Video",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "region": "US",
+        "kind": "buy"
+      }
+    ]
+  },
+  "1622471": {
+    "id": 1622471,
+    "type": "movie",
+    "title": "Hubballi Hunters",
+    "poster_path": "/w931ZPg9v3cjUJpICeuN9KeZxQP.jpg",
+    "backdrop_path": "/zTVRUjbkyuC6V39EeTMgk6UUOUs.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The Hubballi Hunters movie, which is set in the North Karnataka, has now made great progress in the post-production stage. The shooting of the film  has already been completed and the dubbing work has now been completed.",
+    "industry": "bollywood",
+    "popularity": 1.2883,
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1879356": {
+    "id": 1879356,
+    "type": "movie",
+    "title": "Šťastný Nový",
+    "poster_path": "/3qOPz9KNL91YjiAbfk6DuLojZXp.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Petr and Míša are best friends whose paths unexpectedly diverge. The bond between them faces a severe test, brought about by changes in their lives, relationships, and identities…  We see them at three New Year’s Eve celebrations, where, on each occasion, they meet as somewhat different people—forced to come to terms with these changes.",
+    "industry": "world",
+    "popularity": 0,
+    "original_language": "cs",
+    "origin_country": [
+      "CZ"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "3 New Year's Eves. 2 Friends. 1 Change.",
+    "status": "Released",
+    "production_countries": [
+      "CZ"
+    ],
+    "spoken_languages": [
+      "cs"
+    ],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "festival",
+    "runtime": 26,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1605164": {
+    "id": 1605164,
+    "type": "movie",
+    "title": "Beyond the Wetlands",
+    "poster_path": "/27KoYI1YZXDgDt6dHcuI5DTr0bR.jpg",
+    "backdrop_path": "/A4VHAyUqT9b8pfkto7EsnjBLXPB.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two researchers from Karachi arrive at Hushe Valley near the K2 mountain for a research project on global warming. When one of the researcher vanishes into the cold and treacherous valley, a search and rescue mission is organized to find the missing person.",
+    "industry": "pakistani",
+    "popularity": 0.3088,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Thriller"
+    ],
+    "tagline": "A Pakistani Mountain Survival Thriller",
+    "status": "Released",
+    "production_countries": [
+      "PK"
+    ],
+    "spoken_languages": [
+      "ur"
+    ],
+    "certification": "ALL",
+    "release_date": "2026-09-18",
+    "date_kind": "release",
+    "runtime": 94,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "335398": {
+    "id": 335398,
+    "type": "tv",
+    "title": "Hey Fam",
+    "poster_path": "/oZmpLANeDqSPy665Rd26g1oUdDh.jpg",
+    "backdrop_path": "/qvfVP67uZyG36DEmCXCZtjP4omo.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Hey Fam is a relatable take on overnight fame, following Seerat, a simple middle-class girl whose social media video unexpectedly turns her into a viral sensation. As fame, attention, and opportunities come rushing into her life, she is also faced with the challenges that come with being in the spotlight.\n\nThe drama explores how sudden fame can change a person’s world, testing Seerat’s relationships, choices, and sense of identity while reminding her of the importance of family, self-worth, and staying grounded.",
+    "industry": "pakistani",
+    "popularity": 0.955,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "PK"
+    ],
+    "spoken_languages": [
+      "ur"
+    ],
+    "certification": "",
+    "first_air_date": "2026-09-17",
+    "networks": [],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "",
+    "episode_run_time": [
+      40
+    ],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-09-17",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Zeshan Ansari"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "299939": {
+    "id": 299939,
+    "type": "tv",
+    "title": "Monster: The Lizzie Borden Story",
+    "poster_path": "/57XScX1aYtKi1LvHYFQLPUxVhTG.jpg",
+    "backdrop_path": "/gaew60NXUxok3Vmls7gkAT7lYW0.jpg",
+    "vote_average": 7.1,
+    "vote_count": 280,
+    "overview": "Trapped in a cruel Victorian-era household, Lizzie Borden kills her parents in a gory ax murder that shocks the nation.",
+    "industry": "world",
+    "popularity": 21.6292,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "gYTzF1vna40",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "tagline": "",
+    "status": "Ended",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "A",
+    "first_air_date": "2026-09-17",
+    "networks": [
+      "Netflix"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 8,
+    "channel": "Netflix",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 8,
+        "air_date": "2026-09-17",
+        "name": "Miniseries"
+      }
+    ],
+    "created_by": [
+      "Ian Brennan"
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "335414": {
+    "id": 335414,
+    "type": "tv",
+    "title": "Gulbahar",
+    "poster_path": "/cRTkpEspgKhcveBJl023gKyXDk.jpg",
+    "backdrop_path": "/nnd3VQELJJYUq84rzeU4Y7F38R0.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Featuring Sanam Saeed, Emmad Irfani & Komal Meer",
+    "industry": "pakistani",
+    "popularity": 1.1022,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "PK"
+    ],
+    "spoken_languages": [
+      "ur"
+    ],
+    "certification": "",
+    "first_air_date": "2026-09-16",
+    "networks": [
+      "Hum TV"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 10,
+    "channel": "Hum TV",
+    "episode_run_time": [
+      40
+    ],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 10,
+        "air_date": "2026-09-16",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Mehreen Jabbar"
+    ],
+    "providers": [],
+    "providers_wtw": []
   }
 };
