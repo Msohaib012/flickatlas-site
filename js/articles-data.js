@@ -428959,5 +428959,410 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 09:03:49 +0000"
+  },
+  "1u0w3rc": {
+    "id": "1u0w3rc",
+    "type": "news",
+    "headline": "Fact-Checking The Viral Monster Teaser Leak And Salman Khan's Upcoming Projects",
+    "dek": "An artificial intelligence-generated clip surfaced online claiming to be the teaser for Salman Khan's upcoming film Monster, amid speculations of a birthday reveal.",
+    "body": [
+      {
+        "h": "The Viral Teaser Controversy",
+        "p": [
+          "A video recently circulated across various social media platforms, purporting to be the exclusive theatrical teaser for the highly anticipated film Monster. The footage presented actor Salman Khan sporting a heavy beard and a short crew haircut, stirring excitement among fans online.",
+          "However, verification reveals that the clip is entirely artificial intelligence-generated. Principal photography for Monster is currently ongoing, meaning no official teaser has been released to theaters or the public yet."
+        ]
+      },
+      {
+        "h": "Birthday Speculations And Release Plans",
+        "p": [
+          "With production underway, rumor mills have suggested that the creative team might drop the very first promotional asset on Salman Khan's 61st birthday, which falls on December 27. Despite these widespread predictions, the film's official makers have not issued any confirmation regarding a birthday reveal.",
+          "The project is currently targeted for an Eid 2027 theatrical release. Because of this strict deadline, the cast and crew have been putting in strenuous work day and night to keep the production schedule on track."
+        ]
+      },
+      {
+        "h": "Cast And Crew Details",
+        "p": [
+          "Monster, which is also tentatively referred to as SVC63, brings together a prominent ensemble cast. Alongside Salman Khan, the movie features actress Nayanthara, marking her return to Hindi cinema following her notable success in the 2023 film Jawan.",
+          "The forthcoming venture also includes prominent performances by Anil Kapoor and Rajpal Yadav in crucial supporting characters. The project is backed by producer Dil Raju under the banner of Sri Venkateswara Creations."
+        ]
+      },
+      {
+        "h": "Creative Direction And Plot Themes",
+        "p": [
+          "This project represents the first time Salman Khan is collaborating with director Vamshi Paidipally. The narrative is reported to follow a protagonist standing up against a deeply entrenched corrupt system.",
+          "In addition to its action-oriented premise, the storyline aims to weave together core thematic elements exploring human destiny, loyalty, and deep personal love."
+        ]
+      },
+      {
+        "h": "Addressing Maatrubhumi's Box Office Run",
+        "p": [
+          "During a recent appearance on Bigg Boss 20, Salman Khan openly discussed the underwhelming box office performance of his previous release, Maatrubhumi. He acknowledged that the project failed to generate the expected financial returns or receive universal acclaim from audiences.",
+          "Reflecting on the varied viewer reactions—ranging from emotional distress to vocal criticism—the superstar emphasized the importance of resilience. He stated that despite the setbacks, he remains committed to his craft and continues working hard."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A viral AI-generated video falsely claimed to be the teaser for Salman Khan's upcoming film Monster, which is currently in production and aiming for an Eid 2027 release. While fans speculate about a potential promotional preview on the actor's 61st birthday, the star recently reflected on his previous film Maatrubhumi."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan's upcoming film is tentatively titled Monster or SVC63.",
+      "The viral teaser clip was generated with the help of artificial intelligence.",
+      "Monster is slated for an Eid 2027 release.",
+      "Salman Khan's 61st birthday is on December 27.",
+      "Monster is directed by Vamshi Paidipally.",
+      "The film is produced by Dil Raju under Sri Venkateswara Creations.",
+      "Nayanthara, Anil Kapoor, and Rajpal Yadav are featured in the film.",
+      "Salman Khan addressed Maatrubhumi's performance on Bigg Boss 20."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Tanmayi Savadi",
+        "Nayanthara",
+        "Vamshi Paidipally",
+        "Dil Raju",
+        "Anil Kapoor",
+        "Rajpal Yadav",
+        "Ganesh K Babu",
+        "Ravi Mohan",
+        "Mohit Raina",
+        "Kanikka Kapur",
+        "Jason Momoa",
+        "Sameera Reddy",
+        "Gauri Khan"
+      ],
+      "titles": [
+        "Monster",
+        "Maatrubhumi",
+        "Jawan",
+        "Bigg Boss 20",
+        "SVC63",
+        "Karathey Babu",
+        "Rangbaaz Khauf Ka Khel",
+        "Dune Part Three"
+      ]
+    },
+    "keywords": [
+      "Monster teaser",
+      "Salman Khan Monster",
+      "Maatrubhumi box office",
+      "Nayanthara Hindi film"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156669323,thumbsize-499115,width-1280,height-720,resizemode-75/156669323.jpg",
+        "caption": "Fact-Checking The Viral Monster Teaser Leak And Salman Khan's Upcoming Projects",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T10:55:18Z"
+  },
+  "vda4l1": {
+    "id": "vda4l1",
+    "type": "news",
+    "headline": "Fahadh Faasil Steps Into Action Mode for C Prem Kumar's Upcoming Film Asareeri",
+    "dek": "Actor Fahadh Faasil is gearing up for his next major project titled Asareeri, directed by C Prem Kumar, featuring an action-packed drama with a scheduled theatrical arrival in 2027.",
+    "body": [
+      {
+        "h": "Introduction to Asareeri",
+        "p": [
+          "Fahadh Faasil is transitioning into a striking action avatar for his upcoming feature Asareeri. Directed by filmmaker C Prem Kumar, the project has generated considerable interest due to the unique pairing of the acclaimed actor and director.",
+          "The film is slated to arrive in theaters on January 1, 2027. Following its theatrical run, the project will find its digital home on the Sony LIV streaming platform."
+        ]
+      },
+      {
+        "h": "First Collaboration of Actor and Director",
+        "p": [
+          "Asareeri marks the maiden collaboration between Fahadh Faasil and C Prem Kumar. The director previously helmed notable projects such as 96 and Meiyazhagan.",
+          "This new venture is shaped as an action-packed drama, offering audiences a fresh thematic presentation compared to the director's earlier romantic and emotional works."
+        ]
+      },
+      {
+        "h": "Teaser Insights and Character Dynamics",
+        "p": [
+          "The makers, Vels Film International, unveiled a teaser that gives a sneak peek into Fahadh Faasil's character, Raja Manickyam. The promotional clip opens with an intense, violent shooting sequence.",
+          "Beyond the initial aggression, the teaser touches upon the character's psychological struggles, showcasing moments of mental breakdown and shock treatment, highlighting various eccentricities and a complicated personality."
+        ]
+      },
+      {
+        "h": "Cast and Production Team",
+        "p": [
+          "The film boasts a diverse ensemble cast alongside Fahadh Faasil, including Sshivada, Chetan, Harish Uthaman, Saran, Karunakaran, Geetha, Sumithra, Mathimozhi, Monisha Blessy, Karthigaichelvan S, Dr R Kaleeswaran Ayya, and Gemini Mani.",
+          "Production is handled by Ishari K Ganesh under the Vels Film International banner, with Kushmitha Ganesh as co-producer, and C Prem Kumar alongside Jenifer MA serving as executive producers."
+        ]
+      },
+      {
+        "h": "Technical Crew and Multilingual Plans",
+        "p": [
+          "The technical backbone of Asareeri features composer Govind Vasantha crafting the music, Mahendiran Jayaraju behind the camera as cinematographer, and R Govindaraj managing the edits.",
+          "Additionally, Kumar Gangappan handles the production design while Mahesh Mathew directs the stunt sequences. Alongside the original Tamil promotional material, a Telugu version of the teaser has also been released to appeal to a wider audience."
+        ]
+      },
+      {
+        "h": "Fahadh Faasil's Broader Filmography",
+        "p": [
+          "Fahadh Faasil's recent works include Don't Trouble The Trouble, which marked his return to Telugu cinema following his appearance in Pushpa 2: The Rule in 2024.",
+          "Looking ahead, his upcoming slate includes Malayalam features like Karate Chandran and Torpedo, alongside another Telugu project titled Oxygen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Asareeri unites actor Fahadh Faasil with director C Prem Kumar for an action-packed drama slated for release on January 1, 2027. The film has wrapped production and will stream on Sony LIV following its theatrical run."
+        ]
+      }
+    ],
+    "facts": [
+      "Fahadh Faasil stars as Raja Manickyam in Asareeri",
+      "C Prem Kumar is the director of Asareeri",
+      "The theatrical release date is scheduled for January 1, 2027",
+      "Sony LIV is the designated OTT streaming platform",
+      "Vels Film International is the production banner"
+    ],
+    "entities": {
+      "people": [
+        "Fahadh Faasil",
+        "C Prem Kumar",
+        "Raja Manickyam",
+        "Sshivada",
+        "Chetan",
+        "Harish Uthaman",
+        "Saran",
+        "Karunakaran",
+        "Geetha",
+        "Sumithra",
+        "Mathimozhi",
+        "Monisha Blessy",
+        "Karthigaichelvan S",
+        "Dr R Kaleeswaran Ayya",
+        "Gemini Mani",
+        "Ishari K Ganesh",
+        "Kushmitha Ganesh",
+        "Jenifer MA",
+        "Govind Vasantha",
+        "Mahendiran Jayaraju",
+        "R Govindaraj",
+        "Kumar Gangappan",
+        "Mahesh Mathew"
+      ],
+      "titles": [
+        "Asareeri",
+        "96",
+        "Meiyazhagan",
+        "Don't Trouble The Trouble",
+        "Pushpa 2: The Rule",
+        "Karate Chandran",
+        "Torpedo",
+        "Oxygen"
+      ]
+    },
+    "keywords": [
+      "Asareeri film",
+      "Fahadh Faasil Asareeri",
+      "C Prem Kumar director",
+      "Asareeri release date",
+      "Vels Film International"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156669294,thumbsize-404126,width-1280,height-720,resizemode-75/156669294.jpg",
+        "caption": "Fahadh Faasil Steps Into Action Mode for C Prem Kumar's Upcoming Film Asareeri",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T10:55:18Z"
+  },
+  "tach7l": {
+    "id": "tach7l",
+    "type": "news",
+    "headline": "Bengaluru Founder Earns Over One Lakh Rupees From Viral X Post",
+    "dek": "Abhinav Jha revealed he received 1200 dollars from X for a post that gained 69 million views, though he expressed disappointment and called the amount very less.",
+    "body": [
+      {
+        "h": "The Viral Post",
+        "p": [
+          "A Bengaluru-based founder named Abhinav Jha shared a link on X on November 30 pointing to an AI-built website he created. The platform, called Jellykit.site, bundles over 500 free tools ranging from image editors to PDF mergers and word counters.",
+          "The post quickly captured widespread attention on the social media platform owned by Elon Musk. Within a span of two weeks, the single post accumulated a staggering 69 million views and garnered over one million bookmarks, making it one of the most saved posts on the platform."
+        ]
+      },
+      {
+        "h": "Earnings Revealed",
+        "p": [
+          "Following the unprecedented reach of his post, Abhinav Jha appeared on the India Money Live finance show to discuss the financial returns generated from the viral content. He revealed that X paid him 1200 dollars, which translates to approximately 1.1 lakh rupees.",
+          "Despite earning a six-figure sum in rupees from just one post, the Vellore Institute of Technology graduate dismissed the payout as completely inadequate. He stated publicly that the amount was very less and effectively nothing given the immense scale of engagement."
+        ]
+      },
+      {
+        "h": "Comparison With Past Payouts",
+        "p": [
+          "To back up his frustration, Jha pointed to his earnings from the previous month through X's Original Content Rewards programme. He noted that during that prior month, when none of his tweets went viral, he still managed to earn 13,000 dollars.",
+          "Given that his non-viral month yielded such high returns, Jha argued that a post reaching nearly 70 million views should have commanded a vastly superior payout. He noted a glaring discrepancy between his routine earnings and the reward for his most successful post to date."
+        ]
+      },
+      {
+        "h": "Shock And Disappointment",
+        "p": [
+          "The founder confessed that he was entirely shocked when he first checked the final figure deposited by the platform. He questioned how a post with over a million bookmarks could result in a reward lower than what he collected during a quiet month.",
+          "Jha mentioned that he had anticipated receiving a minimum of 10,000 dollars for the viral milestone. He felt that the platform had lowballed him for reasons that remained entirely unclear to him."
+        ]
+      },
+      {
+        "h": "Podcast Hosts React",
+        "p": [
+          "During the podcast appearance, hosts Sumit Behal and Dhanesh Gianani expressed agreement with Jha's assessment of the situation. Gianani shared his own metric, noting that one of his tweets hitting 8 million views had also earned him 1200 dollars.",
+          "Based on that metric, the hosts and Jha calculated that a post with eight times the viewership should have scaled proportionally. They expected the reward to reach at least 12,000 to 13,000 dollars based on standard engagement multipliers."
+        ]
+      },
+      {
+        "h": "Final Sentiments",
+        "p": [
+          "Abhinav Jha concluded his discussion on the finance show by reiterating his deep dissatisfaction with the final accounting. He confirmed that he remained very disappointed with the outcome and had no explanation for why his payout was reduced.",
+          "The incident has sparked conversations regarding how creator monetization and content reward programmes calculate payments for exceptionally viral material compared to steady, everyday platform engagement."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A Bengaluru founder named Abhinav Jha earned 1200 dollars, or about 1.1 lakh rupees, from X for a viral post about his AI-built website that received 69 million views and over a million bookmarks. Jha expressed shock and disappointment over the payout, stating it was far too low compared to the 13,000 dollars he earned the previous month without any viral posts."
+        ]
+      }
+    ],
+    "facts": [
+      "Abhinav Jha shared a post about Jellykit.site on November 30.",
+      "The post received 69 million views and over one million bookmarks.",
+      "X paid Abhinav Jha 1200 dollars, approximately 1.1 lakh rupees, for the viral post.",
+      "Jha earned 13,000 dollars from X's Original Content Rewards programme the previous month.",
+      "Abhinav Jha is a graduate of the Vellore Institute of Technology."
+    ],
+    "entities": {
+      "people": [
+        "Abhinav Jha",
+        "Elon Musk",
+        "Sumit Behal",
+        "Dhanesh Gianani",
+        "Sanya Jain"
+      ],
+      "titles": [
+        "India Money Live"
+      ]
+    },
+    "keywords": [
+      "Abhinav Jha Jellykit",
+      "Bengaluru founder viral X post",
+      "Jellykit.site AI website",
+      "Abhinav Jha earnings X"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/1_1797243319769_OVd8_1797243329697_IeWg_85f906f4-ebc6-49c8-b186-8b60376cf4d9_0q0L.png",
+        "caption": "Bengaluru Founder Earns Over One Lakh Rupees From Viral X Post",
+        "source": "Hindustan Times — Trending"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 15:47:22 +0530"
+  },
+  "1bttsgm": {
+    "id": "1bttsgm",
+    "type": "news",
+    "headline": "Exploring the Top Fantasy TV Series With Fewer Than Thirty Episodes",
+    "dek": "A look back at acclaimed television fantasy projects that kept their episode counts brief, featuring canceled favorites and concise hits.",
+    "body": [
+      {
+        "h": "The Rise of Short-Form Television Fantasy",
+        "p": [
+          "In contemporary television, programs lasting beyond a single season can be quite uncommon due to low viewership or poor reception. However, following the surge of fantasy television and streaming platforms in the 2010s, genre projects began appearing everywhere. While many failed to secure long-term success, a select few managed brief yet memorable runs.",
+          "To examine these compact narratives, miniseries and ongoing projects are excluded from consideration. The focus remains strictly on completed or canceled series that wrapped up their stories with fewer than thirty total episodes."
+        ]
+      },
+      {
+        "h": "The Shannara Chronicles and Questing Adventures",
+        "p": [
+          "Based on the literary works of Terry Brooks, The Shannara Chronicles arrived to capitalize on the early 2010s fantasy boom. The narrative follows a human and elf hybrid undertaking a dangerous quest to save a magical dying tree that acts as a seal against imprisoned demons.",
+          "Despite an enjoyable premise that earned a dedicated fanbase, stiff competition and lower viewership led to cancellation after two seasons. Fans were left disappointed that the series was cut short before reaching its full potential."
+        ]
+      },
+      {
+        "h": "Kaos and Mythological Dark Comedy",
+        "p": [
+          "Kaos presents a twenty-first-century reimagining of Greek mythology, focusing on a paranoid Zeus sensing mounting tensions on Mount Olympus. Rather than focusing on grand action or traditional adventure, the series operates as a distinct dark comedy and drama.",
+          "Audiences praised the unique creative vision, bizarre humor, and inventive plotline. Despite this positive reception, Netflix chose to conclude the program after a single season, disappointing those who hoped to see the universe expand further."
+        ]
+      },
+      {
+        "h": "Good Omens and Comic Fantasy",
+        "p": [
+          "Spanning seven years across three seasons, Good Omens totaled thirteen episodes on Amazon Prime Video. Adapted from the novel by Terry Pratchett and Neil Gaiman, the story centers on an angel and a demon attempting to halt the apocalypse while blending into modern human society.",
+          "Critics and viewers alike appreciated the comedic timing, witty dialogue, and distinct humorous elements. The project successfully carried forward elements of Pratchett's signature creative legacy following his passing."
+        ]
+      },
+      {
+        "h": "Loki and Marvel's Mythic Side Story",
+        "p": [
+          "Loki shifts the Marvel Cinematic Universe from science-fiction toward fantasy, utilizing magic and mythical elements instead of advanced technology. Centered on the Norse god of mischief played by Tom Hiddleston, the narrative leans heavily into comedy driven by the lead character's deceitful nature.",
+          "Running for two seasons before reaching its conclusion, the program proved to be an immediate hit among both longtime franchise followers and professional critics."
+        ]
+      },
+      {
+        "h": "Shadow and Bone and the Grishaverse",
+        "p": [
+          "Shadow and Bone adapted Leigh Bardugo's novels for Netflix, introducing viewers to the steampunk-inspired Grishaverse. Essembling a setting closer to Victorian London than medieval Europe, the show offered an intricate magic system and sharp dialogue.",
+          "Despite receiving strong reviews from book fans and critics, the series ultimately faced cancellation due to low viewership figures, ending prematurely on a dramatic cliffhanger."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A selection of notable fantasy television projects from recent years highlights several acclaimed series that concluded with fewer than thirty episodes. Despite strong fan support and creative worldbuilding, many of these titles faced early cancellations or predetermined brief runs on streaming platforms."
+        ]
+      }
+    ],
+    "facts": [
+      "The Shannara Chronicles aired from 2016 to 2017.",
+      "Kaos premiered on Netflix in 2024.",
+      "Good Omens spanned from 2019 to 2026 across three seasons and 13 episodes.",
+      "Loki ran for two seasons from 2021 to 2023.",
+      "Shadow and Bone aired on Netflix from 2021 to 2023."
+    ],
+    "entities": {
+      "people": [
+        "Dawson Nyffenegger",
+        "Terry Brooks",
+        "Jeff Goldblum",
+        "Terry Pratchett",
+        "Neil Gaiman",
+        "Tom Hiddleston",
+        "Leigh Bardugo"
+      ],
+      "titles": [
+        "The Shannara Chronicles",
+        "Kaos",
+        "Good Omens",
+        "Loki",
+        "Shadow and Bone",
+        "The Rings of Power",
+        "One Piece",
+        "The Witcher",
+        "Percy Jackson"
+      ]
+    },
+    "keywords": [
+      "The Shannara Chronicles",
+      "Kaos Netflix",
+      "Good Omens series",
+      "Loki Tom Hiddleston",
+      "Shadow and Bone fantasy"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/rosamund-pike-in-the-wheel-of-time.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Exploring the Top Fantasy TV Series With Fewer Than Thirty Episodes",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 10:11:12 GMT"
   }
 };
