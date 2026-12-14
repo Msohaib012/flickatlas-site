@@ -432250,5 +432250,457 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-14T21:23:25+05:30"
+  },
+  "f8do0k": {
+    "id": "f8do0k",
+    "type": "news",
+    "headline": "Avengers Doomsday Surpasses Dhurandhar 2 in India Advance Booking",
+    "dek": "Marvel Cinematic University's upcoming blockbuster Avengers: Doomsday has shattered records in India, crossing Rs 200 crore in advance ticket sales and overtaking Ranveer Singh's Dhurandhar 2.",
+    "body": [
+      {
+        "h": "Record-Breaking Advance Sales in India",
+        "p": [
+          "The Marvel Cinematic Universe has once again demonstrated its massive pull in the Indian market as anticipation builds for the release of Avengers: Doomsday. Ticket sales have surged past incredible milestones ahead of the scheduled premiere, capturing the attention of industry analysts and moviegoers alike.",
+          "According to tracking data, eager fans have been willing to open their wallets wide for opening day shows, with premium tickets fetching as much as Rs 10,000. The extraordinary demand underscores the unwavering popularity of the superhero franchise among local audiences."
+        ]
+      },
+      {
+        "h": "Overtaking Dhurandhar 2",
+        "p": [
+          "Prior to this milestone, the top spot for advance ticket sales in 2026 belonged to the Ranveer Singh-starrer Dhurandhar: The Revenge. However, the Hollywood juggernaut has successfully dethroned the local blockbuster to claim the new benchmark.",
+          "Reports from Sacnilk indicate that the total gross for the Marvel feature has crossed the Rs 200 crore threshold when factoring in blocked seats, establishing a formidable lead over previous domestic champions."
+        ]
+      },
+      {
+        "h": "Ticket Sales Breakdown",
+        "p": [
+          "Detailed figures show that the film has grossed Rs 206.12 crore with blocked seats included, and Rs 185.53 crore when excluding them. Millions of admissions have already been locked in across the country.",
+          "Ticket metrics recorded by 10 AM indicate that approximately 44.15 lakh total tickets including blocked seats—or 39.65 lakh without them—have been sold. This easily eclipses the Rs 167.30 crore advance collection previously set by Dhurandhar 2."
+        ]
+      },
+      {
+        "h": "Early Indian Release Strategy",
+        "p": [
+          "In a strategic move tailored to the immense regional demand, Marvel scheduled Avengers: Doomsday to debut in India a full day ahead of its global rollout. While international audiences will experience the film starting December 18, Indian fans get to watch it on December 17.",
+          "This approach mirrors past historical rollouts for the studio, leveraging the enthusiasm of domestic viewers to maximize opening momentum."
+        ]
+      },
+      {
+        "h": "Legacy of Avengers: Endgame",
+        "p": [
+          "The staggering pre-sales recall the historic frenzy of previous franchise entries, most notably Avengers: Endgame in 2019. That monumental feature sold upwards of 2.5 million advance tickets in India for its April 26 opening.",
+          "Official studio records noted that Endgame pulled in a net opening day collection of Rs 53.10 crore in the region, setting a high bar that Doomsday is now poised to challenge."
+        ]
+      },
+      {
+        "h": "Plot and Format Details",
+        "p": [
+          "The narrative of Avengers: Doomsday centers on beloved heroes hailing from three distinct universes who find themselves on a dangerous collision course against an unprecedented existential threat. Notably, the project marks the MCU debut of Doctor Doom, with original Iron Man star Robert Downey Jr. stepping into the masked antagonist role.",
+          "Rather than utilizing traditional IMAX formatting in India, the production will be showcased in Infinity Vision via Premium Large Format theatres. This alternative presentation promises expansive screens, bright visuals, and robust sound design, making it the first release alongside Avengers: Endgame Encore to utilize the format."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "Helmed by directors Anthony and Joe Russo with a script by Stephen McFeely, the feature boasts an expansive ensemble cast. Alongside Robert Downey Jr., the lineup features Evans, Chris Hemsworth, Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Grammer, Danny Ramirez, Winston Duke, Alan Cumming, Wesley Holloway, Hannah John-Kamen, Rebecca Romijn, Alex Livinalli, Mabel Cadena, and Tenoch Huerta Mejía."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has surpassed Ranveer Singh's Dhurandhar 2 in Indian advance bookings by crossing Rs 200 crore in ticket sales ahead of its December 17 release. The Marvel film is releasing in India a day before its global debut, utilizing Infinity Vision presentation formats.",
+          "The project features a massive ensemble cast directed by Anthony and Joe Russo, including the return of Robert Downey Jr. as Doctor Doom."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases in India on December 17, 2026",
+      "Avengers: Doomsday releases globally on December 18, 2026",
+      "Advance collection with blocked seats reached Rs 206.12 crore",
+      "Advance collection without blocked seats reached Rs 185.53 crore",
+      "Total tickets sold reached 44.15 lakh with blocked seats and 39.65 lakh without",
+      "Dhurandhar 2 advance booking collection was Rs 167.30 crore",
+      "Avengers: Endgame sold more than 2.5 million advance tickets in India for April 26, 2019",
+      "Avengers: Endgame opening day net business in India was Rs 53.10 crore"
+    ],
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Robert Downey Jr.",
+        "Anthony Russo",
+        "Joe Russo",
+        "Stephen McFeely",
+        "Evans",
+        "Chris Hemsworth",
+        "Pascal",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach",
+        "Wyatt Russell",
+        "Channing Tatum",
+        "Simu Liu",
+        "Ian McKellen",
+        "Tom Hiddleston",
+        "James Marsden",
+        "Patrick Stewart",
+        "Joseph Quinn",
+        "Sebastian Stan",
+        "David Harbour",
+        "Letitia Wright",
+        "Lewis Pullman",
+        "Kelsey Grammer",
+        "Danny Ramirez",
+        "Winston Duke",
+        "Alan Cumming",
+        "Wesley Holloway",
+        "Hannah John-Kamen",
+        "Rebecca Romijn",
+        "Alex Livinalli",
+        "Mabel Cadena",
+        "Tenoch Huerta Mejía"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dhurandhar 2",
+        "Dhurandhar: The Revenge",
+        "Avengers: Endgame",
+        "Avengers: Endgame Encore"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Dhurandhar 2",
+      "Avengers Doomsday advance booking",
+      "Robert Downey Jr Doctor Doom"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156670796,thumbsize-537115,width-1280,height-720,resizemode-75/156670796.jpg",
+        "caption": "Avengers Doomsday Surpasses Dhurandhar 2 in India Advance Booking",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T18:53:17Z"
+  },
+  "65fmoz": {
+    "id": "65fmoz",
+    "type": "news",
+    "headline": "‘Dunesday’ Box Office Pre-Sales Cross $100 Million as ‘Avengers Doomsday’ and ‘Dune 3’ Clash",
+    "dek": "The unprecedented simultaneous release of two massive sci-fi epics has driven record ticket sales at AMC and set up a historic holiday box office battle.",
+    "body": [
+      {
+        "h": "Record-Breaking Ticket Pre-Sales",
+        "p": [
+          "The cinematic landscape is witnessing an unprecedented wave of excitement as ticket pre-sales cross historic milestones. Major theater chain AMC reported its highest pre-sales figures of all time heading into the much-anticipated weekend that industry watchers have dubbed Dunesday.",
+          "With two mega-budget science fiction films landing on identical dates, audiences have rushed to secure seats. AMC locations alone have already accounted for $100 million in advance ticket purchases, signaling a monumental appetite for the double-feature showdown."
+        ]
+      },
+      {
+        "h": "The Scheduling Collision",
+        "p": [
+          "Traditionally, major Hollywood tentpoles claim exclusive weekends to maximize their box office potential. However, the unexpected convergence of two heavyweight franchises on the exact same release date caught many observers and even cast members by surprise.",
+          "Actress Florence Pugh, who holds a significant role in both competing motion pictures, humorously questioned how the calendar alignment came to be. The scheduling overlap occurred because Dune: Part Three secured the date first, while Avengers: Doomsday later claimed the pre-Christmas slot after missing its original May target."
+        ]
+      },
+      {
+        "h": "The IMAX and Format Battle",
+        "p": [
+          "A fierce competition for premium large-format screens has defined the buildup to Dunesday. Because the third installment of the Dune series utilized IMAX cameras extensively and secured a three-week commitment from large-format venues, Warner Bros. chose to hold its ground.",
+          "Consequently, Avengers: Doomsday cannot launch in IMAX format immediately. To compensate for the deficit on large screens, Disney introduced a certification standard called InfinityVision to highlight premium auditoriums offering superior sound, picture quality, and screen sizing."
+        ]
+      },
+      {
+        "h": "Multiplexes Adapt to Massive Demand",
+        "p": [
+          "Major movie theaters in high-traffic locations like New York City's Times Square have restructured their auditoriums to accommodate the overwhelming demand. Multiplexes are dedicating the majority of their screens to the two blockbusters, with multiple auditoriums designated as XL spaces.",
+          "Showtimes spanning Thursday afternoon previews through Friday evening screenings are selling out rapidly or reaching near-capacity status. Theater operators expect packed lobbies and lengthy concession lines throughout the entire engagement."
+        ]
+      },
+      {
+        "h": "Echoes of Barbenheimer and Star-Studded Casts",
+        "p": [
+          "The shared release weekend invites direct comparisons to the cultural phenomenon of Barbenheimer in July 2023. However, industry analysts predict that the combined box office earnings for Dunesday could surpass that milestone, fueled by colossal ensemble casts.",
+          "Dune: Part Three features prominent actors such as Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Rebecca Ferguson, Florence Pugh, Anya Taylor-Joy, and Javier Bardem. Meanwhile, Avengers: Doomsday boasts an enormous roster including Pugh, Robert Downey Jr. as Doctor Doom, Simu Liu, Chris Evans, Chris Hemsworth, Paul Rudd, Pedro Pascal, Anthony Mackie, Channing Tatum, Sebastian Stan, Tom Hiddleston, and Patrick Stewart."
+        ]
+      },
+      {
+        "h": "A Lucrative Holiday Season Ahead",
+        "p": [
+          "The collision of these two franchises marks only the beginning of a lucrative holiday frame. The coveted release window leads directly into Christmas week, where the sci-fi giants will also compete for screens against new arrivals like a Jumanji film, the horror movie Werwulf, an Angry Birds sequel, and the sports drama Mr. Irrelevant.",
+          "Exhibitors anticipate that audience enthusiasm and holiday foot traffic will sustain high attendance figures well into the new year. The sheer volume of ticket sales ensures that the impact of Dunesday will dominate box office charts for weeks to come."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "AMC reported record-breaking pre-sales exceeding $100 million for the simultaneous release weekend of Avengers: Doomsday and Dune: Part Three. Despite scheduling overlaps and a battle for premium format screens, the star-studded sci-fi epics are poised to dominate the holiday box office and extend their theatrical run into the new year."
+        ]
+      }
+    ],
+    "facts": [
+      "AMC reported its highest ticket pre-sales in history heading into the Dunesday weekend.",
+      "$100 million worth of tickets have already been sold at AMC locations.",
+      "Dune: Part Three was partially shot with IMAX cameras.",
+      "Avengers: Doomsday features Robert Downey Jr. returning to the series as Doctor Doom, alongside actors like Florence Pugh, Simu Liu, Chris Evans, Chris Hemsworth, Paul Rudd, Pedro Pascal, Anthony Mackie, Channing Tatum, Sebastian Stan, Tom Hiddleston, and Patrick Stewart.",
+      "The cast of Dune: Part Three includes Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Rebecca Ferguson, Florence Pugh, Anya Taylor-Joy, and Javier Bardem."
+    ],
+    "entities": {
+      "people": [
+        "Florence Pugh",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Robert Pattinson",
+        "Jason Momoa",
+        "Rebecca Ferguson",
+        "Anya Taylor-Joy",
+        "Javier Bardem",
+        "Robert Downey Jr.",
+        "Simu Liu",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Paul Rudd",
+        "Pedro Pascal",
+        "Anthony Mackie",
+        "Channing Tatum",
+        "Sebastian Stan",
+        "Tom Hiddleston",
+        "Patrick Stewart"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Spider-Man: Brand New Day",
+        "Star Wars: The Force Awakens",
+        "Avatar",
+        "Barbie",
+        "Oppenheimer",
+        "Jumanji",
+        "Werwulf",
+        "Angry Birds",
+        "Mr. Irrelevant"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Dune 3",
+      "Dunesday",
+      "Florence Pugh",
+      "Avengers Doomsday box office"
+    ],
+    "images": [
+      {
+        "url": "https://decider.com/wp-content/uploads/2026/12/dunesday.jpg?quality=75&amp;strip=all&amp;w=680&amp;h=356&amp;crop=1",
+        "caption": "‘Dunesday’ Box Office Pre-Sales Cross $100 Million as ‘Avengers Doomsday’ and ‘Dune 3’ Clash",
+        "source": "Decider"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 13:31:46 -0500"
+  },
+  "1in64o3": {
+    "id": "1in64o3",
+    "type": "news",
+    "headline": "Salman Khan's Action Film 'Monster' Reportedly Postponed as Eid 2027 Release Slips",
+    "dek": "Superstar Salman Khan faces missing the lucrative Eid festive window for the second consecutive year as reports indicate his upcoming action entertainer 'Monster' has been delayed.",
+    "body": [
+      {
+        "h": "The Eid Window Delay",
+        "p": [
+          "Reports circulating in the industry suggest that Salman Khan's highly anticipated action entertainer titled 'Monster' will not make its scheduled theatrical appearance during the Eid festive season in 2027. Insiders indicate that the makers have chosen to push the film back from its initial holiday slot, though no formal confirmation or official release date revision has been issued by the production team so far.",
+          "Should the postponement be officially confirmed, it will mark the second year in a row that the prominent Bollywood superstar misses out on utilizing the lucrative Eid weekend for a major movie premiere. Over the years, the festive window has traditionally served as an exceptionally lucky and profitable release period for several of the actor's biggest cinematic blockbusters."
+        ]
+      },
+      {
+        "h": "Trade Updates and Festive Lineup Changes",
+        "p": [
+          "According to statements shared by prominent trade analyst Taran Adarsh via ANI, the shifting of 'Monster' alters the landscape of the upcoming festive box-office clashes. With Salman Khan's project moving out of contention, the primary theatrical competition for the Eid 2027 window is projected to feature a yet-untitled film starring Akshay Kumar and directed by Anees Bazmee, alongside Aneet Padda's project 'Shakti Shalini'.",
+          "The decision to move away from the high-profile release date has drawn considerable attention from trade experts and fans alike. Given how competitive holiday slots have become in Hindi cinema, missing a prime calendar date like Eid forces a reassessment of commercial strategy for a tentpole action production."
+        ]
+      },
+      {
+        "h": "Directorial Leadership and Expectations",
+        "p": [
+          "The stalled action feature 'Monster' is directed by Vamshi Paidipally, who took the helm of the project with expectations of delivering a high-octane commercial entertainer suited to the leading man's persona. Prior to the reported delay, the collaboration between the director and the superstar was widely anticipated to capture the box-office attention typically reserved for major holiday events.",
+          "While anticipation for the pairing remains strong among cinephiles, the lack of official studio announcements has left the ultimate release timeline open to speculation. Industry watchers continue to monitor for official updates regarding when the action spectacle will eventually find a new home on the theatrical calendar."
+        ]
+      },
+      {
+        "h": "The Underwhelming Box Office of 'Maatrubhumi'",
+        "p": [
+          "The reports regarding the delay of 'Monster' arrive on the heels of the underwhelming theatrical run experienced by Salman Khan's previous big-screen venture, 'Maatrubhumi: May War Rest in Peace'. The war-themed drama opened in cinemas on December 4, 2026, but faced a slow and challenging journey at the ticket counters following mixed responses from audiences and critics alike.",
+          "The film's commercial struggle represents a difficult phase for the star, prompting renewed scrutiny over script selections and audience appetites. Originally slated for an earlier arrival in April 2026 before facing prior postponements, 'Maatrubhumi' struggled to meet the high financial expectations traditionally associated with the leading actor's releases."
+        ]
+      },
+      {
+        "h": "Inspiration from the Galwan Valley Conflict",
+        "p": [
+          "In terms of thematic background, 'Maatrubhumi' drew its narrative inspiration from real-world geopolitical tensions, being loosely based on the 2020 India-China border clash in the Galwan Valley situated along the Line of Actual Control. The serious war drama format aimed to capture the grit and sacrifice of military encounters in high-altitude terrain.",
+          "Despite the intensive subject matter and extensive production efforts, the resulting box-office figures did not match the initial ambitions of the creative team. The gap between production scale and commercial reception became a significant talking point within the industry following its December rollout."
+        ]
+      },
+      {
+        "h": "Candid Remarks on 'Bigg Boss 20'",
+        "p": [
+          "Addressing the cinematic outcome directly, Salman Khan opened up about the public reception of 'Maatrubhumi' during an appearance on the reality television program 'Bigg Boss 20' while conversing with contestant Kushal Tanwar, also known as Gullu. The actor acknowledged the polarized reactions, noting that viewers responded in widely contrasting ways to the storytelling.",
+          "He candidly shared that some audience members praised the picture or were moved to tears, while others appreciated the first half but disliked the rest, and some even exited the cinema hall shouting abuses. Despite admitting that the venture failed to achieve the desired business figures, the star emphasized the importance of maintaining a diligent work ethic regardless of setbacks."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Reports indicate that Salman Khan's action entertainer 'Monster', directed by Vamshi Paidipally, has been postponed from its planned Eid 2027 release slot, meaning the superstar may miss the festive window for the second consecutive year. This development follows the challenging box-office performance and mixed audience reception of his recent war drama 'Maatrubhumi', a project inspired by the 2020 Galwan Valley clash that the actor recently discussed candidly on television."
+        ]
+      }
+    ],
+    "facts": [
+      "Monster may not hit theatres on Eid 2027",
+      "Taran Adarsh stated Monster will not arrive during Eid 2027 via ANI",
+      "Monster is directed by Vamshi Paidipally",
+      "Maatrubhumi: May War Rest in Peace opened on December 4, 2026",
+      "Maatrubhumi was first planned for an April 2026 release",
+      "Maatrubhumi is loosely based on the 2020 India-China border clash in Ladakh's Galwan Valley"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Taran Adarsh",
+        "Akshay Kumar",
+        "Anees Bazmee",
+        "Aneet Padda",
+        "Vamshi Paidipally",
+        "Kushal Tanwar"
+      ],
+      "titles": [
+        "Monster",
+        "Maatrubhumi",
+        "Shakti Shalini",
+        "Bigg Boss 20",
+        "Maatrubhumi: May War Rest in Peace"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Monster",
+      "Monster Eid release",
+      "Maatrubhumi box office",
+      "Salman Khan Maatrubhumi",
+      "Vamshi Paidipally Monster"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136738041,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Salman Khan's Action Film 'Monster' Reportedly Postponed as Eid 2027 Release Slips",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T23:44:40+05:30"
+  },
+  "48h7cs": {
+    "id": "48h7cs",
+    "type": "news",
+    "headline": "CNN Reveals Star-Studded Lineup for Anderson Cooper and Andy Cohen's Tenth New Year's Eve Broadcast",
+    "dek": "The network is preparing a massive global celebration as the iconic duo marks a decade of co-hosting the annual year-end special.",
+    "body": [
+      {
+        "h": "A Decade of Partnership",
+        "p": [
+          "Anderson Cooper and Andy Cohen are officially preparing to reach a major milestone by co-hosting CNN's annual New Year's Eve broadcast for the tenth time. Over the past decade, their partnership has grown into one of the cable news network's most prominent and heavily anticipated calendar fixtures.",
+          "The live special has built a reputation for blending global news updates with unexpected celebrity encounters and musical performances. While reporting from their traditional vantage point in New York's Times Square, Cooper and Cohen have famously incorporated lighthearted moments and occasional drinks into the evening's festivities."
+        ]
+      },
+      {
+        "h": "Ratings and Global Reach",
+        "p": [
+          "Although broadcast competitor ABC and its perennial special traditionally dominate overall television ratings, CNN's program consistently reigns supreme across the cable landscape. The broadcast frequently contends for the second spot overall in the competitive New Year's Eve television viewing market.",
+          "This year's itinerary aims to expand that footprint even further by initiating coverage early in the day. Live reports will stream from international hubs including Hong Kong, Abu Dhabi, Sydney, Tokyo, Paris, and London to kick off the multi-hour television event."
+        ]
+      },
+      {
+        "h": "Extended Broadcast Schedule",
+        "p": [
+          "The overarching programming schedule kicks off bright and early in the morning on both CNN and the network's streaming platform. Following the global check-ins, main hosts Anderson Cooper and Andy Cohen will officially take over the screen to begin their portion of the program.",
+          "As the clock ticks past midnight and moves deeper into the night, responsibilities will shift to other hosts. Sara Sidner and Cari Champion are scheduled to take charge of the broadcast from Texas, while additional hosts prepare to cover daytime parade events."
+        ]
+      },
+      {
+        "h": "Celebrity Guest Lineup",
+        "p": [
+          "Viewers tuning into the live broadcast can anticipate a heavy roster of celebrity appearances throughout the evening. Confirmed notable guests slated to join the festivities include Colman Domingo, Khloé Kardashian, and Drew Carey.",
+          "The guest list expands further with appearances by Cheri Oteri, Amy Sedaris, Kristen Kish, and Patti LaBelle. Additionally, musical artist Benson Boone is set to make a remote appearance directly from a major sports venue in Utah."
+        ]
+      },
+      {
+        "h": "Musical Performances",
+        "p": [
+          "Music will remain a central pillar of the broadcast, featuring performances staged across multiple iconic entertainment venues. Ashe is scheduled to perform live right in the heart of Times Square.",
+          "Other musical segments will feature Ricky Martin broadcasting from Florida, Tim McGraw performing from a famous Las Vegas venue, and appearances by Matchbox Twenty to entertain viewers ringing in the new year."
+        ]
+      },
+      {
+        "h": "Hosts Reflect on Ten Years",
+        "p": [
+          "Reflecting on the upcoming milestone, Anderson Cooper expressed deep appreciation for the tradition. He noted that he cannot imagine celebrating the holiday any other way and values the opportunity to connect with audiences who might otherwise feel isolated.",
+          "Andy Cohen shared a similar sentiment, expressing gratitude for reaching the ten-year mark alongside his co-host. He joked about Cooper's patience over the decade while promising that this year's broadcast intends to celebrate on a massive scale."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Anderson Cooper and Andy Cohen are set to mark their tenth year co-hosting CNN's New Year's Eve broadcast with a lineup featuring numerous celebrity guests and musical acts. The extended global coverage will include remote segments, performances from multiple cities, and late-night handovers to secondary hosts."
+        ]
+      }
+    ],
+    "facts": [
+      "Anderson Cooper and Andy Cohen are celebrating 10 years of co-hosting CNN's New Year's Eve broadcast.",
+      "Coverage begins at 7 a.m. on CNN and CNN All Access, with Cooper and Cohen starting their show at 8 p.m.",
+      "Celebrity guests include Colman Domingo, Khloé Kardashian, Drew Carey, Cheri Oteri, Amy Sedaris, Kristen Kish, and Patti LaBelle.",
+      "Benson Boone will join from the Discover NHL Winter Classic at Rice-Eccles Stadium in Salt Lake City.",
+      "Musical performances feature Ashe in Times Square, Ricky Martin in Hollywood, Florida, Tim McGraw in Las Vegas, and Matchbox Twenty.",
+      "Sara Sidner and Cari Champion will take over coverage at 12:30 a.m. from Austin, Texas.",
+      "Elex Michaelson and Coy Wire are set to host live coverage of the Rose Parade from Pasadena on New Year's Day."
+    ],
+    "entities": {
+      "people": [
+        "Anderson Cooper",
+        "Andy Cohen",
+        "Colman Domingo",
+        "Khloé Kardashian",
+        "Drew Carey",
+        "Cheri Oteri",
+        "Amy Sedaris",
+        "Kristen Kish",
+        "Patti LaBelle",
+        "Benson Boone",
+        "Ashe",
+        "Ricky Martin",
+        "Tim McGraw",
+        "Sara Sidner",
+        "Cari Champion",
+        "Elex Michaelson",
+        "Coy Wire"
+      ],
+      "titles": [
+        "New Year's Rockin' Eve",
+        "The Team: Michigan Football",
+        "Unaccustomed Earth",
+        "The Voice: Celebrity",
+        "The Pitt",
+        "The Six Million Dollar Man"
+      ]
+    },
+    "keywords": [
+      "Anderson Cooper Andy Cohen CNN New Years Eve",
+      "CNN New Years Eve lineup",
+      "Anderson Cooper Andy Cohen tenth anniversary",
+      "CNN New Years Eve 2027"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2254213383.jpg?crop=0px%2C504px%2C6000px%2C3357px&#038;resize=1440%2C810",
+        "caption": "CNN Reveals Star-Studded Lineup for Anderson Cooper and Andy Cohen's Tenth New Year's Eve Broadcast",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 18:37:18 +0000"
   }
 };

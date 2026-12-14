@@ -98964,5 +98964,190 @@ window.FA_PUBLISHED = {
     ],
     "providers": [],
     "providers_wtw": []
+  },
+  "335884": {
+    "id": 335884,
+    "type": "tv",
+    "title": "Nizaam",
+    "poster_path": "/exEOIrmYo3NNxLS03RAsNfKRLmH.jpg",
+    "backdrop_path": "/ztx9Ws0dKHuz7dBO5UqGayBR90y.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Nizaam is an emotional family drama that explores the delicate balance between a father’s expectations and a son’s dreams. Ahsan finds himself caught between the love and respect he has for his father and his desire to choose a life of his own. When Hoor becomes a part of his journey, their love faces the challenges of family pressure, expectations, and difficult choices.\n\nAs the lines between duty, love, and personal freedom begin to blur, Ahsan must decide how far he is willing to go to follow his heart without disappointing the man whose dreams have shaped his life.\n\nWill love find its place within the family’s expectations, or will the weight of a father’s dreams change everything?",
+    "industry": "pakistani",
+    "popularity": 0.8016,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "PK"
+    ],
+    "spoken_languages": [
+      "ur"
+    ],
+    "certification": "",
+    "first_air_date": "2026-09-16",
+    "networks": [],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "",
+    "episode_run_time": [
+      40
+    ],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-09-16",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Abdullah Badini"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1731669": {
+    "id": 1731669,
+    "type": "movie",
+    "title": "May We Never Meet Again",
+    "poster_path": "/c2p8X51qztg3zPYFUBeBQVUTlSX.jpg",
+    "backdrop_path": "/mCieRXs0dkZq2oAxavrNZeXvB3E.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "At a packed show, a celebrated artist steps onto the stage to perform what may be his most personal piece yet. Through fragments of memory, longing, and unhealed silence, he revisits the story of a love that once defined him and the quiet devastation it left behind.",
+    "industry": "world",
+    "popularity": 0.1992,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "Fantasy"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "U",
+    "release_date": "2026-12-22",
+    "date_kind": "release",
+    "runtime": 10,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1713187": {
+    "id": 1713187,
+    "type": "movie",
+    "title": "Thagappan",
+    "poster_path": "/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+    "backdrop_path": "/daViq4iPd00i9lkUAlBdXPysu2n.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 3.2594,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Drama",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "UA",
+    "release_date": "2026-12-24",
+    "date_kind": "release",
+    "runtime": 143,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1504729": {
+    "id": 1504729,
+    "type": "movie",
+    "title": "Athimanoharam",
+    "poster_path": "/lq12KmI92MqEjMFJQwRmwkLiBZm.jpg",
+    "backdrop_path": "/k3UOiAqMuW8mcGJozTghLAMEoll.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+    "industry": "bollywood",
+    "popularity": 2.867,
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "certification": "",
+    "release_date": "2026-12-24",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };

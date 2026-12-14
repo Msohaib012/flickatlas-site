@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-13T17:51:56Z",
-    "run_id": "49142977693",
-    "status": "success",
-    "checked": {
-     "candidates": 207,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Shabana Azmi remembers Pravin Bhatt: 'Nobody has photographed me better than him'",
-      "'I love my India': Guru Randhawa gives speech at Delhi concert; netizens think it's a dig at Diljit",
-      "Maatrubhumi box office collection day 10: Salman Khan's film struggles through 2nd weekend, earns  ₹1.34 crore",
-      "Eetha box office collection day 10: Shraddha Kapoor’s film eyes  ₹100 crore mark after stronger 2nd weekend",
-      "A Young Sheldon Star Criticized Jim Parsons’ Final Appearance. Years Later, She’s Explained Why",
-      "Looks Like Jesus May Be The One To Overthrow The Hunger Games At The Box Office",
-      "Paramount’s 2-Part Crime Masterpiece Officially Loses Top Streaming Spot",
-      "The Hunger Games Prequel Overtakes Dune Sequel Despite Losing 600 Theaters",
-      "Jimmy Stewart Made His Directorial Debut With CBS’ Western Take on ‘A Christmas Carol’",
-      "Dev Patel’s John Wick Like Movie & More Peacock Releases This Week",
-      "A Horror Threequel, MrBeast’s Huge Series & More Prime Video Releases This Week",
-      "Goodbye Harlan Coben, Netflix’s Karin Slaughter Thriller Surpasses 600+ Million Minutes Watched in 1 Week",
-      "31 Years Later, Fox's Ambitious Sci-Fi Adventure Series Deserves Its Cult Classic Status",
-      "8 Fantasy Movies That Were Supposed To Launch Franchises But Never Got Sequels",
-      "Transformers’ New Megatron Is Here, But He Isn’t What Fans Think He Is",
-      "8 Great Movies You Forgot Were Set At Christmas, Including Iron Man 3",
-      "The 8 Greatest Sci-Fi Book Trilogies of All Time, Ranked",
-      "8 Classic Christmas TV Specials That Have Aged Like Milk",
-      "Predator Star's New Action Movie Is What John Wick's First Spinoff Should Have Been",
-      "Fire Country Starts Laying The Foundation For CBS’s New Edgewater Spinoff"
-     ],
-     "updated": [],
-     "count": 193,
-     "detail": "200 stories, 1 duplicates removed, 7 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-13T18:51:35Z",
     "run_id": "49149357582",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "291 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-13T19:53:38Z",
-    "run_id": "49155745755",
+    "run_at": "2026-12-14T18:52:00Z",
+    "run_id": "49365111766",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 256,
+     "detail": "RSS/Atom items across 137 sources; 10 source(s) errored"
     },
     "changed": {
      "added": [
-      "Mr Bhaarath Box Office Collection Day 2: Lokesh Kanagaraj's Film Sees 50 Percent Jump, Earns Rs 2.65 Crore",
-      "The Top Television Episodes of 2026 Ranked by Critics",
-      "Why There Is No New Episode of Marshals Tonight on December 13",
-      "Complaint Filed Against Actor Prakash Raj Following AILU Meeting Speech and Alleged BJP Worker Altercation"
+      "Salman Khan to miss Eid release for second year in a row? 'Monster' reportedly POSTPONED",
+      "I Can’t Stop Thinking About Diane Keaton After BTS Photos From The Family Stone Sequel Drop",
+      "Forget ‘The Body,’ Netflix’s New 8-Part Thriller Puts a Mind-Bending Spin on Revenge",
+      "Netflix Has Officially Built a 6 Billion-Hour Christmas Movie Empire",
+      "‘Harry Potter’ Boss Opens Up on Scrapped Crime Spin-Off",
+      "We Officially Ranked the 10 Best Sci-Fi Books of All Time",
+      "Game of Thrones, Sinners Stars, & More Team Up for a Twisted Mob Thriller Movie",
+      "Why Avengers: Secret Wars Won’t Change Even if Doomsday Movie Gets Terrible Reviews",
+      "Cillian Murphy’s Doctor Doom Rumors Get a Blunt Response From Avengers: Doomsday Director",
+      "‘Destroying This Country’: Robert De Niro Delivers Blunt Rebuke to President Donald Trump",
+      "Bad Day’s Danielle Brook & John Higgins Already Have a Spin-off Idea | Interview",
+      "Beguiling Trailer for Nolan's 'The Prestige' 20th Anniversary Re-Release",
+      "Dungeons & Dragons Drops Free New Subclass For December 2026",
+      "Newly Announced 2027 Tolkien Collection Is A True First",
+      "Chris Evans Addresses Major Steve Rogers Change In Avengers: Doomsday",
+      "CBS Is Officially Breaking Up Its Powerhouse Pairing Of 2026",
+      "George Lucas Made One Sith Lord More Powerful Than Palpatine (& Star Wars Fans Missed It)",
+      "Charlie Sheen’s New Two & A Half Men Replacement Gets Glowing Early Update From Studio Boss",
+      "Ellie Will Be A Very Different Character In The Last Of Us Season 3",
+      "Walking Dead: Dead City’s Season 4 Fate Officially Confirmed By AMC Boss"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 247,
+     "detail": "250 stories, 0 duplicates removed, 6 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-14T18:53:18Z",
+    "run_id": "49365111766",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Avengers Doomsday Surpasses Dhurandhar 2 in India Advance Booking",
+      "‘Dunesday’ Box Office Pre-Sales Cross $100 Million as ‘Avengers Doomsday’ and ‘Dune 3’ Clash",
+      "Salman Khan's Action Film 'Monster' Reportedly Postponed as Eid 2027 Release Slips",
+      "CNN Reveals Star-Studded Lineup for Anderson Cooper and Andy Cohen's Tenth New Year's Eve Broadcast"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "+4 articles, +0 box-office rows, 0 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-13T18:01:56Z",
-    "run_id": "49142977693",
-    "status": "success",
-    "checked": {
-     "candidates": 658,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 655, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,30 +1896,27 @@
      "detail": "now 662, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-14T18:53:18Z",
+    "run_id": "49365111766",
+    "status": "success",
+    "checked": {
+     "candidates": 667,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 664, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-13T18:52:48Z",
-    "run_id": "49149357582",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "hm4bga",
-      "7rqee6",
-      "12vc368"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2353,27 +2332,26 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-13T18:16:40Z",
-    "run_id": "49142977693",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-14T18:53:26Z",
+    "run_id": "49365111766",
     "status": "success",
     "checked": {
-     "candidates": 863,
-     "detail": "729 collected staging rows from readers; 282 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 10,
-     "detail": "+0 new rows, 10 updated rows, 813 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2787,19 +2765,27 @@
      "detail": "+0 new rows, 11 updated rows, 822 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-14T18:53:19Z",
+    "run_id": "49365111766",
+    "status": "success",
+    "checked": {
+     "candidates": 871,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 822 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3036,39 +3022,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-13T18:52:47Z",
-    "run_id": "49149357582",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Karan Johar Announces End of Koffee With Karan After Season 9 Due to PR Concerns",
-      "Will Trent Soars Past 600 Million Minutes Watched on Nielsen Charts Following Netflix Release",
-      "Fire Country Sets the Stage for CBS Medical Spinoff Edgewater Medical",
-      "King Trailer Launch: Will Aryan Khan Make a Special Appearance in Shah Rukh Khan's Action Movie Preview?",
-      "Salman Khan Opens Up About Mother's Hospital Stay and Father Salim's Inspiring Recovery",
-      "Julianne Moore Emerges as the Clear Oscar Frontrunner for Jesse Eisenberg's The Debut",
-      "The VelociPastor 2 Drops Trailer Ahead of February Theatrical Debut",
-      "Bano Episode 60 — Watch Online on Geo TV",
-      "Zehar-e-Mohabbat Episode 34 — Watch Online on HUM TV",
-      "Maatrubhumi Box Office Collection Day 10: Salman Khan's Film Struggles Through 2nd Weekend, Earns ₹1.34 Crore",
-      "Mohabbat Mukhtasir Episode 12 — Watch Online on HUM TV"
-     ],
-     "updated": [],
-     "count": 11,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3515,34 +3481,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-13T18:01:23Z",
-    "run_id": "49142977693",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-14T18:53:25Z",
+    "run_id": "49365111766",
     "status": "success",
     "checked": {
-     "candidates": 17,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 11 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Bano Ep 60",
-      "Zehar-e-Mohabbat Ep 34",
-      "Mohabbat Mukhtasir Ep 12"
+      "Avengers Doomsday Surpasses Dhurandhar 2 in India Advance Booking",
+      "‘Dunesday’ Box Office Pre-Sales Cross $100 Million as ‘Avengers Doomsday’ and ‘Dune 3’ Clash",
+      "CNN Reveals Star-Studded Lineup for Anderson Cooper and Andy Cohen's Tenth New Year's Eve Broadcast",
+      "Salman Khan's Action Film 'Monster' Reportedly Postponed as Eid 2027 Release Slips"
      ],
-     "updated": [
-      "Bano Ep 60",
-      "Mohabbat Mukhtasir Ep 12",
-      "Zehar-e-Mohabbat Ep 34"
-     ],
-     "count": 6
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3812,19 +3776,19 @@
      "count": 6
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4139,31 +4103,49 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-13T18:01:55Z",
-    "run_id": "49142977693",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T18:52:38Z",
+    "run_id": "49365111766",
     "status": "success",
     "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 193 still unprocessed; today by category: movies 9/6, tv_dramas 9/4, episodes 1/2, box_office 9/6, celebrities_events 14/5, upcoming_releases 4/4, ott_streaming 12/4, trailers 3/3, awards 1/2, music_ost 2/2, viral 4/2"
+     "candidates": 515,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 39,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 44,
+      "pk_movies": 12
+     },
+     "picked": 5,
+     "skipped": 1,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Maatrubhumi Box Office Collection Day 10: Salman Khan's Film Struggles Through 2nd Weekend, Earns ₹1.34 Crore",
-      "The VelociPastor 2 Drops Trailer Ahead of February Theatrical Debut",
-      "Salman Khan Opens Up About Mother's Hospital Stay and Father Salim's Inspiring Recovery",
-      "Julianne Moore Emerges as the Clear Oscar Frontrunner for Jesse Eisenberg's The Debut"
+      "Nizaam (335884)",
+      "May We Never Meet Again (1731669)",
+      "Thagappan (1713187)",
+      "Athimanoharam (1504729)"
      ],
      "updated": [],
      "count": 4
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4669,26 +4651,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-14T18:53:17Z",
+    "run_id": "49365111766",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 247 still unprocessed; today by category: movies 12/6, tv_dramas 9/4, episodes 0/2, box_office 12/6, celebrities_events 11/5, upcoming_releases 9/4, ott_streaming 7/4, trailers 4/3, awards 3/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Avengers Doomsday Surpasses Dhurandhar 2 in India Advance Booking",
+      "‘Dunesday’ Box Office Pre-Sales Cross $100 Million as ‘Avengers Doomsday’ and ‘Dune 3’ Clash",
+      "Salman Khan's Action Film 'Monster' Reportedly Postponed as Eid 2027 Release Slips",
+      "CNN Reveals Star-Studded Lineup for Anderson Cooper and Andy Cohen's Tenth New Year's Eve Broadcast"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-13T18:03:14Z",
-    "run_id": "49142977693",
-    "status": "success",
-    "checked": {
-     "candidates": 78,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5002,24 +4989,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 574,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5364,19 +5346,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 452,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5676,19 +5663,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 24,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5938,19 +5930,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 62,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6185,19 +6182,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6483,19 +6480,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6736,19 +6733,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6978,19 +6975,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7244,6 +7241,16 @@
     "category": "Trending News",
     "run_at": "2026-12-14T18:11:33Z",
     "run_id": "49352723200",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7790,16 +7797,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-13T18:52:59Z",
     "run_id": "49149357582",
     "status": "success",
@@ -8036,19 +8033,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 41,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-13T18:40:48Z",
-    "run_id": "49142977693",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8278,8 +8280,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-14T18:34:10Z"
+ "updated_at": "2026-12-14T18:53:37Z"
 }

@@ -60456,5 +60456,112 @@ window.FA_PUBLISHED = {
     "providers": [],
     "first_air_date": "2026-09-16",
     "popularity": 1.1022
+  },
+  "335884": {
+    "id": 335884,
+    "type": "tv",
+    "title": "Nizaam",
+    "poster_path": "/exEOIrmYo3NNxLS03RAsNfKRLmH.jpg",
+    "backdrop_path": "/ztx9Ws0dKHuz7dBO5UqGayBR90y.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Nizaam is an emotional family drama that explores the delicate balance between a father’s expectations and a son’s dreams. Ahsan finds himself caught between the love and respect he has for his father and his desire to choose a life of his own. When Hoor becomes a part of his journey, their love faces the challenges of family pressure, expectations, and difficult choices.\n\nAs the lines between duty, love, and personal freedom begin to blur, Ahsan must decide how far he is willing to go to follow his heart without disappointing the man whose dreams have shaped his life.\n\nWill love find its place within the family’s expectations, or will the weight of a father’s dreams change everything?",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [
+      "PK"
+    ],
+    "spoken_languages": [
+      "ur"
+    ],
+    "published_at": "2026-12-14",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-09-16",
+    "popularity": 0.8016
+  },
+  "1731669": {
+    "id": 1731669,
+    "type": "movie",
+    "title": "May We Never Meet Again",
+    "poster_path": "/c2p8X51qztg3zPYFUBeBQVUTlSX.jpg",
+    "backdrop_path": "/mCieRXs0dkZq2oAxavrNZeXvB3E.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "At a packed show, a celebrated artist steps onto the stage to perform what may be his most personal piece yet. Through fragments of memory, longing, and unhealed silence, he revisits the story of a love that once defined him and the quiet devastation it left behind.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-22",
+    "popularity": 0.1992
+  },
+  "1713187": {
+    "id": 1713187,
+    "type": "movie",
+    "title": "Thagappan",
+    "poster_path": "/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+    "backdrop_path": "/daViq4iPd00i9lkUAlBdXPysu2n.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 3.2594
+  },
+  "1504729": {
+    "id": 1504729,
+    "type": "movie",
+    "title": "Athimanoharam",
+    "poster_path": "/lq12KmI92MqEjMFJQwRmwkLiBZm.jpg",
+    "backdrop_path": "/k3UOiAqMuW8mcGJozTghLAMEoll.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+    "industry": "bollywood",
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 2.867
   }
 };
