@@ -433104,5 +433104,452 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 18:25:12 +0000"
+  },
+  "pc2sm8": {
+    "id": "pc2sm8",
+    "type": "news",
+    "headline": "Heated Rivalry Finishes Production on Season 2 and Season 3 With One Major Change",
+    "dek": "Fans of the hit queer hockey romance can rejoice as production wraps on multiple new seasons featuring a notable production upgrade.",
+    "body": [
+      {
+        "h": "The Return of Heated Rivalry",
+        "p": [
+          "The popular book-to-screen adaptation Heated Rivalry captured global attention toward the end of 2025, leaving fans eager for more content throughout the following year. Followers of the queer hockey romance will be thrilled to learn that the series is officially scheduled to make its comeback on the television schedule in the spring of 2027.",
+          "While specific plot details for the upcoming episodes remain closely guarded secrets, the creative team has confirmed a major milestone. Production on both Season 2 and Season 3 has officially wrapped, bringing the beloved characters back to screens much sooner than expected."
+        ]
+      },
+      {
+        "h": "Cast and Crew Wrap in Mexico",
+        "p": [
+          "The official Instagram account for the show shared a wrap video featuring core cast members Hudson Williams and Connor Storrie. The actors were spotted posing on a picturesque beach in Mexico, sparking immediate speculation among devoted followers.",
+          "Eagle-eyed fans immediately began dissecting the background and lineup of the cast in the video. Notable absences, such as the Season 1 Episode 3 couple Scott and Kip, fueled various theories about which storylines from the book universe are being adapted."
+        ]
+      },
+      {
+        "h": "Stepping Away From Virtual Screens",
+        "p": [
+          "One of the most exciting revelations for television enthusiasts is the show's departure from soundstages. Creator Jacob Tierney and co-producer Brendan Brady previously built a reputation for crafting impressive LGBTQ+ television on a remarkably modest budget.",
+          "In the first season, financial constraints required clever camera angles and a virtual screen to simulate a sunset beach backdrop for Episode 5. For the new seasons, however, the production successfully transitioned to filming on an actual physical beach."
+        ]
+      },
+      {
+        "h": "Budget and Schedule Realities",
+        "p": [
+          "Despite achieving international success and upgrading to real tropical locations, the production budget did not see a massive financial explosion. Tierney and his team maintained their resourceful approach while managing the scope of the project.",
+          "Furthermore, the rigorous shooting schedule remained consistent with previous efforts. The first season was completed in just 36 days, and the team maintained a similarly brisk pace after starting production in August."
+        ]
+      },
+      {
+        "h": "Speculating on the New Location",
+        "p": [
+          "It remains unconfirmed which specific episode will feature the Mexico beach sequences. However, many viewers anticipate that the tropical setting will serve multiple narrative purposes across the upcoming episodes.",
+          "Popular fan theories suggest the location could portray the aftermath of a plane emergency in Tampa. Alternatively, book readers know that characters Shane and Ilya also experience an Ibiza honeymoon, leaving plenty of narrative possibilities open."
+        ]
+      },
+      {
+        "h": "Looking Ahead to 2027",
+        "p": [
+          "With filming successfully concluded, audiences can look forward to the eventual release of Season 2 in the spring of 2027. The shift toward physical locations promises a more immersive viewing experience for fans of the romance.",
+          "Until the new episodes finally debut, dedicated followers can revisit the entirety of the first season using an active HBO Max subscription."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Production has officially wrapped on Season 2 and Season 3 of the popular series Heated Rivalry, which is slated to return in the spring of 2027. Cast members including Hudson Williams and Connor Storrie were spotted filming on a real beach in Mexico, marking a notable upgrade from the virtual screens used in the first season."
+        ]
+      }
+    ],
+    "facts": [
+      "Heated Rivalry is slated to return to the TV schedule in the spring of 2027.",
+      "Production on Season 2 and Season 3 has finished.",
+      "Cast members Hudson Williams and Connor Storrie were featured in the wrap video on a beach in Mexico.",
+      "Jacob Tierney created the show alongside co-producer Brendan Brady.",
+      "The first season of the show was shot in 36 days.",
+      "Production for the new seasons began back in August."
+    ],
+    "entities": {
+      "people": [
+        "Hudson Williams",
+        "Connor Storrie",
+        "Jacob Tierney",
+        "Brendan Brady",
+        "Scott",
+        "Kip",
+        "Shane",
+        "Ilya"
+      ],
+      "titles": [
+        "Heated Rivalry"
+      ]
+    },
+    "keywords": [
+      "Heated Rivalry",
+      "Hudson Williams",
+      "Connor Storrie",
+      "Jacob Tierney"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/a56dzwKm8DJcYmGiHuJRuf-2000-80.jpg",
+        "caption": "Heated Rivalry Finishes Production on Season 2 and Season 3 With One Major Change",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 20:38:11 +0000"
+  },
+  "1j57e95": {
+    "id": "1j57e95",
+    "type": "news",
+    "headline": "Avengers Doomsday Crosses 200 Crore in India Advance Booking",
+    "dek": "Marvel's upcoming blockbuster shatters box office pre-sales records in India ahead of its December release, crossing the milestone before opening day.",
+    "body": [
+      {
+        "h": "Unprecedented Pre-Sales in India",
+        "p": [
+          "The upcoming Marvel Cinematic Universe film has created an enormous wave of excitement across the country, achieving a feat previously unseen for any Hollywood release in India. Advance bookings opened a full month before the theatrical rollout, allowing fans to grab tickets well in advance.",
+          "According to industry data from Sacnilk, the film has generated a massive gross collection of 201.51 crore rupees in India through advance pre-sales alone. When factoring out blocked seats, the confirmed collection stands at 181.07 crore rupees, driven by the sale of 43 lakh tickets across 52,678 shows."
+        ]
+      },
+      {
+        "h": "Dominance in Major Metros",
+        "p": [
+          "Major urban centres have played a pivotal role in driving these record-breaking pre-sales figures. Delhi-NCR, Mumbai, and Bengaluru have emerged as top contributors to the advance ticketing numbers.",
+          "The Delhi-NCR region led the ticket sales with a gross collection of 28.12 crore rupees. Meanwhile, Mumbai and Bengaluru recorded strong figures of 26.66 crore rupees and 24.03 crore rupees respectively, showcasing widespread metropolitan appeal."
+        ]
+      },
+      {
+        "h": "Language Preferences and Formats",
+        "p": [
+          "Audience preference heavily leans towards the English version of the movie, which alone accounts for 137.95 crore rupees, making up roughly 68 percent of the total advance sales collection in the country.",
+          "When examining the viewing formats, 3D screenings are capturing the largest share of the audience with 74.03 crore rupees in collections. Traditional 2D shows brought in 9.61 crore rupees, while premium formats like IMAX, 4DX, Dolby, ICE, and EPIQ contributed an additional 9.90 crore rupees."
+        ]
+      },
+      {
+        "h": "Shattering Previous Records",
+        "p": [
+          "The pre-sales momentum has successfully surpassed previous benchmarks set by major Indian blockbusters. Allu Arjun's Pushpa 2 previously held a notable record with over 100 crore rupees in advance bookings, which was later challenged by Ranveer Singh's Dhurandhar The Revenge.",
+          "With its current performance, the Marvel film has comfortably overtaken both titles to become the highest advance-earning film in India. On a global scale, the pre-sales have already matched the production budget, bringing in roughly 400 million dollars several days ahead of its premiere."
+        ]
+      },
+      {
+        "h": "Opening Day Projections",
+        "p": [
+          "The advance numbers for the opening day scheduled on December 17 have also broken past conventional barriers. The film has registered 86.52 crore rupees in pre-sales specifically for opening day, which adjusts to 79.92 crore rupees after removing blocked seats.",
+          "With multiple days remaining until the official theatrical debut, industry analysts expect these opening figures to climb even higher as the final weekend approaches."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Plot Details",
+        "p": [
+          "Helmed by directors Anthony and Joe Russo, the film features a star-studded ensemble cast including Robert Downey Jr., Chris Hemsworth, Anthony Mackie, and Pedro Pascal.",
+          "The storyline focuses on diverse superheroes from various realities uniting to face off against a formidable new antagonist named Doctor Doom."
+        ]
+      },
+      {
+        "h": "Release Schedule",
+        "p": [
+          "Fans in India will be able to experience the cinematic event starting December 17, 2026, when it arrives in local cinemas.",
+          "The wider international rollout is scheduled to follow shortly after on December 18, 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers Doomsday has set a new benchmark in India by surpassing 200 crore rupees in advance bookings ahead of its December release. The film outperformed previous records held by Pushpa 2 and Dhurandhar The Revenge while pulling in strong numbers across metropolitan cities, premium 3D formats, and English language screenings."
+        ]
+      }
+    ],
+    "facts": [
+      "Gross collection in India is 201.51 crore rupees including blocked seats",
+      "Collection without blocked seats is 181.07 crore rupees",
+      "Total tickets sold are 43 lakh",
+      "Total shows booked are 52,678",
+      "Delhi-NCR collection is 28.12 crore rupees",
+      "Mumbai collection is 26.66 crore rupees",
+      "Bengaluru collection is 24.03 crore rupees",
+      "English version collection is 137.95 crore rupees",
+      "3D shows collection is 74.03 crore rupees",
+      "2D shows collection is 9.61 crore rupees",
+      "Premium formats collection is 9.90 crore rupees",
+      "Worldwide advance collection is approximately 400 million dollars",
+      "Opening day advance booking including blocked seats is 86.52 crore rupees",
+      "Opening day advance booking excluding blocked seats is 79.92 crore rupees",
+      "India release date is December 17, 2026",
+      "Worldwide release date is December 18, 2026",
+      "Directors are Anthony and Joe Russo",
+      "Cast members include Robert Downey Jr., Chris Hemsworth, Anthony Mackie, and Pedro Pascal"
+    ],
+    "entities": {
+      "people": [
+        "Allu Arjun",
+        "Ranveer Singh",
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr.",
+        "Chris Hemsworth",
+        "Anthony Mackie",
+        "Pedro Pascal"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Avatar",
+        "Pushpa 2",
+        "Dhurandhar The Revenge"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday box office India",
+      "Avengers Doomsday collection 200 crore",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1fc8c3303b5-avengers-doomsday-advance-booking-144522492-16x9.jpg",
+        "caption": "Avengers Doomsday Crosses 200 Crore in India Advance Booking",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T20:56:59Z"
+  },
+  "zkb8qs": {
+    "id": "zkb8qs",
+    "type": "news",
+    "headline": "Chris Hemsworth Reflects on Working With His Teen Daughter India in Avengers: Doomsday",
+    "dek": "Actor Chris Hemsworth shares his experience of sharing the screen with his 14-year-old daughter India in the upcoming blockbuster, while also reflecting on the legacy and casting journeys of iconic Marvel Cinematic Universe stars.",
+    "body": [
+      {
+        "h": "Father-Daughter Dynamic on the Set of Avengers: Doomsday",
+        "p": [
+          "Chris Hemsworth recently opened up about what it was like to return to the Marvel Cinematic Universe for Avengers: Doomsday alongside his 14-year-old daughter, India. Over four years after sailing together in Thor: Love and Thunder, the dynamic on set shifted significantly as India grew into her teenage years.",
+          "The actor noted that while she was younger and eager to run lines during their previous collaboration, her teenage independence was fully on display this time around. Reprising her role as Thor's adopted daughter Love, India handled her scenes with total professionalism and required zero parental guidance or advice."
+        ]
+      },
+      {
+        "h": "A Shift in Tone for Thor's Evolution",
+        "p": [
+          "For Hemsworth, stepping back into the iconic role of Thor felt simultaneously familiar and entirely unsettling. Returning to the massive ensemble cast alongside returning favorites, the Fantastic Four, the X-Men, and the Wakandans brought back the thrilling buzz of the franchise's early days.",
+          "Hemsworth also highlighted a stylistic departure from Taika Waititi's comedic direction in Thor: Ragnarok and Love and Thunder. In Doomsday, the character adopts a more stoic, elder statesman persona, allowing Hemsworth to embrace a completely different energy on screen."
+        ]
+      },
+      {
+        "h": "The Fateful Phone Call That Made Simu Liu Shang-Chi",
+        "p": [
+          "Simu Liu's journey to joining the Marvel Cinematic Universe as Shang-Chi began with humble roots, including dressing up as Spider-Man for children's parties and starring in Kim's Convenience. After publicly campaigning for the role on social media, his life changed forever following a surprise phone call from Marvel boss Kevin Feige.",
+          "Feige revealed that Marvel auditioned hundreds of actors before Liu emerged late in the casting process to win over the entire team. Audiences finally witnessed his martial arts heroics following his historic casting announcement at San Diego Comic-Con in 2019."
+        ]
+      },
+      {
+        "h": "Robert Downey Jr. and the Risky Bet on Iron Man",
+        "p": [
+          "The cinematic landscape of the MCU almost looked entirely different, as Robert Downey Jr. was initially considered a risky choice for Tony Stark due to his heavily publicized personal struggles. Director Jon Favreau relentlessly fought for Downey, recognizing that the actor's real-life resilience mirrored the depth needed for the character.",
+          "That gamble ultimately birthed the world's most successful film franchise and cemented Downey as an irreplaceable anchor. Alongside other notable audition considerations like Clive Owen and Sam Rockwell, Downey's unforgettable performance proved that the entire universe hinged on his charismatic portrayal."
+        ]
+      },
+      {
+        "h": "Chris Evans and the Hesitation to Wield the Shield",
+        "p": [
+          "Stepping into the red, white, and blue as Steve Rogers in 2011's Captain America: The First Avenger was a daunting prospect for Chris Evans. Initially hesitant due to his past experience with the Fantastic Four and deep-seated industry anxiety, Evans famously turned down the role multiple times out of fear.",
+          "Kevin Feige admitted that casting the emotional anchor of Phase 1 was remarkably difficult before the team circled back to Evans. After being shown early concept art and realizing he should never make career decisions out of fear, Evans accepted the mantle and became a gold standard for comic book heroes."
+        ]
+      },
+      {
+        "h": "Brie Larson and Chadwick Boseman's Marvel Journeys",
+        "p": [
+          "Academy Award winner Brie Larson felt similar initial hesitations about taking on the immense pressure of playing Carol Danvers in Captain America and her standalone projects. Kevin Feige championed her casting because she successfully balanced the staggering cosmic power of Captain Marvel with genuine human relatability.",
+          "Meanwhile, the casting of Chadwick Boseman as T'Challa in Captain America: Civil War ranks among the easiest decisions in Marvel history. During a creative meeting, executive producer Nate Moore suggested introducing Black Panther, and the team instantly agreed on Boseman without even requiring a formal audition."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Chris Hemsworth recently discussed working alongside his 14-year-old daughter India on the set of Avengers: Doomsday, noting her professional acting growth and independent teenage attitude. The overarching feature also highlights the unique casting histories, initial hesitations, and pivotal decisions behind iconic MCU characters like Iron Man, Captain America, Shang-Chi, Captain Marvel, and Black Panther."
+        ]
+      }
+    ],
+    "facts": [
+      "India Hemsworth is 14 years old.",
+      "Chris Hemsworth is 43 years old.",
+      "Thor: Ragnarok was released in 2017.",
+      "Thor: Love and Thunder was released in 2022.",
+      "Avengers: Doomsday is scheduled for theatrical release on December 18.",
+      "Simu Liu's casting as Shang-Chi was announced at San Diego Comic-Con 2019.",
+      "Kevin Feige received a phone call from an unknown number in Burbank, California on July 16, 2019.",
+      "Chris Evans was 29 years old when he was cast as Captain America for 2011's Captain America: The First Avenger."
+    ],
+    "entities": {
+      "people": [
+        "Chris Hemsworth",
+        "Elsa Pataky",
+        "India Hemsworth",
+        "Sasha",
+        "Tristan",
+        "Will Marfuggi",
+        "Robert Downey Jr.",
+        "Dr. Doom",
+        "Taika Waititi",
+        "Simu Liu",
+        "Kevin Feige",
+        "Jon Favreau",
+        "Clive Owen",
+        "Timothy Olyphant",
+        "Sam Rockwell",
+        "Chris Evans",
+        "Johnny Storm",
+        "Chris Reeve",
+        "Jimmy Kimmel",
+        "Channing Tatum",
+        "Garrett Hedlund",
+        "Scott Porter",
+        "Chace Crawford",
+        "Dane Cook",
+        "John Krasinski",
+        "Brie Larson",
+        "Emily Blunt",
+        "Yvonne Strahovski",
+        "Katheryn Winnick",
+        "Chadwick Boseman",
+        "Jackie Robinson",
+        "James Brown",
+        "Nate Moore"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Thor: Love and Thunder",
+        "Fast Five",
+        "Black Panther",
+        "Fantastic Four",
+        "X-Men",
+        "Thor",
+        "Thor: Ragnarok",
+        "Kim's Convenience",
+        "Spider-Man",
+        "Shang-Chi",
+        "Iron Man",
+        "Iron Man 2",
+        "Captain America: The First Avenger",
+        "Captain America",
+        "Avengers",
+        "Superman",
+        "The Office",
+        "Captain Marvel",
+        "Mary Poppins Returns",
+        "The Handmaid's Tale",
+        "42",
+        "Get On Up",
+        "Captain America: Civil War"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Chris Hemsworth",
+      "India Hemsworth Thor Love and Thunder",
+      "Robert Downey Jr Iron Man casting",
+      "Chris Evans Captain America",
+      "Simu Liu Shang Chi MCU"
+    ],
+    "images": [
+      {
+        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261214/a72ddc2d-4b94-4abc-aeb9-6de33f72617b_1797280778.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "caption": "Chris Hemsworth Reflects on Working With His Teen Daughter India in Avengers: Doomsday",
+        "source": "E! News"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 20:47:01 GMT"
+  },
+  "1ulr5rw": {
+    "id": "1ulr5rw",
+    "type": "news",
+    "headline": "When Will 'Avengers: Doomsday' Stream on Disney+? Examining Past Release Windows",
+    "dek": "With Avengers: Doomsday landing in cinemas, fans are already looking ahead to its eventual digital release on Disney+ by analyzing historical Marvel timelines.",
+    "body": [
+      {
+        "h": "Theatrical Premiere and Global Anticipation",
+        "p": [
+          "The worldwide release week for Avengers: Doomsday has officially arrived, bringing immense excitement to the global fanbase. Audiences everywhere are eager to experience the grand Marvel epic in cinemas.",
+          "The massive blockbuster features a sprawling ensemble cast containing more than thirty returning superhero stars, generating unprecedented levels of hype across the cinematic landscape."
+        ]
+      },
+      {
+        "h": "Official Theatrical Debut Date",
+        "p": [
+          "The feature film is scheduled to officially open in movie theaters on December 18, 2026. For viewers facing difficulties securing tickets for opening week, alternate viewing options naturally come to mind.",
+          "Naturally, many enthusiasts wonder when the title will transition to home viewing platforms like Disney+, which serves as the primary digital home for the vast majority of the Marvel Cinematic Universe library."
+        ]
+      },
+      {
+        "h": "Current Disney+ Streaming Status",
+        "p": [
+          "At the present time, neither Marvel nor Disney has announced an exact official release date for the movie to debut on the streaming service.",
+          "Because an official date remains unconfirmed, observers must look toward historical patterns and previous studio behaviors to form an educated estimate."
+        ]
+      },
+      {
+        "h": "Historical Marvel Release Windows",
+        "p": [
+          "Reviewing the theatrical-to-streaming gaps of recent Marvel Studios projects reveals a clear pattern regarding how long titles remain exclusive to cinemas before arriving online.",
+          "For instance, The Fantastic Four: First Steps spent 103 days before streaming, Thunderbolts* took 117 days, and Captain America: Brave New World required a 103-day wait."
+        ]
+      },
+      {
+        "h": "Additional Past Timeline Data",
+        "p": [
+          "Further examination of other recent entries shows similar scheduling trends established by the studio over the past few years.",
+          "Deadpool & Wolverine took 109 days to reach the platform, The Marvels arrived after 89 days, and Guardians of the Galaxy Vol. 3 maintained an identical 89-day theatrical window."
+        ]
+      },
+      {
+        "h": "Projected Streaming Arrival Range",
+        "p": [
+          "Recent Marvel theatrical features typically debut between 89 days and 117 days following their initial big-screen release dates.",
+          "Applying this historical timeframe of 89 to 117 days starting from December 18, 2026, points to a potential streaming debut window between March 17, 2027, and April 14, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Although Marvel and Disney have not confirmed an official streaming date for Avengers: Doomsday following its December 18, 2026 theatrical premiere, past studio timelines suggest a digital arrival between March and April 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases in theaters on December 18, 2026.",
+      "The film features a cast of over 30 returning superhero stars.",
+      "The Fantastic Four: First Steps had a theatrical-to-streaming wait time of 103 days.",
+      "Thunderbolts* had a theatrical-to-streaming wait time of 117 days.",
+      "Captain America: Brave New World had a theatrical-to-streaming wait time of 103 days.",
+      "Deadpool & Wolverine had a theatrical-to-streaming wait time of 109 days.",
+      "The Marvels had a theatrical-to-streaming wait time of 89 days.",
+      "Guardians of the Galaxy Vol. 3 had a theatrical-to-streaming wait time of 89 days."
+    ],
+    "entities": {
+      "people": [
+        "Kim Brown"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "The Fantastic Four: First Steps",
+        "Thunderbolts*",
+        "Captain America: Brave New World",
+        "Deadpool & Wolverine",
+        "The Marvels",
+        "Guardians of the Galaxy Vol. 3"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Avengers Doomsday Disney Plus release date",
+      "Marvel cinematic universe streaming",
+      "Kim Brown",
+      "Avengers: Doomsday"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/doomsday-streaming.jpg",
+        "caption": "When Will 'Avengers: Doomsday' Stream on Disney+? Examining Past Release Windows",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 19:51:26 +0000"
   }
 };
