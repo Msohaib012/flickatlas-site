@@ -430865,5 +430865,486 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 13:24:45 +0000"
+  },
+  "2vw1o3": {
+    "id": "2vw1o3",
+    "type": "news",
+    "headline": "Mera Ghar Episode 28 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 28 aired on 2026-12-14 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 28 aired on 2026-12-14 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=k99MGiP3qSU"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Mehr-un-Nisa aur Hira fikarmand hain ke Faryal ke ghar walon ne phone karke kyun pareshan kiya, kyunke Faryal ziddi aur badtameez hai. Phir Shahryar phone par batata hai ke woh mamu banne wala hai, jis par ghar wale khush hote hain aur jashn manate hain. Faryal ki mangni ki tayaari shuru hoti hai aur uski ami list banati hain. Shahryar aur Junaid interview ke liye jaate hain. Firoz apni ami se kehta hai ke abhi woh kisi larki ko nahi dekhna chahta kyunke pehle Maha ke sath rishta toota tha, isliye abhi thoda waqt chahiye. Baad mein, Faryal aur Shahryar ki mulaqat hoti hai aur Shahryar usse apne pyaar ka izhar karta hai. Episode ke aakhir mein, Faryal ki mangni ki taqreeb shuru hoti hai jahan Faryal ki ungli mein angoothi pehnai jaati hai aur sub khush hote hain, lekin ek jagah kuch udaas chehre bhi nazar aate hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 28 aired on 2026-12-14.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=k99MGiP3qSU",
+      "YouTube views: 5,348.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-14."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/k99MGiP3qSU/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 28",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-14T15:00:16Z"
+  },
+  "1bxe3mk": {
+    "id": "1bxe3mk",
+    "type": "news",
+    "headline": "Shah Rukh Khan Starrer King Confirms December 24 Release Date As Trailer Launch Moves To December 15",
+    "dek": "Despite initial fan anxiety and delayed promotional material, insiders confirm that the highly anticipated Shah Rukh Khan vehicle King remains locked for its scheduled holiday theatrical run.",
+    "body": [
+      {
+        "h": "Release Date Remains Unchanged",
+        "p": [
+          "Cinema enthusiasts and devoted followers of Shah Rukh Khan experienced a wave of anxiety recently when expected promotional assets failed to materialize on schedule. Rumors rapidly circulated across social platforms suggesting that the theatrical debut might face delays beyond its planned calendar slot.",
+          "However, trusted industry intelligence has firmly dismissed any notion of a postponement. Insiders close to the production have verified that the feature film remains completely on track to arrive in movie theaters as originally promised during the festive winter season."
+        ]
+      },
+      {
+        "h": "Trailer Arrival Postponed By One Day",
+        "p": [
+          "The initial anticipation centered around the scheduled debut of the primary promotional preview, which many expected to drop on December 14. When that date passed without a digital launch, followers began questioning the status of the entire promotional campaign.",
+          "Sources close to the project have clarified the revised rollout timeline for the eagerly awaited footage. Audiences have been assured that they only need to exercise a brief bit of patience before the official preview becomes publicly available."
+        ]
+      },
+      {
+        "h": "Confirmed Launch Schedule",
+        "p": [
+          "The waiting period will conclude shortly when the promotional video officially premieres on Tuesday, December 15. This gives spectators their first comprehensive look at the high-profile cinematic venture after days of intense online speculation.",
+          "Following the promotional rollout, the main feature itself is locked in to hit silver screens nationwide on December 24. This sets up a major theatrical event right in the middle of the lucrative year-end holiday frame."
+        ]
+      },
+      {
+        "h": "A Power Packed Ensemble Cast",
+        "p": [
+          "Beyond the massive star power of its leading man, the production features an expansive and prestigious collection of talent. The ensemble brings together seasoned veterans and fresh faces to create a formidable performance lineup.",
+          "Viewers will see prominent actors such as Deepika Padukone, Rani Mukerji, Abhishek Bachchan, and Suhana Khan share the screen. Additional key roles are filled by Jaideep Ahlawat, Anil Kapoor, Jackie Shroff, Abhay Verma, Raghav Juyal, and Arshad Warsi."
+        ]
+      },
+      {
+        "h": "Directorial Leadership At The Helm",
+        "p": [
+          "The ambitious project is guided by the proven commercial sensibilities of filmmaker Siddharth Anand. His previous directorial ventures have established his reputation for handling massive action spectacles and high-stakes cinematic narratives.",
+          "His past successes include blockbuster hits such as Pathaan in 2023, War in 2019, and Fighter in 2024. This extensive background in delivering large-scale entertainment makes him a fitting choice for this high-stakes production."
+        ]
+      },
+      {
+        "h": "Holiday Box Office Showdown",
+        "p": [
+          "The strategic holiday release places the homegrown spectacle in direct competition with major global players. Specifically, it arrives in cinemas just a single week after a massive Hollywood tentpole hits the big screen.",
+          "That overlapping window involves the high-profile Hollywood release Avengers: Doomsday. Industry trade analysts are closely monitoring how theater screens will be divided between these two massive holiday contenders."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Despite delayed promotional material and rumors of a delay, the Shah Rukh Khan vehicle King is confirmed for a December 24 theatrical release with its trailer arriving on December 15. Directed by Siddharth Anand and featuring a massive ensemble cast, the film faces a competitive holiday season alongside international heavyweights."
+        ]
+      }
+    ],
+    "facts": [
+      "King releases in cinemas on December 24",
+      "The trailer will be out on Tuesday, December 15",
+      "Siddharth Anand directed Pathaan (2023), War (2019) and Fighter (2024)",
+      "King arrives in cinemas just a week after Avengers: Doomsday"
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Deepika Padukone",
+        "Rani Mukerji",
+        "Abhishek Bachchan",
+        "Suhana Khan",
+        "Jaideep Ahlawat",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Abhay Verma",
+        "Raghav Juyal",
+        "Arshad Warsi",
+        "Siddharth Anand"
+      ],
+      "titles": [
+        "King",
+        "Pathaan",
+        "War",
+        "Fighter",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "King movie release date",
+      "Shah Rukh Khan King trailer",
+      "Siddharth Anand King film",
+      "King cast Deepika Padukone Anil Kapoor"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/BREAKING-Shah-Rukh-Khan-starrer-King-on-track-to-release-on-December-24-trailer-to-release-on-December-15.jpg",
+        "caption": "Shah Rukh Khan Starrer King Confirms December 24 Release Date As Trailer Launch Moves To December 15",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 20:04:17 +0200"
+  },
+  "zucllf": {
+    "id": "zucllf",
+    "type": "news",
+    "headline": "Nandi Awards Winners Announced: SS Rajamouli, Prabhas, Nani and Mahesh Babu Take Top Honors for 2012-2016",
+    "dek": "The Andhra Pradesh government has officially revealed the complete Nandi Film Awards winners list for the years 2012 to 2016 during a grand ceremony held in Vijayawada.",
+    "body": [
+      {
+        "h": "Official Nandi Awards Announcement",
+        "p": [
+          "The Andhra Pradesh government has officially unveiled the results for the prestigious Nandi Film Awards covering a significant five-year span from 2012 to 2016. The high-profile ceremony took place in Vijayawada on Monday, drawing numerous prominent figures from the Telugu film industry to celebrate cinematic excellence. The comprehensive recognition spans actors, directors, producers, writers, musicians, and various technical professionals who shaped regional cinema during those years.",
+          "A staggering total of 341 individual awards were handed out within the film category during the main event. Meanwhile, organizers confirmed that the corresponding television category accolades are slated to be distributed on Tuesday. This major statewide announcement brings long-awaited formal appreciation to hundreds of artists and technicians whose hard work previously awaited official adjudication."
+        ]
+      },
+      {
+        "h": "Dominance of Eega and Mirchi in 2012 and 2013",
+        "p": [
+          "The 2012 awards cycle witnessed SS Rajamouli's cinematic marvel Eega dominate the categories, securing the coveted First Best Feature Film award. Alongside the film's overall victory, SS Rajamouli earned the Best Director accolade, while lead performers Nani and Samantha bagged the Best Leading Actor and Best Leading Actress trophies respectively. Other notable feature films recognized for that year included Minugurulu and Mithunam, which secured the second and third best feature film prizes.",
+          "Moving into the 2013 awards, director Koratala Siva's blockbuster Mirchi emerged as a major frontrunner, taking home the First Best Feature Film award. Prabhas earned the Best Leading Actor honor for his stellar performance, while Anjali Patil was named Best Leading Actress for Naa Bangaru Thalli. Additional major winners from the 2013 film slate included Uyyala Jampala and Attarintiki Daredi, both of which captured the attention of the jury."
+        ]
+      },
+      {
+        "h": "Legend and Baahubali Lead 2014 and 2015 Honors",
+        "p": [
+          "The 2014 winners list was spearheaded by Legend, directed by Boyapati Srinu and starring Nandamuri Balakrishna, which claimed the First Best Feature Film award. Nandamuri Balakrishna was further celebrated with the Best Leading Actor trophy, and Radhika Apte received recognition as Best Leading Actress. Critically acclaimed titles like Manam and Hithudu also secured the second and third best feature film honors during this segment.",
+          "For the 2015 awards period, SS Rajamouli made a triumphant return to the winners circle with Baahubali, capturing the First Best Feature Film title alongside an array of technical achievements. Prabhas collected another Best Leading Actor win for his iconic role in the epic, while Mahesh Babu shared similar top acting honors for Srimanthudu. Additionally, Anushka Shetty was awarded Best Leading Actress for Size Zero, alongside other celebrated titles like Evade Subramanyam and Nenu Sailaja."
+        ]
+      },
+      {
+        "h": "Celebrating Technical Maestros and Composers",
+        "p": [
+          "Beyond the primary acting and directing categories, the Nandi Awards placed a strong emphasis on acknowledging exceptional technical prowess and musical contributions. Several legendary and contemporary music directors, including MM Keeravani, Ilaiyaraaja, and Devi Sri Prasad, were formally honored for their unforgettable soundtracks throughout the five-year evaluation window. Their compositions formed the emotional backbone of many triumphant films during this era.",
+          "The comprehensive year-wise breakdown ensured that every facet of filmmaking received due diligence. The official roster encompasses specialized categories ranging from feature films and individual performances to technical sub-sections, documentaries, educational films, and special jury recognitions, highlighting the multifaceted growth of Telugu cinema."
+        ]
+      },
+      {
+        "h": "Star-Studded Attendance in Vijayawada",
+        "p": [
+          "The grand celebratory event in Vijayawada saw a massive gathering of Tollywood royalty, veterans, and contemporary stars walking the venue. Notable personalities who graced the occasion included Nandamuri Balakrishna, SS Rajamouli, Nani, Jagapathi Babu, Brahmanandam, Nithya Menen, and Ritu Varma. Their presence underscored the unity and collective pride of the regional entertainment fraternity during the landmark announcement.",
+          "Fans and industry insiders alike welcomed the proceedings warmly, filling social media platforms and discussion forums with praise for the deserving winners. The ceremony served as both a reunion for industry veterans and a validation of rising talent who pushed creative boundaries across the designated five-year timeline."
+        ]
+      },
+      {
+        "h": "Future Nandi Awards Roadmap",
+        "p": [
+          "Following the successful conclusion of the 2012 to 2016 distribution, the state government revealed plans for the continuation of the franchise. Officials formally announced that the subsequent Nandi Awards honoring works from 2017 to 2025 will be presented following Sankranti in the year 2027. This upcoming timeline promises to clear the remaining backlog of state honors.",
+          "With this recent massive disclosure, Telugu cinema's vast contributions over a crucial half-decade have finally received official state backing and archival permanence. The structured rollout aims to restore the regular cadence of the state-sponsored cinematic celebrations moving forward into the late 2020s."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Andhra Pradesh government officially announced the Nandi Film Awards winners for the years 2012 through 2016 during a ceremony in Vijayawada, presenting 341 awards in the film category. Major winners across the five-year span included acclaimed films and stars like SS Rajamouli, Prabhas, Nani, Mahesh Babu, and Nandamuri Balakrishna. Authorities further confirmed that subsequent awards for 2017 to 2025 will be distributed after Sankranti in 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "The Nandi Film Awards winners list was announced for 2012 to 2016.",
+      "The awards ceremony took place in Vijayawada on Monday.",
+      "A total of 341 awards were presented in the film category.",
+      "Television category awards are scheduled to be presented on Tuesday.",
+      "Eega won First Best Feature Film for 2012, with SS Rajamouli winning Best Director, and Nani and Samantha winning best acting honors.",
+      "Mirchi won First Best Feature Film for 2013, with Prabhas winning Best Leading Actor and Anjali Patil winning Best Leading Actress for Naa Bangaru Thalli.",
+      "Legend won First Best Feature Film for 2014, with Nandamuri Balakrishna winning Best Leading Actor and Radhika Apte winning Best Leading Actress.",
+      "Baahubali won First Best Feature Film for 2015, with Prabhas winning Best Leading Actor, Mahesh Babu winning Best Leading Actor for Srimanthudu, and Anushka Shetty winning Best Leading Actress for Size Zero.",
+      "Composers honored include MM Keeravani, Ilaiyaraaja, and Devi Sri Prasad.",
+      "Nandi Awards for 2017 to 2025 will be presented after Sankranti in 2027."
+    ],
+    "entities": {
+      "people": [
+        "SS Rajamouli",
+        "Prabhas",
+        "Nani",
+        "Mahesh Babu",
+        "Nandamuri Balakrishna",
+        "Jagapathi Babu",
+        "Brahmanandam",
+        "Nithya Menen",
+        "Ritu Varma",
+        "Samantha",
+        "Koratala Siva",
+        "Anushka Shetty",
+        "Anjali Patil",
+        "Boyapati Srinu",
+        "Radhika Apte",
+        "MM Keeravani",
+        "Ilaiyaraaja",
+        "Devi Sri Prasad"
+      ],
+      "titles": [
+        "Eega",
+        "Minugurulu",
+        "Mithunam",
+        "Mirchi",
+        "Naa Bangaru Thalli",
+        "Uyyala Jampala",
+        "Attarintiki Daredi",
+        "Legend",
+        "Manam",
+        "Hithudu",
+        "Baahubali",
+        "Srimanthudu",
+        "Size Zero",
+        "Evade Subramanyam",
+        "Nenu Sailaja"
+      ]
+    },
+    "keywords": [
+      "Nandi Awards winners list",
+      "SS Rajamouli Nandi Awards",
+      "Prabhas Nandi Awards",
+      "Baahubali Nandi Awards",
+      "Telugu movie news Nandi Awards"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136732834,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Nandi Awards Winners Announced: SS Rajamouli, Prabhas, Nani and Mahesh Babu Take Top Honors for 2012-2016",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T20:58:11+05:30"
+  },
+  "4xirbf": {
+    "id": "4xirbf",
+    "type": "news",
+    "headline": "Historical Drama 'Badinter' to Open Unifrance Rendez-Vous in Paris",
+    "dek": "Pierre Godeau's historical film about Robert Badinter's fight to abolish the death penalty in France will kick off the 29th edition of the Unifrance Rendez-Vous.",
+    "body": [
+      {
+        "h": "Opening Night Selection",
+        "p": [
+          "The historical drama 'Badinter' has been chosen to launch the 29th edition of the Unifrance Rendez-Vous in Paris. Scheduled for January 12, the grand opening will take place at the UGC Ciné Cité Bercy.",
+          "The premiere screening will welcome the film's creative team alongside an audience of international buyers, producers, and prominent industry figures."
+        ]
+      },
+      {
+        "h": "Plot and Historical Context",
+        "p": [
+          "Set in the year 1972, the narrative centers on lawyer Robert Badinter as he agrees to defend a man facing execution by the guillotine for a murder he did not commit. This pivotal case profoundly impacted the attorney, launching a historic campaign.",
+          "The struggle ultimately led to the abolition of the death penalty in France in 1981. During that pivotal time, Robert Badinter served as the justice minister under President François Mitterrand."
+        ]
+      },
+      {
+        "h": "Starring Cast and Characters",
+        "p": [
+          "César-winning actor Bastien Bouillon takes on the lead role as Robert Badinter. He is joined by Georgia Scalliet, who portrays his wife, the philosopher Élisabeth Badinter.",
+          "The supporting ensemble features Raphaël Thiéry, Yoann Blanc, Dominique Valadié, Didier Flamand, Hippolyte Girardot, and French singer Eddy de Pretto, who portrays the convicted murderer Patrick Henry."
+        ]
+      },
+      {
+        "h": "International Sales and Production",
+        "p": [
+          "Playtime is managing international sales for the historical drama. The project is directed by filmmaker Pierre Godeau.",
+          "International distributors will get a close look at the film ahead of its wider market push and subsequent release strategies."
+        ]
+      },
+      {
+        "h": "Bastien Bouillon's Career Momentum",
+        "p": [
+          "Lead actor Bastien Bouillon earned a César award for his breakthrough performance as a police investigator in Dominik Moll’s 'The Night of the 12th.'",
+          "Following that success, he has appeared in prominent French box office hits including 'The Count of Monte Cristo' and 'Monsieur Aznavour.' His resume also includes Amélie Bonnin’s 'Leave One Day' and Valérie Donzelli’s 'At Work.'"
+        ]
+      },
+      {
+        "h": "Unifrance Rendez-Vous Event Details",
+        "p": [
+          "As a primary annual gathering dedicated to promoting French cinema globally, the Unifrance Rendez-Vous operates in a two-stage format. The industry market runs from January 12 to January 15.",
+          "Following the market, an international press junket is scheduled from January 23 to January 26. Market screenings are slated to occur at the Pathé Parnasse cinema between January 12 and January 14, and the event will also feature its traditional Distribution Award and French Cinema Award presentations."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pierre Godeau's historical drama 'Badinter' will open the 29th Unifrance Rendez-Vous in Paris on January 12. Starring Bastien Bouillon, the film recounts Robert Badinter's historic legal battle that led to the abolition of the death penalty in France."
+        ]
+      }
+    ],
+    "facts": [
+      "Badinter will open the 29th Unifrance Rendez-Vous in Paris on Jan. 12, 2026",
+      "Pierre Godeau directed the film Badinter",
+      "Playtime is handling international sales on Badinter",
+      "Bastien Bouillon stars as Robert Badinter",
+      "Georgia Scalliet stars as Élisabeth Badinter",
+      "The film is set in 1972",
+      "The death penalty was abolished in France in 1981",
+      "François Mitterrand was the president of France when the death penalty was abolished",
+      "Eddy de Pretto plays Patrick Henry",
+      "The market runs from Jan. 12-15",
+      "The international press junket takes place Jan. 23-26"
+    ],
+    "entities": {
+      "people": [
+        "Pierre Godeau",
+        "Bastien Bouillon",
+        "Georgia Scalliet",
+        "Robert Badinter",
+        "Élisabeth Badinter",
+        "François Mitterrand",
+        "Raphaël Thiéry",
+        "Yoann Blanc",
+        "Dominique Valadié",
+        "Didier Flamand",
+        "Hippolyte Girardot",
+        "Eddy de Pretto",
+        "Patrick Henry",
+        "Dominik Moll",
+        "Amélie Bonnin",
+        "Valérie Donzelli"
+      ],
+      "titles": [
+        "Badinter",
+        "The Night of the 12th",
+        "The Three Musketeers: D’Artagnan",
+        "The Dreamer",
+        "The Break",
+        "The Taste of Things",
+        "The Chorus",
+        "A Christmas Tale",
+        "Peau d’homme",
+        "The Count of Monte Cristo",
+        "Monsieur Aznavour",
+        "Leave One Day",
+        "At Work"
+      ]
+    },
+    "keywords": [
+      "Badinter film",
+      "Pierre Godeau Badinter",
+      "Bastien Bouillon Robert Badinter",
+      "Unifrance Rendez Vous Paris"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-13.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Historical Drama 'Badinter' to Open Unifrance Rendez-Vous in Paris",
+        "source": "Variety"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 15:23:51 +0000"
+  },
+  "1bix8bt": {
+    "id": "1bix8bt",
+    "type": "news",
+    "headline": "Gauri Khan Withdraws High Court Petition Regarding Restaurant Licensing Dispute",
+    "dek": "The co-owner of Torii has chosen to retract her legal challenge against regulatory authorities following administrative penalties over food safety violations.",
+    "body": [
+      {
+        "h": "Retraction of Legal Challenge",
+        "p": [
+          "Gauri Khan has officially decided to step back from her legal battle at the Bombay High Court. Her initial petition aimed to contest regulatory measures taken against her prominent dining establishment, located in the Khar West neighborhood of Mumbai.",
+          "The decision to drop the court challenge represents a fresh turn in the administrative proceedings concerning the establishment's business operations and regulatory compliance."
+        ]
+      },
+      {
+        "h": "Initial Court Filing and Arguments",
+        "p": [
+          "Back on December 11, legal representatives had approached the judiciary to challenge the local authorities' decision. The complaint emphasized that the venue had previously achieved a positive evaluation score during assessments.",
+          "Furthermore, the legal filing contended that regulatory bodies should have provided a standard grace period rather than immediately halting business operations without advance warning."
+        ]
+      },
+      {
+        "h": "Official Stance from Regulators",
+        "p": [
+          "The regulatory head of the department firmly defended the enforcement measures implemented against the venue. Officials maintained that decisions rely entirely on objective assessments and inspection findings rather than ownership identities.",
+          "Representatives emphasized that enforcement protocols remain impartial, treating every establishment equally based on facts, evidence, and investigative intelligence rather than high-profile associations."
+        ]
+      },
+      {
+        "h": "Identified Compliance Lapses",
+        "p": [
+          "Official assessments carried out at the establishment uncovered multiple regulatory infractions involving daily operations. Observations noted issues related to storage conditions, open food items, and improper separation of raw and cooked goods.",
+          "Additional shortcomings included failure to maintain correct refrigeration levels and gaps in essential records like safety management protocols, testing reports, and health certificates for staff."
+        ]
+      },
+      {
+        "h": "Additional Regulatory Actions",
+        "p": [
+          "Complications for the business grew further when authorities initiated additional measures on December 10. Reports indicated that operations continued despite the active suspension order issued by the regulatory board.",
+          "These ongoing developments kept the venue in the spotlight as regulatory bodies enforced compliance across local commercial dining spaces."
+        ]
+      },
+      {
+        "h": "Background and High-Profile Ownership",
+        "p": [
+          "The venue is widely recognized as being co-owned by Gauri Khan, who is married to renowned Bollywood actor Shah Rukh Khan. Because of this prominent association, regulatory updates regarding the location regularly draw widespread public attention.",
+          "The recent procedural choices made by the management continue to highlight the strict oversight faced by hospitality venues operating within the metropolitan area."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gauri Khan has withdrawn her petition before the Bombay High Court challenging the Maharashtra Food and Drug Administration's suspension of Torii's licence. The restaurant faced inspections revealing multiple safety lapses, which regulators defended despite the establishment's high-profile ownership."
+        ]
+      }
+    ],
+    "facts": [
+      "Gauri Khan approached the Bombay High Court on December 11",
+      "Torii is located in Mumbai's Khar West",
+      "Torii received an inspection score of 84 per cent",
+      "Tukaram Mundhe is the Maharashtra FDA Commissioner",
+      "Additional action was initiated against Torii on December 10"
+    ],
+    "entities": {
+      "people": [
+        "Gauri Khan",
+        "Tukaram Mundhe",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Torii"
+      ]
+    },
+    "keywords": [
+      "Gauri Khan Torii restaurant",
+      "Torii FDA action",
+      "Maharashtra FDA Torii licence",
+      "Gauri Khan Bombay High Court"
+    ],
+    "images": [
+      {
+        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-7.41.34-PM.jpeg",
+        "caption": "Gauri Khan Withdraws High Court Petition Regarding Restaurant Licensing Dispute",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 20:07:39 +0200"
   }
 };
