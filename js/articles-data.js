@@ -398169,11 +398169,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Torii restaurant",
-      "Gauri Khan",
-      "Maharashtra Food and Drug Administration",
-      "Torii Mumbai",
-      "Khar West"
+      "Gauri Khan Mumbai restaurant Torii shuttered",
+      "Torii restaurant Maharashtra FDA food safety crackdown",
+      "Gauri Khan Torii Khar West",
+      "Torii licence suspension"
     ],
     "images": [
       {
@@ -399001,10 +399000,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Mr Bhaarath film",
-      "Mr Bhaarath release delayed",
-      "Bhaarath Samyuktha movie",
-      "Passion Studios Goldmines Telefilms"
+      "Mr. Bhaarath theatrical release delayed",
+      "Mr. Bhaarath financial dispute Passion Studios",
+      "Mr. Bhaarath Tamil romantic comedy release date",
+      "Mr. Bhaarath screening cancelled"
     ],
     "images": [
       {
@@ -399335,10 +399334,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Gift K-Drama",
-      "Kim Woo-bin Gift series",
-      "Gift episode schedule",
-      "Gift cast and plot"
+      "Gift K-Drama 2026 release schedule",
+      "Kim Woo-bin Gift fantasy K-drama",
+      "Gift Kdrama supernatural plot cast",
+      "Gift 2026 tvN Netflix series"
     ],
     "images": [
       {
@@ -399428,10 +399427,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Mahesh Babu Varanasi",
-      "Empire magazine 2027 cover",
-      "SS Rajamouli Varanasi release date",
-      "Rudhra Varanasi movie"
+      "Mahesh Babu Rudhra Varanasi film",
+      "SS Rajamouli Varanasi Rudhra Empire magazine",
+      "Mahesh Babu Empire magazine 2027 cover",
+      "Varanasi movie Rudhra character"
     ],
     "images": [
       {
@@ -399637,10 +399636,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "John Doe OTT release date",
-      "Arjun Das John Doe Netflix",
-      "Sanchana Natarajan Tamil thriller",
-      "Madhumita John Doe movie"
+      "John Doe Netflix streaming premier",
+      "Arjun Das Sanchana Natarajan John Doe",
+      "John Doe Tamil thriller Netflix",
+      "John Doe December release"
     ],
     "images": [
       {
@@ -399729,11 +399728,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Vevo",
-      "Vevo shutdown",
-      "Sony Music Entertainment",
-      "Universal Music Group",
-      "Vevo history"
+      "Vevo to shut down music video distribution",
+      "Vevo closing operations",
+      "Vevo shutting down after 17 years",
+      "Vevo YouTube archive"
     ],
     "images": [
       {
@@ -399835,10 +399833,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Alia Bhatt Love War",
-      "Sanjay Leela Bhansali Love and War trailer",
-      "Love War cast Ranbir Kapoor Vicky Kaushal",
-      "Love and War release date 2027"
+      "Alia Bhatt Love and War trailer criticism",
+      "Alia Bhatt Rozy cabaret dancer Love War",
+      "Love & War trailer Alia Bhatt casting",
+      "Alia Bhatt social media scrutiny Love War"
     ],
     "images": [
       {
@@ -399934,10 +399932,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Bigg Boss 20 Episode 96",
-      "ScoutOP Amrapali Dubey",
-      "Bigg Boss 20 grand finale",
-      "Yung DSA Bigg Boss 20"
+      "Bigg Boss 20 Episode 96 audio clips",
+      "ScoutOP Amrapali Dubey Yung DSA Bigg Boss 20",
+      "Bigg Boss 20 secret conversations exposed",
+      "ScoutOP turns against Amrapali Dubey"
     ],
     "images": [
       {
@@ -400026,10 +400024,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Heated Rivalry Presents A Kingfisher Christmas movie",
-      "Francois Arnaud Robbie G.K.",
-      "Jacob Tierney Heated Rivalry",
-      "Merry Christmas Scott and Kip Rachel Reid"
+      "Heated Rivalry Presents A Kingfisher Christmas Movie",
+      "Francois Arnaud Robbie G.K. holiday feature film",
+      "Jacob Tierney Kingfisher Christmas Movie",
+      "Scott Hunter and Kip Grady Christmas film"
     ],
     "images": [
       {
@@ -400130,11 +400128,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Love War film",
-      "Sanjay Leela Bhansali Love War",
-      "Andaz 1949 movie",
-      "Mehboob Khan Andaz",
-      "Ranbir Kapoor Vicky Kaushal Alia Bhatt"
+      "Mehboob Khan Andaz Sanjay Leela Bhansali Love War",
+      "Andaz 1949 classic love triangle",
+      "Love War Sanjay Leela Bhansali Bollywood",
+      "Dilip Kumar Raj Kapoor Nargis Andaz"
     ],
     "images": [
       {
@@ -400374,10 +400371,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Werwulf movie",
-      "Robert Eggers Werwulf",
-      "Aaron Taylor Johnson Werwulf",
-      "Werwulf first reactions"
+      "Robert Eggers Werwulf horror film",
+      "Werwulf Aaron-Taylor Johnson Lily-Rose Depp",
+      "Robert Eggers Werwulf social media reactions",
+      "Werwulf movie reviews"
     ],
     "images": [
       {
@@ -400468,11 +400465,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Dune 3",
-      "Denis Villeneuve",
-      "The Odyssey",
-      "Timothee Chalamet",
-      "Zendaya"
+      "Dune 3 North America box office pre-sales",
+      "Denis Villeneuve Dune 3 Christopher Nolan The Odyssey",
+      "Dune 3 box office record",
+      "Timothee Chalamet Dune 3 pre-sales"
     ],
     "images": [
       {
@@ -400567,10 +400563,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Avengers Doomsday poster",
-      "Doctor Doom Avengers Tower",
-      "New Avengers Doomsday lineup",
-      "Robert Downey Jr Doctor Doom"
+      "Avengers Doomsday poster Doctor Doom",
+      "Robert Downey Jr. Avengers Doomsday",
+      "Doctor Doom crushing Avengers Tower",
+      "Marvel Studios Avengers Doomsday illustration"
     ],
     "images": [
       {
@@ -405050,10 +405046,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Off Campus Season 2",
-      "Mika Abdalla Stephen Kalyn",
-      "Prime Video campus drama",
-      "Elle Kennedy The Score adaptation"
+      "Off Campus Season 2 first look",
+      "Mika Abdalla Stephen Kalyn Off Campus Season 2",
+      "Allie Hayes and Dean Di Laurentis Prime Video",
+      "Off Campus Season 2 release date"
     ],
     "images": [
       {
@@ -405239,10 +405235,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Angelina Jolie India visit",
-      "Angelina Jolie Varanasi",
-      "Angelina Jolie Ganga Aarti",
-      "A Mighty Heart"
+      "Angelina Jolie visits India Varanasi",
+      "Angelina Jolie Ganga aarti cruise",
+      "Angelina Jolie India after two decades",
+      "Angelina Jolie Varanasi trip"
     ],
     "images": [
       {
@@ -428170,5 +428166,402 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 06:30:18 GMT"
+  },
+  "6qdbih": {
+    "id": "6qdbih",
+    "type": "news",
+    "headline": "Pushpak Vimaan: Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti Star in Netflix Crime Comedy",
+    "dek": "Netflix has announced the official release date for the upcoming crime comedy series Pushpak Vimaan, starring Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti, created by Sudip Sharma.",
+    "body": [
+      {
+        "h": "Release Date Announcement",
+        "p": [
+          "The highly anticipated web series Pushpak Vimaan has officially locked its premiere date on Netflix. Fans of dark comedy and crime capers will be able to stream the show starting January 6, 2027.",
+          "The announcement came alongside a teaser release that offers audiences a first look at the chaotic events and bizarre scenarios waiting for them in the upcoming streaming title."
+        ]
+      },
+      {
+        "h": "The Plot and Setting",
+        "p": [
+          "The narrative kicks off at the Chauhan Valley Resort, where two vehicles arrive to set the wheels of an unusual story in motion. A central element of the plot involves a kidnapping at this very location.",
+          "In a bizarre twist highlighted in the teaser, the kidnappers approach the captive woman and ask her to tie a rakhi on their wrists, offering her strange reassurances about her safety."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Roles",
+        "p": [
+          "The series brings together a talented ensemble cast featuring Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti in prominent roles. Each actor portrays an unconventional persona caught up in the valley resort incident.",
+          "Jaideep Ahlawat takes on the role of a turban-clad police officer, Abhishek Banerjee plays a worried startup CEO named Bhaskar, and Barun Sobti steps into the shoes of a seemingly helpless MLA named Bhupi."
+        ]
+      },
+      {
+        "h": "Behind the Camera",
+        "p": [
+          "Pushpak Vimaan is created by Sudip Sharma, known for his work on acclaimed projects like Paatal Lok and Kohrra. Sharma chose Netflix as the home for this project to freely experiment with the crime-comedy genre.",
+          "In addition to creation and direction duties, Sudip Sharma and Abhishek Banerjee have co-created the show and are part of its writing team. The production is handled by Saurabh Malhotra's Film Squad Productions in association with Act Three Films."
+        ]
+      },
+      {
+        "h": "Creative Collaborations",
+        "p": [
+          "The project marks notable reunions between the creator and his lead actors. Jaideep Ahlawat previously headlined Paatal Lok, while Abhishek Banerjee gained widespread recognition for playing Hathoda Tyagi in the same series.",
+          "Similarly, Barun Sobti teams up with Sudip Sharma once again following their collaboration on Kohrra, bringing established creative synergy to this new dark comedy."
+        ]
+      },
+      {
+        "h": "Tone and Genre Exploration",
+        "p": [
+          "According to the creators, Pushpak Vimaan leans heavily into dark humor, unexpected twists, and character-driven comedy. The unpredictability of the situations forms the core of the show's entertainment value.",
+          "The teaser also features a voiceover by Abhishek Banerjee meditating on the nature of successful businesses and women's safety, tying thematic dialogue into the unfolding chaos."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has scheduled the premiere of the crime comedy series Pushpak Vimaan for January 6, 2027. Created by Sudip Sharma and starring Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti, the show follows an unconventional trio involved in a bizarre kidnapping incident at a valley resort."
+        ]
+      }
+    ],
+    "facts": [
+      "Pushpak Vimaan premieres on January 6, 2027 on Netflix.",
+      "The cast features Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti.",
+      "Sudip Sharma is the creator of the series.",
+      "Abhishek Banerjee plays a startup entrepreneur named Bhaskar.",
+      "Barun Sobti plays an MLA named Bhupi.",
+      "The series is produced by Saurabh Malhotra's Film Squad Productions in association with Act Three Films."
+    ],
+    "entities": {
+      "people": [
+        "Jaideep Ahlawat",
+        "Abhishek Banerjee",
+        "Barun Sobti",
+        "Sudip Sharma",
+        "Saurabh Malhotra"
+      ],
+      "titles": [
+        "Pushpak Vimaan",
+        "Paatal Lok",
+        "Kohrra"
+      ]
+    },
+    "keywords": [
+      "Pushpak Vimaan Netflix",
+      "Jaideep Ahlawat Pushpak Vimaan",
+      "Abhishek Banerjee web series",
+      "Barun Sobti Pushpak Vimaan",
+      "Sudip Sharma new show"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/PV_1797234405795_MfGz_1797234413279_CdgL_fe78e192-b974-4df9-b2a0-3dab99690c43_WFOV.jpg",
+        "caption": "Pushpak Vimaan: Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti Star in Netflix Crime Comedy",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 13:32:25 +0530"
+  },
+  "1m8f4hw": {
+    "id": "1m8f4hw",
+    "type": "news",
+    "headline": "How the 2027 Star Wars and Magic: The Gathering Crossover Could Revive the Abandoned Legends Timeline",
+    "dek": "A forthcoming multiyear collaboration between Magic: The Gathering and Star Wars arriving in 2027 offers an unexpected avenue to explore the discarded Expanded Universe continuity.",
+    "body": [
+      {
+        "h": "The Controversial Legacy of the Expanded Universe",
+        "p": [
+          "Following Disney's acquisition of Lucasfilm in 2012, leadership made the polarizing choice to transition decades of storytelling outside the mainline films into a non-canon category. In April 2014, these extensive novels, comics, and media were officially rebranded under the Star Wars Legends banner, clearing the board ahead of the premiere of The Force Awakens.",
+          "This decision meant that an entire generation of followers had to bid farewell to familiar iterations of extended Skywalker and Solo family members. Although select pieces of the old continuity have slowly trickled back into modern official stories, the majority of the original Expanded Universe remains isolated to the Legends label."
+        ]
+      },
+      {
+        "h": "A Milestone Anniversary and a Massive Crossover",
+        "p": [
+          "As the iconic sci-fi franchise approaches its 50th anniversary in 2027, a newly announced partnership could change how material from that era is handled. Wizards of the Coast revealed a multiyear collaboration bringing Star Wars into the Magic: The Gathering ecosystem, with initial drops slated for 2027.",
+          "Set to release through the successful Universes Beyond initiative, the cards will launch in both physical trading card formats and digitally via Magic: The Gathering Arena. Detailed parameters of the rollout remain under wraps until early 2027, but previous crossovers point to exciting possibilities."
+        ]
+      },
+      {
+        "h": "Precedent Set by Previous Franchise Collaborations",
+        "p": [
+          "Wizards of the Coast has already demonstrated a willingness to dig deep into alternate realities through a recent Star Trek cooperative set. That release incorporated multiple eras from the expansive science fiction property while reaching past the Prime Timeline entirely.",
+          "The Star Trek cards highlighted alternate universes such as the Kelvin Timeline from the 2009 cinematic reboot and the Mirror Universe. By looking at how those alternate realities were handled, fans can speculate on how a similar philosophy might apply to a galaxy far, far away."
+        ]
+      },
+      {
+        "h": "Exploring Alternative Realities Safely",
+        "p": [
+          "Utilizing a trading card format allows creators to experiment with different versions of iconic figures without altering the official cinematic canon maintained by Disney. Just as alternate versions of characters appeared in the Star Trek Stardates collection, Star Wars could venture down similar paths.",
+          "This card-based approach creates a safe boundary where alternate continuities can thrive. It satisfies longtime enthusiasts longing for specific iterations without causing confusion or friction within the primary corporate timeline."
+        ]
+      },
+      {
+        "h": "Potential for Iconic Legends Characters",
+        "p": [
+          "Should the collaboration lean into the Legends catalog, enthusiasts might see beloved figures like Luke Skywalker depicted as Grand Master of his New Jedi Order. Characters such as Mara Jade, Jaina Solo, and Darth Caedus could finally make official appearances in modern products.",
+          "Furthermore, the rich lore of the Old Republic provides prime material for trading card gameplay mechanics. Legendary figures from ancient galactic history, including Darth Revan and Darth Malak, fit naturally into the design frameworks of Magic: The Gathering."
+        ]
+      },
+      {
+        "h": "A Multiyear Structure for Deep Lore",
+        "p": [
+          "Because the upcoming partnership is planned as a multiyear endeavor, there is ample space for specialized expansions covering distinct historical periods. This structure could potentially support Legends-focused Commander decks or dedicated supplemental product waves.",
+          "While official inclusion of the older continuity has not been explicitly confirmed yet, the format provides a natural vehicle for these stories. It grants creators the flexibility to honor older storytelling eras across multiple release windows."
+        ]
+      },
+      {
+        "h": "A Win-Win for Franchise Continuity",
+        "p": [
+          "Reviving aspects of the original Expanded Universe via a licensed card game does not necessitate any official policy reversal from Disney regarding its 2014 restructuring. The corporate canon remains undisturbed while an alternative sandbox opens up.",
+          "Ultimately, this multiyear venture gives long-standing participants a fresh avenue to engage with the deep lore and personalities of their youth. It bridges a long-standing gap in the fandom without compromising either storytelling stream."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "An upcoming multiyear collaboration between Magic: The Gathering and Star Wars arriving in 2027 offers a potential avenue to revisit the discarded Legends timeline. By utilizing past crossover precedents, the initiative could introduce characters from the old Expanded Universe without conflicting with official continuity."
+        ]
+      }
+    ],
+    "facts": [
+      "Disney acquired Star Wars in 2012.",
+      "Lucasfilm rebranded the original Expanded Universe as Star Wars Legends in April 2014.",
+      "Star Wars will celebrate its 50th anniversary in 2027.",
+      "Wizards of the Coast announced a multiyear collaboration between Magic: The Gathering and Star Wars.",
+      "The first major release for the Star Wars and Magic: The Gathering crossover is scheduled for 2027.",
+      "The crossover will be part of the Universes Beyond initiative and available physically and digitally via Magic: The Gathering Arena."
+    ],
+    "entities": {
+      "people": [
+        "J.J. Abrams",
+        "Luke Skywalker",
+        "Mara Jade",
+        "Jaina Solo",
+        "Darth Caedus",
+        "Darth Revan",
+        "Darth Malak"
+      ],
+      "titles": [
+        "Star Wars",
+        "Magic: The Gathering",
+        "Magic: The Gathering Arena",
+        "The Force Awakens",
+        "Star Trek",
+        "Star Trek: Picard"
+      ]
+    },
+    "keywords": [
+      "Star Wars Magic The Gathering",
+      "Star Wars Legends timeline",
+      "Magic The Gathering Universes Beyond Star Wars",
+      "J.J. Abrams",
+      "Luke Skywalker"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/01/starkiller-vs-darth-vader-in-star-wars-the-force-unleashed.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How the 2027 Star Wars and Magic: The Gathering Crossover Could Revive the Abandoned Legends Timeline",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 07:30:18 GMT"
+  },
+  "x937yc": {
+    "id": "x937yc",
+    "type": "news",
+    "headline": "Asareeri Teaser Out: Fahadh Faasil and Prem Kumar Unite for a New Year's Day Release",
+    "dek": "Director Prem Kumar returns with Asareeri, featuring a dark and intense Fahadh Faasil in a dual personality of eccentricity and violence, slated for a January 1, 2027 theatrical arrival.",
+    "body": [
+      {
+        "h": "Introduction to Asareeri",
+        "p": [
+          "The entertainment industry is abuzz as the makers of Asareeri have officially released the first teaser for the much-anticipated project. Helmed by acclaimed filmmaker Prem Kumar, who previously won over audiences with his poignant romantic drama 96, the film promises an entirely different cinematic flavor. Fans got their first glimpse of what to expect when the promotional footage dropped in December 2026, setting high expectations for the upcoming title.",
+          "With a confirmed theatrical date locked for the start of the year, excitement is palpable across various film circles. The project brings together a formidable creative team, marking a major collaboration that has captured the attention of moviegoers eagerly awaiting fresh theatrical offerings."
+        ]
+      },
+      {
+        "h": "Character and Plot Details",
+        "p": [
+          "At the core of the narrative is actor Fahadh Faasil, who steps into the shoes of a character named Raja Manickyam. The newly revealed footage showcases Raja as an eccentric individual harbouring a deeply violent side. The teaser highlights a severe psychological breakdown experienced by the protagonist, leading to a dramatic sequence where he is subjected to electro-convulsive treatment.",
+          "This dark and layered persona represents a distinct departure from standard commercial tropes, giving Faasil ample room to display his trademark intensity. The psychological depth hinted at in the preview suggests a gritty narrative driven by complex character dynamics and internal turmoil."
+        ]
+      },
+      {
+        "h": "Cast and Crew Ensemble",
+        "p": [
+          "Behind the camera, director Prem Kumar brings his signature storytelling sensibility, having cemented his reputation with past directorial triumphs. The musical landscape of the movie is crafted by composer Govinda Vasantha, whose soulful and atmospheric compositions are expected to heighten the emotional and psychological tension of the story.",
+          "On the acting front, the production boasts a robust supporting ensemble. Actors Sshivada, Chetan, Harish Uthaman, Karunakaran, and Saran are all part of the cast, adding further weight and diversity to the cinematic canvas alongside the lead star."
+        ]
+      },
+      {
+        "h": "Production and Multilingual Plans",
+        "p": [
+          "The project is backed by the prominent banner Vels Film International, which has ensured a grand scale for the production. Recognizing the wide appeal of its lead actor and director, the studio has planned a simultaneous rollout to cater to audiences beyond its primary language market.",
+          "Alongside the original version, a Telugu language edition is scheduled to hit the big screens on the exact same day. Handling the distribution and presentation for the Telugu version is producer SS Karthikeya, ensuring that the New Year release reaches a wider pan-Indian demographic."
+        ]
+      },
+      {
+        "h": "Box Office Context and Recent Form",
+        "p": [
+          "Asareeri arrives at a fascinating juncture in Fahadh Faasil's theatrical career, following a mixed box office run in his recent lead appearances. His prior outing Don't Trouble The Trouble, released in October 2026, registered an India net collection of 4.54 crores alongside a worldwide gross of 5.21 crores. Earlier, Maareesan brought in 6.53 crores net domestically.",
+          "Meanwhile, projects where he played significant supporting parts, such as Bougainvillea in October 2024, managed to pull in stronger numbers with a 36.70 crore global gross. Industry analysts are watching closely to see how this dark new avatar will resonate with ticket buyers at the start of the year."
+        ]
+      },
+      {
+        "h": "Release Strategy and Outlook",
+        "p": [
+          "Opting for a theatrical opening on January 1, 2027, positions the movie advantageously to capture holiday footfall and fresh-year cinematic energy. By launching the teaser well in advance, the marketing team aims to build sustained momentum and curiosity among general audiences.",
+          "Ultimately, trade experts note that the long-term box office trajectory of the feature will depend heavily on the initial word of mouth following its premiere. If the intense narrative and psychological elements connect with viewers, it could mark a strong start to the theatrical calendar."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The teaser for Asareeri has officially dropped, showcasing Fahadh Faasil as the violent and eccentric Raja Manickyam under the direction of Prem Kumar. Backed by Vels Film International with music by Govinda Vasantha, the film is set for a simultaneous theatrical release in Tamil and Telugu on January 1, 2027.",
+          "With a supporting cast featuring Sshivada and others, the project looks to leverage its dark psychological narrative to capture audience attention at the box office following a varied run of recent releases for its lead star."
+        ]
+      }
+    ],
+    "facts": [
+      "Asareeri releases on January 1, 2027",
+      "Fahadh Faasil plays Raja Manickyam",
+      "Prem Kumar is the director of the film",
+      "Govinda Vasantha is the music composer",
+      "Vels Film International is the production company",
+      "SS Karthikeya is the producer handling the Telugu version",
+      "Don't Trouble The Trouble collected 4.54 crores net in India",
+      "Bougainvillea grossed 36.70 crores worldwide"
+    ],
+    "entities": {
+      "people": [
+        "Fahadh Faasil",
+        "Prem Kumar",
+        "Govinda Vasantha",
+        "Sshivada",
+        "Chetan",
+        "Harish Uthaman",
+        "Karunakaran",
+        "Saran",
+        "SS Karthikeya"
+      ],
+      "titles": [
+        "Asareeri",
+        "96",
+        "Don't Trouble The Trouble",
+        "Maareesan",
+        "Bougainvillea",
+        "Hrudhayam Murali",
+        "Idhayam Murali"
+      ]
+    },
+    "keywords": [
+      "Asareeri film",
+      "Fahadh Faasil Asareeri",
+      "Prem Kumar Asareeri teaser",
+      "Asareeri release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029093.jpg",
+        "caption": "Asareeri Teaser Out: Fahadh Faasil and Prem Kumar Unite for a New Year's Day Release",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 08:05:27 +0000"
+  },
+  "1gepaoe": {
+    "id": "1gepaoe",
+    "type": "news",
+    "headline": "Julianne Moore States She Will Not Perform ‘The Debut’ Song Live at the Oscars",
+    "dek": "Oscar-winning actress Julianne Moore has firmly ruled out performing her key musical number from Jesse Eisenberg's film ‘The Debut’ on the Academy Awards stage if it receives a nomination.",
+    "body": [
+      {
+        "h": "The Live Performance Stance",
+        "p": [
+          "Julianne Moore has made her perspective on live vocal performances completely unambiguous. While she sings a major track in the film 'The Debut', she has declared that she will not take the Academy Awards stage to perform it if the track receives a nomination. Her rationale centers on her identity as an actress rather than a stage vocalist.",
+          "When questioned on the red carpet during the film's Beverly Hills premiere, Moore stated that she cannot picture herself singing live under any circumstances. She expressed a deep sense of respect for professional musicians who handle that kind of pressure regularly."
+        ]
+      },
+      {
+        "h": "Details of The Song and Film",
+        "p": [
+          "The track at the center of the discussion is titled 'This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)'. Written entirely by Jesse Eisenberg, who also directed and scripted the musical comedy-drama, the song serves as a major narrative and musical beat in the film.",
+          "In 'The Debut', Moore portrays Mona, a shy housewife who transforms into an unexpected star within a local community theater production titled 'Nosy Neighbors'. A24 is prioritizing this specific track for its primary Best Original Song campaign during the awards season."
+        ]
+      },
+      {
+        "h": "Awards Season Momentum",
+        "p": [
+          "The track has already gained significant traction in the ongoing awards race. It secured a nomination for Best Original Song at the 2027 Golden Globes, contributing to a total of six nominations for the film overall. It also earned a nod at the Critics Choice Awards.",
+          "Unlike the Academy Awards, ceremonies like the Golden Globes and Critics Choice do not require or feature live musical performances of nominated tracks. This distinction is the primary reason Moore's reluctance to perform live becomes a notable factor for the Oscars."
+        ]
+      },
+      {
+        "h": "Studio Strategy and Alternatives",
+        "p": [
+          "Because the Academy Awards broadcast traditionally relies on live performances of nominated songs to engage television audiences, Moore's refusal creates an interesting logistical hurdle. However, the film features another notable performer who sings the very same track.",
+          "Bernadette Peters, a celebrated Broadway veteran with decades of live stage experience, also performs the song in the film as a stage actress who exits the fictional theater production. Should the track land an Oscar nomination and Moore hold her ground, Peters presents a natural alternative for the live broadcast."
+        ]
+      },
+      {
+        "h": "Competition in the Original Song Race",
+        "p": [
+          "The race for Best Original Song features several high-profile contenders. Among them is Taylor Swift, who earned recognition for her track 'I Knew It, I Knew You' from 'Toy Story 5'.",
+          "Jesse Eisenberg acknowledged the fierce competition during a television appearance, joking about facing off against Swift in the category. Both tracks are widely considered strong possibilities to land official Oscar nominations when the Academy reveals its final list."
+        ]
+      },
+      {
+        "h": "Production Background and Cast",
+        "p": [
+          "Jesse Eisenberg crafted the project out of his personal appreciation for musical theater, writing all seven original songs featured in the production. The movie marks his third feature film as a director.",
+          "Alongside Julianne Moore, the cast includes Paul Giamatti and Halle Bailey. The film held its premiere at the Samuel Goldwyn Theater in Beverly Hills before its scheduled limited theatrical release via A24."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Julianne Moore has declared she will not perform her film's nominated song live on the Oscars stage if given the opportunity. While the track from 'The Debut' continues its successful awards run, the actress remains steadfast in her refusal to sing in front of a live television audience.",
+          "If the song secures an Academy Award nomination, alternative performers like Broadway veteran Bernadette Peters could potentially step in for the broadcast."
+        ]
+      }
+    ],
+    "facts": [
+      "Julianne Moore stated she will not sing live at the Oscars.",
+      "The song is titled 'This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)'.",
+      "‘The Debut’ was written and directed by Jesse Eisenberg.",
+      "The film is distributed by A24.",
+      "The film received six Golden Globe nominations.",
+      "Bernadette Peters also sings the song in the film.",
+      "The film opens in limited U.S. theaters on December 11, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Julianne Moore",
+        "Jesse Eisenberg",
+        "Bernadette Peters",
+        "Taylor Swift",
+        "Paul Giamatti",
+        "Halle Bailey"
+      ],
+      "titles": [
+        "The Debut",
+        "Nosy Neighbors",
+        "Toy Story 5",
+        "Dear Evan Hansen"
+      ]
+    },
+    "keywords": [
+      "Julianne Moore The Debut",
+      "Jesse Eisenberg film",
+      "The Debut movie song",
+      "Julianne Moore Oscars"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/nexus-image_70kb-2.webp",
+        "caption": "Julianne Moore States She Will Not Perform ‘The Debut’ Song Live at the Oscars",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 07:51:52 +0000"
   }
 };
