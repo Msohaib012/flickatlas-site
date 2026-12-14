@@ -429772,5 +429772,390 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-14T11:51:36Z"
+  },
+  "1thieq5": {
+    "id": "1thieq5",
+    "type": "news",
+    "headline": "Salman Khan and Vamshi Paidipally's Monster Postponed From Eid 2027 Window",
+    "dek": "The high-profile action entertainer starring Salman Khan has been pushed back from its anticipated festival release slot due to extended production timelines.",
+    "body": [
+      {
+        "h": "The Eid Festival Shift",
+        "p": [
+          "Festival periods have long served as prime territory for major cinematic launches, with leading superstars cementing their box office dominance through strategic holiday scheduling. Salman Khan has historically transformed the Eid weekend into a massive cultural phenomenon, making each festive arrival an eagerly anticipated event for moviegoers nationwide. Following several challenging phases during prior holiday windows, expectations reached fever pitch when plans were laid to bring his upcoming project to theaters during the festive season.",
+          "However, exclusive updates reveal a major shift in the release schedule for this high-profile venture. Industry insiders confirm that the action-packed film will no longer occupy its originally targeted holiday slot. While the initial strategy aimed to capture the festive audience, production realities have necessitated a complete timeline reevaluation by the core team."
+        ]
+      },
+      {
+        "h": "Production Delays and Extended Filming",
+        "p": [
+          "The primary catalyst behind the scheduling change stems from a much lengthier filming schedule than originally anticipated by the production unit. Crafting a massive cinematic spectacle requires meticulous attention to detail, which cannot be rushed simply to meet a festive deadline. Insiders close to the project note that the principal photography is currently slated to wrap up around March, after which the leadership will finalize a brand-new premiere date.",
+          "Because filming will extend further into the year, locking in a festival arrival became logistically unfeasible. The creative team has chosen to prioritize the integrity of the production over rigid calendar deadlines, ensuring that every sequence receives the necessary care during principal photography and post-production phases alike."
+        ]
+      },
+      {
+        "h": "Director Vamshi Paidipally's Vision",
+        "p": [
+          "At the helm of this ambitious project is director Vamshi Paidipally, who is taking an exceptionally careful approach to the filmmaking process. Recognizing the immense anticipation building among devoted fans, the filmmaker wants to ensure the final product exceeds all expectations. Rather than rushing the editing process, the creative team views the venture as an unprecedented event spectacle tailored specifically for the leading man.",
+          "The director's meticulous oversight reflects a desire to deliver a truly memorable cinematic experience. Every narrative beat and technical element is being polished to match the grand scale expected from a collaboration of this magnitude, justifying the additional time spent on set and in the editing suites."
+        ]
+      },
+      {
+        "h": "Genre and Tone of the Project",
+        "p": [
+          "Audiences can anticipate a gritty, intense narrative blending hard-hitting action with deep emotional resonance and dramatic storytelling. The script is designed to showcase the principal actor in a fresh and commanding light, merging high-octane stunts with compelling character arcs. This balance of visceral combat and emotional weight demands a more extended runway before finally reaching the silver screen.",
+          "The production's ambition goes beyond standard commercial templates, aiming to construct a theatrical experience that resonates strongly with viewers. The fusion of dramatic depth and large-scale action sequences requires careful execution during both the shoot and the subsequent post-production stages."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Cast",
+        "p": [
+          "Beyond the headline-grabbing lead, the venture boasts an impressive roster of celebrated performers from across the entertainment industry. Nayanthara takes on a pivotal role alongside the seasoned actor, adding substantial star power and acting pedigree to the narrative. Her inclusion has generated significant buzz among cinephiles anticipating her dynamic on-screen chemistry with the principal cast.",
+          "The supporting lineup further elevates the project's prestige, featuring accomplished actors such as Aravind Swamy and Ronit Roy. The presence of these acclaimed performers promises a rich tapestry of performances, ensuring that the dramatic confrontations and narrative tension are handled with exceptional depth."
+        ]
+      },
+      {
+        "h": "Anticipated Summer 2027 Window",
+        "p": [
+          "While the specific launch day remains under wraps, industry chatter points toward a potential summer arrival later in the year. The official premiere date will only be locked down once the cameras stop rolling in March and the final cuts are reviewed by the production team. Fans eager to witness the spectacle will have to wait for an official announcement detailing the revised calendar placement.",
+          "The deliberate approach taken by the makers underscores their commitment to delivering a polished final product without the pressure of an immediate holiday deadline. As soon as the remaining shooting schedules conclude, the promotional campaign is expected to ramp up with definitive details regarding the theatrical rollout."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's upcoming action drama has been postponed from its planned festival release window due to an extended filming schedule. Director Vamshi Paidipally and the cast, which includes Nayanthara, Aravind Swamy, and Ronit Roy, will wrap production in March before announcing a new launch date.",
+          "The creative team opted for a delay to ensure the production quality meets the high expectations surrounding this major cinematic spectacle."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan and Vamshi Paidipally's film Monster was postponed from the Eid 2027 weekend.",
+      "The postponement is due to a longer than expected shooting stint.",
+      "The shoot of Monster will be wrapped up in March.",
+      "The film features Nayanthara, Aravind Swamy, and Ronit Roy."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Vamshi Paidipally",
+        "Nayanthara",
+        "Aravind Swamy",
+        "Ronit Roy"
+      ],
+      "titles": [
+        "Monster"
+      ]
+    },
+    "keywords": [
+      "Monster Salman Khan",
+      "Monster Vamshi Paidipally",
+      "Monster postponed Eid 2027",
+      "Monster cast Nayanthara Aravind Swamy"
+    ],
+    "images": [
+      {
+        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/BREAKING-Salman-Khan-and-Vamshi-Paidipallys-Monster-POSTPONED-from-Eid-2027-Weekend-REASON-REVEALED.jpg",
+        "caption": "Salman Khan and Vamshi Paidipally's Monster Postponed From Eid 2027 Window",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 18:13:33 +0200"
+  },
+  "1q1rh3e": {
+    "id": "1q1rh3e",
+    "type": "news",
+    "headline": "How Real-Life Home Videos Shaped Netflix's Animated Feature In Waves",
+    "dek": "Discover the true story and actual footage behind Netflix's emotional animated memoir, detailing the journey from graphic novel to screen.",
+    "body": [
+      {
+        "h": "Introduction to the Animated Memoir",
+        "p": [
+          "Netflix's newly released animated film brings a deeply personal graphic novel to life on screen. The project functions as an animated memoir capturing the teenage years of its creator and focusing on a profound romantic relationship.",
+          "Centered around surfing in Southern California, the narrative explores a strong bond that eventually faces an overwhelming and tragic challenge through a difficult health battle."
+        ]
+      },
+      {
+        "h": "Festival Run and Critical Reception",
+        "p": [
+          "Before making its way onto the streaming platform, the feature spent much of the year traveling through various international film festivals. Its journey officially began in May at a major European showcase.",
+          "During that debut, it secured a historic milestone by becoming the very first animated feature to open the Critics' Week section, consistently moving festival audiences to tears."
+        ]
+      },
+      {
+        "h": "Translating Real Memories to Animation",
+        "p": [
+          "Because the narrative is rooted entirely in real-life events, the filmmakers integrated authentic material into the project. This included utilizing actual archival footage captured by friends years prior.",
+          "The creator noted that certain embarrassing elements were intentionally preserved in the adaptation alongside moments that were slightly elevated to feel more noble."
+        ]
+      },
+      {
+        "h": "The Pivotal Seattle Road Trip",
+        "p": [
+          "A major emotional turning point in the story occurs during the latter stages when the main characters receive devastating news regarding failed treatments. Rather than giving in to despair, the group organizes a final getaway.",
+          "They decide to travel to a destination the protagonist has never seen before, embarking on a vacation filled with spontaneous adventures and documented memories."
+        ]
+      },
+      {
+        "h": "Archival Footage Found Online",
+        "p": [
+          "The specific vacation footage used as primary reference material was originally recorded by a close friend and family member who also appears in the narrative. Viewers seeking the source can find these clips hosted publicly on video-sharing platforms.",
+          "The digital archives preserve the genuine humor, love, and camaraderie that the group shared, offering a direct parallel to the animated sequences."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Awards Buzz",
+        "p": [
+          "Directed by Phuong Mai Nguyen, the English-language drama features voice performances from a talented ensemble cast including Will Sharpe and Stephanie Hsu.",
+          "Following its emotional impact on audiences, industry discussions have already begun pointing toward potential recognition at upcoming major academy awards ceremonies."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has released the emotional animated memoir In Waves, which adapts a true story about love, surfing, and a heartbreaking cancer journey. Creators and fans can examine the real archival home videos online that directly inspired the film's memorable road trip sequences."
+        ]
+      }
+    ],
+    "facts": [
+      "In Waves is based on a graphic novel by AJ Dungo.",
+      "The film premiered at the Cannes Film Festival in May 2026.",
+      "It is the first animated feature in history to open Critics' Week.",
+      "The movie was added to Netflix on December 11, 2026.",
+      "The voice cast includes Will Sharpe and Stephanie Hsu.",
+      "The real-life footage was uploaded online by Kristen’s older brother, Jeff Tuason."
+    ],
+    "entities": {
+      "people": [
+        "AJ Dungo",
+        "Kristen",
+        "Jeff Tuason",
+        "Phuong Mai Nguyen",
+        "Will Sharpe",
+        "Stephanie Hsu",
+        "Johnny Young",
+        "Alejandro Antonio Ruiz",
+        "Griffin Puatu",
+        "Paul Kircher",
+        "Birane Ba",
+        "Gauthier Battoue",
+        "Taiana Tully",
+        "Eric Daries"
+      ],
+      "titles": [
+        "In Waves"
+      ]
+    },
+    "keywords": [
+      "In Waves Netflix film",
+      "AJ Dungo In Waves",
+      "In Waves home videos",
+      "In Waves animated movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/in-waves-1.jpg",
+        "caption": "How Real-Life Home Videos Shaped Netflix's Animated Feature In Waves",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 11:42:49 +0000"
+  },
+  "1ic5lku": {
+    "id": "1ic5lku",
+    "type": "news",
+    "headline": "Akshay Kumar and Anees Bazmee Lock March 5, 2027 Release Date for Their New Family Entertainer",
+    "dek": "The actor-director duo is reuniting for a major theatrical project produced by Dil Raju, strategically scheduled to arrive around Maha Shivratri and Eid.",
+    "body": [
+      {
+        "h": "The Official Release Date Announcement",
+        "p": [
+          "The creative minds behind the upcoming collaboration starring Akshay Kumar and directed by Anees Bazmee have officially solidified their theatrical schedule. The project is locked in to premiere on the silver screen on March 5, 2027.",
+          "This calendar choice is strategically advantageous for the producers, as it aligns directly with the festive occasion of Maha Shivratri while maintaining close proximity to the Eid celebrations that follow shortly after."
+        ]
+      },
+      {
+        "h": "A Proven Creative Partnership",
+        "p": [
+          "This upcoming feature marks another major alliance between leading star Akshay Kumar and filmmaker Anees Bazmee. The two have previously established a strong working rapport through popular hits like Singh Is Kinng and Welcome.",
+          "Their renewed association has naturally sparked considerable excitement among film enthusiasts, with the duo returning to craft what is being described as a grounded and universally appealing family entertainer."
+        ]
+      },
+      {
+        "h": "Production Backing and Collaborators",
+        "p": [
+          "The heavy-hitting project boasts a robust production backing, bringing together notable banners to steer the film forward. It is being bankrolled by producer Dil Raju through his prominent production house, Sri Venkateswara Creations.",
+          "In addition to Sri Venkateswara Creations, the collaborative effort involves Cape Of Good Films and Anees Bazmee Productions, pooling together significant industry resources to support the venture."
+        ]
+      },
+      {
+        "h": "Title Status and Mystery Surrounding the Plot",
+        "p": [
+          "Even though the release timeline has been firmly established, the makers have opted to keep the official title and plot particulars under wraps for the time being. Comprehensive character outlines and storyline summaries remain undisclosed.",
+          "Despite the official silence on an overarching title from the core production team, industry insider Kamal Gianchandani of PVR previously mentioned in an interview that the working title could be Mauja Hi Mauja, though the makers currently list the venture as untitled."
+        ]
+      },
+      {
+        "h": "Genre Backgrounds of the Leading Duo",
+        "p": [
+          "Akshay Kumar boasts a diverse filmography spanning multiple genres, ranging from action and drama to lighthearted comedies throughout his extensive career. His versatility allows him to anchor varied narrative styles with ease.",
+          "Conversely, director Anees Bazmee has built a distinct reputation in the industry for directing successful comedic features and heavily family-oriented films, making this upcoming reunion a natural fit for his creative strengths."
+        ]
+      },
+      {
+        "h": "Capitalizing on the Festive Window",
+        "p": [
+          "By staking a claim on the early March 2027 calendar slot, the team behind the film is positioning the project to leverage the holiday footfall and extended weekend potential offered by the festive period.",
+          "Industry watchers anticipate that further updates regarding the remaining cast members, promotional materials, and official title announcements will gradually be unveiled by the production teams in the coming months."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The upcoming collaborative family entertainer starring Akshay Kumar and directed by Anees Bazmee has officially secured a theatrical release date of March 5, 2027, coinciding with Maha Shivratri and the days leading up to Eid. Produced by Dil Raju's Sri Venkateswara Creations alongside Cape Of Good Films and Anees Bazmee Productions, the project reunites the actor-director pair behind Singh Is Kinng and Welcome while keeping its official title and storyline under wraps."
+        ]
+      }
+    ],
+    "facts": [
+      "Akshay Kumar and Anees Bazmee's family entertainer will release on March 5, 2027.",
+      "The release date coincides with Maha Shivratri and is a few days ahead of Eid.",
+      "The film is produced by Dil Raju's Sri Venkateswara Creations, Cape Of Good Films, and Anees Bazmee Productions.",
+      "Akshay Kumar and Anees Bazmee previously collaborated on Singh Is Kinng and Welcome.",
+      "Kamal Gianchandani of PVR previously revealed in an interview that the film is titled Mauja Hi Mauja, though the makers currently keep it untitled."
+    ],
+    "entities": {
+      "people": [
+        "Akshay Kumar",
+        "Anees Bazmee",
+        "Dil Raju",
+        "Kamal Gianchandani"
+      ],
+      "titles": [
+        "Singh Is Kinng",
+        "Welcome",
+        "Mauja Hi Mauja"
+      ]
+    },
+    "keywords": [
+      "Akshay Kumar Anees Bazmee film",
+      "March 5 2027 release date",
+      "Dil Raju production",
+      "Mauja Hi Mauja movie"
+    ],
+    "images": [
+      {
+        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-18.01.42-1.jpeg",
+        "caption": "Akshay Kumar and Anees Bazmee Lock March 5, 2027 Release Date for Their New Family Entertainer",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 18:07:37 +0200"
+  },
+  "spimq3": {
+    "id": "spimq3",
+    "type": "news",
+    "headline": "Don Lee Returns in First Teasers for The Roundup 5",
+    "dek": "The hit action thriller franchise officially returns for its fifth installment, bringing back Don Lee as the tough detective Ma Seok-do.",
+    "body": [
+      {
+        "h": "The Return of the Action Franchise",
+        "p": [
+          "The popular action thriller series is officially moving forward with its fifth installment, treating fans to a pair of new teaser trailers. Known for delivering intense martial arts and combat sequences on screen, the upcoming film promises to bring back the hard-hitting detective work that audiences have come to expect.",
+          "The franchise focuses on a relentless investigator who tracks down violent criminals utilizing his bare fists and dry humor. The new preview gives viewers a glimpse into the next adventure, which is scheduled to land next year."
+        ]
+      },
+      {
+        "h": "Ma Dong-seok Leads the Cast Again",
+        "p": [
+          "MCU star and action lead Ma Dong-seok, also known as Don Lee, is returning to headline the fifth movie. He portrays the resident 'Monster Cop' Ma Seok-do, who swiftly returns to taking out enemies with a single punch.",
+          "The feature also stars a notable ensemble cast featuring Kim Jae-Young, Seo Hyun-Woo, Lee Hak-Joo, Baek Hyun-Jin, and Kim Min-Ho."
+        ]
+      },
+      {
+        "h": "Behind the Camera and Past Success",
+        "p": [
+          "Filmmaker Heo Myung-Haeng is reuniting with Don Lee to direct the project. He previously worked with the star on The Roundup: Punishment and the post-apocalyptic Netflix feature Badland Hunters.",
+          "The series originated in 2017 with The Outlaws, which introduced the toughest detective in crime thriller history fighting a turf war in Seoul, South Korea. It was followed by The Roundup in 2022, The Roundup: No Way Out in 2023, and The Roundup: Punishment in 2024, earning critical acclaim and Rotten Tomatoes scores ranging from 91% to 100%."
+        ]
+      },
+      {
+        "h": "Higher Stakes and Real-World Inspiration",
+        "p": [
+          "In this latest outing, Detective Ma Seok-do faces a new and significantly stronger villain, raising the narrative stakes to unprecedented levels. The storyline draws loose inspiration from real-life detective Lieutenant Yoon Seok-ho and actual cases he investigated.",
+          "The theatrical release is planned for 2027. This film represents the next phase in a larger franchise roadmap that currently envisions eight total installments, alongside the spin-off Tokyo Burst: Crime City."
+        ]
+      },
+      {
+        "h": "Don Lee's Expanding Action Universe",
+        "p": [
+          "Beyond this franchise, Don Lee continues to expand his presence in the action genre. He is signed on to lead his own spin-off in Netflix's Extraction franchise titled Tygo, where he will play a former child soldier seeking revenge in South Korea.",
+          "Additionally, he is teaming up with Keanu Reeves for an English-language remake of The Gangster, the Cop, the Devil. Patrick Wilson has also joined that project, with Lee reprising his role as the gangster and Reeves starring as the cop."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Don Lee returns as detective Ma Seok-do in two new teaser trailers for The Roundup 5, directed by Heo Myung-Haeng and slated for theaters in 2027. The fifth installment features a stronger new villain and builds upon a critically acclaimed action franchise that currently plans to span eight total films."
+        ]
+      }
+    ],
+    "facts": [
+      "The Roundup 5 is the fifth outing in the action thriller franchise.",
+      "The film will hit theaters in 2027.",
+      "The franchise began in 2017 with The Outlaws.",
+      "Previous sequels include The Roundup in 2022, The Roundup: No Way Out in 2023, and The Roundup: Punishment in 2024.",
+      "Rotten Tomatoes scores for the first four installments range from 91% to 100%.",
+      "Heo Myung-Haeng is the director of The Roundup 5.",
+      "The cast includes Kim Jae-Young, Seo Hyun-Woo, Lee Hak-Joo, Baek Hyun-Jin, and Kim Min-Ho.",
+      "The franchise is loosely based on real-life detective Lieutenant Yoon Seok-ho and actual cases.",
+      "The franchise is planned to stretch to eight installments.",
+      "Don Lee is also set to star in the Netflix Extraction spin-off Tygo and an English-language remake of The Gangster, the Cop, the Devil alongside Keanu Reeves and Patrick Wilson."
+    ],
+    "entities": {
+      "people": [
+        "Don Lee",
+        "Ma Dong-seok",
+        "Heo Myung-Haeng",
+        "Kim Jae-Young",
+        "Seo Hyun-Woo",
+        "Lee Hak-Joo",
+        "Baek Hyun-Jin",
+        "Kim Min-Ho",
+        "Yoon Seok-ho",
+        "Keanu Reeves",
+        "Patrick Wilson"
+      ],
+      "titles": [
+        "The Roundup 5",
+        "The Outlaws",
+        "The Roundup",
+        "The Roundup: No Way Out",
+        "The Roundup: Punishment",
+        "Badland Hunters",
+        "Tokyo Burst: Crime City",
+        "Golden Slumber",
+        "Escape",
+        "Decision to Leave",
+        "Revenger",
+        "Tazza: Beelzebub’s Song",
+        "Tygo",
+        "The Gangster, the Cop, the Devil",
+        "Watchmen"
+      ]
+    },
+    "keywords": [
+      "The Roundup 5",
+      "Don Lee",
+      "Heo Myung-Haeng",
+      "The Roundup 5 teaser"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/the-roundup-punishment_kirjxr.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Don Lee Returns in First Teasers for The Roundup 5",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 12:02:18 GMT"
   }
 };
