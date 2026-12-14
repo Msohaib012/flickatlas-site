@@ -431703,5 +431703,552 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 16:28:13 GMT"
+  },
+  "1uq694v": {
+    "id": "1uq694v",
+    "type": "news",
+    "headline": "Bano Episode 61 — Watch Online on Geo TV",
+    "dek": "Bano episode 61 aired on 2026-12-14 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 61 aired on 2026-12-14 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=8CEesqotnkA"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Bano apnay bachay ke sath mojood hai aur maid (Raheela) bacha dekh kar khush hoti hai. Shahryar bhi wahan aa jata hai aur Bano kehta hai ke unhein Bano se pehle hi mafi mang leni chahiye thi kyunke Bano ne sab maaf karne ki khwahish zahir ki hai. Shahryar kehta hai ke woh abhi tak dawai nahi roki aur Bano ko khatra hai ke woh bacha ko nuksaan na pohcha de, magar Bano kehti hai ke agar usne aisa kiya toh woh uski jaan le legi. \n\nBaad mein, Mero Nisa Qureshi wahan aati hai aur Bano se behas karti hai ke woh is ghar mein kyun aayi hai, jabke Bano ne wahan rehne se inkar kiya tha. Bano kehti hai ke woh khud Mero Nisa ko Shahryar ke paas layi thi aur uske gunahon ke saboot uske paas hain. Bano Mero Nisa se kehti hai ke usne dusri ma ka bacha cheen kar anand nagri mein phenk diya tha, aur agar police ko pata chala toh woh jail jayengi. Bano kehti hai ke woh Mero Nisa ko apnay aur Shahryar ke qareeb rakhegi taqay woh dekh sake ke Bano uske hissay ki khushiyan jee rahi hai. \n\nShahryar wahan aata hai aur Mero Nisa ko pareshan dekhta hai, magar Bano baat sambhal leti hai aur kehti hai ke Mero Nisa ka business ab Shahryar ke naam hone wala hai. Shahryar jaata hai, aur Bano Mero Nisa ko chetavani deti hai ke agar usne koi chalaki ki toh saboot samne aa jayenge. Episode ke aakhir mein, Shahryar ka baap (Bano ka susar) Bano se baat karta hai aur kehta hai ke woh Shahryar ke sath apne talluqat theek kar le aur regular dawai le, aur Bano ko himmat rakhne ko kehta hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 61 aired on 2026-12-14.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=8CEesqotnkA",
+      "YouTube views: 163,156.",
+      "Episode summary added 2026-12-14."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/8CEesqotnkA/hqdefault.jpg",
+        "caption": "Bano Episode 61",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-14T17:00:39Z"
+  },
+  "3kak2z": {
+    "id": "3kak2z",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 10 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 10 aired on 2026-12-14 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Tere Mere Darmiyan Episode 10 aired on 2026-12-14 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=aHkD7-xIweo"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Amna aur Saira ke darmiyan behes hoti hai ke Saira us ghar mein kyun reh rahi hai aur Sahir ke qareeb kyun ja rahi hai. Sahir aur Saira aapas mein baat karte hain jahan Sahir usey yaqeen dilata hai ke woh sirf us se mohabbat karta hai. Baad mein ek family meal ke dauran, sab log Saira ki banayi hui biryani ki tareef karte hain aur Amma usey tohfe ke taur par kuch paise deti hain, jis par Amna ko gussa aata hai. Amna Saira ko jalane ki koshish karti hai aur Saira ki nayi gaadi ki post Instagram par dekhti hai. Saira ko akelapan aur apne walidain ki yaad sataati hai aur woh rotee hai, jis par Amma usey samjhati hain aur office join karne ka mashwara deti hain. Baad mein, Sahir aur baqi family members garden mein baithte hain aur Saira ek aur nayi dress mein wahan aati hai, jis par sab hairan reh jaate hain. Episode ka ikhtitam Saira aur Sahir ke outdoor trip par jane ke scene par hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Tere Mere Darmiyan Episode 10 aired on 2026-12-14.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=aHkD7-xIweo",
+      "YouTube views: 16,580.",
+      "Episode summary added 2026-12-14."
+    ],
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/aHkD7-xIweo/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 10",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-14T17:00:33Z"
+  },
+  "grcdbn": {
+    "id": "grcdbn",
+    "type": "news",
+    "headline": "Hurmat Episode 21 — Watch Online on HUM TV",
+    "dek": "Hurmat episode 21 aired on 2026-12-14 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Hurmat Episode 21 aired on 2026-12-14 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=4jTbwTx9E2E"
+        ]
+      },
+      {
+        "h": "About Hurmat",
+        "p": [
+          "Hurmat follows the journey of a bright and ambitious young woman trapped under strict family and societal restrictions. Raised in a highly conservative household, her choices are entirely controlled by her authoritarian father, who initially forbids her from pursuing higher education. When a supportive uncle steps in to help her enroll in a university, she moves to a modern city, catching a glimpse of a world beyond her boundaries and finding a new sense of independence. However, her life takes a darker, more complex turn as she falls for a classmate, throwing her into a turbulent storm of intense family conflicts, hidden secrets, betrayal, and high-stakes legal battles."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein yeh dikhaya gaya hai ke Tabish aur Kainat ki shadi ho rahi hai, jahan woh dono sab ko daawat dete hain aur shadi ki khushiyan manayi ja rahi hain. Doosri taraf court mein Hurmat ka case chal raha hai jahan judge is baat ka elan karta hai ke Hurmat aur World Muhammad Hurmat be-kasoor hain, aur unko baa-izzat bari kar diya gaya hai. Yeh sun kar jail mein sab khush ho jate hain aur ek doosre ko gale lagate hain. Hurmat jab wapas apne ghar aati hai toh wahan apni maa ko nahi paati aur sad ho jati hai. Kainat aur Haris Hurmat ke paas aate hain aur usse baat karne ki koshish karte hain, lekin Hurmat kisi se baat nahi karna chahti aur apne kamre mein akele baith jati hai. Tabish ko jab pata chalta hai ke Hurmat bari ho gayi hai, toh woh bhi khush hota hai aur sochta hai ke ab Hurmat aage barh jayegi, lekin tabhi woh yeh bhi sochta hai ke usne Hurmat se jo pyaar kiya tha woh sach tha. Episode ke aakhir mein Hurmat apne kamre mein akele baithi hoti hai aur rota hai jabke Kainat aur Haris usko samjhane ki koshish kar rahe hote hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Hurmat Episode 21 aired on 2026-12-14.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=4jTbwTx9E2E",
+      "YouTube views: 990,423.",
+      "TMDB: Hurmat (id 337670).",
+      "Episode summary added 2026-12-14."
+    ],
+    "entities": {
+      "titles": [
+        "Hurmat"
+      ],
+      "people": [
+        "Dananeer Mobeen",
+        "Shahveer Jaffery",
+        "Ali Tahir",
+        "Javed Sheikh",
+        "Anoushay Abbasi"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/4jTbwTx9E2E/hqdefault.jpg",
+        "caption": "Hurmat Episode 21",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-14T16:00:23Z"
+  },
+  "1eexaxv": {
+    "id": "1eexaxv",
+    "type": "news",
+    "headline": "Valve Announces Expanded Edition of Half-Life 2: Raising the Book Featuring Unfinished Episode 3 Content",
+    "dek": "Valve and Dark Horse are bringing back the long out-of-print Half-Life 2: Raising the Bar book with a new edition containing fresh insights from Gabe Newell and looks at the canceled third episode.",
+    "body": [
+      {
+        "h": "The Return of Raising the Bar",
+        "p": [
+          "Valve is preparing a brand new expanded edition of the classic behind-the-scenes book Half-Life 2: Raising the Bar. Originally released over two decades ago in 2004, the original volume has long been out of print and commands hefty prices on the secondary market. Fans have spent years searching for affordable copies or hoping for a modern reprint to chronicle the creation of one of gaming's most influential first-person shooters.",
+          "The newly announced publication comes via publisher Dark Horse, with distribution partnerships through Penguin Random House. Enthusiasts looking to secure a copy can pre-order the hardback release for $59.99 ahead of its scheduled shipping date."
+        ]
+      },
+      {
+        "h": "Gabe Newell's Return and New Content",
+        "p": [
+          "One of the major highlights of this upcoming release is a brand new foreword penned by Valve co-founder Gabe Newell. His involvement adds a layer of official retrospection to a project that has historically remained tight-lipped about its internal development cycles.",
+          "In addition to Newell's introduction, the refreshed volume will feature an updated cover and a completely revamped interior presentation. The pages will showcase development notes, interviews, and artwork directly from the Valve development team, offering a comprehensive look at the studio's historical workflow."
+        ]
+      },
+      {
+        "h": "Exploring the Unfinished Third Episode",
+        "p": [
+          "Crucially, the expanded edition will cover content that was completely absent from the 2004 release. Because the original publication debuted shortly after the base game, it completely missed the subsequent episodic releases that followed in the years afterward.",
+          "The new pages will delve into never-before-seen concept art and experiments tied to Half-Life 2: Episode One and Episode Two. Most enticingly for longtime fans, the book will feature ideas and early work surrounding the famously unfinished third episode that never ultimately materialized."
+        ]
+      },
+      {
+        "h": "Historical Context and Secondary Market Value",
+        "p": [
+          "For more than twenty years, copies of the original 2004 book have been treated as treasured collector's items. Due to its scarce availability, collectors frequently list vintage copies on eBay for prices ranging anywhere from $300 to $1,000.",
+          "The announcement of a modern, expanded reprint offers relief to enthusiasts who were priced out of owning the historical artifact. It also marks a significant milestone in preserving the behind-the-scenes history of the iconic franchise for a new generation of players."
+        ]
+      },
+      {
+        "h": "Previous Delays and Anniversary Plans",
+        "p": [
+          "The journey to this updated book has faced its own share of scheduling adjustments over recent years. Valve previously indicated during the franchise's 20th-anniversary celebrations that an updated version of Raising the Bar was targeted for a 2025 launch window.",
+          "Although internal complications seemingly pushed back those initial timelines, the project has finally secured a firm release path. The updated hardback is now officially scheduled to arrive on June 15, 2027."
+        ]
+      },
+      {
+        "h": "Ongoing Franchise Speculation",
+        "p": [
+          "Despite the excitement surrounding this archival book release, enthusiasts continue to watch closely for any movement on actual new games in the series. Rumors and discussions regarding potential future titles frequently circulate within the gaming community following various leaks and developer mentions.",
+          "However, official announcements regarding mainline continuations like a hypothetical Half-Life 3 remain absent. Major industry showcases, including recent end-of-year events, have passed without any official word on a continuation of Gordon Freeman's journey."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Valve and Dark Horse are launching an expanded edition of the classic book Half-Life 2: Raising the Bar, priced at $59.99 and scheduled to ship on June 15, 2027. The updated hardback features a new foreword by Gabe Newell alongside previously unreleased concept art and development notes covering the episodic sequels and the canceled third episode."
+        ]
+      }
+    ],
+    "facts": [
+      "Original book was published in 2004",
+      "New expanded edition is priced at $59.99",
+      "New edition ships on June 15, 2027",
+      "Original book lists on eBay for $300 to $1,000",
+      "Publisher is Dark Horse"
+    ],
+    "entities": {
+      "people": [
+        "Gabe Newell",
+        "Gordon Freeman"
+      ],
+      "titles": [
+        "Half-Life 2",
+        "Half-Life 2: Raising the Bar",
+        "Half-Life 2: Episode One",
+        "Half-Life 2: Episode Two"
+      ]
+    },
+    "keywords": [
+      "Half-Life 2 Raising the Bar",
+      "Gabe Newell",
+      "Half-Life 2 Episode 3",
+      "Dark Horse Valve book"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/Y6M5z74vQCZzUAVsR3nTqe-1920-80.webp",
+        "caption": "Valve Announces Expanded Edition of Half-Life 2: Raising the Book Featuring Unfinished Episode 3 Content",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 16:48:51 +0000"
+  },
+  "1b9l0kz": {
+    "id": "1b9l0kz",
+    "type": "news",
+    "headline": "Jyotika Praises Director Jithu Madhavan for Breaking Tamil Cinema Norms in Suriya-Starrer Scene",
+    "dek": "Producer Jyotika opens up about how their recent hit film Scene steered clear of traditional commercial tropes like forced songs and heavy action, delivering a fresh narrative approach.",
+    "body": [
+      {
+        "h": "Breaking Traditional Norms",
+        "p": [
+          "In a recent discussion regarding the massive commercial success of Scene, producer Jyotika highlighted how director Jithu Madhavan deliberately departed from typical commercial formulas usually seen in mainstream Tamil cinema. By choosing to bypass conventional storytelling expectations, the film managed to offer audiences something genuinely refreshing.",
+          "The project proved that high-profile star vehicles do not necessarily need to rely on standard industry clichés to captivate viewers. Instead, the focus remained entirely on tight narrative pacing and strong conceptual execution."
+        ]
+      },
+      {
+        "h": "Absence of Songs and Action",
+        "p": [
+          "One of the most striking aspects of Scene is its complete lack of musical numbers and minimal action sequences throughout the majority of its runtime. Traditional star-driven projects in the region heavily depend on these elements to drive box office appeal.",
+          "However, this particular venture kept physical altercations strictly limited until the final moments of the story. The bold choice to omit standard musical tracks showcased the sheer strength of the screenplay rather than leaning on standard commercial crutches."
+        ]
+      },
+      {
+        "h": "The Malayalam Influence and Writing Power",
+        "p": [
+          "Director Jithu Madhavan, known predominantly for his work within the Malayalam film industry, brought a distinct sensibility to the Tamil project. Jyotika noted that bringing in a Malayalam team influenced the distinct tone of the production.",
+          "The power of the writing ultimately guided the entire creative process, surprising the producers themselves with how well it resonated with audiences while discarding outdated filmmaking checkboxes."
+        ]
+      },
+      {
+        "h": "Plot and Character Dynamics",
+        "p": [
+          "Within the narrative, actor Suriya steps into the shoes of Inbaraaj, a reluctant police officer characterized by a distinct swagger and attitude. His arrival at a prison immediately sparks erratic behavior among the inmates, setting the stage for tension.",
+          "Circumstances force the protagonist to take on a complex serial killer investigation against his own will after a vital secret is exposed, pulling him deeper into an unpredictable web of events."
+        ]
+      },
+      {
+        "h": "Star Cast and Special Returns",
+        "p": [
+          "Beyond the leading man, the project features notable casting choices that generated significant excitement among film enthusiasts. Most notably, the feature marks the long-awaited return of actor Nazriya Nazim to Tamil cinema after a twelve-year absence.",
+          "Additionally, Naslen makes his formal Tamil cinema debut in the venture. The supporting lineup further features veteran performers such as Anandaraj, Lal, Rajpriyan, Suresh Mathiyalagan, and Gajaraj."
+        ]
+      },
+      {
+        "h": "Blending Humor with Thrills",
+        "p": [
+          "Rather than sticking to predictable narrative beats, the film continuously keeps viewers on edge with unexpected developments. Even standard combat scenarios manage to incorporate subtle elements of humor.",
+          "A standout confrontation sequence between the characters Inba and Maya successfully infuses comedy into a traditional fight trope, proving that the director remained unafraid to subvert audience expectations."
+        ]
+      },
+      {
+        "h": "Box Office Milestone",
+        "p": [
+          "Released right ahead of Diwali, the film quickly became a massive commercial triumph in theaters. Playing as the leading actor's third release of the year, it pulled in strong numbers during its theatrical run.",
+          "Ultimately, the project crossed the significant milestone of two hundred and fifty crore rupees in worldwide gross collections, cementing its status as a major financial success."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Jyotika discussed how the hit film Scene broke conventional Tamil cinema tropes by omitting songs and heavy action sequences. The project, starring Suriya and directed by Jithu Madhavan, successfully crossed two hundred and fifty crore rupees worldwide following its Diwali release."
+        ]
+      }
+    ],
+    "facts": [
+      "Scene was released on November 6, right ahead of Diwali.",
+      "The film crossed ₹ 250 crore worldwide at the box office.",
+      "Suriya plays a cop named Inbaraaj.",
+      "Jithu Madhavan is the writer and director of the film.",
+      "Nazriya Nazim returns to Tamil cinema after 12 years in this film.",
+      "Naslen makes his Tamil debut with the film."
+    ],
+    "entities": {
+      "people": [
+        "Jyotika",
+        "Jithu Madhavan",
+        "Suriya",
+        "Nazriya Nazim",
+        "Naslen",
+        "Anandaraj",
+        "Lal",
+        "Rajpriyan",
+        "Suresh Mathiyalagan",
+        "Gajaraj",
+        "Santanu Das",
+        "Maya"
+      ],
+      "titles": [
+        "Scene",
+        "Aparajito",
+        "Ponyo",
+        "The Double Life of Veronique",
+        "The Corrections",
+        "The God of Small Things",
+        "A Room of One's Own"
+      ]
+    },
+    "keywords": [
+      "Scene film",
+      "Jyotika Jithu Madhavan Scene",
+      "Suriya Scene movie",
+      "Scene box office collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/suriya_1797263576479_lAH6_1797263576708_wMcw_e81e0752-ccb3-4eac-a465-a00c8ae66882_INA4.jpg",
+        "caption": "Jyotika Praises Director Jithu Madhavan for Breaking Tamil Cinema Norms in Suriya-Starrer Scene",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 21:36:39 +0530"
+  },
+  "1nkv23a": {
+    "id": "1nkv23a",
+    "type": "news",
+    "headline": "Dune 3 and Avengers Doomsday Break AMC Pre-Sale Records",
+    "dek": "Two massive blockbusters achieve a historic global pre-sale milestone at AMC Theatres ahead of their joint Friday opening.",
+    "body": [
+      {
+        "h": "Record-Breaking Global Pre-Sales",
+        "p": [
+          "Major theater chain AMC Theatres has confirmed an unprecedented milestone for upcoming theatrical releases. Globally, advance ticket purchases for the two features have crossed the one hundred million dollar threshold.",
+          "This combined revenue stream officially establishes a brand-new high-water mark for pre-release ticket generation within the company's long corporate history."
+        ]
+      },
+      {
+        "h": "Audience Demand and Dual-Viewing",
+        "p": [
+          "Rather than treating opening weekend as a traditional either-or choice between competing features, a significant portion of the audience is opting for both. Statistical data from AMC reveals that nearly two hundred fifty thousand loyalty program members have successfully booked admissions for both cinematic events.",
+          "To properly match this overwhelming consumer interest, theater management has set aside upwards of twelve million seats across its multiplex network for the initial weekend run."
+        ]
+      },
+      {
+        "h": "Executive Commentary on the Holiday Season",
+        "p": [
+          "The leadership team at the exhibition company has expressed profound enthusiasm regarding the upcoming theatrical rollout. Company chief executive Adam Aron highlighted the milestone as a stellar commencement for the upcoming holiday exhibition period.",
+          "Furthermore, operations are scaling up to handle the massive foot traffic by expanding staffing levels and introducing extra screening slots to accommodate every interested moviegoer."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensembles",
+        "p": [
+          "Both motion pictures boast exceptionally large, high-profile casts featuring prominent Hollywood talent. The sci-fi sequel features performers like Zendaya, Timothée Chalamet, Florence Pugh, Anya Taylor-Joy, Jason Momoa, Robert Pattinson, Javier Bardem, and Rebecca Ferguson.",
+          "Meanwhile, the superhero feature counters with an equally stacked lineup including Robert Downey Jr., Chris Hemsworth, Chris Evans, Paul Rudd, Anthony Mackie, Simu Liu, Tom Hiddleston, Sebastian Stan, Letitia Wright, Pedro Pascal, Vanessa Kirby, Patrick Stewart, Ian McKellen, Channing Tatum, Kelsey Grammer, James Marsden, Alan Cumming, Rebecca Romijn, and Hailee Steinfeld."
+        ]
+      },
+      {
+        "h": "Cast Member Perspective",
+        "p": [
+          "Actress Florence Pugh finds herself in the unique position of starring in both competing features. During a recent television appearance, she humorously referred to the projects as her two children and refused to pick a favorite in the box-office race.",
+          "She also offered a strategic viewing itinerary for fans, suggesting they catch the science-fiction epic first, take a lunch break, and then head back for the superhero spectacle."
+        ]
+      },
+      {
+        "h": "Director Reactions to the Clash",
+        "p": [
+          "The simultaneous release strategy has generated notable industry friction, particularly from the director of the sci-fi franchise. The filmmaker previously voiced deep disappointment regarding the scheduling overlap orchestrated by Disney.",
+          "Despite comparing the competitor to a giant reptile and acknowledging the immense scale of the rival franchise, the director ultimately resigned himself to the release date while maintaining pride in his own completed project."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Advance ticket sales for Dune 3 and Avengers Doomsday surpassed one hundred million dollars globally at AMC Theatres, setting a new company record before opening on Friday. AMC prepared twelve million seats for the opening weekend while studio directors and cast members addressed the simultaneous box-office showdown."
+        ]
+      }
+    ],
+    "facts": [
+      "Dune 3 and Avengers: Doomsday surpassed $100 million globally in advance ticket sales at AMC Theaters.",
+      "Nearly 250,000 AMC Stubs members secured seats for both movies.",
+      "AMC allocated over 12 million seats throughout opening weekend.",
+      "Denis Villeneuve is 59 years old.",
+      "Florence Pugh is 30 years old."
+    ],
+    "entities": {
+      "people": [
+        "Adam Aron",
+        "Denis Villeneuve",
+        "Florence Pugh",
+        "Zendaya",
+        "Timothée Chalamet",
+        "Anya Taylor-Joy",
+        "Jason Momoa",
+        "Robert Pattinson",
+        "Javier Bardem",
+        "Rebecca Ferguson",
+        "Robert Downey Jr.",
+        "Chris Hemsworth",
+        "Chris Evans",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Simu Liu",
+        "Tom Hiddleston",
+        "Sebastian Stan",
+        "Letitia Wright",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Patrick Stewart",
+        "Ian McKellen",
+        "Channing Tatum",
+        "Kelsey Grammer",
+        "James Marsden",
+        "Alan Cumming",
+        "Rebecca Romijn",
+        "Hailee Steinfeld"
+      ],
+      "titles": [
+        "Dune: Part 3",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Dune 3",
+      "Avengers Doomsday",
+      "AMC ticket sales",
+      "Denis Villeneuve",
+      "Florence Pugh"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/box.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Dune 3 and Avengers Doomsday Break AMC Pre-Sale Records",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 11:23:20 -0500"
+  },
+  "kxckkl": {
+    "id": "kxckkl",
+    "type": "news",
+    "headline": "Shah Rukh Khan's 'King' Trailer Rescheduled to December 15 Following Meta Outage",
+    "dek": "The promotional launch for Shah Rukh Khan's upcoming action thriller King has been postponed from its original December 14 schedule to December 15 at 12:15 pm due to technical disruptions across Meta platforms.",
+    "body": [
+      {
+        "h": "The Trailer Delay",
+        "p": [
+          "Followers of Bollywood superstar Shah Rukh Khan must exercise an extra day of patience regarding the much-anticipated promotional preview for his upcoming feature King. Originally slated for release on December 14, the official trailer launch faced an unexpected postponement. Director Siddharth Anand stepped forward to share the updated timing with anxious supporters, moving the release schedule to December 15.",
+          "The newly confirmed timetable points to a debut at precisely 12:15 pm on Tuesday. The alteration comes after a wave of immense anticipation surrounding the promotional asset, which represents the first substantial look at the high-profile cinematic project heading into cinemas for the holiday season."
+        ]
+      },
+      {
+        "h": "Director and Star Announce New Schedule",
+        "p": [
+          "Siddharth Anand utilized his official Instagram account to disseminate the updated launch details to the public. He offered a concise message to cement the new timeline, stating that audiences would meet the project on the newly designated date and hour.",
+          "The announcement was rapidly mirrored by Shah Rukh Khan himself, who cross-posted the update across his own social media channels. This synchronized communication ensured that the actor's vast fanbase received immediate confirmation of the revised schedule directly from the primary creative forces behind the venture."
+        ]
+      },
+      {
+        "h": "Meta Platform Outage Disrupts Plans",
+        "p": [
+          "The initial strategy involved premiering the footage at 11 am on Monday. However, technical difficulties rippled across multiple Meta platforms—including Instagram, Facebook, and WhatsApp—effectively derailing the planned rollout before the digital asset could go live.",
+          "Although standard operations resumed later in the day and speculation arose regarding a possible evening premiere, those rumors did not materialize. Consequently, the production team opted to hold the material for a clean launch on the following afternoon, leaving the specific underlying causes of the technical setback officially unspecified."
+        ]
+      },
+      {
+        "h": "Overview of the Film King",
+        "p": [
+          "Positioned as one of the most substantial undertakings in Shah Rukh Khan's upcoming portfolio, King promises high-octane entertainment for moviegoers. A notable highlight of the production is that it marks the first time the veteran actor shares the silver screen with his daughter, Suhana Khan.",
+          "Helmed by director Siddharth Anand, the feature is structured as an action thriller. Narrative details suggest the plot centers around a seasoned mentor and his protégé who find themselves entangled within the treacherous underbelly of international crime."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast Lineup",
+        "p": [
+          "Beyond the father-daughter pairing of Shah Rukh Khan and Suhana Khan, the movie boasts an extensive ensemble cast featuring prominent names from the industry. Deepika Padukone, Abhishek Bachchan, and Rani Mukerji are attached to the high-profile undertaking.",
+          "The roster also incorporates seasoned performers such as Anil Kapoor, Jaideep Ahlawat, and Arshad Warsi. Industry reports indicate that Abhishek Bachchan will essay the primary antagonistic role against the lead protagonist."
+        ]
+      },
+      {
+        "h": "Theatrical Release Timeline",
+        "p": [
+          "The promotional rollout schedule leaves a remarkably tight window before the feature reaches auditoriums. With the film scheduled to hit theatrical screens worldwide on December 24, the delayed promotional preview will land exactly nine days ahead of its commercial debut.",
+          "This compressed timeline adds an extra layer of urgency for the marketing campaign, heightening the eagerness among supporters who have been tracking every development regarding the big-budget action feature."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The trailer for Shah Rukh Khan's upcoming action thriller King was rescheduled from December 14 to December 15 at 12:15 pm due to a technical glitch across Meta platforms. Directed by Siddharth Anand, the film features an ensemble cast including Suhana Khan and is set for a worldwide theatrical release on December 24."
+        ]
+      }
+    ],
+    "facts": [
+      "The King trailer was moved from December 14 to December 15, 2026, at 12:15 pm.",
+      "The delay was caused by a technical problem across Meta platforms including Instagram, Facebook, and WhatsApp.",
+      "King is directed by Siddharth Anand.",
+      "The film stars Shah Rukh Khan and his daughter Suhana Khan.",
+      "The cast also includes Deepika Padukone, Abhishek Bachchan, Rani Mukerji, Anil Kapoor, Jaideep Ahlawat, and Arshad Warsi.",
+      "King is scheduled for a worldwide theatrical release on December 24."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Rani Mukerji",
+        "Anil Kapoor",
+        "Jaideep Ahlawat",
+        "Arshad Warsi"
+      ],
+      "titles": [
+        "King"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan King trailer",
+      "Siddharth Anand King movie",
+      "King trailer December 15",
+      "Suhana Khan King cast"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136733992,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Shah Rukh Khan's 'King' Trailer Rescheduled to December 15 Following Meta Outage",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T21:23:25+05:30"
   }
 };

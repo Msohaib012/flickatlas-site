@@ -73,6 +73,78 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 14 Dec 2026 20:04:17 +0200"
   },
+  "1uq694v": {
+    "id": "1uq694v",
+    "type": "news",
+    "headline": "Bano Episode 61 — Watch Online on Geo TV",
+    "dek": "Bano episode 61 aired on 2026-12-14 — watch the full episode on Geo TV.",
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/8CEesqotnkA/hqdefault.jpg",
+        "caption": "Bano Episode 61",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-14T17:00:39Z"
+  },
+  "3kak2z": {
+    "id": "3kak2z",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 10 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 10 aired on 2026-12-14 — watch the full episode on HUM TV.",
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/aHkD7-xIweo/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 10",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-14T17:00:33Z"
+  },
+  "1eexaxv": {
+    "id": "1eexaxv",
+    "type": "news",
+    "headline": "Valve Announces Expanded Edition of Half-Life 2: Raising the Book Featuring Unfinished Episode 3 Content",
+    "dek": "Valve and Dark Horse are bringing back the long out-of-print Half-Life 2: Raising the Bar book with a new edition containing fresh insights from Gabe Newell and looks at the canceled third episode.",
+    "entities": {
+      "people": [
+        "Gabe Newell",
+        "Gordon Freeman"
+      ],
+      "titles": [
+        "Half-Life 2",
+        "Half-Life 2: Raising the Bar",
+        "Half-Life 2: Episode One",
+        "Half-Life 2: Episode Two"
+      ]
+    },
+    "keywords": [
+      "Half-Life 2 Raising the Bar",
+      "Gabe Newell",
+      "Half-Life 2 Episode 3",
+      "Dark Horse Valve book"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/Y6M5z74vQCZzUAVsR3nTqe-1920-80.webp",
+        "caption": "Valve Announces Expanded Edition of Half-Life 2: Raising the Book Featuring Unfinished Episode 3 Content",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 16:48:51 +0000"
+  },
   "1w4p7b8": {
     "id": "1w4p7b8",
     "type": "news",
@@ -146,6 +218,64 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 16:28:13 GMT"
+  },
+  "1nkv23a": {
+    "id": "1nkv23a",
+    "type": "news",
+    "headline": "Dune 3 and Avengers Doomsday Break AMC Pre-Sale Records",
+    "dek": "Two massive blockbusters achieve a historic global pre-sale milestone at AMC Theatres ahead of their joint Friday opening.",
+    "entities": {
+      "people": [
+        "Adam Aron",
+        "Denis Villeneuve",
+        "Florence Pugh",
+        "Zendaya",
+        "Timothée Chalamet",
+        "Anya Taylor-Joy",
+        "Jason Momoa",
+        "Robert Pattinson",
+        "Javier Bardem",
+        "Rebecca Ferguson",
+        "Robert Downey Jr.",
+        "Chris Hemsworth",
+        "Chris Evans",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Simu Liu",
+        "Tom Hiddleston",
+        "Sebastian Stan",
+        "Letitia Wright",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Patrick Stewart",
+        "Ian McKellen",
+        "Channing Tatum",
+        "Kelsey Grammer",
+        "James Marsden",
+        "Alan Cumming",
+        "Rebecca Romijn",
+        "Hailee Steinfeld"
+      ],
+      "titles": [
+        "Dune: Part 3",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Dune 3",
+      "Avengers Doomsday",
+      "AMC ticket sales",
+      "Denis Villeneuve",
+      "Florence Pugh"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/box.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Dune 3 and Avengers Doomsday Break AMC Pre-Sale Records",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 11:23:20 -0500"
   },
   "ct1tp1": {
     "id": "ct1tp1",
@@ -243,6 +373,77 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 14 Dec 2026 18:07:37 +0200"
   },
+  "1b9l0kz": {
+    "id": "1b9l0kz",
+    "type": "news",
+    "headline": "Jyotika Praises Director Jithu Madhavan for Breaking Tamil Cinema Norms in Suriya-Starrer Scene",
+    "dek": "Producer Jyotika opens up about how their recent hit film Scene steered clear of traditional commercial tropes like forced songs and heavy action, delivering a fresh narrative approach.",
+    "entities": {
+      "people": [
+        "Jyotika",
+        "Jithu Madhavan",
+        "Suriya",
+        "Nazriya Nazim",
+        "Naslen",
+        "Anandaraj",
+        "Lal",
+        "Rajpriyan",
+        "Suresh Mathiyalagan",
+        "Gajaraj",
+        "Santanu Das",
+        "Maya"
+      ],
+      "titles": [
+        "Scene",
+        "Aparajito",
+        "Ponyo",
+        "The Double Life of Veronique",
+        "The Corrections",
+        "The God of Small Things",
+        "A Room of One's Own"
+      ]
+    },
+    "keywords": [
+      "Scene film",
+      "Jyotika Jithu Madhavan Scene",
+      "Suriya Scene movie",
+      "Scene box office collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/suriya_1797263576479_lAH6_1797263576708_wMcw_e81e0752-ccb3-4eac-a465-a00c8ae66882_INA4.jpg",
+        "caption": "Jyotika Praises Director Jithu Madhavan for Breaking Tamil Cinema Norms in Suriya-Starrer Scene",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 21:36:39 +0530"
+  },
+  "grcdbn": {
+    "id": "grcdbn",
+    "type": "news",
+    "headline": "Hurmat Episode 21 — Watch Online on HUM TV",
+    "dek": "Hurmat episode 21 aired on 2026-12-14 — watch the full episode on HUM TV.",
+    "entities": {
+      "titles": [
+        "Hurmat"
+      ],
+      "people": [
+        "Dananeer Mobeen",
+        "Shahveer Jaffery",
+        "Ali Tahir",
+        "Javed Sheikh",
+        "Anoushay Abbasi"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/4jTbwTx9E2E/hqdefault.jpg",
+        "caption": "Hurmat Episode 21",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-14T16:00:23Z"
+  },
   "ozt3ef": {
     "id": "ozt3ef",
     "type": "news",
@@ -276,6 +477,42 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 15:57:13 +0000"
+  },
+  "kxckkl": {
+    "id": "kxckkl",
+    "type": "news",
+    "headline": "Shah Rukh Khan's 'King' Trailer Rescheduled to December 15 Following Meta Outage",
+    "dek": "The promotional launch for Shah Rukh Khan's upcoming action thriller King has been postponed from its original December 14 schedule to December 15 at 12:15 pm due to technical disruptions across Meta platforms.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Rani Mukerji",
+        "Anil Kapoor",
+        "Jaideep Ahlawat",
+        "Arshad Warsi"
+      ],
+      "titles": [
+        "King"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan King trailer",
+      "Siddharth Anand King movie",
+      "King trailer December 15",
+      "Suhana Khan King cast"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136733992,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Shah Rukh Khan's 'King' Trailer Rescheduled to December 15 Following Meta Outage",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T21:23:25+05:30"
   },
   "zucllf": {
     "id": "zucllf",
@@ -4751,86 +4988,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 13 Dec 2026 11:29:59 +0000"
   },
-  "1cwtcf4": {
-    "id": "1cwtcf4",
-    "type": "news",
-    "headline": "Karan Johar Defends Bollywood Over Silence on CJP Protests",
-    "dek": "Filmmaker Karan Johar has spoken out against the constant scrutiny Bollywood faces, arguing that the film industry serves as an easy target while powerful industrialists and other figures avoid similar questioning.",
-    "entities": {
-      "people": [
-        "Karan Johar",
-        "Dharmendra Pradhan",
-        "Shabana Azmi",
-        "Prakash Raj",
-        "Naseeruddin Shah",
-        "Ratna Pathak Shah",
-        "Sonu Sood",
-        "Dia Mirza",
-        "Swara Bhasker",
-        "Sonakshi Sinha",
-        "Imran Khan",
-        "Huma Qureshi",
-        "Alia Bhatt",
-        "Salman Khan",
-        "Narendra Modi",
-        "Vibha Maru"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Karan Johar Operation Sindoor",
-      "CJP protests Bollywood",
-      "Karan Johar BBC News",
-      "NEET protests Bollywood silence"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/Karan_1797159208922_FMrA_1797159209044_ngaV_3255db08-943f-4955-8ccd-a25a9db5d56a_xMu9.jpeg",
-        "caption": "Karan Johar Defends Bollywood Over Silence on CJP Protests",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 16:59:04 +0530"
-  },
-  "5o6zpp": {
-    "id": "5o6zpp",
-    "type": "news",
-    "headline": "How Directors Javier Calvo and Javier Ambrossi Expanded Four Pages into the Netflix Epic La Bola Negra",
-    "dek": "The filmmaking duo known as Los Javis discuss the creative process, massive assembly cuts, and honoring Federico García Lorca in their award-winning historical drama.",
-    "entities": {
-      "people": [
-        "Javier Calvo",
-        "Javier Ambrossi",
-        "Federico García Lorca",
-        "Milo Quifes",
-        "Carlos González",
-        "Guitarricadelafuente",
-        "Miguel Bernardeau",
-        "Glenn Close",
-        "Penélope Cruz",
-        "Alberto Gutiérrez",
-        "Alberto Cortés",
-        "Steve Weintraub"
-      ],
-      "titles": [
-        "La Bola Negra"
-      ]
-    },
-    "keywords": [
-      "La Bola Negra",
-      "Javier Calvo Javier Ambrossi",
-      "Federico García Lorca play adaptation",
-      "La Bola Negra Netflix release"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/guitarricadelafuente-standing-on-statue-in-la-bola-negra.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "How Directors Javier Calvo and Javier Ambrossi Expanded Four Pages into the Netflix Epic La Bola Negra",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 11:10:12 GMT"
-  },
   "1e9e087": {
     "id": "1e9e087",
     "type": "news",
@@ -4871,155 +5028,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 11:00:18 GMT"
-  },
-  "x8rpqy": {
-    "id": "x8rpqy",
-    "type": "news",
-    "headline": "Sacred Jewel Episode 4 Release Schedule and OTT Streaming Details for Indian Audiences",
-    "dek": "Everything you need to know about watching the latest episode of the historical Korean drama starring Ahn Bo-hyun and Lee Sung-min on Prime Video.",
-    "entities": {
-      "people": [
-        "Ahn Bo-hyun",
-        "Lee Sung-min",
-        "Claudia Kim",
-        "Ha Yoon-kyung",
-        "Yoon Kyun-sang",
-        "Jung Jin-young",
-        "Bae Jung-nam",
-        "Hyun Bong-sik",
-        "Kim Do-hyun",
-        "Son Woo-hyun",
-        "Ahn Do-gyu",
-        "Baek Gyeol",
-        "Choi Gu",
-        "Geol Seung",
-        "Wang Hui"
-      ],
-      "titles": [
-        "Sacred Jewel",
-        "Avengers: Age of Ultron"
-      ]
-    },
-    "keywords": [
-      "Sacred Jewel Episode 4",
-      "Sacred Jewel kdrama prime video",
-      "Ahn Bo-hyun Sacred Jewel",
-      "Sacred Jewel release time India"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/sacredjewelep4timed-50311797159041.jpg",
-        "caption": "Sacred Jewel Episode 4 Release Schedule and OTT Streaming Details for Indian Audiences",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 16:23:24 +0530"
-  },
-  "16qn4yv": {
-    "id": "16qn4yv",
-    "type": "news",
-    "headline": "A24 Debuts Creepy Teaser Trailer for Kyle Edward Ball's New Horror The Land of Nod",
-    "dek": "The director of Skinamarink returns with a new chilling horror feature set in a remote Arctic town experiencing shared nightmares, slated for a Sundance premiere.",
-    "entities": {
-      "people": [
-        "Kyle Edward Ball",
-        "Clare Coulter",
-        "Huxley Fisher",
-        "Pamela Matthews",
-        "Duane Howard",
-        "Edward Simon",
-        "Phillip Forest Lewitski",
-        "Aviva Mongillo"
-      ],
-      "titles": [
-        "The Land of Nod",
-        "Skinamarink"
-      ]
-    },
-    "keywords": [
-      "The Land of Nod",
-      "Kyle Edward Ball",
-      "Skinamarink director",
-      "A24 horror trailer"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/the-land-of-nod-1.jpg",
-        "caption": "A24 Debuts Creepy Teaser Trailer for Kyle Edward Ball's New Horror The Land of Nod",
-        "source": "Flickering Myth"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 10:43:04 +0000"
-  },
-  "vndw0n": {
-    "id": "vndw0n",
-    "type": "news",
-    "headline": "Robert De Niro Blasts Donald Trump During Saturday Night Live Hosting Stint",
-    "dek": "Hollywood icon Robert De Niro delivered a fiery critique of Donald Trump while hosting Saturday Night Live, setting a historic age milestone for the long-running comedy series.",
-    "entities": {
-      "people": [
-        "Robert De Niro",
-        "Donald Trump",
-        "Adam Driver",
-        "Ice Cube",
-        "James Austin Johnson",
-        "Mikey Day",
-        "Caitlin Clark",
-        "Jane Wickline",
-        "Kenan Thompson",
-        "Martin Scorsese",
-        "Robert Mueller",
-        "Barack Obama"
-      ],
-      "titles": [
-        "Saturday Night Live",
-        "Paper Tiger",
-        "Dirty Grandpa"
-      ]
-    },
-    "keywords": [
-      "Robert De Niro Saturday Night Live",
-      "Robert De Niro Donald Trump",
-      "Robert De Niro SNL host",
-      "Donald Trump Saturday Night Live"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/De_Niro_1797156823527_0WXv_1797156823666_fjy2_72e1e953-6dcc-42dd-8f13-b0dfe988fa9b_nTal.jpg",
-        "caption": "Robert De Niro Blasts Donald Trump During Saturday Night Live Hosting Stint",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 15:49:42 +0530"
-  },
-  "10kibs0": {
-    "id": "10kibs0",
-    "type": "news",
-    "headline": "Viral Misinformation Threatens Women's Health Amid Mounting NHS Service Cuts",
-    "dek": "Britain's leading sexual health authorities prepare to tackle dangerous social media myths as NHS waiting lists and funding gaps drive vulnerable women toward unverified online guidance.",
-    "entities": {
-      "people": [
-        "Dr Aziza Sesay",
-        "Simran Kaur Gill",
-        "Tyson Fury",
-        "Anthony Joshua",
-        "Dr Zara Haider",
-        "Rachel Morman",
-        "Clio Wood"
-      ],
-      "titles": [
-        "Tampax",
-        "Flo"
-      ]
-    },
-    "keywords": [
-      "Simran Kaur Gill womb cancer",
-      "Dr Aziza Sesay social media",
-      "NHS contraception cuts",
-      "viral health misinformation UK"
-    ],
-    "images": [],
-    "published": "2026-12-13T09:53:00Z"
   },
   "1e2myxp": {
     "id": "1e2myxp",
@@ -5172,38 +5180,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-12T15:00:19Z"
-  },
-  "n68yo6": {
-    "id": "n68yo6",
-    "type": "news",
-    "headline": "Superstar Rajinikanth Turns 76: Tamil Nadu Celebrates Thalaiva's Birthday With Grand Fan Gatherings",
-    "dek": "Iconic actor Rajinikanth celebrated his 76th birthday on Saturday, with fans organizing special film screenings across Tamil Nadu and political figures offering warm wishes.",
-    "entities": {
-      "people": [
-        "Rajinikanth",
-        "Ashwath Marimuthu",
-        "M K Stalin",
-        "Anbumani Ramadoss",
-        "K Annamalai"
-      ],
-      "titles": [
-        "Dharman"
-      ]
-    },
-    "keywords": [
-      "Rajinikanth birthday",
-      "Superstar Rajinikanth 76",
-      "Dharman Ashwath Marimuthu",
-      "Rajinikanth fans Chennai"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-12t150233-634-58661797067977.jpg",
-        "caption": "Superstar Rajinikanth Turns 76: Tamil Nadu Celebrates Thalaiva's Birthday With Grand Fan Gatherings",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Sat, 12 Dec 2026 15:03:21 +0530"
   },
   "4xm82p": {
     "id": "4xm82p",
@@ -5361,6 +5337,40 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-11T15:00:03Z"
   },
+  "1a9wcii": {
+    "id": "1a9wcii",
+    "type": "news",
+    "headline": "Kabhi Khushi Kabhie Gham Re-Release: Houseful Shows Spark Demand For More Screenings",
+    "dek": "Kabhi Khushi Kabhie Gham returns to cinemas for its 25th-anniversary celebrations, prompting high demand and houseful shows across India.",
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Shah Rukh Khan",
+        "Kajol",
+        "Amitabh Bachchan",
+        "Jaya Bachchan",
+        "Hrithik Roshan",
+        "Kareena Kapoor Khan"
+      ],
+      "titles": [
+        "Kabhi Khushi Kabhie Gham"
+      ]
+    },
+    "keywords": [
+      "Kabhi Khushi Kabhie Gham",
+      "K3G re-release",
+      "Karan Johar",
+      "Shah Rukh Khan Kajol"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2017/08/Never-miss-an-update-new-02.png",
+        "caption": "Kabhi Khushi Kabhie Gham Re-Release: Houseful Shows Spark Demand For More Screenings",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 14:40:00 +0000"
+  },
   "5ffao4": {
     "id": "5ffao4",
     "type": "news",
@@ -5459,87 +5469,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-10T15:00:39Z"
-  },
-  "1xpqdux": {
-    "id": "1xpqdux",
-    "type": "news",
-    "headline": "Robert Pattinson Responds to Viral Memes About His Massive Hollywood Takeover",
-    "dek": "The actor laughed off internet jokes claiming he is securing every major role in town after a massive run of blockbuster castings in 2026.",
-    "entities": {
-      "people": [
-        "Robert Pattinson",
-        "Daniel Craig",
-        "Christopher Nolan",
-        "Denis Villeneuve",
-        "Matt Reeves",
-        "Ian Fleming",
-        "Callum Turner",
-        "Jack Lowden",
-        "Josh O’Connor",
-        "Nicholas Hoult",
-        "Fernando Meirelles",
-        "Khushi Mundhwa"
-      ],
-      "titles": [
-        "The Drama",
-        "Primetime",
-        "The Odyssey",
-        "Dune: Part Three",
-        "Harry Potter",
-        "Twilight",
-        "The Batman",
-        "The Take",
-        "The Batman: Part II"
-      ]
-    },
-    "keywords": [
-      "Robert Pattinson",
-      "James Bond",
-      "Dune Part Three",
-      "The Take"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/what-am-i-supposed-to-do-say-no-robert-pattinson-reacts-to-memes-about-his1796888976.jpg",
-        "caption": "Robert Pattinson Responds to Viral Memes About His Massive Hollywood Takeover",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-10T14:56:52+05:30"
-  },
-  "3r5czg": {
-    "id": "3r5czg",
-    "type": "news",
-    "headline": "Andhra Pradesh High Court Disposes Of PIL After Netflix Refuses India Release for Jo Bachay Hain Sang Samait Lo",
-    "dek": "The Andhra Pradesh High Court has closed a public interest litigation regarding the Pakistani series starring Fawad Khan and Mahira Khan after the Centre confirmed Netflix will not release the show in India.",
-    "entities": {
-      "people": [
-        "Fawad Khan",
-        "Mahira Khan",
-        "Lisa Gill",
-        "Challa Gunaranjan",
-        "T Niranjan",
-        "K Kranthi Kumar",
-        "Mudit Bhatnagar"
-      ],
-      "titles": [
-        "Jo Bachay Hain Sang Samait Lo"
-      ]
-    },
-    "keywords": [
-      "Jo Bachay Hain Sang Samait Lo",
-      "Andhra Pradesh High Court",
-      "Netflix India release",
-      "Fawad Khan Mahira Khan"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156643854,thumbsize-100136,width-1280,height-720,resizemode-75/156643854.jpg",
-        "caption": "Andhra Pradesh High Court Disposes Of PIL After Netflix Refuses India Release for Jo Bachay Hain Sang Samait Lo",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-10T02:51:34Z"
   },
   "1o5k4ca": {
     "id": "1o5k4ca",
@@ -5970,75 +5899,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-05T17:00:09Z"
-  },
-  "ntbbl8": {
-    "id": "ntbbl8",
-    "type": "news",
-    "headline": "Bano Episode 52 — Watch Online on Geo TV",
-    "dek": "Bano episode 52 aired on 2026-12-05 — watch the full episode on Geo TV.",
-    "entities": {
-      "titles": [
-        "Bano"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/aOsaa9D6vJk/hqdefault.jpg",
-        "caption": "Bano Episode 52",
-        "source": "Geo TV"
-      }
-    ],
-    "published": "2026-12-05T17:00:00Z"
-  },
-  "w4bisc": {
-    "id": "w4bisc",
-    "type": "news",
-    "headline": "Dar-E-Nijaat Episode 37 — Watch Online on ARY Digital",
-    "dek": "Dar-E-Nijaat episode 37 aired on 2026-12-05 — watch the full episode on ARY Digital.",
-    "entities": {
-      "titles": [
-        "Dar-E-Nijaat"
-      ],
-      "people": [
-        "Sheheryar Munawar Siddiqui",
-        "Dur-e-Fishan Saleem",
-        "Nameer Nawaz Khan",
-        "Faran Tahir",
-        "Romaisa Khan"
-      ]
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/Y82gcUmuyMM/hqdefault.jpg",
-        "caption": "Dar-E-Nijaat Episode 37",
-        "source": "ARY Digital"
-      }
-    ],
-    "published": "2026-12-05T16:00:30Z"
-  },
-  "yt82m1": {
-    "id": "yt82m1",
-    "type": "news",
-    "headline": "Nashtar Episode 40 — Watch Online on Geo TV",
-    "dek": "Nashtar episode 40 aired on 2026-12-05 — watch the full episode on Geo TV.",
-    "entities": {
-      "titles": [
-        "Nashtar"
-      ],
-      "people": [
-        "Danish Taimoor",
-        "Anmol Baloch",
-        "Naeema Butt"
-      ]
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/Gnln40i2kZE/hqdefault.jpg",
-        "caption": "Nashtar Episode 40",
-        "source": "Geo TV"
-      }
-    ],
-    "published": "2026-12-05T16:00:30Z"
   }
 };
