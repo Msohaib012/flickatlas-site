@@ -425712,5 +425712,430 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 13 Dec 2026 23:30:16 GMT"
+  },
+  "sesu6u": {
+    "id": "sesu6u",
+    "type": "news",
+    "headline": "King Trailer First Review Sparks Massive Buzz Ahead Of Release",
+    "dek": "The theatrical trailer for Shah Rukh Khan and Deepika Padukone's upcoming action thriller King has generated immense excitement following early reviews and viral social media reactions.",
+    "body": [
+      {
+        "h": "The Highly Anticipated Collaboration",
+        "p": [
+          "Shah Rukh Khan and Deepika Padukone are uniting for their sixth major collaboration following past blockbusters like Om Shanti Om, Chennai Express, Happy New Year, Pathaan, and Jawan. Fans have eagerly awaited another joint appearance from the iconic pairing.",
+          "Their upcoming movie King is widely considered one of the most anticipated cinematic releases scheduled for 2026. The project brings together a massive star-studded cast and a prominent creative team."
+        ]
+      },
+      {
+        "h": "Direction and Production Details",
+        "p": [
+          "The upcoming action thriller is being helmed by director Siddharth Anand, who previously collaborated with Shah Rukh Khan on the massive hit Pathaan. This marks their second joint venture together.",
+          "Production duties for the film are being handled by Gauri Khan. The scale and artistic direction of the project have positioned it as a major theatrical event for the upcoming holiday season."
+        ]
+      },
+      {
+        "h": "A Star-Studded Ensemble Cast",
+        "p": [
+          "Alongside the lead actors, King features an extensive lineup of notable performers including Suhana Khan, Abhishek Bachchan, Anil Kapoor, and Rani Mukerji. Their involvement has further elevated industry anticipation.",
+          "The ensemble is rounded out by Jaideep Ahlawat, Jackie Shroff, Arshad Warsi, Raghav Juyal, and Abhay Verma. Notably, the film features the theatrical acting debut of Shah Rukh Khan's daughter, Suhana Khan."
+        ]
+      },
+      {
+        "h": "Early Trailer Reactions And Reviews",
+        "p": [
+          "Ahead of the official public launch, early promotional responses have begun circulating online. Self-proclaimed critic Umair Sandhu shared a glowing assessment on social media, describing the theatrical preview as mindblowing and fantastic.",
+          "Additional social media chatter highlighted a viral post claiming that the final thirty seconds of the preview contain an unexpected and stunning sequence designed to leave audiences completely speechless."
+        ]
+      },
+      {
+        "h": "Shah Rukh Khan On Playing The Hero",
+        "p": [
+          "Discussing his personal connection to the project, Shah Rukh Khan shared his motivations for taking on the role. He noted that early in his career, he felt he did not fit conventional standards of good looks.",
+          "The legendary actor explained that receiving offers to play the lead hero instilled a deep personal appreciation for the archetype, stating that he always wants to portray a hero just like a traditional hero."
+        ]
+      },
+      {
+        "h": "Global Release Schedule",
+        "p": [
+          "Following strong public responses to previously released songs and promotional posters, the makers prepared to roll out the main theatrical trailer. The promotional campaign has been running at a fever pitch.",
+          "The feature film is officially scheduled to hit movie theaters worldwide on December 24, 2026, setting up a major box office run for the end of the year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The upcoming action thriller King, starring Shah Rukh Khan and Deepika Padukone, has generated massive excitement online following early reviews of its theatrical trailer. Directed by Siddharth Anand and scheduled for a worldwide release on December 24, 2026, the film features a star-studded ensemble cast including Suhana Khan in her theatrical debut."
+        ]
+      }
+    ],
+    "facts": [
+      "King is scheduled to release on December 24, 2026.",
+      "The film is directed by Siddharth Anand.",
+      "Gauri Khan is co-producing the movie.",
+      "Shah Rukh Khan and Deepika Padukone have previously worked on Om Shanti Om, Chennai Express, Happy New Year, Pathaan, and Jawan.",
+      "The cast includes Suhana Khan, Abhishek Bachchan, Anil Kapoor, Rani Mukerji, Jaideep Ahlawat, Jackie Shroff, Arshad Warsi, Raghav Juyal, and Abhay Verma.",
+      "Umair Sandhu shared an early review of the trailer on Twitter."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Deepika Padukone",
+        "Siddharth Anand",
+        "Gauri Khan",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jaideep Ahlawat",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Raghav Juyal",
+        "Abhay Verma",
+        "Umair Sandhu"
+      ],
+      "titles": [
+        "King",
+        "Om Shanti Om",
+        "Chennai Express",
+        "Happy New Year",
+        "Pathaan",
+        "Jawan"
+      ]
+    },
+    "keywords": [
+      "King trailer",
+      "Shah Rukh Khan King",
+      "Deepika Padukone King movie",
+      "Siddharth Anand King"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/kingtrailerreviewfeature-46351797203043.jpg",
+        "caption": "King Trailer First Review Sparks Massive Buzz Ahead Of Release",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 06:45:24 +0530"
+  },
+  "1ekakdw": {
+    "id": "1ekakdw",
+    "type": "news",
+    "headline": "Shraddha Kapoor's Eetha Nears Rs 100 Crore Following Strong Second Weekend",
+    "dek": "Laxman Utekar's directorial venture Eetha continues its impressive theatrical run, maintaining steady momentum and closing in on the major box office milestone.",
+    "body": [
+      {
+        "h": "Theatrical Debut and Opening Response",
+        "p": [
+          "The cinematic release of Eetha arrived in theatres on December 4, drawing a reasonably strong initial reception from audiences across regions. Powered largely by positive word of mouth from early viewers, the movie managed to build an audience organically during its opening days and retained its strong footing as it entered the second week.",
+          "Even when facing a direct box office clash against Salman Khan's action drama Maatrubhumi: May War Rest In Peace, which premiered on the exact same date, the Shraddha Kapoor vehicle managed to sustain competitive numbers and eventually outpace its rival in overall trajectory."
+        ]
+      },
+      {
+        "h": "Day 10 Box Office Breakdown",
+        "p": [
+          "According to tracking data from Sacnilk, Eetha pulled in a net collection of Rs 13.50 crore on its tenth day from 8,246 total screenings. This single-day performance pushed the film's cumulative India net total to Rs 86.00 crore, while the corresponding India gross reached Rs 102.39 crore.",
+          "International markets also contributed to the tally, adding Rs 1.50 crore on day 10 alone and bringing the international gross to an estimated Rs 12.00 crore. Combined with domestic figures, the global gross stands at a substantial Rs 114.39 crore, demonstrating healthy international appeal."
+        ]
+      },
+      {
+        "h": "Show Performance and Growth Metrics",
+        "p": [
+          "The film recorded an average collection of Rs 16,372 per individual show on its tenth day in cinemas, highlighting consistent audience demand. Notably, the day 10 earnings marked a 12.5 per cent increase compared to the Rs 12.00 crore collected on day 9.",
+          "This notable weekend jump proves that audience interest has not waned, keeping the title firmly on track to cross the coveted Rs 100 crore domestic net benchmark very soon."
+        ]
+      },
+      {
+        "h": "First Week Trajectory",
+        "p": [
+          "On opening day, the film collected Rs 6 crore, trailing slightly behind Maatrubhumi's Rs 6.75 crore start. Momentum picked up significantly over the first weekend, with collections climbing to Rs 9.75 crore on the first Saturday and reaching Rs 13 crore by Sunday.",
+          "The feature maintained good stability through the subsequent weekdays, successfully wrapping up its initial seven-day run with a cumulative total of Rs 53.75 crore before transitioning into its second week."
+        ]
+      },
+      {
+        "h": "Surging Second Weekend Numbers",
+        "p": [
+          "In a testament to its strong legs, Eetha performed better during its second weekend than during its opening weekend. The movie generated Rs 12 crore on its second Saturday, followed by an even stronger Rs 13.08 crore on Sunday.",
+          "This robust weekend growth pattern reflects sustained word-of-mouth backing and confirms that repeat viewings are helping drive ticket sales deep into the second week of release."
+        ]
+      },
+      {
+        "h": "Industry Praise and Support",
+        "p": [
+          "As the film's commercial success continues to make waves, fellow actors have stepped forward to praise the lead star. Actor Aneet Padda took to social media to share a still from one of the movie's dance sequences alongside an appreciative note dedicated to Shraddha Kapoor.",
+          "The public exchange saw Shraddha respond warmly to the gesture, expressing appreciation and suggesting that the two performers collaborate on a future cinematic project together."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Creative Background",
+        "p": [
+          "Directed by Laxman Utekar, Eetha features Shraddha Kapoor portraying Vithabai Narayangaonkar, a renowned figure associated with the traditional Maharashtrian folk art forms of Tamasha and Lavani. The narrative itself adapts historical events and details recorded in the Marathi literary work Tamasha: Vithabaichya Ayushyacha.",
+          "The supporting cast includes Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan, and Anant Joshi. The project was produced by Dinesh Vijan, Laxman Utekar, and Karishma Sharma, with musical compositions by Ajay-Atul and choreography by Vaibhavi Merchant."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's biographical drama Eetha is rapidly approaching the Rs 100 crore domestic net milestone following a powerful second weekend at the box office. Despite opening alongside a major competitor, the film has sustained strong collections, backed by positive word of mouth and solid performances across domestic and international markets."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha released in theatres on December 4, 2026.",
+      "On day 10, Eetha earned a net of Rs 13.50 crore from 8,246 shows.",
+      "The film's India gross stands at Rs 102.39 crore and India net is Rs 86.00 crore.",
+      "International gross reached Rs 12.00 crore with a worldwide gross of Rs 114.39 crore.",
+      "Opening day collection for Eetha was Rs 6 crore.",
+      "First week total collection reached Rs 53.75 crore.",
+      "Second Saturday collection was Rs 12 crore and second Sunday was Rs 13.08 crore."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Aneet Padda",
+        "Laxman Utekar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi",
+        "Dinesh Vijan",
+        "Karishma Sharma",
+        "Vaibhavi Merchant"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi: May War Rest In Peace"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha film",
+      "Eetha day 10 collection",
+      "Laxman Utekar Eetha movie"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136713295,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Shraddha Kapoor's Eetha Nears Rs 100 Crore Following Strong Second Weekend",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T07:12:01+05:30"
+  },
+  "hmvlqd": {
+    "id": "hmvlqd",
+    "type": "news",
+    "headline": "2026 Boston Society of Film Critics Awards: 'Teenage Sex and Death at Camp Miasma' Secures Three Major Wins",
+    "dek": "The Boston Society of Film Critics has announced its 2026 winners, with 'Teenage Sex and Death at Camp Miasma' picking up three awards including Best Director and Best Actress.",
+    "body": [
+      {
+        "h": "Introduction to the 2026 BSFC Winners",
+        "p": [
+          "The Boston Society of Film Critics has officially revealed its selections for the top cinematic achievements of the year. Announcing the results of their 2026 voting session, the organization highlighted a diverse array of standout projects, performances, and behind-the-scenes talents that defined the cinematic landscape."
+        ]
+      },
+      {
+        "h": "'Teenage Sex and Death at Camp Miasma' Dominates",
+        "p": [
+          "Among the prominent titles of the season, Teenage Sex and Death at Camp Miasma emerged as a major force by capturing three distinct prizes. The film impressed voters with its unique storytelling and artistic direction, establishing a firm presence in the regional critics group's final tally."
+        ]
+      },
+      {
+        "h": "Jane Schoenbrun and Hannah Einbinder Lead the Winners",
+        "p": [
+          "The creative forces behind Teenage Sex and Death at Camp Miasma received high praise from the Boston critics. Jane Schoenbrun earned the trophy for Best Director alongside the award for Best Original Screenplay, while Hannah Einbinder was recognized with the Best Actress honor for her stellar lead performance."
+        ]
+      },
+      {
+        "h": "Top Honors for 'You Can See Everything'",
+        "p": [
+          "While Teenage Sex and Death at Camp Miasma celebrated multiple victories, You Can See Everything captured the organization's highest accolade by taking home the Best Film prize. The project also triumphed in the categories of Documentary Feature and Editing, rounding out a profoundly successful showing."
+        ]
+      },
+      {
+        "h": "Acting and Ensemble Victories",
+        "p": [
+          "In the individual acting categories, Andrew Scott claimed the Best Actor win for his work in Elsinore. Supporting accolades went to Sam Rockwell for Wild Horse Nine and Samantha Morton for The Odyssey, whereas the cast of Primetime was celebrated with the Best Ensemble award."
+        ]
+      },
+      {
+        "h": "Technical and Special Category Triumphs",
+        "p": [
+          "Various other films earned acclaim across specialized technical and genre fields. All of a Sudden took Best Adapted Screenplay, Behemoth! won Best Score for the Behemoth! Collective, Łukasz Żal secured Best Cinematography for Fatherland, Wildwood was named Best Animated Film, Possible Love won Best Non-English Language Film, Sophy Romvari took Best New Filmmaker for Blue Heron, and Argos the Portuguese podengo won Best in Show for The Odyssey."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Boston Society of Film Critics announced its 2026 winners on December 13, 2026, honoring films like Teenage Sex and Death at Camp Miasma and You Can See Everything. Various actors, directors, and technical achievements were recognized across a comprehensive list of categories."
+        ]
+      }
+    ],
+    "facts": [
+      "The Boston Society of Film Critics announced their 2026 winners on December 13, 2026.",
+      "Teenage Sex and Death at Camp Miasma won three awards.",
+      "Jane Schoenbrun won Best Director and Best Original Screenplay for Teenage Sex and Death at Camp Miasma.",
+      "Hannah Einbinder won Best Actress for Teenage Sex and Death at Camp Miasma.",
+      "You Can See Everything won Best Film, Best Documentary Feature, and Best Editing.",
+      "Andrew Scott won Best Actor for Elsinore.",
+      "Sam Rockwell won Best Supporting Actor for Wild Horse Nine.",
+      "Samantha Morton won Best Supporting Actress for The Odyssey.",
+      "The cast of Primetime won Best Ensemble.",
+      "All of a Sudden won Best Adapted Screenplay.",
+      "Behemoth! won Best Score for the Behemoth! Collective.",
+      "Łukasz Żal won Best Cinematography for Fatherland.",
+      "Adam Locke-Norton won Best Editing for You Can See Everything.",
+      "Wildwood won Best Animated Film.",
+      "Possible Love won Best Non-English Language Film.",
+      "Sophy Romvari won Best New Filmmaker for Blue Heron.",
+      "Argos played by Sawyer the Portuguese podengo won Best in Show for The Odyssey."
+    ],
+    "entities": {
+      "people": [
+        "Jane Schoenbrun",
+        "Hannah Einbinder",
+        "Andrew Scott",
+        "Sam Rockwell",
+        "Samantha Morton",
+        "Łukasz Żal",
+        "Adam Locke-Norton",
+        "Sophy Romvari",
+        "Argos",
+        "Sawyer",
+        "Erik Anderson"
+      ],
+      "titles": [
+        "Teenage Sex and Death at Camp Miasma",
+        "You Can See Everything",
+        "Elsinore",
+        "Wild Horse Nine",
+        "The Odyssey",
+        "Primetime",
+        "All of a Sudden",
+        "Behemoth!",
+        "Fatherland",
+        "Wildwood",
+        "Possible Love",
+        "Blue Heron"
+      ]
+    },
+    "keywords": [
+      "Teenage Sex and Death at Camp Miasma",
+      "Boston Society of Film Critics Awards",
+      "You Can See Everything film",
+      "Jane Schoenbrun",
+      "Hannah Einbinder"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/teenage-sex-and-death.jpg?fit=2000%2C1333&#038;ssl=1",
+        "caption": "2026 Boston Society of Film Critics Awards: 'Teenage Sex and Death at Camp Miasma' Secures Three Major Wins",
+        "source": "AwardsWatch"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 01:49:32 +0000"
+  },
+  "yjm6cd": {
+    "id": "yjm6cd",
+    "type": "news",
+    "headline": "'Vrushakarma' vs 'Aakasamlo Oka Tara' Box Office: Dulquer Salmaan's Starrer Leads Worldwide",
+    "dek": "A detailed comparison of the box office performances between Naga Chaitanya's 'Vrushakarma' on day 10 and Dulquer Salmaan's 'Aakasamlo Oka Tara' on day 24.",
+    "body": [
+      {
+        "h": "Box Office Battle Between Two Major Telugu Releases",
+        "p": [
+          "The box office race between Naga Chaitanya's 'Vrushakarma' and Dulquer Salmaan's 'Aakasamlo Oka Tara' continued through Sunday, December 13. Both Telugu language films find themselves at very different stages in their theatrical runs, yet they remain major focal points for moviegoers.",
+          "While Naga Chaitanya's starrer is wrapping up its second week in cinemas, Dulquer Salmaan's movie is comfortably navigating its fourth week on the big screen. The gap in worldwide earnings between the two titles has steadily widened over time, with Salmaan's feature maintaining a strong lead."
+        ]
+      },
+      {
+        "h": "'Vrushakarma' Day 10 Earnings and Domestic Performance",
+        "p": [
+          "On its tenth day of release, 'Vrushakarma' brought in Rs 2.70 crore in India net earnings across 1,541 shows. This brought its cumulative domestic net collections to Rs 47.20 crore, while the total domestic gross reached Rs 54.80 crore according to tracking reports.",
+          "The film experienced a minor 1.8% decline on Sunday compared to the previous day's collection of Rs 2.75 crore. Over its ten-day theatrical run, the feature has accumulated a total of 22,743 shows across various locations."
+        ]
+      },
+      {
+        "h": "Overseas Contributions and Second Week Numbers for 'Vrushakarma'",
+        "p": [
+          "In addition to its domestic numbers, 'Vrushakarma' added Rs 35 lakh from international markets on Sunday. This brought its total overseas gross to Rs 13 crore, elevating its overall worldwide earnings to Rs 67.80 crore.",
+          "During its second week so far, the Naga Chaitanya vehicle has added Rs 7.15 crore to its domestic net total. This followed a much higher opening week that had contributed Rs 40.05 crore to the domestic ledger."
+        ]
+      },
+      {
+        "h": "Language Distribution and Occupancy Rates",
+        "p": [
+          "The Telugu version of 'Vrushakarma' has overwhelmingly driven its domestic success, generating Rs 46.97 crore and capturing 99.5% of the total India net collection. Meanwhile, the Tamil version contributed a modest Rs 23 lakh, accounting for the remaining 0.5% with no recorded figures from the Malayalam version.",
+          "On Sunday, the Telugu 2D version recorded an overall occupancy rate of 28.88%. Morning shows saw 18.92% occupancy, afternoon screenings reached 32.31%, evening shows peaked at 34.23%, and night screenings closed with 26.08%."
+        ]
+      },
+      {
+        "h": "Cast and Premise of 'Vrushakarma'",
+        "p": [
+          "The narrative of 'Vrushakarma' centers on an archaeologist, a treasure hunter, and a history student. Their journey begins when they stumble upon ancient cave carvings estimated to be 5,000 years old, prompting them to decipher mysterious inscriptions linked to royal lineage and an approaching apocalypse.",
+          "The movie features Naga Chaitanya Akkineni in the lead role alongside Meenakshi Chaudhary, Sparsh Shrivastava, Jayaram, Zarina Wahab, and Satya Akkala."
+        ]
+      },
+      {
+        "h": "'Aakasamlo Oka Tara' Reaches Day 24",
+        "p": [
+          "Dulquer Salmaan's 'Aakasamlo Oka Tara' collected Rs 36 lakh in India net earnings on its 24th day across 357 shows. This pushed its domestic net total to Rs 52.18 crore and its domestic gross to Rs 60.48 crore.",
+          "International territories have further bolstered the film's standing by contributing Rs 20.70 crore, bringing the worldwide gross to a leading Rs 81.18 crore. Sunday's earnings remained steady, matching the Rs 36 lakh recorded on Saturday without any growth or drop."
+        ]
+      },
+      {
+        "h": "Weekly Breakdown and Language Share for Dulquer Salmaan's Film",
+        "p": [
+          "Looking back at its weekly trajectory, 'Aakasamlo Oka Tara' opened with Rs 25.05 crore in its first week, followed by Rs 19.73 crore in the second week. Its third-week domestic net collections added Rs 6.47 crore, while the ongoing fourth week has brought in an additional Rs 93 lakh.",
+          "Geographically and linguistically, the Telugu version forms the largest share of domestic earnings at Rs 35.87 crore or 68.7%, followed by Malayalam at Rs 9.98 crore or 19.1%, and Tamil at Rs 6.33 crore or 12.1%. Overall, India contributes 74.2% of the worldwide gross, while overseas markets account for 25.8%."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Naga Chaitanya's 'Vrushakarma' and Dulquer Salmaan's 'Aakasamlo Oka Tara' continue their respective theatrical runs as of December 13. While 'Vrushakarma' stands at a worldwide total of Rs 67.80 crore on its tenth day, 'Aakasamlo Oka Tara' holds a stronger overall position on its 24th day with Rs 81.18 crore globally."
+        ]
+      }
+    ],
+    "facts": [
+      "Naga Chaitanya's 'Vrushakarma' earned Rs 67.80 Cr worldwide.",
+      "Dulquer Salmaan's 'Aakasamlo Oka Tara' leads with Rs 81.18 Cr worldwide.",
+      "'Vrushakarma' collected Rs 2.70 cr in India on its tenth day across 1,541 shows.",
+      "'Vrushakarma' domestic net earnings reached Rs 47.20 cr.",
+      "'Vrushakarma' overseas gross stands at Rs 13 cr.",
+      "'Aakasamlo Oka Tara' collected Rs 36 lakh in India net earnings on its 24th day.",
+      "'Aakasamlo Oka Tara' domestic net total reached Rs 52.18 cr."
+    ],
+    "entities": {
+      "people": [
+        "Naga Chaitanya",
+        "Dulquer Salmaan",
+        "Meenakshi Chaudhary",
+        "Sparsh Shrivastava",
+        "Jayaram",
+        "Zarina Wahab",
+        "Satya Akkala",
+        "Naga Chaitanya Akkineni"
+      ],
+      "titles": [
+        "Vrushakarma",
+        "Aakasamlo Oka Tara"
+      ]
+    },
+    "keywords": [
+      "Vrushakarma box office",
+      "Aakasamlo Oka Tara collection",
+      "Naga Chaitanya Vrushakarma",
+      "Dulquer Salmaan Aakasamlo Oka Tara"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136712547,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "'Vrushakarma' vs 'Aakasamlo Oka Tara' Box Office: Dulquer Salmaan's Starrer Leads Worldwide",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T05:32:10+05:30"
   }
 };

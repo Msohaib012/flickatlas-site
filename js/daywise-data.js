@@ -5285,7 +5285,10 @@ window.FA_DAYWISE = {
     {
       "date": "2026-12-13",
       "day": "Day 38",
-      "collection": 459588
+      "collection": 459588,
+      "overseas": 158479,
+      "shows": 3000,
+      "occupancy": 25.9
     }
   ],
   "1607833": [
@@ -6137,7 +6140,10 @@ window.FA_DAYWISE = {
     {
       "date": "2026-12-13",
       "day": "Day 23",
-      "collection": 38035
+      "collection": 38035,
+      "overseas": 2187005,
+      "shows": 342,
+      "occupancy": 29.0
     }
   ],
   "891621": [
@@ -6426,7 +6432,10 @@ window.FA_DAYWISE = {
     {
       "date": "2026-12-13",
       "day": "Day 10",
-      "collection": 1373481
+      "collection": 1426307,
+      "overseas": 158479,
+      "shows": 8246,
+      "occupancy": 37.0
     }
   ],
   "1078446": [
@@ -6466,6 +6475,13 @@ window.FA_DAYWISE = {
       "collection": 179609,
       "shows": 1527,
       "occupancy": 23.1
+    },
+    {
+      "date": "2026-12-13",
+      "day": "Day 10",
+      "collection": 285261,
+      "shows": 1541,
+      "occupancy": 29.1
     }
   ],
   "969681": [
