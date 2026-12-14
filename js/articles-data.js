@@ -428563,5 +428563,401 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 07:51:52 +0000"
+  },
+  "3vs1ti": {
+    "id": "3vs1ti",
+    "type": "news",
+    "headline": "Dada Box Office Sells 3.7K Tickets In USA Ahead Of Christmas Eve Release",
+    "dek": "Nandamuri Balakrishna's upcoming film Dada has commenced its USA premiere pre-sales, grossing over $66K through ticket windows with ten days left until its theatrical arrival.",
+    "body": [
+      {
+        "h": "Big Screen Return For Nandamuri Balakrishna",
+        "p": [
+          "Following the disappointing theatrical run of Akhanda 2 last December, actor Nandamuri Balakrishna is preparing for his comeback on Christmas Eve. His latest movie, Dada, is scheduled to hit theaters on December 24, drawing decent ground-level buzz from audiences.",
+          "The project marks a notable reunion between the leading star and director Gopichand Malineni. Given their previous collaboration on the mass entertainer Veera Simha Reddy, supporters and neutral moviegoers alike are anticipating another grand cinematic offering."
+        ]
+      },
+      {
+        "h": "USA Premiere Pre-Sales Milestone",
+        "p": [
+          "Advance booking windows for premiere shows in the United States have officially opened, showing steady momentum. As of the latest updates, the feature has managed to move 3,727 tickets across 237 separate screenings.",
+          "This early booking activity translates to a gross collection of $66.4K in the North American territory, converting to approximately 61.26 lakh in Indian rupees, with Canadian box office figures still pending release."
+        ]
+      },
+      {
+        "h": "Competition In A Crowded Holiday Window",
+        "p": [
+          "Despite the healthy initial numbers, surpassing the very top tier of historical premieres may prove challenging due to heavy box office competition. Major Hollywood titles including Avengers: Doomsday in its second week and Dune 3 will occupy substantial screen space.",
+          "Furthermore, the theatrical landscape faces additional congestion with the simultaneous release of Shah Rukh Khan's King on the exact same day, which is expected to constrain theater allocations for the action drama."
+        ]
+      },
+      {
+        "h": "Projected Standing Among Past Releases",
+        "p": [
+          "Industry observers analyze that Dada is well-positioned to claim the fourth spot among Nandamuri Balakrishna's highest North American premieres. It is projected to comfortably overtake the numbers posted by Akhanda 2.",
+          "Historical data for the star's previous outings highlights strong benchmarks, led by Daaku Maharaaj at $735K, Veera Simha Reddy at $708K, Bhagavanth Kesari at $506K, and Akhanda 2 at $452K."
+        ]
+      },
+      {
+        "h": "The Creative Team And Fan Expectations",
+        "p": [
+          "The anticipation surrounding the release is largely driven by the successful past pairing of the lead actor and the director. Their earlier blockbuster established a high benchmark for mass entertainment.",
+          "Fans are closely monitoring ticket sales updates as release day approaches, hoping that promotional assets like an engaging trailer will further accelerate ticket velocity in the final days before the premiere."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nandamuri Balakrishna returns to theaters on December 24 with Dada, following his previous film Akhanda 2. Advance bookings for USA premieres have crossed 3,700 tickets and $66K in gross collections, though a crowded release window featuring other major titles shapes its projected fourth-place standing among the star's historical openings."
+        ]
+      }
+    ],
+    "facts": [
+      "Dada releases in theaters on December 24",
+      "USA premiere pre-sales crossed 3,727 tickets",
+      "USA premiere pre-sales grossed $66.4K or 61.26 lakh INR",
+      "Total USA premiere shows accounted for so far is 237",
+      "Daaku Maharaaj collected $735K in North American premieres",
+      "Veera Simha Reddy collected $708K in North American premieres",
+      "Bhagavanth Kesari collected $506K in North American premieres",
+      "Akhanda 2 collected $452K in North American premieres"
+    ],
+    "entities": {
+      "people": [
+        "Nandamuri Balakrishna",
+        "Gopichand Malineni",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Akhanda 2",
+        "Dada",
+        "Veera Simha Reddy",
+        "Avengers: Doomsday",
+        "Dune 3",
+        "King",
+        "Daaku Maharaaj",
+        "Bhagavanth Kesari"
+      ]
+    },
+    "keywords": [
+      "Dada box office",
+      "Nandamuri Balakrishna Dada",
+      "Dada USA premieres",
+      "Dada tickets USA"
+    ],
+    "images": [],
+    "published": "Mon, 14 Dec 2026 09:15:43 +0000"
+  },
+  "1x7rznc": {
+    "id": "1x7rznc",
+    "type": "news",
+    "headline": "You Can See Everything Sweeps Toronto Film Critics Association Awards",
+    "dek": "Nathan Fielder and Lance Oppenheimer's docu-drama makes history by winning best picture at the TFCA awards.",
+    "body": [
+      {
+        "h": "Historic Win for You Can See Everything",
+        "p": [
+          "The mind-scrambling docu-drama You Can See Everything achieved a major milestone by sweeping the Toronto Film Critics Association awards on Sunday. Directed by Nathan Fielder and Lance Oppenheimer, the production took home the coveted best picture of 2026 prize.",
+          "This victory marks a significant moment for the organization, as it is the first time the TFCA has ever awarded its top picture honor to a documentary film."
+        ]
+      },
+      {
+        "h": "Multiple Trophies for the Elizabeth Holmes Project",
+        "p": [
+          "Beyond the best picture win, the Elizabeth Holmes documentary accumulated several other prestigious accolades during the ceremony. The project secured the trophy for best director and also claimed the Allan King Documentary Award.",
+          "Additionally, Amanda Seyfried was recognized with the outstanding supporting performance award for her role in reenactments portraying the disgraced Theranos entrepreneur and convicted fraudster."
+        ]
+      },
+      {
+        "h": "Acting Categories and Shared Honors",
+        "p": [
+          "The acting categories featured notable winners and shared accolades across various cinematic works. The prize for best lead performance resulted in a tie, shared by John Malkovich for his work in Wild Horse Nine and Andrew Scott for Elsinore.",
+          "Sandra Hüller also earned a best supporting performance prize for her star turn in Fatherland. Furthermore, regional talents were celebrated, with Jay Baruchel winning best lead performance in a Canadian film for The Stunt Driver, and Stephen McHattie taking home best supporting performance in a Canadian film for playing a crime boss in Little Lorraine. Finally, the best breakthrough performance prize went to Inde Navarrette for her role as a woman possessed by a spell in Obsession."
+        ]
+      },
+      {
+        "h": "Screenplay and Writing Recognitions",
+        "p": [
+          "The writing categories highlighted exceptional storytelling across both original and adapted formats. Jesse Eisenberg was honored with the best original screenplay award for his work on The Debut.",
+          "Meanwhile, the best adapted screenplay prize went to Will McCormack and Rashida Jones for their reinvention of the 2020 Spanish film The People Upstairs, titled The Invite."
+        ]
+      },
+      {
+        "h": "International Features and First-Time Directors",
+        "p": [
+          "Global cinema was represented when the best international feature prize was awarded to Minotaur, directed by Andrey Zvyagintsev. The competition showcased strong international storytelling traditions.",
+          "The best first feature category concluded in a tie between two queer coming-of-age pictures. The recognized films were Club Kid, directed by Jordan Firstman, and La Gradiva, directed by Marine Atlan."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nathan Fielder and Lance Oppenheimer's documentary You Can See Everything made history by winning best picture at the Toronto Film Critics Association awards, alongside multiple other wins including best director and a supporting performance prize for Amanda Seyfried. The event also distributed acting, writing, and international honors to various films and creators such as John Malkovich, Andrew Scott, and Jesse Eisenberg."
+        ]
+      }
+    ],
+    "facts": [
+      "The Toronto Film Critics Association awards took place on Sunday, December 14, 2026.",
+      "You Can See Everything is directed by Nathan Fielder and Lance Oppenheimer.",
+      "Amanda Seyfried won outstanding supporting performance for playing Elizabeth Holmes.",
+      "Best lead performance was shared by John Malkovich in Wild Horse Nine and Andrew Scott in Elsinore.",
+      "Sandra Hüller won best supporting performance in Fatherland.",
+      "Jay Baruchel won best lead performance in a Canadian film for The Stunt Driver.",
+      "Stephen McHattie won best supporting performance in a Canadian film for Little Lorraine.",
+      "Inde Navarrette won best breakthrough performance in Obsession.",
+      "Jesse Eisenberg won best original screenplay for The Debut.",
+      "Will McCormack and Rashida Jones won best adapted screenplay for The Invite.",
+      "Minotaur directed by Andrey Zvyagintsev won best international feature.",
+      "Club Kid and La Gradiva tied for best first feature."
+    ],
+    "entities": {
+      "people": [
+        "Nathan Fielder",
+        "Lance Oppenheimer",
+        "Elizabeth Holmes",
+        "Amanda Seyfried",
+        "John Malkovich",
+        "Andrew Scott",
+        "Sandra Hüller",
+        "Jay Baruchel",
+        "Stephen McHattie",
+        "Inde Navarrette",
+        "Jesse Eisenberg",
+        "Will McCormack",
+        "Rashida Jones",
+        "Andrey Zvyagintsev",
+        "Jordan Firstman",
+        "Marine Atlan"
+      ],
+      "titles": [
+        "You Can See Everything",
+        "Wild Horse Nine",
+        "Elsinore",
+        "Fatherland",
+        "The Stunt Driver",
+        "Little Lorraine",
+        "Obsession",
+        "The Debut",
+        "The Invite",
+        "The People Upstairs",
+        "Minotaur",
+        "Club Kid",
+        "La Gradiva"
+      ]
+    },
+    "keywords": [
+      "You Can See Everything",
+      "Toronto Film Critics Association awards",
+      "Nathan Fielder Lance Oppenheimer",
+      "Amanda Seyfried Elizabeth Holmes"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/FotoJet-2026-11-23T125604.423.jpg?w=1440&#038;h=810&#038;crop=1",
+        "caption": "You Can See Everything Sweeps Toronto Film Critics Association Awards",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 09:45:21 +0000"
+  },
+  "8c6jnt": {
+    "id": "8c6jnt",
+    "type": "news",
+    "headline": "Irandu Vaanam: Ram Kumar Reunites With Vishnu Vishal After Ratsasan, Know Details Of Mamitha Baiju Starrer",
+    "dek": "Director Ram Kumar makes his much-anticipated comeback after eight years with Irandu Vaanam, a romantic drama starring Vishnu Vishal and Mamitha Baiju slated for a worldwide Christmas release.",
+    "body": [
+      {
+        "h": "The Directorial Comeback",
+        "p": [
+          "Filmmaker Ram Kumar is officially returning to the big screen with a brand-new project titled Irandu Vaanam. This feature marks his first directorial venture in eight years, following his widely praised 2018 crime thriller Ratsasan.",
+          "While his previous blockbuster left a lasting mark on Tamil cinema enthusiasts and critics alike, this upcoming release shifts away from dark thriller elements to embrace a different theatrical tone."
+        ]
+      },
+      {
+        "h": "A Shift in Genre and Core Themes",
+        "p": [
+          "Stepping away from the suspenseful crime spaces of the past, the director's latest project is firmly rooted in the romantic drama genre. The creative team has described the narrative as an exploration of affection in its purest and most intense state.",
+          "This thematic pivot allows both the filmmaker and the leading actor to showcase a different side of their artistic capabilities to audiences eagerly awaiting the release."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Fresh Pairings",
+        "p": [
+          "The upcoming romantic feature brings together actor Vishnu Vishal and rising star Mamitha Baiju for the very first time on screen. For Mamitha, the movie serves as her return to Tamil cinema following her appearance in Kara.",
+          "It also represents her maiden collaboration with Ram Kumar, adding an extra layer of anticipation for moviegoers tracking contemporary casting combinations in South Indian cinema."
+        ]
+      },
+      {
+        "h": "Dedicated Preparation and Language Efforts",
+        "p": [
+          "Director Ram Kumar recently highlighted Mamitha Baiju's intense dedication to her character during an interview with Galatta Plus. The actor went above and beyond the baseline requirements for a specific sequence where her character writes on a board in Tamil.",
+          "Instead of merely memorizing lines, she dedicated her free time on set to learning how to read and write the local language, earning high praise from the filmmaker for her work ethic."
+        ]
+      },
+      {
+        "h": "Release Timeline and Dual-Language Plans",
+        "p": [
+          "Irandu Vaanam is scheduled to arrive in theaters worldwide on December 25 for the Christmas holiday window. The project was previously slated for an October 23, 2026 premiere before experiencing a postponement.",
+          "Alongside its Tamil rollout, the movie will secure a simultaneous release in the Telugu language under the alternative title Rendu Aakasam, expanding its reach across regional markets."
+        ]
+      },
+      {
+        "h": "Production Backing and Technical Crew",
+        "p": [
+          "The feature film is produced by Sendhil Thyagarajan and Arjun Thyagarajan, with TG Thyagarajan officially presenting the project. A seasoned technical crew supports the vision on screen.",
+          "The behind-the-scenes talent roster features composer Dhibu Ninan Thomas, cinematographer Dinesh K Babu, editor San Lokesh, art director A Gopi Anand, and stunt choreographer Vicky."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Ram Kumar is making his cinematic return after eight years with the romantic drama Irandu Vaanam, starring Vishnu Vishal and Mamitha Baiju. Set for a worldwide Christmas release and a simultaneous Telugu version titled Rendu Aakasam, the film highlights Mamitha's dedication to learning Tamil and features a robust technical crew."
+        ]
+      }
+    ],
+    "facts": [
+      "Director Ram Kumar is making his directorial comeback after 8 years.",
+      "His previous film Ratsasan released in 2018.",
+      "Irandu Vaanam is a romantic drama starring Vishnu Vishal and Mamitha Baiju.",
+      "The film is scheduled for a worldwide theatrical release on December 25.",
+      "It was initially scheduled to release on October 23, 2026.",
+      "The film will also release in Telugu under the title Rendu Aakasam.",
+      "Producers of the film are Sendhil Thyagarajan and Arjun Thyagarajan, presented by TG Thyagarajan.",
+      "Dhibu Ninan Thomas is the composer, Dinesh K Babu is the cinematographer, San Lokesh is the editor, A Gopi Anand is the art director, and Vicky is the stunt choreographer."
+    ],
+    "entities": {
+      "people": [
+        "Ram Kumar",
+        "Vishnu Vishal",
+        "Mamitha Baiju",
+        "Sendhil Thyagarajan",
+        "Arjun Thyagarajan",
+        "TG Thyagarajan",
+        "Dhibu Ninan Thomas",
+        "Dinesh K Babu",
+        "San Lokesh",
+        "A Gopi Anand",
+        "Vicky",
+        "Raisa Nasreen",
+        "Aishwarya Lekshmi",
+        "Sangeeth Prathap",
+        "Dinoy Paulose"
+      ],
+      "titles": [
+        "Irandu Vaanam",
+        "Ratsasan",
+        "Rendu Aakasam",
+        "Kara",
+        "Gatta Kusthi 2",
+        "Hello Dear",
+        "Premalu",
+        "Torii",
+        "Dune Part Three",
+        "Avengers Doomsday",
+        "Dhurandhar 2",
+        "Bigg Boss Tamil 10",
+        "Gullak Season 6"
+      ]
+    },
+    "keywords": [
+      "Irandu Vaanam film",
+      "Ram Kumar Irandu Vaanam",
+      "Vishnu Vishal Mamitha Baiju",
+      "Rendu Aakasam release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156670169,thumbsize-523261,width-1280,height-720,resizemode-75/156670169.jpg",
+        "caption": "Irandu Vaanam: Ram Kumar Reunites With Vishnu Vishal After Ratsasan, Know Details Of Mamitha Baiju Starrer",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T09:52:44Z"
+  },
+  "11sfr4s": {
+    "id": "11sfr4s",
+    "type": "news",
+    "headline": "Bel Powley Reveals HBO's Harry Potter Series Explores Petunia Dursley's Deep, Secret Affection For The Young Wizard",
+    "dek": "Actor Bel Powley discusses how the upcoming HBO adaptation will provide deeper context for Petunia Dursley, showcasing a hidden protective impulse and long-buried fondness for Harry.",
+    "body": [
+      {
+        "h": "Uncovering A Different Side Of Petunia Dursley",
+        "p": [
+          "Audiences have long understood Petunia and Vernon Dursley as primary antagonists within Harry Potter's difficult upbringing. However, the upcoming television adaptation from HBO aims to offer a much fairer and more nuanced perspective on the iconic characters. Actor Bel Powley, who takes on the role of Petunia in the series, recently shared insights into how the production plans to portray a hidden, subconscious warmth buried deep inside the character.",
+          "Rather than sticking strictly to a one-note villainous portrayal, Powley worked closely with series director Mark Mylod to build layers into Petunia's psyche. According to the actor, there is a complex web of emotions connecting Petunia to her nephew, anchored by long-buried feelings that she keeps heavily concealed beneath her harsh exterior."
+        ]
+      },
+      {
+        "h": "Collaboration With Director Mark Mylod",
+        "p": [
+          "Developing this intricate emotional landscape required detailed conversations between Powley and director Mark Mylod. They focused heavily on establishing a secret, deep-seated love for Harry that exists despite the hostility he experiences at Privet Drive. This creative choice attempts to explain the motivations driving the household without entirely excusing the mistreatment Harry suffers.",
+          "Powley noted that the television format provides the necessary runway for this expanded exploration. Unlike a feature film constrained by a tight runtime, a streaming series allows for greater detail and background explanation regarding why the Dursleys behave the way they do toward the young wizard."
+        ]
+      },
+      {
+        "h": "Protection, Trauma, And Resentment",
+        "p": [
+          "A major component of Petunia's complex stance toward Harry stems from her own family history and trauma. Powley pointed out that every time Petunia looks at Harry, she is confronted with the distinct eyes of her late sister, Lily, who was murdered by Voldemort. This constant reminder triggers a fierce desire to keep him safe from harm.",
+          "At the same time, Petunia's relationship with magic is fraught with personal inadequacy and unfulfilled dreams. She harbored a deep longing to attend Hogwarts herself when she was young, creating a mixture of fear, protectiveness, and bitter resentment that influences her harsh treatment of her nephew."
+        ]
+      },
+      {
+        "h": "Childhood Memories And Personal Nostalgia",
+        "p": [
+          "Taking on a role in the sprawling wizarding universe has brought personal nostalgia for Powley, who grew up reading the beloved fantasy novels. She vividly recalled waiting in line at a bookstore during a midnight release to secure her own copy of the books as a child, deeply immersed in the magic of the overarching story.",
+          "Although she always humorously envisioned herself as Hermione Granger while reading the adventures years ago, stepping onto the set of the new adaptation feels surreal. Engaging with the material from the perspective of an adult actor portraying a classic character has made the experience profoundly nostalgic for her."
+        ]
+      },
+      {
+        "h": "A Fresh Retelling For A New Era",
+        "p": [
+          "Daniel Rigby, who stars alongside Powley as Vernon Dursley, also shared his perspective on why now is an ideal moment to revisit the source material. He compared the cultural footprint of the franchise to modern superhero mainstays like Batman and Superman, noting that the narratives have officially become part of the cultural architecture.",
+          "Marking a significant milestone roughly twenty-five years after the debut of the very first cinematic adaptation, Rigby believes a fresh retelling is timely. The new series provides an opportunity for a fuller, more comprehensive adaptation that can explore corners of the wizarding world previously left untouched."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Bel Powley revealed that HBO's upcoming Harry Potter series will depict a secret, deep-rooted love and protective instinct that Petunia Dursley holds for Harry. Working with director Mark Mylod, the series uses its extended format to add psychological depth to the Dursleys while exploring themes of family trauma, jealousy, and the desire to keep Harry safe."
+        ]
+      }
+    ],
+    "facts": [
+      "Bel Powley plays Petunia Dursley in HBO's Harry Potter series.",
+      "Daniel Rigby plays Vernon Dursley in the series.",
+      "Mark Mylod is a director for the Harry Potter series.",
+      "The first film adaptation premiered roughly 25 years ago."
+    ],
+    "entities": {
+      "people": [
+        "Bel Powley",
+        "Mark Mylod",
+        "Daniel Rigby",
+        "Harry",
+        "Voldemort",
+        "Hermione Granger",
+        "Lily"
+      ],
+      "titles": [
+        "Harry Potter",
+        "The Morning Show",
+        "Batman",
+        "Superman"
+      ]
+    },
+    "keywords": [
+      "Bel Powley Petunia Dursley",
+      "HBO Harry Potter series",
+      "Daniel Rigby Vernon Dursley",
+      "Mark Mylod Harry Potter"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/daniel-rigby-and-bel-powley-e1797238596235.jpg?w=1024",
+        "caption": "Bel Powley Reveals HBO's Harry Potter Series Explores Petunia Dursley's Deep, Secret Affection For The Young Wizard",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 09:03:49 +0000"
   }
 };
