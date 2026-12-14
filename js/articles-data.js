@@ -434096,5 +434096,397 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 20:43:10 +0000"
+  },
+  "15xgzev": {
+    "id": "15xgzev",
+    "type": "news",
+    "headline": "Teaser For 'The Lord Of The Rings: The Hunt For Gollum' Unveiled Ahead Of December 2027 Premiere",
+    "dek": "The first teaser trailer for The Lord Of The Rings: The Hunt For Gollum has been released, offering fans a glimpse into Middle-earth before the main trilogy and confirming a December 2027 cinema release.",
+    "body": [
+      {
+        "h": "Teaser Trailer Unveiled",
+        "p": [
+          "Audiences are getting their first major look at the upcoming fantasy project titled The Lord Of The Rings: The Hunt For Gollum. The newly released teaser trailer welcomes viewers back to one of the most celebrated cinematic franchises in history.",
+          "The footage provides an initial peek into a brand-new narrative chapter, putting the spotlight back on the iconic ring-obsessed creature and his precious treasure."
+        ]
+      },
+      {
+        "h": "Plot and Setting",
+        "p": [
+          "Positioned as an untold journey, the narrative takes place prior to the events depicted in the original Lord of the Rings trilogy. It is designed to explore the crucial occurrences leading directly into the famous saga.",
+          "By digging deeper into the background of Middle-earth, the film aims to expand upon the lore that has captivated generations of readers and moviegoers alike."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast",
+        "p": [
+          "Andy Serkis not only steps behind the camera to helm the project as director, but he also reprises his career-defining role as Gollum. He is joined by an extensive ensemble of new and returning performers.",
+          "The cast features Jamie Dornan as Aragorn, Anya Taylor-Joy as an Elf, Sir Ian McKellen as Gandalf, Lee Pace as King Thranduil, Kate Winslet as Marigol, Leo Woodall as Halvard, and Elijah Wood."
+        ]
+      },
+      {
+        "h": "Creative and Production Team",
+        "p": [
+          "The screenplay has been crafted by Phoebe Gittins and Arty Papageorgiou alongside Walsh Boyens, drawing upon the foundational characters created by author J.R.R. Tolkien.",
+          "Behind the camera, Serkis collaborates with Academy Award-winning director of photography James Friend. Additionally, the production features a special ballad performed by Kate Winslet with music composed by Sawhney and Serkis."
+        ]
+      },
+      {
+        "h": "Studio and Crew Support",
+        "p": [
+          "The project is officially presented by New Line Cinema as a Wingnut Films Production. Global distribution responsibilities are handled by Warner Bros. Pictures.",
+          "The collaborative effort brings together veteran fantasy creators and new creative voices to ensure the authentic continuation of the cinematic universe."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "Fans in India can mark their calendars for the theatrical launch scheduled for December 17, 2027. The feature film will arrive in cinemas across multiple languages, including English, Hindi, Tamil, and Telugu."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The teaser trailer for The Lord Of The Rings: The Hunt For Gollum has been unveiled, showcasing an untold story set before the main trilogy. Directed by and starring Andy Serkis, the film features a star-studded cast and is slated for a December 2027 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "The Lord Of The Rings: The Hunt For Gollum is set for a December 17, 2027 release in India.",
+      "Andy Serkis is directing the film and reprising his role as Gollum.",
+      "The cast includes Jamie Dornan, Anya Taylor-Joy, Sir Ian McKellen, Lee Pace, Kate Winslet, Leo Woodall, and Elijah Wood.",
+      "The screenplay is written by Phoebe Gittins Arty Papageorgiou and Walsh Boyens based on J.R.R. Tolkien's characters.",
+      "The film will be released in English, Hindi, Tamil, and Telugu."
+    ],
+    "entities": {
+      "people": [
+        "Andy Serkis",
+        "Jamie Dornan",
+        "Anya Taylor-Joy",
+        "Sir Ian McKellen",
+        "Lee Pace",
+        "Kate Winslet",
+        "Leo Woodall",
+        "Elijah Wood",
+        "Phoebe Gittins Arty Papageorgiou",
+        "Walsh Boyens",
+        "J.R.R. Tolkien",
+        "James Friend",
+        "Sawhney"
+      ],
+      "titles": [
+        "The Lord Of The Rings: The Hunt For Gollum",
+        "The Lord of the Rings"
+      ]
+    },
+    "keywords": [
+      "The Lord Of The Rings The Hunt For Gollum",
+      "Andy Serkis Gollum movie",
+      "Lord Of The Rings prequel 2027",
+      "The Hunt For Gollum cast trailer"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136742627,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Teaser For 'The Lord Of The Rings: The Hunt For Gollum' Unveiled Ahead Of December 2027 Premiere",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T03:45:00+05:30"
+  },
+  "1xyy7i": {
+    "id": "1xyy7i",
+    "type": "news",
+    "headline": "Kathy Hilton Reacts to Past Nanny Lobster Salad Controversy Involving Daughter Nicky Hilton",
+    "dek": "Kathy Hilton shares her honest thoughts years after her daughter Nicky Hilton's former nanny ordered an expensive lobster salad at The Ivy, sparking online discussion and a later apology.",
+    "body": [
+      {
+        "h": "The Lobster Salad Incident at The Ivy",
+        "p": [
+          "Years ago, reality star and socialite Nicky Hilton found herself in an awkward dining situation at Los Angeles hotspot The Ivy. While out to eat with her mother, Kathy Hilton, Nicky texted her home nanny to offer a takeout order from the restaurant menu. To the surprise of the dining party, the sitter requested a high-priced lobster salad costing $54.",
+          "Reflecting on the moment during an episode of The Bossticks podcast, Nicky explained that she felt too embarrassed at the time to handle the request alone. Instead of pushing back directly, she turned to her parents, asking them to help cover the cost of the expensive dish."
+        ]
+      },
+      {
+        "h": "Kathy Hilton Addresses the Old Memory",
+        "p": [
+          "Long after the dinner took place, the anecdote resurfaced in the public eye. When a social media user inquired on Instagram whether Kathy Hilton had been upset about the expensive order back then, the 67-year-old stepped forward to clear the air.",
+          "Kathy responded on Page Six that she was not bothered by the incident at all, noting that it happened many years ago and mentioning that they had happily purchased the salad. She even joked that the memory left her craving one of the restaurant's lobster salads herself."
+        ]
+      },
+      {
+        "h": "Menu Returns to The Ivy",
+        "p": [
+          "Coincidentally, the attention surrounding Nicky Hilton's podcast remarks brought renewed public interest to the Los Angeles celebrity hotspot. Following the viral discussion about the pricey menu item, The Ivy brought back the limited-time lobster salad to its menu.",
+          "This unexpected culinary revival turned an old private dining memory into a trending topic, drawing amusement from fans across various social media platforms who followed the restaurant update."
+        ]
+      },
+      {
+        "h": "Nicky Hilton Defends Her Original Stance",
+        "p": [
+          "As the story gained traction online, Nicky Hilton faced mixed reactions from social media users and later defended her initial frustration. Clarifying her position in a TikTok video, she explained that her grievance was never about affordability, but rather about manners and consideration.",
+          "Nicky stated that she was raised to be mindful when someone else is picking up the tab. She also added context to the situation, revealing that the individual in question had worked for her nearly a decade prior and had eventually stolen from her, suggesting a lingering resentment played a part."
+        ]
+      },
+      {
+        "h": "A Public Apology Issued",
+        "p": [
+          "Despite explaining her perspective, Nicky Hilton ultimately recognized that her public remarks and subsequent defensiveness missed the mark. Taking to Instagram Stories, the hotel heiress offered a sincere apology for her insensitive comments.",
+          "As a mother of three, Nicky emphasized that she holds tremendous respect and appreciation for individuals who dedicate their lives to caring for children and supporting families. She acknowledged that her statements failed to reflect the kindness she was raised to value."
+        ]
+      },
+      {
+        "h": "Broader Social Media Controversies",
+        "p": [
+          "The lobster salad debate is just one of many controversies that have captured the attention of internet users over recent years. High-profile figures frequently find their past and present remarks placed under intense public scrutiny across platforms like Instagram, TikTok, and YouTube.",
+          "From influencers facing backlash over insensitive comments to creators dealing with major public relations crises, online culture continues to prove that digital footprints are difficult to erase once shared with the world."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kathy Hilton recently responded to a social media inquiry confirming she was not upset about her daughter Nicky Hilton's former nanny ordering a $54 lobster salad at The Ivy years ago. After Nicky faced online criticism for recounting the story and later defended her manners, she issued a public apology for her insensitive comments. The viral attention even prompted the restaurant to bring the limited-time dish back to its menu."
+        ]
+      }
+    ],
+    "facts": [
+      "Kathy Hilton is 67 years old.",
+      "The lobster salad at The Ivy cost $54.",
+      "Nicky Hilton discussed the story on a Nov. 30 episode of The Bossticks podcast.",
+      "Kathy Hilton posted her comment on Instagram on Dec. 14.",
+      "Nicky Hilton shared her apology on Instagram Stories on Dec. 10."
+    ],
+    "entities": {
+      "people": [
+        "Nicky Hilton",
+        "Kathy Hilton",
+        "Paris Hilton",
+        "Barron Hilton",
+        "Conrad Hilton",
+        "Richard Hilton",
+        "James Rothchild"
+      ],
+      "titles": [
+        "The Bossticks"
+      ]
+    },
+    "keywords": [
+      "Nicky Hilton lobster salad",
+      "Kathy Hilton nanny Ivy",
+      "Nicky Hilton podcast comments",
+      "The Ivy lobster salad menu"
+    ],
+    "images": [
+      {
+        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261214/f4d8d1b0-2b31-4f0c-8c14-3f9f70d2d091_1797279872.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "caption": "Kathy Hilton Reacts to Past Nanny Lobster Salad Controversy Involving Daughter Nicky Hilton",
+        "source": "E! News"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 21:41:36 GMT"
+  },
+  "1s2e3iq": {
+    "id": "1s2e3iq",
+    "type": "news",
+    "headline": "The 'Dunesday' Phenomenon: How 'Avengers: Doomsday' and 'Dune: Part Three' Are Set to Shatter Records",
+    "dek": "The impending simultaneous release of Avengers: Doomsday and Dune: Part Three is driving unprecedented theater preparations and box office projections, threatening to eclipse past cinematic milestones.",
+    "body": [
+      {
+        "h": "The Rise of 'Dunesday'",
+        "p": [
+          "Movie theaters across the country are preparing for an extraordinary wave of ticket sales as Avengers: Doomsday and Dune: Part Three land on the same Thursday. Exhibitors have ramped up their operations significantly, piling up massive amounts of popcorn in projection booths and organizing round-the-clock screenings to meet the anticipated demand.",
+          "Phil Zacheretti, president and chief executive of the 160-screen theater chain Phoenix Theatres, noted that his locations have scaled up their inventory preparations. Rather than keeping the standard two to three weeks of supplies, his theaters have stocked six to eight weeks worth of goods to handle the intense opening surge."
+        ]
+      },
+      {
+        "h": "Unprecedented Scale and Projections",
+        "p": [
+          "Industry experts believe this monumental weekend could easily outpace previous massive cinematic events. Analysts project that Marvel's feature could pull in roughly USD 400 million domestically, while Warner Bros.' sci-fi finale may secure an initial USD 100 million.",
+          "Combined global tallies for the upcoming frame could climb past USD 1 billion. Paul Dergarabedian, head of marketplace trends for Rentrak, characterized the upcoming frame as a historic event that will likely represent the biggest weekend for popcorn consumption in history."
+        ]
+      },
+      {
+        "h": "Comparing Past Giants",
+        "p": [
+          "The cultural phenomenon mirrors the famous 2023 'Barbenheimer' collision, which generated USD 311.3 million in North American ticket sales during its debut. The upcoming twin bill is expected to come close to doubling those figures.",
+          "The highest-grossing overall weekend on record happened earlier during the year when Spider-Man: Brand New Day opened alongside the ongoing run of The Odyssey, bringing in a domestic total of USD 437.4 million."
+        ]
+      },
+      {
+        "h": "Format Strategy and Screen Allocation",
+        "p": [
+          "A key element of the release strategy involves premium large formats. Denis Villeneuve's sci-fi epic will secure exclusive rights to IMAX screens for a three-week window, echoing the distribution tactic utilized by The Odyssey.",
+          "To offset the absence of IMAX availability for competing films, Disney is actively promoting Infinity Vision cinemas, a specialized badge for locations meeting specific large-format standards. Furthermore, higher ticket prices and dynamic pricing models implemented by theaters are expected to contribute heavily to overall revenue records."
+        ]
+      },
+      {
+        "h": "Origins of the Clash",
+        "p": [
+          "The accidental scheduling collision came about through a mix of long-term planning and unforeseen delays. Warner Bros. secured its release target for the sci-fi finale back in June 2024, whereas Disney originally planned to debut its superhero feature in May before production setbacks pushed it into December.",
+          "Director Denis Villeneuve admitted he was initially disappointed by the overlap due to committed release dates and IMAX agreements, yet ultimately accepted the situation. The nickname for the weekend was officially coined back in January by Robert Downey Jr. while moderating a Q and A alongside Timothee Chalamet."
+        ]
+      },
+      {
+        "h": "Hollywood's Banner Comeback Year",
+        "p": [
+          "The blockbuster showdown serves as the crowning moment for a remarkably strong year for theatrical exhibition. Pushed forward by diverse hits like Project Hail Mary and Obsession, alongside strong participation from Gen Z moviegoers, total domestic sales are on track to cross USD 10 billion for the first time since 2019.",
+          "Following the initial opening wave, both major titles will push straight into the lucrative Christmas corridor. They will be joined by other prominent releases including Jumanji: Open World, The Angry Birds Movie 3, and Werwulf, keeping theater auditoriums packed through the end of the year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Theater chains across the country are ramping up supplies and scheduling round-the-clock screenings as Avengers: Doomsday and Dune: Part Three prepare to launch on the same Thursday. Analysts expect the combined global earnings for the weekend to exceed USD 1 billion, potentially doubling the opening numbers generated by the 2023 Barbenheimer phenomenon."
+        ]
+      }
+    ],
+    "facts": [
+      "Phil Zacheretti is the president and chief executive of Phoenix Theatres.",
+      "Phoenix Theatres is a 160-screen movie theater chain based in Knoxville, Tennessee.",
+      "Avengers: Doomsday is projected to open with around USD 400 million domestically.",
+      "Dune: Part Three is projected to start off with USD 100 million domestically.",
+      "Global tallies for the opening weekend could exceed USD 1 billion.",
+      "The Barbie and Oppenheimer opening weekend produced USD 311.3 million in North American ticket sales in 2023.",
+      "Domestic sales for the highest-grossing overall weekend earlier in the year reached USD 437.4 million.",
+      "Spider-Man: Brand New Day grossed USD 2.5 billion globally.",
+      "Dune: Part Two made USD 724 million.",
+      "Warner Bros. set its release date for Dune: Part Three in June 2024.",
+      "Overall domestic sales will exceed $10 billion in 2026 for the first time since 2019."
+    ],
+    "entities": {
+      "people": [
+        "Phil Zacheretti",
+        "Paul Dergarabedian",
+        "Denis Villeneuve",
+        "Robert Downey Jr.",
+        "Timothee Chalamet",
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "Barbie",
+        "Oppenheimer",
+        "Spider-Man: Brand New Day",
+        "The Odyssey",
+        "Avengers: Secret Wars",
+        "The Lord of the Rings: The Hunt for Gollum",
+        "Avengers: Endgame",
+        "Dune: Part Two",
+        "Project Hail Mary",
+        "Obsession",
+        "Jumanji: Open World",
+        "The Angry Birds Movie 3",
+        "Werwulf"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three",
+      "Avengers Doomsday",
+      "Dunesday",
+      "Phil Zacheretti",
+      "Denis Villeneuve"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136740606,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "The 'Dunesday' Phenomenon: How 'Avengers: Doomsday' and 'Dune: Part Three' Are Set to Shatter Records",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T03:12:16+05:30"
+  },
+  "7qfe7f": {
+    "id": "7qfe7f",
+    "type": "news",
+    "headline": "Russo Brothers Reveal Plans to Visit India for Avengers: Secret Wars and Call Doomsday Their Biggest Risk",
+    "dek": "Filmmakers Joe and Anthony Russo discuss protecting spoilers, managing huge ensemble casts, and their appreciation for passionate Indian moviegoers.",
+    "body": [
+      {
+        "h": "The Return of the Russo Brothers",
+        "p": [
+          "Joe and Anthony Russo have permanently altered the trajectory of modern superhero cinema through their work on major Marvel Cinematic Universe blockbusters. Having previously directed defining hits such as Captain America: The Winter Soldier alongside Avengers: Infinity War and Avengers: Endgame, the sibling duo are now stepping back into the Marvel fold to steer upcoming projects.",
+          "Their return to the franchise comes with massive expectations, particularly as they helm Avengers: Doomsday. Known for pushing the scale of blockbuster storytelling to new heights, the filmmakers are once again at the center of global cinematic discussions as they prepare to deliver the next chapters in the superhero saga."
+        ]
+      },
+      {
+        "h": "Guarding Secrets in the Age of Spoilers",
+        "p": [
+          "With immense fan anticipation comes the constant challenge of leaks and speculation. Addressing how they preserve the element of surprise, Joe Russo outlined a rigorous security framework designed to protect the narrative twists of their films.",
+          "The production employs strict measures, including distributing fixed scripts exclusively to cast and crew members and restricting set access during the filming of sensitive scenes. Additionally, the directors make a deliberate appeal to viewers to respect one another and preserve the theatrical experience for fellow fans."
+        ]
+      },
+      {
+        "h": "Balancing a Massive Ensemble Cast",
+        "p": [
+          "Crafting a narrative featuring a sprawling cast of iconic characters presents a unique creative hurdle. Anthony Russo explained that the key to managing such a large ensemble lies in meticulously evaluating the story through the individual perspective of every single character.",
+          "The directing team dedicates extensive time to understanding how each persona views their surroundings and interacts with others. This deliberate, deliberate method ensures that the expansive canvas is painted with diverse viewpoints rather than losing characters in the background."
+        ]
+      },
+      {
+        "h": "Embracing a Monumental Risk",
+        "p": [
+          "According to Joseph Russo, Avengers: Doomsday represents the largest creative gamble the filmmakers have ever taken in their careers. The upcoming film is designed to constantly challenge viewers while delivering unexpected turns.",
+          "Although the internet is flooded with countless fan theories attempting to predict the plot, the directors noted that the vast majority of these guesses are incorrect. They expressed genuine excitement that audiences remain deeply invested in speculating about the direction of the story."
+        ]
+      },
+      {
+        "h": "Connection to the Indian Audience",
+        "p": [
+          "Having traveled to the country on prior occasions, the filmmakers hold a deep appreciation for the region's moviegoing culture. Anthony Russo acknowledged the immense power, vibrant culture, and deep cinematic history found among fans in the area.",
+          "The directors explicitly stated their intention to return to the nation with Avengers: Secret Wars in 2027. Furthermore, when questioned about potential future collaborations, Joseph Russo expressed openness to working with talented filmmakers from the region."
+        ]
+      },
+      {
+        "h": "Teasing the Post-Credits Tradition",
+        "p": [
+          "True to Marvel tradition, the conclusion of the film will carry significant weight for viewers. The brothers emphasized that their cinematic end credits remain just as vital as the main feature itself.",
+          "Because of this, the filmmakers have issued a clear recommendation for moviegoers to remain seated in the theater until the very final credits roll across the screen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmakers Joe and Anthony Russo discussed their upcoming Marvel projects, detailing strict security measures to prevent spoilers and their methodical approach to handling massive ensemble casts for Avengers: Doomsday. They also praised the passion of Indian audiences, confirmed plans to visit for Avengers: Secret Wars in 2027, and advised fans to stay until the end credits."
+        ]
+      }
+    ],
+    "facts": [
+      "Joe and Anthony Russo directed Captain America: The Winter Soldier, Avengers: Infinity War, and Avengers: Endgame.",
+      "Avengers: Doomsday is described by Joseph Russo as their biggest risk yet.",
+      "Avengers: Secret Wars is slated for 2027.",
+      "Robert Downey Jr. returns as Dr Doom."
+    ],
+    "entities": {
+      "people": [
+        "Joe Russo",
+        "Anthony Russo",
+        "Robert Downey Jr.",
+        "Patrick Stewart",
+        "Joseph Russo"
+      ],
+      "titles": [
+        "Captain America: The Winter Soldier",
+        "Avengers: Infinity War",
+        "Avengers: Endgame",
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Russo brothers",
+      "Avengers Doomsday",
+      "Avengers Secret Wars",
+      "Robert Downey Jr"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/9481_1797282416591_UVyg_1797282416689_ffVC_096296d7-f355-4291-9c58-d57def302af6_pAGt.jpg",
+        "caption": "Russo Brothers Reveal Plans to Visit India for Avengers: Secret Wars and Call Doomsday Their Biggest Risk",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 02:37:31 +0530"
   }
 };

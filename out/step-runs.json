@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-13T21:51:10Z",
-    "run_id": "49168575643",
-    "status": "success",
-    "checked": {
-     "candidates": 182,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "‘The Hunger Games’ Officially Scores Another Box Office Victory Over ‘Harry Potter’",
-      "Idris Elba’s New Sci-Fi Thriller Officially Removed From 617 Theaters After 1 Week",
-      "Goofy Kiwi Sheep-Shearing Comedy Film 'Shearing the Love' Trailer",
-      "Scarlett Johansson's New R-Rated Thriller Officially Exits 700+ Theatres After Box Office Flop",
-      "6 Best Thriller Series to Binge on Paramount+ That Aren’t Taylor Sheridan",
-      "7 Months After Series Finale, Black Clover’s Creator Breaks Silence On Asta’s Official Romantic Future",
-      "Jenna Ortega & Natalie Portman’s New Movie Gets Official Rotten Tomatoes Audience Verdict",
-      "15 Years Later, Marvel Is Officially Resurrecting Its Best Forgotten Universe",
-      "It's Officially The End Of The Walking Dead's 'Rick Grimes Replacement' Era",
-      "KPop Demon Hunters' Original Plan Would've Killed Netflix's Franchise Before It Started",
-      "Best New Sci-Fi Books of 2026, According to Goodreads",
-      "Pokémon Winds & Waves Starter Evolutions Leaked Online",
-      "The Boys Officially Returns & Immediately Replaces Homelander",
-      "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
-      "Bruce Campbell, William Shatner, Rob Lowe and More Remember Lee Majors: “The Man Earned His Stripes”",
-      "What time does ‘The Gilded Age’ come out?",
-      "Former announcer Kim Soo Min apologizes after remarks spark controversy over Go Ah Sung",
-      "SHINee's Key keeps fans in the loop with social media posts amid absence from television",
-      "Davichi sparks heated debate after changing \"Wonder Woman\" lyrics from women to men",
-      "Emmerdale unleashes creepy AI twist in Tom King's dark storyline"
-     ],
-     "updated": [],
-     "count": 177,
-     "detail": "182 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-13T22:51:35Z",
     "run_id": "49174944326",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "310 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-13T23:52:22Z",
-    "run_id": "49181157939",
+    "run_at": "2026-12-14T22:52:03Z",
+    "run_id": "49412994001",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 350,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Salman Khan Addresses Underwhelming Box Office Numbers for Maatrubhumi",
-      "Zero A.D.: The Birth of Christ Projected to Lead Weekend Box Office with $14 Million Opening",
-      "Angelina Jolie Wears Custom Anamika Khanna Outfit During Mumbai Visit",
-      "Spider-Man: Brand New Day Pulled From Theaters Ahead of Major Cinematic Clash"
+      "WATCH: 'The Hunt for Gollum' teaser reveals cast and release date",
+      "'Dunesday' clash: Global sales tops USD 1 billion",
+      "Exclusive| Russo brothers: We have to come to India with Avengers: Secret Wars, Indian audiences are powerful",
+      "There’s Only One Question Riley Green Has About Signing On For Another Season Of The Voice",
+      "What’s James Gunn’s DC Studios Successor Like? Hollywood Bigwigs Weigh In",
+      "Turns Out One Of Love Actually's Most Emotional Scenes Exists Because Of Alan Rickman",
+      "Disney World Stans Have Some Wild Ideas For Attractions (And One I Definitely Want To See)",
+      "Wait, There’s An Alternate Universe Where Carmen Electra Left Baywatch And Carson Daly Didn’t Host TRL?",
+      "Karen Gillan Was Fiery In Red, But It’s The Cute Lizard At Her Hip That’s Perfect For Jumanji",
+      "Forget 'Only Murders in the Building,' These 7 Mystery Shows Are Better",
+      "Fate of ‘Friday the 13th’ Prequel ‘Crystal Lake’ Officially Decided After 1 Season",
+      "‘High Potential’ Meets ‘Brooklyn Nine-Nine’ in CBS’ New Procedural",
+      "Anne Hathaway’s Very ‘Jurassic Park’-Like Sci-Fi Thriller Loses HBO Max Streaming Crown",
+      "8 Perfect Ensemble Movies With No Weak Characters",
+      "Chris Evans Teases a Meaningful Moment With a Mystery Marvel Character in 'Avengers: Doomsday'",
+      "It’s Officially the End of an Era for Star Trek as Alex Kurtzman Exits",
+      "3 Elite Netflix Series to Binge This Week (Dec 14-18)",
+      "A Very Beloved CBS Sitcom Series Just Scored Over 870M Minutes Watched on Streaming 6 Years After Ending",
+      "Horror Fans Try to Stop a Serial Killer in Catch a Killer Movie Trailer Like Scream & Saw",
+      "The Odyssey’s John Leguizamo Clarifies Viral Comment About Throwing Real Puppies Off a Cliff"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 312,
+     "detail": "323 stories, 0 duplicates removed, 27 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-14T22:52:33Z",
+    "run_id": "49412994001",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Teaser For 'The Lord Of The Rings: The Hunt For Gollum' Unveiled Ahead Of December 2027 Premiere",
+      "Kathy Hilton Reacts to Past Nanny Lobster Salad Controversy Involving Daughter Nicky Hilton",
+      "The 'Dunesday' Phenomenon: How 'Avengers: Doomsday' and 'Dune: Part Three' Are Set to Shatter Records",
+      "Russo Brothers Reveal Plans to Visit India for Avengers: Secret Wars and Call Doomsday Their Biggest Risk"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-13T21:51:33Z",
-    "run_id": "49168575643",
-    "status": "success",
-    "checked": {
-     "candidates": 662,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 659, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,34 +1896,27 @@
      "detail": "now 664, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-14T22:52:34Z",
+    "run_id": "49412994001",
+    "status": "success",
+    "checked": {
+     "candidates": 667,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 664, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-13T22:52:03Z",
-    "run_id": "49174944326",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "eer1q",
-      "1ozo7w6",
-      "vd64ii",
-      "16urnr9",
-      "12vc368",
-      "wn4tbp",
-      "vvyhzf"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2375,27 +2350,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-14T22:52:36Z",
+    "run_id": "49412994001",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "15xgzev",
+      "1s2e3iq",
+      "65fmoz",
+      "1nkv23a",
+      "7o5ywi",
+      "1s4q42o",
+      "eer1q",
+      "1ea0jfd"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-13T22:05:27Z",
-    "run_id": "49168575643",
-    "status": "success",
-    "checked": {
-     "candidates": 864,
-     "detail": "729 collected staging rows from readers; 282 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 10,
-     "detail": "+0 new rows, 10 updated rows, 814 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2809,19 +2792,27 @@
      "detail": "+0 new rows, 11 updated rows, 822 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-14T22:52:34Z",
+    "run_id": "49412994001",
+    "status": "success",
+    "checked": {
+     "candidates": 871,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 822 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3065,36 +3056,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-13T22:52:02Z",
-    "run_id": "49174944326",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Cate Blanchett and Andrew Upton Step Out Together for Rare Public Appearance",
-      "Why Moviegoers Are Staying Behind For Post-Credit Scenes in 2026",
-      "India's Record-Breaking Mythological Epic Prepares For Digital Premiere",
-      "Avengers: Doomsday and Dune: Part Three Clash to Rake in Over USD 1 Billion at Box Office; Theatres Prepare for Record-Breaking Dunesday Weekend",
-      "Avengers Doomsday Mania Sweeps India With A Massive 100-Foot Cutout And Record-Breaking Pre-Sales",
-      "Kevin Feige Hopes to Film Future MCU Project in India After Meeting SS Rajamouli",
-      "The Hunger Games Prequel Surpasses Harry Potter Film at Box Office",
-      "Zendaya, Timothée Chalamet, and Anya Taylor-Joy Headline Futuristic London Photocall for Dune: Part Three"
-     ],
-     "updated": [],
-     "count": 8,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3559,19 +3533,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-14T22:52:35Z",
+    "run_id": "49412994001",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Kathy Hilton Reacts to Past Nanny Lobster Salad Controversy Involving Daughter Nicky Hilton",
+      "Russo Brothers Reveal Plans to Visit India for Avengers: Secret Wars and Call Doomsday Their Biggest Risk",
+      "Teaser For 'The Lord Of The Rings: The Hunt For Gollum' Unveiled Ahead Of December 2027 Premiere",
+      "The 'Dunesday' Phenomenon: How 'Avengers: Doomsday' and 'Dune: Part Three' Are Set to Shatter Records"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3841,19 +3828,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4157,31 +4144,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-13T21:51:31Z",
-    "run_id": "49168575643",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 177 still unprocessed; today by category: movies 10/6, tv_dramas 15/4, episodes 1/2, box_office 13/6, celebrities_events 17/5, upcoming_releases 5/4, ott_streaming 12/4, trailers 4/3, awards 1/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Avengers Doomsday Mania Sweeps India With A Massive 100-Foot Cutout And Record-Breaking Pre-Sales",
-      "Zendaya, Timothée Chalamet, and Anya Taylor-Joy Headline Futuristic London Photocall for Dune: Part Three",
-      "Kevin Feige Hopes to Film Future MCU Project in India After Meeting SS Rajamouli",
-      "The Hunger Games Prequel Surpasses Harry Potter Film at Box Office"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4687,26 +4662,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-14T22:52:32Z",
+    "run_id": "49412994001",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 312 still unprocessed; today by category: movies 15/6, tv_dramas 13/4, episodes 0/2, box_office 14/6, celebrities_events 13/5, upcoming_releases 10/4, ott_streaming 8/4, trailers 5/3, awards 4/2, music_ost 2/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Teaser For 'The Lord Of The Rings: The Hunt For Gollum' Unveiled Ahead Of December 2027 Premiere",
+      "Kathy Hilton Reacts to Past Nanny Lobster Salad Controversy Involving Daughter Nicky Hilton",
+      "The 'Dunesday' Phenomenon: How 'Avengers: Doomsday' and 'Dune: Part Three' Are Set to Shatter Records",
+      "Russo Brothers Reveal Plans to Visit India for Avengers: Secret Wars and Call Doomsday Their Biggest Risk"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-13T21:52:52Z",
-    "run_id": "49168575643",
-    "status": "success",
-    "checked": {
-     "candidates": 79,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5020,24 +5000,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 378,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5382,19 +5357,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 392,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5704,19 +5684,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 28,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5966,19 +5951,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6213,19 +6198,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6511,19 +6496,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6764,19 +6749,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7006,19 +6991,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7272,6 +7257,16 @@
     "category": "Trending News",
     "run_at": "2026-12-14T22:02:39Z",
     "run_id": "49401636948",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7818,16 +7813,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-13T22:52:11Z",
     "run_id": "49174944326",
     "status": "skipped",
@@ -8064,19 +8049,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-13T22:40:48Z",
-    "run_id": "49168575643",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8306,8 +8291,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-14T22:02:39Z"
+ "updated_at": "2026-12-14T22:52:46Z"
 }
