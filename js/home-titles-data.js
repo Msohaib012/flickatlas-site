@@ -50606,7 +50606,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.1315
+    "popularity": 0.3581
   },
   "1602653": {
     "id": 1602653,
@@ -50685,7 +50685,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.3232
+    "popularity": 0.3246
   },
   "1818957": {
     "id": 1818957,
@@ -50797,7 +50797,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.7805
+    "popularity": 0.6333
   },
   "1479018": {
     "id": 1479018,
@@ -50860,7 +50860,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.512
+    "popularity": 0.4911
   },
   "1084814": {
     "id": 1084814,
@@ -50915,7 +50915,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.7259
+    "popularity": 0.6115
   },
   "1844859": {
     "id": 1844859,
@@ -50976,16 +50976,16 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.5178
+    "popularity": 0.539
   },
   "1841136": {
     "id": 1841136,
     "type": "movie",
     "title": "the eternal sunshine tour",
-    "poster_path": "/o3tdDiS2Fkvs0Ci54ZZph2e5vNt.jpg",
+    "poster_path": "/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
     "backdrop_path": "/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
-    "vote_average": 8.9,
-    "vote_count": 5,
+    "vote_average": 9.1,
+    "vote_count": 6,
     "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
     "industry": "world",
     "original_language": "en",
@@ -51003,7 +51003,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 18.0647
+    "popularity": 19.4902
   },
   "1836689": {
     "id": 1836689,
@@ -51057,7 +51057,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.8648
+    "popularity": 0.729
   },
   "1836580": {
     "id": 1836580,
@@ -51084,7 +51084,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 1.7496
+    "popularity": 1.543
   },
   "1828919": {
     "id": 1828919,
@@ -51107,7 +51107,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.3775
+    "popularity": 0.2991
   },
   "1827228": {
     "id": 1827228,
@@ -51133,7 +51133,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.3941
+    "popularity": 0.18
   },
   "1337187": {
     "id": 1337187,
@@ -51268,7 +51268,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.4659
+    "popularity": 0.4627
   },
   "1824685": {
     "id": 1824685,
@@ -51352,7 +51352,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.7453
+    "popularity": 2.058
   },
   "1768108": {
     "id": 1768108,
@@ -51416,7 +51416,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 1.1125
+    "popularity": 0.9831
   },
   "1822935": {
     "id": 1822935,
@@ -51439,7 +51439,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.5857
+    "popularity": 0.4534
   },
   "1821756": {
     "id": 1821756,
@@ -51462,7 +51462,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.3388
+    "popularity": 0.2895
   },
   "1802656": {
     "id": 1802656,
@@ -51516,7 +51516,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.4233
+    "popularity": 0.4553
   },
   "1797629": {
     "id": 1797629,
@@ -51543,7 +51543,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.6922
+    "popularity": 0.7927
   },
   "1796712": {
     "id": 1796712,
@@ -51570,7 +51570,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 0.7542
+    "popularity": 0.6397
   },
   "1773035": {
     "id": 1773035,
@@ -51593,7 +51593,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-12",
-    "popularity": 1.6295
+    "popularity": 3.1385
   },
   "1759805": {
     "id": 1759805,
@@ -51814,7 +51814,7 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "APC Doomsday",
     "poster_path": "/qJeiIU3nh0LEEX5LfHDDdUTW6Z4.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/fxSZirY3Pmfry4eXKLINaXcvd5x.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "On Sunday, December 13, 2026, at 5 PM, APC CATCH invites you to Studio Jenny in Nanterre for one final show to end the year in style!  NATE PRINCE, the new APC Champion, and RHIO, the new APC Women's Champion, will both be there to kick off a new chapter in their reigns.  Joining them is a very special guest: NICK WAYNE! The AEW star is coming to Nanterre!  A unique opportunity to see him up close and personal, right by the ring, in the incredible atmosphere of Studio Jenny.  Who will end the year with a bang at DOOMSDAY?",
@@ -51830,7 +51830,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.2229
+    "popularity": 0.3672
   },
   "1653140": {
     "id": 1653140,
@@ -51884,7 +51884,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 2.0327
+    "popularity": 2.9063
   },
   "1736335": {
     "id": 1736335,
@@ -51936,7 +51936,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.392
+    "popularity": 0.5081
   },
   "1843420": {
     "id": 1843420,
@@ -51995,7 +51995,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.0528
+    "popularity": 0.1319
   },
   "1540678": {
     "id": 1540678,
@@ -52045,7 +52045,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 1.2724
+    "popularity": 1.4276
   },
   "1847688": {
     "id": 1847688,
@@ -52150,7 +52150,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 1.4336
+    "popularity": 2.2511
   },
   "1722170": {
     "id": 1722170,
@@ -52177,7 +52177,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.8146
+    "popularity": 1.1874
   },
   "1702318": {
     "id": 1702318,
@@ -52217,7 +52217,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-13",
-    "popularity": 2.2289
+    "popularity": 4.4504
   },
   "1842621": {
     "id": 1842621,
@@ -52283,9 +52283,9 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Isack Hadjar, Le Facteur X",
     "poster_path": "/AmoyPBICZWgKLf2u6hxRYI18qSM.jpg",
-    "backdrop_path": "/6cIklR9vQLzrsXJpmCTFXSuZgBF.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "backdrop_path": "/66c8GLSKslpRYH2l7MYk73ioF9S.jpg",
+    "vote_average": 8.5,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
     "original_language": "fr",
@@ -52303,7 +52303,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.4219
+    "popularity": 0.3216
   },
   "1695521": {
     "id": 1695521,
@@ -52328,7 +52328,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.2995
+    "popularity": 0.3383
   },
   "1682716": {
     "id": 1682716,
@@ -52355,7 +52355,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.9464
+    "popularity": 1.8954
   },
   "1530554": {
     "id": 1530554,
@@ -52380,7 +52380,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.1508
+    "popularity": 0.2444
   },
   "1862035": {
     "id": 1862035,
@@ -52661,10 +52661,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-07",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.1884
+    "popularity": 0.3244
   },
   "1773286": {
     "id": 1773286,
@@ -52745,7 +52745,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.1152
+    "popularity": 0.0793
   },
   "1744003": {
     "id": 1744003,
@@ -52795,17 +52795,17 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-07",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.259
+    "popularity": 0.1887
   },
   "1824267": {
     "id": 1824267,
     "type": "movie",
     "title": "WWE Raw: John Cena Classic",
     "poster_path": "/7nrFNPsMTVu1WqBUvdAuC6hGVgp.jpg",
-    "backdrop_path": "/tqZI5pIpCVocXByFaoEQuE7Xsza.jpg",
+    "backdrop_path": "/loMKcxVH2cHAxAyeovDtdHUGyY5.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "History is made with the inaugural John Cena Classic on a special edition of Monday Night Raw.",
@@ -52825,7 +52825,7 @@ window.FA_PUBLISHED = {
     "status": "Planned",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 1.2299
+    "popularity": 1.9738
   },
   "1803575": {
     "id": 1803575,
@@ -52849,10 +52849,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-07",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.1795
+    "popularity": 0.1183
   },
   "1802170": {
     "id": 1802170,
@@ -52876,10 +52876,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-07",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.2423
+    "popularity": 0.3178
   },
   "1784067": {
     "id": 1784067,
@@ -52901,10 +52901,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-07",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.2009
+    "popularity": 0.7936
   },
   "1748813": {
     "id": 1748813,
@@ -52924,10 +52924,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-07",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "In Production",
     "providers": [],
-    "release_date": "2026-12-14",
-    "popularity": 0.0664
+    "release_date": "2027-02-07",
+    "popularity": 0.4217
   },
   "1746749": {
     "id": 1746749,
@@ -52947,10 +52947,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-07",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.1974
+    "popularity": 0.1923
   },
   "1733142": {
     "id": 1733142,
@@ -52971,10 +52971,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-07",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.2034
+    "popularity": 0.083
   },
   "1863028": {
     "id": 1863028,
@@ -53001,7 +53001,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.2755
+    "popularity": 0.3983
   },
   "1862855": {
     "id": 1862855,
@@ -53204,10 +53204,10 @@ window.FA_PUBLISHED = {
     "id": 1389765,
     "type": "movie",
     "title": "Batman: Knightfall Part 2: Knightquest",
-    "poster_path": "/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
-    "backdrop_path": "/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "poster_path": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+    "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+    "vote_average": 8.3,
+    "vote_count": 11,
     "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
     "industry": "world",
     "original_language": "en",
@@ -53222,10 +53222,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-07",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 7.3797
+    "popularity": 45.3251
   },
   "1794619": {
     "id": 1794619,
@@ -54125,7 +54125,7 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Manzanita Lane",
     "poster_path": "/8Alj2hW97qpqNBYuMX3FRyyFoW8.jpg",
-    "backdrop_path": "/wZkSpM7B0b0zBDxHl2JVDzaRZm2.jpg",
+    "backdrop_path": "/y93jq3mCm78i3IxWxH2zPQxnr5k.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "The observation inside a retarded teenagers head of what he wishes he could've done better in his life. He remininces about his horrific actions he has done previously but something gets in the way, a man with a mission and that mission...is to kill him.",
@@ -54138,16 +54138,16 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.0582
+    "popularity": 0.4991
   },
   "1862776": {
     "id": 1862776,
     "type": "movie",
     "title": "NATURE MORTE",
-    "poster_path": "/cVw44qAICeuDHqiijfMn7G72Fhp.jpg",
+    "poster_path": "/puCYRm2hAqSNMq9JDTbaPcPtu4P.jpg",
     "backdrop_path": "/h8Ae7ZqK5axQOAKdLDfiE9GlQs6.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -54161,10 +54161,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-08",
     "date_kind": "festival",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.3171
+    "popularity": 0.235
   },
   "231620": {
     "id": 231620,
@@ -59705,5 +59705,502 @@ window.FA_PUBLISHED = {
     "providers": [],
     "first_air_date": "2026-09-23",
     "popularity": 4.7784
+  },
+  "1874692": {
+    "id": 1874692,
+    "type": "movie",
+    "title": "Coyote",
+    "poster_path": "/ca5amzGOoTL5MEz4E459Lsn1ZLc.jpg",
+    "backdrop_path": "/gkMgLC2wXPLdF440I2h6nnWcG6f.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A troubled young country musician, haunted by the loss of the woman he once loved, hitchhikes across the American South in search of someone he left behind. Along the way, he is picked up by April, a free-spirited young woman, and Hunter, her wealthy but insecure musician boyfriend. As the three travel toward Florida, an unlikely friendship develops through music, shared experiences, and conversations. But as old wounds resurface, Coyote is forced to confront the past he has spent years running from.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 0.4365
+  },
+  "1863404": {
+    "id": 1863404,
+    "type": "movie",
+    "title": "An Ex-Hooker's Christmas Nightmare",
+    "poster_path": "/fh20lG0B54J1E4O9SCsYkolZ8yM.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A street smart ex-hooker, Milly, returns to her hometown after 30 years in search of a missing friend. To her dismay, the town is now under the spell of her ex-pimp, Cleo, a vampire who will stop at nothing to win her back!",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 1.2179
+  },
+  "255834": {
+    "id": 255834,
+    "type": "tv",
+    "title": "Garfield",
+    "poster_path": "/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+    "backdrop_path": "/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-14",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Paramount Plus Premium",
+        "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount Plus Essential",
+        "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount Plus Apple TV channel",
+        "logo_path": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount+ Amazon Channel",
+        "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-12-11",
+    "popularity": 14.707
+  },
+  "1870672": {
+    "id": 1870672,
+    "type": "movie",
+    "title": "The Incredible Art of Cloning",
+    "poster_path": "/hjFePGIewNZQVZIeLZdGUkAN0UR.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two silly friends discuss their differing methods of creating clones.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 0.0526
+  },
+  "1830827": {
+    "id": 1830827,
+    "type": "movie",
+    "title": "Kote Betta - Tab to Lagori",
+    "poster_path": "/2Of0miay0LhAsQsbDJHBc3ZDA3I.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A successful businessman, consumed by city life, returns to his ancestral village in Coorg with his daughter, hoping to give her a glimpse of a world far removed from modern distractions. As she embraces its people, traditions, and breathtaking landscapes, he begins rediscovering the family, faith, and heritage he unknowingly left behind.",
+    "industry": "bollywood",
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "kn"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 0.1189
+  },
+  "1824339": {
+    "id": 1824339,
+    "type": "movie",
+    "title": "CARDBOARD BOYS",
+    "poster_path": "/7o6vtOu0e8r6wTkK36Qab2aYg2J.jpg",
+    "backdrop_path": "/c4FzGdhTtrg1cy1eHuvGMZuDadO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "While ten-year-old Joran looks after his sick mother, he dreams of being able to play football with other boys. When the moment finally arrives, his dreams and reality seem to clash.",
+    "industry": "world",
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "nl",
+      "ar"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 0.3776
+  },
+  "1824324": {
+    "id": 1824324,
+    "type": "movie",
+    "title": "Groot genoeg",
+    "poster_path": "/4UpsUSLpDSgtnvkOJW1F9CA95mg.jpg",
+    "backdrop_path": "/aQP8wEfqmkkqANVEp9D0KJ9OX0c.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 0.6062
+  },
+  "1791122": {
+    "id": 1791122,
+    "type": "movie",
+    "title": "The Director's Corpse",
+    "poster_path": "/fVsoyC2nJdZck51ekh05zTQL381.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A young journalist investigates a film student's claim that the corpse of a 125-year-old director continues to direct the crew on set, and gradually uncovers evidence that casts doubt not only on the student's sanity but also on the veracity of the story itself.",
+    "industry": "world",
+    "original_language": "uk",
+    "origin_country": [
+      "UA"
+    ],
+    "production_countries": [
+      "UA"
+    ],
+    "spoken_languages": [
+      "uk"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "festival",
+    "status": "Canceled",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 0.3139
+  },
+  "1771756": {
+    "id": 1771756,
+    "type": "movie",
+    "title": "Not 8½",
+    "poster_path": "/yVsOeaoHVVDZ4qCh0t7QKtjtLlb.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Four film students are searching for ideas for their original documentaries. They sift through topics, argue, harbor doubts, and try to find a story that has never been told before. Will they manage to come up with something truly unique—and will they ultimately find their film?",
+    "industry": "world",
+    "original_language": "uk",
+    "origin_country": [
+      "UA"
+    ],
+    "production_countries": [
+      "UA"
+    ],
+    "spoken_languages": [
+      "uk"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 0.39
+  },
+  "1727718": {
+    "id": 1727718,
+    "type": "movie",
+    "title": "Captain Bonanza!",
+    "poster_path": "/lZVPmVWgHx8ITSUHlb8QijhX5pc.jpg",
+    "backdrop_path": "/oG3PRSCw9Fa8vbeAfLRsOQ6yBCK.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Daring hero Captain Bonanza -- né Hudson Hill -- uncovers a sinister plot surrounding three magic idols in the mystic Hudson Valley. But this scheme is far greater, and far deadlier, than he ever could have imagined.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 0.4701
+  },
+  "1364546": {
+    "id": 1364546,
+    "type": "movie",
+    "title": "The Canyon",
+    "poster_path": "/qy3n0b9LMioGHTXANT3AoNo5duX.jpg",
+    "backdrop_path": "/q2DtL72VU0Ka1xAlL6NfkPgSkTB.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A woman, struggling to find courage in her troubled life, fights for survival, after a skydiving accident leaves her hanging from a 1000-foot-high ledge in the Grand Canyon.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "NZ",
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 0.8852
+  },
+  "1878019": {
+    "id": 1878019,
+    "type": "movie",
+    "title": "Here to Stay",
+    "poster_path": "/xA7OfgNO6cjwUTsfuu9bG5ydkAb.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In the indigenous heartland of southeast Turkey, Meryem and her family begin the annual olive harvest. For generations, this sacred practice has sustained the village women’s livelihoods, but this year the harvest unfolds under a shadow of fear. As the government seizes their centuries-old land, Meryem picks up a camera to document the slow unraveling of her community and their fight to protect the place they call home.",
+    "industry": "world",
+    "original_language": "tr",
+    "origin_country": [
+      "TR",
+      "GB"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "tr",
+      "ar"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-20",
+    "popularity": 0.0582
+  },
+  "1877917": {
+    "id": 1877917,
+    "type": "movie",
+    "title": "O Quarto Rei Mago",
+    "poster_path": "/z3vM0mxVJuEMkISuLJKIIqSCYNF.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-20",
+    "popularity": 0.097
+  },
+  "1421903": {
+    "id": 1421903,
+    "type": "movie",
+    "title": "Werwulf",
+    "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+    "backdrop_path": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A harrowing tale of devotion, damnation and the devil within.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "GB",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 16.925
+  },
+  "1707360": {
+    "id": 1707360,
+    "type": "movie",
+    "title": "The Ink-Stained Hand and the Missing Thumb",
+    "poster_path": "/y2N6eXGrnA0VTNeFwDBwUOcyHMi.jpg",
+    "backdrop_path": "/A1bNneehU3yDi8wKxgd3lgbNF7q.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "If the world had an edge, it might look something like the remote corner of northern India where Santosh and Rajji live, collecting highway tolls in dilapidated booths. Work and endless waiting are blurred together. Bound by the power of love, but also by the need to constantly move around in search of work, they dream of the happiness that awaits them in a new place… until one day, a sudden tragedy turns their lives upside down.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN",
+      "US",
+      "SA"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-10-30",
+    "popularity": 0.6198
+  },
+  "336127": {
+    "id": 336127,
+    "type": "tv",
+    "title": "Picnic Fund",
+    "poster_path": "/fg7mmPqfTJnU3Bk7Npv585vA6cW.jpg",
+    "backdrop_path": "/4i9HkhvQv2xWd1JNIz2qsZqaecX.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Picnic Fund is a heartwarming family drama filled with fun, emotions, relationships, and everyday family moments. ❤️\n\nA story that brings together family bonds, relatable situations, laughter, and emotions — making it a show the whole family can sit back and enjoy together. From little misunderstandings to memorable moments, Picnic Fund brings a light-hearted story with a touch of warmth and entertainment.",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "ur"
+    ],
+    "published_at": "2026-12-14",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-09-21",
+    "popularity": 0.3502
+  },
+  "1822463": {
+    "id": 1822463,
+    "type": "movie",
+    "title": "BIKE SERVICE",
+    "poster_path": "/8kfFmXIC2xz1cwLdKNOPop6GNUQ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A hardworking bike service rider spends his day searching for passengers, hoping to earn enough to provide for his family. After a long day with almost nothing to show for it, he finally decides to head home.  On his way, he encounters a mysterious stranger and offers him a ride. But when they reach their destination, the passenger has vanished.  Confused and frustrated, the rider seeks answers from a nearby shopkeeper. What he learns turns an ordinary night into a terrifying nightmare. As he races home, the mysterious stranger begins appearing everywhere, forcing him to confront something beyond his understanding.  BIKE SERVICE is an independent Pakistani horror short film exploring supernatural fear, the struggles of hardworking men, and the sacrifices they make for their families.",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "ur"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-09-19",
+    "popularity": 0.0833
+  },
+  "1588472": {
+    "id": 1588472,
+    "type": "movie",
+    "title": "L&O - Law and Order",
+    "poster_path": "/cjMJ2A6h8oecsddXX2we9ARqumc.jpg",
+    "backdrop_path": "/bd8A5P7NtBRme88OW86hGNY0TdY.jpg",
+    "vote_average": 1.0,
+    "vote_count": 1,
+    "overview": "After losing his son to a drug empire, DySP Balagopal joins four fearless recruits to take down the ruthless Pacha and his cartel. The return of legendary gangster Karikkamuri Shanmughan sets the stage for an explosive final showdown",
+    "industry": "bollywood",
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "published_at": "2026-12-14",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "ManoramaMAX Amazon Channel",
+        "logo_path": "/x6trBIuWWDrMAiOb1UwXSZx9E5t.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-09-18",
+    "popularity": 7.1555
   }
 };

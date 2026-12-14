@@ -57,14 +57,6 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "AT",
-      "date": "2026-12-12",
-      "date_kind": "digital",
-      "id": 1796712,
-      "providers": [],
-      "type": "movie"
-    },
-    {
       "country": "FR",
       "date": "2026-12-12",
       "date_kind": "digital",
@@ -86,10 +78,10 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
+      "country": "AT",
       "date": "2026-12-12",
       "date_kind": "digital",
-      "id": 1822935,
+      "id": 1796712,
       "providers": [],
       "type": "movie"
     },
@@ -98,6 +90,14 @@ window.FA_OTT = {
       "date": "2026-12-12",
       "date_kind": "digital",
       "id": 1848138,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-12",
+      "date_kind": "digital",
+      "id": 1822935,
       "providers": [],
       "type": "movie"
     },
@@ -120,6 +120,30 @@ window.FA_OTT = {
         }
       ],
       "type": "movie"
+    },
+    {
+      "date": "2026-12-11",
+      "date_kind": "release",
+      "id": 255834,
+      "providers": [
+        {
+          "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name": "Paramount Plus Premium"
+        },
+        {
+          "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name": "Paramount Plus Essential"
+        },
+        {
+          "logo_path": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png",
+          "name": "Paramount Plus Apple TV channel"
+        },
+        {
+          "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name": "Paramount+ Amazon Channel"
+        }
+      ],
+      "type": "tv"
     },
     {
       "date": "2026-12-11",
@@ -6036,6 +6060,18 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-09-18",
+      "date_kind": "release",
+      "id": 1588472,
+      "providers": [
+        {
+          "logo_path": "/x6trBIuWWDrMAiOb1UwXSZx9E5t.png",
+          "name": "ManoramaMAX Amazon Channel"
         }
       ],
       "type": "movie"

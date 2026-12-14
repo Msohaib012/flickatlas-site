@@ -1,6 +1,6 @@
 {
  "bucket": "39",
- "count": 98,
+ "count": 99,
  "titles": {
   "movie:1019939": {
    "d": "Hundreds of Beavers (2024): Comedy/Adventure film. Story: In the 19th century, a drunken applejack salesman… See cast, budget $150.0k, and TMDB rating 7.3/10.",
@@ -1813,6 +1813,63 @@
    "t": "The Twilight Saga: New Moon (2009) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2009"
   },
+  "movie:1824339": {
+   "d": "CARDBOARD BOYS (2026): Drama film. Story: While ten-year-old Joran looks after his sick mother… See cast and release date 21 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/c4FzGdhTtrg1cy1eHuvGMZuDadO.jpg",
+   "industry": "world",
+   "k": "CARDBOARD BOYS, CARDBOARD BOYS movie, CARDBOARD BOYS cast, CARDBOARD BOYS story, CARDBOARD BOYS box office collection, CARDBOARD BOYS budget, CARDBOARD BOYS review, CARDBOARD BOYS rating, CARDBOARD BOYS release date, CARDBOARD BOYS Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Casper Filippini"
+     },
+     {
+      "@type": "Person",
+      "name": "Ilyas Jabboury"
+     },
+     {
+      "@type": "Person",
+      "name": "Hannah van Lunteren"
+     },
+     {
+      "@type": "Person",
+      "name": "Soufiane Moussouli"
+     },
+     {
+      "@type": "Person",
+      "name": "Mounira Hadj Mansour"
+     }
+    ],
+    "description": "CARDBOARD BOYS (2026): Drama film. Story: While ten-year-old Joran looks after his sick mother… See cast and release date 21 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Christiaan Meijning"
+     }
+    ],
+    "duration": "PT13M",
+    "genre": [
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/c4FzGdhTtrg1cy1eHuvGMZuDadO.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1824339",
+    "name": "CARDBOARD BOYS",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-21"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1824339"
+   },
+   "modified": "",
+   "published": "2026-12-14",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>CARDBOARD BOYS (2026)</h1>\n<p class=\"ssr-lead\">While ten-year-old Joran looks after his sick mother, he dreams of being able to play football with other boys. When the moment finally arrives, his dreams and reality seem to clash.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 21 December 2026</li><li>Runtime: 13 minutes</li><li>Director: Christiaan Meijning</li><li>Genres: Drama</li><li>Original language: NL</li><li>Spoken languages: NL, AR</li></ul>\n<h2>Top cast</h2>\n<ul><li>Casper Filippini</li><li>Ilyas Jabboury</li><li>Hannah van Lunteren</li><li>Soufiane Moussouli</li><li>Mounira Hadj Mansour</li></ul>\n</article>",
+   "t": "CARDBOARD BOYS (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1828539": {
    "d": "Questo e molto altro ho sognato (2026): Documentary film. See cast and release date 11 December 2026.",
    "img": "https://image.tmdb.org/t/p/w500/2wGyO8fYIslCsT603UxSJpH3d5B.jpg",
@@ -2138,7 +2195,7 @@
   },
   "movie:1866539": {
    "d": "Manzanita Lane (2026): Fantasy/Comedy film. Story: The observation inside a retarded teenagers head of… See cast and release date 14 December 2026.",
-   "img": "https://image.tmdb.org/t/p/w780/wZkSpM7B0b0zBDxHl2JVDzaRZm2.jpg",
+   "img": "https://image.tmdb.org/t/p/w780/y93jq3mCm78i3IxWxH2zPQxnr5k.jpg",
    "industry": "world",
    "k": "Manzanita Lane, Manzanita Lane movie, Manzanita Lane cast, Manzanita Lane story, Manzanita Lane box office collection, Manzanita Lane budget, Manzanita Lane review, Manzanita Lane rating, Manzanita Lane release date, Manzanita Lane Fantasy, Manzanita Lane Comedy, international movies, FlickAtlas",
    "ld": {
@@ -2174,7 +2231,7 @@
      "Fantasy",
      "Comedy"
     ],
-    "image": "https://image.tmdb.org/t/p/w780/wZkSpM7B0b0zBDxHl2JVDzaRZm2.jpg",
+    "image": "https://image.tmdb.org/t/p/w780/y93jq3mCm78i3IxWxH2zPQxnr5k.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1866539",
     "name": "Manzanita Lane",
     "releasedEvent": {
@@ -2185,7 +2242,7 @@
    },
    "modified": "",
    "published": "2026-12-08",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Manzanita Lane (2026)</h1>\n<p class=\"ssr-lead\">The observation inside a retarded teenagers head of what he wishes he could&#x27;ve done better in his life. He remininces about his horrific actions he has done previously but something gets in the way, a man with a mission and that mission...is to kill him.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 14 December 2026</li><li>Runtime: 23 minutes</li><li>Director: Zayden Zentner</li><li>Genres: Fantasy, Comedy, Thriller, Crime, Mystery</li><li>Tagline: HE MUST PAY FOR HIS ACTIONS</li><li>Certification: R</li><li>Original language: English</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Zachary Zentner as Marcellus Wallace</li><li>Anthoni Gjeloshaj as William Wallace</li><li>Kaleb Figueroa as Gang member</li><li>Garret Antista as Detective Harold</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Manzanita Lane (2026)</h1>\n<p class=\"ssr-lead\">The observation inside a retarded teenagers head of what he wishes he could&#x27;ve done better in his life. He remininces about his horrific actions he has done previously but something gets in the way, a man with a mission and that mission...is to kill him.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 14 December 2026</li><li>Runtime: 23 minutes</li><li>Director: Zayden Zentner</li><li>Genres: Fantasy, Comedy, Thriller, Crime, Mystery</li><li>Tagline: HE MUST PAY FOR HIS ACTIONS</li><li>Certification: R</li><li>Original language: English</li></ul>\n<h2>Top cast</h2>\n<ul><li>Zachary Zentner as Marcellus Wallace</li><li>Anthoni Gjeloshaj as William Wallace</li><li>Kaleb Figueroa as Gang member</li><li>Garret Antista as Detective Harold</li></ul>\n</article>",
    "t": "Manzanita Lane (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

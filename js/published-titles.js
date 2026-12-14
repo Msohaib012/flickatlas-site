@@ -81753,7 +81753,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A determined vendor fights daily struggles at Cebu's chaotic Carbon Public Market, from endless hours and small earnings to the possibility of eviction as government modernization threatens to destroy their lifetime source of income.",
     "industry": "world",
-    "popularity": 0.1315,
+    "popularity": 0.3581,
     "original_language": "tl",
     "origin_country": [
       "PH"
@@ -81862,7 +81862,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3232,
+    "popularity": 0.3246,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -82041,7 +82041,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.7805,
+    "popularity": 0.6333,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -82174,7 +82174,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two self proclaimed ghost hunters check out the home of a couple being haunted.",
     "industry": "world",
-    "popularity": 0.512,
+    "popularity": 0.4911,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -82256,7 +82256,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "I wandered through the forest, following the sunlight. As light filtered through gaps in the leaves and shadows shifted from moment to moment, the forest gradually revealed itself.",
     "industry": "world",
-    "popularity": 0.7259,
+    "popularity": 0.6115,
     "original_language": "xx",
     "origin_country": [
       "KR"
@@ -82358,7 +82358,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.5178,
+    "popularity": 0.539,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -82391,13 +82391,13 @@ window.FA_PUBLISHED = {
     "id": 1841136,
     "type": "movie",
     "title": "the eternal sunshine tour",
-    "poster_path": "/o3tdDiS2Fkvs0Ci54ZZph2e5vNt.jpg",
+    "poster_path": "/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
     "backdrop_path": "/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
-    "vote_average": 8.9,
-    "vote_count": 5,
+    "vote_average": 9.1,
+    "vote_count": 6,
     "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
     "industry": "world",
-    "popularity": 18.0647,
+    "popularity": 19.4902,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -82477,7 +82477,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Lisa wants to get away and see the ocean. With her last bit of savings, she buys an old car that she fixes up on her own, hoping to finally escape her monotonous life. But just as she’s about to leave, the radio mysteriously turns on. A voice speaks to her from inside the car and offers to make her wishes come true. Lisa then discovers that this old car hides a secret far more extraordinary than she could ever have imagined...",
     "industry": "world",
-    "popularity": 0.8648,
+    "popularity": 0.729,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -82516,7 +82516,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two activist sisters break into a powerful businessman’s penthouse to find evidence of his involvement in protected-species trafficking.Trapped in an elevator with him and a mysterious cage, they face chaos when a rare and aggressive monkey escapes.",
     "industry": "world",
-    "popularity": 1.7496,
+    "popularity": 1.543,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -82557,7 +82557,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A swashbuckling romp with romance, treasure and adventure.",
     "industry": "world",
-    "popularity": 0.3775,
+    "popularity": 0.2991,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -82596,7 +82596,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Years after pretending to be asleep when his dying grandfather called for him, a young man visits his grave for the first time since the burial.",
     "industry": "world",
-    "popularity": 0.3941,
+    "popularity": 0.18,
     "original_language": "ms",
     "origin_country": [
       "SG"
@@ -82862,7 +82862,7 @@ window.FA_PUBLISHED = {
     "vote_count": 1,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4659,
+    "popularity": 0.4627,
     "original_language": "de",
     "origin_country": [
       "DE"
@@ -82999,7 +82999,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.7453,
+    "popularity": 2.058,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -83111,7 +83111,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Finding themselves haunted by a similar monster, three New Mexicans reckon with the complexities of calling a place home.",
     "industry": "world",
-    "popularity": 1.1125,
+    "popularity": 0.9831,
     "original_language": "xx",
     "origin_country": [
       "US"
@@ -83146,7 +83146,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Barnaby Walters, an aspiring screenwriter, gets into the office of film producer Mr. Brockman. Hoping to sell a script, Barnaby has three minutes to pitch his best ideas and launch his career.",
     "industry": "world",
-    "popularity": 0.5857,
+    "popularity": 0.4534,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -83183,7 +83183,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A troubled young woman undergoes a supernatural meditation for memory loss and discovers something more twisted than she ever could have imagined.",
     "industry": "world",
-    "popularity": 0.3388,
+    "popularity": 0.2895,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -83259,7 +83259,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Conductor Yutaka Sado joins a junior and senior high school orchestra in Fukuoka to take on Beethoven's Ninth Symphony. This documentary follows six years of preparation, pandemic setbacks and a renewed effort that brings students, alumni and local singers together.",
     "industry": "world",
-    "popularity": 0.4233,
+    "popularity": 0.4553,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -83301,7 +83301,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Charlie finds himself caught in a time loop inside a dream, reliving an awkward encounter again and again, each time hoping for a different outcome.",
     "industry": "world",
-    "popularity": 0.6922,
+    "popularity": 0.7927,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -83344,7 +83344,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Trapped between her reflection and her digital counterpart, a young fashion designer loses control over her own identity, whilst a disturbing presence threatens to replace her. A tale of dehumanization in the age of social media and AI.",
     "industry": "world",
-    "popularity": 0.7542,
+    "popularity": 0.6397,
     "original_language": "en",
     "origin_country": [
       "AR"
@@ -83387,7 +83387,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Emily Church joins her sister Zoe and Zoe’s longtime boyfriend on a Christmas getaway to Pine Grove, a town famous for its romantic holiday traditions. While helping with Zoe’s proposal plans, Emily is paired with skeptical journalist Bert Baxter. As they are drawn into the town’s festive celebrations, unexpected feelings begin to challenge what they both thought they knew about love, family and Christmas.",
     "industry": "world",
-    "popularity": 1.6295,
+    "popularity": 3.1385,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -83781,12 +83781,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "APC Doomsday",
     "poster_path": "/qJeiIU3nh0LEEX5LfHDDdUTW6Z4.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/fxSZirY3Pmfry4eXKLINaXcvd5x.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "On Sunday, December 13, 2026, at 5 PM, APC CATCH invites you to Studio Jenny in Nanterre for one final show to end the year in style!  NATE PRINCE, the new APC Champion, and RHIO, the new APC Women's Champion, will both be there to kick off a new chapter in their reigns.  Joining them is a very special guest: NICK WAYNE! The AEW star is coming to Nanterre!  A unique opportunity to see him up close and personal, right by the ring, in the incredible atmosphere of Studio Jenny.  Who will end the year with a bang at DOOMSDAY?",
     "industry": "world",
-    "popularity": 0.2229,
+    "popularity": 0.3672,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -83865,7 +83865,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "RAYE brings her acclaimed album THIS MUSIC MAY CONTAIN HOPE. to the big screen in a breathtaking orchestral experience filmed at London’s Royal Albert Hall. Joined by 117 musicians, she reimagines the album in a powerful four-act journey through love, loss, faith, joy and the complexities of being human. Blending cinematic grandeur with intimate, heartfelt moments, this extraordinary performance celebrates family, resilience and the healing power of music.",
     "industry": "world",
-    "popularity": 2.0327,
+    "popularity": 2.9063,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -83948,7 +83948,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.392,
+    "popularity": 0.5081,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -84042,7 +84042,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0528,
+    "popularity": 0.1319,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -84121,7 +84121,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 1.2724,
+    "popularity": 1.4276,
     "original_language": "pt",
     "origin_country": [
       "PT"
@@ -84282,7 +84282,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Before they can embark on their luxurious Hawaiian holiday, uptight sports medicine physician Joseph and his daughter Annie must first begrudgingly make a pit stop at a remote campground and deliver a package from his late father to a mysterious person named Birdie. Their plans are derailed when Joseph accidentally crashes into free-spirited Nora's RV at a rest stop. Things go from bad to worse when they not only fail to find the elusive Birdie, but their ancient Winnebago breaks down as well. Forced to spend the next few days at the campground while they wait for replacement parts, Nora introduces Joseph and Annie to the eccentric campers who lovingly dub themselves the Nomads. The embers of romance begin to glow as Nora shows Joseph how to embrace the freedom of camp life. When the mystery of who Birdie is becomes clearer and the much-awaited parts arrive, allowing Joseph and Annie to finally make their Hawaiian getaway,",
     "industry": "world",
-    "popularity": 1.4336,
+    "popularity": 2.2511,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -84324,7 +84324,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Mira is a determined twelve-year-old whose ultimate dream is to secure a spot in the Silver Haven Mermaids, an elite artistic synchronised swimming team. However, navigating intense competitive trials, insecurities, and shifting family dynamics takes an unexpected turn when a secret wish manifests into unexpected, life-changing consequences, forcing Mira to balance her sporting goals and everyday life with an extraordinary new reality.",
     "industry": "world",
-    "popularity": 0.8146,
+    "popularity": 1.1874,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -84371,7 +84371,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Abby inherits her aunt's tree farm under the condition she spends two weeks working there. With the help from Ethan, the farm's longtime caretaker and Abby's best childhood friend, Abby learns that the farm is much more than just a place.",
     "industry": "world",
-    "popularity": 2.2289,
+    "popularity": 4.4504,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -84530,12 +84530,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Isack Hadjar, Le Facteur X",
     "poster_path": "/AmoyPBICZWgKLf2u6hxRYI18qSM.jpg",
-    "backdrop_path": "/6cIklR9vQLzrsXJpmCTFXSuZgBF.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "backdrop_path": "/66c8GLSKslpRYH2l7MYk73ioF9S.jpg",
+    "vote_average": 8.5,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4219,
+    "popularity": 0.3216,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -84576,7 +84576,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2995,
+    "popularity": 0.3383,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -84615,7 +84615,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.9464,
+    "popularity": 1.8954,
     "original_language": "zh",
     "origin_country": [
       "TW"
@@ -84657,7 +84657,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An expedition through the clash and symbiosis between civilization and its surroundings.",
     "industry": "world",
-    "popularity": 0.1508,
+    "popularity": 0.2444,
     "original_language": "es",
     "origin_country": [
       "ES"
@@ -85217,7 +85217,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A private detective investigates a series of robberies and discovers more than he bargained for.",
     "industry": "world",
-    "popularity": 0.1884,
+    "popularity": 0.3244,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -85236,7 +85236,7 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -85367,7 +85367,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1152,
+    "popularity": 0.0793,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -85454,7 +85454,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Maren is trying to let a deep feeling go. How free and bounded she could possibly be. All the feelings trace back to her.",
     "industry": "world",
-    "popularity": 0.259,
+    "popularity": 0.1887,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -85471,7 +85471,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -85488,12 +85488,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "WWE Raw: John Cena Classic",
     "poster_path": "/7nrFNPsMTVu1WqBUvdAuC6hGVgp.jpg",
-    "backdrop_path": "/tqZI5pIpCVocXByFaoEQuE7Xsza.jpg",
+    "backdrop_path": "/loMKcxVH2cHAxAyeovDtdHUGyY5.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "History is made with the inaugural John Cena Classic on a special edition of Monday Night Raw.",
     "industry": "world",
-    "popularity": 1.2299,
+    "popularity": 1.9738,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -85510,7 +85510,7 @@ window.FA_PUBLISHED = {
       "Action",
       "Drama"
     ],
-    "tagline": "IT'S TIME FOR THE UNIVERSE TO DECIDE!",
+    "tagline": "It's time for the universe to decide.",
     "status": "Planned",
     "production_countries": [
       "US"
@@ -85535,7 +85535,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1795,
+    "popularity": 0.1183,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -85553,7 +85553,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -85577,7 +85577,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A detached teenager is trapped in a cycle of media addiction and yet yearns to break free into the inexperienced reality outside. He realizes that he has become a mere guest in his own life, living in a neon-lit suburban house with his mother, where his world is controlled by a glitching broadcast.",
     "industry": "world",
-    "popularity": 0.2423,
+    "popularity": 0.3178,
     "original_language": "de",
     "origin_country": [
       "DE"
@@ -85595,7 +85595,7 @@ window.FA_PUBLISHED = {
       "Science Fiction"
     ],
     "tagline": "Is it worth leaving your cage of safety for the sake of the painful truth?",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "DE"
     ],
@@ -85619,7 +85619,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The perfect relationships of Neighborville are tested when unforeseen tragedy strikes at Debra's birthday party.",
     "industry": "world",
-    "popularity": 0.2009,
+    "popularity": 0.7936,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -85636,7 +85636,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "Don your party hat.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -85658,7 +85658,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0664,
+    "popularity": 0.4217,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -85673,11 +85673,11 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "Post Production",
+    "status": "In Production",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "12",
-    "release_date": "2026-12-14",
+    "release_date": "2027-02-07",
     "date_kind": "festival",
     "runtime": 0,
     "providers": [],
@@ -85693,7 +85693,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A couple shows up for a dinner party, and slowly realize it's not that kind of party.",
     "industry": "world",
-    "popularity": 0.1974,
+    "popularity": 0.1923,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -85710,7 +85710,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "Some parties aren't what they seem...",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -85730,7 +85730,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Four content creator friends—Raka, Naya, Kevin, and Bima—who love exploring horror, decide to visit a mysterious building known as the Three-Story Building, a building without doors, windows, or rooms that stands in the middle of a rice paddy. With their cameras as witnesses, they intend to prove that the haunted stories circulating are just myths.  However, from the moment they enter the building, various illogical events begin to haunt them. Mysterious voices, a dark figure visible only through the camera, and illusions of space and time trap them in an inexplicable terror. When the exit seemingly disappears and the footage begins to show a different reality, they realize that something has been watching them from the beginning.  ARSI 07: Unpublished Footage is a mockumentary and found footage horror film that creates suspense through seemingly real footage, with an ending that leaves the question: did they really escape, or have they become part of the archives forever lost?",
     "industry": "world",
-    "popularity": 0.2034,
+    "popularity": 0.083,
     "original_language": "id",
     "origin_country": [
       "US",
@@ -85750,7 +85750,7 @@ window.FA_PUBLISHED = {
       "Fantasy"
     ],
     "tagline": "The truth was recorded. No one survived to tell it.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "17+",
@@ -85770,7 +85770,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2755,
+    "popularity": 0.3983,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -86175,13 +86175,13 @@ window.FA_PUBLISHED = {
     "id": 1389765,
     "type": "movie",
     "title": "Batman: Knightfall Part 2: Knightquest",
-    "poster_path": "/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
-    "backdrop_path": "/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "poster_path": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+    "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+    "vote_average": 8.3,
+    "vote_count": 11,
     "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
     "industry": "world",
-    "popularity": 7.3797,
+    "popularity": 45.3251,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -86204,7 +86204,7 @@ window.FA_PUBLISHED = {
       "Adventure"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -87737,12 +87737,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Manzanita Lane",
     "poster_path": "/8Alj2hW97qpqNBYuMX3FRyyFoW8.jpg",
-    "backdrop_path": "/wZkSpM7B0b0zBDxHl2JVDzaRZm2.jpg",
+    "backdrop_path": "/y93jq3mCm78i3IxWxH2zPQxnr5k.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "The observation inside a retarded teenagers head of what he wishes he could've done better in his life. He remininces about his horrific actions he has done previously but something gets in the way, a man with a mission and that mission...is to kill him.",
     "industry": "world",
-    "popularity": 0.0582,
+    "popularity": 0.4991,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -87763,7 +87763,7 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "HE MUST PAY FOR HIS ACTIONS",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "R",
@@ -87777,13 +87777,13 @@ window.FA_PUBLISHED = {
     "id": 1862776,
     "type": "movie",
     "title": "NATURE MORTE",
-    "poster_path": "/cVw44qAICeuDHqiijfMn7G72Fhp.jpg",
+    "poster_path": "/puCYRm2hAqSNMq9JDTbaPcPtu4P.jpg",
     "backdrop_path": "/h8Ae7ZqK5axQOAKdLDfiE9GlQs6.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3171,
+    "popularity": 0.235,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -87800,7 +87800,7 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "NR",
@@ -97633,5 +97633,851 @@ window.FA_PUBLISHED = {
     ],
     "providers": [],
     "providers_wtw": []
+  },
+  "1874692": {
+    "id": 1874692,
+    "type": "movie",
+    "title": "Coyote",
+    "poster_path": "/ca5amzGOoTL5MEz4E459Lsn1ZLc.jpg",
+    "backdrop_path": "/gkMgLC2wXPLdF440I2h6nnWcG6f.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A troubled young country musician, haunted by the loss of the woman he once loved, hitchhikes across the American South in search of someone he left behind. Along the way, he is picked up by April, a free-spirited young woman, and Hunter, her wealthy but insecure musician boyfriend. As the three travel toward Florida, an unlikely friendship develops through music, shared experiences, and conversations. But as old wounds resurface, Coyote is forced to confront the past he has spent years running from.",
+    "industry": "world",
+    "popularity": 0.4365,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 1000,
+    "revenue": 0,
+    "genres": [
+      "Western",
+      "Music",
+      "Drama"
+    ],
+    "tagline": "Till' the road ends",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "PG-13",
+    "release_date": "2026-12-21",
+    "date_kind": "release",
+    "runtime": 93,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1863404": {
+    "id": 1863404,
+    "type": "movie",
+    "title": "An Ex-Hooker's Christmas Nightmare",
+    "poster_path": "/fh20lG0B54J1E4O9SCsYkolZ8yM.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A street smart ex-hooker, Milly, returns to her hometown after 30 years in search of a missing friend. To her dismay, the town is now under the spell of her ex-pimp, Cleo, a vampire who will stop at nothing to win her back!",
+    "industry": "world",
+    "popularity": 1.2179,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 5000,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "certification": "NR",
+    "release_date": "2026-12-14",
+    "date_kind": "release",
+    "runtime": 83,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "255834": {
+    "id": 255834,
+    "type": "tv",
+    "title": "Garfield",
+    "poster_path": "/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+    "backdrop_path": "/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+    "industry": "world",
+    "popularity": 14.707,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "QL-Z4fYqEYc",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "tagline": "Big city. Bigger appetite.",
+    "status": "Returning Series",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-PG",
+    "first_air_date": "2026-12-11",
+    "networks": [
+      "Paramount+"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 17,
+    "channel": "Paramount+",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 3,
+        "air_date": "2026-11-23",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 17,
+        "air_date": "2026-12-11",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Dave H. Johnson",
+      "John Trabbic III"
+    ],
+    "providers": [
+      {
+        "name": "Paramount Plus Premium",
+        "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount Plus Essential",
+        "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount Plus Apple TV channel",
+        "logo_path": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount+ Amazon Channel",
+        "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Paramount Plus Premium",
+        "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Paramount Plus Essential",
+        "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Paramount Plus Apple TV channel",
+        "logo_path": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Paramount+ Amazon Channel",
+        "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+        "region": "US",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1870672": {
+    "id": 1870672,
+    "type": "movie",
+    "title": "The Incredible Art of Cloning",
+    "poster_path": "/hjFePGIewNZQVZIeLZdGUkAN0UR.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two silly friends discuss their differing methods of creating clones.",
+    "industry": "world",
+    "popularity": 0.0526,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Comedy"
+    ],
+    "tagline": "No Script, No Fourth Wall, No Sense at All",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "NR",
+    "release_date": "2026-12-21",
+    "date_kind": "release",
+    "runtime": 5,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1830827": {
+    "id": 1830827,
+    "type": "movie",
+    "title": "Kote Betta - Tab to Lagori",
+    "poster_path": "/2Of0miay0LhAsQsbDJHBc3ZDA3I.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A successful businessman, consumed by city life, returns to his ancestral village in Coorg with his daughter, hoping to give her a glimpse of a world far removed from modern distractions. As she embraces its people, traditions, and breathtaking landscapes, he begins rediscovering the family, faith, and heritage he unknowingly left behind.",
+    "industry": "bollywood",
+    "popularity": 0.1189,
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "kn"
+    ],
+    "certification": "",
+    "release_date": "2026-12-21",
+    "date_kind": "festival",
+    "runtime": 97,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1824339": {
+    "id": 1824339,
+    "type": "movie",
+    "title": "CARDBOARD BOYS",
+    "poster_path": "/7o6vtOu0e8r6wTkK36Qab2aYg2J.jpg",
+    "backdrop_path": "/c4FzGdhTtrg1cy1eHuvGMZuDadO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "While ten-year-old Joran looks after his sick mother, he dreams of being able to play football with other boys. When the moment finally arrives, his dreams and reality seem to clash.",
+    "industry": "world",
+    "popularity": 0.3776,
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "nl",
+      "ar"
+    ],
+    "certification": "",
+    "release_date": "2026-12-21",
+    "date_kind": "release",
+    "runtime": 13,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1824324": {
+    "id": 1824324,
+    "type": "movie",
+    "title": "Groot genoeg",
+    "poster_path": "/4UpsUSLpDSgtnvkOJW1F9CA95mg.jpg",
+    "backdrop_path": "/aQP8wEfqmkkqANVEp9D0KJ9OX0c.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.6062,
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-21",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1791122": {
+    "id": 1791122,
+    "type": "movie",
+    "title": "The Director's Corpse",
+    "poster_path": "/fVsoyC2nJdZck51ekh05zTQL381.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A young journalist investigates a film student's claim that the corpse of a 125-year-old director continues to direct the crew on set, and gradually uncovers evidence that casts doubt not only on the student's sanity but also on the veracity of the story itself.",
+    "industry": "world",
+    "popularity": 0.3139,
+    "original_language": "uk",
+    "origin_country": [
+      "UA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Documentary",
+      "Mystery",
+      "Thriller"
+    ],
+    "tagline": "Some people never leave the set...",
+    "status": "Canceled",
+    "production_countries": [
+      "UA"
+    ],
+    "spoken_languages": [
+      "uk"
+    ],
+    "certification": "",
+    "release_date": "2026-12-21",
+    "date_kind": "festival",
+    "runtime": 5,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1771756": {
+    "id": 1771756,
+    "type": "movie",
+    "title": "Not 8½",
+    "poster_path": "/yVsOeaoHVVDZ4qCh0t7QKtjtLlb.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Four film students are searching for ideas for their original documentaries. They sift through topics, argue, harbor doubts, and try to find a story that has never been told before. Will they manage to come up with something truly unique—and will they ultimately find their film?",
+    "industry": "world",
+    "popularity": 0.39,
+    "original_language": "uk",
+    "origin_country": [
+      "UA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Comedy"
+    ],
+    "tagline": "They want to be geniuses, but they don't know what to film.",
+    "status": "Post Production",
+    "production_countries": [
+      "UA"
+    ],
+    "spoken_languages": [
+      "uk"
+    ],
+    "certification": "",
+    "release_date": "2026-12-21",
+    "date_kind": "festival",
+    "runtime": 10,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1727718": {
+    "id": 1727718,
+    "type": "movie",
+    "title": "Captain Bonanza!",
+    "poster_path": "/lZVPmVWgHx8ITSUHlb8QijhX5pc.jpg",
+    "backdrop_path": "/oG3PRSCw9Fa8vbeAfLRsOQ6yBCK.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Daring hero Captain Bonanza -- né Hudson Hill -- uncovers a sinister plot surrounding three magic idols in the mystic Hudson Valley. But this scheme is far greater, and far deadlier, than he ever could have imagined.",
+    "industry": "world",
+    "popularity": 0.4701,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Action",
+      "History",
+      "Fantasy"
+    ],
+    "tagline": "HE'LL BE ON THE EDGE OF A CLIFF. YOU'LL BE ON THE EDGE OF YOUR SEAT.",
+    "status": "Post Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "certification": "NR",
+    "release_date": "2026-12-21",
+    "date_kind": "release",
+    "runtime": 54,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1364546": {
+    "id": 1364546,
+    "type": "movie",
+    "title": "The Canyon",
+    "poster_path": "/qy3n0b9LMioGHTXANT3AoNo5duX.jpg",
+    "backdrop_path": "/q2DtL72VU0Ka1xAlL6NfkPgSkTB.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A woman, struggling to find courage in her troubled life, fights for survival, after a skydiving accident leaves her hanging from a 1000-foot-high ledge in the Grand Canyon.",
+    "industry": "world",
+    "popularity": 0.8852,
+    "original_language": "en",
+    "origin_country": [
+      "NZ",
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-21",
+    "date_kind": "release",
+    "runtime": 95,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1878019": {
+    "id": 1878019,
+    "type": "movie",
+    "title": "Here to Stay",
+    "poster_path": "/xA7OfgNO6cjwUTsfuu9bG5ydkAb.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In the indigenous heartland of southeast Turkey, Meryem and her family begin the annual olive harvest. For generations, this sacred practice has sustained the village women’s livelihoods, but this year the harvest unfolds under a shadow of fear. As the government seizes their centuries-old land, Meryem picks up a camera to document the slow unraveling of her community and their fight to protect the place they call home.",
+    "industry": "world",
+    "popularity": 0.0582,
+    "original_language": "tr",
+    "origin_country": [
+      "TR",
+      "GB"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "tr",
+      "ar"
+    ],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "festival",
+    "runtime": 30,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1877917": {
+    "id": 1877917,
+    "type": "movie",
+    "title": "O Quarto Rei Mago",
+    "poster_path": "/z3vM0mxVJuEMkISuLJKIIqSCYNF.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.097,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "L",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1421903": {
+    "id": 1421903,
+    "type": "movie",
+    "title": "Werwulf",
+    "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+    "backdrop_path": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A harrowing tale of devotion, damnation and the devil within.",
+    "industry": "world",
+    "popularity": 16.925,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "CL1EFACsWag",
+      "name": "Official Trailer 2",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 25000000,
+    "revenue": 0,
+    "genres": [
+      "Horror"
+    ],
+    "tagline": "Every nightmare has a beginning.",
+    "status": "Post Production",
+    "production_countries": [
+      "GB",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "R",
+    "release_date": "2026-12-24",
+    "date_kind": "release",
+    "runtime": 120,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1707360": {
+    "id": 1707360,
+    "type": "movie",
+    "title": "The Ink-Stained Hand and the Missing Thumb",
+    "poster_path": "/y2N6eXGrnA0VTNeFwDBwUOcyHMi.jpg",
+    "backdrop_path": "/A1bNneehU3yDi8wKxgd3lgbNF7q.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "If the world had an edge, it might look something like the remote corner of northern India where Santosh and Rajji live, collecting highway tolls in dilapidated booths. Work and endless waiting are blurred together. Bound by the power of love, but also by the need to constantly move around in search of work, they dream of the happiness that awaits them in a new place… until one day, a sudden tragedy turns their lives upside down.",
+    "industry": "bollywood",
+    "popularity": 0.6198,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN",
+      "US",
+      "SA"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-10-30",
+    "date_kind": "release",
+    "runtime": 127,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "336127": {
+    "id": 336127,
+    "type": "tv",
+    "title": "Picnic Fund",
+    "poster_path": "/fg7mmPqfTJnU3Bk7Npv585vA6cW.jpg",
+    "backdrop_path": "/4i9HkhvQv2xWd1JNIz2qsZqaecX.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Picnic Fund is a heartwarming family drama filled with fun, emotions, relationships, and everyday family moments. ❤️\n\nA story that brings together family bonds, relatable situations, laughter, and emotions — making it a show the whole family can sit back and enjoy together. From little misunderstandings to memorable moments, Picnic Fund brings a light-hearted story with a touch of warmth and entertainment.",
+    "industry": "pakistani",
+    "popularity": 0.3502,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [],
+    "spoken_languages": [
+      "ur"
+    ],
+    "certification": "",
+    "first_air_date": "2026-09-21",
+    "networks": [],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "",
+    "episode_run_time": [
+      40
+    ],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-09-21",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Shariq Yousuf Thara"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1822463": {
+    "id": 1822463,
+    "type": "movie",
+    "title": "BIKE SERVICE",
+    "poster_path": "/8kfFmXIC2xz1cwLdKNOPop6GNUQ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A hardworking bike service rider spends his day searching for passengers, hoping to earn enough to provide for his family. After a long day with almost nothing to show for it, he finally decides to head home.  On his way, he encounters a mysterious stranger and offers him a ride. But when they reach their destination, the passenger has vanished.  Confused and frustrated, the rider seeks answers from a nearby shopkeeper. What he learns turns an ordinary night into a terrifying nightmare. As he races home, the mysterious stranger begins appearing everywhere, forcing him to confront something beyond his understanding.  BIKE SERVICE is an independent Pakistani horror short film exploring supernatural fear, the struggles of hardworking men, and the sacrifices they make for their families.",
+    "industry": "pakistani",
+    "popularity": 0.0833,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Horror",
+      "Thriller",
+      "Drama"
+    ],
+    "tagline": "Some Passengers Never Leave.",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "ur"
+    ],
+    "certification": "",
+    "release_date": "2026-09-19",
+    "date_kind": "release",
+    "runtime": 15,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1588472": {
+    "id": 1588472,
+    "type": "movie",
+    "title": "L&O - Law and Order",
+    "poster_path": "/cjMJ2A6h8oecsddXX2we9ARqumc.jpg",
+    "backdrop_path": "/bd8A5P7NtBRme88OW86hGNY0TdY.jpg",
+    "vote_average": 1.0,
+    "vote_count": 1,
+    "overview": "After losing his son to a drug empire, DySP Balagopal joins four fearless recruits to take down the ruthless Pacha and his cartel. The return of legendary gangster Karikkamuri Shanmughan sets the stage for an explosive final showdown",
+    "industry": "bollywood",
+    "popularity": 7.1555,
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-14",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "certification": "A",
+    "release_date": "2026-09-18",
+    "date_kind": "release",
+    "runtime": 157,
+    "providers": [
+      {
+        "name": "ManoramaMAX Amazon Channel",
+        "logo_path": "/x6trBIuWWDrMAiOb1UwXSZx9E5t.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "ManoramaMAX Amazon Channel",
+        "logo_path": "/x6trBIuWWDrMAiOb1UwXSZx9E5t.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
   }
 };

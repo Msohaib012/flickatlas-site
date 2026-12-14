@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-13T04:51:53Z",
-    "run_id": "49068613339",
-    "status": "success",
-    "checked": {
-     "candidates": 227,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Mayan Box Office Collection Day 10: Jayasurya's Film Sees 42% Jump, Worldwide Gross Nears Rs 57 Crore",
-      "Rajinikanth's 76th birthday: Shatrughan calls him Indian cinema's biggest and humblest superstar",
-      "Soundarya Rajinikanth calls being Superstar’s daughter her ‘greatest blessing’ on his 76th birthday",
-      "Keerthy Suresh and Antony Thattil wedding throwback VIDEO",
-      "Shraddha Kapoor's transformation to Vithabai Narayangaonkar",
-      "Salman Khan acknowledges Maatrubhumi got scathing audience reactions, addresses box office underperformace: 'Some people cried, some abused us'",
-      "Vikram Bhatt bids teary-eyed farewell to father Pravin Bhatt, Ahan Shetty and Anya Singh pay final respects at funeral",
-      "Tamil actor, filmmaker Bharath JS, 43, dies of suspected cardiac arrest while watching a film in Bengaluru theatre",
-      "Paramount+'s Space Opera Epic 'Star Trek VI: The Undiscovered Country' Is a Masterclass in Ending a Franchise",
-      "10 Greatest NCIS Franchise Characters, Ranked",
-      "The 8 Best Horror Audiobooks of All Time, Ranked",
-      "10 Elite Crime Series That Said Everything in One Season, Ranked",
-      "Jason Statham's 93-Minute Action Thriller 'Crank' Is Still His Greatest Movie 20 Years Later",
-      "Prime Video's 8-Season Magical Fantasy Series Is the Perfect Cozy Winter Binge",
-      "All 12 Hands of the King in Game of Thrones, Ranked by Competence",
-      "James Cameron & 'John Wick' Creator's New Action Thriller Gets Sequel Update Ahead Of 2027 Release",
-      "Lee Pace Plays Multiple Characters In Apple TV's 3-Part Sci-Fi Masterpiece",
-      "The Tudors Recast Today: Replacing Henry Cavill & 9 Other Main Characters",
-      "Sonic 4 Has Already Set Up Its Post-Credits Scene Character For Sonic 5",
-      "All 8 Episodes Of Netflix's 'The Witcher Meets Game Of Thrones' Series Deliver Peak Fantasy"
-     ],
-     "updated": [],
-     "count": 208,
-     "detail": "212 stories, 0 duplicates removed, 15 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-13T05:52:00Z",
     "run_id": "49073619941",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "251 stories, 0 duplicates removed, 49 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-13T06:53:53Z",
-    "run_id": "49078686149",
+    "run_at": "2026-12-14T06:54:21Z",
+    "run_id": "49230244758",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 244,
+     "detail": "RSS/Atom items across 137 sources; 13 source(s) errored"
     },
     "changed": {
      "added": [
-      "Avengers: Doomsday Smashes Indian Box Office Records With Historic Day 1 Advance Booking",
-      "Brian Thompson’s Family Shares Pain of Grieving While Public Celebrated His Murder",
-      "Bigg Boss Malayalam Season 8 Grand Finale Set for December 13, 2026",
-      "Cast of Oh! My Guard Bids Emotional Farewell Ahead of Series Finale"
+      "Mayan Box Office Collection Day 11: Jayasurya's Film Crosses ₹60 Crore Worldwide, India Net Nears ₹30 Crore",
+      "Eetha Box Office Collection Day 10: Becomes Shraddha Kapoor’s 9th Highest-Grossing Film In India With A Powerful 2nd Weekend!",
+      "The Odyssey North America Box Office Re-Release: Christopher Nolan’s Epic Makes A Strong Comeback, Inches Closer To All-Time R-Rated Record",
+      "Vrushakarma Worldwide Box Office: Becomes Naga Chaitanya’s 2nd Highest Grosser In Just 10 Days",
+      "Jailer 2 Overseas Box Office Closes at Rs 280 Crore, Surpasses Pushpa 2 and Kalki 2898 AD to Become the Third-Highest-Grossing South Indian Film Overseas",
+      "Alia Bhatt shares daughter Raha and Mahesh Bhatt's cute moment from school annual day: ‘He burst out laughing’",
+      "Shreya Ghoshal, parents sell two Goregaon apartments for  ₹15.50 crore; clock over 300% appreciation in 11 years",
+      "Sanam Saeed says Jo Bachay Hain Sang Samait Lo ban proves India ‘afraid of us’; cine body reacts",
+      "‘I’m a lesbian with no ribs’: Disha Patani addresses rumor on Koffee With Karan 9",
+      "Singer killed for asking for a break during wedding performance; Dia Mirza, Salim Merchant demand justice",
+      "Maatrubhumi and Eetha box office collection day 10 LIVE: Shraddha Kapoor film earns Rs 114.39 cr worldwide, Salman Khan-starrer struggles at Rs 50 cr",
+      "Arjun Rampal says Rs 3,000 cr Dhurandhar, banned Satluj are similar: ‘They are honest movies’",
+      "How losing a Bernardo Bertolucci film and a Channel 4 series led Saurabh Shukla to his breakthrough",
+      "For 25 years, Karan Johar has basked in the K3G glory, and struggled in its shadow",
+      "Shijin wins Bigg Boss Malayalam Season 8; Azif is runner-up",
+      "Very unsettling: Chris Hemsworth on fighting Robert Downey Jr in Doomsday",
+      "Eetha director Laxman reacts to film doing better than Maatrubhumi at box office",
+      "Adoor Gopalakrishnan slams 'street crowd' behaviour at Padayaatra IFFK screening",
+      "5 things to expect from King trailer: SRK owns the show, but what else is in store?",
+      "David Harbour’s John Wick-Like Santa Sequel Continues Its Rough Box Office Run"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 224,
+     "detail": "230 stories, 3 duplicates removed, 14 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-14T06:55:49Z",
+    "run_id": "49230244758",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Jayasurya's Mayan - Beyond The Shadows Crosses ₹60 Crore Worldwide in 11 Days",
+      "Chris Hemsworth Found Fighting Robert Downey Jr As Doctor Doom Unsettling",
+      "Halo Set to Return in Summer 2027 Through Secret Level Season 2",
+      "What to expect from the King trailer starring Shah Rukh Khan and Suhana Khan"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-13T04:52:29Z",
-    "run_id": "49068613339",
-    "status": "success",
-    "checked": {
-     "candidates": 658,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 655, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,30 +1896,27 @@
      "detail": "now 660, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-14T06:55:49Z",
+    "run_id": "49230244758",
+    "status": "success",
+    "checked": {
+     "candidates": 665,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 662, coming 3"
+    },
+    "reason": null
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-13T04:55:08Z",
-    "run_id": "49068613339",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "mm1ss2",
-      "1ebcyma",
-      "46b9fx"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2298,27 +2277,32 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-14T06:55:55Z",
+    "run_id": "49230244758",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "yhaiex",
+      "vndw0n",
+      "4ordjx",
+      "jtaj35",
+      "2eldtk"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-13T04:55:04Z",
-    "run_id": "49068613339",
-    "status": "success",
-    "checked": {
-     "candidates": 863,
-     "detail": "721 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 10,
-     "detail": "+0 new rows, 10 updated rows, 805 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2732,19 +2716,27 @@
      "detail": "+4 new rows, 12 updated rows, 817 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-14T06:55:50Z",
+    "run_id": "49230244758",
+    "status": "success",
+    "checked": {
+     "candidates": 870,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 822 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -2974,36 +2966,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-14T06:56:06Z",
+    "run_id": "49230244758",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-13T04:55:07Z",
-    "run_id": "49068613339",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Mayan - Beyond The Shadows Sees A Second Saturday Box Office Jump",
-      "Robert De Niro Returns to Studio 8H to Host Saturday Night Live for the Fourth Time",
-      "Tamil Actor And Filmmaker Bharath JS Passes Away At 43 Due To Suspected Cardiac Arrest",
-      "Salman Khan Addresses Scathing Reactions and Box Office Struggles of Maatrubhumi",
-      "Jo Bachay Hain Sang Samait Lo Barred From Streaming in India Following AICWA Appeal",
-      "JK Rowling Announces She Will Skip the Premiere of the New Harry Potter Television Series",
-      "Avengers: Doomsday Grosses Rs 183.42 Cr in India Advance Booking With Four Days Left",
-      "Kevin Feige Addresses Miles Morales Mystery For Avengers Doomsday"
-     ],
-     "updated": [],
-     "count": 8,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3415,19 +3390,36 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-14T06:55:54Z",
+    "run_id": "49230244758",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Jayasurya's Mayan - Beyond The Shadows Crosses ₹60 Crore Worldwide in 11 Days",
+      "Chris Hemsworth Found Fighting Robert Downey Jr As Doctor Doom Unsettling",
+      "Halo Set to Return in Summer 2027 Through Secret Level Season 2",
+      "What to expect from the King trailer starring Shah Rukh Khan and Suhana Khan",
+      "Avengers: Doomsday Crosses Rs 120 Crore in National Chain Advances Ahead of Release",
+      "Song Hye Kyo And Gong Yoo Chase Ambition In Tantara Part 2 Teasers",
+      "Shah Rukh Khan's King to Open Advance Bookings on December 17 With Premium Pricing Strategy",
+      "Netflix Adapts Philip K. Dick's The World Jones Made Into New Sci-Fi Series"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3697,19 +3689,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-14T06:56:06Z",
+    "run_id": "49230244758",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4026,31 +4018,63 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-13T04:52:28Z",
-    "run_id": "49068613339",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T06:54:57Z",
+    "run_id": "49230244758",
     "status": "success",
     "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 208 still unprocessed; today by category: movies 4/6, tv_dramas 1/4, episodes 0/2, box_office 4/6, celebrities_events 8/5, upcoming_releases 0/4, ott_streaming 2/4, trailers 0/3, awards 0/2, music_ost 1/2, viral 0/2"
+     "candidates": 516,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 40,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 44,
+      "pk_movies": 12
+     },
+     "picked": 19,
+     "skipped": 1,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Mayan - Beyond The Shadows Sees A Second Saturday Box Office Jump",
-      "Robert De Niro Returns to Studio 8H to Host Saturday Night Live for the Fourth Time",
-      "Tamil Actor And Filmmaker Bharath JS Passes Away At 43 Due To Suspected Cardiac Arrest",
-      "Salman Khan Addresses Scathing Reactions and Box Office Struggles of Maatrubhumi"
+      "Coyote (1874692)",
+      "An Ex-Hooker's Christmas Nightmare (1863404)",
+      "Garfield (255834)",
+      "The Incredible Art of Cloning (1870672)",
+      "Kote Betta - Tab to Lagori (1830827)",
+      "CARDBOARD BOYS (1824339)",
+      "Groot genoeg (1824324)",
+      "The Director's Corpse (1791122)",
+      "Not 8½ (1771756)",
+      "Captain Bonanza! (1727718)",
+      "The Canyon (1364546)",
+      "Here to Stay (1878019)",
+      "O Quarto Rei Mago (1877917)",
+      "Werwulf (1421903)",
+      "The Ink-Stained Hand and the Missing Thumb (1707360)",
+      "Picnic Fund (336127)",
+      "BIKE SERVICE (1822463)",
+      "L&O - Law and Order (1588472)"
      ],
      "updated": [],
-     "count": 4
+     "count": 18
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4556,19 +4580,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-14T06:55:48Z",
+    "run_id": "49230244758",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 224 still unprocessed; today by category: movies 4/6, tv_dramas 4/4, episodes 0/2, box_office 6/6, celebrities_events 3/5, upcoming_releases 1/4, ott_streaming 2/4, trailers 2/3, awards 1/2, music_ost 1/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Jayasurya's Mayan - Beyond The Shadows Crosses ₹60 Crore Worldwide in 11 Days",
+      "Chris Hemsworth Found Fighting Robert Downey Jr As Doctor Doom Unsettling",
+      "Halo Set to Return in Summer 2027 Through Secret Level Season 2",
+      "What to expect from the King trailer starring Shah Rukh Khan and Suhana Khan"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4889,24 +4925,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-14T06:56:06Z",
+    "run_id": "49230244758",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 416,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5251,24 +5282,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-14T06:56:06Z",
+    "run_id": "49230244758",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 24,
+     "count": 438,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5548,19 +5579,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-14T06:56:06Z",
+    "run_id": "49230244758",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 44,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5810,19 +5846,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-14T06:56:06Z",
+    "run_id": "49230244758",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 73,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6057,19 +6098,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-14T06:56:06Z",
+    "run_id": "49230244758",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "metadata_refresh": [
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6356,19 +6402,75 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T06:55:28Z",
+    "run_id": "49230244758",
+    "status": "success",
+    "checked": {
+     "candidates": 50,
+     "valid": 50,
+     "failed": 0,
+     "detail": "published titles in the 90-day window, newest first; counts are valid detail responses and failed detail requests"
+    },
+    "changed": {
+     "added": [],
+     "updated": [
+      "The Needler (1850043)",
+      "L'inspecteur Jean-Bernard et la mauvaise fréquence (1848826)",
+      "Wrinkled Paper (1841504)",
+      "WWE Raw: John Cena Classic (1824267)",
+      "Le Grand Soir (1803575)",
+      "Forever My Guest (1802170)",
+      "Debra (1784067)",
+      "Entrarão na Minha Casa, Roubarão Tudo (1748813)",
+      "Play Date (1746749)",
+      "ARSIP 07: Rekaman Yang Tidak Pernah Dipublikasikan (1733142)",
+      "Batman: Knightfall Part 2: Knightquest (1389765)",
+      "Manzanita Lane (1866539)",
+      "NATURE MORTE (1862776)",
+      "APC Doomsday (1842347)",
+      "RAYE: THIS SYMPHONY MAY CONTAIN HOPE. (1832527)",
+      "Il Rumore del Vento (1830826)",
+      "TOESTAAN. (1829362)",
+      "Mulherzinha (1826992)",
+      "Noelle Nomads (1773275)",
+      "Scales (1722170)",
+      "A Very Evergreen Christmas (1702318)",
+      "Isack Hadjar, Le Facteur X (1861463)",
+      "Enquanto Havia um Teatro (1695521)",
+      "One Dad Please (1682716)",
+      "Door to Nowhere (1530554)",
+      "L'Apogée (1863028)",
+      "Ginansya sa Kausaban (1859072)",
+      "Hoje Me Sobram Palavras (1858173)",
+      "园长妈妈 (1856668)",
+      "Strange Apparitions (1848138)",
+      "Forest (1846761)",
+      "灰耳朵也是勇士 (1843354)",
+      "the eternal sunshine tour (1841136)",
+      "Radio Lisa (1836615)",
+      "La cage (1836580)",
+      "Ernest Featherheart and the Tale of The Treasure on Tortoise Island (1828919)",
+      "Tok (1827228)",
+      "Das Geheimnis der Jaguarmenschen (1861498)",
+      "Groland, un dernier conseil (1860133)",
+      "Split Mica (1823152)",
+      "Picture Show (1822935)",
+      "Just Relax (1821756)",
+      "The Miracle of Beethoven's Ninth (1800641)",
+      "Unmatched (1797629)",
+      "Invisible Mode (1796712)",
+      "Snow Globe Town (1773035)"
+     ],
+     "count": 46
+    },
+    "reason": null
    }
   ],
   "providers_backfill": [
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6609,19 +6711,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-14T06:56:06Z",
+    "run_id": "49230244758",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6851,19 +6953,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-14T06:56:06Z",
+    "run_id": "49230244758",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7122,6 +7224,16 @@
     "category": "Trending News",
     "run_at": "2026-12-14T06:40:51Z",
     "run_id": "49222441192",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-14T06:56:06Z",
+    "run_id": "49230244758",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7668,16 +7780,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-13T06:40:47Z",
     "run_id": "49073619941",
     "status": "skipped",
@@ -7914,19 +8016,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-14T06:56:06Z",
+    "run_id": "49230244758",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 261,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-13T04:55:16Z",
-    "run_id": "49068613339",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8156,8 +8263,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-14T06:56:06Z",
+    "run_id": "49230244758",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-14T06:40:51Z"
+ "updated_at": "2026-12-14T06:56:06Z"
 }

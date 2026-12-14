@@ -427351,5 +427351,443 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 04:52:08 GMT"
+  },
+  "1wfst5y": {
+    "id": "1wfst5y",
+    "type": "news",
+    "headline": "Jayasurya's Mayan - Beyond The Shadows Crosses ₹60 Crore Worldwide in 11 Days",
+    "dek": "The Malayalam action fantasy thriller starring Jayasurya is closing in on the ₹30 crore domestic net milestone after a steady second weekend at the box office.",
+    "body": [
+      {
+        "h": "Global Box Office Milestone",
+        "p": [
+          "The Malayalam action fantasy thriller Mayan - Beyond The Shadows has achieved a significant financial milestone, pushing its worldwide gross collection to nearly ₹61 crore. Released in cinemas on December 3, the feature has successfully completed an 11-day theatrical run.",
+          "Its international performance has been a strong contributor to this total, bringing in a massive overseas gross. Audiences outside the country have embraced the feature, driving the global tally upward alongside steady domestic numbers."
+        ]
+      },
+      {
+        "h": "Domestic Net and Gross Figures",
+        "p": [
+          "Within the domestic market, the feature is steadily approaching the ₹30 crore net threshold. According to estimates by Sacnilk, the cumulative India net collection has reached ₹29.85 crore following its latest weekend screenings.",
+          "On the gross front, the domestic collections stand at ₹34.77 crore. Meanwhile, international markets have contributed an additional ₹26.20 crore in gross earnings over the same eleven-day timeframe."
+        ]
+      },
+      {
+        "h": "Second Sunday Performance",
+        "p": [
+          "During its second Sunday on December 13, the film played across 1,172 shows nationwide and brought in ₹2.25 crore net in India. This represented a minor downward adjustment compared to the previous day.",
+          "The Sunday earnings registered a slight drop of approximately 6.2% against Saturday's figures. Despite this marginal decrease, the feature continued to pull significant audiences into cinema halls across the country."
+        ]
+      },
+      {
+        "h": "Second Weekend Analysis",
+        "p": [
+          "The entire second weekend saw the title rake in a combined India net total of ₹6.30 crore. Following a Friday opening of ₹1.65 crore for that weekend, the production experienced a noticeable surge on Saturday.",
+          "Saturday's earnings hit ₹2.40 crore, marking a 45.5% jump from Friday's figures before settling slightly with Sunday's ₹2.25 crore collection. Notably, the film stayed above the two-crore mark on each day of its second weekend."
+        ]
+      },
+      {
+        "h": "Opening Week Trajectory",
+        "p": [
+          "The theatrical journey began on December 3 with an initial India net collection of ₹3 crore. The opening weekend saw an upward curve, bringing in ₹3.05 crore on Friday, ₹4.30 crore on Saturday, and peaking at ₹5 crore on Sunday.",
+          "As the first week progressed, weekday collections saw a natural tapering off, starting with a 47% drop on the first Monday to ₹2.65 crore. Earnings gradually reduced through the rest of the week, culminating in a total of ₹23.55 crore net by the end of its first eight days."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Premise",
+        "p": [
+          "Directed by Jithin K Jose and also known as Mayan - Chapter 1, the narrative follows a struggling police officer named Sub-Inspector Jeyson Valavath. He finds himself investigating a baffling case involving reverse worshippers operating in society's shadows.",
+          "The project stars Jayasurya in the lead role alongside Nyla Usha, Aiswarya Raj, Gibin Gopinath, Aarsha Chandini Baiju, Niranjana Anoop, and Vijay Babu. It was written by Raffi and Jithin K Jose, produced by Rajeev Govindan, and features music by Mujeeb Majeed."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jayasurya's Malayalam thriller Mayan - Beyond The Shadows has reached a worldwide gross of nearly ₹61 crore after 11 days in theatres. With domestic net earnings standing at ₹29.85 crore, the film continues a strong theatrical run directed by Jithin K Jose."
+        ]
+      }
+    ],
+    "facts": [
+      "Mayan - Beyond The Shadows was released in theatres on December 3.",
+      "The film completed 11 days at the box office.",
+      "The worldwide gross collection is nearly ₹61 crore.",
+      "The domestic net collection is approaching the ₹30 crore mark at ₹29.85 crore.",
+      "On its second Sunday, December 13, the film collected ₹2.25 crore net in India across 1,172 shows.",
+      "The Saturday collection prior to the second Sunday was ₹2.40 crore.",
+      "The overseas gross collection stands at ₹26.20 crore.",
+      "The second weekend brought in a combined India net collection of ₹6.30 crore."
+    ],
+    "entities": {
+      "people": [
+        "Jayasurya",
+        "Jithin K Jose",
+        "Nyla Usha",
+        "Aiswarya Raj",
+        "Gibin Gopinath",
+        "Aarsha Chandini Baiju",
+        "Niranjana Anoop",
+        "Vijay Babu",
+        "Raffi",
+        "Rajeev Govindan",
+        "Faisal Ali",
+        "Praveen Prabhakar",
+        "Mujeeb Majeed",
+        "Jeyson Valavath"
+      ],
+      "titles": [
+        "Mayan - Beyond The Shadows",
+        "Mayan - Chapter 1"
+      ]
+    },
+    "keywords": [
+      "Mayan Beyond The Shadows box office",
+      "Jayasurya Mayan Malayalam movie",
+      "Mayan box office collection day 11",
+      "Mayan Chapter 1 earnings"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/mayan-94401797230298.jpg",
+        "caption": "Jayasurya's Mayan - Beyond The Shadows Crosses ₹60 Crore Worldwide in 11 Days",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 12:09:08 +0530"
+  },
+  "1hh245j": {
+    "id": "1hh245j",
+    "type": "news",
+    "headline": "Chris Hemsworth Found Fighting Robert Downey Jr As Doctor Doom Unsettling",
+    "dek": "Chris Hemsworth opens up about the bizarre experience of fighting his longtime MCU ally Robert Downey Jr, who returns as the villain Doctor Doom in Avengers: Doomsday.",
+    "body": [
+      {
+        "h": "An Unsettling Dynamic",
+        "p": [
+          "Chris Hemsworth has opened up about the surreal experience of facing Robert Downey Jr on screen in Avengers: Doomsday. After spending nearly two decades fighting side by side as allies in the Marvel Cinematic Universe, the sudden shift to adversaries proved to be a profoundly strange transition for the Thor actor.",
+          "In a recent exclusive interview in Seoul, Hemsworth admitted that trading blows with his former co-star felt deeply peculiar. The familiar camaraderie they shared for years was entirely replaced by a tense adversarial dynamic, forcing the actors to reinvent their on-screen chemistry for the massive crossover event."
+        ]
+      },
+      {
+        "h": "Watching Downey Transform",
+        "p": [
+          "Despite the initial shock of the new dynamic, Hemsworth expressed immense admiration for Robert Downey Jr's remarkable performance as a villain. Watching his longtime colleague take on a completely different character shape and form was described as a real privilege by the Australian actor.",
+          "Downey steps into the blockbuster project as Doctor Doom, marking a dramatic departure from his iconic role as Iron Man. Hemsworth noted that observing Downey embody such a vastly different persona brought a fresh and exciting energy to the production."
+        ]
+      },
+      {
+        "h": "Missing The Old Camaraderie",
+        "p": [
+          "The stark contrast between their past interactions and their current conflict did not go unnoticed by Hemsworth on set. He confessed that there were moments during filming where he genuinely missed the classic friendship and banter shared between Thor and Iron Man.",
+          "Instead of the witty exchanges fans grew to love over the years, Downey's new character is filled with treacherous, conniving, and thoroughly evil traits. Hemsworth found himself briefly disoriented by the absence of their traditional heroic rapport while cameras were rolling."
+        ]
+      },
+      {
+        "h": "Reuniting After Endgame",
+        "p": [
+          "The upcoming film marks a significant reunion for the two prominent actors, who previously shared screen space in 2019's Avengers: Endgame. Their journey together defined a golden era of superhero cinema, making their dramatic face-off in this new chapter a major focal point for the franchise.",
+          "While Hemsworth officially reprises his beloved role as the Norse god Thor, Downey's surprising return to the MCU in a villainous capacity has generated intense anticipation among comic book film enthusiasts worldwide."
+        ]
+      },
+      {
+        "h": "Directorial Vision And Crossover Scale",
+        "p": [
+          "Avengers: Doomsday is directed by the Russo brothers, who are well-known for handling massive ensemble narratives within the Marvel Cinematic Universe. Their steady hands guide a sprawling storyline that merges multiple distinct corners of the superhero landscape.",
+          "The highly anticipated blockbuster is designed as a massive crossover event. It successfully brings together established characters from the Avengers, the Fantastic Four, and the X-Men into a single, cohesive cinematic universe narrative."
+        ]
+      },
+      {
+        "h": "Release And Regional Anticipation",
+        "p": [
+          "Audiences in India will not have to wait much longer to witness the epic confrontation on the big screen. The feature film is officially scheduled to release in theatres across the country on December 17.",
+          "With a powerhouse cast, returning fan-favorite heroes, and a shocking new antagonist played by Robert Downey Jr, the movie stands as one of the most talked-about Hollywood releases of the year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Chris Hemsworth described his experience of fighting Robert Downey Jr in Avengers: Doomsday as very unsettling after spending nearly two decades as allies. The film, directed by the Russo brothers and releasing in India on December 17, unites characters from the Avengers, Fantastic Four, and X-Men while featuring Downey as the villain Doctor Doom."
+        ]
+      }
+    ],
+    "facts": [
+      "Chris Hemsworth found fighting Robert Downey Jr in Avengers: Doomsday very unsettling.",
+      "The actors spent almost two decades as allies in the Marvel Cinematic Universe.",
+      "Robert Downey Jr plays the villain Doctor Doom in the film.",
+      "Chris Hemsworth reprises his role as Thor.",
+      "The actors previously shared screen space in Avengers: Endgame in 2019.",
+      "Avengers: Doomsday is directed by the Russo brothers.",
+      "The film brings together characters from the Avengers, the Fantastic Four, and the X-Men.",
+      "The movie is set to release in India on December 17."
+    ],
+    "entities": {
+      "people": [
+        "Chris Hemsworth",
+        "Robert Downey Jr",
+        "Anita Britto",
+        "shweta keshri",
+        "Russo brothers",
+        "SS Rajamouli",
+        "Yogi",
+        "Rahul Gandhi"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "Fantastic Four",
+        "X-Men",
+        "Thor",
+        "Iron Man",
+        "RRR",
+        "Friends",
+        "This Is Us",
+        "Lucifer",
+        "Supernatural"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Chris Hemsworth",
+      "Robert Downey Jr Doctor Doom",
+      "Avengers Doomsday release date India"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/chris-hemsworth--robert-downey-jr-144205200-16x9_0.jpg?VersionId=NGqAMGo6v44Gv0sQ0zqdQ2sLiZHCYEuJ",
+        "caption": "Chris Hemsworth Found Fighting Robert Downey Jr As Doctor Doom Unsettling",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 12:14:49 +0530"
+  },
+  "11bnsyg": {
+    "id": "11bnsyg",
+    "type": "news",
+    "headline": "Halo Set to Return in Summer 2027 Through Secret Level Season 2",
+    "dek": "Fans of the iconic Xbox franchise will see the series return via the animated anthology show after earlier Microsoft restrictions.",
+    "body": [
+      {
+        "h": "The Return of Halo",
+        "p": [
+          "The popular Halo franchise is officially scheduled to make its comeback in the summer of 2027. Following major franchise restructuring by Xbox earlier in the year, the future of the iconic first-person shooter series had remained uncertain.",
+          "While a new mainline Halo game is currently in development at Methodical Games under Activision's leadership without a confirmed release date, enthusiasts will not have to wait indefinitely for new franchise content."
+        ]
+      },
+      {
+        "h": "Secret Level Season 2 Details",
+        "p": [
+          "The anticipated return of Halo will take place through the adult animated anthology series Secret Level. Season two of the show is set to air on Amazon Prime Video in 2027, featuring a dedicated episode for the Halo universe.",
+          "The anthology format focuses on individual video game properties, bringing different digital worlds to life in unique animated styles. The upcoming season's newly revealed trailer also highlights properties such as Warcraft, Slay the Spire, Little Nightmares, Centipede, Pong, Metal Slug, Warhammer: Age of Sigmar, and Brawl Stars."
+        ]
+      },
+      {
+        "h": "Background of the Anthology",
+        "p": [
+          "Secret Level first premiered in 2024 with a debut season consisting of fifteen standalone episodes. Each installment was dedicated to a separate video game property, including Dungeons & Dragons, Pac-Man, Honor of Kings, Armored Core, and The Outer Worlds.",
+          "The first season received praise, with reviews highlighting its ambitious sci-fi scope and a star-studded voice cast featuring Arnold Schwarzenegger, Patrick Schwarzenegger, Kevin Hart, Heaven Hart, Laura Bailey, Keanu Reeves, Gabriel Luna, Ariana Greenblatt, Adewale Akinnuoye-Agbaje, and Claudia Doumit."
+        ]
+      },
+      {
+        "h": "Microsoft Shifts Stance",
+        "p": [
+          "The inclusion of Halo in the upcoming season marks a notable shift for Microsoft. Blur Studio, the producer of Secret Level, originally requested permission to adapt Halo for the first season.",
+          "That initial request was denied by Microsoft for undisclosed reasons. It remains unclear why the company ultimately changed its mind, opening the door for the franchise to join the animated project."
+        ]
+      },
+      {
+        "h": "Franchise History and Context",
+        "p": [
+          "Launched originally in 2001 with Halo: Combat Evolved, the franchise has remained a cornerstone of the gaming industry for decades. Over the years, the series has expanded across multiple sequels, spin-offs, and multimedia projects.",
+          "With the next mainline installment still early in development at Methodical Games under Activision, the upcoming television appearance offers an alternative avenue for fans awaiting the next major gaming release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Halo franchise is returning in summer 2027 through a dedicated episode in season two of the animated anthology series Secret Level on Amazon Prime Video. Although Microsoft previously denied producer Blur Studio permission to adapt the property for the first season, the sci-fi series will now feature the iconic video game alongside other titles like Warcraft and Slay the Spire."
+        ]
+      }
+    ],
+    "facts": [
+      "Halo returns in summer 2027.",
+      "Secret Level season two airs on Amazon Prime Video in 2027.",
+      "The first season of Secret Level aired in 2024 with fifteen episodes.",
+      "Blur Studio originally asked Microsoft for permission to adapt Halo for season one and was denied.",
+      "Methodical Games is developing the next mainline Halo game under Activision's leadership.",
+      "Halo: Combat Evolved launched in 2001."
+    ],
+    "entities": {
+      "people": [
+        "Angharad Redden",
+        "Ben Sherlock",
+        "Arnold Schwarzenegger",
+        "Patrick Schwarzenegger",
+        "Kevin Hart",
+        "Heaven Hart",
+        "Laura Bailey",
+        "Keanu Reeves",
+        "Gabriel Luna",
+        "Ariana Greenblatt",
+        "Adewale Akinnuoye-Agbaje",
+        "Claudia Doumit"
+      ],
+      "titles": [
+        "Halo",
+        "Cyberpunk 2077",
+        "Halo: Combat Evolved",
+        "Secret Level",
+        "Dungeons & Dragons",
+        "Pac-Man",
+        "Honor of Kings",
+        "Armored Core",
+        "The Outer Worlds",
+        "Little Nightmares",
+        "Slay the Spire",
+        "Warcraft",
+        "Centipede",
+        "Pong",
+        "Metal Slug",
+        "Warhammer: Age of Sigmar",
+        "Brawl Stars",
+        "Mega Man",
+        "Playtime: Fulfillment",
+        "Kratos",
+        "Helldivers",
+        "The Boys",
+        "Halo 2",
+        "Halo 3",
+        "Halo 3 ODST",
+        "Halo Wars",
+        "Halo: Reach",
+        "Halo 4",
+        "Halo: Spartan Assault",
+        "Halo: The Master Chief Collection",
+        "Halo: Spartan Strike",
+        "Halo 5: Guardians",
+        "Halo Wars 2",
+        "Halo Recruit",
+        "Halo: Fireteam Raven",
+        "Halo Infinite",
+        "Halo: Campaign Evolved",
+        "Pokémon",
+        "Lord Of The Rings: Rings Of Power"
+      ]
+    },
+    "keywords": [
+      "Halo Secret Level season 2",
+      "Halo summer 2027 release",
+      "Secret Level Amazon Prime Video",
+      "Blur Studio Halo adaptation"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/halo-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Halo Set to Return in Summer 2027 Through Secret Level Season 2",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 06:30:18 GMT"
+  },
+  "2n21o6": {
+    "id": "2n21o6",
+    "type": "news",
+    "headline": "What to expect from the King trailer starring Shah Rukh Khan and Suhana Khan",
+    "dek": "As the trailer for the upcoming action release drops, we break down five essential elements the promotional footage must deliver beyond Shah Rukh Khan's star power, from Suhana Khan's debut to Abhishek Bachchan's villainous role.",
+    "body": [
+      {
+        "h": "Introduction to the King Trailer Release",
+        "p": [
+          "The much-anticipated trailer for King releases today, setting the stage for the film's theatrical arrival next week on December 24, 2026. Directed by Siddharth Anand, the movie follows his previous blockbusters Pathaan and Jawan.",
+          "While Shah Rukh Khan's massive star power and trademark swagger are guaranteed draws, audiences and fans are looking for deeper narrative elements to prove the film is more than just a typical action spectacle."
+        ]
+      },
+      {
+        "h": "Suhana Khan's Big Screen Debut",
+        "p": [
+          "One of the major focal points of the film is Suhana Khan making her prominent cinematic debut alongside her real-life father. While audiences are familiar with their public appearances, the trailer needs to establish her character's distinct motivation and role within the narrative.",
+          "Whether she serves as the protagonist's main strength or a critical vulnerability, the promotional footage must balance giving viewers enough context about her importance without spoiling the plot."
+        ]
+      },
+      {
+        "h": "Abhishek Bachchan's Villainous Turn",
+        "p": [
+          "Abhishek Bachchan steps into a dark, grey-shaded antagonist role, bringing a fresh dynamic to the project. A formidable villain is essential to elevate the dramatic tension of the hero's journey.",
+          "Fans can expect intense confrontations, as a few powerful stares or calm dialogue deliveries in the trailer could successfully establish him as a genuine threat."
+        ]
+      },
+      {
+        "h": "Balancing the Large Ensemble Cast",
+        "p": [
+          "The film features a star-studded ensemble that includes Deepika Padukone, Rani Mukerji, Anil Kapoor, Jackie Shroff, Arshad Warsi, Jaideep Ahlawat, Raghav Juyal, and Abhay Verma. Shah Rukh Khan himself jokingly noted the massive star count during Meta's House of Instagram event.",
+          "While the complete roster boasts immense talent, the trailer should avoid overexposure, leaving certain cameos and surprises to be discovered directly inside the cinema hall."
+        ]
+      },
+      {
+        "h": "Emphasizing a Human and Emotional Story",
+        "p": [
+          "Siddharth Anand has proven his capability with grand-scale action in films like Pathaan and Fighter, but King needs to ground its stylised violence in an authentic emotional core.",
+          "Viewers are eager for hints regarding the underlying narrative, whether it focuses on survival, revenge, loyalty, or a complex mentor-protégé dynamic that makes the audience genuinely care about the characters."
+        ]
+      },
+      {
+        "h": "A Compelling Background Score",
+        "p": [
+          "Music plays a vital role in setting the tone, with the makers having already released tracks such as Tu Mil Jaaye and the King Version of Daddy Cool.",
+          "The trailer's background score must do more than just match the visual noise; it needs to build real tension and elevate the overall theatrical experience."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The trailer for the upcoming action film King arrives today ahead of its scheduled Christmas release on December 24, 2026. Directed by Siddharth Anand, the project highlights notable elements including Suhana Khan's theatrical debut, Abhishek Bachchan's villainous role, and a massive ensemble cast."
+        ]
+      }
+    ],
+    "facts": [
+      "The King trailer drops on December 14, 2026.",
+      "The film King is directed by Siddharth Anand.",
+      "King is scheduled for a December 24, 2026 release.",
+      "Suhana Khan makes her big-screen debut in the film.",
+      "Abhishek Bachchan plays a villainous role in the movie.",
+      "Songs released include Tu Mil Jaaye and Daddy Cool (King Version)."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Siddharth Anand",
+        "Deepika Padukone",
+        "Rani Mukerji",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Raghav Juyal",
+        "Abhay Verma"
+      ],
+      "titles": [
+        "King",
+        "Pathaan",
+        "Jawan",
+        "Fighter",
+        "Tu Mil Jaaye",
+        "Daddy Cool"
+      ]
+    },
+    "keywords": [
+      "King trailer",
+      "Shah Rukh Khan King",
+      "Suhana Khan King debut",
+      "Abhishek Bachchan King villain",
+      "Siddharth Anand King release"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/shah-rukh-khan-king-trailer-release-140249591-16x9_0.jpg?VersionId=4UcnS6q6CfufLcEkupbJd6gDV3xXrJeB",
+        "caption": "What to expect from the King trailer starring Shah Rukh Khan and Suhana Khan",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 11:21:47 +0530"
   }
 };

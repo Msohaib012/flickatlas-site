@@ -1,6 +1,6 @@
 {
  "bucket": "63",
- "count": 96,
+ "count": 97,
  "titles": {
   "movie:10063": {
    "d": "The Breed (2006): Thriller/Horror film. Story: Brothers John and Matt have inherited an island cabin… See cast and TMDB rating 5.5/10.",
@@ -2544,6 +2544,35 @@
    "t": "Malu Tatu (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1822463": {
+   "d": "BIKE SERVICE (2026): Documentary/Horror film. Story: A hardworking bike service rider spends his day… See cast and release date 19 September 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/8kfFmXIC2xz1cwLdKNOPop6GNUQ.jpg",
+   "industry": "pakistani",
+   "k": "BIKE SERVICE, BIKE SERVICE movie, BIKE SERVICE cast, BIKE SERVICE story, BIKE SERVICE box office collection, BIKE SERVICE budget, BIKE SERVICE review, BIKE SERVICE rating, BIKE SERVICE release date, BIKE SERVICE Documentary, BIKE SERVICE Horror, Pakistani movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "description": "BIKE SERVICE (2026): Documentary/Horror film. Story: A hardworking bike service rider spends his day… See cast and release date 19 September 2026.",
+    "duration": "PT15M",
+    "genre": [
+     "Documentary",
+     "Horror"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/8kfFmXIC2xz1cwLdKNOPop6GNUQ.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1822463",
+    "name": "BIKE SERVICE",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-09-19"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1822463"
+   },
+   "modified": "",
+   "published": "2026-12-14",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>BIKE SERVICE (2026)</h1>\n<p class=\"ssr-lead\">A hardworking bike service rider spends his day searching for passengers, hoping to earn enough to provide for his family. After a long day with almost nothing to show for it, he finally decides to head home. On his way, he encounters a mysterious stranger and offers him a ride. But when they reach their destination, the passenger has vanished. Confused and frustrated, the rider seeks answers from a nearby shopkeeper. What he learns turns an ordinary night into a terrifying nightmare. As he races home, the mysterious stranger begins appearing everywhere, forcing him to confront something beyond his understanding. BIKE SERVICE is an independent Pakistani horror short film exploring supernatural fear, the struggles of hardworking men, and the sacrifices they make for their families.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 19 September 2026</li><li>Runtime: 15 minutes</li><li>Genres: Documentary, Horror, Thriller, Drama</li><li>Tagline: Some Passengers Never Leave.</li><li>Original language: Urdu</li><li>Spoken languages: Urdu</li></ul>\n</article>",
+   "t": "BIKE SERVICE (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1830763": {
    "d": "Minnum Oar Iravu (2026): Crime/Mystery film. Story: Over a single night, five friends Kathir, Gilbert… See cast and release date 27 November 2026.",
    "img": "https://image.tmdb.org/t/p/w780/yd5m9w5TPLb8BCWK9hbj3QBz4xy.jpg",
@@ -2693,8 +2722,8 @@
    "year": "2026"
   },
   "movie:1861463": {
-   "d": "Isack Hadjar, Le Facteur X (2026): Documentary film. See cast and release date 13 December 2026.",
-   "img": "https://image.tmdb.org/t/p/w780/6cIklR9vQLzrsXJpmCTFXSuZgBF.jpg",
+   "d": "Isack Hadjar, Le Facteur X (2026): Documentary film. See cast, TMDB rating 8.5/10, and release date 13 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/66c8GLSKslpRYH2l7MYk73ioF9S.jpg",
    "industry": "world",
    "k": "Isack Hadjar, Le Facteur X, Isack Hadjar, Le Facteur X movie, Isack Hadjar, Le Facteur X cast, Isack Hadjar, Le Facteur X story, Isack Hadjar, Le Facteur X box office collection, Isack Hadjar, Le Facteur X budget, Isack Hadjar, Le Facteur X review, Isack Hadjar, Le Facteur X rating, Isack Hadjar, Le Facteur X release date, Isack Hadjar, Le Facteur X Documentary, international movies, FlickAtlas",
    "ld": {
@@ -2706,11 +2735,18 @@
       "name": "Isack Hadjar"
      }
     ],
-    "description": "Isack Hadjar, Le Facteur X (2026): Documentary film. See cast and release date 13 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 8.5,
+     "worstRating": 0
+    },
+    "description": "Isack Hadjar, Le Facteur X (2026): Documentary film. See cast, TMDB rating 8.5/10, and release date 13 December 2026.",
     "genre": [
      "Documentary"
     ],
-    "image": "https://image.tmdb.org/t/p/w780/6cIklR9vQLzrsXJpmCTFXSuZgBF.jpg",
+    "image": "https://image.tmdb.org/t/p/w780/66c8GLSKslpRYH2l7MYk73ioF9S.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1861463",
     "name": "Isack Hadjar, Le Facteur X",
     "releasedEvent": {
@@ -2722,7 +2758,7 @@
    "modified": "",
    "published": "2026-12-06",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Isack Hadjar, Le Facteur X (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 13 December 2026</li><li>Genres: Documentary</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li></ul>\n<h2>Top cast</h2>\n<ul><li>Isack Hadjar as Self</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Isack Hadjar, Le Facteur X (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 13 December 2026</li><li>Genres: Documentary</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>TMDB rating: 8.5/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Isack Hadjar as Self</li></ul>\n</article>",
    "t": "Isack Hadjar, Le Facteur X (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
