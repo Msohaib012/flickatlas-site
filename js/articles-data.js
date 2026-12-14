@@ -426137,5 +426137,421 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-14T05:32:10+05:30"
+  },
+  "1cg0366": {
+    "id": "1cg0366",
+    "type": "news",
+    "headline": "Avengers Doomsday Crosses Rs 200 Crore in Advance Bookings Across India",
+    "dek": "Marvel's Avengers: Doomsday has generated massive pre-sales in India, selling 43 lakh tickets across five show dates ahead of its theatrical release.",
+    "body": [
+      {
+        "h": "Massive Advance Booking Milestone",
+        "p": [
+          "Marvel's highly anticipated blockbuster Avengers: Doomsday has officially crossed the Rs 200 crore mark in advance bookings across five show dates in India. The pre-sales figures showcase unprecedented demand for the superhero epic, which has recorded an advance gross of Rs 201.51 crore, including block seats. When excluding block seats, the total collections stand at an impressive Rs 181.07 crore.",
+          "The staggering numbers reflect the immense popularity of the franchise among Indian audiences. With tens of thousands of screenings scheduled, fans have rushed to secure their seats well in advance of the film's theatrical debut."
+        ]
+      },
+      {
+        "h": "Opening Day Dominance and Ticket Sales",
+        "p": [
+          "The opening day alone accounts for 43 per cent of the total advance gross, setting a formidable pace for the release. December 17 leads the pre-sale charts with Rs 86.52 crore, including block seats, and contributes 19.36 lakh tickets sold. Overall, the film has sold a total of 43 lakh tickets across 52,678 shows.",
+          "Out of the total listed screenings, 574 shows are already completely sold out, while 2,169 screenings are nearly full. Meanwhile, approximately 75 per cent of the shows still maintain more than half of their seating capacity available for late bookers."
+        ]
+      },
+      {
+        "h": "City and State-Wise Performance",
+        "p": [
+          "Geographically, the National Capital Region has emerged as the premier city market for Avengers: Doomsday, recording advance bookings worth Rs 28.12 crore with block seats included. Mumbai closely follows with Rs 26.66 crore, while Bengaluru has contributed Rs 24.03 crore. Together, the top 10 cities account for 65 per cent of the film's total advance gross.",
+          "On a state level, Maharashtra leads the country with Rs 41.01 crore in advance bookings, including block seats. Delhi follows with Rs 28.12 crore, and Karnataka has registered Rs 26.39 crore. The top 10 states combined contribute 86 per cent of the entire pre-sale gross."
+        ]
+      },
+      {
+        "h": "Language Versions and Formats",
+        "p": [
+          "The English version of the movie dominates the pre-sales, accounting for 68 per cent of the total advance gross. It has amassed Rs 137.95 crore, including block seats, spanning 25,387 shows. Standard 3D shows have brought in Rs 74.03 crore, whereas standard 2D formats contributed Rs 9.61 crore.",
+          "Premium formats such as IMAX, 4DX, Dolby, ICE, and EPIQ have generated Rs 9.90 crore. Notably, these premium formats represent only one per cent of the listed shows yet account for five per cent of the total advance gross."
+        ]
+      },
+      {
+        "h": "Show Timings and Occupancy Trends",
+        "p": [
+          "When examining daily schedules, night shows have generated the highest revenue among all show timings, bringing in Rs 61.79 crore and accounting for 31 per cent of the total advance gross. However, morning shows have registered the highest occupancy rate at 31 per cent across 16,502 shows.",
+          "Night shows recorded the lowest occupancy rate at 29 per cent across 15,850 shows, despite pulling in the largest share of revenue. The distribution of audiences across different time slots highlights round-the-clock enthusiasm for the cinematic event."
+        ]
+      },
+      {
+        "h": "Cast, Directors, and Background",
+        "p": [
+          "Directed by Anthony and Joe Russo, Avengers: Doomsday serves as the next major instalment in the sprawling Marvel Cinematic Universe. The narrative brings together a mix of familiar superheroes and new alliances to confront an unprecedented threat.",
+          "The star-studded ensemble cast features Robert Downey Jr, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Letitia Wright, Paul Rudd, Florence Pugh, and Patrick Stewart. Notably, Robert Downey Jr returns to the franchise in a brand new role as the primary villain, Doctor Doom."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has crossed Rs 200 crore in advance bookings across five show dates in India, selling 43 lakh tickets. The opening day leads pre-sales with NCR emerging as the top city market and Maharashtra leading the states. Directed by Anthony and Joe Russo, the film features an ensemble cast including Robert Downey Jr as Doctor Doom."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday crossed Rs 200 crore in advance bookings in India across five show dates.",
+      "The advance gross is Rs 201.51 crore including block seats and Rs 181.07 crore excluding block seats.",
+      "The film sold 43 lakh tickets across 52,678 shows.",
+      "Opening day accounts for 43 per cent of the total advance gross.",
+      "December 17 opening day collection is Rs 86.52 crore including block seats and Rs 79.92 crore without block seats.",
+      "NCR is the largest city market with Rs 28.12 crore in advance bookings including block seats.",
+      "Mumbai follows with Rs 26.66 crore and Bengaluru with Rs 24.03 crore.",
+      "Maharashtra leads advance bookings among states with Rs 41.01 crore.",
+      "The English version accounts for 68 per cent of the total advance gross with Rs 137.95 crore including block seats.",
+      "Standard 3D shows generated Rs 74.03 crore and standard 2D shows contributed Rs 9.61 crore.",
+      "Premium formats collected Rs 9.90 crore.",
+      "Morning shows registered the highest occupancy at 31 per cent.",
+      "Night shows generated the highest revenue of Rs 61.79 crore.",
+      "Out of 52,678 shows, 574 are sold out and 2,169 are almost full.",
+      "The film is directed by Anthony and Joe Russo.",
+      "Robert Downey Jr stars as the villain Doctor Doom.",
+      "The theatrical release date is December 17."
+    ],
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr",
+        "Chris Hemsworth",
+        "Vanessa Kirby",
+        "Anthony Mackie",
+        "Sebastian Stan",
+        "Letitia Wright",
+        "Paul Rudd",
+        "Florence Pugh",
+        "Patrick Stewart"
+      ],
+      "titles": [
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday India advance booking",
+      "Avengers Doomsday ticket sales",
+      "Robert Downey Jr Doctor Doom",
+      "Anthony and Joe Russo Avengers Doomsday"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/avengers-doomsday-080626883-16x9_2.png?VersionId=fALPyn5N9xvwgjA0eiE8Q6cPNwTn2BSU",
+        "caption": "Avengers Doomsday Crosses Rs 200 Crore in Advance Bookings Across India",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 08:03:21 +0530"
+  },
+  "1x3ge9k": {
+    "id": "1x3ge9k",
+    "type": "news",
+    "headline": "Taylor Swift Celebrates 37th Birthday as Husband Travis Kelce Reaches NFL Milestone",
+    "dek": "Pop superstar Taylor Swift marked her 37th birthday with a heartfelt message to supporters, while her husband Travis Kelce achieved a major career milestone on the exact same date.",
+    "body": [
+      {
+        "h": "Birthday Message and Childhood Throwback",
+        "p": [
+          "Pop icon Taylor Swift celebrated her 37th birthday by turning to her social media followers to express deep gratitude for the massive wave of warm wishes she received. Taking to her Instagram stories, the megastar shared an adorable childhood photograph showing herself as a young girl wearing a bright pink tracksuit alongside a head of wild blonde curls.",
+          "Accompanying the nostalgic image was a heartfelt caption where the singer thanked her devoted supporters for their kindness. She wished that someone would make each of her fans feel just as exceptionally special as they had made her feel throughout her special day, while also extending happy holiday wishes."
+        ]
+      },
+      {
+        "h": "Travis Kelce's Historic Milestone on December 13",
+        "p": [
+          "Coinciding perfectly with his wife's birthday, Kansas City Chiefs star Travis Kelce reached a significant professional milestone during a high-stakes football game against the Cincinnati Bengals. The NFL tight end successfully completed 50 or more receptions for the 13th consecutive season.",
+          "In addition to extending his impressive streak, Kelce scored a touchdown during the matchup, marking the 107th touchdown of his career. This achievement placed him in third place overall for the most touchdowns scored by a tight end in the entire history of the National Football League."
+        ]
+      },
+      {
+        "h": "The Special Significance of the Number Thirteen",
+        "p": [
+          "The timing of Kelce's historic athletic feats on the thirteenth day of the month heavily leaned into Taylor Swift's widely known and celebrated lucky number. The Kansas City Chiefs social media accounts openly acknowledged this poetic alignment, sending public congratulations that highlighted the recurring digits.",
+          "Swift has long documented her deep affinity for the number thirteen, previously explaining to interviewers that she was born on the thirteenth and turned thirteen on a Friday the thirteenth. Her debut album achieved gold status within thirteen weeks, her first number one song featured a thirteen-second intro, and she has historically found herself seated in thirteenth rows or sections during award ceremonies."
+        ]
+      },
+      {
+        "h": "Recent Summer Wedding in New York",
+        "p": [
+          "The dual celebrations arrive just months after the high-profile couple officially tied the knot during a ceremony held in July. The wedding took place in New York City at Madison Square Garden.",
+          "Surrounded by their loved ones, the pair exchanged vows in front of approximately one thousand invited guests, marking a major milestone in their relationship before the recent wave of professional and personal celebrations."
+        ]
+      },
+      {
+        "h": "Addressing Media Speculation and Pregnancy Rumors",
+        "p": [
+          "Alongside the celebratory birthday and athletic news, the couple has recently had to navigate a wave of heavy media speculation and pregnancy rumors sparked by observant fans. Travis Kelce recently broke his silence on the intense public attention surrounding their appearances.",
+          "The discussion came to light after basketball player Max Strus addressed a recent game day encounter on a podcast episode. Kelce publicly weighed in on the commentary left on the podcast's social media page, sharing his thoughts on the constant public scrutiny."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Taylor Swift celebrated her 37th birthday by sharing a childhood photo and a heartfelt message of gratitude with her fans on Instagram. Meanwhile, her husband Travis Kelce achieved a major career milestone by scoring his 107th career touchdown and completing 50 or more receptions for the 13th consecutive season."
+        ]
+      }
+    ],
+    "facts": [
+      "Taylor Swift celebrated her 37th birthday on Sunday, December 13, 2026.",
+      "Taylor Swift and Travis Kelce got married in July at Madison Square Garden in front of around 1,000 guests.",
+      "Travis Kelce completed 50 or more receptions for the 13th consecutive season.",
+      "Travis Kelce scored his 107th career touchdown in a game against the Cincinnati Bengals.",
+      "Basketball player Max Strus was in the Chiefs suite with Taylor Swift on December 3."
+    ],
+    "entities": {
+      "people": [
+        "Taylor Swift",
+        "Travis Kelce",
+        "Max Strus"
+      ],
+      "titles": [
+        "Taylor Swift",
+        "The Section Pod"
+      ]
+    },
+    "keywords": [
+      "Taylor Swift 37th birthday",
+      "Travis Kelce NFL milestone",
+      "Taylor Swift Travis Kelce wedding",
+      "Travis Kelce touchdowns Chiefs"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/ebcca2931060-gettyimages-2268713256.jpg",
+        "caption": "Taylor Swift Celebrates 37th Birthday as Husband Travis Kelce Reaches NFL Milestone",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 02:54:17 GMT"
+  },
+  "1splntd": {
+    "id": "1splntd",
+    "type": "news",
+    "headline": "Marvel Studios President Kevin Feige Praises SS Rajamouli's RRR and Expresses Desire to Film in India",
+    "dek": "During promotional rounds for Avengers: Doomsday, Kevin Feige revealed that crafting a movie like SS Rajamouli's RRR is aspirational for Marvel Studios.",
+    "body": [
+      {
+        "h": "Kevin Feige Discusses Indian Cinema and Potential Collaborations",
+        "p": [
+          "Marvel Studios President Kevin Feige recently shared his admiration for Indian cinema, specifically highlighting SS Rajamouli's blockbuster hit RRR. Speaking during a promotional interaction with YouTuber Ashish Chanchlani, Feige noted the impressive performance of Indian films at the North American box office and expressed a strong desire to collaborate with talent from India within the Marvel Cinematic Universe.",
+          "The conversation touched upon Marvel's previous international casting choices, leading Feige to reveal that he had personally met with Rajamouli. Describing the filmmaker's work as mind-blowing, the studio head emphasized that creating a project of a similar scale is an ambitious goal for the Hollywood franchise."
+        ]
+      },
+      {
+        "h": "Conversations About Filming in India",
+        "p": [
+          "Expanding on his interaction with the acclaimed Indian director, Feige shared that they held an extensive dialogue regarding local production crews and the practicalities of shooting in India. He acknowledged the nation's immense passion for cinema, calling it potentially the most moviegoing country on the planet.",
+          "Integrating the vibrant Marvel fandom in India into future productions remains a key interest for the studio executive. Feige indicated that finding a suitable project to shoot locally would allow the franchise to deepen its connection with the massive audience base in the region."
+        ]
+      },
+      {
+        "h": "Chris Hemsworth Joins in Praising SS Rajamouli",
+        "p": [
+          "Feige is not the only high-profile Marvel figure captivated by Rajamouli's filmmaking style. Chris Hemsworth, starring in the upcoming Avengers: Doomsday, has also been vocal about his fandom, admitting that watching RRR left a lasting impression on him.",
+          "The actor confessed that experiencing the scale and storytelling of the Telugu action drama made him eager to collaborate with the director in the future. This growing appreciation from key Hollywood figures highlights the expanding global footprint of Indian cinema."
+        ]
+      },
+      {
+        "h": "The Global Impact of RRR",
+        "p": [
+          "Released in 2022 and directed by SS Rajamouli, RRR is a Telugu action drama featuring Ram Charan and Jr NTR alongside special appearances by Alia Bhatt and Ajay Devgn. Set against the backdrop of pre-independence India, the narrative follows two revolutionaries inspired by real-life figures, Alluri Sitarama Raju and Komaram Bheem, uniting against British colonial rule.",
+          "The film emerged as a massive international phenomenon, blending larger-than-life action sequences with emotional depth. Its commercial success culminated in a global gross exceeding ₹1,200 crore, securing its place among the highest-grossing Indian films in history."
+        ]
+      },
+      {
+        "h": "Historic Oscar and Golden Globe Success",
+        "p": [
+          "Beyond commercial milestones, RRR achieved unprecedented critical acclaim on the global stage. Its signature track, Naatu Naatu, captured the world's attention and secured the Golden Globe for Best Original Song.",
+          "Continuing its historic run, the song also won the Academy Award in the same category in 2023. This victory marked a monumental milestone as the first time an Indian film song received an Oscar."
+        ]
+      },
+      {
+        "h": "Anticipation Surrounding Avengers: Doomsday",
+        "p": [
+          "The recent comments from Marvel leadership coincide with the promotional campaign for Avengers: Doomsday, directed by Anthony and Joe Russo. The film promises a massive crossover event by uniting major characters from the Marvel Cinematic Universe alongside heroes from the X-Men and Fantastic Four universes.",
+          "Among the prominent casting announcements is the return of Robert Downey Jr, transitioning from his iconic role as Iron Man to portray the antagonist Doctor Doom. The ensemble cast also features returning stars such as Chris Evans, Chris Hemsworth, Anthony Mackie, Pedro Pascal, and Vanessa Kirby, with a scheduled release in India on December 17, 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios President Kevin Feige praised SS Rajamouli's RRR as aspirational while discussing potential future film projects and production crews in India. The remarks came during promotional interviews for Avengers: Doomsday alongside stars Chris Evans and Chris Hemsworth, who also voiced their admiration for the Indian director."
+        ]
+      }
+    ],
+    "facts": [
+      "Kevin Feige is the Marvel Studios President.",
+      "SS Rajamouli directed RRR.",
+      "RRR was released in 2022.",
+      "RRR grossed over ₹1,200 crore globally.",
+      "Naatu Naatu won a Golden Globe and an Academy Award in 2023.",
+      "Avengers: Doomsday is directed by Anthony and Joe Russo.",
+      "Avengers: Doomsday is scheduled to release in India on December 17, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Kevin Feige",
+        "SS Rajamouli",
+        "Chris Hemsworth",
+        "Chris Evans",
+        "Ashish Chanchlani",
+        "Tony Leung",
+        "Ram Charan",
+        "Jr NTR",
+        "Alia Bhatt",
+        "Ajay Devgn",
+        "Alluri Sitarama Raju",
+        "Komaram Bheem",
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr.",
+        "Anthony Mackie",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Riya Sharma"
+      ],
+      "titles": [
+        "RRR",
+        "Shang-Chi and the Legend of the Ten Rings",
+        "Naatu Naatu",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Kevin Feige RRR",
+      "SS Rajamouli Marvel",
+      "Avengers Doomsday release date",
+      "Kevin Feige India film"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/Kevin_Raamouli_1797162891304_SLgU_1797162896629_KrgE_dea84b05-a5e3-4e17-b4f9-d50bfd3e77e9_HQjf.jpg",
+        "caption": "Marvel Studios President Kevin Feige Praises SS Rajamouli's RRR and Expresses Desire to Film in India",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 07:12:12 +0530"
+  },
+  "xlxhq4": {
+    "id": "xlxhq4",
+    "type": "news",
+    "headline": "Ebon Moss-Bachrach Boards Netflix Adaptation of The Corrections Alongside Meryl Streep",
+    "dek": "The two-time Emmy winner has joined the cast of the upcoming limited series adaptation of Jonathan Franzen's novel.",
+    "body": [
+      {
+        "h": "Joining the Lambert Family",
+        "p": [
+          "Ebon Moss-Bachrach has secured his next major television venture, signing on for a prominent role in Netflix's upcoming limited series adaptation. The production brings the acclaimed actor into the cast of a high-profile project based on a celebrated modern novel.",
+          "He will step into the role of Gary Lambert, taking on the position of the eldest sibling within the central family unit of the narrative."
+        ]
+      },
+      {
+        "h": "The Character of Gary Lambert",
+        "p": [
+          "In the storyline, Gary Lambert finds himself pulled in multiple competing directions. He navigates the heavy pressures of being the eldest child in a troubled family while simultaneously trying to manage his own struggling household.",
+          "His mother requires his support, whereas his wife exhibits open hostility toward him. Caught in the middle, Gary attempts to act as an enforcer of truth for both sides as family tensions continuously mount."
+        ]
+      },
+      {
+        "h": "An All-Star Ensemble Cast",
+        "p": [
+          "The project features a distinguished roster of performers, including multiple Academy Award winners. Meryl Streep leads the ensemble as family matriarch Enid Lambert, who desperately wants to bring her adult children together for one final Christmas gathering.",
+          "Kevin Kline portrays Alfred Lambert, the strict patriarch dealing with the complications of aging. Meanwhile, Alden Ehrenreich plays the youngest sibling, Chip Lambert, leaving Denise Lambert as the final child yet to be cast."
+        ]
+      },
+      {
+        "h": "Behind the Camera and Creative Team",
+        "p": [
+          "Creative responsibilities for the series are firmly established with Cord Jefferson directing every episode and executive producing. The author of the original book also adapted his text for television and serves as an executive producer alongside several others.",
+          "The streaming platform secured the project with a straight-to-series order following a competitive bidding scenario, with production handled through Paramount Television Studios and wiip."
+        ]
+      },
+      {
+        "h": "Production Schedule and Timeline",
+        "p": [
+          "Initial plans to begin filming earlier have shifted to accommodate the schedule. Cameras are now expected to start rolling on January 20, 2027, with principal photography scheduled to run through July 28, 2027.",
+          "While Netflix has not yet confirmed an exact premiere date, a 2028 release window is anticipated following the conclusion of the mid-2027 production schedule."
+        ]
+      },
+      {
+        "h": "A Busy Career Momentum",
+        "p": [
+          "The new casting adds to an already packed schedule for Moss-Bachrach, who recently won consecutive Emmy Awards for his work on a hit comedy series. His upcoming slate also includes major film roles within the superhero genre.",
+          "His extensive television and film background provides the grounded, character-driven credibility needed to handle the complex emotional and comedic nuances of his upcoming role."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ebon Moss-Bachrach has joined the cast of Netflix's limited series adaptation of The Corrections to play Gary Lambert. He will star alongside Meryl Streep and Kevin Kline under the direction of Cord Jefferson, with filming slated to begin in early 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Ebon Moss-Bachrach won two Emmy Awards for Outstanding Supporting Actor in a Comedy Series in 2023 and 2024.",
+      "Filming for The Corrections is scheduled to begin on January 20, 2027.",
+      "Jonathan Franzen published the novel The Corrections in 2001.",
+      "Meryl Streep and Kevin Kline previously starred together in Sophie's Choice in 1982."
+    ],
+    "entities": {
+      "people": [
+        "Ebon Moss-Bachrach",
+        "Meryl Streep",
+        "Jonathan Franzen",
+        "Kevin Kline",
+        "Alden Ehrenreich",
+        "Cord Jefferson",
+        "Mark Roybal",
+        "Paul Lee",
+        "Nicole Clemens",
+        "Amy Sayres",
+        "Ewan McGregor",
+        "Dianne Wiest",
+        "Loren Bouchard"
+      ],
+      "titles": [
+        "The Corrections",
+        "The Bear",
+        "Sophie's Choice",
+        "A Prairie Home Companion",
+        "Ricki and the Flash",
+        "Solo: A Star Wars Story",
+        "Oppenheimer",
+        "Weapons",
+        "American Fiction",
+        "Watchmen",
+        "Station Eleven",
+        "The Good Place",
+        "Master of None",
+        "The Fantastic Four: First Steps",
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Bob's Burgers",
+        "The Punisher",
+        "Andor",
+        "Girls",
+        "Damages",
+        "The Dropout",
+        "The Royal Tenenbaums",
+        "Mona Lisa Smile",
+        "The Lake House"
+      ]
+    },
+    "keywords": [
+      "Ebon Moss-Bachrach The Corrections",
+      "Netflix The Corrections series",
+      "Meryl Streep Netflix family drama",
+      "The Corrections novel adaptation"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/nexus-image_49kb-8.webp",
+        "caption": "Ebon Moss-Bachrach Boards Netflix Adaptation of The Corrections Alongside Meryl Streep",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 03:37:49 +0000"
   }
 };
