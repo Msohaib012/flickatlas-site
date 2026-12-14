@@ -429364,5 +429364,413 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 10:11:12 GMT"
+  },
+  "1t12vs5": {
+    "id": "1t12vs5",
+    "type": "news",
+    "headline": "Vijay Gatlewar, Voice Behind Taarak Mehta Ka Ooltah Chashmah Title Track, Passes Away at 49",
+    "dek": "The entertainment industry mourns the loss of singer and composer Vijay Gatlewar, famous for his iconic work on Taarak Mehta Ka Ooltah Chashmah, who died at the age of 49 after suffering a stroke.",
+    "body": [
+      {
+        "h": "Passing of a Renowned Voice",
+        "p": [
+          "Vijay Gatlewar, the talented vocalist recognized across India for lending his voice to the beloved title track of Taarak Mehta Ka Ooltah Chashmah, has passed away at the age of 49. His untimely death has brought grief to fans and industry colleagues alike, marking the loss of a distinctive musical talent who touched millions of households.",
+          "According to reports, he breathed his last on December 9 following a stroke. He had spent the past few months admitted to Mumbai's JJ Hospital receiving medical care before ultimately passing away at the facility."
+        ]
+      },
+      {
+        "h": "Producer Asit Kumarr Modi Pays Heartfelt Tribute",
+        "p": [
+          "The creator and producer of the long-running comedy series, Asit Kumarr Modi, confirmed the tragic news and took to social media to honor the late singer. On the platform formerly known as Twitter, Modi expressed profound grief over the loss of an artist whose vocals defined the show.",
+          "Modi highlighted how Vijay's unique voice breathed life into the iconic theme song, transforming it into an integral element of everyday family entertainment. He emphasized that the late singer's talent became synonymous with the emotional spirit and enduring journey of the television program."
+        ]
+      },
+      {
+        "h": "Early Recognition on Reality Television",
+        "p": [
+          "Long before he became a household name through television sitcom themes, Vijay first captured public attention by participating in the popular singing reality program Sa Re Ga Ma Pa. That platform showcased his vocal capabilities and paved the way for a diverse career in the Indian entertainment sector.",
+          "His early exposure on television helped establish his foundation as a versatile artist, allowing him to transition smoothly from competitive reality singing into professional playback performance and regional composition."
+        ]
+      },
+      {
+        "h": "Extensive Contributions to Marathi Entertainment",
+        "p": [
+          "Beyond his iconic Hindi television theme work, Vijay built a respected career within the Marathi entertainment industry. He contributed significantly as a music composer for numerous regional theatrical productions and feature films.",
+          "His filmography as a composer included Marathi titles such as Bibtya, Bai Ga, Halal, Bhonga, Vajvuya Band Baja, Tarafa, and Urmi. Additionally, he lent his compositional skills to the small screen through the television show Majha Kuldaivat."
+        ]
+      },
+      {
+        "h": "Legacy of Taarak Mehta Ka Ooltah Chashmah",
+        "p": [
+          "The show that cemented Vijay's widespread fame, Taarak Mehta Ka Ooltah Chashmah, first premiered in the year 2008 under the creation of Asit Kumarr Modi. It has since grown to become one of the longest-running and most celebrated comedy programs on Indian television.",
+          "Centered around the everyday adventures and comedic misadventures of the residents living in the Gokuldham Co-operative Housing Society located in Mumbai, the series has maintained a massive and loyal viewer base spanning multiple generations."
+        ]
+      },
+      {
+        "h": "Cast Evolution Over the Years",
+        "p": [
+          "Throughout its extensive broadcasting history, Taarak Mehta Ka Ooltah Chashmah has featured a large ensemble cast of notable actors. Performers such as Dilip Joshi, Amit Bhatt, Disha Vakani, Shailesh Lodha, and Munmun Dutta have entertained audiences through their memorable character portrayals.",
+          "While the series remains a staple of Indian television, several of its original cast members, including Disha Vakani and Shailesh Lodha, have departed from the show over the course of its lengthy run."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Vijay Gatlewar, the singer known for the Taarak Mehta Ka Ooltah Chashmah title track and his work in Marathi entertainment, died at age 49 on December 9 at Mumbai's JJ Hospital following a stroke. Show producer Asit Kumarr Modi and fans shared heartfelt tributes, remembering his contributions to television and regional cinema."
+        ]
+      }
+    ],
+    "facts": [
+      "Vijay Gatlewar died at the age of 49.",
+      "He passed away on December 9.",
+      "He died at Mumbai's JJ Hospital after suffering a stroke.",
+      "Asit Kumarr Modi is the creator and producer of Taarak Mehta Ka Ooltah Chashmah.",
+      "Taarak Mehta Ka Ooltah Chashmah premiered in 2008."
+    ],
+    "entities": {
+      "people": [
+        "Vijay Gatlewar",
+        "Asit Kumarr Modi",
+        "Dilip Joshi",
+        "Amit Bhatt",
+        "Disha Vakani",
+        "Shailesh Lodha",
+        "Munmun Dutta"
+      ],
+      "titles": [
+        "Taarak Mehta Ka Ooltah Chashmah",
+        "Sa Re Ga Ma Pa",
+        "Bibtya",
+        "Bai Ga",
+        "Halal",
+        "Bhonga",
+        "Vajvuya Band Baja",
+        "Tarafa",
+        "Urmi",
+        "Majha Kuldaivat"
+      ]
+    },
+    "keywords": [
+      "Vijay Gatlewar",
+      "Taarak Mehta Ka Ooltah Chashmah title track",
+      "Asit Kumarr Modi",
+      "Vijay Gatlewar singer death"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/13/9711-eytey.png",
+        "caption": "Vijay Gatlewar, Voice Behind Taarak Mehta Ka Ooltah Chashmah Title Track, Passes Away at 49",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T11:51:36Z"
+  },
+  "ys86fy": {
+    "id": "ys86fy",
+    "type": "news",
+    "headline": "The Gilded Age Episode 7 Recap: Bertha Russell Takes Bold Action",
+    "dek": "Bertha Russell steps into the role of CEO, shaking up New York society and taking matters into her own hands to save Russell Industries.",
+    "body": [
+      {
+        "h": "Bertha Takes the Reins",
+        "p": [
+          "In the penultimate episode of the season titled Vive la Révolution, Bertha Russell is officially promoted to CEO of Russell Industries and immediately begins reshaping the business landscape. With George Russell still recovering and withdrawing from laudanum, Bertha takes charge of the family's crumbling financial empire.",
+          "Instead of pursuing a dead-end meeting with Mrs. Laura Rockefeller, Bertha devises a direct and aggressive strategy. Teaming up with Larry and assistant Brinkley, she formulates a plan to pressure Rockefeller by forcing the closure of a vital bridge used for oil shipments."
+        ]
+      },
+      {
+        "h": "A High-Stakes Showdown with J.P. Morgan",
+        "p": [
+          "To execute the bridge closure, Bertha needs the cooperation of J.P. Morgan, who holds a significant stake in the property. Leaving Larry behind to shield him from potential fallout, Bertha meets directly with Morgan and lays down the law.",
+          "When Morgan initially refuses her demands, Bertha threatens to expose his past scandals and shady business deals, warning him that people will mock his family for generations. Reluctantly, Morgan agrees to allow the bridge closure for two days."
+        ]
+      },
+      {
+        "h": "Marian Changes Course on Europe",
+        "p": [
+          "Meanwhile, Marian prepares for an imminent trip to Europe accompanied by Agnes to have her baby and place it up for adoption. Despite putting on a brave face at a local salon, Marian struggles to hide her inner turmoil about the decision.",
+          "After confiding in Peggy, who shares her own experiences regarding motherhood, Marian experiences a profound change of heart. She visits her friend at the settlement house and decides that she cannot give up her child after all."
+        ]
+      },
+      {
+        "h": "Peggy Navigates Career and Marriage Tension",
+        "p": [
+          "Peggy enjoys a remarkably successful year, highlighted by widespread acclaim for her book and an invitation to speak at a national event. However, her husband William reacts with insecurity and resentment toward her rising prominence.",
+          "William reveals that he accepted a job in Washington D.C. without consulting her, sparking a serious marital dispute. Although they later seek perspective from Dr. Reginald Harris and Dorothy, the tension surrounding women working and domestic expectations remains palpable."
+        ]
+      },
+      {
+        "h": "Secret Romances and Society Salons",
+        "p": [
+          "Ada seeks to avoid the grand social events by claiming illness, secretly hosting Dr. Reginald Harris for a quiet meal at her home. Unfortunately, their farewell kiss at the servants' entrance is spotted by the ever-watchful Armstrong, who promptly reports the encounter to Agnes.",
+          "Elsewhere, Enid and Oscar host a high-profile salon ostensibly designed to raise funds for the Statue of Liberty plinth. The gathering serves to elevate their social standing, though underlying tensions and subtle blackmail begin to surface between the hosts."
+        ]
+      },
+      {
+        "h": "Supportive Partnerships and Co-Tycoons",
+        "p": [
+          "Despite the chaos surrounding the closed bridge and enraged railroad owners, George Russell ultimately validates his wife's decisive actions. When he learns that Bertha orchestrated the shutdown, he expresses his trust in her leadership.",
+          "The episode concludes with the power couple sharing a quiet moment by the fire as co-tycoons, cementing Bertha's triumphant rise as a formidable business leader in her own right."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bertha Russell takes charge as CEO of Russell Industries and successfully pressures J.P. Morgan to close a crucial bridge, saving the family business with George's eventual approval. Meanwhile, Marian changes her mind about giving up her baby for adoption, and Peggy faces marital friction over her growing literary success."
+        ]
+      }
+    ],
+    "facts": [
+      "Bertha is promoted to CEO of Russell Industries.",
+      "Marian planned to go to Europe to have her baby and give it up for adoption.",
+      "Louis Comfort Tiffany brings the French crown jewels to New York.",
+      "J.P. Morgan agrees to allow the bridge closure for two days."
+    ],
+    "entities": {
+      "people": [
+        "Bertha",
+        "George Russell",
+        "Marian",
+        "Peggy",
+        "William",
+        "Laura Rockefeller",
+        "J.P. Morgan",
+        "Oscar",
+        "Enid",
+        "Ada",
+        "Reginald Harris",
+        "Armstrong",
+        "Brinkley",
+        "Larry",
+        "Lee Klein"
+      ],
+      "titles": [
+        "The Gilded Age",
+        "The Forsytes"
+      ]
+    },
+    "keywords": [
+      "The Gilded Age Episode 7",
+      "Bertha Russell CEO",
+      "The Gilded Age Vive la Revolution",
+      "Marian pregnancy Gilded Age"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/6b9/ed4/d1c85af63b34e75d252b99eb1b897ed8e7-morgan-spector-1.1x.rsocial.w1200.jpg",
+        "caption": "The Gilded Age Episode 7 Recap: Bertha Russell Takes Bold Action",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-12-14T03:00:15.089Z"
+  },
+  "3ds8n7": {
+    "id": "3ds8n7",
+    "type": "news",
+    "headline": "Richard Madden's Prime Video Spy Series Smashes Streaming Records",
+    "dek": "Actor Richard Madden achieves a massive streaming milestone on Prime Video as his high-budget spy series continues its incredible run in the global top ten charts.",
+    "body": [
+      {
+        "h": "The Rise of a Modern Action Star",
+        "p": [
+          "Ever since his breakout performance as Robb Stark in the critically acclaimed fantasy epic Game of Thrones, actor Richard Madden has captured the attention of audiences worldwide. For years, fans eagerly anticipated his transition into a definitive global action icon, watching closely as he continually assumes demanding roles across various major platforms.",
+          "While his journey has taken many diverse creative directions, Madden consistently maintains a powerful grip on streaming audiences. His capability to lead high-profile projects has cemented his status as a reliable draw for major studios looking to captivate viewers across international territories."
+        ]
+      },
+      {
+        "h": "A Monumental Investment in Citadel",
+        "p": [
+          "Among his recent ventures, the Prime Video spy series Citadel stands out as a colossal financial and creative undertaking. Widely recognized as one of the most expensive television productions ever mounted, the first season alone reportedly required a staggering budget nearing $300 million.",
+          "Upon its initial debut in 2023, the ambitious espionage thriller polarized critics and generated middling reviews. Despite the mixed critical reception, platform executives demonstrated immense confidence in the property by greenlighting a second season to continue the intricate narrative."
+        ]
+      },
+      {
+        "h": "Sustained Success and Record Longevity",
+        "p": [
+          "That calculated gamble has now paid off handsomely for the streaming service. Following the release of its long-awaited second season earlier this year, the spy drama has defied expectations by maintaining an extraordinary presence in viewer charts globally.",
+          "The project has officially achieved a remarkable milestone, remaining comfortably positioned within the Prime Video top ten charts for more than one hundred days. This unprecedented staying power throughout the year establishes the program as one of the platform's absolute most-watched titles."
+        ]
+      },
+      {
+        "h": "Expanding Streaming Portfolio",
+        "p": [
+          "Madden's dominance on digital platforms extends far beyond his espionage adventures. His professional footprint is visible across multiple services, where he frequently collaborates with top-tier talent on diverse cinematic and episodic releases.",
+          "For instance, he previously teamed up with veteran actor Joseph Gordon-Levitt for the Prime Video original feature Killer Heat. That project successfully resonated with audiences, ultimately securing its place among the most-watched service hits of all time."
+        ]
+      },
+      {
+        "h": "Navigating Mixed Critical Reception",
+        "p": [
+          "Despite his undeniable commercial footprint, not every recent endeavor has enjoyed universal acclaim. His political thriller Trinity, which features a co-starring performance alongside Gugu Mbatha-Raw, recently arrived on Netflix to significant viewing numbers despite drawing some of the harshest critical notices of his professional journey.",
+          "This contrast highlights a fascinating duality in his career trajectory, where unfavorable reviews fail to deter curious audiences from tuning in en masse to watch his latest performances across different digital networks."
+        ]
+      },
+      {
+        "h": "Reflecting on a Decade of Stardom",
+        "p": [
+          "As more than a decade passes since his unforgettable departure from Westeros, general audiences increasingly identify the Scottish actor through his contemporary streaming exploits. The transition from medieval fantasy royalty to modern secret agent has proven remarkably fruitful.",
+          "Through high-stakes thrillers, massive budgets, and enduring viewer engagement, the performer continues to shape the landscape of modern television and digital home entertainment."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Richard Madden achieves a major streaming milestone as his high-budget Prime Video spy series maintains a top-ten placement for over a hundred days. The production, which cost nearly $300 million for its first season, continues to dominate global viewing charts following its second season release."
+        ]
+      }
+    ],
+    "facts": [
+      "Richard Madden played Robb Stark in Game of Thrones.",
+      "Trinity is a Netflix political thriller co-starring Gugu Mbatha-Raw.",
+      "Killer Heat is a Prime Video original movie starring Joseph Gordon-Levitt.",
+      "Citadel Season 1 cost nearly $300 million.",
+      "Citadel premiered its first season in 2023.",
+      "Citadel Season 2 premiered earlier in 2026.",
+      "Citadel has been in the Prime Video top 10 for over 100 days in 2026."
+    ],
+    "entities": {
+      "people": [
+        "Richard Madden",
+        "Joseph Gordon-Levitt",
+        "Gugu Mbatha-Raw"
+      ],
+      "titles": [
+        "Game of Thrones",
+        "Trinity",
+        "Killer Heat",
+        "Citadel"
+      ]
+    },
+    "keywords": [
+      "Richard Madden Citadel",
+      "Citadel Prime Video",
+      "Killer Heat movie",
+      "Trinity Netflix thriller"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/citadel-richard-madden.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Richard Madden's Prime Video Spy Series Smashes Streaming Records",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 10:30:12 GMT"
+  },
+  "pu15kj": {
+    "id": "pu15kj",
+    "type": "news",
+    "headline": "Pakistani Hit 'Alfaaz' Claims Top Spot on Spotify India Amid Political Tensions",
+    "dek": "Despite political strain, the track Alfaaz from Lahore artists has captured Indian listeners, soaring to number one on Spotify India and breaking cultural barriers.",
+    "body": [
+      {
+        "h": "The Rise of Alfaaz in India",
+        "p": [
+          "In spite of ongoing political tensions and official restrictions between the neighboring nations, cross-border music continues to find immense popularity among Indian audiences. The track Alfaaz, created by artists from Lahore, has emerged as a prime example of this musical wave, capturing the top position on Spotify India's daily charts and even securing a spot in the platform's global top 50 list.",
+          "The song spent much of the year echoing across social media platforms through viral reels and cover versions. Listeners connected deeply with its emotional lyrics, particularly the lines expressing the inability to convey heartfelt feelings to a loved one, demonstrating once again that melodies and emotions transcend physical borders."
+        ]
+      },
+      {
+        "h": "International Appeal and Alan Walker's EDM Version",
+        "p": [
+          "The track, originally performed by Hamza Malik alongside Zain and Zohaib Ali, soon drew international attention. Renowned Norwegian DJ and producer Alan Walker crafted a special EDM version of the tune, which further amplified its reach and popularity.",
+          "Speaking to the Pakistani newspaper Dawn, Walker shared that he heard the song everywhere during his tour in Asia, noting that it felt as though the melody was playing in every corner. Additionally, Norwegian singer William Gamborg shared a video from Lahore where he joined local children in clapping and swaying to the beat when the song began to play."
+        ]
+      },
+      {
+        "h": "Background of the Creators and Simple Lyrics",
+        "p": [
+          "Released approximately five months prior, Alfaaz stands out for connecting with listeners despite a bitter political climate. Shared linguistic roots in Punjabi, Saraiki, and Hindustani, combined with the power of social media reels, have allowed these tunes to bypass government boundaries effortlessly.",
+          "In an interview with BBC Pakistan, Zohaib noted that the song resonated across the border largely because of its straightforward, honest lyrics that listeners yearn to hear from someone special. The backgrounds of the creators add further depth to the project: Hamza Malik is a contemporary pop artist trained in Los Angeles, while Zain and Zohaib Ali are the grandsons of Ustad Haji Rehmat Ali Khan, who spent four decades playing the harmonium alongside Ustad Nusrat Fateh Ali Khan. Prior to Alfaaz, Zain and Zohaib had also released Raanjheya Ve, which successfully built an audience."
+        ]
+      },
+      {
+        "h": "Cross-Border Collaborations and Ishka Ve",
+        "p": [
+          "Alfaaz is not an isolated phenomenon in terms of cross-border streaming success. Tracks such as Aashir Wajahat, Nayel, and Nihal Naseem's Sadke, Sabat Batin and Raktar's Gal Sun, and Zeeshan Ali's Ishka Ve have also enjoyed substantial listener numbers.",
+          "Notably, Ishka Ve represents a direct collaboration between Lahore-based singer Zeeshan Ali and independent musicians and producers from Indian Punjab, including Sandeep Aulakh, Honey Dhillon, and Yuvraj Tung. The music video features a romance between a Hindu girl and a Muslim boy set against matching locations in Amritsar and Lahore, directed by Gurpal Singh and Abu Alihah while drawing upon classic folklore figures like Raanjha and Majnu."
+        ]
+      },
+      {
+        "h": "From Traditional Tapes to Modern Algorithms",
+        "p": [
+          "While historical figures and projects like Mehdi Hassan, Ghulam Ali, Farida Khanum, Noor Jehan, Nazia Hassan, and Coke Studio Pakistan releases such as Jugni and Pasoori crossed borders in the past, the medium of delivery has drastically shifted.",
+          "Earlier generations relied on concerts, cassette tapes, and direct cultural exchanges, whereas contemporary algorithms, short-form reels, and cover versions deliver tracks to millions of listeners in an instant."
+        ]
+      },
+      {
+        "h": "Gen Z Preferences and the Shift in Bollywood Music",
+        "p": [
+          "The reception of these tracks in India highlights a distinct shift in taste, particularly among Gen Z listeners who appreciate music without heavy historical contexts or old reference points. A user even described a cover of Shany Sial and Mohsin Lashari's Saraiki folk tune Chalre Chalre Val as an unexpected success because it united listeners despite many not knowing a single word of Saraiki.",
+          "Observers note that this trend is partly driven by the changing landscape of Hindi film music, as mainstream Bollywood compositions occasionally struggle to match the organic pull of these independent cross-border tunes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Despite political tensions, the Lahore-born track Alfaaz has reached number one on Spotify India's daily charts and entered the global top 50. Driven by social media algorithms and simple emotional resonance, the song highlights a growing trend of cross-border music appreciation among Indian listeners."
+        ]
+      }
+    ],
+    "facts": [
+      "Alfaaz reached number one on Spotify India's daily chart and entered the global top 50.",
+      "The song Alfaaz was created by artists from Lahore and released approximately five months ago.",
+      "Hamza Malik, Zain, and Zohaib Ali are the artists behind Alfaaz.",
+      "Alan Walker created an EDM version of Alfaaz.",
+      "Zain and Zohaib Ali are the grandsons of Ustad Haji Rehmat Ali Khan.",
+      "Other cross-border tracks mentioned include Sadke, Gal Sun, and Ishka Ve."
+    ],
+    "entities": {
+      "people": [
+        "Hamza Malik",
+        "Zain",
+        "Zohaib Ali",
+        "Alan Walker",
+        "William Gamborg",
+        "Ustad Haji Rehmat Ali Khan",
+        "Ustad Nusrat Fateh Ali Khan",
+        "Aashir Wajahat",
+        "Nayel",
+        "Nihal Naseem",
+        "Sabat Batin",
+        "Raktar",
+        "Zeeshan Ali",
+        "Sandeep Aulakh",
+        "Honey Dhillon",
+        "Yuvraj Tung",
+        "Gurpal Singh",
+        "Abu Alihah",
+        "Mehdi Hassan",
+        "Ghulam Ali",
+        "Farida Khanum",
+        "Noor Jehan",
+        "Nazia Hassan",
+        "Shany Sial",
+        "Mohsin Lashari"
+      ],
+      "titles": [
+        "Alfaaz",
+        "Raanjheya Ve",
+        "Sadke",
+        "Gal Sun",
+        "Ishka Ve",
+        "Jugni",
+        "Pasoori",
+        "Chalre Chalre Val"
+      ]
+    },
+    "keywords": [
+      "Alfaaz song",
+      "Pakistani song Alfaaz",
+      "Spotify India Alfaaz",
+      "Hamza Malik Zain Zohaib"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1eef81a6bf0-pakistani-songs-india-top-song-131824474-16x9.jpg",
+        "caption": "Pakistani Hit 'Alfaaz' Claims Top Spot on Spotify India Amid Political Tensions",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T11:51:36Z"
   }
 };
