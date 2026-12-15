@@ -61,11 +61,47 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-12-12",
       "date_kind": "digital",
       "id": 1841136,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+          "name": "Peacock Premium"
+        },
+        {
+          "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+          "name": "Peacock Premium Plus"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-12",
+      "date_kind": "release",
+      "id": 1773035,
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "name": "Hallmark+ Amazon Channel"
+        },
+        {
+          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "name": "Hallmark+ Apple TV channel"
+        },
+        {
+          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "name": "Hallmark TV Amazon Channel"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -1368,6 +1404,14 @@ window.FA_OTT = {
       "id": 1594516,
       "providers": [
         {
+          "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        },
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        },
+        {
           "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
           "name": "fuboTV"
         },
@@ -1617,8 +1661,8 @@ window.FA_OTT = {
       "id": 1817736,
       "providers": [
         {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "name": "fuboTV"
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
         }
       ],
       "type": "movie"

@@ -435694,5 +435694,434 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 01:00:00 +0000"
+  },
+  "1vvmap9": {
+    "id": "1vvmap9",
+    "type": "news",
+    "headline": "Avengers: Doomsday World Premiere to Stream Live on JioHotstar in India",
+    "dek": "Marvel enthusiasts in India can watch the star-studded global premiere of Avengers: Doomsday live on JioHotstar before the film hits local cinemas.",
+    "body": [
+      {
+        "h": "Live OTT Streaming of the Premiere",
+        "p": [
+          "Marvel fans in India are in for a treat as JioHotstar prepares to livestream the much-anticipated world premiere of Avengers: Doomsday. The special broadcast brings the glitz and glamour of the red carpet directly to digital screens across the nation.",
+          "The live event offers viewers an exclusive look at the global celebrations and festive atmosphere surrounding one of the most significant superhero cinematic spectacles in recent years."
+        ]
+      },
+      {
+        "h": "Date and Time for the Broadcast",
+        "p": [
+          "The grand premiere event is scheduled to take place in Los Angeles on December 15, 2026. For audiences tuning in from India, the livestream will commence at 7:30 AM IST.",
+          "This early morning broadcast ensures that local fans do not miss out on any of the opening festivities happening overseas ahead of the movie's theatrical rollout."
+        ]
+      },
+      {
+        "h": "Theatrical Release Schedule in India",
+        "p": [
+          "Following the live premiere event, Indian audiences will not have to wait long to catch the action on the big screen. Avengers: Doomsday is scheduled to hit domestic theatres on December 17, 2026.",
+          "Notably, the Indian theatrical rollout arrives a day ahead of the official United States release date of December 18, giving local fans an early opportunity to experience the blockbuster."
+        ]
+      },
+      {
+        "h": "Franchise Legacy and Multiverse Saga",
+        "p": [
+          "This upcoming installment marks the highly anticipated return of the Avengers franchise to the big screen. The series has been on hiatus since the historic release of Avengers: Endgame in 2019.",
+          "Marvel Studios has firmly positioned this project as a cornerstone release within the overarching Multiverse Saga, promising grand stakes and massive universe-shaking consequences."
+        ]
+      },
+      {
+        "h": "Plot and Crossover Dynamics",
+        "p": [
+          "Avengers: Doomsday focuses on an unprecedented existential threat that forces beloved characters into a deadly collision course. The storyline brings together heroes from three distinct realms.",
+          "The narrative officially unites characters from the Avengers, Fantastic Four, and X-Men universes, setting up a monumental crossover event unlike anything seen before in the franchise."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "The film is directed by Anthony and Joe Russo, with a script crafted by writers Stephen McFeely and Michael Waldron. The production boasts a massive ensemble cast featuring both returning favorites and new faces.",
+          "Robert Downey Jr makes a notable return to the Marvel Cinematic Universe in the role of Victor von Doom, leading an expansive roster of performers that includes Chris Evans, Chris Hemsworth, Pedro Pascal, and many others."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios' Avengers: Doomsday world premiere will stream live on JioHotstar in India on December 15 at 7:30 AM IST following events in Los Angeles. The film is scheduled to release in Indian cinemas on December 17, 2026, ahead of its US premiere, featuring a massive crossover cast directed by Anthony and Joe Russo."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday world premiere streams live on JioHotstar on December 15.",
+      "The livestream begins at 7:30 AM IST.",
+      "The premiere event takes place in Los Angeles.",
+      "Avengers: Doomsday releases in Indian cinemas on December 17, 2026.",
+      "The US release is scheduled for December 18, 2026.",
+      "Avengers: Endgame arrived in 2019.",
+      "The film is directed by Anthony and Joe Russo.",
+      "The film is written by Stephen McFeely and Michael Waldron.",
+      "Robert Downey Jr returns to the MCU as Victor von Doom."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Anthony Russo",
+        "Joe Russo",
+        "Stephen McFeely",
+        "Michael Waldron",
+        "Victor von Doom"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "Fantastic Four",
+        "X-Men"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Avengers Doomsday world premiere",
+      "Avengers Doomsday JioHotstar",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156673999,thumbsize-107033,width-1280,height-720,resizemode-75/156673999.jpg",
+        "caption": "Avengers: Doomsday World Premiere to Stream Live on JioHotstar in India",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T02:52:08Z"
+  },
+  "1239edy": {
+    "id": "1239edy",
+    "type": "news",
+    "headline": "Disney+ Unveils Main Trailer and Poster for 'Portraits of Delusion' Starring Suzy and Kim Seon Ho",
+    "dek": "Disney+ has launched the main trailer and poster for the upcoming vampire mystery series 'Portraits of Delusion', starring Suzy and Kim Seon Ho, ahead of its January debut.",
+    "body": [
+      {
+        "h": "Introduction to the Series",
+        "p": [
+          "Disney+ has officially unveiled the main poster and trailer for the highly anticipated mystery series 'Portraits of Delusion', giving audiences a fresh look at the upcoming project three weeks prior to its scheduled premiere. The dramatic footage highlights the intricate dynamic between a mysterious vampire and a talented artist.",
+          "The narrative unfolds in Gyeongseong, modern-day Seoul, against the historical backdrop of 1935. It charts the journey of an artist tasked with capturing the likeness of an enigmatic female recluse who has remained entirely hidden from the public eye for more than five decades."
+        ]
+      },
+      {
+        "h": "Plot and Setting",
+        "p": [
+          "Painter Yoon Yi Ho accepts a commission to craft the portrait of Song Jung Hwa, a reclusive woman whose true identity remains obscured. Upon his arrival at the Nammun Hotel, he anticipates meeting an elderly individual, only to be confronted by a shockingly youthful appearance instead.",
+          "As Yoon Yi Ho continues his artistic assignment, he begins to realize the hidden truths and dark secrets surrounding his subject. Strange occurrences plague his stay at the hotel, coinciding with a series of unsettling murders happening in the surrounding area."
+        ]
+      },
+      {
+        "h": "Main Poster and Taglines",
+        "p": [
+          "The newly released promotional poster frames Song Jung Hwa against an intense background composed of deep red roses. Her striking pale skin, prominent veins, and sharp fingernails subtly betray her non-human nature, leaving Yoon Yi Ho completely spellbound in front of her.",
+          "Accompanying the striking visual is a compelling tagline that sets the tone for the narrative: 'The more you doubt, the deeper it gets.' This motto underscores the psychological mystery at the core of the drama."
+        ]
+      },
+      {
+        "h": "Trailer Revelations and Warnings",
+        "p": [
+          "Within the trailer, Song Jung Hwa instructs the painter that she must be depicted looking sufficiently old, defying the expectations he brought with him to the hotel. Meanwhile, a hunter named Bayarma issues a dire warning never to complete the portrait, noting that the entity possesses the capacity to manipulate human emotions.",
+          "Despite the clear dangers and the presence of yaksha hunters, Yoon Yi Ho prioritizes uncovering her personal history over her actual nature, expressing that her identity matters less to him than her untold story."
+        ]
+      },
+      {
+        "h": "Cast and Character Additions",
+        "p": [
+          "The video preview also offers glimpses of additional characters, including Un Hak, played by Choi Hyun Wook. Furthermore, actor Kim Young Kwang makes a special appearance in the series as K, a mysterious pure-blood vampire.",
+          "The principal cast features Suzy portraying the vampire Song Jung Hwa alongside Kim Seon Ho in the role of the painter Yoon Yi Ho, supported by Heo Joon Ho as the hunter Bayarma."
+        ]
+      },
+      {
+        "h": "Production Background and Source Material",
+        "p": [
+          "The television series is based on an original webtoon that has accumulated an impressive 77 million views globally. The entire adaptation is written and directed by filmmaker Han Jae Rim.",
+          "Disney+ scheduled the premiere of 'Portraits of Delusion' for January 6, 2027, following a series of promotional rollouts including a specialized vampire poster released the week prior."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney+ has released the main trailer and poster for the 1935 Gyeongseong-set vampire mystery series 'Portraits of Delusion', starring Suzy and Kim Seon Ho. Based on a popular webtoon with 77 million global views and directed by Han Jae Rim, the show is set to premiere on January 6, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "The release date of the main trailer and poster was December 15, 2026.",
+      "The series is set in Gyeongseong, Seoul, in the year 1935.",
+      "The webtoon on which the series is based drew 77 million views worldwide.",
+      "The series premieres on January 6, 2027, on Disney+.",
+      "Kim Seon Ho plays painter Yoon Yi Ho.",
+      "Suzy plays vampire Song Jung Hwa.",
+      "Heo Joon Ho plays hunter Bayarma.",
+      "Choi Hyun Wook plays Un Hak.",
+      "Kim Young Kwang makes a special appearance as K.",
+      "Han Jae Rim is the writer and director."
+    ],
+    "entities": {
+      "people": [
+        "Suzy",
+        "Kim Seon Ho",
+        "Heo Joon Ho",
+        "Choi Hyun Wook",
+        "Kim Young Kwang",
+        "Han Jae Rim"
+      ],
+      "titles": [
+        "Portraits of Delusion"
+      ]
+    },
+    "keywords": [
+      "Portraits of Delusion",
+      "Suzy Portraits of Delusion",
+      "Kim Seon Ho Portraits of Delusion",
+      "Portraits of Delusion trailer",
+      "Portraits of Delusion Disney+"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/DyvRzq_2d.jpg",
+        "caption": "Disney+ Unveils Main Trailer and Poster for 'Portraits of Delusion' Starring Suzy and Kim Seon Ho",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 01:35:34 +0000"
+  },
+  "p4qnxk": {
+    "id": "p4qnxk",
+    "type": "news",
+    "headline": "Avengers Doomsday India Release Guide: Runtimes, Ticket Rates, Languages, And Formats",
+    "dek": "Everything you need to know about Avengers Doomsday hitting Indian theatres, from CBFC certification and runtime to ticket pricing and screen formats.",
+    "body": [
+      {
+        "h": "Release Schedule In India",
+        "p": [
+          "Marvel enthusiasts are counting down the days until December 18, 2026, when Avengers Doomsday arrives worldwide. However, Indian fans will get an early look as the film premieres locally on December 17, 2026, beating the United States release by a day.",
+          "Exhibitors across various cities are gearing up for the massive demand by planning round-the-clock schedules. Many cinema halls have scheduled midnight screenings alongside additional shows to accommodate eager ticket buyers."
+        ]
+      },
+      {
+        "h": "Certification And Runtime Details",
+        "p": [
+          "The Central Board of Film Certification has granted the superhero tentpole a U/A 13+ rating with zero cuts, permitting children under 13 to view the movie alongside parents. This ensures the cinematic spectacle remains accessible to a wide demographic.",
+          "The standard version runs for approximately 2 hours, 29 minutes, and 46 seconds, totaling 149 minutes. Meanwhile, the specialized Infinity Vision edition stretches slightly longer at 2 hours, 31 minutes, and 30 seconds, making it considerably shorter than the three-hour runtime of Avengers Endgame."
+        ]
+      },
+      {
+        "h": "Ticket Pricing And Advance Bookings",
+        "p": [
+          "Advance reservations have officially opened across primary ticketing platforms in the country. Costs fluctuate heavily based on the municipality, theatre chain, seating choice, and projection format.",
+          "Early system listings indicate recliner options hover near Rs 1,500. In Mumbai specifically, premium Infinity Vision 3D recliners reached values as high as Rs 4,000, reflecting the intense demand for special screenings."
+        ]
+      },
+      {
+        "h": "Languages And Formats Available",
+        "p": [
+          "To appeal to regional audiences, the studio is distributing the title in four distinct audio tracks: English, Hindi, Tamil, and Telugu. This guarantees widespread accessibility across different linguistic regions.",
+          "Exhibition formats span 2D, 3D, 4DX, ScreenX, and the proprietary Infinity Vision. The latter functions as Marvel's bespoke large-format option, engineered to maximize display brightness and surround sound immersion."
+        ]
+      },
+      {
+        "h": "The Absence Of IMAX Screenings",
+        "p": [
+          "Patrons hoping to experience the blockbuster via IMAX projection will need to select alternative viewing modes, as the picture will bypass IMAX auditoriums entirely in the region.",
+          "The lack of IMAX allocation stems from a direct box office scheduling clash. Dune Part Three secured those specific premium screens through a prior distribution agreement."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast And Direction",
+        "p": [
+          "Helmed by filmmakers Anthony and Joe Russo, the narrative centers on a sprawling ensemble. Robert Downey Jr makes his return to the cinematic universe, stepping away from Iron Man to play primary antagonist Victor von Doom, also known as Doctor Doom.",
+          "The expansive roster features Chris Evans, Chris Hemsworth, Anthony Mackie, Sebastian Stan, Paul Rudd, Florence Pugh, and Tom Hiddleston. Additionally, the cast incorporates the Fantastic Four lineup alongside returning X-Men legacy performers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers Doomsday is scheduled to release in Indian cinemas on December 17, 2026, holding a U/A 13+ certification with a runtime of roughly 149 minutes. The feature will screen across multiple languages and premium formats without IMAX availability due to screen scheduling conflicts."
+        ]
+      }
+    ],
+    "facts": [
+      "India release date is December 17, 2026",
+      "US release date is December 18, 2026",
+      "CBFC certification is U/A 13+ with zero cuts",
+      "Regular runtime is 2 hours, 29 minutes and 46 seconds",
+      "Infinity Vision runtime is 2 hours, 31 minutes and 30 seconds",
+      "Ticket prices reach up to Rs 4,000 for Infinity Vision 3D recliners in Mumbai",
+      "Languages include English, Hindi, Tamil and Telugu",
+      "Formats include 2D, 3D, 4DX, ScreenX and Infinity Vision"
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Anthony Mackie",
+        "Sebastian Stan",
+        "Paul Rudd",
+        "Florence Pugh",
+        "Tom Hiddleston",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Joseph Quinn",
+        "Ebon Moss-Bachrach",
+        "Patrick Stewart",
+        "Ian McKellen",
+        "James Marsden",
+        "Rebecca Romijn",
+        "Alan Cumming",
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Avengers Endgame",
+        "Dune Part Three",
+        "Fantastic Four"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Avengers Doomsday India release",
+      "Avengers Doomsday runtime",
+      "Avengers Doomsday ticket prices",
+      "Robert Downey Jr Doctor Doom"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156666918,thumbsize-263340,width-1280,height-720,resizemode-75/156666918.jpg",
+        "caption": "Avengers Doomsday India Release Guide: Runtimes, Ticket Rates, Languages, And Formats",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T02:52:08Z"
+  },
+  "11vxxle": {
+    "id": "11vxxle",
+    "type": "news",
+    "headline": "Alex Kurtzman and Secret Hideout to Depart CBS Studios as Star Trek Era Concludes",
+    "dek": "After leading the Star Trek franchise for nearly a decade and spending fifteen years at CBS, producer Alex Kurtzman is stepping down at the conclusion of his contract.",
+    "body": [
+      {
+        "h": "The End of an Era at CBS",
+        "p": [
+          "Major changes are coming to the television landscape as executive producer Alex Kurtzman prepares to part ways with CBS Studios. Reports indicate that Kurtzman, along with his production banner Secret Hideout, will officially exit the studio when his existing contract expires at the end of the year.",
+          "This upcoming departure marks the conclusion of a significant fifteen-year tenure with the network. During this extensive period, Kurtzman served as a central pillar for various network productions, steering multiple high-profile projects from conception to broadcast while working closely with top network executives."
+        ]
+      },
+      {
+        "h": "A Decade Guiding the Star Trek Universe",
+        "p": [
+          "Kurtzman's association with the iconic sci-fi franchise began well before he took the helm as its chief creative director. Initially, he co-wrote J.J. Abrams' feature films alongside Roberto Orci and later co-created Star Trek: Discovery alongside Bryan Fuller, laying the groundwork for a massive expansion of the sci-fi property.",
+          "Under his creative leadership, the franchise experienced an unprecedented boom in television content. His tenure yielded 24 seasons of television comprising more than 260 episodes across numerous derivative projects that populated the small screen over the past ten years."
+        ]
+      },
+      {
+        "h": "An Extensive Franchise Footprint",
+        "p": [
+          "The scope of projects produced during Kurtzman's oversight was vast, ranging from live-action dramas to animated series. Notable contributions included shows like Star Trek: Picard, Star Trek: Strange New Worlds, Star Trek: Short Treks, and the upcoming Star Trek: Starfleet Academy.",
+          "Additionally, the roster expanded to encompass animated and specialized entries such as Star Trek: Lower Decks, Star Trek: Prodigy, and the streaming feature Star Trek: Section 31. Each of these titles contributed to reshaping how audiences consumed the enduring science fiction mythology."
+        ]
+      },
+      {
+        "h": "Divisive Fan Reception and Legacy",
+        "p": [
+          "While the sheer volume of content produced under Kurtzman's watch was staggering, it also sparked considerable debate among the fanbase. Many traditional viewers expressed disappointment, arguing that the modern serialized relationship dramas departed too far from the episodic style of classic installments like The Next Generation.",
+          "Despite the polarizing nature of this creative direction, the era undeniably defined a modern resurgence for the property. Supporters pointed to specific high points and character explorations that successfully introduced the universe to entirely new generations of viewers."
+        ]
+      },
+      {
+        "h": "Upcoming Finales on the Horizon",
+        "p": [
+          "Although his contract is concluding, remnants of Kurtzman's vision will continue to air into the immediate future. Audiences can still look forward to the fifth and final season of Star Strange New Worlds alongside the second and final season of Starfleet Academy, both slated to debut.",
+          "These remaining releases will serve as the final bookends for his monumental run. Following these releases, the franchise is expected to transition into new hands, with Skydance moving forward on fresh iterations."
+        ]
+      },
+      {
+        "h": "Broad Contributions Beyond the Final Frontier",
+        "p": [
+          "Kurtzman's impact at CBS extended far beyond the science fiction realm into mainstream procedural and dramatic television. His production slate included popular network series such as Hawaii Five-0, Scorpion, Limitless, and Salvation.",
+          "Reflecting on his time at the network, Kurtzman expressed profound gratitude for the lasting collaboration with executives like George Cheeks and David Stapf. He emphasized the rare balance they achieved in protecting creative voices while successfully bringing complex shows to air."
+        ]
+      },
+      {
+        "h": "Leadership Tributes and Mutual Respect",
+        "p": [
+          "CBS Studios president David Stapf praised Kurtzman's extraordinary contributions and unwavering integrity during their lengthy collaboration. Stapf highlighted not only the vibrant worlds built by the producer but also his dedication to mentoring countless writers, directors, and producers along the way.",
+          "As Secret Hideout prepares for its next creative adventure, network executives and peers alike acknowledged the lasting blueprint Kurtzman left behind. His departure signifies a major turning point for both the studio and the future trajectory of its flagship properties."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Alex Kurtzman and his production banner Secret Hideout are leaving CBS Studios at the end of the year when his contract concludes. After spending fifteen years at the network and nearly a decade leading the Star Trek franchise across numerous series, his tenure leaves behind a vast but divisive television legacy."
+        ]
+      }
+    ],
+    "facts": [
+      "Alex Kurtzman is leaving CBS Studios and Star Trek at the end of 2026.",
+      "His production banner is named Secret Hideout.",
+      "He spent fifteen years at CBS.",
+      "He co-wrote J.J. Abrams' Star Trek and Star Trek Into Darkness with Roberto Orci.",
+      "He co-created Star Trek: Discovery with Bryan Fuller.",
+      "His leadership produced 24 seasons of television and over 260 episodes.",
+      "Shows produced under his watch include Star Trek: Picard, Star Trek: Strange New Worlds, Star Trek: Short Treks, Star Trek: Starfleet Academy, Star Trek: Lower Decks, Star Trek: Prodigy, and Star Trek: Section 31.",
+      "Other CBS shows he produced include Hawaii Five-0, Scorpion, Limitless, and Salvation.",
+      "David Stapf is the president of CBS Studios.",
+      "George Cheeks is another executive mentioned at CBS."
+    ],
+    "entities": {
+      "people": [
+        "Alex Kurtzman",
+        "Kevin Fraser",
+        "Roberto Orci",
+        "Bryan Fuller",
+        "George Cheeks",
+        "David Stapf",
+        "J.J. Abrams",
+        "Andy Weir",
+        "Tig Notaro",
+        "Robert Picardo",
+        "Paul Giamatti",
+        "Tatiana Maslany"
+      ],
+      "titles": [
+        "Star Trek",
+        "Star Trek Into Darkness",
+        "Star Trek: Discovery",
+        "Star Trek: Picard",
+        "Star Trek: Strange New Worlds",
+        "Star Trek: Short Treks",
+        "Star Trek: Starfleet Academy",
+        "Star Trek: Lower Decks",
+        "Star Trek: Prodigy",
+        "Star Trek: Section 31",
+        "The Next Generation",
+        "Hawaii Five-0",
+        "Scorpion",
+        "Limitless",
+        "Salvation"
+      ]
+    },
+    "keywords": [
+      "Alex Kurtzman",
+      "Star Trek",
+      "CBS Studios",
+      "Secret Hideout",
+      "Star Trek Discovery"
+    ],
+    "images": [
+      {
+        "url": "https://www.joblo.com/wp-content/uploads/2026/12/alex-kurtzman-star-trek-exit.jpg",
+        "caption": "Alex Kurtzman and Secret Hideout to Depart CBS Studios as Star Trek Era Concludes",
+        "source": "JoBlo"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 01:17:00 +0000"
   }
 };
