@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-14T03:51:45Z",
-    "run_id": "49208095339",
-    "status": "success",
-    "checked": {
-     "candidates": 211,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Box Office: Ranbir Kapoor and Yash Starrer Registers Bollywood's Fourth-Biggest Sixth Weekend Ahead of OTT Debut",
-      "Shraddha nearly confirms relationship with Rahul Mody",
-      "'Asareeri' teaser: 'Happy Birthday' wish turns into a thriller mystery",
-      "KWK9: Disha on lesbian rumour; Aditya opens up about love life",
-      "Journey Drummer Deen Castronovo passes away at 62",
-      "Amitabh Bachchan had suggested Shava Shava's melody to Karan Johar, reveals filmmaker as Kabhi Khushi Kabhie Gham marks 25 years",
-      "Adoor Gopalakrishnan calls Kerala film festival audience ‘enemies of art and cinema’, alleges planned disruption at Padayaatra screening",
-      "Shraddha Kapoor calls boyfriend Rahul Mody the ‘secret ingredient’ behind her jewellery brand's ad campaigns, says he writes them",
-      "Marvel boss Kevin Feige says it's aspirational for them to make a film like RRR, recalls conversation with SS Rajamouli about filming in India",
-      "Mohit Raina recalls people believed he was Lord Shiva, wanted him to treat patients in hospitals",
-      "Ramayana box office Day 39: Rs 11.5 crore over weekend, film nears Rs 1,950 crore",
-      "Avengers Doomsday fever grips India: Rs 200 crore advance, 43 lakh tickets sold",
-      "90 Day Fiancé: The Other Way Put Jessy To Work On The Farm, And I Need To Discuss Why I Hate These Scenes",
-      "5 Near-Perfect Netflix Miniseries That Hook You in the First Episode",
-      "HBO’s 6-Season Drama Is So Good, Even Its Weakest Episode Is a Masterpiece",
-      "CBS’ ‘Matlock’ Replacement Is Officially Coming to Netflix, But There’s a Catch",
-      "31 Years Later, ’Calvin and Hobbes’s Wisest Quote on Change Remains Unbeaten",
-      "9 Years Later, Brandon Sanderson's Best Line Is Still the Wisest Quote in Modern Fantasy",
-      "Audiences Officially Deliver Their Verdict on Jim Caviezel's New 115-Minute Thriller",
-      "8 Netflix Fantasy Series That Can Be Called Masterpieces"
-     ],
-     "updated": [],
-     "count": 205,
-     "detail": "206 stories, 0 duplicates removed, 5 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-14T04:51:08Z",
     "run_id": "49215087009",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "204 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-14T04:51:32Z",
-    "run_id": "49215087009",
+    "run_at": "2026-12-15T03:51:45Z",
+    "run_id": "49458217916",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 247,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ramayana Box Office: Nitesh Tiwari's Film Nears Rs 1,950 Crore Worldwide After Sixth Weekend",
-      "Tale Of The Nine-Tailed Prequel Animation Sets December Premiere",
-      "Amitabh Bachchan Gave The Melody For Shava Shava, Reveals Karan Johar As Kabhi Khushi Kabhie Gham Marks 25 Years",
-      "DAY6's Wonpil Lends His Voice to 'The Second Signal' Soundtrack"
+      "Mayan Box Office Collection Day 12: Jayasurya's Film Sees 66% Drop, Worldwide Gross Nears ₹63 Crore",
+      "Rajamouli's Varanasi Eyes Dussehra 2027 Release, Mahesh Babu Calls It 5-6 Times Bigger Than RRR",
+      "Naga Chaitanya apologises for missing Nandi Awards due to flight disruption",
+      "Kangana Ranaut hits back at trolls questioning actors becoming MPs",
+      "'Gunmaaster G9' box office collection day 18 vs 'Yeh Prem Mol Liya'",
+      "‘O.M: Operation Mole’ crosses Rs. 128 crore worldwide, ‘Train’ at Rs. 12 crore",
+      "'Doomsday' advance crosses Rs 225 crore; set for Rs 100 crore debut",
+      "‘Aakasamlo Oka Tara’ and ‘Alias Rukmini' see weekday drop",
+      "Jake Reiner denies argument between brother and parents",
+      "Shraddha Kapoor is over the moon as Kiara Advani calls her performance phenomenal and Eetha a ‘beautifully made film’",
+      "Aneet Padda’s Shakti Shalini locks Eid 2027 release; Maddock Films' horror comedy to clash with Akshay Kumar and Anees Bazmee’s film on March 5",
+      "Saif Ali Khan hits back at absent father jibe after Ibrahim Ali Khan's Koffee With Karan confession, Sara Ali Khan defends him with childhood pics",
+      "‘My feet are getting a little tired’: Music legend Dionne Warwick announces retirement at 86",
+      "Priyanka Chaturvedi mocks Sanam Saeed's 'Indians are afraid' remark over Pak show ban",
+      "Did Sara Ali Khan counter 'Saif an absent father' chatter with new post?",
+      "‘Yellowstone’ Meets ‘Friday Night Lights’ in This Forgotten 4-Part Western Series",
+      "The 10 Best Sonic Characters Who Aren’t Sonic, Ranked",
+      "Ridley Scott’s Near-Perfect Action Epic 'Gladiator' Is Officially Being Replaced on Netflix",
+      "3 Elite Prime Video Series to Binge This Week (Dec 14-Dec 18)",
+      "‘True Detective’ Meets ‘Mare of Easttown’ in Netflix’s New Crime Thriller"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 234,
+     "detail": "239 stories, 0 duplicates removed, 8 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-15T03:52:15Z",
+    "run_id": "49458217916",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Avengers Doomsday Advance Booking Crosses Rs 225 Crore in India Set for Historic Rs 100 Crore Opening",
+      "Tom Hiddleston and Hayley Atwell Take Quick Trip from Broadway to Attend Avengers: Doomsday Premiere",
+      "Naga Chaitanya Issues Apology After Missing Nandi Awards Due to Flight Issues",
+      "Lee Jun Hyuk Steps Into Supernatural Thriller Territory As An Exorcist Priest In Upcoming SBS Drama Excitatio"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-14T03:52:08Z",
-    "run_id": "49208095339",
-    "status": "success",
-    "checked": {
-     "candidates": 663,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 660, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,33 +1901,27 @@
      "detail": "now 666, coming 3"
     },
     "reason": null
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-15T03:52:15Z",
+    "run_id": "49458217916",
+    "status": "success",
+    "checked": {
+     "candidates": 669,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 666, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-14T05:00:45Z",
-    "run_id": "49215087009",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "yhaiex",
-      "1myd3i4",
-      "vd64ii",
-      "4ordjx",
-      "jtaj35",
-      "2eldtk"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2414,27 +2390,32 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-15T04:01:43Z",
+    "run_id": "49458217916",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1fzcrzr",
+      "yhaiex",
+      "1gywcaq",
+      "1mj5908",
+      "wpfktd"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-14T04:06:24Z",
-    "run_id": "49208095339",
-    "status": "success",
-    "checked": {
-     "candidates": 868,
-     "detail": "729 collected staging rows from readers; 282 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 817 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2848,19 +2829,27 @@
      "detail": "+0 new rows, 11 updated rows, 822 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-15T04:01:34Z",
+    "run_id": "49458217916",
+    "status": "success",
+    "checked": {
+     "candidates": 871,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 822 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3104,40 +3093,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-14T05:00:45Z",
-    "run_id": "49215087009",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Box Office: Nitesh Tiwari's Film Nears Rs 1,950 Crore Worldwide After Sixth Weekend",
-      "Tale Of The Nine-Tailed Prequel Animation Sets December Premiere",
-      "Amitabh Bachchan Gave The Melody For Shava Shava, Reveals Karan Johar As Kabhi Khushi Kabhie Gham Marks 25 Years",
-      "DAY6's Wonpil Lends His Voice to 'The Second Signal' Soundtrack",
-      "Ebon Moss-Bachrach Boards Netflix Adaptation of The Corrections Alongside Meryl Streep",
-      "Taylor Swift Celebrates 37th Birthday as Husband Travis Kelce Reaches NFL Milestone",
-      "Avengers Doomsday Crosses Rs 200 Crore in Advance Bookings Across India",
-      "2026 Boston Society of Film Critics Awards: 'Teenage Sex and Death at Camp Miasma' Secures Three Major Wins",
-      "Marvel Studios President Kevin Feige Praises SS Rajamouli's RRR and Expresses Desire to Film in India",
-      "Shraddha Kapoor's Eetha Nears Rs 100 Crore Following Strong Second Weekend",
-      "King Trailer First Review Sparks Massive Buzz Ahead Of Release",
-      "'Vrushakarma' vs 'Aakasamlo Oka Tara' Box Office: Dulquer Salmaan's Starrer Leads Worldwide"
-     ],
-     "updated": [],
-     "count": 12,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3629,19 +3597,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-15T04:01:42Z",
+    "run_id": "49458217916",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Tom Hiddleston and Hayley Atwell Take Quick Trip from Broadway to Attend Avengers: Doomsday Premiere",
+      "Lee Jun Hyuk Steps Into Supernatural Thriller Territory As An Exorcist Priest In Upcoming SBS Drama Excitatio",
+      "Naga Chaitanya Issues Apology After Missing Nandi Awards Due to Flight Issues",
+      "Avengers Doomsday Advance Booking Crosses Rs 225 Crore in India Set for Historic Rs 100 Crore Opening"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3911,19 +3892,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4227,31 +4208,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-14T03:52:06Z",
-    "run_id": "49208095339",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 205 still unprocessed; today by category: movies 2/6, tv_dramas 0/4, episodes 0/2, box_office 3/6, celebrities_events 3/5, upcoming_releases 0/4, ott_streaming 2/4, trailers 1/3, awards 1/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Avengers Doomsday Crosses Rs 200 Crore in Advance Bookings Across India",
-      "Taylor Swift Celebrates 37th Birthday as Husband Travis Kelce Reaches NFL Milestone",
-      "Marvel Studios President Kevin Feige Praises SS Rajamouli's RRR and Expresses Desire to Film in India",
-      "Ebon Moss-Bachrach Boards Netflix Adaptation of The Corrections Alongside Meryl Streep"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4757,26 +4726,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-15T03:52:14Z",
+    "run_id": "49458217916",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 234 still unprocessed; today by category: movies 3/6, tv_dramas 4/4, episodes 0/2, box_office 1/6, celebrities_events 4/5, upcoming_releases 1/4, ott_streaming 1/4, trailers 2/3, awards 0/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Avengers Doomsday Advance Booking Crosses Rs 225 Crore in India Set for Historic Rs 100 Crore Opening",
+      "Tom Hiddleston and Hayley Atwell Take Quick Trip from Broadway to Attend Avengers: Doomsday Premiere",
+      "Naga Chaitanya Issues Apology After Missing Nandi Awards Due to Flight Issues",
+      "Lee Jun Hyuk Steps Into Supernatural Thriller Territory As An Exorcist Priest In Upcoming SBS Drama Excitatio"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-14T03:53:24Z",
-    "run_id": "49208095339",
-    "status": "success",
-    "checked": {
-     "candidates": 79,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5083,24 +5057,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-15T03:54:14Z",
+    "run_id": "49458217916",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 79,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 416,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5445,19 +5421,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 438,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5782,19 +5763,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 32,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6044,19 +6030,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6291,19 +6277,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6589,19 +6575,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6853,19 +6839,19 @@
      "count": 1635
     },
     "reason": null
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7095,24 +7081,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 416,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7365,31 +7346,42 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-15T04:01:41Z",
+    "run_id": "49458217916",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "keyword refresh: 15 articles, sources {'gemini': 15}"
+    },
+    "changed": {
+     "added": [],
+     "updated": [
+      "Chris Hemsworth Met SS Rajamouli and Proposed a Collaboration After Being Amazed",
+      "Beyond Fest Vows to Shut Down Rather Than Showcase AI-Generated Films",
+      "Janhvi Kapoor Faces Frightening Trespassing Ordeal at Mumbai Residence as Intrud",
+      "JonBen&eacute;t Ramsey’s Father and Half-Brother Speak Out Over Netflix Series",
+      "Producer Namit Malhotra Criticizes Industry's Box Office Obsession Over 'Ramayan",
+      "Chris Hemsworth Expresses Deep Admiration for RRR Director SS Rajamouli and Desi",
+      "Maatrubhumi vs Eetha Box Office Collection Day 8: Shraddha Kapoor film races ahe",
+      "Gotye Files Lawsuit Against Doechii Demanding At Least $10 Million Over Anxiety ",
+      "Mahhi Vij Opens Up About Her Shocking Eviction From Bigg Boss 20",
+      "Mayan - Beyond The Shadows Crosses Rs 50 Crore Worldwide On Day 9",
+      "Oscar Ballots Arrive as International Cinema Dominates Awards Season and 'I Play",
+      "Denis Villeneuve Breaks Down Bold Choices for Dune 3 and Discusses Casting Rober",
+      "Maatrubhumi Box Office Collection Day 8: Salman Khan Starrer Nears Rs 50 Crore W",
+      "James Gray Reveals His Ideal Batman Movie Pitch and Why It Would Get Him Fired I",
+      "'Vrushakarma' And 'O.M' Box Office Collections: Naga Chaitanya Starrer Hits Rs 5"
+     ],
+     "count": 15
+    },
+    "reason": null
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-13T03:52:05Z",
-    "run_id": "49063566148",
-    "status": "success",
-    "checked": {
-     "candidates": 681,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 668"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7899,19 +7891,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-15T03:53:15Z",
+    "run_id": "49458217916",
+    "status": "success",
+    "checked": {
+     "candidates": 699,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 650"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8151,19 +8155,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-14T04:40:48Z",
-    "run_id": "49208095339",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8393,8 +8397,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-15T03:03:21Z"
+ "updated_at": "2026-12-15T04:01:50Z"
 }

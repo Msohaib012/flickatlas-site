@@ -406835,10 +406835,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Mayan Beyond The Shadows box office",
-      "Jayasurya Mayan movie collection",
-      "Mayan Chapter 1 Jithin K Jose",
-      "Mayan Beyond The Shadows day 9"
+      "Mayan Beyond The Shadows 50 crore",
+      "Jayasurya Mayan Beyond The Shadows",
+      "Mayan Beyond The Shadows Day 9",
+      "Jithin K Jose Mayan Beyond The Shadows"
     ],
     "images": [
       {
@@ -406934,10 +406934,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Denis Villeneuve Dune 3",
-      "Robert Pattinson James Bond",
-      "Timothee Chalamet Paul Atreides",
-      "Dune Messiah adaptation"
+      "Denis Villeneuve Dune 3 Robert Pattinson",
+      "Denis Villeneuve Dune Messiah James Bond",
+      "Robert Pattinson next 007 Denis Villeneuve",
+      "Dune Part Three Denis Villeneuve"
     ],
     "images": [
       {
@@ -407038,10 +407038,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Maatrubhumi box office collection",
-      "Salman Khan Maatrubhumi",
-      "Apoorva Lakhia film",
-      "Maatrubhumi day 8 collection"
+      "Maatrubhumi box office collection Salman Khan",
+      "Salman Khan Maatrubhumi paid trolls",
+      "Maatrubhumi Apoorva Lakhia Salman Khan",
+      "Maatrubhumi worldwide collection"
     ],
     "images": [
       {
@@ -407139,11 +407139,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Oscar ballots",
-      "I Play Rocky",
-      "Irwin Winkler",
-      "awards season international films",
-      "P.J. Byrne"
+      "Oscar ballots international cinema I Play Rocky",
+      "Academy members Oscar vote ballots",
+      "Golden Globes foreign language film nominations",
+      "I Play Rocky awards season"
     ],
     "images": [
       {
@@ -407240,10 +407239,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Vrushakarma box office collections",
-      "Naga Chaitanya Vrushakarma",
-      "Mammootty Dhanush OM film",
-      "Vrushakarma vs OM collection"
+      "Vrushakarma O.M box office collections",
+      "Naga Chaitanya Vrushakarma box office",
+      "Mammootty Dhanush O.M box office",
+      "Vrushakarma Rs 54.65 Cr"
     ],
     "images": [
       {
@@ -407328,10 +407327,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "James Gray Batman movie",
-      "Matt Reeves The Batman Part II",
-      "James Gray Josh Horowitz interview",
-      "Robert Pattinson Batman box office"
+      "James Gray Batman movie pitch",
+      "James Gray Batman Josh Horowitz",
+      "James Gray Batman film noir",
+      "James Gray Ad Astra Batman"
     ],
     "images": [
       {
@@ -407408,10 +407407,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Chris Hemsworth SS Rajamouli",
+      "Chris Hemsworth RRR director SS Rajamouli",
+      "Chris Hemsworth SS Rajamouli collaboration",
       "Chris Hemsworth RRR",
-      "Chris Hemsworth Avengers Doomsday",
-      "Chris Hemsworth Indian Film"
+      "Chris Hemsworth admiration for SS Rajamouli"
     ],
     "images": [
       {
@@ -407617,10 +407616,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Eetha box office collection",
-      "Maatrubhumi box office collection",
-      "Shraddha Kapoor Eetha",
-      "Salman Khan Maatrubhumi"
+      "Eetha vs Maatrubhumi box office Day 8",
+      "Shraddha Kapoor Eetha box office",
+      "Salman Khan Maatrubhumi Eetha",
+      "Eetha box office collection"
     ],
     "images": [
       {
@@ -407703,10 +407702,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Gotye Doechii lawsuit",
-      "Gotye Anxiety song sample",
-      "Doechii Universal Music Group lawsuit",
-      "Wouter De Becker Jayla Hickman"
+      "Gotye lawsuit Doechii 10 million",
+      "Wouter De Becker Jayla Hickman lawsuit",
+      "Gotye Doechii Anxiety track",
+      "Gotye lawsuit Universal Music Group"
     ],
     "images": [
       {
@@ -407796,10 +407795,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Mahhi Vij Bigg Boss 20",
-      "Bigg Boss 20 eviction",
-      "Mahhi Vij Kanika Mann Gullu",
-      "Qazi Touqeer Bigg Boss 20"
+      "Mahhi Vij Bigg Boss 20 eviction",
+      "Mahhi Vij Bigg Boss 20 grand finale",
+      "Mahhi Vij Qazi Touqeer Bigg Boss 20",
+      "Mahhi Vij eviction Karan Johar"
     ],
     "images": [
       {
@@ -407889,10 +407888,10 @@ window.FA_ARTICLES = {
       "titles": []
     },
     "keywords": [
-      "Janhvi Kapoor trespassing case",
-      "Nitish Sadanandan Kalarikkal",
-      "Janhvi Kapoor Mumbai home",
-      "Janhvi Kapoor police case"
+      "Janhvi Kapoor trespassing Mumbai",
+      "Janhvi Kapoor Pali Hill intruder",
+      "Nitish Sadanandan Kalarikkal Janhvi Kapoor",
+      "Janhvi Kapoor security breach"
     ],
     "images": [
       {
@@ -408061,10 +408060,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "The Murder of JonBenet Ramsey",
-      "John Bennett Ramsey",
-      "John Andrew Ramsey",
-      "JonBenet Ramsey Netflix"
+      "JonBenet Ramsey Netflix series",
+      "John Bennett Ramsey Murder of JonBenet Ramsey",
+      "John Andrew Ramsey Netflix true crime",
+      "The Murder of JonBenet Ramsey"
     ],
     "images": [
       {
@@ -408154,10 +408153,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana Part One",
-      "Namit Malhotra Ramayana",
-      "Ramayana box office collection",
-      "Ramayana OTT release date"
+      "Namit Malhotra Ramayana box office",
+      "Ramayana Part One box office obsession",
+      "Namit Malhotra Ramayana Part One",
+      "Namit Malhotra box office"
     ],
     "images": [
       {
@@ -408648,9 +408647,9 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Chris Hemsworth SS Rajamouli",
-      "Avengers Doomsday release date",
-      "SS Rajamouli Varanasi film",
+      "Chris Hemsworth met SS Rajamouli",
+      "Chris Hemsworth collaboration RRR",
+      "SS Rajamouli film Varanasi",
       "Chris Hemsworth RRR"
     ],
     "images": [
@@ -408828,9 +408827,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Beyond Fest AI generated films",
-      "Beyond Fest creative theft",
-      "Beyond Fest statement AI",
-      "Werwulf film Beyond Fest"
+      "Beyond Fest shut down AI",
+      "Beyond Fest Werwulf",
+      "Beyond Fest statement"
     ],
     "images": [
       {
@@ -436123,5 +436122,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 01:17:00 +0000"
+  },
+  "1ff4fip": {
+    "id": "1ff4fip",
+    "type": "news",
+    "headline": "Avengers Doomsday Advance Booking Crosses Rs 225 Crore in India Set for Historic Rs 100 Crore Opening",
+    "dek": "The box office frenzy for Avengers Doomsday has shattered records in India, racing toward a historic opening day.",
+    "body": [
+      {
+        "h": "Unprecedented Box Office Frenzy",
+        "p": [
+          "The excitement surrounding Avengers Doomsday has reached extraordinary levels across India, positioning the Hollywood blockbuster for a monumental debut. Starring Robert Downey Jr and Chris Evans, the feature has quickly become the highest-grossing film in the country regarding advance ticket sales, overtaking the previous benchmark set by Dhurandhar The Revenge.",
+          "With only a couple of days remaining before its nationwide release, the title has accumulated a massive advance booking collection of Rs 225.41 crore nationwide, which includes blocked seats according to reports from sacnilk."
+        ]
+      },
+      {
+        "h": "Breaking Down the Advance Sales",
+        "p": [
+          "Latest box office metrics show that the blockbuster has grossed Rs 225.41 crore overall from advance bookings throughout India. When excluding blocked seats, the cumulative tally reaches Rs 203.34 crore.",
+          "In total, the production has sold approximately 49.71 lakh tickets so far, or 44.80 lakh tickets when discounting blocked seats. The feature managed to add a remarkable Rs 25.37 crore to its overall advance tally following the 6 am cut-off on December 14."
+        ]
+      },
+      {
+        "h": "Targeting the Rs 100 Crore Opening Milestone",
+        "p": [
+          "Scheduled to hit Indian cinemas on Thursday, December 17, Doomsday has generated an estimated advance booking collection of Rs 97.08 crore including blocked seats. Without blocked seats, this specific figure rests at Rs 89.47 crore.",
+          "Additionally, special premiere screenings organized for December 16 have brought in roughly Rs 2.12 lakh, pushing the combined opening-day and premiere gross to about Rs 97.10 crore. Needing just Rs 2.90 crore more to breach the Rs 100 crore threshold, the film is projected to accomplish this landmark before Tuesday morning entirely through advance sales."
+        ]
+      },
+      {
+        "h": "Entering Elite Historical Territory",
+        "p": [
+          "Should it secure this achievement, the film will stand as the inaugural Hollywood release to record Rs 100 crore in opening-day advance sales within India. It will concurrently enter an exclusive club of Indian features that have surpassed Rs 100 crore in advance ticket sales.",
+          "This esteemed group includes major titles such as Toxic, Dhurandhar The Revenge, KGF Chapter 2, Baahubali 2 The Conclusion, RRR, and Pushpa The Rule Part 2. With additional time left before the official premiere, figures are expected to climb further."
+        ]
+      },
+      {
+        "h": "Weekend Trends and Comparisons",
+        "p": [
+          "Even though opening-day advance sales have broken records, bookings for subsequent days of the opening weekend exhibit a notable decrease. Friday, December 18, currently holds an estimated Rs 45.35 crore, representing a drop exceeding 50 percent compared to the opening day.",
+          "Meanwhile, Saturday, December 19, has secured roughly Rs 44.07 crore, and Sunday, December 20, stands at Rs 38.89 crore. For context, Tom Holland's Spider-Man Brand New Day recorded a first-weekend collection of Rs 257.95 crore net and Rs 308.46 crore gross in India."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance Breakdown",
+        "p": [
+          "In terms of language contributions, the English original version maintains dominance over the advance bookings. It has garnered an estimated Rs 150.90 crore, making up roughly 67 percent of the entire advance collection.",
+          "The Hindi-dubbed version follows closely with Rs 54.18 crore, while the Tamil version has collected an estimated Rs 12.81 crore. Lastly, the Telugu-dubbed version has contributed approximately Rs 7.52 crore to the collective advance sales."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers Doomsday has crossed Rs 225 crore in total advance bookings across India and is on the verge of securing a historic Rs 100 crore opening-day collection. The English version leads the sales figures ahead of the film's scheduled release on Thursday, December 17, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers Doomsday releases in India on Thursday, December 17, 2026.",
+      "Total advance booking collection stands at Rs 225.41 crore.",
+      "Opening-day advance booking collection is estimated at Rs 97.08 crore including blocked seats.",
+      "Total tickets sold equal approximately 49.71 lakh.",
+      "English version accounts for Rs 150.90 crore of the advance bookings.",
+      "Hindi-dubbed version stands at Rs 54.18 crore.",
+      "Tamil version accumulated an estimated Rs 12.81 crore.",
+      "Telugu-dubbed version contributed approximately Rs 7.52 crore."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Chris Evans",
+        "Tom Holland"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dhurandhar: The Revenge",
+        "Toxic",
+        "KGF: Chapter 2",
+        "Baahubali 2: The Conclusion",
+        "RRR",
+        "Pushpa: The Rule - Part 2",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday India box office",
+      "Robert Downey Jr Avengers Doomsday",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136745433,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Avengers Doomsday Advance Booking Crosses Rs 225 Crore in India Set for Historic Rs 100 Crore Opening",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T08:55:48+05:30"
+  },
+  "khm36o": {
+    "id": "khm36o",
+    "type": "news",
+    "headline": "Tom Hiddleston and Hayley Atwell Take Quick Trip from Broadway to Attend Avengers: Doomsday Premiere",
+    "dek": "Co-stars Tom Hiddleston and Hayley Atwell took a brief break from their Broadway play to walk the red carpet at the world premiere of Avengers: Doomsday in Los Angeles.",
+    "body": [
+      {
+        "h": "A Quick Trip from Broadway to the Red Carpet",
+        "p": [
+          "Actors Tom Hiddleston and Hayley Atwell made a whirlwind journey from New York to Los Angeles to support their latest cinematic venture. The duo, who are currently starring together on Broadway, utilized their scheduled night off to fly across the country and attend the high-profile world premiere of their upcoming movie, Avengers: Doomsday.",
+          "The red carpet event brought out stars and fans alike to celebrate the massive superhero release. Despite the grueling travel schedule, the dedicated actors made sure they were present for the major industry milestone before heading right back to their theatrical commitments."
+        ]
+      },
+      {
+        "h": "Venue and Timing of the Star-Studded Event",
+        "p": [
+          "The grand premiere took place on Monday night, December 14, 2026, setting a glamorous scene at the Intuit Dome in Los Angeles. Photographers captured the arrival of numerous cast members as they gathered to celebrate the completion and release of the blockbuster feature.",
+          "With tight schedules dominating their week, the turnaround for Hiddleston and Atwell was exceptionally fast. Reports indicate that the pair had to board a return flight by morning to ensure they would be back on stage in time for their next theatrical performance."
+        ]
+      },
+      {
+        "h": "Balancing Stage Commitments",
+        "p": [
+          "Beyond their extensive work in the Marvel Cinematic Universe, the longtime co-stars and friends share a prominent presence in the New York theater scene. They are currently headlining a run of the classic stage production Much Ado About Nothing.",
+          "Managing both a major film release and a live theatrical schedule requires precise timing. The actors successfully bridged both worlds by utilizing their single night off for the cross-country travel required to walk the Los Angeles red carpet."
+        ]
+      },
+      {
+        "h": "Family and Partner Appearances",
+        "p": [
+          "Tom Hiddleston was accompanied to the premiere by his longtime partner, Zawe Ashton. Ashton is also well-acquainted with the superhero franchise, having previously portrayed the antagonist Dar-Benn in the 2013 film The Marvels, and the couple has been together since working on the play Betrayal in 2019, sharing two children together.",
+          "Meanwhile, Hayley Atwell walked the red carpet solo. Atwell has been married to her husband, Ned Wolfgang Kelly, since 2023, and the couple shares one child together."
+        ]
+      },
+      {
+        "h": "Expanding the Cinematic Universe Cast",
+        "p": [
+          "The premiere highlighted the expansive ensemble cast that defines the franchise. Alongside the headliners, other familiar faces from the cinematic universe, such as Iman Vellani, are slated to return for the narrative events of Avengers: Doomsday.",
+          "The gathering served as a major reunion for various actors who have contributed to the sprawling superhero narrative over the past several years, drawing considerable media attention as premiere week officially kicked off."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Tom Hiddleston and Hayley Atwell flew from New York to Los Angeles on their night off from a Broadway play to attend the premiere of Avengers: Doomsday on December 14, 2026. Hiddleston was joined by his partner Zawe Ashton, while Atwell attended solo before heading right back to their stage commitments."
+        ]
+      }
+    ],
+    "facts": [
+      "Tom Hiddleston and Hayley Atwell attended the Avengers: Doomsday world premiere on Monday night, December 14, 2026.",
+      "The premiere was held at the Intuit Dome in Los Angeles.",
+      "The actors are currently starring together in the Broadway play Much Ado About Nothing.",
+      "Tom Hiddleston was joined by his partner Zawe Ashton, who played Dar-Benn in the 2023 movie The Marvels.",
+      "Tom Hiddleston and Zawe Ashton have been together since 2019 and share two children.",
+      "Hayley Atwell attended the red carpet solo, having married Ned Wolfgang Kelly in 2023 with whom she shares one child.",
+      "Iman Vellani is returning for Avengers: Doomsday."
+    ],
+    "entities": {
+      "people": [
+        "Tom Hiddleston",
+        "Hayley Atwell",
+        "Zawe Ashton",
+        "Iman Vellani",
+        "Ned Wolfgang Kelly"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Much Ado About Nothing",
+        "The Marvels",
+        "Betrayal"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday premiere",
+      "Tom Hiddleston",
+      "Hayley Atwell",
+      "Zawe Ashton"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/tom-hiddleston-hayley-atwell-avengers.jpg",
+        "caption": "Tom Hiddleston and Hayley Atwell Take Quick Trip from Broadway to Attend Avengers: Doomsday Premiere",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 03:37:15 +0000"
+  },
+  "1ph0e93": {
+    "id": "1ph0e93",
+    "type": "news",
+    "headline": "Naga Chaitanya Issues Apology After Missing Nandi Awards Due to Flight Issues",
+    "dek": "Telugu actor Naga Chaitanya explains why a technical outage stopped him from reaching the Nandi Awards ceremony, where he won Best Supporting Actor for Manam.",
+    "body": [
+      {
+        "h": "The Unexpected Absence",
+        "p": [
+          "Telugu cinema star Naga Chaitanya recently faced an unfortunate travel hurdle that prevented him from attending a high-profile state event. The actor was scheduled to travel to Vijayawada for the prestigious Nandi Awards ceremony, where he was slated to receive an important accolade. Unfortunately, unforeseen flight complications completely derailed his travel plans.",
+          "Rather than remaining silent about his absence, the actor chose to address his supporters directly. He made sure to communicate with the public to clear up any confusion regarding his empty seat at the venue."
+        ]
+      },
+      {
+        "h": "Technical Outage Disrupts Travel",
+        "p": [
+          "The root cause of the travel failure was an unexpected technical glitch that severely disrupted flight operations. This sudden disruption left the actor stranded and unable to catch his connection or alternative transport to Vijayawada in time for the ceremony.",
+          "Expressing his deep regret over the situation, the performer took to his official social media handle. He posted a sincere public apology to clarify that missing the gathering was completely unintentional and caused entirely by factors beyond his control."
+        ]
+      },
+      {
+        "h": "Gratitude Toward State Leadership",
+        "p": [
+          "Despite failing to make it to the venue physically, the actor made certain to extend his heartfelt gratitude to the political leadership and organizers of the event. He thanked Andhra Pradesh Chief Minister N Chandrababu Naidu and Deputy Chief Minister Pawan Kalyan for their continuous support of regional cinema.",
+          "His acknowledgments also went out to IT and HRD Minister Nara Lokesh, Cinematography Minister K Durgesh, and the Andhra Pradesh State Film, Television and Theatre Development Corporation. He praised their efforts in organizing a wonderful celebration dedicated entirely to the Telugu film industry."
+        ]
+      },
+      {
+        "h": "Recognized for Manam",
+        "p": [
+          "The primary reason for the actor's invitation to the ceremony was his stellar performance in the critically acclaimed 2014 movie Manam. His work in the project earned him the prestigious Nandi Award for Best Supporting Actor.",
+          "Manam holds an extremely special place in modern Telugu cinema history. The project famously united three distinct generations of the Akkineni family on the silver screen, allowing the actor to share screen space with his grandfather Akkineni Nageswara Rao and his father Nagarjuna under the direction of Vikram Kumar."
+        ]
+      },
+      {
+        "h": "A Star-Studded Ceremony",
+        "p": [
+          "The grand awards distribution took place at the Dr BR Ambedkar Kala Vedika located in Vijayawada. The massive celebration saw hundreds of trophies distributed across a wide variety of competitive categories to honor excellence in filmmaking.",
+          "Several notable titans of the Telugu film industry were present at the venue to collect their honors. Prominent figures such as SS Rajamouli, Prabhas, Nandamuri Balakrishna, Mahesh Babu, and Jr NTR were among the distinguished names recognized during the grand proceedings."
+        ]
+      },
+      {
+        "h": "Looking Ahead at Future Honors",
+        "p": [
+          "The state government has already established plans to continue recognizing cinematic excellence through upcoming editions of the gala. Officials announced that subsequent sets of trophies covering achievements spanning between 2017 and 2025 will be distributed after Sankranti 2027.",
+          "Meanwhile, the actor continues to experience professional momentum following the theatrical debut of his latest mystical adventure thriller titled Vrushakarma. That project features Meenakshi Chaudhary alongside Sparsh Shrivastava, who made his regional debut following his acclaimed work in Laapataa Ladies."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Naga Chaitanya publicly apologized for missing the Nandi Awards ceremony in Vijayawada due to an unexpected flight disruption caused by a technical outage. He expressed gratitude to state leaders and organizers while celebrating his Best Supporting Actor win for the 2014 film Manam, which also screened alongside other prominent industry figures at the Dr BR Ambedkar Kala Vedika."
+        ]
+      }
+    ],
+    "facts": [
+      "Naga Chaitanya missed the Nandi Awards ceremony due to flight disruptions caused by a technical outage.",
+      "He won the Nandi Award for Best Supporting Actor for the 2014 film Manam.",
+      "Manam was directed by Vikram Kumar and featured Akkineni Nageswara Rao and Nagarjuna.",
+      "The ceremony was held at Dr BR Ambedkar Kala Vedika in Vijayawada.",
+      "341 awards were presented across different categories at the event.",
+      "The next set of Nandi Awards covering 2017 to 2025 will be presented after Sankranti 2027.",
+      "Naga Chaitanya's latest release is Vrushakarma, featuring Meenakshi Chaudhary and Sparsh Shrivastava."
+    ],
+    "entities": {
+      "people": [
+        "Naga Chaitanya",
+        "N Chandrababu Naidu",
+        "Pawan Kalyan",
+        "Nara Lokesh",
+        "K Durgesh",
+        "Akkineni Nageswara Rao",
+        "Nagarjuna",
+        "Vikram Kumar",
+        "SS Rajamouli",
+        "Prabhas",
+        "Nandamuri Balakrishna",
+        "Mahesh Babu",
+        "Jr NTR",
+        "Meenakshi Chaudhary",
+        "Sparsh Shrivastava"
+      ],
+      "titles": [
+        "Manam",
+        "Vrushakarma",
+        "Laapataa Ladies"
+      ]
+    },
+    "keywords": [
+      "Naga Chaitanya Nandi Awards",
+      "Manam best supporting actor",
+      "Naga Chaitanya flight disruption",
+      "Vrushakarma Naga Chaitanya"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136745731,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Naga Chaitanya Issues Apology After Missing Nandi Awards Due to Flight Issues",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T09:16:38+05:30"
+  },
+  "1r1p678": {
+    "id": "1r1p678",
+    "type": "news",
+    "headline": "Lee Jun Hyuk Steps Into Supernatural Thriller Territory As An Exorcist Priest In Upcoming SBS Drama Excitatio",
+    "dek": "The upcoming Friday-Saturday television series Excitatio has shared its first official character previews featuring Lee Jun Hyuk as a dedicated spiritual adviser battling dark forces.",
+    "body": [
+      {
+        "h": "Introduction To Excitatio",
+        "p": [
+          "SBS is preparing to launch a brand new Friday-Saturday television drama titled Excitatio, which recently generated significant buzz by releasing initial character previews. The upcoming series places a strong emphasis on dark, suspenseful elements blended with high-stakes supernatural drama.",
+          "Viewers are introduced to a haunting premise revolving around intense academic pressure and mysterious occurrences within a school environment, setting the stage for a gripping viewing experience."
+        ]
+      },
+      {
+        "h": "Setting The Scene In A Competitive Academy",
+        "p": [
+          "The narrative is anchored in the unforgiving landscape of Korea's intensely competitive college entrance exam system. Within this high-pressure environment, vulnerable students become dangerously obsessed with elevating their academic scores.",
+          "This obsession leaves them susceptible to a mysterious stimulant that unexpectedly awakens strange supernatural abilities. As the situation spirals out of control, students begin perishing under bizarre circumstances, prompting urgent intervention."
+        ]
+      },
+      {
+        "h": "Meet Father Antonio",
+        "p": [
+          "Actor Lee Jun Hyuk steps into the pivotal role of Father Antonio, a mysterious exorcist priest who enters the fray to combat the malevolent forces plaguing the campus. He arrives at Seongryeong High School specifically to serve as the institution's new spiritual adviser.",
+          "Father Antonio finds himself risking everything, including the safety of his own soul, in an effort to rescue the tormented students from dark spiritual entities."
+        ]
+      },
+      {
+        "h": "Character Visuals And Stills",
+        "p": [
+          "Recently unveiled promotional stills offer a comprehensive look at the diverse facets of Lee Jun Hyuk's portrayal. In one set of images, he wears purple liturgical vestments, radiating a warm-hearted determination complemented by a gentle expression and subtle smile.",
+          "Conversely, his appearance in a traditional black priest's cassock projects strict asceticism combined with a strikingly dangerous allure, highlighting the complex nature of his character."
+        ]
+      },
+      {
+        "h": "Action And Anticipation",
+        "p": [
+          "Additional preview images capture the actor holding a resolute gaze while tightly clutching a rosary. Whether appearing submerged underwater or showcasing hands covered in blood, his unwavering grip on the prayer beads signals intense confrontations ahead.",
+          "These dramatic glimpses have heightened audience expectations for what the production team describes as signature grace-filled exorcism action sequences."
+        ]
+      },
+      {
+        "h": "Production Team Remarks",
+        "p": [
+          "The creative team behind the series expressed deep admiration for the lead actor's dedication right from the earliest days of production. According to the crew, his flawless appearance and wholehearted performance captivated everyone on set.",
+          "The staff encourages audiences to eagerly anticipate what they describe as Lee Jun Hyuk's most deadly and sublime exorcist priest hero portrayal to date."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule",
+        "p": [
+          "Fans tracking the release will not have to wait much longer for the premiere of the new series. Excitatio is officially scheduled to debut on January 15, 2027, broadcasting at 9:50 p.m. KST on SBS."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "SBS has released initial character previews for its upcoming Friday-Saturday drama Excitatio, starring Lee Jun Hyuk as an exorcist priest named Father Antonio at Seongryeong High School. The series centers on students ensnared by a mysterious stimulant tied to the college entrance exam system, with the premiere scheduled for January 15, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Excitatio is an upcoming SBS Friday-Saturday drama.",
+      "The drama premieres on January 15, 2027 at 9:50 p.m. KST.",
+      "Lee Jun Hyuk plays the character Father Antonio.",
+      "Father Antonio is an exorcist priest and spiritual adviser at Seongryeong High School.",
+      "R Suhaila wrote the preview article on December 15, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Lee Jun Hyuk",
+        "R Suhaila"
+      ],
+      "titles": [
+        "EXCITATIO",
+        "Love Scout"
+      ]
+    },
+    "keywords": [
+      "Excitatio",
+      "Lee Jun Hyuk",
+      "Excitatio drama",
+      "Father Antonio",
+      "Seongryeong High School"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/15103501/excitatio_74084f.jpg",
+        "caption": "Lee Jun Hyuk Steps Into Supernatural Thriller Territory As An Exorcist Priest In Upcoming SBS Drama Excitatio",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 02:48:08 +0000"
   }
 };
