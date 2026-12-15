@@ -3363,21 +3363,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 6.6
+              "filmynewsnetwork": 6.1
             },
-            "value": 6.6
+            "value": 6.1
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 9
+              "filmynewsnetwork": 13
             },
-            "value": 9
+            "value": 13
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 144
+              "filmynewsnetwork": 246
             },
-            "value": 144
+            "value": 246
           }
         },
         "india": false
@@ -9965,21 +9965,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 4.2
+              "filmynewsnetwork": 4.0
             },
-            "value": 4.2
+            "value": 4.0
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 4
+              "filmynewsnetwork": 7
             },
-            "value": 4
+            "value": 7
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 35
+              "filmynewsnetwork": 66
             },
-            "value": 35
+            "value": 66
           }
         },
         "india": false

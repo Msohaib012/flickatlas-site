@@ -439526,5 +439526,401 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 10:53:15 GMT"
+  },
+  "1kpiuig": {
+    "id": "1kpiuig",
+    "type": "news",
+    "headline": "Johnny Depp Comeback Film Ebenezer Nears Avengers Endgame Encore Global Total",
+    "dek": "Johnny Depp's Hollywood return Ebenezer is closing in on the worldwide collection of Avengers: Endgame Encore, standing less than $5 million away from surpassing the MCU re-release.",
+    "body": [
+      {
+        "h": "The Box Office Momentum",
+        "p": [
+          "Cinemas are currently crowded with brand new theatrical entries, yet Johnny Depp's Hollywood comeback feature continues to hold a firm grip on the North American box office rankings. The Christmas Carol adaptation has consistently outperformed multiple major Hollywood titles during its theatrical run, proving its enduring staying power.",
+          "Moving past several competing releases, the production is now setting its sights on overtaking a major Marvel Cinematic Universe re-release on the global stage. This resurgence marks a significant turning point for the lead star, whose return to the big screen is drawing considerable audience attention."
+        ]
+      },
+      {
+        "h": "Overcoming Industry Skepticism",
+        "p": [
+          "Prior to its release, many industry analysts harbored doubts regarding the commercial potential of the project. Following a high-profile court case and subsequent boycotts, the studio chose to keep production investments relatively modest, reflecting cautious expectations for the title.",
+          "Despite the initial lack of heavy financial backing, exceptionally high audience ratings have propelled the film forward in theaters. The project benefits directly from strong viewer reception, allowing it to flourish commercially despite the early industry reservations."
+        ]
+      },
+      {
+        "h": "Milestone Numbers And Domestic Surge",
+        "p": [
+          "According to data from Box Office Mojo, the feature pulled in $3.6 million during its fifth three-day weekend in North America. This particular weekend performance pushed the title back into the domestic top five, effectively bumping out the new release Violent Night 2.",
+          "On the international front, the movie recently crossed the $80 million threshold over the past weekend. This combined international performance has successfully elevated the cumulative worldwide total to $140.7 million, with expectations pointing toward breaking the $150 million milestone very soon."
+        ]
+      },
+      {
+        "h": "Breaking Down The Earnings",
+        "p": [
+          "The current global financial tally for the project is divided between domestic and overseas markets. In North America, the movie has accumulated a solid $60.0 million.",
+          "Simultaneously, international territories have contributed an even larger share, bringing in $80.7 million. Together, these figures form the current global cumulative total of $140.7 million as the film approaches its next major financial milestone."
+        ]
+      },
+      {
+        "h": "Chasing The Marvel Re-Release",
+        "p": [
+          "The next major target for the Christmas Carol movie is the global haul of Avengers: Endgame Encore, which is the 2026 re-release of the massive MCU blockbuster starring Robert Downey Jr. That particular re-release finished its worldwide run with $143.3 million.",
+          "With its current earnings, the Johnny Depp starrer is roughly $3 million away from overtaking that global total. Securing this spot will position the film as the thirty-fifth highest-grossing movie worldwide for 2026, adding another notable achievement to its theatrical run."
+        ]
+      },
+      {
+        "h": "Plot And Release Background",
+        "p": [
+          "The narrative centers around the famously miserly businessman Ebenezer Scrooge. On Christmas Eve, he is visited by three haunting spirits who force him to confront his past, present, and future actions.",
+          "This supernatural intervention grants him one final opportunity to reform his behavior and make amends with the people he has mistreated over the years. Led by Johnny Depp, the film officially premiered in cinemas on November 13."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Johnny Depp's comeback film Ebenezer has reached $140.7 million at the worldwide box office after bringing in $3.6 million during its fifth domestic weekend. The movie is now less than $5 million away from surpassing the global re-release haul of Avengers: Endgame Encore following its November 13 release."
+        ]
+      }
+    ],
+    "facts": [
+      "Ebenezer was released on November 13.",
+      "The film collected $3.6 million on its 5th three-day weekend in North America.",
+      "International earnings crossed $80 million, bringing the worldwide total to $140.7 million.",
+      "Domestic earnings stand at $60.0 million and international earnings stand at $80.7 million.",
+      "Avengers: Endgame Encore collected $143.3 million in its global run."
+    ],
+    "entities": {
+      "people": [
+        "Johnny Depp",
+        "Robert Downey Jr"
+      ],
+      "titles": [
+        "Ebenezer",
+        "Avengers: Endgame Encore",
+        "Violent Night 2",
+        "Avengers: Endgame",
+        "Iron Man"
+      ]
+    },
+    "keywords": [
+      "Ebenezer worldwide box office",
+      "Johnny Depp Ebenezer movie",
+      "Ebenezer box office collection",
+      "Johnny Depp comeback film"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/ebenezer-worldwide-box-office-johnny-depps-comeback-is-less-than-5-million-away-from-beating-avengers-endgame-encore.jpg",
+        "caption": "Johnny Depp Comeback Film Ebenezer Nears Avengers Endgame Encore Global Total",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 11:47:51 +0000"
+  },
+  "1mqp4zr": {
+    "id": "1mqp4zr",
+    "type": "news",
+    "headline": "PlayStation Plus Extra Subscribers Warned Against Downloading Mass Effect: Legendary Edition",
+    "dek": "An important warning has been issued to PlayStation Plus Extra members regarding a major December addition, with players risking total loss of access if they have previously claimed the game.",
+    "body": [
+      {
+        "h": "The December Lineup Addition",
+        "p": [
+          "Sony has introduced eleven new titles to the PlayStation Plus library for December, bringing a massive variety of gaming experiences to subscribers. Among these latest additions is a sprawling role-playing game compilation that demands roughly 140 hours to complete.",
+          "While the inclusion of such a massive title usually generates immediate excitement, this particular addition comes with a hidden catch that has prompted urgent warnings across the community."
+        ]
+      },
+      {
+        "h": "Identifying the Affected Title",
+        "p": [
+          "The game in question is Mass Effect: Legendary Edition, which bundles together the original trilogy of titles released across 2007, 2010, and 2012. Subscribers at the Extra and Premium tiers can currently download this massive compilation at no additional charge.",
+          "However, community members have discovered a critical glitch regarding how platform licenses handle overlapping claims, putting existing owners at risk of losing their permanent access."
+        ]
+      },
+      {
+        "h": "The Licensing Overwrite Risk",
+        "p": [
+          "A user on the r/PlayStationPlus community forum pointed out that downloading the newly listed version will overwrite older licenses. Specifically, players who secured the game back when it appeared as a monthly freebie in December 2022 should avoid touching the current catalog listing.",
+          "If a user with the 2007-2012 trilogy's older claim downloads the current Extra catalog version, their permanent access gets replaced by a temporary subscription-bound license that vanishes whenever the title cycles out of the service."
+        ]
+      },
+      {
+        "h": "Broader Platform Concerns",
+        "p": [
+          "This licensing quirk is not entirely unprecedented, with community discussions revealing that similar issues have affected other titles like Mafia 3 in the past. Affected users have expressed frustration that platform holders have not resolved this overlapping rights problem.",
+          "The oversight means players must manually verify their library history before hitting download to avoid accidentally trading a permanent monthly claim for a temporary subscription license."
+        ]
+      },
+      {
+        "h": "Studio Background and Franchise Legacy",
+        "p": [
+          "The inclusion of the science-fiction trilogy arrives during a bittersweet period for fans, following the closure of developer BioWare announced back in October. That closure also resulted in the cancellation of the studio's next planned project within the same universe.",
+          "Despite these recent industry closures, the franchise remains a massive cornerstone of the digital entertainment sphere, having shaped interactive storytelling since the early 2000s through its iconic characters and sweeping narrative arcs."
+        ]
+      },
+      {
+        "h": "Community Reaction and Advice",
+        "p": [
+          "Gamers online have criticized the platform mechanics that allow such accidental license overwrites to occur, calling the system flawed for penalizing loyal subscribers who previously claimed monthly offerings.",
+          "Despite the severe warning regarding the license swap, community members still hold the compilation itself in high regard, simply urging everyone to double-check their personal libraries before proceeding with any new catalog downloads."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Subscribers to PlayStation Plus Extra and Premium have been warned not to download Mass Effect: Legendary Edition if they previously claimed the compilation as a free monthly game in December 2022. Doing so overwrites the permanent license with a temporary one, which could lead to a total loss of access when the title eventually leaves the library."
+        ]
+      }
+    ],
+    "facts": [
+      "December 2026 features eleven brand-new additions to the PlayStation Plus library.",
+      "Mass Effect: Legendary Edition was added to PlayStation Plus Extra and Premium in December 2026.",
+      "Mass Effect: Legendary Edition was previously offered as a PlayStation Plus Essential monthly game in December 2022.",
+      "BioWare announced its closure in October."
+    ],
+    "entities": {
+      "people": [
+        "Commander Shepard",
+        "Angharad Redden"
+      ],
+      "titles": [
+        "Mass Effect: Legendary Edition",
+        "Mass Effect",
+        "Mass Effect 2",
+        "Mass Effect 3",
+        "Mafia 3"
+      ]
+    },
+    "keywords": [
+      "Mass Effect Legendary Edition",
+      "PlayStation Plus Extra",
+      "Mass Effect Legendary Edition PS Plus warning",
+      "Commander Shepard",
+      "Angharad Redden"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/05/playstation-plus-40-free-downloads-days-of-play-may-2026.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "PlayStation Plus Extra Subscribers Warned Against Downloading Mass Effect: Legendary Edition",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 10:31:54 GMT"
+  },
+  "1uxh5o2": {
+    "id": "1uxh5o2",
+    "type": "news",
+    "headline": "Burna Boy Honors Sidhu Moose Wala and Makes India Debut at Rolling Loud",
+    "dek": "Nigerian superstar Burna Boy closed out the opening night of Rolling Loud India with a tribute to Sidhu Moose Wala, sharing the stage with Steel Banglez and delivering a high-energy set.",
+    "body": [
+      {
+        "h": "Rolling Loud India Returns for Second Edition",
+        "p": [
+          "Hip-hop took over Loud Park in Kharghar as Rolling Loud India returned for its second edition on Saturday, bringing together international heavyweights and homegrown talent for a packed opening day.",
+          "With two stages hosting performances across the venue, the festival offered audiences a mix of sounds, from Afrobeats and American hip-hop to regional Indian rap."
+        ]
+      },
+      {
+        "h": "Burna Boy's India Debut and Crowd Interaction",
+        "p": [
+          "Nigerian singer Burna Boy brought the first day to a high-energy close with his India debut, expressing his excitement about finally performing in the country.",
+          "He got fans moving to tracks including Dai Dai, Ye, On the Low and Location, with Dai Dai sending the audience into a frenzy."
+        ]
+      },
+      {
+        "h": "Tribute to Sidhu Moose Wala",
+        "p": [
+          "Burna made the night all the more special as he paid a special tribute to the late Punjabi singer Sidhu Moose Wala.",
+          "While showing his locket with Sidhu's picture in it, Burna along with singer-producer Steel Banglez performed Mera Na, proclaiming that legends never die."
+        ]
+      },
+      {
+        "h": "Surprise Moments and Fan Reactions",
+        "p": [
+          "The performance had another unexpected desi twist when a few fans threw Indian currency notes, much like the tradition at Indian baraats.",
+          "This impromptu gesture added a rather filmi shaadi moment to the evening as the Nigerian singer continued entertaining the crowd."
+        ]
+      },
+      {
+        "h": "Special Appearances and Regional Performances",
+        "p": [
+          "Day 1 also saw yet another surprise appearance by singer Talwiinder, who joined Steel Banglez on stage during his set.",
+          "On the other stage, Dhanda Nyoliwala brought Haryanvi hip-hop, representing a regional rap sound as the first Haryanvi artist to represent India at the festival."
+        ]
+      },
+      {
+        "h": "International Headliners Join the Line-up",
+        "p": [
+          "American record producer and DJ Metro Boomin made his India debut with a set featuring Creepin', Type Shit, Heartless, They Don't Trust You and Too Many Nights.",
+          "American rapper Big Sean also made his India debut, playing songs including Big Shot, I Don't F**k With You and Wolves."
+        ]
+      },
+      {
+        "h": "Diverse Talent Across Multiple Stages",
+        "p": [
+          "The international line-up also featured Washington DC rapper GoldLink among the performers across the two stages.",
+          "The Indian contingent brought together artists representing different regional hip-hop scenes alongside international acts."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rolling Loud India held its second edition on Saturday at Loud Park in Kharghar, featuring major international and regional performances.",
+          "Nigerian artist Burna Boy made his India debut, closing the night by honoring Sidhu Moose Wala alongside Steel Banglez."
+        ]
+      }
+    ],
+    "facts": [
+      "Rolling Loud India returned for its second edition on Saturday",
+      "The festival took place at Loud Park in Kharghar",
+      "Burna Boy performed his India debut on the opening day",
+      "Burna Boy performed tracks including Dai Dai, Ye, On the Low and Location",
+      "Burna Boy and Steel Banglez performed Mera Na as a tribute to Sidhu Moose Wala",
+      "Metro Boomin and Big Sean also made their India debuts",
+      "Talwiinder made a surprise appearance on stage with Steel Banglez",
+      "Dhanda Nyoliwala performed as the first Haryanvi artist to represent India at Rolling Loud"
+    ],
+    "entities": {
+      "people": [
+        "Burna Boy",
+        "Sidhu Moose Wala",
+        "Steel Banglez",
+        "Talwiinder",
+        "Dhanda Nyoliwala",
+        "Paal Dabba",
+        "Metro Boomin",
+        "Big Sean",
+        "GoldLink",
+        "Vishakha Pandit"
+      ],
+      "titles": [
+        "Dai Dai",
+        "Ye",
+        "On the Low",
+        "Location",
+        "Mera Na",
+        "Creepin'",
+        "Type Shit",
+        "Heartless",
+        "They Don't Trust You",
+        "Too Many Nights",
+        "Big Shot",
+        "I Don't F**k With You",
+        "Wolves"
+      ]
+    },
+    "keywords": [
+      "Burna Boy Rolling Loud India",
+      "Sidhu Moose Wala tribute Steel Banglez",
+      "Rolling Loud India Day 1 Kharghar",
+      "Metro Boomin Big Sean India debut",
+      "Talwiinder Dhanda Nyoliwala Rolling Loud"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/15/1600x900/logo/Rolling_Loud_Day_1_1797330296793_MgDI_1797330296965_ghl0_5706f230-27f1-45af-a2a1-009105493ad9_Y56t.jpg",
+        "caption": "Burna Boy Honors Sidhu Moose Wala and Makes India Debut at Rolling Loud",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 15:59:36 +0530"
+  },
+  "gub843": {
+    "id": "gub843",
+    "type": "news",
+    "headline": "Joe Russo Reflects on Martin Scorsese's Marvel Critique and Past Jokes",
+    "dek": "Director Joe Russo looks back at the long-standing debate sparked by Martin Scorsese's remarks on superhero films, expressing regret over a past satirical jab while discussing the generational clash in cinema.",
+    "body": [
+      {
+        "h": "The Origins of the Cinematic Debate",
+        "p": [
+          "The conversation regarding the artistic value of superhero blockbusters ignited back in 2019 when acclaimed director Martin Scorsese publicly stated that Marvel pictures did not qualify as traditional cinema. Comparing the massive studio productions to theme parks rather than deeply human storytelling experiences, his remarks quickly galvanized the film industry and sparked an extensive public debate.",
+          "The commentary resonated deeply across Hollywood, prompting various industry figures, filmmakers, and actors to share their own perspectives on what defines true cinematic art. While some creators echoed Scorsese's sentiments about the commercial nature of modern franchises, others defended the emotional connection audiences forge with these sprawling interconnected universes."
+        ]
+      },
+      {
+        "h": "The Backlash and Personal Retaliation",
+        "p": [
+          "As the discourse intensified, tensions occasionally spilled over into playful or pointed jabs between creators from different spheres of filmmaking. At the time, notable industry figures entered the fray to defend their respective artistic mediums, leading to a memorable exchange involving Joe Russo.",
+          "In response to Scorsese naming his pet dog Oscar, Russo had previously delivered a retaliatory joke by revealing that he named his own dog Box Office. Years later, the co-director has looked back on that specific remark with a sense of remorse, acknowledging that the wisecrack was ill-conceived."
+        ]
+      },
+      {
+        "h": "Regrets Over the Box Office Joke",
+        "p": [
+          "Reflecting on the viral moment during a recent interview with Vanity Fair, the Avengers filmmaker openly admitted that his canine-naming joke was a bad idea. Despite the playful intent behind the retaliation at the height of the controversy, he recognizes that looking back, the quip was unnecessary.",
+          "The admission marks a shift in tone for the filmmaker, who is now willing to address the past tension with a more measured perspective, even as the broader conversation surrounding franchise filmmaking continues to evolve within the entertainment landscape."
+        ]
+      },
+      {
+        "h": "Praising Scorsese Despite Disagreements",
+        "p": [
+          "Even while disagreeing with the legendary director's dismissal of superhero movies, Russo maintained a high level of professional respect for the acclaimed filmmaker. He acknowledged him as arguably the greatest living filmmaker working today, highlighting his monumental contributions to the history of cinema.",
+          "However, Russo found it both curious and tragic that a creator of such immense stature would attempt to narrowly define what qualifies as art. He emphasized that trying to police the boundaries of cinematic expression overlooks the vast and diverse tastes of modern audiences."
+        ]
+      },
+      {
+        "h": "Generational Divides in Film Appreciation",
+        "p": [
+          "According to the Marvel director, the friction between traditional auteurs and modern blockbuster creators is simply a tale as old as time. He noted that older generations frequently struggle to understand or appreciate the specific media and art forms that captivate younger demographics.",
+          "This fundamental disconnect, he suggests, explains why established artists sometimes react with skepticism toward newer commercial phenomena. Rather than signaling the death of traditional filmmaking, the expanding media landscape demonstrates that the cinematic tent remains large enough to accommodate vastly different styles."
+        ]
+      },
+      {
+        "h": "Industry Reactions and Kevin Feige's Defense",
+        "p": [
+          "The 2019 controversy drew immediate reactions from a wide array of prominent industry names, ranging from Quentin Tarantino to Samuel L. Jackson, each offering their unique take on Scorsese's theme park analogy. The commentary forced major studio architects to publicly defend the hard work and artistry poured into franchise projects.",
+          "Marvel Studios head Kevin Feige also addressed the remarks at the time, labeling them unfortunate and clarifying that everyone involved in producing the cinematic universe holds a deep, genuine love for the craft of movie-making and the theatrical experience."
+        ]
+      },
+      {
+        "h": "Anticipation for Avengers: Doomsday",
+        "p": [
+          "Amid ongoing discussions about the legacy and future of superhero cinema, anticipation for upcoming franchise installments remains exceptionally high among fans worldwide. Even prior to its official release, tracking data suggests that Avengers: Doomsday is poised to achieve massive commercial milestones.",
+          "The enormous projected interest indicates that audiences are more eager than ever to return to theaters for major studio events, proving that the appetite for these grand cinematic spectacles shows no signs of slowing down."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Joe Russo has reflected on the 2019 controversy sparked by Martin Scorsese's critique of Marvel films, admitting that his retaliatory joke about naming his dog Box Office was a bad decision. While expressing deep respect for Scorsese as a master filmmaker, Russo criticized attempts to strictly define cinema across generational divides. Meanwhile, anticipation continues to build for upcoming franchise releases like Avengers: Doomsday."
+        ]
+      }
+    ],
+    "facts": [
+      "Martin Scorsese called Marvel movies theme parks rather than cinema in 2019.",
+      "Joe Russo named his dog Box Office in response to Scorsese naming his dog Oscar.",
+      "Joe Russo admitted his dog joke was a bad joke in an interview with Vanity Fair.",
+      "Kevin Feige responded to Scorsese's comments in 2019 by calling them unfortunate.",
+      "Avengers: Doomsday is tracking to beat Avengers: Endgame's opening figures of $1.2 billion."
+    ],
+    "entities": {
+      "people": [
+        "Joe Russo",
+        "Martin Scorsese",
+        "Kevin Feige",
+        "Quentin Tarantino",
+        "Samuel L. Jackson"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "Goodfellas"
+      ]
+    },
+    "keywords": [
+      "Joe Russo Martin Scorsese",
+      "Avengers Doomsday box office",
+      "Joe Russo Vanity Fair interview",
+      "Martin Scorsese Marvel cinema"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/7rP4dfUBvDjBQcm3dzKcnD-1920-80.jpg",
+        "caption": "Joe Russo Reflects on Martin Scorsese's Marvel Critique and Past Jokes",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 11:03:39 +0000"
   }
 };

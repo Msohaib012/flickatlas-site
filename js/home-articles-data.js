@@ -43,6 +43,39 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 15 Dec 2026 15:24:09 +0200"
   },
+  "1kpiuig": {
+    "id": "1kpiuig",
+    "type": "news",
+    "headline": "Johnny Depp Comeback Film Ebenezer Nears Avengers Endgame Encore Global Total",
+    "dek": "Johnny Depp's Hollywood return Ebenezer is closing in on the worldwide collection of Avengers: Endgame Encore, standing less than $5 million away from surpassing the MCU re-release.",
+    "entities": {
+      "people": [
+        "Johnny Depp",
+        "Robert Downey Jr"
+      ],
+      "titles": [
+        "Ebenezer",
+        "Avengers: Endgame Encore",
+        "Violent Night 2",
+        "Avengers: Endgame",
+        "Iron Man"
+      ]
+    },
+    "keywords": [
+      "Ebenezer worldwide box office",
+      "Johnny Depp Ebenezer movie",
+      "Ebenezer box office collection",
+      "Johnny Depp comeback film"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/ebenezer-worldwide-box-office-johnny-depps-comeback-is-less-than-5-million-away-from-beating-avengers-endgame-encore.jpg",
+        "caption": "Johnny Depp Comeback Film Ebenezer Nears Avengers Endgame Encore Global Total",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 11:47:51 +0000"
+  },
   "18lkmqo": {
     "id": "18lkmqo",
     "type": "news",
@@ -98,6 +131,40 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 11:44:56 +0000"
+  },
+  "gub843": {
+    "id": "gub843",
+    "type": "news",
+    "headline": "Joe Russo Reflects on Martin Scorsese's Marvel Critique and Past Jokes",
+    "dek": "Director Joe Russo looks back at the long-standing debate sparked by Martin Scorsese's remarks on superhero films, expressing regret over a past satirical jab while discussing the generational clash in cinema.",
+    "entities": {
+      "people": [
+        "Joe Russo",
+        "Martin Scorsese",
+        "Kevin Feige",
+        "Quentin Tarantino",
+        "Samuel L. Jackson"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "Goodfellas"
+      ]
+    },
+    "keywords": [
+      "Joe Russo Martin Scorsese",
+      "Avengers Doomsday box office",
+      "Joe Russo Vanity Fair interview",
+      "Martin Scorsese Marvel cinema"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/7rP4dfUBvDjBQcm3dzKcnD-1920-80.jpg",
+        "caption": "Joe Russo Reflects on Martin Scorsese's Marvel Critique and Past Jokes",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 11:03:39 +0000"
   },
   "p7rzgh": {
     "id": "p7rzgh",
@@ -193,6 +260,90 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 10:53:15 GMT"
+  },
+  "1mqp4zr": {
+    "id": "1mqp4zr",
+    "type": "news",
+    "headline": "PlayStation Plus Extra Subscribers Warned Against Downloading Mass Effect: Legendary Edition",
+    "dek": "An important warning has been issued to PlayStation Plus Extra members regarding a major December addition, with players risking total loss of access if they have previously claimed the game.",
+    "entities": {
+      "people": [
+        "Commander Shepard",
+        "Angharad Redden"
+      ],
+      "titles": [
+        "Mass Effect: Legendary Edition",
+        "Mass Effect",
+        "Mass Effect 2",
+        "Mass Effect 3",
+        "Mafia 3"
+      ]
+    },
+    "keywords": [
+      "Mass Effect Legendary Edition",
+      "PlayStation Plus Extra",
+      "Mass Effect Legendary Edition PS Plus warning",
+      "Commander Shepard",
+      "Angharad Redden"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/05/playstation-plus-40-free-downloads-days-of-play-may-2026.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "PlayStation Plus Extra Subscribers Warned Against Downloading Mass Effect: Legendary Edition",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 10:31:54 GMT"
+  },
+  "1uxh5o2": {
+    "id": "1uxh5o2",
+    "type": "news",
+    "headline": "Burna Boy Honors Sidhu Moose Wala and Makes India Debut at Rolling Loud",
+    "dek": "Nigerian superstar Burna Boy closed out the opening night of Rolling Loud India with a tribute to Sidhu Moose Wala, sharing the stage with Steel Banglez and delivering a high-energy set.",
+    "entities": {
+      "people": [
+        "Burna Boy",
+        "Sidhu Moose Wala",
+        "Steel Banglez",
+        "Talwiinder",
+        "Dhanda Nyoliwala",
+        "Paal Dabba",
+        "Metro Boomin",
+        "Big Sean",
+        "GoldLink",
+        "Vishakha Pandit"
+      ],
+      "titles": [
+        "Dai Dai",
+        "Ye",
+        "On the Low",
+        "Location",
+        "Mera Na",
+        "Creepin'",
+        "Type Shit",
+        "Heartless",
+        "They Don't Trust You",
+        "Too Many Nights",
+        "Big Shot",
+        "I Don't F**k With You",
+        "Wolves"
+      ]
+    },
+    "keywords": [
+      "Burna Boy Rolling Loud India",
+      "Sidhu Moose Wala tribute Steel Banglez",
+      "Rolling Loud India Day 1 Kharghar",
+      "Metro Boomin Big Sean India debut",
+      "Talwiinder Dhanda Nyoliwala Rolling Loud"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/15/1600x900/logo/Rolling_Loud_Day_1_1797330296793_MgDI_1797330296965_ghl0_5706f230-27f1-45af-a2a1-009105493ad9_Y56t.jpg",
+        "caption": "Burna Boy Honors Sidhu Moose Wala and Makes India Debut at Rolling Loud",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 15:59:36 +0530"
   },
   "d5l6gn": {
     "id": "d5l6gn",
@@ -4953,206 +5104,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 12:09:08 +0530"
-  },
-  "11bnsyg": {
-    "id": "11bnsyg",
-    "type": "news",
-    "headline": "Halo Set to Return in Summer 2027 Through Secret Level Season 2",
-    "dek": "Fans of the iconic Xbox franchise will see the series return via the animated anthology show after earlier Microsoft restrictions.",
-    "entities": {
-      "people": [
-        "Angharad Redden",
-        "Ben Sherlock",
-        "Arnold Schwarzenegger",
-        "Patrick Schwarzenegger",
-        "Kevin Hart",
-        "Heaven Hart",
-        "Laura Bailey",
-        "Keanu Reeves",
-        "Gabriel Luna",
-        "Ariana Greenblatt",
-        "Adewale Akinnuoye-Agbaje",
-        "Claudia Doumit"
-      ],
-      "titles": [
-        "Halo",
-        "Cyberpunk 2077",
-        "Halo: Combat Evolved",
-        "Secret Level",
-        "Dungeons & Dragons",
-        "Pac-Man",
-        "Honor of Kings",
-        "Armored Core",
-        "The Outer Worlds",
-        "Little Nightmares",
-        "Slay the Spire",
-        "Warcraft",
-        "Centipede",
-        "Pong",
-        "Metal Slug",
-        "Warhammer: Age of Sigmar",
-        "Brawl Stars",
-        "Mega Man",
-        "Playtime: Fulfillment",
-        "Kratos",
-        "Helldivers",
-        "The Boys",
-        "Halo 2",
-        "Halo 3",
-        "Halo 3 ODST",
-        "Halo Wars",
-        "Halo: Reach",
-        "Halo 4",
-        "Halo: Spartan Assault",
-        "Halo: The Master Chief Collection",
-        "Halo: Spartan Strike",
-        "Halo 5: Guardians",
-        "Halo Wars 2",
-        "Halo Recruit",
-        "Halo: Fireteam Raven",
-        "Halo Infinite",
-        "Halo: Campaign Evolved",
-        "Pokémon",
-        "Lord Of The Rings: Rings Of Power"
-      ]
-    },
-    "keywords": [
-      "Halo Secret Level season 2",
-      "Halo summer 2027 release",
-      "Secret Level Amazon Prime Video",
-      "Blur Studio Halo adaptation"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/halo-2.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Halo Set to Return in Summer 2027 Through Secret Level Season 2",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 06:30:18 GMT"
-  },
-  "1k8au6u": {
-    "id": "1k8au6u",
-    "type": "news",
-    "headline": "How Netflix Turned A Real-World Adaptation Into A Masterclass Of Fantasy Worldbuilding",
-    "dek": "Running for 25 episodes across three seasons, Lemony Snicket's television adaptation successfully transformed everyday reality into an immersive fantasy realm without relying on magic.",
-    "entities": {
-      "people": [
-        "Tom Russell",
-        "Lemony Snicket",
-        "Neil Patrick Harris",
-        "Patrick Warburton",
-        "Barry Sonnenfeld",
-        "Bo Welch",
-        "Mark Palansky",
-        "Allan Arkush",
-        "Loni Peristere",
-        "Liza Johnson",
-        "Jonathan Teplitzky",
-        "Joe Tracz",
-        "Joshua Conkel",
-        "Sigrid Gilmer",
-        "Emily Fox",
-        "Tatiana Suarez-Pico",
-        "Daniel Handler",
-        "Sara Canning",
-        "Sara Rue"
-      ],
-      "titles": [
-        "Game of Thrones",
-        "The Lord of the Rings: The Rings of Power",
-        "A Series of Unfortunate Events"
-      ]
-    },
-    "keywords": [
-      "A Series of Unfortunate Events",
-      "Netflix A Series of Unfortunate Events",
-      "Lemony Snicket",
-      "Count Olaf",
-      "Neil Patrick Harris"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/morena-baccarin-as-beatrice-in-a-series-of-unfortunate-events.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "How Netflix Turned A Real-World Adaptation Into A Masterclass Of Fantasy Worldbuilding",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 06:30:18 GMT"
-  },
-  "17z0vtd": {
-    "id": "17z0vtd",
-    "type": "news",
-    "headline": "Alia Bhatt Shares Sweet Story of Daughter Raha Directing Grandfather Mahesh Bhatt at School Annual Day",
-    "dek": "Alia Bhatt recalled a heartwarming incident where her four-year-old daughter Raha directed her grandfather Mahesh Bhatt to clap during a school performance.",
-    "entities": {
-      "people": [
-        "Alia Bhatt",
-        "Raha Kapoor",
-        "Mahesh Bhatt",
-        "Ranbir Kapoor",
-        "Vicky Kaushal",
-        "Sanjay Leela Bhansali",
-        "Prerna Singh",
-        "Riya Sharma"
-      ],
-      "titles": [
-        "Love War"
-      ]
-    },
-    "keywords": [
-      "Alia Bhatt Raha Kapoor",
-      "Mahesh Bhatt school annual day",
-      "Raha Kapoor school performance",
-      "Alia Bhatt Love War"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/Mahesh_Bhatt_Raaha_1797227470809_HgRU_1797227476137_NQcO_519b60b2-4cf3-489f-85a1-e2fee2def32a_E5qF.jpg",
-        "caption": "Alia Bhatt Shares Sweet Story of Daughter Raha Directing Grandfather Mahesh Bhatt at School Annual Day",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 11:49:47 +0530"
-  },
-  "1fzcrzr": {
-    "id": "1fzcrzr",
-    "type": "news",
-    "headline": "Megan Fox and Michele Morrone Reunite in Teaser for Erotic Short Film Odium et Amor",
-    "dek": "Megan Fox has shared the first teaser for her upcoming erotic short film Odium et Amor, featuring her and Michele Morrone in their second on-screen collaboration.",
-    "entities": {
-      "people": [
-        "Megan Fox",
-        "Michele Morrone",
-        "Cibelle Levi",
-        "S.K. Dale",
-        "Madeline Zima",
-        "Andrew Whipp"
-      ],
-      "titles": [
-        "Odium et Amor",
-        "Subservience",
-        "Transformers",
-        "Jennifer's Body",
-        "Teenage Mutant Ninja Turtles",
-        "365 Days",
-        "The Housemaid"
-      ]
-    },
-    "keywords": [
-      "Odium et Amor short film",
-      "Megan Fox Michele Morrone",
-      "Cibelle Levi Odium et Amor",
-      "Megan Fox Odium et Amor teaser"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-85.jpg?resize=1200,630",
-        "caption": "Megan Fox and Michele Morrone Reunite in Teaser for Erotic Short Film Odium et Amor",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 06:08:32 +0000"
   },
   "yhaiex": {
     "id": "yhaiex",
