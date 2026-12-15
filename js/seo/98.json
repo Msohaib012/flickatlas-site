@@ -1,6 +1,6 @@
 {
  "bucket": "98",
- "count": 105,
+ "count": 106,
  "titles": {
   "movie:1061798": {
    "d": "Jim Queen (2026): Animation/Comedy film. Story: When Heterosis, a mysterious virus that turns gay men… See cast and TMDB rating 7.9/10.",
@@ -1769,6 +1769,70 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Suddenly, Last Summer (1959)</h1>\n<p class=\"ssr-lead\">The only son of wealthy widow Violet Venable dies while on vacation with his cousin Catherine. What the girl saw was so horrible that she went insane; now Mrs. Venable wants Catherine lobotomized to cover up the truth.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 22 December 1959</li><li>Runtime: 114 minutes</li><li>Director: Joseph L. Mankiewicz</li><li>Genres: Thriller, Drama, Mystery</li><li>Tagline: Suddenly, last summer, Cathy knew she was being used for something evil!</li><li>Certification: NR</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United Kingdom, United States</li><li>Budget: $3M</li><li>TMDB rating: 7.3/10 (331 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Elizabeth Taylor as Catherine Holly</li><li>Katharine Hepburn as Violet Venable</li><li>Montgomery Clift as Dr. Cukrowicz</li><li>Albert Dekker as Lawrence Hockstader</li><li>Mercedes McCambridge as Grace Holly</li><li>Gary Raymond as George Holly</li><li>Mavis Villiers as Miss Foxhill</li><li>Patricia Marmont as Nurse Benson</li><li>Joan Young as Sister Felicity</li><li>Maria Britneva as Lucy</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Rent: Amazon Video</li></ul>\n</article>",
    "t": "Suddenly, Last Summer (1959) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "1959"
+  },
+  "movie:1492198": {
+   "d": "Artificial (2027): History/Drama film. Story: In November 2023, amidst the height of a global AI… See cast, budget $40M, and TMDB rating 5.0/10.",
+   "img": "https://image.tmdb.org/t/p/w780/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+   "industry": "world",
+   "k": "Artificial, Artificial movie, Artificial cast, Artificial story, Artificial box office collection, Artificial budget, Artificial review, Artificial rating, Artificial release date, Artificial trailer, Artificial History, Artificial Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Andrew Garfield"
+     },
+     {
+      "@type": "Person",
+      "name": "Yura Borisov"
+     },
+     {
+      "@type": "Person",
+      "name": "Jason Schwartzman"
+     },
+     {
+      "@type": "Person",
+      "name": "Cooper Koch"
+     },
+     {
+      "@type": "Person",
+      "name": "Cooper Hoffman"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 2,
+     "ratingValue": 5.0,
+     "worstRating": 0
+    },
+    "description": "Artificial (2027): History/Drama film. Story: In November 2023, amidst the height of a global AI… See cast, budget $40M, and TMDB rating 5.0/10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Luca Guadagnino"
+     }
+    ],
+    "duration": "PT141M",
+    "genre": [
+     "History",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1492198",
+    "name": "Artificial",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-07"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1492198"
+   },
+   "modified": "",
+   "published": "2026-12-15",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Artificial (2027)</h1>\n<p class=\"ssr-lead\">In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman&#x27;s return five days later.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 7 January 2027</li><li>Runtime: 141 minutes</li><li>Director: Luca Guadagnino</li><li>Genres: History, Drama, Comedy</li><li>Tagline: Save. Delete.</li><li>Certification: PG-13</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Italy, United Kingdom, United States</li><li>Official trailer: What could possibly go wrong?</li><li>Budget: $40M</li><li>TMDB rating: 5.0/10 (2 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Andrew Garfield as Sam Altman</li><li>Yura Borisov as Ilya Sutskever</li><li>Jason Schwartzman as Zeke</li><li>Cooper Koch as Patrick</li><li>Cooper Hoffman as Greg Brockman</li><li>Monica Barbaro as Mira Murati</li><li>Billie Lourd as Helen Toner</li><li>Zosia Mamet as Tasha McCauley</li><li>Chris O&#x27;Dowd as John</li><li>Will Angus as Dario Amodei</li></ul>\n</article>",
+   "t": "Artificial (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:1516698": {
    "d": "The Last Sunrise (2026): Romance/Drama film. Story: Ry, a college student with a chronic illness, escapes… See cast, review 5.5/10, and TMDB rating 6.9/10.",

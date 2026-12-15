@@ -36953,7 +36953,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.0799
+    "popularity": 0.0779
   },
   "1814261": {
     "id": 1814261,
@@ -51886,7 +51886,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.3672
+    "popularity": 0.3335
   },
   "1653140": {
     "id": 1653140,
@@ -51921,8 +51921,8 @@ window.FA_PUBLISHED = {
     "title": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.",
     "poster_path": "/5V5VEgSGH3rg5eMwfNseirCCiZI.jpg",
     "backdrop_path": "/7pkilXj86HOR7IIbsyOeb25DseM.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 10.0,
+    "vote_count": 1,
     "overview": "RAYE brings her acclaimed album THIS MUSIC MAY CONTAIN HOPE. to the big screen in a breathtaking orchestral experience filmed at London’s Royal Albert Hall. Joined by 117 musicians, she reimagines the album in a powerful four-act journey through love, loss, faith, joy and the complexities of being human. Blending cinematic grandeur with intimate, heartfelt moments, this extraordinary performance celebrates family, resilience and the healing power of music.",
     "industry": "world",
     "original_language": "en",
@@ -51940,7 +51940,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 2.9063
+    "popularity": 2.6944
   },
   "1736335": {
     "id": 1736335,
@@ -52101,7 +52101,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 1.4276
+    "popularity": 1.318
   },
   "1847688": {
     "id": 1847688,
@@ -52186,10 +52186,10 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Noelle Nomads",
     "poster_path": "/v4fqMKihifRi2u428Thqotjjbj3.jpg",
-    "backdrop_path": "/56RSp0EwMzjVBKeQ8WszMQgMaRy.jpg",
+    "backdrop_path": "/e2oBHpQyjFqLzu2R5R85aUokigg.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "Before they can embark on their luxurious Hawaiian holiday, uptight sports medicine physician Joseph and his daughter Annie must first begrudgingly make a pit stop at a remote campground and deliver a package from his late father to a mysterious person named Birdie. Their plans are derailed when Joseph accidentally crashes into free-spirited Nora's RV at a rest stop. Things go from bad to worse when they not only fail to find the elusive Birdie, but their ancient Winnebago breaks down as well. Forced to spend the next few days at the campground while they wait for replacement parts, Nora introduces Joseph and Annie to the eccentric campers who lovingly dub themselves the Nomads. The embers of romance begin to glow as Nora shows Joseph how to embrace the freedom of camp life. When the mystery of who Birdie is becomes clearer and the much-awaited parts arrive, allowing Joseph and Annie to finally make their Hawaiian getaway,",
+    "overview": "Stranded at a remote campground with his daughter, an uptight physician falls for a free-spirited woman who teaches him to embrace a simpler life.",
     "industry": "world",
     "original_language": "en",
     "origin_country": [
@@ -52206,13 +52206,13 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 2.2511
+    "popularity": 5.9642
   },
   "1722170": {
     "id": 1722170,
     "type": "movie",
     "title": "Scales",
-    "poster_path": "/onzjs8CZs0rmdYCufHb9R66WEEM.jpg",
+    "poster_path": "/jIxMqKLY144fDZWbxVWb06S87hq.jpg",
     "backdrop_path": "/qoWVCI5ZGMdCOYXhOH8ffnayA0o.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -52233,7 +52233,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 1.1874
+    "popularity": 1.0239
   },
   "1702318": {
     "id": 1702318,
@@ -52259,6 +52259,18 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "status": "Released",
     "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
       {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
@@ -52338,7 +52350,7 @@ window.FA_PUBLISHED = {
     "id": 1861463,
     "type": "movie",
     "title": "Isack Hadjar, Le Facteur X",
-    "poster_path": "/AmoyPBICZWgKLf2u6hxRYI18qSM.jpg",
+    "poster_path": "/5u32GgZXGKNb0DqJ8NJn3XZN7BW.jpg",
     "backdrop_path": "/66c8GLSKslpRYH2l7MYk73ioF9S.jpg",
     "vote_average": 8.5,
     "vote_count": 1,
@@ -52359,7 +52371,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.3216
+    "popularity": 1.0337
   },
   "1695521": {
     "id": 1695521,
@@ -52384,7 +52396,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.3383
+    "popularity": 0.2275
   },
   "1682716": {
     "id": 1682716,
@@ -52411,7 +52423,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 1.8954
+    "popularity": 1.6883
   },
   "1530554": {
     "id": 1530554,
@@ -52436,7 +52448,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.2444
+    "popularity": 0.1595
   },
   "1862035": {
     "id": 1862035,
@@ -52720,7 +52732,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.3244
+    "popularity": 0.2988
   },
   "1773286": {
     "id": 1773286,
@@ -52801,7 +52813,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.0793
+    "popularity": 0.1613
   },
   "1744003": {
     "id": 1744003,
@@ -52854,7 +52866,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.1887
+    "popularity": 0.2372
   },
   "1824267": {
     "id": 1824267,
@@ -52881,7 +52893,7 @@ window.FA_PUBLISHED = {
     "status": "Planned",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 1.9738
+    "popularity": 2.5664
   },
   "1803575": {
     "id": 1803575,
@@ -52908,7 +52920,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.1183
+    "popularity": 0.2836
   },
   "1802170": {
     "id": 1802170,
@@ -52935,7 +52947,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.3178
+    "popularity": 0.3235
   },
   "1784067": {
     "id": 1784067,
@@ -52960,7 +52972,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.7936
+    "popularity": 0.7281
   },
   "1748813": {
     "id": 1748813,
@@ -53006,7 +53018,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.1923
+    "popularity": 0.2077
   },
   "1733142": {
     "id": 1733142,
@@ -53030,7 +53042,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.083
+    "popularity": 0.1281
   },
   "1863028": {
     "id": 1863028,
@@ -53057,7 +53069,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-13",
-    "popularity": 0.3983
+    "popularity": 0.378
   },
   "1862855": {
     "id": 1862855,
@@ -53262,8 +53274,8 @@ window.FA_PUBLISHED = {
     "title": "Batman: Knightfall Part 2: Knightquest",
     "poster_path": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
     "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-    "vote_average": 8.3,
-    "vote_count": 11,
+    "vote_average": 8.281,
+    "vote_count": 16,
     "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
     "industry": "world",
     "original_language": "en",
@@ -53280,8 +53292,8 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "status": "Released",
     "providers": [],
-    "release_date": "2026-12-14",
-    "popularity": 45.3251
+    "release_date": "2026-12-15",
+    "popularity": 54.0965
   },
   "1794619": {
     "id": 1794619,
@@ -53524,8 +53536,8 @@ window.FA_PUBLISHED = {
     "title": "Esref Tek",
     "poster_path": "/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
     "backdrop_path": "/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 8.3,
+    "vote_count": 6,
     "overview": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
     "industry": "world",
     "original_language": "tr",
@@ -53542,7 +53554,7 @@ window.FA_PUBLISHED = {
     "status": "Returning Series",
     "providers": [],
     "first_air_date": "2026-12-15",
-    "popularity": 34.0679
+    "popularity": 125.6285
   },
   "1865762": {
     "id": 1865762,
@@ -53566,7 +53578,7 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [
       {
         "name": "Curiosity University Amazon Channel",
@@ -53576,7 +53588,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-15",
-    "popularity": 0.097
+    "popularity": 0.4791
   },
   "1863391": {
     "id": 1863391,
@@ -53600,10 +53612,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.0582
+    "popularity": 0.3326
   },
   "1861806": {
     "id": 1861806,
@@ -53627,17 +53639,17 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.2787
+    "popularity": 0.4007
   },
   "1859634": {
     "id": 1859634,
     "type": "movie",
     "title": "Un quart de siècle d'Appendices",
     "poster_path": "/oJvL5RfTzAdi1n56FAeOYzSkHQX.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/bFKvyfC65x87BNciba1wApDQJ2Z.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "A humorous, wacky, strangely touching… and above all essential documentary, celebrating 25 years of the Quebec comedy group Les Appendices.",
@@ -53654,10 +53666,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.4636
+    "popularity": 0.4081
   },
   "1858473": {
     "id": 1858473,
@@ -53677,10 +53689,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.4998
+    "popularity": 0.2548
   },
   "1858313": {
     "id": 1858313,
@@ -53705,7 +53717,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.1302
+    "popularity": 0.1816
   },
   "1841602": {
     "id": 1841602,
@@ -53725,10 +53737,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.192
+    "popularity": 0.4825
   },
   "1833976": {
     "id": 1833976,
@@ -53750,10 +53762,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.0576
+    "popularity": 0.0999
   },
   "1812061": {
     "id": 1812061,
@@ -53777,10 +53789,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 1.2037
+    "popularity": 0.9797
   },
   "1804312": {
     "id": 1804312,
@@ -53804,10 +53816,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.2458
+    "popularity": 0.3267
   },
   "1795580": {
     "id": 1795580,
@@ -53832,10 +53844,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.2573
+    "popularity": 0.2207
   },
   "1761050": {
     "id": 1761050,
@@ -53859,10 +53871,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.8094
+    "popularity": 1.6175
   },
   "1760892": {
     "id": 1760892,
@@ -53882,10 +53894,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-08",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.7156
+    "popularity": 0.6562
   },
   "1694225": {
     "id": 1694225,
@@ -53905,10 +53917,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.609
+    "popularity": 0.7958
   },
   "1620662": {
     "id": 1620662,
@@ -53932,10 +53944,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.8678
+    "popularity": 1.6619
   },
   "1570795": {
     "id": 1570795,
@@ -53957,10 +53969,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.0804
+    "popularity": 0.1522
   },
   "1450457": {
     "id": 1450457,
@@ -54013,10 +54025,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.1798
+    "popularity": 0.2829
   },
   "1555766": {
     "id": 1555766,
@@ -54069,7 +54081,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0
+    "popularity": 0.117
   },
   "304083": {
     "id": 304083,
@@ -54119,10 +54131,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.453
+    "popularity": 1.0027
   },
   "1750185": {
     "id": 1750185,
@@ -54143,11 +54155,11 @@ window.FA_PUBLISHED = {
     ],
     "spoken_languages": [],
     "published_at": "2026-12-08",
-    "date_kind": "festival",
-    "status": "Post Production",
+    "date_kind": "release",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.204
+    "popularity": 0.2243
   },
   "926382": {
     "id": 926382,
@@ -54171,10 +54183,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 1.0492
+    "popularity": 0.8575
   },
   "1866539": {
     "id": 1866539,
@@ -54197,7 +54209,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.4991
+    "popularity": 0.6194
   },
   "1862776": {
     "id": 1862776,
@@ -54220,7 +54232,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 0.235
+    "popularity": 0.2892
   },
   "231620": {
     "id": 231620,
@@ -55204,7 +55216,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.0194
+    "popularity": 0.5156
   },
   "1288438": {
     "id": 1288438,
@@ -59808,7 +59820,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-14",
-    "popularity": 1.2179
+    "popularity": 1.6669
   },
   "255834": {
     "id": 255834,
@@ -60619,5 +60631,325 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-24",
     "popularity": 2.867
+  },
+  "1675315": {
+    "id": 1675315,
+    "type": "movie",
+    "title": "Love Bite",
+    "poster_path": "/lO3H8g6Fme4o0EBMxfxVM6XWZPx.jpg",
+    "backdrop_path": "/bMJFTBP9lCpZFInqM5SWwBdWnAa.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 1.3734
+  },
+  "1879670": {
+    "id": 1879670,
+    "type": "movie",
+    "title": "Roman Doduik - Adorable",
+    "poster_path": "/tFOE5yJybIUqqnyyHo1hvvDcZyE.jpg",
+    "backdrop_path": "/mDyGZh5Gqc5p1MR1l3ipYaz3oCe.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-22",
+    "popularity": 0.0582
+  },
+  "1492198": {
+    "id": 1492198,
+    "type": "movie",
+    "title": "Artificial",
+    "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+    "backdrop_path": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+    "vote_average": 5.0,
+    "vote_count": 2,
+    "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "IT",
+      "GB",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-07",
+    "popularity": 10.4369
+  },
+  "1879637": {
+    "id": 1879637,
+    "type": "movie",
+    "title": "Les Chevaliers du Fiel dans \"Vacances à Dubaï\"",
+    "poster_path": "/i9mYr4YGnrG5NV9gD8KJ7TTiwGa.jpg",
+    "backdrop_path": "/23h4QXb0P05DIpkQK0waxVYzM67.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-22",
+    "popularity": 0.0582
+  },
+  "1863462": {
+    "id": 1863462,
+    "type": "movie",
+    "title": "Sapne Kiske",
+    "poster_path": "/cEIimD4j4GLqfGZnKmtjQNeIxz6.jpg",
+    "backdrop_path": "/f6fHR5aB3b5PmTZUM5BM406nRaV.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A tracing of uneven futures. Exploring relationships of land, labour and longing among different individuals and groups in Jagdishpur, in whose farmland resides a university campus. Sapne Kiske ultimately asks not only who development is for, but whose dreams are legitimized, protected and allowed to exist within its boundaries.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi",
+      "en"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-22",
+    "popularity": 0.3651
+  },
+  "1851920": {
+    "id": 1851920,
+    "type": "movie",
+    "title": "In Search of Rainbow",
+    "poster_path": "/lWkBdd5yjY7g9lD2saTXBMnb4ny.jpg",
+    "backdrop_path": "/jhnVSKHV9otHbc49ic6OBicTM0.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In 2021, Covid pandemic times were not just hard times with pains, losses and despair but realisation of emptiness it left behind, was tough to overcome for many. Like millions of jobless youth of bengal, Roddur of Loharpara has gone through similar pains of economic turmoil. The political changes that happened decade ago has engulfed Roddur's friend Niladri to oblivion. The memories of childhood, nuances at the physics classes, celebration at gajan melas and id, cycling races and childhood romances are all lost with time. Amongst all fading memories with passage of time, Ushashi still waits for someone.",
+    "industry": "bollywood",
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-22",
+    "popularity": 0.2121
+  },
+  "1826770": {
+    "id": 1826770,
+    "type": "movie",
+    "title": "Austrian Train at Christmas",
+    "poster_path": "/38KGjL1w39hNWvc6Aas7JKnKqil.jpg",
+    "backdrop_path": "/wVEf5p4xrHWbDtfWUfPeyFWdntL.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Hugh Bonneville returns to narrate this cosy Christmas treat, as we go behind the scenes of The ÖBB Südbahn, one of the most revered and beautiful train journeys in the world. We meet the staff and passengers enjoying the Christmas wonderland of Austria, as well as the locals who live and work along the route of the famous red train. Spanning 207km between Graz and Vienna, the railway which began its construction in 1841, traverses 14 tunnels and over 100 bridges. The journey provides breathtaking views, ranging from the lofty peaks of the Austrian Alps, to the frosty viaducts along the UNESCO world heritage site of the Semmering Pass, ending in the architecturally diverse capital city of Vienna.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en",
+      "de"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-22",
+    "popularity": 0.408
+  },
+  "1726370": {
+    "id": 1726370,
+    "type": "movie",
+    "title": "The Greatest Showdown",
+    "poster_path": "/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
+    "backdrop_path": "/uQ5yuE1qJlRibKL4LVx7E0OqBYB.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After an explosive first encounter, two business owners become rivals. Their all-out war may cost them everything they've worked for.",
+    "industry": "world",
+    "original_language": "tl",
+    "origin_country": [
+      "PH"
+    ],
+    "production_countries": [
+      "PH"
+    ],
+    "spoken_languages": [
+      "tl"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-22",
+    "popularity": 1.9127
+  },
+  "1879768": {
+    "id": 1879768,
+    "type": "movie",
+    "title": "The Unbeatable Mr. Donald",
+    "poster_path": "/azZWeT5tuuBdor5FCNHBr8Zd2YO.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Plot TBA...",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 0
+  },
+  "1826006": {
+    "id": 1826006,
+    "type": "movie",
+    "title": "The Audition",
+    "poster_path": "/yBt5kBftamnXCwcCzlBCiqzaIH9.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A beginner actor tries to impress a strict and cunning auditioner",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-11-14",
+    "popularity": 0.1313
+  },
+  "1494621": {
+    "id": 1494621,
+    "type": "movie",
+    "title": "Dada",
+    "poster_path": "/qrxrHMOzgaHHVUYyT3jYCYHBwwz.jpg",
+    "backdrop_path": "/1QQuYYO1Xayn9ar0j9bah6UuCzf.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A stylish and uncompromising underworld don aggressively conquers the lawless Mumbai streets, weaponizing his fierce trademark justice to systematically dismantle a lethal corporate criminal syndicate.",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 2.4587
+  },
+  "1511403": {
+    "id": 1511403,
+    "type": "movie",
+    "title": "King 100",
+    "poster_path": "/7EnXsmIxf4vpyPxJudbviZMq3wL.jpg",
+    "backdrop_path": "/u35WeaYAmUc45xG6TGPFuc2Vogn.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 1.3985
   }
 };

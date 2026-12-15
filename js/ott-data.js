@@ -10,6 +10,14 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "country": "GB",
+      "date": "2026-12-22",
+      "date_kind": "digital",
+      "id": 1832527,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2027-01-08",
       "date_kind": "digital",
@@ -33,6 +41,64 @@ window.FA_OTT = {
   ],
   "now": [
     {
+      "country": "US",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1389765,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1620662,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "JP",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1761050,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1812061,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 926382,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1694225,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "date": "2026-12-15",
       "date_kind": "release",
       "id": 1865762,
@@ -45,10 +111,103 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "country": "CA",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1859634,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IE",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1804312,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1858473,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1750185,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "ES",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1570795,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1833976,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-14",
+      "date_kind": "digital",
+      "id": 1824267,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-14",
+      "date_kind": "digital",
+      "id": 1866539,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-14",
+      "date_kind": "digital",
+      "id": 1850043,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-14",
+      "date_kind": "digital",
+      "id": 1803575,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "date": "2026-12-13",
       "date_kind": "release",
       "id": 1702318,
       "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
         {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
@@ -58,6 +217,40 @@ window.FA_OTT = {
           "name": "Great American Pure Flix Amazon Channel"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-13",
+      "date_kind": "digital",
+      "id": 1861463,
+      "providers": [
+        {
+          "logo_path": "/sCJWqnuSssjoIvfiaERv2u5YPa6.png",
+          "name": "CANAL+"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "AU",
+      "date": "2026-12-13",
+      "date_kind": "digital",
+      "id": 1722170,
+      "providers": [
+        {
+          "logo_path": "/6dOWQKIRIxDmX5FD4g5dPsHxFn3.png",
+          "name": "Stan"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-13",
+      "date_kind": "digital",
+      "id": 1842347,
+      "providers": [],
       "type": "movie"
     },
     {
@@ -270,10 +463,31 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "country": "BR",
+      "date": "2026-12-11",
+      "date_kind": "digital",
+      "id": 1614592,
+      "providers": [
+        {
+          "logo_path": "/9A6Oxd3F7iXm7mds7CxYOBicojs.png",
+          "name": "Globoplay"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2026-12-11",
       "date_kind": "digital",
       "id": 1824565,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-11",
+      "date_kind": "digital",
+      "id": 1770811,
       "providers": [],
       "type": "movie"
     },
@@ -1339,6 +1553,14 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "country": "GB",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1858313,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "country": "IT",
       "date": "2026-11-30",
       "date_kind": "digital",
@@ -2156,6 +2378,14 @@ window.FA_OTT = {
           "name": "Netflix"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-11-24",
+      "date_kind": "digital",
+      "id": 1876373,
+      "providers": [],
       "type": "movie"
     },
     {
@@ -3651,6 +3881,14 @@ window.FA_OTT = {
       "date": "2026-11-11",
       "date_kind": "digital",
       "id": 1815984,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-11-11",
+      "date_kind": "digital",
+      "id": 1848826,
       "providers": [],
       "type": "movie"
     },

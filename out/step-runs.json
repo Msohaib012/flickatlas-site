@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-14T06:54:21Z",
-    "run_id": "49230244758",
-    "status": "success",
-    "checked": {
-     "candidates": 244,
-     "detail": "RSS/Atom items across 137 sources; 13 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Mayan Box Office Collection Day 11: Jayasurya's Film Crosses ₹60 Crore Worldwide, India Net Nears ₹30 Crore",
-      "Eetha Box Office Collection Day 10: Becomes Shraddha Kapoor’s 9th Highest-Grossing Film In India With A Powerful 2nd Weekend!",
-      "The Odyssey North America Box Office Re-Release: Christopher Nolan’s Epic Makes A Strong Comeback, Inches Closer To All-Time R-Rated Record",
-      "Vrushakarma Worldwide Box Office: Becomes Naga Chaitanya’s 2nd Highest Grosser In Just 10 Days",
-      "Jailer 2 Overseas Box Office Closes at Rs 280 Crore, Surpasses Pushpa 2 and Kalki 2898 AD to Become the Third-Highest-Grossing South Indian Film Overseas",
-      "Alia Bhatt shares daughter Raha and Mahesh Bhatt's cute moment from school annual day: ‘He burst out laughing’",
-      "Shreya Ghoshal, parents sell two Goregaon apartments for  ₹15.50 crore; clock over 300% appreciation in 11 years",
-      "Sanam Saeed says Jo Bachay Hain Sang Samait Lo ban proves India ‘afraid of us’; cine body reacts",
-      "‘I’m a lesbian with no ribs’: Disha Patani addresses rumor on Koffee With Karan 9",
-      "Singer killed for asking for a break during wedding performance; Dia Mirza, Salim Merchant demand justice",
-      "Maatrubhumi and Eetha box office collection day 10 LIVE: Shraddha Kapoor film earns Rs 114.39 cr worldwide, Salman Khan-starrer struggles at Rs 50 cr",
-      "Arjun Rampal says Rs 3,000 cr Dhurandhar, banned Satluj are similar: ‘They are honest movies’",
-      "How losing a Bernardo Bertolucci film and a Channel 4 series led Saurabh Shukla to his breakthrough",
-      "For 25 years, Karan Johar has basked in the K3G glory, and struggled in its shadow",
-      "Shijin wins Bigg Boss Malayalam Season 8; Azif is runner-up",
-      "Very unsettling: Chris Hemsworth on fighting Robert Downey Jr in Doomsday",
-      "Eetha director Laxman reacts to film doing better than Maatrubhumi at box office",
-      "Adoor Gopalakrishnan slams 'street crowd' behaviour at Padayaatra IFFK screening",
-      "5 things to expect from King trailer: SRK owns the show, but what else is in store?",
-      "David Harbour’s John Wick-Like Santa Sequel Continues Its Rough Box Office Run"
-     ],
-     "updated": [],
-     "count": 224,
-     "detail": "230 stories, 3 duplicates removed, 14 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-14T07:51:35Z",
     "run_id": "49238663484",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "191 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-14T07:52:08Z",
-    "run_id": "49238663484",
+    "run_at": "2026-12-15T06:52:05Z",
+    "run_id": "49482668985",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 396,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Alia Bhatt Shares Sweet Story of Daughter Raha Directing Grandfather Mahesh Bhatt at School Annual Day",
-      "Shraddha Kapoor calls Rahul Modi her secret ingredient at IIT Bombay event",
-      "Megan Fox and Michele Morrone Reunite in Teaser for Erotic Short Film Odium et Amor",
-      "How Netflix Turned A Real-World Adaptation Into A Masterclass Of Fantasy Worldbuilding"
+      "REVEALED: King trailer NOT attached to the prints of Avengers: Doomsday; cinemas expected to play the trailer of Shah Rukh Khan-starrer before the Marvel epic",
+      "Asian Film Festival Dubai appoints writer-producer Raghuvendra Singh as India ambassador",
+      "Yeh Rishta Kya Kehlata Hai Written Update December 15: Maira Puts Raghav Before Armaan, Kabir Slams Her",
+      "Nandi Award Winners List (2012-2016): Prabhas, Nani, Mahesh Babu, Jr NTR, SS Rajamouli And Others Win Big",
+      "KWK 9 Sara-Ibrahim Scandal: Saif Shuts Down Trolls Questioning His Parenting; 'Not Everything Has To Be...'",
+      "Year Ender 2026: Bhuvan Bam, Abhijeet Kain, Danny Pandit, Agu Stanley – Instagram's Top Comedy Creators",
+      "Model Colony Review: Slow-Burning Marathi Thriller With Interesting Characters. Lokesh Gupte Stands Out",
+      "Ishq Sarfira Full Cast, Launch Date: Pranali Rathod, Bharat Ahlawat Are Leads. Who Is Playing What?",
+      "Team Palli Fame Danny (Amal) Found Dead; Actor And Social Media Influencer Hailed From Kannur",
+      "Focker In-Law Worldwide Box Office: Set To Outgross Masters Of The Universe Despite Costing Nearly Half As Much",
+      "Vrushakarma Box Office: Naga Chaitanya Needs Less Than 2 Crore To Surpass Brother Akhil Akkineni’s Highest Grosser In India",
+      "Salman Khan May Reveal Monster's New Release Date on His 61st Birthday",
+      "From Ghajini to Ramayana: How Hindi Cinema's Rs 100 Crore Benchmark Grew Eightfold",
+      "Shraddha Kapoor's Eetha Extends December's Winning Box Office Run Into a Fourth Year After Animal, Pushpa 2, and Dhurandhar",
+      "Dhurandhar to Ramayana: Three Films Entered the Rs 800 Crore Hindi Net Club in 2026 | Year Ender",
+      "Robert Downey Jr., Chris Evans Lead Avengers: Doomsday World Premiere In Los Angeles",
+      "Shah Rukh Khan's 'King' Trailer Pushed By A Day, To Release On December 15 At 12:15 PM",
+      "Chitrangda Singh Wins Best Actress At SOL Lions Gold Awards For 'Maatrubhumi'",
+      "Dune Part Three's IMAX Pre-Sales Alone Beat Part Two's Two-Day India Gross Amid Doomsday Clash",
+      "When Shahid Kapoor revealed what made him choose Mira Rajput"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 304,
+     "detail": "327 stories, 3 duplicates removed, 69 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-15T06:54:08Z",
+    "run_id": "49482668985",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Three Blockbusters Propel the Rs 800 Crore Hindi Net Club to New Heights in 2026",
+      "Why Blade Runner 2099 Serves as the Ultimate Spiritual Successor to The Expanse",
+      "Salman Khan Expected to Unveil Monster Release Date on 61st Birthday",
+      "Why the Joel and Ethan Coen Masterpiece True Grit Endures as a Definitive Modern Western"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-14T06:55:49Z",
-    "run_id": "49230244758",
-    "status": "success",
-    "checked": {
-     "candidates": 665,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 662, coming 3"
-    },
-    "reason": null
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,19 +1901,27 @@
      "detail": "now 666, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-15T06:54:09Z",
+    "run_id": "49482668985",
+    "status": "success",
+    "checked": {
+     "candidates": 694,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 690, coming 4"
+    },
+    "reason": null
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-14T08:40:51Z",
-    "run_id": "49238663484",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2421,27 +2411,26 @@
      "count": 6
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-14T06:55:50Z",
-    "run_id": "49230244758",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-15T06:59:21Z",
+    "run_id": "49482668985",
     "status": "success",
     "checked": {
-     "candidates": 870,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 822 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2855,19 +2844,27 @@
      "detail": "+0 new rows, 12 updated rows, 822 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-15T06:59:09Z",
+    "run_id": "49482668985",
+    "status": "success",
+    "checked": {
+     "candidates": 873,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 823 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-14T06:56:06Z",
-    "run_id": "49230244758",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3111,19 +3108,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-15T06:59:33Z",
+    "run_id": "49482668985",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-14T08:40:51Z",
-    "run_id": "49238663484",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3637,19 +3634,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-15T06:59:20Z",
+    "run_id": "49482668985",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Three Blockbusters Propel the Rs 800 Crore Hindi Net Club to New Heights in 2026",
+      "Why Blade Runner 2099 Serves as the Ultimate Spiritual Successor to The Expanse",
+      "Salman Khan Expected to Unveil Monster Release Date on 61st Birthday",
+      "Why the Joel and Ethan Coen Masterpiece True Grit Endures as a Definitive Modern Western"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-14T06:56:06Z",
-    "run_id": "49230244758",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3919,63 +3929,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-15T06:59:33Z",
+    "run_id": "49482668985",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T06:54:57Z",
-    "run_id": "49230244758",
-    "status": "success",
-    "checked": {
-     "candidates": 516,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 40,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 44,
-      "pk_movies": 12
-     },
-     "picked": 19,
-     "skipped": 1,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
-    },
-    "changed": {
-     "added": [
-      "Coyote (1874692)",
-      "An Ex-Hooker's Christmas Nightmare (1863404)",
-      "Garfield (255834)",
-      "The Incredible Art of Cloning (1870672)",
-      "Kote Betta - Tab to Lagori (1830827)",
-      "CARDBOARD BOYS (1824339)",
-      "Groot genoeg (1824324)",
-      "The Director's Corpse (1791122)",
-      "Not 8½ (1771756)",
-      "Captain Bonanza! (1727718)",
-      "The Canyon (1364546)",
-      "Here to Stay (1878019)",
-      "O Quarto Rei Mago (1877917)",
-      "Werwulf (1421903)",
-      "The Ink-Stained Hand and the Missing Thumb (1707360)",
-      "Picnic Fund (336127)",
-      "BIKE SERVICE (1822463)",
-      "L&O - Law and Order (1588472)"
-     ],
-     "updated": [],
-     "count": 18
-    },
-    "reason": null
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4235,31 +4201,57 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-14T06:55:48Z",
-    "run_id": "49230244758",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T06:52:50Z",
+    "run_id": "49482668985",
     "status": "success",
     "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 224 still unprocessed; today by category: movies 4/6, tv_dramas 4/4, episodes 0/2, box_office 6/6, celebrities_events 3/5, upcoming_releases 1/4, ott_streaming 2/4, trailers 2/3, awards 1/2, music_ost 1/2, viral 0/2"
+     "candidates": 515,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 39,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 44,
+      "pk_movies": 12
+     },
+     "picked": 13,
+     "skipped": 1,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Jayasurya's Mayan - Beyond The Shadows Crosses ₹60 Crore Worldwide in 11 Days",
-      "Chris Hemsworth Found Fighting Robert Downey Jr As Doctor Doom Unsettling",
-      "Halo Set to Return in Summer 2027 Through Secret Level Season 2",
-      "What to expect from the King trailer starring Shah Rukh Khan and Suhana Khan"
+      "Love Bite (1675315)",
+      "Roman Doduik - Adorable (1879670)",
+      "Artificial (1492198)",
+      "Les Chevaliers du Fiel dans \"Vacances à Dubaï\" (1879637)",
+      "Sapne Kiske (1863462)",
+      "In Search of Rainbow (1851920)",
+      "Austrian Train at Christmas (1826770)",
+      "The Greatest Showdown (1726370)",
+      "The Unbeatable Mr. Donald (1879768)",
+      "The Audition (1826006)",
+      "Dada (1494621)",
+      "King 100 (1511403)"
      ],
      "updated": [],
-     "count": 4
+     "count": 12
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4765,19 +4757,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-15T06:54:07Z",
+    "run_id": "49482668985",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 304 still unprocessed; today by category: movies 7/6, tv_dramas 5/4, episodes 0/2, box_office 3/6, celebrities_events 5/5, upcoming_releases 2/4, ott_streaming 3/4, trailers 3/3, awards 0/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Three Blockbusters Propel the Rs 800 Crore Hindi Net Club to New Heights in 2026",
+      "Why Blade Runner 2099 Serves as the Ultimate Spiritual Successor to The Expanse",
+      "Salman Khan Expected to Unveil Monster Release Date on 61st Birthday",
+      "Why the Joel and Ethan Coen Masterpiece True Grit Endures as a Definitive Modern Western"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-14T06:56:06Z",
-    "run_id": "49230244758",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5091,24 +5095,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-15T06:59:33Z",
+    "run_id": "49482668985",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-14T06:56:06Z",
-    "run_id": "49230244758",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 438,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5453,24 +5452,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-14T06:56:06Z",
-    "run_id": "49230244758",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-15T06:59:33Z",
+    "run_id": "49482668985",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 44,
+     "count": 392,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5800,24 +5799,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-14T06:56:06Z",
-    "run_id": "49230244758",
+    "run_at": "2026-12-15T06:59:33Z",
+    "run_id": "49482668985",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 73,
+     "count": 44,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6062,24 +6061,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-14T06:56:06Z",
-    "run_id": "49230244758",
+    "run_at": "2026-12-15T06:59:33Z",
+    "run_id": "49482668985",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 2,
+     "count": 79,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6309,14 +6308,259 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-15T06:59:33Z",
+    "run_id": "49482668985",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T06:55:28Z",
-    "run_id": "49230244758",
+    "run_at": "2026-12-14T08:40:51Z",
+    "run_id": "49238663484",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T08:55:05Z",
+    "run_id": "49248013110",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T10:40:50Z",
+    "run_id": "49258480324",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T10:55:31Z",
+    "run_id": "49269162819",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T12:40:46Z",
+    "run_id": "49279588200",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T12:55:38Z",
+    "run_id": "49290203680",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T14:14:45Z",
+    "run_id": "49301567225",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T14:54:35Z",
+    "run_id": "49313892054",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T16:02:30Z",
+    "run_id": "49326920155",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T17:01:06Z",
+    "run_id": "49339997812",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T18:11:33Z",
+    "run_id": "49352723200",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T18:53:37Z",
+    "run_id": "49365111766",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T20:39:53Z",
+    "run_id": "49377443501",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T20:59:50Z",
+    "run_id": "49389621748",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T22:02:39Z",
+    "run_id": "49401636948",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-14T22:52:46Z",
+    "run_id": "49412994001",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T00:06:22Z",
+    "run_id": "49423326293",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T02:13:27Z",
+    "run_id": "49441692599",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T03:03:21Z",
+    "run_id": "49450098710",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T04:01:50Z",
+    "run_id": "49458217916",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T04:55:51Z",
+    "run_id": "49466203436",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T06:02:32Z",
+    "run_id": "49474247374",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T06:53:29Z",
+    "run_id": "49482668985",
     "status": "success",
     "checked": {
      "candidates": 50,
@@ -6327,6 +6571,30 @@
     "changed": {
      "added": [],
      "updated": [
+      "Submission (1822090)",
+      "Esref Tek (337372)",
+      "Fabrice Luchini lit Victor Hugo (1865762)",
+      "La basket, histoires secrètes d'un objet culte (1863391)",
+      "Kúma (1861806)",
+      "Un quart de siècle d'Appendices (1859634)",
+      "Aita : 80 ans pour retrouver son père (1858473)",
+      "A Simple Act: Restoring Hardknott Forest (1858313)",
+      "L'Ultimo Tiziano (1841602)",
+      "Cercasi n°1 (1833976)",
+      "True to the Game: Quadir's Redemption (1812061)",
+      "Remnant (1804312)",
+      "SLEEPLESS: A Music Film (1795580)",
+      "5 - The Time Called Arashi - (1761050)",
+      "Knight and the Snail (1760892)",
+      "Parallel (1694225)",
+      "The Champs (1620662)",
+      "El Mago que se Olvidó de Hablar (1570795)",
+      "Playing War (1413403)",
+      "Amaya vs. The Devil (1867447)",
+      "SCHATZI (1862684)",
+      "Quarantine (1750185)",
+      "Cheer Bloody Murder (926382)",
+      "Vodka Jelly (1870605)",
       "The Needler (1850043)",
       "L'inspecteur Jean-Bernard et la mauvaise fréquence (1848826)",
       "Wrinkled Paper (1841504)",
@@ -6334,16 +6602,14 @@
       "Le Grand Soir (1803575)",
       "Forever My Guest (1802170)",
       "Debra (1784067)",
-      "Entrarão na Minha Casa, Roubarão Tudo (1748813)",
       "Play Date (1746749)",
       "ARSIP 07: Rekaman Yang Tidak Pernah Dipublikasikan (1733142)",
       "Batman: Knightfall Part 2: Knightquest (1389765)",
       "Manzanita Lane (1866539)",
       "NATURE MORTE (1862776)",
+      "An Ex-Hooker's Christmas Nightmare (1863404)",
       "APC Doomsday (1842347)",
       "RAYE: THIS SYMPHONY MAY CONTAIN HOPE. (1832527)",
-      "Il Rumore del Vento (1830826)",
-      "TOESTAAN. (1829362)",
       "Mulherzinha (1826992)",
       "Noelle Nomads (1773275)",
       "Scales (1722170)",
@@ -6352,274 +6618,14 @@
       "Enquanto Havia um Teatro (1695521)",
       "One Dad Please (1682716)",
       "Door to Nowhere (1530554)",
-      "L'Apogée (1863028)",
-      "Ginansya sa Kausaban (1859072)",
-      "Hoje Me Sobram Palavras (1858173)",
-      "园长妈妈 (1856668)",
-      "Strange Apparitions (1848138)",
-      "Forest (1846761)",
-      "灰耳朵也是勇士 (1843354)",
-      "the eternal sunshine tour (1841136)",
-      "Radio Lisa (1836615)",
-      "La cage (1836580)",
-      "Ernest Featherheart and the Tale of The Treasure on Tortoise Island (1828919)",
-      "Tok (1827228)",
-      "Das Geheimnis der Jaguarmenschen (1861498)",
-      "Groland, un dernier conseil (1860133)",
-      "Split Mica (1823152)",
-      "Picture Show (1822935)",
-      "Just Relax (1821756)",
-      "The Miracle of Beethoven's Ninth (1800641)",
-      "Unmatched (1797629)",
-      "Invisible Mode (1796712)",
-      "Snow Globe Town (1773035)"
+      "L'Apogée (1863028)"
      ],
-     "count": 46
+     "count": 48
     },
     "reason": null
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T08:40:51Z",
-    "run_id": "49238663484",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T08:55:05Z",
-    "run_id": "49248013110",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T10:40:50Z",
-    "run_id": "49258480324",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T10:55:31Z",
-    "run_id": "49269162819",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T12:55:38Z",
-    "run_id": "49290203680",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T14:14:45Z",
-    "run_id": "49301567225",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T14:54:35Z",
-    "run_id": "49313892054",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T16:02:30Z",
-    "run_id": "49326920155",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T17:01:06Z",
-    "run_id": "49339997812",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T18:11:33Z",
-    "run_id": "49352723200",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T18:53:37Z",
-    "run_id": "49365111766",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T20:39:53Z",
-    "run_id": "49377443501",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T20:59:50Z",
-    "run_id": "49389621748",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T22:02:39Z",
-    "run_id": "49401636948",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T22:52:46Z",
-    "run_id": "49412994001",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T00:59:11Z",
-    "run_id": "49432800574",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T02:13:27Z",
-    "run_id": "49441692599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T03:03:21Z",
-    "run_id": "49450098710",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T04:01:50Z",
-    "run_id": "49458217916",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
    }
   ],
   "providers_backfill": [
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-14T06:56:06Z",
-    "run_id": "49230244758",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6860,19 +6866,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-14T06:56:06Z",
-    "run_id": "49230244758",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-15T06:59:33Z",
+    "run_id": "49482668985",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7102,19 +7108,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-14T06:56:06Z",
-    "run_id": "49230244758",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-15T06:59:33Z",
+    "run_id": "49482668985",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7386,6 +7392,16 @@
     "category": "Trending News",
     "run_at": "2026-12-15T06:02:32Z",
     "run_id": "49474247374",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-15T06:59:33Z",
+    "run_id": "49482668985",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7930,21 +7946,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-14T06:56:06Z",
-    "run_id": "49230244758",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 261,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-14T08:40:51Z",
     "run_id": "49238663484",
     "status": "skipped",
@@ -8176,19 +8177,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-15T06:59:33Z",
+    "run_id": "49482668985",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 262,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-14T06:56:06Z",
-    "run_id": "49230244758",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8418,8 +8424,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-15T06:59:33Z",
+    "run_id": "49482668985",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-15T06:02:32Z"
+ "updated_at": "2026-12-15T06:59:33Z"
 }

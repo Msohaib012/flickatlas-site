@@ -15,5 +15,12 @@ window.FA_ADVANCE = {
       "collection": 25000000,
       "scope": "Domestic pre-sales"
     }
+  ],
+  "1675315": [
+    {
+      "date": "2026-12-18",
+      "day": "",
+      "collection": 14982
+    }
   ]
 };

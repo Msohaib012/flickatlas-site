@@ -1,6 +1,6 @@
 {
  "bucket": "06",
- "count": 96,
+ "count": 97,
  "titles": {
   "movie:10206": {
    "d": "Buffy the Vampire Slayer (1992): Action/Comedy film. Story: Blonde, bouncy Buffy is your typical high school… See cast, budget $7M, and TMDB rating 5.6/10.",
@@ -2148,6 +2148,60 @@
    "t": "Dear Son (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1826006": {
+   "d": "The Audition (2026): Comedy/Drama film. Story: A beginner actor tries to impress a strict and… See cast, budget $8, and release date 14 November 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/yBt5kBftamnXCwcCzlBCiqzaIH9.jpg",
+   "industry": "bollywood",
+   "k": "The Audition, The Audition movie, The Audition cast, The Audition story, The Audition box office collection, The Audition budget, The Audition review, The Audition rating, The Audition release date, The Audition Comedy, The Audition Drama, Indian movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Sarthak Sinha"
+     },
+     {
+      "@type": "Person",
+      "name": "Shreyan Pahwa"
+     },
+     {
+      "@type": "Person",
+      "name": "Nevan Dhawan"
+     },
+     {
+      "@type": "Person",
+      "name": "Daksh Chauhan"
+     }
+    ],
+    "description": "The Audition (2026): Comedy/Drama film. Story: A beginner actor tries to impress a strict and… See cast, budget $8, and release date 14 November 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Sarthak Sinha"
+     }
+    ],
+    "duration": "PT7M",
+    "genre": [
+     "Comedy",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/yBt5kBftamnXCwcCzlBCiqzaIH9.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1826006",
+    "name": "The Audition",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-11-14"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1826006"
+   },
+   "modified": "",
+   "published": "2026-12-15",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Audition (2026)</h1>\n<p class=\"ssr-lead\">A beginner actor tries to impress a strict and cunning auditioner</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 14 November 2026</li><li>Runtime: 7 minutes</li><li>Director: Sarthak Sinha</li><li>Genres: Comedy, Drama</li><li>Original language: Hindi</li><li>Budget: $8</li></ul>\n<h2>Top cast</h2>\n<ul><li>Sarthak Sinha as Rishabh Yadav</li><li>Shreyan Pahwa as Sarthak</li><li>Nevan Dhawan as Shreyan</li><li>Daksh Chauhan as Doorman</li></ul>\n</article>",
+   "t": "The Audition (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1827906": {
    "d": "My New Year’s Story (2026): Comedy/Romance film. Story: Khomustaan ​​is a guy from a factory who dreams of… See cast and release date 17 December 2026.",
    "img": "https://image.tmdb.org/t/p/w500/rKK7xLjBvVjcQWAmfxp6QYD3R5y.jpg",
@@ -2241,7 +2295,7 @@
    },
    "modified": "",
    "published": "2026-12-08",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Kúma (2026)</h1>\n<p class=\"ssr-lead\">We delve into the memories, gestures, and expressions that keep our culture alive—a powerful encounter between generations and forms of knowledge, brought to life through the experiences of Cida, with her wisdom in the kitchen; Lion, with the power of rap; and Antonico, with the traditions of the old guard of samba.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 15 December 2026</li><li>Director: Lipe Nunes</li><li>Genres: Music, History</li><li>Tagline: The griots of our lives</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>Production countries: Brazil</li><li>Budget: $175</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Renan de Alencar as Lion</li><li>Kaik Araujo as Antonico</li><li>Eishela Paula as Professora</li><li>Ingrid Pereira as Cida</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Kúma (2026)</h1>\n<p class=\"ssr-lead\">We delve into the memories, gestures, and expressions that keep our culture alive—a powerful encounter between generations and forms of knowledge, brought to life through the experiences of Cida, with her wisdom in the kitchen; Lion, with the power of rap; and Antonico, with the traditions of the old guard of samba.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 15 December 2026</li><li>Director: Lipe Nunes</li><li>Genres: Music, History</li><li>Tagline: The griots of our lives</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>Production countries: Brazil</li><li>Budget: $175</li></ul>\n<h2>Top cast</h2>\n<ul><li>Renan de Alencar as Lion</li><li>Kaik Araujo as Antonico</li><li>Eishela Paula as Professora</li><li>Ingrid Pereira as Cida</li></ul>\n</article>",
    "t": "Kúma (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

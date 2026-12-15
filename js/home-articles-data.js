@@ -34,6 +34,94 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 15 Dec 2026 10:14:18 +0200"
   },
+  "1aciyf": {
+    "id": "1aciyf",
+    "type": "news",
+    "headline": "Why Blade Runner 2099 Serves as the Ultimate Spiritual Successor to The Expanse",
+    "dek": "Prime Video's eight-part sci-fi series Blade Runner 2099 offers fans an unexpected yet fitting follow-up to the gritty industrial universe of The Expanse.",
+    "entities": {
+      "people": [
+        "Tom Russell",
+        "Hunter Schafer",
+        "Michelle Yeoh",
+        "Silka Luisa",
+        "Jonathan van Tulleken",
+        "Ryan Willison",
+        "Claire Kiechel",
+        "Kirsa Rein",
+        "Tom Spezialy",
+        "Andrew Kosove",
+        "Broderick Johnson",
+        "Thomas Jane",
+        "Joe Miller"
+      ],
+      "titles": [
+        "Blade Runner 2099",
+        "The Expanse",
+        "Blade Runner 2049",
+        "Blade Runner: Black Lotus",
+        "Blade Runner: Revelations",
+        "Blade Runner: Enhanced Edition",
+        "Blade Runner 2049: Memory Lab"
+      ]
+    },
+    "keywords": [
+      "Blade Runner 2099",
+      "The Expanse Prime Video",
+      "Hunter Schafer Blade Runner",
+      "Michelle Yeoh Blade Runner 2099",
+      "Alcon Entertainment sci-fi"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/a-flying-car-in-blade-runner-2049.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why Blade Runner 2099 Serves as the Ultimate Spiritual Successor to The Expanse",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 06:30:18 GMT"
+  },
+  "1icjwjj": {
+    "id": "1icjwjj",
+    "type": "news",
+    "headline": "Salman Khan Expected to Unveil Monster Release Date on 61st Birthday",
+    "dek": "Superstar Salman Khan is reportedly preparing to announce the revised theatrical release schedule for his action entertainer Monster during his upcoming milestone birthday, following its departure from the Eid 2027 calendar.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Vamshi Paidipally",
+        "Nayanthara",
+        "Dil Raju",
+        "Akshay Kumar",
+        "Anees Bazmee",
+        "Aneet Padda"
+      ],
+      "titles": [
+        "Monster",
+        "Sikandar",
+        "Maatrubhumi",
+        "Shakti Shalini",
+        "Bajrangi Bhaijaan",
+        "Sultan",
+        "Kick"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Monster film",
+      "Monster release date",
+      "Salman Khan 61st birthday",
+      "Vamshi Paidipally Monster",
+      "Dil Raju Monster"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029120.jpg",
+        "caption": "Salman Khan Expected to Unveil Monster Release Date on 61st Birthday",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 06:28:06 +0000"
+  },
   "1u9evac": {
     "id": "1u9evac",
     "type": "news",
@@ -79,6 +167,93 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-15T05:51:38Z"
+  },
+  "170omsi": {
+    "id": "170omsi",
+    "type": "news",
+    "headline": "Three Blockbusters Propel the Rs 800 Crore Hindi Net Club to New Heights in 2026",
+    "dek": "The Hindi box office sees a massive transformation as Dhurandhar, Dhurandhar 2, and Ramayana push the elite Rs 800 crore club to four members while driving record-breaking calendar year numbers.",
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Aditya Dhar",
+        "Namit Malhotra",
+        "Shah Rukh Khan",
+        "Ranbir Kapoor",
+        "Yash"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Ramayana",
+        "Pushpa 2: The Rule",
+        "Dhurandhar 2: The Revenge",
+        "Drishyam 3",
+        "King",
+        "Love War",
+        "Varanasi",
+        "Ramayana Part Two"
+      ]
+    },
+    "keywords": [
+      "Ramayana Hindi net collection",
+      "Dhurandhar 2 box office",
+      "Rs 800 crore Hindi net club",
+      "Ranveer Singh Dhurandhar box office"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029116.jpg",
+        "caption": "Three Blockbusters Propel the Rs 800 Crore Hindi Net Club to New Heights in 2026",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 05:42:12 +0000"
+  },
+  "1c3nkd0": {
+    "id": "1c3nkd0",
+    "type": "news",
+    "headline": "Why the Joel and Ethan Coen Masterpiece True Grit Endures as a Definitive Modern Western",
+    "dek": "Stripping away their trademark stylistic quirks to faithfully adapt Charles Portis, Joel and Ethan Coen crafted a gritty and grounded revenge saga anchored by standout performances from Jeff Bridges, Hailee Steinfeld, and Matt Damon.",
+    "entities": {
+      "people": [
+        "Matt Damon",
+        "Joel Coen",
+        "Ethan Coen",
+        "Charles Portis",
+        "Hailee Steinfeld",
+        "Jeff Bridges",
+        "Josh Brolin",
+        "Henry Hathaway",
+        "John Wayne",
+        "Roger Ebert",
+        "Barry Pepper",
+        "Roger Deakins"
+      ],
+      "titles": [
+        "True Grit",
+        "The Ballad of Buster Scruggs",
+        "No Country For Old Men",
+        "Fargo",
+        "The Big Lebowski",
+        "The Searchers",
+        "The Departed"
+      ]
+    },
+    "keywords": [
+      "True Grit film",
+      "Joel and Ethan Coen True Grit",
+      "Matt Damon True Grit",
+      "Jeff Bridges Rooster Cogburn",
+      "Hailee Steinfeld Mattie Ross"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/true-grit-matt-damon-1.jpeg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why the Joel and Ethan Coen Masterpiece True Grit Endures as a Definitive Modern Western",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 05:05:12 GMT"
   },
   "ngio3q": {
     "id": "ngio3q",
@@ -4987,184 +5162,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-14T00:51:59Z"
-  },
-  "hmrz65": {
-    "id": "hmrz65",
-    "type": "news",
-    "headline": "Rajinikanth Expresses Gratitude to Fans, Political Leaders, and Film Fraternity After 76th Birthday Celebration",
-    "dek": "Superstar Rajinikanth took to social media to thank well-wishers, political figures, and cinematic peers following his 76th birthday on December 12, 2026.",
-    "entities": {
-      "people": [
-        "Rajinikanth",
-        "MK Stalin",
-        "Kamal Haasan",
-        "Edappadi K Palaniswami",
-        "Nainar Nagendran",
-        "Chandrababu Naidu",
-        "Mohanlal",
-        "Vijay",
-        "K G Arunraj",
-        "Nelson Dilipkumar",
-        "Droupadi Murmu"
-      ],
-      "titles": [
-        "Dharman",
-        "Jailer 2"
-      ]
-    },
-    "keywords": [
-      "Rajinikanth",
-      "Rajinikanth 76th birthday",
-      "Dharman film",
-      "Jailer 2 box office",
-      "Kamal Haasan"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156665098,thumbsize-252484,width-1280,height-720,resizemode-75/156665098.jpg",
-        "caption": "Rajinikanth Expresses Gratitude to Fans, Political Leaders, and Film Fraternity After 76th Birthday Celebration",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T00:51:59Z"
-  },
-  "yjm6cd": {
-    "id": "yjm6cd",
-    "type": "news",
-    "headline": "'Vrushakarma' vs 'Aakasamlo Oka Tara' Box Office: Dulquer Salmaan's Starrer Leads Worldwide",
-    "dek": "A detailed comparison of the box office performances between Naga Chaitanya's 'Vrushakarma' on day 10 and Dulquer Salmaan's 'Aakasamlo Oka Tara' on day 24.",
-    "entities": {
-      "people": [
-        "Naga Chaitanya",
-        "Dulquer Salmaan",
-        "Meenakshi Chaudhary",
-        "Sparsh Shrivastava",
-        "Jayaram",
-        "Zarina Wahab",
-        "Satya Akkala",
-        "Naga Chaitanya Akkineni"
-      ],
-      "titles": [
-        "Vrushakarma",
-        "Aakasamlo Oka Tara"
-      ]
-    },
-    "keywords": [
-      "Vrushakarma box office",
-      "Aakasamlo Oka Tara collection",
-      "Naga Chaitanya Vrushakarma",
-      "Dulquer Salmaan Aakasamlo Oka Tara"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136712547,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "'Vrushakarma' vs 'Aakasamlo Oka Tara' Box Office: Dulquer Salmaan's Starrer Leads Worldwide",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T05:32:10+05:30"
-  },
-  "1rxyot4": {
-    "id": "1rxyot4",
-    "type": "news",
-    "headline": "Zero A.D.: The Birth of Christ Projected to Lead Weekend Box Office with $14 Million Opening",
-    "dek": "Angel Studios' faith-based feature aims to dethrone The Hunger Games: Sunrise on the Reaping, while Universal achieves a major milestone for 2026.",
-    "entities": {
-      "people": [
-        "Jesse Eisenberg",
-        "Julianne Moore",
-        "Paul Giamatti",
-        "Andrew Scott",
-        "Sandra Hüller",
-        "Cameron Winter",
-        "Mike Leigh"
-      ],
-      "titles": [
-        "Zero A.D.: The Birth of Christ",
-        "The Hunger Games: Sunrise on the Reaping",
-        "Mockingjay—Part 2",
-        "Dune: Part Three",
-        "Avengers: Doomsday",
-        "I Can Only Imagine 2",
-        "Unsung Hero",
-        "Focker In-Law",
-        "Hexed",
-        "Ebenezer",
-        "Violent Night 2",
-        "The Odyssey",
-        "Project Hail Mary",
-        "I Play Rocky",
-        "George Michael: The Faith Tour",
-        "Spider-Man: Brand New Day",
-        "Elsinore",
-        "Godzilla Minus Zero",
-        "Wildwood",
-        "The Debut",
-        "Tender Loving Care",
-        "Rose",
-        "Cameron Winter at Carnegie Hall",
-        "Zootopia 2"
-      ]
-    },
-    "keywords": [
-      "Zero A.D.",
-      "Zero A.D. Angel Studios",
-      "Sunrise on the Reaping box office",
-      "Universal 2 billion 2026"
-    ],
-    "images": [
-      {
-        "url": "https://media.the-numbers.com/images/movie-stills/Zero-A-D-The-Birth-of-Christ-(2026)-3-News.jpg",
-        "caption": "Zero A.D.: The Birth of Christ Projected to Lead Weekend Box Office with $14 Million Opening",
-        "source": "The Numbers"
-      }
-    ],
-    "published": "2026-12-13T23:52:21Z"
-  },
-  "1s7zydn": {
-    "id": "1s7zydn",
-    "type": "news",
-    "headline": "Spider-Man: Brand New Day Pulled From Theaters Ahead of Major Cinematic Clash",
-    "dek": "Recent box office shifts see Spider-Man: Brand New Day stepping back from numerous locations as the entertainment industry prepares for the arrival of Avengers: Doomsday.",
-    "entities": {
-      "people": [
-        "Christopher Nolan",
-        "Phil Lord",
-        "Christopher Miller",
-        "Greta Gerwig",
-        "Tom Holland",
-        "Charlie Cox",
-        "Vincent D'Onofrio"
-      ],
-      "titles": [
-        "Spider-Man: Brand New Day",
-        "Avengers: Doomsday",
-        "The Odyssey",
-        "Project Hail Mary",
-        "Dune: Part Three",
-        "Oppenheimer",
-        "Barbie",
-        "Civil War",
-        "No Way Home",
-        "Hawkeye",
-        "Echo",
-        "Daredevil: Born Again"
-      ]
-    },
-    "keywords": [
-      "Spider-Man Brand New Day",
-      "Avengers Doomsday",
-      "The Odyssey",
-      "Project Hail Mary"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/spider-man_-brand-new-day-2026-5.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Spider-Man: Brand New Day Pulled From Theaters Ahead of Major Cinematic Clash",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 23:45:12 GMT"
   },
   "yhaiex": {
     "id": "yhaiex",
