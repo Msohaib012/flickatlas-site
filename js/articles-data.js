@@ -438730,5 +438730,366 @@ window.FA_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-15T09:30:37+00:00"
+  },
+  "qj8gg3": {
+    "id": "qj8gg3",
+    "type": "news",
+    "headline": "Avengers: Doomsday Targets Historic Rs 150 Crore-Plus Opening in India",
+    "dek": "Strong advance bookings put Avengers: Doomsday in contention to challenge long-standing benchmarks set by Baahubali 2 and RRR in India.",
+    "body": [
+      {
+        "h": "Unprecedented Hollywood Advance Bookings in India",
+        "p": [
+          "Marvel Studios' forthcoming superhero feature Avengers: Doomsday is approaching its theatrical debut with staggering pre-sales momentum across the country. Industry trackers note that the production is currently on track to easily surpass Dhurandhar 2 as the leading domestic opener of the year 2026.",
+          "Trade analysts are projecting an opening figure exceeding Rs 150 crore, bringing historic box office milestones established nearly a decade ago into serious jeopardy."
+        ]
+      },
+      {
+        "h": "Current Advance Booking Figures",
+        "p": [
+          "Data compiled on December 15, 2026, reveals that the tentpole has registered an opening-day gross advance booking of Rs 99.13 crore. When excluding block seats, the figure stands at Rs 91.22 crore, representing a jump of over Rs 11 crore in a single day.",
+          "With ticket windows still active, experts suggest that reaching the Rs 150 crore threshold is entirely achievable if showcasing expands further and last-minute sales remain robust."
+        ]
+      },
+      {
+        "h": "Chasing the Exclusive Rs 150 Crore Club",
+        "p": [
+          "Only a select trio of films have managed to cross the Rs 150 crore gross mark on their opening day in India. Notably, all three members of this elite club originated from the Telugu film industry.",
+          "Pushpa 2: The Rule holds the top spot with Rs 196.45 crore in 2024, followed by RRR at Rs 156 crore in 2022, and Baahubali 2: The Conclusion at Rs 152 crore in 2017. Avengers: Doomsday now stands poised to become the first Hollywood title to breach this exclusive barrier."
+        ]
+      },
+      {
+        "h": "Requirements to Surpass Baahubali 2",
+        "p": [
+          "To match the opening-day collection of Baahubali 2, the film needs an additional Rs 60.78 crore in ticket sales based on its current tracking. With approximately 21,400 scheduled shows and an advance occupancy of 38% excluding block seats, substantial unsold capacity remains.",
+          "Assuming an average ticket price of Rs 400, the picture would need to sell roughly 15.2 lakh more tickets to elevate its overall occupancy to around 65%."
+        ]
+      },
+      {
+        "h": "The Challenge Against Pushpa 2",
+        "p": [
+          "Surpassing the all-time opening record held by Pushpa 2 remains a much steeper hill to climb. The Allu Arjun starrer benefited from a massive footprint of over 32,000 opening-day shows.",
+          "In contrast, the Marvel release leans more heavily on its English version and premium-priced screenings, meaning higher demand and wider showcasing would be essential to challenge the ultimate domestic record."
+        ]
+      },
+      {
+        "h": "Release Context and Expectations",
+        "p": [
+          "While Dhurandhar 2 and its regular opening-day gross of Rs 123 crore serve as the immediate milestone, a strong surge before release could secure a spot in the all-time top three.",
+          "The theatrical rollout is officially scheduled for December 17, 2026, setting the stage for what could be a defining moment for Hollywood releases in the region."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday is heading toward an anticipated opening-day gross of over Rs 150 crore in India, fueled by robust advance bookings ahead of its December 17, 2026 release. This momentum puts historic benchmarks set by Baahubali 2 and RRR under direct threat as the film aims to enter an exclusive domestic box office club."
+        ]
+      }
+    ],
+    "facts": [
+      "December 15, 2026",
+      "December 17, 2026",
+      "Rs 99.13 crore gross in opening-day advance bookings",
+      "Rs 91.22 crore excluding block seats",
+      "Rs 150 crore opening estimate",
+      "Pushpa 2: The Rule opening day gross was Rs 196.45 crore in 2024",
+      "RRR opening day gross was Rs 156 crore in 2022",
+      "Baahubali 2: The Conclusion opening day gross was Rs 152 crore in 2017",
+      "21,400 opening-day shows currently scheduled",
+      "38% advance occupancy excluding block seats"
+    ],
+    "entities": {
+      "people": [
+        "SS Rajamouli",
+        "Allu Arjun",
+        "Christa Lincy"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Baahubali 2: The Conclusion",
+        "RRR",
+        "Dhurandhar 2",
+        "Pushpa 2: The Rule",
+        "Avengers: Endgame"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office",
+      "Avengers Doomsday advance booking",
+      "Baahubali 2 opening day",
+      "Pushpa 2 opening collection"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029128.jpg",
+        "caption": "Avengers: Doomsday Targets Historic Rs 150 Crore-Plus Opening in India",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 09:38:51 +0000"
+  },
+  "ydpet": {
+    "id": "ydpet",
+    "type": "news",
+    "headline": "Renowned K-Drama OST Singer Heize Departs PSY's P Nation to Join AOMG",
+    "dek": "The acclaimed South Korean vocalist has officially transitioned to her new label following the expiration of her previous contract.",
+    "body": [
+      {
+        "h": "The Official Announcement from AOMG",
+        "p": [
+          "South Korean vocalist Heize has officially signed an exclusive contract with the prominent record label AOMG. The announcement was shared directly by the agency across its official social media channels on December 15.",
+          "Representatives for the label expressed their enthusiasm for the partnership, promising comprehensive backing for the artist. They emphasized their commitment to helping her return to the music scene with fresh tracks and live performances that highlight her distinct emotional range."
+        ]
+      },
+      {
+        "h": "Conclusion of the P Nation Partnership",
+        "p": [
+          "This strategic career move follows the formal end of Heize's tenure with P Nation, the agency headed by musician PSY. The singer originally aligned with P Nation back in 2020.",
+          "That professional chapter concluded when her contract expired on June 30 of this year, wrapping up a total duration of six years working alongside PSY's management team."
+        ]
+      },
+      {
+        "h": "Joining an Established Roster",
+        "p": [
+          "At her new agency, Heize finds herself alongside a diverse group of fellow artists, entertainers, and performers. The company's roster includes Yugyeom, Kian84, Lee Mi Joo, Punchnello, and Kim Kipyo.",
+          "In addition to solo musicians and television personalities, the label features ensemble acts such as the co-ed hip-hop group SIKKOO and the girl crew Keyveatz. Established in 2013 by Jay Park, the agency has grown from a core hip-hop label into a broader entertainment presence."
+        ]
+      },
+      {
+        "h": "Musical Background and Chart Success",
+        "p": [
+          "Ever since her professional debut in 2014, Heize has built a reputation as a dependable presence on South Korean music charts. Her recognizable catalogue features popular tracks including Don t Know You, And July, You, Clouds, Rain, and Happen.",
+          "Continuing her prolific output, she delivered her 10th mini album titled LOVE VIRUS Pt.1 last year, alongside the single Even if."
+        ]
+      },
+      {
+        "h": "Prominent Role in K-Drama Soundtracks",
+        "p": [
+          "Beyond her solo releases, the singer is widely recognized by television audiences for her frequent contributions to television show soundtracks. Her emotive vocal work has become a staple across numerous broadcast projects.",
+          "Among her notable contributions is the track Can You See My Heart for the series Hotel del Luna. Furthermore, she provided music for Sold Out on You and Love Me, Not Him this year, alongside a collaborative album with Giriboy."
+        ]
+      },
+      {
+        "h": "International Expansion and Upcoming Milestones",
+        "p": [
+          "The performer has also been actively broadening her footprint beyond her home country. On December 6, she marked a major international milestone by hosting her very first solo fan concert in Tokyo, titled Close to You.",
+          "Looking ahead, she is preparing to connect with supporters through fresh endeavors next year. That upcoming period will also mark her 13th anniversary since entering the industry."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Vocalist Heize has officially signed an exclusive contract with AOMG following the expiration of her six-year partnership with PSY's P Nation on June 30. The artist is widely known for her hit singles, extensive contributions to television soundtracks such as Hotel del Luna, and her recent international fan concert in Tokyo."
+        ]
+      }
+    ],
+    "facts": [
+      "Heize signed an exclusive contract with AOMG on December 15, 2026.",
+      "Heize joined PSY's P Nation in 2020, and her contract ended on June 30.",
+      "AOMG was founded by Jay Park in 2013.",
+      "Heize debuted in 2014.",
+      "Heize held her first solo fan concert in Tokyo, Close to You, on December 6."
+    ],
+    "entities": {
+      "people": [
+        "Heize",
+        "PSY",
+        "Yugyeom",
+        "Kian84",
+        "Lee Mi Joo",
+        "Punchnello",
+        "Kim Kipyo",
+        "Jay Park",
+        "Giriboy"
+      ],
+      "titles": [
+        "Hotel del Luna",
+        "Sold Out on You",
+        "Love Me, Not Him"
+      ]
+    },
+    "keywords": [
+      "Heize AOMG",
+      "Heize P Nation",
+      "Heize sign label",
+      "Heize songs K-drama OST"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/8Q5mnD_2d.jpg",
+        "caption": "Renowned K-Drama OST Singer Heize Departs PSY's P Nation to Join AOMG",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 09:34:27 +0000"
+  },
+  "d5l6gn": {
+    "id": "d5l6gn",
+    "type": "news",
+    "headline": "When Anil Kapoor Thanked Son Harsh Varrdhan For Thar At The Filmfare OTT Awards",
+    "dek": "Looking back at the 2022 Filmfare OTT Awards where Anil Kapoor won Best Supporting Actor for Thar and credited his son for pushing him into the project.",
+    "body": [
+      {
+        "h": "The Winning Moment At The Filmfare OTT Awards",
+        "p": [
+          "The year 2022 marked a remarkable phase for digital streaming platforms, featuring notable projects that continue to enjoy high rewatch value. Within this competitive entertainment landscape, veteran actor Anil Kapoor stood out by claiming a prestigious trophy.",
+          "He successfully secured the Best Supporting Actor, Web Original Film (Male) honor for his standout performance in Thar, outshining notable nominees in the same category."
+        ]
+      },
+      {
+        "h": "Tough Competition In The Category",
+        "p": [
+          "The victory came after fierce competition against several talented contemporaries who also delivered memorable digital performances that year.",
+          "Among the fellow nominees he triumphed over were Abhishek Banerjee for Helmet, Atul Kulkarni for A Thursday, Javed Jaffrey for Jaadugar, and Jitendra Joshi for Thar."
+        ]
+      },
+      {
+        "h": "Credit Goes To Harsh Varrdhan Kapoor",
+        "p": [
+          "Accepting the accolade on stage, the veteran actor revealed an interesting backstory behind his involvement in the project, directing major appreciation toward his family.",
+          "He openly admitted that he initially had reservations about taking up the project until his son intervened and strongly insisted that he accept the part."
+        ]
+      },
+      {
+        "h": "The Humorous Pitch From A Son",
+        "p": [
+          "During his victory speech, he lightheartedly shared the exact words and unique reasoning his son used to convince him to sign on to the movie.",
+          "Recalling the playful pitch, he noted how his son described him as a labor-class actor and a struggler who was needed on set instead of a typical star."
+        ]
+      },
+      {
+        "h": "Reflecting On Changing Industry Times",
+        "p": [
+          "Beyond acknowledging his family member, the speech expanded into a broader commentary regarding the evolving paradigms within the entertainment business.",
+          "He emphasized that the current era belongs firmly to dedicated performers and skilled directors who thoroughly understand their craft."
+        ]
+      },
+      {
+        "h": "Recent Appearances And Future Projects",
+        "p": [
+          "Keeping active in diverse roles, the acclaimed actor was recently spotted in promotional material for an upcoming high-profile cinematic venture.",
+          "He appeared in the official trailer for Shah Rukh Khan's King, showcasing a striking bald appearance and delivering a gritty voiceover."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Anil Kapoor reflected on his Best Supporting Actor win for Thar at the 2022 Filmfare OTT Awards, thanking his son Harsh Varrdhan Kapoor for persuading him to take the role. He also discussed how the industry has shifted to favor hardworking actors and skilled directors."
+        ]
+      }
+    ],
+    "facts": [
+      "Anil Kapoor won Best Supporting Actor, Web Original Film (Male) at the Filmfare OTT Awards 2022 for Thar.",
+      "Other nominees in the category included Abhishek Banerjee in Helmet, Atul Kulkarni in A Thursday, Javed Jaffrey in Jaadugar, and Jitendra Joshi in Thar.",
+      "Anil Kapoor credited his son Harsh Varrdhan Kapoor for convincing him to do Thar.",
+      "Anil Kapoor appeared in the first official trailer for Shah Rukh Khan's King sporting a bald look."
+    ],
+    "entities": {
+      "people": [
+        "Anil Kapoor",
+        "Harsh Varrdhan Kapoor",
+        "Abhishek Banerjee",
+        "Atul Kulkarni",
+        "Javed Jaffrey",
+        "Jitendra Joshi",
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Manisha Koirala"
+      ],
+      "titles": [
+        "Thar",
+        "Helmet",
+        "A Thursday",
+        "Jaadugar",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Anil Kapoor Thar Filmfare OTT Awards",
+      "Harsh Varrdhan Kapoor Thar",
+      "Filmfare OTT Awards 2022 Best Supporting Actor",
+      "Anil Kapoor King trailer"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/tharanil1797325701.jpg",
+        "caption": "When Anil Kapoor Thanked Son Harsh Varrdhan For Thar At The Filmfare OTT Awards",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-15T15:19:01+05:30"
+  },
+  "204y2l": {
+    "id": "204y2l",
+    "type": "news",
+    "headline": "Las Vegas Strip Club Partners With RealDoll to Introduce AI Companions During Tech Week",
+    "dek": "Larry Flynt's Hustler Club in Las Vegas is rolling out artificial intelligence robots from RealDoll for visitors attending the annual Consumer Electronics Show.",
+    "body": [
+      {
+        "h": "Introduction to AI Companions in Las Vegas",
+        "p": [
+          "A prominent adult entertainment venue on the Las Vegas Strip is preparing to integrate artificial intelligence into its guest experience by featuring advanced robotic companions. Larry Flynt's Hustler Club has announced a collaboration with RealDoll to provide both male and female robotic companions for patrons visiting the establishment.",
+          "This unique integration is scheduled to run for a specific multi-day window from January 6 to January 9. The timing has been strategically arranged to coincide with the major annual technology convention hosted in the city, widely known as the Consumer Electronics Show."
+        ]
+      },
+      {
+        "h": "Interactive Roles and Private Room Access",
+        "p": [
+          "Visitors stepping into the venue during this tech-focused event will encounter robotic technology immediately upon arrival. A fully embodied female artificial intelligence companion is designated to welcome guests at the main entrance to establish the atmosphere for the evening.",
+          "Beyond the initial greeting, additional robotic units will be positioned throughout the venue's interior spaces to converse with attendees. Furthermore, these machines will be accessible for bookings in private rooms to facilitate more direct and intimate interactions with guests."
+        ]
+      },
+      {
+        "h": "Development of Communication Skills and Consent",
+        "p": [
+          "Representatives from the adult novelty manufacturer and the entertainment venue emphasize that the deployment serves purposes extending far beyond physical intimacy. The initiative is marketed as a practical tool for individuals looking to understand the mechanics of asking for consent.",
+          "Proponents suggest that interacting with these machines can assist users in building conversational confidence and improving their ability to formulate questions in dating scenarios. The developers claim the technology fosters underlying skills that may ultimately support meaningful human connections."
+        ]
+      },
+      {
+        "h": "Safety Measures and Behavioral Safeguards",
+        "p": [
+          "To address potential concerns regarding automated technology and safety, the creators have implemented explicit operational restrictions. Programmers have established dedicated safeguards governing continuous engagement and behavioral mirroring protocols.",
+          "Additionally, the system operates under strict parameters that completely prohibit violent interactions between patrons and the robotic units, ensuring a controlled environment within the club space."
+        ]
+      },
+      {
+        "h": "Booking Procedures and Social Media Coordination",
+        "p": [
+          "Interested patrons seeking to secure a dedicated session with the technology are directed through specific digital channels for reservations. The venue has arranged for bookings of the one-on-one artificial intelligence experience to be handled online.",
+          "Guests wishing to participate during the January window can coordinate their reservations by connecting with the designated booking handle on Instagram."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Larry Flynt's Hustler Club in Las Vegas is partnering with RealDoll to introduce male and female artificial intelligence robots from January 6 to January 9 during the Consumer Electronics Show. The initiative features a greeter at the door, roaming conversational units, and private room availability while promoting consent and communication skills under strict safety parameters."
+        ]
+      }
+    ],
+    "facts": [
+      "Larry Flynt's Hustler Club is located in Las Vegas.",
+      "The partnership is with RealDoll.",
+      "The event runs from January 6 to January 9.",
+      "The activation coincides with the Consumer Electronics Show."
+    ],
+    "entities": {
+      "people": [],
+      "titles": []
+    },
+    "keywords": [
+      "Larry Flynt Hustler Club Las Vegas",
+      "RealDoll sex robots Las Vegas",
+      "Consumer Electronics Show Las Vegas strip club",
+      "Larry Flynt artificial intelligence"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/5f/16by9/2026/12/14/5fec60e9725a4d93abae1c85cab1410c_xl.png",
+        "caption": "Las Vegas Strip Club Partners With RealDoll to Introduce AI Companions During Tech Week",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-12-15T01:00:52-08:00"
   }
 };
