@@ -1,38 +1,38 @@
 {
- "checked_at_pkt": "2026-12-15 21:57 PKT",
+ "checked_at_pkt": "2026-12-15 23:13 PKT",
  "steps": [
   {
    "step": "advance_booking",
    "gate_pkt": "11:35 / 23:35 PKT slots",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
    "last_check_status": "skipped",
    "reason": "gate",
    "last_real_run_pkt": "2026-12-15 11:59",
-   "last_real_age_h": 10.0,
+   "last_real_age_h": 11.2,
    "last_real_status": "success",
    "detail": ""
   },
   {
    "step": "apply_auto",
    "gate_pkt": "har ghante",
-   "last_check_pkt": "2026-12-15 21:53",
-   "check_age_min": 4,
+   "last_check_pkt": "2026-12-15 22:57",
+   "check_age_min": 17,
    "last_check_status": "success",
    "reason": null,
-   "last_real_run_pkt": "2026-12-15 21:53",
-   "last_real_age_h": 0.1,
+   "last_real_run_pkt": "2026-12-15 22:57",
+   "last_real_age_h": 0.3,
    "last_real_status": "success",
    "detail": "draft articles + box-office rows from out/gemini-batch.json"
   },
   {
    "step": "convert_news",
    "gate_pkt": "local feed + Google RSS hourly; paid fallback daily",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
    "last_check_status": "success",
    "reason": null,
-   "last_real_run_pkt": "2026-12-15 21:56",
+   "last_real_run_pkt": "2026-12-15 23:13",
    "last_real_age_h": 0.0,
    "last_real_status": "success",
    "detail": "feed entries from out/queue.json"
@@ -40,95 +40,95 @@
   {
    "step": "episode_guides",
    "gate_pkt": "18:35 / 20:35 / 22:35 / 00:35 PKT slots",
-   "last_check_pkt": "2026-12-15 21:56",
-   "check_age_min": 1,
-   "last_check_status": "skipped",
-   "reason": "gate",
-   "last_real_run_pkt": "2026-12-15 20:51",
-   "last_real_age_h": 1.1,
+   "last_check_pkt": "2026-12-15 22:56",
+   "check_age_min": 18,
+   "last_check_status": "success",
+   "reason": null,
+   "last_real_run_pkt": "2026-12-15 22:56",
+   "last_real_age_h": 0.3,
    "last_real_status": "success",
-   "detail": ""
+   "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 10 new detected"
   },
   {
    "step": "fetch",
    "gate_pkt": "working RSS hourly; slow RSS 6h; sitemap/homepage 12h; blocked daily",
-   "last_check_pkt": "2026-12-15 21:52",
-   "check_age_min": 5,
+   "last_check_pkt": "2026-12-15 22:54",
+   "check_age_min": 19,
    "last_check_status": "success",
    "reason": null,
-   "last_real_run_pkt": "2026-12-15 21:52",
-   "last_real_age_h": 0.1,
+   "last_real_run_pkt": "2026-12-15 22:54",
+   "last_real_age_h": 0.3,
    "last_real_status": "success",
-   "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
+   "detail": "RSS/Atom items across 137 sources; 12 source(s) errored"
   },
   {
    "step": "gemini_batch",
    "gate_pkt": "har ghante (cap 40/day unchanged)",
-   "last_check_pkt": "2026-12-15 21:53",
-   "check_age_min": 4,
+   "last_check_pkt": "2026-12-15 22:57",
+   "check_age_min": 17,
    "last_check_status": "success",
    "reason": null,
-   "last_real_run_pkt": "2026-12-15 21:53",
-   "last_real_age_h": 0.1,
+   "last_real_run_pkt": "2026-12-15 22:57",
+   "last_real_age_h": 0.3,
    "last_real_status": "success",
-   "detail": "news queue items drafted this run; 461 still unprocessed; today by category: movies 11/6, tv_dramas 11/4, episodes 0/2, "
+   "detail": "news queue items drafted this run; 367 still unprocessed; today by category: movies 12/6, tv_dramas 11/4, episodes 0/2, "
   },
   {
    "step": "gemini_reviews",
    "gate_pkt": "00:35 PKT slots",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
    "last_check_status": "skipped",
    "reason": "gate",
    "last_real_run_pkt": "2026-12-15 01:39",
-   "last_real_age_h": 20.3,
+   "last_real_age_h": 21.6,
    "last_real_status": "success",
    "detail": ""
   },
   {
    "step": "home_boxoffice_worldwide",
    "gate_pkt": "05:35 / 08:35 / 11:35 / 14:35 / 17:35 / 20:35 / 23:35 / 02:35 PKT slots",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
-   "last_check_status": "skipped",
-   "reason": "gate",
-   "last_real_run_pkt": "2026-12-15 21:01",
-   "last_real_age_h": 0.9,
+   "last_check_status": "failed",
+   "reason": "error",
+   "last_real_run_pkt": "2026-12-15 23:13",
+   "last_real_age_h": 0.0,
    "last_real_status": "failed",
    "detail": ""
   },
   {
    "step": "keywords_refresh",
    "gate_pkt": "08:35 PKT slots",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
    "last_check_status": "skipped",
    "reason": "gate",
    "last_real_run_pkt": "2026-12-15 09:01",
-   "last_real_age_h": 12.9,
+   "last_real_age_h": 14.2,
    "last_real_status": "success",
    "detail": ""
   },
   {
    "step": "metadata_refresh",
    "gate_pkt": "11:35 PKT slots",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
    "last_check_status": "skipped",
    "reason": "gate",
    "last_real_run_pkt": "2026-12-15 11:53",
-   "last_real_age_h": 10.1,
+   "last_real_age_h": 11.3,
    "last_real_status": "success",
    "detail": ""
   },
   {
    "step": "multisource_boxoffice",
    "gate_pkt": "local averaging hourly; direct sources 3h/4h/6h/daily",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:12",
    "check_age_min": 1,
    "last_check_status": "success",
    "reason": null,
-   "last_real_run_pkt": "2026-12-15 21:56",
+   "last_real_run_pkt": "2026-12-15 23:12",
    "last_real_age_h": 0.0,
    "last_real_status": "success",
    "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
@@ -136,59 +136,59 @@
   {
    "step": "ott",
    "gate_pkt": "cached local rebuild hourly; digital 12h; providers daily",
-   "last_check_pkt": "2026-12-15 21:53",
-   "check_age_min": 4,
+   "last_check_pkt": "2026-12-15 22:57",
+   "check_age_min": 17,
    "last_check_status": "success",
    "reason": "no-new-data",
-   "last_real_run_pkt": "2026-12-15 21:53",
-   "last_real_age_h": 0.1,
+   "last_real_run_pkt": "2026-12-15 22:57",
+   "last_real_age_h": 0.3,
    "last_real_status": "success",
    "detail": "OTT now/coming titles from the published catalogue"
   },
   {
    "step": "overseas_ai",
    "gate_pkt": "05:35 / 06:35 / 07:35 / 08:35 / 09:35 / 10:35 / 11:35 / 12:35 / 13:35 / 14:35 / 15:35 / 16:35 / 17:35 / 18:35 / 19:35 / 20:35 / 21:35 / 22:35 / 23:35 / 00:35 / 01:35 / 02:35 / 03:35 / 04:35 PKT slots",
-   "last_check_pkt": "2026-12-15 21:56",
-   "check_age_min": 1,
-   "last_check_status": "skipped",
-   "reason": "gate",
-   "last_real_run_pkt": "2026-12-15 20:57",
-   "last_real_age_h": 1.0,
+   "last_check_pkt": "2026-12-15 22:58",
+   "check_age_min": 15,
+   "last_check_status": "success",
+   "reason": "no-new-data",
+   "last_real_run_pkt": "2026-12-15 22:58",
+   "last_real_age_h": 0.3,
    "last_real_status": "success",
-   "detail": ""
+   "detail": "published movies with missing overseas day figures; Tavily searches: 48"
   },
   {
    "step": "overseas_sweep",
    "gate_pkt": "?",
-   "last_check_pkt": "2026-12-15 20:56",
-   "check_age_min": 61,
+   "last_check_pkt": "2026-12-15 22:57",
+   "check_age_min": 16,
    "last_check_status": "success",
    "reason": null,
-   "last_real_run_pkt": "2026-12-15 20:56",
-   "last_real_age_h": 1.0,
+   "last_real_run_pkt": "2026-12-15 22:57",
+   "last_real_age_h": 0.3,
    "last_real_status": "success",
-   "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 16; attempt cooldown deferred: 684"
+   "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 685"
   },
   {
    "step": "providers_backfill",
    "gate_pkt": "07:35 PKT slots",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
    "last_check_status": "skipped",
    "reason": "gate",
    "last_real_run_pkt": "2026-12-15 08:03",
-   "last_real_age_h": 13.9,
+   "last_real_age_h": 15.2,
    "last_real_status": "success",
    "detail": ""
   },
   {
    "step": "publish",
    "gate_pkt": "har ghante (manzoori par)",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
    "last_check_status": "success",
    "reason": null,
-   "last_real_run_pkt": "2026-12-15 21:56",
+   "last_real_run_pkt": "2026-12-15 23:13",
    "last_real_age_h": 0.0,
    "last_real_status": "success",
    "detail": ""
@@ -196,35 +196,35 @@
   {
    "step": "stats_health",
    "gate_pkt": "11:35 PKT slots",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
    "last_check_status": "skipped",
    "reason": "gate",
    "last_real_run_pkt": "2026-12-15 11:59",
-   "last_real_age_h": 10.0,
+   "last_real_age_h": 11.2,
    "last_real_status": "success",
    "detail": ""
   },
   {
    "step": "stats_pipeline",
    "gate_pkt": "05:35 / 11:35 / 17:35 / 23:35 PKT slots",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
    "last_check_status": "skipped",
    "reason": "gate",
    "last_real_run_pkt": "2026-12-15 17:55",
-   "last_real_age_h": 4.0,
+   "last_real_age_h": 5.3,
    "last_real_status": "success",
    "detail": ""
   },
   {
    "step": "stats_traffic",
    "gate_pkt": "har ghante",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
    "last_check_status": "success",
    "reason": null,
-   "last_real_run_pkt": "2026-12-15 21:56",
+   "last_real_run_pkt": "2026-12-15 23:13",
    "last_real_age_h": 0.0,
    "last_real_status": "success",
    "detail": ""
@@ -232,35 +232,35 @@
   {
    "step": "tavily_boxoffice",
    "gate_pkt": "05:35 / 06:35 / 07:35 / 08:35 / 09:35 / 10:35 / 11:35 / 12:35 / 13:35 / 14:35 / 15:35 / 16:35 / 17:35 / 18:35 / 19:35 / 20:35 / 21:35 / 22:35 / 23:35 / 00:35 / 01:35 / 02:35 / 03:35 / 04:35 PKT slots",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
-   "last_check_status": "skipped",
-   "reason": "gate",
-   "last_real_run_pkt": "2026-12-15 21:01",
-   "last_real_age_h": 0.9,
+   "last_check_status": "success",
+   "reason": "no-new-data",
+   "last_real_run_pkt": "2026-12-15 23:13",
+   "last_real_age_h": 0.0,
    "last_real_status": "success",
    "detail": ""
   },
   {
    "step": "title_seed",
    "gate_pkt": "11:35 / 23:35 PKT slots",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
    "last_check_status": "skipped",
    "reason": "gate",
    "last_real_run_pkt": "2026-12-15 11:52",
-   "last_real_age_h": 10.1,
+   "last_real_age_h": 11.4,
    "last_real_status": "success",
    "detail": ""
   },
   {
    "step": "trending_weekly",
    "gate_pkt": "local published-article intersection hourly; only fresh Google RSS trend proof",
-   "last_check_pkt": "2026-12-15 21:56",
+   "last_check_pkt": "2026-12-15 23:13",
    "check_age_min": 1,
    "last_check_status": "success",
-   "reason": "no-new-data",
-   "last_real_run_pkt": "2026-12-15 21:56",
+   "reason": null,
+   "last_real_run_pkt": "2026-12-15 23:13",
    "last_real_age_h": 0.0,
    "last_real_status": "success",
    "detail": "cached Google RSS trend/article intersection"
@@ -268,22 +268,22 @@
  ],
  "today": {
   "date": "2026-12-15",
-  "fetch_new": 1953,
-  "gemini_drafts": 88,
+  "fetch_new": 2101,
+  "gemini_drafts": 92,
   "published_today": 80,
   "posts_total": 6699,
   "per_category_fetch": {
-   "Box Office": 102,
-   "Awards": 69,
-   "Trailers": 230,
-   "Music / OST": 231,
-   "Episodes": 115,
-   "Upcoming releases": 59,
-   "OTT / Streaming": 229,
-   "TV & Dramas": 154,
-   "Celebrity news & events": 274,
-   "Movies": 5359,
-   "Entertainment viral": 30
+   "Box Office": 105,
+   "Awards": 70,
+   "Trailers": 251,
+   "Music / OST": 242,
+   "Episodes": 123,
+   "Upcoming releases": 63,
+   "OTT / Streaming": 238,
+   "TV & Dramas": 157,
+   "Celebrity news & events": 286,
+   "Movies": 5653,
+   "Entertainment viral": 31
   }
  },
  "yesterday": {
@@ -383,33 +383,32 @@
  },
  "tavily": {
   "staging_file": "{}",
-  "last_run_reason": "gate"
+  "last_run_reason": "no-new-data"
  },
  "fetch_report": {
   "sources_total": 137,
   "status": {
-   "ok": 69,
-   "not_due": 52,
-   "error": 3,
-   "unchanged": 13
+   "ok": 63,
+   "not_due": 51,
+   "error": 12,
+   "unchanged": 11
   },
-  "queue_total_this_run": 461,
+  "queue_total_this_run": 367,
   "categories_new_this_run": {
-   "Box Office": 1,
-   "Awards": 6,
-   "Trailers": 32,
-   "Music / OST": 14,
-   "Episodes": 17,
-   "Upcoming releases": 3,
-   "OTT / Streaming": 13,
-   "TV & Dramas": 4,
-   "Celebrity news & events": 15,
-   "Movies": 355,
+   "Box Office": 3,
+   "Awards": 1,
+   "Trailers": 21,
+   "Music / OST": 11,
+   "Episodes": 8,
+   "Upcoming releases": 4,
+   "OTT / Streaming": 9,
+   "TV & Dramas": 3,
+   "Celebrity news & events": 12,
+   "Movies": 294,
    "Entertainment viral": 1
   },
   "dropped": {
-   "future-date": 2,
-   "fallback-blocked-non-entertainment": 18
+   "fallback-blocked-non-entertainment": 10
   },
   "error_sources": [
    {
@@ -417,43 +416,70 @@
     "note": "HTTP 404 (bot-block ho sakta hai)"
    },
    {
-    "source": "Indian Express — Entertainment",
+    "source": "ShowPulp",
+    "note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   },
+   {
+    "source": "NDTV Movies",
     "note": "HTTP 403 (bot-block ho sakta hai)"
    },
    {
     "source": "Box Office Pro",
     "note": "HTTP 403 (bot-block ho sakta hai)"
+   },
+   {
+    "source": "AwardsWatch",
+    "note": "HTTP 415 (bot-block ho sakta hai)"
+   },
+   {
+    "source": "What's on Netflix",
+    "note": "HTTP 415 (bot-block ho sakta hai)"
+   },
+   {
+    "source": "Daily Showbiz",
+    "note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   },
+   {
+    "source": "Kdrama Kisses",
+    "note": "HTTP 415 (bot-block ho sakta hai)"
+   },
+   {
+    "source": "VVIP Times",
+    "note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   },
+   {
+    "source": "British Period Dramas",
+    "note": "HTTP 415 (bot-block ho sakta hai)"
+   },
+   {
+    "source": "Geektown",
+    "note": "HTTP 415 (bot-block ho sakta hai)"
+   },
+   {
+    "source": "Mangobaaz",
+    "note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
    }
   ]
  },
  "gemini_state": {
   "count": 4,
-  "generated": "2026-12-15T16:53:40Z",
+  "generated": "2026-12-15T17:57:21Z",
   "ranked": 0,
-  "unprocessed": 461,
-  "skipped": [
-   {
-    "url": "https://www.cinemablend.com/television/someone-asked-kathy-hilton-incident-lobster-salad-the-ivy-nicky",
-    "reason": "gemini-failed"
-   },
-   {
-    "url": "https://www.cinemablend.com/television/snl-focusing-less-president-trump-james-austin-johnson",
-    "reason": "quality-gate:only-3-facts"
-   }
-  ]
+  "unprocessed": 367,
+  "skipped": []
  },
  "five_modes": {
   "a_run_hua": {
-   "last_aggregate_update_pkt": "2026-12-15 21:56",
+   "last_aggregate_update_pkt": "2026-12-15 23:13",
    "age_min": 1
   },
   "b_updates_aaye": {
    "fetch_today_vs_yesterday": [
-    1953,
+    2101,
     1650
    ],
    "drafts_today_vs_yesterday": [
-    88,
+    92,
     92
    ],
    "published_today_vs_yesterday": [
@@ -466,14 +492,14 @@
    ]
   },
   "c_gemini_chala": {
-   "last_real_run_pkt": "2026-12-15 21:53",
-   "last_real_age_h": 0.1,
+   "last_real_run_pkt": "2026-12-15 22:57",
+   "last_real_age_h": 0.3,
    "reason": null,
-   "drafts_today": 88,
+   "drafts_today": 92,
    "cap": "40/day"
   },
   "d_github_chala": {
-   "latest_run_id": "49595960530",
+   "latest_run_id": "49612203453",
    "failed_steps_this_run": [],
    "failed_log_tail": null
   },
@@ -483,7 +509,7 @@
  },
  "watchdog": {
   "mode": "primary",
-  "pipeline_hour": "2026-12-15T16:00:00Z",
+  "pipeline_hour": "2026-12-15T17:00:00Z",
   "pipeline_missing": false
  }
 }
