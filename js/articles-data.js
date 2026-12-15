@@ -441746,5 +441746,502 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 15:18:34 +0000"
+  },
+  "b8mwxo": {
+    "id": "b8mwxo",
+    "type": "news",
+    "headline": "Bano Episode 62 — Watch Online on Geo TV",
+    "dek": "Bano episode 62 aired on 2026-12-15 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 62 aired on 2026-12-15 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=pb825WKPjKc"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Bano apnay betay Musa ke sath baithi hai aur Rumaisa aur uski cousin bhi wahan aati hain. Bano apne betay se beinteha muhabbat aur fikr ka izhar karti hai aur yeh soch kar pareshan hoti hai ke koi uski aulad us se kaise cheen sakta hai. Woh Shariyar aur uski pehli biwi ke hawale se baatein karti hai aur kehti hai ke Shariyar ne apni pehli biwi ke sath wafa nahi ki aur har mard ka aulad ka haq hota hai. Baad mein Bano ki saas aur shohar aate hain aur saas Bano ki baaton par gussa hoti hai ke woh purani baatein karke sab ko pareshan kar rahi hai aur sab ko lagta hai ke Bano jazbaati ho kar sab keh rahi hai. Dusri taraf, ek scene mein Mehrunnisa aur ek aurat ke darmiyan Shariyar ke hawale se baat hoti hai jahan woh kehti hai ke Bano ne sab kuch cheen liya hai aur police case ke hawale se bhi baat hoti hai. Episode ke aakhir mein Shariyar aur ek aadmi ki mulaqat hoti hai jahan woh Mrtaza ki maut aur uske qatil ke baray mein baatein karte hain aur Shariyar ko shaq hota hai ke is sab mein kisi aur ka bhi hath hai, aur episode yahin ek suspense par khatam hojata hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 62 aired on 2026-12-15.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=pb825WKPjKc",
+      "YouTube views: 151,389.",
+      "Episode summary added 2026-12-15."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/pb825WKPjKc/hqdefault.jpg",
+        "caption": "Bano Episode 62",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-15T17:00:31Z"
+  },
+  "1uipz7g": {
+    "id": "1uipz7g",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 11 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 11 aired on 2026-12-15 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Tere Mere Darmiyan Episode 11 aired on 2026-12-15 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=5VhjffIE7Po"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruaat mein Sahir, Sana ko ghar aur amaa be ki narazgi ki wajah se bahar jane se rokta hai aur amaa be ko yeh samjhane ki koshish karta hai ke Sana ko yahi kapde pasand hain. Magar amaa be aur baqi gharwale is baat par naraz hote hain ke Sana ko aese kapde pehn kar bahar nahi jana chahiye. Sana is baat par gussa ho kar apna suitcase le kar ghar chhod kar jane lagti hai, aur Sahir bhi uske sath nikal jata hai. Jab woh amaa be aur baqi gharwalo ke paas wapas aate hain, toh amaa be Sahir se naraz hoti hain ke usne aesa kyun kiya.\n\nDusri taraf, Behroz wapas aata hai aur amaa be ke paas baith kar sab se milta hai. Amaa be aur baqi gharwale Behroz ko samjhate hain ke woh ab apni zindagi aur shadi ke bare mein soche, magar Behroz kehta hai ke woh kisi aur se shadi nahi karega kyunki woh sirf Sana se muhabbat karta hai aur uske bina akela hi rahega.\n\nEpisode ke ek aur scene mein, Sana apna makeup kar rahi hoti hai aur amaa be uske paas aakar uski taarif karti hain aur samjhati hain ke naye office mein sab theek ho jayega. Phir Sana office jati hai jahan Sahir bhi maujood hota hai aur woh sab kaam ke hawale se baat karte hain. Episode ka ikhtitam is baat par hota hai ke Sahir phir se Sana ko wapas aane ke liye mana raha hai aur unke darmiyan baat-cheet jaari rehti hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Tere Mere Darmiyan Episode 11 aired on 2026-12-15.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=5VhjffIE7Po",
+      "YouTube views: 15,671.",
+      "Episode summary added 2026-12-15."
+    ],
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/5VhjffIE7Po/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 11",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-15T17:00:14Z"
+  },
+  "1o14m0g": {
+    "id": "1o14m0g",
+    "type": "news",
+    "headline": "Hurmat Episode 22 — Watch Online on HUM TV",
+    "dek": "Hurmat episode 22 aired on 2026-12-15 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Hurmat Episode 22 aired on 2026-12-15 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=FAYFRvPh_iE"
+        ]
+      },
+      {
+        "h": "About Hurmat",
+        "p": [
+          "Hurmat follows the journey of a bright and ambitious young woman trapped under strict family and societal restrictions. Raised in a highly conservative household, her choices are entirely controlled by her authoritarian father, who initially forbids her from pursuing higher education. When a supportive uncle steps in to help her enroll in a university, she moves to a modern city, catching a glimpse of a world beyond her boundaries and finding a new sense of independence. However, her life takes a darker, more complex turn as she falls for a classmate, throwing her into a turbulent storm of intense family conflicts, hidden secrets, betrayal, and high-stakes legal battles."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Kainat, Haris se kehti hai ke Hurmat ki tabiyat theek nahi hai aur woh Tabish se milna chahti hai. Haris yeh baat sun kar pareshan hota hai aur kehta hai ke Tabish se milna theek nahi hoga kyunke woh pehle hi sadme mein hai. Tabish apne office mein baitha pareshan hota hai aur Kainat ki baaton ko yaad karta hai. Phir Hurmat Tabish ko phone karti hai aur ek aakhri baar milne ki guzarish karti hai, lekin Tabish mana kar deta hai aur phone kaat deta hai. Baad mein Hurmat aur Tabish ek restaurant mein milte hain. Hurmat apne bachpan aur purane waqt ko yaad karte hue Tabish se apne kiye par maafi maangti hai aur kehti hai ke ab woh andar se mar chuki hai. Tabish usay maaf kar deta hai lekin yeh bhi kehta hai ke ab woh iski shakal dobara nahi dekhna chahta. Hurmat ghar wapas aati hai aur akelay ro ro kar yaad karti hai jabke Haris aur Kainat apni nayi zindagi ki shuruat ki tayari kar rahe hain. Episode ke aakhir mein Hurmat akeli ghar ke farsh par baithi rone lagti hai aur apni maa ko yaad karti hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Hurmat Episode 22 aired on 2026-12-15.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=FAYFRvPh_iE",
+      "YouTube views: 1,036,780.",
+      "TMDB: Hurmat (id 337670).",
+      "Episode summary added 2026-12-15."
+    ],
+    "entities": {
+      "titles": [
+        "Hurmat"
+      ],
+      "people": [
+        "Dananeer Mobeen",
+        "Shahveer Jaffery",
+        "Ali Tahir",
+        "Javed Sheikh",
+        "Anoushay Abbasi"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/FAYFRvPh_iE/hqdefault.jpg",
+        "caption": "Hurmat Episode 22",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-15T16:00:10Z"
+  },
+  "klpa70": {
+    "id": "klpa70",
+    "type": "news",
+    "headline": "All Of Us Are Dead Season 2 Eyes Early 2027 Premiere Window On Netflix",
+    "dek": "Fresh updates point toward a possible early 2027 arrival for the popular Korean zombie thriller series on Netflix, though an official confirmation is still awaited.",
+    "body": [
+      {
+        "h": "Anticipation For The Return",
+        "p": [
+          "Followers of the hit Korean zombie thriller have eagerly anticipated its return ever since the inaugural season concluded with multiple unresolved plot threads. With the second installment currently in production, enthusiasm continues to build around what the next chapter on Netflix will entail.",
+          "While the streaming giant has yet to issue an official premiere announcement, recent schedule updates have sparked widespread speculation regarding when audiences might finally reunite with the show's beloved characters."
+        ]
+      },
+      {
+        "h": "Potential Premiere Dates And Windows",
+        "p": [
+          "According to a report from What's On Netflix, the series is projected to stage its comeback in early 2027, with January or February emerging as the most probable release windows. Specific dates such as January 22 and February 12, 2027, are currently highlighted as periods to watch closely.",
+          "While January 1 was initially considered among the possibilities, the complete absence of promotional material or formal announcements so close to that timeframe makes it a less convincing option."
+        ]
+      },
+      {
+        "h": "Scheduling Influences And Competitors",
+        "p": [
+          "Another Korean title, Kin and Sin, is slated to impact the overall release schedule on the platform. If this particular title occupies Netflix's coveted January slot, the zombie drama may be pushed back to a February debut instead.",
+          "Industry observers note that these projected dates remain mere estimates derived from past platform release patterns, meaning viewers must exercise patience until formal confirmations are released."
+        ]
+      },
+      {
+        "h": "Waiting For Official Announcements",
+        "p": [
+          "Additional details regarding the exact launch schedule are anticipated to surface during the remaining weeks of December or early in the new year. This forthcoming information should provide enthusiasts with a much clearer picture of when the thriller will finally drop.",
+          "Given the massive global popularity of the first season, the eventual date announcement is guaranteed to attract intense scrutiny and widespread attention from the entire K-drama community."
+        ]
+      },
+      {
+        "h": "Shifting Settings And Expanded Scope",
+        "p": [
+          "The forthcoming episodes will expand the narrative far beyond the confines of Hyosan High School. Following her survival of the catastrophic viral outbreak, Nam On Jo is now navigating life as a university student living in Seoul.",
+          "Despite trying to move forward, she continues to grapple with deep-seated trauma and the tragic loss of her friends from the previous disaster, setting a heavier emotional tone for the new chapters."
+        ]
+      },
+      {
+        "h": "A Fresh Wave Of Infection",
+        "p": [
+          "Just as On Jo attempts to rebuild her life, an entirely new wave of infection strikes Seoul, plunging her back into a desperate struggle for survival. This time, however, she must face the horror without the reliable support system of friends she depended on previously.",
+          "The upcoming episodes will focus heavily on how she tackles this unprecedented danger while attempting to outrun her painful history, raising the narrative stakes significantly higher."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Recent updates suggest that the second season of the Korean zombie thriller All Of Us Are Dead could premiere on Netflix in early 2027, with potential dates pointing to January or February. The narrative will shift its focus to Seoul, following survivor Nam On Jo as she faces a brand new outbreak without her former friends.",
+          "Although streaming executives have not yet confirmed an exact release date or issued official promotional material, further scheduling announcements are anticipated soon."
+        ]
+      }
+    ],
+    "facts": [
+      "The second season of All Of Us Are Dead is expected in early 2027.",
+      "Possible release dates include January 22, 2027, and February 12, 2027.",
+      "Kin and Sin is another Korean title expected in January.",
+      "Nam On Jo is now a university student in Seoul in the upcoming season."
+    ],
+    "entities": {
+      "people": [
+        "Nam On Jo"
+      ],
+      "titles": [
+        "All Of Us Are Dead",
+        "All Of Us Are Dead 2",
+        "All Of Us Are Dead Season 2",
+        "Kin and Sin"
+      ]
+    },
+    "keywords": [
+      "All Of Us Are Dead 2",
+      "All Of Us Are Dead Season 2 release date",
+      "Nam On Jo",
+      "Kin and Sin Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/allofusaredead2releasedated-72341797355698.jpg",
+        "caption": "All Of Us Are Dead Season 2 Eyes Early 2027 Premiere Window On Netflix",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 23:03:01 +0530"
+  },
+  "1vvib9w": {
+    "id": "1vvib9w",
+    "type": "news",
+    "headline": "Zendaya Settles the Debate With Tom Holland Over Whose Movie Costume Is More Uncomfortable",
+    "dek": "Famous partners Zendaya and Tom Holland have spent a long time debating whose cinematic wardrobe is more difficult to manage, with the Dune actress finally claiming victory.",
+    "body": [
+      {
+        "h": "The Ongoing Debate Between Major Franchise Costumes",
+        "p": [
+          "Actors often step into massive blockbuster franchises that require them to wear elaborate and demanding attire for long hours of filming. For prominent Hollywood couple Tom Holland and Zendaya, this reality has sparked an ongoing, lighthearted debate regarding who actually has to deal with the more cumbersome outfit on set.",
+          "While both stars play beloved characters in major cinematic universes, the physical toll of their respective costumes has been a frequent topic of discussion between them. Recently, the debate reached a definitive conclusion after Holland had the opportunity to examine his partner's gear in person."
+        ]
+      },
+      {
+        "h": "Tom Holland's Well-Documented Spider-Man Wardrobe Struggles",
+        "p": [
+          "Tom Holland has portrayed the iconic web-slinger in the Marvel Cinematic Universe, appearing in projects like Spider-Man: Brand New Day and earlier films such as 2017's Homecoming. While taking on the role brings immense excitement, the actor has famously opened up about the major practical inconveniences built into the superhero suit.",
+          "During his early days in the outfit, Holland discovered that it was nearly impossible to relieve himself after long days of shooting. The situation became so difficult that his mother intervened without his knowledge, reaching out to a producer to address the actor's bathroom constraints. Eventually, adjustments were made, including adding a zipper to the mask to alleviate his separate fear of vomiting while fully suited up."
+        ]
+      },
+      {
+        "h": "Zendaya's Experience With the Rigorous Dune Desert Gear",
+        "p": [
+          "On the other side of the household, Zendaya takes on the role of the Fremen warrior Chani in Denis Villeneuve's acclaimed science-fiction series. Her wardrobe is specifically tailored to replicate the harsh, unforgiving desert conditions of the fictional planet Arrakis, which translates to a heavily layered and complex physical ensemble.",
+          "The actress has been entirely transparent about the practical challenges of wearing the desert gear during production. Because the science-fiction franchise is officially concluding with its upcoming third installment, her time wearing the specialized Fremen garments is drawing to a close."
+        ]
+      },
+      {
+        "h": "An In-Person Inspection on the Set of Dune: Part Three",
+        "p": [
+          "The question of whose outfit was truly worse finally found an answer when Zendaya made an appearance on Late Night with Seth Meyers. She detailed the playful arguments the couple has shared over who has the harder time getting in and out of their respective film attire.",
+          "Because of previous scheduling restrictions and COVID-19 precautions, Holland had never seen his partner's desert gear up close until recently. When he finally visited the set of Dune: Part Three and inspected the suit in person, he immediately conceded defeat to the actress."
+        ]
+      },
+      {
+        "h": "A Conceded Victory and Mutual Appreciation",
+        "p": [
+          "According to the actress, upon examining the elaborate sci-fi outfit firsthand, Holland admitted that her wardrobe was indeed far more difficult to manage. This direct acknowledgment effectively ended their lighthearted contest over who endures the tougher costume experience.",
+          "Despite the daily inconveniences, both performers have repeatedly expressed deep gratitude for the incredible opportunities their respective franchises have provided. Fans watching the projects can easily appreciate the physical dedication required to execute high-stakes stunts and grueling desert sequences in such restrictive gear."
+        ]
+      },
+      {
+        "h": "Looking Ahead at Upcoming Franchise Finales",
+        "p": [
+          "As the science-fiction epic prepares to wrap up its cinematic journey with its December 18 release date amid the 2026 movie schedule, Zendaya's chapter wearing the desert warrior garments is coming to a permanent close. Meanwhile, the future timing of Tom Holland stepping back into his superhero suit remains entirely unannounced.",
+          "Regardless of what future cinematic endeavors lie ahead for the power couple, they can both move forward knowing the great costume debate has officially been settled once and for all."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Tom Holland and Zendaya have playfully debated whose movie franchise costume is more difficult to wear, with Zendaya ultimately winning the argument after Holland inspected her desert gear on the set of Dune: Part Three. Both actors have previously spoken candidly about the practical challenges of their respective superhero and sci-fi wardrobes.",
+          "While the science-fiction series is concluding with its upcoming December 2026 release, the famous couple continues to appreciate the memorable roles they have brought to the screen."
+        ]
+      }
+    ],
+    "facts": [
+      "Tom Holland played Spider-Man in Spider-Man: Brand New Day and 2017's Homecoming.",
+      "Zendaya plays the Fremen warrior Chani in the Dune franchise.",
+      "Zendaya revealed details about the costume debate during an appearance on Late Night with Seth Meyers.",
+      "Tom Holland visited the set of Dune: Part Three.",
+      "Dune: Part Three opens on December 18 during the 2026 movie schedule."
+    ],
+    "entities": {
+      "people": [
+        "Tom Holland",
+        "Zendaya",
+        "Denis Villeneuve",
+        "Seth Meyers"
+      ],
+      "titles": [
+        "Spider-Man: Brand New Day",
+        "Homecoming",
+        "Dune",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Zendaya Dune costume",
+      "Tom Holland Spider-Man suit",
+      "Zendaya Late Night with Seth Meyers",
+      "Dune Part Three release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/e5S7QfaccWDVRt4z327Zym-2000-80.png",
+        "caption": "Zendaya Settles the Debate With Tom Holland Over Whose Movie Costume Is More Uncomfortable",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 17:25:21 +0000"
+  },
+  "j0m9ap": {
+    "id": "j0m9ap",
+    "type": "news",
+    "headline": "Gunfire Outside Ekta Kapoor's Mumbai Office Sparks Security Concerns As Police Investigate Gang Claims",
+    "dek": "Unidentified assailants on a motorcycle fired shots outside Balaji House in Mumbai, prompting a heavy police response and an investigation into a social media claim by the Lawrence Bishnoi gang.",
+    "body": [
+      {
+        "h": "The Incident Outside Balaji House",
+        "p": [
+          "A quiet night in Mumbai's western suburbs was disrupted when sudden gunfire echoed outside the office of prominent producer Ekta Kapoor. According to reports from law enforcement authorities, two unidentified individuals arrived at the location on a motorcycle and discharged firearms before making a swift escape.",
+          "The targeted location, Balaji House, is situated within the Dalia Industrial Estate and falls under the operational jurisdiction of the Amboli police station. Authorities confirmed that despite the alarming nature of the attack, no injuries or casualties were reported at the scene."
+        ]
+      },
+      {
+        "h": "Police Response and Investigation",
+        "p": [
+          "Following the late-night shooting, local law enforcement units and senior police officials rushed to the location to conduct initial assessments. Investigators have launched a comprehensive probe, gathering evidence and reviewing local surveillance footage to trace the route taken by the suspects.",
+          "Preliminary findings indicate that the two perpetrators were dressed in blue T-shirts and operated a red motorcycle. Officers are actively analyzing these details to establish the exact identities of the culprits and to uncover the underlying motive behind the brazen attack."
+        ]
+      },
+      {
+        "h": "Lawrence Bishnoi Gang Claim Under Scrutiny",
+        "p": [
+          "Shortly after the incident occurred, a social media account purportedly linked to the Lawrence Bishnoi gang surfaced online, claiming responsibility for the shooting outside the production house. The online post quickly drew significant attention from both the public and investigators.",
+          "However, police officials have urged caution, stating that the authenticity of the online claim has not yet been independently verified. Cyber cells and specialized crime units are examining the digital footprint of the account to determine whether the gang was genuinely involved or if the claim is a hoax."
+        ]
+      },
+      {
+        "h": "Broader Security Concerns in the Industry",
+        "p": [
+          "This alarming event does not occur in isolation, fitting into a troubling pattern of targeted threats and violent incidents directed at prominent figures within the entertainment sector. Such occurrences have placed the local film fraternity on high alert.",
+          "The recurring security breaches have ignited fresh anxiety regarding the safety of actors, producers, and filmmakers operating in the city. Industry stakeholders are increasingly vocal about the urgent need for enhanced protective measures around major production houses and celebrity residences."
+        ]
+      },
+      {
+        "h": "Parallels to Recent High-Profile Attacks",
+        "p": [
+          "The shooting at Balaji House echoes previous high-security criminal cases in Mumbai, most notably the October incident involving actor Tiger Shroff. In that case, multiple shots were fired at the actor's vehicle as he departed from a football club following a sports session.",
+          "The October attack resulted in injuries to the actor's driver as well as an unfortunate bystander, though Shroff himself escaped unharmed. That major case was subsequently transferred to the Mumbai Crime Branch, leading to the reported arrest of thirteen suspects during the ongoing investigation."
+        ]
+      },
+      {
+        "h": "Ongoing Probes and Future Updates",
+        "p": [
+          "As the investigation into the Balaji House shooting progresses, Mumbai Police are coordinating various intelligence and field teams to piece together the events of Tuesday night. Authorities have promised to share further updates as substantial breakthroughs are made in identifying the suspects.",
+          "For now, the heavy police presence and rigorous scrutiny surrounding the production office highlight the growing challenges law enforcement faces in neutralizing threats against high-profile individuals in the entertainment capital."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Unidentified suspects on a red motorcycle opened fire outside Ekta Kapoor's Balaji Telefilms office in Mumbai, causing no injuries while prompting a swift police investigation. Authorities are currently probing the authenticity of an online claim made by a social media account linked to the Lawrence Bishnoi gang, amid rising safety concerns following similar recent attacks on industry figures."
+        ]
+      }
+    ],
+    "facts": [
+      "Two unidentified men on a motorcycle fired shots outside Balaji Telefilms office on Tuesday night.",
+      "The incident occurred outside Balaji House in Dalia Industrial Estate under Amboli police station limits.",
+      "No injuries were reported from the shooting.",
+      "An Instagram account connected to the Lawrence Bishnoi gang claimed responsibility, though police say it is unverified.",
+      "The suspects reportedly rode a red motorcycle and wore blue T-shirts.",
+      "Actor Tiger Shroff's vehicle was fired at in October as he left a football club.",
+      "Thirteen accused have been arrested in connection with the Tiger Shroff firing case."
+    ],
+    "entities": {
+      "people": [
+        "Ekta Kapoor",
+        "Lawrence Bishnoi",
+        "Tiger Shroff"
+      ],
+      "titles": [
+        "Balaji Telefilms"
+      ]
+    },
+    "keywords": [
+      "Ekta Kapoor Balaji Telefilms office",
+      "Shots fired Balaji House Mumbai",
+      "Lawrence Bishnoi gang claim Mumbai",
+      "Tiger Shroff vehicle firing case"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136766931,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Gunfire Outside Ekta Kapoor's Mumbai Office Sparks Security Concerns As Police Investigate Gang Claims",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T22:43:09+05:30"
+  },
+  "16ymfax": {
+    "id": "16ymfax",
+    "type": "news",
+    "headline": "Avengers: Doomsday Hollywood Premiere Features Emotional Tribute to the Late Sir Patrick Stewart",
+    "dek": "Co-directors Joe and Anthony Russo dedicated the blockbuster screening to the legendary science fiction icon, marking one of his final cinematic appearances as Professor Charles Xavier.",
+    "body": [
+      {
+        "h": "A Touching Dedication at the Hollywood Premiere",
+        "p": [
+          "The Hollywood premiere of Avengers: Doomsday brought out crowds of fans and industry insiders, but the main screening carried an unexpectedly emotional weight. Before the lights dimmed, co-directors Joe and Anthony Russo took center stage to address the audience. Rather than jumping straight into the excitement of the blockbuster release, they paused to recognize a profound loss within the cast.",
+          "The filmmaking duo delivered a heartfelt speech honoring the warmth and brilliance of Sir Patrick Stewart, whose passing occurred a month prior to the event. The Russos officially dedicated the entire feature film to his memory, ensuring that one of the most prominent science fiction legends of our time received a fitting send-off on the big screen."
+        ]
+      },
+      {
+        "h": "Final Film Roles and the Iconic Professor X",
+        "p": [
+          "For mainstream audiences, Sir Patrick Stewart is universally recognized for defining the role of Professor Charles Xavier across multiple landmark superhero films. Avengers: Doomsday stands as one of the final major cinematic performances of his illustrious career, making his presence in the project particularly significant for viewers and creators alike.",
+          "The tribute highlighted how seamlessly his legendary career converged with the modern superhero landscape. Having the blockbuster dedicated to his memory provided a powerful moment of closure for fans who watched him portray the beloved telepathic mentor over the years."
+        ]
+      },
+      {
+        "h": "Reflections on His Warmth and Kindness",
+        "p": [
+          "The decision by the Russo brothers to focus on Stewart's personal warmth struck a chord with many who knew him. Throughout his long career on both stage and screen, fellow actors frequently praised his gentle demeanor and the absolute joy of sharing a set with him.",
+          "Stories shared by his co-workers often emphasize his humility and genuine kindness. Even amidst the high-pressure environment of massive franchise filmmaking, his gracious attitude left a lasting impression on everyone involved in the production."
+        ]
+      },
+      {
+        "h": "Retirement Rumors and Ongoing Dedication",
+        "p": [
+          "Around the time principal photography took place for the movie, rumors circulated suggesting that the esteemed actor might be considering retirement from the industry. However, he quickly put those speculations to rest in subsequent interviews.",
+          "Months before his passing, he clarified that he had no intention of stepping away from acting entirely. He expressed a deep passion for his craft, stating that he would happily continue working for the rest of his life if given the opportunity."
+        ]
+      },
+      {
+        "h": "Reuniting With Ian McKellen Onscreen",
+        "p": [
+          "One of the standout elements of his appearance in the film is the opportunity it provided to share screen space with his longtime friend and colleague Ian McKellen. The decades-long bond between the two actors has been celebrated by fans for years.",
+          "Early viewer reactions to the film have heavily praised the interactions between their respective characters, offering a nostalgic and thrilling dynamic. McKellen himself paid public tribute to his close friend, celebrating the vast array of iconic characters brought to life throughout his career."
+        ]
+      },
+      {
+        "h": "Potential Future Honors in Science Fiction",
+        "p": [
+          "Beyond the superhero genre, the actor's legacy remains deeply intertwined with other massive franchises, most notably Star Trek. Followers of his television and film voyages are already looking toward upcoming projects in that universe to see how the franchise might honor his monumental contributions.",
+          "With a new Star Trek film currently in development, many hope the production will find a meaningful way to acknowledge the monumental impact of Jean-Luc Picard and the man who portrayed him. Ensuring his name echoes through future stories remains a high priority for devoted fans."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Co-directors Joe and Anthony Russo dedicated the premiere screening of Avengers: Doomsday to the memory of Sir Patrick Stewart, recognizing his final cinematic work as Professor Charles Xavier. The tribute highlighted the actor's renowned warmth, his enduring bond with co-star Ian McKellen, and his lasting legacy across major science fiction franchises."
+        ]
+      }
+    ],
+    "facts": [
+      "Joe and Anthony Russo directed Avengers: Doomsday.",
+      "The film premiere took place in Hollywood.",
+      "Patrick Stewart played Professor Charles Xavier.",
+      "Ian McKellen is a long-time friend and co-star of Patrick Stewart.",
+      "A new Star Trek movie is currently in the works."
+    ],
+    "entities": {
+      "people": [
+        "Joe Russo",
+        "Anthony Russo",
+        "Patrick Stewart",
+        "Ian McKellen"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Star Trek"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Patrick Stewart tribute",
+      "Joe and Anthony Russo Avengers Doomsday",
+      "Patrick Stewart Professor Charles Xavier",
+      "Patrick Stewart Ian McKellen"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/w2nUZ4Ka9VrknPX3ccUCsC-2200-80.jpg",
+        "caption": "Avengers: Doomsday Hollywood Premiere Features Emotional Tribute to the Late Sir Patrick Stewart",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 17:03:56 +0000"
   }
 };
