@@ -1,6 +1,6 @@
 {
  "bucket": "39",
- "count": 74,
+ "count": 73,
  "titles": {
   "movie:1019939": {
    "backdrop_path": "/krN2V7leYVBp6dOLzP11sM44eNb.jpg",
@@ -9323,111 +9323,6 @@
    "type": "tv",
    "vote_average": 7.8,
    "vote_count": 93
-  },
-  "tv:299939": {
-   "backdrop_path": "/gaew60NXUxok3Vmls7gkAT7lYW0.jpg",
-   "budget": 0,
-   "cast": [
-    {
-     "c": "Lizzie Borden",
-     "n": "Ella Beatty"
-    },
-    {
-     "c": "Bridget Sullivan",
-     "n": "Vicky Krieps"
-    },
-    {
-     "c": "Andrew Borden",
-     "n": "Charlie Hunnam"
-    },
-    {
-     "c": "Abby Borden",
-     "n": "Rebecca Hall"
-    },
-    {
-     "c": "Emma Borden",
-     "n": "Billie Lourd"
-    },
-    {
-     "c": "Nance O'Neil",
-     "n": "Jessica Barden"
-    }
-   ],
-   "catalogue": true,
-   "catalogue_stage": 1,
-   "categories": [
-    "catalogue"
-   ],
-   "certification": "A",
-   "channel": "Netflix",
-   "created_by": [
-    "Ian Brennan"
-   ],
-   "director": [],
-   "episode_run_time": [],
-   "first_air_date": "2026-09-17",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "id": 299939,
-   "industry": "world",
-   "networks": [
-    "Netflix"
-   ],
-   "number_of_episodes": 8,
-   "number_of_seasons": 1,
-   "origin_country": [
-    "US"
-   ],
-   "original_language": "en",
-   "overview": "Trapped in a cruel Victorian-era household, Lizzie Borden kills her parents in a gory ax murder that shocks the nation.",
-   "popularity": 22.7599,
-   "poster_path": "/57XScX1aYtKi1LvHYFQLPUxVhTG.jpg",
-   "production_countries": [
-    "US"
-   ],
-   "providers": [
-    {
-     "name": "Netflix"
-    },
-    {
-     "name": "Netflix Standard with Ads"
-    }
-   ],
-   "providers_wtw": [
-    {
-     "kind": "flatrate",
-     "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-     "name": "Netflix",
-     "region": "IN"
-    }
-   ],
-   "published_at": "2026-11-14",
-   "revenue": 0,
-   "seasons": [
-    {
-     "air_date": "2026-09-17",
-     "episode_count": 8,
-     "name": "Miniseries",
-     "season_number": 1
-    }
-   ],
-   "source": "catalogue",
-   "spoken_languages": [
-    "en"
-   ],
-   "status": "Ended",
-   "tagline": "",
-   "title": "Monster: The Lizzie Borden Story",
-   "trailer": {
-    "key": "gYTzF1vna40",
-    "name": "Official Trailer",
-    "site": "YouTube"
-   },
-   "type": "tv",
-   "vote_average": 7.055,
-   "vote_count": 255
   },
   "tv:310239": {
    "backdrop_path": "/kpEjZVusnBo9JcSTnfZtQlgbxu3.jpg",

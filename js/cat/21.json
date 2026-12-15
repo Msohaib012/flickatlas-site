@@ -1,6 +1,6 @@
 {
  "bucket": "21",
- "count": 85,
+ "count": 86,
  "titles": {
   "movie:1010821": {
    "backdrop_path": "/hlAPsSBPnwGVeBuhCd8llKYBsNT.jpg",
@@ -2437,6 +2437,116 @@
    "type": "movie",
    "vote_average": 8.333,
    "vote_count": 1022
+  },
+  "movie:1330421": {
+   "backdrop_path": "/168dp7vy3kwOehcMpFaLOfB52NV.jpg",
+   "budget": 1000000,
+   "cast": [
+    {
+     "c": "Will",
+     "n": "Alex Roe"
+    },
+    {
+     "c": "Sage",
+     "n": "Maddie Hasson"
+    },
+    {
+     "c": "Diego",
+     "n": "Marco Pigossi"
+    },
+    {
+     "c": "Cin",
+     "n": "Andra Nechita"
+    },
+    {
+     "c": "Brett",
+     "n": "Clayton Spencer"
+    },
+    {
+     "c": "Angie",
+     "n": "Eliane Reis"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Mercedes Bryce Morgan"
+   ],
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "id": 1330421,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "A couple’s romantic vacation at a secluded lakeside estate is upended when they are forced to share the mansion with a mysterious and attractive couple. In this darkly hilarious and seductive horror story, a dream getaway spirals into a nightmarish maze of sex, lies, and manipulation, bringing terrifying secrets to light and triggering a bloody battle for survival.",
+   "popularity": 3.6038,
+   "poster_path": "/sGo5ti82LlydAZrvcsaj31iPuEI.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    },
+    {
+     "name": "Netflix"
+    },
+    {
+     "name": "Netflix Standard with Ads"
+    },
+    {
+     "name": "Sky Go"
+    },
+    {
+     "name": "Now TV Cinema"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+     "name": "Amazon Prime Video",
+     "region": "IN"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+     "name": "Amazon Prime Video with Ads",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-15",
+   "release_date": "2025-10-02",
+   "revenue": 1688650,
+   "runtime": 94,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "What's your body count?",
+   "title": "Bone Lake",
+   "trailer": {
+    "key": "SOVT2ServZE",
+    "name": "UK Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 5.86,
+   "vote_count": 300
   },
   "movie:1391021": {
    "backdrop_path": "/hgKtkrPT1mQEWRem7YO6kh3Jf7Q.jpg",
