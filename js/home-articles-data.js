@@ -35,6 +35,148 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 15 Dec 2026 18:44:39 +0200"
   },
+  "793jy9": {
+    "id": "793jy9",
+    "type": "news",
+    "headline": "ABC's The Rookie: North Adopts the Winning Ensemble Formula of NCIS",
+    "dek": "The upcoming spin-off starring Alex Holland aims to avoid past mistakes by focusing on a strong supporting cast inspired by long-running crime dramas.",
+    "entities": {
+      "people": [
+        "Nathan Fillion",
+        "Jay Ellis",
+        "Alex Holland",
+        "John Nolan"
+      ],
+      "titles": [
+        "The Rookie",
+        "The Rookie: North",
+        "NCIS",
+        "Brooklyn Nine-Nine",
+        "The Rookie: Feds"
+      ]
+    },
+    "keywords": [
+      "The Rookie North",
+      "Alex Holland",
+      "Jay Ellis",
+      "Pierce County Police Department"
+    ],
+    "images": [],
+    "published": "Tue, 15 Dec 2026 16:27:58 +0000"
+  },
+  "1lsn58": {
+    "id": "1lsn58",
+    "type": "news",
+    "headline": "Shah Rukh Khan's King Trailer Reveals Star-Studded Ensemble Featuring Rani Mukerji, Deepika Padukone and More",
+    "dek": "The promotional footage for the upcoming action drama King has generated immense buzz by showcasing a massive lineup of Bollywood stars alongside Shah Rukh Khan and Suhana Khan.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Rani Mukerji",
+        "Deepika Padukone",
+        "Kareena Kapoor Khan",
+        "Abhay Verma",
+        "Raghav Juyal",
+        "Jaideep Ahlawat",
+        "Arshad Warsi",
+        "Anil Kapoor",
+        "Abhishek Bachchan",
+        "Jackie Shroff",
+        "Siddharth Anand"
+      ],
+      "titles": [
+        "King",
+        "Pathaan",
+        "Jawan",
+        "Munjya",
+        "Kill",
+        "The Ba***ds Of Bollywood"
+      ]
+    },
+    "keywords": [
+      "King trailer cast",
+      "Shah Rukh Khan King movie",
+      "Siddharth Anand King release date",
+      "King movie trailer celebrity appearances"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/kingtrailerfullcastd1-49751797349880.jpg",
+        "caption": "Shah Rukh Khan's King Trailer Reveals Star-Studded Ensemble Featuring Rani Mukerji, Deepika Padukone and More",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 21:28:20 +0530"
+  },
+  "1no568t": {
+    "id": "1no568t",
+    "type": "news",
+    "headline": "Mumbai Police Investigate Gunfire Incident Near Balaji Telefilms Office",
+    "dek": "Authorities have launched a comprehensive manhunt after two unidentified individuals on a motorcycle fired shots near the Balaji Telefilms office in Andheri West, prompting heightened security measures across Mumbai.",
+    "entities": {
+      "people": [
+        "Tiger Shroff",
+        "Ritik Boxer",
+        "Anmol Bishnoi",
+        "Jeetendra Kapoor",
+        "Shobha Kapoor",
+        "Ekta Kapoor"
+      ],
+      "titles": [
+        "Balaji Telefilms"
+      ]
+    },
+    "keywords": [
+      "Balaji Telefilms",
+      "Anmol Bishnoi",
+      "Ritik Boxer",
+      "Jeetendra Kapoor",
+      "Ekta Kapoor"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/ektakapoorgunshotsfeature-31721797350032.jpg",
+        "caption": "Mumbai Police Investigate Gunfire Incident Near Balaji Telefilms Office",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 21:25:45 +0530"
+  },
+  "ve0798": {
+    "id": "ve0798",
+    "type": "news",
+    "headline": "Tensions Arise Behind the Scenes of Justin Timberlake's Apple TV Documentary Amid Stalled NSYNC Reunion Plans",
+    "dek": "While Lance Bass, Joey Fatone, and Chris Kirkpatrick appear in a new four-part documentary series, sources indicate that relations among the former bandmates remain strained following unfulfilled promises regarding a group reunion.",
+    "entities": {
+      "people": [
+        "Justin Timberlake",
+        "JC Chasez",
+        "Joey Fatone",
+        "Lance Bass",
+        "Chris Kirkpatrick",
+        "Fisher Stevens"
+      ],
+      "titles": [
+        "Trolls Band Together",
+        "Better Place"
+      ]
+    },
+    "keywords": [
+      "Justin Timberlake documentary Apple TV",
+      "NSYNC reunion tour",
+      "Justin Timberlake NSYNC doc",
+      "JC Chasez Fisher Stevens documentary"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/FYz8bpLrpZkvPewky4LbEj-2000-80.jpg",
+        "caption": "Tensions Arise Behind the Scenes of Justin Timberlake's Apple TV Documentary Amid Stalled NSYNC Reunion Plans",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 15:18:34 +0000"
+  },
   "n2meh9": {
     "id": "n2meh9",
     "type": "news",
@@ -4866,197 +5008,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 12:02:18 GMT"
-  },
-  "1t12vs5": {
-    "id": "1t12vs5",
-    "type": "news",
-    "headline": "Vijay Gatlewar, Voice Behind Taarak Mehta Ka Ooltah Chashmah Title Track, Passes Away at 49",
-    "dek": "The entertainment industry mourns the loss of singer and composer Vijay Gatlewar, famous for his iconic work on Taarak Mehta Ka Ooltah Chashmah, who died at the age of 49 after suffering a stroke.",
-    "entities": {
-      "people": [
-        "Vijay Gatlewar",
-        "Asit Kumarr Modi",
-        "Dilip Joshi",
-        "Amit Bhatt",
-        "Disha Vakani",
-        "Shailesh Lodha",
-        "Munmun Dutta"
-      ],
-      "titles": [
-        "Taarak Mehta Ka Ooltah Chashmah",
-        "Sa Re Ga Ma Pa",
-        "Bibtya",
-        "Bai Ga",
-        "Halal",
-        "Bhonga",
-        "Vajvuya Band Baja",
-        "Tarafa",
-        "Urmi",
-        "Majha Kuldaivat"
-      ]
-    },
-    "keywords": [
-      "Vijay Gatlewar",
-      "Taarak Mehta Ka Ooltah Chashmah title track",
-      "Asit Kumarr Modi",
-      "Vijay Gatlewar singer death"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/13/9711-eytey.png",
-        "caption": "Vijay Gatlewar, Voice Behind Taarak Mehta Ka Ooltah Chashmah Title Track, Passes Away at 49",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T11:51:36Z"
-  },
-  "pu15kj": {
-    "id": "pu15kj",
-    "type": "news",
-    "headline": "Pakistani Hit 'Alfaaz' Claims Top Spot on Spotify India Amid Political Tensions",
-    "dek": "Despite political strain, the track Alfaaz from Lahore artists has captured Indian listeners, soaring to number one on Spotify India and breaking cultural barriers.",
-    "entities": {
-      "people": [
-        "Hamza Malik",
-        "Zain",
-        "Zohaib Ali",
-        "Alan Walker",
-        "William Gamborg",
-        "Ustad Haji Rehmat Ali Khan",
-        "Ustad Nusrat Fateh Ali Khan",
-        "Aashir Wajahat",
-        "Nayel",
-        "Nihal Naseem",
-        "Sabat Batin",
-        "Raktar",
-        "Zeeshan Ali",
-        "Sandeep Aulakh",
-        "Honey Dhillon",
-        "Yuvraj Tung",
-        "Gurpal Singh",
-        "Abu Alihah",
-        "Mehdi Hassan",
-        "Ghulam Ali",
-        "Farida Khanum",
-        "Noor Jehan",
-        "Nazia Hassan",
-        "Shany Sial",
-        "Mohsin Lashari"
-      ],
-      "titles": [
-        "Alfaaz",
-        "Raanjheya Ve",
-        "Sadke",
-        "Gal Sun",
-        "Ishka Ve",
-        "Jugni",
-        "Pasoori",
-        "Chalre Chalre Val"
-      ]
-    },
-    "keywords": [
-      "Alfaaz song",
-      "Pakistani song Alfaaz",
-      "Spotify India Alfaaz",
-      "Hamza Malik Zain Zohaib"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1eef81a6bf0-pakistani-songs-india-top-song-131824474-16x9.jpg",
-        "caption": "Pakistani Hit 'Alfaaz' Claims Top Spot on Spotify India Amid Political Tensions",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T11:51:36Z"
-  },
-  "1q1rh3e": {
-    "id": "1q1rh3e",
-    "type": "news",
-    "headline": "How Real-Life Home Videos Shaped Netflix's Animated Feature In Waves",
-    "dek": "Discover the true story and actual footage behind Netflix's emotional animated memoir, detailing the journey from graphic novel to screen.",
-    "entities": {
-      "people": [
-        "AJ Dungo",
-        "Kristen",
-        "Jeff Tuason",
-        "Phuong Mai Nguyen",
-        "Will Sharpe",
-        "Stephanie Hsu",
-        "Johnny Young",
-        "Alejandro Antonio Ruiz",
-        "Griffin Puatu",
-        "Paul Kircher",
-        "Birane Ba",
-        "Gauthier Battoue",
-        "Taiana Tully",
-        "Eric Daries"
-      ],
-      "titles": [
-        "In Waves"
-      ]
-    },
-    "keywords": [
-      "In Waves Netflix film",
-      "AJ Dungo In Waves",
-      "In Waves home videos",
-      "In Waves animated movie"
-    ],
-    "images": [
-      {
-        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/in-waves-1.jpg",
-        "caption": "How Real-Life Home Videos Shaped Netflix's Animated Feature In Waves",
-        "source": "What's on Netflix"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 11:42:49 +0000"
-  },
-  "1u0w3rc": {
-    "id": "1u0w3rc",
-    "type": "news",
-    "headline": "Fact-Checking The Viral Monster Teaser Leak And Salman Khan's Upcoming Projects",
-    "dek": "An artificial intelligence-generated clip surfaced online claiming to be the teaser for Salman Khan's upcoming film Monster, amid speculations of a birthday reveal.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Tanmayi Savadi",
-        "Nayanthara",
-        "Vamshi Paidipally",
-        "Dil Raju",
-        "Anil Kapoor",
-        "Rajpal Yadav",
-        "Ganesh K Babu",
-        "Ravi Mohan",
-        "Mohit Raina",
-        "Kanikka Kapur",
-        "Jason Momoa",
-        "Sameera Reddy",
-        "Gauri Khan"
-      ],
-      "titles": [
-        "Monster",
-        "Maatrubhumi",
-        "Jawan",
-        "Bigg Boss 20",
-        "SVC63",
-        "Karathey Babu",
-        "Rangbaaz Khauf Ka Khel",
-        "Dune Part Three"
-      ]
-    },
-    "keywords": [
-      "Monster teaser",
-      "Salman Khan Monster",
-      "Maatrubhumi box office",
-      "Nayanthara Hindi film"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156669323,thumbsize-499115,width-1280,height-720,resizemode-75/156669323.jpg",
-        "caption": "Fact-Checking The Viral Monster Teaser Leak And Salman Khan's Upcoming Projects",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T10:55:18Z"
   },
   "fjdn7n": {
     "id": "fjdn7n",
