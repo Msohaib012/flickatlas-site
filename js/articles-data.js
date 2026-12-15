@@ -439922,5 +439922,375 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 11:03:39 +0000"
+  },
+  "10mqjm": {
+    "id": "10mqjm",
+    "type": "news",
+    "headline": "Ajay Devgn and Luv Films Lock May 2027 Release for Action Film Ranger",
+    "dek": "The upcoming action entertainer starring Ajay Devgn, Sanjay Dutt, and Tamannaah Bhatia has secured a festive release window, leading to a schedule shift for the Sourav Ganguly biopic.",
+    "body": [
+      {
+        "h": "Official Release Date Announced",
+        "p": [
+          "The theatrical calendar for upcoming Bollywood spectacles has received a notable update with the scheduling of the action entertainer Ranger. The project has officially locked its arrival in cinemas for May 14, 2027.",
+          "Positioned strategically to capture audiences during the festive holiday period, the film will premiere during an extended Eid holiday weekend, offering an ideal window for high-footfall theatrical viewing."
+        ]
+      },
+      {
+        "h": "Production Backing and Directorial Leadership",
+        "p": [
+          "Ranger is a collaborative production effort between Luv Films and Devgn Films, bringing together established banners known for backing high-profile commercial cinema.",
+          "At the helm of the project is director Jagan Shakti, who takes charge of guiding this large-scale action vehicle to the big screen."
+        ]
+      },
+      {
+        "h": "Star-Studded Lead Cast",
+        "p": [
+          "The movie boasts a prominent principal cast featuring Ajay Devgn alongside Sanjay Dutt and Tamannaah Bhatia in leading roles.",
+          "While specific details regarding their character arcs and the overarching storyline are currently kept under wraps, the ensemble has already generated substantial excitement among fans of commercial action dramas."
+        ]
+      },
+      {
+        "h": "Impact on Other Project Schedules",
+        "p": [
+          "The confirmation of Ranger taking over the mid-May slot has created a ripple effect across the production house's release calendar, most notably affecting Dada – The Sourav Ganguly Story.",
+          "The biographical drama centered on the former Indian cricket captain, which was previously locked into the same May 14, 2027 date, has been moved to a later window in July 2027, with formal confirmation of its exact revised date anticipated shortly."
+        ]
+      },
+      {
+        "h": "Recent Momentum for Ajay Devgn",
+        "p": [
+          "This upcoming venture arrives on the heels of a highly successful preceding year for the lead actor. Ajay Devgn experienced a strong commercial run throughout 2026.",
+          "His two prominent cinematic outings during that period—Dhamaal 4 and Drishyam 3—emerged as runaway successes at the box office while showcasing his versatility across completely different film genres."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ajay Devgn and Luv Films' upcoming action entertainer Ranger has officially locked its theatrical release for May 14, 2027, coinciding with an extended Eid holiday weekend. Directed by Jagan Shakti and starring Devgn alongside Sanjay Dutt and Tamannaah Bhatia, the film's scheduling has pushed the Sourav Ganguly biopic to July 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Ajay Devgn and Luv Films' Ranger will release on May 14, 2027.",
+      "The release coincides with the extended Eid holiday weekend.",
+      "The film is directed by Jagan Shakti.",
+      "It stars Ajay Devgn, Sanjay Dutt, and Tamannaah Bhatia in lead roles.",
+      "Dada – The Sourav Ganguly Story was earlier scheduled for May 14, 2027, and has been shifted to July 2027.",
+      "Ajay Devgn starred in Dhamaal 4 and Drishyam 3 in 2026."
+    ],
+    "entities": {
+      "people": [
+        "Ajay Devgn",
+        "Sanjay Dutt",
+        "Tamannaah Bhatia",
+        "Jagan Shakti",
+        "Sourav Ganguly"
+      ],
+      "titles": [
+        "Ranger",
+        "Dada – The Sourav Ganguly Story",
+        "Dhamaal 4",
+        "Drishyam 3"
+      ]
+    },
+    "keywords": [
+      "Ranger film",
+      "Ajay Devgn Ranger release date",
+      "Jagan Shakti Ranger",
+      "Dada The Sourav Ganguly Story release change"
+    ],
+    "images": [
+      {
+        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/620x450-1512026-20.jpg.jpeg",
+        "caption": "Ajay Devgn and Luv Films Lock May 2027 Release for Action Film Ranger",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 18:44:39 +0200"
+  },
+  "1xj4w59": {
+    "id": "1xj4w59",
+    "type": "news",
+    "headline": "Star Wars: Starfighter Director's Recent Remarks Cast Doubt on Popular Ryan Gosling Character Theories",
+    "dek": "Fresh comments from the upcoming Star Wars movie director suggest that Ryan Gosling's character might not have the legendary family ties fans have been speculating about.",
+    "body": [
+      {
+        "h": "New Comments Spark Speculation",
+        "p": [
+          "Recent statements from the director of Star Wars: Starfighter have prompted entertainment enthusiasts to rethink a widespread fan theory regarding Ryan Gosling's character, Kade Auberon. While anticipation builds for the film's scheduled debut, industry observers are analyzing whether these new details rule out long-standing assumptions about the character's lineage.",
+          "Before these remarks surfaced, a prominent rumor suggested that Kade Auberon could serve as Disney's cinematic adaptation of Cade Skywalker, a well-known descendant of Luke Skywalker from the Expanded Universe canon. However, filmmaker insights shared with Empire Magazine indicate that viewers may not need to worry about heavy legacy connections."
+        ]
+      },
+      {
+        "h": "A Truly Standalone Narrative",
+        "p": [
+          "The creative team behind the project has emphasized that the upcoming motion picture will function as a self-contained story rather than a continuation of existing plotlines. According to the director, no prior homework is required for audiences stepping into theaters to watch the feature.",
+          "Production details highlight a distinct timeframe that has remained untouched by previous cinematic or television projects in the franchise. This creative freedom has allowed the production to introduce entirely fresh spacecraft, innovative weaponry, and unique costume designs rather than relying on familiar aesthetic tropes."
+        ]
+      },
+      {
+        "h": "Timeline and Legacy Context",
+        "p": [
+          "Chronologically, the narrative is set approximately five years after the events of Star Wars: The Rise of Skywalker. Despite this placement within the broader timeline, the production aims to remain accessible to general audiences without demanding extensive knowledge of prior installments.",
+          "This structural choice has led commentators to question the likelihood of Kade possessing famous familial ties. Although early promotional footage hints that the character wields a lightsaber, the push for a standalone experience diminishes the probability of a direct connection to established bloodlines."
+        ]
+      },
+      {
+        "h": "Moving Away From Familiar Tropes",
+        "p": [
+          "A frequent criticism of the expansive franchise has been its tendency to interconnect all major players through blood relations. By shifting away from these traditional narrative crutches, the upcoming project signals an intentional effort by Disney to pivot away from the sequel trilogy's conclusions.",
+          "Fans have long expressed a desire to explore the wider galaxy without constantly leaning on legacy characters. This upcoming chapter offers an opportunity to introduce fresh perspectives while distancing the narrative from previous missteps in the cinematic universe's history."
+        ]
+      },
+      {
+        "h": "Ryan Gosling's Sci-Fi Background",
+        "p": [
+          "Casting a prominent leading man like Ryan Gosling is viewed as a strategic choice to anchor this new era of storytelling. His previous involvement in critically acclaimed science fiction projects has established his credibility within the genre.",
+          "Roles in acclaimed futuristic and speculative features have provided the actor with substantial experience in navigating complex sci-fi environments, making him a fitting choice to lead a departure from traditional franchise formulas."
+        ]
+      },
+      {
+        "h": "Looking Ahead to Release",
+        "p": [
+          "As the theatrical premiere approaches, excitement remains high for a fresh cinematic take on the iconic intellectual property. Whether or not additional details about Kade Auberon emerge before opening day, the project aims to chart a distinct course.",
+          "The feature is slated to arrive in theaters on May 28th, marking another major milestone as the broader franchise approaches its historic 50th anniversary celebrations alongside theatrical re-releases."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Recent statements by the director of Star Wars: Starfighter suggest that Ryan Gosling's character, Kade Auberon, may not be tied to legacy bloodlines like Cade Skywalker. The upcoming standalone film is set five years after Star Wars: The Rise of Skywalker and aims to deliver a fresh narrative without requiring prior viewing homework."
+        ]
+      }
+    ],
+    "facts": [
+      "Star Wars: Starfighter is scheduled to release on May 28th, 2027.",
+      "The movie takes place approximately five years after Star Wars: The Rise of Skywalker.",
+      "Shawn Levy is the director of Star Wars: Starfighter.",
+      "Ryan Gosling plays the character Kade Auberon.",
+      "Ryan Gosling previously starred in Project Hail Mary and Blade Runner 2049."
+    ],
+    "entities": {
+      "people": [
+        "Shawn Levy",
+        "Ryan Gosling",
+        "Luke Skywalker",
+        "Cade Skywalker",
+        "Andy Weir"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "Star Wars: The Rise of Skywalker",
+        "A New Hope",
+        "Project Hail Mary",
+        "Blade Runner 2049"
+      ]
+    },
+    "keywords": [
+      "Star Wars Starfighter",
+      "Ryan Gosling Kade Auberon",
+      "Shawn Levy Star Wars",
+      "Cade Skywalker theory"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/yB8ahApAtiuBfverUmSg25-2000-80.jpg",
+        "caption": "Star Wars: Starfighter Director's Recent Remarks Cast Doubt on Popular Ryan Gosling Character Theories",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 13:41:44 +0000"
+  },
+  "s00p8h": {
+    "id": "s00p8h",
+    "type": "news",
+    "headline": "Call Me Bae Season 2 Total Episode Count And Prime Video Release Details",
+    "dek": "Ananya Panday is officially returning as Bella Chowdhary for the second season of Call Me Bae on Amazon Prime Video, featuring an eight-episode lineup.",
+    "body": [
+      {
+        "h": "Introduction To The Second Season",
+        "p": [
+          "Viewers preparing for the return of the popular comedy-drama can look forward to fresh adventures as the protagonist steps back into the spotlight. Following a successful inaugural run, the upcoming sophomore installment has sparked widespread curiosity regarding its plot developments, character journeys, and overall format on streaming.",
+          "Audiences have eagerly tracked updates about the series ever since its renewal was confirmed, turning attention toward how the narrative will expand upon the protagonist's eventful transition into independent city living."
+        ]
+      },
+      {
+        "h": "Plot Direction And New Challenges",
+        "p": [
+          "The upcoming episodes will follow the main character as she attempts to take the next major step forward in her professional life. However, her personal relationships will encounter fresh turbulence as she finds herself entangled in a complicated love triangle.",
+          "In addition to romantic dilemmas, her loyal support circle known as the Behen Code will face new tests. The group dynamic shifts significantly when another sister enters the fold, bringing fresh interpersonal dynamics to the screen."
+        ]
+      },
+      {
+        "h": "Cast And Creative Team",
+        "p": [
+          "Ananya Panday reprises her central role as Bella 'Bae' Chowdhary, anchoring the comedy-drama alongside a familiar ensemble. The returning lineup features prominent actors including Vir Das, Gurfateh Pirzada, Varun Sood, Vihaan Samat, Muskkaan Jaferi, Niharika Lyra Dutt, Lisa Mishra, and Mini Mathur.",
+          "A notable addition to the cast for the upcoming run is Shruti Haasan, who joins the ensemble. Behind the camera, the direction continues under the guidance of Collin D'Cunha, maintaining the signature style of the show."
+        ]
+      },
+      {
+        "h": "Episode Count And Release Schedule",
+        "p": [
+          "A primary question among fans has centered on the total length of the upcoming run. The streaming platform has confirmed that the second installment will comprise a total of eight episodes.",
+          "All eight installments are scheduled to drop simultaneously at midnight, allowing subscribers to stream the complete narrative arc in one continuous viewing session rather than waiting for weekly releases."
+        ]
+      },
+      {
+        "h": "Streaming Platform And Premiere Date",
+        "p": [
+          "The much-anticipated continuation will stream exclusively on Amazon Prime Video, following the footprint of its predecessor. Subscribers can mark their calendars for the official premiere date set for December 17.",
+          "The timing ensures that enthusiasts across regions can access the entire content library of the new season right as it launches on the platform."
+        ]
+      },
+      {
+        "h": "Background And Context",
+        "p": [
+          "The journey began when the first season debuted on Amazon Prime Video in September 2024. That initial run drew considerable attention for its light-hearted exploration of relationships, empowerment, and personal reinvention.",
+          "The narrative originally charted the protagonist's sudden departure from an affluent South Delhi existence into the realities of forging an independent identity in an unfamiliar urban environment."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ananya Panday is set to return in the second season of Call Me Bae on Amazon Prime Video, which will premiere on December 17 with a total of eight episodes dropping together. The upcoming installment introduces a love triangle, career progression for the lead character, and new cast member Shruti Haasan alongside the returning ensemble."
+        ]
+      }
+    ],
+    "facts": [
+      "Call Me Bae Season 2 premieres on Amazon Prime Video on December 17 at midnight.",
+      "The second season has a total of eight episodes.",
+      "Ananya Panday stars as Bella Chowdhary, aka Bae.",
+      "Shruti Haasan is a new addition to the cast.",
+      "Collin D'Cunha is the director.",
+      "Season 1 premiered in September 2024."
+    ],
+    "entities": {
+      "people": [
+        "Ananya Panday",
+        "Collin D'Cunha",
+        "Shruti Haasan",
+        "Vir Das",
+        "Gurfateh Pirzada",
+        "Varun Sood",
+        "Vihaan Samat",
+        "Muskkaan Jaferi",
+        "Niharika Lyra Dutt",
+        "Lisa Mishra",
+        "Mini Mathur",
+        "Bella Chowdhary"
+      ],
+      "titles": [
+        "Call Me Bae",
+        "Call Me Bae 2"
+      ]
+    },
+    "keywords": [
+      "Call Me Bae 2",
+      "Ananya Panday Call Me Bae",
+      "Call Me Bae Season 2 episodes",
+      "Shruti Haasan Call Me Bae"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/callmebae2totalepcountd-33591797342208.jpg",
+        "caption": "Call Me Bae Season 2 Total Episode Count And Prime Video Release Details",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 19:16:27 +0530"
+  },
+  "nrfh1c": {
+    "id": "nrfh1c",
+    "type": "news",
+    "headline": "How Seinfeld Was Saved From Cancellation Before It Ever Aired",
+    "dek": "Newly revealed details show that the iconic comedy very nearly missed its chance at television history due to a lack of network funds.",
+    "body": [
+      {
+        "h": "The Near-Cancellation Before Launch",
+        "p": [
+          "The early history of the legendary sitcom Seinfeld is widely known for its bumpy beginning and eventual rise to television greatness. However, recent revelations show that the project came extraordinarily close to never making it to air at all.",
+          "As NBC celebrated a century as a broadcasting network, former entertainment division head Warren Littlefield shared stories about how the network almost lost the comedy entirely during its initial stages."
+        ]
+      },
+      {
+        "h": "A Budget Crisis at NBC",
+        "p": [
+          "Originally titled The Seinfeld Chronicles, the first season struggled to find its identity before hitting its stride in later runs. Behind the scenes, the production faced a severe financial crunch that threatened its future.",
+          "Castle Rock warned network executives that their option on the project would expire within forty-eight hours, leaving leadership scrambling for a viable solution to keep the series alive."
+        ]
+      },
+      {
+        "h": "Creative Budget Shuffling",
+        "p": [
+          "Desperate to save the option, Warren Littlefield consulted with finance team member Rick Lacher, who bluntly noted that the division had completely run out of funds.",
+          "However, a creative workaround was found by looking at alternative programming. By canceling a planned two-hour Bob Hope special, the network could redirect those funds to finance a four-episode order for the comedy."
+        ]
+      },
+      {
+        "h": "Jerry Seinfeld's Skeptical Reaction",
+        "p": [
+          "With the funding secured through the specials department and Rick Ludwin, leadership still had to convince the star and co-creator to accept such an unusually short episode commitment.",
+          "When Littlefield delivered the news of the four-episode order, the comedian responded with stunned silence before dryly asking if any four-episode television project had ever succeeded in history."
+        ]
+      },
+      {
+        "h": "Making a Show for Friends",
+        "p": [
+          "Years later, creators Jerry Seinfeld and Larry David admitted they never truly believed the network would actually broadcast the project.",
+          "Because they assumed the episodes would never see the light of day, they produced them purely to entertain themselves and their companions at a private dinner party."
+        ]
+      },
+      {
+        "h": "The Freedom of Low Expectations",
+        "p": [
+          "This unique mindset inadvertently relieved the creators of standard network pressures, allowing them to focus entirely on humor that appealed to their immediate circle.",
+          "By abandoning the pursuit of broad mainstream appeal, the writers crafted a distinctive comedic style that ultimately laid the foundation for one of the biggest sitcoms in television history."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Newly shared memories from former NBC executive Warren Littlefield reveal that Seinfeld almost faced cancellation before its premiere due to a severe lack of network funds. Through a creative budget shift involving a canceled Bob Hope special and a modest four-episode commitment, the network managed to salvage the project while its creators operated under the assumption it would only ever be screened for friends."
+        ]
+      }
+    ],
+    "facts": [
+      "Warren Littlefield ran the NBC entertainment division in the 1990s.",
+      "The show was originally called The Seinfeld Chronicles.",
+      "Castle Rock gave NBC a 48-hour notice before losing the option on Seinfeld.",
+      "Rick Lacher was the finance guy consulted by Warren Littlefield.",
+      "Rick Ludwin developed the show with the specials department.",
+      "NBC canceled a two-hour Bob Hope special to help fund a four-episode order of Seinfeld."
+    ],
+    "entities": {
+      "people": [
+        "Warren Littlefield",
+        "Rick Lacher",
+        "Rick Ludwin",
+        "Jerry Seinfeld",
+        "Larry David",
+        "Bob Hope"
+      ],
+      "titles": [
+        "Seinfeld",
+        "The Seinfeld Chronicles",
+        "The Pitch"
+      ]
+    },
+    "keywords": [
+      "Seinfeld cancellation",
+      "Warren Littlefield Seinfeld",
+      "The Seinfeld Chronicles",
+      "Larry David Jerry Seinfeld NBC"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/iiGsmvLpvzSKcb2Ev5Srcj-2000-80.jpg",
+        "caption": "How Seinfeld Was Saved From Cancellation Before It Ever Aired",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 13:03:39 +0000"
   }
 };
