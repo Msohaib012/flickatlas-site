@@ -35,6 +35,69 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 15 Dec 2026 18:44:39 +0200"
   },
+  "n2meh9": {
+    "id": "n2meh9",
+    "type": "news",
+    "headline": "Mera Ghar Episode 29 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 29 aired on 2026-12-15 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/rfQBcbYf-wE/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 29",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-15T15:00:19Z"
+  },
+  "vwfe67": {
+    "id": "vwfe67",
+    "type": "news",
+    "headline": "The First Full Trailer For Narnia: The Magician's Nephew Arrives, Showcasing Meryl Streep As Aslan And Greta Gerwig's Direction",
+    "dek": "Fans of C.S. Lewis' beloved fantasy realm get their first extensive look at Greta Gerwig's upcoming prequel adaptation, featuring a star-studded cast and a theatrical release leading into a Netflix streaming debut.",
+    "entities": {
+      "people": [
+        "Meryl Streep",
+        "Greta Gerwig",
+        "Daniel Craig",
+        "Emma Mackey",
+        "Ciarán Hinds",
+        "Digory Kirke",
+        "Polly Plummer"
+      ],
+      "titles": [
+        "Narnia: The Magician's Nephew",
+        "The Lion, The Witch and The Wardrobe",
+        "The Chronicles Of Narnia"
+      ]
+    },
+    "keywords": [
+      "Narnia: The Magician's Nephew",
+      "Greta Gerwig Narnia trailer",
+      "Meryl Streep Aslan",
+      "Daniel Craig Uncle Andrew",
+      "Emma Mackey Jadis"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/bMtFHPUHnatPN2V5X54xai-2000-80.jpg",
+        "caption": "The First Full Trailer For Narnia: The Magician's Nephew Arrives, Showcasing Meryl Streep As Aslan And Greta Gerwig's Di",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 14:49:22 +0000"
+  },
   "1gbidr3": {
     "id": "1gbidr3",
     "type": "news",
@@ -111,6 +174,48 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 14:30:18 GMT"
+  },
+  "14ixggd": {
+    "id": "14ixggd",
+    "type": "news",
+    "headline": "Early Reactions To Avengers: Doomsday Prove Highly Polarizing Ahead Of Wide Release",
+    "dek": "As early screenings for Avengers: Doomsday roll out, critics and journalists share deeply divided opinions on the sprawling Marvel crossover event.",
+    "entities": {
+      "people": [
+        "Rotem Rusak",
+        "Kevin Feige",
+        "Gregory Ellwood",
+        "Chris Hemsworth",
+        "Vanessa Kirby",
+        "Tamara Fuentes",
+        "Eric Voss",
+        "Jack Dunlop",
+        "Yolanda Machado",
+        "Patrick Stewart",
+        "Ian McKellen"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Endgame",
+        "Secret Wars",
+        "Infinity War"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Marvel Studios",
+      "The Russo Brothers",
+      "Chris Hemsworth",
+      "Vanessa Kirby"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/Kf9Pyvp3Rwp8hy5ZnGWoxe-2000-80.jpg",
+        "caption": "Early Reactions To Avengers: Doomsday Prove Highly Polarizing Ahead Of Wide Release",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 14:28:16 +0000"
   },
   "1hlpni1": {
     "id": "1hlpni1",
@@ -4953,129 +5058,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-14T10:55:18Z"
   },
-  "vda4l1": {
-    "id": "vda4l1",
-    "type": "news",
-    "headline": "Fahadh Faasil Steps Into Action Mode for C Prem Kumar's Upcoming Film Asareeri",
-    "dek": "Actor Fahadh Faasil is gearing up for his next major project titled Asareeri, directed by C Prem Kumar, featuring an action-packed drama with a scheduled theatrical arrival in 2027.",
-    "entities": {
-      "people": [
-        "Fahadh Faasil",
-        "C Prem Kumar",
-        "Raja Manickyam",
-        "Sshivada",
-        "Chetan",
-        "Harish Uthaman",
-        "Saran",
-        "Karunakaran",
-        "Geetha",
-        "Sumithra",
-        "Mathimozhi",
-        "Monisha Blessy",
-        "Karthigaichelvan S",
-        "Dr R Kaleeswaran Ayya",
-        "Gemini Mani",
-        "Ishari K Ganesh",
-        "Kushmitha Ganesh",
-        "Jenifer MA",
-        "Govind Vasantha",
-        "Mahendiran Jayaraju",
-        "R Govindaraj",
-        "Kumar Gangappan",
-        "Mahesh Mathew"
-      ],
-      "titles": [
-        "Asareeri",
-        "96",
-        "Meiyazhagan",
-        "Don't Trouble The Trouble",
-        "Pushpa 2: The Rule",
-        "Karate Chandran",
-        "Torpedo",
-        "Oxygen"
-      ]
-    },
-    "keywords": [
-      "Asareeri film",
-      "Fahadh Faasil Asareeri",
-      "C Prem Kumar director",
-      "Asareeri release date",
-      "Vels Film International"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156669294,thumbsize-404126,width-1280,height-720,resizemode-75/156669294.jpg",
-        "caption": "Fahadh Faasil Steps Into Action Mode for C Prem Kumar's Upcoming Film Asareeri",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T10:55:18Z"
-  },
-  "3ds8n7": {
-    "id": "3ds8n7",
-    "type": "news",
-    "headline": "Richard Madden's Prime Video Spy Series Smashes Streaming Records",
-    "dek": "Actor Richard Madden achieves a massive streaming milestone on Prime Video as his high-budget spy series continues its incredible run in the global top ten charts.",
-    "entities": {
-      "people": [
-        "Richard Madden",
-        "Joseph Gordon-Levitt",
-        "Gugu Mbatha-Raw"
-      ],
-      "titles": [
-        "Game of Thrones",
-        "Trinity",
-        "Killer Heat",
-        "Citadel"
-      ]
-    },
-    "keywords": [
-      "Richard Madden Citadel",
-      "Citadel Prime Video",
-      "Killer Heat movie",
-      "Trinity Netflix thriller"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/citadel-richard-madden.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Richard Madden's Prime Video Spy Series Smashes Streaming Records",
-        "source": "Collider"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 10:30:12 GMT"
-  },
-  "tach7l": {
-    "id": "tach7l",
-    "type": "news",
-    "headline": "Bengaluru Founder Earns Over One Lakh Rupees From Viral X Post",
-    "dek": "Abhinav Jha revealed he received 1200 dollars from X for a post that gained 69 million views, though he expressed disappointment and called the amount very less.",
-    "entities": {
-      "people": [
-        "Abhinav Jha",
-        "Elon Musk",
-        "Sumit Behal",
-        "Dhanesh Gianani",
-        "Sanya Jain"
-      ],
-      "titles": [
-        "India Money Live"
-      ]
-    },
-    "keywords": [
-      "Abhinav Jha Jellykit",
-      "Bengaluru founder viral X post",
-      "Jellykit.site AI website",
-      "Abhinav Jha earnings X"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/1_1797243319769_OVd8_1797243329697_IeWg_85f906f4-ebc6-49c8-b186-8b60376cf4d9_0q0L.png",
-        "caption": "Bengaluru Founder Earns Over One Lakh Rupees From Viral X Post",
-        "source": "Hindustan Times — Trending"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 15:47:22 +0530"
-  },
   "fjdn7n": {
     "id": "fjdn7n",
     "type": "news",
@@ -5401,6 +5383,38 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-11T15:00:03Z"
   },
+  "1il2g01": {
+    "id": "1il2g01",
+    "type": "news",
+    "headline": "Colin Farrell Joins A24 And Prime Video Series Adaptation Of Chris Whitaker Novel We Begin At The End",
+    "dek": "The acclaimed actor is set to headline the television project based on the bestselling 2020 crime book, featuring creative leadership from David E. Kelley and Boo Killebrew.",
+    "entities": {
+      "people": [
+        "Colin Farrell",
+        "Chris Whitaker",
+        "David E. Kelley",
+        "Boo Killebrew",
+        "Ned Booth"
+      ],
+      "titles": [
+        "We Begin At The End"
+      ]
+    },
+    "keywords": [
+      "We Begin At The End",
+      "Colin Farrell We Begin At The End",
+      "Chris Whitaker novel adaptation",
+      "A24 Prime Video series"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/10151542/We-Begin-At-The-End-Colin-Farrell.jpg",
+        "caption": "Colin Farrell Joins A24 And Prime Video Series Adaptation Of Chris Whitaker Novel We Begin At The End",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 20:16:55 +0000"
+  },
   "5hdj7r": {
     "id": "5hdj7r",
     "type": "news",
@@ -5467,58 +5481,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-10T15:00:39Z"
   },
-  "1ebiq3e": {
-    "id": "1ebiq3e",
-    "type": "news",
-    "headline": "Iman Vellani Confirmed to Return as Ms. Marvel in Avengers: Doomsday",
-    "dek": "Marvel Studios has officially confirmed that Iman Vellani will reprise her role as Kamala Khan in the upcoming film Avengers: Doomsday.",
-    "entities": {
-      "people": [
-        "Iman Vellani",
-        "Hailee Steinfeld",
-        "Kathryn Newton",
-        "Joe Locke",
-        "Xochitl Gomez",
-        "Dominique Thorne",
-        "Elijah Richardson",
-        "Letitia Wright",
-        "Hugh Jackman",
-        "Tobey Maguire",
-        "Robert Downey Jr.",
-        "Pedro Pascal",
-        "Chris Hemsworth",
-        "Vanessa Kirby",
-        "Anthony Russo",
-        "Joe Russo",
-        "Stephen McFeely",
-        "Michael Waldron",
-        "Kevin Feige",
-        "Louis D'Esposito",
-        "Jonathan Schwartz"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "The Marvels",
-        "Countdown to Avengers: Doomsday",
-        "Spider-Man: Brand New Day",
-        "Avengers: Secret Wars"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday Iman Vellani",
-      "Ms Marvel Avengers Doomsday",
-      "Kamala Khan Avengers Doomsday",
-      "Avengers Doomsday cast"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/c-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Iman Vellani Confirmed to Return as Ms. Marvel in Avengers: Doomsday",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 13:14:54 GMT"
-  },
   "1o5k4ca": {
     "id": "1o5k4ca",
     "type": "news",
@@ -5584,6 +5546,29 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-09T15:00:12Z"
+  },
+  "g8z6a6": {
+    "id": "g8z6a6",
+    "type": "news",
+    "headline": "Ella Rutherford Seeks Tattoo Removal Just One Day After Bitter Split From GK Barry",
+    "dek": "Millwall Lionesses footballer Ella Rutherford has wasted no time addressing her breakup with internet personality Grace Keeling, publicly joking about laser removal for their matching ink.",
+    "entities": {
+      "people": [
+        "Ella Rutherford",
+        "Grace Keeling"
+      ],
+      "titles": [
+        "Saving Grace"
+      ]
+    },
+    "keywords": [
+      "Ella Rutherford",
+      "GK Barry",
+      "Grace Keeling",
+      "Ella Rutherford GK Barry split"
+    ],
+    "images": [],
+    "published": "2026-12-09T11:52:14Z"
   },
   "jl7zro": {
     "id": "jl7zro",
@@ -5928,25 +5913,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T15:00:27Z"
-  },
-  "1yobmv": {
-    "id": "1yobmv",
-    "type": "news",
-    "headline": "Zehar-e-Mohabbat Episode 31 — Watch Online on HUM TV",
-    "dek": "Zehar-e-Mohabbat episode 31 aired on 2026-12-05 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Zehar-e-Mohabbat"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/hWj8FfBY0D4/hqdefault.jpg",
-        "caption": "Zehar-e-Mohabbat Episode 31",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-12-05T17:00:09Z"
   }
 };

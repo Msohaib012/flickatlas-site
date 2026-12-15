@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-15T14:56:07Z",
+  "generated": "2026-12-15T16:01:41Z",
   "realtime": {
-    "active_users": 15
+    "active_users": 11
   },
   "today": {
-    "users": 605,
-    "pageviews": 610,
-    "sessions": 606,
+    "users": 627,
+    "pageviews": 632,
+    "sessions": 629,
     "avg_session_seconds": 5.0
   },
   "last7": {
-    "users": 5769,
-    "pageviews": 5823,
-    "sessions": 5712,
+    "users": 5791,
+    "pageviews": 5845,
+    "sessions": 5729,
     "avg_session_seconds": 5.6
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 2814,
+      "views": 2825,
       "avg_time_seconds": 2.7
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 1053,
+      "views": 1059,
       "avg_time_seconds": 4.6
     },
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 5464,
-      "users": 5523
+      "sessions": 5489,
+      "users": 5545
     },
     {
       "source": "(not set)",
@@ -125,23 +125,23 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1353
+      "users": 1354
     },
     {
       "country": "Singapore",
-      "users": 1304
+      "users": 1305
     },
     {
       "country": "Hong Kong",
-      "users": 732
+      "users": 737
     },
     {
       "country": "Indonesia",
-      "users": 630
+      "users": 634
     },
     {
       "country": "Brazil",
-      "users": 497
+      "users": 504
     },
     {
       "country": "United Kingdom",
@@ -149,11 +149,11 @@
     },
     {
       "country": "Argentina",
-      "users": 186
+      "users": 188
     },
     {
       "country": "China",
-      "users": 167
+      "users": 169
     },
     {
       "country": "Germany",
@@ -167,7 +167,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 5722
+      "users": 5744
     },
     {
       "device": "mobile",

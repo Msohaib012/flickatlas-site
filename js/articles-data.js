@@ -441100,5 +441100,255 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-15T19:50:51+05:30"
+  },
+  "n2meh9": {
+    "id": "n2meh9",
+    "type": "news",
+    "headline": "Mera Ghar Episode 29 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 29 aired on 2026-12-15 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 29 aired on 2026-12-15 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=rfQBcbYf-wE"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein, farukh ki shadi ke khar-o-samar ke silsile mein ghar walon ke darmiyan baatcheet hoti hai. Farukh aur hurain ki shadi ke dino ke hawalay se ghum-o-khushi ki kaifiyat dikhayi gayi hai. Aik taraf faryal aur ahmad ke rishtay ki wajah se ghar walon ko kuch fikar hai, doosri taraf hurain ke ghar walon ki taraf se bhi shadi ki taiyariyan aur kharidari ka silsila jari hai. \n\nEpisode mein ye bhi dikhaya gaya hai ke faryal aur ahmad aapas mein kisi baat par bahas karte hain, jahan faryal ahmad se naraz hoti hai jabke ahmad usko manane ki koshish karta hai. Baad mein, faryal, hurain, aur doosre azeez mall ja kar shadi ke liye kapde aur doosri cheezein pasand karte hain. \n\nEpisode ke aakhir mein, ahmad aur faryal ke darmiyan phirse kuch tense moments aate hain, aur faryal fikarmand hoti hai ke hurain ke sath sab kuch theek hoga ya nahi, jabke ahmad usko tasalli deta hai ke sab theek ho jayega."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 29 aired on 2026-12-15.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=rfQBcbYf-wE",
+      "YouTube views: 2,722.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-15."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/rfQBcbYf-wE/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 29",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-15T15:00:19Z"
+  },
+  "vwfe67": {
+    "id": "vwfe67",
+    "type": "news",
+    "headline": "The First Full Trailer For Narnia: The Magician's Nephew Arrives, Showcasing Meryl Streep As Aslan And Greta Gerwig's Direction",
+    "dek": "Fans of C.S. Lewis' beloved fantasy realm get their first extensive look at Greta Gerwig's upcoming prequel adaptation, featuring a star-studded cast and a theatrical release leading into a Netflix streaming debut.",
+    "body": [
+      {
+        "h": "The Return to C.S. Lewis' Beloved Universe",
+        "p": [
+          "The Chronicles of Narnia have captivated readers and moviegoers for generations, beginning with the cherished literary works authored by C.S. Lewis and continuing through earlier cinematic adaptations released in the early 2000s. Audiences are now preparing to journey back into this magical domain through a brand-new book-to-screen adaptation that explores the very beginning of the mythos. This fresh cinematic venture invites both longtime enthusiasts and newcomers to experience the foundational lore that precedes the well-known adventures of later generations.",
+          "Bringing this expansive fantasy property to life is acclaimed filmmaker Greta Gerwig, whose visionary storytelling and talent for assembling remarkable ensemble casts have earned her widespread recognition. The upcoming project seeks to honor the spirit of the original books while introducing a distinct visual aesthetic. As anticipation builds for the cinematic release, the newly revealed promotional footage offers a clear glimpse into the rich, tinted world that the director has meticulously crafted for the silver screen."
+        ]
+      },
+      {
+        "h": "A Star-Studded Cast Takes Shape",
+        "p": [
+          "The newly released trailer introduces viewers to an impressive lineup of talent portraying iconic figures from the fantasy realm. Academy Award-winning actress Meryl Streep takes on the monumental role of Aslan, showcasing her renowned vocal versatility by mastering an entirely unique dialect for the majestic King of Beasts. Meanwhile, the preview opens with atmospheric narration delivered by Ciarán Hinds, instantly establishing the chronological setting of the narrative as a precursor to the events of The Lion, The Witch and The Wardrobe.",
+          "Additional key characters come to life through a roster of prominent performers. Daniel Craig steps into the role of Uncle Andrew, the eccentric figure equipped with mysterious magical rings. Alongside him, young heroes Digory Kirke and Polly Plummer are introduced, completing the central human ensemble. The trailer also provides a striking look at Emma Mackey as Jadis, offering glimpses of the character before and after her ultimate transformation into the formidable White Witch."
+        ]
+      },
+      {
+        "h": "Magic Rings and Portals to Other Worlds",
+        "p": [
+          "At the core of the narrative are the magical rings handled by Daniel Craig's character, Andrew Ketterley. These mystical objects serve as the catalyst for the adventure, transporting the young protagonists, Digory and Polly, out of the familiar real world and directly into the wondrous expanse of Narnia. The footage hints that this magic will create chaotic ripples across both the mortal realm and the fantastical domains they visit.",
+          "For followers of the source material, these elements represent an exciting opportunity to witness the origin story behind familiar fixtures of the franchise. Digory Kirke's presence is particularly significant, establishing a direct generational link to the future storylines involving the Pevensie children. The interconnected nature of C.S. Lewis' literary universe appears to be a major focus as the cinematic adaptation weaves these foundational plot points together."
+        ]
+      },
+      {
+        "h": "Meryl Streep's Unique Portrayal of Aslan",
+        "p": [
+          "One of the most talked-about aspects of the preview is the unexpected casting of Meryl Streep as Aslan and the distinct creative choices surrounding the character. The King of Beasts sports a colorful mane that visually complements the brilliantly tinted aesthetic of Greta Gerwig's directorial vision. Streep's dedication to vocal craft is once again on display, lending the legendary lion a captivating and commanding presence.",
+          "The decision to cast the acclaimed actress in this voice role caught many observers by surprise when initial details emerged. However, the resulting audio featured in the promotional footage demonstrates a deeply immersive performance. The combination of striking visual design and sophisticated vocal work elevates the depiction of Aslan to one of the most anticipated elements of the upcoming picture."
+        ]
+      },
+      {
+        "h": "Exploring Connections to The Lion, The Witch and The Wardrobe",
+        "p": [
+          "As a prequel, the film naturally invites comparisons and connections to the subsequent chapters of the Narnia chronology. Daniel Craig's portrayal of Andrew Ketterley sets the stage for the magical lineage of the series, while the exploration of Digory Kirke's youth bridges the gap to later events. Viewers familiar with the overarching property will recognize the thematic foundations being laid out in this early narrative chapter.",
+          "The inclusion of Emma Mackey's Jadis further enriches the historical context of the land, detailing her rise and the terrifying manifestation of her powers. By exploring these chronological roots, the adaptation aims to provide deeper context for the conflicts and characters that audiences grew to love in previous cinematic iterations, enriching the overall mythology of the franchise."
+        ]
+      },
+      {
+        "h": "Theatrical Window and Netflix Streaming Plans",
+        "p": [
+          "A notable strategy surrounds the distribution schedule for the fantasy epic, highlighting a deliberate push to draw audiences into traditional movie theaters before the title becomes available at home. The feature is scheduled to land on the big screen on February 12th, taking a prominent spot within the 2027 cinematic calendar. This exclusive theatrical window emphasizes a desire to let viewers experience the grand scale and visual majesty of the production in a shared environment.",
+          "Following its theatrical run, the movie is slated to arrive on streaming platforms, specifically becoming accessible to subscribers with a Netflix account on April 2nd. This structured gap between the theatrical premiere and the home viewing release underscores an intentional effort by the studio to prioritize the cinematic presentation of key elements, such as Meryl Streep's performance as Aslan."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A new trailer has been released for Narnia: The Magician's Nephew, directed by Greta Gerwig and set to premiere in theaters on February 12th before arriving on Netflix on April 2nd. The preview highlights Meryl Streep as Aslan, Daniel Craig as Uncle Andrew, and Emma Mackey as Jadis, alongside a supporting cast featuring Ciarán Hinds. The adaptation serves as a prequel exploring the origins of the fantasy universe and its magical connections."
+        ]
+      }
+    ],
+    "facts": [
+      "Narnia: The Magician's Nephew is directed by Greta Gerwig",
+      "Meryl Streep voices Aslan",
+      "Daniel Craig plays Uncle Andrew",
+      "Emma Mackey plays Jadis",
+      "Ciarán Hinds provides narration",
+      "The movie hits theaters on February 12th",
+      "The movie arrives on Netflix on April 2nd"
+    ],
+    "entities": {
+      "people": [
+        "Meryl Streep",
+        "Greta Gerwig",
+        "Daniel Craig",
+        "Emma Mackey",
+        "Ciarán Hinds",
+        "Digory Kirke",
+        "Polly Plummer"
+      ],
+      "titles": [
+        "Narnia: The Magician's Nephew",
+        "The Lion, The Witch and The Wardrobe",
+        "The Chronicles Of Narnia"
+      ]
+    },
+    "keywords": [
+      "Narnia: The Magician's Nephew",
+      "Greta Gerwig Narnia trailer",
+      "Meryl Streep Aslan",
+      "Daniel Craig Uncle Andrew",
+      "Emma Mackey Jadis"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/bMtFHPUHnatPN2V5X54xai-2000-80.jpg",
+        "caption": "The First Full Trailer For Narnia: The Magician's Nephew Arrives, Showcasing Meryl Streep As Aslan And Greta Gerwig's Di",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 14:49:22 +0000"
+  },
+  "14ixggd": {
+    "id": "14ixggd",
+    "type": "news",
+    "headline": "Early Reactions To Avengers: Doomsday Prove Highly Polarizing Ahead Of Wide Release",
+    "dek": "As early screenings for Avengers: Doomsday roll out, critics and journalists share deeply divided opinions on the sprawling Marvel crossover event.",
+    "body": [
+      {
+        "h": "The Arrival of Early Reactions",
+        "p": [
+          "The latest massive crossover event in the Marvel Cinematic Universe, Avengers: Doomsday, is rapidly approaching its wide theatrical debut. Ahead of the general release, early screenings have generated an initial wave of commentary from critics and entertainment journalists. While many hardcore enthusiasts find much to celebrate in the blockbuster, the initial feedback exhibits a distinctly divided spectrum of opinions.",
+          "Observers taking to social media platforms have offered contrasting assessments of how well the studio managed such a monumental production. From enthusiastic praise regarding its emotional weight to pointed critiques concerning narrative bloat, the early responses set the stage for a lively debate among moviegoers preparing to flood theaters."
+        ]
+      },
+      {
+        "h": "Praise for Emotional Depth and Comic Roots",
+        "p": [
+          "Among those sharing positive impressions, Nerdist contributor Rotem Rusak highlighted the film's ability to balance a complex narrative without losing the audience. Rusak commended the project for delivering genuine emotional gut punches alongside humorous quips and faithful homages to source comic books, creating a strong connection with the characters on screen.",
+          "Similarly, attendees at the world premiere in Los Angeles described the viewing experience as remarkably intense. Some commentators even remarked that the sheer emotional stakes on display made prior franchise milestones feel comparatively tame, pointing to several heartbreaking developments that are bound to dominate fan discussions."
+        ]
+      },
+      {
+        "h": "Critiques of Fan Service and Narrative Logic",
+        "p": [
+          "Conversely, not all early reviewers walked away entirely satisfied with the final product. Gregory Ellwood of The Playlist voiced significant reservations, arguing that the movie leans too heavily on fan service at the expense of coherent logic, leading to emotional beats that occasionally fall flat.",
+          "At the same time, Ellwood noted that despite missing several anticipated cameo appearances, the film concludes with a thrilling finale that successfully establishes the groundwork for subsequent entries in the overarching franchise roadmap."
+        ]
+      },
+      {
+        "h": "Overstuffed Cast and Pacing Challenges",
+        "p": [
+          "Cosmopolitan writer Tamara Fuentes focused her critique on the dense nature of the blockbuster, suggesting that the project attempts to piece together too many conflicting elements. According to this perspective, the storyline becomes overloaded, leaving secondary heroes with only a handful of lines during the lengthy runtime.",
+          "Journalist Yolanda Machado echoed similar sentiments regarding the crowded screen space, questioning whether every featured personality truly inhabited the same narrative world. Despite these structural hurdles, standout performances from specific legacy actors managed to salvage certain sequences for skeptical viewers."
+        ]
+      },
+      {
+        "h": "Standout Performances and Standoffs",
+        "p": [
+          "Amidst the flurry of mixed critiques, particular praise emerged for individual cast members holding down the expansive ensemble. Both press members and attendees singled out Chris Hemsworth and Vanessa Kirby for delivering standout turns as Thor and Sue Storm respectively.",
+          "Additional acclaim was directed toward unexpected character moments, with several critics noting that the most compelling sequences arrived courtesy of smaller MCU figures rather than the traditionally dominant heavy hitters getting sidelined by the sheer volume of co-stars."
+        ]
+      },
+      {
+        "h": "Setting the Stage for Secret Wars",
+        "p": [
+          "Regardless of where individual critics landed on the pacing and narrative structure, a prevailing consensus points to the movie's ending as a major turning point for the cinematic universe. The conclusion introduces significant game-changing developments designed to tee up future adventures.",
+          "As the feature prepares for its scheduled theatrical rollout on December 18th, industry watchers remain curious to see whether mainstream audiences will mirror the press division or rally unanimously behind the latest chapter of the saga."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Early press reactions to Avengers: Doomsday are deeply polarizing, with some critics praising its emotional resonance and comic book fidelity while others criticize its overstuffed narrative and heavy reliance on fan service. Despite these mixed reviews, standout performances from actors like Chris Hemsworth and Vanessa Kirby anchor a massive ensemble that sets up future conflicts ahead of the wide theatrical launch."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday is scheduled for wide theatrical release on December 18, 2026.",
+      "Rotem Rusak shared thoughts on Threads praising the film's complex story and emotional moments.",
+      "Gregory Ellwood criticized the movie for relying too much on fan service and having weak logic.",
+      "Tamara Fuentes called the movie overstuffed and overloaded with too many parts.",
+      "Chris Hemsworth and Vanessa Kirby were highlighted as MVPs playing Thor and Sue Storm."
+    ],
+    "entities": {
+      "people": [
+        "Rotem Rusak",
+        "Kevin Feige",
+        "Gregory Ellwood",
+        "Chris Hemsworth",
+        "Vanessa Kirby",
+        "Tamara Fuentes",
+        "Eric Voss",
+        "Jack Dunlop",
+        "Yolanda Machado",
+        "Patrick Stewart",
+        "Ian McKellen"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Endgame",
+        "Secret Wars",
+        "Infinity War"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Marvel Studios",
+      "The Russo Brothers",
+      "Chris Hemsworth",
+      "Vanessa Kirby"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/Kf9Pyvp3Rwp8hy5ZnGWoxe-2000-80.jpg",
+        "caption": "Early Reactions To Avengers: Doomsday Prove Highly Polarizing Ahead Of Wide Release",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 14:28:16 +0000"
   }
 };
