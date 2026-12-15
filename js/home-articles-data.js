@@ -35,6 +35,159 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 15 Dec 2026 18:44:39 +0200"
   },
+  "1gbidr3": {
+    "id": "1gbidr3",
+    "type": "news",
+    "headline": "Alia Bhatt opens up about ADHD and motherhood after the birth of daughter Raha",
+    "dek": "Actor Alia Bhatt spoke about balancing motherhood, her ADHD diagnosis, and her experience raising daughter Raha Kapoor in a recent interview.",
+    "entities": {
+      "people": [
+        "Alia Bhatt",
+        "Raha Kapoor",
+        "Mahesh Bhatt",
+        "Ranbir Kapoor",
+        "Vicky Kaushal",
+        "Sanjay Leela Bhansali"
+      ],
+      "titles": [
+        "Love & War",
+        "Brahmastra: Part One – Shiva",
+        "Gangubai Kathiawadi"
+      ]
+    },
+    "keywords": [
+      "Alia Bhatt ADHD",
+      "Alia Bhatt Raha birth",
+      "Love & War trailer",
+      "Alia Bhatt Mahesh Bhatt Raha annual day"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/alia-bhatt-152746614-16x9_0.jpg?VersionId=lY1viXQBbqL9IYIzTN7Vt3E_Gq6AFHu8",
+        "caption": "Alia Bhatt opens up about ADHD and motherhood after the birth of daughter Raha",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 20:02:05 +0530"
+  },
+  "10f60wa": {
+    "id": "10f60wa",
+    "type": "news",
+    "headline": "Netflix Action Thriller Compares Favorably To Prime Video Hits",
+    "dek": "Discover why the 30-episode action series starring Gabriel Basso is capturing audience attention on Netflix with its gripping narrative.",
+    "entities": {
+      "people": [
+        "Zach Moser",
+        "Shawn Ryan",
+        "Matthew Quirk",
+        "Gabriel Basso",
+        "Albert Jones",
+        "Adam Arkin",
+        "Guy Ferland",
+        "Millicent Shelton",
+        "Ramaa Mosley",
+        "Seth Fisher",
+        "Munis Rashid",
+        "Corey Deshon"
+      ],
+      "titles": [
+        "Reacher",
+        "Jack Ryan",
+        "Neagley",
+        "The Night Agent"
+      ]
+    },
+    "keywords": [
+      "The Night Agent",
+      "Gabriel Basso Peter Sutherland",
+      "Shawn Ryan Netflix series",
+      "The Night Agent season 4"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jack-ryan_l2r1jm-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Action Thriller Compares Favorably To Prime Video Hits",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 14:30:18 GMT"
+  },
+  "1hlpni1": {
+    "id": "1hlpni1",
+    "type": "news",
+    "headline": "Chiranjeevi Teases Nagarjuna Regarding Tabu Relationship and House Purchase in New Talk Show Promo",
+    "dek": "Veteran actor Chiranjeevi hosts the premiere episode of his new talk show 'Megaverse', where he playfully interrogates Nagarjuna about long-standing rumors involving Tabu.",
+    "entities": {
+      "people": [
+        "Chiranjeevi",
+        "Nagarjuna",
+        "Tabu",
+        "Naga Chaitanya",
+        "Akhil Akkineni",
+        "RA Karthik",
+        "Puri Jagannadh",
+        "Vijay Sethupathi",
+        "Amala"
+      ],
+      "titles": [
+        "Megaverse",
+        "Ninne Pelladatha",
+        "Aavida Maa Aavide",
+        "King 100",
+        "Kuberaa",
+        "Coolie",
+        "Bhooth Bangla",
+        "Drishyam: The Conclusion",
+        "Slumdog: 33 Temple Road"
+      ]
+    },
+    "keywords": [
+      "Chiranjeevi Megaverse talk show",
+      "Nagarjuna Tabu house relationship",
+      "Ninne Pelladatha Nagarjuna Tabu",
+      "King 100 Nagarjuna film"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136762429,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Chiranjeevi Teases Nagarjuna Regarding Tabu Relationship and House Purchase in New Talk Show Promo",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T19:50:51+05:30"
+  },
+  "zs1l2f": {
+    "id": "zs1l2f",
+    "type": "news",
+    "headline": "FROM Season 5: Final Chapter Confirmed for 2027 as Production Wraps",
+    "dek": "MGM+ has officially confirmed that the hit sci-fi horror series FROM will conclude with its fifth and final season in 2027 after completing production.",
+    "entities": {
+      "people": [
+        "Harold Perrineau",
+        "John Griffin",
+        "Jeff Pinkner",
+        "Jack Bender",
+        "Michael Wright"
+      ],
+      "titles": [
+        "FROM"
+      ]
+    },
+    "keywords": [
+      "FROM Season 5",
+      "FROM MGM+",
+      "FROM release date 2027",
+      "John Griffin FROM"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/fromseason5releasedated1-26351797343871.jpg",
+        "caption": "FROM Season 5: Final Chapter Confirmed for 2027 as Production Wraps",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 19:44:10 +0530"
+  },
   "s00p8h": {
     "id": "s00p8h",
     "type": "news",
@@ -4922,189 +5075,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 14 Dec 2026 15:47:22 +0530"
-  },
-  "1bttsgm": {
-    "id": "1bttsgm",
-    "type": "news",
-    "headline": "Exploring the Top Fantasy TV Series With Fewer Than Thirty Episodes",
-    "dek": "A look back at acclaimed television fantasy projects that kept their episode counts brief, featuring canceled favorites and concise hits.",
-    "entities": {
-      "people": [
-        "Dawson Nyffenegger",
-        "Terry Brooks",
-        "Jeff Goldblum",
-        "Terry Pratchett",
-        "Neil Gaiman",
-        "Tom Hiddleston",
-        "Leigh Bardugo"
-      ],
-      "titles": [
-        "The Shannara Chronicles",
-        "Kaos",
-        "Good Omens",
-        "Loki",
-        "Shadow and Bone",
-        "The Rings of Power",
-        "One Piece",
-        "The Witcher",
-        "Percy Jackson"
-      ]
-    },
-    "keywords": [
-      "The Shannara Chronicles",
-      "Kaos Netflix",
-      "Good Omens series",
-      "Loki Tom Hiddleston",
-      "Shadow and Bone fantasy"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/rosamund-pike-in-the-wheel-of-time.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Exploring the Top Fantasy TV Series With Fewer Than Thirty Episodes",
-        "source": "Collider"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 10:11:12 GMT"
-  },
-  "8c6jnt": {
-    "id": "8c6jnt",
-    "type": "news",
-    "headline": "Irandu Vaanam: Ram Kumar Reunites With Vishnu Vishal After Ratsasan, Know Details Of Mamitha Baiju Starrer",
-    "dek": "Director Ram Kumar makes his much-anticipated comeback after eight years with Irandu Vaanam, a romantic drama starring Vishnu Vishal and Mamitha Baiju slated for a worldwide Christmas release.",
-    "entities": {
-      "people": [
-        "Ram Kumar",
-        "Vishnu Vishal",
-        "Mamitha Baiju",
-        "Sendhil Thyagarajan",
-        "Arjun Thyagarajan",
-        "TG Thyagarajan",
-        "Dhibu Ninan Thomas",
-        "Dinesh K Babu",
-        "San Lokesh",
-        "A Gopi Anand",
-        "Vicky",
-        "Raisa Nasreen",
-        "Aishwarya Lekshmi",
-        "Sangeeth Prathap",
-        "Dinoy Paulose"
-      ],
-      "titles": [
-        "Irandu Vaanam",
-        "Ratsasan",
-        "Rendu Aakasam",
-        "Kara",
-        "Gatta Kusthi 2",
-        "Hello Dear",
-        "Premalu",
-        "Torii",
-        "Dune Part Three",
-        "Avengers Doomsday",
-        "Dhurandhar 2",
-        "Bigg Boss Tamil 10",
-        "Gullak Season 6"
-      ]
-    },
-    "keywords": [
-      "Irandu Vaanam film",
-      "Ram Kumar Irandu Vaanam",
-      "Vishnu Vishal Mamitha Baiju",
-      "Rendu Aakasam release date"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156670169,thumbsize-523261,width-1280,height-720,resizemode-75/156670169.jpg",
-        "caption": "Irandu Vaanam: Ram Kumar Reunites With Vishnu Vishal After Ratsasan, Know Details Of Mamitha Baiju Starrer",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T09:52:44Z"
-  },
-  "1x7rznc": {
-    "id": "1x7rznc",
-    "type": "news",
-    "headline": "You Can See Everything Sweeps Toronto Film Critics Association Awards",
-    "dek": "Nathan Fielder and Lance Oppenheimer's docu-drama makes history by winning best picture at the TFCA awards.",
-    "entities": {
-      "people": [
-        "Nathan Fielder",
-        "Lance Oppenheimer",
-        "Elizabeth Holmes",
-        "Amanda Seyfried",
-        "John Malkovich",
-        "Andrew Scott",
-        "Sandra Hüller",
-        "Jay Baruchel",
-        "Stephen McHattie",
-        "Inde Navarrette",
-        "Jesse Eisenberg",
-        "Will McCormack",
-        "Rashida Jones",
-        "Andrey Zvyagintsev",
-        "Jordan Firstman",
-        "Marine Atlan"
-      ],
-      "titles": [
-        "You Can See Everything",
-        "Wild Horse Nine",
-        "Elsinore",
-        "Fatherland",
-        "The Stunt Driver",
-        "Little Lorraine",
-        "Obsession",
-        "The Debut",
-        "The Invite",
-        "The People Upstairs",
-        "Minotaur",
-        "Club Kid",
-        "La Gradiva"
-      ]
-    },
-    "keywords": [
-      "You Can See Everything",
-      "Toronto Film Critics Association awards",
-      "Nathan Fielder Lance Oppenheimer",
-      "Amanda Seyfried Elizabeth Holmes"
-    ],
-    "images": [
-      {
-        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/FotoJet-2026-11-23T125604.423.jpg?w=1440&#038;h=810&#038;crop=1",
-        "caption": "You Can See Everything Sweeps Toronto Film Critics Association Awards",
-        "source": "The Hollywood Reporter"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 09:45:21 +0000"
-  },
-  "3vs1ti": {
-    "id": "3vs1ti",
-    "type": "news",
-    "headline": "Dada Box Office Sells 3.7K Tickets In USA Ahead Of Christmas Eve Release",
-    "dek": "Nandamuri Balakrishna's upcoming film Dada has commenced its USA premiere pre-sales, grossing over $66K through ticket windows with ten days left until its theatrical arrival.",
-    "entities": {
-      "people": [
-        "Nandamuri Balakrishna",
-        "Gopichand Malineni",
-        "Shah Rukh Khan"
-      ],
-      "titles": [
-        "Akhanda 2",
-        "Dada",
-        "Veera Simha Reddy",
-        "Avengers: Doomsday",
-        "Dune 3",
-        "King",
-        "Daaku Maharaaj",
-        "Bhagavanth Kesari"
-      ]
-    },
-    "keywords": [
-      "Dada box office",
-      "Nandamuri Balakrishna Dada",
-      "Dada USA premieres",
-      "Dada tickets USA"
-    ],
-    "images": [],
-    "published": "Mon, 14 Dec 2026 09:15:43 +0000"
   },
   "fjdn7n": {
     "id": "fjdn7n",

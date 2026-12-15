@@ -440707,5 +440707,398 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 13:30:12 GMT"
+  },
+  "zs1l2f": {
+    "id": "zs1l2f",
+    "type": "news",
+    "headline": "FROM Season 5: Final Chapter Confirmed for 2027 as Production Wraps",
+    "dek": "MGM+ has officially confirmed that the hit sci-fi horror series FROM will conclude with its fifth and final season in 2027 after completing production.",
+    "body": [
+      {
+        "h": "Production Wraps on the Final Season",
+        "p": [
+          "The mystery-driven sci-fi horror series FROM is officially moving toward its ultimate conclusion. MGM+ has confirmed that the show will return for a fifth and final season slated for a 2027 release. Alongside this exciting window, the creators delivered a massive production update confirming that filming for the final chapter has officially finished.",
+          "The announcement came directly from the makers through a special video shared on December 11. The footage featured the cast celebrating the completion of shooting, marking an emotional end to their time on the horror series."
+        ]
+      },
+      {
+        "h": "Where and When It Was Filmed",
+        "p": [
+          "The cast and crew wrapped up their final scenes in Halifax, Nova Scotia. Production on this concluding batch of episodes kicked off in July, keeping the team busy through the subsequent months.",
+          "With cameras finally stopped, lead star Harold Perrineau and the rest of the ensemble cast have finished their respective shooting schedules, closing the door on a significant chapter of their careers."
+        ]
+      },
+      {
+        "h": "Waiting for the Official Premiere Date",
+        "p": [
+          "Although MGM+ has locked in 2027 as the release year, a precise premiere date has not yet been announced. Followers of the show are currently left waiting for further scheduling details from the network.",
+          "Considering the pattern of the previous run—where season four debuted on April 19, 2026, and ended on June 28, 2026—a potential spring window could be plausible. However, the platform is keeping exact dates under wraps for now."
+        ]
+      },
+      {
+        "h": "Moving Into Post-Production",
+        "p": [
+          "Now that filming has concluded, the creative team is transitioning straight into post-production. This phase will involve editing, visual effects, and sound design to ensure the final episodes meet the high standards expected by the fanbase.",
+          "The network will issue additional updates regarding the premiere schedule once the post-production milestones are closer to completion."
+        ]
+      },
+      {
+        "h": "Promises From the Creators",
+        "p": [
+          "When the fifth season was initially announced back in April, creator John Griffin, showrunner Jeff Pinkner, and director Jack Bender shared their overarching vision. They promised to deliver a final chapter that matches the scale of the show's enduring mystery.",
+          "The creative trio stated in a shared message that they heard the audience and intend to provide a memorable conclusion. They hinted that while viewers will finally get answers, those revelations might just introduce intriguing new layers to ponder."
+        ]
+      },
+      {
+        "h": "The Endgame Theme and Network Milestone",
+        "p": [
+          "The upcoming episodes have been characterized using the theme of 'endgame'. This points to a distinct narrative evolution where characters stop merely chasing clues and begin confronting the core phenomena surrounding them.",
+          "For MGM+, this release holds immense importance. Michael Wright, the network's global head, expressed that he had anticipated bringing this epic conclusion to screens ever since encountering the pitch five years ago. Furthermore, the show stands proudly as the most-viewed series in the network's history."
+        ]
+      },
+      {
+        "h": "Streaming Reach and Legacy",
+        "p": [
+          "Beyond its home network, the show has expanded its footprint through Netflix, where the first three seasons frequently featured in the platform's Top 10 rankings. All four existing seasons remain available on MGM+ for dedicated fans to revisit.",
+          "As the focus shifts to post-production and the eventual premiere rollout, the final season represents the last chance for the creators to resolve the intricate plotlines that have captivated audiences from the very beginning."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "MGM+ has confirmed that the sci-fi horror series FROM will return for its fifth and final season in 2027 after completing production in Halifax, Nova Scotia. Creators John Griffin, Jeff Pinkner, and Jack Bender have promised an unforgettable conclusion under an endgame theme, as the show prepares to wrap up its historic run."
+        ]
+      }
+    ],
+    "facts": [
+      "MGM+ confirmed FROM Season 5 will release in 2027.",
+      "Filming wrap was announced on December 11, 2026.",
+      "Production took place in Halifax, Nova Scotia, starting in July.",
+      "Season 4 premiered on April 19, 2026, and concluded on June 28, 2026.",
+      "The series was created by John Griffin, with Jeff Pinkner as showrunner and Jack Bender as director.",
+      "Michael Wright is the global head of MGM+."
+    ],
+    "entities": {
+      "people": [
+        "Harold Perrineau",
+        "John Griffin",
+        "Jeff Pinkner",
+        "Jack Bender",
+        "Michael Wright"
+      ],
+      "titles": [
+        "FROM"
+      ]
+    },
+    "keywords": [
+      "FROM Season 5",
+      "FROM MGM+",
+      "FROM release date 2027",
+      "John Griffin FROM"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/fromseason5releasedated1-26351797343871.jpg",
+        "caption": "FROM Season 5: Final Chapter Confirmed for 2027 as Production Wraps",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 19:44:10 +0530"
+  },
+  "1gbidr3": {
+    "id": "1gbidr3",
+    "type": "news",
+    "headline": "Alia Bhatt opens up about ADHD and motherhood after the birth of daughter Raha",
+    "dek": "Actor Alia Bhatt spoke about balancing motherhood, her ADHD diagnosis, and her experience raising daughter Raha Kapoor in a recent interview.",
+    "body": [
+      {
+        "h": "Embracing Motherhood and Managing Schedules",
+        "p": [
+          "Actor Alia Bhatt recently opened up about the challenges and profound experiences of balancing a demanding career with raising her daughter, Raha. In a candid interview featured on the cover of Harper's Bazaar India, the 33-year-old actor discussed her journey into motherhood following the birth of her child in November 2022.",
+          "Reflecting on the initial stages after welcoming Raha, she shared that she felt immensely empowered and deeply impressed by the capabilities of the female body. She actively managed her daughter's feeding schedules and breastfeeding, finding a deep sense of purpose and joy in those early routines."
+        ]
+      },
+      {
+        "h": "Realizing the Signs of ADHD",
+        "p": [
+          "While the beginning of her motherhood journey felt smooth and fulfilling, Bhatt noted that a shift occurred roughly a year later. She began experiencing constant overthinking and found it impossible to switch off her mind at the end of the day, realizing she was not operating at a normal, relaxed pace.",
+          "Describing the experience as a key component of her ADHD, she likened her mind to a car that lacks a functioning brake system. She also began noticing absentmindedness in her daily life, such as forgetting a yoga appointment that she had arranged herself."
+        ]
+      },
+      {
+        "h": "An Amusing Family Anecdote at the Gala",
+        "p": [
+          "Aside from discussing her personal health challenges, Bhatt shared a heartwarming family anecdote at the TIME100 Next India gala in Mumbai. As a 2026 TIME100 Next cover star, she recounted attending the school annual day performance of her four-year-old daughter alongside her husband, Ranbir Kapoor, and her father, Mahesh Bhatt.",
+          "During the event, Raha performed a dance and delivered a single line of dialogue. When the performance concluded, Mahesh continued waving at his granddaughter instead of applauding, prompting Raha to gesture from the stage for him to clap."
+        ]
+      },
+      {
+        "h": "A Director Directed by His Granddaughter",
+        "p": [
+          "Bhatt found the onstage exchange particularly amusing given her father's legendary career as a filmmaker. After she intervened and told her father that Raha wanted applause, he finally clapped before bursting into laughter at the irony.",
+          "She noted the poetic humor of the moment, pointing out that her veteran director father had just been directed by her little girl. The deep happiness on her father's face during the incident left a lasting impression on the actor."
+        ]
+      },
+      {
+        "h": "Discovering New Sources of Joy",
+        "p": [
+          "Reflecting on the school annual day, Bhatt shared that her father later told her he had experienced a kind of happiness at 78 years old that he had never known before.",
+          "Watching her father discover that unique joy filled the actor with immense hope, reminding her that life holds countless unexpected ways to bring happiness."
+        ]
+      },
+      {
+        "h": "Background on Family and Relationships",
+        "p": [
+          "Alia Bhatt and Ranbir Kapoor's relationship blossomed while they were working together on the fantasy epic Brahmastra: Part One – Shiva. The couple later tied the knot in April 2022 during an intimate ceremony held at their Mumbai residence.",
+          "They welcomed their daughter Raha in November 2022 and officially introduced her to the public a year later on her first birthday in 2023."
+        ]
+      },
+      {
+        "h": "Upcoming Film Projects",
+        "p": [
+          "On the professional front, Bhatt is gearing up for the release of Sanjay Leela Bhansali's upcoming film, Love & War. The project features a love triangle set against an aviation backdrop, starring Bhatt alongside Ranbir Kapoor and Vicky Kaushal.",
+          "The film's trailer, released on December 10, introduces Bhatt as a cabaret performer named Rozy, while Ranbir and Vicky portray Indian Air Force officers and close friends whose bond is tested by rivalry and jealousy."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Alia Bhatt discussed her experiences with ADHD and overthinking a year after the birth of her daughter Raha. She also shared a memorable anecdote about her father Mahesh Bhatt at a gala in Mumbai, alongside preparations for her upcoming film Love & War."
+        ]
+      }
+    ],
+    "facts": [
+      "Alia Bhatt is 33 years old.",
+      "Raha Kapoor was born in November 2022.",
+      "Alia Bhatt and Ranbir Kapoor married in April 2022.",
+      "Mahesh Bhatt is 78 years old.",
+      "The Love & War trailer was released on December 10.",
+      "Alia Bhatt attended the TIME100 Next India gala in Mumbai on Saturday."
+    ],
+    "entities": {
+      "people": [
+        "Alia Bhatt",
+        "Raha Kapoor",
+        "Mahesh Bhatt",
+        "Ranbir Kapoor",
+        "Vicky Kaushal",
+        "Sanjay Leela Bhansali"
+      ],
+      "titles": [
+        "Love & War",
+        "Brahmastra: Part One – Shiva",
+        "Gangubai Kathiawadi"
+      ]
+    },
+    "keywords": [
+      "Alia Bhatt ADHD",
+      "Alia Bhatt Raha birth",
+      "Love & War trailer",
+      "Alia Bhatt Mahesh Bhatt Raha annual day"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/alia-bhatt-152746614-16x9_0.jpg?VersionId=lY1viXQBbqL9IYIzTN7Vt3E_Gq6AFHu8",
+        "caption": "Alia Bhatt opens up about ADHD and motherhood after the birth of daughter Raha",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 20:02:05 +0530"
+  },
+  "10f60wa": {
+    "id": "10f60wa",
+    "type": "news",
+    "headline": "Netflix Action Thriller Compares Favorably To Prime Video Hits",
+    "dek": "Discover why the 30-episode action series starring Gabriel Basso is capturing audience attention on Netflix with its gripping narrative.",
+    "body": [
+      {
+        "h": "Netflix Action Offerings And Streaming Rivalry",
+        "p": [
+          "Netflix maintains a robust catalog of action, fantasy, and animation programming that consistently draws viewers. Despite the strong lineup of original content available on the platform, critics often compare its action credentials with Prime Video giants like Reacher, Jack Ryan, and Neagley. These competing titles help establish Prime Video as a premier destination for high-stakes genre storytelling, yet specific Netflix originals manage to match that level of quality.",
+          "Among the prominent action thrillers on Netflix, one particular series stands out by rivaling the tone and scale of its Prime Video competitors. Blending high-octane sequences with political intrigue, the show has carved out a distinct space for itself within the streaming landscape. Fans of suspenseful espionage narratives find plenty to appreciate in its tightly wound plotting and relentless pacing across multiple seasons."
+        ]
+      },
+      {
+        "h": "The Origins And Creative Force Behind The Show",
+        "p": [
+          "Created by showrunner Shawn Ryan and based on the novels written by Matthew Quirk, the action thriller debuted on Netflix in 2023. Since its initial premiere, the program has delivered three distinct seasons of television, with a fourth installment scheduled for release. Each season functions similarly to an extended ten-hour feature film, allowing audiences to consume the sprawling narrative at their preferred speed.",
+          "The creative pedigree behind the project ensures a sharp focus on bureaucratic corruption, shadowy government programs, and high-stakes survival. Shawn Ryan's background in developing tense, character-driven dramas translates well to the source material, providing a sturdy foundation for the multi-season arc. The adaptation balances faithful elements from the novels with fast-paced episodic storytelling tailored for streaming audiences."
+        ]
+      },
+      {
+        "h": "Peter Sutherland And The Night Action Phone",
+        "p": [
+          "The narrative centers on FBI agent Peter Sutherland, portrayed by Gabriel Basso. At the beginning of the series, Peter earns a reassignment as the clerk in charge of answering a rarely utilized phone after saving civilians through his quick thinking. This unglamorous desk job eventually thrusts him directly into the center of a massive conspiracy by the conclusion of the first season.",
+          "As the story progresses across subsequent seasons, Peter delves deeper into the secretive Night Agent program. His mission to protect the United States becomes increasingly complicated as he discovers that government objectives, agency directives, and embedded moles from outside agitators often clash. His journey transforms him from a low-level desk worker into a seasoned operative navigating dangerous political waters."
+        ]
+      },
+      {
+        "h": "A Satisfying And Bingeable Structure",
+        "p": [
+          "The series offers a serialized structure from season to season that provides a comforting rhythm, making the nearly 30 hours of television remarkably easy to binge. By embracing a certain level of thrilling absurdity and depicting implausible events with total sincerity, the production pulls viewers straight into the adrenaline-fueled action despite its over-the-top nature.",
+          "Gabriel Basso delivers a compelling performance that elevates a potentially standard archetype into a nuanced protagonist whom viewers genuinely root for. Combined with straightforward plot machinations and escalating tension, the overarching narrative moves at a brisk pace. Audiences frequently find themselves racing through the episodes as the quality intensifies with each new chapter."
+        ]
+      },
+      {
+        "h": "Upcoming Fourth Season And Production Status",
+        "p": [
+          "The action thriller is set to expand its episode count when it returns for its fourth and final season in 2027, adding ten more installments to the overall catalog. Production on the final season has already wrapped, bringing the narrative journey of Agent Peter to a close. Fans can expect the upcoming episodes to resolve lingering plot threads and deliver a definitive conclusion to the sprawling saga.",
+          "Key questions remain regarding how the series will tie up its remaining storylines, particularly concerning Peter's future. Following a specific request made during the conclusion of the third season, character Aiden Mosley, played by Albert Jones, hinted at a very specific agent in mind to serve as Peter's new partner. Whether the final outing can match the momentum of the first three seasons remains a point of high anticipation for viewers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix's acclaimed action thriller series created by Shawn Ryan has accumulated 30 episodes across three seasons since its 2023 debut, drawing comparisons to Prime Video's genre hits. Starring Gabriel Basso as FBI agent Peter Sutherland, the show is scheduled to conclude with its fourth and final season in 2027.",
+          "The upcoming 10-episode final season has finished filming, promising to resolve the character's ongoing espionage adventures and partnership developments."
+        ]
+      }
+    ],
+    "facts": [
+      "The Night Agent debuted on Netflix in 2023.",
+      "The series was created by Shawn Ryan and is based on novels by Matthew Quirk.",
+      "Gabriel Basso stars as FBI agent Peter Sutherland.",
+      "Albert Jones plays Aiden Mosley.",
+      "The show has released three seasons comprising 30 episodes so far.",
+      "The fourth and final season will air in 2027 and will consist of 10 episodes."
+    ],
+    "entities": {
+      "people": [
+        "Zach Moser",
+        "Shawn Ryan",
+        "Matthew Quirk",
+        "Gabriel Basso",
+        "Albert Jones",
+        "Adam Arkin",
+        "Guy Ferland",
+        "Millicent Shelton",
+        "Ramaa Mosley",
+        "Seth Fisher",
+        "Munis Rashid",
+        "Corey Deshon"
+      ],
+      "titles": [
+        "Reacher",
+        "Jack Ryan",
+        "Neagley",
+        "The Night Agent"
+      ]
+    },
+    "keywords": [
+      "The Night Agent",
+      "Gabriel Basso Peter Sutherland",
+      "Shawn Ryan Netflix series",
+      "The Night Agent season 4"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jack-ryan_l2r1jm-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Action Thriller Compares Favorably To Prime Video Hits",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 14:30:18 GMT"
+  },
+  "1hlpni1": {
+    "id": "1hlpni1",
+    "type": "news",
+    "headline": "Chiranjeevi Teases Nagarjuna Regarding Tabu Relationship and House Purchase in New Talk Show Promo",
+    "dek": "Veteran actor Chiranjeevi hosts the premiere episode of his new talk show 'Megaverse', where he playfully interrogates Nagarjuna about long-standing rumors involving Tabu.",
+    "body": [
+      {
+        "h": "Introduction to Megaverse and the Premiere Episode",
+        "p": [
+          "Renowned actor Chiranjeevi is stepping into a brand-new role as a talk show host with an upcoming program titled 'Megaverse'. For the grand opening episode, he welcomes fellow veteran star Nagarjuna alongside his sons Naga Chaitanya and Akhil Akkineni.",
+          "A recently unveiled promotional clip from the show has rapidly generated widespread interest and excitement across entertainment platforms, primarily due to a candid and playful segment involving past gossip."
+        ]
+      },
+      {
+        "h": "Unearthing Ninne Pelladatha Memories",
+        "p": [
+          "During the conversation, Chiranjeevi directs Nagarjuna's attention toward a promotional poster of the classic 1996 film 'Ninne Pelladatha'. The host uses the visual cue to bring up historical whispers and speculations regarding Nagarjuna and his co-star Tabu during that era.",
+          "Chiranjeevi remarks that public perception was heavily fixated on the duo at the time, prompting lighthearted amusement and defensive smiles from Nagarjuna as the studio audience watches closely."
+        ]
+      },
+      {
+        "h": "Nagarjuna's Warm Praise for Tabu",
+        "p": [
+          "When pressed by the host to define the exact nature of their dynamic, Nagarjuna responds with visible warmth and respect. He describes his bond with the actress by noting that they share a truly wonderful relationship and emphasizing that she is an exceptionally lovely individual.",
+          "Rather than taking offense at the pointed inquiries, the actor handles the banter with grace, maintaining that their connection has always remained special despite external gossip."
+        ]
+      },
+      {
+        "h": "Addressing the House Purchase Rumor",
+        "p": [
+          "The conversation takes an even more revealing turn when Chiranjeevi brings up another persistent rumor alleging that Nagarjuna purchased a residential property for Tabu. To the surprise of many viewers, Nagarjuna openly acknowledges the report, confirming that he indeed bought her a house.",
+          "This direct admission prompts an exuberant reaction from Chiranjeevi, who humorously adjusts his jacket and celebrates getting a definitive answer out of his long-time peer."
+        ]
+      },
+      {
+        "h": "Historical Context of the On-Screen Pair",
+        "p": [
+          "Nagarjuna and Tabu have previously collaborated on the silver screen twice, starring together in 'Ninne Pelladatha' in 1996 and later in 'Aavida Maa Aavide' in 1998. Their chemistry both on and off screen has continuously sparked public interest over the decades.",
+          "While historical reports claimed the gifted property was located in Jubilee Hills near Nagarjuna's own residence, Tabu had previously clarified in past statements that she constructed her home on a plot she independently owned for years."
+        ]
+      },
+      {
+        "h": "Upcoming Professional Reunions",
+        "p": [
+          "Beyond television appearances, the two acclaimed actors are preparing for a major professional reunion. They are set to share the screen once again in an upcoming feature directed by RA Karthik, which forms part of Nagarjuna's milestone 100th project, 'King 100'.",
+          "Meanwhile, both stars continue to stay busy with individual commitments, as Nagarjuna recently appeared in 2025 projects like 'Kuberaa' and 'Coolie', while Tabu prepares for upcoming roles including Puri Jagannadh's 'Slumdog: 33 Temple Road'."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Chiranjeevi teases Nagarjuna about his past relationship with Tabu and asks about rumors that he bought her a house during the premiere episode of the talk show 'Megaverse'. Nagarjuna acknowledges purchasing a house for her and praises her as a beautiful person while discussing their shared history from 'Ninne Pelladatha'."
+        ]
+      }
+    ],
+    "facts": [
+      "Chiranjeevi hosts the new talk show Megaverse premiering on December 18, 2026.",
+      "Nagarjuna and his sons Naga Chaitanya and Akhil Akkineni appear on the opening episode.",
+      "Ninne Pelladatha was released in 1996.",
+      "Aavida Maa Aavide was released in 1998.",
+      "Nagarjuna married Amala in 1992.",
+      "Nagarjuna and Tabu are reuniting for RA Karthik's film as part of King 100."
+    ],
+    "entities": {
+      "people": [
+        "Chiranjeevi",
+        "Nagarjuna",
+        "Tabu",
+        "Naga Chaitanya",
+        "Akhil Akkineni",
+        "RA Karthik",
+        "Puri Jagannadh",
+        "Vijay Sethupathi",
+        "Amala"
+      ],
+      "titles": [
+        "Megaverse",
+        "Ninne Pelladatha",
+        "Aavida Maa Aavide",
+        "King 100",
+        "Kuberaa",
+        "Coolie",
+        "Bhooth Bangla",
+        "Drishyam: The Conclusion",
+        "Slumdog: 33 Temple Road"
+      ]
+    },
+    "keywords": [
+      "Chiranjeevi Megaverse talk show",
+      "Nagarjuna Tabu house relationship",
+      "Ninne Pelladatha Nagarjuna Tabu",
+      "King 100 Nagarjuna film"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136762429,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Chiranjeevi Teases Nagarjuna Regarding Tabu Relationship and House Purchase in New Talk Show Promo",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T19:50:51+05:30"
   }
 };
