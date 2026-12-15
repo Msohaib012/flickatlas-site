@@ -436503,5 +436503,411 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 02:48:08 +0000"
+  },
+  "1ecybdx": {
+    "id": "1ecybdx",
+    "type": "news",
+    "headline": "Janhvi Kapoor to Headline Arati Kadav's Upcoming Thriller Slated to Begin Filming Early Next Year",
+    "dek": "Actor Janhvi Kapoor is teaming up with filmmaker Arati Kadav for a new feature project produced by Niraj Kothari, with production expected to start early next year.",
+    "body": [
+      {
+        "h": "Collaboration Details and Production Timeline",
+        "p": [
+          "Actor Janhvi Kapoor has officially signed on to lead an upcoming untitled thriller directed by filmmaker Arati Kadav. According to recent reports, the project will be brought to the screen under the production of Niraj Kothari, marking an intriguing new partnership in contemporary Indian cinema.",
+          "While the feature is currently in active development, preparations are moving forward steadily. The creative team has announced that the cameras will start rolling and the movie will officially go on floors early next year."
+        ]
+      },
+      {
+        "h": "The Search for a Leading Man",
+        "p": [
+          "As the production gears up for its early next year start date, key details regarding the ensemble cast are still being finalized. The casting process for the male protagonist is currently underway, with the makers yet to lock down the actor who will star opposite Kapoor.",
+          "Furthermore, information concerning the supporting cast remains unannounced. Industry insiders and fans alike are keeping a close watch as the production team evaluates options to complete the principal casting roster."
+        ]
+      },
+      {
+        "h": "Plot and Character Secrets",
+        "p": [
+          "Specific plot details and character arcs for Kapoor have been strictly kept under wraps by the production team. Neither the title nor the overarching premise of the narrative has been publicly disclosed so far.",
+          "Despite the secrecy surrounding the script, the genre shift promises to offer Kapoor another distinctive vehicle to display her range. Audiences will have to wait for future announcements to learn more about her specific role in the thriller."
+        ]
+      },
+      {
+        "h": "Arati Kadav's Unique Directorial Style",
+        "p": [
+          "Director Arati Kadav has established a reputation for steering away from conventional storytelling conventions. Her previous works are recognized for investigating unconventional ideas, often incorporating science fiction, intense drama, and socially relevant themes into contained narratives.",
+          "This distinct directorial vision makes the upcoming collaboration with Kapoor a compelling addition to the actor's filmography. Kadav's background in framing thought-provoking concepts suggests the thriller will likely feature unique narrative elements."
+        ]
+      },
+      {
+        "h": "Looking Back at Cargo",
+        "p": [
+          "To understand Kadav's unique cinematic approach, one can look back at her feature directorial debut, Cargo, released in 2019. The science-fiction feature starred Vikrant Massey and Shweta Tripathi in prominent roles.",
+          "Set aboard a spaceship functioning as a transitional facility for souls passing away after death, Cargo drew significant attention for its unusual premise. The project showcased Kadav's ability to handle imaginative concepts within a contained setting."
+        ]
+      },
+      {
+        "h": "Recent Business and Personal Ventures",
+        "p": [
+          "Aside from her upcoming cinematic commitments, Kapoor recently made headlines for an important entrepreneurial milestone. She launched her beauty brand, Jahn., in partnership with Purplle on December 14, 2026.",
+          "The brand launch featured an accompanying promotional film and emotional social media posts where the actor honored her late mother, the veteran actor Sridevi. This venture highlights her expanding footprint outside traditional film acting."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Janhvi Kapoor is set to star in an upcoming thriller directed by Arati Kadav and produced by Niraj Kothari, with filming scheduled to begin early next year. While plot details and the male lead remain under wraps, the project adds to Kapoor's diverse slate alongside her recent beauty brand launch."
+        ]
+      }
+    ],
+    "facts": [
+      "Janhvi Kapoor is starring in an upcoming thriller directed by Arati Kadav.",
+      "The film is produced by Niraj Kothari.",
+      "Production is scheduled to go on floors early next year.",
+      "The male lead for the project has not been finalized yet.",
+      "Arati Kadav made her feature directorial debut with the 2019 science-fiction film Cargo.",
+      "Cargo starred Vikrant Massey and Shweta Tripathi.",
+      "Janhvi Kapoor launched her beauty brand Jahn. in partnership with Purplle on December 14, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Janhvi Kapoor",
+        "Arati Kadav",
+        "Niraj Kothari",
+        "Vikrant Massey",
+        "Shweta Tripathi",
+        "Sridevi"
+      ],
+      "titles": [
+        "Cargo",
+        "Jahn."
+      ]
+    },
+    "keywords": [
+      "Janhvi Kapoor thriller",
+      "Arati Kadav next film",
+      "Niraj Kothari production",
+      "Janhvi Kapoor Arati Kadav"
+    ],
+    "images": [
+      {
+        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/Janhvi-Kapoor-to-star-in-Arati-Kadav-thriller.jpeg",
+        "caption": "Janhvi Kapoor to Headline Arati Kadav's Upcoming Thriller Slated to Begin Filming Early Next Year",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 10:14:18 +0200"
+  },
+  "44jorv": {
+    "id": "44jorv",
+    "type": "news",
+    "headline": "Netflix's Wednesday Reigns Supreme as the Platform's Most-Watched Series",
+    "dek": "Merging classic macabre family dynamics with a modern supernatural academy feel, Netflix's monster hit Wednesday continues to break viewership records and outpace the streamer's competition.",
+    "body": [
+      {
+        "h": "A Historic Milestone on Netflix",
+        "p": [
+          "Over nearly two decades of operation, Netflix has curated a massive library of original television that has consistently captured global attention. From cultural touchstones like Bridgerton and The Queen's Gambit to pop-culture titans like Stranger Things and Ryan Murphy's Monster anthology, the streaming platform has seen plenty of major hits.",
+          "Yet, none of these powerhouses come close to the viewership numbers achieved by Wednesday. The supernatural mystery series holds the title of the streamer's most-watched show of all time, maintaining a staggering lead of 110 million views over the platform's second most-watched series."
+        ]
+      },
+      {
+        "h": "The Origins of the Addams Family",
+        "p": [
+          "Long before its record-breaking streaming success, the spooky clan began as a newspaper comic strip in the late 1930s by creator Charles Addams. However, the eccentric family did not achieve mainstream prominence until the 1964 ABC sitcom adaptation.",
+          "The television series established the beloved central dynamic of a close-knit, loving family that finds joy in the macabre. This unique tonal contrast fueled the comedy, highlighted by the passionate romance between Gomez and Morticia, alongside Lisa Loring's iconic deadpan portrayal of Wednesday."
+        ]
+      },
+      {
+        "h": "Transitioning to the Big Screen",
+        "p": [
+          "The property reached a new level of cultural visibility in 1991 with director Barry Sonnenfeld's live-action feature film, followed by a 1993 sequel titled Addams Family Values. Sonnenfeld kept the core elements intact, preserving the devoted romance of Gomez and Morticia while featuring fan-favorite supporting entities like Thing and Cousin Itt.",
+          "Christina Ricci stepped into the role of Wednesday for these films, building directly upon Loring's foundational performance and cementing her own definitive stamp on the character for subsequent generations."
+        ]
+      },
+      {
+        "h": "The Long Road to Tim Burton",
+        "p": [
+          "Interestingly, director Tim Burton—whose signature style aligns naturally with family-friendly macabre material—was originally approached to helm the 1991 live-action film, though he ultimately had to pass on the opportunity. Decades later in 2010, Burton was once again attached to direct and produce a stop-motion animated adaptation that ultimately failed to materialize.",
+          "It was not until creators Miles Millar and Alfred Gough secured the rights that the long-delayed partnership finally happened. Upon receiving the pilot script, Burton committed immediately to the project."
+        ]
+      },
+      {
+        "h": "A Match Made in Heaven",
+        "p": [
+          "With Tim Burton officially attached to the production and a targeted promotional campaign highlighting Jenna Ortega in the lead role, the series was positioned for massive attention. Ortega brought a fresh energy to the character while bearing clear stylistic nods to Christina Ricci's earlier work.",
+          "This combination of talent and marketing propelled the show to unprecedented streaming heights right out of the gate, setting new benchmarks for platform engagement and global popularity."
+        ]
+      },
+      {
+        "h": "Breaking Global Records",
+        "p": [
+          "The incredible momentum surrounding the project drove it straight to a monumental viewership record upon its premiere. The series surged to the number one spot on the Netflix Top 10 rankings across 83 different countries simultaneously.",
+          "Furthermore, the show accumulated an astonishing 341.2 million hours viewed during its very first week on the platform, proving that audiences were more than ready for a contemporary supernatural spin on the classic franchise."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix's Wednesday has officially claimed the title of the platform's most-watched series of all time, outperforming the service's second most-watched show by a massive margin. Built upon decades of Addams Family history and brought to the screen under the creative vision of Tim Burton and starring Jenna Ortega, the series achieved record-breaking viewership upon its debut."
+        ]
+      }
+    ],
+    "facts": [
+      "Netflix has a 19-year history.",
+      "Wednesday leads the second most-watched Netflix show by 110 million views.",
+      "The Addams Family began as a newspaper comic strip in the late 1930s by Charles Addams.",
+      "The ABC sitcom adaptation of The Addams Family debuted in 1964.",
+      "John Astin played Gomez and Carolyn Jones played Morticia in the 1964 sitcom, with Lisa Loring as Wednesday.",
+      "The live-action film directed by Barry Sonnenfeld was released in 1991, followed by The Addams Family Values in 1993.",
+      "Raul Julia played Gomez and Anjelica Huston played Morticia in the 1991 film, with Christina Ricci as Wednesday.",
+      "Tim Burton was first approached to direct the 1991 movie and was later set to direct a 2010 stop-motion animated adaptation.",
+      "Miles Millar and Alfred Gough acquired the rights to help bring Tim Burton aboard the series.",
+      "Wednesday reached #1 on Netflix's Top 10 in 83 countries with 341.2 million hours viewed in its first week."
+    ],
+    "entities": {
+      "people": [
+        "Lloyd Farley",
+        "Ryan Murphy",
+        "Charles Addams",
+        "John Astin",
+        "Carolyn Jones",
+        "Lisa Loring",
+        "Barry Sonnenfeld",
+        "Raul Julia",
+        "Anjelica Huston",
+        "Christina Ricci",
+        "Tim Burton",
+        "Miles Millar",
+        "Alfred Gough",
+        "Jenna Ortega"
+      ],
+      "titles": [
+        "Bridgerton",
+        "The Queen's Gambit",
+        "Stranger Things",
+        "Monster",
+        "Wednesday",
+        "The Addams Family",
+        "The Lion King",
+        "The Addams Family Values"
+      ]
+    },
+    "keywords": [
+      "Wednesday Netflix show",
+      "Tim Burton Wednesday Addams",
+      "Jenna Ortega Wednesday series",
+      "Addams Family history Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/harry-potter-hbo-series-1.jpeg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix's Wednesday Reigns Supreme as the Platform's Most-Watched Series",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 04:16:12 GMT"
+  },
+  "nrmtp5": {
+    "id": "nrmtp5",
+    "type": "news",
+    "headline": "Shah Rukh Khan Starrer King Trailer Releases Today",
+    "dek": "The much-awaited trailer for the upcoming high-budget action thriller King starring Shah Rukh Khan and Suhana Khan arrives today.",
+    "body": [
+      {
+        "h": "The Long-Awaited Big Reveal",
+        "p": [
+          "December 15 marks the official trailer release date for the highly anticipated film King, generating tremendous excitement across the internet. Shah Rukh Khan and Red Chillies Entertainment confirmed the major preview launch with a fresh poster released the night before. Fans and followers have been eagerly awaiting this exact moment after weeks of speculation and anticipation.",
+          "The newly unveiled promotional poster showcases an intense look featuring an injured Shah Rukh Khan holding a firearm. This striking visual immediately went viral, driving up the hype levels for the upcoming project. The official schedule places the trailer drop at precisely 12:15 PM IST."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "King brings together superstar Shah Rukh Khan and director Siddharth Anand for a fresh cinematic collaboration. Notably, the movie also marks the grand theatrical debut of SRK's daughter, Suhana Khan. Backed by Red Chillies Entertainment, the production promises a high-budget action thriller experience for audiences.",
+          "The movie features a massive and star-studded ensemble cast alongside the father-daughter duo. Confirmed performers include Abhishek Bachchan, Deepika Padukone, Abhay Verma, Saurabh Shukla, Rani Mukerji, Jaideep Ahlawat, Arshad Warsi, and Raghav Juyal. Additionally, Kareena Kapoor Khan makes a special appearance in the film."
+        ]
+      },
+      {
+        "h": "Theatrical Release Schedule",
+        "p": [
+          "The makers have scheduled the grand theatrical release of King for December 24. Cinema halls across India and various overseas markets are preparing to host the big-budget action thriller this Christmas season.",
+          "With a massive star cast and a prime holiday release window, expectations surrounding the film's box office performance remain exceptionally high. The upcoming trailer launch serves as the primary kickoff for the major promotional campaign leading up to Christmas."
+        ]
+      },
+      {
+        "h": "Cameo Speculations and Rumors",
+        "p": [
+          "Speculation regarding potential guest appearances has added another layer of intrigue to the film's rollout. Internet discussions are particularly focused on rumours surrounding Aryan Khan making an appearance in the project. Reports suggest he might feature in a post-credit sequence to introduce his character.",
+          "Additional whispers hint that Aryan Khan could share the screen with his father for a substantial seven to ten-minute cameo. Sources indicate this potential sequence might involve stylish action choreography opposite Shah Rukh Khan, though official confirmation from the makers is still pending."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan and Red Chillies Entertainment scheduled the trailer release for King on December 15 at 12:15 PM IST, accompanied by a new poster showing an injured SRK with a gun. The action thriller, directed by Siddharth Anand and featuring a star-studded cast including Suhana Khan, is set for a theatrical release on December 24."
+        ]
+      }
+    ],
+    "facts": [
+      "King trailer releases on December 15, 2026",
+      "Trailer release time is 12:15 PM IST",
+      "Film theatrical release date is December 24, 2026",
+      "Starring Shah Rukh Khan and Suhana Khan",
+      "Directed by Siddharth Anand",
+      "Produced by Red Chillies Entertainment",
+      "Cast includes Abhishek Bachchan, Deepika Padukone, Abhay Verma, Saurabh Shukla, Rani Mukerji, Jaideep Ahlawat, Arshad Warsi, Raghav Juyal, and Kareena Kapoor Khan",
+      "Rumored cameo features Aryan Khan for 7 to 10 minutes"
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Siddharth Anand",
+        "Abhishek Bachchan",
+        "Deepika Padukone",
+        "Abhay Verma",
+        "Saurabh Shukla",
+        "Rani Mukerji",
+        "Jaideep Ahlawat",
+        "Arshad Warsi",
+        "Raghav Juyal",
+        "Kareena Kapoor Khan",
+        "Aryan Khan"
+      ],
+      "titles": [
+        "King",
+        "Pathaan"
+      ]
+    },
+    "keywords": [
+      "King movie trailer",
+      "Shah Rukh Khan King",
+      "Suhana Khan King debut",
+      "King cast release date",
+      "Aryan Khan cameo King"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-15t095304-399-61431797308588.jpg",
+        "caption": "Shah Rukh Khan Starrer King Trailer Releases Today",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 09:53:41 +0530"
+  },
+  "1q1hnyi": {
+    "id": "1q1hnyi",
+    "type": "news",
+    "headline": "Exploring the Greatest Road Movies Across Cinematic History",
+    "dek": "A comprehensive look back at some of the most celebrated and defining road films ever produced, spanning over seven decades of travel on screen.",
+    "body": [
+      {
+        "h": "Defining the Genre",
+        "p": [
+          "While seeing numerous roads throughout a motion picture helps set the mood, a true road journey requires characters to actively travel by vehicle. Typically, this transport is a car, though various alternative modes of transit have been utilized in exceptional entries across the cinematic landscape.",
+          "Avoiding unconventional contenders like Mad Max: Fury Road or Finding Nemo keeps the focus strictly on traditional genre entries. The resulting collection highlights a diverse range of cinematic styles spanning more than seventy years of filmmaking."
+        ]
+      },
+      {
+        "h": "Unconventional Journeys: The Straight Story and The Muppet Movie",
+        "p": [
+          "The Straight Story (1999) offers a remarkably grounded narrative without traditional antagonists or surreal elements. An elderly man utilizes a lawnmower to visit his brother, creating a uniquely peaceful and character-driven experience directed by David Lynch.",
+          "Meanwhile, The Muppet Movie (1979) combines a comedic musical structure with a classic Hollywood pilgrimage. Kermit the Frog embarks on a cross-country trip, encountering numerous celebrity cameos and delivering charming musical numbers along the way."
+        ]
+      },
+      {
+        "h": "Bittersweet Depressions and Coming-of-Age Tales",
+        "p": [
+          "Paper Moon (1973) presents a bittersweet Great Depression dramedy featuring a traveling salesperson and a young girl operating as con artists. Directed by Peter Bogdanovich, the film succeeds by balancing quiet sadness with effective comedy.",
+          "Alfonso Cuarón's Y Tu Mamá También (2001) follows two young men and an older woman on a transformative excursion. What begins as a lighthearted outing gradually deepens into an intense dramatic exploration of youth and relationships."
+        ]
+      },
+      {
+        "h": "Crime on the Horizon: Badlands",
+        "p": [
+          "Terrence Malick's directorial debut Badlands (1973) adopts a straightforward narrative compared to his later abstract works. The picture tracks two youths on the run following a homicide, creating a visually striking and intense viewing experience.",
+          "This lovers-on-the-run narrative relies on a distinct stylistic approach, emphasizing tension and striking imagery throughout the protagonists' flight across the landscape."
+        ]
+      },
+      {
+        "h": "Classic Pioneer: It Happened One Night",
+        "p": [
+          "It Happened One Night (1934) made history as the first motion picture to sweep the major categories at the Academy Awards. Frank Capra established a definitive blueprint for romantic comedies by pairing two mismatched travelers forced into a cross-country journey.",
+          "Clark Gable and Claudette Colbert delivered celebrated lead performances that earned them individual Oscars, cementing the picture's legacy as an early masterclass in the genre."
+        ]
+      },
+      {
+        "h": "Epic Scope and Holiday Mishaps",
+        "p": [
+          "Until the End of the World (1991) directed by Wim Wenders begins as an international adventure against the backdrop of an impending global crisis. The narrative later transitions into science fiction upon reaching its final destination.",
+          "Planes, Trains and Automobiles (1987) chronicles a disastrous holiday journey home for Thanksgiving. Steve Martin's character battles endless obstacles while forming an unexpected bond with a traveling companion."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "This retrospective examines a curated selection of iconic motion pictures that define the road movie genre across a seventy-year span. From quiet lawnmower journeys to chaotic holiday travels, these films showcase the diverse ways filmmakers explore physical and emotional journeys."
+        ]
+      }
+    ],
+    "facts": [
+      "The Straight Story was released in 1999.",
+      "The Muppet Movie premiered in 1979.",
+      "Paper Moon came out in 1973.",
+      "Y Tu Mamá También debuted in 2001.",
+      "Badlands was released in 1973.",
+      "It Happened One Night premiered in 1934.",
+      "Until the End of the World was released in 1991.",
+      "Planes, Trains and Automobiles came out in 1987."
+    ],
+    "entities": {
+      "people": [
+        "Jeremy Urquhart",
+        "Richard Farnsworth",
+        "Kermit the Frog",
+        "Ryan O'Neal",
+        "Tatum O'Neal",
+        "Peter Bogdanovich",
+        "Alfonso Cuarón",
+        "Terrence Malick",
+        "Frank Capra",
+        "Clark Gable",
+        "Claudette Colbert",
+        "Wim Wenders",
+        "Steve Martin"
+      ],
+      "titles": [
+        "The Straight Story",
+        "Wild at Heart",
+        "The Muppet Movie",
+        "Paper Moon",
+        "The Last Picture Show",
+        "What's Up Doc",
+        "Y Tu Mamá También",
+        "Children of Men",
+        "Gravity",
+        "Badlands",
+        "Days of Heaven",
+        "It Happened One Night",
+        "Until the End of the World",
+        "Planes, Trains and Automobiles",
+        "Little Miss Sunshine"
+      ]
+    },
+    "keywords": [
+      "The Straight Story",
+      "The Muppet Movie",
+      "Paper Moon",
+      "It Happened One Night",
+      "Planes, Trains and Automobiles"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/little-miss-sunshine-2006.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Exploring the Greatest Road Movies Across Cinematic History",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 04:11:12 GMT"
   }
 };
