@@ -34,6 +34,49 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 15 Dec 2026 10:14:18 +0200"
   },
+  "mgzer8": {
+    "id": "mgzer8",
+    "type": "news",
+    "headline": "Bigg Boss 20 Finale Week Kicks Off With Evicted Contestants Returning For Special Reunion",
+    "dek": "As the grand finale approaches on December 20, former contestants such as Mahhi Vij, Kanika Mann, and Love Gill stepped back into the Bigg Boss 20 house to meet the Top 6 finalists.",
+    "entities": {
+      "people": [
+        "Mahhi Vij",
+        "Kanika Mann",
+        "Love Gill",
+        "Qazi Touqeer",
+        "Amrapali Dubey",
+        "Yung DSA",
+        "Scout Op",
+        "Gullu",
+        "Arishfa Khan",
+        "Uditi",
+        "Aman Gandhi",
+        "Asif Khan",
+        "Manish Goel",
+        "Salman Khan",
+        "Omar Abdullah"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Qazi Touqeer",
+      "Salman Khan",
+      "Mahhi Vij Kanika Mann Love Gill",
+      "Omar Abdullah Bigg Boss"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/14/9774-bigg-boss-20.png",
+        "caption": "Bigg Boss 20 Finale Week Kicks Off With Evicted Contestants Returning For Special Reunion",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T07:51:47Z"
+  },
   "1aciyf": {
     "id": "1aciyf",
     "type": "news",
@@ -122,6 +165,50 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 15 Dec 2026 06:28:06 +0000"
   },
+  "1v3ofcz": {
+    "id": "1v3ofcz",
+    "type": "news",
+    "headline": "How Disney's Nine-Episode Dark Fantasy Series Masters Ensemble Writing",
+    "dek": "Jac Schaeffer's witchy fantasy series Agatha All Along proves that balancing a complex cast of characters within a nine-episode run is entirely possible through clever storytelling and distinct trials.",
+    "entities": {
+      "people": [
+        "El Kuiper",
+        "Jac Schaeffer",
+        "Joe Locke",
+        "Kathryn Hahn",
+        "Patti LuPone",
+        "Sasheer Zamata",
+        "Ali Ahn",
+        "Aubrey Plaza",
+        "Debra Jo Rupp",
+        "Gandja Monteiro",
+        "Rachel Goldberg",
+        "Wanda Maximoff",
+        "Amanda Kay Oaks"
+      ],
+      "titles": [
+        "Agatha All Along",
+        "WandaVision",
+        "Big Little Lies",
+        "VisionQuest",
+        "Doomsday"
+      ]
+    },
+    "keywords": [
+      "Agatha All Along",
+      "Jac Schaeffer Agatha All Along",
+      "Kathryn Hahn Agatha Harkness",
+      "Agatha All Along Disney Plus"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/debra-jo-rupp-as-mrs-hart_sharon-davis-in-agatha-all-along.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How Disney's Nine-Episode Dark Fantasy Series Masters Ensemble Writing",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 06:00:17 GMT"
+  },
   "1u9evac": {
     "id": "1u9evac",
     "type": "news",
@@ -208,6 +295,82 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 05:42:12 +0000"
+  },
+  "320xqz": {
+    "id": "320xqz",
+    "type": "news",
+    "headline": "Extended Cut of Ranbir Kapoor and Yash's 'Ramayana: Part One' Sparks Debate Ahead of OTT Release",
+    "dek": "The digital premiere of Nitesh Tiwari's epic has generated considerable discussion as platform listings reveal an extended runtime that is only marginally longer than the theatrical version.",
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Nitesh Tiwari",
+        "Sai Pallavi",
+        "Sunny Deol",
+        "Ravi Dubey",
+        "Hans Zimmer",
+        "AR Rahman",
+        "Terry Notary",
+        "Guy Norris",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Ramayana: Part One",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Ramayana OTT debut",
+      "Ramayana extended version runtime",
+      "Ranbir Kapoor Yash Ramayana",
+      "Ramayana Part One streaming",
+      "Ramayana JioHotstar release"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136747344,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Extended Cut of Ranbir Kapoor and Yash's 'Ramayana: Part One' Sparks Debate Ahead of OTT Release",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T10:57:20+05:30"
+  },
+  "1bxcwp4": {
+    "id": "1bxcwp4",
+    "type": "news",
+    "headline": "Dune Part Three IMAX Pre-Sales Exceed Part Two Two-Day India Gross",
+    "dek": "Denis Villeneuve's upcoming sci-fi epic Dune: Part Three is making massive waves in India through advance bookings, with IMAX pre-sales alone outstripping the first two days of its predecessor's theatrical run.",
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Timothee Chalamet",
+        "Zendaya",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Dune: Part Two",
+        "Avengers: Doomsday",
+        "King",
+        "Jana Nayagan"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three",
+      "Dune Part Three advance booking",
+      "Denis Villeneuve Dune 3",
+      "Timothee Chalamet Zendaya Dune",
+      "Dune Part Three IMAX box office"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029112.jpg",
+        "caption": "Dune Part Three IMAX Pre-Sales Exceed Part Two Two-Day India Gross",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 05:10:51 +0000"
   },
   "1c3nkd0": {
     "id": "1c3nkd0",
@@ -4986,183 +5149,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 14 Dec 2026 01:49:32 +0000"
   },
-  "1splntd": {
-    "id": "1splntd",
-    "type": "news",
-    "headline": "Marvel Studios President Kevin Feige Praises SS Rajamouli's RRR and Expresses Desire to Film in India",
-    "dek": "During promotional rounds for Avengers: Doomsday, Kevin Feige revealed that crafting a movie like SS Rajamouli's RRR is aspirational for Marvel Studios.",
-    "entities": {
-      "people": [
-        "Kevin Feige",
-        "SS Rajamouli",
-        "Chris Hemsworth",
-        "Chris Evans",
-        "Ashish Chanchlani",
-        "Tony Leung",
-        "Ram Charan",
-        "Jr NTR",
-        "Alia Bhatt",
-        "Ajay Devgn",
-        "Alluri Sitarama Raju",
-        "Komaram Bheem",
-        "Anthony Russo",
-        "Joe Russo",
-        "Robert Downey Jr.",
-        "Anthony Mackie",
-        "Pedro Pascal",
-        "Vanessa Kirby",
-        "Riya Sharma"
-      ],
-      "titles": [
-        "RRR",
-        "Shang-Chi and the Legend of the Ten Rings",
-        "Naatu Naatu",
-        "Avengers: Doomsday"
-      ]
-    },
-    "keywords": [
-      "Kevin Feige RRR",
-      "SS Rajamouli Marvel",
-      "Avengers Doomsday release date",
-      "Kevin Feige India film"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/Kevin_Raamouli_1797162891304_SLgU_1797162896629_KrgE_dea84b05-a5e3-4e17-b4f9-d50bfd3e77e9_HQjf.jpg",
-        "caption": "Marvel Studios President Kevin Feige Praises SS Rajamouli's RRR and Expresses Desire to Film in India",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 07:12:12 +0530"
-  },
-  "1ekakdw": {
-    "id": "1ekakdw",
-    "type": "news",
-    "headline": "Shraddha Kapoor's Eetha Nears Rs 100 Crore Following Strong Second Weekend",
-    "dek": "Laxman Utekar's directorial venture Eetha continues its impressive theatrical run, maintaining steady momentum and closing in on the major box office milestone.",
-    "entities": {
-      "people": [
-        "Shraddha Kapoor",
-        "Salman Khan",
-        "Aneet Padda",
-        "Laxman Utekar",
-        "Randeep Hooda",
-        "Mohammed Zeeshan Ayyub",
-        "Siddharth Jadhav",
-        "Ishtiyak Khan",
-        "Anant Joshi",
-        "Dinesh Vijan",
-        "Karishma Sharma",
-        "Vaibhavi Merchant"
-      ],
-      "titles": [
-        "Eetha",
-        "Maatrubhumi: May War Rest In Peace"
-      ]
-    },
-    "keywords": [
-      "Eetha box office collection",
-      "Shraddha Kapoor Eetha film",
-      "Eetha day 10 collection",
-      "Laxman Utekar Eetha movie"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136713295,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Shraddha Kapoor's Eetha Nears Rs 100 Crore Following Strong Second Weekend",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T07:12:01+05:30"
-  },
-  "sesu6u": {
-    "id": "sesu6u",
-    "type": "news",
-    "headline": "King Trailer First Review Sparks Massive Buzz Ahead Of Release",
-    "dek": "The theatrical trailer for Shah Rukh Khan and Deepika Padukone's upcoming action thriller King has generated immense excitement following early reviews and viral social media reactions.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Deepika Padukone",
-        "Siddharth Anand",
-        "Gauri Khan",
-        "Suhana Khan",
-        "Abhishek Bachchan",
-        "Anil Kapoor",
-        "Rani Mukerji",
-        "Jaideep Ahlawat",
-        "Jackie Shroff",
-        "Arshad Warsi",
-        "Raghav Juyal",
-        "Abhay Verma",
-        "Umair Sandhu"
-      ],
-      "titles": [
-        "King",
-        "Om Shanti Om",
-        "Chennai Express",
-        "Happy New Year",
-        "Pathaan",
-        "Jawan"
-      ]
-    },
-    "keywords": [
-      "King trailer",
-      "Shah Rukh Khan King",
-      "Deepika Padukone King movie",
-      "Siddharth Anand King"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/kingtrailerreviewfeature-46351797203043.jpg",
-        "caption": "King Trailer First Review Sparks Massive Buzz Ahead Of Release",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 06:45:24 +0530"
-  },
-  "1qsfi25": {
-    "id": "1qsfi25",
-    "type": "news",
-    "headline": "BTS Expands ARIRANG World Tour 2027 With Nine New Japan Shows as Indian Fans Demand Concert Dates",
-    "dek": "The seven-member group BTS has added nine additional concerts in Sapporo and Tokyo for their upcoming 2027 tour, igniting excitement among local followers while prompting Indian ARMYs to voice their long-standing wait on social media.",
-    "entities": {
-      "people": [
-        "V",
-        "Jimin",
-        "RM",
-        "Jungkook",
-        "J-Hope",
-        "Jin",
-        "Suga"
-      ],
-      "titles": [
-        "ARIRANG World Tour 2027",
-        "Film Out",
-        "Your Eyes Tell",
-        "Stay Gold",
-        "Lights",
-        "Crystal Snow",
-        "Let Go",
-        "Don't Leave Me",
-        "For You"
-      ]
-    },
-    "keywords": [
-      "BTS ARIRANG World Tour 2027",
-      "BTS Japan concerts 2027",
-      "BTS India tour",
-      "BTS Weverse ticket lottery"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156668311,thumbsize-244678,width-1280,height-720,resizemode-75/156668311.jpg",
-        "caption": "BTS Expands ARIRANG World Tour 2027 With Nine New Japan Shows as Indian Fans Demand Concert Dates",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T00:51:59Z"
-  },
   "yhaiex": {
     "id": "yhaiex",
     "type": "news",
@@ -5296,6 +5282,47 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-13T15:00:29Z"
   },
+  "1e9e087": {
+    "id": "1e9e087",
+    "type": "news",
+    "headline": "Grand Theft Auto 6 Players Find Hidden Clues Pointing Toward Liberty City in GTA 7",
+    "dek": "Even though Grand Theft Auto 6 has only been available for a few weeks, devoted fans are already dissecting the open world for hints about the next major franchise entry.",
+    "entities": {
+      "people": [
+        "Nicholas Becher",
+        "Jason",
+        "Lucia",
+        "Michael Hollick",
+        "Rob Nelson",
+        "Niko Bellic",
+        "Tommy"
+      ],
+      "titles": [
+        "Grand Theft Auto 6",
+        "Grand Theft Auto 7",
+        "Clair Obscur",
+        "Civ",
+        "Elden Ring",
+        "Halo 2",
+        "Grand Theft Auto 4",
+        "Street Trash III: Dezombifier"
+      ]
+    },
+    "keywords": [
+      "Grand Theft Auto 6",
+      "Grand Theft Auto 7",
+      "Niko Bellic",
+      "Starlet Motel"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/gta-6-niko-bellic-return-chapter-4.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Grand Theft Auto 6 Players Find Hidden Clues Pointing Toward Liberty City in GTA 7",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 11:00:18 GMT"
+  },
   "1prri9f": {
     "id": "1prri9f",
     "type": "news",
@@ -5413,50 +5440,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-12T15:00:19Z"
-  },
-  "1mj5908": {
-    "id": "1mj5908",
-    "type": "news",
-    "headline": "Megan Fox and Michele Morrone Unite in Teaser for Short Film Odium et Amor",
-    "dek": "Transformers star Megan Fox has shared a first look at her upcoming short film Odium et Amor, featuring Italian actor Michele Morrone and directed by Cibelle Levi.",
-    "entities": {
-      "people": [
-        "Megan Fox",
-        "Michele Morrone",
-        "Cibelle Levi",
-        "S.K. Dale",
-        "Madeline Zima",
-        "Andrew Whipp",
-        "Joseph Rittenhouse",
-        "Asmi",
-        "Vikram Chandra",
-        "Angelina Jolie"
-      ],
-      "titles": [
-        "Odium et Amor",
-        "Transformers",
-        "Jennifer's Body",
-        "Five Nights at Freddy's 2",
-        "365 Days",
-        "Subservience",
-        "The Housemaid"
-      ]
-    },
-    "keywords": [
-      "Megan Fox short film",
-      "Odium et Amor",
-      "Michele Morrone",
-      "Cibelle Levi",
-      "Megan Fox Michele Morrone"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/12/1600x900/logo/Screenshot_2026-12-12_120351_1797057240758_EMaW_1797057244501_2qnU_e7e7fdf0-07e5-4d74-bc83-6ccc8b013d0e_YXpn.png",
-        "caption": "Megan Fox and Michele Morrone Unite in Teaser for Short Film Odium et Amor",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sat, 12 Dec 2026 12:20:08 +0530"
   },
   "rpzlli": {
     "id": "rpzlli",
@@ -5611,6 +5594,39 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-11T11:51:37Z"
+  },
+  "5ffao4": {
+    "id": "5ffao4",
+    "type": "news",
+    "headline": "GTA 6 Stars Manni L Perez and Dylan Rourke Spark Romance Speculation at The Game Awards",
+    "dek": "Manni L Perez and Dylan Rourke, the lead actors behind Lucia and Jason in GTA 6, fueled ongoing real-life romance rumors following a public gesture at The Game Awards.",
+    "entities": {
+      "people": [
+        "Manni L Perez",
+        "Dylan Rourke",
+        "Jason",
+        "Lucia"
+      ],
+      "titles": [
+        "GTA 6",
+        "Modern Family",
+        "Law and Order:SVU"
+      ]
+    },
+    "keywords": [
+      "GTA 6",
+      "Manni L Perez",
+      "Dylan Rourke",
+      "The Game Awards"
+    ],
+    "images": [
+      {
+        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltcd74acc1d0a99f3a/blte6883ac2924cacdd/6b1bd5e158f5c22b5fbf8462/jason_lucia_gta_6_dating_rumours.jpg",
+        "caption": "GTA 6 Stars Manni L Perez and Dylan Rourke Spark Romance Speculation at The Game Awards",
+        "source": "LADbible"
+      }
+    ],
+    "published": "2026-12-11T10:58:58.261Z"
   },
   "5hdj7r": {
     "id": "5hdj7r",

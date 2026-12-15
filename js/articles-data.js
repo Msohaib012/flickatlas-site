@@ -437719,5 +437719,415 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 05:05:12 GMT"
+  },
+  "1bxcwp4": {
+    "id": "1bxcwp4",
+    "type": "news",
+    "headline": "Dune Part Three IMAX Pre-Sales Exceed Part Two Two-Day India Gross",
+    "dek": "Denis Villeneuve's upcoming sci-fi epic Dune: Part Three is making massive waves in India through advance bookings, with IMAX pre-sales alone outstripping the first two days of its predecessor's theatrical run.",
+    "body": [
+      {
+        "h": "Massive Advance Bookings Amid High-Profile Clash",
+        "p": [
+          "As the Indian box office prepares for a high-stakes showdown, Denis Villeneuve's Dune: Part Three is carving out a formidable space for itself. Facing direct competition from Avengers: Doomsday, the film has managed to draw immense viewer interest well ahead of its regular theatrical release.",
+          "Led by the star power of Timothee Chalamet and Zendaya, the feature is already threatening to break records set by its predecessor through advance ticket sales alone, signaling robust anticipation among franchise fans across the country."
+        ]
+      },
+      {
+        "h": "Decoding the Early Numbers",
+        "p": [
+          "As of the morning of December 15, 2026, the film has amassed Rs 13.26 crore in gross advance bookings for its Thursday premieres and initial three-day opening weekend. Excluding block seats, this figure stands at approximately Rs 11.59 crore.",
+          "These figures become even more impressive when compared to the lifetime performance of the previous installment. The current advance booking total without block seats already equals roughly 32% of Dune: Part Two's entire lifetime India collection of Rs 36.02 crore."
+        ]
+      },
+      {
+        "h": "The Premium Format Phenomenon",
+        "p": [
+          "Special formats are proving to be the primary engine driving this advance sales wave. Premium screens like IMAX, Dolby Cinema, 4DX, ICE, and EPIQ account for nearly 74% of the total advance gross, despite making up only 19% of the scheduled shows.",
+          "When block seats are excluded, this share climbs further to about 78%. This trend points to a clear preference among ticket buyers for high-end cinematic presentations over standard viewing experiences."
+        ]
+      },
+      {
+        "h": "IMAX Leads the Charge",
+        "p": [
+          "IMAX screenings specifically have emerged as the absolute frontrunner, pulling in Rs 9.27 crore gross across just 759 shows. Even when excluding block seats, IMAX has generated Rs 8.56 crore, easily outpacing the combined gross of Rs 7.83 crore that Dune: Part Two earned during its first two regular theatrical days in India.",
+          "Ticket demand per show heavily favors these premium options. IMAX screens are averaging approximately 128 advance tickets per show, compared to a modest 20 for regular 2D screenings."
+        ]
+      },
+      {
+        "h": "Pricing and Revenue Disparities",
+        "p": [
+          "The financial impact of premium screens is further amplified by ticket pricing structures. The average ticket price for an IMAX screening sits around Rs 881, which is nearly 2.7 times higher than a standard 2D ticket.",
+          "Consequently, a single IMAX screening is yielding roughly 17 times the advance revenue of a regular 2D show, emphasizing why these formats are vital to the film's commercial trajectory despite limited screen allocations."
+        ]
+      },
+      {
+        "h": "National Chain Contributions and Regional Trends",
+        "p": [
+          "Major national cinema chains are shouldering the bulk of these advance sales, contributing over 80% of the gross. PVR leads the pack with Rs 6.45 crore gross, followed by INOX with Rs 2.86 crore and Cinepolis with Rs 1.42 crore.",
+          "Geographically, Bengaluru tops the revenue charts with Rs 3.35 crore gross, while Hyderabad has seen exceptionally high ticket volumes relative to its revenue. Meanwhile, Tamil Nadu has registered a notable 48% advance occupancy rate excluding block seats, far outpacing the nationwide average."
+        ]
+      },
+      {
+        "h": "Looking Ahead to the Box Office Battle",
+        "p": [
+          "With Avengers: Doomsday launching with broader showcasing and Shah Rukh Khan's King waiting in the wings for the following week, the ultimate success of Dune: Part Three will depend on sustained demand. Its initial momentum confirms strong interest, but its long-term legs remain to be tested across standard screens.",
+          "As the release date approaches, all eyes remain on how well these premium-format numbers translate into a historic opening weekend performance amidst fierce theatrical competition."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dune: Part Three has achieved remarkable advance booking milestones in India, with its IMAX pre-sales alone surpassing the first two days of gross collections managed by Dune: Part Two. Premium formats are driving the majority of ticket sales despite representing a small fraction of total scheduled screenings.",
+          "The film faces a competitive December box office alongside Avengers: Doomsday, relying heavily on strong national chain support and high average ticket prices in major metropolitan markets."
+        ]
+      }
+    ],
+    "facts": [
+      "Dune: Part Three advance bookings reached Rs 13.26 crore gross as of December 15, 2026.",
+      "IMAX advance bookings alone surpassed Dune: Part Two's two-day India gross of Rs 7.83 crore.",
+      "Dune: Part Two had a lifetime India gross of Rs 36.02 crore.",
+      "IMAX screenings generated Rs 9.27 crore gross across 759 shows.",
+      "Regular 2D screenings generated Rs 3.23 crore from 3,580 shows.",
+      "PVR recorded Rs 6.45 crore in advance gross, INOX recorded Rs 2.86 crore, and Cinepolis recorded Rs 1.42 crore.",
+      "Bengaluru led the revenue chart with Rs 3.35 crore gross."
+    ],
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Timothee Chalamet",
+        "Zendaya",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Dune: Part Two",
+        "Avengers: Doomsday",
+        "King",
+        "Jana Nayagan"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three",
+      "Dune Part Three advance booking",
+      "Denis Villeneuve Dune 3",
+      "Timothee Chalamet Zendaya Dune",
+      "Dune Part Three IMAX box office"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029112.jpg",
+        "caption": "Dune Part Three IMAX Pre-Sales Exceed Part Two Two-Day India Gross",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 05:10:51 +0000"
+  },
+  "1v3ofcz": {
+    "id": "1v3ofcz",
+    "type": "news",
+    "headline": "How Disney's Nine-Episode Dark Fantasy Series Masters Ensemble Writing",
+    "dek": "Jac Schaeffer's witchy fantasy series Agatha All Along proves that balancing a complex cast of characters within a nine-episode run is entirely possible through clever storytelling and distinct trials.",
+    "body": [
+      {
+        "h": "The Challenge of Ensemble Writing",
+        "p": [
+          "Juggling an ensemble cast is rarely an easy feat for television writers, particularly when certain individuals are designated as the main focus of the overarching plot. Maintaining a cohesive narrative while distributing proper character development among disparate personalities becomes even more complicated within an established franchise that brings back previously introduced figures."
+        ]
+      },
+      {
+        "h": "Enter Agatha All Along",
+        "p": [
+          "Jac Schaeffer's witchy fantasy series Agatha All Along successfully navigates these narrative hurdles. Functioning as a sequel to Marvel's WandaVision, though designed to be watched on its own, the story follows a coven of witches and a mysteriously unnamed Teenager as they journey along the fabled Witches' Road to reclaim their powers.",
+          "This dark narrative explores greed, grief, trauma, and guilt while introducing a fresh magical corner of the Marvel Cinematic Universe by combining comic lore with intimate character exploration."
+        ]
+      },
+      {
+        "h": "Structure and Character Breakthroughs",
+        "p": [
+          "Like its predecessor and its successor in the Scarlet Witch trilogy, Agatha All Along stands out as one of the most innovative shows in the franchise. Schaeffer's story structure grants each character an individual emotional breakthrough as the coven faces deadly trials along the Witches' Road.",
+          "These trials are tailored to the characters' magical disciplines and force them to confront their greatest fears, whether dealing with generational curses or the ghosts of their past."
+        ]
+      },
+      {
+        "h": "Diverse Genre Aesthetics",
+        "p": [
+          "Cleverly, each trial utilizes a completely different genre aesthetic to test the group. These range from a coastal retreat inspired by Big Little Lies to a campy nineties slasher horror film.",
+          "This setup gives the Witches' Road a clear purpose and pressures the characters into working toward concrete goals, allowing viewers to truly understand the witches on a deeper level across just nine episodes."
+        ]
+      },
+      {
+        "h": "Chemistry and Compelling Drama",
+        "p": [
+          "The coven features a collection of women who should theoretically not get along, given their numerous reasons to distrust each other and Agatha in particular. Yet, combining their talents makes them stronger.",
+          "Arguments, mishaps, and complex histories create compelling drama and heighten the emotional stakes. The casting features standout performances from Patti LuPone as a divination witch to Sasheer Zamata as a potions master."
+        ]
+      },
+      {
+        "h": "An Underrated MCU Gem",
+        "p": [
+          "Despite being part of Disney+'s celebrated Scarlet Witch trilogy, Agatha All Along is frequently viewed as one of the MCU's most underrated shows. Initial audience apprehension stemmed from questions about why the franchise needed a series about a character cursed by Wanda Maximoff.",
+          "However, the relatively contained settings of Westview and the Witches' Road grant characters the necessary space to grow rather than just servicing the next movie or show."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jac Schaeffer created the nine-episode dark fantasy series Agatha All Along for Disney+, starring Kathryn Hahn and Joe Locke among a talented ensemble cast. The show follows a coven of witches navigating dangerous trials along the Witches' Road to reclaim their powers."
+        ]
+      }
+    ],
+    "facts": [
+      "Agatha All Along is a nine-episode dark fantasy series.",
+      "The series was created by showrunner Jac Schaeffer.",
+      "The cast includes Kathryn Hahn as Agatha Harkness and Joe Locke as Teen/William.",
+      "Other cast members include Patti LuPone, Sasheer Zamata, Ali Ahn, Aubrey Plaza, and Debra Jo Rupp."
+    ],
+    "entities": {
+      "people": [
+        "El Kuiper",
+        "Jac Schaeffer",
+        "Joe Locke",
+        "Kathryn Hahn",
+        "Patti LuPone",
+        "Sasheer Zamata",
+        "Ali Ahn",
+        "Aubrey Plaza",
+        "Debra Jo Rupp",
+        "Gandja Monteiro",
+        "Rachel Goldberg",
+        "Wanda Maximoff",
+        "Amanda Kay Oaks"
+      ],
+      "titles": [
+        "Agatha All Along",
+        "WandaVision",
+        "Big Little Lies",
+        "VisionQuest",
+        "Doomsday"
+      ]
+    },
+    "keywords": [
+      "Agatha All Along",
+      "Jac Schaeffer Agatha All Along",
+      "Kathryn Hahn Agatha Harkness",
+      "Agatha All Along Disney Plus"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/debra-jo-rupp-as-mrs-hart_sharon-davis-in-agatha-all-along.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How Disney's Nine-Episode Dark Fantasy Series Masters Ensemble Writing",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 06:00:17 GMT"
+  },
+  "320xqz": {
+    "id": "320xqz",
+    "type": "news",
+    "headline": "Extended Cut of Ranbir Kapoor and Yash's 'Ramayana: Part One' Sparks Debate Ahead of OTT Release",
+    "dek": "The digital premiere of Nitesh Tiwari's epic has generated considerable discussion as platform listings reveal an extended runtime that is only marginally longer than the theatrical version.",
+    "body": [
+      {
+        "h": "Digital Premiere Details",
+        "p": [
+          "The highly anticipated digital debut of Nitesh Tiwari's directorial venture is scheduled to arrive on streaming services. The premiere brings the massive cinematic production to home screens through a specialized viewing format.",
+          "Platform listings for the release have officially confirmed the duration of the upcoming extended edition, giving audiences a clear picture of what to expect when the title becomes available for digital viewing."
+        ]
+      },
+      {
+        "h": "Runtime and Extended Footage",
+        "p": [
+          "According to the official service listing, the newly updated edition of the feature will run for a total duration of three hours and twenty-two minutes. This measurement places the streaming version at a mere seven minutes longer than the original theatrical cut.",
+          "The inclusion of this additional material marks the primary difference for home viewers, though the modest duration has quickly become a central point of discussion among followers of the project."
+        ]
+      },
+      {
+        "h": "Transactional Video Format",
+        "p": [
+          "Rather than following a standard monthly subscription model, the title is being offered through a transactional video-on-demand structure. This arrangement requires individuals to pay a separate rental fee to stream the feature online.",
+          "The decision to implement this specific release strategy alongside a minimal increase in runtime has introduced additional talking points regarding the value proposition for digital consumers."
+        ]
+      },
+      {
+        "h": "Multilingual Accessibility and Bhojpuri Debut",
+        "p": [
+          "A notable aspect of the digital rollout is the availability of the feature across a broad spectrum of languages. The extended edition will support Hindi, Tamil, Telugu, Kannada, Malayalam, and English options.",
+          "Furthermore, this release introduces a Bhojpuri language track for the first time, successfully broadening the scope of the presentation to engage entirely new demographic segments."
+        ]
+      },
+      {
+        "h": "Audience Reactions and Social Media Discourse",
+        "p": [
+          "The revelation of the seven-minute runtime extension has elicited mixed reactions across various social media platforms. Many followers who anticipated a significantly more substantial cut voiced their frustration online.",
+          "Commenters questioned the rationale behind a separate rental cost for an edition featuring such limited extra content, with some speculating that the added sequences merely consist of previously deleted international segments."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew Background",
+        "p": [
+          "The underlying production features a prominent ensemble cast led by Ranbir Kapoor portraying Lord Rama and Yash appearing as Ravana. Additional key roles are filled by Sai Pallavi as Sita, Sunny Deol as Hanuman, and Ravi Dubey as Lakshman.",
+          "Behind the scenes, the project benefited from world-class talent, including musical composition by Hans Zimmer and AR Rahman, as well as specialized action coordination by Terry Notary and Guy Norris under the production of Namit Malhotra."
+        ]
+      },
+      {
+        "h": "Global Box Office Context",
+        "p": [
+          "Prior to its transition to the digital space, the cinematic release achieved massive financial milestones during its theatrical run. Industry reports indicate that the feature successfully accumulated a gross collection exceeding Rs 1,900 crore worldwide.",
+          "This substantial commercial performance established a strong foundation for its upcoming streaming rollout, ensuring high levels of visibility as it transitions to home viewing formats."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The digital premiere of 'Ramayana: Part One' has drawn attention after platform listings revealed an extended version that is only seven minutes longer than its theatrical cut. While the feature boasts a global box office gross above Rs 1,900 crore and will launch in seven languages including Bhojpuri via a transactional rental model, the minimal additional footage has disappointed fans expecting a substantially larger cut."
+        ]
+      }
+    ],
+    "facts": [
+      "Nitesh Tiwari directed 'Ramayana: Part One'",
+      "The extended version runtime is 3 hours and 22 minutes",
+      "The extended version is 7 minutes longer than the theatrical cut",
+      "The film has reportedly grossed over Rs 1,900 crore worldwide",
+      "The film will be available in Hindi, Tamil, Telugu, Kannada, Malayalam, English, and Bhojpuri",
+      "Ranbir Kapoor plays Lord Rama and Yash plays Ravana",
+      "Sai Pallavi plays Sita, Sunny Deol plays Hanuman, and Ravi Dubey plays Lakshman",
+      "Hans Zimmer and AR Rahman composed the music",
+      "Terry Notary and Guy Norris are part of the action team",
+      "Namit Malhotra is the producer"
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Nitesh Tiwari",
+        "Sai Pallavi",
+        "Sunny Deol",
+        "Ravi Dubey",
+        "Hans Zimmer",
+        "AR Rahman",
+        "Terry Notary",
+        "Guy Norris",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Ramayana: Part One",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Ramayana OTT debut",
+      "Ramayana extended version runtime",
+      "Ranbir Kapoor Yash Ramayana",
+      "Ramayana Part One streaming",
+      "Ramayana JioHotstar release"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136747344,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Extended Cut of Ranbir Kapoor and Yash's 'Ramayana: Part One' Sparks Debate Ahead of OTT Release",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T10:57:20+05:30"
+  },
+  "mgzer8": {
+    "id": "mgzer8",
+    "type": "news",
+    "headline": "Bigg Boss 20 Finale Week Kicks Off With Evicted Contestants Returning For Special Reunion",
+    "dek": "As the grand finale approaches on December 20, former contestants such as Mahhi Vij, Kanika Mann, and Love Gill stepped back into the Bigg Boss 20 house to meet the Top 6 finalists.",
+    "body": [
+      {
+        "h": "Countdown To The Grand Finale",
+        "p": [
+          "The reality series has officially entered its final week, and the production team is pulling out all the stops to elevate the excitement for viewers. With the conclusion just days away, anticipation has reached a fever pitch among the dedicated audience following every development inside the house.",
+          "The upcoming episodes promise a wave of nostalgia and high emotion as the journey nears its ultimate end, setting the stage for an unforgettable climax to the current season."
+        ]
+      },
+      {
+        "h": "Ex-Contestants Return To The House",
+        "p": [
+          "A major highlight of the final week is the special reunion featuring numerous previously evicted participants. Familiar faces walked back through the doors to reconnect with the remaining contenders and offer their encouragement.",
+          "Among those spotted returning to the premises were Mahhi Vij, Love Gill, and Kanika Mann, alongside Uditi, Aman Gandhi, Asif Khan, and Manish Goel, creating a lively atmosphere within the household."
+        ]
+      },
+      {
+        "h": "Reunions And Emotional Moments",
+        "p": [
+          "The homecoming sparked immediate emotional reactions and lighthearted interactions among the group. Uditi was seen sharing a warm embrace with Arishfa Khan, showcasing their strong connection, while Kanika made a beeline for her close friend Gullu.",
+          "Other notable moments included playful banter between Manish Goel and Qazi Touqeer, Gullu offering an apology to Love Gill, and Scout looking visibly surprised by Love's unexpected reappearance."
+        ]
+      },
+      {
+        "h": "The Top 6 Finalists",
+        "p": [
+          "The returning visitors faced the remaining contenders who have successfully secured their spots in the final stretch. The Top 6 finalists battling it out for the trophy comprise Qazi Touqeer, Amrapali Dubey, Yung DSA, Scout Op, Gullu, and Arishfa Khan.",
+          "These remaining participants are now facing their final days under the constant watch of the cameras, hoping to secure enough public backing to claim victory."
+        ]
+      },
+      {
+        "h": "Political Support For Qazi Touqeer",
+        "p": [
+          "The race for the crown has also attracted attention outside the entertainment sphere, drawing notable backing from political figures. Jammu and Kashmir Chief Minister Omar Abdullah recently stepped forward to publicly urge citizens to vote for finalist Qazi Touqeer.",
+          "Using his official X handle, Abdullah praised the Srinagar-born singer as the standout star of the season, revealing that he and his entire family had already cast their ballots for him."
+        ]
+      },
+      {
+        "h": "Grand Finale Details And Voting",
+        "p": [
+          "Host Salman Khan is slated to officially declare the winner of Bigg Boss 20 during the grand finale event scheduled for December 20. In the meantime, voting lines remain active for fans wishing to support their preferred participants.",
+          "With the clock ticking down to the final announcement, supporters across the country are scrambling to register their votes to influence the ultimate outcome of the reality competition."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Evicted participants like Mahhi Vij, Kanika Mann, and Love Gill have re-entered the Bigg Boss 20 house for a special reunion with the Top 6 finalists ahead of the December 20 grand finale hosted by Salman Khan. Meanwhile, Jammu and Kashmir Chief Minister Omar Abdullah publicly appealed for votes to support finalist Qazi Touqeer."
+        ]
+      }
+    ],
+    "facts": [
+      "Grand finale date is December 20, 2026",
+      "Top 6 finalists include Qazi Touqeer, Amrapali Dubey, Yung DSA, Scout Op, Gullu, and Arishfa Khan",
+      "Evicted contestants returning include Mahhi Vij, Love Gill, Kanika Mann, Uditi, Aman Gandhi, Asif Khan, and Manish Goel",
+      "Jammu and Kashmir Chief Minister Omar Abdullah appealed for votes for Qazi Touqeer"
+    ],
+    "entities": {
+      "people": [
+        "Mahhi Vij",
+        "Kanika Mann",
+        "Love Gill",
+        "Qazi Touqeer",
+        "Amrapali Dubey",
+        "Yung DSA",
+        "Scout Op",
+        "Gullu",
+        "Arishfa Khan",
+        "Uditi",
+        "Aman Gandhi",
+        "Asif Khan",
+        "Manish Goel",
+        "Salman Khan",
+        "Omar Abdullah"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Qazi Touqeer",
+      "Salman Khan",
+      "Mahhi Vij Kanika Mann Love Gill",
+      "Omar Abdullah Bigg Boss"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/14/9774-bigg-boss-20.png",
+        "caption": "Bigg Boss 20 Finale Week Kicks Off With Evicted Contestants Returning For Special Reunion",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T07:51:47Z"
   }
 };

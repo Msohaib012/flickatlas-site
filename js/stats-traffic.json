@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-15T06:59:30Z",
+  "generated": "2026-12-15T08:01:58Z",
   "realtime": {
-    "active_users": 22
+    "active_users": 13
   },
   "today": {
-    "users": 390,
-    "pageviews": 397,
-    "sessions": 391,
-    "avg_session_seconds": 5.6
+    "users": 424,
+    "pageviews": 432,
+    "sessions": 425,
+    "avg_session_seconds": 5.5
   },
   "last7": {
-    "users": 5554,
-    "pageviews": 5610,
-    "sessions": 5503,
+    "users": 5588,
+    "pageviews": 5645,
+    "sessions": 5528,
     "avg_session_seconds": 5.7
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 2700,
+      "views": 2715,
       "avg_time_seconds": 2.7
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 1017,
+      "views": 1019,
       "avg_time_seconds": 4.6
     },
     {
@@ -34,6 +34,12 @@
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
       "views": 47,
       "avg_time_seconds": 165.8
+    },
+    {
+      "path": "/episode-guides/",
+      "title": "Pakistani Drama Episode Guides | FlickAtlas",
+      "views": 26,
+      "avg_time_seconds": 35.3
     },
     {
       "path": "/movies/",
@@ -60,12 +66,6 @@
       "avg_time_seconds": 16.4
     },
     {
-      "path": "/episode-guides/",
-      "title": "Pakistani Drama Episode Guides | FlickAtlas",
-      "views": 25,
-      "avg_time_seconds": 34.4
-    },
-    {
       "path": "/tv/",
       "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
       "views": 23,
@@ -74,28 +74,28 @@
     {
       "path": "/most-awaited/",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 20,
-      "avg_time_seconds": 10.5
+      "views": 21,
+      "avg_time_seconds": 10.9
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 5261,
-      "users": 5314
+      "sessions": 5295,
+      "users": 5345
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 267,
-      "users": 266
+      "sessions": 274,
+      "users": 273
     },
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 4,
-      "users": 3
+      "sessions": 5,
+      "users": 4
     },
     {
       "source": "instagram.com",
@@ -129,19 +129,19 @@
     },
     {
       "country": "Singapore",
-      "users": 1266
+      "users": 1277
     },
     {
       "country": "Hong Kong",
-      "users": 701
+      "users": 712
     },
     {
       "country": "Indonesia",
-      "users": 597
+      "users": 604
     },
     {
       "country": "Brazil",
-      "users": 484
+      "users": 486
     },
     {
       "country": "United Kingdom",
@@ -153,7 +153,7 @@
     },
     {
       "country": "China",
-      "users": 162
+      "users": 163
     },
     {
       "country": "Germany",
@@ -167,11 +167,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 5508
+      "users": 5541
     },
     {
       "device": "mobile",
-      "users": 45
+      "users": 46
     },
     {
       "device": "tablet",
