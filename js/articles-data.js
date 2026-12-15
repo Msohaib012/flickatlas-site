@@ -443895,5 +443895,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 21:00:18 GMT"
+  },
+  "zm0l31": {
+    "id": "zm0l31",
+    "type": "news",
+    "headline": "Pranav Bhasin's 'We Were Here' Advances to Oscars Shortlist as 'Gondhal' and 'Angh' Exit the Race",
+    "dek": "Filmmaker Pranav Bhasin's short film 'We Were Here' secures a spot on the 99th Academy Awards shortlist for live action short film, while India's official entry 'Gondhal' and the Naga film 'Angh' fail to progress in the international feature film category.",
+    "body": [
+      {
+        "h": "Oscars Shortlist Announcement",
+        "p": [
+          "The Academy of Motion Picture Arts and Sciences released its shortlists across twelve different categories on Wednesday, bringing both celebration and disappointment for Indian cinema entries. While director Pranav Bhasin secured a significant achievement for his short project, other prominent selections from the country did not make the cut for the next stage of the prestigious event."
+        ]
+      },
+      {
+        "h": "We Were Here Secures Spot",
+        "p": [
+          "Pranav Bhasin's eleven-minute directorial venture 'We Were Here' earned a coveted place on the shortlist for the live action short film category at the 99th Academy Awards. The narrative investigates the heavy influence of artificial intelligence and modern technological shifts on everyday existence, highlighting anxieties surrounding employment termination and societal obsolescence.",
+          "The core storyline centers on three individuals who stage a protest against automation by mimicking common domestic appliances. Their unusual demonstration involves one man acting as a dish antenna, another pretending to be a vehicle backup camera, and the third disguising himself as a household microwave."
+        ]
+      },
+      {
+        "h": "High-Profile Backing and Festival Run",
+        "p": [
+          "The short film has garnered support from a roster of notable figures across domestic and international film industries who joined the production as executive producers. This group features well-known actors and creators including Andrew Scott, Priyanka Chopra Jonas, Rana Daggubati, Taika Waititi, and Kal Penn.",
+          "Prior to its recognition by the Academy, the project collected several accolades during its global festival circuit journey. Its achievements include securing the Audience Award at South by Southwest, the Best Live Action Short honor at the Palm Springs International ShortFest, and the Canal Award at the Clermont-Ferrand International Film Festival."
+        ]
+      },
+      {
+        "h": "Setbacks for International Entries",
+        "p": [
+          "In contrast to the success in the short film division, India's official submission for the international feature film category, the Marathi film 'Gondhal', failed to advance. Written and directed by Santosh Davakhar, the feature had been chosen last month to represent the country on the global stage.",
+          "Joining 'Gondhal' on the outside is the Naga feature 'Angh', directed by Theja Rio. 'Angh' had initially gained eligibility to contend in the international feature segment after securing the Platform Prize at the Toronto International Film Festival, but both titles were omitted from the Academy's final fifteen-film shortlist for the category."
+        ]
+      },
+      {
+        "h": "Upcoming Academy Timeline",
+        "p": [
+          "The Academy's announcement detailed the fifteen finalists for the international feature film segment, which include titles such as 'Adult Supervision', 'All of a Sudden', 'Ben'Imana', 'Coward', 'The Dreamed Adventure', 'Fatherland', 'Filipinana', 'Fjord', 'La Bola Negra', 'Minotaur', 'Once upon a Time in the Middle East', 'Possible Love', 'Rehearsals for a Revolution', 'Rose', and 'Woman Unknown'.",
+          "Meanwhile, 'We Were Here' shares its live action short film shortlist with contenders like 'Agapito', 'Agnès', 'Callback', 'Close Your Eyes Hind', 'Coyotes', 'The Dragon Letter', 'A Family Woman', 'Flesh Impact', 'For the Opponents', 'Getar Hero', 'I Will Be Alright', 'Jazz Infernal', 'Kiloran Bay', and 'Trio'."
+        ]
+      },
+      {
+        "h": "Ceremony Schedule",
+        "p": [
+          "The path to the 99th Academy Awards will continue with the official disclosure of final nominations on January 21, 2027. Following the reveal of the ultimate nominees, the final awards ceremony is scheduled to take place on March 14 at the Dolby Theatre located in Los Angeles."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pranav Bhasin's short film 'We Were Here' has successfully advanced to the shortlist for the 99th Academy Awards in the live action short film category. Conversely, India's official entry 'Gondhal' and the Naga film 'Angh' were eliminated from the international feature film race. The final nominations will be announced on January 21, 2027, ahead of the March 14 ceremony in Los Angeles."
+        ]
+      }
+    ],
+    "facts": [
+      "Pranav Bhasin directed We Were Here",
+      "We Were Here is an 11-minute film",
+      "Gondhal was written and directed by Santosh Davakhar",
+      "Angh is directed by Theja Rio",
+      "Final nominations for the 99th Academy Awards will be announced on January 21, 2027",
+      "The ceremony will take place on March 14 at the Dolby Theatre in Los Angeles"
+    ],
+    "entities": {
+      "people": [
+        "Pranav Bhasin",
+        "Santosh Davakhar",
+        "Theja Rio",
+        "Andrew Scott",
+        "Priyanka Chopra Jonas",
+        "Rana Daggubati",
+        "Taika Waititi",
+        "Kal Penn"
+      ],
+      "titles": [
+        "We Were Here",
+        "Gondhal",
+        "Angh"
+      ]
+    },
+    "keywords": [
+      "We Were Here film",
+      "Pranav Bhasin We Were Here",
+      "Gondhal Oscars",
+      "Angh film Oscars"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/hollywood_1753008115803_1753008127492.jpeg",
+        "caption": "Pranav Bhasin's 'We Were Here' Advances to Oscars Shortlist as 'Gondhal' and 'Angh' Exit the Race",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 01:08:37 +0530"
+  },
+  "1sw7ecl": {
+    "id": "1sw7ecl",
+    "type": "news",
+    "headline": "Love Island USA Stars Kayda Bosse and Zach Georgiou End Relationship Following Viral Street Argument",
+    "dek": "Reality television personalities Kayda Bosse and Zach Georgiou have officially called it quits, with Kayda addressing the split online after footage of an intense altercation circulated widely.",
+    "body": [
+      {
+        "h": "Breakup Confirmation Online",
+        "p": [
+          "Reality television personality Kayda Bosse has officially announced the end of her romance with fellow franchise star Zach Georgiou. The confirmation came directly from Kayda herself via a TikTok comment left on Tuesday, December 15, 2026.",
+          "The announcement followed intense speculation from fans online who had encountered circulating rumors and media about the couple's relationship status."
+        ]
+      },
+      {
+        "h": "The Viral Argument Video",
+        "p": [
+          "The breakup announcement arrived shortly after a video surfaced showing the former couple engaged in a loud and heated dispute outside in public. The footage captured the two reality stars swearing and yelling at one another.",
+          "According to Kayda's statement in response to a fan on her TikTok video showcasing her outfit for the Avengers: Doomsday premiere, the physical relationship had actually terminated roughly one week prior to the argument footage gaining traction online."
+        ]
+      },
+      {
+        "h": "Involvement of Fellow Cast Members",
+        "p": [
+          "The widely shared street argument video also featured another familiar face from their television season. Fellow reality star Trinity Tatum was spotted in the footage accompanying Kayda.",
+          "The video captured Trinity leaving the scene alongside Kayda in an Escalade as the dispute concluded."
+        ]
+      },
+      {
+        "h": "History on Love Island USA",
+        "p": [
+          "Kayda and Zach first crossed paths on season 8 of the hit reality show, ultimately finishing their run in fourth place. During their time inside the Fiji villa, the pair chose to leave without officially labeling their romance.",
+          "Their relationship progressed further after the show concluded, with Kayda announcing in August that Zach had officially become her boyfriend, leading the couple to move in together in Los Angeles."
+        ]
+      },
+      {
+        "h": "Lack of Specific Details",
+        "p": [
+          "Despite confirming that the romance has ended, Kayda has refrained from providing any further details regarding the specific reasons that led to their breakup.",
+          "Neither personality has shared additional context surrounding the triggers for the heated street argument captured by media outlets."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Reality TV stars Kayda Bosse and Zach Georgiou have split up, with Kayda confirming the breakup on TikTok following a viral video of an argument. The former couple finished in fourth place on season 8 of Love Island USA and previously lived together in Los Angeles."
+        ]
+      }
+    ],
+    "facts": [
+      "Kayda Bosse is 22 years old.",
+      "The breakup was confirmed on Tuesday, December 15, 2026.",
+      "Kayda and Zach finished in fourth place on season 8 of Love Island USA.",
+      "The couple lived together in Los Angeles.",
+      "Trinity Tatum was also seen in the viral video with Kayda."
+    ],
+    "entities": {
+      "people": [
+        "Kayda Bosse",
+        "Zach Georgiou",
+        "Trinity Tatum",
+        "Bryce Alakai"
+      ],
+      "titles": [
+        "Love Island USA",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Kayda Bosse Zach Georgiou split",
+      "Love Island USA season 8",
+      "Kayda Bosse TikTok breakup",
+      "Zach Georgiou argument video"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/kayda-bosse-zach-georgiou-split.jpg",
+        "caption": "Love Island USA Stars Kayda Bosse and Zach Georgiou End Relationship Following Viral Street Argument",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 21:46:09 +0000"
+  },
+  "1r2jn54": {
+    "id": "1r2jn54",
+    "type": "news",
+    "headline": "Tinashe Slams Artificial Intelligence in Music Production",
+    "dek": "Pop star Tinashe reveals she looks at fellow creatives differently and experiences surprise when they admit to using artificial intelligence tools in the studio.",
+    "body": [
+      {
+        "h": "The Studio Shock",
+        "p": [
+          "During her recent studio sessions, pop star Tinashe encountered fellow creatives who openly admitted to utilizing artificial intelligence assistance while making music. The artist expressed genuine astonishment upon hearing these admissions, noting that she was completely taken aback by how common the practice has apparently become among some producers and writers.",
+          "Rather than keeping her thoughts to herself, the singer admitted that discovering someone relies on automated tools alters her perception of them. She acknowledged that she forms a certain judgment toward individuals who lean on artificial intelligence to build their tracks in the recording booth."
+        ]
+      },
+      {
+        "h": "Skipping the Fun Part",
+        "p": [
+          "Elaborating on her stance, the performer emphasized that the core objective of being a musician is to engage deeply with the creative process. She argued that relying on machine-generated shortcuts rops artists of the most enjoyable aspect of their craft, which is finding inspiration within oneself and experimenting with fresh ideas.",
+          "By utilizing automated technology, she believes creators bypass the rewarding struggle of artistic expression. The essence of the work lies in the personal journey of making the art rather than outsourcing the imagination to a computer program."
+        ]
+      },
+      {
+        "h": "Organic Success With Popstar",
+        "p": [
+          "The thirty-three-year-old musician proved that human ingenuity is more than enough to achieve major commercial milestones. She successfully crafted her latest project without any artificial assistance, landing the highest-charting album of her career with Popstar.",
+          "Released in September, the dance-leaning record debuted inside the top 10 of the Billboard 200, peaking impressively at number six. The acclaimed project also captured the top spot on the Billboard staff list for the best albums of 2026."
+        ]
+      },
+      {
+        "h": "Grammy Recognition",
+        "p": [
+          "The organic approach behind her latest musical era also yielded significant critical acclaim and prestigious industry recognition. Her exceptional work on the LP earned her a pair of Grammy nominations for standout tracks.",
+          "The single Melatonin secured a nod for best dance/electronic recording, while Too Easy earned recognition in the best dance pop recording category, cementing her artistic standing through entirely human-driven effort."
+        ]
+      },
+      {
+        "h": "Industry-Wide Resistance",
+        "p": [
+          "Tinashe is far from alone in her strong opposition to automated tools taking over the recording industry. A growing cohort of prominent musicians and performers has voiced vocal condemnation against the integration of artificial intelligence in music creation.",
+          "Notable figures spanning various genres, including Jay-Z, Billie Eilish, Nicki Minaj, Drake, Selena Gomez, and Jack Antonoff, have all spoken out publicly against the trend, emphasizing the importance of authentic human creativity."
+        ]
+      },
+      {
+        "h": "The Ancient Ritual of Songwriting",
+        "p": [
+          "Bleachers frontman Jack Antonoff offered a particularly striking critique of the movement in a statement issued in May. He described traditional music-making as an ancient ritual that involves writing, recording, and bringing a live band together to play.",
+          "Antonoff criticized those shouting in favor of automated systems, noting that new artists he encounters remain genuinely uninterested in anything that fails to originate entirely from an internal human source."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pop star Tinashe criticized the integration of artificial intelligence in studio recording sessions during her recent Rolling Stone cover story published on December 15. The thirty-three-year-old artist expressed shock and judgment toward creators who rely on automated tools, emphasizing that human artistry and the creative process are essential parts of making music."
+        ]
+      }
+    ],
+    "facts": [
+      "Tinashe is 33 years old.",
+      "Tinashe slammed AI in a Rolling Stone cover story on Tuesday, Dec. 15.",
+      "Popstar peaked at No. 6 on the Billboard 200.",
+      "Popstar was released in September.",
+      "Tinashe received Grammy nominations for Melatonin (best dance/electronic recording) and Too Easy (best dance pop recording).",
+      "Jack Antonoff issued a statement regarding AI in May."
+    ],
+    "entities": {
+      "people": [
+        "Tinashe",
+        "Wiz Khalifa",
+        "Jay-Z",
+        "Billie Eilish",
+        "Nicki Minaj",
+        "Drake",
+        "Selena Gomez",
+        "Jack Antonoff",
+        "Slayyyter",
+        "Don Toliver",
+        "LISA",
+        "Deen Castronovo",
+        "Travis Kelce",
+        "Taylor Swift",
+        "Travis Barker",
+        "Sammy Hagar",
+        "Jason Bonham",
+        "Dionne Warwick"
+      ],
+      "titles": [
+        "Scream 7",
+        "Popstar",
+        "Melatonin",
+        "Too Easy"
+      ]
+    },
+    "keywords": [
+      "Tinashe AI music",
+      "Popstar album Billboard",
+      "Tinashe Rolling Stone interview",
+      "Jack Antonoff AI statement"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/2304886234-e1797364294619.jpg?w=1024",
+        "caption": "Tinashe Slams Artificial Intelligence in Music Production",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 21:24:23 +0000"
+  },
+  "7vpgbu": {
+    "id": "7vpgbu",
+    "type": "news",
+    "headline": "New Teaser Released for The Lord of the Rings: The Hunt for Gollum",
+    "dek": "New Line Cinema has unveiled the teaser for the upcoming Middle-Earth prequel, featuring Andy Serkis returning as Gollum and a star-studded cast.",
+    "body": [
+      {
+        "h": "Return to Middle-Earth",
+        "p": [
+          "Middle-Earth is preparing to welcome audiences back as New Line Cinema opens the gates to J.R.R. Tolkien's universe once more. A brand-new teaser has been shared, offering a first look at an untold story set well before the formation of the fellowship and the events of the original cinematic trilogy."
+        ]
+      },
+      {
+        "h": "Andy Serkis Directs and Stars",
+        "p": [
+          "Actor Andy Serkis is stepping back into the role that defined his career, reprising his iconic portrayal of Gollum. In addition to playing the corrupted creature, Serkis is taking on directorial duties for the feature film, guiding this newest expansion of the franchise's cinematic legacy."
+        ]
+      },
+      {
+        "h": "Teaser Highlights and Visuals",
+        "p": [
+          "The newly released footage offers a glimpse into the atmospheric world and characters of the project. A standout sequence shows Smeagol tossing the one ring into the air, with the frames transitioning through various cast members and landscapes before the ring lands back in his grasp."
+        ]
+      },
+      {
+        "h": "An Ensemble Cast",
+        "p": [
+          "The upcoming prequel boasts a notable lineup of performers alongside Serkis. The cast features Sir Ian McKellen, Kate Winslet, Jamie Dornan, Leo Woodall, Lee Pace, Anya Taylor-Joy, and Elijah Wood."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Music",
+        "p": [
+          "The creative team behind the original trilogy remains involved, with Peter Jackson, Fran Walsh, and Philippa Boyens producing the project. Composer Howard Shore returns to provide music utilizing original themes from the franchise scores, accompanied by a new ballad titled Of Wishes And Fishes performed by Kate Winslet with music by Sawhney Serkis."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "Fans in India will be able to experience the cinematic journey when the film opens in theaters on December 17, 2027. The release will be available in multiple languages including English, Hindi, Tamil, and Telugu."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "New Line Cinema has dropped a teaser for The Lord of the Rings: The Hunt for Gollum, a prequel directed by and starring Andy Serkis. The film is scheduled to arrive in Indian cinemas on December 17, 2027, featuring a star-studded cast and familiar creative talents."
+        ]
+      }
+    ],
+    "facts": [
+      "Published on Dec 15, 2026",
+      "Release date in India is December 17, 2027",
+      "Languages for release: English, Hindi, Tamil and Telugu",
+      "Cast includes Andy Serkis, Sir Ian McKellen, Kate Winslet, Jamie Dornan, Leo Woodall, Lee Pace, Anya Taylor-Joy, and Elijah Wood",
+      "Producers are Peter Jackson, Fran Walsh and Philippa Boyens",
+      "Composer is Howard Shore",
+      "Song is Of Wishes And Fishes performed by Kate Winslet"
+    ],
+    "entities": {
+      "people": [
+        "Siddharth Thampi",
+        "Andy Serkis",
+        "J.R.R. Tolkien",
+        "Sir Ian McKellen",
+        "Kate Winslet",
+        "Jamie Dornan",
+        "Leo Woodall",
+        "Lee Pace",
+        "Anya Taylor-Joy",
+        "Elijah Wood",
+        "Peter Jackson",
+        "Fran Walsh",
+        "Philippa Boyens",
+        "Howard Shore",
+        "Sawhney Serkis",
+        "Timothee Chalamet",
+        "Zendaya"
+      ],
+      "titles": [
+        "The Lord of the Rings: The Hunt for Gollum",
+        "The Lord of the Rings",
+        "Lord Of The Rings: The Rings of Power",
+        "Dune Part Three"
+      ]
+    },
+    "keywords": [
+      "The Lord of the Rings: The Hunt for Gollum",
+      "Andy Serkis The Hunt for Gollum teaser",
+      "The Lord of the Rings prequel release date",
+      "Kate Winslet The Hunt for Gollum"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/before-the-fellowship-the-hunt-began-the-lord-of-the-rings-the-hunt-for-gollum1797329101.jpg",
+        "caption": "New Teaser Released for The Lord of the Rings: The Hunt for Gollum",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-15T15:37:59+05:30"
   }
 };

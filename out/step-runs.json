@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-14T23:51:21Z",
-    "run_id": "49423326293",
-    "status": "success",
-    "checked": {
-     "candidates": 312,
-     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "There’s Only One Question Riley Green Has About Signing On For Another Season Of The Voice",
-      "What’s James Gunn’s DC Studios Successor Like? Hollywood Bigwigs Weigh In",
-      "Turns Out One Of Love Actually's Most Emotional Scenes Exists Because Of Alan Rickman",
-      "Disney World Stans Have Some Wild Ideas For Attractions (And One I Definitely Want To See)",
-      "Wait, There’s An Alternate Universe Where Carmen Electra Left Baywatch And Carson Daly Didn’t Host TRL?",
-      "Karen Gillan Was Fiery In Red, But It’s The Cute Lizard At Her Hip That’s Perfect For Jumanji",
-      "Forget 'Only Murders in the Building,' These 7 Mystery Shows Are Better",
-      "Anne Hathaway’s Very ‘Jurassic Park’-Like Sci-Fi Thriller Loses HBO Max Streaming Crown",
-      "8 Perfect Ensemble Movies With No Weak Characters",
-      "3 Elite Netflix Series to Binge This Week (Dec 14-18)",
-      "A Very Beloved CBS Sitcom Series Just Scored Over 870M Minutes Watched on Streaming 6 Years After Ending",
-      "Horror Fans Try to Stop a Serial Killer in Catch a Killer Movie Trailer Like Scream & Saw",
-      "The Odyssey’s John Leguizamo Clarifies Viral Comment About Throwing Real Puppies Off a Cliff",
-      "Star Wars: KOTOR Remake Directors Draw a Hard Line Against AI Usage",
-      "Mean Girls’ Busy Philipps Reveals Why She Still Isn’t Divorced From Ex-Husband",
-      "Tom Cruise Revisits Two Iconic Movies With Untold Cameron Crowe Stories",
-      "Kang’s MCU Return Teased by Kevin Feige After Jonathan Majors’ Firing: ‘Of Course’",
-      "Chris Pratt’s Navy SEAL Movie Extends Its Streaming Reign Despite Bad Reviews",
-      "Johnny Depp’s Ebenezer Nearly Pulls off Very Rare Box Office Feat Despite Losing 153 Theaters",
-      "Spider-Man TV Show Trailer Sparks Fan Backlash Against the MCU Over Tom Holland"
-     ],
-     "updated": [],
-     "count": 291,
-     "detail": "312 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-15T00:54:25Z",
     "run_id": "49432800574",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "378 stories, 0 duplicates removed, 35 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-14T23:51:46Z",
-    "run_id": "49423326293",
+    "run_at": "2026-12-15T22:51:16Z",
+    "run_id": "49667467030",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 348,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Kangana Ranaut Slams Social Media Trolls Criticizing Actor-Politicians",
-      "Gift Episodes 3-4 Recap: Coach Min-yong Faces Grit and Superpower Strategy",
-      "Gauri Khan's Restaurant Torii Withdraws High Court Plea Against FDA Action",
-      "Janhvi Kapoor Steps Into Business World With New Beauty Brand Dedicated to Mother Sridevi"
+      "Pranav Bhasin''s ''We Were Here'' in Oscars shortlist; ''Gondhal'', ''Angh'' out of race",
+      "Bari Weiss And CBS News Are Losing A Major Staffer Amid Buyouts: ‘Not An Easy Decision’",
+      "Amidst Skipping Timberlake Doc, JC Chasez Showed Up On The Voice. Now, I Know What I Want To See Him Do Next",
+      "The Floor Needs A Rule Change ASAP To Save Us From Boring Gameplay",
+      "40 Years Later, New ‘Highlander’ Release Brings a Deleted Scene to Life",
+      "‘Helluva Boss’ Star Trades Hell for a Different Kind of Nightmare in Debut Look at New Movie",
+      "Spider-Man Breaks His Own Box Office Record Ahead of ‘Avengers: Doomsday’",
+      "6 Western Series With the Highest Rotten Tomatoes Scores, Ranked",
+      "Christopher Nolan’s ‘The Odyssey’ Officially Pushes Universal Past $2 Billion Record",
+      "Dwayne Johnson Teams Up With Druski for New Project Fans Won’t See Coming",
+      "‘Never Consented’: Dolly Parton Fans Furious Over Posthumous Inclusion in Harry Potter Show",
+      "Kaitlin Olson’s ABC Show Finally Returns in High Potential Season 3 Trailer Following Delay",
+      "Vanessa Kirby’s New Malice Comments Have Fans Begging for Evil Sue Storm’s Avengers Debut",
+      "X-Men: Inde Navarrette Makes Her Stance Clear on Following Anna Paquin’s Rogue",
+      "Justin Timberlake Opens Up About the Sweet Reason He Took a Yearlong Career Hiatus",
+      "‘Nah’: Walker Scobell’s MCU Nova Casting Wish Has Marvel Fans Pumping the Brakes",
+      "Sally Field Reveals Major Breakthrough in Recovery After Knee Surgery",
+      "Jason Sudeikis, Alison Brie, & More A-Listers Lead Charlie Day’s New Comedy Movie",
+      "SWAT Exiles: Starz Decides if Shemar Moore Show Will Continue in Season 2 Renewal Update",
+      "‘I Have No Clue’: Why Avengers: Doomsday’s Alan Cumming Doesn’t Understand Any MCU Lore"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 330,
+     "detail": "348 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1486,27 +1463,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-15T22:52:10Z",
+    "run_id": "49667467030",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Pranav Bhasin's 'We Were Here' Advances to Oscars Shortlist as 'Gondhal' and 'Angh' Exit the Race",
+      "Love Island USA Stars Kayda Bosse and Zach Georgiou End Relationship Following Viral Street Argument",
+      "Tinashe Slams Artificial Intelligence in Music Production",
+      "New Teaser Released for The Lord of the Rings: The Hunt for Gollum"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-15T01:55:31Z",
-    "run_id": "49441692599",
-    "status": "success",
-    "checked": {
-     "candidates": 668,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 665, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1920,35 +1902,27 @@
      "detail": "now 690, coming 4"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-15T22:52:10Z",
+    "run_id": "49667467030",
+    "status": "success",
+    "checked": {
+     "candidates": 694,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 690, coming 4"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-15T00:06:13Z",
-    "run_id": "49423326293",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1s2e3iq",
-      "65fmoz",
-      "1nkv23a",
-      "7o5ywi",
-      "eer1q",
-      "lb12of",
-      "1gywcaq",
-      "1ea0jfd"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2407,27 +2381,31 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-15T22:52:14Z",
+    "run_id": "49667467030",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "vwfe67",
+      "14s6xq0",
+      "65fmoz",
+      "h5gt0g"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T00:06:10Z",
-    "run_id": "49423326293",
-    "status": "success",
-    "checked": {
-     "candidates": 871,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 822 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2841,19 +2819,27 @@
      "detail": "+0 new rows, 11 updated rows, 823 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-15T22:52:11Z",
+    "run_id": "49667467030",
+    "status": "success",
+    "checked": {
+     "candidates": 874,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 823 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3083,32 +3069,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-15T00:06:13Z",
-    "run_id": "49423326293",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Kangana Ranaut Slams Social Media Trolls Criticizing Actor-Politicians",
-      "Gift Episodes 3-4 Recap: Coach Min-yong Faces Grit and Superpower Strategy",
-      "Gauri Khan's Restaurant Torii Withdraws High Court Plea Against FDA Action",
-      "Janhvi Kapoor Steps Into Business World With New Beauty Brand Dedicated to Mother Sridevi"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3620,19 +3593,36 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-15T22:52:13Z",
+    "run_id": "49667467030",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Pranav Bhasin's 'We Were Here' Advances to Oscars Shortlist as 'Gondhal' and 'Angh' Exit the Race",
+      "Love Island USA Stars Kayda Bosse and Zach Georgiou End Relationship Following Viral Street Argument",
+      "Tinashe Slams Artificial Intelligence in Music Production",
+      "Viral Avengers: Doomsday First Reactions Compare Film to Star Wars: The Rise of Skywalker",
+      "Oscar shortlists feature 'Digger,' 'Dune: Part Three,' Taylor Swift and a lot of 'The Odyssey'",
+      "Why There Are No New NCIS, New York, Or Origins Episodes Tonight On December 15",
+      "Abhijeet Sawant Supports Qazi Touqeer Ahead of Bigg Boss 20 Finale",
+      "New Teaser Released for The Lord of the Rings: The Hunt for Gollum"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3902,19 +3892,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4219,31 +4209,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-14T23:51:45Z",
-    "run_id": "49423326293",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 291 still unprocessed; today by category: movies 15/6, tv_dramas 14/4, episodes 0/2, box_office 14/6, celebrities_events 16/5, upcoming_releases 10/4, ott_streaming 8/4, trailers 5/3, awards 4/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Kangana Ranaut Slams Social Media Trolls Criticizing Actor-Politicians",
-      "Gift Episodes 3-4 Recap: Coach Min-yong Faces Grit and Superpower Strategy",
-      "Gauri Khan's Restaurant Torii Withdraws High Court Plea Against FDA Action",
-      "Janhvi Kapoor Steps Into Business World With New Beauty Brand Dedicated to Mother Sridevi"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4745,26 +4723,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-15T22:52:09Z",
+    "run_id": "49667467030",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 330 still unprocessed; today by category: movies 14/6, tv_dramas 13/4, episodes 0/2, box_office 9/6, celebrities_events 19/5, upcoming_releases 7/4, ott_streaming 16/4, trailers 7/3, awards 5/2, music_ost 0/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Pranav Bhasin's 'We Were Here' Advances to Oscars Shortlist as 'Gondhal' and 'Angh' Exit the Race",
+      "Love Island USA Stars Kayda Bosse and Zach Georgiou End Relationship Following Viral Street Argument",
+      "Tinashe Slams Artificial Intelligence in Music Production",
+      "New Teaser Released for The Lord of the Rings: The Hunt for Gollum"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-14T23:53:42Z",
-    "run_id": "49423326293",
-    "status": "success",
-    "checked": {
-     "candidates": 79,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5071,24 +5054,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 374,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5433,24 +5411,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 27,
+     "count": 381,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5785,19 +5763,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 24,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6047,19 +6030,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6294,19 +6277,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6594,19 +6577,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6847,19 +6830,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7089,19 +7072,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7350,6 +7333,16 @@
     "category": "Trending News",
     "run_at": "2026-12-15T22:40:49Z",
     "run_id": "49656148463",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7894,16 +7887,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-15T00:59:11Z",
     "run_id": "49432800574",
     "status": "skipped",
@@ -8140,19 +8123,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-15T00:06:22Z",
-    "run_id": "49423326293",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8382,8 +8365,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-15T22:52:24Z",
+    "run_id": "49667467030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-15T22:40:49Z"
+ "updated_at": "2026-12-15T22:52:24Z"
 }
