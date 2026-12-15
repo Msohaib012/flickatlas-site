@@ -443470,5 +443470,430 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 19:38:28 +0000"
+  },
+  "11xqx4g": {
+    "id": "11xqx4g",
+    "type": "news",
+    "headline": "Oscar shortlists feature 'Digger,' 'Dune: Part Three,' Taylor Swift and a lot of 'The Odyssey'",
+    "dek": "The Academy of Motion Picture Arts and Sciences released its Oscar shortlists across 12 categories, with Christopher Nolan's adaptation leading the pack while several surprise contenders emerged.",
+    "body": [
+      {
+        "h": "The Academy Unveils Shortlists",
+        "p": [
+          "The Academy of Motion Picture Arts and Sciences has officially revealed its latest round of Oscar shortlists spanning 12 distinct categories as the industry edges closer to the official nominations. Leading the charge among all contenders is Christopher Nolan's adaptation of the classic Homer epic, securing a dominant presence across multiple key branches.",
+          "With the shortlists now public, cinematic achievements from various studios and independent creators are finding out whether their awards season momentum will continue or stall. The narrowed fields give a clearer picture of which titles are performing strongly ahead of the final voting stages."
+        ]
+      },
+      {
+        "h": "Dominance of The Odyssey",
+        "p": [
+          "Christopher Nolan’s take on the legendary Homer epic emerged as the absolute frontrunner, making the cut in a total of seven specific categories. The high-profile project secured recognition in vital technical and artistic areas, including casting, cinematography, visual effects, and score.",
+          "The strong showing highlights the widespread industry backing for the director's latest monumental release, positioning it as a formidable force for the upcoming 99th Academy Awards ceremony in March."
+        ]
+      },
+      {
+        "h": "Surprise Resilience for Digger and Dune: Part Three",
+        "p": [
+          "Despite earlier speculation that their awards trajectories might be faltering, both \"Digger\" and \"Dune: Part Three\" managed to secure five separate Academy Awards shortlists each. This unexpected surge injected renewed life into their respective seasonal campaigns.",
+          "Alejandro G. Iñárritu's \"Digger,\" which previously faced a mixed reception and box-office hurdles, landed spots in cinematography, makeup and hairstyling, score, sound, and visual effects. Meanwhile, \"Dune: Part Three\" matched that tally across the exact same five categories following a quiet performance at the Golden Globes."
+        ]
+      },
+      {
+        "h": "Visual Effects Shifts and Surprises",
+        "p": [
+          "The highly competitive visual effects category brought notable exclusions alongside its inclusions, most prominently the omission of Marvel's heavily anticipated blockbuster \"Avengers: Doomsday.\" Such high-profile snubs often reshape the narrative for major franchise players during awards season.",
+          "Filling those prominent slots instead were a diverse group of titles such as \"Godzilla Minus Zero,\" \"Project Hail Mary,\" \"Wildwood,\" and \"The Sheep Detectives,\" proving that branch voters looked beyond conventional superhero fare."
+        ]
+      },
+      {
+        "h": "Documentary Contenders Expand Horizons",
+        "p": [
+          "Nonfiction filmmaking made significant waves with \"You Can See Everything,\" a documentary focusing on Theranos founder Elizabeth Holmes directed by Nathan Fielder and Lance Oppenheim. The project earned shortlist placements in three areas: documentary, cinematography, and score.",
+          "Additional notable contenders populating the best documentary shortlist include the E. Jean Carroll feature \"Ask E. Jean,\" Ava DuVernay’s \"14th,\" Alex Gibney’s \"Musk,\" the investigation titled \"NAZA,\" and the Harlem Renaissance exploration \"Once Upon a Time in Harlem.\""
+        ]
+      },
+      {
+        "h": "International Feature and Casting Races",
+        "p": [
+          "Netflix's Spanish historical drama \"La Bola Negra\" asserted itself as a powerhouse by earning five shortlists, most notably in the best international feature category. This segment faced immense competition due to a record-breaking 104 eligible submissions.",
+          "The sophomore year of the competitive casting category also showcased an eclectic mix of ensembles, incorporating projects like \"Being Heumann,\" \"Clarissa,\" \"Club Kid,\" \"The Debut,\" \"Elsinore,\" \"Fjord,\" \"I Play Rocky,\" \"La Bola Negra,\" \"The Odyssey,\" and \"Wild Horse Nine.\""
+        ]
+      },
+      {
+        "h": "Songwriters and Timeline",
+        "p": [
+          "The music branch highlighted 15 potential contenders for best song, welcoming contributions from a wide array of prominent musical and cinematic figures. Artists recognized on this shortlist include Taylor Swift, Noah Kahan, Jesse Eisenberg, Damon Albarn, Diane Warren, Colin Meloy, and Guitarricadelafuente.",
+          "Following these announcements, official Oscar nominations are scheduled to be revealed on January 21, culminating in the 99th Academy Awards ceremony on March 14."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Academy of Motion Picture Arts and Sciences published its Oscar shortlists across 12 categories, with Christopher Nolan's adaptation leading all films with seven selections. Several titles like \"Digger\" and \"Dune: Part Three\" surpassed expectations by securing five shortlists each, while official nominations will follow on January 21 ahead of the March 14 ceremony."
+        ]
+      }
+    ],
+    "facts": [
+      "The Academy of Motion Picture Arts and Sciences released Oscar shortlists for 12 categories on Tuesday.",
+      "Christopher Nolan's adaptation of the Homer epic made the shortlist in seven categories.",
+      "\"Digger\" and \"Dune: Part Three\" both appeared on five Academy Awards shortlists.",
+      "\"Avengers: Doomsday\" failed to make the visual effects category shortlist.",
+      "\"You Can See Everything\" made the Oscar shortlist in three categories.",
+      "There was a record 104 eligible films for best international feature.",
+      "Oscar nominations will be announced Jan. 21.",
+      "The 99th Academy Awards will take place March 14."
+    ],
+    "entities": {
+      "people": [
+        "Christopher Nolan",
+        "Alejandro G. Iñárritu",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Elizabeth Holmes",
+        "E. Jean Carroll",
+        "Ava DuVernay",
+        "Alex Gibney",
+        "Taylor Swift",
+        "Noah Kahan",
+        "Jesse Eisenberg",
+        "Damon Albarn",
+        "Diane Warren",
+        "Colin Meloy",
+        "Guitarricadelafuente"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Digger",
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "Godzilla Minus Zero",
+        "Project Hail Mary",
+        "Wildwood",
+        "The Sheep Detectives",
+        "You Can See Everything",
+        "La Bola Negra",
+        "All of a Sudden",
+        "Ben'Imana",
+        "Fatherland",
+        "Fjord",
+        "Minotaur",
+        "Possible Love",
+        "Rose",
+        "Being Heumann",
+        "Clarissa",
+        "Club Kid",
+        "The Debut",
+        "Elsinore",
+        "I Play Rocky",
+        "Wild Horse Nine",
+        "Ask E. Jean",
+        "14th",
+        "Musk",
+        "NAZA",
+        "Once Upon a Time in Harlem"
+      ]
+    },
+    "keywords": [
+      "The Odyssey film",
+      "Oscar shortlists",
+      "Digger film",
+      "Dune Part Three",
+      "Taylor Swift Oscar shortlist"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/hollywood1_1753008085297_1753008115348.jpeg",
+        "caption": "Oscar shortlists feature 'Digger,' 'Dune: Part Three,' Taylor Swift and a lot of 'The Odyssey'",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 02:32:19 +0530"
+  },
+  "16i4s46": {
+    "id": "16i4s46",
+    "type": "news",
+    "headline": "Viral Avengers: Doomsday First Reactions Compare Film to Star Wars: The Rise of Skywalker",
+    "dek": "Early social media reactions to Marvel Cinematic Universe's Avengers: Doomsday are sparking concern among fans, with one prominent critic comparing the crossover film to Star Wars: The Rise of Skywalker.",
+    "body": [
+      {
+        "h": "Early Reactions Cause Concern",
+        "p": [
+          "Early social media reviews for Avengers: Doomsday have surfaced online, leaving several Marvel Cinematic Universe supporters feeling uncertain about the upcoming blockbuster. While preview periods often generate immense excitement, the initial wave of commentary has introduced unexpected division across digital platforms.",
+          "The discussion intensified rapidly after specific remarks caught the attention of disappointed followers. These initial impressions have set off widespread debates regarding the overall quality of the massive studio project."
+        ]
+      },
+      {
+        "h": "The Rise of Skywalker Comparison",
+        "p": [
+          "Film critic Griffin Schiller shared a harsh assessment of Avengers: Doomsday on X, drawing a direct parallel to the divisive 2019 film Star Wars: The Rise of Skywalker. The comparison immediately resonated with online audiences tracking the impending release.",
+          "For context, Star Wars: The Rise of Skywalker currently holds a 51% Tomatometer score on Rotten Tomatoes. Schiller's stinging verdict labeled the upcoming Marvel feature as a disaster movie characterized by a disoriented experience and a hacky ending."
+        ]
+      },
+      {
+        "h": "Criticism Over Fan Service",
+        "p": [
+          "Beyond individual reviews, multiple critics have voiced apprehensions concerning the movie's heavy reliance on nostalgia and guest appearances. Scott Menzel pointed out an excessive use of cameos within the narrative framework.",
+          "Similarly, IGN's Jim Vejvoda remarked that the experience felt akin to watching a tribute band due to a perceived lack of freshness. Gregory Ellwood also noted that the feature includes far too much fan service while falling short on emotional resonance."
+        ]
+      },
+      {
+        "h": "Praise for Key Performances",
+        "p": [
+          "Despite the harsher critiques, the early reception has not been entirely negative. Several reviewers offered high praise for Robert Downey Jr. and his portrayal of the Latverian ruler during the character's MCU debut.",
+          "In addition to the headline-grabbing debut, Chris Evans and Chris Hemsworth also earned positive remarks for their respective performances in the massive crossover event."
+        ]
+      },
+      {
+        "h": "Multiverse Saga Finale",
+        "p": [
+          "Avengers: Doomsday serves as the foundational opening for the two-part conclusion of the expansive Multiverse Saga. The ambitious crossover brings together characters from the Avengers, Fantastic Four, and X-Men.",
+          "This grand gathering of cinematic franchises is strategically positioned right ahead of the subsequent release of Avengers: Secret Wars."
+        ]
+      },
+      {
+        "h": "Release and Embargo Details",
+        "p": [
+          "The full review embargo for Avengers: Doomsday is scheduled to lift on December 15 at 6 p.m. ET. Anticipation remains high as industry observers await broader critical assessments.",
+          "The feature is officially slated to open in theaters on December 18, 2026, giving audiences their first full theatrical look at the much-discussed production."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Early social media reviews for Avengers: Doomsday have sparked concern among Marvel fans after film critic Griffin Schiller compared the blockbuster to Star Wars: The Rise of Skywalker. While critics expressed mixed feelings regarding excessive fan service and disorienting storytelling, others praised performances from Robert Downey Jr., Chris Evans, and Chris Hemsworth ahead of the theatrical release on December 18, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday opens in theaters on December 18, 2026.",
+      "Griffin Schiller compared Avengers: Doomsday to Star Wars: The Rise of Skywalker on X.",
+      "Star Wars: The Rise of Skywalker holds a 51% Tomatometer score on Rotten Tomatoes.",
+      "The review embargo for Avengers: Doomsday lifts on December 15 at 6 p.m. ET.",
+      "Scott Menzel and Jim Vejvoda also shared critiques regarding the movie's fan service."
+    ],
+    "entities": {
+      "people": [
+        "Griffin Schiller",
+        "Scott Menzel",
+        "Jim Vejvoda",
+        "Gregory Ellwood",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Manoj Chekkilla"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Star Wars: The Rise of Skywalker",
+        "Avengers: Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Avengers Doomsday review",
+      "Griffin Schiller Avengers Doomsday",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/6_40ff64.jpg?resize=1200,630",
+        "caption": "Viral Avengers: Doomsday First Reactions Compare Film to Star Wars: The Rise of Skywalker",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 21:15:26 +0000"
+  },
+  "18sg1a8": {
+    "id": "18sg1a8",
+    "type": "news",
+    "headline": "Abhijeet Sawant Supports Qazi Touqeer Ahead of Bigg Boss 20 Finale",
+    "dek": "Indian Idol winner Abhijeet Sawant has voiced strong support for Qazi Touqeer as Bigg Boss 20 nears its conclusion, highlighting his natural charm and enduring appeal.",
+    "body": [
+      {
+        "h": "Abhijeet Sawant Backs Qazi Touqeer",
+        "p": [
+          "As the popular reality television show Bigg Boss 20 approaches its final episodes, former contestants and musical personalities are stepping forward to share their predictions. Among them is Indian Idol Season 1 winner Abhijeet Sawant, who has officially endorsed Qazi Touqeer to lift the winner's trophy.",
+          "Abhijeet noted that Qazi's ability to connect with audiences has always been his greatest asset. According to the singer, this natural charisma continues to serve the contestant well inside the heavily scrutinized television house."
+        ]
+      },
+      {
+        "h": "Praising a Lifelong Charmer",
+        "p": [
+          "Discussing Qazi's screen presence during an interview with ANI, Abhijeet emphasized that the contestant's charm is authentic rather than manufactured. He recalled watching Qazi in earlier television projects and observed that winning public affection has always come naturally to him.",
+          "Abhijeet specifically mentioned that Qazi possesses a unique knack for winning hearts without appearing forced. He offered his best wishes to the finalist, stating his belief that Qazi holds a strong chance of emerging victorious."
+        ]
+      },
+      {
+        "h": "A Historic Reality TV Journey",
+        "p": [
+          "Qazi Touqeer first captured national attention two decades ago when he won Fame Gurukul in 2005, instantly turning into a household name across India. His participation in Bigg Boss 20 marks a major return to mainstream television after a considerable hiatus.",
+          "This comeback has successfully bridged two different generations of television watchers. Older fans of early reality shows are experiencing a wave of nostalgia, while younger demographic groups are discovering his personality for the very first time."
+        ]
+      },
+      {
+        "h": "Navigating the Era of Social Media",
+        "p": [
+          "The landscape of television entertainment has transformed dramatically since Qazi first stepped into the limelight. During his Fame Gurukul victory, contestants relied almost entirely on traditional weekly episodes and telephone voting lines.",
+          "Today, digital campaigns, fan-made video edits, and real-time social media conversations dictate the momentum of popular contestants. Abhijeet acknowledged this evolution, pointing out how modern fan support extends far beyond what was possible during earlier television eras."
+        ]
+      },
+      {
+        "h": "Securing the First Finalist Spot",
+        "p": [
+          "Demonstrating his ongoing popularity among viewers, Qazi has already secured his position as the very first official finalist of the current season. This milestone gives him a distinct competitive edge as the show enters its final stage.",
+          "His journey has combined elements of nostalgia, high visibility, and steady audience connection, positioning him as one of the most formidable contenders vying for the championship title."
+        ]
+      },
+      {
+        "h": "About the Broadcast and Hosting",
+        "p": [
+          "Bigg Boss 20 continues to draw substantial daily viewership under the high-profile hosting of Bollywood star Salman Khan. The program broadcasts regularly on Colors TV for traditional television households.",
+          "In addition to cable and satellite broadcasting, the reality series is readily available for digital viewers through streaming on JioHotstar, catering to audiences consuming content on mobile devices and smart screens."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Indian Idol Season 1 winner Abhijeet Sawant has expressed his backing for Qazi Touqeer as Bigg Boss 20 nears its finale, praising his longtime charm and predicting a win. Qazi, who previously won Fame Gurukul in 2005, has secured the first finalist spot on the Salman Khan-hosted show broadcast on Colors TV and JioHotstar."
+        ]
+      }
+    ],
+    "facts": [
+      "Abhijeet Sawant won Indian Idol Season 1",
+      "Qazi Touqeer won Fame Gurukul in 2005",
+      "Qazi Touqeer is the first finalist of Bigg Boss 20",
+      "Bigg Boss 20 is hosted by Salman Khan",
+      "Bigg Boss 20 airs on Colors TV and streams on JioHotstar"
+    ],
+    "entities": {
+      "people": [
+        "Abhijeet Sawant",
+        "Qazi Touqeer",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Indian Idol",
+        "Fame Gurukul"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Qazi Touqeer",
+      "Abhijeet Sawant",
+      "Salman Khan"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/abhijeetqazifeature-99581797364572.jpg",
+        "caption": "Abhijeet Sawant Supports Qazi Touqeer Ahead of Bigg Boss 20 Finale",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 01:32:17 +0530"
+  },
+  "mhcdzk": {
+    "id": "mhcdzk",
+    "type": "news",
+    "headline": "Why There Are No New NCIS, New York, Or Origins Episodes Tonight On December 15",
+    "dek": "Fans tuning into CBS on December 15 will find no fresh installments from the NCIS franchise as the network enters its holiday hiatus.",
+    "body": [
+      {
+        "h": "The Holiday Hiatus Arrives For The NCIS Franchise",
+        "p": [
+          "Viewers looking forward to fresh installments of their favorite procedural dramas on December 15 will find themselves facing a temporary pause. Although the broader television schedule regularly integrates a holiday break to accommodate seasonal programming, the sudden halt in new broadcasts always catches devoted audiences by surprise. The trio of shows anchoring the lineup have maintained strong momentum during the 2026-27 season, making the current television lull feel especially prominent.",
+          "The timing coincides with the completion of recent midseason arcs across the franchise. With the network moving into its winter schedule, regular broadcasts are temporarily suspended to give way to alternative programming blocks on CBS."
+        ]
+      },
+      {
+        "h": "Midseason Finales Leave Viewers With Major Cliffhangers",
+        "p": [
+          "The weeks leading up to the holiday break delivered high-stakes storytelling for the entire lineup. NCIS season 24 offered a particularly engaging midseason finale that placed Tony DiNozzo Jr. in controversial territory after an unexpected kiss with a character other than Ziva David. Meanwhile, the newest addition to the television landscape, NCIS: New York, wrapped up a strong midseason finale of its own, and NCIS: Origins progressed toward the final stretches of its season by setting up a major franchise reunion.",
+          "These powerful concluding moments have left audiences eager for resolutions, heightening the anticipation for the eventual return of each series. The sudden absence of new entries on December 15 temporarily cools that momentum, though the underlying plot threads remain primed for the back half of the season."
+        ]
+      },
+      {
+        "h": "CBS Schedule Changes For December 15",
+        "p": [
+          "The shift in the evening lineup means regular viewers will encounter a modified schedule on CBS tonight. Instead of the standard broadcasting block, the network has arranged alternative programming starting at 8 p.m. with a fresh installment of The Price is Right at Night, paying homage to Drew Carey's tenure as host.",
+          "Following the game show special, the network will air previously broadcast episodes of NCIS: New York and the flagship NCIS series. While these repeat broadcasts will keep familiar characters on the screen, they will not advance any of the ongoing serialized plots currently captivating fans."
+        ]
+      },
+      {
+        "h": "When The Trio Of Shows Will Return",
+        "p": [
+          "Audiences wondering about the duration of the winter break can expect a six-week wait before fresh chapters air. Unlike staggered scheduling models, all three programs are slated to come back on the exact same evening, restoring their unified night of network programming in mid-January.",
+          "The scheduled return date is set for January 12, beginning with NCIS season 24 at 8 p.m., followed by NCIS: New York at 9 p.m., and concluding with NCIS: Origins season 3 in the 10 p.m. timeslot."
+        ]
+      },
+      {
+        "h": "What To Expect When The Shows Come Back",
+        "p": [
+          "When the flagship series resumes, the narrative will immediately have to address several lingering questions. An upcoming episode featuring Knight going undercover will need to provide answers regarding the controversial kiss between Tony and Department of Defense agent Erin Marsh, alongside tracking Torres' future involving undercover operations.",
+          "At the same time, NCIS: New York will continue developing its team dynamics by diving into a dangerous case that sheds light on Robyn's reserved demeanor. Finally, NCIS: Origins is set to deliver one of the season's biggest developments by bringing Ziva David back into the mix to reunite with Gibbs and assist with his ongoing case."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The NCIS franchise is currently on a holiday hiatus with no new episodes airing on December 15, 2026. CBS is instead airing a game show special and repeat broadcasts while the shows remain on a six-week winter break. All three series are scheduled to return with fresh episodes on January 12, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "No new NCIS, NCIS: New York, or NCIS: Origins episodes air on December 15, 2026.",
+      "NCIS season 24 and NCIS: New York aired their midseason finales on December 8, 2026.",
+      "NCIS: Origins has two episodes remaining in its season.",
+      "CBS is airing The Price is Right at Night and repeat episodes at 8 p.m. on December 15.",
+      "The winter hiatus lasts for six weeks.",
+      "All three shows return with new episodes on January 12, 2027.",
+      "NCIS season 24 returns at 8 p.m., NCIS: New York at 9 p.m., and NCIS: Origins season 3 at 10 p.m. on January 12."
+    ],
+    "entities": {
+      "people": [
+        "Tony DiNozzo Jr.",
+        "Michael Weatherly",
+        "Ziva David",
+        "Cote de Pablo",
+        "Drew Carey",
+        "Knight",
+        "Katrina Law",
+        "Erin Marsh",
+        "Whitney Rice",
+        "Torres",
+        "Wilmer Valderrama",
+        "Robyn",
+        "Jennifer Beals",
+        "Gibbs",
+        "Donald P. Bellisario",
+        "Don McGill",
+        "Mark Harmon",
+        "Pauley Perrette",
+        "Sean Murray",
+        "Rocky Carroll",
+        "Brian Dietzen"
+      ],
+      "titles": [
+        "NCIS",
+        "NCIS: New York",
+        "NCIS: Origins",
+        "The Price is Right at Night",
+        "NCIS: Sydney"
+      ]
+    },
+    "keywords": [
+      "NCIS season 24",
+      "NCIS New York",
+      "NCIS Origins season 3",
+      "NCIS return date January 12"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/3258040_ncor_s3_1368b.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why There Are No New NCIS, New York, Or Origins Episodes Tonight On December 15",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 21:00:18 GMT"
   }
 };
