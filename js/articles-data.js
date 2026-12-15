@@ -440292,5 +440292,420 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 13:03:39 +0000"
+  },
+  "1nd9zw2": {
+    "id": "1nd9zw2",
+    "type": "news",
+    "headline": "Ranbir Kapoor and Vicky Kaushal Transition From Friends to Rivals in Sanjay Leela Bhansali's Love & War",
+    "dek": "Sanjay Leela Bhansali brings Ranbir Kapoor and Vicky Kaushal together for an intense love triangle set against the backdrop of the 1971 war, co-starring Alia Bhatt.",
+    "body": [
+      {
+        "h": "Returning to the Classic Love Triangle",
+        "p": [
+          "Sanjay Leela Bhansali is stepping back into the territory of grand romance and heartbreak, a thematic space he famously explored over 25 years ago with Hum Dil De Chuke Sanam.",
+          "The acclaimed filmmaker is preparing to captivate audiences once again with Love & War, a high-stakes dramatic feature slated to arrive in cinemas on January 21, 2027."
+        ]
+      },
+      {
+        "h": "From Sanju Camaraderie to On-Screen Rivalry",
+        "p": [
+          "Moviegoers last saw Ranbir Kapoor and Vicky Kaushal sharing a deep bond as loyal friends in the 2018 biographical drama Sanju, where their portrayals of Sanju and Kamli won widespread affection.",
+          "In their upcoming project, however, that warmth is completely upended as the newly released trailer establishes them as fierce rivals caught in a complex emotional standoff."
+        ]
+      },
+      {
+        "h": "Warfare, Pilots, and a Shared Affection",
+        "p": [
+          "The narrative of Love & War unfolds against the turbulent historical backdrop of the 1971 war, framing both leading men as Air Force pilots.",
+          "Their professional dedication and personal fraternity face ultimate testing when they both fall deeply in love with the same woman, portrayed by Alia Bhatt."
+        ]
+      },
+      {
+        "h": "Clashing Acting Forces and Director Vision",
+        "p": [
+          "Rather than relying on a traditional hero-versus-villain dichotomy, the film pits two powerhouse actors at the peak of their careers against each other.",
+          "Ranbir brings his signature capacity for conveying quiet emotional pain—a trait first harnessed by Bhansali in Saawariya—while Vicky enters the director's cinematic universe for the very first time with a grounded and commanding intensity."
+        ]
+      },
+      {
+        "h": "Alia Bhatt Completes the Central Triangle",
+        "p": [
+          "Alia Bhatt anchors the center of this romantic crossfire, bringing her proven dramatic weight following her acclaimed collaboration with Bhansali in Gangubai Kathiawadi.",
+          "Her established professional and personal connection with Ranbir Kapoor adds an extra layer of palpable friction to the unfolding narrative on screen."
+        ]
+      },
+      {
+        "h": "A Genuine Creative Multi-Starrer Clash",
+        "p": [
+          "At a time when many multi-actor casting decisions lean toward safe commercial choices, this project represents an authentic artistic collision.",
+          "The dramatic tension between loyalty, duty, and romance leaves viewers questioning where their sympathies should lie as the release date approaches."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sanjay Leela Bhansali's upcoming movie Love & War stars Ranbir Kapoor and Vicky Kaushal as 1971 war Air Force pilots competing for the affection of Alia Bhatt. The film marks a dramatic shift for the actors from their friendly dynamic in Sanju to an intense cinematic rivalry arriving on January 21, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Hum Dil De Chuke Sanam released over 25 years ago",
+      "Love & War is releasing on January 21, 2027",
+      "Sanju released in 2018",
+      "Love & War is set against the backdrop of the 1971 war",
+      "Ranbir Kapoor and Vicky Kaushal play Air Force pilots in Love & War",
+      "Alia Bhatt stars alongside Ranbir Kapoor and Vicky Kaushal in Love & War",
+      "Sanjay Leela Bhansali previously directed Ranbir Kapoor in Saawariya",
+      "Alia Bhatt previously worked with Sanjay Leela Bhansali in Gangubai Kathiawadi"
+    ],
+    "entities": {
+      "people": [
+        "Sanjay Leela Bhansali",
+        "Ranbir Kapoor",
+        "Vicky Kaushal",
+        "Alia Bhatt"
+      ],
+      "titles": [
+        "Hum Dil De Chuke Sanam",
+        "Love & War",
+        "Sanju",
+        "Saawariya",
+        "Gangubai Kathiawadi"
+      ]
+    },
+    "keywords": [
+      "Love and War film",
+      "Ranbir Kapoor Vicky Kaushal",
+      "Sanjay Leela Bhansali Love and War",
+      "Alia Bhatt Love and War"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/loveandwarfeature-89281797338387.jpg",
+        "caption": "Ranbir Kapoor and Vicky Kaushal Transition From Friends to Rivals in Sanjay Leela Bhansali's Love & War",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 18:11:30 +0530"
+  },
+  "1jud7wy": {
+    "id": "1jud7wy",
+    "type": "news",
+    "headline": "How Murder, She Wrote Delivered a Masterclass in Mystery That Rivals Sherlock Holmes",
+    "dek": "Discover how the classic television detective series Murder, She Wrote challenged conventional tropes and made an elderly mystery writer an icon of television history.",
+    "body": [
+      {
+        "h": "The Enduring Appeal of the Television Mystery",
+        "p": [
+          "Audiences have always harbored a deep fascination for mystery stories featuring brilliant sleuths piecing together clues to catch criminals. This narrative framework provides thrilling entertainment while inviting viewers to participate actively in solving the crime alongside the protagonist.",
+          "While Arthur Conan Doyle's famous Sherlock Holmes set a high standard for crime solvers across books, movies, and television, television history boasts another master of deduction. Instead of a traditional consulting detective, this iconic masterclass in mystery featured an elderly woman who was not to be underestimated."
+        ]
+      },
+      {
+        "h": "Meet Jessica Fletcher of Cabot Cove",
+        "p": [
+          "Unlike gun-toting cops or formally trained professional investigators, the protagonist of Murder, She Wrote was entirely unconventional. Jessica Fletcher was a widow, a retired English teacher, and a successful author of mystery novels.",
+          "Residing in the picturesque, small coastal town of Cabot Cove, Maine, rather than a bustling metropolis like New York or Los Angeles, Fletcher found herself surrounded by an implausible number of local homicides week after week."
+        ]
+      },
+      {
+        "h": "A Murder of the Week Format",
+        "p": [
+          "Murder, She Wrote relied on a murder of the week episodic format rather than stretching a single crime across an entire season. Over the course of 264 episodes and four television movies, various unfortunate souls met their ends.",
+          "It fell upon Jessica Fletcher's intuitive nature and sharp intellect to figure out the identity of the killer and root them out. The series ran successfully for 12 seasons on CBS, cementing its legacy in television history."
+        ]
+      },
+      {
+        "h": "The Origins and Network Risks",
+        "p": [
+          "The creation of the series dates back to 1983 when CBS approached creators Peter S. Fischer, Dick Levinson, and Bill Link following their work on Ellery Queen. Television whodunits had struggled to find sustained success at the time, making the new project a considerable risk.",
+          "The creative team originally attempted to pitch a mystery series centered on a retired magician, but after that concept fell through with NBC, they brought the idea to CBS. The network embraced the bold idea of featuring an older female protagonist in a talky, non-action mystery."
+        ]
+      },
+      {
+        "h": "Casting Jean Stapleton and Angela Lansbury",
+        "p": [
+          "Finding the right lead actor was critical to making such a unique premise work for television audiences. The creators initially approached Jean Stapleton, who had won widespread acclaim playing Edith Bunker on All in the Family, but she ultimately declined the role.",
+          "Fortunately, legendary Broadway star Angela Lansbury expressed interest in taking on television work. Following a brief meeting, the creators and network committed several million dollars, and production on the pilot began within weeks."
+        ]
+      },
+      {
+        "h": "Drawing Inspiration From Agatha Christie",
+        "p": [
+          "The creators drew heavy inspiration from the storytelling traditions of Agatha Christie, whose brilliant literary characters continue to dominate screen adaptations. They also adopted a guest star approach reminiscent of popular anthology shows like The Love Boat.",
+          "By grounding the series in classic mystery tropes and pairing it with a warm, charming lead, the production successfully built a format that kept audiences engaged for more than a decade."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Murder, She Wrote became a television staple by featuring an unconventional protagonist named Jessica Fletcher, played by Angela Lansbury across 12 seasons. Created by Peter S. Fischer, Dick Levinson, and Bill Link, the CBS series overcame network hesitation about traditional whodunits to deliver a masterclass in mystery."
+        ]
+      }
+    ],
+    "facts": [
+      "Murder, She Wrote ran for 12 seasons on CBS.",
+      "The series featured 264 episodes and four TV movies.",
+      "Peter S. Fischer, Dick Levinson, and Bill Link created the series.",
+      "Jean Stapleton was the first choice to play Jessica Fletcher before Angela Lansbury took the role.",
+      "Angela Lansbury was a major Broadway star with four Tony wins when she joined the show."
+    ],
+    "entities": {
+      "people": [
+        "Shawn Van Horn",
+        "Arthur Conan Doyle",
+        "Angela Lansbury",
+        "Jessica Fletcher",
+        "Peter S. Fischer",
+        "Dick Levinson",
+        "Bill Link",
+        "Jean Stapleton",
+        "Agatha Christie"
+      ],
+      "titles": [
+        "Seinfeld",
+        "Everybody Loves Raymond",
+        "Magnum P.I.",
+        "Matlock",
+        "Murder, She Wrote",
+        "Ellery Queen",
+        "All in the Family",
+        "The Love Boat"
+      ]
+    },
+    "keywords": [
+      "Murder She Wrote",
+      "Angela Lansbury",
+      "Jessica Fletcher",
+      "Peter S Fischer"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/sherlock-holmes-benedict-cumberbatch-dr-watson-martin-freeman-promotional-image-sherlock.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How Murder, She Wrote Delivered a Masterclass in Mystery That Rivals Sherlock Holmes",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 13:36:12 GMT"
+  },
+  "14s6xq0": {
+    "id": "14s6xq0",
+    "type": "news",
+    "headline": "Avengers Doomsday Crushes Dune Part 3 in Indian Advance Bookings With Massive Pre-Sales",
+    "dek": "Marvel Studios' superhero blockbuster leaves the sci-fi epic far behind in early ticket sales across India ahead of their December theatrical showdowns.",
+    "body": [
+      {
+        "h": "Introduction to the Hollywood Clash",
+        "p": [
+          "Audiences across India are gearing up for a monumental box office battle between two massive Hollywood releases. Avengers: Doomsday and Dune: Part Three are scheduled to arrive in cinemas within days of each other, igniting immense excitement among movie enthusiasts.",
+          "The impending clash has created a vibrant atmosphere as early pre-sales numbers begin to surface. These initial figures offer a fascinating look at how both major international titles are performing in the country before their official theatrical debuts."
+        ]
+      },
+      {
+        "h": "Release Schedules in India",
+        "p": [
+          "The Marvel superhero spectacle is slated to hit Indian theatres on December 17, which marks a day ahead of its worldwide release. Meanwhile, the science fiction epic is scheduled to open on December 18, with paid previews kicking off a bit earlier on December 16.",
+          "This tightly contested scheduling places the two high-profile films in direct competition for audience attention. As ticket counters open, the race to capture the Indian market is intensifying rapidly."
+        ]
+      },
+      {
+        "h": "Avengers Doomsday Pre-Sales Surge",
+        "p": [
+          "The response to the Marvel feature has reached extraordinary heights, shaping up to be one of the largest advance booking hauls for a Hollywood movie in India. Ticket sales continue to climb significantly with a couple of days still left before the premiere.",
+          "According to tracking data from Sacnilk as of 5:00 PM IST on December 15, the film has brought in a massive gross collection through pre-sales. This figure includes block seats, demonstrating the overwhelming demand from fans eager to secure their spots."
+        ]
+      },
+      {
+        "h": "Dune Part 3 Advance Booking Numbers",
+        "p": [
+          "In contrast, the science fiction sequel is seeing a more modest yet steady start at the ticket counters. With three days remaining before its release, the film has also begun accumulating respectable advance numbers across the country.",
+          "Sacnilk figures recorded at the same afternoon milestone show that the title has crossed a notable gross collection threshold including block seats. Ticket counts without block seats reflect a dedicated fanbase locking in their viewing plans early."
+        ]
+      },
+      {
+        "h": "Direct Comparison and Ticket Sales",
+        "p": [
+          "When pitting the two blockbusters against each other, the Marvel entry emerges as the clear leader in the early sales race. The sheer volume of tickets sold by the superhero feature dwarfs the numbers recorded by its sci-fi competitor.",
+          "Data highlights an astonishing margin between the two releases, with the Marvel title selling thousands of percentage points more tickets than the star-studded ensemble led by Robert Pattinson and Timothée Chalamet."
+        ]
+      },
+      {
+        "h": "Cast and Crew Behind the Epics",
+        "p": [
+          "The colossal numbers for Avengers: Doomsday are driven in part by its starry lineup and acclaimed direction. Directed by Anthony and Joe Russo, the film features Robert Downey Jr. stepping into the role of Doctor Doom, alongside Chris Evans, Chris Hemsworth, and Pedro Pascal.",
+          "On the other side, Dune: Part Three boasts a prominent cast featuring Robert Pattinson, Timothée Chalamet, and Zendaya. Despite this powerhouse ensemble, the title remains far behind its rival in the current Indian pre-sales landscape."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has heavily outperformed Dune: Part Three in Indian advance bookings ahead of their mid-December releases. The Marvel blockbuster sold millions of tickets and collected hundreds of crores in pre-sales, leaving the sci-fi epic far behind in the race."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers Doomsday releases in Indian cinemas on December 17, 2026",
+      "Dune Part Three releases in India on December 18, 2026 with paid previews on December 16, 2026",
+      "Story published on December 15, 2026",
+      "Avengers Doomsday collected ₹232.54 cr with block seats and ₹210.27 cr without block seats from advance bookings as of 5 PM IST",
+      "Avengers Doomsday sold 51.68 lakh tickets with block seats and 46.70 lakh without block seats",
+      "Dune Part Three collected ₹13.64 cr with block seats and ₹11.97 cr without block seats from advance bookings as of 5 PM IST",
+      "Dune Part Three sold 2.28 lakh tickets with block seats and 1.93 lakh without block seats",
+      "Avengers Doomsday is directed by Anthony and Joe Russo",
+      "Avengers Doomsday stars Robert Downey Jr., Chris Evans, Chris Hemsworth, and Pedro Pascal",
+      "Dune Part Three stars Robert Pattinson, Timothée Chalamet, and Zendaya",
+      "Avengers Doomsday sold 2,167% more tickets than its rival in India's advance booking race"
+    ],
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Robert Pattinson",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Kevin Feige",
+        "Ashish Chanchlani"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Avengers Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking India",
+      "Avengers Doomsday vs Dune Part 3",
+      "Dune Part 3 advance booking collection",
+      "Avengers Doomsday box office collection day 1"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-15t180713-756-89451797338253.jpg",
+        "caption": "Avengers Doomsday Crushes Dune Part 3 in Indian Advance Bookings With Massive Pre-Sales",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 18:07:55 +0530"
+  },
+  "te96xe": {
+    "id": "te96xe",
+    "type": "news",
+    "headline": "Practical Magic 2 Finds New Life on Streaming After Mixed Theatrical Run",
+    "dek": "Despite a polarizing critical reception during its theatrical window, the long-awaited fantasy sequel has surged to the top of the HBO Max charts.",
+    "body": [
+      {
+        "h": "The Journey to Streaming Success",
+        "p": [
+          "The fantasy sequel Practical Magic 2 has officially secured the number-one spot on the domestic HBO Max streaming leaderboard according to FlixPatrol metrics. While the film experienced a challenging run in traditional movie theaters over the autumn months, its digital arrival on the platform has allowed it to connect strongly with audiences at home.",
+          "The transition to streaming often provides a second wind for features that faced steep box office competition. For this Warner Bros. release, home viewing has proven to be the ideal format for fans seeking nostalgic comfort and magical escapism."
+        ]
+      },
+      {
+        "h": "Box Office Footprint and Theatrical Run",
+        "p": [
+          "Released theatrically in September, Practical Magic 2 initially commanded a massive domestic footprint by launching in more than 4,100 theater locations nationwide. As weeks progressed, the exhibition count naturally contracted, dropping to approximately 3,100 screens in its third week and further down to 2,100 by week four.",
+          "By the time the feature completed its eighth week in commercial release, it was playing in roughly 400 locations across the country. Ultimately, the fantasy sequel finished its global theatrical run with a worldwide gross of $106 million against a reported production budget of $75 million."
+        ]
+      },
+      {
+        "h": "Comparing the Legacy of the Franchise",
+        "p": [
+          "The arrival of this new installment marks nearly three decades since the release of the original 1998 cult classic. The first movie, which has built a devoted following over the years, generated a global box office total of $94 million against a reported budget ranging between $60 million and $75 million.",
+          "Both films are tied together by their shared legacy and thematic focus on magical family lineages. While the original achieved cult status slowly over time, the sequel has relied on rapid digital discovery and streaming engagement to cement its place in contemporary pop culture."
+        ]
+      },
+      {
+        "h": "Cast and Creative Leadership",
+        "p": [
+          "The creative DNA of the franchise spans multiple decades of Hollywood talent, with the original picture having been directed by Griffin Dunne. For the continuation, the director's chair was handed over to Susanne Bier, who guided the modern continuation of the narrative.",
+          "On screen, the core emotional anchor remains the dynamic partnership between Sandra Bullock and Nicole Kidman, who reprise their leading roles. They are further supported in the sequel by new additions Joey King and Maisie Williams, expanding the generational scope of the magical family."
+        ]
+      },
+      {
+        "h": "Critical Reception Versus Audience Warmth",
+        "p": [
+          "Critical reception for Practical Magic 2 was notably mixed during its theatrical window, resulting in a 36% approval rating on Rotten Tomatoes. The critical consensus characterized the project as nostalgic yet mechanically plotted, noting that its charms largely stem from the central sisterly rapport.",
+          "Conversely, everyday viewers embraced the project warmly, awarding it a strong 90% audience score on the aggregator website. This stark contrast between professional critical analysis and viewer appreciation has been a primary driver behind its current dominance on streaming platforms."
+        ]
+      },
+      {
+        "h": "Surpassing High-Profile Competitors",
+        "p": [
+          "To capture the number-one position on the domestic HBO Max leaderboard, Practical Magic 2 had to outpace several major catalog titles and recent hits. Among the defeated titles on the streaming charts were the holiday perennial favorite Elf and the studio's own blockbuster sequel Dune: Part Two.",
+          "The film also surpassed this year's science-fiction creature feature The End of Oak Street to claim the crown. This digital triumph highlights how strong audience sentiment can override lukewarm theatrical returns once a title reaches the living room."
+        ]
+      },
+      {
+        "h": "Warner Bros. and Millennium Sequels",
+        "p": [
+          "The release of Practical Magic 2 occurred amid a broader industry trend of legacy sequels revisiting millennial classics. Other prominent examples from this wave include Freakier Friday, Hocus Pocus 2, Beetlejuice Beetlejuice, and The Devil Wreads Prada 2.",
+          "For Warner Bros., the film's performance arrives during a notably uneven theatrical year. While the studio experienced high-profile commercial underperformances with titles like Digger and Supergirl alongside moderate successes such as Clayface and The Mummy, streaming longevity for projects like Practical Magic 2 offers a welcome balancing note."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Practical Magic 2 has claimed the number-one spot on the domestic HBO Max streaming leaderboard after finishing its theatrical run with $106 million worldwide. Despite mixed critical reviews and a steep drop in theater counts over eight weeks, strong audience scores and enduring fan affection have driven its digital success."
+        ]
+      }
+    ],
+    "facts": [
+      "Practical Magic was released in 1998.",
+      "Practical Magic 2 was released theatrically in September.",
+      "Practical Magic 2 grossed $106 million worldwide.",
+      "Practical Magic 2 had a reported budget of $75 million.",
+      "The original film grossed $94 million worldwide.",
+      "The original film had a reported budget of $60 million to $75 million.",
+      "Practical Magic 2 holds a 36% critics score on Rotten Tomatoes.",
+      "Practical Magic 2 holds a 90% audience score on Rotten Tomatoes.",
+      "Griffin Dunne directed the first film.",
+      "Susanne Bier directed the sequel."
+    ],
+    "entities": {
+      "people": [
+        "Rohan Naahar",
+        "Lee Cronin",
+        "Griffin Dunne",
+        "Susanne Bier",
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Joey King",
+        "Maisie Williams"
+      ],
+      "titles": [
+        "Practical Magic",
+        "Practical Magic 2",
+        "Dune: Part Three",
+        "Clayface",
+        "The Mummy",
+        "Digger",
+        "Supergirl",
+        "Freakier Friday",
+        "Hocus Pocus 2",
+        "Beetlejuice Beetlejuice",
+        "The Devil Wears Prada 2",
+        "Elf",
+        "Dune: Part Two",
+        "The End of Oak Street"
+      ]
+    },
+    "keywords": [
+      "Practical Magic 2",
+      "Practical Magic 2 HBO Max",
+      "Practical Magic 2 box office",
+      "Sandra Bullock Nicole Kidman Practical Magic 2"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/practical-magic-2-maisie-williams.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Practical Magic 2 Finds New Life on Streaming After Mixed Theatrical Run",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 13:30:12 GMT"
   }
 };

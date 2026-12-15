@@ -111,6 +111,97 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 15 Dec 2026 13:41:44 +0000"
   },
+  "1jud7wy": {
+    "id": "1jud7wy",
+    "type": "news",
+    "headline": "How Murder, She Wrote Delivered a Masterclass in Mystery That Rivals Sherlock Holmes",
+    "dek": "Discover how the classic television detective series Murder, She Wrote challenged conventional tropes and made an elderly mystery writer an icon of television history.",
+    "entities": {
+      "people": [
+        "Shawn Van Horn",
+        "Arthur Conan Doyle",
+        "Angela Lansbury",
+        "Jessica Fletcher",
+        "Peter S. Fischer",
+        "Dick Levinson",
+        "Bill Link",
+        "Jean Stapleton",
+        "Agatha Christie"
+      ],
+      "titles": [
+        "Seinfeld",
+        "Everybody Loves Raymond",
+        "Magnum P.I.",
+        "Matlock",
+        "Murder, She Wrote",
+        "Ellery Queen",
+        "All in the Family",
+        "The Love Boat"
+      ]
+    },
+    "keywords": [
+      "Murder She Wrote",
+      "Angela Lansbury",
+      "Jessica Fletcher",
+      "Peter S Fischer"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/sherlock-holmes-benedict-cumberbatch-dr-watson-martin-freeman-promotional-image-sherlock.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How Murder, She Wrote Delivered a Masterclass in Mystery That Rivals Sherlock Holmes",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 13:36:12 GMT"
+  },
+  "te96xe": {
+    "id": "te96xe",
+    "type": "news",
+    "headline": "Practical Magic 2 Finds New Life on Streaming After Mixed Theatrical Run",
+    "dek": "Despite a polarizing critical reception during its theatrical window, the long-awaited fantasy sequel has surged to the top of the HBO Max charts.",
+    "entities": {
+      "people": [
+        "Rohan Naahar",
+        "Lee Cronin",
+        "Griffin Dunne",
+        "Susanne Bier",
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Joey King",
+        "Maisie Williams"
+      ],
+      "titles": [
+        "Practical Magic",
+        "Practical Magic 2",
+        "Dune: Part Three",
+        "Clayface",
+        "The Mummy",
+        "Digger",
+        "Supergirl",
+        "Freakier Friday",
+        "Hocus Pocus 2",
+        "Beetlejuice Beetlejuice",
+        "The Devil Wears Prada 2",
+        "Elf",
+        "Dune: Part Two",
+        "The End of Oak Street"
+      ]
+    },
+    "keywords": [
+      "Practical Magic 2",
+      "Practical Magic 2 HBO Max",
+      "Practical Magic 2 box office",
+      "Sandra Bullock Nicole Kidman Practical Magic 2"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/practical-magic-2-maisie-williams.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Practical Magic 2 Finds New Life on Streaming After Mixed Theatrical Run",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 13:30:12 GMT"
+  },
   "1xaqsjo": {
     "id": "1xaqsjo",
     "type": "news",
@@ -188,6 +279,81 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 13:03:39 +0000"
+  },
+  "1nd9zw2": {
+    "id": "1nd9zw2",
+    "type": "news",
+    "headline": "Ranbir Kapoor and Vicky Kaushal Transition From Friends to Rivals in Sanjay Leela Bhansali's Love & War",
+    "dek": "Sanjay Leela Bhansali brings Ranbir Kapoor and Vicky Kaushal together for an intense love triangle set against the backdrop of the 1971 war, co-starring Alia Bhatt.",
+    "entities": {
+      "people": [
+        "Sanjay Leela Bhansali",
+        "Ranbir Kapoor",
+        "Vicky Kaushal",
+        "Alia Bhatt"
+      ],
+      "titles": [
+        "Hum Dil De Chuke Sanam",
+        "Love & War",
+        "Sanju",
+        "Saawariya",
+        "Gangubai Kathiawadi"
+      ]
+    },
+    "keywords": [
+      "Love and War film",
+      "Ranbir Kapoor Vicky Kaushal",
+      "Sanjay Leela Bhansali Love and War",
+      "Alia Bhatt Love and War"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/loveandwarfeature-89281797338387.jpg",
+        "caption": "Ranbir Kapoor and Vicky Kaushal Transition From Friends to Rivals in Sanjay Leela Bhansali's Love & War",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 18:11:30 +0530"
+  },
+  "14s6xq0": {
+    "id": "14s6xq0",
+    "type": "news",
+    "headline": "Avengers Doomsday Crushes Dune Part 3 in Indian Advance Bookings With Massive Pre-Sales",
+    "dek": "Marvel Studios' superhero blockbuster leaves the sci-fi epic far behind in early ticket sales across India ahead of their December theatrical showdowns.",
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Robert Pattinson",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Kevin Feige",
+        "Ashish Chanchlani"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Avengers Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking India",
+      "Avengers Doomsday vs Dune Part 3",
+      "Dune Part 3 advance booking collection",
+      "Avengers Doomsday box office collection day 1"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-15t180713-756-89451797338253.jpg",
+        "caption": "Avengers Doomsday Crushes Dune Part 3 in Indian Advance Bookings With Massive Pre-Sales",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 18:07:55 +0530"
   },
   "1kpiuig": {
     "id": "1kpiuig",
@@ -4939,154 +5105,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "images": [],
     "published": "Mon, 14 Dec 2026 09:15:43 +0000"
-  },
-  "11sfr4s": {
-    "id": "11sfr4s",
-    "type": "news",
-    "headline": "Bel Powley Reveals HBO's Harry Potter Series Explores Petunia Dursley's Deep, Secret Affection For The Young Wizard",
-    "dek": "Actor Bel Powley discusses how the upcoming HBO adaptation will provide deeper context for Petunia Dursley, showcasing a hidden protective impulse and long-buried fondness for Harry.",
-    "entities": {
-      "people": [
-        "Bel Powley",
-        "Mark Mylod",
-        "Daniel Rigby",
-        "Harry",
-        "Voldemort",
-        "Hermione Granger",
-        "Lily"
-      ],
-      "titles": [
-        "Harry Potter",
-        "The Morning Show",
-        "Batman",
-        "Superman"
-      ]
-    },
-    "keywords": [
-      "Bel Powley Petunia Dursley",
-      "HBO Harry Potter series",
-      "Daniel Rigby Vernon Dursley",
-      "Mark Mylod Harry Potter"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2026/12/daniel-rigby-and-bel-powley-e1797238596235.jpg?w=1024",
-        "caption": "Bel Powley Reveals HBO's Harry Potter Series Explores Petunia Dursley's Deep, Secret Affection For The Young Wizard",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 09:03:49 +0000"
-  },
-  "x937yc": {
-    "id": "x937yc",
-    "type": "news",
-    "headline": "Asareeri Teaser Out: Fahadh Faasil and Prem Kumar Unite for a New Year's Day Release",
-    "dek": "Director Prem Kumar returns with Asareeri, featuring a dark and intense Fahadh Faasil in a dual personality of eccentricity and violence, slated for a January 1, 2027 theatrical arrival.",
-    "entities": {
-      "people": [
-        "Fahadh Faasil",
-        "Prem Kumar",
-        "Govinda Vasantha",
-        "Sshivada",
-        "Chetan",
-        "Harish Uthaman",
-        "Karunakaran",
-        "Saran",
-        "SS Karthikeya"
-      ],
-      "titles": [
-        "Asareeri",
-        "96",
-        "Don't Trouble The Trouble",
-        "Maareesan",
-        "Bougainvillea",
-        "Hrudhayam Murali",
-        "Idhayam Murali"
-      ]
-    },
-    "keywords": [
-      "Asareeri film",
-      "Fahadh Faasil Asareeri",
-      "Prem Kumar Asareeri teaser",
-      "Asareeri release date"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029093.jpg",
-        "caption": "Asareeri Teaser Out: Fahadh Faasil and Prem Kumar Unite for a New Year's Day Release",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 08:05:27 +0000"
-  },
-  "6qdbih": {
-    "id": "6qdbih",
-    "type": "news",
-    "headline": "Pushpak Vimaan: Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti Star in Netflix Crime Comedy",
-    "dek": "Netflix has announced the official release date for the upcoming crime comedy series Pushpak Vimaan, starring Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti, created by Sudip Sharma.",
-    "entities": {
-      "people": [
-        "Jaideep Ahlawat",
-        "Abhishek Banerjee",
-        "Barun Sobti",
-        "Sudip Sharma",
-        "Saurabh Malhotra"
-      ],
-      "titles": [
-        "Pushpak Vimaan",
-        "Paatal Lok",
-        "Kohrra"
-      ]
-    },
-    "keywords": [
-      "Pushpak Vimaan Netflix",
-      "Jaideep Ahlawat Pushpak Vimaan",
-      "Abhishek Banerjee web series",
-      "Barun Sobti Pushpak Vimaan",
-      "Sudip Sharma new show"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/PV_1797234405795_MfGz_1797234413279_CdgL_fe78e192-b974-4df9-b2a0-3dab99690c43_WFOV.jpg",
-        "caption": "Pushpak Vimaan: Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti Star in Netflix Crime Comedy",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 13:32:25 +0530"
-  },
-  "1vaez56": {
-    "id": "1vaez56",
-    "type": "news",
-    "headline": "Shraddha Kapoor calls Rahul Modi her secret ingredient at IIT Bombay event",
-    "dek": "Actress Shraddha Kapoor opened up about Rahul Modi during an appearance at IIT Bombay, calling him her secret ingredient and someone very close to her heart, while her film Etha continues its strong box office run.",
-    "entities": {
-      "people": [
-        "Shraddha Kapoor",
-        "Rahul Modi",
-        "Amrita Rao",
-        "Salman"
-      ],
-      "titles": [
-        "Etha",
-        "Matrubhoomi",
-        "Stree"
-      ]
-    },
-    "keywords": [
-      "Shraddha Kapoor Rahul Modi",
-      "Shraddha Kapoor relationship",
-      "Etha box office collection",
-      "Shraddha Kapoor IIT Bombay",
-      "Etha movie collection"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1ee9b96bc27-shraddha-kapoor-boyfriend-rahul-modi-13534468-16x9.jpg",
-        "caption": "Shraddha Kapoor calls Rahul Modi her secret ingredient at IIT Bombay event",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T07:52:07Z"
   },
   "fjdn7n": {
     "id": "fjdn7n",
