@@ -26386,6 +26386,24 @@
           "sacnilk": 37.0
         }
       },
+      "40": {
+        "date": "2026-12-14",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 11.3
+            },
+            "value": 11.3
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 3000
+            },
+            "value": 3000
+          }
+        },
+        "india": false
+      },
       "5": {
         "date": "2026-11-09",
         "extras": {

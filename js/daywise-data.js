@@ -5329,6 +5329,13 @@ window.FA_DAYWISE = {
       "overseas": 158479,
       "shows": 3113,
       "occupancy": 30.3
+    },
+    {
+      "date": "2026-12-14",
+      "day": "Day 40",
+      "collection": 158479,
+      "shows": 3000,
+      "occupancy": 11.3
     }
   ],
   "1607833": [

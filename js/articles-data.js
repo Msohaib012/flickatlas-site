@@ -436909,5 +436909,423 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 04:11:12 GMT"
+  },
+  "vg562g": {
+    "id": "vg562g",
+    "type": "news",
+    "headline": "Ramayana: Part One Records Lowest Single-Day Collection on Day 40",
+    "dek": "Nitesh Tiwari's mythological epic experiences a sharp weekday decline in India, moving closer to the Rs 2,000-crore global milestone.",
+    "body": [
+      {
+        "h": "Day 40 Box Office Decline",
+        "p": [
+          "Ramayana: Part One witnessed a significant deceleration in its theatrical earnings on its fortieth day in cinemas. The big-budget epic added Rs 1.50 crore to its domestic net total and brought in an additional Rs 50 lakh from international territories.",
+          "This performance marks the lowest single-day collection for the feature since its initial theatrical premiere. Trade reports indicate that Monday's figures experienced a 70.6 percent reduction when compared to the earnings of the previous day."
+        ]
+      },
+      {
+        "h": "Domestic Net and Show Metrics",
+        "p": [
+          "Following the latest update from trade trackers, the cumulative India net collection for the feature has advanced to Rs 1,095.15 crore. The movie was screened across roughly 3,000 shows on Monday.",
+          "During these screenings, the production registered an overall occupancy rate of 11.3 percent. The average financial return per show was computed at approximately Rs 5,000 across the country."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance Breakdown",
+        "p": [
+          "The Hindi version retained the dominant share of domestic revenue, bringing in Rs 1.10 crore and accounting for roughly 73 percent of the day's total earnings. Regional versions contributed smaller portions to the daily tally.",
+          "The Malayalam language screenings generated Rs 15 lakh, while the Kannada version added Rs 14 lakh. Meanwhile, Tamil language showings brought in Rs 10 lakh and the Telugu version contributed Rs 1 lakh."
+        ]
+      },
+      {
+        "h": "Weekend Trends and Sixth-Week Trajectory",
+        "p": [
+          "The theatrical journey during the sixth week displayed typical weekend surges prior to the steep weekday drop. The weekend began with an earning of Rs 2.05 crore on Friday, December 11.",
+          "A weekend improvement followed, with the production collecting Rs 4.35 crore on Saturday and Rs 5.10 crore on Sunday, December 13. This brought the three-day weekend total to Rs 11.50 crore before dropping sharply on Monday, December 14."
+        ]
+      },
+      {
+        "h": "Global Milestone Proximity",
+        "p": [
+          "Despite the slowdown in ticket sales, the worldwide gross total has reached Rs 1,946.38 crore, keeping the project within striking distance of the Rs 2,000-crore milestone. The cumulative overseas gross currently stands at Rs 639 crore.",
+          "At present, the venture remains roughly Rs 53.62 crore shy of crossing the Rs 2,000-crore global threshold. The domestic gross collection alone has accumulated to Rs 1,307.38 crore."
+        ]
+      },
+      {
+        "h": "Cast, Crew and Production Context",
+        "p": [
+          "The mythological venture is directed by Nitesh Tiwari and produced by Namit Malhotra. The narrative features Ranbir Kapoor as Lord Ram, Sai Pallavi as Sita, and Yash in the role of Ravana.",
+          "The expansive ensemble cast also includes notable performances by Sunny Deol, Ravi Dubey, Lara Dutta, Arun Govil, Kajal Aggarwal, and Vivek Oberoi."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Part One recorded its lowest single-day collection on Day 40, adding Rs 1.50 crore domestically and pushing its total worldwide gross to Rs 1,946.38 crore. Directed by Nitesh Tiwari and starring Ranbir Kapoor, Sai Pallavi, and Yash, the film remains close to the Rs 2,000-crore global milestone despite the recent weekday decline."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part One earned Rs 1.50 crore nett in India on Day 40",
+      "Monday collections fell 70.6 per cent compared to Sunday",
+      "Total India nett collection stands at Rs 1,095.15 crore",
+      "Sunday collection on Day 39 was Rs 5.10 crore",
+      "Hindi version earned Rs 1.10 crore on Day 40",
+      "Malayalam version collected Rs 15 lakh",
+      "Kannada version collected Rs 14 lakh",
+      "Tamil version earned Rs 10 lakh",
+      "Telugu version contributed Rs 1 lakh",
+      "Overseas gross collection stands at Rs 639 crore",
+      "India gross collection stands at Rs 1,307.38 crore",
+      "Worldwide gross reached Rs 1,946.38 crore",
+      "Film is Rs 53.62 crore away from crossing Rs 2,000 crore",
+      "Sixth-week weekend total stood at Rs 11.50 crore",
+      "Director of the film is Nitesh Tiwari",
+      "Producer of the film is Namit Malhotra",
+      "Ranbir Kapoor stars as Lord Ram",
+      "Sai Pallavi stars as Sita",
+      "Yash stars as Ravana"
+    ],
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Namit Malhotra",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Sunny Deol",
+        "Ravi Dubey",
+        "Lara Dutta",
+        "Arun Govil",
+        "Kajal Aggarwal",
+        "Vivek Oberoi"
+      ],
+      "titles": [
+        "Ramayana: Part One"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ramayana Part One Day 40",
+      "Ranbir Kapoor Ramayana collection",
+      "Nitesh Tiwari Ramayana movie"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ramayana-box-office-day-33-081910462-16x9_1.jpg?VersionId=GSX0K3JhXI19q3jtCWZtUmWgylZcnI0j",
+        "caption": "Ramayana: Part One Records Lowest Single-Day Collection on Day 40",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 10:05:12 +0530"
+  },
+  "ngio3q": {
+    "id": "ngio3q",
+    "type": "news",
+    "headline": "Channing Tatum Attends Avengers: Doomsday World Premiere with Daughter Everly",
+    "dek": "Actor Channing Tatum made the Avengers: Doomsday world premiere a family affair by bringing his 13-year-old daughter Everly to the star-studded red carpet event.",
+    "body": [
+      {
+        "h": "A Special Red Carpet Date",
+        "p": [
+          "Channing Tatum stepped out for a high-profile evening on Monday night, December 14, 2026, choosing a particularly meaningful companion for the festivities. The 46-year-old actor arrived at the Intuit Dome in Los Angeles accompanied by his 13-year-old daughter, Everly, turning the grand red carpet into a memorable father-daughter outing.",
+          "The glitzy gathering served as the official world premiere for the massive upcoming Marvel Cinematic Universe feature, drawing immense crowds of photographers, fans, and industry insiders eager to catch a glimpse of the star-studded ensemble cast."
+        ]
+      },
+      {
+        "h": "Continuing the Gambit Legacy",
+        "p": [
+          "Within the film, the actor steps back into the iconic superhero suit to reprise his role as Gambit. He previously delighted comic book fans by portraying the beloved card-throwing mutant in a cameo appearance during the 2024 blockbuster Deadpool Wolverine.",
+          "Long before joining the sprawling multiverse narrative, the star was famously attached to helm a dedicated standalone motion picture centered solely on the character, though that much-discussed project was ultimately shelved before production could begin."
+        ]
+      },
+      {
+        "h": "Family Background and Co-Parenting",
+        "p": [
+          "The teenager is the daughter of the actor and his former wife, Jenna Dewan. The former couple initially crossed paths while collaborating on the dance-centric romance movie Step Up, eventually tying the knot in 2009 before welcoming their daughter in 2013.",
+          "Following their separation announcement in April 2018, both parents have moved forward with their lives. The actor is currently in a relationship with model Inka Williams, while his ex-wife has been partnered with actor Steve Kazee since October 2018, with whom she shares two children."
+        ]
+      },
+      {
+        "h": "Inside the Multiverse Plot",
+        "p": [
+          "The blockbuster event brings together legendary champions hailing from three entirely separate universes. These iconic defenders find themselves thrust onto a perilous collision course as they confront an unprecedented existential threat.",
+          "Anticipation surrounding the cinematic spectacle has reached a fever pitch as audiences await its official nationwide theatrical debut, which is slated to arrive on Thursday, December 18."
+        ]
+      },
+      {
+        "h": "The 'Dunesday' Box Office Clash",
+        "p": [
+          "The upcoming superhero feature is scheduled to launch on the exact same date as another major cinematic release, Dune: Part Three. This high-profile scheduling overlap has been dubbed the 'Dunesday' event by pop culture observers.",
+          "Industry analysts and exhibitors anticipate that this simultaneous theatrical showdown will generate extraordinary ticket sales, driving record-breaking box office grosses during its opening weekend run."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Channing Tatum attended the world premiere of Avengers: Doomsday at the Intuit Dome in Los Angeles on December 14, 2026, accompanied by his 13-year-old daughter Everly. The actor reprises his role as Gambit in the upcoming Marvel movie, which opens on December 18 alongside Dune: Part Three."
+        ]
+      }
+    ],
+    "facts": [
+      "Channing Tatum is 46 years old.",
+      "Everly Tatum is 13 years old and was born in 2013.",
+      "The Avengers: Doomsday world premiere took place on Monday, December 14, 2026, at the Intuit Dome in Los Angeles.",
+      "Avengers: Doomsday opens in theaters on December 18, 2026, the same day as Dune: Part Three.",
+      "Channing Tatum shares Everly with his ex-wife Jenna Dewan, whom he married in 2009 after meeting on Step Up and divorcing in April 2018.",
+      "Channing Tatum previously played Gambit as a cameo in 2024's Deadpool Wolverine."
+    ],
+    "entities": {
+      "people": [
+        "Channing Tatum",
+        "Everly Tatum",
+        "Jenna Dewan",
+        "Inka Williams",
+        "Steve Kazee"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Deadpool Wolverine",
+        "Step Up",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Channing Tatum Avengers Doomsday",
+      "Channing Tatum daughter Everly",
+      "Avengers Doomsday premiere",
+      "Channing Tatum Gambit"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/channing-tatum-avengers-premiere.jpg",
+        "caption": "Channing Tatum Attends Avengers: Doomsday World Premiere with Daughter Everly",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 04:38:25 +0000"
+  },
+  "1u9evac": {
+    "id": "1u9evac",
+    "type": "news",
+    "headline": "Pushpak Vimaan OTT Release Date Announced: Jaideep Ahlawat And Barun Sobti Star In Netflix Crime Comedy",
+    "dek": "Netflix has dropped a brand-new teaser for the upcoming crime comedy Pushpak Vimaan, revealing its premiere date and offering a first look at the madcap plot starring Jaideep Ahlawat, Barun Sobti, and Abhishek Banerjee.",
+    "body": [
+      {
+        "h": "Introduction To The New Crime Comedy",
+        "p": [
+          "A fresh teaser for the upcoming series Pushpak Vimaan has officially been unveiled by Netflix, outlining a chaotic narrative driven by a botched kidnapping. Co-created and written by Sudip Sharma alongside Abhishek Banerjee, the project marks a significant stylistic departure for Sharma, who is best known for helming much darker dramatic thrillers.",
+          "The project serves as a reunion for several prominent creative talents who have previously worked alongside the filmmaker on acclaimed digital dramas. Set to debut early next year, the series promises to kick off the streaming platform's upcoming release calendar with a generous dose of humor and unpredictable situations."
+        ]
+      },
+      {
+        "h": "Release Date And Platform Details",
+        "p": [
+          "Viewers will be able to stream the series starting January 6, 2027, as it locks in its premiere date to usher in the new year exclusively on Netflix. The announcement was accompanied by a witty promotional message on social media from Netflix India to build anticipation among subscribers.",
+          "As the first major title to launch Netflix India's content slate for 2027, the series aims to capture audience attention immediately following the holiday season. The teaser footage offers a detailed look at the eccentric characters brought to life by a stellar ensemble cast."
+        ]
+      },
+      {
+        "h": "Plot And Character Dynamics",
+        "p": [
+          "The storyline revolves around a high-stakes kidnapping gone entirely wrong, pulling an unusual mix of individuals into a web of trouble. Jaideep Ahlawat stars as a police officer assisting a distressed CEO, played by Abhishek Banerjee, after a customer is abducted directly from a car service catering exclusively to women.",
+          "Comedic elements surface through absurd details, such as a ransom call that hilariously misspells the word 'kidnap'. The narrative also features Barun Sobti as an MLA with questionable connections to the abduction, while the two abductors bizarrely attempt to make peace with their female captive by offering her a rakhi."
+        ]
+      },
+      {
+        "h": "Sudip Sharma's Shift To Dark Comedy",
+        "p": [
+          "Shifting away from gritty crime dramas, Sudip Sharma embraces a lighter yet twisted narrative style for his latest directorial venture. The filmmaker noted that the humor in the series stems naturally from the flawed characters, their absurd circumstances, and the unpredictable nature of the plot.",
+          "He further credited the streaming service for providing the creative freedom needed to explore this distinct genre and to properly flesh out such an eccentric roster of personalities. The project highlights his versatility as a storyteller moving beyond conventional thriller tropes."
+        ]
+      },
+      {
+        "h": "Collaborations And Behind-The-Scenes Talent",
+        "p": [
+          "The series is produced by Film Squad Productions LLP, with Saurabh Malhotra serving as producer and Sudip Sharma taking on roles as showrunner and director. Abhishek Banerjee pulls double duty by contributing as a co-writer alongside his creative partner.",
+          "This production reunites key members of previous streaming hits, leveraging established creative partnerships. The behind-the-scenes team has carefully assembled a large and diverse ensemble to bring the chaotic vision of the script to the screen."
+        ]
+      },
+      {
+        "h": "The Star-Studded Ensemble Cast",
+        "p": [
+          "Alongside Ahlawat, Banerjee, and Sobti, the series boasts a rich supporting lineup of recognizable actors. The cast features Saurabh Shukla, Prayark Mehta, Abha Ranta, Sumit Gulati, Radhika Mehrotra, Jaswant Dalal, and Gagan Dev Riar, known for his work in Scam 2003, who steps into the role of one of the kidnappers.",
+          "Many of these performers carry strong associations with previous acclaimed streaming titles. Their collective presence adds considerable weight to the project's comedic and dramatic beats."
+        ]
+      },
+      {
+        "h": "Previous Works Of The Cast And Crew",
+        "p": [
+          "The core team behind the series shares a rich history of collaboration on critically acclaimed digital projects. Sudip Sharma previously directed Paatal Lok, which prominently featured Jaideep Ahlawat as Inspector Hathiram Chaudhary—a role he successfully reprised in the second season.",
+          "Similarly, Barun Sobti established a strong footprint on the same streaming platform by starring across two seasons of the thriller series Kohrra as ASI Amarpal Jasjit Garundi. These past successes have generated high expectations for their latest creative union."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has announced that the crime comedy series Pushpak Vimaan will premiere on January 6, 2027, as part of its new year slate. Created by Sudip Sharma, the show stars Jaideep Ahlawat, Abhishek Banerjee, and Barun Sobti in a chaotic tale involving a botched kidnapping.",
+          "Produced by Film Squad Productions LLP, the project reunites key collaborators from Paatal Lok and Kohrra for a unique foray into dark comedy."
+        ]
+      }
+    ],
+    "facts": [
+      "Pushpak Vimaan releases on Netflix on January 6, 2027.",
+      "The series is co-created and written by Sudip Sharma and Abhishek Banerjee.",
+      "The cast includes Jaideep Ahlawat, Barun Sobti, Abhishek Banerjee, Saurabh Shukla, Prayark Mehta, Abha Ranta, Sumit Gulati, Radhika Mehrotra, Jaswant Dalal, and Gagan Dev Riar.",
+      "The show is produced by Film Squad Productions LLP with Saurabh Malhotra as producer.",
+      "Sudip Sharma previously worked on Paatal Lok and Kohrra."
+    ],
+    "entities": {
+      "people": [
+        "Sudip Sharma",
+        "Abhishek Banerjee",
+        "Jaideep Ahlawat",
+        "Barun Sobti",
+        "Saurabh Malhotra",
+        "Saurabh Shukla",
+        "Prayark Mehta",
+        "Abha Ranta",
+        "Sumit Gulati",
+        "Radhika Mehrotra",
+        "Jaswant Dalal",
+        "Gagan Dev Riar",
+        "Amarpal Jasjit Garundi",
+        "Hathiram Chaudhary",
+        "Sonal Pandya"
+      ],
+      "titles": [
+        "Pushpak Vimaan",
+        "Paatal Lok",
+        "Kohrra",
+        "Scam 2003"
+      ]
+    },
+    "keywords": [
+      "Pushpak Vimaan",
+      "Jaideep Ahlawat",
+      "Barun Sobti",
+      "Sudip Sharma",
+      "Pushpak Vimaan Netflix release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156672741,thumbsize-736341,width-1280,height-720,resizemode-75/156672741.jpg",
+        "caption": "Pushpak Vimaan OTT Release Date Announced: Jaideep Ahlawat And Barun Sobti Star In Netflix Crime Comedy",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T05:51:38Z"
+  },
+  "1h4683p": {
+    "id": "1h4683p",
+    "type": "news",
+    "headline": "Marvel Honors Late Actor Sir Patrick Stewart with Emotional Tribute at Avengers: Doomsday World Premiere",
+    "dek": "Marvel Studios paid a heartfelt tribute to the legendary actor Sir Patrick Stewart during the world premiere of Avengers: Doomsday in Los Angeles.",
+    "body": [
+      {
+        "h": "World Premiere and Tribute",
+        "p": [
+          "Marvel Studios hosted the screening for Avengers: Doomsday in Los Angeles, where attendees witnessed a touching tribute dedicated to the late Sir Patrick Stewart. Before the feature presentation began, the studio shared a special clip across social media and on the big screen to honor the iconic star.",
+          "The heartfelt montage was designed to celebrate his immense contributions to cinema and television, giving fans and industry peers a moment to reflect on his legendary career."
+        ]
+      },
+      {
+        "h": "Final Performance as Professor X",
+        "p": [
+          "Sir Patrick Stewart passed away at the age of 86 following a brief battle with Alzheimer’s disease and Lewy Body Dementia. His role in Avengers: Doomsday marked his final on-screen performance and his ninth outing as Professor Charles Xavier.",
+          "Having played the leader of the X-Men across eight prior films within both the Fox and Marvel Cinematic Universes since 2000, his return for this project carried immense emotional weight for both the cast and the audience."
+        ]
+      },
+      {
+        "h": "Behind-the-Scenes Footage Shared",
+        "p": [
+          "The tribute featured poignant footage captured on Stewart's final day on the movie set. In the clip, the actor expressed his admiration for the production, noting how the creative environment inspired him to think differently and let new artistic instincts take over.",
+          "Directors Joe and Anthony Russo, along with several co-stars, appeared in the video to share their profound respect and admiration for the late performer."
+        ]
+      },
+      {
+        "h": "Cast and Crew Reflections",
+        "p": [
+          "Hugh Jackman, who portrays Wolverine, spoke about how much he learned from working alongside Stewart, calling the experience an undeserved gift. Florence Pugh echoed similar sentiments, stating that getting to work with their hero was an exceptionally special moment.",
+          "The tribute concluded with a touching message directed at the actor, signed simply as 'your students' with love and gratitude."
+        ]
+      },
+      {
+        "h": "Director Dedication in London and Los Angeles",
+        "p": [
+          "The tribute initially debuted during a fan event in London, where directors Anthony and Joe Russo officially confirmed that Avengers: Doomsday would be dedicated to Stewart. Anthony Russo noted that the actor possessed a complex inner life capable of conveying deep emotion through a simple glance.",
+          "At the Los Angeles premiere, Joe Russo formally dedicated the screening to the actor, reminding the audience of the warmth and brilliance that everyone would miss."
+        ]
+      },
+      {
+        "h": "Massive Ensemble Cast and Crossovers",
+        "p": [
+          "Avengers: Doomsday boasts a sprawling ensemble cast that bridges various corners of the Marvel Cinematic Universe and Fox properties. Robert Downey Jr. returns as the primary antagonist, Victor Von Doom, while Chris Hemsworth, Paul Rudd, Anthony Mackie, and Letitia Wright reprise their heroic roles.",
+          "The film also features incoming elements from upcoming projects, bringing back the stars of Fantastic Four: First Steps alongside returning heroes like Chris Evans and various characters from the X-Men timeline."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios honored the late Sir Patrick Stewart with an emotional tribute during the Los Angeles world premiere of Avengers: Doomsday, marking his final cinematic appearance as Professor X. Directors Joe and Anthony Russo confirmed the film is dedicated to the actor, supported by heartfelt reflections from co-stars like Hugh Jackman and Florence Pugh."
+        ]
+      }
+    ],
+    "facts": [
+      "Sir Patrick Stewart died on October 28 at the age of 86 after a battle with Alzheimer's and Lewy Body Dementia.",
+      "Avengers: Doomsday is Sir Patrick Stewart's ninth outing as Professor Charles Xavier.",
+      "The world premiere of Avengers: Doomsday took place on a Monday night in Los Angeles.",
+      "Avengers: Doomsday is scheduled to open on December 18."
+    ],
+    "entities": {
+      "people": [
+        "Sir Patrick Stewart",
+        "Hugh Jackman",
+        "Florence Pugh",
+        "James McAvoy",
+        "Rebecca Romijn",
+        "Joe Russo",
+        "Anthony Russo",
+        "Robert Downey Jr.",
+        "Chris Hemsworth",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Letitia Wright",
+        "Sebastian Stan",
+        "Tom Hiddleston",
+        "Simu Liu",
+        "Chris Evans",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Joseph Quinn",
+        "Ebon Moss-Bachrach",
+        "David Harbour",
+        "Lewis Pullman",
+        "Wyatt Russell",
+        "Hannah John-Kamen"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "X-Men",
+        "Fantastic Four: First Steps",
+        "Spider-Man: Brand New Day",
+        "Thunderbolts"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Patrick Stewart",
+      "Joe and Anthony Russo",
+      "Hugh Jackman",
+      "Professor Charles Xavier"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-8.02.19-PM.png?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Marvel Honors Late Actor Sir Patrick Stewart with Emotional Tribute at Avengers: Doomsday World Premiere",
+        "source": "Variety"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 04:04:04 +0000"
   }
 };

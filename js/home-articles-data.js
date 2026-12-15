@@ -34,6 +34,125 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 15 Dec 2026 10:14:18 +0200"
   },
+  "1u9evac": {
+    "id": "1u9evac",
+    "type": "news",
+    "headline": "Pushpak Vimaan OTT Release Date Announced: Jaideep Ahlawat And Barun Sobti Star In Netflix Crime Comedy",
+    "dek": "Netflix has dropped a brand-new teaser for the upcoming crime comedy Pushpak Vimaan, revealing its premiere date and offering a first look at the madcap plot starring Jaideep Ahlawat, Barun Sobti, and Abhishek Banerjee.",
+    "entities": {
+      "people": [
+        "Sudip Sharma",
+        "Abhishek Banerjee",
+        "Jaideep Ahlawat",
+        "Barun Sobti",
+        "Saurabh Malhotra",
+        "Saurabh Shukla",
+        "Prayark Mehta",
+        "Abha Ranta",
+        "Sumit Gulati",
+        "Radhika Mehrotra",
+        "Jaswant Dalal",
+        "Gagan Dev Riar",
+        "Amarpal Jasjit Garundi",
+        "Hathiram Chaudhary",
+        "Sonal Pandya"
+      ],
+      "titles": [
+        "Pushpak Vimaan",
+        "Paatal Lok",
+        "Kohrra",
+        "Scam 2003"
+      ]
+    },
+    "keywords": [
+      "Pushpak Vimaan",
+      "Jaideep Ahlawat",
+      "Barun Sobti",
+      "Sudip Sharma",
+      "Pushpak Vimaan Netflix release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156672741,thumbsize-736341,width-1280,height-720,resizemode-75/156672741.jpg",
+        "caption": "Pushpak Vimaan OTT Release Date Announced: Jaideep Ahlawat And Barun Sobti Star In Netflix Crime Comedy",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T05:51:38Z"
+  },
+  "ngio3q": {
+    "id": "ngio3q",
+    "type": "news",
+    "headline": "Channing Tatum Attends Avengers: Doomsday World Premiere with Daughter Everly",
+    "dek": "Actor Channing Tatum made the Avengers: Doomsday world premiere a family affair by bringing his 13-year-old daughter Everly to the star-studded red carpet event.",
+    "entities": {
+      "people": [
+        "Channing Tatum",
+        "Everly Tatum",
+        "Jenna Dewan",
+        "Inka Williams",
+        "Steve Kazee"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Deadpool Wolverine",
+        "Step Up",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Channing Tatum Avengers Doomsday",
+      "Channing Tatum daughter Everly",
+      "Avengers Doomsday premiere",
+      "Channing Tatum Gambit"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/channing-tatum-avengers-premiere.jpg",
+        "caption": "Channing Tatum Attends Avengers: Doomsday World Premiere with Daughter Everly",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 04:38:25 +0000"
+  },
+  "vg562g": {
+    "id": "vg562g",
+    "type": "news",
+    "headline": "Ramayana: Part One Records Lowest Single-Day Collection on Day 40",
+    "dek": "Nitesh Tiwari's mythological epic experiences a sharp weekday decline in India, moving closer to the Rs 2,000-crore global milestone.",
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Namit Malhotra",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Sunny Deol",
+        "Ravi Dubey",
+        "Lara Dutta",
+        "Arun Govil",
+        "Kajal Aggarwal",
+        "Vivek Oberoi"
+      ],
+      "titles": [
+        "Ramayana: Part One"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ramayana Part One Day 40",
+      "Ranbir Kapoor Ramayana collection",
+      "Nitesh Tiwari Ramayana movie"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ramayana-box-office-day-33-081910462-16x9_1.jpg?VersionId=GSX0K3JhXI19q3jtCWZtUmWgylZcnI0j",
+        "caption": "Ramayana: Part One Records Lowest Single-Day Collection on Day 40",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 10:05:12 +0530"
+  },
   "nrmtp5": {
     "id": "nrmtp5",
     "type": "news",
@@ -178,6 +297,62 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 04:11:12 GMT"
+  },
+  "1h4683p": {
+    "id": "1h4683p",
+    "type": "news",
+    "headline": "Marvel Honors Late Actor Sir Patrick Stewart with Emotional Tribute at Avengers: Doomsday World Premiere",
+    "dek": "Marvel Studios paid a heartfelt tribute to the legendary actor Sir Patrick Stewart during the world premiere of Avengers: Doomsday in Los Angeles.",
+    "entities": {
+      "people": [
+        "Sir Patrick Stewart",
+        "Hugh Jackman",
+        "Florence Pugh",
+        "James McAvoy",
+        "Rebecca Romijn",
+        "Joe Russo",
+        "Anthony Russo",
+        "Robert Downey Jr.",
+        "Chris Hemsworth",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Letitia Wright",
+        "Sebastian Stan",
+        "Tom Hiddleston",
+        "Simu Liu",
+        "Chris Evans",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Joseph Quinn",
+        "Ebon Moss-Bachrach",
+        "David Harbour",
+        "Lewis Pullman",
+        "Wyatt Russell",
+        "Hannah John-Kamen"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "X-Men",
+        "Fantastic Four: First Steps",
+        "Spider-Man: Brand New Day",
+        "Thunderbolts"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Patrick Stewart",
+      "Joe and Anthony Russo",
+      "Hugh Jackman",
+      "Professor Charles Xavier"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-8.02.19-PM.png?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Marvel Honors Late Actor Sir Patrick Stewart with Emotional Tribute at Avengers: Doomsday World Premiere",
+        "source": "Variety"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 04:04:04 +0000"
   },
   "1ph0e93": {
     "id": "1ph0e93",
@@ -4991,229 +5166,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 13 Dec 2026 23:45:12 GMT"
   },
-  "mw4f0f": {
-    "id": "mw4f0f",
-    "type": "news",
-    "headline": "Elizabeth Olsen's Scarlet Witch Set for Marvel Cinematic Universe Return in Avengers: Doomsday",
-    "dek": "Vanessa Kirby highlights Wanda Maximoff's anticipated comeback as a major highlight for the upcoming crossover event following a surprise post-credits reveal.",
-    "entities": {
-      "people": [
-        "Wanda Maximoff",
-        "Elizabeth Olsen",
-        "Allison Hambrick",
-        "Paul Bettany",
-        "Speed",
-        "Tommy Maximoff",
-        "Ruaridh Mollica",
-        "Wiccan",
-        "Joe Locke",
-        "Doctor Doom",
-        "Robert Downey Jr.",
-        "Pedro Pascal",
-        "Vanessa Kirby",
-        "Joseph Quinn",
-        "Ebon Moss-Bachrach",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Anthony Mackie",
-        "Simu Liu",
-        "Letitia Wright",
-        "Winston Duke",
-        "Sebastian Stan",
-        "Florence Pugh",
-        "David Harbour",
-        "Lewis Pullman",
-        "James Marsden",
-        "Rebecca Romijn",
-        "Ian McKellen",
-        "Alan Cumming",
-        "Kelsey Grammer",
-        "Channing Tatum",
-        "Patrick Stewart",
-        "Sue Storm",
-        "Invisible Woman",
-        "Tom Holland",
-        "Reed Richards",
-        "Mr. Fantastic",
-        "Thor",
-        "Anthony Russo",
-        "Joe Russo",
-        "Stephen McFeely",
-        "Michael Waldron",
-        "Victor von Doom"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Avengers: Age of Ultron",
-        "Captain America: Civil War",
-        "Avengers: Infinity War",
-        "Avengers: Endgame",
-        "WandaVision",
-        "Doctor Strange in the Multiverse of Madness",
-        "VisionQuest",
-        "Avengers: Secret Wars"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday Wanda Maximoff",
-      "Elizabeth Olsen Scarlet Witch Marvel",
-      "VisionQuest post credits scene",
-      "Vanessa Kirby Avengers Doomsday"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/scarlet-witch-wandavision-ending.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Elizabeth Olsen's Scarlet Witch Set for Marvel Cinematic Universe Return in Avengers: Doomsday",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 23:43:18 GMT"
-  },
-  "lymsyw": {
-    "id": "lymsyw",
-    "type": "news",
-    "headline": "Jon Bernthal's $2.5 Billion Action Epic Hits Netflix Charts",
-    "dek": "Spider-Man: Brand New Day achieves massive streaming success on Netflix following an extraordinary theatrical run that crossed $2.5 billion globally.",
-    "entities": {
-      "people": [
-        "Jon Bernthal",
-        "Christopher Nolan",
-        "Tom Holland",
-        "Peter Parker",
-        "Frank Castle",
-        "Destin Daniel Cretton",
-        "Sadie Sink",
-        "Chris McKenna",
-        "Erik Sommers",
-        "Amy Pascal",
-        "Avi Arad",
-        "Kevin Feige",
-        "Rachel O'Connor"
-      ],
-      "titles": [
-        "The Accountant 2",
-        "The Amateur",
-        "His Hers",
-        "The Bear",
-        "The Odyssey",
-        "The Punisher: One Last Kill",
-        "Spider-Man: Brand New Day",
-        "Avengers: Endgame",
-        "Fantastic Four: First Steps",
-        "Thor: Love and Thunder",
-        "Avengers: Doomsday",
-        "Spider-Man: Homecoming",
-        "Spider-Man: Far From Home",
-        "Spider-Man: No Way Home",
-        "Marvel Cinematic Universe"
-      ]
-    },
-    "keywords": [
-      "Spider-Man Brand New Day Netflix",
-      "Jon Bernthal Frank Castle",
-      "Spider-Man Brand New Day streaming",
-      "Tom Holland Spider-Man Brand New Day"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/jon-bernthal.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Jon Bernthal's $2.5 Billion Action Epic Hits Netflix Charts",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 23:30:16 GMT"
-  },
-  "lbpqfq": {
-    "id": "lbpqfq",
-    "type": "news",
-    "headline": "Why Moviegoers Are Staying Behind For Post-Credit Scenes in 2026",
-    "dek": "From Dhurandhar: The Revenge and Ramayana to Spider-Man: Brand New Day, post-credit sequences have transformed into vital tools for franchise building and audience engagement.",
-    "entities": {
-      "people": [
-        "Arpita Sarkar",
-        "Aditya Dhar",
-        "Ranveer Singh",
-        "R Madhavan",
-        "Raj Zutshi",
-        "Nitesh Tiwari",
-        "Ranbir Kapoor",
-        "Sai Pallavi",
-        "Yash",
-        "Sunny Deol",
-        "Indra Kumar",
-        "Ajay Devgn",
-        "Riteish Deshmukh",
-        "Arshad Warsi",
-        "Jaaved Jaaferi",
-        "Farhad Samji",
-        "Antony Varghese",
-        "Tom Holland"
-      ],
-      "titles": [
-        "Dhurandhar 2",
-        "Ramayana",
-        "Spider-Man: Brand New Day",
-        "Dhurandhar: The Revenge",
-        "Ramayana: Part 1",
-        "Dhamaal 4",
-        "Dhamaal 5",
-        "Kattalan",
-        "Avengers: Doomsday"
-      ]
-    },
-    "keywords": [
-      "Ramayana Part 1 post credits",
-      "Dhurandhar The Revenge ending scene",
-      "Spider Man Brand New Day post credits",
-      "Dhamaal 4 sequel announcement"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156668522,thumbsize-236033,width-1280,height-720,resizemode-75/156668522.jpg",
-        "caption": "Why Moviegoers Are Staying Behind For Post-Credit Scenes in 2026",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-13T22:51:59Z"
-  },
-  "eer1q": {
-    "id": "eer1q",
-    "type": "news",
-    "headline": "Avengers: Doomsday and Dune: Part Three Clash to Rake in Over USD 1 Billion at Box Office; Theatres Prepare for Record-Breaking Dunesday Weekend",
-    "dek": "The December 18 release of Avengers: Doomsday and Dune: Part Three is shaping up to be one of the biggest box-office weekends in cinema history, with projections tipping it to hit a USD 1 billion opening.",
-    "entities": {
-      "people": [
-        "Robert Downey Jr",
-        "Timothee Chalamet",
-        "Anthony Russo",
-        "Joe Russo",
-        "Denis Villeneuve",
-        "Frank Herbert"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Avengers: Endgame",
-        "Barbie",
-        "Oppenheimer",
-        "Spider-Man: Brand New Day"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "Dune Part Three",
-      "Dunesday weekend box office",
-      "Avengers Doomsday box office collection"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136712173,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Avengers: Doomsday and Dune: Part Three Clash to Rake in Over USD 1 Billion at Box Office; Theatres Prepare for Record-B",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T04:04:25+05:30"
-  },
   "yhaiex": {
     "id": "yhaiex",
     "type": "news",
@@ -5346,40 +5298,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-13T15:00:29Z"
-  },
-  "1gywcaq": {
-    "id": "1gywcaq",
-    "type": "news",
-    "headline": "Bigg Boss Malayalam Season 8 Grand Finale Set for December 13, 2026",
-    "dek": "The eighth edition of the popular Malayalam reality show concludes with its final five contestants competing for the winning title under the hosting of Mohanlal.",
-    "entities": {
-      "people": [
-        "Mohanlal",
-        "Shijin",
-        "Azif",
-        "Neha",
-        "Sreeraj",
-        "Noby"
-      ],
-      "titles": [
-        "Bigg Boss Malayalam Season 8",
-        "Bigg Boss Agnipareeksha"
-      ]
-    },
-    "keywords": [
-      "Bigg Boss Malayalam Season 8",
-      "Mohanlal",
-      "Bigg Boss Malayalam grand finale",
-      "JioHotstar"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/biggbossmalayalam8-76061797143984.jpg",
-        "caption": "Bigg Boss Malayalam Season 8 Grand Finale Set for December 13, 2026",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 12:14:34 +0530"
   },
   "1prri9f": {
     "id": "1prri9f",
