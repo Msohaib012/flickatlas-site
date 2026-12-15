@@ -443069,5 +443069,406 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-15T12:59:48+05:30"
+  },
+  "12gcrin": {
+    "id": "12gcrin",
+    "type": "news",
+    "headline": "Television Star Priya Bhardwaj Ties the Knot with Actor and Assistant Director Shubham Rana",
+    "dek": "Priya Bhardwaj, known for her role as Madhu in Ganga Mai Ki Betiyan, has married her longtime friend and fellow industry professional Shubham Rana in a traditional ceremony held in Chandigarh.",
+    "body": [
+      {
+        "h": "The Wedding Festivities in Chandigarh",
+        "p": [
+          "Television actress Priya Bhardwaj has officially entered a new chapter of her life by marrying actor and assistant director Shubham Rana. The wedding celebrations took place in Chandigarh, surrounded by close friends and family members who gathered to witness the joyous occasion.",
+          "The festivities began days prior with an engagement ceremony held on December 5, 2026. This was followed a week later by the traditional wedding rituals on December 12, 2026, marking the official start of their married life together."
+        ]
+      },
+      {
+        "h": "From Friendship to Romance",
+        "p": [
+          "In a media interaction with ETimes, Priya shared details about how their relationship blossomed over time. The couple initially met as friends before their bond naturally evolved into a romantic relationship through mutual support and understanding during both good and bad times.",
+          "Reflecting on the transition from friends to life partners, Priya expressed joy that her best friend is now her husband. She emphasized that friendship forms the strongest foundation of their relationship and believes that a romantic bond remains incomplete without it."
+        ]
+      },
+      {
+        "h": "Background of the Bride",
+        "p": [
+          "Priya Bhardwaj is a recognizable face on television, currently portraying the character of Madhu in the show Ganga Mai Ki Betiyan. Her acting portfolio also includes appearances in several other notable television projects such as Junooniyat, Tu Aashiqui Hai, and Haal-e-Dil.",
+          "Through her various television roles, she has built a steady career in the entertainment industry, culminating in her recent marriage which has garnered attention from her fans and followers across digital platforms."
+        ]
+      },
+      {
+        "h": "Background of the Groom",
+        "p": [
+          "Shubham Rana works in the entertainment industry as both an actor and an assistant director. Before pursuing a career in the performing arts, he completed his education in mechanical engineering at Chandigarh University.",
+          "Despite his technical educational background, Shubham transitioned into the creative field, where he has been working professionally in television and film productions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Television actress Priya Bhardwaj married actor and assistant director Shubham Rana in Chandigarh after getting engaged earlier in December 2026. The couple transitioned from friends to romantic partners, celebrating their wedding with close family and friends."
+        ]
+      }
+    ],
+    "facts": [
+      "Priya Bhardwaj plays Madhu in Ganga Mai Ki Betiyan",
+      "Shubham Rana is an actor and assistant director",
+      "The engagement took place on December 5, 2026",
+      "The wedding took place on December 12, 2026",
+      "The ceremonies were held in Chandigarh",
+      "Shubham Rana studied mechanical engineering at Chandigarh University"
+    ],
+    "entities": {
+      "people": [
+        "Priya Bhardwaj",
+        "Shubham Rana"
+      ],
+      "titles": [
+        "Ganga Mai Ki Betiyan",
+        "Junooniyat",
+        "Tu Aashiqui Hai",
+        "Haal-e-Dil"
+      ]
+    },
+    "keywords": [
+      "Priya Bhardwaj",
+      "Shubham Rana",
+      "Ganga Mai Ki Betiyan",
+      "Priya Bhardwaj wedding"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b20bdb423574-ganga-mai-ki-betiyan-actress-got-married-151026871-16x9.jpg",
+        "caption": "Television Star Priya Bhardwaj Ties the Knot with Actor and Assistant Director Shubham Rana",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T20:52:10Z"
+  },
+  "13go9d1": {
+    "id": "13go9d1",
+    "type": "news",
+    "headline": "Princess Kate Receives Quiet Support From Longtime Confidant at Annual Christmas Carol Service",
+    "dek": "Sophie Carter and James Meade were among the notable attendees showing their support for the Princess of Wales during the festive Together at Christmas concert at Westminster Abbey.",
+    "body": [
+      {
+        "h": "Discreet Arrival at Westminster Abbey",
+        "p": [
+          "The Princess of Wales found familiar support from one of her closest companions during her annual Christmas carol service on Friday. While her entrance to Westminster Abbey was understated, a crowd of 1,600 attendees welcomed the Together at Christmas concert, including her trusted friend Sophie Carter.",
+          "Sophie chose an elegant burgundy embroidered dress for the festive occasion. As a former teacher and the creator of the Hip Hop Hen educational phonics app, she remains a prominent member of the Norfolk social circle who live close to the Wales family home at Anmer Hall."
+        ]
+      },
+      {
+        "h": "Longstanding Friendship and Family Ties",
+        "p": [
+          "The bond between Catherine and Sophie extends across many years, with the two frequently spotted together at public engagements such as Wimbledon and church services in Sandringham. Their relationship reached a milestone in 2018 when Prince George and Princess Charlotte served as page boy and flower girl for Sophie's wedding to finance portfolio director Robert Snuggs.",
+          "That wedding took place just five months after the birth of Prince Louis. During the ceremony, Catherine wore a cornflower blue coat dress by designer Catherine Walker, standing proudly by her friend as the bride wore an Emma Victoria Payne gown."
+        ]
+      },
+      {
+        "h": "Presence of Prince William's Closest Confidants",
+        "p": [
+          "Sophie was not the only member of the couple's inner circle to show up at the carol service, as James Meade also made an appearance. James, the son of Olympic three-day eventer Richard Meade, has maintained a friendship with Prince William since their days together at Eton.",
+          "Deepening their ties to the royal family, James served as one of the best men at the 2011 royal wedding, delivering a speech alongside Thomas van Straubenzee. He was also selected to be a godfather to Princess Charlotte at her 2015 christening in Norfolk."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Princess Kate was quietly supported by her longtime friend Sophie Carter at the annual Together at Christmas carol service at Westminster Abbey on Friday. Other close confidants, including James Meade, also attended the festive concert among the 1,600 guests present."
+        ]
+      }
+    ],
+    "facts": [
+      "The Together at Christmas carol service took place on Friday at Westminster Abbey.",
+      "There were 1,600 guests in attendance at the concert.",
+      "Sophie Carter is Princess Charlotte's godmother.",
+      "Sophie Carter developed an educational phonics app named Hip Hop Hen.",
+      "Sophie Carter married Robert Snuggs in 2018.",
+      "Prince George and Princess Charlotte served as page boy and flower girl at Sophie Carter's wedding.",
+      "James Meade has been friends with Prince William since their Eton school days.",
+      "James Meade was one of the best men at the 2011 royal wedding and a godfather to Princess Charlotte in 2015."
+    ],
+    "entities": {
+      "people": [
+        "Kate Middleton",
+        "Sophie Carter",
+        "Prince George",
+        "Princess Charlotte",
+        "Prince Louis",
+        "Robert Snuggs",
+        "Catherine Walker",
+        "Emma Victoria Payne",
+        "Thomas van Straubenzee",
+        "James Meade",
+        "Richard Meade",
+        "Adam Middleton",
+        "Laura Fellowes",
+        "Prince William"
+      ],
+      "titles": [
+        "Together at Christmas"
+      ]
+    },
+    "keywords": [
+      "Kate Middleton Christmas carol service",
+      "Sophie Carter Westminster Abbey",
+      "Together at Christmas concert",
+      "James Meade royal wedding"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/ebb3279fee47-gettyimages-2308779787.jpg",
+        "caption": "Princess Kate Receives Quiet Support From Longtime Confidant at Annual Christmas Carol Service",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 19:03:02 GMT"
+  },
+  "3eflax": {
+    "id": "3eflax",
+    "type": "news",
+    "headline": "शाहिद कपूर की 10 नॉस्टैल्जिक फिल्में, जिन्हें जेन जी को जरूर देखनी चाहिए",
+    "dek": "शाहिद कपूर के करियर की 10 ऐसी बेहतरीन फिल्मों की सूची, जो 2000 के दशक की यादें ताजा करती हैं और जेन जी के लिए एक बेहतरीन सिनेमैटिक अनुभव हैं।",
+    "body": [
+      {
+        "h": "परिचय और बॉलीवुड में शाहिद कपूर का सफर",
+        "p": [
+          "शाहिद कपूर ने अपने अभिनय करियर के दौरान रोमांस, कॉमेडी, ड्रामा और थ्रिलर शैली की कई फिल्मों से दर्शकों का मनोरंजन किया है। उनके शुरुआती दौर की कई फिल्में आज भी 2000 के दशक के सुनहरे दिनों की याद ताजा कर देती हैं।",
+          "उस दौर की फैशन शैली, संगीत, कॉलेज जीवन और प्रेम कहानियों का अंदाज आज भी सोशल मीडिया प्लेटफॉर्म्स पर चर्चा का विषय बना रहता है। नई पीढ़ी यानी जेन जी भी पुराने गानों, मीम्स और पुरानी जीवनशैली के जरिए उस समय के सिनेमा को फिर से तलाश रही है।"
+        ]
+      },
+      {
+        "h": "जब वी मेट (2007) और इश्क विश्क (2003)",
+        "p": [
+          "शाहिद कपूर और करीना कपूर स्टारर 'जब वी मेट' भारतीय सिनेमा की सबसे पसंदीदा रोमांटिक फिल्मों में गिनी जाती है। ट्रेन यात्रा से शुरू हुई आदित्य और गीत की प्रेम कहानी, मस्ती और प्रसिद्ध संवाद दर्शकों के दिलों में आज भी बसे हुए हैं।",
+          "उनकी पहली फिल्म 'इश्क विश्क' कॉलेज के दिनों, दोस्ती और टूटे दिलों की दास्तान कहती है। उस समय के युवाओं के बीच इस फिल्म का क्रेज और इसका संगीत काफी लोकप्रिय रहा था।"
+        ]
+      },
+      {
+        "h": "विवाह (2006) और दिल मांगे मोर (2004)",
+        "p": [
+          "अमृता राव के साथ आई 'विवाह' शुद्ध और पारिवारिक रिश्तों की सादगी को बड़े पर्दे पर उतारती है। इस फिल्म का एक संवाद सोशल मीडिया पर मीम के रूप में काफी वायरल हुआ था और इसकी पारंपरिक शैली आज भी पसंद की जाती है।",
+          "वहीं 'दिल मांगे मोर' में अभिनेता ने एक छोटे शहर के युवा की भूमिका निभाई है जो मुंबई में अपने जीवन और कई रिश्तों के बीच उलझा नजर आता है। फिल्म के गाने उस दौर के संगीत प्रेमियों को आज भी याद हैं।"
+        ]
+      },
+      {
+        "h": "36 चाइना टाउन (2006) और चुप चुप के (2006)",
+        "p": [
+          "गोवा की पृष्ठभूमि पर बनी '36 चाइना टाउन' एक मर्डर मिस्ट्री और कॉमेडी का मिश्रण है जिसमें करीना कपूर और परेश रावल जैसे कलाकार भी शामिल थे। इसका स्टाइलिश अंदाज उस दौर की यादगार फिल्मों में शुमार है।",
+          "दूसरी ओर कॉमेडी फिल्म 'चुप चुप के' आज भी सोशल मीडिया मीम्स के लिए बड़े पैमाने पर उपयोग होती है। इसमें परेश रावल, राजपाल यादव और ओम पुरी की कॉमिक टाइमिंग ने इसे बार-बार देखने योग्य बनाया है।"
+        ]
+      },
+      {
+        "h": "बदमाश कंपनी (2010) और चांस पे डांस (2010)",
+        "p": [
+          "चार दोस्तों के जल्दी अमीर बनने के सपनों पर आधारित 'बदमाश कंपनी' में मुंबई की व्यावसायिक दुनिया और दोस्ती का अलग ही रंग देखने को मिलता है। इसमें अनुष्का शर्मा के साथ उनकी जोड़ी मुख्य आकर्षण थी।",
+          "'चांस पे डांस' में उन्होंने एक संघर्षरत युवा का किरदार निभाया है जो अभिनेता बनने की चाहत लेकर मुंबई आता है। इस फिल्म में उनके शानदार नृत्य कौशल को करीब से देखा जा सकता है।"
+        ]
+      },
+      {
+        "h": "कमीने (2009) और फिदा (2004)",
+        "p": [
+          "विशाल भारद्वाज के निर्देशन में बनी 'कमीने' ने अभिनेता की चॉकलेटी छवि को पूरी तरह बदल कर रख दिया था। इसमें निभाए गए उनके जुड़वां भाइयों के किरदार और फिल्म का गाना आज भी पार्टियों में लोकप्रिय हैं।",
+          "करीना कपूर और फरदीन खान के साथ आई 'फिदा' रोमांस और थ्रिलर का एक अनूठा संगम थी। यह फिल्म प्रेम, धोखे और साजिश की जटिल कहानियों को दर्शाती है।"
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "शाहिद कपूर के अभिनय करियर की दस प्रमुख फिल्मों को जेन जी के लिए देखने योग्य बताया गया है जो 2000 के दशक के बॉलीवुड फैशन और संगीत की याद दिलाती हैं। इन फिल्मों में रोमांस से लेकर थ्रिलर और कॉमेडी तक के विभिन्न रंग शामिल हैं।",
+          "यह आलेख उन पुरानी फिल्मों के माध्यम से नई पीढ़ी को उस दौर के बॉलीवुड सिनेमा से जोड़ने का एक प्रयास है।"
+        ]
+      }
+    ],
+    "facts": [
+      "शाहिद कपूर ने अपने करियर में रोमांस, कॉमेडी और थ्रिलर फिल्में की हैं।",
+      "फिल्म 'जब वी मेट' वर्ष 2007 में रिलीज हुई थी।",
+      "फिल्म 'इश्क विश्क' शाहिद कपूर की डेब्यू फिल्म थी जो 2003 में आई थी।",
+      "फिल्म 'विवाह' 2006 में रिलीज हुई थी जिसमें अमृता राव उनके साथ थीं।",
+      "फिल्म 'दिल मांगे मोर' 2004 में आई थी।",
+      "फिल्म '36 चाइना टाउन' 2006 में रिलीज हुई थी।",
+      "फिल्म 'चुप चुप के' 2006 में रिलीज हुई थी जिसमें राजपाल यादव और परेश रावल भी थे।",
+      "फिल्म 'बदमाश कंपनी' 2010 में आई थी जिसमें अनुष्का शर्मा थीं।",
+      "फिल्म 'चांस पे डांस' 2010 में रिलीज हुई थी।",
+      "फिल्म 'कमीने' का निर्देशन विशाल भारद्वाज ने किया था और यह 2009 में आई थी।",
+      "फिल्म 'फिदा' 2004 में रिलीज हुई थी जिसमें फरदीन खान और करीना कपूर भी थे।"
+    ],
+    "entities": {
+      "people": [
+        "शाहिद कपूर",
+        "करीना कपूर",
+        "अमृता राव",
+        "परेश रावल",
+        "राजपाल यादव",
+        "ओम पुरी",
+        "अनुष्का शर्मा",
+        "विशाल भारद्वाज",
+        "फरदीन खान",
+        "अनू मलिक"
+      ],
+      "titles": [
+        "जब वी मेट",
+        "इश्क विश्क",
+        "विवाह",
+        "दिल मांगे मोर",
+        "36 चाइना टाउन",
+        "चुप चुप के",
+        "बदमाश कंपनी",
+        "चांस पे डांस",
+        "कमीने",
+        "फिदा"
+      ]
+    },
+    "keywords": [
+      "शाहिद कपूर फिल्में",
+      "जब वी मेट",
+      "इश्क विश्क",
+      "विवाह फिल्म",
+      "कमीने मूवी"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b20fd644716c-shahid-kapoor-movies-gen-z-should-watch-15421183-16x9.jpg",
+        "caption": "शाहिद कपूर की 10 नॉस्टैल्जिक फिल्में, जिन्हें जेन जी को जरूर देखनी चाहिए",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T20:52:10Z"
+  },
+  "1w6ngup": {
+    "id": "1w6ngup",
+    "type": "news",
+    "headline": "Hallmark Media Signs Deal to Bring Holiday Movies to Disney+ and Hulu",
+    "dek": "An expanded agreement between Disney and Hallmark Media will see a rotating selection of holiday romance films and evergreen titles land on Disney+ and Hulu.",
+    "body": [
+      {
+        "h": "Disney and Hallmark Announce Streaming Partnership",
+        "p": [
+          "Disney is expanding its streaming content by partnering with Hallmark Media to bring a curated selection of romantic and holiday films to both Disney+ and Hulu. Under the new agreement, subscribers will gain access to a rotating catalog of seasonal features, Christmas movies, and evergreen titles.",
+          "While these films remain fully available on Hallmark's own dedicated streaming service, Hallmark+, this collaboration marks a major expansion of their digital footprint across major mainstream entertainment platforms."
+        ]
+      },
+      {
+        "h": "Recent Collaborations Set the Stage",
+        "p": [
+          "This expanded streaming agreement builds directly upon prior joint efforts between the two entertainment brands. Most recently, the companies collaborated on the special production Holiday Ever After: A Disney World Wish Come True, which was filmed on location at the Walt Disney World Resort in Florida.",
+          "That project featured Hallmark regular Lacey Chabert in the lead role and successfully debuted across both Disney's ecosystem and Hallmark's native platforms several weeks prior to this broader announcement."
+        ]
+      },
+      {
+        "h": "Leadership Perspectives on the Collaboration",
+        "p": [
+          "Executives from both corporations have emphasized the shared cultural values and legacy of family-friendly storytelling that underpin the partnership. Darren Abbott, who serves as Hallmark Media president and chief brand officer, highlighted the emotional connection both brands share with audiences across generations.",
+          "Abbott noted that bringing this extensive film library to Disney+ and Hulu honors a longstanding relationship between the two companies, introducing new viewers to Hallmark's signature warmth, traditions, and holiday storytelling."
+        ]
+      },
+      {
+        "h": "Hallmark's Broadcast and Streaming Footprint",
+        "p": [
+          "Hallmark continues to hold a strong position in household viewing habits as an independent media company owned by a family-run business. Recent metrics from the Nielsen Gauge demonstrated that the brand captured nearly one percent of overall television viewing in October.",
+          "This viewership level equates to roughly a quarter of the total viewing captured by retail and media giant Amazon, showcasing the remarkable loyalty of Hallmark's core audience."
+        ]
+      },
+      {
+        "h": "Shifting Landscapes in Platform Content",
+        "p": [
+          "The inclusion of Hallmark content represents a strategic shift for Disney as it increasingly seeks out select non-Disney programming to enrich its platform offerings. This move follows an earlier streaming arrangement Hallmark maintained with NBCUniversal's Peacock, though that previous partnership lapsed the prior year.",
+          "Alongside the integration of these holiday movies, Disney has also begun testing other cross-platform integrations, including the introduction of short-form TikTok videos directly onto Disney+."
+        ]
+      },
+      {
+        "h": "Initial Film Lineup Headed to Streaming",
+        "p": [
+          "The initial slate of titles rolling out on the platforms features a wide array of fan-favorite holiday features from recent years. Among the first wave are Holiday Touchdown: A Bills Love Story, Tidings for the Season, A Keller Christmas Vacation, Single on the 25th, A Newport Christmas, and merry Christmas, Ted Cooper! from the 2025 production slate.",
+          "Viewers will also find popular titles from previous years, including Christmas on Call, The Finnish Line, All I Need for Christmas, Haul Out the Holly, Three Wise Men and a Baby, and Christmas Class Reunion, featuring prominent stars like Paul Campbell, Tyler Hynes, Andrew Walker, and Lacey Chabert."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney and Hallmark Media have struck an expanded streaming agreement to bring a rotating selection of holiday movies and evergreen titles to Disney+ and Hulu. The partnership builds on earlier collaborations like Holiday Ever After: A Disney World Wish Come True and gives viewers access to a wide array of seasonal favorites previously featured on Hallmark platforms."
+        ]
+      }
+    ],
+    "facts": [
+      "The agreement brings Hallmark films to Disney+ and Hulu.",
+      "The companies previously collaborated on Holiday Ever After: A Disney World Wish Come True.",
+      "Holiday Ever After was filmed at Walt Disney World Resort in Florida and starred Lacey Chabert.",
+      "Darren Abbott is the Hallmark Media president and Hallmark chief brand officer.",
+      "Hallmark garnered nearly 1 percent of viewing in October according to the Nielsen Gauge.",
+      "Hallmark previously had a limited streaming deal with NBCUniversal's Peacock that lapsed last year."
+    ],
+    "entities": {
+      "people": [
+        "Alex Weprin",
+        "Paul Campbell",
+        "Andrew Walker",
+        "Tyler Hynes",
+        "Bettina Strauss",
+        "Lacey Chabert",
+        "Darren Abbott",
+        "Holland Roden",
+        "Matthew Daddario",
+        "Joe Pantoliano",
+        "Tracy Pollan",
+        "Caroline Aaron",
+        "Steve Schirripa",
+        "Patti Murin",
+        "Tamera Mowry-Housley",
+        "B.J. Britt",
+        "Jonathan Bennett",
+        "Brandon Routh",
+        "Eden Sher",
+        "Lyndsy Fonseca",
+        "Daniel Lissing",
+        "Ginna Claire Mason",
+        "Wes Brown",
+        "Kimberley Sustad",
+        "Robert Buckley",
+        "Sara Canning",
+        "Ser’Darius Blain",
+        "Kim Matula",
+        "Beau Mirchoff",
+        "Mallory Jansen",
+        "Dan Jeannotte",
+        "Stephen Tobolowsky",
+        "Melissa Peterman",
+        "Ellen Travolta",
+        "Aimée Teegarden",
+        "Tanner Novlan"
+      ],
+      "titles": [
+        "Three Wise Men and a Baby",
+        "Holiday Ever After: A Disney World Wish Come True",
+        "Holiday Touchdown: A Bills Love Story",
+        "Tidings for the Season",
+        "A Keller Christmas Vacation",
+        "Single on the 25th",
+        "A Newport Christmas",
+        "merry Christmas, Ted Cooper!",
+        "Christmas on Call",
+        "The Finnish Line",
+        "All I Need for Christmas",
+        "Haul Out the Holly",
+        "Christmas Class Reunion"
+      ]
+    },
+    "keywords": [
+      "Hallmark movies Disney plus",
+      "Hallmark Hulu streaming deal",
+      "Holiday Ever After A Disney World Wish Come True",
+      "Three Wise Men and a Baby Hallmark",
+      "Darren Abbott Hallmark Media"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ThreeWiseMenandaBaby1.jpg?crop=0px%2C16px%2C5616px%2C3143px&#038;resize=1440%2C810",
+        "caption": "Hallmark Media Signs Deal to Bring Holiday Movies to Disney+ and Hulu",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 19:38:28 +0000"
   }
 };
