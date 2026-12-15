@@ -434862,5 +434862,347 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-14T23:51:45Z"
+  },
+  "fs60up": {
+    "id": "fs60up",
+    "type": "news",
+    "headline": "Jassu Khan Killing Case: 25-Year-Old Folk Singer Shot Dead, Industry Outraged As FWICE Writes To PM Modi",
+    "dek": "The tragic killing of 25-year-old Rajasthani folk singer Jassu Khan has sparked deep outrage across the entertainment industry, prompting the Federation of Western India Cine Employees (FWICE) to write directly to Prime Minister Narendra Modi demanding a thorough investigation.",
+    "body": [
+      {
+        "h": "Tragic Murder of Jassu Khan",
+        "p": [
+          "The entertainment industry has been left in a state of profound shock and grief following the brutal killing of 25-year-old folk singer Jassu Khan in Rajasthan. The young artist was performing live on stage at a wedding event when the horrific incident took place. According to reports, Jassu Khan had requested a brief pause in his performance due to an injury in his leg. It is alleged that an individual opened fire on him over this minor and legitimate request, resulting in his tragic and untimely death on the spot."
+        ]
+      },
+      {
+        "h": "FWICE Appeals to Prime Minister Narendra Modi",
+        "p": [
+          "In the wake of this heinous crime, the Federation of Western India Cine Employees (FWICE) has taken strong action by writing a formal letter to Prime Minister Narendra Modi. The prominent entertainment industry body has demanded a rigorous and comprehensive investigation into the killing. FWICE expressed utter disbelief at the brutality and inhumanity displayed during a celebration, stating that professional disagreements, arguments, or work-related requests can never justify taking someone's life."
+        ]
+      },
+      {
+        "h": "AICWA Demands Strict Action and Compensation",
+        "p": [
+          "Alongside FWICE, the All Indian Cine Workers Association (AICWA) has also strongly intervened, writing to the Chief Minister of Rajasthan, Bhajan Lal Sharma. AICWA has pressed for a speedy trial to ensure the strictest punishment for the culprits. Furthermore, the association has called for one crore rupees in financial assistance for the grieving family, a government job for the singer's wife, comprehensive family protection, enhanced safety protocols for all artists, and the enactment of a strict law specifically dedicated to protecting performers."
+        ]
+      },
+      {
+        "h": "Deep Family Ties to the Music Industry",
+        "p": [
+          "The victim belonged to a family deeply rooted in the musical landscape of the country. Jassu Khan is recognized as the cousin of Moti Khan, the singer renowned for his appearance on the popular reality television platform Indian Idol. This personal connection has further resonated across television and singing circles, amplifying the grief of fellow musicians who share musical stages across the nation."
+        ]
+      },
+      {
+        "h": "Widespread Fear for Artist Safety",
+        "p": [
+          "The shooting has sent massive shockwaves through the broader entertainment sector, breaking the confidence of thousands of performers who regularly stage live acts at weddings, private parties, concerts, and public gatherings. Industry representatives emphasized that artists go out to entertain audiences and earn a livelihood for their families, and they should never have to fear for their lives while working on stage or worry that asking for a simple break could lead to a fatal attack."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Twenty-five-year-old Rajasthani folk singer Jassu Khan was shot dead while performing at a wedding after asking for a break due to a leg injury. The tragic incident has triggered immense outrage across the entertainment community, prompting organizations like FWICE and AICWA to appeal to Prime Minister Narendra Modi and the Chief Minister of Rajasthan for a thorough investigation, strict punishment, and better safety measures for artists."
+        ]
+      }
+    ],
+    "facts": [
+      "Jassu Khan was 25 years old.",
+      "Jassu Khan was a Rajasthani folk singer.",
+      "The incident occurred in Jodhpur district.",
+      "Jassu Khan is the cousin of Indian Idol fame singer Moti Khan.",
+      "FWICE wrote a letter to Prime Minister Narendra Modi.",
+      "AICWA wrote a letter to Rajasthan Chief Minister Bhajan Lal Sharma.",
+      "AICWA demanded Rs. 1 crore financial assistance for the family."
+    ],
+    "entities": {
+      "people": [
+        "Jassu Khan",
+        "Moti Khan",
+        "Narendra Modi",
+        "Bhajan Lal Sharma"
+      ],
+      "titles": [
+        "Indian Idol"
+      ]
+    },
+    "keywords": [
+      "Jassu Khan",
+      "Jassu Khan killing",
+      "FWICE PM Modi letter",
+      "Moti Khan cousin",
+      "AICWA Rajasthan"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1fdf922e392-fwice-writes-letter-to-pm-modi-over-jassu-khan-killing-case-142240993-16x9.jpg",
+        "caption": "Jassu Khan Killing Case: 25-Year-Old Folk Singer Shot Dead, Industry Outraged As FWICE Writes To PM Modi",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T00:55:05Z"
+  },
+  "13eshsg": {
+    "id": "13eshsg",
+    "type": "news",
+    "headline": "A24 Horror Series Crystal Lake Earns Season 2 Renewal on Peacock After Massive Viewership Milestone",
+    "dek": "The acclaimed horror prequel series Crystal Lake has officially scored a second season on Peacock following a record-breaking debut that pulled in billions of minutes of streaming time.",
+    "body": [
+      {
+        "h": "Introduction to the Renewal",
+        "p": [
+          "A24 and Peacock have officially confirmed that the horror television series Crystal Lake is returning for a second season. The renewal follows a massive viewership milestone for the streaming platform, capturing massive attention from fans of the legendary slasher franchise.",
+          "Despite initial skepticism surrounding a new television take on the iconic Jason Voorhees mythos, the series has proven to be a major success with audiences and platform executives alike."
+        ]
+      },
+      {
+        "h": "Record-Breaking Streaming Numbers",
+        "p": [
+          "The first season of Crystal Lake achieved extraordinary viewership metrics upon its release on Peacock in October 2026. Within just its first eleven days on the platform, the show drew a staggering 1.3 billion minutes of viewing time.",
+          "As the weeks progressed, that total climbed even higher, eventually accumulating a massive 2.2 billion minutes watched overall. This stellar performance easily ranks it among the largest debuts in the history of the streaming service."
+        ]
+      },
+      {
+        "h": "A Fresh Perspective on a Classic Horror Tale",
+        "p": [
+          "Rather than simply repeating the formula of past installments, Crystal Lake introduces unique thematic layers to the familiar Friday the 13th universe. The narrative deliberately explores heavy themes including grief, parenting, and fear in ways not previously seen in a Voorhees story.",
+          "By focusing deeply on the psychological dimensions of the characters, the show provides viewers with an elevated character drama and compelling mystery while remaining faithful to the original slasher roots."
+        ]
+      },
+      {
+        "h": "Linda Cardellini Leads the Cast as Pamela Voorhees",
+        "p": [
+          "At the heart of the prequel's narrative is a sympathetic exploration of Pamela Voorhees, the killer from the original 1980 film. Actress Linda Cardellini steps into the role, portraying Mrs. Voorhees as a devoted mother struggling to raise her child under extremely difficult circumstances.",
+          "Cardellini's performance offers a deeper look into the human elements that drove the tragic escalation of violence following Jason's mysterious disappearance."
+        ]
+      },
+      {
+        "h": "Unveiling the Secrets of Jason Voorhees",
+        "p": [
+          "In addition to exploring Pamela's backstory, the series sets out to answer long-standing questions from the classic movies. Fans finally receive context regarding the seemingly superhuman strength and impossible survivability displayed by Jason in the original franchise.",
+          "Young actor Callum Vinson also delivers a standout performance as the young Jason, anchoring the emotionally altered relationship between the mother and son."
+        ]
+      },
+      {
+        "h": "Creative Leadership and Season One Conclusion",
+        "p": [
+          "Showrunner Brad Caleb Kane helmed the creative vision for the project, personally writing all the episodes for the inaugural season. Lisa Katz, president of scripted content at NBC Peacock, praised Kane's ability to balance homage with a captivating new world.",
+          "The first season concludes with a major reveal that shows a grown Jason finally disappearing into the woods in traditional slasher-monster fashion, setting the stage for more terror in season two."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Peacock has renewed A24's Crystal Lake for a second season after the horror prequel accumulated 2.2 billion minutes watched on the streaming platform. The series stars Linda Cardellini as Pamela Voorhees and is led by showrunner Brad Caleb Kane."
+        ]
+      }
+    ],
+    "facts": [
+      "Crystal Lake has been renewed for a second season.",
+      "The series accumulated 2.2 billion minutes of viewing since its October debut.",
+      "The first season drew 1.3 billion minutes of viewing on Peacock in its first eleven days.",
+      "Linda Cardellini plays Mrs. Voorhees.",
+      "Brad Caleb Kane is the showrunner who wrote all the episodes.",
+      "Callum Vinson plays the young Jason in Crystal Lake."
+    ],
+    "entities": {
+      "people": [
+        "Linda Cardellini",
+        "Brad Caleb Kane",
+        "Callum Vinson",
+        "Lisa Katz"
+      ],
+      "titles": [
+        "Crystal Lake",
+        "Friday the 13th"
+      ]
+    },
+    "keywords": [
+      "Crystal Lake",
+      "Linda Cardellini",
+      "Brad Caleb Kane",
+      "Friday the 13th"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/07/linda-cardellini-as-pam-voorhees-crystal-lake.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "A24 Horror Series Crystal Lake Earns Season 2 Renewal on Peacock After Massive Viewership Milestone",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 23:54:28 GMT"
+  },
+  "10352r3": {
+    "id": "10352r3",
+    "type": "news",
+    "headline": "Salman Khan's Monster Release Postponed",
+    "dek": "Salman Khan's upcoming film Monster, originally planned for an Eid release, has been delayed as production extends further into the year.",
+    "body": [
+      {
+        "h": "Release Postponement",
+        "p": [
+          "Fans of actor Salman Khan will have to wait longer for his next major cinematic outing as the film Monster has been delayed. The project, which was initially slated to hit theaters during the Eid festival, will no longer arrive on that anticipated holiday window."
+        ]
+      },
+      {
+        "h": "Shooting Delays",
+        "p": [
+          "According to reports, the primary reason behind the schedule shift is that the principal photography is taking longer than initially anticipated. Rather than rushing the production process, the creative team has chosen to take additional time to ensure the project meets high quality standards."
+        ]
+      },
+      {
+        "h": "Vision and Scale",
+        "p": [
+          "Director Vamshi Paidipally is said to be crafting the feature as a massive cinematic event, aiming to deliver one of the actor's standout career projects. Insiders indicate that the narrative is designed to blend intense action sequences with deep emotional resonance and dramatic beats."
+        ]
+      },
+      {
+        "h": "Expected Timeline",
+        "p": [
+          "Current estimates suggest that filming for Monster is expected to wrap up by March 2027. Following the completion of the shoot, the producers will determine and announce a formal release date, with industry speculation pointing toward a potential summer 2027 premiere."
+        ]
+      },
+      {
+        "h": "Box Office Shifts",
+        "p": [
+          "Trade analyst Taran Adarsh noted that with Salman Khan's movie moving out of its original slot, the month of March will instead feature an upcoming project starring Akshay Kumar and directed by Anees Bazmee. Both Monster and the Akshay Kumar-starrer share producer Dil Raju."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast",
+        "p": [
+          "The upcoming venture features a prominent ensemble cast alongside the lead actor. South star Nayanthara is set to appear in the female lead role, supported by notable performers including Aravind Swamy, Ronit Roy, Rahul Dev, Rajpal Yadav, and Muzammil Ibrahim."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's upcoming movie Monster has been postponed from its planned Eid release window due to extended filming schedules under director Vamshi Paidipally. Producers have yet to announce a final premiere date, while other titles like the Akshay Kumar project produced by Dil Raju adjust their schedules around the open slot."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan's film Monster has been postponed from Eid 2027.",
+      "The film is directed by Vamshi Paidipally and produced by Dil Raju.",
+      "Shooting is expected to be completed by March 2027.",
+      "The cast includes Nayanthara, Aravind Swamy, Ronit Roy, Rahul Dev, Rajpal Yadav, and Muzammil Ibrahim."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Vamshi Paidipally",
+        "Akshay Kumar",
+        "Anees Bazmee",
+        "Dil Raju",
+        "Taran Adarsh",
+        "Nayanthara",
+        "Aravind Swamy",
+        "Ronit Roy",
+        "Rahul Dev",
+        "Rajpal Yadav",
+        "Muzammil Ibrahim"
+      ],
+      "titles": [
+        "Monster"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Monster",
+      "Monster release postponed",
+      "Vamshi Paidipally Monster",
+      "Salman Khan Eid 2027"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1ffdc5804d3-salman-khan-monster-postponed-from-eid-2027-143132169-16x9.jpg",
+        "caption": "Salman Khan's Monster Release Postponed",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T00:55:05Z"
+  },
+  "1h34efp": {
+    "id": "1h34efp",
+    "type": "news",
+    "headline": "Maha Kumbh Viral Girl Marriage Controversy: Madhya Pradesh High Court Rejects Mohammed Farman Khan's Anticipatory Bail",
+    "dek": "The legal battle surrounding the marriage of the internet sensation known as the Maha Kumbh viral girl has intensified as the Madhya Pradesh High Court dismisses Mohammed Farman Khan's anticipatory bail application.",
+    "body": [
+      {
+        "h": "Legal Trouble Deepens for Mohammed Farman Khan",
+        "p": [
+          "The marriage controversy involving the internet sensation famously dubbed the Maha Kumbh viral girl has reached a critical legal juncture. The Madhya Pradesh High Court has officially dismissed the anticipatory bail application filed by Mohammed Farman Khan.",
+          "This latest development stems from the failure of Farman and his associates to travel to Madhya Pradesh to complete necessary legal and bail formalities, escalating the scrutiny around the ongoing case."
+        ]
+      },
+      {
+        "h": "Filmmaker Sanoj Mishra Details the Case Background",
+        "p": [
+          "Filmmaker Sanoj Mishra, who assisted the viral girl's parents in initiating legal action, shared insights into how the case evolved across different jurisdictions. Initially, the matter reached the Kerala High Court, where the accused secured interim bail.",
+          "Following that initial relief, the case was transferred to Madhya Pradesh with explicit directives for the individuals involved to appear locally and process their bail properly according to the state's legal framework."
+        ]
+      },
+      {
+        "h": "Failure to Appear Triggers Bail Rejection",
+        "p": [
+          "According to Sanoj Mishra, Farman and his associates neglected to travel to Madhya Pradesh as required by the court orders. As a significant amount of time elapsed without their appearance, the High Court proceeded to reject their bail during the recent hearing.",
+          "Mishra stated that their continuous absence forced the hand of the judiciary, leading directly to the cancellation of the protection they previously enjoyed."
+        ]
+      },
+      {
+        "h": "Controversies Surrounding the Birth Certificate",
+        "p": [
+          "Beyond the marriage itself, the dispute has heavily focused on the viral girl's age and her birth certificate documentation. Sanoj Mishra claimed that the relevant birth certificate has already been officially canceled.",
+          "He further alleged that local municipal authorities and the health department issued multiple notices instructing the concerned parties to appear and address the discrepancy, though those calls reportedly went unanswered."
+        ]
+      },
+      {
+        "h": "Available Options After Bail Cancellation",
+        "p": [
+          "With the anticipatory bail formally revoked, Sanoj Mishra outlined the limited choices remaining for Mohammed Farman. He noted that the accused can either file a fresh petition requesting bail or face potential police action.",
+          "If a new legal petition is not pursued, local law enforcement authorities could receive orders to bring him to Madhya Pradesh for direct questioning and further investigation."
+        ]
+      },
+      {
+        "h": "Legal Team Prepares Supreme Court Appeal",
+        "p": [
+          "On the opposing side, Farman's legal representation is actively seeking alternative avenues for relief. Defense lawyer Jerry Lopez explained that the court emphasized that factual disputes regarding age and the validity of the marriage cannot be deeply examined at the bail stage alone.",
+          "Consequently, a legal team consisting of lawyers from Kerala is reportedly preparing a Special Leave Petition to be filed in the Supreme Court within the current month or upcoming January."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Madhya Pradesh High Court rejected Mohammed Farman Khan's anticipatory bail after he failed to appear in the state following the transfer of the case from Kerala. Filmmaker Sanoj Mishra highlighted issues regarding canceled birth certificates and potential police action, while Farman's legal team prepares to challenge the decision in the Supreme Court."
+        ]
+      }
+    ],
+    "facts": [
+      "The Madhya Pradesh High Court rejected Mohammed Farman Khan's anticipatory bail application on December 14, 2026.",
+      "Filmmaker Sanoj Mishra assisted the viral girl's parents in filing the case.",
+      "The case was previously handled by the Kerala High Court before being transferred to Madhya Pradesh.",
+      "Defense lawyer Jerry Lopez stated that a Special Leave Petition is being prepared for the Supreme Court."
+    ],
+    "entities": {
+      "people": [
+        "Mohammed Farman Khan",
+        "Sanoj Mishra",
+        "Jerry Lopez"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Maha Kumbh viral girl",
+      "Mohammed Farman Khan bail",
+      "Sanoj Mishra claims",
+      "Madhya Pradesh High Court"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1fd5551789e-monalisa-bhosle-case-update-143859779-16x9.jpg",
+        "caption": "Maha Kumbh Viral Girl Marriage Controversy: Madhya Pradesh High Court Rejects Mohammed Farman Khan's Anticipatory Bail",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T00:55:05Z"
   }
 };

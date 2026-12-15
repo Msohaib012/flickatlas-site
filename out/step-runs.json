@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-13T23:51:51Z",
-    "run_id": "49181157939",
-    "status": "success",
-    "checked": {
-     "candidates": 181,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "6 Avengers: Doomsday Teams Who Will Give Doctor Doom A Tough Competition",
-      "Where Do Prince Harry And Meghan Markle Stand With The Royal Family Amid Christmas Planning?",
-      "23 Years Later, ‘NCIS’ Still Owes One of Its Best Characters to a 3-Minute Problem",
-      "This 2-Season Anti-Star Trek Series Was One of the Most Expensive Shows Ever Made",
-      "‘Spider-Man: Brand New Day’ Re-Release Officially Removed From 175 Theaters Ahead of ‘Avengers: Doomsday’",
-      "Taylor Sheridan Star Officially Set to Return in ‘Scream 8’",
-      "Alan Ritchson Officially Confirms How Much Longer He’ll Play Jack Reacher",
-      "Billy Bob Thornton's 135-Minute Crime Thriller on Prime Is Better Than 'Landman'",
-      "8 Mystery Miniseries That Are 10/10 Masterpieces",
-      "It’s Officially the End of an Era for ‘The Walking Dead: Daryl Dixon’",
-      "Jon Bernthal's $2.5 Billion Action Epic Is Officially One of the Biggest Movies on Netflix",
-      "Jackie Chan's 9 Most Influential Martial Arts Movies of All Time",
-      "Al Pacino's New 113-Minute CIA Thriller Gets Its Official First Verdict on Rotten Tomatoes",
-      "Wanda Maximoff's Return In Avengers: Doomsday Hyped By MCU Star",
-      "Keanu Reeves’ Iconic Fantasy Thriller Officially Begins A New Era Following Sequel Updates",
-      "20 Best Shows Like Netflix's Sex/Life",
-      "10 Best Non-English-Language Sci-Fi Shows, Ranked",
-      "2027 Is Already A Massive Year for New Fantasy Adaptations",
-      "Naruto’s Kakashi And Obito Get Official Modern Redesigns For Epic New 2027 Launch",
-      "A Knight Of The Seven Kingdoms Is Switching Genres In 2027"
-     ],
-     "updated": [],
-     "count": 169,
-     "detail": "172 stories, 0 duplicates removed, 9 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-14T00:51:08Z",
     "run_id": "49187671057",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "312 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-14T01:53:00Z",
-    "run_id": "49194358511",
+    "run_at": "2026-12-15T00:54:25Z",
+    "run_id": "49432800574",
     "status": "success",
     "checked": {
-     "candidates": 16,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 297,
+     "detail": "RSS/Atom items across 137 sources; 13 source(s) errored"
     },
     "changed": {
      "added": [
-      "King Trailer First Review Sparks Massive Buzz Ahead Of Release",
-      "Shraddha Kapoor's Eetha Nears Rs 100 Crore Following Strong Second Weekend",
-      "2026 Boston Society of Film Critics Awards: 'Teenage Sex and Death at Camp Miasma' Secures Three Major Wins",
-      "'Vrushakarma' vs 'Aakasamlo Oka Tara' Box Office: Dulquer Salmaan's Starrer Leads Worldwide"
+      "Angelina attends daughter’s dance show post India visit - WATCH",
+      "Mahesh Babu says Varanasi is 6 times bigger than RRR, has Indiana Jones vibe",
+      "Shikhar calls Janhvi her 'Jahn' in mushy post celebrating her skincare brand launch",
+      "Wait, Did Manni L. Perez Actually Play Lucia In A Show Before Grand Theft Auto VI?",
+      "I Didn’t Expect Joe Jonas To Pitch A Wedding Crashers Sequel To Vince Vaughn (But I Dig His Idea)",
+      "It’s Been A While Since We Had Weird Kanye West News, So Here’s Info On The Giant Dome He Erected At His House",
+      "I’m All In On Bad Day’s Epic Bus Chase Scene. Ed O’Neill’s Reason For Loving It Too Cracked Me Up",
+      "New James Bond Director Breaks Silence on Robert Pattinson Casting",
+      "The 10 Best Fantasy Movies With Perfect Acting, Ranked",
+      "Collider, ScreenRant, and More Unite for the Biggest Screen Awards Yet",
+      "Netflix’s ‘Band of Brothers’ Replacement Is Officially a Top 10 Smash",
+      "Apple TV's 9-Episode Sci-Fi Series Is Still Undefeated in Worldbuilding",
+      "3 Best Movies on Prime Video This Week (Dec 14-18)",
+      "Mel Gibson’s 96-Minute Crime Thriller Finds New Life on Prime Video",
+      "The 10 Greatest Classic Book Authors, Ranked",
+      "Star Wars: Starfighter Director Has Great News for Fans Who Don’t Have Disney+ Accounts",
+      "Mormon Wives’ Mayci Neeley Shares Alarming Update After Cosmetic Procedure",
+      "‘I Am Very Critical’: Penélope Cruz Explains Why She Doesn’t Like Most Hollywood Movie Sex Scenes",
+      "Zendaya Reacts to Robert Pattinson’s James Bond Girl Fan Casts After Dune: Part Three",
+      "Meghan Markle’s New TV Gig Draws Attention for One Unexpected Reason"
      ],
      "updated": [],
-     "count": 9,
-     "detail": "+4 articles, +1 box-office rows, 4 rows updated"
+     "count": 260,
+     "detail": "279 stories, 0 duplicates removed, 18 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-15T00:55:05Z",
+    "run_id": "49432800574",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Jassu Khan Killing Case: 25-Year-Old Folk Singer Shot Dead, Industry Outraged As FWICE Writes To PM Modi",
+      "A24 Horror Series Crystal Lake Earns Season 2 Renewal on Peacock After Massive Viewership Milestone",
+      "Salman Khan's Monster Release Postponed",
+      "Maha Kumbh Viral Girl Marriage Controversy: Madhya Pradesh High Court Rejects Mohammed Farman Khan's Anticipatory Bail"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-13T23:52:22Z",
-    "run_id": "49181157939",
-    "status": "success",
-    "checked": {
-     "candidates": 662,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 659, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,32 +1896,27 @@
      "detail": "now 664, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-15T00:55:06Z",
+    "run_id": "49432800574",
+    "status": "success",
+    "checked": {
+     "candidates": 668,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 665, coming 3"
+    },
+    "reason": null
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-14T00:55:30Z",
-    "run_id": "49187671057",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1myd3i4",
-      "vd64ii",
-      "wn4tbp",
-      "vvyhzf",
-      "2eldtk"
-     ],
-     "updated": [],
-     "count": 5
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2392,27 +2369,26 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-14T00:02:40Z",
-    "run_id": "49181157939",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-15T00:58:56Z",
+    "run_id": "49432800574",
     "status": "success",
     "checked": {
-     "candidates": 864,
-     "detail": "729 collected staging rows from readers; 282 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 10,
-     "detail": "+0 new rows, 10 updated rows, 814 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2826,19 +2802,27 @@
      "detail": "+0 new rows, 11 updated rows, 822 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-15T00:58:54Z",
+    "run_id": "49432800574",
+    "status": "success",
+    "checked": {
+     "candidates": 871,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 822 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3082,36 +3066,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-14T00:55:30Z",
-    "run_id": "49187671057",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Rajinikanth Expresses Gratitude to Fans, Political Leaders, and Film Fraternity After 76th Birthday Celebration",
-      "Elizabeth Olsen's Scarlet Witch Set for Marvel Cinematic Universe Return in Avengers: Doomsday",
-      "BTS Expands ARIRANG World Tour 2027 With Nine New Japan Shows as Indian Fans Demand Concert Dates",
-      "Jon Bernthal's $2.5 Billion Action Epic Hits Netflix Charts",
-      "Zero A.D.: The Birth of Christ Projected to Lead Weekend Box Office with $14 Million Opening",
-      "Spider-Man: Brand New Day Pulled From Theaters Ahead of Major Cinematic Clash",
-      "Angelina Jolie Wears Custom Anamika Khanna Outfit During Mumbai Visit",
-      "Salman Khan Addresses Underwhelming Box Office Numbers for Maatrubhumi"
-     ],
-     "updated": [],
-     "count": 8,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3585,19 +3552,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-15T00:58:56Z",
+    "run_id": "49432800574",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Jassu Khan Killing Case: 25-Year-Old Folk Singer Shot Dead, Industry Outraged As FWICE Writes To PM Modi",
+      "A24 Horror Series Crystal Lake Earns Season 2 Renewal on Peacock After Massive Viewership Milestone",
+      "Salman Khan's Monster Release Postponed",
+      "Maha Kumbh Viral Girl Marriage Controversy: Madhya Pradesh High Court Rejects Mohammed Farman Khan's Anticipatory Bail"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3867,19 +3847,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4183,31 +4163,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-13T23:52:21Z",
-    "run_id": "49181157939",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 169 still unprocessed; today by category: movies 12/6, tv_dramas 15/4, episodes 1/2, box_office 16/6, celebrities_events 19/5, upcoming_releases 5/4, ott_streaming 13/4, trailers 4/3, awards 1/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan Addresses Underwhelming Box Office Numbers for Maatrubhumi",
-      "Zero A.D.: The Birth of Christ Projected to Lead Weekend Box Office with $14 Million Opening",
-      "Angelina Jolie Wears Custom Anamika Khanna Outfit During Mumbai Visit",
-      "Spider-Man: Brand New Day Pulled From Theaters Ahead of Major Cinematic Clash"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4713,26 +4681,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-15T00:55:05Z",
+    "run_id": "49432800574",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 260 still unprocessed; today by category: movies 0/6, tv_dramas 1/4, episodes 0/2, box_office 0/6, celebrities_events 2/5, upcoming_releases 1/4, ott_streaming 0/4, trailers 0/3, awards 0/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Jassu Khan Killing Case: 25-Year-Old Folk Singer Shot Dead, Industry Outraged As FWICE Writes To PM Modi",
+      "A24 Horror Series Crystal Lake Earns Season 2 Renewal on Peacock After Massive Viewership Milestone",
+      "Salman Khan's Monster Release Postponed",
+      "Maha Kumbh Viral Girl Marriage Controversy: Madhya Pradesh High Court Rejects Mohammed Farman Khan's Anticipatory Bail"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-13T23:54:21Z",
-    "run_id": "49181157939",
-    "status": "success",
-    "checked": {
-     "candidates": 79,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5046,24 +5019,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 394,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5408,19 +5376,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 342,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5735,19 +5708,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 25,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5997,19 +5975,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 76,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6244,19 +6227,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6542,19 +6525,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6795,19 +6778,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7037,19 +7020,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7303,6 +7286,16 @@
     "category": "Trending News",
     "run_at": "2026-12-15T00:06:22Z",
     "run_id": "49423326293",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7849,16 +7842,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-14T00:55:40Z",
     "run_id": "49187671057",
     "status": "skipped",
@@ -8095,19 +8078,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-14T00:40:47Z",
-    "run_id": "49181157939",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8337,8 +8320,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-15T00:59:11Z",
+    "run_id": "49432800574",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-15T00:06:22Z"
+ "updated_at": "2026-12-15T00:59:11Z"
 }

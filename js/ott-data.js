@@ -33,6 +33,18 @@ window.FA_OTT = {
   ],
   "now": [
     {
+      "date": "2026-12-15",
+      "date_kind": "release",
+      "id": 1865762,
+      "providers": [
+        {
+          "logo_path": "/nHcjSvLY2MoIwRz8N5DJF45uYuq.png",
+          "name": "Curiosity University Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "date": "2026-12-13",
       "date_kind": "release",
       "id": 1702318,
