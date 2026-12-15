@@ -435204,5 +435204,495 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-15T00:55:05Z"
+  },
+  "1uvikwz": {
+    "id": "1uvikwz",
+    "type": "news",
+    "headline": "Shah Rukh Khan Announces King Trailer Launch Following Unforeseen Meta Outage Delay",
+    "dek": "Shah Rukh Khan has confirmed the official release date and time for the King trailer, accompanied by a brand new poster showcasing an intense action avatar.",
+    "body": [
+      {
+        "h": "Trailer Launch Details Confirmed",
+        "p": [
+          "Shah Rukh Khan has officially communicated the rescheduled launch schedule for the highly anticipated promotional video of his upcoming movie. Audiences who were eagerly anticipating the rollout can now mark their calendars for the revised premiere time.",
+          "The announcement puts an end to various speculations and discussions that arose after the initial promotional drop missed its expected launch slot on social media networks."
+        ]
+      },
+      {
+        "h": "Global Technology Outage Impacts Premiere",
+        "p": [
+          "The promotional rollout was originally scheduled to reach audiences on Monday, December 14. However, an unexpected technical disruption involving major platforms like WhatsApp, Facebook, and Instagram forced a brief postponement.",
+          "Rather than letting rumors persist, the lead actor took direct control of the situation by using his official channels to share the updated timing along with a fresh visual asset for the project."
+        ]
+      },
+      {
+        "h": "New Promotional Poster Unveiled",
+        "p": [
+          "Along with the revised launch details, the superstar treated his followers to a striking new promotional image. The visual features him in a gritty, intense pose while loading a weapon.",
+          "This fresh aesthetic has significantly heightened enthusiasm levels among admirers who have been waiting to witness the scale of the upcoming cinematic venture."
+        ]
+      },
+      {
+        "h": "Previous Promotional Assets",
+        "p": [
+          "Prior to the upcoming video release, the production team had already shared three distinct promotional pieces with the public. These included a high-octane teaser and two musical tracks titled Tu Mil Jaaye and Daddy Cool (King Version).",
+          "The musical numbers featured prominent collaborations, bringing together artists like Arijit Singh, Ed Sheeran, Deepika Padukone, and Kareena Kapoor Khan alongside the leading man."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "The project brings back the successful actor-director collaboration between Shah Rukh Khan and Siddharth Anand following their massive success with Pathaan in 2023. Additionally, it marks a major milestone as the first big-screen appearance for the lead actor's daughter, Suhana Khan.",
+          "The massive ensemble cast also features Abhishek Bachchan portraying an antagonist, alongside established names such as Anil Kapoor, Rani Mukerji, Jackie Shroff, Jaideep Ahlawat, Arshad Warsi, Raghav Juyal, Abhay Verma, Saurabh Shukla, and Akshay Oberoi."
+        ]
+      },
+      {
+        "h": "Theatrical Release Schedule",
+        "p": [
+          "The high-budget action entertainer is scheduled to land in cinema halls globally on December 24. This marks the primary big-screen return for the actor following a three-year hiatus.",
+          "With a massive supporting cast and high production values, the project stands as one of the most talked-about cinematic arrivals of the holiday season."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan announced that the trailer for his upcoming film King will premiere on December 15 at 12:15 pm, accompanied by a new poster. The launch was adjusted following a global Meta outage that delayed the original December 14 release plan."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan plays the lead role in King.",
+      "The film is directed by Siddharth Anand.",
+      "The trailer release date was rescheduled to December 15 at 12.15 pm due to a global Meta outage.",
+      "The original trailer launch was planned for Monday, December 14.",
+      "King is slated for a worldwide theatrical release on December 24.",
+      "Pathaan grossed Rs 1000 crore in 2023.",
+      "Suhana Khan makes her first big screen appearance in the film.",
+      "Abhishek Bachchan plays a villainous role in the movie."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Deepika Padukone",
+        "Arijit Singh",
+        "Ed Sheeran",
+        "Kareena Kapoor Khan",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jackie Shroff",
+        "Jaideep Ahlawat",
+        "Arshad Warsi",
+        "Raghav Juyal",
+        "Abhay Verma",
+        "Saurabh Shukla",
+        "Akshay Oberoi",
+        "Mudit Bhatnagar"
+      ],
+      "titles": [
+        "King",
+        "Pathaan",
+        "Om Shanti Om",
+        "Happy New Year",
+        "Chennai Express",
+        "Jawan"
+      ]
+    },
+    "keywords": [
+      "King trailer release date",
+      "Shah Rukh Khan King poster",
+      "Siddharth Anand King movie",
+      "Suhana Khan King cast"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156673742,thumbsize-121914,width-1280,height-720,resizemode-75/156673742.jpg",
+        "caption": "Shah Rukh Khan Announces King Trailer Launch Following Unforeseen Meta Outage Delay",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T01:55:30Z"
+  },
+  "1658prp": {
+    "id": "1658prp",
+    "type": "news",
+    "headline": "Avengers: Doomsday World Premiere Brings Out Marvel Stars and A-List Guests in Los Angeles",
+    "dek": "Robert Downey Jr., Chris Evans, and a massive ensemble cast assembled at the Intuit Dome for the grand world premiere of Marvel Studios' latest tentpole.",
+    "body": [
+      {
+        "h": "The Green Carpet Arrival",
+        "p": [
+          "Marvel Studios hosted the star-studded world premiere for its highly anticipated tentpole project, bringing together a massive assembly of talent on Wednesday night. The event took place at Los Angeles' Intuit Dome, where the creative team and ensemble cast walked the green carpet to celebrate the arrival of the new blockbuster.",
+          "The gathering marked a major milestone for the cinematic universe, drawing immense attention from fans and media alike. Attendees stepped out in style to commemorate the culmination of years of hard work by the filmmakers, cast members, and studio executives."
+        ]
+      },
+      {
+        "h": "A Massive Ensemble Cast",
+        "p": [
+          "Leading the stellar lineup were returning icons Robert Downey Jr. and Chris Evans, whose presence commanded widespread excitement. They were joined by a vast roster of co-stars including Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, and Vanessa Kirby.",
+          "Additional cast members walking the carpet featured Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Hayley Atwell, Tom Hiddleston, James Marsden, Sebastian Stan, Letitia Wright, Lewis Pullman, Kelsey Grammer, Kathryn Newton, Danny Ramirez, Winston Duke, Alan Cumming, Hannah John-Kamen, Rebecca Romijn, Iman Vellani, Tenoch Huerta Mejia, Mabel Cadena, Alex Livinalli, and Wendell Pierce."
+        ]
+      },
+      {
+        "h": "Directors and Creative Leadership",
+        "p": [
+          "The creative masterminds behind the camera were also present to share in the celebration. Directors Anthony and Joe Russo walked the carpet alongside Marvel Studios president Kevin Feige.",
+          "They were joined by screenwriters Stephen McFeely and Michael Waldron, who helped craft the intricate narrative for the massive blockbuster event."
+        ]
+      },
+      {
+        "h": "A-List Industry Guests",
+        "p": [
+          "Beyond the core superhero roster, the premiere welcomed an array of notable personalities from across the entertainment and sports worlds. Among the prominent guests spotted inside and outside the venue were Jason Sudeikis, Jerry O'Connell, Jimmy Kimmel, and Jon Favreau.",
+          "Other notable attendees included Kike Hernandez, Matt Damon, Viola Davis, Xochitl Gomez, Halle Bailey, Alexandro Byrd, Aryan Simhadri, Drew McIntyre, Johnny Gargario, and Andrew Swilley."
+        ]
+      },
+      {
+        "h": "Multiverse Stakes and Legacy",
+        "p": [
+          "The upcoming film arrives seven years after the historic release of 'Endgame'. This new chapter brings together virtually every hero from across the multiverse to confront a formidable new antagonist: Doctor Doom, portrayed by former franchise frontman Robert Downey Jr.",
+          "Looking further ahead, the studio has already scheduled a sequel titled 'Avengers: Secret Wars', which is set to introduce the next generation of characters to the cinematic universe on December 17, 2027."
+        ]
+      },
+      {
+        "h": "Box Office Milestones and Presales",
+        "p": [
+          "The excitement surrounding the release extends far beyond the red carpet. Thanks to strong demand for both 'Avengers: Doomsday' and Warner Bros.' 'Dune: Part Three', the upcoming weekend is projected to kick off the biggest box office period in history.",
+          "Combined advance ticket sales for the features have already surpassed $100 million at AMC Theatres alone. The film is officially scheduled to land in theaters on December 18."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The world premiere of 'Avengers: Doomsday' brought together its massive cast, directors, and numerous A-list guests at the Intuit Dome in Los Angeles. Alongside the high-profile red carpet event, the film is driving historic box office momentum with massive advance ticket sales ahead of its theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "The world premiere of Avengers: Doomsday took place on Wednesday night, December 14, 2026.",
+      "The event was held at the Intuit Dome in Los Angeles, California.",
+      "Robert Downey Jr. plays Doctor Doom in the film.",
+      "Avengers: Doomsday arrives seven years after the release of Endgame.",
+      "Avengers: Secret Wars is scheduled for release on December 17, 2027.",
+      "Avengers: Doomsday and Dune: Part Three surpassed $100 million in advance ticket sales at AMC Theatres.",
+      "Avengers: Doomsday hits theaters on December 18."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach",
+        "Wyatt Russell",
+        "Channing Tatum",
+        "Simu Liu",
+        "Hayley Atwell",
+        "Tom Hiddleston",
+        "James Marsden",
+        "Sebastian Stan",
+        "Letitia Wright",
+        "Lewis Pullman",
+        "Kelsey Grammer",
+        "Kathryn Newton",
+        "Danny Ramirez",
+        "Winston Duke",
+        "Alan Cumming",
+        "Hannah John-Kamen",
+        "Rebecca Romijn",
+        "Iman Vellani",
+        "Tenoch Huerta Mejia",
+        "Mabel Cadena",
+        "Alex Livinalli",
+        "Wendell Pierce",
+        "Anthony Russo",
+        "Joe Russo",
+        "Kevin Feige",
+        "Stephen McFeely",
+        "Michael Waldron",
+        "Jason Sudeikis",
+        "Jerry O'Connell",
+        "Jimmy Kimmel",
+        "Jon Favreau",
+        "Kike Hernandez",
+        "Matt Damon",
+        "Viola Davis",
+        "Xochitl Gomez",
+        "Halle Bailey",
+        "Alexandro Byrd",
+        "Aryan Simhadri",
+        "Drew McIntyre",
+        "Johnny Gargario",
+        "Andrew Swilley"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Endgame",
+        "Avengers: Secret Wars",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Robert Downey Jr Avengers Doomsday",
+      "Avengers Doomsday premiere",
+      "Avengers Doomsday box office"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/GIP_1688.jpg?crop=0px%2C0px%2C1200px%2C675px&#038;resize=1000%2C563",
+        "caption": "Avengers: Doomsday World Premiere Brings Out Marvel Stars and A-List Guests in Los Angeles",
+        "source": "Variety"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 01:31:29 +0000"
+  },
+  "1ny6s4b": {
+    "id": "1ny6s4b",
+    "type": "news",
+    "headline": "Hollywood Gears Up For Dunesday: The Epic Box Office Clash Between Dune: Part Three And Avengers: Doomsday",
+    "dek": "Discover how the simultaneous theatrical release of Dune: Part Three and Avengers: Doomsday on December 18, 2026, is sparking a massive box office showdown reminiscent of Barbenheimer.",
+    "body": [
+      {
+        "h": "The Birth Of Dunesday",
+        "p": [
+          "Hollywood is preparing for a monumental cinematic showdown as two of the most anticipated blockbusters of the year line up for a simultaneous theatrical release on December 18, 2026. Denis Villeneuve's Dune: Part Three and Marvel Studios' Avengers: Doomsday are set to collide on the exact same day, creating an unprecedented box office rivalry.",
+          "The unusual scheduling conflict quickly earned a catchy moniker among movie enthusiasts: Dunesday. This terminology gained widespread traction online, drawing immediate comparisons to the historic cinematic phenomenon of 2023 when two completely different major titles opened simultaneously and captivated global audiences."
+        ]
+      },
+      {
+        "h": "Echoes Of Barbenheimer",
+        "p": [
+          "If the concept of a dual blockbuster release feels familiar, it is because film fans witnessed a similar cultural moment with the Barbenheimer phenomenon in July 2023. At that time, Greta Gerwig's Barbie and Christopher Nolan's Oppenheimer opened on the same day, turning a scheduling coincidence into an international celebration of cinema.",
+          "However, the upcoming December face-off shapes up as a distinctly different kind of event. While Barbenheimer paired a vibrant comedy with an intense historical drama, Dunesday pits two massive, established science-fiction franchises against one another, each commanding enormous global fan bases and high-stakes theatrical ambitions."
+        ]
+      },
+      {
+        "h": "How The Clash Came Together",
+        "p": [
+          "The scheduling overlap materialized when Disney decided to shift Avengers: Doomsday from its initial May release slot to the mid-December window. That particular date had already been secured by Warner Bros for the release of Dune: Part Three, instantly locking the two major Hollywood studios into a direct competitive stance.",
+          "The unofficial label received a humorous endorsement when Robert Downey Jr. jokingly referred to the shared date as Dunesday during an interaction with Timothée Chalamet. That lighthearted comment accelerated social media buzz, leading moviegoers to dream up potential double features and themed fan screenings."
+        ]
+      },
+      {
+        "h": "Dune: Part Three And The Conclusion Of Arrakis",
+        "p": [
+          "Dune: Part Three serves as the concluding chapter of Denis Villeneuve's sprawling cinematic journey through Frank Herbert's science-fiction universe. Based on Dune Messiah, the plot unfolds roughly 17 years after Paul Atreides seized control of the Imperium, focusing on the dark political and religious consequences of his reign.",
+          "The star-studded cast features Timothée Chalamet, Zendaya, Florence Pugh, Jason Momoa, Rebecca Ferguson, and Robert Pattinson. Following the massive global success of Dune: Part Two, which grossed approximately $714 million worldwide, this final installment aims to bring the director's vision of Arrakis to a dramatic and definitive end."
+        ]
+      },
+      {
+        "h": "Avengers: Doomsday And The Marvel Universe",
+        "p": [
+          "On the other side of the marquee, Avengers: Doomsday represents a crucial turning point for the Marvel Cinematic Universe. Directed by Anthony and Joe Russo, the film marks the much-discussed return of Robert Downey Jr. to the franchise, though this time he steps into the role of the formidable villain Doctor Doom rather than Tony Stark.",
+          "This expansive crossover event brings together beloved characters and teams from across the Marvel landscape, including the Avengers, the X-Men, and the Fantastic Four. For Marvel Studios, the project serves as a vital opportunity to reignite widespread audience enthusiasm and deliver a colossal superhero spectacle."
+        ]
+      },
+      {
+        "h": "The Battle For Premium Screens",
+        "p": [
+          "A major point of discussion surrounding the December face-off involves the competition for premium theatrical formats, particularly IMAX. Dune: Part Three initially secured a prominent IMAX window, as Warner Bros and Legendary Pictures designed the production specifically to take advantage of expansive cinematography and immersive sound design.",
+          "In response, Disney has actively promoted Infinity Vision, a specialized theatrical certification highlighting large-screen presentations and enhanced viewing experiences for Avengers: Doomsday. Studios are fiercely battling not only for general ticket sales but also for the most desirable premium screens available during the holiday season."
+        ]
+      },
+      {
+        "h": "Industry Significance And Financial Expectations",
+        "p": [
+          "Beyond individual studio rivalries, Dunesday arrives at a critical juncture for the theatrical exhibition business. Industry analysts suggest that the combined excitement of these two blockbusters could generate more than $500 million in domestic opening-weekend revenue, providing a substantial boost to cinema revenues during a lucrative release window.",
+          "Ultimately, the dual release highlights how simultaneous blockbusters can drive cultural conversations and encourage enthusiastic audiences to return to theaters in droves, transforming a competitive scheduling date into a memorable celebration of modern moviegoing."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hollywood is bracing for Dunesday, a major theatrical showdown between Dune: Part Three and Avengers: Doomsday on December 18, 2026. The clash brings together two massive science-fiction franchises, competing for premium screen formats and anticipated to draw massive box office returns."
+        ]
+      }
+    ],
+    "facts": [
+      "Dune: Part Three and Avengers: Doomsday are scheduled for release on December 18, 2026.",
+      "Barbie and Oppenheimer opened simultaneously on July 21, 2023.",
+      "Dune: Part Two earned approximately $714 million worldwide.",
+      "Avengers: Doomsday is directed by Anthony and Joe Russo.",
+      "Robert Downey Jr. returns to Marvel as Doctor Doom in Avengers: Doomsday."
+    ],
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Greta Gerwig",
+        "Christopher Nolan",
+        "Robert Downey Jr.",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Florence Pugh",
+        "Jason Momoa",
+        "Rebecca Ferguson",
+        "Robert Pattinson",
+        "Frank Herbert",
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "Barbie",
+        "Oppenheimer",
+        "Dune Messiah",
+        "Dune: Part One",
+        "Dune: Part Two"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three",
+      "Avengers Doomsday",
+      "Dunesday clash",
+      "Denis Villeneuve Dune",
+      "Robert Downey Jr Marvel"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156672680,thumbsize-207900,width-1280,height-720,resizemode-75/156672680.jpg",
+        "caption": "Hollywood Gears Up For Dunesday: The Epic Box Office Clash Between Dune: Part Three And Avengers: Doomsday",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T01:55:30Z"
+  },
+  "1ns5rox": {
+    "id": "1ns5rox",
+    "type": "news",
+    "headline": "The Voice Season 30 Finale Introduces First-Ever Same-Night Live Vote",
+    "dek": "Five finalists take the stage for The Voice Season 30 finale, featuring a unique same-night voting format, star-studded guest performances, and high stakes for both veteran and rookie coaches.",
+    "body": [
+      {
+        "h": "The Season 30 Finale Setup",
+        "p": [
+          "The milestone thirtieth season of the hit reality television competition has reached its ultimate conclusion. Five remaining artists stepped onto the stage to perform for America, hoping to secure enough real-time support to capture the coveted champion title.",
+          "This special two-hour concluding broadcast introduced a groundbreaking twist for the franchise. For the very first time in the history of the program, viewers participated in a same-night live vote, condensing the tension of performances and results into a single evening."
+        ]
+      },
+      {
+        "h": "Format of the Final Evening",
+        "p": [
+          "During the high-stakes two-hour event, each of the remaining contenders had to showcase their musical range and stage presence through a rigorous performance lineup. The contestants were tasked with delivering three distinct musical numbers.",
+          "The song selection for the final showdown demanded versatility. Every finalist performed one energetic uptempo track, followed by a powerful emotional ballad, and finally capped off their night with a special duet alongside their respective coach."
+        ]
+      },
+      {
+        "h": "The Finalists and Coach Lineup",
+        "p": [
+          "The battle for supremacy featured a diverse group of talents representing four different mentors. Kyle Davis and Koumba Diallo carried the banner for Team Kelly Clarkson, while Connor Closs performed under the guidance of Team Adam Levine.",
+          "Rounding out the top group of finalists were Joe Henley representing Team Riley Green and Mia Knight taking the microphone for Team Queen Latifah. The competition carried immense personal stakes for all involved as the night unfolded."
+        ]
+      },
+      {
+        "h": "Coach Milestones and Rookie Aspirations",
+        "p": [
+          "The coaching panel brought a fascinating mix of seasoned veterans and eager newcomers to the finale chairs. Both Kelly Clarkson and Adam Levine entered the evening hunting for a monumental fifth career victory as winning coaches on the series.",
+          "Meanwhile, fellow mentors Riley Green and Queen Latifah found themselves in an enviable position during their very first year on the panel. Both debut coaches held a realistic shot at claiming the champion crown during their maiden voyage."
+        ]
+      },
+      {
+        "h": "Host and Star-Studded Guest Performers",
+        "p": [
+          "Guiding the frantic pace of the live broadcast was long-time master of ceremonies Carson Daly. He kept the energy high while managing the strict timeline required to close the live vote before the end of the night.",
+          "The evening was interspersed with dazzling guest appearances and musical collaborations. Notable performers taking the mic included Neal Schon of Journey, Zac Brown, Noah Cyrus, coach Riley Green, XG, Khalid, and Season 26 champion Sofronio Vasquez."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Voice Season 30 reached its climax with a two-hour finale featuring five finalists performing an uptempo song, a ballad, and a coach duet. Hosted by Carson Daly, the landmark episode introduced the show's first-ever same-night live vote with guest appearances from artists like Khalid and Sofronio Vasquez."
+        ]
+      }
+    ],
+    "facts": [
+      "The Voice Season 30 finale is a two-hour episode.",
+      "Five artists compete in the Season 30 finale.",
+      "The finale features the show's first ever same-night vote.",
+      "Kyle Davis and Koumba Diallo represent Team Kelly Clarkson.",
+      "Connor Closs sings for Team Adam Levine.",
+      "Joe Henley is on stage for Team Riley Green.",
+      "Mia Knight takes the mic for Team Queen Latifah.",
+      "Guest performers include Neal Schon Journey, Zac Brown Noah Cyrus, coach Riley, XG, Khalid, and Season 26 winner Sofronio Vasquez.",
+      "Carson Daly is the host."
+    ],
+    "entities": {
+      "people": [
+        "John Benutty",
+        "Kyle Davis",
+        "Mia Knight",
+        "Connor Closs",
+        "Joe Henley",
+        "Koumba Diallo",
+        "Carson Daly",
+        "Kelly Clarkson",
+        "Adam Levine",
+        "Riley Green",
+        "Queen Latifah",
+        "Neal Schon",
+        "Zac Brown",
+        "Noah Cyrus",
+        "Khalid",
+        "Sofronio Vasquez",
+        "Jeff Probst",
+        "Devin",
+        "Taye Diggs",
+        "Bella Poarch",
+        "Joey Lawrence",
+        "Thien An Nguyen",
+        "Celine",
+        "Mariah",
+        "Whitney",
+        "Sean Lennon",
+        "Guitarricadelafuente",
+        "Barbra Streisand",
+        "Julianne Moore",
+        "Michael J. Fox",
+        "Woody Harrelson",
+        "Marine Le Pen",
+        "Scott Rudin",
+        "Barry Diller"
+      ],
+      "titles": [
+        "The Voice",
+        "Survivor 51",
+        "The Voice: Celebrity",
+        "The Diplomat",
+        "Power to the People",
+        "Family Ties",
+        "Cheers",
+        "I Became We",
+        "The Odyssey",
+        "The Debut",
+        "Wild Horse Nine",
+        "La Bola Negra",
+        "Project Hail Mary",
+        "Wildwood",
+        "Once Upon a Time in Harlem",
+        "Wild Rose"
+      ]
+    },
+    "keywords": [
+      "The Voice Season 30",
+      "Joe Henley",
+      "Kyle Davis",
+      "Mia Knight",
+      "Connor Closs"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2026/12/NUP_212566_02505.jpg?w=650",
+        "caption": "The Voice Season 30 Finale Introduces First-Ever Same-Night Live Vote",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 01:00:00 +0000"
   }
 };
