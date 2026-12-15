@@ -438129,5 +438129,420 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-15T07:51:47Z"
+  },
+  "6ji52n": {
+    "id": "6ji52n",
+    "type": "news",
+    "headline": "Shah Rukh Khan's King Gears Up for Longest Advance Booking Window Since 2023",
+    "dek": "With its promotional campaign entering the final stretch, the Siddharth Anand directorial King is reportedly poised to offer audiences a seven-day domestic advance booking window ahead of its Christmas release.",
+    "body": [
+      {
+        "h": "Introduction to the Promotional Campaign",
+        "p": [
+          "The highly anticipated trailer for the upcoming film King has officially debuted, marking the entry of the Siddharth Anand directorial into the concluding phase of its promotional cycle. Scheduled for a Christmas release, the film has drawn considerable attention for how its pre-release schedule compares with the superstar's previous outings. Industry observers are closely tracking every development as the project moves toward its theatrical debut.",
+          "Despite launching its trailer somewhat later than expected, the movie is reportedly preparing to open full-fledged domestic advance bookings well in advance. This move is expected to provide eager fans with a more extended timeframe to secure their seats compared to several of the leading man's recent theatrical projects."
+        ]
+      },
+      {
+        "h": "Comparing Timelines With 2023 Releases",
+        "p": [
+          "A retrospective look at the promotional windows of Pathaan, Jawan, and Dunki highlights distinct strategies employed by the makers. Pathaan had a trailer-to-release gap of fifteen days with a five-day booking window, whereas Dunki experienced a sixteen-day gap and a five-day pre-sale period. Jawan opted for a highly concentrated approach, dropping its trailer seven days prior to arrival and opening ticket windows just a single day later.",
+          "For the upcoming action project, the makers have slated a trailer-to-release interval of nine days alongside a reported seven-day advance booking window. This timeline avoids overly prolonged gaps while still ensuring ample opportunity for patrons to purchase tickets ahead of the holiday rush."
+        ]
+      },
+      {
+        "h": "Analyzing Past Box Office Advance Business",
+        "p": [
+          "Examining the commercial metrics of previous blockbusters sheds light on how pre-sales typically translate into opening numbers. Pathaan accumulated a final day-one advance gross of thirty-two crore and one lakh rupees by selling ten lakh eighty-one thousand tickets across a five-day window. Meanwhile, Jawan achieved forty crore and seventy-five crore in gross collections with fifteen lakh seventy-nine thousand tickets sold during a six-day booking phase.",
+          "On the other hand, Dunki recorded fifteen crore and forty-one lakh rupees through five days of advance sales, translating to five lakh fifty-nine thousand tickets. These figures demonstrate that while extended booking windows offer commercial advantages, genre appeal and overall anticipation remain critical drivers of ticket volume."
+        ]
+      },
+      {
+        "h": "Market Environment and Changing Trends",
+        "p": [
+          "The cinematic landscape surrounding this Christmas season presents a different set of dynamics compared to previous years. Major modern cinematic releases frequently command much longer pre-sale cycles, with titles like Ramayana opening bookings sixteen days prior and international blockbusters enjoying nearly a month of advance sales in the domestic market.",
+          "Although the proposed seven-day window marks the longest pre-sale period for the lead actor since his return to the big screen in 2023, it remains relatively compact when measured against the broader industry standards observed throughout the current year."
+        ]
+      },
+      {
+        "h": "Holiday Competition and Exhibition Factors",
+        "p": [
+          "An important consideration for the upcoming holiday frame involves countering existing box office heavyweights. Unlike Dunki, which faced direct theatrical competition from Salaar arriving just a single day later, the new film enters a marketplace where Hollywood tentpoles like Avengers: Doomsday and Dune: Part Three have already completed their initial opening weekends.",
+          "While the early performance of these competing titles could influence screen allocation and initial momentum, the lucrative Christmas holiday immediately following opening day provides a favorable four-day extended weekend for sustained audience turnout."
+        ]
+      },
+      {
+        "h": "Tracking Theatrical Demand and Future Updates",
+        "p": [
+          "As soon as domestic ticket counters officially open, the velocity of sales and the subsequent expansion of theater showcasing will offer definitive insights into audience sentiment. Observers and trade analysts will be watching closely to see how effectively the positive reception of the promotional trailer translates into concrete box office records.",
+          "Dedicated platforms continue to monitor every update regarding pre-sales, collection milestones, and distribution records as the premiere date approaches. Stakeholders across the industry remain tuned in for further announcements regarding final screen counts and localized ticket pricing."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The upcoming film King has launched its trailer and is reportedly preparing a seven-day domestic advance booking window ahead of its December theatrical release. This strategy offers a longer pre-sale duration than what was seen for Pathaan, Jawan, or Dunki while navigating a competitive holiday marketplace alongside major Hollywood titles."
+        ]
+      }
+    ],
+    "facts": [
+      "King is scheduled for release on December 24, 2026.",
+      "Full-fledged advance bookings for King are reportedly scheduled to commence on December 17, 2026.",
+      "The trailer for King was released on December 15, 2026.",
+      "Pathaan was released on January 25, 2023, with advance bookings opening on January 20, 2023.",
+      "Jawan was released on September 7, 2023, with advance bookings opening on September 1, 2023.",
+      "Dunki was released on December 21, 2023, with advance bookings opening on December 16, 2023.",
+      "Pathaan achieved a final day-one advance gross of Rs 32.01 Cr by selling 10.81 Lakh tickets.",
+      "Jawan achieved a final day-one advance gross of Rs 40.75 Cr by selling 15.79 Lakh tickets.",
+      "Dunki achieved a final day-one advance gross of Rs 15.41 Cr by selling 5.59 Lakh tickets."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Atlee",
+        "Christa Lincy"
+      ],
+      "titles": [
+        "King",
+        "Pathaan",
+        "Jawan",
+        "Dunki",
+        "Salaar",
+        "Ramayana",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Om Shanti Om",
+        "Dhurandhar",
+        "Dhurandhar 2",
+        "KGF Chapter 2",
+        "RRR",
+        "Jana Nayagan"
+      ]
+    },
+    "keywords": [
+      "King advance booking",
+      "Shah Rukh Khan King",
+      "King movie trailer",
+      "Siddharth Anand King"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029125.jpg",
+        "caption": "Shah Rukh Khan's King Gears Up for Longest Advance Booking Window Since 2023",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 08:13:47 +0000"
+  },
+  "435kz2": {
+    "id": "435kz2",
+    "type": "news",
+    "headline": "Mani Ratnam Addresses Online Backlash and Creative Motivations at Bengaluru Film Festival",
+    "dek": "Renowned filmmaker Mani Ratnam recently discussed the impact of social media negativity, historical censorship struggles, and the underlying anger that fuels his creative process.",
+    "body": [
+      {
+        "h": "Appearance at the Kasaravalli@50 Festival",
+        "p": [
+          "Renowned filmmakers Mani Ratnam and Anurag Kashyap recently traveled to Bengaluru to participate in the Kasaravalli@50 film festival. During a prominent panel discussion, the two directors reflected on their extensive cinematic careers and shared their perspectives on the changing landscape of Indian cinema.",
+          "The engaging conversation was moderated by actor Prakash Belavadi, drawing considerable attention from film enthusiasts and industry followers who gathered to listen to the two cinematic icons share insights from their decades behind the camera."
+        ]
+      },
+      {
+        "h": "Addressing Online Negativity and Loud Voices",
+        "p": [
+          "During the panel discussion, Mani Ratnam addressed the presence of harsh remarks and online vitriol on social media platforms. He characterized these negative contributors as a relatively small, albeit loud, faction of internet users rather than representing the wider population.",
+          "The director noted that common individuals have increasingly found a public platform to express themselves, creating an ongoing feedback loop. He emphasized that filmmakers must not allow these disruptive digital voices to deter them from pursuing their creative visions."
+        ]
+      },
+      {
+        "h": "Historical Battles with Censorship and Political Pressure",
+        "p": [
+          "Reflecting on past challenges, Mani Ratnam recounted the severe obstacles faced by his 1995 critically acclaimed film Bombay. The movie underwent multiple reviews by the censor board before it was ultimately cleared for public viewing.",
+          "He also remembered a past police commissioner who vowed the film would never see a theatrical release. Drawing parallels to Eastern European artists resisting censorship, the director stressed the importance of protecting future creative freedoms from current pressures."
+        ]
+      },
+      {
+        "h": "Anger and Fascination as Creative Drivers",
+        "p": [
+          "Sharing the core motivations behind his filmmaking career, Mani explained that a project must evoke deep personal resonance. He stated that he only undertakes a film when he is genuinely touched, troubled, fascinated, or profoundly angered by a subject.",
+          "He added that his primary driving forces have consistently been a fascination with individuals who have achieved significant feats and a frustration with ordinary, formulaic cinematic content being produced around him."
+        ]
+      },
+      {
+        "h": "A Legacy of Sparking Public Debate",
+        "p": [
+          "Throughout his illustrious career, Mani Ratnam has frequently courted controversy and sparked intense public conversations regarding censorship and societalpushback. Notable titles in his filmography that faced similar scrutiny include Roja released in 1992, Bombay in 1995, Dil Se.. in 1998, and Raavan in 2010.",
+          "Despite historical hurdles and recurring controversies, the filmmaker continues to push boundaries and challenge societal norms through his distinct cinematic choices, maintaining a steadfast approach to storytelling."
+        ]
+      },
+      {
+        "h": "Recent Works and Upcoming Projects",
+        "p": [
+          "Following his 2025 release Thug Life—which featured a lead cast comprising Kamal Haasan, Silambarasan TR, and Trisha Krishnan—the director has shifted focus to his next venture. He is currently working on an upcoming romantic drama titled Inji Vellam.",
+          "The forthcoming film stars Vijay Sethupathi and Sai Pallavi in the lead roles. It is scheduled for a theatrical release on January 29, 2027, coinciding with the Pongal festival celebrations."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmakers Mani Ratnam and Anurag Kashyap spoke at the Kasaravalli@50 film festival in Bengaluru in a session moderated by Prakash Belavadi. Mani addressed online negativity, recalled past censorship battles over his 1995 film Bombay, and explained how frustration and fascination drive his cinematic career ahead of his upcoming film Inji Vellam."
+        ]
+      }
+    ],
+    "facts": [
+      "Mani Ratnam and Anurag Kashyap attended the Kasaravalli@50 film festival in Bengaluru on December 15, 2026.",
+      "The session was moderated by actor Prakash Belavadi.",
+      "Bombay was released in 1995 and faced multiple censor board reviews.",
+      "Mani Ratnam's previous films include Roja (1992), Dil Se.. (1998), Raavan (2010), and Thug Life (2025).",
+      "Thug Life starred Kamal Haasan, Silambarasan TR, and Trisha Krishnan.",
+      "Inji Vellam is a romantic drama starring Vijay Sethupathi and Sai Pallavi, set for release on January 29, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Mani Ratnam",
+        "Anurag Kashyap",
+        "Prakash Belavadi",
+        "Kamal Haasan",
+        "Silambarasan TR",
+        "Trisha Krishnan",
+        "Vijay Sethupathi",
+        "Sai Pallavi"
+      ],
+      "titles": [
+        "Bombay",
+        "Roja",
+        "Dil Se..",
+        "Raavan",
+        "Thug Life",
+        "Inji Vellam"
+      ]
+    },
+    "keywords": [
+      "Mani Ratnam Bengaluru film festival",
+      "Mani Ratnam social media",
+      "Inji Vellam release date",
+      "Mani Ratnam Anurag Kashyap Kasaravalli",
+      "Bombay film censorship Mani Ratnam"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/15/1600x900/logo/mani_ratnam_1797318788934_NO9B_1797318789051_zsuA_c5c498d8-2749-4972-bf07-fbaf2097ee3e_CxbQ.jpg",
+        "caption": "Mani Ratnam Addresses Online Backlash and Creative Motivations at Bengaluru Film Festival",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 13:26:31 +0530"
+  },
+  "lcaqqd": {
+    "id": "lcaqqd",
+    "type": "news",
+    "headline": "Quirino Animation Awards Unveils Quirino Industria and Celebrates Record 2027 Submissions",
+    "dek": "The Santa Cruz de Tenerife-based event has launched a unified business arm as it heads into its 10th anniversary with an all-time high of 295 total entries.",
+    "body": [
+      {
+        "h": "Introduction of Quirino Industria",
+        "p": [
+          "The organizers of the Quirino Awards have introduced a brand new professional branch called Quirino Industria. This initiative is designed to house all business-focused programs, professional training opportunities, and specialized networks under a single operational roof.",
+          "The newly formed arm officially launches to streamline resources for creators working across the Ibero-American animation sector."
+        ]
+      },
+      {
+        "h": "Scope and Components of the New Arm",
+        "p": [
+          "Quirino Industria aggregates several key events and publications that previously operated across separate timelines. This includes the annual Co-Production and Business Forum, the specialized Quirino Lab for production professionals, and ongoing mentoring initiatives.",
+          "Additionally, the division incorporates the Laboratorio Futuros Quirino, analytical texts like the White Book of Ibero-American Animation, and major strategic alliances such as La Liga de la Animación Iberoamericana alongside a partnership with Spanish broadcaster RTVE."
+        ]
+      },
+      {
+        "h": "Director's Vision on Industry Needs",
+        "p": [
+          "Quirino Awards director Silvina Cornillón emphasized that the event has always extended far beyond a traditional awards ceremony. She noted that the establishment of the unified arm responds directly to tougher modern market conditions.",
+          "Producers increasingly require accessible platforms to secure funding partners, connect with buyers, and guide their projects through every individual stage of development."
+        ]
+      },
+      {
+        "h": "Record-Breaking 2027 Entries",
+        "p": [
+          "Heading toward its milestone 10th edition, scheduled for April 21-23 in Santa Cruz de Tenerife, the awards program logged a historic 295 total works, with 276 meeting eligibility criteria.",
+          "Submissions closed following a cutoff for works released between June 2025 and December 2026, showcasing significant jumps in specific categories despite tighter financial climates."
+        ]
+      },
+      {
+        "h": "National Participation Shifts",
+        "p": [
+          "Spain and Chile served as the primary drivers behind the historic submission numbers. Spanish entries surged from 58 to 86 works, accounting for nearly a third of all eligible submissions, while Chile nearly doubled its output from 18 to 34 entries.",
+          "Feature film submissions rose across the board from 19 to 22 entries, and student film school shorts reached a record-breaking 68 submissions."
+        ]
+      },
+      {
+        "h": "Tenerife Council Honors the Event",
+        "p": [
+          "The growing regional and international significance of the event was recently acknowledged by local leadership. The Council of Tenerife selected the Quirino Awards as the winner in the Culture and External Promotion category.",
+          "The distinction was part of the inaugural Premios Acción Exterior de Tenerife and was accepted on December 10 by José Luis Farias in recognition of projects that project local talent abroad."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Quirino Awards have launched Quirino Industria to consolidate their business and training initiatives ahead of the 2027 event in Santa Cruz de Tenerife. The upcoming 10th edition has achieved a record-breaking 295 entries, led heavily by contributions from Spain and Chile."
+        ]
+      }
+    ],
+    "facts": [
+      "The 2027 Quirino Awards take place April 21-23 in Santa Cruz de Tenerife.",
+      "The event received a record 295 works, with 276 eligible.",
+      "Feature film submissions rose from 19 to 22.",
+      "Spain submitted 86 works against 58 a year earlier, including 10 feature films.",
+      "Chile increased its entries from 18 to 34.",
+      "School films reached 68 submissions.",
+      "The Council of Tenerife honored the event in the Culture and External Promotion category of the Premios Acción Exterior de Tenerife on December 10, accepted by José Luis Farias."
+    ],
+    "entities": {
+      "people": [
+        "Silvina Cornillón",
+        "José Luis Farias"
+      ],
+      "titles": [
+        "White Book of Ibero-American Animation",
+        "Ibermedia Next",
+        "Premios Acción Exterior de Tenerife"
+      ]
+    },
+    "keywords": [
+      "Quirino Awards",
+      "Quirino Industria",
+      "Silvina Cornill_n",
+      "Santa Cruz de Tenerife",
+      "Co-Production and Business Forum"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/IMG_4834.jpeg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Quirino Animation Awards Unveils Quirino Industria and Celebrates Record 2027 Submissions",
+        "source": "Variety"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 07:00:00 +0000"
+  },
+  "7ozry0": {
+    "id": "7ozry0",
+    "type": "news",
+    "headline": "Your Friendly Neighborhood Spider-Man Season 2 Sets January OTT Premiere Date",
+    "dek": "The acclaimed Marvel animated series returns to Disney+ and JioHotstar in the new year, following Peter Parker into his sophomore year of high school.",
+    "body": [
+      {
+        "h": "Return of the Animated Marvel Series",
+        "p": [
+          "Following a two-year wait since the premiere of the inaugural season, Peter Parker is swinging back onto digital displays for the second chapter of Your Friendly Neighborhood Spider-Man. The Disney+ animated production is scheduled to return in the new year with a fresh batch of episodes, continuing the adventures of the iconic web-slinger.",
+          "Fans in India will be able to stream the new season concurrently on JioHotstar. The initial season of the show made its debut on January 29, 2025, establishing a dedicated audience for its unique visual storytelling and serialized adventures."
+        ]
+      },
+      {
+        "h": "Release Date and Streaming Platforms",
+        "p": [
+          "The upcoming installment is officially slated to premiere on the streaming service on January 13, 2027. Marvel Studios utilized social media channels to distribute the official teaser, accompanied by confirmation that the new episodes will roll out exclusively on Disney+.",
+          "The rollout highlights the ongoing expansion of Marvel Animation's television slate, bringing back familiar characters alongside fresh narrative obstacles for the teenage protagonist as he navigates high school and superhero duties simultaneously."
+        ]
+      },
+      {
+        "h": "Plot Details and Sophomore Year Challenges",
+        "p": [
+          "The narrative picks up as Peter embarks on his sophomore year at high school, facing a wave of pressure while battling renowned antagonists and internal emotional battles. Promotional footage reveals the protagonist struggling against overwhelming odds and grappling with the fear of descending into darkness.",
+          "Official synopses indicate that the storyline will introduce a sinister alien symbiote alongside the looming presence of Doctor Octopus, who manages to break out of prison. Additionally, companions such as Lonnie, Harry, Nico, and Gwen Stacy will experience distinct personal transformations that test allegiances."
+        ]
+      },
+      {
+        "h": "New Characters and Iconic Teases",
+        "p": [
+          "The upcoming episodes will introduce Gwen Stacy, also known as Spider-Gwen, adding another dynamic hero to the ensemble. Teasers have also hinted at a transformative sequence involving the central character and the infamous Venom persona.",
+          "The storyline explores the thin boundary between heroism and villainy, framing the web-head's primary conflict around the preservation of his own moral compass and the safety of those closest to him."
+        ]
+      },
+      {
+        "h": "Voice Cast and Creative Team",
+        "p": [
+          "The sophomore season features a robust voice cast, with Hudson Thames reprising his role as Peter Parker alongside Kari Wahlgren as May Parker and Grace Song as Nico Minoru. Eugene Byrd returns as Lonnie Lincoln, Zeno Robinson as Harry Osborn, and Colman Domingo as Norman Osborn, who serves as a mentor to the young hero.",
+          "Further vocal talent includes Hugh Dancy as Otto Octavius and Charlie Cox returning to voice Matt Murdock, alongside Christopher Daniel Barnes, Josh Keaton, Ettore Ewen, Cathy Ang, Dalila Bela, Erica Luttrell, Anjali Kunapaneni, and Miki Yamashita."
+        ]
+      },
+      {
+        "h": "Production and Alternate Timeline Setting",
+        "p": [
+          "Behind the scenes, the scripts for the new season were crafted by writers Charlie Neuner, Raven Koné, Halima Lucas, and Jeff Trammell. The series counts Brad Winderbaum, Kevin Feige, Louis D’Esposito, Dana Vasquez-Eberhardt, and creator Jeff Trammell among its executive producers, with Stu Livingston and Liza Singer directing.",
+          "The animated project operates within an alternate timeline separate from the primary Marvel Cinematic Universe continuity, allowing the creative team to explore unique storytelling avenues for the comic book adaptation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Your Friendly Neighborhood Spider-Man Season 2 is scheduled to premiere on Disney+ and JioHotstar on January 13, 2027, featuring ten episodes that follow Peter Parker into his sophomore year. The animated series will showcase confrontations with Doctor Octopus, an alien symbiote, and the introduction of Spider-Gwen, with Hudson Thames and a returning voice cast leading the project."
+        ]
+      }
+    ],
+    "facts": [
+      "Your Friendly Neighborhood Spider-Man Season 2 premieres on January 13, 2027.",
+      "Season 1 premiered on January 29, 2025.",
+      "The series streams on Disney+ globally and JioHotstar in India.",
+      "The new season consists of 10 episodes.",
+      "Hudson Thames voices Peter Parker."
+    ],
+    "entities": {
+      "people": [
+        "Peter Parker",
+        "Stu Livingston",
+        "Liza Singer",
+        "Lonnie Lincoln",
+        "Harry Osborn",
+        "Nico Minoru",
+        "Gwen Stacy",
+        "Doctor Octopus",
+        "Norman Osborn",
+        "Otto Octavius",
+        "Matt Murdock",
+        "Hudson Thames",
+        "Kari Wahlgren",
+        "Grace Song",
+        "Eugene Byrd",
+        "Zeno Robinson",
+        "Colman Domingo",
+        "Hugh Dancy",
+        "Charlie Cox",
+        "Christopher Daniel Barnes",
+        "Josh Keaton",
+        "Ettore Ewen",
+        "Cathy Ang",
+        "Dalila Bela",
+        "Erica Luttrell",
+        "Anjali Kunapaneni",
+        "Miki Yamashita",
+        "Charlie Neuner",
+        "Raven Koné",
+        "Halima Lucas",
+        "Jeff Trammell",
+        "Brad Winderbaum",
+        "Kevin Feige",
+        "Louis D’Esposito",
+        "Dana Vasquez-Eberhardt"
+      ],
+      "titles": [
+        "Your Friendly Neighborhood Spider-Man",
+        "Your Friendly Neighborhood Spider-Man Season 2"
+      ]
+    },
+    "keywords": [
+      "Your Friendly Neighborhood Spider-Man Season 2",
+      "Your Friendly Neighborhood Spider-Man OTT release date",
+      "Marvel Animation Disney plus",
+      "Hudson Thames Spider-Man"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156674019,thumbsize-999377,width-1280,height-720,resizemode-75/156674019.jpg",
+        "caption": "Your Friendly Neighborhood Spider-Man Season 2 Sets January OTT Premiere Date",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T08:52:20Z"
   }
 };
