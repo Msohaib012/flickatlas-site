@@ -442655,5 +442655,419 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 22:33:42 +0530"
+  },
+  "yp91ix": {
+    "id": "yp91ix",
+    "type": "news",
+    "headline": "Over 750 TV Episodes and Major Series Head Out the Door on Netflix This January",
+    "dek": "As a wave of expiring licensing deals hits the streaming platform, viewers face strict deadlines to finish popular favorites like S.W.A.T., The Following, and Veronica Mars.",
+    "body": [
+      {
+        "h": "Massive Exits Looming on the Streaming Giant",
+        "p": [
+          "Streaming enthusiasts who resolved to clear out their long-standing watchlists face an immediate crunch as a massive wave of content prepares to exit Netflix. While feature films make up a significant portion of the departures slated for January 1st, television fans are facing an especially steep hill to climb. Over 750 individual episodes across numerous serialized programs are scheduled to leave the platform throughout the month, creating a hectic race against time for audiences trying to finish ongoing stories.",
+          "The reason behind this sudden contraction comes down to expiring distribution agreements. A year prior, the platform engaged in a major licensing acquisition spree with Warner Bros. Television, bringing in several prominent titles. As those multi-year arrangements hit their natural conclusion alongside expiring studio pacts from Disney and AMC Networks, the streaming library is about to shrink considerably for subscribers in the United States."
+        ]
+      },
+      {
+        "h": "Action and Procedurals Lead the Departure Board",
+        "p": [
+          "Among the most significant casualties of the January schedule is the long-running action drama S.W.A.T., which spans eight seasons and 163 episodes. Starring Shemar Moore as a Los Angeles tactical sergeant, the series accumulated a massive following before reaching its final destination on the service. Because of its sheer length, starting from the beginning is impractical for anyone just tuning in, making it a critical priority for viewers who are already midway through the run.",
+          "Another major crime drama heading out is Southland, a gritty, realistic police series captured on the streets of Los Angeles. Spanning five seasons and 43 episodes, the program won praise for its documentary-style look at patrol officers and detectives. Featuring a strong ensemble cast including Regina King and Michael Cudlitz, it remains a celebrated entry in the modern cop drama genre that viewers must rush to finish before mid-month."
+        ]
+      },
+      {
+        "h": "Cult Favorites and Thriller Dramas on the Chopping Block",
+        "p": [
+          "Thrillers and serialized mysteries form another large chunk of the expiring catalog. Kevin Bacon's gripping cat-and-mouse drama The Following is set to depart on January 2nd after drawing substantial viewership numbers on the service. The show follows a former FBI agent tracking a charismatic serial killer who commands a network of devoted followers, offering 45 episodes of high-tension storytelling designed for rapid consumption.",
+          "Mystery enthusiasts will also have to say goodbye to Veronica Mars, encompassing all four seasons and the 2019 revival. Kristen Bell's iconic portrayal of a sharp-witted teenage private investigator navigating corruption in a coastal town remains a high-water mark for teen mystery television. All 72 episodes will leave together, requiring fans to carefully time their viewing, including squeezing the 2014 feature film between the third and fourth seasons."
+        ]
+      },
+      {
+        "h": "Short-Run Limited Series and Satire Make Quick Exits",
+        "p": [
+          "Shorter television commitments provide a slightly easier hurdle for viewers racing against the clock. The high-concept historical thriller 11.22.63 offers a self-contained narrative across eight episodes, following a high school teacher using a time portal to prevent the assassination of John F. Kennedy. Executive produced by J.J. Abrams and Stephen King, the limited series delivers a complete story that easily fits into a weekend binge window before its departure on January 7th.",
+          "On the satirical front, the data-mining corporate comedy The Audacity departs on January 1st after a very brief stint on the platform. Landing on the service just a few months after its cable debut, the eight-episode first season offers a quick dive into Silicon Valley satire featuring performances by Billy Magnussen, Sarah Goldberg, and Zach Galifianakis."
+        ]
+      },
+      {
+        "h": "Unresolved Cliffhangers and Fan Favorites Stings",
+        "p": [
+          "Some departures carry extra frustration for fans due to unresolved plotlines and premature cancellations. The crisis-management thriller Found, which stars Shanola Hampton and Mark-Paul Gosselaar, is set to leave on January 2nd with 35 episodes. Following its cancellation by NBC, the series found a surge in popularity on the platform, but the lack of a third season means viewers will face a dramatic cliffhanger without a proper conclusion.",
+          "Other notable series leaving throughout the month include Falling Skies, Rectify, Percy Jackson and the Olympians, Younger, and Rizzoli & Isles. With timelines varying from the first day of the month to late January, subscribers must carefully evaluate their viewing schedules to catch their favorite shows before the licensing windows officially close."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix is losing over 750 TV episodes and more than 100 titles on January 1st and throughout the month due to expiring licensing deals with studios like Warner Bros. Television, Disney, and AMC Networks. Major shows facing removal include S.W.A.T., The Following, Veronica Mars, Found, and Southland. Viewers have narrow windows ranging from the start of the month to mid-January to finish these series before they depart the platform."
+        ]
+      }
+    ],
+    "facts": [
+      "Over 100 titles are scheduled to depart Netflix on January 1st.",
+      "January 2027 features over 750 TV episodes set to leave Netflix.",
+      "S.W.A.T. has 8 seasons and 163 episodes.",
+      "The Audacity has 8 episodes in its first season.",
+      "Found has 35 episodes across 2 seasons.",
+      "The Following has 45 episodes across 3 seasons.",
+      "The Following had 56.6 million hours watched on Netflix in the first half of 2026.",
+      "11.22.63 is an 8-episode limited series.",
+      "Veronica Mars has 72 episodes across 4 seasons.",
+      "Southland has 5 seasons and 43 episodes."
+    ],
+    "entities": {
+      "people": [
+        "Shemar Moore",
+        "Shawn Ryan",
+        "Billy Magnussen",
+        "Jonathan Glatzer",
+        "Sarah Goldberg",
+        "Zach Galifianakis",
+        "Shanola Hampton",
+        "Mark-Paul Gosselaar",
+        "Kevin Bacon",
+        "James Purefoy",
+        "Kevin Williamson",
+        "James Franco",
+        "J.J. Abrams",
+        "Stephen King",
+        "Sarah Gadon",
+        "Kristen Bell",
+        "Regina King",
+        "Michael Cudlitz",
+        "Ben McKenzie",
+        "Shawn Hatosy",
+        "John Wells"
+      ],
+      "titles": [
+        "The Following",
+        "Veronica Mars",
+        "Southland",
+        "Percy Jackson",
+        "S.W.A.T.",
+        "S.W.A.T. Exiles",
+        "The Night Agent",
+        "The Audacity",
+        "Succession",
+        "Better Call Saul",
+        "Found",
+        "11.22.63",
+        "The Pitt",
+        "Falling Skies",
+        "LEGO Bionicle: The Journey to One",
+        "Rectify",
+        "Talking Tom and Friends",
+        "The Red Road",
+        "Younger",
+        "Prodigal Son",
+        "Haikyu!!",
+        "Rizzoli Isles"
+      ]
+    },
+    "keywords": [
+      "shows leaving Netflix January 2027",
+      "SWAT leaving Netflix",
+      "The Following Netflix departure",
+      "Veronica Mars Netflix expiration",
+      "Found TV series Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/found-leaving-netflix-1280x720.webp",
+        "caption": "Over 750 TV Episodes and Major Series Head Out the Door on Netflix This January",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 19:05:15 +0000"
+  },
+  "172js3e": {
+    "id": "172js3e",
+    "type": "news",
+    "headline": "Govinda's Son Yashvardhan Ahuja to Make Bollywood Debut in Hero Ki Horrorine alongside Mother Sunita Ahuja",
+    "dek": "Govinda's son Yashvardhan Ahuja is stepping into the film industry with the horror-comedy Hero Ki Horrorine, featuring his mother Sunita Ahuja in her first acting role.",
+    "body": [
+      {
+        "h": "Introduction to the Debut",
+        "p": [
+          "The entertainment industry is gearing up for a major family debut as Yashvardhan Ahuja, son of iconic actor Govinda, prepares for his much-anticipated entry onto the silver screen. Following in the footsteps of his famous father, who earned the moniker of Bollywood's ultimate star, Yashvardhan is stepping forward to carry the family's cinematic legacy into a new generation.",
+          "His maiden project is titled Hero Ki Horrorine, a horror-comedy directed by filmmaker Sajid Khan and backed by Ekta Kapoor's prominent production banner Balaji Telefilms. The film is officially slated for release on February 5, 2027, drawing immense curiosity from fans and critics alike who are eager to see how the young newcomer handles his first major cinematic test."
+        ]
+      },
+      {
+        "h": "A Unique On-Screen Mother-Son Duo",
+        "p": [
+          "One of the most talked-about aspects of this upcoming project is the casting of Yashvardhan's mother, Sunita Ahuja, who is also making her formal acting debut. Known widely for her unfiltered and candid personality in real life, Sunita will be seen playing the role of her son's mother on screen as well.",
+          "This rare pairing of a real-life mother and son working together in principal roles offers a fresh dynamic for audiences. Industry observers note that seeing the duo share screen space will provide a novel theatrical experience, adding an extra layer of personal connection and intrigue to the narrative."
+        ]
+      },
+      {
+        "h": "Family Background and Previous Legacy",
+        "p": [
+          "Yashvardhan enters the film world carrying high expectations, particularly given his father's enduring superstardom and massive fan following that spans decades. The family's cinematic journey also includes Govinda's daughter, Tina Ahuja, who made her debut in 2015 with the film Second Hand Husband, though that project struggled to attract audiences to cinema halls.",
+          "With Tina's initial venture facing commercial hurdles, the spotlight has now shifted entirely onto Yashvardhan. Supporters and admirers of the veteran actor are watching closely to see if the young newcomer can successfully capture the magic that made his father a household name across the nation."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Rigorous Training",
+        "p": [
+          "Despite coming from a prominent film family, Yashvardhan chose not to rely solely on shortcuts or preferential treatment to secure his launch. He pursued professional training by attending the Met Film School in London, where he studied the core techniques and intricacies of filmmaking and direction.",
+          "Before transitioning in front of the camera as a lead actor, he gained practical behind-the-scenes experience by working as an assistant director on notable commercial films such as Dishoom and Baagi. His mother, Sunita Ahuja, highlighted that Govinda deliberately refrained from making industry phone calls to secure roles for his son, leaving Yashvardhan to clear his own path through independent auditions."
+        ]
+      },
+      {
+        "h": "Earlier Missed Opportunities and Promotions",
+        "p": [
+          "Before landing his current role in Hero Ki Horrorine, Yashvardhan was previously linked to another high-profile launch that ultimately did not materialize. He was originally slated to make his debut in the Hindi remake of the Telugu film Baby, but that version was shelved after actor Babil Khan exited the project.",
+          "Refusing to give up, the aspiring actor continued working toward his goal until securing the current project. Recently, father and son appeared together on the reality television platform Bigg Boss 20 to promote the upcoming film, where their energetic dance routines and visible camaraderie drew widespread attention and showcased a distinct likeness to Govinda's classic stage presence."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Yashvardhan Ahuja is preparing for his acting debut in the upcoming horror-comedy film Hero Ki Horrorine, directed by Sajid Khan and produced by Balaji Telefilms, with a scheduled release date of February 5, 2027. The project will also feature his mother, Sunita Ahuja, in her first acting role, marking a unique real-life mother-son pairing on the silver screen."
+        ]
+      }
+    ],
+    "facts": [
+      "Govinda's son is named Yashvardhan Ahuja.",
+      "Govinda's daughter Tina Ahuja debuted in the 2015 film Second Hand Husband.",
+      "Yashvardhan Ahuja's debut film is Hero Ki Horrorine.",
+      "Hero Ki Horrorine is directed by Sajid Khan and produced by Balaji Telefilms.",
+      "Hero Ki Horrorine is scheduled to release on February 5, 2027.",
+      "Sunita Ahuja is making her acting debut alongside her son.",
+      "Yashvardhan studied at the Met Film School in London.",
+      "Yashvardhan worked as an assistant director on Dishoom and Baagi.",
+      "Yashvardhan and Govinda promoted the film on Bigg Boss 20."
+    ],
+    "entities": {
+      "people": [
+        "Govinda",
+        "Yashvardhan Ahuja",
+        "Sunita Ahuja",
+        "Tina Ahuja",
+        "Sajid Khan",
+        "Ekta Kapoor",
+        "Babil Khan",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Hero Ki Horrorine",
+        "Second Hand Husband",
+        "Dishoom",
+        "Baagi",
+        "Baby",
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Govinda son Yashvardhan Ahuja",
+      "Hero Ki Horrorine film",
+      "Sunita Ahuja debut",
+      "Yashvardhan Ahuja Bollywood debut"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2025693b9ac-govinda--yashvardhan-142039860-16x9.jpg",
+        "caption": "Govinda's Son Yashvardhan Ahuja to Make Bollywood Debut in Hero Ki Horrorine alongside Mother Sunita Ahuja",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T19:53:15Z"
+  },
+  "4hgodb": {
+    "id": "4hgodb",
+    "type": "news",
+    "headline": "Kansas City Chiefs Head Coach Andy Reid Breaks Silence on Tense Sideline Moment With Travis Kelce",
+    "dek": "Andy Reid downplayed his heated exchange with Travis Kelce during the Kansas City Chiefs game against the Cincinnati Bengals, explaining what triggered the animated conversation.",
+    "body": [
+      {
+        "h": "Addressing the Sideline Exchange",
+        "p": [
+          "Kansas City Chiefs head coach Andy Reid spoke out about a much-discussed and tense sideline disagreement he shared with tight end Travis Kelce. The heated moment occurred during the team's matchup against the Cincinnati Bengals.",
+          "During a virtual press conference, Reid laughed off the conversation and noted that he and his veteran tight end frequently communicate on the sidelines during games."
+        ]
+      },
+      {
+        "h": "The Strategic Disagreement",
+        "p": [
+          "When pressed for more details regarding the incident, Reid explained the driving force behind Kelce's frustration. The tight end was eager for the offensive unit to focus more urgently on running the ball.",
+          "Reid ultimately brushed off further inquiries into the specifics of the exchange, indicating that he preferred not to delve too deeply into the matter."
+        ]
+      },
+      {
+        "h": "A Heated Second Quarter Moment",
+        "p": [
+          "The visible kerfuffle took place during the second quarter of the game at Paycor Stadium. A visibly agitated Kelce was spotted gesturing toward both Reid and offensive coordinator Eric Bieniemy.",
+          "Footage shared widely on social media captured Bieniemy apparently firing back words of his own during the intense exchange with the tight end."
+        ]
+      },
+      {
+        "h": "Matchup Outcome and Postgame Reflections",
+        "p": [
+          "The Cincinnati Bengals ultimately defeated the Kansas City Chiefs with a final score of 30-20. Addressing reporters in the locker room after the final whistle, Kelce described the loss as a frustrating outcome.",
+          "Despite the setback, Kelce expressed pride in how his teammates fought throughout the contest. He emphasized his confidence in the roster and their ability to bounce back down the stretch."
+        ]
+      },
+      {
+        "h": "Playoff Outlook and Standings",
+        "p": [
+          "The defeat brought the Kansas City Chiefs' record to 9-4 for the season, placing them one game behind the Denver Broncos for the top spot in the AFC West division.",
+          "Even with the loss, the team remains in a strong position for the postseason and can secure a playoff berth with a victory in their upcoming game against the New England Patriots."
+        ]
+      },
+      {
+        "h": "Coach Reid Takes Accountability",
+        "p": [
+          "Head coach Andy Reid shouldered a significant share of the blame for the team's loss against Cincinnati. He stressed the importance of starting games faster in the opening half.",
+          "Reid pointed out that while the team has performed well in second halves, early struggles and a late interception hampered their chances of securing a win."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kansas City Chiefs coach Andy Reid addressed his viral sideline interaction with Travis Kelce during a game against the Cincinnati Bengals. Reid explained that Kelce wanted a more urgent rushing attack, while also taking responsibility for the team's slow start in their loss."
+        ]
+      }
+    ],
+    "facts": [
+      "Andy Reid is 68 years old.",
+      "Travis Kelce is 37 years old.",
+      "Eric Bieniemy is 57 years old.",
+      "The game against the Cincinnati Bengals took place on Sunday, December 13.",
+      "Andy Reid's virtual press conference was held on Monday, December 14.",
+      "The Cincinnati Bengals beat the Kansas City Chiefs 30-20.",
+      "The loss dropped the Kansas City Chiefs to 9-4 on the season.",
+      "The Chiefs can secure a playoff spot with a win over the New England Patriots on Monday, December 21."
+    ],
+    "entities": {
+      "people": [
+        "Andy Reid",
+        "Travis Kelce",
+        "Eric Bieniemy",
+        "Patrick Mahomes"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Andy Reid Travis Kelce sideline",
+      "Kansas City Chiefs Bengals game",
+      "Andy Reid press conference",
+      "Travis Kelce frustrated loss"
+    ],
+    "images": [
+      {
+        "url": "https://www.usmagazine.com/wp-content/uploads/2026/12/Andy-Reid-Breaks-Silence-About-His-Viral-Sideline-Interaction-With-Travis-Kelce-Against-Bengals.jpg?crop=0px%2C0px%2C2000px%2C1051px&#038;resize=1200%2C630&#038;quality=86&#038;strip=all",
+        "caption": "Kansas City Chiefs Head Coach Andy Reid Breaks Silence on Tense Sideline Moment With Travis Kelce",
+        "source": "US Weekly"
+      }
+    ],
+    "published": "2026-12-15T19:53:15Z"
+  },
+  "7r10vi": {
+    "id": "7r10vi",
+    "type": "news",
+    "headline": "King Trailer Unveiled: Shah Rukh Khan and Suhana Khan Star in High-Octane Action Film",
+    "dek": "The explosive trailer for King has arrived, showcasing Shah Rukh Khan in a deadly role alongside Suhana Khan on a revenge mission and a massive ensemble cast.",
+    "body": [
+      {
+        "h": "The Long-Awaited Trailer Drop",
+        "p": [
+          "The newly released trailer for the upcoming film King has generated immense anticipation by delivering high-octane action sequences, striking visual elements, and compelling character interactions. Viewers are given an early look into a gritty universe defined by unbridled violence and vengeance.",
+          "Shah Rukh Khan sports a fierce new appearance, delivers impactful dialogue, and commands the screen with a presence that promises an extraordinary theatrical journey."
+        ]
+      },
+      {
+        "h": "Setting the Tone of Vengeance",
+        "p": [
+          "The promotional footage begins with dramatic imagery featuring aircraft crashes, shattered automobiles, and intense explosions to establish the movie's atmosphere. A voiceover by Shah Rukh Khan explores the core theme of retribution, noting that stories about revenge are amusing until the flames reach one's own doorstep.",
+          "The focus then shifts toward Suhana Khan's character, who states that she has spent a decade and a half searching for the titular figure named King, setting up a clear vendetta narrative."
+        ]
+      },
+      {
+        "h": "Suhana Khan's Theatrical Debut",
+        "p": [
+          "King serves as the theatrical debut for Suhana Khan, who is introduced to audiences in a determined, action-oriented avatar. While the creators have kept specific plot details tightly under wraps, the trailer teases a direct link between her character and the role played by Shah Rukh Khan.",
+          "Hints within the footage also suggest that Shah Rukh Khan's character has suffered total devastation, losing everything before embarking on this violent path."
+        ]
+      },
+      {
+        "h": "An All-Star Ensemble Cast",
+        "p": [
+          "Beyond the leading duo, the film reunites Shah Rukh Khan with prominent actors Deepika Padukone and Rani Mukerji. The expansive supporting roster features Rani Mukerji and Kareena Kapoor Khan commanding attention, alongside Anil Kapoor sporting a striking bald appearance in a villainous role.",
+          "Other notable names appearing in the trailer include an intimidating Jackie Shroff, a menacing Jaideep Ahlawat, and Raghav Juyal bringing edge to his part. Arshad Warsi contributes his characteristic charm, Abhay Verma displays raw intensity, and Abhishek Bachchan makes a chilling appearance to set up a major confrontation."
+        ]
+      },
+      {
+        "h": "Music and Production Highlights",
+        "p": [
+          "Enhancing the cinematic presentation is the film's musical score, crafted by the composer duo Sachin-Jigar. They have previously delivered tracks such as Tu Mil Jaaye and the King version of Daddy Cool, while Anirudh Ravichander provides his signature flair to the title track, They Call Him King.",
+          "The movie is backed by producers Gauri Khan and Mamta Anand under the banners of Red Chillies Entertainment and Marflix Pictures."
+        ]
+      },
+      {
+        "h": "Global Release Schedule",
+        "p": [
+          "Fans waiting to experience the movie on the big screen will not have to wait much longer, as the project is scheduled for a worldwide cinematic release on December 24, 2026. The film will open simultaneously in Hindi, Tamil, and Telugu languages.",
+          "Additionally, advance ticket bookings for the feature are set to open on December 17 with higher ticket pricing structures."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The newly released trailer for King offers a glimpse into a revenge-driven narrative featuring Shah Rukh Khan and Suhana Khan alongside a star-studded ensemble cast. The action-packed preview highlights upcoming music tracks and confirms a worldwide theatrical release on December 24, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "The trailer for King was published on December 15, 2026.",
+      "King marks Suhana Khan's theatrical debut.",
+      "Advance bookings for King are scheduled to open on December 17, 2026.",
+      "King is slated for a worldwide release in cinemas on December 24, 2026.",
+      "The film will be released in Hindi, Tamil, and Telugu.",
+      "Music for the film is composed by Sachin-Jigar and Anirudh Ravichander.",
+      "The film is produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Rani Mukerji",
+        "Kareena Kapoor Khan",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Jaideep Ahlawat",
+        "Raghav Juyal",
+        "Arshad Warsi",
+        "Abhay Verma",
+        "Abhishek Bachchan",
+        "Sachin-Jigar",
+        "Anirudh Ravichander",
+        "Gauri Khan",
+        "Mamta Anand",
+        "Srijita Sen"
+      ],
+      "titles": [
+        "King",
+        "Tu Mil Jaaye",
+        "Daddy Cool",
+        "They Call Him King"
+      ]
+    },
+    "keywords": [
+      "King trailer",
+      "Shah Rukh Khan King",
+      "Suhana Khan King film",
+      "King release date"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/king-trailer-suhana-khan-goes-on-a-revenge-mission-as-shah-rukh-khan-unleashes1797319698.jpg",
+        "caption": "King Trailer Unveiled: Shah Rukh Khan and Suhana Khan Star in High-Octane Action Film",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-15T12:59:48+05:30"
   }
 };

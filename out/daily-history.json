@@ -1,66 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-16",
-   "fetch_new": 2361,
-   "gemini_drafts": 87,
-   "published_today": 120,
-   "posts_total": 2804,
-   "approved": null,
-   "rejected": null,
-   "per_category": {
-    "Box Office": 141,
-    "Awards": 207,
-    "Trailers": 126,
-    "Music / OST": 180,
-    "Episodes": 130,
-    "Upcoming releases": 35,
-    "OTT / Streaming": 123,
-    "TV & Dramas": 92,
-    "Celebrity news & events": 271,
-    "Movies": 5228,
-    "Entertainment viral": 18
-   },
-   "hours_fetch": {
-    "1": 80,
-    "3": 49,
-    "5": 74,
-    "6": 82,
-    "7": 122,
-    "9": 93,
-    "10": 0,
-    "11": 79,
-    "13": 0,
-    "14": 125,
-    "15": 100,
-    "17": 226,
-    "19": 335,
-    "21": 641,
-    "23": 355
-   },
-   "hours_gemini": {
-    "0": 4,
-    "1": 4,
-    "2": 4,
-    "3": 4,
-    "4": 4,
-    "5": 4,
-    "6": 4,
-    "7": 8,
-    "8": 4,
-    "9": 4,
-    "10": 4,
-    "11": 4,
-    "12": 4,
-    "13": 4,
-    "15": 4,
-    "17": 8,
-    "19": 6,
-    "21": 4,
-    "23": 5
-   }
-  },
-  {
    "date": "2026-11-17",
    "fetch_new": 2261,
    "gemini_drafts": 96,
@@ -1876,6 +1816,34 @@
     "22": 4,
     "23": 4
    }
+  },
+  {
+   "date": "2026-12-16",
+   "fetch_new": 86,
+   "gemini_drafts": 4,
+   "published_today": null,
+   "posts_total": 6740,
+   "approved": null,
+   "rejected": null,
+   "per_category": {
+    "Box Office": 2,
+    "Awards": 17,
+    "Trailers": 17,
+    "Music / OST": 9,
+    "Episodes": 2,
+    "Upcoming releases": 1,
+    "OTT / Streaming": 8,
+    "TV & Dramas": 7,
+    "Celebrity news & events": 13,
+    "Movies": 233,
+    "Entertainment viral": 1
+   },
+   "hours_fetch": {
+    "1": 86
+   },
+   "hours_gemini": {
+    "0": 4
+   }
   }
  ],
  "heatmap": {
@@ -1907,7 +1875,7 @@
   },
   "2": {
    "0": 570,
-   "1": 922,
+   "1": 1008,
    "2": 317,
    "3": 1219,
    "4": 26,
@@ -2063,8 +2031,8 @@
   }
  },
  "guards": {
-  "last_report_hash": "54d6fb82699d05f7d441b7b3b10cdcdf4b835294",
-  "last_gemini_generated": "2026-12-15T18:52:33Z"
+  "last_report_hash": "61bb8edb005776f65a4ddcadd58e29785ba8eacb",
+  "last_gemini_generated": "2026-12-15T19:53:14Z"
  },
- "updated_at": "2026-12-15T18:52:57Z"
+ "updated_at": "2026-12-15T20:40:48Z"
 }
