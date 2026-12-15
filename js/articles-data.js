@@ -442243,5 +442243,417 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 17:03:56 +0000"
+  },
+  "97w6ur": {
+    "id": "97w6ur",
+    "type": "news",
+    "headline": "Vijay Deverakonda Expresses Gratitude as Pelli Choopulu Wins Five Nandi Awards",
+    "dek": "Actor Vijay Deverakonda shares a heartfelt note celebrating five Nandi Award wins for his 2016 breakthrough film Pelli Choopulu, following the revival of the Andhra Pradesh state awards.",
+    "body": [
+      {
+        "h": "Celebrating Five Nandi Awards",
+        "p": [
+          "The acclaimed Telugu romantic comedy Pelli Choopulu has added five prestigious Nandi Awards to its impressive haul, continuing its winning streak years after release. Released in 2016 and directed by Tharun Bhaskar, the film previously earned accolades at the National Film Awards and Filmfare Awards South.",
+          "The state-level recognition comes after a 14-year hiatus for the Nandi Awards, which finally returned to honor outstanding Telugu cinema talent. The recent ceremony in Vijayawada celebrated films and artists from the period spanning 2012 to 2016."
+        ]
+      },
+      {
+        "h": "Vijay Deverakonda and Ritu Varma Recognized",
+        "p": [
+          "Lead actor Vijay Deverakonda, who stepped into his first leading film role with the project, celebrated the massive haul alongside co-star Ritu Varma. Both actors walked away with top acting honors, with Vijay winning Best Actor and Ritu winning Best Actress.",
+          "Reflecting on the milestone, Vijay posted a grateful message on social media, recalling how the 2016 film began as a passionate dream among friends that eventually captured the imagination of audiences far and wide."
+        ]
+      },
+      {
+        "h": "Sweeping Wins for the Creative Team",
+        "p": [
+          "Beyond the lead performances, Pelli Choopulu dominated several key categories at the revived state awards ceremony. The feature film itself was named Best Feature Film.",
+          "Additionally, director Tharun Bhaskar secured the award for Best Director, while producers K. Rajasekhar and Yash Rangineni were honored with the Best Producer prize for bringing the romantic comedy to life."
+        ]
+      },
+      {
+        "h": "A Nod to Government Leadership",
+        "p": [
+          "Following the announcement of the winners, Vijay Deverakonda publicly thanked the Andhra Pradesh government for reviving the dormant Nandi Awards. He specifically credited Chief Minister N Chandrababu Naidu, Deputy CM Pawan Kalyan, and HRD and IT Minister Nara Lokesh.",
+          "The actor emphasized that restoring the state honors marked a wonderful moment for the entire Telugu film fraternity, expressing love and appreciation for everyone involved in making the 2016 hit."
+        ]
+      },
+      {
+        "h": "Legacy of Pelli Choopulu Across Languages",
+        "p": [
+          "Tharun Bhaskar's directorial debut has left a lasting legacy across Indian cinema, inspiring multiple remakes in different regional languages over the years. In Hindi, it was adapted as Mitron in 2018, starring Jackky Bhagnani and Kritika Kamra.",
+          "South Indian remakes followed, including the Malayalam version Vijay Superum Pournamiyum in 2019 featuring Asif Ali and Aishwarya Lekshmi, and the Tamil adaptation Oh Manapenne! in 2021 with Harish Kalyan and Priya Bhavani Shankar."
+        ]
+      },
+      {
+        "h": "Return of the Nandi Awards",
+        "p": [
+          "The distribution of Nandi Awards had remained pending for several years following the bifurcation of Andhra Pradesh. To address the backlog, officials distributed 341 cinema awards during the multi-day event.",
+          "The ceremony, held on December 14, 2026, featured appearances by prominent figures such as Cinematography Minister Kandula Durgesh and Film Development Corporation Chairman P Bharath Bhushan. The state government has announced plans to make the awards ceremony an annual tradition moving forward."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Vijay Deverakonda thanked the Andhra Pradesh government after his 2016 debut feature film Pelli Choopulu won five Nandi Awards, including Best Actor for himself and Best Actress for Ritu Varma. The state awards returned after a 14-year gap, distributing hundreds of honors in Vijayawada to celebrate years of Telugu cinema achievements."
+        ]
+      }
+    ],
+    "facts": [
+      "Pelli Choopulu was released in 2016.",
+      "The film won five Nandi Awards.",
+      "Vijay Deverakonda and Ritu Varma won Best Actor and Best Actress respectively.",
+      "Tharun Bhaskar won Best Director.",
+      "K. Rajasekhar and Yash Rangineni won Best Producer.",
+      "The Nandi Awards returned after a 14-year gap.",
+      "The awards ceremony took place in Vijayawada on December 14, 2026.",
+      "Remakes include Mitron (2018), Vijay Superum Pournamiyum (2019), and Oh Manapenne! (2021)."
+    ],
+    "entities": {
+      "people": [
+        "Vijay Deverakonda",
+        "Tharun Bhaskar",
+        "Ritu Varma",
+        "K. Rajasekhar",
+        "Yash Rangineni",
+        "N Chandrababu Naidu",
+        "Pawan Kalyan",
+        "Nara Lokesh",
+        "Jackky Bhagnani",
+        "Kritika Kamra",
+        "Asif Ali",
+        "Aishwarya Lekshmi",
+        "Harish Kalyan",
+        "Priya Bhavani Shankar",
+        "Kandula Durgesh",
+        "P Bharath Bhushan",
+        "SS Rajamouli",
+        "Nag Ashwin",
+        "KS Chithra",
+        "Devi Sri Prasad",
+        "Nandamuri Balakrishna",
+        "Rajendra Prasad",
+        "Jagapathi Babu",
+        "Nithya Menen",
+        "Meher Ramesh",
+        "Sonal Pandya"
+      ],
+      "titles": [
+        "Pelli Choopulu",
+        "Mitron",
+        "Vijay Superum Pournamiyum",
+        "Oh Manapenne!"
+      ]
+    },
+    "keywords": [
+      "Vijay Deverakonda Pelli Choopulu",
+      "Nandi Awards",
+      "Pelli Choopulu Nandi Awards",
+      "Tharun Bhaskar",
+      "Ritu Varma"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156678319,thumbsize-1118155,width-1280,height-720,resizemode-75/156678319.jpg",
+        "caption": "Vijay Deverakonda Expresses Gratitude as Pelli Choopulu Wins Five Nandi Awards",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T18:52:34Z"
+  },
+  "13zhnfp": {
+    "id": "13zhnfp",
+    "type": "news",
+    "headline": "Eetha Box Office Collection Day 12: Shraddha Kapoor Starrer Crosses ₹95 Crore",
+    "dek": "Laxman Utekar's Eetha continues its steady box office run on its second Tuesday, bringing its total domestic collections past ₹97 crore.",
+    "body": [
+      {
+        "h": "Strong Box Office Momentum",
+        "p": [
+          "Laxman Utekar's Eetha continues to defy expectations at the box office, maintaining a steady hold on its second Tuesday. The film brought in ₹5.92 crore net in India, showing no dip compared to its Monday collection of ₹5.25 crore.",
+          "This consistent weekday performance pushes the 12-day domestic total of the Shraddha Kapoor-starrer to ₹97.42 crore, comfortably surpassing the ₹95 crore milestone and eyeing the ₹100 crore mark."
+        ]
+      },
+      {
+        "h": "Release Context and Clash",
+        "p": [
+          "Eetha made its theatrical debut on December 4, arriving amidst a high-profile box office clash with Apoorva Lakhia's Salman Khan-starrer Maatrubhumi. While Salman Khan's film saw its collections drop to lakhs per day, Eetha outperformed expectations.",
+          "The project has performed well above its initial trajectory, drawing robust crowds throughout its opening week and maintaining momentum well into its second weekend with collections of ₹12 crore on Saturday and ₹13.75 crore on Sunday."
+        ]
+      },
+      {
+        "h": "Plot and Character Details",
+        "p": [
+          "In this cinematic outing, Shraddha Kapoor steps into the role of a lavani dancer and tamasha artiste. Director Laxman Utekar has crafted a narrative that deeply connects with audiences, particularly female viewers who find emotional resonance in the portrayal.",
+          "Speaking about the film's thematic core, Utekar noted that the story seeks to challenge traditional societal depictions of women, presenting them as a source of light rather than as a shadow."
+        ]
+      },
+      {
+        "h": "Comparison with Past Hits",
+        "p": [
+          "While Eetha has emerged as a major commercial success, its figures sit alongside other recent milestones from the director and lead actor. Laxman Utekar's 2025 period film Chhaava, featuring Vicky Kaushal, had amassed ₹363.25 crore net in India within its first 12 days.",
+          "Similarly, Shraddha Kapoor's previous horror-comedy release Stree 2 brought in ₹403.05 crore over the exact same duration, establishing a high benchmark for both talents."
+        ]
+      },
+      {
+        "h": "Industry Reactions and Praise",
+        "p": [
+          "The film has also drawn admiration from fellow film industry members. Actor Aneet Padda took to social media to praise the leading star, describing the performance as a marvel that left her speechless.",
+          "Kiara Advani similarly voiced her appreciation, calling the project a beautifully crafted feature highlighting outstanding performances across every department and hailing the lead actor as phenomenal."
+        ]
+      },
+      {
+        "h": "Future Outlook and Upcoming Competition",
+        "p": [
+          "Director Laxman Utekar believes this success will pave the way for more female-led projects in an industry historically cautious about their commercial prospects. He emphasized that strong content and emotional depth remain the ultimate drivers of theatrical success.",
+          "Looking ahead, Eetha faces little immediate theatrical competition until the release of Siddharth Anand's Shah Rukh Khan and Suhana Khan-starrer King on December 24, alongside other incoming titles like Doomsday and Dune Part Three."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Laxman Utekar's Eetha, starring Shraddha Kapoor as a lavani dancer and tamasha artiste, has crossed ₹95 crore at the domestic box office following a steady second Tuesday. Released on December 4 alongside Apoorva Lakhia's Salman Khan-starrer Maatrubhumi, the film has achieved a 12-day total of ₹97.42 crore while earning praise from industry peers like Kiara Advani and Aneet Padda."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha was released in theatres on December 4.",
+      "The film crossed the ₹95 crore mark and reached a 12-day domestic total of ₹97.42 crore.",
+      "On its second Tuesday, the film collected ₹5.92 crore net in India.",
+      "On Monday, the film brought in ₹5.25 crore.",
+      "The film collected ₹53.75 crore in its first week.",
+      "On Friday, it brought in ₹6.75 crore, followed by ₹12 crore on Saturday and ₹13.75 crore on Sunday.",
+      "Chhaava collected ₹363.25 crore net in India within 12 days of its release.",
+      "Stree 2 collected ₹403.05 crore in the same period.",
+      "King is scheduled for release on December 24."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Apoorva Lakhia",
+        "Salman Khan",
+        "Vicky Kaushal",
+        "Aneet Padda",
+        "Kiara Advani",
+        "Siddharth Anand",
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Neeshita Nyayapati"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Chhaava",
+        "Stree 2",
+        "King",
+        "Doomsday",
+        "Dune Part Three"
+      ]
+    },
+    "keywords": [
+      "Eetha film box office",
+      "Shraddha Kapoor Eetha collection",
+      "Laxman Utekar Eetha",
+      "Eetha day 12 collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/15/1600x900/logo/Eetha_review_1797341531766_mxib_1797341559504_ifm8_8e352b93-a749-4a2d-b59c-9940ae1c0e35_OTJ4.jpg",
+        "caption": "Eetha Box Office Collection Day 12: Shraddha Kapoor Starrer Crosses ₹95 Crore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 22:18:02 +0530"
+  },
+  "3uukd3": {
+    "id": "3uukd3",
+    "type": "news",
+    "headline": "Johnny Gill Suffers Setback in Legal Dispute With Universal Music Group Over Album Ownership",
+    "dek": "The New Edition vocalist encounters an early judicial hurdle in his ongoing copyright battle against the major music corporation regarding his 1990 solo record.",
+    "body": [
+      {
+        "h": "The Initial Judicial Ruling",
+        "p": [
+          "Johnny Gill has encountered a significant roadblock in the first phase of his legal action against Universal Music Group concerning the master rights to his musical output. A federal judge formally declined to issue an expedited restraining order that would have compelled the corporation to halt its ongoing challenges to the performer's claims of ownership over his foundational 1990 solo studio release.",
+          "The decision handed down by the court marks an early victory for the defense in a proceeding that centers squarely on modern interpretations of copyright termination rules."
+        ]
+      },
+      {
+        "h": "Copyright Termination Framework",
+        "p": [
+          "At the heart of the litigation is a legal provision that permits musicians and authors to reclaim ownership of their creative works several decades after initial agreements were executed. The R&B performer argues that the statutory window for his self-titled album opened cleanly, reverting full ownership back to him by the year 2025.",
+          "Conversely, the music giant has pushed back vigorously against these assertions, claiming that the material in question falls outside the scope of standard statutory clawbacks due to how the original production was commissioned and contracted."
+        ]
+      },
+      {
+        "h": "Arguments Surrounding Financial Damages",
+        "p": [
+          "During the preliminary injunction hearings, legal counsel representing the entertainer emphasized that continued restrictions on distribution channels were causing immediate and severe financial detriment. They contended that keeping the record off major listening platforms resulted in lost revenue streams that compounded daily while the formal litigation crawled forward.",
+          "The presiding judge acknowledged the monetary losses claimed by the plaintiff but concluded that such damages did not meet the rigorous threshold required for extraordinary pre-trial interventions."
+        ]
+      },
+      {
+        "h": "The Work Made For Hire Defense",
+        "p": [
+          "Central to the corporate defense strategy is a specific clause extracted from an older contract dating back to 1986 involving Motown. Representatives for the label maintain that the tracks delivered during that era qualify strictly as works made for hire under governing federal statutes.",
+          "If the court ultimately validates that contractual classification during deeper examinations of the case, it would effectively invalidate any attempts by the artist to exercise termination rights over the disputed catalog."
+        ]
+      },
+      {
+        "h": "Audience Reach and Momentum Concerns",
+        "p": [
+          "Beyond direct monetary figures, the plaintiff's legal representatives attempted to demonstrate that prolonged unavailability on digital platforms inflicts intangible harm on an artist's career trajectory. They argued that missing out on curated playlists and active listener engagement erodes crucial promotional momentum.",
+          "The court ultimately determined that these professional concerns, while understandable given the artist's long tenure in the industry, lacked sufficient concrete evidence to justify bypassing standard judicial timelines."
+        ]
+      },
+      {
+        "h": "Future Legal Strategy",
+        "p": [
+          "Despite experiencing this initial procedural defeat, the legal team representing the singer remains undeterred and plans to revisit the request for an injunction at a later stage. They interpreted the recent judicial opinion as leaving an open avenue for renewed arguments once additional evidence is gathered.",
+          "Meanwhile, representatives for the corporate entity have maintained silence regarding the ongoing proceedings, leaving the ultimate fate of the master recordings to be decided as the broader lawsuit progresses."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Johnny Gill lost his bid for a quick restraining order against Universal Music Group in a copyright dispute over his 1990 solo album. The federal judge ruled that the singer failed to show irreparable harm that could not be remedied by monetary relief later. The core debate centers on copyright termination and whether the album qualifies as a work made for hire."
+        ]
+      }
+    ],
+    "facts": [
+      "Johnny Gill lost a legal bid against Universal Music Group on December 14, 2025.",
+      "The dispute involves his 1990 self-titled solo album.",
+      "Judge Percy Anderson denied the application for a temporary restraining order.",
+      "The album's rights allegedly reverted to Gill in 2025.",
+      "UMG argued the album was a work made for hire under a 1986 Motown record deal.",
+      "Gill's attorneys are Anahita Sedaghatfar and LaShawn Thomas."
+    ],
+    "entities": {
+      "people": [
+        "Johnny Gill",
+        "Percy Anderson",
+        "Anahita Sedaghatfar",
+        "LaShawn Thomas",
+        "Rachel Scharf",
+        "Chris Eggertsen",
+        "Kristin Robinson",
+        "Roy LaManna",
+        "Trump"
+      ],
+      "titles": [
+        "Billboard Hot 100",
+        "Billboard 200",
+        "Global 200",
+        "Hits Of The World"
+      ]
+    },
+    "keywords": [
+      "Johnny Gill",
+      "Universal Music Group",
+      "Johnny Gill UMG lawsuit",
+      "New Edition Johnny Gill"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/2221283859-e1797356236202.jpg?w=1024",
+        "caption": "Johnny Gill Suffers Setback in Legal Dispute With Universal Music Group Over Album Ownership",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 17:54:15 +0000"
+  },
+  "1ywoa6q": {
+    "id": "1ywoa6q",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Collection Day 12: Salman Khan War Drama Struggles in Second Week with ₹52 Lakhs",
+    "dek": "Salman Khan's war drama Maatrubhumi continues to witness a steep slowdown at the domestic box office, managing a modest ₹52 lakhs on its second Tuesday and struggling to reach the ₹50 crore milestone.",
+    "body": [
+      {
+        "h": "Second Week Slowdown",
+        "p": [
+          "The Salman Khan-starrer war drama Maatrubhumi is experiencing a severe downturn in ticket sales during its second week in theatres. After failing to make a significant breakthrough throughout its opening week, the film has slowed down drastically as audiences largely stay away.",
+          "Recent figures indicate that the feature brought in just ₹52 lakhs on its second Tuesday. This latest collection pushes the overall domestic earnings of the project to ₹34.47 crore since its theatrical debut."
+        ]
+      },
+      {
+        "h": "Opening Weekend Performance",
+        "p": [
+          "Maatrubhumi opened in cinemas on December 4 amid multiple controversies and a major box office clash with Shraddha Kapoor's musical drama Eetha. The war film kicked off its theatrical run with an underwhelming collection of ₹6.75 crore on day one.",
+          "This initial figure marked the second-lowest opening day number for a Salman Khan-starrer following Antim. Following its debut, the feature saw marginal growth over the weekend, bringing in ₹7 crore on Saturday and reaching its highest single-day haul of ₹7.75 crore on Sunday."
+        ]
+      },
+      {
+        "h": "Box Office Clash and Trailing Numbers",
+        "p": [
+          "By the conclusion of its first week, the production had accumulated a total of ₹29.85 crore domestically. However, it is currently lagging significantly behind its box office rival, Eetha.",
+          "While Salman Khan's project struggles to secure fifty crore rupees overall, Shraddha Kapoor's competing musical drama has displayed steady weekday numbers, collecting ₹5.92 crore on the same Tuesday to push its total earnings to ₹97.42 crore."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Inspiration",
+        "p": [
+          "Directed by Apoorva Lakhia and backed by Salman Khan Films, Maatrubhumi features a diverse supporting cast alongside the lead actor. Chitrangada Singh, Anoop Bikram Shahi, Zeyn Shaw, and Prashant Tamang all appear in the war film.",
+          "The narrative is loosely inspired by the 2020 China–India skirmishes along the Line of Actual Control, where soldiers of the Indian Army's 16 Bihar Regiment engaged with the People's Liberation Army of China."
+        ]
+      },
+      {
+        "h": "Actor's Reaction to the Response",
+        "p": [
+          "Amid the mixed public reception and low ticket sales, Salman Khan addressed the film's box-office trajectory during an episode of Bigg Boss Weekend Ka Vaar. He acknowledged that viewers experienced a wide range of emotions, noting that some cried or loved the first half, while others left the theatre upset or critical.",
+          "The leading man admitted that the film failed to achieve the commercial business anticipated by the team. Nevertheless, he emphasized that the underperformance would not deter him from continuing to work hard and remaining dedicated to his craft."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's war drama Maatrubhumi has slowed down significantly in its second week, collecting ₹52 lakhs on its second Tuesday to reach a total of ₹34.47 crore. Released on December 4 alongside Shraddha Kapoor's Eetha, the film faced a lukewarm opening and continues to trail far behind its box office competitor."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi released in theatres on December 4.",
+      "The film collected ₹52 lakhs on its second Tuesday.",
+      "The total box office collection reached ₹34.47 crore.",
+      "Opening day collection was ₹6.75 crore.",
+      "Saturday collection was ₹7 crore.",
+      "Sunday collection was ₹7.75 crore.",
+      "First week total collection was ₹29.85 crore.",
+      "Eetha collected ₹5.92 crore on Tuesday and reached ₹97.42 crore in total.",
+      "The film is directed by Apoorva Lakhia.",
+      "It is produced by Salman Khan under Salman Khan Films."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Prashant Tamang",
+        "Santanu Das"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Eetha",
+        "Antim",
+        "Bigg Boss"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office",
+      "Salman Khan Maatrubhumi collection",
+      "Maatrubhumi day 12 collection",
+      "Maatrubhumi vs Eetha box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/15/1600x900/logo/khan_1783938172284_1783938182244_4a4590c1-66e8-40c0-a15f-b83bc89886aa_1797353420742_J4jc_bda176c3-2679-4ce5-826e-b8331656efd1_PBfJ.jpg",
+        "caption": "Maatrubhumi Box Office Collection Day 12: Salman Khan War Drama Struggles in Second Week with ₹52 Lakhs",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 22:33:42 +0530"
   }
 };

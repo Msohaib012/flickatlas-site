@@ -60951,5 +60951,325 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-24",
     "popularity": 1.3985
+  },
+  "214921": {
+    "id": 214921,
+    "type": "movie",
+    "title": "Cyndi Lauper in Paris",
+    "poster_path": "/WOjDhErNm4yQxG7BWyOWcJqlPr.jpg",
+    "backdrop_path": "/v8HJ6n1GL2UuGflULqO3m2GKhl5.jpg",
+    "vote_average": 8.2,
+    "vote_count": 4,
+    "overview": "Cyndi Lauper live at Le Zénith Paris on the last date of her 'True Colors' world tour. Recorded on the 12th of March 1987 for an HBO special.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en",
+      "fr"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "1987-06-20",
+    "popularity": 1.0767
+  },
+  "1822888": {
+    "id": 1822888,
+    "type": "movie",
+    "title": "The Chosen: The Three Kings",
+    "poster_path": "/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
+    "backdrop_path": "/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 2.7031
+  },
+  "331822": {
+    "id": 331822,
+    "type": "tv",
+    "title": "Sunshine Girls",
+    "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-15",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-15",
+    "popularity": 3.0533
+  },
+  "1880443": {
+    "id": 1880443,
+    "type": "movie",
+    "title": "Abeer",
+    "poster_path": "/5XqJUK4VM1OgiPi4GDasfvBPcz8.jpg",
+    "backdrop_path": "/jF79zwrcDhO1liMz7PXInRaICrn.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A young woman faces repeated marriage rejections due to her dark complexion. Her life transforms when an unconventional photographer arrives who values inner beauty over appearance.",
+    "industry": "bollywood",
+    "original_language": "mr",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "mr",
+      "hi"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0
+  },
+  "1803729": {
+    "id": 1803729,
+    "type": "movie",
+    "title": "Ancient Blue",
+    "poster_path": "/Q1jDfK7u606lipvKqkJbqGCvc1.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Kenan Yelkıran, a solitary fisherman whose boat was seized due to his debts, goes missing in the heart of a deadly storm. When he washes ashore two months later—his mind a vast, empty void—the town receives him with a dark and unsettling suspicion. As Kenan struggles to piece together his shattered sense of reality, the cursed spirits of ancient times and the ceaseless whispers of the sea begin to haunt his mind. The time has finally come: Kenan must confront the terrifying secret buried deep within his own consciousness and put an end to this age-old cycle of sin.",
+    "industry": "world",
+    "original_language": "tr",
+    "origin_country": [
+      "TR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "tr"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 1.5951
+  },
+  "1303343": {
+    "id": 1303343,
+    "type": "movie",
+    "title": "Scenario",
+    "poster_path": "/6YGwYIi80TyrYmq7YxikUTjPJZ9.jpg",
+    "backdrop_path": "/jnOblKTzoElIAQpHNxPLzRQMTpW.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Altmark is located in the northern part of the German region of Saxony-Anhalt. This area of the country is sparsely populated and rural, and is mostly defined by agriculture and a rather frugal architecture reminiscent of that of the Hanseatic cities. It's here that an extensive military site was built in the 1930s. It is used as a training area for the German army and also includes a garrison town, in which parts of the military corps reside. The site covers a surface area of 323 square kilometres. It is the third-biggest military area in Germany and the most modern in Europe.",
+    "industry": "world",
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "production_countries": [
+      "DE"
+    ],
+    "spoken_languages": [
+      "de"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-10",
+    "popularity": 1.6217
+  },
+  "1147572": {
+    "id": 1147572,
+    "type": "movie",
+    "title": "Narnia: The Magician's Nephew",
+    "poster_path": "/vDGjpD6pzHGzVUV37EAfBahNGXh.jpg",
+    "backdrop_path": "/e6NgUQW7e2lEdkvC3rOsqkZALUu.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US",
+      "GB"
+    ],
+    "production_countries": [
+      "US",
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-02-12",
+    "popularity": 8.8646
+  },
+  "1458099": {
+    "id": 1458099,
+    "type": "movie",
+    "title": "The Only Living Pickpocket in New York",
+    "poster_path": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+    "backdrop_path": "/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+    "vote_average": 7.5,
+    "vote_count": 37,
+    "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-10-30",
+    "popularity": 7.2237
+  },
+  "345698": {
+    "id": 345698,
+    "type": "tv",
+    "title": "Nayi Manzil (TV Series)",
+    "poster_path": "/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
+    "backdrop_path": "/bB0xCQpxvUyxwCkdtVTrjonmf2x.jpg",
+    "vote_average": 5.5,
+    "vote_count": 2,
+    "overview": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries.",
+    "industry": "pakistani",
+    "original_language": "en",
+    "origin_country": [
+      "CN",
+      "DE",
+      "IT",
+      "JP",
+      "NZ",
+      "PK",
+      "KR",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "zh",
+      "en",
+      "de",
+      "it",
+      "ja",
+      "ko",
+      "tr",
+      "ur"
+    ],
+    "published_at": "2026-12-15",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-11-13",
+    "popularity": 1.5138
+  },
+  "345528": {
+    "id": 345528,
+    "type": "tv",
+    "title": "Nayi Manzil",
+    "poster_path": "/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
+    "backdrop_path": "/bB0xCQpxvUyxwCkdtVTrjonmf2x.jpg",
+    "vote_average": 5.0,
+    "vote_count": 2,
+    "overview": "In Pakistan's fast-growing tech world, ambitious entrepreneurs pursue success through startups, innovation, and investment while facing fierce competition, financial risks, betrayal, and corporate rivalries.",
+    "industry": "pakistani",
+    "original_language": "en",
+    "origin_country": [
+      "CN",
+      "DE",
+      "JP",
+      "NL",
+      "NZ",
+      "PK",
+      "KR",
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "zh",
+      "en",
+      "de",
+      "ko",
+      "tr",
+      "ur"
+    ],
+    "published_at": "2026-12-15",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-11-13",
+    "popularity": 0.5447
+  },
+  "1739918": {
+    "id": 1739918,
+    "type": "movie",
+    "title": "Anna From Mexico",
+    "poster_path": "/2ufb4BvnxADbfJL6KHUroUAiTN3.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Anna, a gangster who has settled in Mexico, is forced by an unexpected turn of events to return to his native land. What seems like a simple homecoming soon becomes a life-altering journey, where his past, his roots, and the people around him shape a future he never anticipated. As circumstances take unexpected turns, Anna's return sets off a chain of events that changes everything.",
+    "industry": "bollywood",
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "published_at": "2026-12-15",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 1.2403
   }
 };
