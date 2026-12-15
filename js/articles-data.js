@@ -439091,5 +439091,440 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-15T01:00:52-08:00"
+  },
+  "1xaqsjo": {
+    "id": "1xaqsjo",
+    "type": "news",
+    "headline": "Prabhas' Period War Drama Fauzi Receives a New Theatrical Release Date for April 2027",
+    "dek": "The highly anticipated period action film directed by Hanu Raghavapudi and starring Prabhas has officially shifted its premiere schedule to mid-April 2027.",
+    "body": [
+      {
+        "h": "Schedule Shift Announced for Period Epic",
+        "p": [
+          "The theatrical schedule for the much-awaited period action drama Fauzi has undergone an official revision. Prominent film critic and trade analyst Taran Adarsh shared updates regarding the project, confirming that the movie will now launch on the big screen in the spring of 2027.",
+          "This update marks a notable adjustment from the initial timeline provided by the production team. Fans and industry trackers who have been monitoring the rollout of the venture must now look further ahead on the calendar to catch the star in action."
+        ]
+      },
+      {
+        "h": "The New Spring 2027 Premiere Date",
+        "p": [
+          "The project is now slated to land in cinemas on April 14, 2027. This specific window coincides with multiple significant festive and national occasions, including Baisakhi and Ambedkar Jayanti, offering a strong operational launchpad.",
+          "Furthermore, this fresh calendar placement positions the nationwide rollout just a single day prior to the auspicious occasion of Ram Navami. Such festive clustering typically benefits big-budget theatrical offerings by driving robust initial footfall."
+        ]
+      },
+      {
+        "h": "Previous Timeline and Potential Factors",
+        "p": [
+          "Before this latest rescheduling, the venture was originally marked for a late-year arrival on December 3, 2026. However, various industry reports had begun hinting at alterations behind the scenes.",
+          "Speculation regarding the postponement has pointed toward the heavy requirements of visual effects and computer-generated imagery needed to properly construct the 1940s war setting. Additionally, parallel scheduling commitments by the lead actor, including work on Kalki 2, have frequently surfaced in discussions about the timeline."
+        ]
+      },
+      {
+        "h": "Exploring the 1940s Backdrop and Plot",
+        "p": [
+          "At the helm of the production is director Hanu Raghavapudi, who previously earned acclaim for his work on the romantic drama Sita Ramam. The narrative is firmly planted in the historical environment of pre-Independence India during the decade of the 1940s.",
+          "The storyline ventures into a relatively overlooked historical era, blending high-stakes military action with deeply emotional themes of sacrifice and romance. At the center of the narrative is a soldier brought to life by the lead star."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Production Details",
+        "p": [
+          "Fauzi serves as the official cinematic introduction for dancer and actress Imanvi, also recognized as Iman Esmail, who takes on the primary female role. She is joined by an experienced supporting ensemble featuring prominent names like Mithun Chakraborty, Jaya Prada, and Anupam Kher.",
+          "Behind the camera and in the production offices, the film is backed by a seasoned technical and creative crew. Naveen Yerneni and Y. Ravi Shankar are producing through Mythri Movie Makers, with T-Series Films presenting the project alongside Bhushan Kumar. Musical compositions are crafted by Vishal Chandrasekhar, while Sudeep Chatterjee manages cinematography duties."
+        ]
+      },
+      {
+        "h": "Controversy and Surrounding Discussions",
+        "p": [
+          "As the production moves toward its future premiere, it has also encountered minor turbulence in public discourse. Concerns were raised when Subhas Chandra Bose’s grandnephew formally appealed to the I&B Minister, calling for action against the promotional teaser of Fauzi due to perceived trivialization of Netaji.",
+          "Despite these external reactions, the core team continues to focus on shaping the visual and narrative elements of the movie ahead of its newly designated spring debut."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The period action drama Fauzi, directed by Hanu Raghavapudi and starring Prabhas alongside debutante Imanvi, has shifted its theatrical arrival to April 14, 2027. Originally planned for December 2026, the film is backed by Mythri Movie Makers and T-Series, and set against a 1940s pre-Independence backdrop."
+        ]
+      }
+    ],
+    "facts": [
+      "Prabhas plays a soldier in Fauzi set in the 1940s pre-Independence era.",
+      "The film is directed by Hanu Raghavapudi.",
+      "The new release date is April 14, 2027.",
+      "The film was initially scheduled for December 3, 2026.",
+      "Imanvi makes her screen debut as the female lead.",
+      "The supporting cast includes Mithun Chakraborty, Jaya Prada, and Anupam Kher.",
+      "Producers include Naveen Yerneni and Y. Ravi Shankar under Mythri Movie Makers.",
+      "T-Series Films presents the project with Bhushan Kumar associated.",
+      "Vishal Chandrasekhar is the music composer and Sudeep Chatterjee is the cinematographer."
+    ],
+    "entities": {
+      "people": [
+        "Prabhas",
+        "Hanu Raghavapudi",
+        "Taran Adarsh",
+        "Imanvi",
+        "Iman Esmail",
+        "Mithun Chakraborty",
+        "Jaya Prada",
+        "Anupam Kher",
+        "Naveen Yerneni",
+        "Y. Ravi Shankar",
+        "Bhushan Kumar",
+        "Vishal Chandrasekhar",
+        "Sudeep Chatterjee",
+        "Subhas Chandra Bose"
+      ],
+      "titles": [
+        "Fauzi",
+        "Kalki 2",
+        "Sita Ramam"
+      ]
+    },
+    "keywords": [
+      "Prabhas Fauzi",
+      "Fauzi release date",
+      "Hanu Raghavapudi Fauzi film",
+      "Imanvi Fauzi movie"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/Fauzi-gets-new-release-date.jpeg",
+        "caption": "Prabhas' Period War Drama Fauzi Receives a New Theatrical Release Date for April 2027",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 15:24:09 +0200"
+  },
+  "18lkmqo": {
+    "id": "18lkmqo",
+    "type": "news",
+    "headline": "La Bola Negra Dominates Spain Goya Award Nominations With Record Haul",
+    "dek": "Javier Calvo and Javier Ambrossi's gay historical epic secures 20 nominations, tying a historic record ahead of the February ceremony in Pamplona.",
+    "body": [
+      {
+        "h": "Record-Breaking Nominations",
+        "p": [
+          "The highly anticipated Spanish Oscar hopeful La Bola Negra has officially taken the lead for the upcoming Goya Awards. Directed by Javier Calvo and Javier Ambrossi, the gay historical epic secured a staggering 20 nominations.",
+          "This massive haul matches the all-time record previously set in the year 2021 by The Good Boss. The nominations were officially announced on a Tuesday by actors Irene Escolar and Ricardo Gómez at the Spanish film academy headquarters in Madrid."
+        ]
+      },
+      {
+        "h": "Festival Origins and International Acclaim",
+        "p": [
+          "Before sweeping the domestic nominations, La Bola Negra generated significant buzz on the international festival circuit. The picture initially premiered at Cannes, where it earned the best directing honor, shared with Pawel Pawlikowski for Fatherland.",
+          "Beyond its critical success abroad, the film has also proven to be a major box office hit at home in Spain. It has firmly established itself as an awards season favorite and a strong potential contender for the Best Film Oscar."
+        ]
+      },
+      {
+        "h": "Historic Golden Globe Success",
+        "p": [
+          "The momentum for the feature extends well beyond European borders into the international awards circuit. The production recently secured an impressive seven Golden Globe nominations, including a nod for best film.",
+          "This achievement marks an unprecedented milestone, setting a brand new record for any Spanish film production in Golden Globe history."
+        ]
+      },
+      {
+        "h": "Top Goya Competitors",
+        "p": [
+          "While La Bola Negra stands as the clear frontrunner for the 41st edition of the Goyas, strong challengers are entering the race. The main competitor is The Beloved, directed by Rodrigo Sorogoyen as his follow-up to the Goya-sweeping movie The Beasts.",
+          "The Beloved pulled in 14 nominations overall. Its recognition spans categories such as best director, best original screenplay, best leading actor for Javier Bardem, best leading actress for Victoria Luengo, and best supporting actor for Raúl Arévalo."
+        ]
+      },
+      {
+        "h": "Almodovar's Bitter Christmas and Category Surprises",
+        "p": [
+          "Iconic filmmaker Pedro Almodóvar also enters the competition with his latest project, Bitter Christmas, which accumulated nine total nominations. These include nods for best director, best adapted screenplay, and best lead actress for Bárbara Lennie.",
+          "Despite the strong showing, the film generated significant surprise within the industry by missing out on a nomination in the best film category. The final lineup for best film instead features La Bola Negra, The Beloved, Javier Ruiz Caldera's 5 More Minutes, Dani de la Orden's El director, and Isabel Coixet's Three Goodbyes."
+        ]
+      },
+      {
+        "h": "European Film Nominees and Ceremony Details",
+        "p": [
+          "In addition to the domestic Spanish categories, the nominations for best European film were also revealed. The competing titles in this international section include Coward, Fatherland, Fjord, Hamnet, and Rose.",
+          "The 41st Goya Awards ceremony is scheduled to take place in Pamplona on February 6, where the ultimate winners will be crowned."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "La Bola Negra leads Spain's Goya Award nominations with 20 nods, tying a record set by The Good Boss. The film will compete at the February 6 ceremony in Pamplona alongside major contenders like Rodrigo Sorogoyen's The Beloved and Pedro Almodóvar's Bitter Christmas."
+        ]
+      }
+    ],
+    "facts": [
+      "La Bola Negra received 20 Goya nominations",
+      "The 20 nominations tied the record set by 2021's The Good Boss",
+      "The nominations were announced on Tuesday by Irene Escolar and Ricardo Gómez at the Spanish film academy's Madrid headquarters",
+      "The 41st Goyas will be held in Pamplona on February 6",
+      "La Bola Negra directors are Javier Calvo and Javier Ambrossi",
+      "The Beloved received 14 nominations",
+      "Javier Bardem stars in The Beloved alongside Victoria Luengo as Emilia",
+      "Bitter Christmas received nine nominations",
+      "La Bola Negra received seven Golden Globe nominations"
+    ],
+    "entities": {
+      "people": [
+        "Scott Roxborough",
+        "Georg Szalai",
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Irene Escolar",
+        "Ricardo Gómez",
+        "Paweł Pawlikowski",
+        "Rodrigo Sorogoyen",
+        "Javier Bardem",
+        "Victoria Luengo",
+        "Raúl Arévalo",
+        "Pedro Almodóvar",
+        "Bárbara Lennie",
+        "Javier Ruiz Caldera",
+        "Dani de la Orden",
+        "Isabel Coixet"
+      ],
+      "titles": [
+        "La Bola Negra",
+        "The Good Boss",
+        "Fatherland",
+        "The Beloved",
+        "The Beasts",
+        "Bitter Christmas",
+        "5 More Minutes",
+        "El director",
+        "Three Goodbyes",
+        "Coward",
+        "Fjord",
+        "Hamnet",
+        "Rose"
+      ]
+    },
+    "keywords": [
+      "La Bola Negra",
+      "Goya Awards",
+      "The Beloved",
+      "Javier Calvo",
+      "Javier Ambrossi"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/FotoJet-2026-11-04T114249.606.jpg?w=1440&#038;h=810&#038;crop=1",
+        "caption": "La Bola Negra Dominates Spain Goya Award Nominations With Record Haul",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 11:44:56 +0000"
+  },
+  "p7rzgh": {
+    "id": "p7rzgh",
+    "type": "news",
+    "headline": "Prime Video Crime Thriller Scarpetta Officially Returning for Season 2",
+    "dek": "Amazon Prime Video has confirmed that the star-studded crime drama Scarpetta will return for a second season, drawing comparisons to long-running procedural hits like Bones.",
+    "body": [
+      {
+        "h": "A Fresh Take on Crime Procedurals",
+        "p": [
+          "Crime television has long relied on the formula of competing detectives who clash before eventually finding common ground or romance. While the classic procedural Bones successfully used this dynamic across twelve seasons with forensic anthropologist Temperance Brennan and FBI Special Agent Seeley Booth, newer series are opting for a different approach.",
+          "Amazon Prime Video's Scarpetta steps away from the conventional case-of-the-week formula. Instead of leaning into a traditional investigative partnership, the series zeroes in on its central figure, offering an emotionally resonant character study adapted from a well-established literary universe."
+        ]
+      },
+      {
+        "h": "Literary Roots and Dual Timelines",
+        "p": [
+          "The drama is based on Patricia Cornwell's extensive book series, which currently encompasses twenty-nine published novels with a thirtieth installment titled Rapid and Fatal scheduled for publication on January 19, 2027. Unlike conventional police shows, the television adaptation employs dual timelines to examine different periods in the life of the protagonist.",
+          "Dr. Kay Scarpetta serves as the focal point of the narrative. Re-hired as the Chief Medical Examiner of Virginia, she finds herself drawn into a chilling parallel when a modern-day murder investigation mirrors the tragic death of Lori Peterson from twenty-eight years earlier."
+        ]
+      },
+      {
+        "h": "Character Psychology and Personal Struggles",
+        "p": [
+          "The resurfaced cold case brings heavy emotional weight, pushing the protagonist to confront deep-seated mental health struggles, marital friction, and familial challenges. Driven by a powerful sense of duty, she is determined to achieve justice and complete the tasks she was hired to handle.",
+          "Through its dual-timeline structure, the series explores the complexities of aging and the psychological toll of making one's profession an entire identity. The narrative highlights the tension between desiring recognition from the outside world and grappling with the passage of time."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Critical Reception",
+        "p": [
+          "The series features a prominent ensemble cast. Nicole Kidman and Rosy McEwan portray the older and younger versions of the main character, while Jamie Lee Curtis plays her frustrating sister and Bobby Cannavale appears as Detective Pete Marino.",
+          "Despite its high-profile talent, the show's critical reception has been mixed. While Bones achieved an eighty-six percent rating on Rotten Tomatoes and drew strong viewership numbers—such as its series finale pulling an average audience of 4.19 million according to Variety—Scarpetta holds a fifty-eight percent score on the platform."
+        ]
+      },
+      {
+        "h": "What to Expect in Season 2",
+        "p": [
+          "Although Prime Video has not yet announced a release date for the second season, production details indicate that the upcoming episodes will adapt two specific novels from Patricia Cornwell's bibliography: the 1993 book Cruel and Unusual and the 1994 publication The Body Farm.",
+          "These upcoming storylines are expected to involve high-stakes investigations, including the murder of a young girl and the suspicious death of a young boy linked to an executed serial killer. Additionally, Deadline reported that several new actors, including Holland Taylor and David Arquette, have joined the cast for the next chapter."
+        ]
+      },
+      {
+        "h": "Potential for a Long Run",
+        "p": [
+          "Given the sheer volume of source material available in Cornwell's book series, industry observers have speculated about the show's long-term potential. With thirty novels soon to be in print, the streaming platform has plenty of narrative runway to keep the adaptation going for multiple seasons.",
+          "Whether it ultimately matches the twelve-season longevity of predecessors like Bones remains to be seen. However, the continuation guarantees that audiences will see more of Nicole Kidman's wise and complex investigator as she tackles complex forensic mysteries."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon Prime Video has officially renewed the crime drama series Scarpetta for a second season, which will adapt Patricia Cornwell's novels Cruel and Unusual and The Body Farm. The show stars Nicole Kidman as Dr. Kay Scarpetta alongside a notable ensemble cast and will expand its narrative with new cast additions like Holland Taylor and David Arquette."
+        ]
+      }
+    ],
+    "facts": [
+      "Scarpetta premiered on March 11, 2026.",
+      "Season 1 of Scarpetta has eight episodes.",
+      "Patricia Cornwell has 29 published novels in her book series.",
+      "Rapid and Fatal will be published on January 19, 2027.",
+      "Cruel and Unusual was published in 1993.",
+      "The Body Farm was published in 1994.",
+      "Bones ran for 12 seasons.",
+      "The Bones series finale drew an average viewership of 4.19 million.",
+      "Bones has 86% on Rotten Tomatoes.",
+      "Scarpetta has 58% on Rotten Tomatoes."
+    ],
+    "entities": {
+      "people": [
+        "Aya Tsintziras",
+        "Emily Deschanel",
+        "David Boreanaz",
+        "Patricia Cornwell",
+        "Nicole Kidman",
+        "Jamie Lee Curtis",
+        "Bobby Cannavale",
+        "Rosy McEwan",
+        "Elizabeth Sarnoff",
+        "David Gordon Green",
+        "Charlotte Brändström",
+        "John Polson",
+        "Matthew Zucker",
+        "Hannah Fasick",
+        "Simon Baker",
+        "Jake Cannavale",
+        "Hunter Parrish",
+        "Ariana DeBose",
+        "Tiya Sircar",
+        "Janet Montgomery",
+        "Sosie Bacon",
+        "Savannah Lumar",
+        "Amanda Righetti",
+        "Charlie B. Foster",
+        "Holland Taylor",
+        "David Arquette"
+      ],
+      "titles": [
+        "Bones",
+        "Scarpetta",
+        "Rapid and Fatal",
+        "Ballard",
+        "Dept. Q",
+        "Cruel and Unusual",
+        "The Body Farm",
+        "Goosebumps",
+        "Are You Afraid of the Dark?",
+        "Dawson's Creek",
+        "My So-Called Life"
+      ]
+    },
+    "keywords": [
+      "Scarpetta Season 2",
+      "Nicole Kidman Scarpetta",
+      "Patricia Cornwell novels",
+      "Prime Video crime thriller"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/bones-david-boreanaz-booth.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Prime Video Crime Thriller Scarpetta Officially Returning for Season 2",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 11:00:16 GMT"
+  },
+  "40t64d": {
+    "id": "40t64d",
+    "type": "news",
+    "headline": "CD Projekt RED Explains Why Geralt Steps Back in The Witcher 4",
+    "dek": "As development continues on The Witcher 4, the creative team has revealed the reasoning behind shifting the primary playable role away from Geralt of Rivia to his adopted daughter, Ciri.",
+    "body": [
+      {
+        "h": "The Shift in Main Protagonists",
+        "p": [
+          "The Witcher 4 stands as one of the most anticipated video games in development, despite being far from its eventual release. Serving as a direct continuation of the critically acclaimed 2015 title The Witcher 3: Wild Hunt, the upcoming role-playing game from CD Projekt RED brings a monumental shift to the franchise by moving away from Geralt of Rivia as the main controllable character.",
+          "Instead of stepping into the boots of the White Wolf, players will assume control of Ciri, his adopted daughter. This major creative pivot has generated significant discussion within the gaming community, as fans weigh their attachment to Geralt against the potential of exploring the world through Ciri's perspective."
+        ]
+      },
+      {
+        "h": "Insights From the Developers",
+        "p": [
+          "To address fan curiosity regarding the absence of playable Geralt, production director Gosia Mitręga and cinematics director Kajetan Kapuściński recently shed light on the studio's decision during an interview with GamesBeat.",
+          "Kapuściński emphasized that the upcoming title represents an entirely fresh chapter and a brand-new trilogy centered squarely around Ciri. While Geralt will still be present in the narrative, the studio wanted to ensure that the spotlight shines brightly on the next generation of the saga."
+        ]
+      },
+      {
+        "h": "Passing the Torch at The Game Awards 2026",
+        "p": [
+          "A brand-new promotional trailer debuted at The Game Awards 2026, offering fans a glimpse into this transition. The footage featured a poignant moment where Geralt hands a medallion to Ciri, symbolically passing the torch and establishing her as the new central figure of the Witcher lineage.",
+          "Regarding just how much screen time the veteran monster slayer will receive, Kapuściński noted that it remains a bit early to specify exact durations. However, developers confirmed that Geralt will maintain a vital presence as a mentor and father figure to Ciri throughout the journey."
+        ]
+      },
+      {
+        "h": "Bringing Geralt Back the Right Way",
+        "p": [
+          "According to Gosia Mitręga, bringing the iconic protagonist back for the sequel required careful narrative balancing. The team wanted his return to feel meaningful while respecting the conclusion of his personal arc in previous entries.",
+          "Mitręga explained that Geralt's primary story has reached a natural conclusion in many ways. Reintroducing him in a reduced capacity allows the developers to carve out adequate space for Ciri to shine as the definitive protagonist of this new narrative arc."
+        ]
+      },
+      {
+        "h": "A Surprising Casting Reveal",
+        "p": [
+          "Alongside details about the protagonist shift, The Game Awards 2026 brought another major surprise regarding the game's cast. Pop superstar Lady Gaga was unveiled as an unexpected addition to the project, taking on the role of Aurelia Vanderhoff.",
+          "Within the lore of the game, Vanderhoff serves as the governor of Cintra and harbors a monstrous secret form. Ciri will inevitably cross paths with this formidable new adversary as she pursues her birthright, setting the stage for an intense confrontation."
+        ]
+      },
+      {
+        "h": "The Future of the Franchise",
+        "p": [
+          "While the transition away from Geralt as the primary playable character feels bittersweet for longtime enthusiasts, CD Projekt RED has established a definitive vision for the franchise's trajectory. The studio aims to expand the universe into uncharted territory while honoring the foundational history established by earlier games.",
+          "As development continues toward the eventual launch, the community remains eager to see how Ciri handles the heavy responsibilities of leading her own epic adventure across the Continent."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "CD Projekt RED has confirmed that Geralt of Rivia will no longer be the playable protagonist in The Witcher 4, with control shifting to his adopted daughter, Ciri, to launch a brand-new trilogy. Developers Gosia Mitręga and Kajetan Kapuściński explained that while Geralt will return in a reduced mentoring role following a symbolic torch-passing moment, the studio wanted to give Ciri room to shine. Additionally, Lady Gaga was announced as part of the cast playing the monstrous Cintra governor Aurelia Vanderhoff."
+        ]
+      }
+    ],
+    "facts": [
+      "The Witcher 4 is developed and published by CD Projekt RED.",
+      "The Witcher 3: Wild Hunt was released in 2015.",
+      "Gosia Mitręga is the production director for The Witcher 4.",
+      "Kajetan Kapuściński is the cinematics director for The Witcher 4.",
+      "Lady Gaga joins the cast as Aurelia Vanderhoff, the governor of Cintra."
+    ],
+    "entities": {
+      "people": [
+        "Gosia Mitręga",
+        "Kajetan Kapuściński",
+        "Lady Gaga"
+      ],
+      "titles": [
+        "The Witcher 4",
+        "The Witcher 3: Wild Hunt"
+      ]
+    },
+    "keywords": [
+      "The Witcher 4",
+      "CD Projekt RED",
+      "Ciri playable character",
+      "Geralt of Rivia",
+      "Lady Gaga The Witcher 4"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/witcher4.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "CD Projekt RED Explains Why Geralt Steps Back in The Witcher 4",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 10:53:15 GMT"
   }
 };

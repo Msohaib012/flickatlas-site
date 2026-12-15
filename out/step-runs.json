@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-14T11:51:09Z",
-    "run_id": "49279588200",
-    "status": "success",
-    "checked": {
-     "candidates": 233,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "EXCLUSIVE: After Avengers: Doomsday, CBFC passes Dune: Part Three with ZERO cuts; is the SHORTEST film in the franchise",
-      "Ramayana Kerala Box Office Collection Day 39: Ranbir Kapoor-Yash Film Beats Drishyam 3, Enters All-Time Top 5",
-      "K3G Turns 25: How The Re-Release Of A 40 Cr Film Is Giving Eetha & Maatrubhumi A Box Office Shock",
-      "8 South Films to Watch in Theaters This Week: Santhanam starrer Love Bite to Avengers Doomsday Dub",
-      "Maatrubhumi Box Office Collections: Salmaan Khan’s film registers Rs 1.25 crore on 2nd Sunday, collects just Rs 31 crore in 10 days",
-      "King Box Office: Shah Rukh Khan starrer tops USD 500K advance overseas, eyes on trailer bump",
-      "Eetha Box Office Collections: Shraddha Kapoor starrer adds Rs 32.5 crore in 2nd Weekend, mints Rs 84 crore in 10 days",
-      "New OTT Releases This Week (December 14 to 20, 2026): Ramayana, Chor Nikal Ke Bhaga 2, Aakasamlo Oka Tara and More",
-      "AICWA hits back Sanam Saeed's ‘afraid’ and ‘insecure’ remark on banning Jo Bachay Hai Samait Lo",
-      "Sai Dharam Tej and wife Kiranmai make first public appearance",
-      "Director Rajamouli wins multiple Nandi awards",
-      "A 308% return in 10 years: Shreya Ghoshal sells two Goregaon East apartments",
-      "Ottanjaavalmaram movie review: Beena R Chandran delivers acting masterclass in a poignant drama",
-      "Anushka Sharma’s fee went from Rs 3 lakh for SRK film to Rs 3 cr in Band Baaja Baaraat: mentor",
-      "Urmi makers reveal how 1999 Odisha Super Cyclone that ‘wiped out 150+ theatres’ shaped the film",
-      "Kareena Kapoor, Saif Ali Khan buy Rs 4.90 cr gold-plated Range Rover, one of six ever made",
-      "Arjun Rampal compares Dhurandhar with Satluj, calls both films honest",
-      "Richard Madden’s Answer to James Bond Hits a New Streaming Record",
-      "8 Netflix Thriller Series That Are Masterpieces of Suspense",
-      "8 Classic Children’s Books That Are Still Perfect From Start to Finish"
-     ],
-     "updated": [],
-     "count": 221,
-     "detail": "233 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-14T12:51:33Z",
     "run_id": "49290203680",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "311 stories, 11 duplicates removed, 106 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-14T12:52:02Z",
-    "run_id": "49290203680",
+    "run_at": "2026-12-15T11:51:56Z",
+    "run_id": "49533337071",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 429,
+     "detail": "RSS/Atom items across 137 sources; 7 source(s) errored"
     },
     "changed": {
      "added": [
-      "Salman Khan and Vamshi Paidipally's Monster Postponed From Eid 2027 Window",
-      "How Real-Life Home Videos Shaped Netflix's Animated Feature In Waves",
-      "Akshay Kumar and Anees Bazmee Lock March 5, 2027 Release Date for Their New Family Entertainer",
-      "Don Lee Returns in First Teasers for The Roundup 5"
+      "Hitman release date preponed: Tiger Shroff starrer to arrive in theatres on February 19, 2027",
+      "EXCLUSIVE: Akshay Kumar and Vipul Amrutlal Shah’s Samuk first look to be shown with Avengers: Doomsday",
+      "Prabhas’ Fauzi gets new release date, set to arrive in theatres on April 14, 2027",
+      "Aakasamlo Oka Tara Worldwide Box Office Collection Day 25: Dulquer Salmaan's Film Nears Rs 89 Crore",
+      "Ebenezer Worldwide Box Office: Johnny Depp’s Comeback Is Less Than $5 Million Away From Beating Avengers: Endgame Encore!",
+      "Dharman Box Office: How Much Does It Need To Earn To Become Rajinikanth & Nayanthara’s Highest-Grossing Collaboration?",
+      "Box Office: Avengers: Doomsday Hits 205 Crore Gross Pre-Sales For India Opening Weekend – 5th Biggest MCU Grosser Of All Time Even Before FDFS!",
+      "Eetha Box Office Day 11: Shraddha Kapoor Surpasses Crew To Deliver 3rd Highest-Grossing Female-Led Film Of All Time In Bollywood!",
+      "Chris Hemsworth Drops Major Avengers: Doomsday Villain Hint Days Before Release – Did We Suspect The Wrong Brother?",
+      "Mayan – Beyond The Shadows Box Office: Beats Athiradi, Enters Mollywood’s Top 6 Overseas Grossers Of 2026",
+      "Ramayana and Jailer 2 Beat Two Years of Kerala's Top Non-Malayalam Grossers | Year Ender 2026",
+      "Allu Arjun To Host Special Premium Screening Of 'Avengers: Doomsday' In Hyderabad",
+      "Prabhas' Fauzi Moves Again to April 2027 for a Five-Day Opening Weekend",
+      "Alia Bhatt compares her mind to 'a car that doesn't know how to brake' a year after Raha's birth",
+      "'I love you my Shiku': Janhvi reacts to Shikhar's emotional note",
+      "Anil Kapoor's bald look in SRK's 'King' recalls Shakaal, Kancha Cheena and Lajja Shankar Pandeyy",
+      "RGV calls 'King' Siddharth Anand's 'Ram Baan' against 'raavan like south films'",
+      "Prabhas' 'Fauzi' gets new release date; to hit screens in April 2027",
+      "Mani Ratnam reacts to political pressure and online trolls",
+      "Who was Danny aka Amal? Malayalam actor found dead in Kannur"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 391,
+     "detail": "412 stories, 1 duplicates removed, 17 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1483,27 +1460,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-15T11:52:32Z",
+    "run_id": "49533337071",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Prabhas' Period War Drama Fauzi Receives a New Theatrical Release Date for April 2027",
+      "La Bola Negra Dominates Spain Goya Award Nominations With Record Haul",
+      "Prime Video Crime Thriller Scarpetta Officially Returning for Season 2",
+      "CD Projekt RED Explains Why Geralt Steps Back in The Witcher 4"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-14T11:51:37Z",
-    "run_id": "49279588200",
-    "status": "success",
-    "checked": {
-     "candidates": 665,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 662, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1917,33 +1899,27 @@
      "detail": "now 690, coming 4"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-15T11:52:32Z",
+    "run_id": "49533337071",
+    "status": "success",
+    "checked": {
+     "candidates": 694,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 690, coming 4"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-14T12:55:23Z",
-    "run_id": "49290203680",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1e9e087",
-      "12hu1dw",
-      "5ffao4",
-      "3r5czg",
-      "1ebcyma",
-      "bfq9tn"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2443,27 +2419,32 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-15T12:03:31Z",
+    "run_id": "49533337071",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1h4683p",
+      "1658prp",
+      "13rbayg",
+      "yhaiex",
+      "wpfktd"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-14T11:58:19Z",
-    "run_id": "49279588200",
-    "status": "success",
-    "checked": {
-     "candidates": 871,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 822 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2877,26 +2858,27 @@
      "detail": "+0 new rows, 11 updated rows, 823 unchanged"
     },
     "reason": null
-   }
-  ],
-  "gemini_reviews": [
+   },
    {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-15T12:03:28Z",
+    "run_id": "49533337071",
     "status": "success",
     "checked": {
-     "candidates": 1860,
-     "detail": "released movies without a review; Tavily searches: 2202"
+     "candidates": 874,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 823 unchanged"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "gemini_reviews": [
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3133,36 +3115,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-14T12:55:22Z",
-    "run_id": "49290203680",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan and Vamshi Paidipally's Monster Postponed From Eid 2027 Window",
-      "How Real-Life Home Videos Shaped Netflix's Animated Feature In Waves",
-      "Akshay Kumar and Anees Bazmee Lock March 5, 2027 Release Date for Their New Family Entertainer",
-      "Don Lee Returns in First Teasers for The Roundup 5",
-      "Vijay Gatlewar, Voice Behind Taarak Mehta Ka Ooltah Chashmah Title Track, Passes Away at 49",
-      "Pakistani Hit 'Alfaaz' Claims Top Spot on Spotify India Amid Political Tensions",
-      "Richard Madden's Prime Video Spy Series Smashes Streaming Records",
-      "The Gilded Age Episode 7 Recap: Bertha Russell Takes Bold Action"
-     ],
-     "updated": [],
-     "count": 8,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3690,19 +3655,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-15T12:03:30Z",
+    "run_id": "49533337071",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Prabhas' Period War Drama Fauzi Receives a New Theatrical Release Date for April 2027",
+      "La Bola Negra Dominates Spain Goya Award Nominations With Record Haul",
+      "Prime Video Crime Thriller Scarpetta Officially Returning for Season 2",
+      "CD Projekt RED Explains Why Geralt Steps Back in The Witcher 4"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3972,19 +3950,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4282,31 +4260,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-14T11:51:36Z",
-    "run_id": "49279588200",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 221 still unprocessed; today by category: movies 8/6, tv_dramas 8/4, episodes 0/2, box_office 7/6, celebrities_events 5/5, upcoming_releases 4/4, ott_streaming 5/4, trailers 2/3, awards 2/2, music_ost 2/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Vijay Gatlewar, Voice Behind Taarak Mehta Ka Ooltah Chashmah Title Track, Passes Away at 49",
-      "The Gilded Age Episode 7 Recap: Bertha Russell Takes Bold Action",
-      "Richard Madden's Prime Video Spy Series Smashes Streaming Records",
-      "Pakistani Hit 'Alfaaz' Claims Top Spot on Spotify India Amid Political Tensions"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4810,26 +4776,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-15T11:52:31Z",
+    "run_id": "49533337071",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 391 still unprocessed; today by category: movies 8/6, tv_dramas 8/4, episodes 0/2, box_office 5/6, celebrities_events 8/5, upcoming_releases 4/4, ott_streaming 7/4, trailers 3/3, awards 2/2, music_ost 0/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Prabhas' Period War Drama Fauzi Receives a New Theatrical Release Date for April 2027",
+      "La Bola Negra Dominates Spain Goya Award Nominations With Record Haul",
+      "Prime Video Crime Thriller Scarpetta Officially Returning for Season 2",
+      "CD Projekt RED Explains Why Geralt Steps Back in The Witcher 4"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-14T11:52:51Z",
-    "run_id": "49279588200",
-    "status": "success",
-    "checked": {
-     "candidates": 79,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5136,24 +5107,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-15T11:54:25Z",
+    "run_id": "49533337071",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 79,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 408,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5498,19 +5471,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 435,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5855,19 +5833,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 20,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6117,19 +6100,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6364,19 +6347,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6664,19 +6647,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6917,19 +6900,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7159,19 +7142,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7424,31 +7407,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-13T11:52:45Z",
-    "run_id": "49105982722",
-    "status": "success",
-    "checked": {
-     "candidates": 689,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 676"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7958,19 +7929,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-15T11:53:26Z",
+    "run_id": "49533337071",
+    "status": "success",
+    "checked": {
+     "candidates": 700,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 39; attempt cooldown deferred: 661"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8210,19 +8193,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-14T12:40:46Z",
-    "run_id": "49279588200",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8452,8 +8435,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-15T12:03:44Z",
+    "run_id": "49533337071",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-15T10:52:10Z"
+ "updated_at": "2026-12-15T12:03:44Z"
 }
