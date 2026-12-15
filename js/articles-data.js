@@ -434488,5 +434488,379 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 02:37:31 +0530"
+  },
+  "ylt5w7": {
+    "id": "ylt5w7",
+    "type": "news",
+    "headline": "Kangana Ranaut Slams Social Media Trolls Criticizing Actor-Politicians",
+    "dek": "BJP MP and actress Kangana Ranaut has strongly responded to a social media user questioning politicians who continue their acting careers.",
+    "body": [
+      {
+        "h": "Kangana Ranaut Responds to Social Media Criticism",
+        "p": [
+          "Actor and BJP Member of Parliament Kangana Ranaut recently found herself at the center of attention on social media after firing back at a critic. The user questioned why individuals who remain active in the entertainment industry are given parliamentary seats instead of people who can dedicate their entire time to public service.",
+          "The online exchange drew widespread attention across digital platforms. Ranaut, known for her sharp and outspoken commentary, did not hesitate to issue a strong and direct retort to the user's remarks regarding actor-politicians."
+        ]
+      },
+      {
+        "h": "The Social Media Exchange",
+        "p": [
+          "A user on the platform X argued that political representatives continuing business and acting ventures fail to serve the nation fully. The critic suggested that parliamentary seats should be reserved solely for individuals willing to give 100 percent of their time to the public.",
+          "In response, Ranaut dismissed the critic sharply. She questioned how someone who has not achieved anything in life, possessing no job, business, or specific skill, could expect the country to select them, adding that individuals unable to help themselves or their nation cannot serve voters."
+        ]
+      },
+      {
+        "h": "Criteria for Political Tickets",
+        "p": [
+          "Expanding on her argument, the BJP MP explained how political parties select candidates for elections. She stated that successful individuals hold the key to achievement, which is why parties evaluate a person's popularity and success in their respective fields to judge capability.",
+          "Ranaut emphasized that political parties do not measure a candidate's worth by how idle or unemployed they are. She noted that if an individual cannot succeed in their own professional work, political parties are unlikely to express interest in offering them a ticket."
+        ]
+      },
+      {
+        "h": "Political Background and Election Victory",
+        "p": [
+          "Kangana Ranaut officially entered the political arena in March 2024 by joining the Bharatiya Janata Party. Following her entry, the party nominated her to contest the Lok Sabha elections from the Mandi constituency in Himachal Pradesh.",
+          "During the electoral contest, she secured a notable victory by defeating Congress candidate Vikramaditya Singh with a margin of 74,755 votes, officially transitioning into her role as a Member of Parliament."
+        ]
+      },
+      {
+        "h": "Balancing Parliament and Film Projects",
+        "p": [
+          "Despite taking on parliamentary responsibilities, Ranaut continues to work actively in the film industry. Her recent project, 'Bharat Bhagya Vidhata', which she also produced, received a mixed response from audiences and critics alike, accumulating around 8 crore rupees globally and streaming on ZEE5.",
+          "Her ongoing and upcoming cinematic commitments include a horror film titled 'Scary Picture featuring Rana Daggubati, 'Queen 2' directed by Vikas Bahl, and another completed film starring alongside R. Madhavan."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "BJP MP Kangana Ranaut slammed a social media critic who questioned the presence of actor-politicians in parliament. Ranaut defended the election of successful professionals, pointing to her own political entry in 2024 and her ongoing film career."
+        ]
+      }
+    ],
+    "facts": [
+      "Date of update: 14th December 2026",
+      "Constituency: Mandi, Himachal Pradesh",
+      "Party joined: BJP in March 2024",
+      "Election margin: 74,755 votes against Vikramaditya Singh",
+      "Film collection of Bharat Bhagya Vidhata: around 8 crore rupees"
+    ],
+    "entities": {
+      "people": [
+        "Kangana Ranaut",
+        "Vikramaditya Singh",
+        "Ravi Kishan",
+        "Manoj Tiwari",
+        "Dharmendra Pradhan",
+        "Smriti Irani",
+        "Narendra Modi",
+        "Priyanka",
+        "Sonia",
+        "Rana Daggubati",
+        "Vikas Bahl",
+        "R. Madhavan",
+        "Sanjay Manjrekar",
+        "Gautam Gambhir"
+      ],
+      "titles": [
+        "Bharat Bhagya Vidhata",
+        "Scary Picture",
+        "Queen 2"
+      ]
+    },
+    "keywords": [
+      "Kangana Ranaut",
+      "Mandi MP",
+      "Kangana Ranaut trolls",
+      "Bharat Bhagya Vidhata",
+      "Vikramaditya Singh"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b20090757e7f-kangana-ranaut-slams-trolls-over-questioning-actors-becoming-mp-141934179-16x9.jpg",
+        "caption": "Kangana Ranaut Slams Social Media Trolls Criticizing Actor-Politicians",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T23:51:45Z"
+  },
+  "1befj9i": {
+    "id": "1befj9i",
+    "type": "news",
+    "headline": "Gift Episodes 3-4 Recap: Coach Min-yong Faces Grit and Superpower Strategy",
+    "dek": "In the latest episodes of the sports K-drama Gift, coach Min-yong clashes with players and parents over stats, leading to a crucial turning point for Dukchun High.",
+    "body": [
+      {
+        "h": "The Clash of Grit and Statistics",
+        "p": [
+          "The central conflict in the latest episodes pits raw athletic grit against cold, hard numbers. The newly appointed coach Min-yong relies heavily on logical data and an unyielding approach to construct a winning baseball squad. However, his harsh methodology creates immediate friction among both students and parents.",
+          "By delivering blunt assessments regarding player potential, Min-yong forces families to confront harsh realities. While his meticulous data analysis leaves little room for argument, the delivery stings, ultimately prompting first-year pitcher Kim Chan-young to temporarily walk away from the sport."
+        ]
+      },
+      {
+        "h": "Team Solidarity and Principal Intervention",
+        "p": [
+          "Team captain and starting pitcher Seung-il strongly opposes Min-yong's abrasive weeding-out process. Insisting that every student deserves a fair chance, Seung-il refuses to practice unless the entire roster is permitted to join together.",
+          "This act of solidarity infuriates the coach, who views the team as a serious competitive organization rather than a casual hobby. The mounting tension eventually boils over into a physical altercation with advisor Seo-jin, landing both adults in the principal's office to sort out their childish behavior."
+        ]
+      },
+      {
+        "h": "The Practice Match and Surprising Defeat",
+        "p": [
+          "The principal resolves the bickering by setting a high-stakes condition: if Min-yong's restructured team wins the upcoming practice match, everyone must follow his exact plan. Leveraging his supernatural ability to visualize athletic capabilities, the coach guides his perceived 'nobodies' into optimized positions.",
+          "Powered by catcher Kwon Sun-sang and SS-rank newcomer Tae-hoon, Dukchun High secures an 8 to 4 victory. Yet, despite winning the game on the scoreboard, Min-yong's authoritarian approach backfires when every single transfer student subsequently withdraws, unable to place their trust in him."
+        ]
+      },
+      {
+        "h": "Addressing Past Baggage and Player Potential",
+        "p": [
+          "Stung by the mass departure, Min-yong shifts his focus toward maximizing the talent of his remaining players, identifying Seung-il as an unexpected candidate for a cleanup hitter. This decision triggers painful memories of the coach's past at Manders, where a former player named Dong-jae retired early following a severe conflict.",
+          "Refusing to offer false hope like he believes he did in the past, Min-yong initially pushes Seung-il away from pitching. Yet, lingering guilt and the captain's persistent determination ultimately prompt the coach to grant a five-inning contest between Seung-il and Tae-hoon."
+        ]
+      },
+      {
+        "h": "A Breakthrough on the Diamond",
+        "p": [
+          "During the competitive showdown, both athletes showcase distinct strengths, with Tae-hoon relying on velocity and Seung-il utilizing experience and pitch variation. As the match nears its conclusion, Min-yong offers crucial guidance to help his captain unlock a hidden advantage.",
+          "Reading his opponent's throws correctly, Seung-il steps up to the plate and smashes a dramatic home run against the previously untouchable pitcher. This breakthrough proves that while Seung-il may be an average pitcher, he possesses exceptional talent as a batter."
+        ]
+      },
+      {
+        "h": "Balancing Data With Compassion",
+        "p": [
+          "By encouraging Seung-il to continue playing through a different path, Min-yong demonstrates that he is not entirely devoid of empathy. The experience serves as a necessary wake-up call, proving that measurable statistics like ERA and AVG are only part of the equation.",
+          "Ultimately, the narrative highlights the immense sacrifices and high-stakes environment surrounding high school baseball in Korea. Gift continues to navigate these complex, morally grey themes without resorting to simplistic answers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Episodes 3 and 4 of the K-drama Gift follow coach Min-yong as he uses his unique visualization abilities and strict statistical methods to rebuild the Dukchun High baseball team. Through conflicts with captain Seung-il and a high-stakes practice match, the narrative explores the delicate balance between hard data, trust, and youthful dreams in competitive sports."
+        ]
+      }
+    ],
+    "facts": [
+      "Min-yong is a baseball coach who gained the ability to visualize athletic abilities after a car accident.",
+      "Dukchun High is the high school baseball team featured in the drama.",
+      "Kim Chan-young is a first-year pitcher who briefly quits the team.",
+      "Cha Seung-woo plays Kim Chan-young.",
+      "Seung-il is the team captain and starting pitcher.",
+      "Kwon Sun-sang is a catcher played by Choi Seung-joon.",
+      "Tae-hoon is an SS-rank pitcher on the team.",
+      "The practice match ends with a score of 8 to 4.",
+      "Dong-jae is a former player from Min-yong's past at Manders."
+    ],
+    "entities": {
+      "people": [
+        "Min-yong",
+        "Seo-jin",
+        "Kim Chan-young",
+        "Cha Seung-woo",
+        "Seung-il",
+        "Dukchun",
+        "Dukchun High",
+        "Tae-hoon",
+        "Kwon Sun-sang",
+        "Choi Seung-joon",
+        "Dong-jae",
+        "Coach Ahn",
+        "Kim Woo-bin"
+      ],
+      "titles": [
+        "Gift"
+      ]
+    },
+    "keywords": [
+      "Gift K drama",
+      "Kim Woo-bin Gift",
+      "Dukchun High baseball",
+      "Gift episodes 3 4 recap"
+    ],
+    "images": [
+      {
+        "url": "https://www.dramabeans.com/wp-content/uploads/2026/12/gift0304-1.jpg",
+        "caption": "Gift Episodes 3-4 Recap: Coach Min-yong Faces Grit and Superpower Strategy",
+        "source": "Dramabeans"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 21:40:07 +0000"
+  },
+  "131csua": {
+    "id": "131csua",
+    "type": "news",
+    "headline": "Gauri Khan's Restaurant Torii Withdraws High Court Plea Against FDA Action",
+    "dek": "Torii, the high-profile restaurant owned by Gauri Khan in Mumbai's Khar West, has officially withdrawn its petition from the Bombay High Court challenging the Food and Drug Administration's license suspension, pivoting toward departmental appeals.",
+    "body": [
+      {
+        "h": "Legal Turnaround and Court Withdrawal",
+        "p": [
+          "In a notable legal twist, the high-profile establishment Torii has chosen to step back from its active court proceedings in the Bombay High Court. The restaurant, owned by interior designer and celebrity spouse Gauri Khan, previously filed a legal challenge against the Food and Drug Administration over the suspension of its operational license.",
+          "During the recent court hearing, a bench comprising Chief Justice MC Tripathi and Justice Advait Sethna granted permission for the petition to be withdrawn. Rather than pressing forward with the litigation at this judicial level, the management decided to retract the case following observations regarding alternative legal remedies."
+        ]
+      },
+      {
+        "h": "Exploring Departmental Appellate Avenues",
+        "p": [
+          "The decision to withdraw from the Bombay High Court does not mean the end of the road for the Khar West dining spot. The bench noted that the establishment possesses alternative legal options available under the regulatory framework.",
+          "Specifically, the business is entitled to approach the competent authority to contest the license suspension order issued by the food safety officer. This path includes filing a formal departmental appeal directly before FDA Commissioner Tukaram Mundhe, shifting the venue of the dispute from the judiciary to the administrative body."
+        ]
+      },
+      {
+        "h": "Initial Allegations and Inspection Controversies",
+        "p": [
+          "Before withdrawing the writ, the restaurant raised several contentious points regarding the initial raid and inspection conducted on December 8. The legal filing claimed that the regulatory body had initiated an aggressive campaign to sensationalize the closure of food establishments across the city.",
+          "Furthermore, the petition asserted that inspecting officials failed to collect any food or water samples during their visit. According to the statements submitted in court, the venue had scored 84 percent on the regulatory scorecard and received a notice for improvements prior to the sudden license suspension."
+        ]
+      },
+      {
+        "h": "Unusual Claims Concerning the Raid",
+        "p": [
+          "The submission also detailed an unusual allegation regarding the conduct of the inspecting officials on the day of the raid. The establishment claimed that an officer remained on the premises after completing the inspection to consume a full meal.",
+          "Additionally, the petition requested the judiciary to restrain the regulatory agency and its personnel from leaking or publicizing details concerning the inspection to media outlets. However, legal observers noted that these claims represent solely the contentions of the petitioner and have not been validated as proven judicial facts."
+        ]
+      },
+      {
+        "h": "Regulatory Stance on High-Profile Owners",
+        "p": [
+          "The regulatory body has consistently maintained that celebrity ownership does not influence enforcement protocols or administrative actions. In previous statements addressing scrutiny on upscale eateries, Commissioner Tukaram Mundhe emphasized that decisions are made strictly based on intelligence reports, public grievances, and operational discrepancies found during inspections.",
+          "The agency maintains that investigations target non-compliance rather than individual identities, ensuring standard procedures apply uniformly across all commercial food establishments in the metropolitan area."
+        ]
+      },
+      {
+        "h": "Future Outlook and Next Steps",
+        "p": [
+          "With the withdrawal of the high court petition, attention now shifts toward whether the management will formally lodge an appeal with the commissioner's office. Industry watchers are closely monitoring the situation to see if the establishment can successfully navigate the administrative process to secure relief and resume standard operations.",
+          "The current status reflects a strategic repositioning by the restaurant's legal team, moving away from immediate judicial confrontation in favor of pursuing resolution through standard administrative channels."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gauri Khan's restaurant Torii withdrew its Bombay High Court petition challenging the FDA's license suspension. The court noted that the establishment can pursue an alternative departmental appeal before FDA Commissioner Tukaram Mundhe. While the restaurant previously raised various allegations regarding the December 8 inspection, the agency maintains that its actions are based strictly on regulatory compliance."
+        ]
+      }
+    ],
+    "facts": [
+      "The restaurant Torii is located in Khar West, Mumbai.",
+      "Gauri Khan is the owner of Torii and the wife of Shah Rukh Khan.",
+      "The inspection and raid at the restaurant took place on December 8.",
+      "The bench hearing the case consisted of Chief Justice MC Tripathi and Justice Advait Sethna.",
+      "Tukaram Mundhe is the FDA Commissioner."
+    ],
+    "entities": {
+      "people": [
+        "Gauri Khan",
+        "Shah Rukh Khan",
+        "MC Tripathi",
+        "Advait Sethna",
+        "Tukaram Mundhe"
+      ],
+      "titles": [
+        "Torii"
+      ]
+    },
+    "keywords": [
+      "Gauri Khan Torii restaurant",
+      "Torii FDA license suspension",
+      "Bombay High Court Torii plea",
+      "Tukaram Mundhe FDA action"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1fe299af7c2-shah-rukh-khan-wife-gauri-accepts-mistake-143536731-16x9.jpg",
+        "caption": "Gauri Khan's Restaurant Torii Withdraws High Court Plea Against FDA Action",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T23:51:45Z"
+  },
+  "184z523": {
+    "id": "184z523",
+    "type": "news",
+    "headline": "Janhvi Kapoor Steps Into Business World With New Beauty Brand Dedicated to Mother Sridevi",
+    "dek": "Bollywood actor Janhvi Kapoor has expanded her horizons by launching her makeup brand 'Jahn.' in collaboration with Purplle, paying an emotional tribute to her late mother, legendary actor Sridevi.",
+    "body": [
+      {
+        "h": "Entering the Entrepreneurial Realm",
+        "p": [
+          "Bollywood actor Janhvi Kapoor has officially transitioned into the business world, establishing her own beauty venture titled 'Jahn.' Following years of building a successful career on the silver screen, the actor chose to embark on a completely different professional journey.",
+          "Teaming up with the beauty and fashion platform Purplle, she spent nearly eleven months meticulously developing the brand. The new enterprise marks a significant milestone in her life as she balances her thriving acting career with new business responsibilities."
+        ]
+      },
+      {
+        "h": "An Emotional Tribute to Sridevi",
+        "p": [
+          "The newly launched brand is deeply rooted in personal memories and profound affection for her late mother, the iconic actor Sridevi. Janhvi shared that her fascination with cosmetics began in childhood, where she would eagerly watch her mother get ready and secretly experiment with her lipsticks.",
+          "In a deeply moving gesture, Janhvi wore her mother's saree during the promotional campaign shoot for the brand. Furthermore, the name 'Jahn.' itself is derived from a special moniker by which her father fondly addresses her mother."
+        ]
+      },
+      {
+        "h": "Product Line and Skin-First Approach",
+        "p": [
+          "The initial collection features nine distinct products encompassing over forty shades and variants. The lineup includes concealers, lip glazes, primers, strobe milks, lip and cheek tints, lipsticks, cleansing balms, and lip sleeping masks.",
+          "Priced accessibly between 499 and 1,299 rupees, the collection emphasizes skincare benefits alongside cosmetic appeal. For instance, the concealers incorporate almond oil inspired by traditional home remedies, while other items feature SPF protection and active ingredients."
+        ]
+      },
+      {
+        "h": "Nods to Personal History and Roots",
+        "p": [
+          "The nomenclature of various items within the collection serves as a direct nod to Janhvi's personal life and cultural background. Specific names like 'Hawa Havai' and 'Nagina' function as tributes to Sridevi's cinematic legacy, while 'Mylapore' reflects the family's deep connection to Chennai.",
+          "Other playful labels, such as 'Tandoori Night,' add a vibrant touch to the product range. These carefully chosen titles weave together her familial heritage and personal experiences into the brand's identity."
+        ]
+      },
+      {
+        "h": "Support From Family and Close Friends",
+        "p": [
+          "Throughout the eleven-month development process, Janhvi received steadfast support from her inner circle. She credited her sister Khushi Kapoor as her strength and safe space, while also acknowledging the assistance of her close friend Orry in realizing her entrepreneurial dream.",
+          "Because of the profound emotional ties to her mother, Chennai served as the launching ground for the venture. The opening event in the city was attended by her friends and various content creators to celebrate the rollout."
+        ]
+      },
+      {
+        "h": "Market Availability and Future Outlook",
+        "p": [
+          "The brand's merchandise is designed to reach a wide consumer base through quick-commerce platforms, dedicated e-commerce websites, and physical retail stores. The overarching strategy blends luxury aesthetics with everyday affordability.",
+          "As Janhvi Kapoor navigates her new role as a businesswoman alongside her cinematic pursuits, observers and fans alike remain eager to see how her makeup venture carves out its space in the competitive beauty market."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Janhvi Kapoor has launched her new makeup brand 'Jahn.' in collaboration with Purplle, dedicating the venture to her late mother Sridevi. The initial collection features multiple skincare-infused items available across various retail channels."
+        ]
+      }
+    ],
+    "facts": [
+      "Janhvi Kapoor launched her makeup brand named Jahn. on December 14.",
+      "The brand was created in partnership with the beauty and fashion platform Purplle.",
+      "The development of the brand took approximately 11 months.",
+      "The initial launch features 9 products with over 40 shades and variants.",
+      "Product prices range from 499 rupees to 1,299 rupees."
+    ],
+    "entities": {
+      "people": [
+        "Janhvi Kapoor",
+        "Sridevi",
+        "Khushi Kapoor",
+        "Orry",
+        "Boney Kapoor"
+      ],
+      "titles": [
+        "Hawa Havai",
+        "Nagina"
+      ]
+    },
+    "keywords": [
+      "Janhvi Kapoor makeup brand",
+      "Jahn brand Purplle",
+      "Janhvi Kapoor business venture",
+      "Sridevi daughter makeup line"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b200e42a8b39-janhvi-kapoor-launches-makeup-brand-on-mothers-sridevi-name-got-emotional-144153401-16x9.jpg",
+        "caption": "Janhvi Kapoor Steps Into Business World With New Beauty Brand Dedicated to Mother Sridevi",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-14T23:51:45Z"
   }
 };
