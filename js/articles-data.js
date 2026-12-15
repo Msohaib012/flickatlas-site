@@ -438544,5 +438544,191 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-15T08:52:20Z"
+  },
+  "1c0nznr": {
+    "id": "1c0nznr",
+    "type": "news",
+    "headline": "Bharti Jha Web Series and the Impact of the 2026 Ullu Platform Ban",
+    "dek": "An overview of actress Bharti Jha's career, her most popular web series across various streaming platforms, and how the 2026 ban on Ullu has affected her catalog.",
+    "body": [
+      {
+        "h": "Introduction to Bharti Jha's Acting Career",
+        "p": [
+          "Bharti Jha has established a notable presence in the digital entertainment space over the past few years, building a dedicated following through her work in web series. Born in Patna, Bihar, she initially started her acting journey with minor parts in regional Bhojpuri cinema before transitioning into the burgeoning OTT platform market. Her early film credits include projects like Haldi Kumkum, which laid the groundwork for her eventual shift toward serialized digital content.",
+          "Over time, her association with adult-content streaming apps helped her become a recognizable face on platforms like Ullu. With a history degree from Patna University, her entry into the entertainment industry took a distinct path compared to many of her peers, eventually leading her to headline multiple serialized programs."
+        ]
+      },
+      {
+        "h": "Breakout and Popular Titles on Ullu",
+        "p": [
+          "While definitive viewership figures remain unavailable, several titles consistently appear at the top of lists detailing her filmography. Doraha is frequently cited by industry trackers as her breakout digital series, establishing her presence on the platform.",
+          "Other widely recognized titles in her catalog include Farebi Yaar, Yes Mam, Rain Basera, and Vashikaran. Additional shows such as Woh Din Desi Kisse and Dream Girl also frequently feature among the most popular projects tied to her name on various entertainment portals."
+        ]
+      },
+      {
+        "h": "Work Beyond the Ullu Platform",
+        "p": [
+          "Her acting credits are not confined exclusively to a single application. Alongside her extensive work for Ullu, she has also appeared in content distributed through other alternative streaming services.",
+          "For instance, she starred in Paglet, which streamed on Prime Play during the 2022 to 2023 period. Additionally, she appeared in Angoor, which was released through Rabbit Movies, demonstrating her presence across multiple digital platforms during the peak of the app-based web series boom."
+        ]
+      },
+      {
+        "h": "The 2026 Government Ban and Its Aftermath",
+        "p": [
+          "A major shift occurred with the 2026 government directive that blocked twenty different OTT platforms due to concerns over obscene content. The Ullu platform was included directly in this restrictive government action.",
+          "Following the block, the platform removed its content entirely and deleted its associated social media posts, including its Instagram presence. Consequently, locating these specific web series legally has become significantly more difficult for viewers seeking out her past catalog."
+        ]
+      },
+      {
+        "h": "Current Status and Future Projects",
+        "p": [
+          "Her most recent release on the digital front has been identified as Happy Ending Part 2. Fans looking for new content featuring the actress have been eager to know what she plans to tackle next.",
+          "According to industry insiders, she has engaged in conversations with various production houses regarding potential future OTT shows. However, nothing has been officially finalized, and no new projects have been formally announced by the actress herself."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actress Bharti Jha gained popularity through various web series on the Ullu platform, but the 2026 government ban on the streaming service has severely limited legal access to her work. While her latest project was Happy Ending Part 2, she has not yet officially confirmed any new upcoming roles."
+        ]
+      }
+    ],
+    "facts": [
+      "Bharti Jha was born on 28 October 1997 in Patna, Bihar.",
+      "She has a history degree from Patna University.",
+      "She acted in the Bhojpuri film Haldi Kumkum in 2020.",
+      "Her popular Ullu shows include Doraha, Farebi Yaar, Yes Mam, Rain Basera, Vashikaran, Woh Din Desi Kisse, and Dream Girl.",
+      "She starred in Paglet on Prime Play during 2022-2023 and Angoor on Rabbit Movies.",
+      "The government blocked 20 OTT platforms, including Ullu, in 2026 for obscene content.",
+      "Her latest web series is Happy Ending Part 2."
+    ],
+    "entities": {
+      "people": [
+        "Bharti Jha"
+      ],
+      "titles": [
+        "Haldi Kumkum",
+        "Doraha",
+        "Farebi Yaar",
+        "Yes Mam",
+        "Rain Basera",
+        "Vashikaran",
+        "Woh Din Desi Kisse",
+        "Dream Girl",
+        "Paglet",
+        "Angoor",
+        "Happy Ending Part 2"
+      ]
+    },
+    "keywords": [
+      "Bharti Jha web series",
+      "Ullu app ban",
+      "Bharti Jha shows",
+      "Happy Ending Part 2"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/bhartijha-62571797322526.jpeg",
+        "caption": "Bharti Jha Web Series and the Impact of the 2026 Ullu Platform Ban",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 14:29:31 +0530"
+  },
+  "1rt9nit": {
+    "id": "1rt9nit",
+    "type": "news",
+    "headline": "High Drama Unfolds in Dar e Nijaat as Emotional Turmoil Grips ARY Digital Series",
+    "dek": "ARY Digital continues to captivate television audiences with intense twists, emotional confrontations, and intricate family conflicts in its ongoing hit drama serial.",
+    "body": [
+      {
+        "h": "The Latest Onscreen Confrontations",
+        "p": [
+          "Viewers are tuning in eagerly as tension peaks in the latest promotional clips and episodes released by ARY Digital HD. The storyline dives deep into high-stakes personal disputes, capturing the raw intensity of broken marital bonds and heated domestic confrontations.",
+          "With explosive demands for separation echoing through recent scenes, audiences are left gripped by the unpredictable trajectories of the primary characters. The narrative skillfully ramps up the emotional pressure, forcing viewers to question how the troubled relationships will ever find a way forward."
+        ]
+      },
+      {
+        "h": "Plot and Creative Background",
+        "p": [
+          "The gripping television serial is written by the celebrated wordsmith Umera Ahmed and brought to life under the directorial vision of Saqib Khan. The narrative centers around complex familial relationships, exploring intricate dynamics between characters named Abu Bakr, Zaryab, and Zamil.",
+          "At its core, the production weaves together themes of spirituality, profound love, ultimate sacrifice, devastating betrayal, absolute helplessness, and simmering revenge. It paints a vivid picture of a household bound by blood yet torn apart by hidden secrets and testing circumstances."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Cast",
+        "p": [
+          "The series features a powerhouse lineup of prominent television talent, led by Sheheryar Munawar in the role of Abu Bakar and Dur-e-fishan Saleem portraying Zaryab. Their compelling performances anchor the emotional weight of the narrative.",
+          "They are joined by a stellar supporting cast including Nameer Nawaz Khan as Zamil, Romaisa Khan as Hamna, and Sahar Hashmi as Bella. Veteran and acclaimed performers such as Sania Saeed, Saba Hamid, Nadia Afgan, Mahmood Aslam, Faran Tahir, Adnan Shah Tipu, Adnan Jaffar, Dania Enwer, and Nooray Zeeshan further enrich the dramatic landscape."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Viewing Options",
+        "p": [
+          "Fans can catch fresh episodes of the drama serial airing regularly every Friday and Saturday evening at 8:00 PM. The series is broadcast exclusively on television through ARY Digital HD.",
+          "For those looking to catch up on missed episodes or watch exclusive promotional content, digital access is readily available. Viewers can utilize the ARY Plus app and official digital platforms to stream the unfolding narrative at their convenience."
+        ]
+      },
+      {
+        "h": "Audience Engagement and Reception",
+        "p": [
+          "The television serial has continued to generate significant buzz across digital spaces, sparking enthusiastic discussions among fans and reviewers alike. Online reaction segments and dedicated community commentary highlight the deep resonance of the plot twists with viewers.",
+          "The intense dramatic sequences have inspired widespread online engagement, proving the show's ability to maintain a strong grip on public interest week after week. The combination of stellar performances and sharp writing keeps audiences coming back for more."
+        ]
+      },
+      {
+        "h": "Thematic Depth and Narrative Arc",
+        "p": [
+          "Beyond the immediate emotional outbursts, the serial explores the heavy price of every choice made by its characters. As faith undergoes severe tests and long-standing trust shatters, the pursuit of redemption becomes a central struggle.",
+          "The interplay between love and vengeance ensures that the overarching narrative remains unpredictable. Characters must navigate a labyrinth of personal grievances where every decision carries permanent consequences for the entire household."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The popular ARY Digital drama series Dar e Nijaat continues to draw intense viewer interest with its dramatic family confrontations and emotional twists. Written by Umera Ahmed and directed by Saqib Khan, the show features lead performances by Sheheryar Munawar and Dur-e-fishan Saleem airing every Friday and Saturday."
+        ]
+      }
+    ],
+    "facts": [
+      "Dar e Nijaat airs every Friday and Saturday at 8:00 PM on ARY Digital HD.",
+      "The drama is written by Umera Ahmed and directed by Saqib Khan.",
+      "Sheheryar Munawar stars as Abu Bakar in the series.",
+      "Dur-e-fishan Saleem stars as Zaryab in the series.",
+      "Nameer Nawaz Khan plays the role of Zamil.",
+      "Other cast members include Sania Saeed, Saba Hamid, Nadia Afgan, Mahmood Aslam, Faran Tahir, Adnan Shah Tipu, Adnan Jaffar, Dania Enwer, Romaisa Khan, and Sahar Hashmi."
+    ],
+    "entities": {
+      "people": [
+        "Sheheryar Munawar",
+        "Dur-e-Fishan Saleem",
+        "Nameer Nawaz Khan",
+        "Romaisa Khan",
+        "Sahar Hashmi",
+        "Sania Saeed",
+        "Saba Hamid",
+        "Nadia Afgan",
+        "Mahmood Aslam",
+        "Faran Tahir",
+        "Adnan Shah Tipu",
+        "Adnan Jaffar",
+        "Dania Enwer",
+        "Nooray Zeeshan",
+        "Umera Ahmed",
+        "Saqib Khan"
+      ],
+      "titles": [
+        "Dar e Nijaat"
+      ]
+    },
+    "keywords": [
+      "Dar e Nijaat",
+      "Sheheryar Munawar",
+      "Dur e Fishan Saleem",
+      "ARY Digital Drama",
+      "Umera Ahmed"
+    ],
+    "images": [],
+    "published": "2026-12-15T09:30:37+00:00"
   }
 };
