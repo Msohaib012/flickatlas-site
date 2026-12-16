@@ -1,69 +1,69 @@
 {
   "connected": true,
-  "generated": "2026-12-16T03:08:55Z",
+  "generated": "2026-12-16T04:55:01Z",
   "realtime": {
-    "active_users": 26
+    "active_users": 16
   },
   "today": {
-    "users": 165,
-    "pageviews": 163,
-    "sessions": 166,
-    "avg_session_seconds": 5.7
+    "users": 199,
+    "pageviews": 196,
+    "sessions": 199,
+    "avg_session_seconds": 5.4
   },
   "last7": {
-    "users": 5509,
-    "pageviews": 5565,
-    "sessions": 5486,
+    "users": 5543,
+    "pageviews": 5598,
+    "sessions": 5539,
     "avg_session_seconds": 5.6
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 2916,
+      "views": 2938,
       "avg_time_seconds": 2.8
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 1040,
-      "avg_time_seconds": 4.6
+      "views": 1045,
+      "avg_time_seconds": 4.7
     },
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
       "views": 41,
-      "avg_time_seconds": 207.0
+      "avg_time_seconds": 201.7
     },
     {
       "path": "/episode-guides/",
       "title": "Pakistani Drama Episode Guides | FlickAtlas",
       "views": 24,
-      "avg_time_seconds": 30.6
+      "avg_time_seconds": 29.8
     },
     {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
       "views": 24,
-      "avg_time_seconds": 44.4
+      "avg_time_seconds": 37.1
     },
     {
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
       "views": 24,
-      "avg_time_seconds": 37.8
+      "avg_time_seconds": 35.3
     },
     {
       "path": "/ott/",
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
       "views": 24,
-      "avg_time_seconds": 17.9
+      "avg_time_seconds": 16.7
     },
     {
       "path": "/box-office/",
       "title": "Box Office Collections: Today, 7-Day & Totals | FlickAtlas",
       "views": 23,
-      "avg_time_seconds": 17.4
+      "avg_time_seconds": 16.1
     },
     {
       "path": "/most-awaited/",
@@ -75,21 +75,21 @@
       "path": "/tv/",
       "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
       "views": 21,
-      "avg_time_seconds": 8.0
+      "avg_time_seconds": 7.5
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 5291,
-      "users": 5301
+      "sessions": 5348,
+      "users": 5334
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 259,
-      "users": 258
+      "sessions": 206,
+      "users": 206
     },
     {
       "source": "google",
@@ -125,39 +125,39 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1358
+      "users": 1362
     },
     {
       "country": "Singapore",
-      "users": 1219
+      "users": 1226
     },
     {
       "country": "Hong Kong",
-      "users": 619
+      "users": 621
     },
     {
       "country": "Indonesia",
-      "users": 547
+      "users": 549
     },
     {
       "country": "Brazil",
-      "users": 504
+      "users": 514
     },
     {
       "country": "United Kingdom",
-      "users": 346
+      "users": 347
     },
     {
       "country": "Argentina",
-      "users": 188
+      "users": 190
     },
     {
       "country": "Germany",
-      "users": 162
+      "users": 163
     },
     {
       "country": "China",
-      "users": 157
+      "users": 159
     },
     {
       "country": "Canada",
@@ -167,11 +167,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 5467
+      "users": 5500
     },
     {
       "device": "mobile",
-      "users": 41
+      "users": 42
     },
     {
       "device": "tablet",

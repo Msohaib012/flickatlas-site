@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-15T05:51:08Z",
-    "run_id": "49474247374",
-    "status": "success",
-    "checked": {
-     "candidates": 191,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Vrushakarma Box Office Collection Day 11: Naga Chaitanya Film Crosses ₹48 Cr India Net, Nears ₹70 Cr Worldwide",
-      "Ramayana's Overseas Gross Alone Surpasses Individual Worldwide Collections of 8 of Bollywood's Top 10 Films of 2026",
-      "Ramayana Box Office: Ranbir Kapoor and Yash Starrer Eyes Entry Into India's Exclusive Rs 1,100 Crore Club",
-      "Ramayana Box Office: Dubbed Versions Gross Rs 324 Crore, Surpassing Yash's Toxic in India",
-      "Marvel honours Patrick Stewart ahead of 'Doomsday' premiere - WATCH",
-      "Mahesh Babu says Varanasi will be 'five or six times bigger' than SS Rajamouli's RRR, has Indiana Jones vibes",
-      "Diljit Dosanjh’s Abu Dhabi concert postponed to November 2027; singer to welcome New Year in Ludhiana on December 31",
-      "Ramayana box office Day 40: Film adds Rs 2 crore, records lowest single-day number",
-      "Jamie Dornan joins Lord of the Rings as Aragorn in The Hunt for Gollum first teaser",
-      "Kevin Feige Gives His Verdict on Marvel’s Jeremy Latcham Becoming DC’s New Boss",
-      "5-Season Fantasy Series On Prime Video Deals A Knockout Blow To The Lord Of The Rings",
-      "Elden Ring Just Got A Seriously Impressive Remaster Thanks To Fans",
-      "Every Lord Of The Rings Character Confirmed For The Hunt For Gollum",
-      "Marvel Shares Heartfelt Patrick Stewart Tribute During ‘Avengers: Doomsday’ World Premiere: ‘We Got to Work With Our Hero’",
-      "Marvel Posts Tribute to Patrick Stewart: ‘With Love and Gratitude, Your Students’",
-      "US, India sign trade deal on G20 summit sidelines",
-      "Dubai conducts successful test of flying taxi",
-      "Amid debate over new provinces, Bilawal asks PPP to consult all parties on new LG law in Sindh",
-      "Sugarcane growers brace for heavy losses, as usual",
-      "Song Hye Kyo Tops Weekly Cast Buzz as 'The Second Signal' Leads Dramas"
-     ],
-     "updated": [],
-     "count": 187,
-     "detail": "191 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-15T06:52:05Z",
     "run_id": "49482668985",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "222 stories, 0 duplicates removed, 5 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-15T05:51:39Z",
-    "run_id": "49474247374",
+    "run_at": "2026-12-16T04:51:15Z",
+    "run_id": "49721467024",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 219,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ramayana: Part One Records Lowest Single-Day Collection on Day 40",
-      "Channing Tatum Attends Avengers: Doomsday World Premiere with Daughter Everly",
-      "Pushpak Vimaan OTT Release Date Announced: Jaideep Ahlawat And Barun Sobti Star In Netflix Crime Comedy",
-      "Marvel Honors Late Actor Sir Patrick Stewart with Emotional Tribute at Avengers: Doomsday World Premiere"
+      "Mayan Box Office Collection Day 13: Jayasurya's Film Crosses ₹63 Cr Worldwide, Nears ₹32 Cr India Net",
+      "Avengers: Doomsday Breaks Leo's All-Time TN Advance Booking Record; Accounts for Over 50% of India's Housefull Shows",
+      "Meghan Markle wears a $21,000 necklace in new family photos that was gifted to her by Prince Harry",
+      "Sydney Sweeney shares a glimpse of her home decked in Christmas and Hanukkah decor",
+      "Channing Tatum attends ‘Avengers: Doomsday’ LA premiere with 13-year-old daughter Everly Tatum",
+      "Atlee lauds Shah Rukh Khan's new avatar in 'King'",
+      "Docu-series on Johnny Depp's life and career in the works",
+      "Jailer 2 actor Apeksha Porwal marries Undekhi co-star Vaarun Bhagath, shares dreamy wedding pics",
+      "Chhoti Si Baat, Wagle Ki Duniya actor Nandita Thakur dies; film industry mourns",
+      "Maatrubhumi and Eetha box office collection day 12 LIVE: Shraddha Kapoor’s film earns 11 times more than Salman Khan’s war drama",
+      "Priyanka Chopra-backed short film We Were Here gets Oscars nod. All about it",
+      "Alia gets Kareena's 'Hotteshwari' love amid Sara's viral 'chachi' jibe on KWK",
+      "Jim Caviezel’s ‘The Passion of the Christ’ Replacement Officially Makes Box Office History",
+      "Taylor Sheridan Veterans’ New True Crime Thriller Is Officially a No. 1 Netflix Hit",
+      "Every Marvel Character Officially In Avengers: Doomsday",
+      "How Andor Makes Rogue One's Ending Even More Powerful",
+      "How 15 Years In The MCU Has Changed Sebastian Stan's View Of Bucky Barnes Going Into Avengers: Doomsday",
+      "Emily Blunt Told Christopher Nolan Not to ‘Straightjacket’ Her ‘Oppenheimer’ Performance; He Then Asked, ‘Is That the Kind of Thing You’d Say to Your Husband on Set?’",
+      "From Anthony Bourdain to Michael Jackson: How This Year’s Biopics Glamorized and Criticized Our Culture’s Famous Men",
+      "Criterion’s March 2027 Lineup Includes ‘Michael Clayton,’ ‘Good Will Hunting,’ ‘I Shot Andy Warhol’ & More"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 212,
+     "detail": "219 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1486,45 +1463,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-16T04:51:49Z",
+    "run_id": "49721467024",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Avengers: Doomsday Shatters Tamil Nadu Advance Booking Records Ahead of Theatrical Premiere",
+      "Jim Caviezel's New Biblical Feature Achieves Box Office Milestone",
+      "Priyanka Chopra-backed short film We Were Here secures Oscars shortlist spot",
+      "How the 2026 Biopic Wave Explores the Complex Legacies of Famous Men"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-15T08:52:21Z",
-    "run_id": "49501380324",
-    "status": "success",
-    "checked": {
-     "candidates": 694,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 690, coming 4"
-    },
-    "reason": "no-new-data"
-   },
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-15T09:55:39Z",
-    "run_id": "49511985631",
-    "status": "success",
-    "checked": {
-     "candidates": 694,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 690, coming 4"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1920,33 +1884,45 @@
      "detail": "now 692, coming 4"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-16T04:52:07Z",
+    "run_id": "49721467024",
+    "status": "success",
+    "checked": {
+     "candidates": 696,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 692, coming 4"
+    },
+    "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-16T04:52:07Z",
+    "run_id": "49721467024",
+    "status": "success",
+    "checked": {
+     "candidates": 696,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 692, coming 4"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-15T06:02:22Z",
-    "run_id": "49474247374",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1h4683p",
-      "1658prp",
-      "1fzcrzr",
-      "yhaiex",
-      "1mj5908",
-      "wpfktd"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2382,27 +2358,35 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-16T04:54:50Z",
+    "run_id": "49721467024",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "vwfe67",
+      "1xaqsjo",
+      "7qfe7f",
+      "zucllf",
+      "1hh245j",
+      "tw6xay",
+      "4xm82p",
+      "h5gt0g"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T06:02:19Z",
-    "run_id": "49474247374",
-    "status": "success",
-    "checked": {
-     "candidates": 873,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 822 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2816,19 +2800,27 @@
      "detail": "+0 new rows, 11 updated rows, 824 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-16T04:54:47Z",
+    "run_id": "49721467024",
+    "status": "success",
+    "checked": {
+     "candidates": 877,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 824 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3058,32 +3050,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-15T06:02:22Z",
-    "run_id": "49474247374",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ramayana: Part One Records Lowest Single-Day Collection on Day 40",
-      "Channing Tatum Attends Avengers: Doomsday World Premiere with Daughter Everly",
-      "Pushpak Vimaan OTT Release Date Announced: Jaideep Ahlawat And Barun Sobti Star In Netflix Crime Comedy",
-      "Marvel Honors Late Actor Sir Patrick Stewart with Emotional Tribute at Avengers: Doomsday World Premiere"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3568,19 +3547,36 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-16T04:54:49Z",
+    "run_id": "49721467024",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Priyanka Chopra-backed short film We Were Here secures Oscars shortlist spot",
+      "How the 2026 Biopic Wave Explores the Complex Legacies of Famous Men",
+      "Avengers: Doomsday Shatters Tamil Nadu Advance Booking Records Ahead of Theatrical Premiere",
+      "Jim Caviezel's New Biblical Feature Achieves Box Office Milestone",
+      "'Tantara' Reaches Netflix Global Top 10 Within Three Days of Premiere",
+      "Abhay Verma's Bloodied Appearance in 'King' Trailer Sparks Intense Fan Theories",
+      "Shin Jae Ha Cast Alongside Woo Do Hwan and Chae Soo Bin in SBS Romance Series Flowers Are Bait",
+      "Netflix Streaming Sparks of Tomorrow Introduces Unique Steampunk Anime"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3850,19 +3846,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4167,31 +4163,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-15T05:51:38Z",
-    "run_id": "49474247374",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 187 still unprocessed; today by category: movies 6/6, tv_dramas 5/4, episodes 0/2, box_office 2/6, celebrities_events 5/5, upcoming_releases 1/4, ott_streaming 2/4, trailers 3/3, awards 0/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Ramayana: Part One Records Lowest Single-Day Collection on Day 40",
-      "Channing Tatum Attends Avengers: Doomsday World Premiere with Daughter Everly",
-      "Pushpak Vimaan OTT Release Date Announced: Jaideep Ahlawat And Barun Sobti Star In Netflix Crime Comedy",
-      "Marvel Honors Late Actor Sir Patrick Stewart with Emotional Tribute at Avengers: Doomsday World Premiere"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4693,26 +4677,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-16T04:51:48Z",
+    "run_id": "49721467024",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 212 still unprocessed; today by category: movies 1/6, tv_dramas 1/4, episodes 0/2, box_office 7/6, celebrities_events 2/5, upcoming_releases 2/4, ott_streaming 2/4, trailers 1/3, awards 4/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Avengers: Doomsday Shatters Tamil Nadu Advance Booking Records Ahead of Theatrical Premiere",
+      "Jim Caviezel's New Biblical Feature Achieves Box Office Milestone",
+      "Priyanka Chopra-backed short film We Were Here secures Oscars shortlist spot",
+      "How the 2026 Biopic Wave Explores the Complex Legacies of Famous Men"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-15T05:53:03Z",
-    "run_id": "49474247374",
-    "status": "success",
-    "checked": {
-     "candidates": 79,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5019,24 +5008,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 418,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5381,24 +5365,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 26,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5718,19 +5702,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 34,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5980,19 +5969,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6227,19 +6216,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6527,19 +6516,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6780,19 +6769,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7022,19 +7011,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7269,6 +7258,16 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
@@ -7806,16 +7805,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-15T06:59:33Z",
     "run_id": "49482668985",
     "status": "success",
@@ -8052,19 +8041,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-15T06:02:32Z",
-    "run_id": "49474247374",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8294,8 +8283,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-16T04:55:02Z",
+    "run_id": "49721467024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-16T04:40:50Z"
+ "updated_at": "2026-12-16T04:55:02Z"
 }

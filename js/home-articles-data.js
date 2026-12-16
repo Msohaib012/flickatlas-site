@@ -32,6 +32,89 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 16 Dec 2026 03:34:59 +0000"
   },
+  "ycnl9j": {
+    "id": "ycnl9j",
+    "type": "news",
+    "headline": "Avengers: Doomsday Shatters Tamil Nadu Advance Booking Records Ahead of Theatrical Premiere",
+    "dek": "Marvel Studios' upcoming superhero spectacle has surpassed the all-time state pre-sale record previously held by Vijay's Leo, capturing over half of all housefull shows across India.",
+    "entities": {
+      "people": [
+        "Vijay",
+        "Rajinikanth",
+        "Christa Lincy"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Leo",
+        "Jailer 2",
+        "Baahubali 2",
+        "Dhurandhar 2"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Tamil Nadu advance booking",
+      "Avengers Doomsday Leo record",
+      "Avengers Doomsday housefull shows India",
+      "Avengers Doomsday ticket sales"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029137.jpg",
+        "caption": "Avengers: Doomsday Shatters Tamil Nadu Advance Booking Records Ahead of Theatrical Premiere",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 03:27:37 +0000"
+  },
+  "qcx9af": {
+    "id": "qcx9af",
+    "type": "news",
+    "headline": "Priyanka Chopra-backed short film We Were Here secures Oscars shortlist spot",
+    "dek": "Pranav Bhasin's 11-minute short film We Were Here has advanced to the Live Action Short Film shortlist for the 99th Academy Awards, becoming India's sole remaining contender.",
+    "entities": {
+      "people": [
+        "Pranav Bhasin",
+        "Priyanka Chopra Jonas",
+        "Andrew Scott",
+        "Rana Daggubati",
+        "Santosh Davakhar",
+        "Ishita Deshmukh",
+        "Kishor Kadam",
+        "Ilaiyaraaja",
+        "Theja Rio",
+        "Ranbir Kapoor",
+        "Yash",
+        "Christopher Nolan"
+      ],
+      "titles": [
+        "We Were Here",
+        "Gondhal",
+        "Angh",
+        "Ramayana",
+        "The Odyssey",
+        "Dune: Part Three",
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday",
+        "Godzilla Minus Zero",
+        "La Bola Negra",
+        "Digger"
+      ]
+    },
+    "keywords": [
+      "We Were Here short film",
+      "Priyanka Chopra We Were Here",
+      "Pranav Bhasin We Were Here",
+      "We Were Here Oscars shortlist"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/we-were-here-161350853-16x9_0.jpg?VersionId=FdMlt9JFJ_5Ig5RhRE26rhmzeO3_Upvo",
+        "caption": "Priyanka Chopra-backed short film We Were Here secures Oscars shortlist spot",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 08:48:29 +0530"
+  },
   "1byj9s6": {
     "id": "1byj9s6",
     "type": "news",
@@ -71,6 +154,113 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-16T08:40:40+05:30"
+  },
+  "1jjizq7": {
+    "id": "1jjizq7",
+    "type": "news",
+    "headline": "How the 2026 Biopic Wave Explores the Complex Legacies of Famous Men",
+    "dek": "A look at the cinematic trend of 2026 biopics, examining how films about cultural icons like Anthony Bourdain, Sylvester Stallone, and Michael Jackson balance praise and critical deconstruction.",
+    "entities": {
+      "people": [
+        "Anthony Bourdain",
+        "Matthew Johnson",
+        "Lou Howe",
+        "Todd Bartels",
+        "Chris Hansen",
+        "Robert Pattinson",
+        "Sam Altman",
+        "Mark Zuckerberg",
+        "Jeremy Strong",
+        "Elizabeth Holmes",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Peter Farrelly",
+        "Peter Gamble",
+        "Sylvester Stallone",
+        "Anthony Ippolito",
+        "Ian Charleson",
+        "Kim Weatherspoon",
+        "Luca Guadagnino",
+        "Aaron Sorkin",
+        "Kiki Seto",
+        "Talia Shire"
+      ],
+      "titles": [
+        "Tony",
+        "Kitchen Confidential",
+        "Primetime",
+        "To Catch a Predator",
+        "I Play Rocky",
+        "Michael",
+        "Elsinore",
+        "Artificial",
+        "The Social Reckoning",
+        "You Can See Everything",
+        "Hamlet"
+      ]
+    },
+    "keywords": [
+      "Tony Anthony Bourdain film",
+      "2026 biopics famous men",
+      "I Play Rocky Sylvester Stallone",
+      "Primetime Chris Hansen movie",
+      "A24 Tony movie Matthew Johnson"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/04/MCDMICH_LG028.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "How the 2026 Biopic Wave Explores the Complex Legacies of Famous Men",
+        "source": "Variety"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 03:05:00 +0000"
+  },
+  "12zl7x1": {
+    "id": "12zl7x1",
+    "type": "news",
+    "headline": "Jim Caviezel's New Biblical Feature Achieves Box Office Milestone",
+    "dek": "Jim Caviezel secures a major cinematic milestone as his latest religious drama overtakes reigning box office champions and sets distribution benchmarks.",
+    "entities": {
+      "people": [
+        "Jim Caviezel",
+        "Mel Gibson",
+        "Sam Worthington",
+        "Ben Mendelsohn",
+        "Gael García Bernal",
+        "Deva Cassel",
+        "Monica Bellucci",
+        "Vincent Cassel",
+        "William Eubank",
+        "Olivia Thirlby",
+        "Garret Dillahunt",
+        "Shea Whigham"
+      ],
+      "titles": [
+        "The Passion of the Christ",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Ghost Soldier",
+        "Zero A.D.: The Birth of Christ",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "The Resurrection of the Christ: Part One",
+        "Star Wars: Starfighter",
+        "The Resurrection of the Christ: Part Two"
+      ]
+    },
+    "keywords": [
+      "Jim Caviezel new movie",
+      "Zero A.D. The Birth of Christ box office",
+      "Angel Studios number one debut",
+      "Jim Caviezel Ghost Soldier"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/zero-ad-the-birth-of-christ-deva-cassel-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Jim Caviezel's New Biblical Feature Achieves Box Office Milestone",
+        "source": "Collider"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 03:00:22 GMT"
   },
   "1qgu78t": {
     "id": "1qgu78t",
@@ -4776,156 +4966,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 14 Dec 2026 23:54:28 GMT"
   },
-  "131csua": {
-    "id": "131csua",
-    "type": "news",
-    "headline": "Gauri Khan's Restaurant Torii Withdraws High Court Plea Against FDA Action",
-    "dek": "Torii, the high-profile restaurant owned by Gauri Khan in Mumbai's Khar West, has officially withdrawn its petition from the Bombay High Court challenging the Food and Drug Administration's license suspension, pivoting toward departmental appeals.",
-    "entities": {
-      "people": [
-        "Gauri Khan",
-        "Shah Rukh Khan",
-        "MC Tripathi",
-        "Advait Sethna",
-        "Tukaram Mundhe"
-      ],
-      "titles": [
-        "Torii"
-      ]
-    },
-    "keywords": [
-      "Gauri Khan Torii restaurant",
-      "Torii FDA license suspension",
-      "Bombay High Court Torii plea",
-      "Tukaram Mundhe FDA action"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1fe299af7c2-shah-rukh-khan-wife-gauri-accepts-mistake-143536731-16x9.jpg",
-        "caption": "Gauri Khan's Restaurant Torii Withdraws High Court Plea Against FDA Action",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T23:51:45Z"
-  },
-  "184z523": {
-    "id": "184z523",
-    "type": "news",
-    "headline": "Janhvi Kapoor Steps Into Business World With New Beauty Brand Dedicated to Mother Sridevi",
-    "dek": "Bollywood actor Janhvi Kapoor has expanded her horizons by launching her makeup brand 'Jahn.' in collaboration with Purplle, paying an emotional tribute to her late mother, legendary actor Sridevi.",
-    "entities": {
-      "people": [
-        "Janhvi Kapoor",
-        "Sridevi",
-        "Khushi Kapoor",
-        "Orry",
-        "Boney Kapoor"
-      ],
-      "titles": [
-        "Hawa Havai",
-        "Nagina"
-      ]
-    },
-    "keywords": [
-      "Janhvi Kapoor makeup brand",
-      "Jahn brand Purplle",
-      "Janhvi Kapoor business venture",
-      "Sridevi daughter makeup line"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b200e42a8b39-janhvi-kapoor-launches-makeup-brand-on-mothers-sridevi-name-got-emotional-144153401-16x9.jpg",
-        "caption": "Janhvi Kapoor Steps Into Business World With New Beauty Brand Dedicated to Mother Sridevi",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T23:51:45Z"
-  },
-  "ylt5w7": {
-    "id": "ylt5w7",
-    "type": "news",
-    "headline": "Kangana Ranaut Slams Social Media Trolls Criticizing Actor-Politicians",
-    "dek": "BJP MP and actress Kangana Ranaut has strongly responded to a social media user questioning politicians who continue their acting careers.",
-    "entities": {
-      "people": [
-        "Kangana Ranaut",
-        "Vikramaditya Singh",
-        "Ravi Kishan",
-        "Manoj Tiwari",
-        "Dharmendra Pradhan",
-        "Smriti Irani",
-        "Narendra Modi",
-        "Priyanka",
-        "Sonia",
-        "Rana Daggubati",
-        "Vikas Bahl",
-        "R. Madhavan",
-        "Sanjay Manjrekar",
-        "Gautam Gambhir"
-      ],
-      "titles": [
-        "Bharat Bhagya Vidhata",
-        "Scary Picture",
-        "Queen 2"
-      ]
-    },
-    "keywords": [
-      "Kangana Ranaut",
-      "Mandi MP",
-      "Kangana Ranaut trolls",
-      "Bharat Bhagya Vidhata",
-      "Vikramaditya Singh"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b20090757e7f-kangana-ranaut-slams-trolls-over-questioning-actors-becoming-mp-141934179-16x9.jpg",
-        "caption": "Kangana Ranaut Slams Social Media Trolls Criticizing Actor-Politicians",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-14T23:51:45Z"
-  },
-  "15xgzev": {
-    "id": "15xgzev",
-    "type": "news",
-    "headline": "Teaser For 'The Lord Of The Rings: The Hunt For Gollum' Unveiled Ahead Of December 2027 Premiere",
-    "dek": "The first teaser trailer for The Lord Of The Rings: The Hunt For Gollum has been released, offering fans a glimpse into Middle-earth before the main trilogy and confirming a December 2027 cinema release.",
-    "entities": {
-      "people": [
-        "Andy Serkis",
-        "Jamie Dornan",
-        "Anya Taylor-Joy",
-        "Sir Ian McKellen",
-        "Lee Pace",
-        "Kate Winslet",
-        "Leo Woodall",
-        "Elijah Wood",
-        "Phoebe Gittins Arty Papageorgiou",
-        "Walsh Boyens",
-        "J.R.R. Tolkien",
-        "James Friend",
-        "Sawhney"
-      ],
-      "titles": [
-        "The Lord Of The Rings: The Hunt For Gollum",
-        "The Lord of the Rings"
-      ]
-    },
-    "keywords": [
-      "The Lord Of The Rings The Hunt For Gollum",
-      "Andy Serkis Gollum movie",
-      "Lord Of The Rings prequel 2027",
-      "The Hunt For Gollum cast trailer"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136742627,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Teaser For 'The Lord Of The Rings: The Hunt For Gollum' Unveiled Ahead Of December 2027 Premiere",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-15T03:45:00+05:30"
-  },
   "7qfe7f": {
     "id": "7qfe7f",
     "type": "news",
@@ -4961,63 +5001,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 02:37:31 +0530"
-  },
-  "65fmoz": {
-    "id": "65fmoz",
-    "type": "news",
-    "headline": "‘Dunesday’ Box Office Pre-Sales Cross $100 Million as ‘Avengers Doomsday’ and ‘Dune 3’ Clash",
-    "dek": "The unprecedented simultaneous release of two massive sci-fi epics has driven record ticket sales at AMC and set up a historic holiday box office battle.",
-    "entities": {
-      "people": [
-        "Florence Pugh",
-        "Timothée Chalamet",
-        "Zendaya",
-        "Robert Pattinson",
-        "Jason Momoa",
-        "Rebecca Ferguson",
-        "Anya Taylor-Joy",
-        "Javier Bardem",
-        "Robert Downey Jr.",
-        "Simu Liu",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Paul Rudd",
-        "Pedro Pascal",
-        "Anthony Mackie",
-        "Channing Tatum",
-        "Sebastian Stan",
-        "Tom Hiddleston",
-        "Patrick Stewart"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Spider-Man: Brand New Day",
-        "Star Wars: The Force Awakens",
-        "Avatar",
-        "Barbie",
-        "Oppenheimer",
-        "Jumanji",
-        "Werwulf",
-        "Angry Birds",
-        "Mr. Irrelevant"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "Dune 3",
-      "Dunesday",
-      "Florence Pugh",
-      "Avengers Doomsday box office"
-    ],
-    "images": [
-      {
-        "url": "https://decider.com/wp-content/uploads/2026/12/dunesday.jpg?quality=75&amp;strip=all&amp;w=680&amp;h=356&amp;crop=1",
-        "caption": "‘Dunesday’ Box Office Pre-Sales Cross $100 Million as ‘Avengers Doomsday’ and ‘Dune 3’ Clash",
-        "source": "Decider"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 13:31:46 -0500"
   },
   "1uq694v": {
     "id": "1uq694v",
@@ -5171,6 +5154,51 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-14T15:00:16Z"
   },
+  "1hh245j": {
+    "id": "1hh245j",
+    "type": "news",
+    "headline": "Chris Hemsworth Found Fighting Robert Downey Jr As Doctor Doom Unsettling",
+    "dek": "Chris Hemsworth opens up about the bizarre experience of fighting his longtime MCU ally Robert Downey Jr, who returns as the villain Doctor Doom in Avengers: Doomsday.",
+    "entities": {
+      "people": [
+        "Chris Hemsworth",
+        "Robert Downey Jr",
+        "Anita Britto",
+        "shweta keshri",
+        "Russo brothers",
+        "SS Rajamouli",
+        "Yogi",
+        "Rahul Gandhi"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "Fantastic Four",
+        "X-Men",
+        "Thor",
+        "Iron Man",
+        "RRR",
+        "Friends",
+        "This Is Us",
+        "Lucifer",
+        "Supernatural"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Chris Hemsworth",
+      "Robert Downey Jr Doctor Doom",
+      "Avengers Doomsday release date India"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/chris-hemsworth--robert-downey-jr-144205200-16x9_0.jpg?VersionId=NGqAMGo6v44Gv0sQ0zqdQ2sLiZHCYEuJ",
+        "caption": "Chris Hemsworth Found Fighting Robert Downey Jr As Doctor Doom Unsettling",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 12:14:49 +0530"
+  },
   "fjdn7n": {
     "id": "fjdn7n",
     "type": "news",
@@ -5261,6 +5289,45 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-13T15:00:29Z"
+  },
+  "tw6xay": {
+    "id": "tw6xay",
+    "type": "news",
+    "headline": "Robert Downey Jr. Rivals Prabhas and Rajinikanth as Doctor Doom Gets Massive 100-Foot Cutout in Hyderabad",
+    "dek": "Ahead of the release of Avengers Doomsday, fans in Hyderabad installed a giant 100-foot cutout of Robert Downey Jr. as Doctor Doom, matching the massive fanfare typically reserved for regional superstars.",
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Prabhas",
+        "Rajinikanth",
+        "Shah Rukh Khan",
+        "Chiranjeevi",
+        "Mahesh Babu",
+        "Vijay",
+        "Denis Villeneuve",
+        "Abhimanyu Mathur"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Avengers Endgame",
+        "Dhurandhar The Revenge",
+        "Dune Part III"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Robert Downey Jr.",
+      "Doctor Doom Hyderabad cutout",
+      "Avengers Doomsday advance bookings India"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/ANI-20261212821-0_1797134917313_0TjQ_1797134937110_bQnv_991604bf-6d19-4505-ad1c-f6f8753f7e6a_vvqH.jpg",
+        "caption": "Robert Downey Jr. Rivals Prabhas and Rajinikanth as Doctor Doom Gets Massive 100-Foot Cutout in Hyderabad",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 09:57:45 +0530"
   },
   "1prri9f": {
     "id": "1prri9f",
