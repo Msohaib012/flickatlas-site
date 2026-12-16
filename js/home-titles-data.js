@@ -62171,5 +62171,113 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-24",
     "popularity": 0.6767
+  },
+  "1389373": {
+    "id": 1389373,
+    "type": "movie",
+    "title": "Rowdy Janardhana",
+    "poster_path": "/cq0cz2Sw0ACgwgTBpg3vHnC6yni.jpg",
+    "backdrop_path": "/iWThZpTUx8SVCmxlW33E2H1IhYn.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 1.4242
+  },
+  "1443139": {
+    "id": 1443139,
+    "type": "movie",
+    "title": "Reality",
+    "poster_path": "/1VrFikUySGShzuUauSqn3Y2yNQK.jpg",
+    "backdrop_path": "/sDTTL36XJvoaMbhFMoJ5n7hXYC4.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 1.3985
+  },
+  "1635312": {
+    "id": 1635312,
+    "type": "movie",
+    "title": "Red Flag Bhalobasha Beshi",
+    "poster_path": "/aj7K2LxYvKHeasGFDO3qOhKjN9r.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Dibyojyoti Dutta stars opposite Divyani Mondal.",
+    "industry": "bollywood",
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 0.7621
+  },
+  "1532239": {
+    "id": 1532239,
+    "type": "movie",
+    "title": "Chiranjeevi Hanuman: The Eternal",
+    "poster_path": "/5PJNeckEmOcMVh8xT4YVjdUf5nj.jpg",
+    "backdrop_path": "/36GbUxGLMzQstNmWbRetQaPjR1K.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An AI-generated film about the Hindu god Hanuman; it will draw from the sacred texts of Indian epic 'Ramayana' and Puranic literature to create what producers describe as an “awe-inspiring, visual odyssey designed to be enjoyed as a shared experience in theaters.”",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 0.6819
   }
 };
