@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-16T08:55:56Z",
+  "generated": "2026-12-16T10:53:01Z",
   "realtime": {
-    "active_users": 24
+    "active_users": 28
   },
   "today": {
-    "users": 330,
-    "pageviews": 345,
-    "sessions": 330,
-    "avg_session_seconds": 6.1
+    "users": 419,
+    "pageviews": 431,
+    "sessions": 420,
+    "avg_session_seconds": 5.6
   },
   "last7": {
-    "users": 5673,
-    "pageviews": 5747,
-    "sessions": 5665,
+    "users": 5762,
+    "pageviews": 5833,
+    "sessions": 5752,
     "avg_session_seconds": 5.6
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 3010,
+      "views": 3068,
       "avg_time_seconds": 2.8
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 1078,
+      "views": 1097,
       "avg_time_seconds": 4.6
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 5479,
-      "users": 5463
+      "sessions": 5558,
+      "users": 5548
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 208,
-      "users": 208
+      "sessions": 211,
+      "users": 211
     },
     {
       "source": "google",
@@ -100,8 +100,8 @@
     {
       "source": "instagram.com",
       "medium": "referral",
-      "sessions": 1,
-      "users": 1
+      "sessions": 2,
+      "users": 2
     },
     {
       "source": "l.meta.ai",
@@ -125,15 +125,15 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1390
+      "users": 1424
     },
     {
       "country": "Singapore",
-      "users": 1245
+      "users": 1261
     },
     {
       "country": "Hong Kong",
-      "users": 634
+      "users": 637
     },
     {
       "country": "Indonesia",
@@ -141,19 +141,19 @@
     },
     {
       "country": "Brazil",
-      "users": 529
+      "users": 538
     },
     {
       "country": "United Kingdom",
-      "users": 356
+      "users": 362
     },
     {
       "country": "Argentina",
-      "users": 196
+      "users": 197
     },
     {
       "country": "Germany",
-      "users": 169
+      "users": 175
     },
     {
       "country": "China",
@@ -161,17 +161,17 @@
     },
     {
       "country": "Canada",
-      "users": 142
+      "users": 148
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 5629
+      "users": 5717
     },
     {
       "device": "mobile",
-      "users": 43
+      "users": 44
     },
     {
       "device": "tablet",
