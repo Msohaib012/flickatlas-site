@@ -444276,5 +444276,368 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-15T15:37:59+05:30"
+  },
+  "1c33jfu": {
+    "id": "1c33jfu",
+    "type": "news",
+    "headline": "Sohail Khan and Seema Sajdeh Reunite to Celebrate Their Son Nirvaan's 26th Birthday",
+    "dek": "Despite their divorce after 24 years of marriage, Sohail Khan and Seema Sajdeh came together to celebrate their eldest son Nirvaan Khan's 26th birthday with family.",
+    "body": [
+      {
+        "h": "Birthday Celebration for Nirvaan Khan",
+        "p": [
+          "Nirvaan Khan, the eldest son of Sohail Khan, recently marked his 26th birthday surrounded by his family. The joyous occasion brought his parents together in a rare public reunion.",
+          "Seema Sajdeh documented the celebration by posting multiple photographs and videos on her official Instagram account, giving fans a glimpse into the family gathering."
+        ]
+      },
+      {
+        "h": "Family Togetherness and Cake Cutting",
+        "p": [
+          "Images from the event captured Sohail and Seema standing alongside their eldest son Nirvaan. Their younger son Yohan was also spotted standing close to his mother during the festivities.",
+          "The former couple partook in the birthday traditions, cutting the cake together as a family and posing for pictures that quickly caught the attention of their followers."
+        ]
+      },
+      {
+        "h": "Seema Sajdeh's Heartfelt Message",
+        "p": [
+          "Sharing her warm wishes online, Seema penned a special note dedicated to her son. She acknowledged that their bond does not follow a conventional path and lacks perfection, yet emphasized that they remain an unwavering team.",
+          "Fans expressed their delight upon seeing the family united for such a significant milestone, showering the birthday post with positive comments."
+        ]
+      },
+      {
+        "h": "Past Marriage and Divorce Context",
+        "p": [
+          "Sohail Khan and Seema Sajdeh originally tied the knot in 1998 after eloping. Their marital journey spanned approximately twenty-four years before they mutually decided to part ways.",
+          "The formal separation and announcement of their divorce took place in the year 2022, concluding more than two decades of marriage that produced two sons, Nirvaan and Yohan."
+        ]
+      },
+      {
+        "h": "Co-parenting and Ongoing Relations",
+        "p": [
+          "Even though their marriage has ended, Sohail and Seema continue to maintain a cooperative approach toward raising their children together.",
+          "They are frequently seen sharing the same space during important milestones and special occasions dedicated to their sons, proving that their amicable rapport remains intact."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sohail Khan and Seema Sajdeh reunited to celebrate their elder son Nirvaan Khan turning 26 years old. Despite divorcing in 2022 after 24 years of marriage, the former couple continues to co-parent and unite for family milestones."
+        ]
+      }
+    ],
+    "facts": [
+      "Nirvaan Khan turned 26 years old on December 15, 2026.",
+      "Sohail Khan and Seema Sajdeh married in 1998 after eloping.",
+      "The couple divorced in 2022 after approximately 24 years of marriage.",
+      "They share two sons named Nirvaan and Yohan."
+    ],
+    "entities": {
+      "people": [
+        "Sohail Khan",
+        "Seema Sajdeh",
+        "Nirvaan Khan",
+        "Yohan"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Sohail Khan",
+      "Seema Sajdeh",
+      "Nirvaan Khan birthday",
+      "Sohail Khan Seema Sajdeh reunion"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b215fac59b5a-sohail-khan-seema-sajdeh-reunion-154130974-16x9.jpg",
+        "caption": "Sohail Khan and Seema Sajdeh Reunite to Celebrate Their Son Nirvaan's 26th Birthday",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T23:52:41Z"
+  },
+  "mt2d12": {
+    "id": "mt2d12",
+    "type": "news",
+    "headline": "The Second Signal Episode 5 Sets New Ratings Record at 6.0 Percent",
+    "dek": "tvN drama The Second Signal crossed the 6 percent threshold for the first time during its fifth episode, setting a new personal best according to Nielsen Korea data.",
+    "body": [
+      {
+        "h": "Breaking the Six Percent Barrier",
+        "p": [
+          "The tvN broadcast of The Second Signal achieved a significant milestone during its fifth broadcast, breaking past the six percent viewership threshold nationwide. Nielsen Korea metrics confirmed that the program hit a 6.0 percent rating among pay-TV households on December 15, 2026.",
+          "This latest accomplishment marks an upward trajectory for the show's broadcast run, demonstrating growing enthusiasm among viewers as the narrative deepens."
+        ]
+      },
+      {
+        "h": "Comparison with Previous Episodes",
+        "p": [
+          "The fifth installment's numbers represent a notable increase compared to the previous broadcast. Episode 4 pulled in a nationwide rating of 4.9 percent, meaning the latest chapter jumped by 1.1 points.",
+          "Furthermore, the 6.0 percent figure successfully surpasses the prior series peak of 5.9 percent, which was established earlier during the third episode of the run."
+        ]
+      },
+      {
+        "h": "Character Turmoil and Plot Developments",
+        "p": [
+          "Narrative tension intensified significantly in the fifth installment as key characters faced major internal and external conflicts. Cha Su Hyun, portrayed by Kim Hye Soo, found herself in deep turmoil after discovering information regarding the mysterious radio.",
+          "Amidst this personal crisis and ongoing corruption allegations aimed at her character, she continued to quietly support and care for a victim's family."
+        ]
+      },
+      {
+        "h": "Ratings History of the Series",
+        "p": [
+          "The show began its broadcast journey with a solid premiere rating of 4.8 percent for its first episode. A slight dip occurred during the second broadcast, where numbers dropped marginally to 4.6 percent.",
+          "Momentum shifted positively by the third episode with a jump to 5.9 percent, followed by a temporary dip to 4.9 percent in the fourth episode before reaching the new 6.0 percent peak."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Platform",
+        "p": [
+          "Audiences can tune into the program on its original network, tvN. New installments premiere consistently on a weekly basis, airing every Monday and Tuesday.",
+          "The consistent weekly schedule has helped build steady viewer engagement throughout the run of the series."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Second Signal reached a nationwide pay-TV rating of 6.0 percent for its fifth episode on December 15, 2026, marking a new series high. The broadcast featured Kim Hye Soo as Cha Su Hyun dealing with corruption allegations and a mysterious radio while the show airs Mondays and Tuesdays on tvN."
+        ]
+      }
+    ],
+    "facts": [
+      "The Second Signal episode 5 recorded 6.0 percent nationwide among pay-TV households on December 15, 2026",
+      "Episode 4 recorded 4.9 percent",
+      "Episode 3 recorded a previous series high of 5.9 percent",
+      "Episode 1 premiere recorded 4.8 percent",
+      "Episode 2 recorded 4.6 percent",
+      "Kim Hye Soo stars as Cha Su Hyun",
+      "The show airs Mondays and Tuesdays on tvN"
+    ],
+    "entities": {
+      "people": [
+        "Kim Hye Soo",
+        "Cha Su Hyun",
+        "Hana"
+      ],
+      "titles": [
+        "The Second Signal",
+        "Crash Season 2",
+        "Possible Love",
+        "Soul Judgement of Jiu Chuan",
+        "Yunchu's Vengeance",
+        "Pursuit of Jade"
+      ]
+    },
+    "keywords": [
+      "The Second Signal",
+      "Kim Hye Soo",
+      "The Second Signal episode 5 ratings",
+      "tvN dramas"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/Kn5lAq_2d.jpg",
+        "caption": "The Second Signal Episode 5 Sets New Ratings Record at 6.0 Percent",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 23:26:06 +0000"
+  },
+  "12i1dte": {
+    "id": "12i1dte",
+    "type": "news",
+    "headline": "Govinda Family in Showbiz: Decoding the Stardom Gap for His Daughter, Nieces, and Relatives",
+    "dek": "While legendary actor Govinda ruled the Bollywood box office as Hero No. 1, his extended family experienced mixed fortunes in the entertainment industry.",
+    "body": [
+      {
+        "h": "The Legacy of Hero No. 1",
+        "p": [
+          "During his peak era, Govinda established an unmatched reputation in the Bollywood film industry, captivating audiences with his unique comic timing and energetic dance moves. However, despite coming from a heavily connected film family, none of his relatives managed to replicate the massive heights of stardom that he achieved.",
+          "Family members tried their luck across different mediums, including Bollywood features, television serials, and regional cinema like the Bhojpuri film industry. Yet, the monumental legacy left behind by Govinda remained a distant peak for everyone else in his household."
+        ]
+      },
+      {
+        "h": "Yashvardhan Ahuja and Sunita Ahuja's Upcoming Entry",
+        "p": [
+          "With Govinda's son, Yashvardhan Ahuja, stepping into the industry, a major responsibility lies on his shoulders to carry forward his father's cinematic legacy. Yashvardhan is set to make his debut alongside his mother, Sunita Ahuja, in the upcoming movie titled Hero Ki Horrorin.",
+          "Sunita Ahuja has also made notable television appearances, previously featuring in reality shows like Lock Upp Season 2 and Maa Hai Na. Only time will tell how both mother and son fare in their upcoming cinematic ventures."
+        ]
+      },
+      {
+        "h": "Tina Ahuja's Acting Journey",
+        "p": [
+          "Govinda's daughter, Tina Ahuja, made her Bollywood entry in 2015 with the film Second Hand Husband, which was followed by her second project Zindagi Ka Rahasya. Unfortunately, both movies failed to perform at the box office, bringing a halt to her acting progression.",
+          "Stepping away from the silver screen, Tina transitioned into an entrepreneur and maintains an active presence on social media. She was recently seen making an appearance on the cooking show Maa Hai Na."
+        ]
+      },
+      {
+        "h": "Krushna Abhishek and Aarti Singh",
+        "p": [
+          "Among Govinda's nephews, Krushna Abhishek stands out as one of India's best comedians, having achieved significant fame across Hindi and Bhojpuri cinema. He earned widespread recognition through popular television comedy projects like Comedy Circus and The Kapil Sharma Show, often drawing massive applause by mimicking his uncle Govinda.",
+          "Meanwhile, Krushna's sister and Govinda's niece, Aarti Singh, appeared in several television serials before achieving true household recognition through Bigg Boss 13. Following her marriage, Aarti shifted her focus away from the acting industry and is currently enjoying her married life."
+        ]
+      },
+      {
+        "h": "Vinay Anand and Kirti Kumar",
+        "p": [
+          "Vinay Anand, another nephew of Govinda, split his professional efforts between Hindi and Bhojpuri films. While he found substantial recognition and commercial acceptance in the Bhojpuri cinema space, his Hindi film outings largely remained unsuccessful.",
+          "Govinda's brother, Kirti Kumar, worked across multiple facets of filmmaking as an actor, director, and producer. Most notably, he directed Govinda in the film Hatya, though he could never attain the same level of individual stardom as his famous brother."
+        ]
+      },
+      {
+        "h": "Ragini Khanna and Soumya Seth",
+        "p": [
+          "Govinda's niece Ragini Khanna gained considerable mainstream visibility through prominent television shows such as Sasural Genda Phool and Radha Ki Betiyaan Kuch Kar Dikhayengi. Though she also ventured into web projects, she stepped back from regular acting after failing to reach the monumental status of her Chi Chi mama.",
+          "Another niece, Soumya Seth, chose to completely exit the entertainment business and relocate to the United States. Today, she lives there with her family and works successfully as a realtor and businesswoman."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Govinda's extended family members have experienced vastly different journeys in the entertainment industry, with many relatives unable to replicate his iconic stardom. While children and nieces like Tina Ahuja, Aarti Singh, Ragini Khanna, and Soumya Seth stepped away from acting, figures like Krushna Abhishek carved out successful comedy careers.",
+          "As new family members like Yashvardhan Ahuja and Sunita Ahuja prepare for their debuts, the family's legacy in showbiz continues to evolve."
+        ]
+      }
+    ],
+    "facts": [
+      "Govinda is widely known as Hero No. 1.",
+      "Govinda's daughter Tina Ahuja made her Bollywood debut in 2015 with the film Second Hand Husband.",
+      "Tina Ahuja's second movie was Zindagi Ka Rahasya.",
+      "Sunita Ahuja appeared in Lock Upp Season 2 and Maa Hai Na.",
+      "Yashvardhan Ahuja and Sunita Ahuja are set to debut in the movie Hero Ki Horrorin.",
+      "Krushna Abhishek gained recognition through The Kapil Sharma Show and Comedy Circus.",
+      "Vinay Anand found fame in Bhojpuri cinema while remaining unsuccessful in Hindi films.",
+      "Aarti Singh gained mainstream popularity through Bigg Boss 13.",
+      "Ragini Khanna starred in Sasural Genda Phool and Radha Ki Betiyaan Kuch Kar Dikhayengi.",
+      "Soumya Seth moved to the United States and works as a realtor.",
+      "Kirti Kumar directed Govinda in the film Hatya."
+    ],
+    "entities": {
+      "people": [
+        "Govinda",
+        "Tina Ahuja",
+        "Yashvardhan Ahuja",
+        "Sunita Ahuja",
+        "Krushna Abhishek",
+        "Vinay Anand",
+        "Aarti Singh",
+        "Ragini Khanna",
+        "Soumya Seth",
+        "Kirti Kumar"
+      ],
+      "titles": [
+        "Hero Ki Horrorin",
+        "Second Hand Husband",
+        "Zindagi Ka Rahasya",
+        "Lock Upp",
+        "Maa Hai Na",
+        "The Kapil Sharma Show",
+        "Comedy Circus",
+        "Bigg Boss 13",
+        "Sasural Genda Phool",
+        "Radha Ki Betiyaan Kuch Kar Dikhayengi",
+        "Hatya"
+      ]
+    },
+    "keywords": [
+      "Govinda family",
+      "Tina Ahuja",
+      "Krushna Abhishek",
+      "Yashvardhan Ahuja Hero Ki Horrorin",
+      "Govinda daughter and nieces"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b211eabbf94d-govinda-family-filmy-career-150410718-16x9.jpg",
+        "caption": "Govinda Family in Showbiz: Decoding the Stardom Gap for His Daughter, Nieces, and Relatives",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T23:52:41Z"
+  },
+  "15luyav": {
+    "id": "15luyav",
+    "type": "news",
+    "headline": "Kumar Vishwas Shares Inside Tour of KV Kutir, His Traditional Village Home in Pilkhua",
+    "dek": "Renowned poet and lyricist Kumar Vishwas has given fans a glimpse of KV Kutir, his eco-friendly ancestral village home in Pilkhua, featuring traditional Vedic plaster walls, a cow shelter, and organic farming.",
+    "body": [
+      {
+        "h": "Introduction to KV Kutir",
+        "p": [
+          "While well known for his lavish modern residence in Noida, prominent poet and lyricist Kumar Vishwas also owns a serene property located away from urban bustle in his ancestral village of Pilkhua in Uttar Pradesh. Named KV Kutir, this rural retreat offers a deep sense of peace and relaxation, serving as a tranquil escape where the famous personality enjoys spending quality time with his family.",
+          "The poet recently used social media to showcase a day spent at KV Kutir, posting a video that highlights his deep connection to the rustic lifestyle. This traditional village house successfully combines rural simplicity with the aesthetic appeal of a luxury resort."
+        ]
+      },
+      {
+        "h": "Eco-Friendly Architecture and Vedic Plaster",
+        "p": [
+          "A standout architectural feature of KV Kutir is its complete departure from conventional modern construction materials. Instead of standard cement, the walls of the dwelling are constructed using an eco-friendly formulation known as Vedic plaster, maintaining an authentic connection to traditional Indian building methods.",
+          "This specialized natural plaster is meticulously crafted from organic elements including yellow soil, sand, cow dung, lime, and botanical residues. The finished walls are further embellished with Warli art, glass carvings, and traditional decor elements that honor indigenous craftsmanship."
+        ]
+      },
+      {
+        "h": "Nature and Wildlife at the Property",
+        "p": [
+          "Surrounded by lush greenery, the rural property houses various animals and birds, creating a lively yet peaceful atmosphere. Visitors and residents can spot cows, calves, ducks, and free-roaming birds that add to the authentic countryside experience.",
+          "The estate features a spacious, verdant garden complemented by a picturesque pond where ducks gracefully swim. This harmonious coexistence with nature allows family members to experience the outdoors intimately."
+        ]
+      },
+      {
+        "h": "Spiritual Elements and Traditional Decor",
+        "p": [
+          "The exterior and entrance of KV Kutir are deeply rooted in Indian cultural and spiritual traditions. The entryway welcomes visitors with auspicious symbols like Om and the swastika, alongside a traditional Tulsi planter.",
+          "Several large statues are installed outside the house, depicting spiritual and cultural figures including Lord Buddha, Nandi, Goddess Saraswati, and Radha-Krishna, reinforcing the serene spiritual ambiance of the rural retreat."
+        ]
+      },
+      {
+        "h": "Self-Designed Rural Lifestyle",
+        "p": [
+          "Notably, the renowned lyricist designed and styled this entire village home independently, forgoing the assistance of any professional interior designers. Every corner reflects his personal vision of blending rustic village life with comfortable living.",
+          "The property includes a dedicated cowshed housing numerous cows, supporting a self-sustaining ecosystem. Additionally, the estate practices organic farming, cultivating a variety of fruits and vegetables directly on the grounds."
+        ]
+      },
+      {
+        "h": "Family Retreat and Studio Space",
+        "p": [
+          "Far away from the chaotic noise of city life, KV Kutir serves as a frequent family getaway where Kumar Vishwas unwinds with his loved ones. His daughters are also particularly fond of the peaceful environment and the natural surroundings.",
+          "To balance his creative endeavors with rural relaxation, the property is equipped with a dedicated studio space, allowing the writer to work amidst the tranquility of nature."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Renowned poet Kumar Vishwas shared a video tour of his ancestral village home, KV Kutir, located in Pilkhua, Uttar Pradesh. The eco-friendly property features Vedic plaster walls, a built-in cowshed, organic farming, and spiritual statues, serving as a peaceful rural retreat where he often spends time with his family."
+        ]
+      }
+    ],
+    "facts": [
+      "Kumar Vishwas has a lavish residence in Noida.",
+      "His ancestral village home is located in Pilkhua, Uttar Pradesh.",
+      "The village home is named KV Kutir.",
+      "The walls of KV Kutir are made with Vedic plaster instead of cement.",
+      "Vedic plaster uses yellow soil, sand, cow dung, lime, and tree remnants.",
+      "The property includes a cowshed, organic farming, a lavish garden, and a pond.",
+      "Statues of Lord Buddha, Nandi, Goddess Saraswati, and Radha-Krishna are installed outside.",
+      "Kumar Vishwas designed the house without an interior designer and built a studio there."
+    ],
+    "entities": {
+      "people": [
+        "Kumar Vishwas"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Kumar Vishwas",
+      "KV Kutir",
+      "Kumar Vishwas village house",
+      "Kumar Vishwas Pilkhua home"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b2164dbed464-kumar-vishwas-village-house-150338871-16x9.jpg",
+        "caption": "Kumar Vishwas Shares Inside Tour of KV Kutir, His Traditional Village Home in Pilkhua",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T23:52:41Z"
   }
 };

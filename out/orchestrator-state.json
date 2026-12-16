@@ -1,10 +1,10 @@
 {
  "steps": {
   "apply_auto": {
-   "last_run": "2026-12-15T22:52:24Z",
+   "last_run": "2026-12-16T00:40:48Z",
    "last_status": "success",
-   "last_attempt_at": "2026-12-15T22:52:24Z",
-   "last_success": "2026-12-15T22:52:24Z",
+   "last_attempt_at": "2026-12-16T00:40:48Z",
+   "last_success": "2026-12-16T00:40:48Z",
    "consecutive_failures": 0
   },
   "convert_news": {
@@ -22,23 +22,23 @@
    "consecutive_failures": 0
   },
   "fetch": {
-   "last_run": "2026-12-15T22:52:24Z",
+   "last_run": "2026-12-16T00:40:48Z",
    "last_status": "success",
-   "last_attempt_at": "2026-12-15T22:52:24Z",
-   "last_success": "2026-12-15T22:52:24Z",
+   "last_attempt_at": "2026-12-16T00:40:48Z",
+   "last_success": "2026-12-16T00:40:48Z",
    "consecutive_failures": 0
   },
   "gemini_batch": {
-   "last_run": "2026-12-15T22:52:24Z",
+   "last_run": "2026-12-16T00:40:48Z",
    "last_status": "success",
-   "last_attempt_at": "2026-12-15T22:52:24Z",
-   "last_success": "2026-12-15T22:52:24Z",
+   "last_attempt_at": "2026-12-16T00:40:48Z",
+   "last_success": "2026-12-16T00:40:48Z",
    "consecutive_failures": 0
   },
   "gemini_reviews": {
    "last_status": "cancelled",
-   "last_run": "2026-12-15T22:40:49Z",
-   "last_attempt_at": "2026-12-15T22:40:49Z",
+   "last_run": "2026-12-16T00:40:48Z",
+   "last_attempt_at": "2026-12-16T00:40:48Z",
    "last_success": "2026-12-14T20:39:53Z",
    "consecutive_failures": 0
   },
@@ -51,16 +51,16 @@
   },
   "multisource_boxoffice": {
    "last_status": "success",
-   "last_run": "2026-12-15T22:52:24Z",
-   "last_attempt_at": "2026-12-15T22:52:24Z",
-   "last_success": "2026-12-15T22:52:24Z",
+   "last_run": "2026-12-16T00:40:48Z",
+   "last_attempt_at": "2026-12-16T00:40:48Z",
+   "last_success": "2026-12-16T00:40:48Z",
    "consecutive_failures": 0
   },
   "overseas_ai": {
    "last_status": "success",
-   "last_run": "2026-12-15T22:40:49Z",
-   "last_attempt_at": "2026-12-15T22:40:49Z",
-   "last_success": "2026-12-15T22:40:49Z",
+   "last_run": "2026-12-16T00:40:48Z",
+   "last_attempt_at": "2026-12-16T00:40:48Z",
+   "last_success": "2026-12-16T00:40:48Z",
    "consecutive_failures": 0
   },
   "providers_backfill": {
@@ -108,9 +108,9 @@
   },
   "tavily_boxoffice": {
    "last_status": "success",
-   "last_run": "2026-12-15T22:40:49Z",
-   "last_attempt_at": "2026-12-15T22:40:49Z",
-   "last_success": "2026-12-15T22:40:49Z",
+   "last_run": "2026-12-16T00:40:48Z",
+   "last_attempt_at": "2026-12-16T00:40:48Z",
+   "last_success": "2026-12-16T00:40:48Z",
    "consecutive_failures": 0
   },
   "title_seed": {
@@ -169,11 +169,11 @@
    "detail": "reader timed out; last-good staging retained"
   },
   "ott_digital": {
-   "last_attempt_at": "2026-12-15T20:52:17Z",
-   "last_run": "2026-12-15T20:52:17Z",
+   "last_attempt_at": "2026-12-15T23:52:49Z",
+   "last_run": "2026-12-15T23:52:49Z",
    "last_status": "failed",
    "last_success": "2026-12-15T06:52:50Z",
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "detail": "invalid release_dates response for 1843360"
   },
   "wp_boxoffice": {
@@ -208,8 +208,8 @@
    "consecutive_failures": 0
   },
   "home_boxoffice_worldwide": {
-   "last_run": "2026-12-15T22:40:49Z",
-   "last_attempt_at": "2026-12-15T22:40:49Z",
+   "last_run": "2026-12-16T00:40:48Z",
+   "last_attempt_at": "2026-12-16T00:40:48Z",
    "last_status": "failure",
    "last_success": "2026-11-27T06:53:58Z",
    "consecutive_failures": 0
@@ -223,5 +223,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-15T22:52:24Z"
+ "updated_at": "2026-12-16T00:40:48Z"
 }
