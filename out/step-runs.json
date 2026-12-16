@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-15T08:51:37Z",
-    "run_id": "49501380324",
-    "status": "success",
-    "checked": {
-     "candidates": 331,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "King trailer out: Shah Rukh Khan and Suhana Khan lead an action-packed showdown against bald Anil Kapoor; Abhishek Bachchan makes a menacing appearance",
-      "Dark Chocolate Now Streaming On OTT: Where To Watch Vishwadev Rachakonda And Bindu Madhavi's Film Online",
-      "Ramayana Worldwide Collection Record: No. 1 Overseas Film; Outperforms 2026 Bolly Biggies Amid Success Debate",
-      "Love Bite Censored With U/A 16+ Certificate; Santhanam-Aparna Das' Zombie Comedy Horror Film Set For Release",
-      "Makkal Kaavalan Box Office: Manikandan’s Film Surpasses Vijay Sethupathi’s Train In 11 Days!",
-      "The Lord of the Rings: The Hunt for Gollum Trailer Breakdown – 5 Biggest Revelations From the Latest Trailer",
-      "Idupu Kayitham Box Office: Impresses With 35% Jump On 1st Monday From Opening Day In India",
-      "SS Rajamouli and Mahesh Babu's Varanasi Reportedly Fetches Rs 60 Crore for Karnataka Theatrical Rights",
-      "King Eyes SRK's Longest Advance Booking Window Since His 2023 Comeback",
-      "'The Lord of the Rings: The Hunt for Gollum' First Teaser Out, Releases In December 2027",
-      "King Box Office: Shah Rukh Khan and Deepika Padukone Reunite After Grossing Rs 3,182 Crore Worldwide Across Five Films",
-      "‘King’ trailer: Fans praise Shah Rukh Khan, Anil Kapoor and Abhishek Bachchan",
-      "'KGF' actor Saran Shakthi marries Gowthami Rao",
-      "'King' trailer out: Shah Rukh Khan promises a high-octane action spectacle",
-      "Jyotika says ‘Scene’ broke Tamil cinema’s star film formula",
-      "Shikhar Pahariya calls Janhvi Kapoor a 'relentless fighter' in an emotional post as she launches her beauty brand",
-      "Mani Ratnam slams ‘nasty’ voices on social media; reveals how anger drives him to make films",
-      "Arijit Singh gives a shoutout to friend Qazi Touqeer ahead of Bigg Boss 20 grand finale, predicts he will win the show",
-      "King trailer: Shah Rukh Khan returns in a blood-soaked action avatar as Suhana Khan makes her big-screen debut in revenge drama",
-      "Tom Cruise shares unseen memories from Jerry Maguire and Vanilla Sky, pens heartfelt note for Cameron Crowe"
-     ],
-     "updated": [],
-     "count": 309,
-     "detail": "322 stories, 2 duplicates removed, 9 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-15T09:52:03Z",
     "run_id": "49511985631",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "257 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-15T08:52:20Z",
-    "run_id": "49501380324",
+    "run_at": "2026-12-16T07:07:51Z",
+    "run_id": "49740718131",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 259,
+     "detail": "RSS/Atom items across 137 sources; 7 source(s) errored"
     },
     "changed": {
      "added": [
-      "Shah Rukh Khan's King Gears Up for Longest Advance Booking Window Since 2023",
-      "Mani Ratnam Addresses Online Backlash and Creative Motivations at Bengaluru Film Festival",
-      "Quirino Animation Awards Unveils Quirino Industria and Celebrates Record 2027 Submissions",
-      "Your Friendly Neighborhood Spider-Man Season 2 Sets January OTT Premiere Date"
+      "EXCLUSUVE: Harshvardhan Rane celebrates Police Company shoot wrap with a striking new look on his birthday",
+      "Jai Sita: Ram Madhvani joins hands with Collective Historyverse for film on Sita, motion poster unveiled!",
+      "Ekta Kapoor's Office Firing: Nana Patole Alleges Centre Trying To Shift Bollywood Out Of Maharashtra",
+      "OM OTT Release Date Confirmed: When And Where To Watch Dhanush And Mammootty's Spy Thriller Online",
+      "Entertainment Live Updates Dec 16: Ramayana OUT Of Oscars Race; Bishnoi Gang Claims Ekta Kapoor Office Firing",
+      "King Trailer Impact At Box Office Day 1: Shah Rukh Khan Set To Make History With His Third 50 Crore Net Opener!",
+      "Tantara Part 1 Ending Explained: How Do Min-ja & Dong-gu Enter the Music Industry?",
+      "Laalo - Krishna Sada Sahaayate Alone Outearned 2026's Entire Gujarati Film Slate | Year Ender 2026",
+      "Prabhas' Upcoming Films: From Fauzi to Salaar 2, A Look at His Release Timeline",
+      "Suriya's Scene Crosses 10 Million Netflix Views in 10 Days; Can It Dethrone Maharaja as Most-Viewed Tamil Film?",
+      "Shah Rukh Khan Shows 4 Minutes Of King Footage, Seeks 18,000+ Shows A Day",
+      "King Trailer: Fans stunned by Suhana's resemblance to Deepika",
+      "Anurag calls Vedika’s best actress win for Musafir Cafe poetic justice",
+      "Sekhar reacts to ‘Dabidi Dibidi’ trolling",
+      "Gondhal director Santosh Davakhar says celebrity-led screenings are crucial after film misses Oscars 2027 shortlist",
+      "Nagarjuna says just one person can't be blamed in a divorce, slams those who speculate on his family",
+      "Prabhas teams up with Scene and Aavesham director Jithu Madhavan for new film; promises ‘unfamiliar madness’",
+      "Timothée Chalamet shares 2019 Dune script read tape with Zendaya ahead of Dune Part Three release, fans go nostalgic",
+      "Actor Ruhani Sharma reacts to Pavan Sadineni link-up rumours, calls them baseless",
+      "Ekta Kapoor’s Balaji Telefilms Office Firing: Shooters Seen On Red Bike In FIRST Pics, No Injuries Reported"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 245,
+     "detail": "249 stories, 0 duplicates removed, 10 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1486,27 +1463,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-16T07:08:49Z",
+    "run_id": "49740718131",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Harshvardhan Rane Unveils Striking New Look to Celebrate Production Wrap of Police Company on His Birthday",
+      "Fisher Stevens Reveals Why Justin Timberlake Was 'Still Angry' Over Britney Spears Memoir During Docuseries",
+      "Ram Madhvani Partners With Collective Historyverse For Upcoming Feature Film Jai Sita",
+      "Justin Timberlake Admits He 'Lost His Mind' After First Child"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-15T12:52:17Z",
-    "run_id": "49544002082",
-    "status": "success",
-    "checked": {
-     "candidates": 694,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 690, coming 4"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1920,26 +1902,27 @@
      "detail": "now 694, coming 4"
     },
     "reason": null
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-15T08:54:59Z",
-    "run_id": "49501380324",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-16T07:08:50Z",
+    "run_id": "49740718131",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 698,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 694, coming 4"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2378,27 +2361,35 @@
      "count": 7
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-16T07:08:52Z",
+    "run_id": "49740718131",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "9nzy58",
+      "1ictgw2",
+      "vwfe67",
+      "1xaqsjo",
+      "7qfe7f",
+      "1hh245j",
+      "tw6xay",
+      "140e0lw"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T08:54:56Z",
-    "run_id": "49501380324",
-    "status": "success",
-    "checked": {
-     "candidates": 874,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 823 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2812,19 +2803,27 @@
      "detail": "+0 new rows, 11 updated rows, 824 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-16T07:08:50Z",
+    "run_id": "49740718131",
+    "status": "success",
+    "checked": {
+     "candidates": 877,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 824 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3054,32 +3053,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-15T08:54:58Z",
-    "run_id": "49501380324",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan's King Gears Up for Longest Advance Booking Window Since 2023",
-      "Mani Ratnam Addresses Online Backlash and Creative Motivations at Bengaluru Film Festival",
-      "Quirino Animation Awards Unveils Quirino Industria and Celebrates Record 2027 Submissions",
-      "Your Friendly Neighborhood Spider-Man Season 2 Sets January OTT Premiere Date"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3559,19 +3545,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-16T07:08:51Z",
+    "run_id": "49740718131",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Harshvardhan Rane Unveils Striking New Look to Celebrate Production Wrap of Police Company on His Birthday",
+      "Fisher Stevens Reveals Why Justin Timberlake Was 'Still Angry' Over Britney Spears Memoir During Docuseries",
+      "Ram Madhvani Partners With Collective Historyverse For Upcoming Feature Film Jai Sita",
+      "Justin Timberlake Admits He 'Lost His Mind' After First Child"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3841,19 +3840,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4164,31 +4163,19 @@
      "count": 18
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-15T08:52:19Z",
-    "run_id": "49501380324",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 309 still unprocessed; today by category: movies 8/6, tv_dramas 7/4, episodes 0/2, box_office 4/6, celebrities_events 7/5, upcoming_releases 2/4, ott_streaming 5/4, trailers 3/3, awards 0/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan's King Gears Up for Longest Advance Booking Window Since 2023",
-      "Mani Ratnam Addresses Online Backlash and Creative Motivations at Bengaluru Film Festival",
-      "Quirino Animation Awards Unveils Quirino Industria and Celebrates Record 2027 Submissions",
-      "Your Friendly Neighborhood Spider-Man Season 2 Sets January OTT Premiere Date"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4690,19 +4677,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-16T07:08:49Z",
+    "run_id": "49740718131",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 245 still unprocessed; today by category: movies 4/6, tv_dramas 3/4, episodes 0/2, box_office 7/6, celebrities_events 5/5, upcoming_releases 4/4, ott_streaming 3/4, trailers 2/3, awards 4/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Harshvardhan Rane Unveils Striking New Look to Celebrate Production Wrap of Police Company on His Birthday",
+      "Fisher Stevens Reveals Why Justin Timberlake Was 'Still Angry' Over Britney Spears Memoir During Docuseries",
+      "Ram Madhvani Partners With Collective Historyverse For Upcoming Feature Film Jai Sita",
+      "Justin Timberlake Admits He 'Lost His Mind' After First Child"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5009,24 +5008,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 415,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5371,24 +5365,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5703,19 +5697,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 19,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5965,19 +5964,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6212,19 +6211,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6512,19 +6511,19 @@
      "count": 48
     },
     "reason": null
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6765,19 +6764,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7007,19 +7006,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7282,6 +7281,16 @@
      "count": 15
     },
     "reason": null
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
@@ -7818,16 +7827,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-15T10:07:54Z",
     "run_id": "49511985631",
     "status": "skipped",
@@ -8064,19 +8063,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-15T08:55:08Z",
-    "run_id": "49501380324",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8306,8 +8305,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-16T07:08:59Z",
+    "run_id": "49740718131",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-16T06:53:27Z"
+ "updated_at": "2026-12-16T07:08:59Z"
 }
