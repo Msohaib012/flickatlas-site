@@ -62,7 +62,6 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "JP",
       "date": "2026-12-15",
       "date_kind": "digital",
       "id": 1761050,
@@ -70,6 +69,10 @@ window.FA_OTT = {
         {
           "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
           "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
         }
       ],
       "type": "movie"
@@ -193,6 +196,26 @@ window.FA_OTT = {
       "date_kind": "digital",
       "id": 1803575,
       "providers": [],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-13",
+      "date_kind": "release",
+      "id": 1773275,
+      "providers": [
+        {
+          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "name": "Hallmark+ Amazon Channel"
+        },
+        {
+          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "name": "Hallmark+ Apple TV channel"
+        },
+        {
+          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "name": "Hallmark TV Amazon Channel"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -1772,6 +1795,18 @@ window.FA_OTT = {
         {
           "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
           "name": "Philo"
+        },
+        {
+          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "name": "Hallmark+ Amazon Channel"
+        },
+        {
+          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "name": "Hallmark+ Apple TV channel"
+        },
+        {
+          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "name": "Hallmark TV Amazon Channel"
         }
       ],
       "type": "movie"
@@ -2780,6 +2815,18 @@ window.FA_OTT = {
         {
           "logo_path": "/58O6yqUFM6qoOiBNAddJs7xNKc.png",
           "name": "Shudder"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-20",
+      "date_kind": "release",
+      "id": 1650834,
+      "providers": [
+        {
+          "logo_path": "/tXSfA8awn62PUBbGIGhejrTPwiG.png",
+          "name": "KableOne"
         }
       ],
       "type": "movie"

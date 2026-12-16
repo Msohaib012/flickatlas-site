@@ -445470,5 +445470,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 16 Dec 2026 00:31:21 GMT"
+  },
+  "f90073": {
+    "id": "f90073",
+    "type": "news",
+    "headline": "Avengers Doomsday Shatters Indian Box Office Records with Massive Advance Bookings",
+    "dek": "Marvel Studios' upcoming blockbuster makes history in India by securing unprecedented pre-sales and aiming for a landmark opening day.",
+    "body": [
+      {
+        "h": "Historic Advance Booking Numbers",
+        "p": [
+          "Marvel Studios' highly anticipated feature 'Avengers: Doomsday' has created waves across India by amassing an astonishing Rs 248.74 crore through advance bookings. As tracking data indicates, this immense figure highlights the extraordinary demand for the superhero spectacle ahead of its wide theatrical rollout.",
+          "When removing blocked seats from the calculation, the total advance ticket revenue reaches Rs 223.13 crore. This impressive milestone stems from the sale of 50.78 lakh tickets across various regions in the country."
+        ]
+      },
+      {
+        "h": "Setting a New Benchmark for Day One",
+        "p": [
+          "The feature has achieved an estimated Rs 100.24 crore in pre-sales specifically for its first day, excluding blocked seating allocations. Consequently, its overall reported opening gross stands at an enormous Rs 109.68 crore.",
+          "By achieving this feat, the film has easily surpassed the previous benchmark set by 'Dhurandhar: The Revenge', which debuted to a collection of Rs 102.55 crore. It officially becomes the highest opening film of 2026."
+        ]
+      },
+      {
+        "h": "Chasing the Rs 150-Crore Opening Club",
+        "p": [
+          "Trade analysts project that the feature could hit a staggering Rs 150 crore gross on its opening day in India under favourable conditions. Such an outcome would make it the first Hollywood production to ever enter the nation's exclusive Rs 150-crore opening-day club.",
+          "Reaching this landmark would place the Hollywood release alongside three prominent titles from the Telugu film industry that have previously crossed this high bar on day one. Continued expansion in showcasing could help bridge the gap."
+        ]
+      },
+      {
+        "h": "Strong Momentum Across the Opening Weekend",
+        "p": [
+          "Early trends suggest that the entire opening weekend will maintain extraordinary momentum, with each of the first three days projected to clear the Rs 50-crore mark. Day 2 has already recorded Rs 47.91 crore, while Day 3 stands at an estimated Rs 46.89 crore.",
+          "Additionally, Day 4 collections currently sit at Rs 42.22 crore in early projections. The studio has also opened advance bookings for Monday, which have instantly contributed an estimated Rs 2 crore."
+        ]
+      },
+      {
+        "h": "Language-Wise Ticket Sales Breakdown",
+        "p": [
+          "The English version of the superhero epic dominates the pre-sale charts, bringing in an estimated Rs 163.21 crore. Meanwhile, the Hindi-dubbed version has generated a solid Rs 61.28 crore.",
+          "Regional markets have also added substantial numbers to the overall tally. The Tamil and Telugu versions have contributed Rs 15.22 crore and Rs 9.03 crore, respectively."
+        ]
+      },
+      {
+        "h": "Plot and Character Universe Context",
+        "p": [
+          "Set 14 months after the events of 'Thunderbolts*' (2025), the storyline follows the chaotic collapse of the multiverse. Heroes from multiple realities must unite to face an existential threat.",
+          "Characters converging in the narrative include the Avengers, Wakandans, and New Avengers from Earth-616, alongside the Fantastic Four from Earth-828 and the X-Men from Earth-10005 as they confront Doctor Doom."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios' 'Avengers: Doomsday' has achieved a historic milestone in India by grossing Rs 248.74 crore in advance bookings and securing the highest opening of 2026. The Robert Downey Jr and Chris Evans starrer is projected to aim for a landmark Rs 150-crore opening day, driven by massive ticket sales across English, Hindi, Tamil, and Telugu versions."
+        ]
+      }
+    ],
+    "facts": [
+      "Rs 248.74 crore grossed through advance bookings in India",
+      "Rs 223.13 crore advance collection excluding blocked seats",
+      "50.78 lakh tickets sold",
+      "Rs 100.24 crore estimated in advance sales for opening day",
+      "Rs 109.68 crore reported gross opening figure",
+      "Rs 102.55 crore opening collection for Dhurandhar: The Revenge",
+      "Day 2 advance registration at Rs 47.91 crore",
+      "Day 3 estimated advance at Rs 46.89 crore",
+      "Day 4 collections at Rs 42.22 crore",
+      "Monday advance bookings contributed Rs 2 crore",
+      "English version collection at Rs 163.21 crore",
+      "Hindi-dubbed version collection at Rs 61.28 crore",
+      "Tamil version collection at Rs 15.22 crore",
+      "Telugu version collection at Rs 9.03 crore"
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Chris Evans"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dhurandhar: The Revenge",
+        "Thunderbolts*"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday India box office",
+      "Robert Downey Jr Chris Evans Avengers Doomsday",
+      "Avengers Doomsday opening day collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136774490,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Avengers Doomsday Shatters Indian Box Office Records with Massive Advance Bookings",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-16T06:28:18+05:30"
+  },
+  "a1jx0d": {
+    "id": "a1jx0d",
+    "type": "news",
+    "headline": "Zero A.D.: The Birth of Christ Claims No. 1 Domestic Box Office Crown in Stunning Upset",
+    "dek": "Angel Studios scores its first-ever domestic box office champion as the dark historical epic overcomes cautious forecasts and divisive reviews ahead of a massive holiday showdown.",
+    "body": [
+      {
+        "h": "An Unpredicted Box Office Upset",
+        "p": [
+          "An unexpected underdog pulled off a major victory at the domestic box office, disrupting the charts just days before a historic holiday showdown. Defying early industry projections that favored a rival franchise, a visceral historical epic managed to end a multi-week reigning streak at the top.",
+          "Taking full advantage of a quieter pre-holiday slate left wide open by major studios, the film proved that smart counterprogramming can still command mainstream attention."
+        ]
+      },
+      {
+        "h": "Defying Cautious Projections",
+        "p": [
+          "Heading into the weekend, tracking services and industry forecasts anticipated a second-place debut for the period thriller, projecting roughly $11.9 million behind Lionsgate's competing franchise entry. However, the release quickly outperformed those modest expectations.",
+          "The picture generated significant momentum with Thursday previews followed by a strong Friday haul. Although early estimates briefly pointed even higher, the title ultimately secured an official opening weekend across thousands of domestic theaters."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Bold Creative Vision",
+        "p": [
+          "Directed by Alejandro Monteverde, the gritty biblical drama offers a distinct retelling of the traditional Nativity story, weaving in bold creative liberties and a tense thriller atmosphere. The production features a prominent cast including Sam Worthington and Jim Caviezel.",
+          "Rather than sticking to conventional pageant-style storytelling, the film transforms into an Ancient Rome thriller centered around King Herod the Great, whose terror drives the narrative while Mary protects the newborn child."
+        ]
+      },
+      {
+        "h": "Grassroots Momentum and Audience Reception",
+        "p": [
+          "The successful turnout was significantly driven by the distributor's signature ticketing model, which allows audiences to sponsor free seats for other moviegoers. This community-focused grassroots strategy helped offset a split critical and commercial reception.",
+          "Opening-weekend crowds awarded the PG-13 drama a respectable CinemaScore, while critics offered a more mixed assessment. Despite the divided reviews, the enthusiastic viewer turnout carried the feature to the top spot."
+        ]
+      },
+      {
+        "h": "Global Reach and Studio Milestones",
+        "p": [
+          "Beyond its domestic dominance, the film also pulled in early figures from international markets, led by territories such as Australia and Slovakia. These global figures added to the worldwide total as the picture chased its production budget.",
+          "More importantly, the weekend milestone represents a historic first for Angel Studios, marking the independent distributor's very first time claiming the No. 1 spot at the domestic box office during an opening weekend."
+        ]
+      },
+      {
+        "h": "Upcoming Holiday Competition",
+        "p": [
+          "The reign at the top of the chart is anticipated to be short-lived as two massive blockbuster tentpoles prepare to dominate North American screens. With the upcoming 'Dunesday' clash between major franchise entries, the historical epic will soon lose its premium theater allocations.",
+          "Nevertheless, by capturing the crown ahead of the storm and providing a distinct faith-based alternative for holiday audiences, the release highlights the enduring viability of alternative theatrical programming."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Zero A.D.: The Birth of Christ surpassed expectations to secure the No. 1 spot at the domestic box office, marking a historic first for its distributor. Powered by grassroots support and a distinct historical thriller approach, the film triumphed over cautious forecasts despite mixed reviews ahead of heavy holiday competition."
+        ]
+      }
+    ],
+    "facts": [
+      "Zero A.D.: The Birth of Christ opened with $14.44 million domestically.",
+      "The film debuted across 3,355 theaters.",
+      "The production budget for Zero A.D.: The Birth of Christ is $17.5 million.",
+      "Angel Studios achieved its first-ever No. 1 weekend at the domestic box office with this release.",
+      "Alejandro Monteverde directed the film."
+    ],
+    "entities": {
+      "people": [
+        "Sam Worthington",
+        "Jim Caviezel",
+        "Alejandro Monteverde"
+      ],
+      "titles": [
+        "Zero A.D.: The Birth of Christ",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Sound of Freedom",
+        "David",
+        "Young Washington",
+        "The King of Kings"
+      ]
+    },
+    "keywords": [
+      "Zero A.D. film",
+      "Angel Studios box office",
+      "Alejandro Monteverde movie",
+      "Jim Caviezel King Herod"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/jim-caviezel-red-carpet.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Zero A.D.: The Birth of Christ Claims No. 1 Domestic Box Office Crown in Stunning Upset",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 01:00:16 GMT"
+  },
+  "1c5zuu4": {
+    "id": "1c5zuu4",
+    "type": "news",
+    "headline": "Karan Johar Announces Return to Directorial Chair With an Intense Love Story for 2027",
+    "dek": "Renowned filmmaker Karan Johar is gearing up to direct a new movie next year, marking his first time behind the camera since his 2023 hit Rocky Aur Rani Kii Prem Kahaani.",
+    "body": [
+      {
+        "h": "Back to the Director's Chair",
+        "p": [
+          "Renowned filmmaker Karan Johar has officially announced his plans to return to directing next year. After spending the last four years focused on producing projects under his banner, Dharma Productions, and hosting his chat show, the writer-director is eager to step back onto a film set. His most recent directorial venture was the 2023 romantic drama Rocky Aur Rani Kii Prem Kahaani.",
+          "Johar noted that everything else he has been working on feels merely like a side hobby. Directing remains his ultimate passion, and he expressed that nothing compares to the atmosphere on a movie set between shouting 'action' and 'cut'."
+        ]
+      },
+      {
+        "h": "An Unusual and Intense Romance",
+        "p": [
+          "In a recent interview, the filmmaker revealed that his next project will be an intense love story. Although romance is a genre he is well-acquainted with, he described this upcoming narrative as unusual for his usual style.",
+          "The script for the movie is already finished. Preparations are well underway, and the director plans to begin scouting for specific locations in January 2027 to find the exact terrain and weather required for the story."
+        ]
+      },
+      {
+        "h": "Embracing the Traditional Bollywood Musical",
+        "p": [
+          "The upcoming project will also serve as a grand Bollywood musical. Johar expressed a desire to return to his roots and his personal specialty, especially in an era where many Indian films heavily rely on large-scale visual effects.",
+          "He questioned when audiences last experienced a traditional three-hour cinematic journey featuring lip-sync songs, heightened drama, internal conflicts, and emotional resolutions filled with tears, laughter, and joy."
+        ]
+      },
+      {
+        "h": "Location Scouting and Casting Status",
+        "p": [
+          "As the production moves forward, the director confirmed that casting has not yet begun for the film. No actors have been officially signed on to star in the project as of yet.",
+          "Because the narrative demands specific environmental conditions, much of the planning is focused on finding the right foreign backdrops, continuing a trend seen in many of his previous motion pictures."
+        ]
+      },
+      {
+        "h": "Dharma Productions' Busy Slate",
+        "p": [
+          "Alongside Johar's upcoming directorial venture, Dharma Productions has several other titles currently in development. The studio has collaborated with Karthik Aaryan on two separate upcoming projects titled Naagzilla and Kaaliya.",
+          "Additionally, the studio's extensive lineup includes Lag Jaa Gale starring Tiger Shroff, Janhvi Kapoor, Lakshya, and Vidyut Jammwal, alongside a comedy titled Kuku Ki Kundli headlined by Bhuvan Bam."
+        ]
+      },
+      {
+        "h": "Expanding Into Regional Cinema",
+        "p": [
+          "Dharma Productions is also venturing into regional filmmaking with its first Malayalam feature. Titled Odiyan: The Age of Illusion, the folk horror epic stars Prithviraj Sukumaran and Manju Warrier.",
+          "Helmed by director Rahul Sadasivan, this regional production is currently under production and is slated for an official release in 2027 alongside other studio highlights."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Karan Johar has revealed plans to direct a new intense love story and traditional musical in 2027, marking his return to the director's chair since his 2023 film. Meanwhile, his studio Dharma Productions continues to build an extensive slate of upcoming projects across multiple genres and languages."
+        ]
+      }
+    ],
+    "facts": [
+      "Karan Johar is returning to direction in 2027.",
+      "His last film as a director was Rocky Aur Rani Kii Prem Kahaani in 2023.",
+      "The upcoming film is an intense love story and a big Bollywood musical.",
+      "Location scouting for the film is set to begin in January 2027.",
+      "Dharma Productions has projects including Naagzilla, Kaaliya, Lag Jaa Gale, Kuku Ki Kundli, and Odiyan: The Age of Illusion."
+    ],
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Ranveer Singh",
+        "Alia Bhatt",
+        "Karthik Aaryan",
+        "Tiger Shroff",
+        "Janhvi Kapoor",
+        "Lakshya",
+        "Vidyut Jammwal",
+        "Bhuvan Bam",
+        "Prithviraj Sukumaran",
+        "Manju Warrier",
+        "Rahul Sadasivan",
+        "Guneet Monga Kapoor"
+      ],
+      "titles": [
+        "Rocky Aur Rani Kii Prem Kahaani",
+        "Koffee with Karan",
+        "Naagzilla",
+        "Kaaliya",
+        "Lag Jaa Gale",
+        "Kuku Ki Kundli",
+        "Odiyan: The Age of Illusion",
+        "Kill"
+      ]
+    },
+    "keywords": [
+      "Karan Johar new film",
+      "Karan Johar director 2027",
+      "Rocky Aur Rani Kii Prem Kahaani",
+      "Dharma Productions upcoming movies"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156679262,thumbsize-1692411,width-1280,height-720,resizemode-75/156679262.jpg",
+        "caption": "Karan Johar Announces Return to Directorial Chair With an Intense Love Story for 2027",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-16T02:52:35Z"
+  },
+  "14mu7jb": {
+    "id": "14mu7jb",
+    "type": "news",
+    "headline": "Star Wars: Knights of the Old Republic Remake Update Clarifies Release Window and Platform Plans",
+    "dek": "Following a recent trailer showcase at The Game Awards, Saber Interactive has clarified that the highly anticipated Star Wars: Knights of the Old Republic remake does not currently have a 2027 release date or a Day One Xbox Game Pass deal.",
+    "body": [
+      {
+        "h": "Release Window Correction Issued",
+        "p": [
+          "The recent showcase at The Game Awards brought the long-awaited Star Wars: Knights of the Old Republic remake back into the spotlight after years of silence. However, following the presentation, Saber Chief Creative Officer Tim Willits addressed discrepancies regarding the project's timeline.",
+          "According to statements given to IGN, an unintended error found its way into promotional materials and trailers. This mistake led to the impression of a specific launch schedule that does not accurately reflect the current development reality."
+        ]
+      },
+      {
+        "h": "Clearing Up 2027 and Game Pass Rumors",
+        "p": [
+          "Addressing specific circulating claims, Willits confirmed that a planned release in the year 2027 has not been officially scheduled. Furthermore, he explicitly stated that no agreement has been finalized for a Day One Xbox Game Pass launch.",
+          "The clarification comes in the wake of significant leaks that preceded the live awards ceremony, prompting developers to set the record straight regarding the project's actual status and commercial arrangements."
+        ]
+      },
+      {
+        "h": "A Long and Anticipated Development Journey",
+        "p": [
+          "The original 2003 title remains a massive milestone in role-playing games, introducing fans to an unexplored era of the galactic timeline and beloved figures like Revan. Its enduring legacy has placed immense pressure on the modern redevelopment effort.",
+          "Aspyr initially announced the project back in 2021 with a cinematic teaser, sparking intense excitement. Yet, years of quiet development subsequently fostered widespread rumors that the title might be facing cancellation or severe production trouble."
+        ]
+      },
+      {
+        "h": "Expanded Scope and Platform Expansion",
+        "p": [
+          "Recent updates have revealed that the scope of the project has grown significantly over time. Rather than remaining solely a timed PlayStation 5 exclusive, the game is now slated for release across Xbox Series X/S and Switch 2 as well.",
+          "This broader multi-platform approach, combined with working gameplay displays, indicates that development is moving forward, though fans will likely have to wait longer than initially hoped before the title arrives."
+        ]
+      },
+      {
+        "h": "Cast Additions and Voice Talent",
+        "p": [
+          "The recent showcase also shed light on the vocal performances shaping the upcoming role-playing experience. Jennifer Hale is officially set to reprise her iconic role as Bastila.",
+          "Additionally, the production has enlisted two new voice actors to handle the fully voiced player protagonist options, highlighting the extensive scale of the modern remake."
+        ]
+      },
+      {
+        "h": "Future Outlook and Developer Communication",
+        "p": [
+          "Saber Interactive has acknowledged the incredible passion and love surrounding the franchise from the global fan community. Developers have noted that asset handling involves many participants, which likely contributed to the recent communication slip-up.",
+          "Moving forward, the studio plans to share further news and official information when development reaches appropriate milestones, keeping supporters informed sometime in the future."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Saber Interactive clarified that the Star Wars: Knights of the Old Republic remake lacks an official 2027 release window and a Day One Xbox Game Pass agreement following trailer errors. The project features an expanded multi-platform scope, returning talent like Jennifer Hale, and a longer timeline before its eventual launch."
+        ]
+      }
+    ],
+    "facts": [
+      "The original Star Wars: Knights of the Old Republic was released in 2003.",
+      "Aspyr announced the remake in 2021.",
+      "Tim Willits is the CCO at Saber Interactive.",
+      "Jennifer Hale is reprising her role as Bastila.",
+      "The remake is planned for release on PS5, Xbox Series X/S, and Switch 2."
+    ],
+    "entities": {
+      "people": [
+        "Chris Carter",
+        "Tim Willits",
+        "Jennifer Hale"
+      ],
+      "titles": [
+        "Star Wars: Knights of the Old Republic",
+        "Star Wars Jedi"
+      ]
+    },
+    "keywords": [
+      "Star Wars Knights of the Old Republic remake",
+      "Tim Willits KOTOR release date",
+      "Star Wars KOTOR Game Awards update",
+      "Jennifer Hale Bastila KOTOR"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/kotor-water-era-hub-1.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Star Wars: Knights of the Old Republic Remake Update Clarifies Release Window and Platform Plans",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 02:00:18 GMT"
   }
 };
