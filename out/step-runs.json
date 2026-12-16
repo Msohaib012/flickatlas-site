@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-15T04:51:53Z",
-    "run_id": "49466203436",
-    "status": "success",
-    "checked": {
-     "candidates": 202,
-     "detail": "RSS/Atom items across 137 sources; 9 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Janhvi Kapoor to star in Arati Kadav’s next thriller, film to go on floors early next year: Report",
-      "King Trailer Release LIVE Updates: SRK's Much-Awaited Big Reveal TODAY; Cameo Rumors Sparks Buzz",
-      "Vrushakarma Box Office Collection Day 11: Naga Chaitanya Film Crosses ₹48 Cr India Net, Nears ₹70 Cr Worldwide",
-      "Ramayana's Overseas Gross Alone Surpasses Individual Worldwide Collections of 8 of Bollywood's Top 10 Films of 2026",
-      "Ramayana Box Office: Ranbir Kapoor and Yash Starrer Eyes Entry Into India's Exclusive Rs 1,100 Crore Club",
-      "Ramayana Box Office: Dubbed Versions Gross Rs 324 Crore, Surpassing Yash's Toxic in India",
-      "Marvel honours Patrick Stewart ahead of 'Doomsday' premiere - WATCH",
-      "Mahesh Babu says Varanasi will be 'five or six times bigger' than SS Rajamouli's RRR, has Indiana Jones vibes",
-      "Diljit Dosanjh’s Abu Dhabi concert postponed to November 2027; singer to welcome New Year in Ludhiana on December 31",
-      "Ramayana box office Day 40: Film adds Rs 2 crore, records lowest single-day number",
-      "Jamie Dornan joins Lord of the Rings as Aragorn in The Hunt for Gollum first teaser",
-      "Harry Potter Meets ‘Buffy’ in Netflix’s Most-Watched Show of All Time",
-      "The 10 Best Road Movies of All Time, Ranked",
-      "Kevin Feige Gives His Verdict on Marvel’s Jeremy Latcham Becoming DC’s New Boss",
-      "5-Season Fantasy Series On Prime Video Deals A Knockout Blow To The Lord Of The Rings",
-      "Elden Ring Just Got A Seriously Impressive Remaster Thanks To Fans",
-      "Every Lord Of The Rings Character Confirmed For The Hunt For Gollum",
-      "Marvel Shares Heartfelt Patrick Stewart Tribute During ‘Avengers: Doomsday’ World Premiere: ‘We Got to Work With Our Hero’",
-      "Marvel Posts Tribute to Patrick Stewart: ‘With Love and Gratitude, Your Students’",
-      "US, India sign trade deal on G20 summit sidelines"
-     ],
-     "updated": [],
-     "count": 191,
-     "detail": "198 stories, 0 duplicates removed, 4 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-15T05:51:08Z",
     "run_id": "49474247374",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "264 stories, 0 duplicates removed, 13 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-15T04:52:59Z",
-    "run_id": "49466203436",
+    "run_at": "2026-12-16T03:54:35Z",
+    "run_id": "49713329486",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 227,
+     "detail": "RSS/Atom items across 137 sources; 13 source(s) errored"
     },
     "changed": {
      "added": [
-      "Janhvi Kapoor to Headline Arati Kadav's Upcoming Thriller Slated to Begin Filming Early Next Year",
-      "Netflix's Wednesday Reigns Supreme as the Platform's Most-Watched Series",
-      "Shah Rukh Khan Starrer King Trailer Releases Today",
-      "Exploring the Greatest Road Movies Across Cinematic History"
+      "Mayan Box Office Collection Day 13: Jayasurya's Film Crosses ₹63 Cr Worldwide, Nears ₹32 Cr India Net",
+      "Avengers: Doomsday Breaks Leo's All-Time TN Advance Booking Record; Accounts for Over 50% of India's Housefull Shows",
+      "Meghan Markle wears a $21,000 necklace in new family photos that was gifted to her by Prince Harry",
+      "Sydney Sweeney shares a glimpse of her home decked in Christmas and Hanukkah decor",
+      "Channing Tatum attends ‘Avengers: Doomsday’ LA premiere with 13-year-old daughter Everly Tatum",
+      "Atlee lauds Shah Rukh Khan's new avatar in 'King'",
+      "'King' trailer: Abhay Verma's bloodied look sparks speculation",
+      "CONFIRMED: Prabhas teams up with 'Scene' director Jithu Madhavan",
+      "Docu-series on Johnny Depp's life and career in the works",
+      "Jailer 2 actor Apeksha Porwal marries Undekhi co-star Vaarun Bhagath, shares dreamy wedding pics",
+      "Chhoti Si Baat, Wagle Ki Duniya actor Nandita Thakur dies; film industry mourns",
+      "Maatrubhumi and Eetha box office collection day 12 LIVE: Shraddha Kapoor’s film earns 11 times more than Salman Khan’s war drama",
+      "Priyanka Chopra-backed short film We Were Here gets Oscars nod. All about it",
+      "Prabhas, Jithu Madhavan join forces for 'unfamiliar madness', makers announce film",
+      "Alia gets Kareena's 'Hotteshwari' love amid Sara's viral 'chachi' jibe on KWK",
+      "Jim Caviezel’s ‘The Passion of the Christ’ Replacement Officially Makes Box Office History",
+      "Taylor Sheridan Veterans’ New True Crime Thriller Is Officially a No. 1 Netflix Hit",
+      "Netflix’s 13-Episode Sci-Fi Series Puts a Fresh Spin on the Steampunk Formula",
+      "Every Marvel Character Officially In Avengers: Doomsday",
+      "How Andor Makes Rogue One's Ending Even More Powerful"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 219,
+     "detail": "222 stories, 0 duplicates removed, 5 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1486,27 +1463,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-16T03:55:20Z",
+    "run_id": "49713329486",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "'Tantara' Reaches Netflix Global Top 10 Within Three Days of Premiere",
+      "Shin Jae Ha Cast Alongside Woo Do Hwan and Chae Soo Bin in SBS Romance Series Flowers Are Bait",
+      "Abhay Verma's Bloodied Appearance in 'King' Trailer Sparks Intense Fan Theories",
+      "Netflix Streaming Sparks of Tomorrow Introduces Unique Steampunk Anime"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-15T07:51:48Z",
-    "run_id": "49491628660",
-    "status": "success",
-    "checked": {
-     "candidates": 694,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 690, coming 4"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1920,26 +1902,27 @@
      "detail": "now 692, coming 4"
     },
     "reason": null
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-15T04:55:42Z",
-    "run_id": "49466203436",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-16T03:55:20Z",
+    "run_id": "49713329486",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 696,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 692, coming 4"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2389,27 +2372,19 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T04:55:40Z",
-    "run_id": "49466203436",
-    "status": "success",
-    "checked": {
-     "candidates": 872,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 822 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2823,19 +2798,27 @@
      "detail": "+0 new rows, 11 updated rows, 824 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-16T04:07:38Z",
+    "run_id": "49713329486",
+    "status": "success",
+    "checked": {
+     "candidates": 875,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 824 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3065,32 +3048,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-15T04:55:41Z",
-    "run_id": "49466203436",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Janhvi Kapoor to Headline Arati Kadav's Upcoming Thriller Slated to Begin Filming Early Next Year",
-      "Netflix's Wednesday Reigns Supreme as the Platform's Most-Watched Series",
-      "Shah Rukh Khan Starrer King Trailer Releases Today",
-      "Exploring the Greatest Road Movies Across Cinematic History"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3588,19 +3558,19 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3870,19 +3840,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4187,31 +4157,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-15T04:52:58Z",
-    "run_id": "49466203436",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 191 still unprocessed; today by category: movies 5/6, tv_dramas 5/4, episodes 0/2, box_office 1/6, celebrities_events 4/5, upcoming_releases 1/4, ott_streaming 1/4, trailers 3/3, awards 0/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Janhvi Kapoor to Headline Arati Kadav's Upcoming Thriller Slated to Begin Filming Early Next Year",
-      "Netflix's Wednesday Reigns Supreme as the Platform's Most-Watched Series",
-      "Shah Rukh Khan Starrer King Trailer Releases Today",
-      "Exploring the Greatest Road Movies Across Cinematic History"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4713,19 +4671,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-16T03:55:19Z",
+    "run_id": "49713329486",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 219 still unprocessed; today by category: movies 1/6, tv_dramas 1/4, episodes 0/2, box_office 5/6, celebrities_events 2/5, upcoming_releases 2/4, ott_streaming 2/4, trailers 1/3, awards 2/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "'Tantara' Reaches Netflix Global Top 10 Within Three Days of Premiere",
+      "Shin Jae Ha Cast Alongside Woo Do Hwan and Chae Soo Bin in SBS Romance Series Flowers Are Bait",
+      "Abhay Verma's Bloodied Appearance in 'King' Trailer Sparks Intense Fan Theories",
+      "Netflix Streaming Sparks of Tomorrow Introduces Unique Steampunk Anime"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5032,24 +5002,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-16T03:56:49Z",
+    "run_id": "49713329486",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 79,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 406,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5394,24 +5366,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 22,
+     "count": 394,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5736,19 +5708,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5998,19 +5970,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6245,19 +6217,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6545,19 +6517,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6798,22 +6770,22 @@
      "count": 1656
     },
     "reason": null
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-12-15T06:02:32Z",
     "run_id": "49474247374",
     "status": "success",
@@ -7040,22 +7012,22 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
     "run_at": "2026-12-15T06:02:32Z",
     "run_id": "49474247374",
     "status": "skipped",
@@ -7282,31 +7254,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 394,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-14T03:52:25Z",
-    "run_id": "49208095339",
-    "status": "success",
-    "checked": {
-     "candidates": 693,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 680"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7813,19 +7778,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-16T03:55:48Z",
+    "run_id": "49713329486",
+    "status": "success",
+    "checked": {
+     "candidates": 703,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 23; attempt cooldown deferred: 680"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8065,19 +8042,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-15T04:55:51Z",
-    "run_id": "49466203436",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8307,8 +8284,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-16T04:40:50Z",
+    "run_id": "49713329486",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-16T03:08:56Z"
+ "updated_at": "2026-12-16T04:40:50Z"
 }
