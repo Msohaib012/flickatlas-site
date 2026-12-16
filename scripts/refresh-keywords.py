@@ -254,7 +254,11 @@ def read_js_articles(path):
 
 
 def write_js_articles(path, header, data):
-    content = (header + json.dumps(data, ensure_ascii=False, indent=2)
+    # Compact separators, never indent: js/articles-data.js crossed
+    # Cloudflare's 25 MiB per-asset limit pretty-printed (2026-12-16,
+    # deploy HTTP 400 code 10304); compact keeps it deployable.
+    content = (header + json.dumps(data, ensure_ascii=False,
+                                     separators=(",", ":"))
                + ";\n")
     existing = ""
     if os.path.exists(path):

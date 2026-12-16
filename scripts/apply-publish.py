@@ -23,6 +23,19 @@ def main():
     if not payload.get("ok") or not content:
         print(f"publish export: nothing to publish (count={count})")
         return 0
+    # Compact separators, never indent: js/articles-data.js crossed
+    # Cloudflare's 25 MiB per-asset limit pretty-printed (2026-12-16,
+    # deploy HTTP 400 code 10304); compact keeps it deployable.
+    try:
+        start = content.index("{")
+        end = content.rindex("}")
+        data = json.loads(content[start:end + 1])
+        content = (content[:start]
+                   + json.dumps(data, ensure_ascii=False,
+                                separators=(",", ":"))
+                   + ";\n")
+    except (ValueError, json.JSONDecodeError) as e:
+        print(f"publish export: WARNING could not compact content: {e}")
     existing = ""
     if os.path.exists(target_path):
         with open(target_path, encoding="utf-8") as f:
