@@ -61838,5 +61838,338 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-24",
     "popularity": 0.9832
+  },
+  "1881364": {
+    "id": 1881364,
+    "type": "movie",
+    "title": "Shyam Sharan Me Aaja Re",
+    "poster_path": "/jhve9JVugGBmhDDbMbx3B1uXL7I.jpg",
+    "backdrop_path": "/1EwD54ecSu11tA8n4uCbQIkaOJC.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Shyam Sharan Mein Aaja Re is an emotional devotional family drama about Sushila, a woman who has deep faith in Baba Khatu Shyam. Her strong belief in Baba gives her the courage to face family problems, jealousy, and cruel plans made against her by her own family members. As the story moves forward, the wrong actions of some family members bring trouble",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.0194
+  },
+  "345917": {
+    "id": 345917,
+    "type": "tv",
+    "title": "OT-8 Mrityulok",
+    "poster_path": "/b6CFckbpE61p3fpaRwyhGn7mVKX.jpg",
+    "backdrop_path": "/oY8wFdCAYrMLXO6WsMyHr1lJPhe.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In Season 1, Gopi infiltrates City Hospital as a ward boy to hunt down the five masked doctors who murdered his sister Jyoti inside OT-8. Caught between rival surgeons, political kingpins, and a lethal designer drug network, Gopi manipulates allies and enemies alike to dismantle the syndicate and expose the final killer.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-16",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-16",
+    "popularity": 0
+  },
+  "1861533": {
+    "id": 1861533,
+    "type": "movie",
+    "title": "Devi Vigyanam",
+    "poster_path": "/wNDYzHph6UonODIY7OdHYa0ddjg.jpg",
+    "backdrop_path": "/gCUZkAWb0ZDfV2xV6ZBsNjXsXKB.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An atheist's journey takes an extraordinary turn when mysterious events challenge his beliefs, leading him toward the divine power of Maa Karni. A gripping tale where science meets spirituality and faith triumphs over disbelief.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.6294
+  },
+  "1876429": {
+    "id": 1876429,
+    "type": "movie",
+    "title": "Amba",
+    "poster_path": "/6jN7RmLf6j3BRD15mGGN2p9e3tW.jpg",
+    "backdrop_path": "/3RUTpYF4JnmRRIKaSiKmsoYdMFa.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Amba explores the spiritual bond between Amba, daughter of Gir, and Vanraj, the jungle's sovereign. As an international filmmaker uncovers Gir's secrets, a Forest Officer leads him on an emotional journey of human-wildlife harmony.",
+    "industry": "bollywood",
+    "original_language": "gu",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "gu",
+      "hi"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 1.8788
+  },
+  "284200": {
+    "id": 284200,
+    "type": "tv",
+    "title": "Liao Zhai",
+    "poster_path": "/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
+    "backdrop_path": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
+    "vote_average": 9.3,
+    "vote_count": 3,
+    "overview": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-16",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-16",
+    "popularity": 5.2487
+  },
+  "1879810": {
+    "id": 1879810,
+    "type": "movie",
+    "title": "The Best Present",
+    "poster_path": "/AstAlnePv4yb9FWA9DIj29kIpLo.jpg",
+    "backdrop_path": "/xpPcMQBhm9vKhwgvfJisPnytND0.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Charlie’s parents buy him a giant Christmas teddy, he realises how the power of festive cheer could help him find a real friend. The Best Present is a heartwarming short Christmas film about friendship, kindness and discovering that sometimes the greatest gift of all isn’t something you can wrap.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 0.2073
+  },
+  "249522": {
+    "id": 249522,
+    "type": "tv",
+    "title": "Beast Games",
+    "poster_path": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+    "backdrop_path": "/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+    "vote_average": 7.3,
+    "vote_count": 261,
+    "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US",
+      "CA",
+      "IT",
+      "AE"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-16",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2024-12-19",
+    "popularity": 14.7495
+  },
+  "230003": {
+    "id": 230003,
+    "type": "tv",
+    "title": "The Cage",
+    "poster_path": "/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
+    "backdrop_path": "/wTVcYDdghQNroQLuBnae9cDp2va.jpg",
+    "vote_average": 6.7,
+    "vote_count": 111,
+    "overview": "Dreaming of going pro, a young fighter struggles to be seen until an unexpected face-off lands him a shot at the big time — and a ruthless rivalry.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-16",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2024-11-08",
+    "popularity": 8.8321
+  },
+  "345915": {
+    "id": 345915,
+    "type": "tv",
+    "title": "Qatil Ishq Pyaar Kii Yeh Ek Kahaani Special",
+    "poster_path": "/7eR9RQaujb3b8yYDALtkEg5Q8wR.jpg",
+    "backdrop_path": "/6cI7J4xrC8vSvoGD3m9VFoxG6Qw.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Abhay lies that Maithili is merely a character in his book to hide his past. Later, Piya questions his superhuman feats and finds his strange traits match those of a vampire.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-16",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-11-13",
+    "popularity": 0
+  },
+  "1624216": {
+    "id": 1624216,
+    "type": "movie",
+    "title": "FamilyWala",
+    "poster_path": "/vbqy0VK2ku2ImMbX9rnuB5otTqN.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A family comedy.",
+    "industry": "bollywood",
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.9599
+  },
+  "1514013": {
+    "id": 1514013,
+    "type": "movie",
+    "title": "Paripadi",
+    "poster_path": "/A4i9coEzFS7oGjYp1aDZGulK8Go.jpg",
+    "backdrop_path": "/3v5SAkjQjZxhD1v9FlAJes5WBoK.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.8886
+  },
+  "1635193": {
+    "id": 1635193,
+    "type": "movie",
+    "title": "Coimbatore Mappillaii",
+    "poster_path": "/pEfZzWP7jus5U7T1mkGCmScAuFq.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.6767
   }
 };

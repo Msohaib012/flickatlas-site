@@ -101238,5 +101238,634 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
+  },
+  "1881364": {
+    "id": 1881364,
+    "type": "movie",
+    "title": "Shyam Sharan Me Aaja Re",
+    "poster_path": "/jhve9JVugGBmhDDbMbx3B1uXL7I.jpg",
+    "backdrop_path": "/1EwD54ecSu11tA8n4uCbQIkaOJC.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Shyam Sharan Mein Aaja Re is an emotional devotional family drama about Sushila, a woman who has deep faith in Baba Khatu Shyam. Her strong belief in Baba gives her the courage to face family problems, jealousy, and cruel plans made against her by her own family members. As the story moves forward, the wrong actions of some family members bring trouble",
+    "industry": "bollywood",
+    "popularity": 0.0194,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 143,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "345917": {
+    "id": 345917,
+    "type": "tv",
+    "title": "OT-8 Mrityulok",
+    "poster_path": "/b6CFckbpE61p3fpaRwyhGn7mVKX.jpg",
+    "backdrop_path": "/oY8wFdCAYrMLXO6WsMyHr1lJPhe.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In Season 1, Gopi infiltrates City Hospital as a ward boy to hunt down the five masked doctors who murdered his sister Jyoti inside OT-8. Caught between rival surgeons, political kingpins, and a lethal designer drug network, Gopi manipulates allies and enemies alike to dismantle the syndicate and expose the final killer.",
+    "industry": "bollywood",
+    "popularity": 0,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-16",
+    "networks": [],
+    "number_of_seasons": 1,
+    "number_of_episodes": 20,
+    "channel": "",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 20,
+        "air_date": "2026-12-16",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1861533": {
+    "id": 1861533,
+    "type": "movie",
+    "title": "Devi Vigyanam",
+    "poster_path": "/wNDYzHph6UonODIY7OdHYa0ddjg.jpg",
+    "backdrop_path": "/gCUZkAWb0ZDfV2xV6ZBsNjXsXKB.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An atheist's journey takes an extraordinary turn when mysterious events challenge his beliefs, leading him toward the divine power of Maa Karni. A gripping tale where science meets spirituality and faith triumphs over disbelief.",
+    "industry": "bollywood",
+    "popularity": 0.6294,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 162,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1876429": {
+    "id": 1876429,
+    "type": "movie",
+    "title": "Amba",
+    "poster_path": "/6jN7RmLf6j3BRD15mGGN2p9e3tW.jpg",
+    "backdrop_path": "/3RUTpYF4JnmRRIKaSiKmsoYdMFa.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Amba explores the spiritual bond between Amba, daughter of Gir, and Vanraj, the jungle's sovereign. As an international filmmaker uncovers Gir's secrets, a Forest Officer leads him on an emotional journey of human-wildlife harmony.",
+    "industry": "bollywood",
+    "popularity": 1.8788,
+    "original_language": "gu",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "gu",
+      "hi"
+    ],
+    "certification": "U/A 7+",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 125,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "284200": {
+    "id": 284200,
+    "type": "tv",
+    "title": "Liao Zhai",
+    "poster_path": "/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
+    "backdrop_path": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
+    "vote_average": 9.3,
+    "vote_count": 3,
+    "overview": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
+    "industry": "world",
+    "popularity": 5.2487,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-16",
+    "networks": [
+      "Tencent Video"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 40,
+    "channel": "Tencent Video",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 40,
+        "air_date": "2026-12-16",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1879810": {
+    "id": 1879810,
+    "type": "movie",
+    "title": "The Best Present",
+    "poster_path": "/AstAlnePv4yb9FWA9DIj29kIpLo.jpg",
+    "backdrop_path": "/xpPcMQBhm9vKhwgvfJisPnytND0.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Charlie’s parents buy him a giant Christmas teddy, he realises how the power of festive cheer could help him find a real friend. The Best Present is a heartwarming short Christmas film about friendship, kindness and discovering that sometimes the greatest gift of all isn’t something you can wrap.",
+    "industry": "world",
+    "popularity": 0.2073,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 2000,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "The power of festive cheer can help him find a real friend.",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "PG",
+    "release_date": "2026-12-21",
+    "date_kind": "release",
+    "runtime": 8,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "249522": {
+    "id": 249522,
+    "type": "tv",
+    "title": "Beast Games",
+    "poster_path": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+    "backdrop_path": "/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+    "vote_average": 7.3,
+    "vote_count": 261,
+    "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
+    "industry": "world",
+    "popularity": 14.7495,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "37ZG9lddxto",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Reality"
+    ],
+    "tagline": "1,000 players. 5 million dollars. 1 winner.",
+    "status": "Returning Series",
+    "production_countries": [
+      "US",
+      "CA",
+      "IT",
+      "AE"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-PG",
+    "first_air_date": "2024-12-19",
+    "networks": [
+      "Prime Video"
+    ],
+    "number_of_seasons": 3,
+    "number_of_episodes": 30,
+    "channel": "Prime Video",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 8,
+        "air_date": "2025-03-14",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 10,
+        "air_date": "2024-12-19",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 10,
+        "air_date": "2026-01-07",
+        "name": "Season 2"
+      },
+      {
+        "season_number": 3,
+        "episode_count": 10,
+        "air_date": "2026-12-16",
+        "name": "Season 3"
+      }
+    ],
+    "created_by": [
+      "Jimmy Donaldson",
+      "Tyler Conklin",
+      "Sean Klitzner",
+      "Mack Hopkins"
+    ],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "230003": {
+    "id": 230003,
+    "type": "tv",
+    "title": "The Cage",
+    "poster_path": "/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
+    "backdrop_path": "/wTVcYDdghQNroQLuBnae9cDp2va.jpg",
+    "vote_average": 6.7,
+    "vote_count": 111,
+    "overview": "Dreaming of going pro, a young fighter struggles to be seen until an unexpected face-off lands him a shot at the big time — and a ruthless rivalry.",
+    "industry": "world",
+    "popularity": 8.8321,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action & Adventure",
+      "Drama"
+    ],
+    "tagline": "Fight for your dreams.",
+    "status": "Returning Series",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "U/A 16+",
+    "first_air_date": "2024-11-08",
+    "networks": [
+      "Netflix"
+    ],
+    "number_of_seasons": 2,
+    "number_of_episodes": 10,
+    "channel": "Netflix",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 5,
+        "air_date": "2024-11-08",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 5,
+        "air_date": "2026-12-16",
+        "name": "Season 2"
+      }
+    ],
+    "created_by": [
+      "Franck Gastambide",
+      "Sylvain Caron"
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "345915": {
+    "id": 345915,
+    "type": "tv",
+    "title": "Qatil Ishq Pyaar Kii Yeh Ek Kahaani Special",
+    "poster_path": "/7eR9RQaujb3b8yYDALtkEg5Q8wR.jpg",
+    "backdrop_path": "/6cI7J4xrC8vSvoGD3m9VFoxG6Qw.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Abhay lies that Maithili is merely a character in his book to hide his past. Later, Piya questions his superhuman feats and finds his strange traits match those of a vampire.",
+    "industry": "bollywood",
+    "popularity": 0,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "first_air_date": "2026-11-13",
+    "networks": [],
+    "number_of_seasons": 1,
+    "number_of_episodes": 10,
+    "channel": "",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 10,
+        "air_date": "2026-11-13",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1624216": {
+    "id": 1624216,
+    "type": "movie",
+    "title": "FamilyWala",
+    "poster_path": "/vbqy0VK2ku2ImMbX9rnuB5otTqN.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A family comedy.",
+    "industry": "bollywood",
+    "popularity": 0.9599,
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Family",
+      "Drama",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "certification": "",
+    "release_date": "2026-12-24",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1514013": {
+    "id": 1514013,
+    "type": "movie",
+    "title": "Paripadi",
+    "poster_path": "/A4i9coEzFS7oGjYp1aDZGulK8Go.jpg",
+    "backdrop_path": "/3v5SAkjQjZxhD1v9FlAJes5WBoK.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.8886,
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Drama"
+    ],
+    "tagline": "Never Mistake Silence",
+    "status": "In Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "certification": "",
+    "release_date": "2026-12-24",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1635193": {
+    "id": 1635193,
+    "type": "movie",
+    "title": "Coimbatore Mappillaii",
+    "poster_path": "/pEfZzWP7jus5U7T1mkGCmScAuFq.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.6767,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "",
+    "release_date": "2026-12-24",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };

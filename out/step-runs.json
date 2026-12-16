@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-15T19:53:16Z",
-    "run_id": "49632129362",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Over 750 TV Episodes and Major Series Head Out the Door on Netflix This January",
-      "Govinda's Son Yashvardhan Ahuja to Make Bollywood Debut in Hero Ki Horrorine alongside Mother Sunita Ahuja",
-      "Kansas City Chiefs Head Coach Andy Reid Breaks Silence on Tense Sideline Moment With Travis Kelce",
-      "King Trailer Unveiled: Shah Rukh Khan and Suhana Khan Star in High-Octane Action Film"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-15T20:52:11Z",
     "run_id": "49644262265",
     "status": "success",
@@ -1480,6 +1457,24 @@
      "updated": [],
      "count": 7,
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-16T19:31:38Z",
+    "run_id": "49869242471",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
    }
@@ -8106,5 +8101,5 @@
    }
   ]
  },
- "updated_at": "2026-12-16T18:40:48Z"
+ "updated_at": "2026-12-16T19:31:38Z"
 }
