@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-15T14:19:33Z",
-    "run_id": "49561249247",
-    "status": "success",
-    "checked": {
-     "candidates": 388,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Best Friends in Sanju to Rivals in Love & War: Why Ranbir & Vicky’s Face-Off Is Bollywood’s Biggest Watch!",
-      "Avengers Doomsday Day 1 Advance Booking (India): Marvel's Film CRUSHES Dune Part 3, Sells 2,167% More Tickets",
-      "O Saathi Re: Imtiaz Ali’s Story About Beautiful People Cheating In Beautiful Frames Is Still Worrying Me – Strip The Glamour & Your Delulu Won’t Be Solulu! [Opinion]",
-      "Dune 3 Worldwide Box Office: Timothee Chalamet-Led Sci-Fi Epic Crosses This Major Milestone In Global Pre-Sales",
-      "Jumanji: Open World Worldwide Box Office: Can Dwayne Johnson’s Upcoming Film Outgross His DC Flop Black Adam?",
-      "Jasu Khan Bisu clarifies he is alive after being wrongly linked to the reported killing of folk singer Jassu Khan",
-      "'Athimanoharam' director Tharun Moorthy responds to criticism with Mohanlal post",
-      "Laxman Utekar on 'Eetha' facing 'Doomsday' and 'Dune 3' clash: 'It should be given enough priority'",
-      "Alia was told Mahesh Bhatt married 5 times, recalls her father talking to her about affair, alcohol",
-      "80s reunion: Khushbu, Suhasini, Arjun and Ramya Krishnan come together",
-      "Sohail and Seema reunite for son Nirvaan's b'day: 'Not conventional, not perfect, but always a team'",
-      "Vishnu Manchu warns of severe consequences for trolls targeting Telugu actors, claims to know who's behind it",
-      "Chiranjeevi teases Nagarjuna over Tabu rumours on Megaverse; actor admits he bought Ninne Pelladatha co-star a home",
-      "Karan Aujla, Seedhe Maut, Raja Kumari get Mumbai grooving at Rolling Loud; brawl erupts during rapper’s set",
-      "Suhana Khan's King trailer has the internet eating its words on 'nepo baby' tag",
-      "Pure shock and awe to soulless: Avengers Doomsday divides critics",
-      "Chiranjeevi brings up Tabu as he teases Nagarjuna, gets a quirky reply",
-      "Nithya Raman is LA's first Indian-origin woman mayor, here's her Hollywood link",
-      "Govinda mobbed by fans at Kashi Vishwanath temple, security steps in. Video",
-      "Sadhak Bamakhyapa: All about the Bengali hit now set for Hindi release"
-     ],
-     "updated": [],
-     "count": 384,
-     "detail": "388 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-15T14:54:36Z",
     "run_id": "49567951908",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "276 stories, 1 duplicates removed, 6 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-15T14:20:24Z",
-    "run_id": "49561249247",
+    "run_at": "2026-12-16T12:51:28Z",
+    "run_id": "49800669741",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 444,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ranbir Kapoor and Vicky Kaushal Transition From Friends to Rivals in Sanjay Leela Bhansali's Love & War",
-      "How Murder, She Wrote Delivered a Masterclass in Mystery That Rivals Sherlock Holmes",
-      "Avengers Doomsday Crushes Dune Part 3 in Indian Advance Bookings With Massive Pre-Sales",
-      "Practical Magic 2 Finds New Life on Streaming After Mixed Theatrical Run"
+      "suzy ji chang wook lee jong won and more to star in men of the harem 87767.html",
+      "dune part three review when sci fi has heart and conviction 87765.html",
+      "everything you need to know about the aspect filmfare ott awards 2026_ 87764.html",
+      "comforted that we have russos robert downey jr on them being built to make avengers doomsday 87763.html",
+      "janhvi kapoor to headline mrs director arati kadavs upcoming thriller 87762.html",
+      "tom hollands biopic on fred astaire delayed further 87761.html",
+      "prabhas joins hands with jithu madhavan for a madness laced entertainer 87760.html",
+      "exclusive i am who i am because of you guys ananya panday on suhana shanaya and her girl gang 87757.html",
+      "photos ranbir kapoor and vicky kaushal share candid moments as alia bhatt steals the frame 87759.html",
+      "priyanka chopra jonass we were here makes the oscar shortlist 87758.html",
+      "deepika padukone to resume shooting in march 2027 post maternity break 87756.html",
+      "oscars 2027 shortlist ramayana gondhal and angh snubbed three indian shorts make the cut 87755.html",
+      "robert downey jr receives his star on the hollywood walk of fame 87754.html",
+      "shweta tripathi and varun thakur to host aspect filmfare ott awards 2026_ 87753.html",
+      "anirudh ravichander visits rishikesh mandir meditation caves ganga ghat serves food to sadhus 1 month marriage kavya maran tmovf 2723253 2026 12 16",
+      "king actor akshay oberoi bought new house griha pravesh puja with wife son lavish interior furniture photos tmovh 2723258 2026 12 16",
+      "nazar actor harsh rajput married kanishka maheshwari gets romantic kissed bride wedding inside photos tmovf 2723316 2026 12 16",
+      "simi garewal love affair 69 year old jamnagar maharaja cricketer nawab mansoor ali khan pataudi raj kapoor divorce controversy tmovf 2723135 2026 12 16",
+      "haryanvi dancer sapna choudhary reacts firing outside ektaa kapoor balaji office mumbai tmovg dskc 2723276 2026 12 16",
+      "hero ki horrorine gabbar singh song out 62 year old govinda dance son yashvardhan sunita ahuja chunky panday tmovg dskc 2723319 2026 12 16"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 321,
+     "detail": "333 stories, 13 duplicates removed, 111 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1488,27 +1465,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-16T12:53:03Z",
+    "run_id": "49800669741",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Oscars 2027 Shortlist: Three Indian Short Films Advance While Feature Contenders Miss Out",
+      "Netflix Unveils First Look at Harlan Coben Adaptation The Woods Starring Michelle Keegan and Tom Bateman",
+      "Salman Khan's Action Feature Monster Reportedly Faces Delay For Eid 2027",
+      "Prasanth Varma's 'Mahakali' Starring Bhoomi Shetty and Akshaye Khanna Postponed to Summer 2027"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-15T16:53:42Z",
-    "run_id": "49594507804",
-    "status": "success",
-    "checked": {
-     "candidates": 694,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 690, coming 4"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1922,33 +1904,27 @@
      "detail": "now 694, coming 4"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-16T12:53:03Z",
+    "run_id": "49800669741",
+    "status": "success",
+    "checked": {
+     "candidates": 698,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 694, coming 4"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-15T14:25:27Z",
-    "run_id": "49561249247",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "14s6xq0",
-      "1bxcwp4",
-      "65fmoz",
-      "1nkv23a",
-      "13rbayg",
-      "1ebiq3e"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2350,27 +2326,34 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-16T12:56:17Z",
+    "run_id": "49800669741",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "o8zb22",
+      "1q2i1nw",
+      "18sg1a8",
+      "7qfe7f",
+      "1e9e087",
+      "1tgcjok",
+      "5ffao4"
+     ],
+     "updated": [],
+     "count": 7
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T14:25:24Z",
-    "run_id": "49561249247",
-    "status": "success",
-    "checked": {
-     "candidates": 874,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 823 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2784,19 +2767,27 @@
      "detail": "+0 new rows, 11 updated rows, 824 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-16T12:56:13Z",
+    "run_id": "49800669741",
+    "status": "success",
+    "checked": {
+     "candidates": 877,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 824 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3026,32 +3017,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-15T14:25:26Z",
-    "run_id": "49561249247",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ranbir Kapoor and Vicky Kaushal Transition From Friends to Rivals in Sanjay Leela Bhansali's Love & War",
-      "How Murder, She Wrote Delivered a Masterclass in Mystery That Rivals Sherlock Holmes",
-      "Avengers Doomsday Crushes Dune Part 3 in Indian Advance Bookings With Massive Pre-Sales",
-      "Practical Magic 2 Finds New Life on Streaming After Mixed Theatrical Run"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3500,19 +3478,36 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-16T12:56:16Z",
+    "run_id": "49800669741",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Unveils First Look at Harlan Coben Adaptation The Woods Starring Michelle Keegan and Tom Bateman",
+      "Salman Khan's Action Feature Monster Reportedly Faces Delay For Eid 2027",
+      "Avengers: Doomsday Lands Worst Reviews in Franchise History with Fifty Percent Rotten Tomatoes Score",
+      "Jamie Dornan Opens Up About His 24-Year Battle With Body Dysmorphia",
+      "Pokemon Celebrates 30th Anniversary With Massive Customizable Clothing Collection Featuring Over 1,000 Redesigns",
+      "Doctor Who Icons Tom Baker and John Leeson Featured in Festive Sir Sherlock Audio Adventure Preview",
+      "Prasanth Varma's 'Mahakali' Starring Bhoomi Shetty and Akshaye Khanna Postponed to Summer 2027",
+      "Oscars 2027 Shortlist: Three Indian Short Films Advance While Feature Contenders Miss Out"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3775,19 +3770,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4098,31 +4093,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-15T14:20:23Z",
-    "run_id": "49561249247",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 384 still unprocessed; today by category: movies 10/6, tv_dramas 10/4, episodes 0/2, box_office 7/6, celebrities_events 9/5, upcoming_releases 6/4, ott_streaming 10/4, trailers 3/3, awards 2/2, music_ost 0/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Ranbir Kapoor and Vicky Kaushal Transition From Friends to Rivals in Sanjay Leela Bhansali's Love & War",
-      "How Murder, She Wrote Delivered a Masterclass in Mystery That Rivals Sherlock Holmes",
-      "Avengers Doomsday Crushes Dune Part 3 in Indian Advance Bookings With Massive Pre-Sales",
-      "Practical Magic 2 Finds New Life on Streaming After Mixed Theatrical Run"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4626,19 +4609,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-16T12:53:02Z",
+    "run_id": "49800669741",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 321 still unprocessed; today by category: movies 7/6, tv_dramas 7/4, episodes 1/2, box_office 9/6, celebrities_events 8/5, upcoming_releases 7/4, ott_streaming 6/4, trailers 3/3, awards 5/2, music_ost 1/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Oscars 2027 Shortlist: Three Indian Short Films Advance While Feature Contenders Miss Out",
+      "Netflix Unveils First Look at Harlan Coben Adaptation The Woods Starring Michelle Keegan and Tom Bateman",
+      "Salman Khan's Action Feature Monster Reportedly Faces Delay For Eid 2027",
+      "Prasanth Varma's 'Mahakali' Starring Bhoomi Shetty and Akshaye Khanna Postponed to Summer 2027"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4945,24 +4940,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 415,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5307,24 +5297,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 13,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5624,19 +5614,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 24,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5881,19 +5876,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 82,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6128,19 +6128,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6428,19 +6428,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6681,19 +6681,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6923,19 +6923,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7194,6 +7194,16 @@
     "category": "Trending News",
     "run_at": "2026-12-16T12:40:48Z",
     "run_id": "49789848664",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7734,16 +7744,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-15T14:56:08Z",
     "run_id": "49567951908",
     "status": "skipped",
@@ -7980,19 +7980,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-15T14:25:37Z",
-    "run_id": "49561249247",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8222,8 +8222,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-16T12:56:27Z",
+    "run_id": "49800669741",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-16T12:40:48Z"
+ "updated_at": "2026-12-16T12:56:27Z"
 }
