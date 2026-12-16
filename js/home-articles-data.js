@@ -42,6 +42,44 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 16 Dec 2026 19:13:22 +0530"
   },
+  "1ttp8cr": {
+    "id": "1ttp8cr",
+    "type": "news",
+    "headline": "Netflix Officially Removes All Six Seasons of the Hit DC Series Supergirl",
+    "dek": "Fans hoping to stream the classic Arrowverse series in the United States will now need to look elsewhere as Netflix drops the show from its library.",
+    "entities": {
+      "people": [
+        "Melissa Benoist",
+        "Grant Gustin",
+        "Stephen Amell",
+        "Tyler Hoechlin",
+        "Elizabeth Tulloch",
+        "Chyler Leigh"
+      ],
+      "titles": [
+        "Supergirl",
+        "Arrow",
+        "Black Lightning",
+        "Legends of Tomorrow",
+        "The Flash",
+        "Superman Lois"
+      ]
+    },
+    "keywords": [
+      "Supergirl series",
+      "Melissa Benoist Supergirl",
+      "Supergirl Netflix removal",
+      "Tyler Hoechlin Superman"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/04/netflix-logo.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "Netflix Officially Removes All Six Seasons of the Hit DC Series Supergirl",
+        "source": "Collider"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 13:30:12 GMT"
+  },
   "109p4wr": {
     "id": "109p4wr",
     "type": "news",
@@ -4717,80 +4755,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 09:38:51 +0000"
-  },
-  "ydpet": {
-    "id": "ydpet",
-    "type": "news",
-    "headline": "Renowned K-Drama OST Singer Heize Departs PSY's P Nation to Join AOMG",
-    "dek": "The acclaimed South Korean vocalist has officially transitioned to her new label following the expiration of her previous contract.",
-    "entities": {
-      "people": [
-        "Heize",
-        "PSY",
-        "Yugyeom",
-        "Kian84",
-        "Lee Mi Joo",
-        "Punchnello",
-        "Kim Kipyo",
-        "Jay Park",
-        "Giriboy"
-      ],
-      "titles": [
-        "Hotel del Luna",
-        "Sold Out on You",
-        "Love Me, Not Him"
-      ]
-    },
-    "keywords": [
-      "Heize AOMG",
-      "Heize P Nation",
-      "Heize sign label",
-      "Heize songs K-drama OST"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/8Q5mnD_2d.jpg",
-        "caption": "Renowned K-Drama OST Singer Heize Departs PSY's P Nation to Join AOMG",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 09:34:27 +0000"
-  },
-  "7qfe7f": {
-    "id": "7qfe7f",
-    "type": "news",
-    "headline": "Russo Brothers Reveal Plans to Visit India for Avengers: Secret Wars and Call Doomsday Their Biggest Risk",
-    "dek": "Filmmakers Joe and Anthony Russo discuss protecting spoilers, managing huge ensemble casts, and their appreciation for passionate Indian moviegoers.",
-    "entities": {
-      "people": [
-        "Joe Russo",
-        "Anthony Russo",
-        "Robert Downey Jr.",
-        "Patrick Stewart",
-        "Joseph Russo"
-      ],
-      "titles": [
-        "Captain America: The Winter Soldier",
-        "Avengers: Infinity War",
-        "Avengers: Endgame",
-        "Avengers: Doomsday",
-        "Avengers: Secret Wars"
-      ]
-    },
-    "keywords": [
-      "Russo brothers",
-      "Avengers Doomsday",
-      "Avengers Secret Wars",
-      "Robert Downey Jr"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/9481_1797282416591_UVyg_1797282416689_ffVC_096296d7-f355-4291-9c58-d57def302af6_pAGt.jpg",
-        "caption": "Russo Brothers Reveal Plans to Visit India for Avengers: Secret Wars and Call Doomsday Their Biggest Risk",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 02:37:31 +0530"
   },
   "1uq694v": {
     "id": "1uq694v",

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-15T15:51:07Z",
-    "run_id": "49581212584",
-    "status": "success",
-    "checked": {
-     "candidates": 349,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Sunita Ahuja makes acting debut with son Yashvardhan in Ektaa Kapoor’s Hero Ki Horrorine",
-      "Kareena's comment on Alia's pics draws backlash after Sara's 'Teri chachi thodi hai' remark",
-      "Prithviraj Sukumaran's wife Supriya Menon hits back at troll",
-      "Sivakarthikeyan, Kayadu Lohar's 'SK 27' lands in legal trouble",
-      "Chiranjeevi asks Nagarjuna about Tabu rumours: ‘I did buy her a house’",
-      "Jyotika says Scene broke Tamil star cliches with no songs, climax action; jokes about Suriya’s pay",
-      "Eetha director, whose last 4 films earned Rs 1,100 cr, once cleaned toilets, sold vada pav",
-      "Laxman Utekar defends Shraddha Kapoor's casting in Eetha, dismisses criticism",
-      "Shakaal to Lex Luthor: Anil Kapoor's King look is meme material",
-      "Full Narnia: The Magician's Nephew Trailer Is Here And I'm Already Obsessed With Meryl Streep's Aslan",
-      "I Liked Avengers: Doomsday, But I Get Why The First Reactions Are Polarizing",
-      "Julianne Moore and Paul Giamatti’s New Movie Breaks a 2026 Box Office Record",
-      "Netflix’s No. 1 True Crime Miniseries Faces Backlash From JonBenét Ramsey’s Family",
-      "Kendra Wilkinson Makes Rare Dating Life Confession 8 Years After Split",
-      "Forget 'Heat,' Michael Mann's 114-Episode Crime Thriller Sensation Is Making a Comeback on Streaming",
-      "'Avengers: Secret Wars' Gets Big Production Update Following 'Doomsday' Early Reactions",
-      "Netflix's 'Narnia: The Magician's Nephew' Trailer Shows Meryl Streep's Aslan",
-      "Prime Video's Fallout Season 3 Reveals Its True 'Main Character' From The Games",
-      "Dungeon Crawler Carl Meets Stardew Valley In Can't Miss New LitRPG Book Out Today",
-      "Xbox Game Pass' Final Free Games For 2026 Officially Confirmed"
-     ],
-     "updated": [],
-     "count": 330,
-     "detail": "349 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-15T16:52:01Z",
     "run_id": "49594507804",
     "status": "success",
@@ -936,30 +897,48 @@
      "detail": "425 stories, 2 duplicates removed, 20 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-15T15:56:04Z",
-    "run_id": "49581212584",
+    "run_at": "2026-12-16T14:51:09Z",
+    "run_id": "49824673762",
     "status": "success",
     "checked": {
-     "candidates": 12,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 410,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "The First Full Trailer For Narnia: The Magician's Nephew Arrives, Showcasing Meryl Streep As Aslan And Greta Gerwig's Direction",
-      "Early Reactions To Avengers: Doomsday Prove Highly Polarizing Ahead Of Wide Release"
+      "Balaji Telefilms Firing: Hunar Hali Raises Safety Concerns; Credits Ektaa Kapoor For Her Acting Journey | EXCL",
+      "Is Nagma Shaikh Married? Mumbai Influencer Arrested In Drugs Case; Police Seize MD Worth 45 Lakhs",
+      "Box Office: Prabhas Collaborates With Jithu Madhavan, A Director With A 100% Success Rate!",
+      "Eetha Box Office Day 12: After 100% Budget Recovery – Here’s How Much Profit Shraddha Kapoor’s Film Made!",
+      "Emraan Hashmi Box Office Report Card 2026: Achieves 50% Success Rate, Thanks To Awarapan 2!",
+      "Idupu Kayitham Worldwide Box Office Day 5: Overtakes Alias Rukmini, Inches Closer To Surpass Ravi Teja’s 2026 Flop",
+      "'Stop bullets, save cinema': AICWA writes to PM Modi after firing at Ekta Kapoor's office",
+      "Actress Anjali Verma arms case: Court extends police custody of alleged associate Kajal",
+      "Manikandan thanks audience and media for ‘Makkal Kaavalan’ support",
+      "Huma Qureshi's rumoured partner Rachit shuts down relationship talk: 'I am not dating anyone'",
+      "Deepika sells 55 percent stake of her skincare brand for Rs 40 crore",
+      "Quote of the day by Chris Hemsworth",
+      "K-pop group i-dle members targeted with fake AI-generated images; CUBE Entertainment warns of civil and criminal legal action",
+      "Amid Koffee with Karan fiasco, Saif Ali Khan invites Sara Ali Khan and Ibrahim Ali Khan home for Diwali next year",
+      "Actor Manchu Manoj and wife Bhuma Mounika tease political entry, dream of a caste-free electoral future",
+      "Rajinikanth seeks blessings at Dakshineswar Kali Temple in Kolkata ahead of film festival",
+      "Ananya Panday on why Suhana Khan needs no advice ahead of King",
+      "Virat and Anushka return to their Bengaluru date spot; fans rejoice",
+      "I was called fat, uneducated: Rakhi Sawant recalls being mocked in Bollywood",
+      "KING: Makers Release Arabic Version Of Shah Rukh Khan, Deepika Padukone’s Tu Mil Jaaye- Watch"
      ],
      "updated": [],
-     "count": 5,
-     "detail": "+2 articles, +0 box-office rows, 3 rows updated"
+     "count": 394,
+     "detail": "410 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1488,27 +1467,29 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-16T14:54:40Z",
+    "run_id": "49824673762",
+    "status": "success",
+    "checked": {
+     "candidates": 11,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Officially Removes All Six Seasons of the Hit DC Series Supergirl"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "+1 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-15T18:52:35Z",
-    "run_id": "49619806814",
-    "status": "success",
-    "checked": {
-     "candidates": 694,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 690, coming 4"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1922,33 +1903,27 @@
      "detail": "now 694, coming 4"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-16T14:54:41Z",
+    "run_id": "49824673762",
+    "status": "success",
+    "checked": {
+     "candidates": 698,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 694, coming 4"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-15T16:01:34Z",
-    "run_id": "49581212584",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "14s6xq0",
-      "1bxcwp4",
-      "1ny6s4b",
-      "65fmoz",
-      "1il2g01",
-      "g8z6a6"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2344,27 +2319,33 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-16T14:59:44Z",
+    "run_id": "49824673762",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "o8zb22",
+      "1q2i1nw",
+      "18sg1a8",
+      "1e9e087",
+      "1tgcjok",
+      "5ffao4"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T16:01:26Z",
-    "run_id": "49581212584",
-    "status": "success",
-    "checked": {
-     "candidates": 874,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 823 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2778,19 +2759,27 @@
      "detail": "+0 new rows, 11 updated rows, 824 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-16T14:59:41Z",
+    "run_id": "49824673762",
+    "status": "success",
+    "checked": {
+     "candidates": 877,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 824 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-15T16:01:42Z",
-    "run_id": "49581212584",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3020,31 +3009,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-15T16:01:34Z",
-    "run_id": "49581212584",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "The First Full Trailer For Narnia: The Magician's Nephew Arrives, Showcasing Meryl Streep As Aslan And Greta Gerwig's Direction",
-      "Early Reactions To Avengers: Doomsday Prove Highly Polarizing Ahead Of Wide Release",
-      "Mera Ghar Episode 29 — Watch Online on ARY Digital"
-     ],
-     "updated": [],
-     "count": 3,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3484,30 +3461,33 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-15T15:51:31Z",
-    "run_id": "49581212584",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-16T14:59:43Z",
+    "run_id": "49824673762",
     "status": "success",
     "checked": {
-     "candidates": 16,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Mera Ghar Ep 29"
+      "Netflix Officially Removes All Six Seasons of the Hit DC Series Supergirl",
+      "Mitti De Baway Episode 25 Release Delayed Amid Green Entertainment Off-Air Status",
+      "Canceled Teenage Mutant Ninja Turtles Animated Series Continues Via New IDW Comic",
+      "KING Trailer Crosses 200 Million Views Globally Ahead of December Release",
+      "Pranav Bhasin and his Oscar-contending short film We Were Here"
      ],
-     "updated": [
-      "Mera Ghar Ep 29"
-     ],
-     "count": 2
+     "updated": [],
+     "count": 5,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3766,19 +3746,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T16:01:42Z",
-    "run_id": "49581212584",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4089,29 +4069,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-15T15:56:03Z",
-    "run_id": "49581212584",
-    "status": "success",
-    "checked": {
-     "candidates": 9,
-     "detail": "news queue items drafted this run; 330 still unprocessed; today by category: movies 11/6, tv_dramas 10/4, episodes 0/2, box_office 7/6, celebrities_events 11/5, upcoming_releases 6/4, ott_streaming 12/4, trailers 4/3, awards 2/2, music_ost 0/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "The First Full Trailer For Narnia: The Magician's Nephew Arrives, Showcasing Meryl Streep As Aslan And Greta Gerwig's Direction",
-      "Early Reactions To Avengers: Doomsday Prove Highly Polarizing Ahead Of Wide Release"
-     ],
-     "updated": [],
-     "count": 2
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4617,26 +4587,28 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-16T14:54:39Z",
+    "run_id": "49824673762",
+    "status": "success",
+    "checked": {
+     "candidates": 9,
+     "detail": "news queue items drafted this run; 394 still unprocessed; today by category: movies 8/6, tv_dramas 8/4, episodes 1/2, box_office 9/6, celebrities_events 8/5, upcoming_releases 8/4, ott_streaming 7/4, trailers 4/3, awards 5/2, music_ost 1/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Netflix Officially Removes All Six Seasons of the Hit DC Series Supergirl"
+     ],
+     "updated": [],
+     "count": 1
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-15T15:57:22Z",
-    "run_id": "49581212584",
-    "status": "success",
-    "checked": {
-     "candidates": 79,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4943,24 +4915,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-15T16:01:42Z",
-    "run_id": "49581212584",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 250,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5305,24 +5272,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T16:01:42Z",
-    "run_id": "49581212584",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5617,19 +5584,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 29,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T16:01:42Z",
-    "run_id": "49581212584",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5879,19 +5851,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-15T16:01:42Z",
-    "run_id": "49581212584",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6126,19 +6098,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T16:01:42Z",
-    "run_id": "49581212584",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6426,19 +6398,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-15T16:01:42Z",
-    "run_id": "49581212584",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6679,19 +6651,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T16:01:42Z",
-    "run_id": "49581212584",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6921,19 +6893,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-15T16:01:42Z",
-    "run_id": "49581212584",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7192,6 +7164,16 @@
     "category": "Trending News",
     "run_at": "2026-12-16T14:40:48Z",
     "run_id": "49812173705",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7732,16 +7714,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-15T16:01:42Z",
-    "run_id": "49581212584",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-15T16:56:49Z",
     "run_id": "49594507804",
     "status": "skipped",
@@ -7978,19 +7950,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-15T16:01:42Z",
-    "run_id": "49581212584",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8220,8 +8192,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-16T14:59:53Z",
+    "run_id": "49824673762",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-16T14:40:48Z"
+ "updated_at": "2026-12-16T14:59:53Z"
 }
