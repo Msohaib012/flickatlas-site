@@ -1,6 +1,6 @@
 {
  "bucket": "24",
- "count": 78,
+ "count": 79,
  "titles": {
   "movie:10424": {
    "backdrop_path": "/dAWlWircXrlnMjsVZSyb7vgMlIo.jpg",
@@ -6451,6 +6451,138 @@
    "type": "movie",
    "vote_average": 6.277,
    "vote_count": 354
+  },
+  "movie:546724": {
+   "backdrop_path": "/eAeNdC8CcB8e8Cfyc6aUbmIhcAr.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Alexis",
+     "n": "Alexandra Daddario"
+    },
+    {
+     "c": "Mark",
+     "n": "Keean Johnson"
+    },
+    {
+     "c": "Kovacs",
+     "n": "Logan Miller"
+    },
+    {
+     "c": "Bev",
+     "n": "Amy Forsyth"
+    },
+    {
+     "c": "Ivan",
+     "n": "Austin Swift"
+    },
+    {
+     "c": "Val",
+     "n": "Maddie Hasson"
+    },
+    {
+     "c": "Pastor John Henry Butler",
+     "n": "Johnny Knoxville"
+    },
+    {
+     "c": "Susan",
+     "n": "Allison McAtee"
+    },
+    {
+     "c": "Cool Guy",
+     "n": "Steve Pacaud"
+    },
+    {
+     "c": "Metal Head",
+     "n": "Derek James Trapp"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Marc Meyers"
+   ],
+   "genres": [
+    "Horror",
+    "Thriller",
+    "Drama"
+   ],
+   "id": 546724,
+   "industry": "world",
+   "origin_country": [
+    "CA",
+    "US",
+    "GB"
+   ],
+   "original_language": "en",
+   "overview": "Three best friends attending a heavy-metal show cross paths with sadistic killers after they travel to a secluded country home for an after party.",
+   "popularity": 2.1684,
+   "poster_path": "/zXAwq18CJYmzhLZNbLpBf3dG3A5.jpg",
+   "production_countries": [
+    "US",
+    "GB"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    },
+    {
+     "name": "MovieSphere+ Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "IN"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-16",
+   "release_date": "2020-08-28",
+   "revenue": 190760,
+   "runtime": 91,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "It's going to be one HELL of a party.",
+   "title": "We Summon the Darkness",
+   "trailer": {
+    "key": "0cYBnAlROXk",
+    "name": "Official International Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 5.42,
+   "vote_count": 300
   },
   "movie:568124": {
    "backdrop_path": "/3G1Q5xF40HkUBJXxt2DQgQzKTp5.jpg",

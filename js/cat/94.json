@@ -1,6 +1,6 @@
 {
  "bucket": "94",
- "count": 73,
+ "count": 74,
  "titles": {
   "movie:10694": {
    "backdrop_path": "/4mopIaKwC0RBK0kGVjgSnkLYn1m.jpg",
@@ -629,6 +629,124 @@
    "type": "movie",
    "vote_average": 7.6,
    "vote_count": 487
+  },
+  "movie:11694": {
+   "backdrop_path": "/vITHhBDV2t4QIT9UBcLl4zEa7Zy.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Catherine 'Cat' Ballou",
+     "n": "Jane Fonda"
+    },
+    {
+     "c": "Clay Boone",
+     "n": "Michael Callan"
+    },
+    {
+     "c": "Kid Shelleen / Tim Strawn",
+     "n": "Lee Marvin"
+    },
+    {
+     "c": "Jed",
+     "n": "Dwayne Hickman"
+    },
+    {
+     "c": "Jackson Two-Bears",
+     "n": "Tom Nardini"
+    },
+    {
+     "c": "Frankie Ballou",
+     "n": "John Marley"
+    },
+    {
+     "c": "Shouter - Sunrise Kid",
+     "n": "Nat King Cole"
+    },
+    {
+     "c": "Shouter - Sam the Shade",
+     "n": "Stubby Kaye"
+    },
+    {
+     "c": "Sir Harry Percival",
+     "n": "Reginald Denny"
+    },
+    {
+     "c": "Sheriff Cardigan",
+     "n": "Jay C. Flippen"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Elliot Silverstein"
+   ],
+   "genres": [
+    "Western",
+    "Comedy"
+   ],
+   "id": 11694,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "A woman seeking revenge for her murdered father hires a famous gunman, but he's very different from what she expects.",
+   "popularity": 2.9705,
+   "poster_path": "/3WJmB1F5z4mLwt84i1FuIrSYEe.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "IndieFlix Shorts Amazon Channel"
+    },
+    {
+     "name": "Howdy Amazon Channel"
+    },
+    {
+     "name": "Now TV Cinema"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-16",
+   "release_date": "1965-06-24",
+   "revenue": 20666667,
+   "runtime": 97,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "It's That Way-Out Whopper Of A Funny Western...A She-Bang To End All She-Bangs!",
+   "title": "Cat Ballou",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.37,
+   "vote_count": 299
   },
   "movie:1180894": {
    "backdrop_path": "/wRRvCEb871lZPcssGwEnJt0l3KN.jpg",

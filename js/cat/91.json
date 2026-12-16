@@ -1,6 +1,6 @@
 {
  "bucket": "91",
- "count": 82,
+ "count": 83,
  "titles": {
   "movie:10191": {
    "backdrop_path": "/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg",
@@ -3236,6 +3236,104 @@
    "type": "movie",
    "vote_average": 8.392,
    "vote_count": 19133
+  },
+  "movie:20391": {
+   "backdrop_path": "/fhRurTei4K2T6dNeK3YxbGHuqmc.jpg",
+   "budget": 20000000,
+   "cast": [
+    {
+     "c": "Ben Rumson",
+     "n": "Lee Marvin"
+    },
+    {
+     "c": "\"Pardner\"",
+     "n": "Clint Eastwood"
+    },
+    {
+     "c": "Elizabeth Woodling",
+     "n": "Jean Seberg"
+    },
+    {
+     "c": "\"Mad Jack\" Duncan",
+     "n": "Ray Walston"
+    },
+    {
+     "c": "\"Rotten Luck Willie\"",
+     "n": "Harve Presnell"
+    },
+    {
+     "c": "Horton Fenty",
+     "n": "Tom Ligon"
+    },
+    {
+     "c": "Parson",
+     "n": "Alan Dexter"
+    },
+    {
+     "c": "Joe Mooney",
+     "n": "Terry Jenkins"
+    },
+    {
+     "c": "Mrs. Fenty",
+     "n": "Paula Trueman"
+    },
+    {
+     "c": "Steve Bull",
+     "n": "H.B. Haggerty"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG-13",
+   "date_kind": "release",
+   "director": [
+    "Joshua Logan"
+   ],
+   "genres": [
+    "Comedy",
+    "Western",
+    "Music"
+   ],
+   "id": 20391,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "A Michigan farmer and a prospector form a partnership in the California gold country. Their adventures include buying and sharing a wife, hijacking a stage, kidnapping six prostitutes, and turning their mining camp into a boom town. Along the way there is plenty of drinking, gambling, and singing. They even find time to do some creative gold mining.",
+   "popularity": 2.6263,
+   "poster_path": "/fwnYGuba3ZSM2bXwBZZs4DqqKTl.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-16",
+   "release_date": "1969-10-15",
+   "revenue": 31678778,
+   "runtime": 164,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en",
+    "de"
+   ],
+   "status": "Released",
+   "tagline": "Stake Your Claim To The Musical Goldmine of '69!",
+   "title": "Paint Your Wagon",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.315,
+   "vote_count": 300
   },
   "movie:21191": {
    "backdrop_path": "/dPJ6Phs6crwoVXiLHntQk2lHz2T.jpg",
