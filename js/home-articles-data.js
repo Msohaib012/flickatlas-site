@@ -72,6 +72,119 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 16 Dec 2026 11:55:12 +0200"
   },
+  "lnp3e2": {
+    "id": "lnp3e2",
+    "type": "news",
+    "headline": "Nandamuri Balakrishna's DADA Trailer Release Time and Launch Details Revealed",
+    "dek": "The makers of the upcoming Telugu action entertainer DADA have officially confirmed the precise online launch time for its highly anticipated promotional trailer.",
+    "entities": {
+      "people": [
+        "Nandamuri Balakrishna",
+        "Gopichand Malineni",
+        "Manchu Manoj",
+        "Kajal Aggarwal",
+        "Samuthirakani",
+        "Sarath Kumar",
+        "Abhimanyu Singh",
+        "Upendra Limaye",
+        "Manish Wadhwa",
+        "Swasika",
+        "Venkata Satish Kilaru",
+        "Arvind S Kashyap ISC",
+        "Navin Nooli",
+        "A S Prakash",
+        "Sai Madhav Burra",
+        "Ram-Laxman",
+        "V Venkat",
+        "Ravi Varma",
+        "Real Satish",
+        "Sekhar VJ",
+        "Thaman"
+      ],
+      "titles": [
+        "DADA"
+      ]
+    },
+    "keywords": [
+      "Nandamuri Balakrishna DADA",
+      "DADA trailer release time",
+      "Gopichand Malineni DADA movie",
+      "DADA release date December 24"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/dada-72751797412417.jpg",
+        "caption": "Nandamuri Balakrishna's DADA Trailer Release Time and Launch Details Revealed",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 14:44:27 +0530"
+  },
+  "10kpl7i": {
+    "id": "10kpl7i",
+    "type": "news",
+    "headline": "Viral BBC Schoolgirl Vivienne Cole Identified 55 Years After Resurfaced Equality Interview",
+    "dek": "An 11-year-old girl who challenged traditional gender roles in a 1971 television broadcast has been identified as 66-year-old Vivienne Cole, revealing a life of travel, hospitality work, and caregiving.",
+    "entities": {
+      "people": [
+        "Vivienne Cole",
+        "Harold Williamson",
+        "Peggy"
+      ],
+      "titles": [
+        "Braden's Week"
+      ]
+    },
+    "keywords": [
+      "Vivienne Cole",
+      "Braden's Week BBC interview",
+      "viral BBC schoolgirl 1971",
+      "Vivienne Cole 66 years old"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/4ed25f5400fe-screenshot-2026-12-16-at-62904-am.jpg",
+        "caption": "Viral BBC Schoolgirl Vivienne Cole Identified 55 Years After Resurfaced Equality Interview",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 09:07:48 GMT"
+  },
+  "1u2xqjs": {
+    "id": "1u2xqjs",
+    "type": "news",
+    "headline": "Ramayana: Part One Becomes Highest-Grossing Bollywood Film in India",
+    "dek": "Ranbir Kapoor and Yash starrer Ramayana: Part One surpasses Dhurandhar: The Revenge at the Indian box office, touching a massive lifetime gross.",
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Jatinder Singh"
+      ],
+      "titles": [
+        "Ramayana: Part One",
+        "Dhurandhar: The Revenge",
+        "Dangal",
+        "Pathaan",
+        "Jawan",
+        "3 Idiots"
+      ]
+    },
+    "keywords": [
+      "Ramayana Part One box office",
+      "Ramayana highest grossing Bollywood film",
+      "Ranbir Kapoor Yash Ramayana",
+      "Ramayana Part One collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/489389163_ramayan-8.jpg",
+        "caption": "Ramayana: Part One Becomes Highest-Grossing Bollywood Film in India",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 14:04:55 +0530"
+  },
   "1qsrfmc": {
     "id": "1qsrfmc",
     "type": "news",
@@ -274,6 +387,36 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 16 Dec 2026 09:33:43 +0200"
+  },
+  "gczyv5": {
+    "id": "gczyv5",
+    "type": "news",
+    "headline": "Avengers Doomsday Scripting History in India With Rs. 200 Crore Presales",
+    "dek": "Marvel's upcoming superhero ensemble has broken records by amassing Rs. 200 crore in presales across India, positioning itself for a historic opening.",
+    "entities": {
+      "people": [],
+      "titles": [
+        "Avengers Doomsday",
+        "Spider-Man: Brand New Day",
+        "Pushpa: The Rule",
+        "KGF Chapter 2",
+        "Avengers: Endgame"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office",
+      "Avengers Doomsday India advance booking",
+      "Marvel presales India",
+      "Avengers Doomsday opening day collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/1007547989_doomsday-3.webp",
+        "caption": "Avengers Doomsday Scripting History in India With Rs. 200 Crore Presales",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 12:58:49 +0530"
   },
   "1khx7ce": {
     "id": "1khx7ce",
@@ -4626,161 +4769,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-15T10:57:20+05:30"
-  },
-  "1bxcwp4": {
-    "id": "1bxcwp4",
-    "type": "news",
-    "headline": "Dune Part Three IMAX Pre-Sales Exceed Part Two Two-Day India Gross",
-    "dek": "Denis Villeneuve's upcoming sci-fi epic Dune: Part Three is making massive waves in India through advance bookings, with IMAX pre-sales alone outstripping the first two days of its predecessor's theatrical run.",
-    "entities": {
-      "people": [
-        "Denis Villeneuve",
-        "Timothee Chalamet",
-        "Zendaya",
-        "Shah Rukh Khan"
-      ],
-      "titles": [
-        "Dune: Part Three",
-        "Dune: Part Two",
-        "Avengers: Doomsday",
-        "King",
-        "Jana Nayagan"
-      ]
-    },
-    "keywords": [
-      "Dune Part Three",
-      "Dune Part Three advance booking",
-      "Denis Villeneuve Dune 3",
-      "Timothee Chalamet Zendaya Dune",
-      "Dune Part Three IMAX box office"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029112.jpg",
-        "caption": "Dune Part Three IMAX Pre-Sales Exceed Part Two Two-Day India Gross",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 05:10:51 +0000"
-  },
-  "1c3nkd0": {
-    "id": "1c3nkd0",
-    "type": "news",
-    "headline": "Why the Joel and Ethan Coen Masterpiece True Grit Endures as a Definitive Modern Western",
-    "dek": "Stripping away their trademark stylistic quirks to faithfully adapt Charles Portis, Joel and Ethan Coen crafted a gritty and grounded revenge saga anchored by standout performances from Jeff Bridges, Hailee Steinfeld, and Matt Damon.",
-    "entities": {
-      "people": [
-        "Matt Damon",
-        "Joel Coen",
-        "Ethan Coen",
-        "Charles Portis",
-        "Hailee Steinfeld",
-        "Jeff Bridges",
-        "Josh Brolin",
-        "Henry Hathaway",
-        "John Wayne",
-        "Roger Ebert",
-        "Barry Pepper",
-        "Roger Deakins"
-      ],
-      "titles": [
-        "True Grit",
-        "The Ballad of Buster Scruggs",
-        "No Country For Old Men",
-        "Fargo",
-        "The Big Lebowski",
-        "The Searchers",
-        "The Departed"
-      ]
-    },
-    "keywords": [
-      "True Grit film",
-      "Joel and Ethan Coen True Grit",
-      "Matt Damon True Grit",
-      "Jeff Bridges Rooster Cogburn",
-      "Hailee Steinfeld Mattie Ross"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/true-grit-matt-damon-1.jpeg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Why the Joel and Ethan Coen Masterpiece True Grit Endures as a Definitive Modern Western",
-        "source": "Collider"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 05:05:12 GMT"
-  },
-  "ngio3q": {
-    "id": "ngio3q",
-    "type": "news",
-    "headline": "Channing Tatum Attends Avengers: Doomsday World Premiere with Daughter Everly",
-    "dek": "Actor Channing Tatum made the Avengers: Doomsday world premiere a family affair by bringing his 13-year-old daughter Everly to the star-studded red carpet event.",
-    "entities": {
-      "people": [
-        "Channing Tatum",
-        "Everly Tatum",
-        "Jenna Dewan",
-        "Inka Williams",
-        "Steve Kazee"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Deadpool Wolverine",
-        "Step Up",
-        "Dune: Part Three"
-      ]
-    },
-    "keywords": [
-      "Channing Tatum Avengers Doomsday",
-      "Channing Tatum daughter Everly",
-      "Avengers Doomsday premiere",
-      "Channing Tatum Gambit"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/channing-tatum-avengers-premiere.jpg",
-        "caption": "Channing Tatum Attends Avengers: Doomsday World Premiere with Daughter Everly",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 04:38:25 +0000"
-  },
-  "vg562g": {
-    "id": "vg562g",
-    "type": "news",
-    "headline": "Ramayana: Part One Records Lowest Single-Day Collection on Day 40",
-    "dek": "Nitesh Tiwari's mythological epic experiences a sharp weekday decline in India, moving closer to the Rs 2,000-crore global milestone.",
-    "entities": {
-      "people": [
-        "Nitesh Tiwari",
-        "Namit Malhotra",
-        "Ranbir Kapoor",
-        "Sai Pallavi",
-        "Yash",
-        "Sunny Deol",
-        "Ravi Dubey",
-        "Lara Dutta",
-        "Arun Govil",
-        "Kajal Aggarwal",
-        "Vivek Oberoi"
-      ],
-      "titles": [
-        "Ramayana: Part One"
-      ]
-    },
-    "keywords": [
-      "Ramayana box office",
-      "Ramayana Part One Day 40",
-      "Ranbir Kapoor Ramayana collection",
-      "Nitesh Tiwari Ramayana movie"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ramayana-box-office-day-33-081910462-16x9_1.jpg?VersionId=GSX0K3JhXI19q3jtCWZtUmWgylZcnI0j",
-        "caption": "Ramayana: Part One Records Lowest Single-Day Collection on Day 40",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 10:05:12 +0530"
   },
   "1uq694v": {
     "id": "1uq694v",
