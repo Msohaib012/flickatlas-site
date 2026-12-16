@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-16T20:56:31Z",
+  "generated": "2026-12-16T22:53:22Z",
   "realtime": {
-    "active_users": 28
+    "active_users": 19
   },
   "today": {
-    "users": 0,
-    "pageviews": 0,
-    "sessions": 0,
-    "avg_session_seconds": 0
+    "users": 28,
+    "pageviews": 28,
+    "sessions": 28,
+    "avg_session_seconds": 3.4
   },
   "last7": {
-    "users": 5981,
-    "pageviews": 6030,
-    "sessions": 5946,
+    "users": 6106,
+    "pageviews": 6152,
+    "sessions": 6052,
     "avg_session_seconds": 5.4
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 3251,
-      "avg_time_seconds": 2.8
+      "views": 3324,
+      "avg_time_seconds": 2.9
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 1149,
+      "views": 1179,
       "avg_time_seconds": 4.6
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 5755,
-      "users": 5768
+      "sessions": 5857,
+      "users": 5888
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 212,
-      "users": 211
+      "sessions": 214,
+      "users": 213
     },
     {
       "source": "google",
@@ -100,8 +100,8 @@
     {
       "source": "instagram.com",
       "medium": "referral",
-      "sessions": 2,
-      "users": 2
+      "sessions": 3,
+      "users": 3
     },
     {
       "source": "l.meta.ai",
@@ -119,57 +119,57 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1470
+      "users": 1505
     },
     {
       "country": "Singapore",
-      "users": 1286
-    },
-    {
-      "country": "Hong Kong",
-      "users": 636
+      "users": 1306
     },
     {
       "country": "Brazil",
-      "users": 634
+      "users": 650
+    },
+    {
+      "country": "Hong Kong",
+      "users": 645
     },
     {
       "country": "Indonesia",
-      "users": 555
+      "users": 557
     },
     {
       "country": "United Kingdom",
-      "users": 378
+      "users": 394
     },
     {
       "country": "Argentina",
-      "users": 223
+      "users": 227
     },
     {
       "country": "Germany",
-      "users": 178
+      "users": 183
     },
     {
       "country": "Bangladesh",
-      "users": 154
+      "users": 160
     },
     {
       "country": "China",
-      "users": 150
+      "users": 152
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 5948
+      "users": 6065
     },
     {
       "device": "mobile",
-      "users": 37
+      "users": 39
     },
     {
       "device": "tablet",
-      "users": 1
+      "users": 2
     }
   ],
   "per_post": {}
