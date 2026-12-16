@@ -445106,5 +445106,369 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 16 Dec 2026 00:37:40 +0000"
+  },
+  "9l29dw": {
+    "id": "9l29dw",
+    "type": "news",
+    "headline": "Oscars 2027 Shortlists Announced: Odyssey Advances While Indian Entries Miss Out",
+    "dek": "The Academy of Motion Picture Arts and Sciences has released its shortlists for the 99th Academy Awards across twelve categories, marking a setback for India's Oscar campaign.",
+    "body": [
+      {
+        "h": "The Academy Announces Contenders",
+        "p": [
+          "The Academy of Motion Picture Arts and Sciences has officially revealed its shortlists for the upcoming 99th Academy Awards. Contenders across twelve different categories have been unveiled, setting the stage for the next phase of the race.",
+          "While several international titles and high-profile Hollywood projects successfully advanced, the announcement brought disappointing news for India's representatives in the Oscar race."
+        ]
+      },
+      {
+        "h": "India's Entries Miss the Cut",
+        "p": [
+          "India's campaign at the 99th Academy Awards encountered a major setback as all three of its contenders failed to progress to the nomination voting stage. Gondhal and Angh were both vying for a coveted spot in the International Feature Film category.",
+          "Additionally, the Ranbir Kapoor-starrer Ramayana : Part 1 missed out on securing a place in the Visual Effects category, leaving none of the three Indian films advancing further in the competition."
+        ]
+      },
+      {
+        "h": "International Titles Advance",
+        "p": [
+          "In contrast to the Indian entries, numerous familiar international titles secured positions across multiple categories on the Academy's shortlists. Productions such as Dune: Part Three , The Odyssey and Project Hail Mary made strong showings.",
+          "Other notable Hollywood features, including Spider-Man: Brand New Day and Toy Story 5 , also appeared across various competitive fields, ranging from technical categories to original music."
+        ]
+      },
+      {
+        "h": "Categories Covered in the Shortlists",
+        "p": [
+          "The newly announced shortlists span a wide array of disciplines within filmmaking, covering categories from cinematography and casting to original score and original song.",
+          "Further categories include documentary feature and short films, makeup and hairstyling, sound, live-action short films, and visual effects, showcasing the breadth of global cinema considered by the Academy."
+        ]
+      },
+      {
+        "h": "What Happens Next in the Race",
+        "p": [
+          "Securing a place on the current shortlist does not guarantee an eventual Oscar nomination. The shortlisted films, documentaries, and songs must pass through another rigorous round of voting.",
+          "The Academy members will evaluate these contenders further before finalizing the official list of nominees who will officially compete for the Academy Awards."
+        ]
+      },
+      {
+        "h": "Key Dates on the Oscar Calendar",
+        "p": [
+          "With the shortlists now public, the next significant milestone on the Oscar calendar is January 21, 2027, when the final nominations will be officially announced to the public.",
+          "Following the announcement of the nominees, the 99th Academy Awards ceremony will take place on March 14, 2027, concluding the awards season."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Academy announced its shortlists across twelve categories for the 99th Academy Awards, leaving Indian contenders Gondhal , Angh and Ramayana out of the running. Meanwhile, international projects like The Odyssey and Dune: Part Three advanced, with final nominations scheduled for January 21, 2027, and the awards ceremony following on March 14."
+        ]
+      }
+    ],
+    "facts": [
+      "The Academy announced shortlists in 12 categories for the 99th Academy Awards on December 16, 2026.",
+      "Gondhal and Angh failed to progress in the International Feature Film category.",
+      "Ramayana : Part 1 failed to progress in the Visual Effects category.",
+      "Final nominations will be announced on January 21, 2027.",
+      "The 99th Academy Awards ceremony will be held on March 14, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Anisha Rao"
+      ],
+      "titles": [
+        "Gondhal",
+        "Angh",
+        "Ramayana",
+        "Ramayana : Part 1",
+        "Dune: Part Three",
+        "The Odyssey",
+        "Project Hail Mary",
+        "Spider-Man: Brand New Day",
+        "Toy Story 5"
+      ]
+    },
+    "keywords": [
+      "Ramayana Ranbir Kapoor",
+      "Oscars 2027 shortlists",
+      "The Odyssey Academy Awards",
+      "India Oscar entry Gondhal Angh"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/oscars-2027-162328209-16x9_0.jpg?VersionId=efIRY5O_dSkusHjG6sRIU1XduJAnbE8l",
+        "caption": "Oscars 2027 Shortlists Announced: Odyssey Advances While Indian Entries Miss Out",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 05:55:50 +0530"
+  },
+  "1gqod6h": {
+    "id": "1gqod6h",
+    "type": "news",
+    "headline": "Zendaya Wraps Up 2026 Press Tour Promoting Dune: Part Three",
+    "dek": "The actress concluded her promotional duties for the year with appearances in New York City alongside Anya Taylor-Joy and Law Roach.",
+    "body": [
+      {
+        "h": "Final Day of Promotional Duties",
+        "p": [
+          "Zendaya has officially finished her promotional schedule for 2026, marking the date with high energy and excitement. The star noted that her enthusiasm was fueled by the knowledge that a well-deserved holiday break was finally approaching after months of intense travel and media obligations.",
+          "Reflecting on the milestone during a morning broadcast, the actress shared that her mother noticed her unusually high spirits, prompting her to celebrate the final push of the year."
+        ]
+      },
+      {
+        "h": "Promoting Dune: Part Three",
+        "p": [
+          "The primary focus of these final appearances was to promote the upcoming film Dune: Part Three. The project has kept the lead actress busy throughout the year, culminating in this extensive media push.",
+          "As the promotional cycle concludes, anticipation continues to build for the latest installment in the major cinematic franchise."
+        ]
+      },
+      {
+        "h": "Morning Television Appearance in New York City",
+        "p": [
+          "The day of press kicked off early with a live appearance on Good Morning America in New York City. During the morning segment, the star discussed her current career milestones and upcoming plans.",
+          "The television appearance served as a major highlight for fans tracking the final promotional trail of the year."
+        ]
+      },
+      {
+        "h": "Holiday Plans with Tom Holland",
+        "p": [
+          "Looking ahead to the festive season, the actress revealed her holiday plans involving her husband Tom Holland. After enduring heavy travel demands over the past few years, the couple intends to embrace total relaxation.",
+          "Rather than taking any further trips, they plan to spend quality time surrounded by their family, focusing entirely on rest and unwinding."
+        ]
+      },
+      {
+        "h": "Supporting Stylist Law Roach with Anya Taylor-Joy",
+        "p": [
+          "Later in the day, the star joined forces with co-star Anya Taylor-Joy to attend a special fashion event. The gathering, titled 'The Anatomy of a Press Tour with Law Roach', was held at the Fashion Institute of Technology to honor their longtime stylist.",
+          "For the appearance, the actress wore a stylish Issey Miyake outfit, while her co-star opted for a Mugler dress complemented by Tiffany Co. jewelry."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Zendaya completed her final day of press for 2026 on December 15 while promoting Dune: Part Three with morning television appearances and a special fashion event alongside Anya Taylor-Joy and Law Roach. She and husband Tom Holland plan to spend the holidays doing nothing and resting with family after years of heavy travel."
+        ]
+      }
+    ],
+    "facts": [
+      "Zendaya is 30 years old.",
+      "Her final day of press for 2026 was December 15.",
+      "She appeared on Good Morning America in New York City.",
+      "She attended an event at the Fashion Institute of Technology with Anya Taylor-Joy.",
+      "The event was titled 'The Anatomy of a Press Tour with Law Roach'."
+    ],
+    "entities": {
+      "people": [
+        "Zendaya",
+        "Tom Holland",
+        "Anya Taylor-Joy",
+        "Law Roach"
+      ],
+      "titles": [
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Zendaya Dune 3",
+      "Zendaya Law Roach",
+      "Zendaya Good Morning America",
+      "Zendaya Anya Taylor Joy"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/zendaya-final-day-of-press.jpg",
+        "caption": "Zendaya Wraps Up 2026 Press Tour Promoting Dune: Part Three",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 00:28:11 +0000"
+  },
+  "1lnlqtm": {
+    "id": "1lnlqtm",
+    "type": "news",
+    "headline": "Year Ender 2026: Top 10 Highest-Grossing Bollywood Movies Led By Ramayana and Dhurandhar",
+    "dek": "A look back at the top ten Bollywood films that dominated the box office in 2026, ranging from historic blockbusters to grassroots phenomena.",
+    "body": [
+      {
+        "h": "Introduction to the 2026 Box Office Landscape",
+        "p": [
+          "The year 2026 proved to be an extraordinary period for Hindi cinema, characterized by massive global juggernauts, legacy sequels, and unexpected grassroots hits. Ticket windows witnessed monumental footfalls as audiences returned to theatres for diverse cinematic experiences.",
+          "From grand mythological spectacles to espionage thrillers and nostalgic comedies, the top ten highest-grossing films collectively reshaped commercial benchmarks in the industry."
+        ]
+      },
+      {
+        "h": "The Titans at the Top",
+        "p": [
+          "Leading the entire annual box office was Ramayana (Part 1), directed by Nitesh Tiwari. Released around Diwali, the epic featured Ranbir Kapoor, Sai Pallavi, and Yash, amassing an astounding Rs 819.00 crore nett in India and a worldwide gross of Rs 1,944.10 crore.",
+          "Close behind was Aditya Dhar’s espionage sequel Dhurandhar: The Revenge, which crossed the Rs 1,000-crore nett mark domestically. Bringing back Ranveer Singh alongside an ensemble cast, the film capitalized on intense geopolitical stakes."
+        ]
+      },
+      {
+        "h": "Suspense and Thrills Dominate",
+        "p": [
+          "Drishyam 3: The Conclusion brought original narrative twists to the thriller genre under director Abhishek Pathak. Ajay Devgn and Jaideep Ahlawat locked horns in a high-stakes game of wits that yielded Rs 381.32 crore nett in India.",
+          "Emraan Hashmi also returned to his brooding roots in Awarapan 2, tapping into 2000s nostalgia over the Independence Day weekend to collect over Rs 150 crore nett domestically."
+        ]
+      },
+      {
+        "h": "Surprise Successes and Grassroots Phenomenon",
+        "p": [
+          "One of the biggest surprises of the year was Hanuman Ansh, a spiritual biographical drama directed by Vishal Chaturvedi. Made on a modest budget of around Rs 2 crore, it turned into a massive word-of-mouth success with Rs 337.14 crore nett in India.",
+          "Such sleeper hits proved that devotional resonance and organic audience support could rival the pulling power of multi-crore mega-productions."
+        ]
+      },
+      {
+        "h": "Action, War, and Streaming Transitions",
+        "p": [
+          "Border 2 brought patriotic fervor back to the big screen over Republic Day, earning a solid Super Hit verdict with Rs 329.43 crore nett domestically under director Anurag Singh.",
+          "Meanwhile, Mirzapur: The Movie successfully bridged the gap between streaming and theatrical viewing, bringing its signature Purvanchal conflicts to cinemas and grossing over Rs 339 crore worldwide."
+        ]
+      },
+      {
+        "h": "Comedy and Slapstick Capers",
+        "p": [
+          "Comedy franchises played a vital role in the year's commercial success, led by Akshay Kumar's collaborations and slapstick ensembles. Bhooth Bangla paired Kumar with Priyadarshan for horror-comedy laughs, bringing in Rs 182.36 crore nett domestically.",
+          "Dhamaal 4 and Welcome To The Jungle also entertained family audiences in large numbers, securing strong global collections through pure comedic madness."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 2026 Bollywood box office was defined by record-breaking earnings from major blockbusters like Ramayana (Part 1) and Dhurandhar: The Revenge. Alongside these massive hits, unexpected sleeper phenomena and successful comedy sequels completed a landmark year for Hindi cinema."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana (Part 1) earned Rs 819.00 crore nett in India and Rs 1,944.10 crore worldwide.",
+      "Dhurandhar: The Revenge crossed Rs 1,080.76 crore nett in India.",
+      "Drishyam 3: The Conclusion grossed Rs 589.65 crore worldwide.",
+      "Hanuman Ansh was made on a modest budget of around Rs 2 crore and earned Rs 337.14 crore nett in India."
+    ],
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Aditya Dhar",
+        "Ranveer Singh",
+        "Ajay Devgn",
+        "Jaideep Ahlawat",
+        "Emraan Hashmi",
+        "Akshay Kumar"
+      ],
+      "titles": [
+        "Ramayana (Part 1)",
+        "Dhurandhar: The Revenge",
+        "Drishyam 3: The Conclusion",
+        "Hanuman Ansh",
+        "Border 2",
+        "Mirzapur: The Movie",
+        "Bhooth Bangla",
+        "Dhamaal 4",
+        "Awarapan 2",
+        "Welcome To The Jungle"
+      ]
+    },
+    "keywords": [
+      "Ramayana Part 1 box office",
+      "Dhurandhar The Revenge earnings",
+      "Bollywood highest-grossing movies 2026",
+      "Hanuman Ansh collection"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/14/9782-ramayana-dhurandhar.png",
+        "caption": "Year Ender 2026: Top 10 Highest-Grossing Bollywood Movies Led By Ramayana and Dhurandhar",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-16T01:51:46Z"
+  },
+  "19opj96": {
+    "id": "19opj96",
+    "type": "news",
+    "headline": "Chris Hemsworth and Elsa Pataky Attend Avengers: Doomsday Premiere",
+    "dek": "Chris Hemsworth stepped out with his wife Elsa Pataky for the world premiere of Avengers: Doomsday in Los Angeles, discussing family life and working with his daughter India.",
+    "body": [
+      {
+        "h": "Red Carpet Date Night",
+        "p": [
+          "Chris Hemsworth and his longtime wife Elsa Pataky enjoyed a glamorous date night at the world premiere of Avengers: Doomsday. The high-profile event took place on Dec. 14 in Los Angeles, drawing massive attention from fans and photographers alike.",
+          "The Thor star arrived wearing a stylish midnight blue suit paired with a partially unbuttoned white collared shirt. Meanwhile, Pataky stunned onlookers in a strapless Issey Miyake gown that featured a glossy black bodice and a matching matte skirt."
+        ]
+      },
+      {
+        "h": "Keeping Grounded Through Family",
+        "p": [
+          "Although the couple's children stayed home for the Los Angeles screening, family remains a central focus for the Hollywood stars. Hemsworth shares three children with Pataky: daughter India, 14, and 12-year-old twin boys Sasha and Tristan.",
+          "The actor noted that being a parent is the most fulfilling part of his life. He explained that his kids play a vital role in keeping him humble and grounded away from the overwhelming hype and glamour of the film industry."
+        ]
+      },
+      {
+        "h": "Fatherhood Reflected on Screen",
+        "p": [
+          "Playing the God of Thunder has taken on entirely new meanings for Hemsworth over the years. When he first portrayed Thor in 2011, he was not yet a father, meaning his approach to the character has evolved significantly since then.",
+          "The actor shared that his own parental journey allows him to draw upon a deeper, highly truthful emotional resonance for his role in Avengers: Doomsday. His personal development as a dad has mirrored the emotional arcs of his character."
+        ]
+      },
+      {
+        "h": "Working Alongside Daughter India",
+        "p": [
+          "Adding a personal touch to the production, Hemsworth's fourteen-year-old daughter India reprised her role as Love, the adoptive daughter of Thor. India originally introduced audiences to the character in the 2022 film Thor: Love and Thunder.",
+          "Watching his eldest daughter grow into a teenager on set has been an incredible experience for the actor. Hemsworth joked that working together feels just like being at home, noting her teenage confidence on set."
+        ]
+      },
+      {
+        "h": "A History of Family Adventures",
+        "p": [
+          "The family frequently shares glimpses of their vibrant life together through social media and public appearances. In December 2024, Hemsworth, Pataky, and their children celebrated a Grinch-themed Christmas celebration.",
+          "Earlier in the year, Pataky and the twin boys supported Hemsworth in May 2024 as he received his prestigious star on the Hollywood Walk of Fame. The family also enjoys traveling together, with past trips taking them to Japan and Spain."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Chris Hemsworth and Elsa Pataky attended the world premiere of Avengers: Doomsday on Dec. 14 in Los Angeles, where the actor discussed parenting and working alongside his fourteen-year-old daughter India. The couple emphasized how their children keep them grounded amidst Hollywood's bright lights, reflecting on how fatherhood has reshaped his portrayal of Thor over the years."
+        ]
+      }
+    ],
+    "facts": [
+      "Chris Hemsworth attended the world premiere of Avengers: Doomsday on Dec. 14 in Los Angeles.",
+      "Elsa Pataky wore a strapless Issey Miyake gown with a black high-gloss bodice and matching matte skirt.",
+      "Chris Hemsworth is 43 years old and Elsa Pataky is 50 years old.",
+      "Their daughter India is 14 years old, and their twin sons Sasha and Tristan are 12 years old.",
+      "India plays Thor's adoptive daughter Love, a role she first played in 2022's Thor: Love and Thunder.",
+      "Chris Hemsworth received his star on the Hollywood Walk of Fame in May 2024."
+    ],
+    "entities": {
+      "people": [
+        "Chris Hemsworth",
+        "Elsa Pataky",
+        "Will Marfuggi",
+        "India",
+        "Sasha",
+        "Tristan"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Thor: Love and Thunder",
+        "Furiosa: A Mad Max Saga",
+        "Thor"
+      ]
+    },
+    "keywords": [
+      "Chris Hemsworth Avengers Doomsday premiere",
+      "Elsa Pataky Avengers Doomsday",
+      "Chris Hemsworth daughter India Love",
+      "Avengers Doomsday world premiere"
+    ],
+    "images": [
+      {
+        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261214/d591b14f-5ac1-4cd7-b141-5f2e6d7dbdc5_1797280693.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "caption": "Chris Hemsworth and Elsa Pataky Attend Avengers: Doomsday Premiere",
+        "source": "E! News"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 00:31:21 GMT"
   }
 };
