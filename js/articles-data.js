@@ -444639,5 +444639,472 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-15T23:52:41Z"
+  },
+  "1bfp9rs": {
+    "id": "1bfp9rs",
+    "type": "news",
+    "headline": "Avengers Doomsday Crosses One Million Advance Tickets In India As 3D Screenings Dominate Demand",
+    "dek": "Marvel's upcoming blockbuster Avengers Doomsday has achieved a major pre-sale milestone in India, with 3D formats driving eighty percent of ticket sales ahead of its mid-December premiere.",
+    "body": [
+      {
+        "h": "Massive Pre-Sale Milestone",
+        "p": [
+          "Cinemas across India are witnessing an unprecedented wave of excitement as advance bookings for the upcoming Marvel Cinematic Universe feature cross the significant threshold of one million tickets sold. Fans of the superhero franchise have rushed to secure their seats well ahead of the global rollout, demonstrating an intense appetite for the continuation of the Multiverse Saga.",
+          "The extraordinary pre-sale figures encompass a wide array of formats, languages, and theatrical markets throughout the country. Major urban centers have emerged as hotspots for ticket purchases, reflecting the broad demographic appeal of the sprawling cinematic universe."
+        ]
+      },
+      {
+        "h": "The Appeal of Three-Dimensional Screenings",
+        "p": [
+          "A staggering eighty percent of all tickets booked so far are designated for three-dimensional screenings. Moviegoers are showing a marked preference for immersive viewing options, particularly leaning toward the Disney-certified Infinity Vision format, which has generated considerable buzz among enthusiasts.",
+          "Industry experts note that this strong leaning toward premium formats highlights a growing consumer desire for theatrical spectacles that cannot be easily replicated at home. Interestingly, this high demand comes even though the feature will not have an IMAX release."
+        ]
+      },
+      {
+        "h": "Regional Languages and Opening Day Share",
+        "p": [
+          "Alongside the original English prints, dubbed versions of the film are pulling in substantial numbers, capturing nearly thirty percent of the total advance bookings. This localized accessibility is expected to draw an even wider spectrum of audiences into cinema halls.",
+          "A notable forty percent of the total pre-sales are strictly allocated for the opening day on December 17, 2026. This concentration of early bookings points to a massive opening day turnout as fans attempt to avoid spoilers and witness the unfolding plot immediately."
+        ]
+      },
+      {
+        "h": "Holiday Season Tailwinds",
+        "p": [
+          "The timing of the theatrical rollout aligns perfectly with the upcoming Christmas and year-end holiday period. Exhibitors anticipate that families, school groups, and longtime followers of the franchise will flood theaters over the subsequent weeks, sustaining high occupancy rates.",
+          "Cinema operators are preparing for audiences of all age groups to participate in the cinematic event. The combination of holiday leisure time and the sheer scale of the superhero ensemble is expected to keep box office registers ringing well into the new year."
+        ]
+      },
+      {
+        "h": "The Return of Robert Downey Jr.",
+        "p": [
+          "A primary driver behind the intense fan fervor is the high-profile return of Robert Downey Jr. to the franchise. Having previously anchored the Infinity Saga as Tony Stark, the acclaimed actor steps into a brand new antagonist role as the formidable Doctor Doom.",
+          "This surprising casting pivot has dominated pop culture discussions since its announcement, giving longtime followers an additional narrative hook to explore when the feature finally hits the silver screen."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Cast",
+        "p": [
+          "Beyond the primary antagonist, the blockbuster features a massive roster of recognizable characters from across the expansive superhero continuity. Fan favorites including Chris Hemsworth, Anthony Mackie, Pedro Pascal, Vanessa Kirby, Florence Pugh, and Sebastian Stan are all set to appear.",
+          "The sprawling roster also includes performances from Paul Rudd, Letitia Wright, and James Marsden, creating a crossover event that brings together heroes and cosmic entities from various corners of the shared cinematic landscape."
+        ]
+      },
+      {
+        "h": "Theatrical Preparations and Schedule Adjustments",
+        "p": [
+          "To accommodate the overwhelming public demand, exhibition chains throughout India are gearing up for round-the-clock operations. Many cinemas are currently organizing continuous daily and nightly screenings to ensure that every eager fan gets a chance to see the spectacle.",
+          "Plans are also underway to introduce midnight shows and supplemental time slots as pre-sale numbers continue to climb. Theater owners remain confident that these logistical adjustments will help manage the massive crowds expected during opening week."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers Doomsday has sold over one million advance tickets in India ahead of its December 17, 2026 release, with 3D formats accounting for eighty percent of the demand. The film stars Robert Downey Jr. as Doctor Doom alongside a massive ensemble cast, prompting theaters to plan round-the-clock screenings and midnight shows to accommodate the holiday rush."
+        ]
+      }
+    ],
+    "facts": [
+      "Over one million advance tickets have been sold in India.",
+      "3D shows account for 80 per cent of sales.",
+      "The film releases in Indian theatres on December 17, 2026.",
+      "Robert Downey Jr. returns as Doctor Doom.",
+      "Dubbed versions account for nearly 30 per cent of advance bookings.",
+      "Around 40 per cent of advance bookings are for the opening day, December 17."
+    ],
+    "entities": {
+      "people": [
+        "Ashish Saksena",
+        "Robert Downey Jr",
+        "Chris Hemsworth",
+        "Anthony Mackie",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Florence Pugh",
+        "Sebastian Stan",
+        "Paul Rudd",
+        "Letitia Wright",
+        "James Marsden",
+        "Simran Khan"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Infinity Vision",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday India release",
+      "Robert Downey Jr Doctor Doom"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156678760,thumbsize-684931,width-1280,height-720,resizemode-75/156678760.jpg",
+        "caption": "Avengers Doomsday Crosses One Million Advance Tickets In India As 3D Screenings Dominate Demand",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-16T00:52:32Z"
+  },
+  "12bbwma": {
+    "id": "12bbwma",
+    "type": "news",
+    "headline": "Global Box Office Poised For Massive Surge With Combined Presales",
+    "dek": "Avengers: Doomsday and Dune: Part Three achieve staggering global presales numbers, heading toward a massive combined opening weekend.",
+    "body": [
+      {
+        "h": "The Blockbuster Weekend Landscape",
+        "p": [
+          "The global box office is gearing up for a historic weekend as two major tentpole features prepare to dominate cinema screens worldwide. Disney and Marvel Studios' Avengers: Doomsday alongside Warner Bros. and Legendary's Dune: Part Three are on a direct trajectory toward an unprecedented combined opening weekend. Industry analysts project the two titles together will rake in approximately $1.1 billion globally, creating a monumental event for theatrical exhibition.",
+          "Driving this staggering projection is an immense wave of advance ticket purchases. Combined, the two films have already accumulated over $612.5 million in global presales before officially launching their wider theatrical runs. While exhibitors will distribute these earnings across subsequent weeks, the initial velocity demonstrates extraordinary consumer demand for both cinematic universes."
+        ]
+      },
+      {
+        "h": "Avengers: Doomsday Presale Records",
+        "p": [
+          "Avengers: Doomsday anchors a major portion of this financial powerhouse with a massive run time of 2 hours and 30 minutes. Directed by Anthony and Joe Russo, the ensemble feature includes characters from X-Men, Thunderbolts, and the traditional Avengers roster. The picture rolls out globally in territories including France, Germany, Italy, Saudi Arabia, South Africa, and the United Kingdom.",
+          "North American advance ticket sales alone reached $240 million, establishing an all-time record that surpasses previous heavy hitters. Meanwhile, offshore presales have brought in an additional $250 million. Global opening forecasts for the superhero epic range anywhere from $850 million to $976 million, with overseas projections sitting comfortably between $500 million and $576 million."
+        ]
+      },
+      {
+        "h": "International Markets And The Path To $400M",
+        "p": [
+          "China's box office forecasts for Avengers: Doomsday remain wide, varying between $135 million and $195 million, buoyed by major IMAX bookings. Although international opening heights seen during Avengers: Endgame in 2019 are not expected to be mirrored due to currency shifts and market differences, strong domestic momentum keeps a $400 million North American opening within the realm of possibility.",
+          "Calculations suggest that if weekend presales climb further and walk-up ticket purchases account for half of the overall opening weekend, the domestic tally could cross the unprecedented $400 million threshold. Unaided awareness for the project remains exceptionally high, particularly among younger male demographics, though early Rotten Tomatoes reviews debuted at 52 percent fresh from initial critics."
+        ]
+      },
+      {
+        "h": "Dune: Part Three Enters The Fray",
+        "p": [
+          "Simultaneously, Warner Bros. and Legendary are launching Dune: Part Three, directed by Denis Villeneuve and adapted from Frank Herbert's novel Dune Messiah. This $250 million production is backed largely by Legendary, which funded 80 percent of the venture alongside Warner Bros.'s 20 percent stake. The sci-fi epic is eyeing a $190 million worldwide start, consisting of a $90 million domestic debut and $100 million across 79 international territories.",
+          "The star-studded cast features Timothée Chalamet, Zendaya, Florence Pugh, Anya Taylor-Joy, Jason Momoa, Javier Bardem, and Robert Pattinson. Previews for Dune: Part Three currently stand at $66.5 million domestically and $56 million overseas. The film's critical reception sits stronger than its box office competitor, debuting at 79 percent certified fresh on Rotten Tomatoes."
+        ]
+      },
+      {
+        "h": "Scheduling History And Theater Domination",
+        "p": [
+          "The collision course between these two massive films has a long scheduling history. Warner Bros. initially staked out its December 18 domestic release date for Dune: Part Three back in May 2024. Disney originally dated Avengers: Doomsday for May 2025, later shifting it to May 2026 due to industry strikes, before ultimately moving the ensemble feature into the December holiday window in May 2025.",
+          "Exhibition space is heavily congested by the two juggernauts. According to data from EntTelligence, the two titles currently occupy 94 percent of all programmed seats for the pre-Christmas weekend in the United States and Canada. This intense allocation highlights the unprecedented scale of theatrical real estate commanded by these releases."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday and Dune: Part Three have driven global presales past $612 million, pointing toward a combined $1.1 billion opening weekend. Both films command massive theater allocations and feature extensive preview schedules across domestic and international territories."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday and Dune: Part Three have combined global presales exceeding $612.5M.",
+      "The combined global opening weekend is projected to reach $1.1B.",
+      "Avengers: Doomsday has a run time of 2 hours and 30 minutes and was directed by Anthony and Joe Russo.",
+      "Avengers: Doomsday generated $240M in North American presales and $250M in offshore presales.",
+      "Dune: Part Three is directed by Denis Villeneuve and has a budget of $250M.",
+      "Dune: Part Three is projected for a $190M worldwide start, including $90M in the U.S. and $100M overseas."
+    ],
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Denis Villeneuve",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Florence Pugh",
+        "Anya Taylor-Joy",
+        "Jason Momoa",
+        "Javier Bardem",
+        "Robert Pattinson",
+        "Frank Herbert"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Avengers: Endgame",
+        "Spider-Man: Brand New Day",
+        "Dune: Part Two",
+        "Oppenheimer",
+        "Dune"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office",
+      "Dune Part Three presales",
+      "Avengers Doomsday Dune 3 opening weekend",
+      "Denis Villeneuve Dune 3 box office"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/Avengers-Doomsday-and-Dune-3.jpg?w=1024",
+        "caption": "Global Box Office Poised For Massive Surge With Combined Presales",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 00:40:00 +0000"
+  },
+  "aznm9z": {
+    "id": "aznm9z",
+    "type": "news",
+    "headline": "King vs Avengers Doomsday Clash: Shah Rukh Khan's Trailer Changes the Box Office Equation Against Marvel",
+    "dek": "An unexpected shift in the holiday box office battle sees Shah Rukh Khan's upcoming film King gaining strong momentum against Hollywood giant Avengers Doomsday following underwhelming early reviews for the Marvel epic.",
+    "body": [
+      {
+        "h": "The Grand Holiday Showdown",
+        "p": [
+          "The theatrical landscape is gearing up for an intense clash this December, anchored by high-stakes competition between major Bollywood and Hollywood releases. Bollywood superstar Shah Rukh Khan is stepping into the holiday window with his much-anticipated film King, setting the stage for a dramatic face-off at the box office. While Christmas releases always attract massive attention, the sheer magnitude of incoming titles initially raised questions about how a domestic production would hold its ground against powerful international franchises.",
+          "Among the prominent Hollywood entries slated for the season, Avengers Doomsday stands out as a colossal attraction with enormous hype in India. Alongside it, viewers are anticipating Dune Part 3 and Jumanji Open World, creating a crowded festival corridor. Industry analysts initially wondered why Shah Rukh Khan chose to pit his film directly against such heavyweight contenders, given their established fan bases and massive financial backing."
+        ]
+      },
+      {
+        "h": "Trailer Release Revives Hopes",
+        "p": [
+          "The narrative shifted dramatically on the afternoon of December 15, when Shah Rukh Khan unveiled the official trailer for King. Offering fans a thrilling glimpse of his distinctive and striking persona in the movie, the promotional footage instantly generated positive buzz and renewed confidence in the project's box-office viability. The trailer successfully demonstrated that the superstar is ready to make a powerful statement upon his return to the big screen.",
+          "Prior to the trailer's debut, prevailing industry assumptions suggested that Avengers Doomsday would completely overshadow domestic releases in India, leaving opposing films with minimal room to thrive. However, the impressive visuals and high-energy tone of the King trailer completely altered the equation, proving that the Bollywood project is well-positioned to stand shoulder-to-shoulder with international superheros during the lucrative holiday period."
+        ]
+      },
+      {
+        "h": "Financial Scale and Pre-Release Business",
+        "p": [
+          "When comparing the commercial parameters of the two films, both command staggering financial footprints. Avengers Doomsday represents one of Marvel's most expensive and star-studded endeavors to date, amassing a massive advance booking collection of 200 crore in India alone. On the other hand, King has already generated over 600 crore prior to its theatrical release through the sale of its rights, alongside solid foreign advance booking figures.",
+          "This strong financial foundation indicates that both films carry immense commercial stakes. While Marvel relies on its historic franchise pull, Shah Rukh Khan's venture has demonstrated substantial pre-release earning power, establishing that the domestic contender is entering the fray with robust financial backing rather than relying solely on holiday footfall."
+        ]
+      },
+      {
+        "h": "Early Negative Reviews for Marvel",
+        "p": [
+          "Adding an unexpected twist to the box office rivalry, the global premiere of Avengers Doomsday in Los Angeles brought forth concerning initial reactions. Early reviews and audience feedback from the screening indicate that the project is being discussed as one of the weakest entries within the Marvel Cinematic Universe.",
+          "Such early critiques have the potential to spark concern among fans who have already purchased advance tickets, potentially affecting word-of-mouth momentum. Whether these early negative impressions will significantly dent the superhero blockbuster's box office dominance remains to be seen as the official release date approaches."
+        ]
+      },
+      {
+        "h": "Stellar Cast and Crew Behind King",
+        "p": [
+          "Helmed by director Siddharth Anand and written by Sujoy Ghosh, King promises an engaging cinematic experience blending emotional depth with high-octane action and drama. The trailer hints at a complete masala-popcorn entertainer designed to appeal to mainstream audiences looking for festival excitement.",
+          "The film boasts an extensive and prominent ensemble cast featuring Suhana Khan, Deepika Padukone, Rani Mukherjee, Kareena Kapoor Khan, Anil Kapoor, Abhishek Bachchan, Jaideep Ahlawat, Arshad Warsi, Saurabh Shukla, Abhay Verma, Jackie Shroff, and Raghav Juyal, bringing together multiple generations of talent."
+        ]
+      },
+      {
+        "h": "Anticipation Ahead of Release",
+        "p": [
+          "With the release date set for December 24, attention now shifts entirely to whether the final feature film will deliver the high-energy entertainment promised in the promotional material. The clash between Hollywood's premier superhero machine and Bollywood's enduring icon stands as one of the most unpredictable box office battles in recent memory.",
+          "As the countdown continues, both sets of fans are eagerly watching how ticket sales and audience receptions unfold. The holiday season will ultimately determine whether Shah Rukh Khan's strategic gamble pays off against the Marvel juggernaut."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan's film King is scheduled to release on December 24, facing intense holiday box office competition from Hollywood titles including Avengers Doomsday, Dune Part 3, and Jumanji Open World. Following the release of the trailer and early negative global reviews for the Marvel film, the box office dynamic has shifted to favor a competitive clash between the two major projects."
+        ]
+      }
+    ],
+    "facts": [
+      "King is scheduled to release on December 24.",
+      "The trailer for King was released on December 15.",
+      "Avengers Doomsday has collected 200 crore in advance bookings in India.",
+      "King has generated over 600 crore in pre-release revenue through the sale of its rights.",
+      "Siddharth Anand is the director of King.",
+      "Sujoy Ghosh is the writer of King."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika पादुकोण",
+        "Rani Mukherjee",
+        "Kareena Kapoor Khan",
+        "Anil Kapoor",
+        "Abhishek Bachchan",
+        "Jaideep Ahlawat",
+        "Arshad Warsi",
+        "Saurabh Shukla",
+        "Abhay Verma",
+        "Jackie Shroff",
+        "Raghav Juyal",
+        "Siddharth Anand",
+        "Sujoy Ghosh"
+      ],
+      "titles": [
+        "King",
+        "Avengers Doomsday",
+        "Dune Part 3",
+        "Jumanji Open World"
+      ]
+    },
+    "keywords": [
+      "King film trailer",
+      "Shah Rukh Khan King movie",
+      "Avengers Doomsday box office clash",
+      "King release date December 24"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2147e764076-king-vs-avengers-doomsday-clash-150005903-16x9.jpg",
+        "caption": "King vs Avengers Doomsday Clash: Shah Rukh Khan's Trailer Changes the Box Office Equation Against Marvel",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-16T00:52:32Z"
+  },
+  "qopvc4": {
+    "id": "qopvc4",
+    "type": "news",
+    "headline": "2026 Phoenix Critics Circle Nominations Announced with The Odyssey Leading the Pack",
+    "dek": "The Phoenix Critics Circle has revealed its nominations for the 2026 awards, setting the stage for a competitive race featuring numerous critically acclaimed films and filmmakers.",
+    "body": [
+      {
+        "h": "The Frontrunner Emerges",
+        "p": [
+          "The 2026 Phoenix Critics Circle nominations have officially been revealed, bringing excitement and anticipation for the upcoming winners announcement. Leading the entire field of contenders is The Odyssey, which secured an impressive total of nine nominations across multiple major categories.",
+          "This strong showing positions the film as a dominant force in the current awards season discussion, capturing the attention of critics and movie enthusiasts alike."
+        ]
+      },
+      {
+        "h": "Top Contenders and Category Leaders",
+        "p": [
+          "Following closely behind the frontrunner, several other standout motion pictures managed to secure substantial recognition from the critical body. Wild Horse Nine emerged as a major player with seven total nominations.",
+          "Additionally, both The Invite and You Can See Everything earned six nods apiece, while The Debut rounded out the upper tier of contenders by securing five nominations."
+        ]
+      },
+      {
+        "h": "Best Picture and Directing Contenders",
+        "p": [
+          "The race for Best Picture features a diverse group of celebrated titles, including The Debut, The Odyssey, Wild Horse Nine, Wildwood, and You Can See Everything.",
+          "Meanwhile, the Best Director category highlights visionary work from Nia DaCosta for 28 Years Later: The Bone Temple, Nathan Fielder and Lance Oppenheim for You Can See Everything, Martin McDonagh for Wild Horse Nine, Christopher Nolan for The Odyssey, and Olivia Wilde for The Invite."
+        ]
+      },
+      {
+        "h": "Acting Categories Showcase Star Power",
+        "p": [
+          "Lead acting categories boast exceptional talent, with Best Actor nominations going to Matt Damon for The Odyssey, John Malkovich for Wild Horse Nine, Robert Pattinson for Primetime, Andrew Scott for Elsinore, and John Turturro for The Only Living Pickpocket in New York.",
+          "The Best Actress race features Emily Blunt for Disclosure Day, Jeon Do-Yeon for Possible Love, Julianne Moore for The Debut, Inde Navarrette for Obsession, and Olivia Wilde for The Invite."
+        ]
+      },
+      {
+        "h": "Supporting Performances and Creative Excellence",
+        "p": [
+          "Recognition for supporting roles includes actors Paul Giamatti, Guitarricadelafuente, John Leguizamo, Edward Norton, Sam Rockwell, Penélope Cruz, Anne Hathaway, Amanda Seyfried, Merritt Wever, and Samantha Morton.",
+          "Technical and writing achievements are also heavily highlighted, with nominations spanning screenplays, cinematography, musical scores, and stunt coordination for prominent films like Dune: Part Three and La Bola Negra."
+        ]
+      },
+      {
+        "h": "Genre Categories and Upcoming Announcement",
+        "p": [
+          "Specialized categories recognize the best in animation, documentaries, foreign-language features, comedy, science fiction, and horror, ensuring a wide array of cinematic achievements are celebrated.",
+          "With all the nominations now officially unveiled, industry observers and fans must wait for the final results, which are scheduled to be announced on December 17."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Odyssey leads the 2026 Phoenix Critics Circle nominations with nine nods, followed by Wild Horse Nine with seven. Winners for these categories will be officially announced on December 17."
+        ]
+      }
+    ],
+    "facts": [
+      "The Odyssey leads the 2026 Phoenix Critics Circle nominations with nine nods.",
+      "Wild Horse Nine received seven nominations.",
+      "The Invite and You Can See Everything received six nominations each.",
+      "The Debut received five nominations.",
+      "Winners will be announced on December 17."
+    ],
+    "entities": {
+      "people": [
+        "Nia DaCosta",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Martin McDonagh",
+        "Christopher Nolan",
+        "Olivia Wilde",
+        "Matt Damon",
+        "John Malkovich",
+        "Robert Pattinson",
+        "Andrew Scott",
+        "John Turturro",
+        "Emily Blunt",
+        "Jeon Do-Yeon",
+        "Julianne Moore",
+        "Inde Navarrette",
+        "Paul Giamatti",
+        "Guitarricadelafuente",
+        "John Leguizamo",
+        "Edward Norton",
+        "Sam Rockwell",
+        "Penélope Cruz",
+        "Anne Hathaway",
+        "Amanda Seyfried",
+        "Merritt Wever",
+        "Samantha Morton",
+        "Kristoffer Borgli",
+        "Jesse Eisenberg",
+        "Will McCormack",
+        "Rashida Jones",
+        "Javier Ambrossi",
+        "Javier Calvo",
+        "Alberto Conejero",
+        "David Bolen",
+        "Ben Davis",
+        "Greig Fraser",
+        "Hoyte van Hoytema",
+        "Gris Jordana",
+        "Ari Balouzian",
+        "Ludwig Göransson",
+        "Dario Marianelli",
+        "Hans Zimmer",
+        "Reggie Absolom",
+        "Anthony Ippolito"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Wild Horse Nine",
+        "The Invite",
+        "You Can See Everything",
+        "The Debut",
+        "Wildwood",
+        "28 Years Later: The Bone Temple",
+        "Primetime",
+        "Elsinore",
+        "The Only Living Pickpocket in New York",
+        "Disclosure Day",
+        "Possible Love",
+        "Obsession",
+        "La Bola Negra",
+        "Coyote vs. Acme",
+        "Hoppers",
+        "Ray Gunn",
+        "Toy Story 5",
+        "The History of Concrete",
+        "Naza",
+        "Once Upon a Time in Harlem",
+        "All of a Sudden",
+        "Fatherland",
+        "Minotaur",
+        "The Drama",
+        "Behemoth!",
+        "Dune: Part Three",
+        "Project Hail Mary",
+        "The Furious",
+        "Spider-Man: Brand New Day",
+        "Club Kid",
+        "I Play Rocky",
+        "The End of Oak Street",
+        "Godzilla Minus Zero",
+        "Backrooms",
+        "Hokum",
+        "Resident Evil"
+      ]
+    },
+    "keywords": [
+      "The Odyssey",
+      "Phoenix Critics Circle",
+      "Wild Horse Nine",
+      "The Debut"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/CT-44304_MSG-scaled.jpg?fit=3000%2C2000&#038;ssl=1",
+        "caption": "2026 Phoenix Critics Circle Nominations Announced with The Odyssey Leading the Pack",
+        "source": "AwardsWatch"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 00:37:40 +0000"
   }
 };
