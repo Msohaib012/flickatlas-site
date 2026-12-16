@@ -243,6 +243,161 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 16 Dec 2026 06:56:16 +0000"
   },
+  "fbhlu": {
+    "id": "fbhlu",
+    "type": "news",
+    "headline": "Suhana Khan's Striking Likeness to Deepika Padukone Sparks Fan Frenzy in 'King' Trailer",
+    "dek": "The newly released trailer for the action thriller King has ignited a wave of online chatter, with viewers pointing out Suhana Khan's strong resemblance to Deepika Padukone.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Siddharth Anand",
+        "Abhishek Bachchan",
+        "Rani Mukerji",
+        "Kareena Kapoor Khan",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Jaideep Ahlawat",
+        "Raghav Juyal",
+        "Arshad Warsi",
+        "Abhay Verma",
+        "Gauri Khan"
+      ],
+      "titles": [
+        "King"
+      ]
+    },
+    "keywords": [
+      "King trailer",
+      "Suhana Khan",
+      "Shah Rukh Khan King",
+      "Siddharth Anand King"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136778576,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Suhana Khan's Striking Likeness to Deepika Padukone Sparks Fan Frenzy in 'King' Trailer",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-16T12:10:16+05:30"
+  },
+  "1lab3yt": {
+    "id": "1lab3yt",
+    "type": "news",
+    "headline": "Prabhas Announces New Collaboration With Director Jithu Madhavan",
+    "dek": "Telugu star Prabhas has shared the first poster and announcement for his upcoming project directed by Jithu Madhavan, produced by UV Creations, and tentatively titled #PxJM.",
+    "entities": {
+      "people": [
+        "Prabhas",
+        "Jithu Madhavan",
+        "Soubin Shahir",
+        "Arjun Ashokan",
+        "Fahadh Faasil",
+        "Suriya",
+        "Nazriya Nazim",
+        "Naslen",
+        "Hanu Raghavapudi",
+        "Imanvi Esmail",
+        "Anupam Kher",
+        "Mithun Chakraborty",
+        "Sandeep Reddy Vanga",
+        "Triptii Dimri"
+      ],
+      "titles": [
+        "Spirit",
+        "Fauzi",
+        "Romancham",
+        "Aavesham",
+        "Scene"
+      ]
+    },
+    "keywords": [
+      "Prabhas Jithu Madhavan film",
+      "Prabhas new movie UV Creations",
+      "Jithu Madhavan upcoming film",
+      "Prabhas PxJM announcement"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/Prabhas_Jithu_1797399865893_tKdA_1797399873412_7onM_01fd9293-3032-4713-a688-340265b52e37_Biiv.jpg",
+        "caption": "Prabhas Announces New Collaboration With Director Jithu Madhavan",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 12:07:55 +0530"
+  },
+  "1od3v5d": {
+    "id": "1od3v5d",
+    "type": "news",
+    "headline": "Choreographer Sekhar Responds to Backlash Over Daaku Maharaaj Track Dabidi Dibidi",
+    "dek": "Master Sekhar opens up about the public criticism faced by the energetic dance track from Nandamuri Balakrishna's film, highlighting the unpredictable nature of audience reception.",
+    "entities": {
+      "people": [
+        "Sekhar",
+        "Balakrishna",
+        "Nandamuri Balakrishna",
+        "Urvashi Rautela",
+        "Prabhu Deva",
+        "Bobby Kolli"
+      ],
+      "titles": [
+        "Dabidi Dibidi",
+        "Daaku Maharaaj",
+        "Moonwalk",
+        "Chinni"
+      ]
+    },
+    "keywords": [
+      "Dabidi Dibidi song",
+      "Sekhar Daaku Maharaaj",
+      "Nandamuri Balakrishna Dabidi Dibidi",
+      "Daaku Maharaaj box office collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136780090,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Choreographer Sekhar Responds to Backlash Over Daaku Maharaaj Track Dabidi Dibidi",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-16T12:00:43+05:30"
+  },
+  "qhmkmq": {
+    "id": "qhmkmq",
+    "type": "news",
+    "headline": "Phoebe Bridgers Surprises Fans With New 47-Track 'Lost Demos' Album Release",
+    "dek": "The singer-songwriter has dropped a new compilation showcasing early phone recordings and alternate takes from her recent studio project.",
+    "entities": {
+      "people": [
+        "Phoebe Bridgers"
+      ],
+      "titles": [
+        "Lost Demos",
+        "Lost Weekend",
+        "Punisher",
+        "The Governor's Waltz",
+        "Lost Weekend (Reprise)",
+        "Bobby"
+      ]
+    },
+    "keywords": [
+      "Phoebe Bridgers Lost Demos",
+      "Phoebe Bridgers album",
+      "Lost Weekend Phoebe Bridgers",
+      "Phoebe Bridgers tour Berlin"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/Phoebe-Bridgers-lost-demos.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Phoebe Bridgers Surprises Fans With New 47-Track 'Lost Demos' Album Release",
+        "source": "Rolling Stone Music"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 06:08:32 +0000"
+  },
   "1q2i1nw": {
     "id": "1q2i1nw",
     "type": "news",
@@ -4686,161 +4841,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 04:04:04 +0000"
-  },
-  "1ph0e93": {
-    "id": "1ph0e93",
-    "type": "news",
-    "headline": "Naga Chaitanya Issues Apology After Missing Nandi Awards Due to Flight Issues",
-    "dek": "Telugu actor Naga Chaitanya explains why a technical outage stopped him from reaching the Nandi Awards ceremony, where he won Best Supporting Actor for Manam.",
-    "entities": {
-      "people": [
-        "Naga Chaitanya",
-        "N Chandrababu Naidu",
-        "Pawan Kalyan",
-        "Nara Lokesh",
-        "K Durgesh",
-        "Akkineni Nageswara Rao",
-        "Nagarjuna",
-        "Vikram Kumar",
-        "SS Rajamouli",
-        "Prabhas",
-        "Nandamuri Balakrishna",
-        "Mahesh Babu",
-        "Jr NTR",
-        "Meenakshi Chaudhary",
-        "Sparsh Shrivastava"
-      ],
-      "titles": [
-        "Manam",
-        "Vrushakarma",
-        "Laapataa Ladies"
-      ]
-    },
-    "keywords": [
-      "Naga Chaitanya Nandi Awards",
-      "Manam best supporting actor",
-      "Naga Chaitanya flight disruption",
-      "Vrushakarma Naga Chaitanya"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136745731,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Naga Chaitanya Issues Apology After Missing Nandi Awards Due to Flight Issues",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-15T09:16:38+05:30"
-  },
-  "khm36o": {
-    "id": "khm36o",
-    "type": "news",
-    "headline": "Tom Hiddleston and Hayley Atwell Take Quick Trip from Broadway to Attend Avengers: Doomsday Premiere",
-    "dek": "Co-stars Tom Hiddleston and Hayley Atwell took a brief break from their Broadway play to walk the red carpet at the world premiere of Avengers: Doomsday in Los Angeles.",
-    "entities": {
-      "people": [
-        "Tom Hiddleston",
-        "Hayley Atwell",
-        "Zawe Ashton",
-        "Iman Vellani",
-        "Ned Wolfgang Kelly"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Much Ado About Nothing",
-        "The Marvels",
-        "Betrayal"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday premiere",
-      "Tom Hiddleston",
-      "Hayley Atwell",
-      "Zawe Ashton"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/tom-hiddleston-hayley-atwell-avengers.jpg",
-        "caption": "Tom Hiddleston and Hayley Atwell Take Quick Trip from Broadway to Attend Avengers: Doomsday Premiere",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 03:37:15 +0000"
-  },
-  "1ff4fip": {
-    "id": "1ff4fip",
-    "type": "news",
-    "headline": "Avengers Doomsday Advance Booking Crosses Rs 225 Crore in India Set for Historic Rs 100 Crore Opening",
-    "dek": "The box office frenzy for Avengers Doomsday has shattered records in India, racing toward a historic opening day.",
-    "entities": {
-      "people": [
-        "Robert Downey Jr",
-        "Chris Evans",
-        "Tom Holland"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Dhurandhar: The Revenge",
-        "Toxic",
-        "KGF: Chapter 2",
-        "Baahubali 2: The Conclusion",
-        "RRR",
-        "Pushpa: The Rule - Part 2",
-        "Spider-Man: Brand New Day"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday advance booking",
-      "Avengers Doomsday India box office",
-      "Robert Downey Jr Avengers Doomsday",
-      "Avengers Doomsday release date"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136745433,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Avengers Doomsday Advance Booking Crosses Rs 225 Crore in India Set for Historic Rs 100 Crore Opening",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-15T08:55:48+05:30"
-  },
-  "1vvmap9": {
-    "id": "1vvmap9",
-    "type": "news",
-    "headline": "Avengers: Doomsday World Premiere to Stream Live on JioHotstar in India",
-    "dek": "Marvel enthusiasts in India can watch the star-studded global premiere of Avengers: Doomsday live on JioHotstar before the film hits local cinemas.",
-    "entities": {
-      "people": [
-        "Robert Downey Jr",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Pedro Pascal",
-        "Anthony Russo",
-        "Joe Russo",
-        "Stephen McFeely",
-        "Michael Waldron",
-        "Victor von Doom"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Avengers: Endgame",
-        "Fantastic Four",
-        "X-Men"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "Avengers Doomsday world premiere",
-      "Avengers Doomsday JioHotstar",
-      "Avengers Doomsday release date"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156673999,thumbsize-107033,width-1280,height-720,resizemode-75/156673999.jpg",
-        "caption": "Avengers: Doomsday World Premiere to Stream Live on JioHotstar in India",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-15T02:52:08Z"
   },
   "7qfe7f": {
     "id": "7qfe7f",
