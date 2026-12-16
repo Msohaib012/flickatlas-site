@@ -1,6 +1,6 @@
 {
  "bucket": "96",
- "count": 72,
+ "count": 73,
  "titles": {
   "movie:1028196": {
    "backdrop_path": "/kmLssINCNdXnIDjWkBsk6LUNSbe.jpg",
@@ -6832,6 +6832,131 @@
    },
    "type": "movie",
    "vote_average": 8.123,
+   "vote_count": 300
+  },
+  "movie:8996": {
+   "backdrop_path": "/puTxjGPJALnjxXsO2k5OEHzf1ME.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Salomon 'Sally' Perel",
+     "n": "Marco Hofschneider"
+    },
+    {
+     "c": "Robert",
+     "n": "André Wilms"
+    },
+    {
+     "c": "Eric",
+     "n": "Ashley Wanninger"
+    },
+    {
+     "c": "Salomon's Father",
+     "n": "Klaus Abramowsky"
+    },
+    {
+     "c": "Salomon's Mother",
+     "n": "Michèle Gleizer"
+    },
+    {
+     "c": "Inna",
+     "n": "Delphine Forest"
+    },
+    {
+     "c": "Isaak Perel / Salomon's Brother",
+     "n": "René Hofschneider"
+    },
+    {
+     "c": "Leni",
+     "n": "Julie Delpy"
+    },
+    {
+     "c": "Captain von Lerenau",
+     "n": "Hanns Zischler"
+    },
+    {
+     "c": "Ulmayer",
+     "n": "Martin Maria Blau"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Agnieszka Holland"
+   ],
+   "genres": [
+    "History",
+    "Drama",
+    "War"
+   ],
+   "id": 8996,
+   "industry": "world",
+   "origin_country": [
+    "FR"
+   ],
+   "original_language": "de",
+   "overview": "A Jewish boy separated from his family in the early days of WWII poses as a German orphan and is taken into the heart of the Nazi world as a 'war hero' and eventually becomes a Hitler Youth.",
+   "popularity": 2.2045,
+   "poster_path": "/CCaA0tjLNjwFfi34XsouCy9Lm6.jpg",
+   "production_countries": [
+    "FR",
+    "DE",
+    "PL"
+   ],
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel"
+    },
+    {
+     "name": "Criterion Channel"
+    },
+    {
+     "name": "HBO Max"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+     "name": "HBO Max Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+     "name": "Criterion Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+     "name": "HBO Max",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-16",
+   "release_date": "1990-11-14",
+   "revenue": 5575304,
+   "runtime": 112,
+   "source": "catalogue",
+   "spoken_languages": [
+    "fr",
+    "he",
+    "de",
+    "pl",
+    "ru"
+   ],
+   "status": "Released",
+   "tagline": "A True Story",
+   "title": "Europa Europa",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.198,
    "vote_count": 300
   },
   "movie:9096": {
