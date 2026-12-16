@@ -1,6 +1,6 @@
 {
  "bucket": "86",
- "count": 94,
+ "count": 95,
  "titles": {
   "movie:1064486": {
    "d": "Memoir of a Snail (2024): Animation/Comedy film. Story: Forcibly separated from her twin brother when they… See cast, budget $4.35M, and TMDB rating 8.1/10.",
@@ -666,6 +666,62 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Defending Your Life (1991)</h1>\n<p class=\"ssr-lead\">Is there love after death? After he dies suddenly, the hapless advertising executive Daniel Miller finds himself in Judgment City, a gleaming way station where the newly deceased must prove they lived a life of sufficient courage to advance in their journey through the universe. As the self-doubting Daniel struggles to make his case, a budding relationship with the uninhibited Julia offers him a chance to finally feel alive.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 5 April 1991</li><li>Runtime: 111 minutes</li><li>Director: Albert Brooks</li><li>Genres: Romance, Fantasy, Comedy, Drama</li><li>Tagline: The first true story of what happens after you die.</li><li>Certification: PG</li><li>Original language: English</li><li>Spoken languages: English, Japanese</li><li>Production countries: United States</li><li>Budget: $20M</li><li>TMDB rating: 6.9/10 (338 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Albert Brooks as Daniel Miller</li><li>Meryl Streep as Julia</li><li>Rip Torn as Bob Diamond</li><li>Lee Grant as Lena Foster</li><li>Michael Durrell as Agency Head</li><li>James Eckhouse as Jeep Owner</li><li>Gary Beach as Car Salesman</li><li>Julie Cobb as Tram Guide</li><li>Peter Schuck as Stan</li><li>Time Winters as Porter</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Rent: Amazon Video</li></ul>\n</article>",
    "t": "Defending Your Life (1991) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "1991"
+  },
+  "movie:1276686": {
+   "d": "Classroom Delusions (2026): Drama film. Story: After a bombing at the school, the father of… See cast and release date 23 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/3R2goUktftV4GcWUaRShtehLuol.jpg",
+   "industry": "world",
+   "k": "Classroom Delusions, Classroom Delusions movie, Classroom Delusions cast, Classroom Delusions story, Classroom Delusions box office collection, Classroom Delusions budget, Classroom Delusions review, Classroom Delusions rating, Classroom Delusions release date, Classroom Delusions Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Park Jong-hwan"
+     },
+     {
+      "@type": "Person",
+      "name": "Han Hae-in"
+     },
+     {
+      "@type": "Person",
+      "name": "Kwon Yong-keun"
+     },
+     {
+      "@type": "Person",
+      "name": "Bae Jun-hyung"
+     },
+     {
+      "@type": "Person",
+      "name": "Ha I-aan"
+     }
+    ],
+    "description": "Classroom Delusions (2026): Drama film. Story: After a bombing at the school, the father of… See cast and release date 23 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Seo Eun-young"
+     }
+    ],
+    "duration": "PT102M",
+    "genre": [
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/3R2goUktftV4GcWUaRShtehLuol.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1276686",
+    "name": "Classroom Delusions",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-23"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1276686"
+   },
+   "modified": "",
+   "published": "2026-12-16",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Classroom Delusions (2026)</h1>\n<p class=\"ssr-lead\">After a bombing at the school, the father of terrorist Jung Hae-sung sues teacher. The teacher goes around to get a petition with a lawyer and meets the people around Hae-sung. Through them, the teacher hears a story about Hae-sung that he did not know.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 23 December 2026</li><li>Runtime: 102 minutes</li><li>Director: Seo Eun-young</li><li>Genres: Drama</li><li>Certification: 15</li><li>Original language: Korean</li><li>Spoken languages: Korean</li><li>Production countries: South Korea</li></ul>\n<h2>Top cast</h2>\n<ul><li>Park Jong-hwan as Jae-geon</li><li>Han Hae-in as Yeo-jin</li><li>Kwon Yong-keun as Hae-seong</li><li>Bae Jun-hyung as Jun-young</li><li>Ha I-aan as Hyeon-seo</li><li>Cho Yu-ha</li></ul>\n</article>",
+   "t": "Classroom Delusions (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
   },
   "movie:1284186": {
    "d": "Sacrifice (2026): Adventure/Comedy film. Story: At a glitzy Greek island charity gala, a… See cast, TMDB rating 5.5/10, and release date 12 August 2026.",
@@ -2123,7 +2179,7 @@
   },
   "movie:1866886": {
    "d": "Transgression (2026): Animation/Comedy film. Story: On a school trip to a museum, Dorian, a self-absorbed… See cast and release date 16 December 2026.",
-   "img": "https://image.tmdb.org/t/p/w780/cw5jcfhNc3FSonC4p0Cg9K4L8Wn.jpg",
+   "img": "https://image.tmdb.org/t/p/w780/jbs3cdjQXB02OUVb007CumhgB9p.jpg",
    "industry": "world",
    "k": "Transgression, Transgression movie, Transgression cast, Transgression story, Transgression box office collection, Transgression budget, Transgression review, Transgression rating, Transgression release date, Transgression Animation, Transgression Comedy, international movies, FlickAtlas",
    "ld": {
@@ -2171,7 +2227,7 @@
      "Animation",
      "Comedy"
     ],
-    "image": "https://image.tmdb.org/t/p/w780/cw5jcfhNc3FSonC4p0Cg9K4L8Wn.jpg",
+    "image": "https://image.tmdb.org/t/p/w780/jbs3cdjQXB02OUVb007CumhgB9p.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1866886",
     "name": "Transgression",
     "releasedEvent": {
@@ -2182,7 +2238,7 @@
    },
    "modified": "",
    "published": "2026-12-09",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Transgression (2026)</h1>\n<p class=\"ssr-lead\">On a school trip to a museum, Dorian, a self-absorbed sixth-grader, is bored out of his mind. While the rest of the class listens to the guide, he wanders off on his own...</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 16 December 2026</li><li>Runtime: 4 minutes</li><li>Director: Raphaël Vicat, Mani Pulisciano, Elise Bichon, Killian Dousson, Gabriel Mesure, Jais Tingbo</li><li>Genres: Animation, Comedy</li><li>Tagline: Don&#x27;t let him admire himself.</li><li>Original language: French</li><li>Spoken languages: French</li><li>Status: Planned</li></ul>\n<h2>Top cast</h2>\n<ul><li>Mani Pulisciano as Caro / The guide (voices)</li><li>Jais Tingbo as Dorian / Security Agent (voices)</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Transgression (2026)</h1>\n<p class=\"ssr-lead\">On a school trip to a museum, Dorian, a self-absorbed sixth-grader, is bored out of his mind. While the rest of the class listens to the guide, he wanders off on his own...</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 16 December 2026</li><li>Runtime: 4 minutes</li><li>Director: Raphaël Vicat, Mani Pulisciano, Elise Bichon, Killian Dousson, Gabriel Mesure, Jais Tingbo</li><li>Genres: Animation, Comedy</li><li>Tagline: Don&#x27;t let him admire himself.</li><li>Original language: French</li><li>Spoken languages: French</li></ul>\n<h2>Top cast</h2>\n<ul><li>Mani Pulisciano as Caro / The guide (voices)</li><li>Jais Tingbo as Dorian / Security Agent (voices)</li></ul>\n</article>",
    "t": "Transgression (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

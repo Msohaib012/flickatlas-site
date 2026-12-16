@@ -3910,10 +3910,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-10-28",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.162
+    "popularity": 0.1795
   },
   "307478": {
     "id": 307478,
@@ -36953,7 +36953,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.0779
+    "popularity": 0.1513
   },
   "1814261": {
     "id": 1814261,
@@ -53318,8 +53318,8 @@ window.FA_PUBLISHED = {
     "title": "Batman: Knightfall Part 2: Knightquest",
     "poster_path": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
     "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-    "vote_average": 8.281,
-    "vote_count": 16,
+    "vote_average": 8.023,
+    "vote_count": 22,
     "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
     "industry": "world",
     "original_language": "en",
@@ -53337,7 +53337,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 54.0965
+    "popularity": 62.9179
   },
   "1794619": {
     "id": 1794619,
@@ -53579,9 +53579,9 @@ window.FA_PUBLISHED = {
     "type": "tv",
     "title": "Esref Tek",
     "poster_path": "/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
-    "backdrop_path": "/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
-    "vote_average": 8.3,
-    "vote_count": 6,
+    "backdrop_path": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+    "vote_average": 9.038,
+    "vote_count": 26,
     "overview": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
     "industry": "world",
     "original_language": "tr",
@@ -53598,7 +53598,7 @@ window.FA_PUBLISHED = {
     "status": "Returning Series",
     "providers": [],
     "first_air_date": "2026-12-15",
-    "popularity": 125.6285
+    "popularity": 1959.3163
   },
   "1865762": {
     "id": 1865762,
@@ -53632,16 +53632,16 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-15",
-    "popularity": 0.4791
+    "popularity": 0.4287
   },
   "1863391": {
     "id": 1863391,
     "type": "movie",
     "title": "La basket, histoires secrètes d'un objet culte",
     "poster_path": "/vPszZI9IvtHLYo4rPHQBoLhPT8j.jpg",
-    "backdrop_path": "/dYtMIbQJnuopeDf0vQOZfNrIaWk.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "backdrop_path": "/vbIYwNs7tRJcp0SkDQHyjFcQ3DI.jpg",
+    "vote_average": 7.0,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
     "original_language": "fr",
@@ -53652,14 +53652,16 @@ window.FA_PUBLISHED = {
       "FR"
     ],
     "spoken_languages": [
-      "fr"
+      "fr",
+      "en",
+      "de"
     ],
     "published_at": "2026-12-08",
     "date_kind": "release",
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.3326
+    "popularity": 1.08
   },
   "1861806": {
     "id": 1861806,
@@ -53686,7 +53688,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.4007
+    "popularity": 0.3744
   },
   "1859634": {
     "id": 1859634,
@@ -53713,7 +53715,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.4081
+    "popularity": 0.7232
   },
   "1858473": {
     "id": 1858473,
@@ -53736,7 +53738,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.2548
+    "popularity": 0.5755
   },
   "1858313": {
     "id": 1858313,
@@ -53761,7 +53763,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.1816
+    "popularity": 0.3034
   },
   "1841602": {
     "id": 1841602,
@@ -53784,7 +53786,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.4825
+    "popularity": 0.4844
   },
   "1833976": {
     "id": 1833976,
@@ -53809,14 +53811,14 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.0999
+    "popularity": 0.2357
   },
   "1812061": {
     "id": 1812061,
     "type": "movie",
     "title": "True to the Game: Quadir's Redemption",
     "poster_path": "/rB7gt1YwQ8ebtbMrFIkXPwqk5AK.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/b0HcSDZk8c5spezk1Y515Rqr5m7.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
@@ -53836,7 +53838,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.9797
+    "popularity": 2.6378
   },
   "1804312": {
     "id": 1804312,
@@ -53863,7 +53865,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.3267
+    "popularity": 0.6216
   },
   "1795580": {
     "id": 1795580,
@@ -53891,17 +53893,17 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.2207
+    "popularity": 0.2436
   },
   "1761050": {
     "id": 1761050,
     "type": "movie",
-    "title": "5 - The Time Called Arashi -",
-    "poster_path": "/eEXFBWG5F6fOwQjekuCZTNMKVOG.jpg",
-    "backdrop_path": "/hXXZCC2tdjmf6ikrmoBaj0cIdJ8.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
-    "overview": "",
+    "title": "5 -Our Time as ARASHI-",
+    "poster_path": "/pVFEnFA4IaR5cbexH4e4fyqJyYX.jpg",
+    "backdrop_path": "/qnbeJcY8No9TufKauaYUZ6c66Lz.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "On May 31, 2026, Japan's beloved idol group ARASHI's activities came to an end. This documentary follows the five members through the group's final moments across their five-dome tour, \"ARASHI LIVE TOUR 2026 'We are ARASHI.'\" After roughly 27 years as idols, each of the five members divulges their innermost and as-yet unspoken thoughts as the group winds down to their chosen finale.",
     "industry": "world",
     "original_language": "ja",
     "origin_country": [
@@ -53931,7 +53933,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-15",
-    "popularity": 1.6175
+    "popularity": 2.4952
   },
   "1760892": {
     "id": 1760892,
@@ -53985,8 +53987,8 @@ window.FA_PUBLISHED = {
     "title": "The Champs",
     "poster_path": "/zLttIeKvJdJyacMRMUNknlL3QHW.jpg",
     "backdrop_path": "/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 5.5,
+    "vote_count": 2,
     "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
     "industry": "world",
     "original_language": "it",
@@ -54029,7 +54031,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.1522
+    "popularity": 0.1074
   },
   "1450457": {
     "id": 1450457,
@@ -54085,7 +54087,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.2829
+    "popularity": 0.332
   },
   "1555766": {
     "id": 1555766,
@@ -54138,7 +54140,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.117
+    "popularity": 0.1651
   },
   "304083": {
     "id": 304083,
@@ -54191,7 +54193,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 1.0027
+    "popularity": 1.0493
   },
   "1750185": {
     "id": 1750185,
@@ -54216,7 +54218,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-15",
-    "popularity": 0.2243
+    "popularity": 0.2068
   },
   "926382": {
     "id": 926382,
@@ -54565,7 +54567,7 @@ window.FA_PUBLISHED = {
     "id": 1869559,
     "type": "movie",
     "title": "Orelsan à l'Accor Arena",
-    "poster_path": "/muLRnFSA0C971iH5hrLnQpk7qv7.jpg",
+    "poster_path": "/wjrJz5jaaQ7Y93bw931s11s96b0.jpg",
     "backdrop_path": "/paV6CgoLzjeKnnePH8MXn958G7z.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -54583,17 +54585,17 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.0776
+    "popularity": 0.6121
   },
   "1866886": {
     "id": 1866886,
     "type": "movie",
     "title": "Transgression",
     "poster_path": "/nJNlCGistDY4C3GbEO0NkFVbWz8.jpg",
-    "backdrop_path": "/cw5jcfhNc3FSonC4p0Cg9K4L8Wn.jpg",
+    "backdrop_path": "/jbs3cdjQXB02OUVb007CumhgB9p.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "On a school trip to a museum, Dorian, a self-absorbed sixth-grader, is bored out of his mind. While the rest of the class listens to the guide, he wanders off on his own...",
@@ -54608,10 +54610,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.1941
+    "popularity": 0.4258
   },
   "1863270": {
     "id": 1863270,
@@ -54625,7 +54627,7 @@ window.FA_PUBLISHED = {
     "industry": "world",
     "original_language": "en",
     "origin_country": [
-      "US"
+      "GB"
     ],
     "production_countries": [
       "GB"
@@ -54635,10 +54637,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.4159
+    "popularity": 0.1314
   },
   "1861835": {
     "id": 1861835,
@@ -54660,10 +54662,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.2455
+    "popularity": 0.1986
   },
   "1858877": {
     "id": 1858877,
@@ -54687,10 +54689,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.6669
+    "popularity": 1.6047
   },
   "1858663": {
     "id": 1858663,
@@ -54713,10 +54715,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.2359
+    "popularity": 0.2235
   },
   "1850065": {
     "id": 1850065,
@@ -54739,7 +54741,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.9071
+    "popularity": 0.5103
   },
   "1849715": {
     "id": 1849715,
@@ -54759,10 +54761,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.2121
+    "popularity": 0.3966
   },
   "1831555": {
     "id": 1831555,
@@ -54786,10 +54788,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.651
+    "popularity": 0.858
   },
   "1826761": {
     "id": 1826761,
@@ -54816,7 +54818,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 2.0575
+    "popularity": 3.4279
   },
   "1823359": {
     "id": 1823359,
@@ -54836,10 +54838,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-09",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.785
+    "popularity": 1.8168
   },
   "1816898": {
     "id": 1816898,
@@ -54859,10 +54861,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.28
+    "popularity": 0.1203
   },
   "1808844": {
     "id": 1808844,
@@ -54884,10 +54886,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.0581
+    "popularity": 0.1763
   },
   "1803214": {
     "id": 1803214,
@@ -54911,10 +54913,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.2482
+    "popularity": 0.2549
   },
   "1790596": {
     "id": 1790596,
@@ -54931,23 +54933,25 @@ window.FA_PUBLISHED = {
       "NL"
     ],
     "production_countries": [],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "nl"
+    ],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.3044
+    "popularity": 0.6476
   },
   "1767623": {
     "id": 1767623,
     "type": "movie",
-    "title": "“L’empire des sens” - Une histoire d’amour et de mort au Japon",
+    "title": "In the Realm of the Senses - A Japanese Story of Love and Death",
     "poster_path": "/3PvcB9VPNSiYPiEIeCIc5yfdGey.jpg",
     "backdrop_path": null,
-    "vote_average": 0.0,
-    "vote_count": 0,
-    "overview": "",
+    "vote_average": 7.5,
+    "vote_count": 2,
+    "overview": "At the 1976 Cannes Film Festival, the film \"In the Realm of the Senses\", which had been censored in Japan, caused a scandal. Nagisa Oshima's masterpiece is based on a true story and pushed the boundaries of how sexuality was portrayed on screen. Drawing on previously unseen archive footage from the director, this documentary sheds light on the making and reception of this work of cinema, which remains controversial to this day.",
     "industry": "world",
     "original_language": "fr",
     "origin_country": [
@@ -54961,10 +54965,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.4345
+    "popularity": 0.5656
   },
   "1760714": {
     "id": 1760714,
@@ -54988,10 +54992,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.7811
+    "popularity": 1.3003
   },
   "1614481": {
     "id": 1614481,
@@ -55016,10 +55020,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.6211
+    "popularity": 0.7969
   },
   "1607826": {
     "id": 1607826,
@@ -55051,7 +55055,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.8279
+    "popularity": 0.8824
   },
   "1559982": {
     "id": 1559982,
@@ -55075,10 +55079,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 4.0338
+    "popularity": 2.6861
   },
   "1775689": {
     "id": 1775689,
@@ -55104,10 +55108,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-09",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.1288
+    "popularity": 0.7715
   },
   "1779922": {
     "id": 1779922,
@@ -55117,7 +55121,7 @@ window.FA_PUBLISHED = {
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "In an effort to change his family’s fate, a father named Bima makes a black magic pact that brings instant wealth. However, that prosperity comes at a high price when their relatives begin dying under mysterious circumstances. His daughter, Kirana, slowly realizes that the wealth they’ve been enjoying comes from the blood sacrifice of their own family, and that the curse now flows through their bloodline. Haunted by supernatural forces demanding fulfillment of the pact, Kirana—with the help of her older brother Galang and two friends—embarks on a perilous journey to break the pact. They are faced with a final choice: loyalty to their family or risking their own lives.",
+    "overview": "In order to provide a better life for his family, a father chooses the path of black magic. However, behind the wealth he gains lies a sinister pact that threatens his family.  What price must he pay to have it all?",
     "industry": "world",
     "original_language": "id",
     "origin_country": [
@@ -55134,7 +55138,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.363
+    "popularity": 0.9714
   },
   "1552053": {
     "id": 1552053,
@@ -55161,7 +55165,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 1.2297
+    "popularity": 1.5903
   },
   "1527278": {
     "id": 1527278,
@@ -55188,7 +55192,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.1584
+    "popularity": 0.5352
   },
   "1061821": {
     "id": 1061821,
@@ -55219,7 +55223,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 1.8392
+    "popularity": 1.8053
   },
   "1025407": {
     "id": 1025407,
@@ -55250,7 +55254,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 1.365
+    "popularity": 1.3185
   },
   "1870605": {
     "id": 1870605,
@@ -61328,5 +61332,511 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-24",
     "popularity": 1.2403
+  },
+  "1878541": {
+    "id": 1878541,
+    "type": "movie",
+    "title": "Si Versailles m'était filmé",
+    "poster_path": "/7F8eDehFafNAu9ZrDIKBtgNg7rf.jpg",
+    "backdrop_path": "/2Kdynu2BBBZSsz3RJUI54drx7b1.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 0.3043
+  },
+  "1870711": {
+    "id": 1870711,
+    "type": "movie",
+    "title": "Avengers: Doomsday World Premiere",
+    "poster_path": "/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+    "backdrop_path": "/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
+    "vote_average": 8.8,
+    "vote_count": 2,
+    "overview": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 7.9577
+  },
+  "1877093": {
+    "id": 1877093,
+    "type": "movie",
+    "title": "América Souza Especial 2 ANOS!",
+    "poster_path": "/1bQNR2uQVMiywnHx1k5k7ibHLT7.jpg",
+    "backdrop_path": "/Anpgdxy2Ym9TxHaHdOFrdCgNEMQ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 0.2368
+  },
+  "1856524": {
+    "id": 1856524,
+    "type": "movie",
+    "title": "M Project -Prologue-",
+    "poster_path": "/a8j9Bn4ljpq0ps1B9GiqeUfkPYc.jpg",
+    "backdrop_path": "/kNzfuZbjWQWpT20Y7Bwp6H69PVl.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "While reviewing the finished script for his capstone project, Marcelo is confronted by (M)—his own conscience—who points out that his new work continues to mirror an autobiographical book he wrote during his childhood. Grappling with the intrusive thoughts and homicidal desires that still permeate his creative output, Marcelo engages in discussions with friends—both in person and online—about how they perceive him. In the process, he explores what distinguished his own experience from actual cases of childhood violence, while confronting the guilt of having harbored such impulses toward people he now holds dear.",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "PE"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 0.1762
+  },
+  "1835391": {
+    "id": 1835391,
+    "type": "movie",
+    "title": "De Sidequest: Holiday Special",
+    "poster_path": "/2hsgNSgcc6nY1q1Rrgz59gbFSUf.jpg",
+    "backdrop_path": "/1Pbd4alm2U2MaTuTZrC0AxNsavI.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A cozy Christmas day takes an unexpected turn when a mysterious Santa Claus lets himself into the home of Ties and Sem. Inspired by Home Alone, the two friends decide to take matters into their own hands. But their attempt to save Christmas soon gets completely out of hand.",
+    "industry": "world",
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "nl"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 0.2561
+  },
+  "1816487": {
+    "id": 1816487,
+    "type": "movie",
+    "title": "Feel the dead",
+    "poster_path": "/fNChZlCwyh075O72zKvZuvG7vCr.jpg",
+    "backdrop_path": "/iS5PVtz3dHbVN9N9xK6Gp7u78UH.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An extraordinary tale of friendship and survival.  After a DEADLY VIRUS is unleashed upon the world, three friends must fight for their lives, travel through dense forests filled with danger, and find a cure before it's too late.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 0.1019
+  },
+  "1708311": {
+    "id": 1708311,
+    "type": "movie",
+    "title": "Dragons : L'Envol de L'Espoir",
+    "poster_path": "/5wgaQK2UVlOYZtjCZJnEFiUvdU8.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 0.8418
+  },
+  "1677491": {
+    "id": 1677491,
+    "type": "movie",
+    "title": "Sigma Males",
+    "poster_path": "/vKZiw3v4ovuxXCh0Ju8hEs1Fkq.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two self-proclaimed \"sigma males\" go on the run for one wild night after doing an unspeakable act they can never come back from.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 0.0372
+  },
+  "1620334": {
+    "id": 1620334,
+    "type": "movie",
+    "title": "Revenge",
+    "poster_path": "/ugJoeuCPhOXZaRhsgqv7bsUSuCx.jpg",
+    "backdrop_path": "/nTYNC5KMMr1hGjzox9Ihc7zAgQ2.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A detective agency run by women helps others accusing their partners of betrayal.",
+    "industry": "world",
+    "original_language": "pl",
+    "origin_country": [
+      "PL"
+    ],
+    "production_countries": [
+      "PL"
+    ],
+    "spoken_languages": [
+      "pl"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 0.8147
+  },
+  "1511292": {
+    "id": 1511292,
+    "type": "movie",
+    "title": "En Route To",
+    "poster_path": "/v6JNkTMf6zsn1B2Qcb8posbtKsF.jpg",
+    "backdrop_path": "/nOLWlAuKJH0pSvazqJxlIjTepna.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "High school student Yun-ji harbors a secret romance with her homeroom teacher, which results in a pregnancy. When the teacher abruptly disappears, Yun-ji decides to end the pregnancy. To buy illegal abortion pils, she leaves school early. Meanwhile, Kyung-sun discovers that her savings have vanished and sets out to track her down.",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 0.9413
+  },
+  "1482879": {
+    "id": 1482879,
+    "type": "movie",
+    "title": "Best Of Joy: Chapter 2 - History",
+    "poster_path": "/tuOPZO7EMIgGorgMawdOyv4Mjcc.jpg",
+    "backdrop_path": "/qFFUYIMEomaROz1ARyuup9h7G7x.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Michael Jackson, now a world-saving hero and musical icon, finds himself adrift after the chaos of the Spotlight Seven. Haunted by fame and fractured family ties, Michael embarks on a personal journey to reunite the Jackson Five—his brothers, his roots, and the harmony he lost. But the path to healing is far from simple. As old tensions resurface and new wounds emerge, Michael must navigate the complex legacy of his past while staying true to the joy that first ignited his voice.  Set against the backdrop of forgotten towns and abandoned recording studios, Michael reconnects with each of his brothers in a heartfelt odyssey across America. With Brad and Samantha by his side, and Goku occasionally crashing in with unsolicited wisdom, Michael learns that sometimes saving the world starts with saving your family.  Stripped of supervillains and secret councils, Michael discovers that history isn’t just what you’ve lived through—it’s what you choose to remember, reclaim, and rewrite in song.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 0.184
+  },
+  "1302994": {
+    "id": 1302994,
+    "type": "movie",
+    "title": "Roma Elastica",
+    "poster_path": "/6NDVZATsvrgYEQuWPIJrPFC4bXk.jpg",
+    "backdrop_path": "/aVPp9XJeYhAbGSaXOXgX8AtUq6g.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "1982. French actress Eddie is on the verge of collapse and travels to Rome accompanied by her loyal makeup artist, Valentina, to shoot a science-fiction film – a film that could be her last one.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR",
+      "IT"
+    ],
+    "production_countries": [
+      "FR",
+      "IT"
+    ],
+    "spoken_languages": [
+      "fr",
+      "en",
+      "it"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 1.2634
+  },
+  "1276686": {
+    "id": 1276686,
+    "type": "movie",
+    "title": "Classroom Delusions",
+    "poster_path": "/5Z4n0BOLN0RfyU3t9IZtwvGgYQP.jpg",
+    "backdrop_path": "/3R2goUktftV4GcWUaRShtehLuol.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After a bombing at the school, the father of terrorist Jung Hae-sung sues teacher. The teacher goes around to get a petition with a lawyer and meets the people around Hae-sung. Through them, the teacher hears a story about Hae-sung that he did not know.",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 0.7009
+  },
+  "1260649": {
+    "id": 1260649,
+    "type": "movie",
+    "title": "Jumanji: Open World",
+    "poster_path": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+    "backdrop_path": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 29.4365
+  },
+  "1859205": {
+    "id": 1859205,
+    "type": "movie",
+    "title": "The Ambani Files",
+    "poster_path": "/bU0xwzwgG86FB3vdnbyQ0AcVgJh.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The Indian Dream!",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi",
+      "en"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-03",
+    "popularity": 0.8607
+  },
+  "342604": {
+    "id": 342604,
+    "type": "tv",
+    "title": "Itihasa: Ramayana Beyond Borders with Shashi Tharoor",
+    "poster_path": "/rgWKoPcJLdw8v0Hj2Fr5UlFVgHA.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An exploration of how depictions of the characters of Ramayana – Rama, Hanuman, Ravana and Sita – shape cultures from around the globe.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn",
+      "en",
+      "hi",
+      "kn",
+      "ml",
+      "ta",
+      "te"
+    ],
+    "published_at": "2026-12-16",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Discovery+ Amazon Channel",
+        "logo_path": "/52htht83nlt2aAobIug88TeiWvO.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-12-07",
+    "popularity": 0.848
+  },
+  "1808841": {
+    "id": 1808841,
+    "type": "movie",
+    "title": "Maya Lady",
+    "poster_path": "/7AYYwhj2YnlXJ3sX3sN8xTcOQe7.jpg",
+    "backdrop_path": "/1CN5jbghUbF4vRNpeJ3W2uIODxZ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A self-defence coach falls for a gentle girl who finds lost things, until a wild, fearless woman starts appearing at every turn. To win his love, he must face a past she wont talk about and a rival he cant fight.",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-11-13",
+    "popularity": 2.2986
+  },
+  "1603656": {
+    "id": 1603656,
+    "type": "movie",
+    "title": "Bike Ambulance Dada",
+    "poster_path": "/nr5UlL48yCe8bsww0u0yJ1fDbdT.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Based on the life of Padma Shri Karimul Haque. The world's first bike ambulance man who has saved over 7,000 lives.",
+    "industry": "bollywood",
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "published_at": "2026-12-16",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.9832
   }
 };

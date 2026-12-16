@@ -6170,7 +6170,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Set in a 1900s Pashtun village, this tragic short film follows the lives of Sher Alam and Memoona, whose marriage is rooted in a long-standing childhood promise. While their life begins with quiet affection, the peace is shattered by the poison of jealousy and local rumors.  When an innocent interaction is twisted into a scandal by a resentful friend, Sher Alam is consumed by suspicion and the crushing pressure of social \"honor\". His inability to trust leads to a final, devastating decision that destroys their lives and leaves a haunting legacy in the mountains",
     "industry": "pakistani",
-    "popularity": 0.162,
+    "popularity": 0.1795,
     "original_language": "ur",
     "origin_country": [
       "PK"
@@ -6188,7 +6188,7 @@ window.FA_PUBLISHED = {
       "History"
     ],
     "tagline": "A single rumor. A moment of doubt. A lifetime of regret.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "PK"
     ],
@@ -6199,7 +6199,8 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-16",
     "date_kind": "release",
     "runtime": 25,
-    "providers": []
+    "providers": [],
+    "providers_wtw": []
   },
   "307478": {
     "id": 307478,
@@ -59104,7 +59105,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Four students return to their school after hours to film a project, but what starts as a simple shoot quickly turns into something sinister. As unsettling occurrences disrupt their night, they begin to realize that some things are better left undisturbed.",
     "industry": "world",
-    "popularity": 0.0779,
+    "popularity": 0.1513,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -86301,11 +86302,11 @@ window.FA_PUBLISHED = {
     "title": "Batman: Knightfall Part 2: Knightquest",
     "poster_path": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
     "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-    "vote_average": 8.281,
-    "vote_count": 16,
+    "vote_average": 8.023,
+    "vote_count": 22,
     "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
     "industry": "world",
-    "popularity": 54.0965,
+    "popularity": 62.9179,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -86788,12 +86789,12 @@ window.FA_PUBLISHED = {
     "type": "tv",
     "title": "Esref Tek",
     "poster_path": "/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
-    "backdrop_path": "/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
-    "vote_average": 8.3,
-    "vote_count": 6,
+    "backdrop_path": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+    "vote_average": 9.038,
+    "vote_count": 26,
     "overview": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
     "industry": "world",
-    "popularity": 125.6285,
+    "popularity": 1959.3163,
     "original_language": "tr",
     "origin_country": [
       "TR"
@@ -86822,7 +86823,7 @@ window.FA_PUBLISHED = {
     "spoken_languages": [
       "tr"
     ],
-    "certification": "",
+    "certification": "16",
     "first_air_date": "2026-12-15",
     "networks": [
       "Prime Video"
@@ -86830,7 +86831,9 @@ window.FA_PUBLISHED = {
     "number_of_seasons": 1,
     "number_of_episodes": 8,
     "channel": "Prime Video",
-    "episode_run_time": [],
+    "episode_run_time": [
+      120
+    ],
     "seasons": [
       {
         "season_number": 1,
@@ -86855,7 +86858,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4791,
+    "popularity": 0.4287,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -86906,12 +86909,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "La basket, histoires secrètes d'un objet culte",
     "poster_path": "/vPszZI9IvtHLYo4rPHQBoLhPT8j.jpg",
-    "backdrop_path": "/dYtMIbQJnuopeDf0vQOZfNrIaWk.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "backdrop_path": "/vbIYwNs7tRJcp0SkDQHyjFcQ3DI.jpg",
+    "vote_average": 7.0,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3326,
+    "popularity": 1.08,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -86933,7 +86936,9 @@ window.FA_PUBLISHED = {
       "FR"
     ],
     "spoken_languages": [
-      "fr"
+      "fr",
+      "en",
+      "de"
     ],
     "certification": "TP",
     "release_date": "2026-12-15",
@@ -86952,7 +86957,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "We delve into the memories, gestures, and expressions that keep our culture alive—a powerful encounter between generations and forms of knowledge, brought to life through the experiences of Cida, with her wisdom in the kitchen; Lion, with the power of rap; and Antonico, with the traditions of the old guard of samba.",
     "industry": "world",
-    "popularity": 0.4007,
+    "popularity": 0.3744,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -86994,7 +86999,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A humorous, wacky, strangely touching… and above all essential documentary, celebrating 25 years of the Quebec comedy group Les Appendices.",
     "industry": "world",
-    "popularity": 0.4081,
+    "popularity": 0.7232,
     "original_language": "fr",
     "origin_country": [
       "CA"
@@ -87035,7 +87040,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2548,
+    "popularity": 0.5755,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -87072,7 +87077,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Feature documentary following a year in the life of an ambitious woodland restoration project in the Duddon Valley, in England's Lake District National Park. Once planted as a commercial conifer forest, Hardknott is now being transformed into native woodland through the combined efforts of volunteers, researchers from the University of Leeds, Forestry England and the local community.",
     "industry": "world",
-    "popularity": 0.1816,
+    "popularity": 0.3034,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -87111,7 +87116,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4825,
+    "popularity": 0.4844,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -87148,7 +87153,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0999,
+    "popularity": 0.2357,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -87182,12 +87187,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "True to the Game: Quadir's Redemption",
     "poster_path": "/rB7gt1YwQ8ebtbMrFIkXPwqk5AK.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/b0HcSDZk8c5spezk1Y515Rqr5m7.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
     "industry": "world",
-    "popularity": 0.9797,
+    "popularity": 2.6378,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -87230,7 +87235,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Struggling with guilt following the death of his brother Owen, Tyler finds himself unable to accept his loss. But when Owen mysteriously returns, what initially seems like a second chance soon becomes something far more unsettling. As his brother's behaviour grows increasingly unnatural, Tyler is forced to confront the disturbing reality of his grief and the painful truth that some things are better left behind.",
     "industry": "world",
-    "popularity": 0.3267,
+    "popularity": 0.6216,
     "original_language": "en",
     "origin_country": [
       "IE"
@@ -87273,7 +87278,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2207,
+    "popularity": 0.2436,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -87310,14 +87315,14 @@ window.FA_PUBLISHED = {
   "1761050": {
     "id": 1761050,
     "type": "movie",
-    "title": "5 - The Time Called Arashi -",
-    "poster_path": "/eEXFBWG5F6fOwQjekuCZTNMKVOG.jpg",
-    "backdrop_path": "/hXXZCC2tdjmf6ikrmoBaj0cIdJ8.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
-    "overview": "",
+    "title": "5 -Our Time as ARASHI-",
+    "poster_path": "/pVFEnFA4IaR5cbexH4e4fyqJyYX.jpg",
+    "backdrop_path": "/qnbeJcY8No9TufKauaYUZ6c66Lz.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "On May 31, 2026, Japan's beloved idol group ARASHI's activities came to an end. This documentary follows the five members through the group's final moments across their five-dome tour, \"ARASHI LIVE TOUR 2026 'We are ARASHI.'\" After roughly 27 years as idols, each of the five members divulges their innermost and as-yet unspoken thoughts as the group winds down to their chosen finale.",
     "industry": "world",
-    "popularity": 1.6175,
+    "popularity": 2.4952,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -87349,7 +87354,7 @@ window.FA_PUBLISHED = {
     "certification": "G",
     "release_date": "2026-12-15",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 112,
     "providers": [
       {
         "name": "Amazon Prime Video",
@@ -87364,7 +87369,20 @@ window.FA_PUBLISHED = {
         "type": "flatrate"
       }
     ],
-    "providers_wtw": []
+    "providers_wtw": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "US",
+        "kind": "flatrate"
+      }
+    ]
   },
   "1760892": {
     "id": 1760892,
@@ -87447,8 +87465,8 @@ window.FA_PUBLISHED = {
     "title": "The Champs",
     "poster_path": "/zLttIeKvJdJyacMRMUNknlL3QHW.jpg",
     "backdrop_path": "/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 5.5,
+    "vote_count": 2,
     "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
     "industry": "world",
     "popularity": 1.6619,
@@ -87476,7 +87494,7 @@ window.FA_PUBLISHED = {
     "spoken_languages": [
       "it"
     ],
-    "certification": "NC16",
+    "certification": "14",
     "release_date": "2026-12-15",
     "date_kind": "release",
     "runtime": 0,
@@ -87493,7 +87511,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1522,
+    "popularity": 0.1074,
     "original_language": "es",
     "origin_country": [
       "ES"
@@ -87580,7 +87598,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In war, people's lives are at stake; in this world, people are the object of a child's whim, which can lead many to break their worldview... literally.",
     "industry": "world",
-    "popularity": 0.2829,
+    "popularity": 0.332,
     "original_language": "es",
     "origin_country": [
       "CL"
@@ -87668,7 +87686,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Amaya (\\|/∆/|\\∆y∆) reflects on the labor, bureaucracy and encounters that have shaped his experience as an immigrant to the United States. Grounded in intimate testimony and reenactment, Amaya vs. the Devil is a hybrid documentary film that examines the meaning of home and interrogates the forces that refuse to see the complexity of our identities, from immigration officers to the Devil.",
     "industry": "world",
-    "popularity": 0.117,
+    "popularity": 0.1651,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -87761,7 +87779,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Mara is a young woman whose encounter with Eshad, a man she meets through a dating app, leads to an unexpected revelation hidden within the photographs she develops in her darkroom.",
     "industry": "world",
-    "popularity": 1.0027,
+    "popularity": 1.0493,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -87802,7 +87820,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The film follows a May 1st protest in Paris, from the intensity of collective struggle to the quiet return to the suburbs. Between a day of political resistance and a simple public holiday, it explores what remains of collective action once the crowd disperses.",
     "industry": "world",
-    "popularity": 0.2243,
+    "popularity": 0.2068,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -88831,13 +88849,13 @@ window.FA_PUBLISHED = {
     "id": 1869559,
     "type": "movie",
     "title": "Orelsan à l'Accor Arena",
-    "poster_path": "/muLRnFSA0C971iH5hrLnQpk7qv7.jpg",
+    "poster_path": "/wjrJz5jaaQ7Y93bw931s11s96b0.jpg",
     "backdrop_path": "/paV6CgoLzjeKnnePH8MXn958G7z.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0776,
+    "popularity": 0.6121,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -88854,7 +88872,7 @@ window.FA_PUBLISHED = {
       "Music"
     ],
     "tagline": "",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -88873,12 +88891,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Transgression",
     "poster_path": "/nJNlCGistDY4C3GbEO0NkFVbWz8.jpg",
-    "backdrop_path": "/cw5jcfhNc3FSonC4p0Cg9K4L8Wn.jpg",
+    "backdrop_path": "/jbs3cdjQXB02OUVb007CumhgB9p.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "On a school trip to a museum, Dorian, a self-absorbed sixth-grader, is bored out of his mind. While the rest of the class listens to the guide, he wanders off on his own...",
     "industry": "world",
-    "popularity": 0.1941,
+    "popularity": 0.4258,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -88896,7 +88914,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "Don't let him admire himself.",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "fr"
@@ -88918,10 +88936,10 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "As Florence and Ethan navigate their final year of school, the prospect of university brings with it the promise of a future they've always imagined sharing. Between applications, exam results and handwritten love notes tucked into peppermint gum wrappers, their relationship begins to take a different direction as Florence's dreams extend beyond the life they've planned together. As time passes and their paths diverge, they discover that growing up doesn't always mean growing together. A bittersweet story of first love, changing futures and the things that linger long after goodbye.",
     "industry": "world",
-    "popularity": 0.4159,
+    "popularity": 0.1314,
     "original_language": "en",
     "origin_country": [
-      "US"
+      "GB"
     ],
     "trailer": null,
     "categories": [
@@ -88936,7 +88954,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "Things change. People do too.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "GB"
     ],
@@ -88946,7 +88964,7 @@ window.FA_PUBLISHED = {
     "certification": "",
     "release_date": "2026-12-16",
     "date_kind": "festival",
-    "runtime": 10,
+    "runtime": 11,
     "providers": [],
     "providers_wtw": []
   },
@@ -88960,7 +88978,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Remember how Christmas used to feel?",
     "industry": "world",
-    "popularity": 0.2455,
+    "popularity": 0.1986,
     "original_language": "en",
     "origin_country": [
       "IE"
@@ -88978,7 +88996,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -88986,7 +89004,7 @@ window.FA_PUBLISHED = {
     "certification": "",
     "release_date": "2026-12-16",
     "date_kind": "festival",
-    "runtime": 0,
+    "runtime": 3,
     "providers": [],
     "providers_wtw": []
   },
@@ -89000,7 +89018,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Fr. Rudy Romano was a Redemptorist priest known for his dedication to the poor and marginalized. The film revisits his advocacy for human rights during the Martial Law era and his mysterious disappearance in Cebu City in 1985.",
     "industry": "world",
-    "popularity": 0.6669,
+    "popularity": 1.6047,
     "original_language": "tl",
     "origin_country": [
       "PH"
@@ -89018,7 +89036,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "PH"
     ],
@@ -89042,7 +89060,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An old white man, facing inner struggles regarding his daughter, has to keep his black neighbor’s kid while she’s at work.",
     "industry": "world",
-    "popularity": 0.2359,
+    "popularity": 0.2235,
     "original_language": "fr",
     "origin_country": [
       "US"
@@ -89060,7 +89078,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "fr",
@@ -89083,7 +89101,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two painters are questioned by a passerby. Based on the comic of the same name.",
     "industry": "world",
-    "popularity": 0.9071,
+    "popularity": 0.5103,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -89121,7 +89139,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A young boy is terrorized by a poltergeist in his home, yet he remains unaware and glued to his devices. Until it possesses his brother.",
     "industry": "world",
-    "popularity": 0.2121,
+    "popularity": 0.3966,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -89139,7 +89157,7 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "\"Trapped behind the glass\"",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "PG",
@@ -89159,7 +89177,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In 1991, Gregg Smart was shot dead in the New Hampshire home he shared with his wife, Pamela. Within months, Pamela and her teenage lover, Billy Flynn, stood accused of his murder. Dubbed the most hated woman in America, Pamela became the face of a trial that held the country transfixed.",
     "industry": "world",
-    "popularity": 0.651,
+    "popularity": 0.858,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -89181,7 +89199,7 @@ window.FA_PUBLISHED = {
       "Crime"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "GB"
     ],
@@ -89205,7 +89223,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Bad Medicine follows the trail of hard evidence while laying out a step-by-step exposé of the tricks and tactics used to capture and control entire populations. Without understanding these methods we will remain vulnerable to future psychological operations.",
     "industry": "world",
-    "popularity": 2.0575,
+    "popularity": 3.4279,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -89246,7 +89264,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Motek Shel Festival 2026",
     "industry": "world",
-    "popularity": 0.785,
+    "popularity": 1.8168,
     "original_language": "he",
     "origin_country": [
       "IL"
@@ -89261,7 +89279,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -89281,7 +89299,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.28,
+    "popularity": 0.1203,
     "original_language": "es",
     "origin_country": [
       "ES"
@@ -89300,7 +89318,7 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "16",
@@ -89320,7 +89338,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A plastic bag set in documentary style follows the life of a personified plastic bag.  How much can a bag actually do.",
     "industry": "world",
-    "popularity": 0.0581,
+    "popularity": 0.1763,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -89335,7 +89353,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "A plastic bag set in documentary style follows the life of a personified plastic bag.  How much can a bag actually do.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -89357,7 +89375,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two forest guards search for missing people in the forest. In their quest, they find something way above them.",
     "industry": "world",
-    "popularity": 0.2482,
+    "popularity": 0.2549,
     "original_language": "fr",
     "origin_country": [
       "CA"
@@ -89376,7 +89394,7 @@ window.FA_PUBLISHED = {
       "Science Fiction"
     ],
     "tagline": "Ignorance is Bliss",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "CA"
     ],
@@ -89386,7 +89404,7 @@ window.FA_PUBLISHED = {
     "certification": "",
     "release_date": "2026-12-16",
     "date_kind": "festival",
-    "runtime": 0,
+    "runtime": 10,
     "providers": [],
     "providers_wtw": []
   },
@@ -89400,7 +89418,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3044,
+    "popularity": 0.6476,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -89413,11 +89431,15 @@ window.FA_PUBLISHED = {
     "source": "tmdb",
     "budget": 0,
     "revenue": 0,
-    "genres": [],
+    "genres": [
+      "Comedy"
+    ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "nl"
+    ],
     "certification": "",
     "release_date": "2026-12-16",
     "date_kind": "release",
@@ -89428,14 +89450,14 @@ window.FA_PUBLISHED = {
   "1767623": {
     "id": 1767623,
     "type": "movie",
-    "title": "“L’empire des sens” - Une histoire d’amour et de mort au Japon",
+    "title": "In the Realm of the Senses - A Japanese Story of Love and Death",
     "poster_path": "/3PvcB9VPNSiYPiEIeCIc5yfdGey.jpg",
     "backdrop_path": null,
-    "vote_average": 0.0,
-    "vote_count": 0,
-    "overview": "",
+    "vote_average": 7.5,
+    "vote_count": 2,
+    "overview": "At the 1976 Cannes Film Festival, the film \"In the Realm of the Senses\", which had been censored in Japan, caused a scandal. Nagisa Oshima's masterpiece is based on a true story and pushed the boundaries of how sexuality was portrayed on screen. Drawing on previously unseen archive footage from the director, this documentary sheds light on the making and reception of this work of cinema, which remains controversial to this day.",
     "industry": "world",
-    "popularity": 0.4345,
+    "popularity": 0.5656,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -89449,11 +89471,10 @@ window.FA_PUBLISHED = {
     "budget": 0,
     "revenue": 0,
     "genres": [
-      "Documentary",
-      "TV Movie"
+      "Documentary"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -89463,7 +89484,7 @@ window.FA_PUBLISHED = {
     "certification": "",
     "release_date": "2026-12-16",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 55,
     "providers": [],
     "providers_wtw": []
   },
@@ -89477,7 +89498,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.7811,
+    "popularity": 1.3003,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -89494,7 +89515,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "BR"
     ],
@@ -89518,7 +89539,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Simon, a disillusioned developer, carries a secret that could dismantle modern society: a code capable of remote neural hijacking. Hunted by his former architects, he seeks sanctuary within the echoing halls of the Musée d’Orsay—one of Paris’s final \"safe zones\" in a world of total digital surveillance. There, among the relics of the past, he must join a clandestine resistance to protect the future of human autonomy.",
     "industry": "world",
-    "popularity": 0.6211,
+    "popularity": 0.7969,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -89536,7 +89557,7 @@ window.FA_PUBLISHED = {
       "Fantasy"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -89561,7 +89582,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Slimane, an old, weary, and sick trucker, and Smaïn, his loader, are tasked with transporting a cargo deep into the Algerian Sahara. Along the way, they are violently attacked and their truck is stolen. When Anna, a young French researcher, and Sofiane, her traveling companion, come to their aid, the film plunges with them into the desert.",
     "industry": "world",
-    "popularity": 0.8279,
+    "popularity": 0.8824,
     "original_language": "ar",
     "origin_country": [
       "DZ",
@@ -89608,7 +89629,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
     "industry": "world",
-    "popularity": 4.0338,
+    "popularity": 2.6861,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -89629,7 +89650,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "Based on the inspiring true story.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -89653,7 +89674,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Domestic Circus: A seemingly small argument between a married couple over the sale of their flat sets off a chain of events that reverberates through the lives of various individuals, illustrating the profound interconnectedness of our actions.",
     "industry": "bollywood",
-    "popularity": 0.1288,
+    "popularity": 0.7715,
     "original_language": "ml",
     "origin_country": [
       "IN"
@@ -89670,7 +89691,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -89694,9 +89715,9 @@ window.FA_PUBLISHED = {
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "In an effort to change his family’s fate, a father named Bima makes a black magic pact that brings instant wealth. However, that prosperity comes at a high price when their relatives begin dying under mysterious circumstances. His daughter, Kirana, slowly realizes that the wealth they’ve been enjoying comes from the blood sacrifice of their own family, and that the curse now flows through their bloodline. Haunted by supernatural forces demanding fulfillment of the pact, Kirana—with the help of her older brother Galang and two friends—embarks on a perilous journey to break the pact. They are faced with a final choice: loyalty to their family or risking their own lives.",
+    "overview": "In order to provide a better life for his family, a father chooses the path of black magic. However, behind the wealth he gains lies a sinister pact that threatens his family.  What price must he pay to have it all?",
     "industry": "world",
-    "popularity": 0.363,
+    "popularity": 0.9714,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -89737,7 +89758,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 1.2297,
+    "popularity": 1.5903,
     "original_language": "ko",
     "origin_country": [
       "KR"
@@ -89779,7 +89800,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "They're in their twenties and want to become actors. For two years, sixteen aspiring actors have performed, laughed, and struggled together. Now they're preparing for their final show before venturing into the unknown, dreaming of the the same future as their predecessors.",
     "industry": "world",
-    "popularity": 0.1584,
+    "popularity": 0.5352,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -89820,7 +89841,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "1845, Seville, a pulsating town of sailors and small-time crooks. Teenage Salvador, assistant to the gifted knife grinder Antonio, encounters a captivating young gypsy woman, Carmen. Her stunning beauty and independent spirit set the town abuzz, but Antonio's mystical ability to glimpse the future in sharpened blades foretells a tragic fate for Carmen at the hands of a soldier, José. With unwavering resolve, Salvador musters an eclectic band of misfit street kids, led by the spirited Belén, to challenge the unyielding threads of destiny and protect Carmen from inevitable doom.",
     "industry": "world",
-    "popularity": 1.8392,
+    "popularity": 1.8053,
     "original_language": "fr",
     "origin_country": [
       "FI",
@@ -89872,7 +89893,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Mexico City, early 90s. The day Bruno turns 11, his growing feelings for his best friend Vladimir clash with the sudden announcement that his father has HIV. Like in salsa songs, his family tries to sing and dance their pain away. Thirty years later, Bruno films and reimagine the memory of what he could not quite perceive as a child.",
     "industry": "world",
-    "popularity": 1.365,
+    "popularity": 1.3185,
     "original_language": "es",
     "origin_country": [
       "MX",
@@ -100396,6 +100417,820 @@ window.FA_PUBLISHED = {
     ],
     "spoken_languages": [
       "kn"
+    ],
+    "certification": "",
+    "release_date": "2026-12-24",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1878541": {
+    "id": 1878541,
+    "type": "movie",
+    "title": "Si Versailles m'était filmé",
+    "poster_path": "/7F8eDehFafNAu9ZrDIKBtgNg7rf.jpg",
+    "backdrop_path": "/2Kdynu2BBBZSsz3RJUI54drx7b1.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.3043,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "TP",
+    "release_date": "2026-12-23",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1870711": {
+    "id": 1870711,
+    "type": "movie",
+    "title": "Avengers: Doomsday World Premiere",
+    "poster_path": "/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+    "backdrop_path": "/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
+    "vote_average": 8.8,
+    "vote_count": 2,
+    "overview": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
+    "industry": "world",
+    "popularity": 7.9577,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "NR",
+    "release_date": "2026-12-14",
+    "date_kind": "release",
+    "runtime": 82,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1877093": {
+    "id": 1877093,
+    "type": "movie",
+    "title": "América Souza Especial 2 ANOS!",
+    "poster_path": "/1bQNR2uQVMiywnHx1k5k7ibHLT7.jpg",
+    "backdrop_path": "/Anpgdxy2Ym9TxHaHdOFrdCgNEMQ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2368,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "TV Movie"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-23",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1856524": {
+    "id": 1856524,
+    "type": "movie",
+    "title": "M Project -Prologue-",
+    "poster_path": "/a8j9Bn4ljpq0ps1B9GiqeUfkPYc.jpg",
+    "backdrop_path": "/kNzfuZbjWQWpT20Y7Bwp6H69PVl.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "While reviewing the finished script for his capstone project, Marcelo is confronted by (M)—his own conscience—who points out that his new work continues to mirror an autobiographical book he wrote during his childhood. Grappling with the intrusive thoughts and homicidal desires that still permeate his creative output, Marcelo engages in discussions with friends—both in person and online—about how they perceive him. In the process, he explores what distinguished his own experience from actual cases of childhood violence, while confronting the guilt of having harbored such impulses toward people he now holds dear.",
+    "industry": "world",
+    "popularity": 0.1762,
+    "original_language": "es",
+    "origin_country": [
+      "PE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "",
+    "release_date": "2026-12-23",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1835391": {
+    "id": 1835391,
+    "type": "movie",
+    "title": "De Sidequest: Holiday Special",
+    "poster_path": "/2hsgNSgcc6nY1q1Rrgz59gbFSUf.jpg",
+    "backdrop_path": "/1Pbd4alm2U2MaTuTZrC0AxNsavI.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A cozy Christmas day takes an unexpected turn when a mysterious Santa Claus lets himself into the home of Ties and Sem. Inspired by Home Alone, the two friends decide to take matters into their own hands. But their attempt to save Christmas soon gets completely out of hand.",
+    "industry": "world",
+    "popularity": 0.2561,
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "tagline": "'Tis the Season for a Sidequest",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "nl"
+    ],
+    "certification": "12",
+    "release_date": "2026-12-23",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1816487": {
+    "id": 1816487,
+    "type": "movie",
+    "title": "Feel the dead",
+    "poster_path": "/fNChZlCwyh075O72zKvZuvG7vCr.jpg",
+    "backdrop_path": "/iS5PVtz3dHbVN9N9xK6Gp7u78UH.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An extraordinary tale of friendship and survival.  After a DEADLY VIRUS is unleashed upon the world, three friends must fight for their lives, travel through dense forests filled with danger, and find a cure before it's too late.",
+    "industry": "world",
+    "popularity": 0.1019,
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 250,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Thriller"
+    ],
+    "tagline": "FOR HUMAN KIND",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "14A",
+    "release_date": "2026-12-23",
+    "date_kind": "release",
+    "runtime": 60,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1708311": {
+    "id": 1708311,
+    "type": "movie",
+    "title": "Dragons : L'Envol de L'Espoir",
+    "poster_path": "/5wgaQK2UVlOYZtjCZJnEFiUvdU8.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.8418,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 120,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "TP",
+    "release_date": "2026-12-23",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1677491": {
+    "id": 1677491,
+    "type": "movie",
+    "title": "Sigma Males",
+    "poster_path": "/vKZiw3v4ovuxXCh0Ju8hEs1Fkq.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two self-proclaimed \"sigma males\" go on the run for one wild night after doing an unspeakable act they can never come back from.",
+    "industry": "world",
+    "popularity": 0.0372,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 500,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "THEY'RE THE COOLEST PEOPLE IN THE WORLD... ACCORDING TO THEMSELVES",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-23",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1620334": {
+    "id": 1620334,
+    "type": "movie",
+    "title": "Revenge",
+    "poster_path": "/ugJoeuCPhOXZaRhsgqv7bsUSuCx.jpg",
+    "backdrop_path": "/nTYNC5KMMr1hGjzox9Ihc7zAgQ2.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A detective agency run by women helps others accusing their partners of betrayal.",
+    "industry": "world",
+    "popularity": 0.8147,
+    "original_language": "pl",
+    "origin_country": [
+      "PL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "PL"
+    ],
+    "spoken_languages": [
+      "pl"
+    ],
+    "certification": "NC16",
+    "release_date": "2026-12-23",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1511292": {
+    "id": 1511292,
+    "type": "movie",
+    "title": "En Route To",
+    "poster_path": "/v6JNkTMf6zsn1B2Qcb8posbtKsF.jpg",
+    "backdrop_path": "/nOLWlAuKJH0pSvazqJxlIjTepna.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "High school student Yun-ji harbors a secret romance with her homeroom teacher, which results in a pregnancy. When the teacher abruptly disappears, Yun-ji decides to end the pregnancy. To buy illegal abortion pils, she leaves school early. Meanwhile, Kyung-sun discovers that her savings have vanished and sets out to track her down.",
+    "industry": "world",
+    "popularity": 0.9413,
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "certification": "15",
+    "release_date": "2026-12-23",
+    "date_kind": "release",
+    "runtime": 106,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1482879": {
+    "id": 1482879,
+    "type": "movie",
+    "title": "Best Of Joy: Chapter 2 - History",
+    "poster_path": "/tuOPZO7EMIgGorgMawdOyv4Mjcc.jpg",
+    "backdrop_path": "/qFFUYIMEomaROz1ARyuup9h7G7x.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Michael Jackson, now a world-saving hero and musical icon, finds himself adrift after the chaos of the Spotlight Seven. Haunted by fame and fractured family ties, Michael embarks on a personal journey to reunite the Jackson Five—his brothers, his roots, and the harmony he lost. But the path to healing is far from simple. As old tensions resurface and new wounds emerge, Michael must navigate the complex legacy of his past while staying true to the joy that first ignited his voice.  Set against the backdrop of forgotten towns and abandoned recording studios, Michael reconnects with each of his brothers in a heartfelt odyssey across America. With Brad and Samantha by his side, and Goku occasionally crashing in with unsolicited wisdom, Michael learns that sometimes saving the world starts with saving your family.  Stripped of supervillains and secret councils, Michael discovers that history isn’t just what you’ve lived through—it’s what you choose to remember, reclaim, and rewrite in song.",
+    "industry": "world",
+    "popularity": 0.184,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 50,
+    "revenue": 0,
+    "genres": [
+      "Music",
+      "Drama",
+      "Adventure",
+      "History",
+      "Family"
+    ],
+    "tagline": "Saving the world was easy. Getting the band back together? That’s the real thriller.",
+    "status": "Planned",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "NR",
+    "release_date": "2026-12-23",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1302994": {
+    "id": 1302994,
+    "type": "movie",
+    "title": "Roma Elastica",
+    "poster_path": "/6NDVZATsvrgYEQuWPIJrPFC4bXk.jpg",
+    "backdrop_path": "/aVPp9XJeYhAbGSaXOXgX8AtUq6g.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "1982. French actress Eddie is on the verge of collapse and travels to Rome accompanied by her loyal makeup artist, Valentina, to shoot a science-fiction film – a film that could be her last one.",
+    "industry": "world",
+    "popularity": 1.2634,
+    "original_language": "fr",
+    "origin_country": [
+      "FR",
+      "IT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Horror",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "FR",
+      "IT"
+    ],
+    "spoken_languages": [
+      "fr",
+      "en",
+      "it"
+    ],
+    "certification": "19",
+    "release_date": "2026-12-23",
+    "date_kind": "release",
+    "runtime": 107,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1276686": {
+    "id": 1276686,
+    "type": "movie",
+    "title": "Classroom Delusions",
+    "poster_path": "/5Z4n0BOLN0RfyU3t9IZtwvGgYQP.jpg",
+    "backdrop_path": "/3R2goUktftV4GcWUaRShtehLuol.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After a bombing at the school, the father of terrorist Jung Hae-sung sues teacher. The teacher goes around to get a petition with a lawyer and meets the people around Hae-sung. Through them, the teacher hears a story about Hae-sung that he did not know.",
+    "industry": "world",
+    "popularity": 0.7009,
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "certification": "15",
+    "release_date": "2026-12-23",
+    "date_kind": "release",
+    "runtime": 102,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1260649": {
+    "id": 1260649,
+    "type": "movie",
+    "title": "Jumanji: Open World",
+    "poster_path": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+    "backdrop_path": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "industry": "world",
+    "popularity": 29.4365,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "nIw1O3zvOfE",
+      "name": "New Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "tagline": "Two worlds collide. One final game.",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "PG-13",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 121,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1859205": {
+    "id": 1859205,
+    "type": "movie",
+    "title": "The Ambani Files",
+    "poster_path": "/bU0xwzwgG86FB3vdnbyQ0AcVgJh.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The Indian Dream!",
+    "industry": "bollywood",
+    "popularity": 0.8607,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "tagline": "अबकी बार, अंबानी सरकार",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi",
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-03",
+    "date_kind": "release",
+    "runtime": 75,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "342604": {
+    "id": 342604,
+    "type": "tv",
+    "title": "Itihasa: Ramayana Beyond Borders with Shashi Tharoor",
+    "poster_path": "/rgWKoPcJLdw8v0Hj2Fr5UlFVgHA.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An exploration of how depictions of the characters of Ramayana – Rama, Hanuman, Ravana and Sita – shape cultures from around the globe.",
+    "industry": "bollywood",
+    "popularity": 0.848,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn",
+      "en",
+      "hi",
+      "kn",
+      "ml",
+      "ta",
+      "te"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-07",
+    "networks": [
+      "Discovery+ ",
+      "Discovery"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 4,
+    "channel": "Discovery+ ",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 4,
+        "air_date": "2026-12-07",
+        "name": "Limited Series"
+      }
+    ],
+    "created_by": [],
+    "providers": [
+      {
+        "name": "Discovery+ Amazon Channel",
+        "logo_path": "/52htht83nlt2aAobIug88TeiWvO.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Discovery+ Amazon Channel",
+        "logo_path": "/52htht83nlt2aAobIug88TeiWvO.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1808841": {
+    "id": 1808841,
+    "type": "movie",
+    "title": "Maya Lady",
+    "poster_path": "/7AYYwhj2YnlXJ3sX3sN8xTcOQe7.jpg",
+    "backdrop_path": "/1CN5jbghUbF4vRNpeJ3W2uIODxZ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A self-defence coach falls for a gentle girl who finds lost things, until a wild, fearless woman starts appearing at every turn. To win his love, he must face a past she wont talk about and a rival he cant fight.",
+    "industry": "bollywood",
+    "popularity": 2.2986,
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "certification": "",
+    "release_date": "2026-11-13",
+    "date_kind": "release",
+    "runtime": 128,
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1603656": {
+    "id": 1603656,
+    "type": "movie",
+    "title": "Bike Ambulance Dada",
+    "poster_path": "/nr5UlL48yCe8bsww0u0yJ1fDbdT.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Based on the life of Padma Shri Karimul Haque. The world's first bike ambulance man who has saved over 7,000 lives.",
+    "industry": "bollywood",
+    "popularity": 0.9832,
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-16",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
     ],
     "certification": "",
     "release_date": "2026-12-24",

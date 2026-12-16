@@ -52,13 +52,8 @@ window.FA_OTT = {
       "country": "US",
       "date": "2026-12-15",
       "date_kind": "digital",
-      "id": 1620662,
-      "providers": [
-        {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-          "name": "Netflix"
-        }
-      ],
+      "id": 1812061,
+      "providers": [],
       "type": "movie"
     },
     {
@@ -81,8 +76,13 @@ window.FA_OTT = {
       "country": "US",
       "date": "2026-12-15",
       "date_kind": "digital",
-      "id": 1812061,
-      "providers": [],
+      "id": 1620662,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -99,18 +99,6 @@ window.FA_OTT = {
       "date_kind": "digital",
       "id": 1694225,
       "providers": [],
-      "type": "movie"
-    },
-    {
-      "date": "2026-12-15",
-      "date_kind": "release",
-      "id": 1865762,
-      "providers": [
-        {
-          "logo_path": "/nHcjSvLY2MoIwRz8N5DJF45uYuq.png",
-          "name": "Curiosity University Amazon Channel"
-        }
-      ],
       "type": "movie"
     },
     {
@@ -138,6 +126,26 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-12-15",
+      "date_kind": "release",
+      "id": 1865762,
+      "providers": [
+        {
+          "logo_path": "/nHcjSvLY2MoIwRz8N5DJF45uYuq.png",
+          "name": "Curiosity University Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1833976,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "country": "FR",
       "date": "2026-12-15",
       "date_kind": "digital",
@@ -150,14 +158,6 @@ window.FA_OTT = {
       "date": "2026-12-15",
       "date_kind": "digital",
       "id": 1570795,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "IT",
-      "date": "2026-12-15",
-      "date_kind": "digital",
-      "id": 1833976,
       "providers": [],
       "type": "movie"
     },
@@ -837,6 +837,18 @@ window.FA_OTT = {
       "id": 1856294,
       "providers": [],
       "type": "movie"
+    },
+    {
+      "date": "2026-12-07",
+      "date_kind": "release",
+      "id": 342604,
+      "providers": [
+        {
+          "logo_path": "/52htht83nlt2aAobIug88TeiWvO.png",
+          "name": "Discovery+ Amazon Channel"
+        }
+      ],
+      "type": "tv"
     },
     {
       "country": "JP",
@@ -1571,7 +1583,7 @@ window.FA_OTT = {
       "country": "GB",
       "date": "2026-11-30",
       "date_kind": "digital",
-      "id": 1625689,
+      "id": 1858313,
       "providers": [],
       "type": "movie"
     },
@@ -1579,7 +1591,7 @@ window.FA_OTT = {
       "country": "GB",
       "date": "2026-11-30",
       "date_kind": "digital",
-      "id": 1858313,
+      "id": 1625689,
       "providers": [],
       "type": "movie"
     },
@@ -3507,6 +3519,22 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-11-13",
+      "date_kind": "release",
+      "id": 1808841,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
     },
     {
       "date": "2026-11-13",

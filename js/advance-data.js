@@ -20,7 +20,7 @@ window.FA_ADVANCE = {
     {
       "date": "2026-12-18",
       "day": "",
-      "collection": 14982
+      "collection": 38320
     }
   ]
 };

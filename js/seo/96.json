@@ -1695,10 +1695,10 @@
    "year": "2026"
   },
   "movie:1790596": {
-   "d": "Auwch de film (2026) is a film. See cast and release date 16 December 2026.",
+   "d": "Auwch de film (2026): Comedy film. See cast and release date 16 December 2026.",
    "img": "https://image.tmdb.org/t/p/w500/F1nrgSyhyfpa3c05j5JoMHy5ZA.jpg",
    "industry": "world",
-   "k": "Auwch de film, Auwch de film movie, Auwch de film cast, Auwch de film story, Auwch de film box office collection, Auwch de film budget, Auwch de film review, Auwch de film rating, Auwch de film release date, international movies, FlickAtlas",
+   "k": "Auwch de film, Auwch de film movie, Auwch de film cast, Auwch de film story, Auwch de film box office collection, Auwch de film budget, Auwch de film review, Auwch de film rating, Auwch de film release date, Auwch de film Comedy, international movies, FlickAtlas",
    "ld": {
     "@context": "https://schema.org",
     "@type": "Movie",
@@ -1724,12 +1724,15 @@
       "name": "Amy De Winter"
      }
     ],
-    "description": "Auwch de film (2026) is a film. See cast and release date 16 December 2026.",
+    "description": "Auwch de film (2026): Comedy film. See cast and release date 16 December 2026.",
     "director": [
      {
       "@type": "Person",
       "name": "Geoffrey Enthoven"
      }
+    ],
+    "genre": [
+     "Comedy"
     ],
     "image": "https://image.tmdb.org/t/p/w500/F1nrgSyhyfpa3c05j5JoMHy5ZA.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1790596",
@@ -1743,7 +1746,7 @@
    "modified": "",
    "published": "2026-12-09",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Auwch de film (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 16 December 2026</li><li>Director: Geoffrey Enthoven</li><li>Original language: NL</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Ben Segers</li><li>Axel Daeseleire</li><li>Elke Van Mello</li><li>William Boeva</li><li>Amy De Winter</li><li>Josje Huisman</li><li>Tom Audenaert</li><li>Jobst Schnibbe</li><li>Julie Mahieu</li><li>Enno Bové</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Auwch de film (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 16 December 2026</li><li>Director: Geoffrey Enthoven</li><li>Genres: Comedy</li><li>Original language: NL</li><li>Spoken languages: NL</li></ul>\n<h2>Top cast</h2>\n<ul><li>Ben Segers</li><li>Axel Daeseleire</li><li>Elke Van Mello</li><li>William Boeva</li><li>Amy De Winter</li><li>Josje Huisman</li><li>Tom Audenaert</li><li>Jobst Schnibbe</li><li>Julie Mahieu</li><li>Enno Bové</li></ul>\n</article>",
    "t": "Auwch de film (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

@@ -2131,7 +2131,7 @@
    "year": "1992"
   },
   "movie:1620662": {
-   "d": "The Champs (2026): Comedy/Drama film. Story: A stubborn and hotheaded minor league basketball… See cast and release date 15 December 2026.",
+   "d": "The Champs (2026): Comedy/Drama film. Story: A stubborn and hotheaded minor league basketball… See cast, TMDB rating 5.5/10, and release date 15 December 2026.",
    "img": "https://image.tmdb.org/t/p/w780/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
    "industry": "world",
    "k": "The Champs, The Champs movie, The Champs cast, The Champs story, The Champs box office collection, The Champs budget, The Champs review, The Champs rating, The Champs release date, The Champs Comedy, The Champs Drama, international movies, FlickAtlas",
@@ -2160,7 +2160,14 @@
       "name": "Flaminia Pricolo"
      }
     ],
-    "description": "The Champs (2026): Comedy/Drama film. Story: A stubborn and hotheaded minor league basketball… See cast and release date 15 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 2,
+     "ratingValue": 5.5,
+     "worstRating": 0
+    },
+    "description": "The Champs (2026): Comedy/Drama film. Story: A stubborn and hotheaded minor league basketball… See cast, TMDB rating 5.5/10, and release date 15 December 2026.",
     "director": [
      {
       "@type": "Person",
@@ -2182,7 +2189,7 @@
    },
    "modified": "",
    "published": "2026-12-08",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>The Champs (2026)</h1>\n<p class=\"ssr-lead\">A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 15 December 2026</li><li>Director: Jacopo Bonvicini</li><li>Genres: Comedy, Drama</li><li>Certification: NC16</li><li>Original language: IT</li><li>Spoken languages: IT</li><li>Production countries: Italy</li></ul>\n<h2>Top cast</h2>\n<ul><li>Alessandro Gassmann</li><li>Anna Ferzetti</li><li>Giuseppe Gandini</li><li>Francesco Brandi</li><li>Flaminia Pricolo</li><li>Giordano Capparucci</li><li>Massimiliano Rodolfo</li><li>Carlo di Bartolomeo</li><li>Arturo Gabbriellini</li><li>Betti Pedrazzi</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Champs (2026)</h1>\n<p class=\"ssr-lead\">A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 15 December 2026</li><li>Director: Jacopo Bonvicini</li><li>Genres: Comedy, Drama</li><li>Certification: 14</li><li>Original language: IT</li><li>Spoken languages: IT</li><li>Production countries: Italy</li><li>TMDB rating: 5.5/10 (2 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Alessandro Gassmann</li><li>Anna Ferzetti</li><li>Giuseppe Gandini</li><li>Francesco Brandi</li><li>Flaminia Pricolo</li><li>Giordano Capparucci</li><li>Massimiliano Rodolfo</li><li>Carlo di Bartolomeo</li><li>Arturo Gabbriellini</li><li>Betti Pedrazzi</li></ul>\n</article>",
    "t": "The Champs (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
