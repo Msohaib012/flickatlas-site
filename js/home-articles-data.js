@@ -72,6 +72,114 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 16 Dec 2026 11:55:12 +0200"
   },
+  "1qsrfmc": {
+    "id": "1qsrfmc",
+    "type": "news",
+    "headline": "U.K. Prime Minister Andy Burnham Announces Shift to Universal Household Levy for BBC Funding",
+    "dek": "The British government is replacing the traditional BBC license fee with a universal household levy, marking the first fee reduction in the broadcaster's history while dismissing talk of a streaming surcharge.",
+    "entities": {
+      "people": [
+        "Andy Burnham",
+        "Lisa Nandy",
+        "Georg Szalai"
+      ],
+      "titles": [
+        "BBC iPlayer"
+      ]
+    },
+    "keywords": [
+      "Andy Burnham BBC funding",
+      "BBC universal household levy",
+      "BBC license fee cut",
+      "Lisa Nandy BBC white paper"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2024/02/BBC-4.jpg?w=1440&#038;h=810&#038;crop=1",
+        "caption": "U.K. Prime Minister Andy Burnham Announces Shift to Universal Household Levy for BBC Funding",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 08:06:10 +0000"
+  },
+  "19js1by": {
+    "id": "19js1by",
+    "type": "news",
+    "headline": "Sad details emerge after GoFundMe couple roasted for requesting donations to go on Disneyland trip",
+    "dek": "A couple from Georgia faced massive online backlash after launching an internet fundraiser to bankroll a luxurious Disney World vacation.",
+    "entities": {
+      "people": [
+        "Wayne Bond",
+        "Carma Bond",
+        "Olivia Burke",
+        "Andy Burnham",
+        "Donald Trump",
+        "Justin Timberlake",
+        "Britney Spears"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Harry Potter"
+      ]
+    },
+    "keywords": [
+      "Wayne Bond",
+      "Carma Bond",
+      "GoFundMe Disney trip",
+      "Disney World bankruptcy"
+    ],
+    "images": [
+      {
+        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltcd74acc1d0a99f3a/blt030fde023206a82e/6b223e4f03a5c1304d4bc8e5/disney-land-go-fund-me.png",
+        "caption": "Sad details emerge after GoFundMe couple roasted for requesting donations to go on Disneyland trip",
+        "source": "LADbible"
+      }
+    ],
+    "published": "2026-12-16T07:58:21.357Z"
+  },
+  "169yl45": {
+    "id": "169yl45",
+    "type": "news",
+    "headline": "Johnny Depp To Open Private Archives For Unprecedented Four-Part Netflix Documentary",
+    "dek": "Actor Johnny Depp has granted filmmaker Allen Hughes unrestricted access to his journals, artwork, and personal life for an upcoming four-part Netflix documentary series slated for release in 2027.",
+    "entities": {
+      "people": [
+        "Johnny Depp",
+        "Allen Hughes",
+        "Amber Heard",
+        "Ti West",
+        "Tim Burton"
+      ],
+      "titles": [
+        "From Hell",
+        "Pirates of the Caribbean",
+        "Edward Scissorhands",
+        "Charlie and the Chocolate Factory",
+        "Alice in Wonderland",
+        "Ebenezer",
+        "Menace II Society",
+        "Dead Presidents",
+        "The Book of Eli",
+        "The Defiant Ones",
+        "Arnold"
+      ]
+    },
+    "keywords": [
+      "Johnny Depp Netflix documentary",
+      "Allen Hughes Johnny Depp",
+      "Johnny Depp personal archives 2027",
+      "Johnny Depp",
+      "Allen Hughes"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/johnny-depp-to-open-personal-archives-for-4-part-netflix-documentary-in-2027-164816795-16x9_0.jpg?VersionId=vJPwDOQH5DNPRHwgaM3fexUZRVSp5UMk",
+        "caption": "Johnny Depp To Open Private Archives For Unprecedented Four-Part Netflix Documentary",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 13:20:18 +0530"
+  },
   "zboksj": {
     "id": "zboksj",
     "type": "news",
@@ -100,6 +208,39 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 16 Dec 2026 09:46:47 +0200"
+  },
+  "18ocsns": {
+    "id": "18ocsns",
+    "type": "news",
+    "headline": "Netflix Is Losing A 10-Episode Multiverse Sci-Fi Thriller This Week",
+    "dek": "If I Hadn't Met You, the inventive sci-fi series starring Pablo Derqui, leaves Netflix on December 18.",
+    "entities": {
+      "people": [
+        "Pablo Derqui",
+        "Greg MacArthur"
+      ],
+      "titles": [
+        "If I Hadn't Met You",
+        "Dark",
+        "The OA",
+        "Dark Matter",
+        "Night Sky"
+      ]
+    },
+    "keywords": [
+      "If I Hadn t Met You Netflix",
+      "Pablo Derqui If I Hadn t Met You",
+      "Netflix multiverse sci fi thriller",
+      "If I Hadn t Met You leaving Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/if-i-hadn-t-me-you-netflix.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Is Losing A 10-Episode Multiverse Sci-Fi Thriller This Week",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 07:45:18 GMT"
   },
   "1nlzu4y": {
     "id": "1nlzu4y",
@@ -4641,243 +4782,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 15 Dec 2026 10:05:12 +0530"
   },
-  "nrmtp5": {
-    "id": "nrmtp5",
-    "type": "news",
-    "headline": "Shah Rukh Khan Starrer King Trailer Releases Today",
-    "dek": "The much-awaited trailer for the upcoming high-budget action thriller King starring Shah Rukh Khan and Suhana Khan arrives today.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Siddharth Anand",
-        "Abhishek Bachchan",
-        "Deepika Padukone",
-        "Abhay Verma",
-        "Saurabh Shukla",
-        "Rani Mukerji",
-        "Jaideep Ahlawat",
-        "Arshad Warsi",
-        "Raghav Juyal",
-        "Kareena Kapoor Khan",
-        "Aryan Khan"
-      ],
-      "titles": [
-        "King",
-        "Pathaan"
-      ]
-    },
-    "keywords": [
-      "King movie trailer",
-      "Shah Rukh Khan King",
-      "Suhana Khan King debut",
-      "King cast release date",
-      "Aryan Khan cameo King"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-15t095304-399-61431797308588.jpg",
-        "caption": "Shah Rukh Khan Starrer King Trailer Releases Today",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 09:53:41 +0530"
-  },
-  "44jorv": {
-    "id": "44jorv",
-    "type": "news",
-    "headline": "Netflix's Wednesday Reigns Supreme as the Platform's Most-Watched Series",
-    "dek": "Merging classic macabre family dynamics with a modern supernatural academy feel, Netflix's monster hit Wednesday continues to break viewership records and outpace the streamer's competition.",
-    "entities": {
-      "people": [
-        "Lloyd Farley",
-        "Ryan Murphy",
-        "Charles Addams",
-        "John Astin",
-        "Carolyn Jones",
-        "Lisa Loring",
-        "Barry Sonnenfeld",
-        "Raul Julia",
-        "Anjelica Huston",
-        "Christina Ricci",
-        "Tim Burton",
-        "Miles Millar",
-        "Alfred Gough",
-        "Jenna Ortega"
-      ],
-      "titles": [
-        "Bridgerton",
-        "The Queen's Gambit",
-        "Stranger Things",
-        "Monster",
-        "Wednesday",
-        "The Addams Family",
-        "The Lion King",
-        "The Addams Family Values"
-      ]
-    },
-    "keywords": [
-      "Wednesday Netflix show",
-      "Tim Burton Wednesday Addams",
-      "Jenna Ortega Wednesday series",
-      "Addams Family history Netflix"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/harry-potter-hbo-series-1.jpeg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Netflix's Wednesday Reigns Supreme as the Platform's Most-Watched Series",
-        "source": "Collider"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 04:16:12 GMT"
-  },
-  "1q1hnyi": {
-    "id": "1q1hnyi",
-    "type": "news",
-    "headline": "Exploring the Greatest Road Movies Across Cinematic History",
-    "dek": "A comprehensive look back at some of the most celebrated and defining road films ever produced, spanning over seven decades of travel on screen.",
-    "entities": {
-      "people": [
-        "Jeremy Urquhart",
-        "Richard Farnsworth",
-        "Kermit the Frog",
-        "Ryan O'Neal",
-        "Tatum O'Neal",
-        "Peter Bogdanovich",
-        "Alfonso Cuarón",
-        "Terrence Malick",
-        "Frank Capra",
-        "Clark Gable",
-        "Claudette Colbert",
-        "Wim Wenders",
-        "Steve Martin"
-      ],
-      "titles": [
-        "The Straight Story",
-        "Wild at Heart",
-        "The Muppet Movie",
-        "Paper Moon",
-        "The Last Picture Show",
-        "What's Up Doc",
-        "Y Tu Mamá También",
-        "Children of Men",
-        "Gravity",
-        "Badlands",
-        "Days of Heaven",
-        "It Happened One Night",
-        "Until the End of the World",
-        "Planes, Trains and Automobiles",
-        "Little Miss Sunshine"
-      ]
-    },
-    "keywords": [
-      "The Straight Story",
-      "The Muppet Movie",
-      "Paper Moon",
-      "It Happened One Night",
-      "Planes, Trains and Automobiles"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/little-miss-sunshine-2006.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Exploring the Greatest Road Movies Across Cinematic History",
-        "source": "Collider"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 04:11:12 GMT"
-  },
-  "1h4683p": {
-    "id": "1h4683p",
-    "type": "news",
-    "headline": "Marvel Honors Late Actor Sir Patrick Stewart with Emotional Tribute at Avengers: Doomsday World Premiere",
-    "dek": "Marvel Studios paid a heartfelt tribute to the legendary actor Sir Patrick Stewart during the world premiere of Avengers: Doomsday in Los Angeles.",
-    "entities": {
-      "people": [
-        "Sir Patrick Stewart",
-        "Hugh Jackman",
-        "Florence Pugh",
-        "James McAvoy",
-        "Rebecca Romijn",
-        "Joe Russo",
-        "Anthony Russo",
-        "Robert Downey Jr.",
-        "Chris Hemsworth",
-        "Paul Rudd",
-        "Anthony Mackie",
-        "Letitia Wright",
-        "Sebastian Stan",
-        "Tom Hiddleston",
-        "Simu Liu",
-        "Chris Evans",
-        "Pedro Pascal",
-        "Vanessa Kirby",
-        "Joseph Quinn",
-        "Ebon Moss-Bachrach",
-        "David Harbour",
-        "Lewis Pullman",
-        "Wyatt Russell",
-        "Hannah John-Kamen"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "X-Men",
-        "Fantastic Four: First Steps",
-        "Spider-Man: Brand New Day",
-        "Thunderbolts"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "Patrick Stewart",
-      "Joe and Anthony Russo",
-      "Hugh Jackman",
-      "Professor Charles Xavier"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-8.02.19-PM.png?w=1000&#038;h=563&#038;crop=1",
-        "caption": "Marvel Honors Late Actor Sir Patrick Stewart with Emotional Tribute at Avengers: Doomsday World Premiere",
-        "source": "Variety"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 04:04:04 +0000"
-  },
-  "7qfe7f": {
-    "id": "7qfe7f",
-    "type": "news",
-    "headline": "Russo Brothers Reveal Plans to Visit India for Avengers: Secret Wars and Call Doomsday Their Biggest Risk",
-    "dek": "Filmmakers Joe and Anthony Russo discuss protecting spoilers, managing huge ensemble casts, and their appreciation for passionate Indian moviegoers.",
-    "entities": {
-      "people": [
-        "Joe Russo",
-        "Anthony Russo",
-        "Robert Downey Jr.",
-        "Patrick Stewart",
-        "Joseph Russo"
-      ],
-      "titles": [
-        "Captain America: The Winter Soldier",
-        "Avengers: Infinity War",
-        "Avengers: Endgame",
-        "Avengers: Doomsday",
-        "Avengers: Secret Wars"
-      ]
-    },
-    "keywords": [
-      "Russo brothers",
-      "Avengers Doomsday",
-      "Avengers Secret Wars",
-      "Robert Downey Jr"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/9481_1797282416591_UVyg_1797282416689_ffVC_096296d7-f355-4291-9c58-d57def302af6_pAGt.jpg",
-        "caption": "Russo Brothers Reveal Plans to Visit India for Avengers: Secret Wars and Call Doomsday Their Biggest Risk",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 02:37:31 +0530"
-  },
   "1uq694v": {
     "id": "1uq694v",
     "type": "news",
@@ -4970,51 +4874,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-14T15:00:16Z"
   },
-  "1hh245j": {
-    "id": "1hh245j",
-    "type": "news",
-    "headline": "Chris Hemsworth Found Fighting Robert Downey Jr As Doctor Doom Unsettling",
-    "dek": "Chris Hemsworth opens up about the bizarre experience of fighting his longtime MCU ally Robert Downey Jr, who returns as the villain Doctor Doom in Avengers: Doomsday.",
-    "entities": {
-      "people": [
-        "Chris Hemsworth",
-        "Robert Downey Jr",
-        "Anita Britto",
-        "shweta keshri",
-        "Russo brothers",
-        "SS Rajamouli",
-        "Yogi",
-        "Rahul Gandhi"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Avengers: Endgame",
-        "Fantastic Four",
-        "X-Men",
-        "Thor",
-        "Iron Man",
-        "RRR",
-        "Friends",
-        "This Is Us",
-        "Lucifer",
-        "Supernatural"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "Chris Hemsworth",
-      "Robert Downey Jr Doctor Doom",
-      "Avengers Doomsday release date India"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/chris-hemsworth--robert-downey-jr-144205200-16x9_0.jpg?VersionId=NGqAMGo6v44Gv0sQ0zqdQ2sLiZHCYEuJ",
-        "caption": "Chris Hemsworth Found Fighting Robert Downey Jr As Doctor Doom Unsettling",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 12:14:49 +0530"
-  },
   "fjdn7n": {
     "id": "fjdn7n",
     "type": "news",
@@ -5105,45 +4964,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-13T15:00:29Z"
-  },
-  "tw6xay": {
-    "id": "tw6xay",
-    "type": "news",
-    "headline": "Robert Downey Jr. Rivals Prabhas and Rajinikanth as Doctor Doom Gets Massive 100-Foot Cutout in Hyderabad",
-    "dek": "Ahead of the release of Avengers Doomsday, fans in Hyderabad installed a giant 100-foot cutout of Robert Downey Jr. as Doctor Doom, matching the massive fanfare typically reserved for regional superstars.",
-    "entities": {
-      "people": [
-        "Robert Downey Jr.",
-        "Prabhas",
-        "Rajinikanth",
-        "Shah Rukh Khan",
-        "Chiranjeevi",
-        "Mahesh Babu",
-        "Vijay",
-        "Denis Villeneuve",
-        "Abhimanyu Mathur"
-      ],
-      "titles": [
-        "Avengers Doomsday",
-        "Avengers Endgame",
-        "Dhurandhar The Revenge",
-        "Dune Part III"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday Doctor Doom cutout Hyderabad",
-      "Robert Downey Jr. 100-foot cutout Hyderabad",
-      "Avengers Doomsday Prabhas Rajinikanth fanfare",
-      "Robert Downey Jr. Avengers Doomsday"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/ANI-20261212821-0_1797134917313_0TjQ_1797134937110_bQnv_991604bf-6d19-4505-ad1c-f6f8753f7e6a_vvqH.jpg",
-        "caption": "Robert Downey Jr. Rivals Prabhas and Rajinikanth as Doctor Doom Gets Massive 100-Foot Cutout in Hyderabad",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 09:57:45 +0530"
   },
   "1prri9f": {
     "id": "1prri9f",
@@ -5418,87 +5238,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-10T17:00:15Z"
-  },
-  "140e0lw": {
-    "id": "140e0lw",
-    "type": "news",
-    "headline": "Eamonn Holmes, Prolific British Daytime TV Host, Dies at 67",
-    "dek": "The Northern Irish broadcaster, known for presenting 'This Morning' alongside his wife Ruth Langsford and anchoring on GB News, has passed away in Belfast.",
-    "entities": {
-      "people": [
-        "Eamonn Holmes",
-        "Ruth Langsford",
-        "Jack",
-        "Phillip Schofield",
-        "Holly Willoughby",
-        "Queen Elizabeth II",
-        "Gabrielle Doherty",
-        "Lily Ford",
-        "Matthew Macfadyen",
-        "Claire Foy",
-        "Warren Littlefield",
-        "Michael Douglas",
-        "Timothée Chalamet",
-        "Zendaya",
-        "Denis Villeneuve",
-        "Melissa McCarthy",
-        "Clive Owen",
-        "James Hibberd",
-        "Frank Miller",
-        "Borys Kit",
-        "Matt Reeves",
-        "Taylor Swift",
-        "Julia Roberts",
-        "Chris Gardner",
-        "Mikey O'Connell",
-        "Seija Rankin",
-        "Kirsten Chuba",
-        "Nicole Fell",
-        "Mia Galuppo"
-      ],
-      "titles": [
-        "This Morning",
-        "Jet Set",
-        "The Friday Show",
-        "Open Air",
-        "Have I Got News for You",
-        "Celebrity Gogglebox",
-        "Good Morning Britain",
-        "GMTV",
-        "Gift Wrapped",
-        "Eamonn Ruth: How the Other Half Lives",
-        "GB News",
-        "You Are Here",
-        "Severance",
-        "Slow Horses",
-        "Dangerous Liaisons",
-        "Sweetpea",
-        "A Knight of the Seven Kingdoms",
-        "Black Doves",
-        "Dune: Part Three",
-        "The Murder of JonBenét Ramsey",
-        "Avengers",
-        "Batman: Dark Knight Returns",
-        "Sin City",
-        "300",
-        "The Batman"
-      ]
-    },
-    "keywords": [
-      "Eamonn Holmes",
-      "Ruth Langsford",
-      "This Morning",
-      "GB News",
-      "Eamonn Holmes dead"
-    ],
-    "images": [
-      {
-        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Eamonn-Holmes-Obit-Template-Headshot-Getty-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
-        "caption": "Eamonn Holmes, Prolific British Daytime TV Host, Dies at 67",
-        "source": "The Hollywood Reporter"
-      }
-    ],
-    "published": "Thu, 10 Dec 2026 16:22:04 +0000"
   },
   "11q6zep": {
     "id": "11q6zep",

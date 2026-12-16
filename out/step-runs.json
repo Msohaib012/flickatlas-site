@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-15T10:51:28Z",
-    "run_id": "49522843147",
-    "status": "success",
-    "checked": {
-     "candidates": 417,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "photos alia bhatts love and war look gets kareena kapoors hotteshwari stamp of approval 87739.html",
-      "before the fellowship the hunt began the lord of the rings the hunt for gollum teaser unveiled 87738.html",
-      "aspect filmfare ott awards 2026 when anil kapoor credited son for convincing him to do thar 87737.html",
-      "king trailer suhana khan goes on a revenge mission as shah rukh khan unleashes his deadly side 87734.html",
-      "high budget films which rocked the box office in the last decade 87733.html",
-      "archana puran singh son aaryamann sethi buys 3 bhk home mumbai 2 years debt youtube income tmovj 2721820 2026 12 15",
-      "irfan pathan luxurious mumbai home tour sea link view grand chandeliers wife safa baig tmovj 2721827 2026 12 15",
-      "king movie star cast look bald anil kapoor bloodied abhishek bachchan zombie jaideep ahlawat raghav juyal photos tmovg 2722340 2026 12 15",
-      "govinda son yashvardhan ahuja wife sunita bollywod debut hero ki horrorine daughter tina ahuja reaction tmovf dskc 2721821 2026 12 15",
-      "nayanthara visits kamakhya temple with monster co star salman khan arpita khan family tmovg dskc 2722160 2026 12 15",
-      "prabhas fauzi movie delayed again from 19th march 14th april kalki 2 shooting tmovj dskc 2722416 2026 12 15",
-      "shah rukh khan king trailer public review anil kapoor rani mukerji deepika padukone suhana khan raghav juyal tmovf dskc 2722339 2026 12 15",
-      "shah rukh khan king trailer released deepika padukon abhishek bachchan anil kapoor suhana khan aryan khan update tmovg dskc 2722176 2026 12 15",
-      "tiger shroff sister krishna shroff slayed in bikini gets romantic with muslim boyfriend interfaith marriage soon tmovf 2721975 2026 12 15",
-      "gen z should watch shahid kapoor nostalgic movies srss dskc 2722299 2026 12 15",
-      "gen z star saurav joshi avantika archana puran singh luxury home tour srss dskc 2722185 2026 12 15",
-      "keralam actor social media influencer amaljith found dead on railway track tmovg rptc 2722260 2026 12 15",
-      "king trailer review shah rukh khan suhana khan anil kapoor bald look rani mukerji deepika padhukone abhishek bachchan tmovf dskc 2722249 2026 12 15",
-      "ganga mai ki betiyan madhu aka priya bhardwaj got married husband gets emotional wedding inside photos tmovf 2721602 2026 12 15",
-      "rajiv thakur luxury home tour shahrukh khan posters private lift mumbai 360 view guruji photo kapil sharma tmovh 2721779 2026 12 15"
-     ],
-     "updated": [],
-     "count": 303,
-     "detail": "311 stories, 11 duplicates removed, 106 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-15T11:51:56Z",
     "run_id": "49533337071",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "245 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-15T10:51:57Z",
-    "run_id": "49522843147",
+    "run_at": "2026-12-16T08:52:04Z",
+    "run_id": "49757348375",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 402,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Avengers: Doomsday Targets Historic Rs 150 Crore-Plus Opening in India",
-      "Renowned K-Drama OST Singer Heize Departs PSY's P Nation to Join AOMG",
-      "When Anil Kapoor Thanked Son Harsh Varrdhan For Thar At The Filmfare OTT Awards",
-      "Las Vegas Strip Club Partners With RealDoll to Introduce AI Companions During Tech Week"
+      "Ramayana: Part 1 Day 41 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
+      "Chhoti Si Baat and Kasautii Zindagii Kay actor Nandita Thakur passes away",
+      "Rangbaaz Khauf Ka Khel EXCLUSIVE! Kanikka Kapur On Her First-Scene Experience With Mohit Raina: He Made Me...",
+      "Double Shuffle Episode 5 Release Timings: Will Fan Chiang Sacrifice Himself Saving Wei Hsi?",
+      "King Trailer Views: Shah Rukh Khan's Film's Trailer Beats Dhurandhar 2; Creates 3 Records",
+      "ENE Repeat OTT Release Date: When And Where To Watch Vishwak Sen And Abhiinav Gomatam's Film Online",
+      "Mareena Michael Wedding: Malayalam Actress Marries Director Justin Varghese, Shares Wedding Photos",
+      "Liao Zhai Eps 1-6 Release Time: A Fox Spirit x Demon Hunter Romance! When, Where To Watch FIRST Ep For Free?",
+      "King: Makes History As Most-Viewed Hindi Trailer On YouTube In First 24 Hours, 3rd Among Bollywood Films",
+      "Ink Ending Explained: Why Does Rupert Murdoch Send Larry Lamb To Australia?",
+      "The Hunger Games: Sunrise On The Reaping Worldwide Box Office: Edges Closer To Dethroning The MonsterVerse’s Biggest Hit",
+      "King Takes Shah Rukh Khan Back to Burj Khalifa With an Arabic Song After His $38 Million Gulf Box Office Run in 2023",
+      "Ajay Devgn's 'Ranger' To Release On May 14, 2027; 'Dada' Moves To July",
+      "Ramayana Closes In on Rs 600 Crore in National Chain Advance Bookings (Excl. Block Seats)",
+      "Anurag reveals the same OTT platform rejected Vedika as she wins award for Musafir Cafe",
+      "Govinda's Dadri Mela performance in Ballia Ends in chaos",
+      "Rajinikanth travels economy class to Kolkata for KIFF 2026",
+      "Nagarjuna slams speculation about his family’s personal life",
+      "Akshay Kumar's 'Samuk' promo to play in theatres with 'Avengers'",
+      "Nicola Coughlan addresses her and her boyfriend Jake Dunn’s 13-year age gap"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 308,
+     "detail": "322 stories, 2 duplicates removed, 80 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1488,27 +1465,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-16T08:52:58Z",
+    "run_id": "49757348375",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "U.K. Prime Minister Andy Burnham Announces Shift to Universal Household Levy for BBC Funding",
+      "Sad details emerge after GoFundMe couple roasted for requesting donations to go on Disneyland trip",
+      "Johnny Depp To Open Private Archives For Unprecedented Four-Part Netflix Documentary",
+      "Netflix Is Losing A 10-Episode Multiverse Sci-Fi Thriller This Week"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-15T13:52:45Z",
-    "run_id": "49555481907",
-    "status": "success",
-    "checked": {
-     "candidates": 694,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 690, coming 4"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1922,26 +1904,27 @@
      "detail": "now 694, coming 4"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-15T10:51:59Z",
-    "run_id": "49522843147",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-16T08:52:58Z",
+    "run_id": "49757348375",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 698,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 694, coming 4"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2374,27 +2357,26 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T10:51:57Z",
-    "run_id": "49522843147",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-16T08:55:48Z",
+    "run_id": "49757348375",
     "status": "success",
     "checked": {
-     "candidates": 874,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 823 unchanged"
+     "count": 0
     },
     "reason": null
-   },
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2808,19 +2790,27 @@
      "detail": "+0 new rows, 11 updated rows, 824 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-16T08:55:44Z",
+    "run_id": "49757348375",
+    "status": "success",
+    "checked": {
+     "candidates": 877,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 824 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3050,33 +3040,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-15T10:51:59Z",
-    "run_id": "49522843147",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Avengers: Doomsday Targets Historic Rs 150 Crore-Plus Opening in India",
-      "Renowned K-Drama OST Singer Heize Departs PSY's P Nation to Join AOMG",
-      "When Anil Kapoor Thanked Son Harsh Varrdhan For Thar At The Filmfare OTT Awards",
-      "Las Vegas Strip Club Partners With RealDoll to Introduce AI Companions During Tech Week",
-      "Release Date Reshuffle: Varanasi Pushed Back As Lag Ja Gale Moves Forward"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3543,19 +3519,36 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-16T08:55:46Z",
+    "run_id": "49757348375",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "U.K. Prime Minister Andy Burnham Announces Shift to Universal Household Levy for BBC Funding",
+      "Johnny Depp To Open Private Archives For Unprecedented Four-Part Netflix Documentary",
+      "Netflix Is Losing A 10-Episode Multiverse Sci-Fi Thriller This Week",
+      "Sad details emerge after GoFundMe couple roasted for requesting donations to go on Disneyland trip",
+      "Suhana Khan's Striking Likeness to Deepika Padukone Sparks Fan Frenzy in 'King' Trailer",
+      "Prabhas Announces New Collaboration With Director Jithu Madhavan",
+      "Choreographer Sekhar Responds to Backlash Over Daaku Maharaaj Track Dabidi Dibidi",
+      "Phoebe Bridgers Surprises Fans With New 47-Track 'Lost Demos' Album Release"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3825,19 +3818,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4148,31 +4141,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-15T10:51:55Z",
-    "run_id": "49522843147",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 303 still unprocessed; today by category: movies 8/6, tv_dramas 8/4, episodes 0/2, box_office 5/6, celebrities_events 8/5, upcoming_releases 2/4, ott_streaming 6/4, trailers 3/3, awards 1/2, music_ost 0/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Avengers: Doomsday Targets Historic Rs 150 Crore-Plus Opening in India",
-      "Renowned K-Drama OST Singer Heize Departs PSY's P Nation to Join AOMG",
-      "When Anil Kapoor Thanked Son Harsh Varrdhan For Thar At The Filmfare OTT Awards",
-      "Las Vegas Strip Club Partners With RealDoll to Introduce AI Companions During Tech Week"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4676,19 +4657,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-16T08:52:57Z",
+    "run_id": "49757348375",
+    "status": "success",
+    "checked": {
+     "candidates": 8,
+     "detail": "news queue items drafted this run; 308 still unprocessed; today by category: movies 6/6, tv_dramas 4/4, episodes 0/2, box_office 7/6, celebrities_events 5/5, upcoming_releases 5/4, ott_streaming 5/4, trailers 2/3, awards 4/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "U.K. Prime Minister Andy Burnham Announces Shift to Universal Household Levy for BBC Funding",
+      "Sad details emerge after GoFundMe couple roasted for requesting donations to go on Disneyland trip",
+      "Johnny Depp To Open Private Archives For Unprecedented Four-Part Netflix Documentary",
+      "Netflix Is Losing A 10-Episode Multiverse Sci-Fi Thriller This Week"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4995,24 +4988,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 361,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5357,24 +5345,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 19,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5684,19 +5672,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 46,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5946,19 +5939,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6193,19 +6186,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6493,19 +6486,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6746,19 +6739,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6988,19 +6981,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7259,6 +7252,16 @@
     "category": "Trending News",
     "run_at": "2026-12-16T08:40:48Z",
     "run_id": "49747426399",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7799,16 +7802,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-15T12:03:44Z",
     "run_id": "49533337071",
     "status": "skipped",
@@ -8045,19 +8038,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-15T10:52:10Z",
-    "run_id": "49522843147",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8287,8 +8280,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-16T08:55:57Z",
+    "run_id": "49757348375",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-16T08:40:48Z"
+ "updated_at": "2026-12-16T08:55:57Z"
 }
