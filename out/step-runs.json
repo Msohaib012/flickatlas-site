@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-16T07:51:13Z",
-    "run_id": "49747426399",
-    "status": "success",
-    "checked": {
-     "candidates": 245,
-     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Ekta Kapoor's Office Firing: Nana Patole Alleges Centre Trying To Shift Bollywood Out Of Maharashtra",
-      "OM OTT Release Date Confirmed: When And Where To Watch Dhanush And Mammootty's Spy Thriller Online",
-      "Entertainment Live Updates Dec 16: Ramayana OUT Of Oscars Race; Bishnoi Gang Claims Ekta Kapoor Office Firing",
-      "King Trailer Impact At Box Office Day 1: Shah Rukh Khan Set To Make History With His Third 50 Crore Net Opener!",
-      "Tantara Part 1 Ending Explained: How Do Min-ja & Dong-gu Enter the Music Industry?",
-      "Laalo - Krishna Sada Sahaayate Alone Outearned 2026's Entire Gujarati Film Slate | Year Ender 2026",
-      "Prabhas' Upcoming Films: From Fauzi to Salaar 2, A Look at His Release Timeline",
-      "Suriya's Scene Crosses 10 Million Netflix Views in 10 Days; Can It Dethrone Maharaja as Most-Viewed Tamil Film?",
-      "Shah Rukh Khan Shows 4 Minutes Of King Footage, Seeks 18,000+ Shows A Day",
-      "King Trailer: Fans stunned by Suhana's resemblance to Deepika",
-      "Anurag calls Vedika’s best actress win for Musafir Cafe poetic justice",
-      "Sekhar reacts to ‘Dabidi Dibidi’ trolling",
-      "Gondhal director Santosh Davakhar says celebrity-led screenings are crucial after film misses Oscars 2027 shortlist",
-      "Nagarjuna says just one person can't be blamed in a divorce, slams those who speculate on his family",
-      "Prabhas teams up with Scene and Aavesham director Jithu Madhavan for new film; promises ‘unfamiliar madness’",
-      "Timothée Chalamet shares 2019 Dune script read tape with Zendaya ahead of Dune Part Three release, fans go nostalgic",
-      "Actor Ruhani Sharma reacts to Pavan Sadineni link-up rumours, calls them baseless",
-      "Ekta Kapoor’s Balaji Telefilms Office Firing: Shooters Seen On Red Bike In FIRST Pics, No Injuries Reported",
-      "Sohum Shah Birthday Special: Ship of Theseus, Talvar To Tumbbad And Crazxy, Deciphering His Unconventional Cinematic Journey",
-      "Sydney Sweeney’s Bouncy Bombshell Hair Transformation Photos Have Fans Saying The Same Things"
-     ],
-     "updated": [],
-     "count": 241,
-     "detail": "245 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-16T08:52:04Z",
     "run_id": "49757348375",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "264 stories, 0 duplicates removed, 9 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-16T09:53:04Z",
-    "run_id": "49768230899",
+    "run_at": "2026-12-17T08:51:08Z",
+    "run_id": "50014113749",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 255,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Nandamuri Balakrishna's DADA Trailer Release Time and Launch Details Revealed",
-      "Avengers Doomsday Scripting History in India With Rs. 200 Crore Presales",
-      "Ramayana: Part One Becomes Highest-Grossing Bollywood Film in India",
-      "Viral BBC Schoolgirl Vivienne Cole Identified 55 Years After Resurfaced Equality Interview"
+      "EXCLUSIVE: Distributors of Shah Rukh Khan's King demand ALL shows in single screens and 6 out of 7 screens in multiplexes; opt for Ramayana-style ticket pricing; 6 am shows permitted",
+      "Yeh Rishta Kya Kehlata Hai Written Update Dec 17: Maira's Obsession With Raghav Costs Her Family's Attention",
+      "Twinkle Khanna Reveals Why She Doesn't Want A Home Where She Has To Worry- EXCLUSIVE",
+      "Delnaaz Irani On Netflix's Year-End Anthem, Reuniting With Frankie After 23 Years: Felt Like One...-EXCLUSIVE",
+      "EXCLUSIVE! Smriti Khaannaa Reveals Why Cricket Is Her New Fitness Mantra: Makes Me Feel Like Child...",
+      "Ladakhi Short Film ‘The Dragon Letter' Makes It to Oscars Shortlist; The 'Dorothy' Connection",
+      "Ishq Sarfira: Aashay Mishra To Reunite With Pranali Rathod For Star Plus Show? What We Know- EXCLUSIVE",
+      "ENE Repeat Now Streaming On OTT: Where To Watch Vishwak Sen And Abhiinav Gomatam's Film Online",
+      "Bigg Boss Malayalam Fame Mohammed Azif's Brother Ashiq Arrested In Sexual Assault And Extortion Case",
+      "Samuk First Look Unveils a Terrifying Alien in Akshay Kumar's Sci-Fi Thriller",
+      "Samantha shares video of Raj and Sheetal singing to baby Dev",
+      "David Corenswet talks about his future as Superman after the ‘Man of Tomorrow’ release",
+      "Aamir Khan visibly irritated as fan approaches him for selfie at airport, he says ‘you are disturbing me’",
+      "Angelina Jolie and Brad Pitt's daughter Shiloh says she doesn't want to be a public person, asks media to respect her privacy",
+      "Next Diwali at ours: Saif's new comment on Sara-Ibrahim's post amid absent father tag",
+      "Cheap, poorly done AI: Internet tears apart Avengers Doomsday over artifical visuals",
+      "KING: Hrithik Roshan Calls Shah Rukh Khan’s Action Thriller The ‘Hindi Cinema We Love’; Praises Suhana Khan",
+      "Pratibha Ranta Birthday Special: 7 Times The Laapataa Ladies Actress Stunned Us With Her Traditional Fashion Taste",
+      "Eetha Box Office Day 13: Shraddha Kapoor’s Dance Drama Enters The Rs 100 Cr Club",
+      "Adivi Sesh Birthday Special: Thrillers, Action Or Romance, 5 Times This Actor Proved He Is the King Of Versatility"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 245,
+     "detail": "255 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1472,27 +1449,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-17T08:51:44Z",
+    "run_id": "50014113749",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Testing the EDT SUKI Care-Dryer: A Month-Long Review of the Smart Hair Tool",
+      "Kore-eda Hirokazu and Co-Directors Open Up on Prime Video Documentary Chronicling Arashi's Grand Finale",
+      "PlayStation Plus Adds Critically Acclaimed Platformer and More to December 2026 Lineup",
+      "Why ABC's 180-Episode Mystery Series Outperformed Lost in Ratings and Legacy"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-16T08:52:58Z",
-    "run_id": "49757348375",
-    "status": "success",
-    "checked": {
-     "candidates": 698,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 694, coming 4"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1906,19 +1888,27 @@
      "detail": "now 712, coming 4"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-17T08:51:44Z",
+    "run_id": "50014113749",
+    "status": "success",
+    "checked": {
+     "candidates": 716,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 712, coming 4"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2307,27 +2297,30 @@
      "count": 3
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-17T08:59:24Z",
+    "run_id": "50014113749",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "bzriz2",
+      "105eigk",
+      "1800oji"
+     ],
+     "updated": [],
+     "count": 3
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-16T08:55:44Z",
-    "run_id": "49757348375",
-    "status": "success",
-    "checked": {
-     "candidates": 877,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 824 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2741,19 +2734,27 @@
      "detail": "+0 new rows, 11 updated rows, 825 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-17T08:59:21Z",
+    "run_id": "50014113749",
+    "status": "success",
+    "checked": {
+     "candidates": 880,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 825 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -2990,19 +2991,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3448,19 +3449,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-17T08:59:23Z",
+    "run_id": "50014113749",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Testing the EDT SUKI Care-Dryer: A Month-Long Review of the Smart Hair Tool",
+      "Kore-eda Hirokazu and Co-Directors Open Up on Prime Video Documentary Chronicling Arashi's Grand Finale",
+      "PlayStation Plus Adds Critically Acclaimed Platformer and More to December 2026 Lineup",
+      "Why ABC's 180-Episode Mystery Series Outperformed Lost in Ratings and Legacy"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3734,19 +3748,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4051,31 +4065,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-16T07:52:22Z",
-    "run_id": "49747426399",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 241 still unprocessed; today by category: movies 6/6, tv_dramas 3/4, episodes 0/2, box_office 7/6, celebrities_events 5/5, upcoming_releases 5/4, ott_streaming 3/4, trailers 2/3, awards 4/2, music_ost 1/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Suhana Khan's Striking Likeness to Deepika Padukone Sparks Fan Frenzy in 'King' Trailer",
-      "Prabhas Announces New Collaboration With Director Jithu Madhavan",
-      "Choreographer Sekhar Responds to Backlash Over Daaku Maharaaj Track Dabidi Dibidi",
-      "Phoebe Bridgers Surprises Fans With New 47-Track 'Lost Demos' Album Release"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4573,26 +4575,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-17T08:51:43Z",
+    "run_id": "50014113749",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 245 still unprocessed; today by category: movies 6/6, tv_dramas 6/4, episodes 0/2, box_office 6/6, celebrities_events 6/5, upcoming_releases 2/4, ott_streaming 7/4, trailers 3/3, awards 2/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Testing the EDT SUKI Care-Dryer: A Month-Long Review of the Smart Hair Tool",
+      "Kore-eda Hirokazu and Co-Directors Open Up on Prime Video Documentary Chronicling Arashi's Grand Finale",
+      "PlayStation Plus Adds Critically Acclaimed Platformer and More to December 2026 Lineup",
+      "Why ABC's 180-Episode Mystery Series Outperformed Lost in Ratings and Legacy"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-16T07:53:41Z",
-    "run_id": "49747426399",
-    "status": "success",
-    "checked": {
-     "candidates": 79,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4906,24 +4913,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5253,19 +5255,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 1,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5565,19 +5572,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 24,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5827,19 +5839,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6074,19 +6086,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6376,19 +6388,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6629,19 +6641,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6871,19 +6883,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7132,6 +7144,16 @@
     "category": "Trending News",
     "run_at": "2026-12-17T07:57:58Z",
     "run_id": "50004320967",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7672,16 +7694,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-16T08:55:57Z",
     "run_id": "49757348375",
     "status": "skipped",
@@ -7918,19 +7930,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-16T08:40:48Z",
-    "run_id": "49747426399",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8160,8 +8172,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-17T08:59:33Z",
+    "run_id": "50014113749",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-17T07:57:58Z"
+ "updated_at": "2026-12-17T08:59:33Z"
 }
