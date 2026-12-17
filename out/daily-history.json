@@ -1838,16 +1838,16 @@
    "approved": null,
    "rejected": null,
    "per_category": {
-    "Box Office": 23,
-    "Awards": 35,
-    "Trailers": 24,
-    "Music / OST": 35,
-    "Episodes": 29,
-    "Upcoming releases": 15,
-    "OTT / Streaming": 55,
-    "TV & Dramas": 38,
-    "Celebrity news & events": 48,
-    "Movies": 988,
+    "Box Office": 28,
+    "Awards": 39,
+    "Trailers": 31,
+    "Music / OST": 47,
+    "Episodes": 39,
+    "Upcoming releases": 16,
+    "OTT / Streaming": 74,
+    "TV & Dramas": 52,
+    "Celebrity news & events": 63,
+    "Movies": 1238,
     "Entertainment viral": 4
    },
    "hours_fetch": {
@@ -2047,8 +2047,8 @@
   }
  },
  "guards": {
-  "last_report_hash": "06ba3bc6ffad59708142cfdcacaddfd090947781",
+  "last_report_hash": "d0a58d5023de35c926c310ff57cd37fbb56aebb2",
   "last_gemini_generated": "2026-12-17T21:51:40Z"
  },
- "updated_at": "2026-12-17T23:01:03Z"
+ "updated_at": "2026-12-17T23:51:39Z"
 }
