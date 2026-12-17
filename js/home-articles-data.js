@@ -36,6 +36,73 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 17 Dec 2026 15:10:36 +0200"
   },
+  "1n7o3ib": {
+    "id": "1n7o3ib",
+    "type": "news",
+    "headline": "MS NOW Veteran Chris Jansing Exits After 28 Years, Leaving Colleague Stephanie Ruhle in Tears",
+    "dek": "Longtime anchor and chief political reporter Chris Jansing has officially retired from journalism after nearly three decades at MS NOW, prompting an emotional farewell from colleague Stephanie Ruhle.",
+    "entities": {
+      "people": [
+        "Chris Jansing",
+        "Stephanie Ruhle",
+        "Ritika Singh",
+        "President Obama",
+        "President Trump"
+      ],
+      "titles": [
+        "MS NOW"
+      ]
+    },
+    "keywords": [
+      "Chris Jansing retirement",
+      "Chris Jansing MS NOW",
+      "Stephanie Ruhle Chris Jansing",
+      "Chris Jansing leaving MS NOW"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-2026-12-17T144149.236.jpg?resize=1200,630",
+        "caption": "MS NOW Veteran Chris Jansing Exits After 28 Years, Leaving Colleague Stephanie Ruhle in Tears",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 09:17:52 +0000"
+  },
+  "kktrm5": {
+    "id": "kktrm5",
+    "type": "news",
+    "headline": "Lewis Pullman and Kaia Gerber Reportedly End Two-Year Relationship",
+    "dek": "Marvel star Lewis Pullman and model Kaia Gerber have reportedly called it quits after dating for nearly two years, according to recent sources.",
+    "entities": {
+      "people": [
+        "Lewis Pullman",
+        "Kaia Gerber",
+        "Cindy Crawford",
+        "Rande Gerber",
+        "Bill Pullman",
+        "Shweta Chakrawarty",
+        "Jake Shane"
+      ],
+      "titles": [
+        "Therapuss with Jake Shane",
+        "Vogue"
+      ]
+    },
+    "keywords": [
+      "Lewis Pullman Kaia Gerber",
+      "Kaia Gerber break up",
+      "Lewis Pullman romance",
+      "Cindy Crawford daughter relationship"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Lewis-Pullman.jpg?resize=1200,630",
+        "caption": "Lewis Pullman and Kaia Gerber Reportedly End Two-Year Relationship",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 09:06:25 +0000"
+  },
   "1yqa9m1": {
     "id": "1yqa9m1",
     "type": "news",
@@ -111,6 +178,40 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-17T08:51:43Z"
+  },
+  "tinzzf": {
+    "id": "tinzzf",
+    "type": "news",
+    "headline": "Priya Bapat Explains Why Director Kept Her Away From Jitendra Kumar On Dalimb Set",
+    "dek": "In an exclusive interview, actress Priya Bapat opens up about working with Jitendra Kumar in the ZEE5 psychological thriller Dalimb and the director's unique strategy.",
+    "entities": {
+      "people": [
+        "Priya Bapat",
+        "Jitendra Kumar",
+        "Priya Aven",
+        "Abhishek Ranjit"
+      ],
+      "titles": [
+        "Dalimb",
+        "Rangbaaz Khauf Ka Khel",
+        "Visfot",
+        "Costao"
+      ]
+    },
+    "keywords": [
+      "Dalimb film",
+      "Priya Bapat Jitendra Kumar",
+      "Dalimb ZEE5 thriller",
+      "Priya Aven Dalimb"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/dalimbjitendrakumarpriyabapat-71671797496407.jpg",
+        "caption": "Priya Bapat Explains Why Director Kept Her Away From Jitendra Kumar On Dalimb Set",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 14:10:50 +0530"
   },
   "om2axe": {
     "id": "om2axe",
@@ -194,6 +295,65 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 17 Dec 2026 08:15:18 GMT"
+  },
+  "y6nrtg": {
+    "id": "y6nrtg",
+    "type": "news",
+    "headline": "Netflix Adaptation of Unaccustomed Earth Brings Jhumpa Lahiri's Bestseller to the Screen",
+    "dek": "Freida Pinto leads a stellar ensemble in the new streaming drama series that reworks multiple short stories into a cohesive narrative.",
+    "entities": {
+      "people": [
+        "Victoria Luxford",
+        "Freida Pinto",
+        "Parul Chaudhury",
+        "Sanath Saji",
+        "Rahul",
+        "Indraneil Sengupta",
+        "Adi Roy",
+        "Sarayu Blue",
+        "Justin Bartha",
+        "Siddharth",
+        "Jhumpa Lahiri",
+        "Ritesh Batra",
+        "Danny Boyle",
+        "Parveen Kaur",
+        "Iyla Sundarsingh McKaig",
+        "Taylor Vollman",
+        "Sam Neill"
+      ],
+      "titles": [
+        "Unaccustomed Earth",
+        "Bridgerton",
+        "One Hundred Years of Solitude",
+        "Pride and Prejudice",
+        "The Lunchbox",
+        "Slumdog Millionaire",
+        "How to Rob a Bank",
+        "In Waves",
+        "The Last Temptation of Becky",
+        "The Beast",
+        "Queen: Hungarian Rhapsody - Live in Budapest '86",
+        "The Transformers: The Movie",
+        "Akira",
+        "Hexed",
+        "The Hunger Games: Sunrise on the Reaping"
+      ]
+    },
+    "keywords": [
+      "Unaccustomed Earth",
+      "Freida Pinto Netflix series",
+      "Unaccustomed Earth release date",
+      "Jhumpa Lahiri adaptation",
+      "Unaccustomed Earth cast"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/unaccustomed-earth.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Adaptation of Unaccustomed Earth Brings Jhumpa Lahiri's Bestseller to the Screen",
+        "source": "Collider"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 08:01:12 GMT"
   },
   "1ar4zd7": {
     "id": "1ar4zd7",
@@ -4443,143 +4603,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 16 Dec 2026 05:01:50 +0000"
-  },
-  "3j42cl": {
-    "id": "3j42cl",
-    "type": "news",
-    "headline": "Maxton Hall Season 3 Episodes 3 and 4 Prime Video Release Time Today in India",
-    "dek": "Fans of the German teen drama can watch episodes 3 and 4 of Maxton Hall Season 3 on Prime Video today, December 16.",
-    "entities": {
-      "people": [
-        "Mona Kasten",
-        "Harriet Herbig-Matten",
-        "Damian Hardung",
-        "Martin Schreier",
-        "Ceylan Yildirim",
-        "Sandra Stöckmann",
-        "Markus Brunnemann",
-        "Eike Adler"
-      ],
-      "titles": [
-        "Maxton Hall",
-        "Save Us"
-      ]
-    },
-    "keywords": [
-      "Maxton Hall 3",
-      "Maxton Hall Season 3 episodes 3 4",
-      "Ruby Bell James Beaufort",
-      "Prime Video India streaming"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/maxtonhall3totalepcountd-61151797395108.jpg",
-        "caption": "Maxton Hall Season 3 Episodes 3 and 4 Prime Video Release Time Today in India",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 09:58:08 +0530"
-  },
-  "1ictgw2": {
-    "id": "1ictgw2",
-    "type": "news",
-    "headline": "Prabhas Teams Up with Jithu Madhavan for UV Creations' Tentative Project PxJM",
-    "dek": "Rebel Star Prabhas has officially locked his next cinematic venture with Aavesham director Jithu Madhavan, backed by production banner UV Creations under the tentative title PxJM.",
-    "entities": {
-      "people": [
-        "Prabhas",
-        "Jithu Madhavan",
-        "Sushin Shyam"
-      ],
-      "titles": [
-        "PxJM",
-        "Aavesham",
-        "Romancham",
-        "The Raja Saab",
-        "Kalki 2898 AD",
-        "Salaar: Cease Fire - Part 1"
-      ]
-    },
-    "keywords": [
-      "Prabhas PxJM film",
-      "Jithu Madhavan UV Creations",
-      "Prabhas new movie 2027",
-      "PxJM tentative title"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029138.jpg",
-        "caption": "Prabhas Teams Up with Jithu Madhavan for UV Creations' Tentative Project PxJM",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 03:56:51 +0000"
-  },
-  "16t5aah": {
-    "id": "16t5aah",
-    "type": "news",
-    "headline": "'Tantara' Reaches Netflix Global Top 10 Within Three Days of Premiere",
-    "dek": "Part 1 of the Netflix series starring Song Hye Kyo and Gong Yoo has entered the global charts, while creators discuss the slow-burn narrative and historical setting.",
-    "entities": {
-      "people": [
-        "Song Hye Kyo",
-        "Gong Yoo",
-        "Noh Hee Kyung",
-        "Lee Yoon Jung",
-        "YKang"
-      ],
-      "titles": [
-        "Tantara"
-      ]
-    },
-    "keywords": [
-      "Tantara Netflix",
-      "Song Hye Kyo Tantara",
-      "Gong Yoo Tantara",
-      "Nod Hee Kyung Tantara"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/8Q5wBD_2d.jpg",
-        "caption": "'Tantara' Reaches Netflix Global Top 10 Within Three Days of Premiere",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 03:34:59 +0000"
-  },
-  "ycnl9j": {
-    "id": "ycnl9j",
-    "type": "news",
-    "headline": "Avengers: Doomsday Shatters Tamil Nadu Advance Booking Records Ahead of Theatrical Premiere",
-    "dek": "Marvel Studios' upcoming superhero spectacle has surpassed the all-time state pre-sale record previously held by Vijay's Leo, capturing over half of all housefull shows across India.",
-    "entities": {
-      "people": [
-        "Vijay",
-        "Rajinikanth",
-        "Christa Lincy"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Leo",
-        "Jailer 2",
-        "Baahubali 2",
-        "Dhurandhar 2"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday Tamil Nadu advance booking",
-      "Avengers Doomsday Leo record",
-      "Avengers Doomsday housefull shows India",
-      "Avengers Doomsday ticket sales"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029137.jpg",
-        "caption": "Avengers: Doomsday Shatters Tamil Nadu Advance Booking Records Ahead of Theatrical Premiere",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 03:27:37 +0000"
   },
   "aznm9z": {
     "id": "aznm9z",
