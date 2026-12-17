@@ -36,6 +36,174 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 17 Dec 2026 15:10:36 +0200"
   },
+  "1hxymwx": {
+    "id": "1hxymwx",
+    "type": "news",
+    "headline": "Song Hye Kyo Donates Proceeds From Single Hu Ae to Animal Welfare Organization",
+    "dek": "Actress Song Hye Kyo has contributed the entire earnings from her digital single Hu Ae to support rescued animals at a shelter.",
+    "entities": {
+      "people": [
+        "Song Hye Kyo",
+        "Uhm Jung Hwa",
+        "Kang Min Kyung",
+        "Noh Hee Kyung",
+        "Gong Yoo",
+        "Kim Seol Hyun",
+        "Cha Seung Won"
+      ],
+      "titles": [
+        "Hu Ae",
+        "Tantara"
+      ]
+    },
+    "keywords": [
+      "Song Hye Kyo Hu Ae",
+      "Song Hye Kyo animal shelter donation",
+      "Song Hye Kyo Tantara Netflix",
+      "Kang Min Kyung Gyeongju vlog"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/ArJbkE_2d.jpg",
+        "caption": "Song Hye Kyo Donates Proceeds From Single Hu Ae to Animal Welfare Organization",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 11:36:03 +0000"
+  },
+  "l1yxx9": {
+    "id": "l1yxx9",
+    "type": "news",
+    "headline": "Fans Turn Out In Force For 'Avengers: Doomsday', Film Eyes ₹100 Cr Plus India Opening",
+    "dek": "Marvel Studios' latest superhero saga has drawn massive crowds and record-breaking advance bookings across India despite facing polarizing reviews internationally.",
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr",
+        "Chris Hemsworth",
+        "Chris Evans",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Paul Rudd",
+        "Channing Tatum",
+        "Gautam Dutta",
+        "David Ehrlich",
+        "Peter Bradshaw"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Spider-Man: Brand New Day",
+        "Avengers: Endgame",
+        "Avengers: Infinity War",
+        "Eternals",
+        "Thor: Love and Thunder",
+        "The Marvels",
+        "Ant-Man and the Wasp: Quantumania",
+        "Captain America: Brave New World",
+        "Avengers: Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday film",
+      "Avengers Doomsday India opening",
+      "Avengers Doomsday box office collection",
+      "Robert Downey Jr Doctor Doom"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/hollywood_1753008115803_1753008127492.jpeg",
+        "caption": "Fans Turn Out In Force For 'Avengers: Doomsday', Film Eyes ₹100 Cr Plus India Opening",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 17:01:06 +0530"
+  },
+  "12wqnf2": {
+    "id": "12wqnf2",
+    "type": "news",
+    "headline": "‘Spectacle - Michael Jackson at the Super Bowl’ OTT release confirmed: Documentary on the King of Pop to release in February 2027",
+    "dek": "A brand new documentary titled 'Spectacle: Michael Jackson at the Super Bowl', directed by Bao Nguyen, is set to arrive on Hulu and ABC in February 2027.",
+    "entities": {
+      "people": [
+        "Michael Jackson",
+        "Bao Nguyen",
+        "Vincent Paterson",
+        "James Earl Jones",
+        "Bad Bunny",
+        "Jay-Z",
+        "Rihanna",
+        "Usher",
+        "Kendrick Lamar",
+        "Lady Gaga",
+        "Ricky Martin",
+        "The Weeknd",
+        "Shakira"
+      ],
+      "titles": [
+        "Spectacle: Michael Jackson at the Super Bowl",
+        "Jam",
+        "Billie Jean",
+        "Black or White",
+        "We Are the World",
+        "Heal the World"
+      ]
+    },
+    "keywords": [
+      "Spectacle Michael Jackson at the Super Bowl",
+      "Michael Jackson documentary Hulu",
+      "Bao Nguyen Michael Jackson film",
+      "Super Bowl 1993 halftime show documentary"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136817420,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "‘Spectacle - Michael Jackson at the Super Bowl’ OTT release confirmed: Documentary on the King of Pop to release in Febr",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-17T17:00:00+05:30"
+  },
+  "mnpp3g": {
+    "id": "mnpp3g",
+    "type": "news",
+    "headline": "Henry Cavill And Mark Hamill Sci-Fi Project Squadron 42 Finally Secures 2027 Release Date After 14 Years In Development",
+    "dek": "After more than a decade of development and significant financial backing, the star-studded sci-fi spin-off Squadron 42 has locked in an official launch date.",
+    "entities": {
+      "people": [
+        "Henry Cavill",
+        "Mark Hamill",
+        "Gary Oldman",
+        "Gillian Anderson",
+        "Mark Strong",
+        "John Rhys-Davies",
+        "Andy Serkis",
+        "Liam Cunningham",
+        "Ben Mendelsohn",
+        "Damson Idris"
+      ],
+      "titles": [
+        "Squadron 42",
+        "Star Citizen"
+      ]
+    },
+    "keywords": [
+      "Squadron 42 release date",
+      "Henry Cavill Squadron 42",
+      "Mark Hamill sci-fi game",
+      "Cloud Imperium Games 2027"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/mark-hamill-squadron-42.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Henry Cavill And Mark Hamill Sci-Fi Project Squadron 42 Finally Secures 2027 Release Date After 14 Years In Development",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 10:45:36 GMT"
+  },
   "1n7o3ib": {
     "id": "1n7o3ib",
     "type": "news",
@@ -4456,154 +4624,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-16T12:00:43+05:30"
   },
-  "qhmkmq": {
-    "id": "qhmkmq",
-    "type": "news",
-    "headline": "Phoebe Bridgers Surprises Fans With New 47-Track 'Lost Demos' Album Release",
-    "dek": "The singer-songwriter has dropped a new compilation showcasing early phone recordings and alternate takes from her recent studio project.",
-    "entities": {
-      "people": [
-        "Phoebe Bridgers"
-      ],
-      "titles": [
-        "Lost Demos",
-        "Lost Weekend",
-        "Punisher",
-        "The Governor's Waltz",
-        "Lost Weekend (Reprise)",
-        "Bobby"
-      ]
-    },
-    "keywords": [
-      "Phoebe Bridgers Lost Demos",
-      "Phoebe Bridgers album",
-      "Lost Weekend Phoebe Bridgers",
-      "Phoebe Bridgers tour Berlin"
-    ],
-    "images": [
-      {
-        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/Phoebe-Bridgers-lost-demos.jpg?w=1600&#038;h=900&#038;crop=1",
-        "caption": "Phoebe Bridgers Surprises Fans With New 47-Track 'Lost Demos' Album Release",
-        "source": "Rolling Stone Music"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 06:08:32 +0000"
-  },
-  "1q2i1nw": {
-    "id": "1q2i1nw",
-    "type": "news",
-    "headline": "The Walking Dead Franchise Expands With Three New Series Despite Dead City Conclusion",
-    "dek": "AMC confirms that The Walking Dead: Dead City will wrap up after three seasons, but the universe is set to grow with a solo Negan project, a Tokyo-set anime, and a Gen-Z spin-off.",
-    "entities": {
-      "people": [
-        "Shawn Van Horn",
-        "Robert Kirkman",
-        "Jeffrey Dean Morgan",
-        "Lauren Cohan",
-        "Danai Gurira",
-        "Andrew Lincoln",
-        "Norman Reedus",
-        "Melissa McBride",
-        "Logan Kim",
-        "Dan McDermott",
-        "Steven Yeun",
-        "Safwan Azeem"
-      ],
-      "titles": [
-        "Seinfeld",
-        "Everybody Loves Raymond",
-        "The Walking Dead",
-        "The Walking Dead: Dead City",
-        "The Walking Dead: The Ones Who Live",
-        "The Walking Dead: Daryl Dixon",
-        "Unforgiven",
-        "A Nightmare on Elm Street",
-        "Child's Play",
-        "Scream",
-        "The Conjuring"
-      ]
-    },
-    "keywords": [
-      "The Walking Dead Dead City",
-      "Jeffrey Dean Morgan Negan show",
-      "Walking Dead new spin offs",
-      "Dan McDermott AMC Walking Dead"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/03/the-walking-dead-dead-city.jpg?w=1200&amp;h=675&amp;fit=crop",
-        "caption": "The Walking Dead Franchise Expands With Three New Series Despite Dead City Conclusion",
-        "source": "Collider"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 05:45:12 GMT"
-  },
-  "1iq9766": {
-    "id": "1iq9766",
-    "type": "news",
-    "headline": "SAG-AFTRA Members Overwhelmingly Ratify 2026 Netflix Agreements",
-    "dek": "Union members voted by 96.11% to approve the new deal, securing estimated gains of $33 million in increased residuals and production zone improvements.",
-    "entities": {
-      "people": [
-        "Sean Astin",
-        "Duncan Crabtree-Ireland",
-        "Ray Rodriguez"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "SAG-AFTRA Netflix Agreements 2026",
-      "Sean Astin SAG-AFTRA Netflix deal",
-      "Duncan Crabtree-Ireland Netflix residuals",
-      "Albuquerque Background Zone Netflix"
-    ],
-    "images": [
-      {
-        "url": "https://www.thewrap.com/wp-content/uploads/2024/06/sag-aftra-logo.jpg",
-        "caption": "SAG-AFTRA Members Overwhelmingly Ratify 2026 Netflix Agreements",
-        "source": "TheWrap"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 05:01:59 +0000"
-  },
-  "12r3y3l": {
-    "id": "12r3y3l",
-    "type": "news",
-    "headline": "Dune: Part Three Cast Applauds Cinema Staff Ahead of Dunesday",
-    "dek": "Anya Taylor-Joy, Timothée Chalamet, and Zendaya released a video thanking cinema employees as a massive double-feature weekend approaches.",
-    "entities": {
-      "people": [
-        "Anya Taylor-Joy",
-        "Timothée Chalamet",
-        "Zendaya",
-        "Denis Villeneuve",
-        "Greta Gerwig",
-        "Christopher Nolan",
-        "Tom Cruise",
-        "Robert Downey Jr."
-      ],
-      "titles": [
-        "Dune: Part Three",
-        "Avengers: Doomsday",
-        "Barbie",
-        "Oppenheimer"
-      ]
-    },
-    "keywords": [
-      "Dune Part Three",
-      "Dunesday",
-      "Timothee Chalamet Dune 3",
-      "Avengers Doomsday box office preview"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2026/12/dune-part-three-anya-timothee-zendaya.jpg?w=1024",
-        "caption": "Dune: Part Three Cast Applauds Cinema Staff Ahead of Dunesday",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 05:01:50 +0000"
-  },
   "aznm9z": {
     "id": "aznm9z",
     "type": "news",
@@ -4921,6 +4941,43 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-14T15:00:16Z"
   },
+  "11sfr4s": {
+    "id": "11sfr4s",
+    "type": "news",
+    "headline": "Bel Powley Reveals HBO's Harry Potter Series Explores Petunia Dursley's Deep, Secret Affection For The Young Wizard",
+    "dek": "Actor Bel Powley discusses how the upcoming HBO adaptation will provide deeper context for Petunia Dursley, showcasing a hidden protective impulse and long-buried fondness for Harry.",
+    "entities": {
+      "people": [
+        "Bel Powley",
+        "Mark Mylod",
+        "Daniel Rigby",
+        "Harry",
+        "Voldemort",
+        "Hermione Granger",
+        "Lily"
+      ],
+      "titles": [
+        "Harry Potter",
+        "The Morning Show",
+        "Batman",
+        "Superman"
+      ]
+    },
+    "keywords": [
+      "Bel Powley Petunia Dursley",
+      "HBO Harry Potter series",
+      "Daniel Rigby Vernon Dursley",
+      "Mark Mylod Harry Potter"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/daniel-rigby-and-bel-powley-e1797238596235.jpg?w=1024",
+        "caption": "Bel Powley Reveals HBO's Harry Potter Series Explores Petunia Dursley's Deep, Secret Affection For The Young Wizard",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 09:03:49 +0000"
+  },
   "1duv86g": {
     "id": "1duv86g",
     "type": "news",
@@ -5055,6 +5112,36 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-13T15:00:29Z"
+  },
+  "17lfklt": {
+    "id": "17lfklt",
+    "type": "news",
+    "headline": "JK Rowling Announces She Will Skip the Premiere of the New Harry Potter Television Series",
+    "dek": "The author behind the beloved book series revealed she will not walk the red carpet for the upcoming television adaptation launch, citing personal reasons and a general dislike for high-profile industry events.",
+    "entities": {
+      "people": [
+        "JK Rowling"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Philosopher Stone",
+        "Fantastic Beasts: The Secrets of Dumbledore"
+      ]
+    },
+    "keywords": [
+      "JK Rowling Harry Potter TV show premiere",
+      "JK Rowling skipping Harry Potter premiere",
+      "Harry Potter TV series adaptation",
+      "JK Rowling Fantastic Beasts London premiere"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/jk-premiere.jpg",
+        "caption": "JK Rowling Announces She Will Skip the Premiere of the New Harry Potter Television Series",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 01:28:22 +0000"
   },
   "1prri9f": {
     "id": "1prri9f",
