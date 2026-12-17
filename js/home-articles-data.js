@@ -126,6 +126,95 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 17 Dec 2026 19:51:29 +0000"
   },
+  "1tnmslh": {
+    "id": "1tnmslh",
+    "type": "news",
+    "headline": "Hulu Sets Premiere Date for the Third and Final Season of 'Paradise'",
+    "dek": "The postapocalyptic drama starring Sterling K. Brown will return for its final run on April 26, 2027, launching with three episodes before shifting to a weekly release schedule.",
+    "entities": {
+      "people": [
+        "Michael Schneider",
+        "Katie Couric",
+        "Sterling K. Brown",
+        "Julianne Nicholson",
+        "Thomas Doherty",
+        "Xavier",
+        "Sinatra",
+        "Link",
+        "Dylan",
+        "Sarah Shahi",
+        "Nicole Brydon Bloom",
+        "Krys Marshall",
+        "Enuka Okuma",
+        "Aliyah Mastin",
+        "Percy Daggs IV",
+        "Charlie Evans",
+        "James Marsden",
+        "Shailene Woodley",
+        "Jon Beavers",
+        "Dan Fogelman",
+        "Jess Rosenthal",
+        "John Hoberg",
+        "Steve Beers",
+        "Glenn Ficarra",
+        "John Requa",
+        "Amy Reisenbach",
+        "John Goodman",
+        "Riley Keough",
+        "Lorelei Olivia Mote",
+        "Aaron Paul",
+        "Taip Ceman",
+        "Matthew James Thomas",
+        "James Watkins",
+        "Robin Williams",
+        "Dustin Hoffman",
+        "Shiloh",
+        "Dominic McLaughlin",
+        "Jimmy Kimmel",
+        "Charlie Cox",
+        "Paapa Essiedu",
+        "Meryl Streep",
+        "Greta Gerwig",
+        "David Corenswet",
+        "Raye",
+        "Beyoncé",
+        "David Ellison"
+      ],
+      "titles": [
+        "Paradise",
+        "Fetal Position",
+        "The Studio",
+        "The Simpsons",
+        "Sheriff Country",
+        "The Amazing Race",
+        "Beast in Me",
+        "Clayface",
+        "Hook",
+        "South Park",
+        "Harry Potter",
+        "Daredevil: Born Again",
+        "Avengers: Doomsday",
+        "Narnia",
+        "Superman",
+        "Where Is My Husband!",
+        "La Bola Negra"
+      ]
+    },
+    "keywords": [
+      "Paradise season 3",
+      "Hulu Paradise premiere date",
+      "Sterling K. Brown Paradise",
+      "Paradise final season"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/178582_0229_V1.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Hulu Sets Premiere Date for the Third and Final Season of 'Paradise'",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 19:43:56 +0000"
+  },
   "112pnnc": {
     "id": "112pnnc",
     "type": "news",
@@ -162,6 +251,41 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 18 Dec 2026 01:03:50 +0530"
+  },
+  "1ugu363": {
+    "id": "1ugu363",
+    "type": "news",
+    "headline": "Dylan O'Brien Set to Star in Sam Raimi's Remake of Ventriloquist Horror Film Magic",
+    "dek": "Dylan O'Brien is teaming up with director Sam Raimi once again to lead the upcoming cinematic adaptation of William Goldman's classic horror novel.",
+    "entities": {
+      "people": [
+        "Dylan O'Brien",
+        "Sam Raimi",
+        "Bruce Campbell",
+        "William Goldman",
+        "Richard Attenborough",
+        "Anthony Hopkins"
+      ],
+      "titles": [
+        "Magic",
+        "Send Help",
+        "Evil Dead II"
+      ]
+    },
+    "keywords": [
+      "Magic film",
+      "Dylan O'Brien Sam Raimi",
+      "Magic horror remake",
+      "William Goldman Magic novel"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/17141923/Dylan-OBrien-Magic-casting.jpg",
+        "caption": "Dylan O'Brien Set to Star in Sam Raimi's Remake of Ventriloquist Horror Film Magic",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 19:19:51 +0000"
   },
   "xqw9xy": {
     "id": "xqw9xy",
@@ -1612,6 +1736,34 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 17 Dec 2026 15:10:36 +0200"
   },
+  "ab1h9t": {
+    "id": "ab1h9t",
+    "type": "news",
+    "headline": "Stars Shine Bright on the Red Carpet at the Aspect Filmfare OTT Awards 2026",
+    "dek": "Shriya Pilgaonkar, Sonali Kulkarni, and Zareen Khan dazzled photographers as digital entertainment's biggest names gathered for a glamorous evening.",
+    "entities": {
+      "people": [
+        "Shriya Pilgaonkar",
+        "Sonali Kulkarni",
+        "Zareen Khan"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Aspect Filmfare OTT Awards 2026",
+      "Shriya Pilgaonkar",
+      "Sonali Kulkarni",
+      "Zareen Khan"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/sonali-kulkarni1797511469.jpg",
+        "caption": "Stars Shine Bright on the Red Carpet at the Aspect Filmfare OTT Awards 2026",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-17T18:25:42+05:30"
+  },
   "15ijlbe": {
     "id": "15ijlbe",
     "type": "news",
@@ -1732,6 +1884,37 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 17 Dec 2026 12:33:00 +0000"
+  },
+  "wtg1ws": {
+    "id": "wtg1ws",
+    "type": "news",
+    "headline": "Aspect Filmfare OTT Awards 2026: Anu Malik, Shaan, and Anup Soni Make Stylish Red Carpet Entries",
+    "dek": "The digital entertainment sector gathers for the Aspect Filmfare OTT Awards 2026 as prominent personalities light up the red carpet with their distinct fashion choices.",
+    "entities": {
+      "people": [
+        "Anu Malik",
+        "Shaan",
+        "Anup Soni",
+        "Jiya Surana"
+      ],
+      "titles": [
+        "Aspect Filmfare OTT Awards 2026"
+      ]
+    },
+    "keywords": [
+      "Aspect Filmfare OTT Awards 2026",
+      "Anu Malik Filmfare OTT Awards",
+      "Shaan red carpet look",
+      "Anup Soni Aspect Filmfare OTT Awards"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/anu-malik1797505862.jpg",
+        "caption": "Aspect Filmfare OTT Awards 2026: Anu Malik, Shaan, and Anup Soni Make Stylish Red Carpet Entries",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-17T17:46:23+05:30"
   },
   "ezxiys": {
     "id": "ezxiys",
@@ -4611,161 +4794,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-16T17:00:40Z"
-  },
-  "9w9n36": {
-    "id": "9w9n36",
-    "type": "news",
-    "headline": "Maatrubhumi Box Office Collection Day 13: Salman Khan Film Takes Another Blow Midweek, Manages Only ₹43 Lakhs",
-    "dek": "Salman Khan-starrer Maatrubhumi has failed to meet audience expectations, as reflected in its shocking box office outcome.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Apoorva Lakhia",
-        "Shraddha Kapoor",
-        "Chitrangada Singh",
-        "Anoop Bikram Shahi",
-        "Zeyn Shaw",
-        "Prashant Tamang",
-        "Santanu Das"
-      ],
-      "titles": [
-        "Maatrubhumi",
-        "Antim",
-        "Eetha",
-        "Dune 3",
-        "Avengers Doomsday"
-      ]
-    },
-    "keywords": [
-      "Maatrubhumi film",
-      "Salman Khan Maatrubhumi box office",
-      "Maatrubhumi collection day 13",
-      "Apoorva Lakhia Maatrubhumi movie"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/salman_khan_1769436573180_1769436578237_1797438531891_LgJx_87353005-d89b-4cc9-b239-9900995cb760_PFHm.jpeg",
-        "caption": "Maatrubhumi Box Office Collection Day 13: Salman Khan Film Takes Another Blow Midweek, Manages Only ₹43 Lakhs",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 22:13:08 +0530"
-  },
-  "18u8fv1": {
-    "id": "18u8fv1",
-    "type": "news",
-    "headline": "When Will Avengers: Doomsday Premiere On Disney+ And Digital?",
-    "dek": "Exploring the expected release timeline for Avengers: Doomsday on Disney+, digital rental, and physical media following its theatrical debut.",
-    "entities": {
-      "people": [
-        "Cooper Hood",
-        "Steve Rogers",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Robert Downey Jr.",
-        "James Marsden",
-        "Anthony Russo",
-        "Joe Russo",
-        "Stephen McFeely",
-        "Michael Waldron",
-        "Kevin Feige",
-        "Louis D'Esposito",
-        "Jonathan Schwartz",
-        "Pedro Pascal",
-        "Jonathan Majors",
-        "Dwayne Johnson"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Spider-Man: Brand New Day",
-        "Deadpool Wolverine",
-        "Black Panther: Wakanda Forever",
-        "Avengers: Infinity War",
-        "Avengers: Endgame",
-        "Eternals",
-        "Thunderbolts*",
-        "Avatar: The Way of Water",
-        "Indiana Jones and the Dial of Destiny",
-        "Avengers: Secret Wars",
-        "Moana"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday streaming release",
-      "Avengers Doomsday Disney Plus date",
-      "Avengers Doomsday digital release",
-      "Avengers Doomsday physical media Blu-ray"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/doctor-doom-looking-at-his-glowing-hand-in-avengers-doomsday.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "When Will Avengers: Doomsday Premiere On Disney+ And Digital?",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 16:30:19 GMT"
-  },
-  "vrsqs9": {
-    "id": "vrsqs9",
-    "type": "news",
-    "headline": "Ben Barnes Set for Broadway Debut in The Sound of Music Revival",
-    "dek": "The Chronicles of Narnia star is stepping onto the Broadway stage for the very first time, starring as Captain von Trapp alongside Jasmine Amy Rogers and Victoria Clark.",
-    "entities": {
-      "people": [
-        "Ben Barnes",
-        "Jasmine Amy Rogers",
-        "Victoria Clark"
-      ],
-      "titles": [
-        "The Sound of Music",
-        "The History Boys",
-        "Birdsong"
-      ]
-    },
-    "keywords": [
-      "Ben Barnes Sound of Music",
-      "Jasmine Amy Rogers Broadway",
-      "The Sound of Music revival",
-      "Ben Barnes Captain von Trapp"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/ben-barnes-sound-of-music.jpg",
-        "caption": "Ben Barnes Set for Broadway Debut in The Sound of Music Revival",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 16:23:42 +0000"
-  },
-  "1nfxvnc": {
-    "id": "1nfxvnc",
-    "type": "news",
-    "headline": "How to Watch Beast Games Season 3 for Free: Release Date, Time, and Episode Guide",
-    "dek": "Discover how to stream the latest season of the hit competition series hosted by Jimmy Donaldson, featuring a global tournament and a massive cash prize.",
-    "entities": {
-      "people": [
-        "Jimmy Donaldson",
-        "MrBeast"
-      ],
-      "titles": [
-        "Beast Games"
-      ]
-    },
-    "keywords": [
-      "Beast Games Season 3",
-      "MrBeast Prime Video",
-      "Beast Games release date",
-      "Jimmy Donaldson Beast Games"
-    ],
-    "images": [
-      {
-        "url": "https://decider.com/wp-content/uploads/2026/12/beast-games-season-3.jpg?quality=75&amp;strip=all&amp;w=680&amp;h=356&amp;crop=1",
-        "caption": "How to Watch Beast Games Season 3 for Free: Release Date, Time, and Episode Guide",
-        "source": "Decider"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 11:15:00 -0500"
   },
   "1pw4ozu": {
     "id": "1pw4ozu",
