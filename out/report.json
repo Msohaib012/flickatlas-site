@@ -2,11 +2,10 @@
  "today_pkt": "2026-12-17",
  "sources": 137,
  "status": {
-  "not_due": 136,
-  "ok": 1
+  "not_due": 137
  },
- "queue_total": 254,
- "stories_total": 263,
+ "queue_total": 243,
+ "stories_total": 254,
  "duplicates_removed": 0,
  "categories": {
   "Box Office": 4,
@@ -15,11 +14,11 @@
   "Music / OST": 7,
   "Episodes": 4,
   "Upcoming releases": 0,
-  "OTT / Streaming": 8,
-  "TV & Dramas": 11,
+  "OTT / Streaming": 7,
+  "TV & Dramas": 10,
   "Celebrity news & events": 7,
-  "Movies": 205,
-  "Entertainment viral": 1
+  "Movies": 197,
+  "Entertainment viral": 0
  },
  "dropped": {},
  "per_source": [
@@ -88,10 +87,10 @@
   },
   {
    "source": "UpcomingZone",
-   "status": "ok",
+   "status": "not_due",
    "new": 0,
-   "total": 4,
-   "note": ""
+   "total": 0,
+   "note": "12h cadence: check not due"
   },
   {
    "source": "Filmfare",
