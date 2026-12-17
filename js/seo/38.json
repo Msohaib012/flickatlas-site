@@ -1,6 +1,6 @@
 {
  "bucket": "38",
- "count": 97,
+ "count": 98,
  "titles": {
   "movie:10138": {
    "d": "Iron Man 2 (2010): Adventure/Action film. Story: With the world now aware of his dual life as the… See cast, budget $200M, and TMDB rating 6.9/10.",
@@ -1909,6 +1909,54 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>A Madman (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 29 November 2026</li><li>Director: Yang Ling</li><li>Genres: Drama, TV Movie</li><li>Original language: Chinese</li><li>Spoken languages: Chinese</li><li>Production countries: TW</li></ul>\n<h2>Top cast</h2>\n<ul><li>Chu Chung-heng</li><li>Peace Yang</li><li>Hsia Teng-hung</li><li>Wilson Liu</li><li>Huang Wei</li><li>Wang Rong-yu</li><li>Huang Chih-ling</li><li>Tsai Yi-ling</li><li>Ye Ting-qi</li><li>Jason Hu</li></ul>\n</article>",
    "t": "A Madman (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1616138": {
+   "d": "Tristan Forever (2026): Documentary film. Story: For 30 years, a doctor from Paris has maintained a… See cast and release date 24 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/hrq7JDH3oN9XojIqQOxxMZPGoNo.jpg",
+   "industry": "world",
+   "k": "Tristan Forever, Tristan Forever movie, Tristan Forever cast, Tristan Forever story, Tristan Forever box office collection, Tristan Forever budget, Tristan Forever review, Tristan Forever rating, Tristan Forever release date, Tristan Forever Documentary, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Loran Bonnardot"
+     },
+     {
+      "@type": "Person",
+      "name": "Glenda Rogers"
+     }
+    ],
+    "description": "Tristan Forever (2026): Documentary film. Story: For 30 years, a doctor from Paris has maintained a… See cast and release date 24 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Tobias Nölle"
+     },
+     {
+      "@type": "Person",
+      "name": "Loran Bonnardot"
+     }
+    ],
+    "duration": "PT90M",
+    "genre": [
+     "Documentary"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/hrq7JDH3oN9XojIqQOxxMZPGoNo.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1616138",
+    "name": "Tristan Forever",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-24"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1616138"
+   },
+   "modified": "",
+   "published": "2026-12-17",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Tristan Forever (2026)</h1>\n<p class=\"ssr-lead\">For 30 years, a doctor from Paris has maintained a friendship with a fisherman on Tristan da Cunha, the most isolated inhabited island in the world. Now he travels back one more time, with the plan to stay there for good.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 24 December 2026</li><li>Runtime: 90 minutes</li><li>Director: Tobias Nölle, Loran Bonnardot</li><li>Genres: Documentary</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French, English</li><li>Production countries: CH</li></ul>\n<h2>Top cast</h2>\n<ul><li>Loran Bonnardot</li><li>Glenda Rogers</li></ul>\n</article>",
+   "t": "Tristan Forever (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1619638": {

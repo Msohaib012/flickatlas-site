@@ -1,63 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-18",
-   "fetch_new": 2535,
-   "gemini_drafts": 85,
-   "published_today": 84,
-   "posts_total": 3030,
-   "approved": null,
-   "rejected": null,
-   "per_category": {
-    "Box Office": 133,
-    "Awards": 232,
-    "Trailers": 186,
-    "Music / OST": 366,
-    "Episodes": 181,
-    "Upcoming releases": 98,
-    "OTT / Streaming": 463,
-    "TV & Dramas": 164,
-    "Celebrity news & events": 323,
-    "Movies": 7138,
-    "Entertainment viral": 25
-   },
-   "hours_fetch": {
-    "1": 226,
-    "3": 129,
-    "5": 103,
-    "7": 93,
-    "8": 0,
-    "9": 162,
-    "12": 158,
-    "14": 317,
-    "16": 183,
-    "17": 0,
-    "18": 164,
-    "20": 356,
-    "22": 306,
-    "0": 338
-   },
-   "hours_gemini": {
-    "1": 8,
-    "2": 4,
-    "3": 4,
-    "5": 4,
-    "6": 4,
-    "7": 4,
-    "8": 4,
-    "9": 8,
-    "12": 8,
-    "13": 4,
-    "14": 4,
-    "15": 4,
-    "16": 4,
-    "17": 4,
-    "18": 4,
-    "20": 8,
-    "22": 5
-   }
-  },
-  {
    "date": "2026-11-19",
    "fetch_new": 2264,
    "gemini_drafts": 99,
@@ -1823,23 +1766,23 @@
   },
   {
    "date": "2026-12-17",
-   "fetch_new": 2053,
-   "gemini_drafts": 100,
+   "fetch_new": 2190,
+   "gemini_drafts": 104,
    "published_today": 91,
    "posts_total": 6963,
    "approved": null,
    "rejected": null,
    "per_category": {
-    "Box Office": 85,
-    "Awards": 136,
-    "Trailers": 144,
-    "Music / OST": 174,
-    "Episodes": 139,
-    "Upcoming releases": 37,
-    "OTT / Streaming": 207,
-    "TV & Dramas": 200,
-    "Celebrity news & events": 254,
-    "Movies": 5889,
+    "Box Office": 90,
+    "Awards": 148,
+    "Trailers": 153,
+    "Music / OST": 182,
+    "Episodes": 145,
+    "Upcoming releases": 40,
+    "OTT / Streaming": 225,
+    "TV & Dramas": 210,
+    "Celebrity news & events": 263,
+    "Movies": 6139,
     "Entertainment viral": 30
    },
    "hours_fetch": {
@@ -1857,7 +1800,8 @@
     "17": 181,
     "18": 83,
     "20": 288,
-    "22": 415
+    "22": 415,
+    "0": 137
    },
    "hours_gemini": {
     "0": 4,
@@ -1881,8 +1825,21 @@
     "19": 4,
     "20": 4,
     "21": 4,
-    "22": 4
+    "22": 4,
+    "23": 4
    }
+  },
+  {
+   "date": "2026-12-18",
+   "fetch_new": 0,
+   "gemini_drafts": 0,
+   "published_today": 0,
+   "posts_total": 7015,
+   "approved": null,
+   "rejected": null,
+   "per_category": {},
+   "hours_fetch": {},
+   "hours_gemini": {}
   }
  ],
  "heatmap": {
@@ -1962,7 +1919,7 @@
    "5": 442,
    "13": 515,
    "20": 1540,
-   "0": 252
+   "0": 389
   },
   "4": {
    "0": 241,
@@ -2070,8 +2027,8 @@
   }
  },
  "guards": {
-  "last_report_hash": "f029e5ee02a7287ade729651c3b507fca406b0ce",
-  "last_gemini_generated": "2026-12-17T17:53:46Z"
+  "last_report_hash": "8b08139fce20cf4e3e6172db9de311e2e7ce2eef",
+  "last_gemini_generated": "2026-12-17T18:53:24Z"
  },
- "updated_at": "2026-12-17T17:54:04Z"
+ "updated_at": "2026-12-17T19:09:10Z"
 }

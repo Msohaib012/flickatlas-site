@@ -533,6 +533,18 @@ window.FA_OTT = {
     {
       "date": "2026-12-11",
       "date_kind": "release",
+      "id": 1780021,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-11",
+      "date_kind": "release",
       "id": 256726,
       "providers": [
         {
@@ -9153,6 +9165,18 @@ window.FA_OTT = {
         {
           "logo_path": "/xOwnnrPOQc4bcXVM6joev4nXJRY.png",
           "name": "Animax Amazon Channel"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "1999-05-01",
+      "date_kind": "release",
+      "id": 387,
+      "providers": [
+        {
+          "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+          "name": "VI movies and tv"
         }
       ],
       "type": "tv"

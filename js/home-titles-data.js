@@ -62887,5 +62887,586 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-24",
     "popularity": 0.2015
+  },
+  "1883210": {
+    "id": 1883210,
+    "type": "movie",
+    "title": "God Help Us!",
+    "poster_path": "/56vyXz29duKYF3M3YmiQ33f9TGq.jpg",
+    "backdrop_path": "/n89pKucuk1Z7aIDvahHuT1bWx1k.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After their grandmother dies, two cousins race to find an \"appropriate\" memorial photo after their grandfather rejects every picture that shows her truly alive.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-17",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 0
+  },
+  "1720187": {
+    "id": 1720187,
+    "type": "movie",
+    "title": "Faithless",
+    "poster_path": "/znAhn5hy9N7A1SqoV3Ak0euTNzs.jpg",
+    "backdrop_path": "/fEiRYrHDRF2eI3LtjuVD1FykfBN.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After a personal loss, Savannah’s grief begins to distort her perception of reality. As she tries to understand what she is experiencing, her sense of faith, memory, and truth begins to break down.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.1648
+  },
+  "1879919": {
+    "id": 1879919,
+    "type": "movie",
+    "title": "Panayotis Pascot - Entre les deux",
+    "poster_path": "/fwiyylvpMhCyNiS8s3NZG2VAOkw.jpg",
+    "backdrop_path": "/rIgInwHBBppxQzHpbrlSHyFohJC.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-16",
+    "popularity": 1.9755
+  },
+  "320759": {
+    "id": 320759,
+    "type": "tv",
+    "title": "Hide and See!",
+    "poster_path": "/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+    "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
+    "industry": "world",
+    "original_language": "tr",
+    "origin_country": [
+      "TR"
+    ],
+    "production_countries": [
+      "TR"
+    ],
+    "spoken_languages": [
+      "tr"
+    ],
+    "published_at": "2026-12-17",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-17",
+    "popularity": 3.8762
+  },
+  "1702274": {
+    "id": 1702274,
+    "type": "movie",
+    "title": "Hak: Tuntut atau Tunduk",
+    "poster_path": "/bWt6KyIJ73oGwXIneyjx2U5MFNW.jpg",
+    "backdrop_path": "/yLJUd9ZlLTmTrdEJlM8CyDFka5O.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Hakim, an operations officer at a public market who is desperate to find money to celebrate the birth of his first child. Amidst the challenging economic pressures, the plot explores issues of oppression, the struggle for moral rights, workers' rights, and the survival of the marhaen group from external domination and an oppressive system.",
+    "industry": "world",
+    "original_language": "ms",
+    "origin_country": [
+      "HK",
+      "MY"
+    ],
+    "production_countries": [
+      "MY",
+      "HK"
+    ],
+    "spoken_languages": [
+      "ms"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.9835
+  },
+  "1780021": {
+    "id": 1780021,
+    "type": "movie",
+    "title": "Another Disaster Holiday",
+    "poster_path": "/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
+    "backdrop_path": "/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "overview": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "ZA"
+    ],
+    "production_countries": [
+      "ZA"
+    ],
+    "spoken_languages": [
+      "en",
+      "af"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-12-11",
+    "popularity": 10.5681
+  },
+  "289729": {
+    "id": 289729,
+    "type": "tv",
+    "title": "Unaccustomed Earth",
+    "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+    "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
+    "vote_average": 8.0,
+    "vote_count": 2,
+    "overview": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-17",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-17",
+    "popularity": 4.1953
+  },
+  "1690780": {
+    "id": 1690780,
+    "type": "movie",
+    "title": "The Road Not Taken",
+    "poster_path": "/y2bk1ullOo4qSqgeMK3GIEcuHEX.jpg",
+    "backdrop_path": "/fK7MN80VwKLKwBNaaswovDzk2xr.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A celebrated TV host, facing a crumbling marriage and a strained family, discovers she—not her father—has a hereditary disease, forcing her to reclaim her identity before memory fades.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN",
+      "HK"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 1.0563
+  },
+  "291074": {
+    "id": 291074,
+    "type": "tv",
+    "title": "ted: the animated series",
+    "poster_path": "/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+    "backdrop_path": "/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-17",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-17",
+    "popularity": 5.5714
+  },
+  "1667828": {
+    "id": 1667828,
+    "type": "movie",
+    "title": "BASTA: Start of the Game",
+    "poster_path": "/xtTJgsqbcU5atlF40uHGZYyD7Zk.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Rostov in the early 2000s was the cradle of Russian hip-hop: clubs, apartment concerts, street brawls. Basta searched for his voice, facing trials, mistrust, and hostile competitors, but it was his honest lyrics and charisma that first captivated the Rostov hip-hop community. Against the backdrop of first love, friendship, and family trials, he made his ultimate choice: to devote himself to music.",
+    "industry": "world",
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 1.2869
+  },
+  "1642283": {
+    "id": 1642283,
+    "type": "movie",
+    "title": "Philosophy of the Porch",
+    "poster_path": "/mKBIwr6I4BP8vye3pklxwKBWu4J.jpg",
+    "backdrop_path": "/nMQv2WewkiprhULMs3bBa6RTpKy.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A dedicated young woman serving as her family's primary financial provider finds her matrimonial aspirations permanently derailed when she uncovers a debilitating secret: their ancestral home was pawned by her late father to finance her eldest brother's opulent wedding.",
+    "industry": "world",
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 2.0869
+  },
+  "1616138": {
+    "id": 1616138,
+    "type": "movie",
+    "title": "Tristan Forever",
+    "poster_path": "/9DPBGoVwxnGtEkUaB0YwpBTPaSc.jpg",
+    "backdrop_path": "/hrq7JDH3oN9XojIqQOxxMZPGoNo.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "For 30 years, a doctor from Paris has maintained a friendship with a fisherman on Tristan da Cunha, the most isolated inhabited island in the world. Now he travels back one more time, with the plan to stay there for good.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "CH"
+    ],
+    "production_countries": [
+      "CH"
+    ],
+    "spoken_languages": [
+      "fr",
+      "en"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.7278
+  },
+  "1607692": {
+    "id": 1607692,
+    "type": "movie",
+    "title": "5 cm: Revolution of the Heart",
+    "poster_path": "/84APhzDJT8v1AkPyufxOe8KEat2.jpg",
+    "backdrop_path": "/nUibPxufGS8pZkygFxRIsrVyZVk.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Four inseparable companions pledge lifelong solidarity upon entering secondary education, only for their collective bond to undergo severe emotional and structural strain when the introduction of romantic interests and an transformative journey outside the metropolis force them to confront the inevitable realities of maturity.",
+    "industry": "world",
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 1.2556
+  },
+  "1602431": {
+    "id": 1602431,
+    "type": "movie",
+    "title": "The Trip",
+    "poster_path": "/sGB2lkBh1Xr1PzdPYGKykgrtn2e.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "a two guys travel on a train for something they searching for",
+    "industry": "world",
+    "original_language": "ar",
+    "origin_country": [
+      "IQ"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "ar"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.1885
+  },
+  "1591264": {
+    "id": 1591264,
+    "type": "movie",
+    "title": "Who Killed Artur Falcão?",
+    "poster_path": "/8iPOUa26Ao7HvDn6sgFP3mHHoSs.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On a Christmas Eve that quickly spirals out of control, a group of friends finds themselves embroiled in an unlikely mystery that no one quite knows how to solve. Amid absurd suspicions, embarrassing revelations, and an investigation as improvised as it is chaotic, Christmas Eve dinner transforms into a game of accusations where everyone seems to have something to hide.",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "PT"
+    ],
+    "production_countries": [
+      "PT"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.1728
+  },
+  "1589636": {
+    "id": 1589636,
+    "type": "movie",
+    "title": "What They Left Us",
+    "poster_path": "/fvKsgxMiYylu88zwHq9KsEJc64.jpg",
+    "backdrop_path": "/grNErZizPSbP6FhbQF86cSkRlA8.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Four friends, Bara, Rafa, David and Momon celebrated their school farewell together. However, what if that togetherness turns out to be the last time?",
+    "industry": "world",
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.9666
+  },
+  "1575314": {
+    "id": 1575314,
+    "type": "movie",
+    "title": "The Secret of Christmas",
+    "poster_path": "/eSJ2y3I1j9xxy0XRW8tNSw5kBoh.jpg",
+    "backdrop_path": "/1N5M8yhtWaVM2HDrSGIZxDSDOk7.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "At Christmas time, magic is in the air… but not everyone can see it. When a young girl stumbles upon an unexpected adventure in the middle of a stormy night, a journey full of wonder, hope, and courage begins. A heartwarming story about faith, friendship, and the magic of Christmas.",
+    "industry": "world",
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "production_countries": [
+      "DE"
+    ],
+    "spoken_languages": [
+      "de"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.2282
+  },
+  "1547917": {
+    "id": 1547917,
+    "type": "movie",
+    "title": "Melt My Heart This Christmas",
+    "poster_path": "/10RrWFTCWL01PG2cDOQBEY0GojR.jpg",
+    "backdrop_path": "/3JfxTr2JW8UOaTHXsyUGKItpt92.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Holly, a passionate glassblower, has big dreams of showcasing her art at the local fair, but keeps getting rejected. So, she jumps at the opportunity to help a legendary glassblower while also helping Jack, the man who oversees the entries. Things get complicated when Holly starts secretly displaying her own art under a pseudonym — and it becomes a hit — but she also starts getting closer to Jack.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US",
+      "CA"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Amazon Channel",
+        "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Apple TV channel",
+        "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark TV Amazon Channel",
+        "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-12-24",
+    "popularity": 1.9482
+  },
+  "387": {
+    "id": 387,
+    "type": "tv",
+    "title": "SpongeBob SquarePants",
+    "poster_path": "/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg",
+    "backdrop_path": "/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
+    "vote_average": 7.722,
+    "vote_count": 3332,
+    "overview": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-17",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "VI movies and tv",
+        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "1999-05-01",
+    "popularity": 28.8984
+  },
+  "1883128": {
+    "id": 1883128,
+    "type": "movie",
+    "title": "Taped",
+    "poster_path": "/qQdcwHbqszDMlSWd4scR3KSfnck.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-06",
+    "popularity": 0
   }
 };
