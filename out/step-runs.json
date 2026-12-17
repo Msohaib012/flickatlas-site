@@ -1925,16 +1925,6 @@
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
-    "run_at": "2026-12-17T02:40:45Z",
-    "run_id": "49954128373",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
     "run_at": "2026-12-17T03:03:49Z",
     "run_id": "49962629369",
     "status": "success",
@@ -2412,6 +2402,23 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-17T23:17:04Z",
+    "run_id": "50178390468",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
@@ -3101,16 +3108,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-17T02:40:45Z",
-    "run_id": "49954128373",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-17T03:03:48Z",
     "run_id": "49962629369",
     "status": "success",
@@ -3618,6 +3615,24 @@
     "category": "Trending News",
     "run_at": "2026-12-17T23:00:53Z",
     "run_id": "50176999566",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-17T23:17:03Z",
+    "run_id": "50178390468",
     "status": "success",
     "checked": {
      "candidates": 600,
@@ -8403,5 +8418,5 @@
    }
   ]
  },
- "updated_at": "2026-12-17T23:01:03Z"
+ "updated_at": "2026-12-17T23:17:04Z"
 }
