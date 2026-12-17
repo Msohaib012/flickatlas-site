@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-16T01:51:47Z",
-    "run_id": "49696257986",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Oscars 2027 Shortlists Announced: Odyssey Advances While Indian Entries Miss Out",
-      "Zendaya Wraps Up 2026 Press Tour Promoting Dune: Part Three",
-      "Year Ender 2026: Top 10 Highest-Grossing Bollywood Movies Led By Ramayana and Dhurandhar",
-      "Chris Hemsworth and Elsa Pataky Attend Avengers: Doomsday Premiere"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-16T02:52:36Z",
     "run_id": "49704945005",
     "status": "success",
@@ -1475,6 +1452,24 @@
      "updated": [],
      "count": 7,
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-17T01:31:37Z",
+    "run_id": "49942040692",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
    }
@@ -8137,5 +8132,5 @@
    }
   ]
  },
- "updated_at": "2026-12-17T00:40:53Z"
+ "updated_at": "2026-12-17T01:31:37Z"
 }
