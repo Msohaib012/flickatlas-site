@@ -60,6 +60,77 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 17 Dec 2026 18:50:22 +0000"
   },
+  "7ckiqi": {
+    "id": "7ckiqi",
+    "type": "news",
+    "headline": "2026 Game Awards Reaches Record 205 Million Global Livestreams",
+    "dek": "The annual celebration of video games achieved its highest viewership yet, climbing 20 percent over the previous year with extensive international distribution.",
+    "entities": {
+      "people": [
+        "Michael McDonald",
+        "The Weeknd",
+        "Lady Gaga",
+        "Keanu Reeves",
+        "Manni L. Perez",
+        "Geoff Keighley",
+        "Kimmie Kim",
+        "Richard Preuss",
+        "LeRoy Bennett",
+        "Lara Karchmer"
+      ],
+      "titles": [
+        "Grand Theft Auto VI",
+        "The Witcher 4"
+      ]
+    },
+    "keywords": [
+      "2026 Game Awards",
+      "Grand Theft Auto VI",
+      "The Weeknd Michael McDonald",
+      "Manni L. Perez"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/The-Weeknd-and-Michael-McDonald-3-e1797530119380.jpg?w=1024",
+        "caption": "2026 Game Awards Reaches Record 205 Million Global Livestreams",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 18:38:19 +0000"
+  },
+  "sblkm3": {
+    "id": "sblkm3",
+    "type": "news",
+    "headline": "Richa Chadha Birthday Special: Exploring Her Journey Beyond Conventional Cinema",
+    "dek": "As Richa Chadha celebrates her birthday, we look at five notable ways the actor, producer, and changemaker has defied industry norms and championed meaningful causes.",
+    "entities": {
+      "people": [
+        "Richa Chadha"
+      ],
+      "titles": [
+        "Girls Will Be Girls",
+        "Musafiri",
+        "Masaan",
+        "Fukrey",
+        "Inside Edge",
+        "Gangs of Wasseypur"
+      ]
+    },
+    "keywords": [
+      "Richa Chadha birthday",
+      "Girls Will Be Girls Sundance",
+      "Musafiri YouTube series",
+      "Undercurrent Lab women gaffers"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/richachadhabirthdayd1-53301797529734.jpg",
+        "caption": "Richa Chadha Birthday Special: Exploring Her Journey Beyond Conventional Cinema",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 00:05:25 +0530"
+  },
   "3e9dru": {
     "id": "3e9dru",
     "type": "news",
@@ -145,6 +216,62 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 17 Dec 2026 23:40:19 +0530"
+  },
+  "qzczgh": {
+    "id": "qzczgh",
+    "type": "news",
+    "headline": "Shang-Chi Fans Celebrate Major Streaming Victory as Avengers: Doomsday Arrives",
+    "dek": "Audiences rush back to Disney+ to stream past Marvel Cinematic Universe hits, landing Shang-Chi and the Legend of the Ten Rings a spot in the top ten charts.",
+    "entities": {
+      "people": [
+        "Mahin Sultan",
+        "Simu Liu",
+        "Tony Leung Chiu-wai",
+        "Fala Chen",
+        "Awkwafina",
+        "Meng’er Zhang",
+        "Ben Kingsley",
+        "Michelle Yeoh",
+        "Jake Kasdan",
+        "Kevin Hart",
+        "Dwayne Johnson",
+        "Vanessa Kirby",
+        "Justin Timberlake",
+        "Jessica Biel",
+        "Dominic McLaughlin",
+        "Hayley Atwell",
+        "Sean Bean",
+        "Duncan Jones",
+        "Robert Pattinson"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Shang-Chi and the Legend of the Ten Rings",
+        "Avengers: Endgame",
+        "The Fantastic 4: First Steps",
+        "Thunderbolts*",
+        "Avengers: Infinity War",
+        "Deadpool Wolverine",
+        "Jumanji: Open World",
+        "TIMBERLAKE",
+        "Harry Potter",
+        "Rogue Trooper"
+      ]
+    },
+    "keywords": [
+      "Shang-Chi and the Legend of the Ten Rings",
+      "Avengers: Doomsday",
+      "Shang-Chi Disney plus",
+      "Simu Liu Marvel"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/3_a905eb.jpg?resize=1200,630",
+        "caption": "Shang-Chi Fans Celebrate Major Streaming Victory as Avengers: Doomsday Arrives",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 18:08:19 +0000"
   },
   "1666pqe": {
     "id": "1666pqe",
@@ -1250,6 +1377,41 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-17T13:41:44Z"
+  },
+  "192hzpk": {
+    "id": "192hzpk",
+    "type": "news",
+    "headline": "Inside the Star-Studded Aspect Filmfare OTT Awards 2026",
+    "dek": "A look inside the Aspect Filmfare OTT Awards 2026 reveals candid interactions, warm embraces, and cheerful camaraderie among notable industry figures.",
+    "entities": {
+      "people": [
+        "Raghav Juyal",
+        "Anyaa Singh",
+        "Imtiaz Ali",
+        "Anu Malik",
+        "Amaal Malik",
+        "Shaan",
+        "Sonali Kulkarni",
+        "Anup Soni"
+      ],
+      "titles": [
+        "Aspect Filmfare OTT Awards 2026"
+      ]
+    },
+    "keywords": [
+      "Aspect Filmfare OTT Awards 2026",
+      "Raghav Juyal Anyaa Singh",
+      "Imtiaz Ali Anu Malik",
+      "Filmfare OTT Awards"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/inside-inside-inside1797510200.jpg",
+        "caption": "Inside the Star-Studded Aspect Filmfare OTT Awards 2026",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-17T18:53:46+05:30"
   },
   "vexzli": {
     "id": "vexzli",
@@ -4602,121 +4764,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-16T15:00:27Z"
-  },
-  "anrxi0": {
-    "id": "anrxi0",
-    "type": "news",
-    "headline": "Mitti De Baway Episode 25 Release Delayed Amid Green Entertainment Off-Air Status",
-    "dek": "Fans awaiting Mitti De Baway episode 25 will have to wait longer as Green Entertainment faces broadcast halts following property and studio equipment damage.",
-    "entities": {
-      "people": [
-        "Wahaj Ali",
-        "Mahira Khan",
-        "Syed Wajahat Hussain",
-        "Faiza Iftikhar",
-        "Baala",
-        "Iqbal Chanan",
-        "Bala Gujrati",
-        "Billo",
-        "Bilqees Bano",
-        "Badi Sarkar",
-        "DSP Nawaz Khan",
-        "Phajja",
-        "Naefa"
-      ],
-      "titles": [
-        "Mitti De Baway",
-        "Raqaas",
-        "Nizaam"
-      ]
-    },
-    "keywords": [
-      "Mitti De Baway Ep25",
-      "Wahaj Ali Mahira Khan",
-      "Green Entertainment off air",
-      "Mitti De Baway episode 25 release time"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/mtbep25youtubefeature-60501797427819.jpg",
-        "caption": "Mitti De Baway Episode 25 Release Delayed Amid Green Entertainment Off-Air Status",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 19:13:22 +0530"
-  },
-  "1ttp8cr": {
-    "id": "1ttp8cr",
-    "type": "news",
-    "headline": "Netflix Officially Removes All Six Seasons of the Hit DC Series Supergirl",
-    "dek": "Fans hoping to stream the classic Arrowverse series in the United States will now need to look elsewhere as Netflix drops the show from its library.",
-    "entities": {
-      "people": [
-        "Melissa Benoist",
-        "Grant Gustin",
-        "Stephen Amell",
-        "Tyler Hoechlin",
-        "Elizabeth Tulloch",
-        "Chyler Leigh"
-      ],
-      "titles": [
-        "Supergirl",
-        "Arrow",
-        "Black Lightning",
-        "Legends of Tomorrow",
-        "The Flash",
-        "Superman Lois"
-      ]
-    },
-    "keywords": [
-      "Supergirl series",
-      "Melissa Benoist Supergirl",
-      "Supergirl Netflix removal",
-      "Tyler Hoechlin Superman"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/04/netflix-logo.jpg?w=1200&amp;h=675&amp;fit=crop",
-        "caption": "Netflix Officially Removes All Six Seasons of the Hit DC Series Supergirl",
-        "source": "Collider"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 13:30:12 GMT"
-  },
-  "109p4wr": {
-    "id": "109p4wr",
-    "type": "news",
-    "headline": "Canceled Teenage Mutant Ninja Turtles Animated Series Continues Via New IDW Comic",
-    "dek": "Following the premature cancellation of Paramount+'s animated spinoff, the Mutant Mayhem universe lives on through a brand-new time-traveling comic book series.",
-    "entities": {
-      "people": [
-        "TJ Mills",
-        "Andrew Joustra",
-        "Louie Joyce",
-        "Gigi Dutreix"
-      ],
-      "titles": [
-        "Tales of the Teenage Mutant Ninja Turtles",
-        "Teenage Mutant Ninja Turtles: Mutant Mayhem",
-        "Mutant Mayhem 2",
-        "Tales of the Teenage Mutant Ninja Turtles: Tear in Time",
-        "Tales of the Teenage Mutant Ninja Turtles: Coastal Chaos"
-      ]
-    },
-    "keywords": [
-      "Tales of the Teenage Mutant Ninja Turtles",
-      "Mutant Mayhem 2 release date",
-      "Tear in Time comic",
-      "Teenage Mutant Ninja Turtles Mutant Mayhem"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tales-of-the-teenage-mutant-ninja-turtles.webp?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Canceled Teenage Mutant Ninja Turtles Animated Series Continues Via New IDW Comic",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 13:04:18 GMT"
   },
   "b8mwxo": {
     "id": "b8mwxo",
