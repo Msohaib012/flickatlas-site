@@ -2313,24 +2313,6 @@
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-12-16T00:55:13Z",
-    "run_id": "49687195243",
-    "status": "success",
-    "checked": {
-     "candidates": 874,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 823 unchanged"
-    },
-    "reason": null
-   },
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-12-16T02:05:15Z",
     "run_id": "49696257986",
     "status": "success",
@@ -2739,6 +2721,24 @@
      "updated": [],
      "count": 11,
      "detail": "+0 new rows, 11 updated rows, 824 unchanged"
+    },
+    "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-17T01:38:48Z",
+    "run_id": "49951081631",
+    "status": "success",
+    "checked": {
+     "candidates": 878,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 825 unchanged"
     },
     "reason": null
    }
@@ -8132,5 +8132,5 @@
    }
   ]
  },
- "updated_at": "2026-12-17T01:31:37Z"
+ "updated_at": "2026-12-17T01:38:48Z"
 }
