@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-16T08:52:04Z",
-    "run_id": "49757348375",
-    "status": "success",
-    "checked": {
-     "candidates": 402,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Ramayana: Part 1 Day 41 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
-      "Chhoti Si Baat and Kasautii Zindagii Kay actor Nandita Thakur passes away",
-      "Rangbaaz Khauf Ka Khel EXCLUSIVE! Kanikka Kapur On Her First-Scene Experience With Mohit Raina: He Made Me...",
-      "Double Shuffle Episode 5 Release Timings: Will Fan Chiang Sacrifice Himself Saving Wei Hsi?",
-      "King Trailer Views: Shah Rukh Khan's Film's Trailer Beats Dhurandhar 2; Creates 3 Records",
-      "ENE Repeat OTT Release Date: When And Where To Watch Vishwak Sen And Abhiinav Gomatam's Film Online",
-      "Mareena Michael Wedding: Malayalam Actress Marries Director Justin Varghese, Shares Wedding Photos",
-      "Liao Zhai Eps 1-6 Release Time: A Fox Spirit x Demon Hunter Romance! When, Where To Watch FIRST Ep For Free?",
-      "King: Makes History As Most-Viewed Hindi Trailer On YouTube In First 24 Hours, 3rd Among Bollywood Films",
-      "Ink Ending Explained: Why Does Rupert Murdoch Send Larry Lamb To Australia?",
-      "The Hunger Games: Sunrise On The Reaping Worldwide Box Office: Edges Closer To Dethroning The MonsterVerse’s Biggest Hit",
-      "King Takes Shah Rukh Khan Back to Burj Khalifa With an Arabic Song After His $38 Million Gulf Box Office Run in 2023",
-      "Ajay Devgn's 'Ranger' To Release On May 14, 2027; 'Dada' Moves To July",
-      "Ramayana Closes In on Rs 600 Crore in National Chain Advance Bookings (Excl. Block Seats)",
-      "Anurag reveals the same OTT platform rejected Vedika as she wins award for Musafir Cafe",
-      "Govinda's Dadri Mela performance in Ballia Ends in chaos",
-      "Rajinikanth travels economy class to Kolkata for KIFF 2026",
-      "Nagarjuna slams speculation about his family’s personal life",
-      "Akshay Kumar's 'Samuk' promo to play in theatres with 'Avengers'",
-      "Nicola Coughlan addresses her and her boyfriend Jake Dunn’s 13-year age gap"
-     ],
-     "updated": [],
-     "count": 308,
-     "detail": "322 stories, 2 duplicates removed, 80 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-16T09:51:50Z",
     "run_id": "49768230899",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "255 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-16T10:52:52Z",
-    "run_id": "49779207528",
+    "run_at": "2026-12-17T09:54:22Z",
+    "run_id": "50024772847",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 422,
+     "detail": "RSS/Atom items across 137 sources; 12 source(s) errored"
     },
     "changed": {
      "added": [
-      "Kabir Duhan Singh Discusses His First Comedy Role in Bhuvan Bam's Dhindora 2",
-      "Prime Minister Andy Burnham Announces BBC Licence Fee Overhaul With Universal £150 Levy",
-      "Koffee With Karan Season 9 Episode 10 Set to Premiere with Disha Patani, Aditya Roy Kapur, and Tara Sutaria",
-      "SM Entertainment Idol Shohei Teases Long-Awaited Debut After Four-Year Wait"
+      "Dhurandhar The Revenge to release in Japan on April 9, 2027; makers share Japanese poster",
+      "Liao Zhai Episodes 7-8 Release Timings TODAY: Will Xi Yue-Xia Fei Xue Finally Escape The Paper House Mansion?",
+      "OM OTT Release Date And Platform: When And Where To Watch Dhanush And Mammootty's Film Online",
+      "Balaji Telefilms Firing: Jaipur Police Arrests 21 Year Old Man In Attack At Ekta Kapoor's Office Case",
+      "Why Dalimb Director Wanted Priya Bapat-Jitendra Kumar To Stay Away From Each Other On Set? EXCLUSIVE",
+      "Nine To Six Episode 8 Release Time Today: When & Where To Watch Ep 8 Online In India? What To Expect?",
+      "Delivery Boy Now Streaming On OTT: Where To Watch Radhika Sarathkumar And Leo Sivakumar's Film Online",
+      "Campus Beats Actor Samar Khalatkar Reveals Why Film Debut With Maitreyaa Is Special- EXCLUSIVE",
+      "I've Watched 50+ Web Series. Here Are 4 Crime Dramas Where Neighbours Hide Dark Secrets- Model Colony & More",
+      "Eetha Box Office Day 13: 9th Most Profitable Bollywood Film Of 2026, 8th Highest Grosser Of Shraddha Kapoor’s Career!",
+      "Maatrubhumi Box Office: Set To Finish As Salman Khan’s Lowest-Grossing Film Worldwide In 16 Years!",
+      "The Hunger Games: Sunrise On The Reaping Worldwide Box Office: Can It Break Into The Franchise’s Top 3?",
+      "Dada North America Box Office: Needs 7% Higher Earnings Than Bhagavanth Kesari’s Lifetime Collection To Break Even",
+      "January 12 Vidudala: Venkatesh Daggubati starrer to revolve around two friends’ efforts to resolve a growing rift? Find Out",
+      "ENE Repeat Review: Vishwak Sen's comedy drama serves as enjoyable sequel with nostalgia and charm holding it up",
+      "Dune Part 3 Box Office Collections: Timothée Chalamet and Zendaya starrer grosses Rs 2.75 crore from Wednesday previews in India",
+      "Eetha Box Office Collections: Shraddha Kapoor starrer maintains STRONG hold on 2nd Wednesday, on verge of entering Rs 100 crore club",
+      "Ramayana Loses 80% of Shows as Avengers: Doomsday Arrives; Dune 3 Could Shrink Its Footprint Further",
+      "Ravi Mohan wraps up directorial debut 'An Ordinary Man' starring Yogi Babu",
+      "Clint Eastwood’s ‘Mystic River’ to be remastered for a 4K Ultra HD version 23 years after its release"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 299,
+     "detail": "329 stories, 4 duplicates removed, 93 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1472,27 +1449,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-17T09:55:55Z",
+    "run_id": "50024772847",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Dhurandhar The Revenge Sets Sight On Japan With April 2027 Theatrical Launch",
+      "Kerry Washington's Acclaimed Political Thriller Scandal Finds a New Streaming Home on Paramount+",
+      "O.M: Operation Mole Sets Netflix OTT Release Date After Theatrical Run",
+      "Nine To Six Episode 8 Release Time Today: When And Where To Watch The K-Drama In India"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-16T09:53:04Z",
-    "run_id": "49768230899",
-    "status": "success",
-    "checked": {
-     "candidates": 698,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 694, coming 4"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1906,26 +1888,27 @@
      "detail": "now 712, coming 4"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-16T08:55:48Z",
-    "run_id": "49757348375",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-17T09:55:55Z",
+    "run_id": "50024772847",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 716,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 712, coming 4"
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2318,27 +2301,32 @@
      "count": 3
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-17T10:00:29Z",
+    "run_id": "50024772847",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "bzriz2",
+      "aznm9z",
+      "zs1l2f",
+      "1h4683p",
+      "1duv86g"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-16T10:12:53Z",
-    "run_id": "49768230899",
-    "status": "success",
-    "checked": {
-     "candidates": 877,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 824 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2752,19 +2740,27 @@
      "detail": "+0 new rows, 11 updated rows, 825 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-17T10:00:26Z",
+    "run_id": "50024772847",
+    "status": "success",
+    "checked": {
+     "candidates": 880,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 825 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3001,36 +2997,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-16T08:55:46Z",
-    "run_id": "49757348375",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "U.K. Prime Minister Andy Burnham Announces Shift to Universal Household Levy for BBC Funding",
-      "Johnny Depp To Open Private Archives For Unprecedented Four-Part Netflix Documentary",
-      "Netflix Is Losing A 10-Episode Multiverse Sci-Fi Thriller This Week",
-      "Sad details emerge after GoFundMe couple roasted for requesting donations to go on Disneyland trip",
-      "Suhana Khan's Striking Likeness to Deepika Padukone Sparks Fan Frenzy in 'King' Trailer",
-      "Prabhas Announces New Collaboration With Director Jithu Madhavan",
-      "Choreographer Sekhar Responds to Backlash Over Daaku Maharaaj Track Dabidi Dibidi",
-      "Phoebe Bridgers Surprises Fans With New 47-Track 'Lost Demos' Album Release"
-     ],
-     "updated": [],
-     "count": 8,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3472,19 +3451,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-17T10:00:28Z",
+    "run_id": "50024772847",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Dhurandhar The Revenge Sets Sight On Japan With April 2027 Theatrical Launch",
+      "Kerry Washington's Acclaimed Political Thriller Scandal Finds a New Streaming Home on Paramount+",
+      "O.M: Operation Mole Sets Netflix OTT Release Date After Theatrical Run",
+      "Nine To Six Episode 8 Release Time Today: When And Where To Watch The K-Drama In India"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3758,19 +3750,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4075,31 +4067,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-16T08:52:57Z",
-    "run_id": "49757348375",
-    "status": "success",
-    "checked": {
-     "candidates": 8,
-     "detail": "news queue items drafted this run; 308 still unprocessed; today by category: movies 6/6, tv_dramas 4/4, episodes 0/2, box_office 7/6, celebrities_events 5/5, upcoming_releases 5/4, ott_streaming 5/4, trailers 2/3, awards 4/2, music_ost 1/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "U.K. Prime Minister Andy Burnham Announces Shift to Universal Household Levy for BBC Funding",
-      "Sad details emerge after GoFundMe couple roasted for requesting donations to go on Disneyland trip",
-      "Johnny Depp To Open Private Archives For Unprecedented Four-Part Netflix Documentary",
-      "Netflix Is Losing A 10-Episode Multiverse Sci-Fi Thriller This Week"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4597,19 +4577,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-17T09:55:54Z",
+    "run_id": "50024772847",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 299 still unprocessed; today by category: movies 7/6, tv_dramas 6/4, episodes 0/2, box_office 6/6, celebrities_events 6/5, upcoming_releases 2/4, ott_streaming 10/4, trailers 3/3, awards 2/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Dhurandhar The Revenge Sets Sight On Japan With April 2027 Theatrical Launch",
+      "Kerry Washington's Acclaimed Political Thriller Scandal Finds a New Streaming Home on Paramount+",
+      "O.M: Operation Mole Sets Netflix OTT Release Date After Theatrical Run",
+      "Nine To Six Episode 8 Release Time Today: When And Where To Watch The K-Drama In India"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4923,24 +4915,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-17T09:57:30Z",
+    "run_id": "50024772847",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 80,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5270,24 +5264,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 46,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5587,19 +5581,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 25,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5849,19 +5848,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6096,19 +6095,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6398,19 +6397,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6651,19 +6650,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6893,19 +6892,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7158,31 +7157,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-15T09:56:31Z",
-    "run_id": "49511985631",
-    "status": "success",
-    "checked": {
-     "candidates": 700,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 626"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7688,19 +7675,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-17T09:56:38Z",
+    "run_id": "50024772847",
+    "status": "success",
+    "checked": {
+     "candidates": 705,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 34; attempt cooldown deferred: 671"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -7940,19 +7939,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-16T08:55:57Z",
-    "run_id": "49757348375",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8182,8 +8181,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-17T10:00:42Z",
+    "run_id": "50024772847",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-17T08:59:33Z"
+ "updated_at": "2026-12-17T10:00:42Z"
 }
