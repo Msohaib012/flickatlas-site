@@ -1,6 +1,6 @@
 {
  "bucket": "90",
- "count": 86,
+ "count": 87,
  "titles": {
   "movie:1022690": {
    "d": "Ricky Stanicky (2024): Comedy film. Story: When three childhood best friends pull a prank gone… See cast, budget $49.7M, and TMDB rating 6.5/10.",
@@ -319,6 +319,73 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Fear the Night (2023)</h1>\n<p class=\"ssr-lead\">During a bachelorette party in a secluded California farmhouse, masked intruders launch a brutal attack, forcing eight women to fight for survival. Led by Tess, a troubled military veteran, they unite to defend themselves throughout a harrowing night.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 November 2023</li><li>Runtime: 92 minutes</li><li>Director: Neil LaBute</li><li>Genres: Action, Thriller, Horror</li><li>Tagline: Fight til dawn.</li><li>Certification: MA 15+</li><li>Original language: English</li><li>Spoken languages: French, English</li><li>Production countries: United States</li><li>Official trailer: Official International Trailer</li><li>TMDB rating: 5.9/10 (322 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Maggie Q as Tess</li><li>Kat Foster as Beth</li><li>Travis Hammer as Perry</li><li>Gia Crovatin as Mia</li><li>Brenda Meaney as Bridget</li><li>Ito Aghayere as Noelle</li><li>Kirstin Leigh as Esther</li><li>Highdee Kuan as Rose</li><li>KeiLyn Durrel Jones as Alfonse</li><li>Roshni Shukla as Divya</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Amazon Prime Video, Amazon Prime Video with Ads</li><li>Rent: Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home</li><li>Buy: Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home</li></ul>\n</article>",
    "t": "Fear the Night (2023) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2023"
+  },
+  "movie:11490": {
+   "d": "The Child (2005): Drama film. Story: A poor young Belgian mother wants her petty thief of… See cast, TMDB rating 7.1/10, and release date 14 September 2005.",
+   "img": "https://image.tmdb.org/t/p/w780/rCNR48c7ysIXmF2uqn8alwF4HKi.jpg",
+   "industry": "world",
+   "k": "The Child, The Child movie, The Child cast, The Child story, The Child box office collection, The Child budget, The Child review, The Child rating, The Child release date, The Child Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Jérémie Renier"
+     },
+     {
+      "@type": "Person",
+      "name": "Déborah François"
+     },
+     {
+      "@type": "Person",
+      "name": "Olivier Gourmet"
+     },
+     {
+      "@type": "Person",
+      "name": "Jérémie Segard"
+     },
+     {
+      "@type": "Person",
+      "name": "Stéphane Bissot"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 299,
+     "ratingValue": 7.1,
+     "worstRating": 0
+    },
+    "description": "The Child (2005): Drama film. Story: A poor young Belgian mother wants her petty thief of… See cast, TMDB rating 7.1/10, and release date 14 September 2005.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Luc Dardenne"
+     },
+     {
+      "@type": "Person",
+      "name": "Jean-Pierre Dardenne"
+     }
+    ],
+    "duration": "PT96M",
+    "genre": [
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/rCNR48c7ysIXmF2uqn8alwF4HKi.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=11490",
+    "name": "The Child",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2005-09-14"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=11490"
+   },
+   "modified": "",
+   "published": "2026-12-17",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Child (2005)</h1>\n<p class=\"ssr-lead\">A poor young Belgian mother wants her petty thief of a boyfriend to be gainfully employed to raise their newborn child, but he has other ideas.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 14 September 2005</li><li>Runtime: 96 minutes</li><li>Director: Luc Dardenne, Jean-Pierre Dardenne</li><li>Genres: Drama</li><li>Certification: R</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: BE, France</li><li>TMDB rating: 7.1/10 (299 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jérémie Renier as Bruno</li><li>Déborah François as Sonia</li><li>Olivier Gourmet as Policier</li><li>Jérémie Segard as Steve</li><li>Stéphane Bissot as La receleuse</li><li>François Olivier as Remy</li><li>Mireille Bailly as Mère de Bruno</li><li>Fabrizio Rongione as Jeune Bandit</li><li>Anne Gerard as Commerçante</li><li>Bernard Marbaix as Commerçante</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Rent: Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home</li><li>Buy: Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home</li></ul>\n</article>",
+   "t": "The Child (2005) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2005"
   },
   "movie:11590": {
    "d": "Slap Shot (1977): Comedy/Drama film. Story: To build up attendance at their games, the management… See cast, budget $6M, and TMDB rating 6.8/10.",

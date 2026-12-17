@@ -1,6 +1,6 @@
 {
  "bucket": "67",
- "count": 78,
+ "count": 79,
  "titles": {
   "movie:10167": {
    "backdrop_path": "/kn2DrfbjYWyNAXlYjCIhQPOTEYd.jpg",
@@ -6379,6 +6379,119 @@
    "type": "movie",
    "vote_average": 6.8,
    "vote_count": 441
+  },
+  "movie:496967": {
+   "backdrop_path": "/kWkAWQQrlI5Rq2CtC5aYac9dx9V.jpg",
+   "budget": 1600000,
+   "cast": [
+    {
+     "c": "Ada",
+     "n": "Mame Bineta Sane"
+    },
+    {
+     "c": "Issa",
+     "n": "Amadou Mbow"
+    },
+    {
+     "c": "Souleimane",
+     "n": "Ibrahima Traore"
+    },
+    {
+     "c": "Dior",
+     "n": "Nicole Sougou"
+    },
+    {
+     "c": "Fanta",
+     "n": "Aminata Kane"
+    },
+    {
+     "c": "Mariama",
+     "n": "Mariama Gassama"
+    },
+    {
+     "c": "Coumba",
+     "n": "Coumba Dieng"
+    },
+    {
+     "c": "Moustapha",
+     "n": "Ibrahima Mbaye"
+    },
+    {
+     "c": "Mr. Ndiaye",
+     "n": "Diankou Sembene"
+    },
+    {
+     "c": "Cheikh",
+     "n": "Abdou Balde"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG-13",
+   "date_kind": "release",
+   "director": [
+    "Mati Diop"
+   ],
+   "genres": [
+    "Drama",
+    "Romance",
+    "Fantasy"
+   ],
+   "id": 496967,
+   "industry": "world",
+   "origin_country": [
+    "FR"
+   ],
+   "original_language": "fr",
+   "overview": "Arranged to marry a rich man, young Ada is crushed when her true love goes missing at sea during a migration attempt — until a miracle reunites them.",
+   "popularity": 2.5085,
+   "poster_path": "/zRnZM6HqglFK31MYyrTSQVlj1dQ.jpg",
+   "production_countries": [
+    "FR",
+    "SN",
+    "BE"
+   ],
+   "providers": [
+    {
+     "name": "Netflix"
+    },
+    {
+     "name": "Netflix Standard with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+     "name": "Netflix",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-17",
+   "release_date": "2019-10-02",
+   "revenue": 0,
+   "runtime": 106,
+   "source": "catalogue",
+   "spoken_languages": [
+    "ar",
+    "fr",
+    "en",
+    "wo"
+   ],
+   "status": "Released",
+   "tagline": "Every love story is a ghost story.",
+   "title": "Atlantics",
+   "trailer": {
+    "key": "vhcXyK8s-io",
+    "name": "Official Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.731,
+   "vote_count": 299
   },
   "movie:52067": {
    "backdrop_path": "/uWcDpcbIlIwHkdtklsAoyrBkdTZ.jpg",

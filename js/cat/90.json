@@ -1,6 +1,6 @@
 {
  "bucket": "90",
- "count": 63,
+ "count": 64,
  "titles": {
   "movie:1022690": {
    "backdrop_path": "/wfdHCilp8cNPK7tK4jLgdUT7703.jpg",
@@ -710,6 +710,158 @@
    "type": "movie",
    "vote_average": 5.888,
    "vote_count": 322
+  },
+  "movie:11490": {
+   "backdrop_path": "/rCNR48c7ysIXmF2uqn8alwF4HKi.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Bruno",
+     "n": "Jérémie Renier"
+    },
+    {
+     "c": "Sonia",
+     "n": "Déborah François"
+    },
+    {
+     "c": "Policier",
+     "n": "Olivier Gourmet"
+    },
+    {
+     "c": "Steve",
+     "n": "Jérémie Segard"
+    },
+    {
+     "c": "La receleuse",
+     "n": "Stéphane Bissot"
+    },
+    {
+     "c": "Remy",
+     "n": "François Olivier"
+    },
+    {
+     "c": "Mère de Bruno",
+     "n": "Mireille Bailly"
+    },
+    {
+     "c": "Jeune Bandit",
+     "n": "Fabrizio Rongione"
+    },
+    {
+     "c": "Commerçante",
+     "n": "Anne Gerard"
+    },
+    {
+     "c": "Commerçante",
+     "n": "Bernard Marbaix"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Luc Dardenne",
+    "Jean-Pierre Dardenne"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "id": 11490,
+   "industry": "world",
+   "origin_country": [
+    "BE",
+    "FR"
+   ],
+   "original_language": "fr",
+   "overview": "A poor young Belgian mother wants her petty thief of a boyfriend to be gainfully employed to raise their newborn child, but he has other ideas.",
+   "popularity": 1.4124,
+   "poster_path": "/dk7ZpsVKLt2nwjQZZIde0WP4oQV.jpg",
+   "production_countries": [
+    "BE",
+    "FR"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-17",
+   "release_date": "2005-09-14",
+   "revenue": 5507396,
+   "runtime": 96,
+   "source": "catalogue",
+   "spoken_languages": [
+    "fr"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "The Child",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.067,
+   "vote_count": 299
   },
   "movie:11590": {
    "backdrop_path": "/kAMgr9znXqu07SQjdbT1vwUeqYD.jpg",

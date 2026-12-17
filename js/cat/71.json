@@ -1,6 +1,6 @@
 {
  "bucket": "71",
- "count": 85,
+ "count": 86,
  "titles": {
   "movie:100271": {
    "backdrop_path": "/2vc5hXc4pMXcKOOsOuyI2MQ1AdK.jpg",
@@ -3583,6 +3583,96 @@
    "type": "movie",
    "vote_average": 6.993,
    "vote_count": 378
+  },
+  "movie:20871": {
+   "backdrop_path": "/ky6bvpEtk1cpmIDiV2hXsCXwiNs.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Evgeni Ivanovich Troshkin / Dotsent",
+     "n": "Evgeni Leonov"
+    },
+    {
+     "c": "Khmyr",
+     "n": "Georgiy Vitsin"
+    },
+    {
+     "c": "Kosoy",
+     "n": "Savely Kramarov"
+    },
+    {
+     "c": "Alibaba",
+     "n": "Radner Muratov"
+    },
+    {
+     "c": "Nikolai Georgievich Maltsev",
+     "n": "Erast Garin"
+    },
+    {
+     "c": "Lyudmila, Maltsev's daughter",
+     "n": "Natalya Fateyeva"
+    },
+    {
+     "c": "authority Nikolai Pitersky",
+     "n": "Roman Filippov"
+    },
+    {
+     "c": "senior lieutenant Vladimir Nikolaevich Slavin",
+     "n": "Oleg Vidov"
+    },
+    {
+     "c": "police colonel",
+     "n": "Nikolay Olyalin"
+    },
+    {
+     "c": "chess player",
+     "n": "Anatoliy Papanov"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "6",
+   "date_kind": "release",
+   "director": [
+    "Aleksandr Sery"
+   ],
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "id": 20871,
+   "industry": "world",
+   "origin_country": [
+    "SU"
+   ],
+   "original_language": "ru",
+   "overview": "Kindergarten teacher Evgeniy Ivanovich Troshkin is reluctantly sent undercover to take the place of an imprisoned thief who stole Alexander the Great's helmet. Evgeniy uses his striking resemblance to the thief to infiltrate his gang and learn the location of the stolen artifact. He finds the gangsters are unexpectedly similar to his students- they also need love and care.",
+   "popularity": 2.0295,
+   "poster_path": "/owZ2KQ2x99XqMprSvFNeTdmCBk8.jpg",
+   "production_countries": [
+    "SU"
+   ],
+   "providers": [],
+   "providers_wtw": [],
+   "published_at": "2026-12-17",
+   "release_date": "1971-12-13",
+   "revenue": 0,
+   "runtime": 88,
+   "source": "catalogue",
+   "spoken_languages": [
+    "ru"
+   ],
+   "status": "Released",
+   "tagline": "An Inharmonious Comedy",
+   "title": "Gentlemen of Fortune",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.827,
+   "vote_count": 300
   },
   "movie:2171": {
    "backdrop_path": "/boct1C0KWZ533T6o5qjFVfaUpSt.jpg",
