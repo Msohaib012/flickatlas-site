@@ -1,8 +1,8 @@
 {
   "connected": true,
-  "generated": "2026-12-17T19:09:07Z",
+  "generated": "2026-12-17T21:06:26Z",
   "realtime": {
-    "active_users": 38
+    "active_users": 45
   },
   "today": {
     "users": 0,
@@ -11,22 +11,22 @@
     "avg_session_seconds": 0
   },
   "last7": {
-    "users": 6281,
-    "pageviews": 6334,
-    "sessions": 6372,
+    "users": 6496,
+    "pageviews": 6536,
+    "sessions": 6559,
     "avg_session_seconds": 5.1
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 3583,
+      "views": 3729,
       "avg_time_seconds": 2.8
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 1131,
+      "views": 1173,
       "avg_time_seconds": 4.5
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 6180,
-      "users": 6084
+      "sessions": 6371,
+      "users": 6292
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 281,
-      "users": 280
+      "sessions": 284,
+      "users": 283
     },
     {
       "source": "google",
@@ -125,19 +125,19 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1553
+      "users": 1619
     },
     {
       "country": "Singapore",
-      "users": 1379
+      "users": 1436
     },
     {
       "country": "Brazil",
-      "users": 674
+      "users": 682
     },
     {
       "country": "Hong Kong",
-      "users": 647
+      "users": 657
     },
     {
       "country": "Indonesia",
@@ -145,29 +145,29 @@
     },
     {
       "country": "United Kingdom",
-      "users": 407
+      "users": 424
     },
     {
       "country": "Argentina",
-      "users": 212
+      "users": 218
     },
     {
       "country": "Germany",
-      "users": 186
+      "users": 203
     },
     {
       "country": "China",
-      "users": 177
+      "users": 183
     },
     {
       "country": "Canada",
-      "users": 155
+      "users": 161
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 6248
+      "users": 6464
     },
     {
       "device": "mobile",
