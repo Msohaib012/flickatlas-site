@@ -36,6 +36,194 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 17 Dec 2026 15:10:36 +0200"
   },
+  "15ijlbe": {
+    "id": "15ijlbe",
+    "type": "news",
+    "headline": "Donald Trump Vetoes Epstein Transparency Act II",
+    "dek": "President Donald Trump has rejected legislation aimed at forcing the Justice Department to release additional government files related to Jeffrey Epstein.",
+    "entities": {
+      "people": [
+        "Donald Trump",
+        "Jeffrey Epstein",
+        "Steve Bannon",
+        "Bill Barr",
+        "Thomas Massie"
+      ],
+      "titles": [
+        "Epstein Transparency Act II"
+      ]
+    },
+    "keywords": [
+      "Donald Trump Epstein veto",
+      "Epstein Transparency Act II",
+      "Jeffrey Epstein files release",
+      "Thomas Massie Epstein bill"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/Donald-Trump.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Donald Trump Vetoes Epstein Transparency Act II",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-17T12:52:30Z"
+  },
+  "58o87a": {
+    "id": "58o87a",
+    "type": "news",
+    "headline": "Simi Garewal Releases Childhood Diary-Based Autobiography Of Tales Untold",
+    "dek": "The veteran actor and television host has published her autobiography, drawing from personal journals maintained since her youth.",
+    "entities": {
+      "people": [
+        "Simi Garewal",
+        "Amitabh Bachchan",
+        "Shah Rukh Khan",
+        "Mukesh Ambani",
+        "Ratan Tata",
+        "John Guillermin",
+        "Raj Khosla",
+        "Raj Kapoor",
+        "Mithun Chakraborty",
+        "Anuradha Patel",
+        "Amrish Puri",
+        "Alia Bhatt",
+        "Raha Kapoor",
+        "Johnny Depp"
+      ],
+      "titles": [
+        "Of Tales Untold",
+        "Rendezvous with Simi Garewal",
+        "Tarzan Goes to India",
+        "Do Badan",
+        "Mera Naam Joker",
+        "Woman's World",
+        "Living Legend Raj Kapoor",
+        "India's Rajiv",
+        "Rukhsat"
+      ]
+    },
+    "keywords": [
+      "Simi Garewal autobiography",
+      "Of Tales Untold book",
+      "Simi Garewal childhood diaries",
+      "Rendezvous with Simi Garewal"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/16161607/Miss-Malini-Wordpress-Images-2026-12-16T161523.696.jpg",
+        "caption": "Simi Garewal Releases Childhood Diary-Based Autobiography Of Tales Untold",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-12-17T12:52:30Z"
+  },
+  "ezxiys": {
+    "id": "ezxiys",
+    "type": "news",
+    "headline": "HBO's Harry Potter TV Show First Reactions Praise 'Excellent' Opening Episodes",
+    "dek": "Early responses for HBO's upcoming Harry Potter television series have arrived, with critics sharing mixed feelings of high praise and cautious skepticism ahead of its Christmas debut.",
+    "entities": {
+      "people": [
+        "Dominic McLaughlin",
+        "Jordan Farley",
+        "Steven Weintraub",
+        "Jamie Graham",
+        "Thiego Novais",
+        "Kierra Lewis",
+        "Daniel Radcliffe",
+        "Arabella Stanton",
+        "Alistair Stout",
+        "John Lithgow",
+        "Paapa Essiedu",
+        "Nick Frost",
+        "Bradley Russell"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Philosopher's Stone",
+        "A Knight of the Seven Kingdoms",
+        "The Rings of Power",
+        "Path of Exile 2",
+        "Avengers: Doomsday",
+        "Clair Obscur: Expedition 33",
+        "Cyberpunk: Night City Stories",
+        "Secret Invasion",
+        "Ant-Man 3",
+        "Silksong"
+      ]
+    },
+    "keywords": [
+      "Harry Potter TV show",
+      "Dominic McLaughlin Harry Potter",
+      "HBO Harry Potter series",
+      "Harry Potter HBO Max release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/akChPJTMbm2YKrMZwnqspW-1920-80.jpg",
+        "caption": "HBO's Harry Potter TV Show First Reactions Praise 'Excellent' Opening Episodes",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 12:00:06 +0000"
+  },
+  "5w4b3q": {
+    "id": "5w4b3q",
+    "type": "news",
+    "headline": "Ramayana Extended Cut Premieres on JioHotstar with Seven Minutes of Unseen Footage",
+    "dek": "Namit Malhotra's Ramayana: Part One arrives on digital streaming with a longer runtime that restores deleted character moments, wedding rituals, and extended battle sequences.",
+    "entities": {
+      "people": [
+        "Namit Malhotra",
+        "Vishwamitra",
+        "Rama",
+        "Sita",
+        "Lakshman",
+        "Urmila",
+        "Bharat",
+        "Mandavi",
+        "Shatrughan",
+        "Shrutakirti",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Kaikeyi",
+        "Manthara",
+        "Dashrath",
+        "Shravan Kumar",
+        "Nitesh Tiwari",
+        "Yash",
+        "Sunny Deol",
+        "Ravi Dubey"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana: Part One",
+        "Mangal Rang",
+        "Judi Jodi",
+        "King",
+        "Dhurandhar 2",
+        "Avengers: Doomsday",
+        "Dune 3",
+        "Samuk",
+        "KGF: Chapter 2"
+      ]
+    },
+    "keywords": [
+      "Ramayana Part 1",
+      "Ramayana extended cut",
+      "JioHotstar Ramayana",
+      "Ranbir Kapoor Sai Pallavi",
+      "Nitesh Tiwari Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029177.jpg",
+        "caption": "Ramayana Extended Cut Premieres on JioHotstar with Seven Minutes of Unseen Footage",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 11:43:14 +0000"
+  },
   "1hxymwx": {
     "id": "1hxymwx",
     "type": "news",
@@ -4465,164 +4653,43 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 16 Dec 2026 07:05:01 +0000"
   },
-  "9nzy58": {
-    "id": "9nzy58",
+  "12r3y3l": {
+    "id": "12r3y3l",
     "type": "news",
-    "headline": "Justin Timberlake Admits He 'Lost His Mind' After First Child",
-    "dek": "Justin Timberlake opened up about the initial overwhelming experience of fatherhood and how welcoming his first child left him feeling unprepared for years.",
+    "headline": "Dune: Part Three Cast Applauds Cinema Staff Ahead of Dunesday",
+    "dek": "Anya Taylor-Joy, Timothée Chalamet, and Zendaya released a video thanking cinema employees as a massive double-feature weekend approaches.",
     "entities": {
       "people": [
-        "Justin Timberlake",
-        "Jessica Biel",
-        "Will Arnett",
-        "Jason Bateman",
-        "Sean Hayes",
-        "Silas",
-        "Phineas",
-        "Jordan Belfort"
+        "Anya Taylor-Joy",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Denis Villeneuve",
+        "Greta Gerwig",
+        "Christopher Nolan",
+        "Tom Cruise",
+        "Robert Downey Jr."
       ],
       "titles": [
-        "SmartLess",
-        "The Social Network",
-        "Timberlake"
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "Barbie",
+        "Oppenheimer"
       ]
     },
     "keywords": [
-      "Justin Timberlake first child",
-      "Justin Timberlake Jessica Biel",
-      "Justin Timberlake SmartLess podcast",
-      "Justin Timberlake Montana move"
+      "Dune Part Three",
+      "Dunesday",
+      "Timothee Chalamet Dune 3",
+      "Avengers Doomsday box office preview"
     ],
     "images": [
       {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Justin-Timberlake-and-Jessica-Biel.jpg?resize=1200,630",
-        "caption": "Justin Timberlake Admits He 'Lost His Mind' After First Child",
-        "source": "ComingSoon.net"
+        "url": "https://deadline.com/wp-content/uploads/2026/12/dune-part-three-anya-timothee-zendaya.jpg?w=1024",
+        "caption": "Dune: Part Three Cast Applauds Cinema Staff Ahead of Dunesday",
+        "source": "Deadline"
       }
     ],
-    "published": "Wed, 16 Dec 2026 06:56:16 +0000"
-  },
-  "fbhlu": {
-    "id": "fbhlu",
-    "type": "news",
-    "headline": "Suhana Khan's Striking Likeness to Deepika Padukone Sparks Fan Frenzy in 'King' Trailer",
-    "dek": "The newly released trailer for the action thriller King has ignited a wave of online chatter, with viewers pointing out Suhana Khan's strong resemblance to Deepika Padukone.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Siddharth Anand",
-        "Abhishek Bachchan",
-        "Rani Mukerji",
-        "Kareena Kapoor Khan",
-        "Anil Kapoor",
-        "Jackie Shroff",
-        "Jaideep Ahlawat",
-        "Raghav Juyal",
-        "Arshad Warsi",
-        "Abhay Verma",
-        "Gauri Khan"
-      ],
-      "titles": [
-        "King"
-      ]
-    },
-    "keywords": [
-      "King trailer",
-      "Suhana Khan",
-      "Shah Rukh Khan King",
-      "Siddharth Anand King"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136778576,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Suhana Khan's Striking Likeness to Deepika Padukone Sparks Fan Frenzy in 'King' Trailer",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-16T12:10:16+05:30"
-  },
-  "1lab3yt": {
-    "id": "1lab3yt",
-    "type": "news",
-    "headline": "Prabhas Announces New Collaboration With Director Jithu Madhavan",
-    "dek": "Telugu star Prabhas has shared the first poster and announcement for his upcoming project directed by Jithu Madhavan, produced by UV Creations, and tentatively titled #PxJM.",
-    "entities": {
-      "people": [
-        "Prabhas",
-        "Jithu Madhavan",
-        "Soubin Shahir",
-        "Arjun Ashokan",
-        "Fahadh Faasil",
-        "Suriya",
-        "Nazriya Nazim",
-        "Naslen",
-        "Hanu Raghavapudi",
-        "Imanvi Esmail",
-        "Anupam Kher",
-        "Mithun Chakraborty",
-        "Sandeep Reddy Vanga",
-        "Triptii Dimri"
-      ],
-      "titles": [
-        "Spirit",
-        "Fauzi",
-        "Romancham",
-        "Aavesham",
-        "Scene"
-      ]
-    },
-    "keywords": [
-      "Prabhas Jithu Madhavan film",
-      "Prabhas new movie UV Creations",
-      "Jithu Madhavan upcoming film",
-      "Prabhas PxJM announcement"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/Prabhas_Jithu_1797399865893_tKdA_1797399873412_7onM_01fd9293-3032-4713-a688-340265b52e37_Biiv.jpg",
-        "caption": "Prabhas Announces New Collaboration With Director Jithu Madhavan",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 12:07:55 +0530"
-  },
-  "1od3v5d": {
-    "id": "1od3v5d",
-    "type": "news",
-    "headline": "Choreographer Sekhar Responds to Backlash Over Daaku Maharaaj Track Dabidi Dibidi",
-    "dek": "Master Sekhar opens up about the public criticism faced by the energetic dance track from Nandamuri Balakrishna's film, highlighting the unpredictable nature of audience reception.",
-    "entities": {
-      "people": [
-        "Sekhar",
-        "Balakrishna",
-        "Nandamuri Balakrishna",
-        "Urvashi Rautela",
-        "Prabhu Deva",
-        "Bobby Kolli"
-      ],
-      "titles": [
-        "Dabidi Dibidi",
-        "Daaku Maharaaj",
-        "Moonwalk",
-        "Chinni"
-      ]
-    },
-    "keywords": [
-      "Dabidi Dibidi song",
-      "Sekhar Daaku Maharaaj",
-      "Nandamuri Balakrishna Dabidi Dibidi",
-      "Daaku Maharaaj box office collection"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136780090,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Choreographer Sekhar Responds to Backlash Over Daaku Maharaaj Track Dabidi Dibidi",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-16T12:00:43+05:30"
+    "published": "Wed, 16 Dec 2026 05:01:50 +0000"
   },
   "aznm9z": {
     "id": "aznm9z",
@@ -4848,6 +4915,53 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 15 Dec 2026 04:04:04 +0000"
+  },
+  "1ny6s4b": {
+    "id": "1ny6s4b",
+    "type": "news",
+    "headline": "Hollywood Gears Up For Dunesday: The Epic Box Office Clash Between Dune: Part Three And Avengers: Doomsday",
+    "dek": "Discover how the simultaneous theatrical release of Dune: Part Three and Avengers: Doomsday on December 18, 2026, is sparking a massive box office showdown reminiscent of Barbenheimer.",
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Greta Gerwig",
+        "Christopher Nolan",
+        "Robert Downey Jr.",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Florence Pugh",
+        "Jason Momoa",
+        "Rebecca Ferguson",
+        "Robert Pattinson",
+        "Frank Herbert",
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "Barbie",
+        "Oppenheimer",
+        "Dune Messiah",
+        "Dune: Part One",
+        "Dune: Part Two"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three",
+      "Avengers Doomsday",
+      "Dunesday clash",
+      "Denis Villeneuve Dune",
+      "Robert Downey Jr Marvel"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156672680,thumbsize-207900,width-1280,height-720,resizemode-75/156672680.jpg",
+        "caption": "Hollywood Gears Up For Dunesday: The Epic Box Office Clash Between Dune: Part Three And Avengers: Doomsday",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T01:55:30Z"
   },
   "1uq694v": {
     "id": "1uq694v",
