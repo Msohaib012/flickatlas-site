@@ -4795,40 +4795,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-16T17:00:40Z"
   },
-  "1pw4ozu": {
-    "id": "1pw4ozu",
-    "type": "news",
-    "headline": "Shah Rukh Khan Heads To Dubai To Promote Action Thriller 'King' With Burj Khalifa Showcase",
-    "dek": "Superstar Shah Rukh Khan is taking the promotional campaign for his upcoming action thriller 'King' to Dubai, featuring a massive Burj Khalifa light-up and a special fan interaction ahead of its Christmas Eve release.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Abhishek Bachchan",
-        "Siddharth Anand",
-        "John Abraham"
-      ],
-      "titles": [
-        "King",
-        "Pathaan"
-      ]
-    },
-    "keywords": [
-      "King movie Dubai promotions",
-      "Shah Rukh Khan King film",
-      "Burj Khalifa King trailer",
-      "King release date December 24"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136797102,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Shah Rukh Khan Heads To Dubai To Promote Action Thriller 'King' With Burj Khalifa Showcase",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-16T21:38:01+05:30"
-  },
   "1g0wibh": {
     "id": "1g0wibh",
     "type": "news",
@@ -4900,6 +4866,38 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-16T15:00:27Z"
+  },
+  "16ymfax": {
+    "id": "16ymfax",
+    "type": "news",
+    "headline": "Avengers: Doomsday Hollywood Premiere Features Emotional Tribute to the Late Sir Patrick Stewart",
+    "dek": "Co-directors Joe and Anthony Russo dedicated the blockbuster screening to the legendary science fiction icon, marking one of his final cinematic appearances as Professor Charles Xavier.",
+    "entities": {
+      "people": [
+        "Joe Russo",
+        "Anthony Russo",
+        "Patrick Stewart",
+        "Ian McKellen"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Star Trek"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Patrick Stewart tribute",
+      "Joe and Anthony Russo Avengers Doomsday",
+      "Patrick Stewart Professor Charles Xavier",
+      "Patrick Stewart Ian McKellen"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/w2nUZ4Ka9VrknPX3ccUCsC-2200-80.jpg",
+        "caption": "Avengers: Doomsday Hollywood Premiere Features Emotional Tribute to the Late Sir Patrick Stewart",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 17:03:56 +0000"
   },
   "b8mwxo": {
     "id": "b8mwxo",
@@ -4993,47 +4991,156 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-15T15:00:19Z"
   },
-  "10f60wa": {
-    "id": "10f60wa",
+  "1u9evac": {
+    "id": "1u9evac",
     "type": "news",
-    "headline": "Netflix Action Thriller Compares Favorably To Prime Video Hits",
-    "dek": "Discover why the 30-episode action series starring Gabriel Basso is capturing audience attention on Netflix with its gripping narrative.",
+    "headline": "Pushpak Vimaan OTT Release Date Announced: Jaideep Ahlawat And Barun Sobti Star In Netflix Crime Comedy",
+    "dek": "Netflix has dropped a brand-new teaser for the upcoming crime comedy Pushpak Vimaan, revealing its premiere date and offering a first look at the madcap plot starring Jaideep Ahlawat, Barun Sobti, and Abhishek Banerjee.",
     "entities": {
       "people": [
-        "Zach Moser",
-        "Shawn Ryan",
-        "Matthew Quirk",
-        "Gabriel Basso",
-        "Albert Jones",
-        "Adam Arkin",
-        "Guy Ferland",
-        "Millicent Shelton",
-        "Ramaa Mosley",
-        "Seth Fisher",
-        "Munis Rashid",
-        "Corey Deshon"
+        "Sudip Sharma",
+        "Abhishek Banerjee",
+        "Jaideep Ahlawat",
+        "Barun Sobti",
+        "Saurabh Malhotra",
+        "Saurabh Shukla",
+        "Prayark Mehta",
+        "Abha Ranta",
+        "Sumit Gulati",
+        "Radhika Mehrotra",
+        "Jaswant Dalal",
+        "Gagan Dev Riar",
+        "Amarpal Jasjit Garundi",
+        "Hathiram Chaudhary",
+        "Sonal Pandya"
       ],
       "titles": [
-        "Reacher",
-        "Jack Ryan",
-        "Neagley",
-        "The Night Agent"
+        "Pushpak Vimaan",
+        "Paatal Lok",
+        "Kohrra",
+        "Scam 2003"
       ]
     },
     "keywords": [
-      "The Night Agent",
-      "Gabriel Basso Peter Sutherland",
-      "Shawn Ryan Netflix series",
-      "The Night Agent season 4"
+      "Pushpak Vimaan",
+      "Jaideep Ahlawat",
+      "Barun Sobti",
+      "Sudip Sharma",
+      "Pushpak Vimaan Netflix release date"
     ],
     "images": [
       {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jack-ryan_l2r1jm-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Netflix Action Thriller Compares Favorably To Prime Video Hits",
-        "source": "Screen Rant"
+        "url": "https://images.timesnownews.com/thumb/msid-156672741,thumbsize-736341,width-1280,height-720,resizemode-75/156672741.jpg",
+        "caption": "Pushpak Vimaan OTT Release Date Announced: Jaideep Ahlawat And Barun Sobti Star In Netflix Crime Comedy",
+        "source": "Times Now — Entertainment"
       }
     ],
-    "published": "Tue, 15 Dec 2026 14:30:18 GMT"
+    "published": "2026-12-15T05:51:38Z"
+  },
+  "1h4683p": {
+    "id": "1h4683p",
+    "type": "news",
+    "headline": "Marvel Honors Late Actor Sir Patrick Stewart with Emotional Tribute at Avengers: Doomsday World Premiere",
+    "dek": "Marvel Studios paid a heartfelt tribute to the legendary actor Sir Patrick Stewart during the world premiere of Avengers: Doomsday in Los Angeles.",
+    "entities": {
+      "people": [
+        "Sir Patrick Stewart",
+        "Hugh Jackman",
+        "Florence Pugh",
+        "James McAvoy",
+        "Rebecca Romijn",
+        "Joe Russo",
+        "Anthony Russo",
+        "Robert Downey Jr.",
+        "Chris Hemsworth",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Letitia Wright",
+        "Sebastian Stan",
+        "Tom Hiddleston",
+        "Simu Liu",
+        "Chris Evans",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Joseph Quinn",
+        "Ebon Moss-Bachrach",
+        "David Harbour",
+        "Lewis Pullman",
+        "Wyatt Russell",
+        "Hannah John-Kamen"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "X-Men",
+        "Fantastic Four: First Steps",
+        "Spider-Man: Brand New Day",
+        "Thunderbolts"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Patrick Stewart",
+      "Joe and Anthony Russo",
+      "Hugh Jackman",
+      "Professor Charles Xavier"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-8.02.19-PM.png?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Marvel Honors Late Actor Sir Patrick Stewart with Emotional Tribute at Avengers: Doomsday World Premiere",
+        "source": "Variety"
+      }
+    ],
+    "published": "Tue, 15 Dec 2026 04:04:04 +0000"
+  },
+  "48h7cs": {
+    "id": "48h7cs",
+    "type": "news",
+    "headline": "CNN Reveals Star-Studded Lineup for Anderson Cooper and Andy Cohen's Tenth New Year's Eve Broadcast",
+    "dek": "The network is preparing a massive global celebration as the iconic duo marks a decade of co-hosting the annual year-end special.",
+    "entities": {
+      "people": [
+        "Anderson Cooper",
+        "Andy Cohen",
+        "Colman Domingo",
+        "Khloé Kardashian",
+        "Drew Carey",
+        "Cheri Oteri",
+        "Amy Sedaris",
+        "Kristen Kish",
+        "Patti LaBelle",
+        "Benson Boone",
+        "Ashe",
+        "Ricky Martin",
+        "Tim McGraw",
+        "Sara Sidner",
+        "Cari Champion",
+        "Elex Michaelson",
+        "Coy Wire"
+      ],
+      "titles": [
+        "New Year's Rockin' Eve",
+        "The Team: Michigan Football",
+        "Unaccustomed Earth",
+        "The Voice: Celebrity",
+        "The Pitt",
+        "The Six Million Dollar Man"
+      ]
+    },
+    "keywords": [
+      "Anderson Cooper Andy Cohen CNN New Years Eve",
+      "CNN New Years Eve lineup",
+      "Anderson Cooper Andy Cohen tenth anniversary",
+      "CNN New Years Eve 2027"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2254213383.jpg?crop=0px%2C504px%2C6000px%2C3357px&#038;resize=1440%2C810",
+        "caption": "CNN Reveals Star-Studded Lineup for Anderson Cooper and Andy Cohen's Tenth New Year's Eve Broadcast",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Mon, 14 Dec 2026 18:37:18 +0000"
   },
   "1uq694v": {
     "id": "1uq694v",
