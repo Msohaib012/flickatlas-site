@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-16T07:07:51Z",
-    "run_id": "49740718131",
-    "status": "success",
-    "checked": {
-     "candidates": 259,
-     "detail": "RSS/Atom items across 137 sources; 7 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "EXCLUSUVE: Harshvardhan Rane celebrates Police Company shoot wrap with a striking new look on his birthday",
-      "Jai Sita: Ram Madhvani joins hands with Collective Historyverse for film on Sita, motion poster unveiled!",
-      "Ekta Kapoor's Office Firing: Nana Patole Alleges Centre Trying To Shift Bollywood Out Of Maharashtra",
-      "OM OTT Release Date Confirmed: When And Where To Watch Dhanush And Mammootty's Spy Thriller Online",
-      "Entertainment Live Updates Dec 16: Ramayana OUT Of Oscars Race; Bishnoi Gang Claims Ekta Kapoor Office Firing",
-      "King Trailer Impact At Box Office Day 1: Shah Rukh Khan Set To Make History With His Third 50 Crore Net Opener!",
-      "Tantara Part 1 Ending Explained: How Do Min-ja & Dong-gu Enter the Music Industry?",
-      "Laalo - Krishna Sada Sahaayate Alone Outearned 2026's Entire Gujarati Film Slate | Year Ender 2026",
-      "Prabhas' Upcoming Films: From Fauzi to Salaar 2, A Look at His Release Timeline",
-      "Suriya's Scene Crosses 10 Million Netflix Views in 10 Days; Can It Dethrone Maharaja as Most-Viewed Tamil Film?",
-      "Shah Rukh Khan Shows 4 Minutes Of King Footage, Seeks 18,000+ Shows A Day",
-      "King Trailer: Fans stunned by Suhana's resemblance to Deepika",
-      "Anurag calls Vedika’s best actress win for Musafir Cafe poetic justice",
-      "Sekhar reacts to ‘Dabidi Dibidi’ trolling",
-      "Gondhal director Santosh Davakhar says celebrity-led screenings are crucial after film misses Oscars 2027 shortlist",
-      "Nagarjuna says just one person can't be blamed in a divorce, slams those who speculate on his family",
-      "Prabhas teams up with Scene and Aavesham director Jithu Madhavan for new film; promises ‘unfamiliar madness’",
-      "Timothée Chalamet shares 2019 Dune script read tape with Zendaya ahead of Dune Part Three release, fans go nostalgic",
-      "Actor Ruhani Sharma reacts to Pavan Sadineni link-up rumours, calls them baseless",
-      "Ekta Kapoor’s Balaji Telefilms Office Firing: Shooters Seen On Red Bike In FIRST Pics, No Injuries Reported"
-     ],
-     "updated": [],
-     "count": 245,
-     "detail": "249 stories, 0 duplicates removed, 10 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-16T07:51:13Z",
     "run_id": "49747426399",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "223 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-16T08:52:58Z",
-    "run_id": "49757348375",
+    "run_at": "2026-12-17T07:51:35Z",
+    "run_id": "50004320967",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 273,
+     "detail": "RSS/Atom items across 137 sources; 8 source(s) errored"
     },
     "changed": {
      "added": [
-      "U.K. Prime Minister Andy Burnham Announces Shift to Universal Household Levy for BBC Funding",
-      "Sad details emerge after GoFundMe couple roasted for requesting donations to go on Disneyland trip",
-      "Johnny Depp To Open Private Archives For Unprecedented Four-Part Netflix Documentary",
-      "Netflix Is Losing A 10-Episode Multiverse Sci-Fi Thriller This Week"
+      "EXCLUSIVE: Distributors of Shah Rukh Khan's King demand ALL shows in single screens and 6 out of 7 screens in multiplexes; opt for Ramayana-style ticket pricing; 6 am shows permitted",
+      "Yeh Rishta Kya Kehlata Hai Written Update Dec 17: Maira's Obsession With Raghav Costs Her Family's Attention",
+      "Twinkle Khanna Reveals Why She Doesn't Want A Home Where She Has To Worry- EXCLUSIVE",
+      "Delnaaz Irani On Netflix's Year-End Anthem, Reuniting With Frankie After 23 Years: Felt Like One...-EXCLUSIVE",
+      "EXCLUSIVE! Smriti Khaannaa Reveals Why Cricket Is Her New Fitness Mantra: Makes Me Feel Like Child...",
+      "Ladakhi Short Film ‘The Dragon Letter' Makes It to Oscars Shortlist; The 'Dorothy' Connection",
+      "Call Me Bae Season 2 Ending Explained: Neel Vs Aggy; Did Bae Finally Find Her True Love?",
+      "Ishq Sarfira: Aashay Mishra To Reunite With Pranali Rathod For Star Plus Show? What We Know- EXCLUSIVE",
+      "Avengers Doomsday Box Office Day 1 Prediction (India): Will Marvel Film Touch 150Cr & Script History? | EXC",
+      "ENE Repeat Now Streaming On OTT: Where To Watch Vishwak Sen And Abhiinav Gomatam's Film Online",
+      "Bigg Boss Malayalam Fame Mohammed Azif's Brother Ashiq Arrested In Sexual Assault And Extortion Case",
+      "Avengers: Doomsday India Box Office Day 1 Advance Booking (Final): Records Highest Pre-Sales, Grosses 19% More Than Pushpa 2!",
+      "Doctor Doom's $790 Million Box Office Legacy Could Be Surpassed by Avengers: Doomsday in Just One Weekend",
+      "Samuk First Look Unveils a Terrifying Alien in Akshay Kumar's Sci-Fi Thriller",
+      "Samantha shares video of Raj and Sheetal singing to baby Dev",
+      "David Corenswet talks about his future as Superman after the ‘Man of Tomorrow’ release",
+      "Justin Trudeau calls falling in love with Katy Perry later in life ‘liberating’, says they don't try to change each other",
+      "Aamir Khan visibly irritated as fan approaches him for selfie at airport, he says ‘you are disturbing me’",
+      "Angelina Jolie and Brad Pitt's daughter Shiloh says she doesn't want to be a public person, asks media to respect her privacy",
+      "Next Diwali at ours: Saif's new comment on Sara-Ibrahim's post amid absent father tag"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 255,
+     "detail": "264 stories, 0 duplicates removed, 9 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1472,27 +1449,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-17T07:52:25Z",
+    "run_id": "50004320967",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Shinkai Makoto Announces New Animated Feature 'Window Between Us' for 2027",
+      "Call Me Bae Season 2 Ending Explained: Neel, Aggy, And The Final Twist On Prime Video",
+      "Adivi Sesh Transforms as Agent Gopi in New 'G2' Spy Poster Released by Emraan Hashmi and Wamiqa Gabbi",
+      "Doctor Doom's Box Office Legacy Set to Be Overshadowed by Avengers: Doomsday"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-16T07:52:23Z",
-    "run_id": "49747426399",
-    "status": "success",
-    "checked": {
-     "candidates": 698,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 694, coming 4"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1906,35 +1888,27 @@
      "detail": "now 712, coming 4"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-17T07:52:25Z",
+    "run_id": "50004320967",
+    "status": "success",
+    "checked": {
+     "candidates": 716,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 712, coming 4"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-16T07:08:52Z",
-    "run_id": "49740718131",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "9nzy58",
-      "1ictgw2",
-      "vwfe67",
-      "1xaqsjo",
-      "7qfe7f",
-      "1hh245j",
-      "tw6xay",
-      "140e0lw"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2312,27 +2286,30 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-17T07:57:50Z",
+    "run_id": "50004320967",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "bzriz2",
+      "105eigk",
+      "1800oji"
+     ],
+     "updated": [],
+     "count": 3
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-16T08:01:38Z",
-    "run_id": "49747426399",
-    "status": "success",
-    "checked": {
-     "candidates": 877,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 824 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2746,19 +2723,27 @@
      "detail": "+0 new rows, 11 updated rows, 825 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-17T07:57:47Z",
+    "run_id": "50004320967",
+    "status": "success",
+    "checked": {
+     "candidates": 879,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 825 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -2995,32 +2980,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-16T07:08:51Z",
-    "run_id": "49740718131",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Harshvardhan Rane Unveils Striking New Look to Celebrate Production Wrap of Police Company on His Birthday",
-      "Fisher Stevens Reveals Why Justin Timberlake Was 'Still Angry' Over Britney Spears Memoir During Docuseries",
-      "Ram Madhvani Partners With Collective Historyverse For Upcoming Feature Film Jai Sita",
-      "Justin Timberlake Admits He 'Lost His Mind' After First Child"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3453,19 +3425,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-17T07:57:49Z",
+    "run_id": "50004320967",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Call Me Bae Season 2 Ending Explained: Neel, Aggy, And The Final Twist On Prime Video",
+      "Adivi Sesh Transforms as Agent Gopi in New 'G2' Spy Poster Released by Emraan Hashmi and Wamiqa Gabbi",
+      "Doctor Doom's Box Office Legacy Set to Be Overshadowed by Avengers: Doomsday",
+      "Shinkai Makoto Announces New Animated Feature 'Window Between Us' for 2027"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3739,19 +3724,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4056,31 +4041,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-16T07:08:49Z",
-    "run_id": "49740718131",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 245 still unprocessed; today by category: movies 4/6, tv_dramas 3/4, episodes 0/2, box_office 7/6, celebrities_events 5/5, upcoming_releases 4/4, ott_streaming 3/4, trailers 2/3, awards 4/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Harshvardhan Rane Unveils Striking New Look to Celebrate Production Wrap of Police Company on His Birthday",
-      "Fisher Stevens Reveals Why Justin Timberlake Was 'Still Angry' Over Britney Spears Memoir During Docuseries",
-      "Ram Madhvani Partners With Collective Historyverse For Upcoming Feature Film Jai Sita",
-      "Justin Timberlake Admits He 'Lost His Mind' After First Child"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4578,19 +4551,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-17T07:52:24Z",
+    "run_id": "50004320967",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 255 still unprocessed; today by category: movies 6/6, tv_dramas 5/4, episodes 0/2, box_office 6/6, celebrities_events 6/5, upcoming_releases 2/4, ott_streaming 5/4, trailers 3/3, awards 2/2, music_ost 1/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Shinkai Makoto Announces New Animated Feature 'Window Between Us' for 2027",
+      "Call Me Bae Season 2 Ending Explained: Neel, Aggy, And The Final Twist On Prime Video",
+      "Adivi Sesh Transforms as Agent Gopi in New 'G2' Spy Poster Released by Emraan Hashmi and Wamiqa Gabbi",
+      "Doctor Doom's Box Office Legacy Set to Be Overshadowed by Avengers: Doomsday"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4904,24 +4889,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-17T07:53:48Z",
+    "run_id": "50004320967",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 80,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5251,24 +5238,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 19,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5563,19 +5550,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 29,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5825,19 +5817,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6072,19 +6064,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6374,19 +6366,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6627,19 +6619,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6869,19 +6861,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7134,31 +7126,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-15T07:52:54Z",
-    "run_id": "49491628660",
-    "status": "success",
-    "checked": {
-     "candidates": 700,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 47; attempt cooldown deferred: 653"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7664,19 +7644,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-17T07:52:53Z",
+    "run_id": "50004320967",
+    "status": "success",
+    "checked": {
+     "candidates": 705,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 21; attempt cooldown deferred: 684"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -7916,19 +7908,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-16T07:08:59Z",
-    "run_id": "49740718131",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8158,8 +8150,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-17T07:57:58Z",
+    "run_id": "50004320967",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-17T06:52:00Z"
+ "updated_at": "2026-12-17T07:57:58Z"
 }
