@@ -5880,6 +5880,24 @@ window.FA_PUBLISHED = {
     "runtime": 121,
     "providers": [
       {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "MGM+ Amazon Channel",
+        "logo_path": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "MGM Plus Roku Premium Channel",
         "logo_path": "/surh9i8VYeeq9186fKHnUg5Q5dg.png",
         "region": "US",
@@ -30097,7 +30115,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-13",
     "date_kind": "release",
     "runtime": 110,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1816354": {
@@ -52474,6 +52505,18 @@ window.FA_PUBLISHED = {
     "runtime": 90,
     "providers": [
       {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Passionflix Amazon Channel",
         "logo_path": "/qwAX5rtMm8JVnbGFASKhmRY8hXp.png",
         "region": "US",
@@ -55592,7 +55635,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-27",
     "date_kind": "release",
     "runtime": 133,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1831299": {
@@ -59979,18 +60035,6 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "runtime": 0,
     "providers": [
-      {
-        "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
-        "type": "flatrate"
-      },
-      {
-        "name": "Philo",
-        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-        "region": "US",
-        "type": "flatrate"
-      },
       {
         "name": "Great American Pure Flix Amazon Channel",
         "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
@@ -64428,7 +64472,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-06-19",
     "date_kind": "release",
     "runtime": 147,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Criterion Channel",
+        "logo_path": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1771850": {
@@ -64822,7 +64873,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-25",
     "date_kind": "release",
     "runtime": 110,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Angel Studios",
+        "logo_path": "/pusUxS9dP5VK7HkN8SLf2wnP9gm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1841672": {
@@ -70449,14 +70507,7 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-28",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [
-      {
-        "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
-        "type": "flatrate"
-      }
-    ],
+    "providers": [],
     "providers_wtw": []
   },
   "1839407": {
@@ -76497,7 +76548,14 @@ window.FA_PUBLISHED = {
     "created_by": [
       "Francesca Gardiner"
     ],
-    "providers": [],
+    "providers": [
+      {
+        "name": "HBO Max",
+        "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "344355": {
@@ -87222,7 +87280,32 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-15",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Paramount Plus Premium",
+        "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount Plus Essential",
+        "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount+ Amazon Channel",
+        "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount+ Roku Premium Channel",
+        "logo_path": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1804312": {
@@ -87498,7 +87581,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-15",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1570795": {
@@ -100005,7 +100095,14 @@ window.FA_PUBLISHED = {
       }
     ],
     "created_by": [],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1880443": {
@@ -100504,7 +100601,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-14",
     "date_kind": "release",
     "runtime": 82,
-    "providers": [],
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1877093": {

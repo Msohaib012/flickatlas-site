@@ -3704,6 +3704,24 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [
       {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "MGM+ Amazon Channel",
+        "logo_path": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "MGM Plus Roku Premium Channel",
         "logo_path": "/surh9i8VYeeq9186fKHnUg5Q5dg.png",
         "region": "US",
@@ -19157,7 +19175,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-06",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-13",
     "popularity": 0.8311
   },
@@ -32931,6 +32962,18 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [
       {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Passionflix Amazon Channel",
         "logo_path": "/qwAX5rtMm8JVnbGFASKhmRY8hXp.png",
         "region": "US",
@@ -34749,7 +34792,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-20",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-27",
     "popularity": 1.2831
   },
@@ -37502,18 +37558,6 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [
       {
-        "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
-        "type": "flatrate"
-      },
-      {
-        "name": "Philo",
-        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-        "region": "US",
-        "type": "flatrate"
-      },
-      {
         "name": "Great American Pure Flix Amazon Channel",
         "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
         "region": "US",
@@ -40059,7 +40103,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-24",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Criterion Channel",
+        "logo_path": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-06-19",
     "popularity": 4.8672
   },
@@ -40305,7 +40356,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-25",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Angel Studios",
+        "logo_path": "/pusUxS9dP5VK7HkN8SLf2wnP9gm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-25",
     "popularity": 14.7904
   },
@@ -43794,14 +43852,7 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-28",
     "date_kind": "release",
     "status": "Released",
-    "providers": [
-      {
-        "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
-        "type": "flatrate"
-      }
-    ],
+    "providers": [],
     "release_date": "2026-11-28",
     "popularity": 1.7493
   },
@@ -47435,7 +47486,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-01",
     "status": "In Production",
-    "providers": [],
+    "providers": [
+      {
+        "name": "HBO Max",
+        "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-25",
     "popularity": 16.7359
   },
@@ -53836,7 +53894,32 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-08",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Paramount Plus Premium",
+        "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount Plus Essential",
+        "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount+ Amazon Channel",
+        "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount+ Roku Premium Channel",
+        "logo_path": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-15",
     "popularity": 2.6378
   },
@@ -54004,7 +54087,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-08",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-15",
     "popularity": 1.6619
   },
@@ -61090,7 +61180,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-15",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-15",
     "popularity": 3.0533
   },
@@ -61383,7 +61480,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-16",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-14",
     "popularity": 7.9577
   },
