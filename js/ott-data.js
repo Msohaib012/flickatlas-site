@@ -41,6 +41,80 @@ window.FA_OTT = {
   ],
   "now": [
     {
+      "country": "IN",
+      "date": "2026-12-17",
+      "date_kind": "digital",
+      "id": 1417487,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-16",
+      "date_kind": "digital",
+      "id": 1831555,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "BR",
+      "date": "2026-12-16",
+      "date_kind": "digital",
+      "id": 1760714,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-16",
+      "date_kind": "digital",
+      "id": 1559982,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-16",
+      "date_kind": "digital",
+      "id": 1869559,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-16",
+      "date_kind": "digital",
+      "id": 1808844,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-16",
+      "date_kind": "digital",
+      "id": 1866886,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "ES",
+      "date": "2026-12-16",
+      "date_kind": "digital",
+      "id": 1816898,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2026-12-15",
       "date_kind": "digital",
@@ -59,6 +133,14 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-15",
+      "date_kind": "digital",
+      "id": 1822888,
+      "providers": [],
+      "type": "movie"
     },
     {
       "date": "2026-12-15",
@@ -1875,6 +1957,14 @@ window.FA_OTT = {
       "date": "2026-11-28",
       "date_kind": "digital",
       "id": 1741419,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-11-28",
+      "date_kind": "digital",
+      "id": 1850065,
       "providers": [],
       "type": "movie"
     },

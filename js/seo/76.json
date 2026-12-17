@@ -1,6 +1,6 @@
 {
  "bucket": "76",
- "count": 80,
+ "count": 81,
  "titles": {
   "movie:1005776": {
    "d": "V/H/S/99 (2022): Horror/Thriller film. Story: A thirsty teenager's home video leads to a series of… See cast and TMDB rating 5.8/10.",
@@ -1875,6 +1875,38 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>La Voz en La Estática (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 28 November 2026</li><li>Director: Rodolfo Durán</li><li>Genres: Animation, Horror, Mystery</li><li>Original language: Spanish</li><li>Spoken languages: Spanish</li><li>Budget: $9</li></ul>\n</article>",
    "t": "La Voz en La Estática (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1823876": {
+   "d": "Choose Me (2026) is a film. Story: Khmer movie. See cast and release date 24 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/SaKsMF1XyeTaAS3omfiRMVpGck.jpg",
+   "industry": "world",
+   "k": "Choose Me, Choose Me movie, Choose Me cast, Choose Me story, Choose Me box office collection, Choose Me budget, Choose Me review, Choose Me rating, Choose Me release date, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "description": "Choose Me (2026) is a film. Story: Khmer movie. See cast and release date 24 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Soung Brosbrathna"
+     }
+    ],
+    "duration": "PT90M",
+    "image": "https://image.tmdb.org/t/p/w500/SaKsMF1XyeTaAS3omfiRMVpGck.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1823876",
+    "name": "Choose Me",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-24"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1823876"
+   },
+   "modified": "",
+   "published": "2026-12-17",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Choose Me (2026)</h1>\n<p class=\"ssr-lead\">Khmer movie</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 24 December 2026</li><li>Runtime: 90 minutes</li><li>Director: Soung Brosbrathna</li><li>Original language: KM</li><li>Spoken languages: KM</li><li>Production countries: KH</li><li>Status: In Production</li></ul>\n</article>",
+   "t": "Choose Me (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1833976": {

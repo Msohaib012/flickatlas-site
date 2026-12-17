@@ -1752,7 +1752,7 @@
    "year": "1938"
   },
   "movie:1632174": {
-   "d": "For Better And For Worse (2026): Drama film. Story: A group of friends, and the power of memory. See cast and release date 17 December 2026.",
+   "d": "For Better And For Worse (2026): Drama film. Story: For Better And For Worse follows the life of Adriana… See cast and TMDB rating 7.0/10.",
    "img": "https://image.tmdb.org/t/p/w780/ugJZz21COQ53EPyI44PVuCA15OG.jpg",
    "industry": "world",
    "k": "For Better And For Worse, For Better And For Worse movie, For Better And For Worse cast, For Better And For Worse story, For Better And For Worse box office collection, For Better And For Worse budget, For Better And For Worse review, For Better And For Worse rating, For Better And For Worse release date, For Better And For Worse Drama, international movies, FlickAtlas",
@@ -1781,13 +1781,21 @@
       "name": "Mara Venier"
      }
     ],
-    "description": "For Better And For Worse (2026): Drama film. Story: A group of friends, and the power of memory. See cast and release date 17 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 7.0,
+     "worstRating": 0
+    },
+    "description": "For Better And For Worse (2026): Drama film. Story: For Better And For Worse follows the life of Adriana… See cast and TMDB rating 7.0/10.",
     "director": [
      {
       "@type": "Person",
       "name": "Ferzan Özpetek"
      }
     ],
+    "duration": "PT136M",
     "genre": [
      "Drama"
     ],
@@ -1802,8 +1810,7 @@
    },
    "modified": "",
    "published": "2026-12-10",
-   "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>For Better And For Worse (2026)</h1>\n<p class=\"ssr-lead\">A group of friends, and the power of memory.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 17 December 2026</li><li>Director: Ferzan Özpetek</li><li>Genres: Drama</li><li>Original language: IT</li><li>Spoken languages: IT</li><li>Production countries: Italy</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Vanessa Scalera as Adriana Parigi</li><li>Sabrina Ferilli</li><li>Luca Argentero</li><li>Miguel Ángel Silvestre</li><li>Mara Venier</li><li>Geppi Cucciari</li><li>Liliana Bottone</li><li>Erik Tonelli</li><li>Carmine Recano</li><li>Alvise Rigo</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>For Better And For Worse (2026)</h1>\n<p class=\"ssr-lead\">For Better And For Worse follows the life of Adriana Parigi, a cinema diva beloved by the public and surrounded by deep, meaningful relationships. With a circle of trusted friends, a marriage that has evolved over the years, and a passionate, secret love that was never fully realized, her emotional life reaches its peak. Yet, at the very height of her career, Adriana begins to slowly unravel. Time and truth blur into a vortex that forces both her and those around her to confront themselves. It becomes a race against time—an attempt to halt its passage and render every moment eternal, while rediscovering the indestructible strength of true bonds.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 17 December 2026</li><li>Runtime: 136 minutes</li><li>Director: Ferzan Özpetek</li><li>Genres: Drama</li><li>Certification: 6+</li><li>Original language: IT</li><li>Spoken languages: IT</li><li>Production countries: Italy</li><li>TMDB rating: 7.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Vanessa Scalera as Adriana Parigi</li><li>Sabrina Ferilli</li><li>Luca Argentero</li><li>Miguel Ángel Silvestre</li><li>Mara Venier</li><li>Geppi Cucciari</li><li>Liliana Bottone</li><li>Erik Tonelli</li><li>Carmine Recano</li><li>Alvise Rigo</li></ul>\n</article>",
    "t": "For Better And For Worse (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

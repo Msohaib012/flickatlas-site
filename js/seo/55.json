@@ -2762,10 +2762,10 @@
    "year": "2026"
   },
   "movie:1831555": {
-   "d": "A Deadly Affair: The Pamela Smart Story (2026): Documentary/Crime film. Story: In 1991, Gregg Smart was shot dead in the New… See cast.",
-   "img": "https://image.tmdb.org/t/p/w500/ef7u388DJOgs9n0mIHI4xmO1uEv.jpg",
+   "d": "A Deadly Affair: The Pamela Smart Story (2026): Documentary film. Story: When Pamela Smart's husband is murdered, her… See cast and TMDB rating 6.0/10.",
+   "img": "https://image.tmdb.org/t/p/w780/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
    "industry": "world",
-   "k": "A Deadly Affair: The Pamela Smart Story, A Deadly Affair: The Pamela Smart Story movie, A Deadly Affair: The Pamela Smart Story cast, A Deadly Affair: The Pamela Smart Story story, A Deadly Affair: The Pamela Smart Story box office collection, A Deadly Affair: The Pamela Smart Story budget, A Deadly Affair: The Pamela Smart Story review, A Deadly Affair: The Pamela Smart Story rating, A Deadly Affair: The Pamela Smart Story release date, A Deadly Affair: The Pamela Smart Story trailer, A Deadly Affair: The Pamela Smart Story Documentary, A Deadly Affair: The Pamela Smart Story Crime, international movies, FlickAtlas",
+   "k": "A Deadly Affair: The Pamela Smart Story, A Deadly Affair: The Pamela Smart Story movie, A Deadly Affair: The Pamela Smart Story cast, A Deadly Affair: The Pamela Smart Story story, A Deadly Affair: The Pamela Smart Story box office collection, A Deadly Affair: The Pamela Smart Story budget, A Deadly Affair: The Pamela Smart Story review, A Deadly Affair: The Pamela Smart Story rating, A Deadly Affair: The Pamela Smart Story release date, A Deadly Affair: The Pamela Smart Story trailer, A Deadly Affair: The Pamela Smart Story Documentary, international movies, FlickAtlas",
    "ld": {
     "@context": "https://schema.org",
     "@type": "Movie",
@@ -2783,7 +2783,14 @@
       "name": "William \"Billy\" Flynn"
      }
     ],
-    "description": "A Deadly Affair: The Pamela Smart Story (2026): Documentary/Crime film. Story: In 1991, Gregg Smart was shot dead in the New… See cast.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 6.0,
+     "worstRating": 0
+    },
+    "description": "A Deadly Affair: The Pamela Smart Story (2026): Documentary film. Story: When Pamela Smart's husband is murdered, her… See cast and TMDB rating 6.0/10.",
     "director": [
      {
       "@type": "Person",
@@ -2791,10 +2798,9 @@
      }
     ],
     "genre": [
-     "Documentary",
-     "Crime"
+     "Documentary"
     ],
-    "image": "https://image.tmdb.org/t/p/w500/ef7u388DJOgs9n0mIHI4xmO1uEv.jpg",
+    "image": "https://image.tmdb.org/t/p/w780/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1831555",
     "name": "A Deadly Affair: The Pamela Smart Story",
     "releasedEvent": {
@@ -2805,7 +2811,7 @@
    },
    "modified": "",
    "published": "2026-12-09",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>A Deadly Affair: The Pamela Smart Story (2026)</h1>\n<p class=\"ssr-lead\">In 1991, Gregg Smart was shot dead in the New Hampshire home he shared with his wife, Pamela. Within months, Pamela and her teenage lover, Billy Flynn, stood accused of his murder. Dubbed the most hated woman in America, Pamela became the face of a trial that held the country transfixed.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 16 December 2026</li><li>Director: Lyttanya Shannon</li><li>Genres: Documentary, Crime</li><li>Certification: NC16</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United Kingdom</li><li>Official trailer: Official Trailer</li></ul>\n<h2>Top cast</h2>\n<ul><li>Pamela Smart as Self</li><li>Gregg Smart as Archival Footage</li><li>William &quot;Billy&quot; Flynn as Archival Footage</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>A Deadly Affair: The Pamela Smart Story (2026)</h1>\n<p class=\"ssr-lead\">When Pamela Smart&#x27;s husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 16 December 2026</li><li>Director: Lyttanya Shannon</li><li>Genres: Documentary</li><li>Certification: NC16</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United Kingdom</li><li>Official trailer: Official Trailer</li><li>TMDB rating: 6.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Pamela Smart as Self</li><li>Gregg Smart as Archival Footage</li><li>William &quot;Billy&quot; Flynn as Archival Footage</li></ul>\n</article>",
    "t": "A Deadly Affair: The Pamela Smart Story (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

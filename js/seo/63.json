@@ -1,6 +1,6 @@
 {
  "bucket": "63",
- "count": 97,
+ "count": 98,
  "titles": {
   "movie:10063": {
    "d": "The Breed (2006): Thriller/Horror film. Story: Brothers John and Matt have inherited an island cabin… See cast and TMDB rating 5.5/10.",
@@ -2265,6 +2265,63 @@
    "t": "Drones (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1761463": {
+   "d": "A GRCmas Carol (2026): Fantasy/Family film. Story: An upcoming film from Evan Clark following the… See cast, budget $1.0k, and release date 24 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/hEk48nIZomP9zukYYbW67dmjB1A.jpg",
+   "industry": "world",
+   "k": "A GRCmas Carol, A GRCmas Carol movie, A GRCmas Carol cast, A GRCmas Carol story, A GRCmas Carol box office collection, A GRCmas Carol budget, A GRCmas Carol review, A GRCmas Carol rating, A GRCmas Carol release date, A GRCmas Carol Fantasy, A GRCmas Carol Family, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Evan Clark"
+     },
+     {
+      "@type": "Person",
+      "name": "Brecken Hansen"
+     },
+     {
+      "@type": "Person",
+      "name": "Mason Buller"
+     },
+     {
+      "@type": "Person",
+      "name": "Eddie Barnett"
+     },
+     {
+      "@type": "Person",
+      "name": "Brody Powell"
+     }
+    ],
+    "description": "A GRCmas Carol (2026): Fantasy/Family film. Story: An upcoming film from Evan Clark following the… See cast, budget $1.0k, and release date 24 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Evan Clark"
+     }
+    ],
+    "duration": "PT30M",
+    "genre": [
+     "Fantasy",
+     "Family"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/hEk48nIZomP9zukYYbW67dmjB1A.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1761463",
+    "name": "A GRCmas Carol",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-24"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1761463"
+   },
+   "modified": "",
+   "published": "2026-12-17",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>A GRCmas Carol (2026)</h1>\n<p class=\"ssr-lead\">An upcoming film from Evan Clark following the Dickens tale of Evanezer Scrooge and his GRCmas eve encounter with three spirits.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 24 December 2026</li><li>Runtime: 30 minutes</li><li>Director: Evan Clark</li><li>Genres: Fantasy, Family, Adventure</li><li>Tagline: A Not So Silent Night</li><li>Original language: English</li><li>Spoken languages: English</li><li>Budget: $1.0k</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Evan Clark as Evanezer / Himself</li><li>Brecken Hansen as Himself / The Ghost of GRCmas Yet to Come</li><li>Mason Buller as The Ghost of GRCmas Past</li><li>Eddie Barnett as Himself / The Ghost of GRCmas Present</li><li>Brody Powell as Himself</li><li>Kai Wilson as Himself</li></ul>\n</article>",
+   "t": "A GRCmas Carol (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1773363": {
    "d": "Merry Memories (2026): Romance/TV Movie film. Story: When her nephew is assigned a Christmas scrapbook… See cast and release date 6 November 2026.",
    "img": "https://image.tmdb.org/t/p/w780/8rnfj1cLsP7G99V4TT6i3kkM2M2.jpg",
@@ -2540,7 +2597,7 @@
    "modified": "",
    "published": "2026-12-10",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Malu Tatu (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 17 December 2026</li><li>Director: Carol Sakura, Iuri Moreno</li><li>Genres: Animation</li><li>Original language: PT</li><li>Production countries: Brazil</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Tainá Müller as Malu</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Malu Tatu (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 17 December 2026</li><li>Director: Carol Sakura, Iuri Moreno</li><li>Genres: Animation</li><li>Original language: PT</li><li>Production countries: Brazil</li></ul>\n<h2>Top cast</h2>\n<ul><li>Tainá Müller as Malu</li></ul>\n</article>",
    "t": "Malu Tatu (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-17T05:58:46Z",
+  "generated": "2026-12-17T06:35:53Z",
   "realtime": {
-    "active_users": 42
+    "active_users": 26
   },
   "today": {
-    "users": 369,
-    "pageviews": 362,
-    "sessions": 370,
-    "avg_session_seconds": 3.9
+    "users": 389,
+    "pageviews": 378,
+    "sessions": 390,
+    "avg_session_seconds": 3.8
   },
   "last7": {
-    "users": 6456,
-    "pageviews": 6486,
-    "sessions": 6439,
+    "users": 6474,
+    "pageviews": 6502,
+    "sessions": 6452,
     "avg_session_seconds": 5.3
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 3559,
+      "views": 3569,
       "avg_time_seconds": 2.8
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 1239,
+      "views": 1244,
       "avg_time_seconds": 4.6
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 6239,
-      "users": 6248
+      "sessions": 6248,
+      "users": 6263
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 238,
-      "users": 237
+      "sessions": 243,
+      "users": 242
     },
     {
       "source": "google",
@@ -125,11 +125,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1629
+      "users": 1632
     },
     {
       "country": "Singapore",
-      "users": 1353
+      "users": 1360
     },
     {
       "country": "Brazil",
@@ -137,15 +137,15 @@
     },
     {
       "country": "Hong Kong",
-      "users": 668
+      "users": 675
     },
     {
       "country": "Indonesia",
-      "users": 582
+      "users": 584
     },
     {
       "country": "United Kingdom",
-      "users": 434
+      "users": 437
     },
     {
       "country": "Argentina",
@@ -167,7 +167,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 6415
+      "users": 6433
     },
     {
       "device": "mobile",

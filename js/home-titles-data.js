@@ -494,10 +494,10 @@ window.FA_PUBLISHED = {
     "id": 1003596,
     "type": "movie",
     "title": "Avengers: Doomsday",
-    "poster_path": "/9jlZ59UALLLOE279HMT19rP9XQs.jpg",
-    "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+    "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "vote_average": 6.9,
+    "vote_count": 204,
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "industry": "world",
     "original_language": "en",
@@ -508,14 +508,16 @@ window.FA_PUBLISHED = {
       "US"
     ],
     "spoken_languages": [
-      "en"
+      "en",
+      "es",
+      "sq"
     ],
     "published_at": "2026-10-26",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 107.3385
+    "popularity": 1326.3147
   },
   "1423191": {
     "id": 1423191,
@@ -3931,7 +3933,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.1795
+    "popularity": 0.1644
   },
   "307478": {
     "id": 307478,
@@ -47953,10 +47955,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-02",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.2936
+    "popularity": 1.2525
   },
   "1751823": {
     "id": 1751823,
@@ -54657,7 +54659,7 @@ window.FA_PUBLISHED = {
     "id": 1869559,
     "type": "movie",
     "title": "Orelsan à l'Accor Arena",
-    "poster_path": "/wjrJz5jaaQ7Y93bw931s11s96b0.jpg",
+    "poster_path": "/8Id9N1fPnaNvMuiiuAGKllERCs2.jpg",
     "backdrop_path": "/paV6CgoLzjeKnnePH8MXn958G7z.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -54678,7 +54680,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.6121
+    "popularity": 0.7657
   },
   "1866886": {
     "id": 1866886,
@@ -54703,7 +54705,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.4258
+    "popularity": 0.2505
   },
   "1863270": {
     "id": 1863270,
@@ -54730,7 +54732,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.1314
+    "popularity": 0.1095
   },
   "1861835": {
     "id": 1861835,
@@ -54755,7 +54757,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.1986
+    "popularity": 0.2678
   },
   "1858877": {
     "id": 1858877,
@@ -54782,7 +54784,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 1.6047
+    "popularity": 1.8312
   },
   "1858663": {
     "id": 1858663,
@@ -54808,7 +54810,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.2235
+    "popularity": 0.2799
   },
   "1850065": {
     "id": 1850065,
@@ -54831,7 +54833,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.5103
+    "popularity": 0.5472
   },
   "1849715": {
     "id": 1849715,
@@ -54854,17 +54856,17 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.3966
+    "popularity": 0.3131
   },
   "1831555": {
     "id": 1831555,
     "type": "movie",
     "title": "A Deadly Affair: The Pamela Smart Story",
-    "poster_path": "/ef7u388DJOgs9n0mIHI4xmO1uEv.jpg",
-    "backdrop_path": null,
-    "vote_average": 0.0,
-    "vote_count": 0,
-    "overview": "In 1991, Gregg Smart was shot dead in the New Hampshire home he shared with his wife, Pamela. Within months, Pamela and her teenage lover, Billy Flynn, stood accused of his murder. Dubbed the most hated woman in America, Pamela became the face of a trial that held the country transfixed.",
+    "poster_path": "/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+    "backdrop_path": "/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "overview": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.",
     "industry": "world",
     "original_language": "en",
     "origin_country": [
@@ -54881,7 +54883,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.858
+    "popularity": 10.4896
   },
   "1826761": {
     "id": 1826761,
@@ -54908,7 +54910,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 3.4279
+    "popularity": 3.4343
   },
   "1823359": {
     "id": 1823359,
@@ -54931,7 +54933,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 1.8168
+    "popularity": 1.5537
   },
   "1816898": {
     "id": 1816898,
@@ -54954,7 +54956,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.1203
+    "popularity": 0.1119
   },
   "1808844": {
     "id": 1808844,
@@ -54979,7 +54981,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.1763
+    "popularity": 0.3461
   },
   "1803214": {
     "id": 1803214,
@@ -55006,7 +55008,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.2549
+    "popularity": 0.2227
   },
   "1790596": {
     "id": 1790596,
@@ -55031,7 +55033,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.6476
+    "popularity": 0.8599
   },
   "1767623": {
     "id": 1767623,
@@ -55058,17 +55060,17 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.5656
+    "popularity": 0.524
   },
   "1760714": {
     "id": 1760714,
     "type": "movie",
-    "title": "Os Crentes",
+    "title": "The Faithful Gathering",
     "poster_path": "/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
     "backdrop_path": "/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
-    "overview": "",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "overview": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
     "industry": "world",
     "original_language": "pt",
     "origin_country": [
@@ -55085,7 +55087,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 1.3003
+    "popularity": 6.3116
   },
   "1614481": {
     "id": 1614481,
@@ -55113,7 +55115,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-16",
-    "popularity": 0.7969
+    "popularity": 0.9036
   },
   "1607826": {
     "id": 1607826,
@@ -55513,7 +55515,7 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Chor Nikal Ke Bhaga 2",
     "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/rFLYKMs6noj5z7NeHJsE4oHaF73.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
@@ -55530,10 +55532,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 1.6491
+    "popularity": 3.0018
   },
   "1872903": {
     "id": 1872903,
@@ -55557,10 +55559,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.0388
+    "popularity": 0.6108
   },
   "1391239": {
     "id": 1391239,
@@ -55671,10 +55673,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.097
+    "popularity": 0.4823
   },
   "1532610": {
     "id": 1532610,
@@ -55723,10 +55725,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 1.099
+    "popularity": 1.6071
   },
   "1386749": {
     "id": 1386749,
@@ -55799,7 +55801,7 @@ window.FA_PUBLISHED = {
     "status": "In Production",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.1665
+    "popularity": 0.1672
   },
   "1856294": {
     "id": 1856294,
@@ -55846,10 +55848,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.3382
+    "popularity": 0.6014
   },
   "1589108": {
     "id": 1589108,
@@ -55900,10 +55902,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.8227
+    "popularity": 1.8716
   },
   "1851898": {
     "id": 1851898,
@@ -55927,10 +55929,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.3129
+    "popularity": 0.2087
   },
   "1845269": {
     "id": 1845269,
@@ -55954,10 +55956,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.6755
+    "popularity": 1.1469
   },
   "1831031": {
     "id": 1831031,
@@ -55979,10 +55981,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.5185
+    "popularity": 0.3003
   },
   "1830823": {
     "id": 1830823,
@@ -56004,10 +56006,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.1085
+    "popularity": 0.2376
   },
   "1827906": {
     "id": 1827906,
@@ -56031,10 +56033,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.3424
+    "popularity": 0.3811
   },
   "1824444": {
     "id": 1824444,
@@ -56058,10 +56060,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 1.4067
+    "popularity": 1.7309
   },
   "1625106": {
     "id": 1625106,
@@ -56149,7 +56151,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0
+    "popularity": 0.7835
   },
   "1866031": {
     "id": 1866031,
@@ -56211,10 +56213,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.6565
+    "popularity": 0.9391
   },
   "1787111": {
     "id": 1787111,
@@ -56226,18 +56228,22 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Sarah and Aldi are a married couple who have just moved into a new home. They’ve brought Sarah’s mother to live with them. Sarah and Aldi’s life was going normally at first, until a mysterious woman named Indah suddenly entered Aldi’s life. A series of supernatural events began to haunt Sarah and her mother. It turns out that Indah was using black magic and witchcraft to influence Aldi into taking her as his second wife. And to carry out her plan, she teamed up with a shaman.",
     "industry": "world",
-    "original_language": "en",
+    "original_language": "id",
     "origin_country": [
-      "US"
+      "ID"
     ],
-    "production_countries": [],
-    "spoken_languages": [],
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
     "published_at": "2026-12-10",
     "date_kind": "release",
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.938
+    "popularity": 1.3041
   },
   "1786205": {
     "id": 1786205,
@@ -56257,10 +56263,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.4606
+    "popularity": 0.893
   },
   "1782294": {
     "id": 1782294,
@@ -56270,7 +56276,7 @@ window.FA_PUBLISHED = {
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "Felix, a successful businessman, is left behind after his wife passes away. At home, he lives with his daughter, his sister-in-law Indah, and Oma. Over time, Oma tries to set Felix up with Indah, but Felix isn’t particularly fond of her. On the other hand, Felix has a female secretary, Gina, who is kind-hearted and dotes on his daughter.",
+    "overview": "After losing his wife, Hasbi had a lot to think about before starting a new life. It wasn’t just a matter of finding a partner, but also of finding someone who could accept and love his three children.  Amid various hopes and situations that didn’t always go smoothly, Hasbi’s journey in search of new happiness turned out to be a colorful story.",
     "industry": "world",
     "original_language": "id",
     "origin_country": [
@@ -56284,10 +56290,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.2243
+    "popularity": 0.4728
   },
   "1780133": {
     "id": 1780133,
@@ -56311,10 +56317,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Post Production",
     "providers": [],
-    "release_date": "2026-12-17",
-    "popularity": 0.024
+    "release_date": "2027-07-01",
+    "popularity": 0.1454
   },
   "1771370": {
     "id": 1771370,
@@ -56336,10 +56342,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.2785
+    "popularity": 0.1853
   },
   "1717243": {
     "id": 1717243,
@@ -56349,7 +56355,7 @@ window.FA_PUBLISHED = {
     "backdrop_path": "/mrMRywM8B1oQeumWLz8fUF4X53g.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "After losing his beloved in a railway accident, a melancholic cowboy steals a car and drives to the site of the tragedy, a remote wasteland. Upon arriving, he discovers a mysterious cowgirl hiding in the trunk.",
+    "overview": "After losing his beloved in a railway accident, a melancholic cowboy steals a car and drives to the site of the tragedy. Upon arriving, he discovers a mysterious young woman hiding in the trunk.",
     "industry": "world",
     "original_language": "es",
     "origin_country": [
@@ -56363,10 +56369,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.4556
+    "popularity": 0.4837
   },
   "1706730": {
     "id": 1706730,
@@ -56374,8 +56380,8 @@ window.FA_PUBLISHED = {
     "title": "Hijamat",
     "poster_path": "/9ogOaLikTv2ZVxK2lImbOsJ3N1R.jpg",
     "backdrop_path": "/lJnlxv3NiE2a4jaomLLmg3H0Xd4.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 3.0,
+    "vote_count": 1,
     "overview": "Fifty-year-old Murad’s life is shaken to the core when he learns that his younger brother is gay. Murad would like to support his brother, but their traditional Muslim family is against it. As a result, he finds himself subjected to pressures from all sides – from his father, who has close ties to the local imam, and from his brother’s circle of friends as well. He would like to help everyone, but as he slowly falls into a spiral of conflicts and mounting difficulties, he finds that he, too, is in need of help. Another integral part of this family drama is the theme of migration and dialogue – not just between different religions, but within communities themselves.",
     "industry": "world",
     "original_language": "de",
@@ -56393,7 +56399,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 1.9401
+    "popularity": 3.852
   },
   "1677956": {
     "id": 1677956,
@@ -56420,14 +56426,14 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.5583
+    "popularity": 1.4239
   },
   "1676282": {
     "id": 1676282,
     "type": "movie",
     "title": "Winter in Prostokvashino",
-    "poster_path": "/64QTsefaiYJRhsSXsZJ0DR1zFP1.jpg",
-    "backdrop_path": null,
+    "poster_path": "/6OHysonSn0PF8SY6V8Jq7TlCPaG.jpg",
+    "backdrop_path": "/1HnmucZf3AmwkrP5hayiQMMBZVU.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Winter has arrived in Prostokvashino, but the chill isn’t just outdoors: Matroskin and Sharik have had a falling out and divided the house between them, while Uncle Fyodor’s own family is facing problems of its own. Hoping to reconcile the friends and bring everyone together for the New Year, Uncle Fyodor sets off for the village. Meanwhile, his parents and various postmen from all corners of the country are also converging on Prostokvashino, each facing their own personal challenges. As the holiday approaches, everyone will have to set aside old grievances and remember that what matters most is being with the ones you love.",
@@ -56444,10 +56450,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.6619
+    "popularity": 1.5982
   },
   "1661859": {
     "id": 1661859,
@@ -56471,10 +56477,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.5578
+    "popularity": 1.3678
   },
   "1655898": {
     "id": 1655898,
@@ -56498,10 +56504,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.2056
+    "popularity": 0.2644
   },
   "1653912": {
     "id": 1653912,
@@ -56525,10 +56531,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.1854
+    "popularity": 0.1997
   },
   "1632174": {
     "id": 1632174,
@@ -56536,9 +56542,9 @@ window.FA_PUBLISHED = {
     "title": "For Better And For Worse",
     "poster_path": "/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "backdrop_path": "/ugJZz21COQ53EPyI44PVuCA15OG.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
-    "overview": "A group of friends, and the power of memory.",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "overview": "For Better And For Worse follows the life of Adriana Parigi, a cinema diva beloved by the public and surrounded by deep, meaningful relationships. With a circle of trusted friends, a marriage that has evolved over the years, and a passionate, secret love that was never fully realized, her emotional life reaches its peak. Yet, at the very height of her career, Adriana begins to slowly unravel. Time and truth blur into a vortex that forces both her and those around her to confront themselves. It becomes a race against time—an attempt to halt its passage and render every moment eternal, while rediscovering the indestructible strength of true bonds.",
     "industry": "world",
     "original_language": "it",
     "origin_country": [
@@ -56552,10 +56558,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-10",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 0.8992
+    "popularity": 1.615
   },
   "1523433": {
     "id": 1523433,
@@ -56582,7 +56588,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-17",
-    "popularity": 1.3076
+    "popularity": 1.4319
   },
   "1860560": {
     "id": 1860560,
@@ -62383,5 +62389,503 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-25",
     "popularity": 0.6819
+  },
+  "1882881": {
+    "id": 1882881,
+    "type": "movie",
+    "title": "Paint",
+    "poster_path": "/3B6TXX5od3OZoAWyks43DDQz33i.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "This story follows a man handling his feelings through art.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0
+  },
+  "1882657": {
+    "id": 1882657,
+    "type": "movie",
+    "title": "Le Père Noël aime les bêtises... et Bruno Guillon",
+    "poster_path": "/kq8v5mqbzVvyoqFhZzCAFBYFZTK.jpg",
+    "backdrop_path": "/vunLIoZX3ezPWCUCqQZj4yUofEk.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.0582
+  },
+  "1882645": {
+    "id": 1882645,
+    "type": "movie",
+    "title": "La Dame aux camélias",
+    "poster_path": "/jNTxIJ7TibnOoYF3w1FJ9rcRfv2.jpg",
+    "backdrop_path": "/iUaw2n0T5bqgwLXwlUxrBYd2keP.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.2911
+  },
+  "1882605": {
+    "id": 1882605,
+    "type": "movie",
+    "title": "Tempo : Cirque d'hiver Bouglione",
+    "poster_path": "/7zw5aDE0I26A4OAjZUZVZIL2TPF.jpg",
+    "backdrop_path": "/fZ47mkMbK3WcYyPrOlMDDKad7JQ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.0582
+  },
+  "1879724": {
+    "id": 1879724,
+    "type": "movie",
+    "title": "ROSALÍA: The LUX TOUR - Live from Miami",
+    "poster_path": "/wHJjR1tqiFqCzw7ldtdytI8RGZP.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "GRAMMY nominee ROSALÍA brings the heat of her global sold-out LUX tour. Catch her electrifying full concert film from her Miami show.",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US",
+      "ES"
+    ],
+    "spoken_languages": [
+      "es",
+      "en"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.4616
+  },
+  "1876736": {
+    "id": 1876736,
+    "type": "movie",
+    "title": "2026 SBS Gayo Daejeon",
+    "poster_path": "/eHHYOCCzQKfq0cI3qYmraimGV5o.jpg",
+    "backdrop_path": "/vaTW8JCqXmKfDfxfllESrS7vJKR.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "2026's SBS Gayo Daejeon celebrates its 30th anniversary featuring 44 acts across December 24 and December 25, broadcasted from South Korea.",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.6818
+  },
+  "1876538": {
+    "id": 1876538,
+    "type": "movie",
+    "title": "Block № 2",
+    "poster_path": "/heHXnLtVCPlF8RGySCJ8BMilwbY.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On the eve of New Year's Day and the birth of his first child, Arman’s seemingly perfect life as a devoted family man comes crashing down over an innocent lie, setting off a disastrous chain of events that gradually spirals into chaos. An ordinary apartment building becomes a battleground, as one absurd mistake brings people from completely different worlds into a head-on collision.",
+    "industry": "world",
+    "original_language": "kk",
+    "origin_country": [
+      "KZ"
+    ],
+    "production_countries": [
+      "KZ"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.3284
+  },
+  "1855051": {
+    "id": 1855051,
+    "type": "movie",
+    "title": "Operazione Cintola",
+    "poster_path": "/AfX001xwO5cE64hvTXIonYmIgqr.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.1195
+  },
+  "1839700": {
+    "id": 1839700,
+    "type": "movie",
+    "title": "Monki Christmas",
+    "poster_path": "/is2oMBgzr989fuWwXfj3mbWTZw4.jpg",
+    "backdrop_path": "/15aI6Qm8YLWsiQxMLQoyYOk6n4c.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "MX"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.265
+  },
+  "1837248": {
+    "id": 1837248,
+    "type": "movie",
+    "title": "Gabriel Iglesias: Lone Star Fluffy",
+    "poster_path": "/kZpPVfPFPVl83ucJz3qGzf49WRK.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Upcoming comedy special by Gabriel Iglesias, Overview TBA",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.5044
+  },
+  "1836267": {
+    "id": 1836267,
+    "type": "movie",
+    "title": "Com'era",
+    "poster_path": "/oBHYejD1Ri9jMIUfQs7Jy5Qurgy.jpg",
+    "backdrop_path": "/6ShI8BGu3Yvmm8jYazJjCyAjVye.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Anna is in her 20's, dealing with the sudden loss of her older sister, Maddy. The unconventional way she goes about dealing with this brings concern to those around her, forcing a reckoning about how she will continue to move forward in her life.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.218
+  },
+  "1829437": {
+    "id": 1829437,
+    "type": "movie",
+    "title": "A la velocidad de la luz",
+    "poster_path": "/9CScK4T1bOqsYMXHw0i0jAGL9r6.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A la velocidad de la luz (At the Speed of Light) is a Venezuelan feature-length documentary directed by Atahualpa and Diana Lichy that traces the creative, human, and community-driven journey of Juvenal Ravelo, one of the leading figures of kinetic art in Venezuela.",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "VE"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.2726
+  },
+  "1823876": {
+    "id": 1823876,
+    "type": "movie",
+    "title": "Choose Me",
+    "poster_path": "/SaKsMF1XyeTaAS3omfiRMVpGck.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Khmer movie",
+    "industry": "world",
+    "original_language": "km",
+    "origin_country": [
+      "KH"
+    ],
+    "production_countries": [
+      "KH"
+    ],
+    "spoken_languages": [
+      "km"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.3392
+  },
+  "1812209": {
+    "id": 1812209,
+    "type": "movie",
+    "title": "Nitroglicerina e Baraccopoli",
+    "poster_path": "/43tAWz86OfcrBdwavelPmZJP8yu.jpg",
+    "backdrop_path": "/cp4MihQW1tiBuTVjZGAgvZAhs8V.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Nine friends are catapulted into an unexplored land: Indonesia. Between adventures, dangerous events and survival challenges, they'll try to make it home safe and sound.",
+    "industry": "world",
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [
+      "it"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.0984
+  },
+  "1804333": {
+    "id": 1804333,
+    "type": "movie",
+    "title": "Krakonoš a básník",
+    "poster_path": "/26EVRnovTOV0LcMXeOe6nfY9eJG.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Not even all the wealth in the world is worth making an enemy of Krakonoš! Ignác Gendorf, the new count’s forester, arrives in the Krkonoše Mountains with his family and soon finds himself in conflict with Krakonoš. His sister Žofie befriends the folklorist Jiráček, who founded the local museum. A young poet wandering through the region falls in love with Ignác’s daughter. Dora also has another suitor—Jacob de Maagi, the owner of an arsenic mine and a poison furnace. The source of Jacob’s wealth is a mystery, for, as Jiráček says, the heyday of mining in the Krkonoše Mountains is already behind us. Jacob will stop at nothing to get what he wants and secretly gets rid of his rival. Jiráček soon finds himself in mortal danger as well. The investigation leads Dora and Žofie all the way to Krakonoš. And what kind of world would it be if human wickedness were to triumph over Krakonoš?",
+    "industry": "world",
+    "original_language": "cs",
+    "origin_country": [
+      "CZ"
+    ],
+    "production_countries": [
+      "CZ"
+    ],
+    "spoken_languages": [
+      "cs"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.8203
+  },
+  "1795956": {
+    "id": 1795956,
+    "type": "movie",
+    "title": "Poppy McCorn in \"Just a Movie\"",
+    "poster_path": "/rKvI1VrlLDIjmBg6sUHbfYyoUbG.jpg",
+    "backdrop_path": "/wnbgxP694kO3v0mqJQU0wNXQKON.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Valentina is scared to go see the latest horror movie with her friends, but can Poppy McCorn, everyone's favorite hot-buttered movie mascot, help her face her fears? That's right, it's a franchise now!",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.7668
+  },
+  "1779591": {
+    "id": 1779591,
+    "type": "movie",
+    "title": "The Alfred Eulogy",
+    "poster_path": "/eSopsJlO7ESERgtnAnJo8jtOxVw.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Following the death of his friend Alfred, Ryan prepares to deliver a eulogy. What begins as an attempt to remember the dead gradually becomes a deeply personal confrontation with grief, guilt, resentment, loneliness, and everything left unsaid between two people.  As Ryan’s memories begin to fracture and contradict one another, the distinction between remembrance and reality slowly dissolves. The Alfred Eulogy is an intimate exploration of grief, masculinity, emotional repression, and the weight of words that were never spoken.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi",
+      "en",
+      "ur"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.3841
+  },
+  "1768416": {
+    "id": 1768416,
+    "type": "movie",
+    "title": "Tony's Loop",
+    "poster_path": "/lW4KrknIuNFQpDC16TALXss7yh5.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After blacking out, a young man wakes on the floor of an unfamiliar place with no memory of how he got there. When he discovers he is trapped in a time loop, his desperate search for freedom comes at an increasingly dangerous price.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "BE"
+    ],
+    "production_countries": [
+      "BE"
+    ],
+    "spoken_languages": [
+      "en",
+      "nl"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.2902
+  },
+  "1761463": {
+    "id": 1761463,
+    "type": "movie",
+    "title": "A GRCmas Carol",
+    "poster_path": "/hEk48nIZomP9zukYYbW67dmjB1A.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An upcoming film from Evan Clark following the Dickens tale of Evanezer Scrooge and his GRCmas eve encounter with three spirits.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-17",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.2015
   }
 };
