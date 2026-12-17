@@ -1,122 +1,802 @@
 [
  {
-  "source": "TMZ",
-  "title": "Khloé Kardashian & Emma Grede's Good American Ordered to Pay $9 Million To Cancer-Stricken Ex-Employee",
-  "url": "https://www.tmz.com/2026/12/16/khloe-kardashians-good-american-ordered-to-pay-millions/",
-  "published": "2026-12-16T16:10:28-08:00",
-  "via": "rss",
+  "source": "Filmfare",
+  "title": "",
+  "url": "https://www.filmfare.com/",
+  "published": "2026-12-17T07:00:03+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "news",
+  "url": "https://www.filmfare.com/news",
+  "published": "2026-12-16T19:13:04+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "photos",
+  "url": "https://www.filmfare.com/photos",
+  "published": "2026-12-16T18:49:51+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "magazine",
+  "url": "https://www.filmfare.com/magazine",
+  "published": "2026-11-08T12:41:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "videos",
+  "url": "https://www.filmfare.com/videos",
+  "published": "2025-09-24T18:42:47+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "interviews",
+  "url": "https://www.filmfare.com/interviews",
+  "published": "2026-12-16T19:41:36+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "what to watch",
+  "url": "https://www.filmfare.com/what-to-watch",
+  "published": "2026-12-14T13:36:10+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "celeb lifestyle and fashion",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion",
+  "published": "2026-12-15T15:41:32+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "nostalgia",
+  "url": "https://www.filmfare.com/nostalgia",
+  "published": "2026-12-11T10:43:43+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "reviews",
+  "url": "https://www.filmfare.com/reviews",
+  "published": "2026-12-16T17:23:03+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "features",
+  "url": "https://www.filmfare.com/features",
+  "published": "2026-12-16T19:21:53+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "south",
+  "url": "https://www.filmfare.com/news/south",
+  "published": "2026-12-16T16:18:51+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "korean",
+  "url": "https://www.filmfare.com/news/korean",
+  "published": "2026-12-11T19:19:17+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "april 2020",
+  "url": "https://www.filmfare.com/magazine/april-2020",
+  "published": "2021-04-27T21:45:25+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "may 2020",
+  "url": "https://www.filmfare.com/magazine/may-2020",
+  "published": "2020-12-29T18:48:12+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "june 2020",
+  "url": "https://www.filmfare.com/magazine/june-2020",
+  "published": "2020-06-23T20:32:54+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "july 2020",
+  "url": "https://www.filmfare.com/magazine/july-2020",
+  "published": "2020-07-10T22:06:52+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "august 2020",
+  "url": "https://www.filmfare.com/magazine/august-2020",
+  "published": "2020-08-25T20:31:42+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "september 2020",
+  "url": "https://www.filmfare.com/magazine/september-2020",
+  "published": "2026-11-08T12:41:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "beauty",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/beauty",
+  "published": "2026-12-10T14:53:45+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "fashion",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/fashion",
+  "published": "2026-11-27T21:39:05+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "finance and technology",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/finance-and-technology",
+  "published": "2021-02-17T23:24:35+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "fitness",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/fitness",
+  "published": "2021-03-17T12:54:13+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "food",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/food",
+  "published": "2021-02-20T15:06:36+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "famously filmfare",
+  "url": "https://www.filmfare.com/famously-filmfare",
+  "published": "2026-12-17T07:00:03+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "imran khan on wanting to bring rom coms back mere brother ki dulhan delhi belly turning 15 years 87772.html",
+  "url": "https://www.filmfare.com/interviews/imran-khan-on-wanting-to-bring-rom-coms-back-mere-brother-ki-dulhan-delhi-belly-turning-15-years-87772.html",
+  "published": "2026-12-16T19:42:06+05:30",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "TMZ",
-  "title": "Floyd Mayweather's Bankruptcy Battle Intensifies as 5 More Creditors Join",
-  "url": "https://www.tmz.com/2026/12/16/floyd-mayweather-five-more-creditors-bankruptcy/",
-  "published": "2026-12-16T17:15:22-08:00",
-  "via": "rss",
+  "source": "Filmfare",
+  "title": "exclusive i am happy to be in love uditi singh on finding love fallout with qazi and more 87770.html",
+  "url": "https://www.filmfare.com/features/exclusive-i-am-happy-to-be-in-love-uditi-singh-on-finding-love-fallout-with-qazi-and-more-87770.html",
+  "published": "2026-12-16T19:21:53+05:30",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "TMZ",
-  "title": "Netflix's 'The Sticks' Slammed By Humboldt Broncos Bus Crash Victim's Family",
-  "url": "https://www.tmz.com/2026/12/16/netflix-the-sticks-hockey-series-outrage/",
-  "published": "2026-12-16T16:00:14-08:00",
-  "via": "rss",
+  "source": "Filmfare",
+  "title": "exclusive shilpa rao says singing daddy cool for shah rukh khans king was a full circle moment 87769.html",
+  "url": "https://www.filmfare.com/interviews/exclusive-shilpa-rao-says-singing-daddy-cool-for-shah-rukh-khans-king-was-a-full-circle-moment-87769.html",
+  "published": "2026-12-16T19:13:04+05:30",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "TMZ",
-  "title": "Convicted Pedophile Teacher's Former Colleague Interviewed About What She Saw",
-  "url": "https://www.tmz.com/2026/12/16/mckenna-kindred-former-colleague-police-interview/",
-  "published": "2026-12-16T16:30:34-08:00",
-  "via": "rss",
+  "source": "Filmfare",
+  "title": "from stadium stands to king shah rukh khan and suhana khans sweetest moments over the years 87768.html",
+  "url": "https://www.filmfare.com/photos/from-stadium-stands-to-king-shah-rukh-khan-and-suhana-khans-sweetest-moments-over-the-years-87768.html",
+  "published": "2026-12-16T22:40:52+05:30",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "TMZ",
-  "title": "Michael Jackson's Estate Calls Out Paris' Lawyers, Claims They Spread Lies About Case",
-  "url": "https://www.tmz.com/2026/12/16/michael-jackson-estate-criticizes-paris-lawyers/",
-  "published": "2026-12-16T16:40:33-08:00",
-  "via": "rss",
+  "source": "Mid-Day — Entertainment",
+  "title": "",
+  "url": "https://www.mid-day.com/",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "news",
+  "url": "https://www.mid-day.com/news",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "fashion",
+  "url": "https://www.mid-day.com/lifestyle/fashion",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "food",
+  "url": "https://www.mid-day.com/lifestyle/food",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/sports/cricket/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/sports/cricket/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/entertainment/bollywood-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/entertainment/bollywood-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/lifestyle/health-and-fitness/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/lifestyle/health-and-fitness/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/politics-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/politics-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/entertainment/hollywood-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/entertainment/hollywood-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Box Office Mojo",
+  "title": "top_opening_weekend",
+  "url": "https://www.boxofficemojo.com/chart/top_opening_weekend/?ref_=bo_hm_hl_4",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Box Office Mojo",
+  "title": "fr239570693",
+  "url": "https://www.boxofficemojo.com/franchise/fr239570693/?ref_=bo_hm_hl_2",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "Box Office Mojo",
+  "title": "fr3578236677",
+  "url": "https://www.boxofficemojo.com/franchise/fr3578236677/?ref_=bo_hm_hl_3",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "Vulture",
+  "title": "shiloh jolie first public statement.html",
+  "url": "https://www.vulture.com/article/shiloh-jolie-first-public-statement.html",
+  "published": "2026-12-16T23:59:01.461Z",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "TMZ",
-  "title": "'Black-ish' Creator Kenya Barris Lists Mansion He Bought From Zedd for $17.9M",
-  "url": "https://www.tmz.com/2026/12/16/kenya-barris-lists-beverly-hills-mansion/",
-  "published": "2026-12-16T16:10:12-08:00",
-  "via": "rss",
+  "source": "Vulture",
+  "title": "crichton estate warner bros second lawsuit.html",
+  "url": "https://www.vulture.com/article/crichton-estate-warner-bros-second-lawsuit.html",
+  "published": "2026-12-16T23:20:50.885Z",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "TMZ",
-  "title": "Raccoon That Mauled 4-Month-Old Bit Another Child Weeks Before",
-  "url": "https://www.tmz.com/2026/12/16/florida-raccoon-that-mauled-baby-bit-kid-before/",
-  "published": "2026-12-16T15:54:51-08:00",
-  "via": "rss",
+  "source": "Vulture",
+  "title": "harry potter hbo christmas filming schedule.html",
+  "url": "https://www.vulture.com/article/harry-potter-hbo-christmas-filming-schedule.html",
+  "published": "2026-12-16T22:16:03.319Z",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "TMZ",
-  "title": "Celina Powell Apologizes for Falsely Claiming She Had Sex With Travis Scott",
-  "url": "https://www.tmz.com/2026/12/16/celina-powell-says-she-lied-about-sleeping-with-travis-scott/",
-  "published": "2026-12-16T15:45:59-08:00",
-  "via": "rss",
+  "source": "Vulture",
+  "title": "doechii blames capitol label gotye lawsuit.html",
+  "url": "https://www.vulture.com/article/doechii-blames-capitol-label-gotye-lawsuit.html",
+  "published": "2026-12-16T22:07:05.529Z",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "Interesting Engineering",
-  "title": "White House superintelligence safety accord expands to include Amazon, Microsoft",
-  "url": "https://interestingengineering.com/ai-robotics/trump-superintelligence-safety-accord-microsoft-amazon",
-  "published": "Thu, 17 Dec 2026 01:10:03 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Vulture",
+  "title": "abc jimmy kimmel live extends 2028.html",
+  "url": "https://www.vulture.com/article/abc-jimmy-kimmel-live-extends-2028.html",
+  "published": "2026-12-16T21:18:27.771Z",
+  "via": "sitemap",
+  "reason": "not-today"
  },
  {
-  "source": "Interesting Engineering",
-  "title": "Four US states seek to halt OpenAI, Anthropic model development without safety checks",
-  "url": "https://interestingengineering.com/ai-robotics/us-ai-safety-oversight-lawsuit",
-  "published": "Thu, 17 Dec 2026 00:57:22 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Vulture",
+  "title": "todrick hall midnight controversy response.html",
+  "url": "https://www.vulture.com/article/todrick-hall-midnight-controversy-response.html",
+  "published": "2026-12-16T19:21:31.506Z",
+  "via": "sitemap",
+  "reason": "not-today"
  },
  {
-  "source": "Interesting Engineering",
-  "title": "Fury unmanned fighter rockets to combat mode in just 406 days, downs aerial target",
-  "url": "https://interestingengineering.com/military/anduril-fury-unmanned-fighter-combat-capability",
-  "published": "Thu, 17 Dec 2026 00:03:11 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Vulture",
+  "title": "mr beast colosseum controversy.html",
+  "url": "https://www.vulture.com/article/mr-beast-colosseum-controversy.html",
+  "published": "2026-12-16T16:52:52.564Z",
+  "via": "sitemap",
+  "reason": "not-today"
  },
  {
-  "source": "Bored Panda",
-  "title": "“Which Country’s President Would Dare?”: Erdogan Grabs Melania Trump’s Wrist, And Her Reaction Is Hard To Miss",
-  "url": "https://www.boredpanda.com/turkish-president-erdogan-grabs-melania-trump-wrist-reaction/",
-  "published": "Wed, 16 Dec 2026 23:47:13 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Vulture",
+  "title": "real housewives of new york recap rhony season 16 episode 14.html",
+  "url": "https://www.vulture.com/article/real-housewives-of-new-york-recap-rhony-season-16-episode-14.html",
+  "published": "2026-12-16T15:37:11.919Z",
+  "via": "sitemap",
+  "reason": "not-today"
  },
  {
-  "source": "LADbible",
-  "title": "Brad Pitt and Angelina Jolie’s daughter Shiloh makes first-ever public statement with plea for privacy",
-  "url": "https://www.ladbible.com/entertainment/celebrity/brad-pitt-and-angelina-jolies-daughter-shiloh-first-public-statement-072735-20261217",
-  "published": "2026-12-17T01:14:28.975Z",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Vulture",
+  "title": "preppy murder trailer jennifer levin.html",
+  "url": "https://www.vulture.com/article/preppy-murder-trailer-jennifer-levin.html",
+  "published": "2026-12-16T15:00:55.762Z",
+  "via": "sitemap",
+  "reason": "not-today"
  },
  {
-  "source": "TechCrunch",
-  "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-  "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-  "published": "Thu, 17 Dec 2026 01:25:21 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Vulture",
+  "title": "no doubts tony kanal bassist interview.html",
+  "url": "https://www.vulture.com/article/no-doubts-tony-kanal-bassist-interview.html",
+  "published": "2026-12-16T14:00:35.933Z",
+  "via": "sitemap",
+  "reason": "not-today"
  },
  {
-  "source": "TechCrunch",
-  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-  "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-  "published": "Thu, 17 Dec 2026 00:21:58 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Vulture",
+  "title": "best holiday tv episodes on netflix 2026.html",
+  "url": "https://www.vulture.com/article/best-holiday-tv-episodes-on-netflix-2026.html",
+  "published": "2026-12-16T13:00:16.182Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Dramas.pk",
+  "title": "",
+  "url": "https://dramas.pk/",
+  "published": "2026-09-26T05:48:19+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "ARY Digital (official site)",
+  "title": "",
+  "url": "https://arydigital.tv/",
+  "published": "2026-12-09T13:29:49.976Z",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695379 nicole kidman keith urbans daughter off to film school",
+  "url": "https://www.geo.tv/latest/695379-nicole-kidman-keith-urbans-daughter-off-to-film-school",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695378 olivia wilde los javis agree on the invite ending",
+  "url": "https://www.geo.tv/latest/695378-olivia-wilde-los-javis-agree-on-the-invite-ending",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695376 mother of all trade deals eu india seal landmark agreement after 20 years of talks",
+  "url": "https://www.geo.tv/latest/695376-mother-of-all-trade-deals-eu-india-seal-landmark-agreement-after-20-years-of-talks",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695374 3 hbos harry potter world premiere met by trans rights protest in london",
+  "url": "https://www.geo.tv/latest/695374-3-hbos-harry-potter-world-premiere-met-by-trans-rights-protest-in-london",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695373 kit harington says being called a heartthrob is demeaning",
+  "url": "https://www.geo.tv/latest/695373-kit-harington-says-being-called-a-heartthrob-is-demeaning",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695371 google to pay 1 billion in ftc settlement let schools switch off ai features",
+  "url": "https://www.geo.tv/latest/695371-google-to-pay-1-billion-in-ftc-settlement-let-schools-switch-off-ai-features",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695369 darren star on emily in paris spin off i would love to do another",
+  "url": "https://www.geo.tv/latest/695369-darren-star-on-emily-in-paris-spin-off-i-would-love-to-do-another",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695370 texas petrochemical plant blast triggers massive fire residents told to stay indoors",
+  "url": "https://www.geo.tv/latest/695370-texas-petrochemical-plant-blast-triggers-massive-fire-residents-told-to-stay-indoors",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695368 lindsey vonn built 16m fortune heres her biggest money mistake",
+  "url": "https://www.geo.tv/latest/695368-lindsey-vonn-built-16m-fortune-heres-her-biggest-money-mistake",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695360 coldplay debut new song after announcing hiatus",
+  "url": "https://www.geo.tv/latest/695360-coldplay-debut-new-song-after-announcing-hiatus",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695362 spacex to begin distribution of shares for children through trump accounts how to sign up",
+  "url": "https://www.geo.tv/latest/695362-spacex-to-begin-distribution-of-shares-for-children-through-trump-accounts-how-to-sign-up",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695359 jamal murray shrugs off jokic morant brawl with 3 word response",
+  "url": "https://www.geo.tv/latest/695359-jamal-murray-shrugs-off-jokic-morant-brawl-with-3-word-response",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695357 ex dolton mayor tiffany henyard beau face federal charges over alleged theft of public funds",
+  "url": "https://www.geo.tv/latest/695357-ex-dolton-mayor-tiffany-henyard-beau-face-federal-charges-over-alleged-theft-of-public-funds",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695356 jokic morant tossed following late game brawl as nuggets top blazers 120 111",
+  "url": "https://www.geo.tv/latest/695356-jokic-morant-tossed-following-late-game-brawl-as-nuggets-top-blazers-120-111",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695355 minnesotas wcco anchor duo reveal plans to retire together after 20 years on air",
+  "url": "https://www.geo.tv/latest/695355-minnesotas-wcco-anchor-duo-reveal-plans-to-retire-together-after-20-years-on-air",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695354 lyondellbasell channelview fire update what we know about the north plant blaze",
+  "url": "https://www.geo.tv/latest/695354-lyondellbasell-channelview-fire-update-what-we-know-about-the-north-plant-blaze",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695352 19584 cans of peaches recalled over lead concerns heres everything to know",
+  "url": "https://www.geo.tv/latest/695352-19584-cans-of-peaches-recalled-over-lead-concerns-heres-everything-to-know",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695351 pbc presents pm with proposals to boost exports investment and jobs",
+  "url": "https://www.geo.tv/latest/695351-pbc-presents-pm-with-proposals-to-boost-exports-investment-and-jobs",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695344 imf says pakistan stable but warns of population pressures",
+  "url": "https://www.geo.tv/latest/695344-imf-says-pakistan-stable-but-warns-of-population-pressures",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695349 apple siri settlement iphone owners have until dec 21 to claim up to 95",
+  "url": "https://www.geo.tv/latest/695349-apple-siri-settlement-iphone-owners-have-until-dec-21-to-claim-up-to-95",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695345 rockstar confirms vice city dreamin album for march 2027 heres everything to know",
+  "url": "https://www.geo.tv/latest/695345-rockstar-confirms-vice-city-dreamin-album-for-march-2027-heres-everything-to-know",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695342 palace turns down harry meghans emotional request",
+  "url": "https://www.geo.tv/latest/695342-palace-turns-down-harry-meghans-emotional-request",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695341 bcci threatens to ban jansen marsh and livingstone for life over ipl pullouts",
+  "url": "https://www.geo.tv/latest/695341-bcci-threatens-to-ban-jansen-marsh-and-livingstone-for-life-over-ipl-pullouts",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695338 lawmakers legal experts discuss gender responsive constitutional reforms",
+  "url": "https://www.geo.tv/latest/695338-lawmakers-legal-experts-discuss-gender-responsive-constitutional-reforms",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695336 clubs get 250m as fifa council backs development funds",
+  "url": "https://www.geo.tv/latest/695336-clubs-get-250m-as-fifa-council-backs-development-funds",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695332 two oil tankers hit by drones near iraqs basra port third targeted further offshore say sources",
+  "url": "https://www.geo.tv/latest/695332-two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-say-sources",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695340 katie prices mother amy was at peace after daughter split from lee andrews",
+  "url": "https://www.geo.tv/latest/695340-katie-prices-mother-amy-was-at-peace-after-daughter-split-from-lee-andrews",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695339 sophie habboo breaks down over jamie laings broken promise to be present dad",
+  "url": "https://www.geo.tv/latest/695339-sophie-habboo-breaks-down-over-jamie-laings-broken-promise-to-be-present-dad",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695337 olivia rodrigo ends bitter chapter of life in style",
+  "url": "https://www.geo.tv/latest/695337-olivia-rodrigo-ends-bitter-chapter-of-life-in-style",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695327 pm shehbaz bilawal discuss national political affairs amid row over new provinces",
+  "url": "https://www.geo.tv/latest/695327-pm-shehbaz-bilawal-discuss-national-political-affairs-amid-row-over-new-provinces",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695334 emily in paris star lily collins receives major award from mayor of paris",
+  "url": "https://www.geo.tv/latest/695334-emily-in-paris-star-lily-collins-receives-major-award-from-mayor-of-paris",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695333 sajjad rehman appointed managing director of pakistan virtual assets regulatory authority",
+  "url": "https://www.geo.tv/latest/695333-sajjad-rehman-appointed-managing-director-of-pakistan-virtual-assets-regulatory-authority",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695329 bhutto letters from power",
+  "url": "https://www.geo.tv/latest/695329-bhutto-letters-from-power",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695330 prince harrys christmas plan ruined as william kate anne form alliance",
+  "url": "https://www.geo.tv/latest/695330-prince-harrys-christmas-plan-ruined-as-william-kate-anne-form-alliance",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695328 beatrice eugenie secure seat at palace lunch while harry meghan left out",
+  "url": "https://www.geo.tv/latest/695328-beatrice-eugenie-secure-seat-at-palace-lunch-while-harry-meghan-left-out",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695326 dpm dar departs for berlin to attend r4 r4e4 ministerial meetings",
+  "url": "https://www.geo.tv/latest/695326-dpm-dar-departs-for-berlin-to-attend-r4-r4e4-ministerial-meetings",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
+ },
+ {
+  "source": "GEO TV",
+  "title": "695325 prince harry",
+  "url": "https://www.geo.tv/latest/695325-prince-harry",
+  "published": "",
+  "via": "sitemap",
+  "reason": "no-date"
  }
 ]
