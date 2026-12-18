@@ -40,6 +40,49 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 18 Dec 2026 13:06:55 +0200"
   },
+  "k027yx": {
+    "id": "k027yx",
+    "type": "news",
+    "headline": "Avengers Doomsday Hindi Net Collection Outpaces Seven Major Bollywood Openers",
+    "dek": "Marvel Studios' Avengers: Doomsday achieves a milestone by generating Rs 43 crore from its Hindi-dubbed version alone on opening day, surpassing seven of the top ten Bollywood openers of 2026.",
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Shah Rukh Khan",
+        "Siddharth Anand"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dhurandhar 2: The Revenge",
+        "Drishyam 3: The Conclusion",
+        "Ramayana",
+        "Border 2",
+        "Mirzapur: The Movie",
+        "Awarapan 2",
+        "Welcome to the Jungle",
+        "Dhamaal 4",
+        "Cocktail 2",
+        "Bhooth Bangla",
+        "Avengers: Endgame",
+        "Spider-Man: Brand New Day",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Hindi collection",
+      "Avengers Doomsday box office India",
+      "Avengers Doomsday Bollywood openers",
+      "Robert Downey Jr Avengers Doomsday"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029206.jpg",
+        "caption": "Avengers Doomsday Hindi Net Collection Outpaces Seven Major Bollywood Openers",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 09:04:16 +0000"
+  },
   "1ij43pc": {
     "id": "1ij43pc",
     "type": "news",
@@ -79,6 +122,121 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-18T08:52:18Z"
+  },
+  "1mw9msm": {
+    "id": "1mw9msm",
+    "type": "news",
+    "headline": "Mohanlal's Athimanoharam Crosses 2 Crore Mark in Worldwide Advance Bookings Ahead of December Release",
+    "dek": "The upcoming Malayalam feature has achieved a major milestone in global pre-sales with six days remaining until its theatrical rollout.",
+    "entities": {
+      "people": [
+        "Mohanlal",
+        "AB George",
+        "T. S. Lovelajan",
+        "Tharun Moorthy",
+        "Ratheesh Ravi",
+        "Meera Jasmine",
+        "Jagadish",
+        "Manoj K. Jayan",
+        "Lalu Alex",
+        "Ashiq Usman",
+        "Jakes Bejoy",
+        "Shaji Kumar",
+        "Shafeeq V. B."
+      ],
+      "titles": [
+        "Athimanoharam",
+        "Thudarum"
+      ]
+    },
+    "keywords": [
+      "Athimanoharam advance booking",
+      "Mohanlal Athimanoharam film",
+      "Tharun Moorthy film",
+      "Athimanoharam release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/athimanoharam-57651797582636.jpg",
+        "caption": "Mohanlal's Athimanoharam Crosses 2 Crore Mark in Worldwide Advance Bookings Ahead of December Release",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 14:02:19 +0530"
+  },
+  "1ex582a": {
+    "id": "1ex582a",
+    "type": "news",
+    "headline": "Eetha Box Office Collections: Shraddha Kapoor starrer remain SUPER STRONG in Week 2, crosses Rs 100 crore mark in 14 days",
+    "dek": "Shraddha Kapoor's musical biographical film Eetha maintained a solid grip through its second week, crossing the Rs 100 crore milestone at the Indian box office within 14 days of release.",
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Kriti Sanon",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Mohit Dixit"
+      ],
+      "titles": [
+        "Eetha",
+        "Stree 2",
+        "Avengers: Doomsday",
+        "Luka Chuppi",
+        "Zara Hatke Zara Bachke",
+        "Chhaava",
+        "Mimi"
+      ]
+    },
+    "keywords": [
+      "Eetha film",
+      "Shraddha Kapoor Eetha",
+      "Eetha box office collections",
+      "Laxman Utekar Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/1405540553_1777155399_eetha-pic-webp-2.webp",
+        "caption": "Eetha Box Office Collections: Shraddha Kapoor starrer remain SUPER STRONG in Week 2, crosses Rs 100 crore mark in 14 day",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 13:53:41 +0530"
+  },
+  "gxcxuv": {
+    "id": "gxcxuv",
+    "type": "news",
+    "headline": "Aaron Taylor-Johnson Reveals Extreme Preparation for Robert Eggers’ ‘Werwulf’",
+    "dek": "The acclaimed actor went to extreme lengths for his role in 'Werwulf', adopting a severe diet, stopping speech for six weeks, and studying wolf mannerisms.",
+    "entities": {
+      "people": [
+        "Aaron Taylor-Johnson",
+        "Robert Eggers",
+        "Mary Gabrielle",
+        "Lily-Rose Depp"
+      ],
+      "titles": [
+        "Werwulf",
+        "Nosferatu"
+      ]
+    },
+    "keywords": [
+      "Aaron Taylor-Johnson Werwulf",
+      "Robert Eggers Werwulf",
+      "Werwulf movie plot",
+      "Aaron Taylor-Johnson diet"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136844355,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Aaron Taylor-Johnson Reveals Extreme Preparation for Robert Eggers’ ‘Werwulf’",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-18T13:36:40+05:30"
   },
   "1mrv1iq": {
     "id": "1mrv1iq",
@@ -4801,152 +4959,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 17 Dec 2026 04:43:12 GMT"
-  },
-  "1oiq3ko": {
-    "id": "1oiq3ko",
-    "type": "news",
-    "headline": "Michael Jackson's Estate Fires Back at Paris Jackson Over $600 Million Trust Petition",
-    "dek": "The legal representatives for Michael Jackson's estate have strongly rejected Paris Jackson's petition for a $600 million family trust payout, dismissing the claims as a PR stunt laden with factual mistakes.",
-    "entities": {
-      "people": [
-        "Paris Jackson",
-        "Michael Jackson",
-        "John Branca",
-        "Bigi",
-        "Prince",
-        "Katherine Jackson"
-      ],
-      "titles": [
-        "Thriller"
-      ]
-    },
-    "keywords": [
-      "Paris Jackson trust claim",
-      "Michael Jackson estate legal dispute",
-      "Paris Jackson 600 million",
-      "John Branca estate management"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136809539,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Michael Jackson's Estate Fires Back at Paris Jackson Over $600 Million Trust Petition",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-17T10:11:28+05:30"
-  },
-  "bzriz2": {
-    "id": "bzriz2",
-    "type": "news",
-    "headline": "Avengers: Doomsday Lands in Theatres as Sex Pistols Guitarist Steve Jones Faces Health Scare",
-    "dek": "Marvel's massive crossover event hits cinema halls globally alongside major entertainment headlines, including a medical emergency for punk rock icon Steve Jones.",
-    "entities": {
-      "people": [
-        "Anthony Russo",
-        "Joe Russo",
-        "Robert Downey Jr.",
-        "Victor von Doom",
-        "Steve Jones",
-        "Frank Carter",
-        "Steve Rogers",
-        "Thanos",
-        "Thor",
-        "Magneto",
-        "Shang-Chi",
-        "Gambit"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Avengers: Infinity War",
-        "Avengers: Endgame",
-        "Fantastic Four",
-        "X-Men",
-        "Avengers"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "Robert Downey Jr Doctor Doom",
-      "Steve Jones hospitalised",
-      "Sex Pistols tour cancelled"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/avengersdoomsday-72371797479764.jpg",
-        "caption": "Avengers: Doomsday Lands in Theatres as Sex Pistols Guitarist Steve Jones Faces Health Scare",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 10:09:48 +0530"
-  },
-  "1giz7lw": {
-    "id": "1giz7lw",
-    "type": "news",
-    "headline": "Tara Sutaria Responds to Janhvi Kapoor on Koffee With Karan 9",
-    "dek": "Tara Sutaria delivers a sharp reply during her appearance on Koffee With Karan 9, addressing Janhvi Kapoor's previous concert remark in a rapid-fire segment.",
-    "entities": {
-      "people": [
-        "Tara Sutaria",
-        "Janhvi Kapoor",
-        "Nora Fatehi",
-        "Karan Johar",
-        "Veer Pahariya",
-        "AP Dhillon",
-        "Ananya Panday"
-      ],
-      "titles": [
-        "Koffee With Karan 9"
-      ]
-    },
-    "keywords": [
-      "Tara Sutaria Koffee With Karan 9",
-      "Janhvi Kapoor Koffee With Karan 9",
-      "Tara Sutaria Bhai apna dekh le",
-      "Koffee With Karan 9 new episode"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/koffeewithkaran9tarajanhvid1-16731797480997.jpg",
-        "caption": "Tara Sutaria Responds to Janhvi Kapoor on Koffee With Karan 9",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 09:50:18 +0530"
-  },
-  "bnnah5": {
-    "id": "bnnah5",
-    "type": "news",
-    "headline": "Why The FX Thriller Miniseries A Murder at the End of the World Is the Ultimate Winter Watch",
-    "dek": "Created by Brit Marling and Zal Batmanglij, the seven-episode mystery series blends a chilling Icelandic setting with sharp contemporary themes.",
-    "entities": {
-      "people": [
-        "Brit Marling",
-        "Zal Batmanglij",
-        "Emma Corrin",
-        "Clive Owen",
-        "Harris Dickinson",
-        "Neal Huff",
-        "Charlotte Bruus Christensen"
-      ],
-      "titles": [
-        "A Murder at the End of the World",
-        "The OA"
-      ]
-    },
-    "keywords": [
-      "A Murder at the End of the World",
-      "Brit Marling Zal Batmanglij",
-      "Emma Corrin Darby Hart",
-      "FX miniseries thriller"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/12/a-murder-at-the-end-of-the-world-brit-marling-03.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Why The FX Thriller Miniseries A Murder at the End of the World Is the Ultimate Winter Watch",
-        "source": "Collider"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 04:15:12 GMT"
   },
   "vdtv9d": {
     "id": "vdtv9d",
