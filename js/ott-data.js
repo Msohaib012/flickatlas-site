@@ -2,14 +2,6 @@
 window.FA_OTT = {
   "coming": [
     {
-      "country": "US",
-      "date": "2026-12-18",
-      "date_kind": "digital",
-      "id": 1213643,
-      "providers": [],
-      "type": "movie"
-    },
-    {
       "country": "GB",
       "date": "2026-12-22",
       "date_kind": "digital",
@@ -40,6 +32,14 @@ window.FA_OTT = {
     }
   ],
   "now": [
+    {
+      "country": "US",
+      "date": "2026-12-18",
+      "date_kind": "digital",
+      "id": 1213643,
+      "providers": [],
+      "type": "movie"
+    },
     {
       "country": "IN",
       "date": "2026-12-17",

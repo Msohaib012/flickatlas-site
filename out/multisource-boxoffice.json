@@ -1,5 +1,25 @@
 {
   "figures": {
+    "1003596": {
+      "1": {
+        "date": "2026-12-17",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 57.1
+            },
+            "value": 57.1
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 24391
+            },
+            "value": 24391
+          }
+        },
+        "india": false
+      }
+    },
     "1117898": {
       "1": {
         "ai_first": false,
