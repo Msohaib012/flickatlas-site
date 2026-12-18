@@ -40,6 +40,46 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 18 Dec 2026 13:06:55 +0200"
   },
+  "1ij43pc": {
+    "id": "1ij43pc",
+    "type": "news",
+    "headline": "Ramayana Extended Version Debuts on OTT Platforms as Viewers React on Social Media",
+    "dek": "Following its theatrical run, the Nitesh Tiwari directorial Ramayana has premiered an extended cut on JioHotstar, drawing widespread acclaim from audiences online.",
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Nitesh Tiwari",
+        "Namit Malhotra",
+        "Sai Pallavi",
+        "Indira Krishna",
+        "Arun Govil",
+        "Lara Dutta",
+        "Sheeba Chadha",
+        "Adinath Kothare",
+        "Ravi Dubey",
+        "Rakul Preet Singh"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana Part Two"
+      ]
+    },
+    "keywords": [
+      "Ramayana extended version",
+      "Ramayana JioHotstar OTT",
+      "Ramayana box office collection",
+      "Nitesh Tiwari Ramayana film"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156691102,thumbsize-679154,width-1280,height-720,resizemode-75/156691102.jpg",
+        "caption": "Ramayana Extended Version Debuts on OTT Platforms as Viewers React on Social Media",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-18T08:52:18Z"
+  },
   "1mrv1iq": {
     "id": "1mrv1iq",
     "type": "news",
@@ -198,6 +238,144 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 18 Dec 2026 07:38:23 +0000"
+  },
+  "rzpwv": {
+    "id": "rzpwv",
+    "type": "news",
+    "headline": "Justice Secures Top Chart Debut on ARIA With Grand Theft Auto VI Soundtrack",
+    "dek": "The French electronic duo lands a career best on the Australian album charts following their contribution to the massive gaming soundtrack.",
+    "entities": {
+      "people": [
+        "Justice",
+        "Gaspard Auge",
+        "Xavier de Rosnay",
+        "Kevin Parker",
+        "Tame Impala",
+        "Noah Kahan",
+        "Olivia Rodrigo",
+        "Olivia Dean",
+        "Harry Styles",
+        "Ozzy Osbourne",
+        "Jamie Miller",
+        "Alex Warren"
+      ],
+      "titles": [
+        "Grand Theft Auto VI",
+        "Audio, Video, Disco",
+        "Live From The Great Divide",
+        "The Great Divide",
+        "You Seem Pretty Sad For A Girl So In Love",
+        "The Art Of Loving",
+        "Kiss All The Time. Disco, Occasionally",
+        "Back to the Beginning",
+        "Supercycle Live",
+        "Babydoll",
+        "Ordinary"
+      ]
+    },
+    "keywords": [
+      "Justice Grand Theft Auto VI",
+      "ARIA Albums Chart",
+      "Grand Theft Auto VI soundtrack",
+      "Gaspard Auge Xavier de Rosnay"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/10/BILLBOARD_Justice_Grand-Theft-Auto.jpg?w=1024",
+        "caption": "Justice Secures Top Chart Debut on ARIA With Grand Theft Auto VI Soundtrack",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 07:13:29 +0000"
+  },
+  "jtclli": {
+    "id": "jtclli",
+    "type": "news",
+    "headline": "Akshay Kumar Boards 'Golmaal 5' as Cast Promotes Comedy on 'Kaun Banega Crorepati'",
+    "dek": "Director Rohit Shetty and members of the upcoming comedy franchise visited Amitabh Bachchan's quiz show to hype the release.",
+    "entities": {
+      "people": [
+        "Akshay Kumar",
+        "Rohit Shetty",
+        "Amitabh Bachchan",
+        "Ajay Devgn",
+        "Sharman Joshi",
+        "Tusshar Kapoor",
+        "Johnny Lever",
+        "Zoya Afroz"
+      ],
+      "titles": [
+        "Golmaal 5",
+        "Kaun Banega Crorepati",
+        "Dhamaal 4",
+        "Raid 2",
+        "Son of Sardaar 2",
+        "De De Pyaar De 2"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5",
+      "Akshay Kumar",
+      "Ajay Devgn",
+      "Rohit Shetty",
+      "Kaun Banega Crorepati"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029201.jpg",
+        "caption": "Akshay Kumar Boards 'Golmaal 5' as Cast Promotes Comedy on 'Kaun Banega Crorepati'",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 06:54:44 +0000"
+  },
+  "d8dba3": {
+    "id": "d8dba3",
+    "type": "news",
+    "headline": "Vijay Sethupathi and Tabu Starrer Slum Dog 33 Temple Road Locked for March 2027 Release",
+    "dek": "The makers of the upcoming action drama Slum Dog 33 Temple Road have officially announced its theatrical release date, starring Vijay Sethupathi and Tabu under the direction of Puri Jagannadh.",
+    "entities": {
+      "people": [
+        "Vijay Sethupathi",
+        "Tabu",
+        "Puri Jagannadh",
+        "Duniya Vijay",
+        "Samyuktha",
+        "Brahmaji",
+        "VTV Ganesh",
+        "Charmme Kaur",
+        "JB Narayan Rao Kondrolla",
+        "Harshavardhan Rameshwar",
+        "Sam K Naidu",
+        "Santosh Noozilla",
+        "Mysskin",
+        "Shruti Haasan",
+        "Mani Ratnam",
+        "Sai Pallavi",
+        "Malavika Mohanan",
+        "Raj B. Shetty"
+      ],
+      "titles": [
+        "Slum Dog 33 Temple Road",
+        "Train",
+        "Inji Vellam",
+        "Pocket Novel"
+      ]
+    },
+    "keywords": [
+      "Slum Dog 33 Temple Road",
+      "Vijay Sethupathi Slum Dog",
+      "Tabu Slum Dog 33 Temple Road",
+      "Puri Jagannadh film"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/1494702837_slum-dog-release-webp.webp",
+        "caption": "Vijay Sethupathi and Tabu Starrer Slum Dog 33 Temple Road Locked for March 2027 Release",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 12:04:52 +0530"
   },
   "ltnt70": {
     "id": "ltnt70",
@@ -4770,150 +4948,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 17 Dec 2026 04:15:12 GMT"
   },
-  "1tc3w3m": {
-    "id": "1tc3w3m",
-    "type": "news",
-    "headline": "Warner Bros Drops First Look at The Lord of the Rings: The Hunt for Gollum Featuring Kate Winslet and Jamie Dornan",
-    "dek": "Fans return to Middle-earth in a new trailer starring Andy Serkis, Kate Winslet, Anya Taylor-Joy, and Jamie Dornan as Aragorn.",
-    "entities": {
-      "people": [
-        "Kate Winslet",
-        "Anya Taylor-Joy",
-        "Jamie Dornan",
-        "Ian McKellen",
-        "Andy Serkis",
-        "Peter Jackson",
-        "Elijah Wood",
-        "Leo Woodall",
-        "Sam Heughan",
-        "Lee Pace",
-        "Viggo Mortensen",
-        "Stuart Townsend"
-      ],
-      "titles": [
-        "The Lord of the Rings: The Hunt for Gollum",
-        "The Fellowship of the Ring"
-      ]
-    },
-    "keywords": [
-      "The Lord of the Rings: The Hunt for Gollum trailer",
-      "Kate Winslet Hunt for Gollum",
-      "Jamie Dornan Aragorn",
-      "Andy Serkis Lord of the Rings movie"
-    ],
-    "images": [],
-    "published": "2026-12-17T03:51:50Z"
-  },
-  "118pt54": {
-    "id": "118pt54",
-    "type": "news",
-    "headline": "Oscars 2027 Shortlists Revealed: Christopher Nolan's The Odyssey Leads With Seven Mentions",
-    "dek": "The Academy of Motion Picture Arts and Sciences has revealed the official shortlists for the 99th Academy Awards across 12 categories, with major films like The Odyssey, Dune: Part Three, and Digger leading the competition while blockbusters like Avengers: Doomsday face notable snubs.",
-    "entities": {
-      "people": [
-        "Christopher Nolan",
-        "Taylor Swift",
-        "John Williams",
-        "Hans Zimmer",
-        "Mimansa Shekhar"
-      ],
-      "titles": [
-        "The Odyssey",
-        "Digger",
-        "Dune: Part Three",
-        "La Bola Negra",
-        "Project Hail Mary",
-        "Wildwood",
-        "Toy Story 5",
-        "Disclosure Day",
-        "Avengers: Doomsday"
-      ]
-    },
-    "keywords": [
-      "Oscars 2027 shortlists",
-      "Christopher Nolan The Odyssey",
-      "Dune Part Three Oscars",
-      "Avengers Doomsday snubbed",
-      "99th Academy Awards categories"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156684338,thumbsize-950587,width-1280,height-720,resizemode-75/156684338.jpg",
-        "caption": "Oscars 2027 Shortlists Revealed: Christopher Nolan's The Odyssey Leads With Seven Mentions",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-17T02:52:07Z"
-  },
-  "1jpwd7d": {
-    "id": "1jpwd7d",
-    "type": "news",
-    "headline": "Rajpal Yadav Appears in MP Court Over Financial Dispute With Producer Prakash Jaju",
-    "dek": "Actor Rajpal Yadav appeared before a court in Mhow, Madhya Pradesh, following a non-bailable warrant issued in connection with a 25 lakh financial dispute with producer Prakash Jaju.",
-    "entities": {
-      "people": [
-        "Rajpal Yadav",
-        "Prakash Jaju",
-        "Sanjay Chauhan",
-        "Paresh Rawal",
-        "Riteish Deshmukh",
-        "Elvish Yadav",
-        "Abhimanyu Mathur"
-      ],
-      "titles": [
-        "Shambhu Shikari",
-        "Malamaal Weekly 2"
-      ]
-    },
-    "keywords": [
-      "Rajpal Yadav",
-      "Prakash Jaju",
-      "Rajpal Yadav MP court",
-      "Shambhu Shikari",
-      "Malamaal Weekly 2"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/Rajpal_Yadav_1791358811042__1797473667922_YBpl_1797473668269_Sujk_ec59b7a3-0ab1-41e0-a521-485be0ebec30_d1Tc.jpg",
-        "caption": "Rajpal Yadav Appears in MP Court Over Financial Dispute With Producer Prakash Jaju",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 07:46:04 +0530"
-  },
-  "1nq3cwx": {
-    "id": "1nq3cwx",
-    "type": "news",
-    "headline": "Avengers Doomsday Crosses Rs 260 Crore In India Advance Bookings",
-    "dek": "Robert Downey Jr's Avengers: Doomsday has dominated advance bookings in India, outperforming Dune: Part Three ahead of their December release dates.",
-    "entities": {
-      "people": [
-        "Robert Downey Jr",
-        "Denis Villeneuve",
-        "Timothee Chalamet"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Dhurandhar: The Revenge",
-        "Ramayana: Rise of a Legend"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday India advance booking",
-      "Robert Downey Jr Avengers Doomsday",
-      "Dune Part Three India box office",
-      "Avengers Doomsday vs Dune 3"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156684401,thumbsize-46621,width-1280,height-720,resizemode-75/156684401.jpg",
-        "caption": "Avengers Doomsday Crosses Rs 260 Crore In India Advance Bookings",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-17T01:52:26Z"
-  },
   "vdtv9d": {
     "id": "vdtv9d",
     "type": "news",
@@ -5064,87 +5098,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 16 Dec 2026 09:21:36 +0200"
   },
-  "aznm9z": {
-    "id": "aznm9z",
-    "type": "news",
-    "headline": "King vs Avengers Doomsday Clash: Shah Rukh Khan's Trailer Changes the Box Office Equation Against Marvel",
-    "dek": "An unexpected shift in the holiday box office battle sees Shah Rukh Khan's upcoming film King gaining strong momentum against Hollywood giant Avengers Doomsday following underwhelming early reviews for the Marvel epic.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Deepika पादुकोण",
-        "Rani Mukherjee",
-        "Kareena Kapoor Khan",
-        "Anil Kapoor",
-        "Abhishek Bachchan",
-        "Jaideep Ahlawat",
-        "Arshad Warsi",
-        "Saurabh Shukla",
-        "Abhay Verma",
-        "Jackie Shroff",
-        "Raghav Juyal",
-        "Siddharth Anand",
-        "Sujoy Ghosh"
-      ],
-      "titles": [
-        "King",
-        "Avengers Doomsday",
-        "Dune Part 3",
-        "Jumanji Open World"
-      ]
-    },
-    "keywords": [
-      "King film trailer",
-      "Shah Rukh Khan King movie",
-      "Avengers Doomsday box office clash",
-      "King release date December 24"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2147e764076-king-vs-avengers-doomsday-clash-150005903-16x9.jpg",
-        "caption": "King vs Avengers Doomsday Clash: Shah Rukh Khan's Trailer Changes the Box Office Equation Against Marvel",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-16T00:52:32Z"
-  },
-  "19opj96": {
-    "id": "19opj96",
-    "type": "news",
-    "headline": "Chris Hemsworth and Elsa Pataky Attend Avengers: Doomsday Premiere",
-    "dek": "Chris Hemsworth stepped out with his wife Elsa Pataky for the world premiere of Avengers: Doomsday in Los Angeles, discussing family life and working with his daughter India.",
-    "entities": {
-      "people": [
-        "Chris Hemsworth",
-        "Elsa Pataky",
-        "Will Marfuggi",
-        "India",
-        "Sasha",
-        "Tristan"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Thor: Love and Thunder",
-        "Furiosa: A Mad Max Saga",
-        "Thor"
-      ]
-    },
-    "keywords": [
-      "Chris Hemsworth Avengers Doomsday premiere",
-      "Elsa Pataky Avengers Doomsday",
-      "Chris Hemsworth daughter India Love",
-      "Avengers Doomsday world premiere"
-    ],
-    "images": [
-      {
-        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261214/d591b14f-5ac1-4cd7-b141-5f2e6d7dbdc5_1797280693.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-        "caption": "Chris Hemsworth and Elsa Pataky Attend Avengers: Doomsday Premiere",
-        "source": "E! News"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 00:31:21 GMT"
-  },
   "b8mwxo": {
     "id": "b8mwxo",
     "type": "news",
@@ -5272,90 +5225,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 15 Dec 2026 03:37:15 +0000"
   },
-  "zkb8qs": {
-    "id": "zkb8qs",
-    "type": "news",
-    "headline": "Chris Hemsworth Reflects on Working With His Teen Daughter India in Avengers: Doomsday",
-    "dek": "Actor Chris Hemsworth shares his experience of sharing the screen with his 14-year-old daughter India in the upcoming blockbuster, while also reflecting on the legacy and casting journeys of iconic Marvel Cinematic Universe stars.",
-    "entities": {
-      "people": [
-        "Chris Hemsworth",
-        "Elsa Pataky",
-        "India Hemsworth",
-        "Sasha",
-        "Tristan",
-        "Will Marfuggi",
-        "Robert Downey Jr.",
-        "Dr. Doom",
-        "Taika Waititi",
-        "Simu Liu",
-        "Kevin Feige",
-        "Jon Favreau",
-        "Clive Owen",
-        "Timothy Olyphant",
-        "Sam Rockwell",
-        "Chris Evans",
-        "Johnny Storm",
-        "Chris Reeve",
-        "Jimmy Kimmel",
-        "Channing Tatum",
-        "Garrett Hedlund",
-        "Scott Porter",
-        "Chace Crawford",
-        "Dane Cook",
-        "John Krasinski",
-        "Brie Larson",
-        "Emily Blunt",
-        "Yvonne Strahovski",
-        "Katheryn Winnick",
-        "Chadwick Boseman",
-        "Jackie Robinson",
-        "James Brown",
-        "Nate Moore"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Thor: Love and Thunder",
-        "Fast Five",
-        "Black Panther",
-        "Fantastic Four",
-        "X-Men",
-        "Thor",
-        "Thor: Ragnarok",
-        "Kim's Convenience",
-        "Spider-Man",
-        "Shang-Chi",
-        "Iron Man",
-        "Iron Man 2",
-        "Captain America: The First Avenger",
-        "Captain America",
-        "Avengers",
-        "Superman",
-        "The Office",
-        "Captain Marvel",
-        "Mary Poppins Returns",
-        "The Handmaid's Tale",
-        "42",
-        "Get On Up",
-        "Captain America: Civil War"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday Chris Hemsworth",
-      "India Hemsworth Thor Love and Thunder",
-      "Robert Downey Jr Iron Man casting",
-      "Chris Evans Captain America",
-      "Simu Liu Shang Chi MCU"
-    ],
-    "images": [
-      {
-        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261214/a72ddc2d-4b94-4abc-aeb9-6de33f72617b_1797280778.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-        "caption": "Chris Hemsworth Reflects on Working With His Teen Daughter India in Avengers: Doomsday",
-        "source": "E! News"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 20:47:01 GMT"
-  },
   "1uq694v": {
     "id": "1uq694v",
     "type": "news",
@@ -5447,6 +5316,48 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-14T15:00:16Z"
+  },
+  "yhaiex": {
+    "id": "yhaiex",
+    "type": "news",
+    "headline": "Zendaya, Timothée Chalamet, and Anya Taylor-Joy Headline Futuristic London Photocall for Dune: Part Three",
+    "dek": "The cast of Dune: Part Three turned heads in London with high-fashion archival pieces and custom couture ahead of the film's theatrical release.",
+    "entities": {
+      "people": [
+        "Zendaya",
+        "Timothee Chalamet",
+        "Anya Taylor-Joy",
+        "Jason Momoa",
+        "Ida Brooke",
+        "Denis Villeneuve",
+        "Law Roach",
+        "Gareth Pugh",
+        "Camille Miceli",
+        "Stephane Rolland",
+        "Lady Gaga",
+        "Nakoa-Wolf Momoa"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Dune: Part Two",
+        "Bad Romance"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three London photocall",
+      "Zendaya Gareth Pugh outfit",
+      "Timothee Chalamet Dune Part Three",
+      "Anya Taylor Joy Pucci",
+      "Ida Brooke Dune Part Three"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/zendaya-london-photo-call.jpg",
+        "caption": "Zendaya, Timothée Chalamet, and Anya Taylor-Joy Headline Futuristic London Photocall for Dune: Part Three",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 20:29:21 +0000"
   },
   "fjdn7n": {
     "id": "fjdn7n",
@@ -5656,6 +5567,47 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-12T15:00:19Z"
+  },
+  "huhr3w": {
+    "id": "huhr3w",
+    "type": "news",
+    "headline": "Anya Taylor-Joy and Ralph Fiennes Dark Comedy Thriller The Menu Leaves Netflix Soon",
+    "dek": "The acclaimed dark comedy thriller starring Anya Taylor-Joy and Ralph Fiennes is departing Netflix streaming in the United States at the start of January.",
+    "entities": {
+      "people": [
+        "Anya Taylor-Joy",
+        "Ralph Fiennes",
+        "Mark Mylod",
+        "Nicholas Hoult",
+        "Kit Harington",
+        "J.K. Rowling"
+      ],
+      "titles": [
+        "The Menu",
+        "The Queen's Gambit",
+        "Furiosa: A Mad Max Saga",
+        "Harry Potter",
+        "Conclave",
+        "Succession",
+        "Entourage",
+        "Shameless",
+        "Game of Thrones"
+      ]
+    },
+    "keywords": [
+      "The Menu Netflix leaving",
+      "Anya Taylor-Joy The Menu",
+      "Ralph Fiennes Chef Slowik",
+      "Mark Mylod Succession"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/anya-taylor-joy-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Anya Taylor-Joy and Ralph Fiennes Dark Comedy Thriller The Menu Leaves Netflix Soon",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 09:00:12 GMT"
   },
   "rpzlli": {
     "id": "rpzlli",
