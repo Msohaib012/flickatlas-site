@@ -35,6 +35,207 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 18 Dec 2026 17:39:10 +0200"
   },
+  "1lp3sft": {
+    "id": "1lp3sft",
+    "type": "news",
+    "headline": "Why HBO's Eight-Episode Psychological Thriller Remains a Masterpiece Years Later",
+    "dek": "Looking back at the gripping miniseries starring Amy Adams and Patricia Clarkson, directed entirely by Jean-Marc Vallée.",
+    "entities": {
+      "people": [
+        "Jake Dee",
+        "Gillian Flynn",
+        "Nicole Kidman",
+        "Marti Noxon",
+        "Amy Adams",
+        "Camille Preaker",
+        "Adora",
+        "Patricia Clarkson",
+        "Alan",
+        "Henry Czerny",
+        "Amma",
+        "Eliza Scanlen",
+        "Bill Vickery",
+        "Matt Craven",
+        "Richard Willis",
+        "Chris Messina",
+        "Jean-Marc Vallée",
+        "Yves Bélanger",
+        "Scott Brown",
+        "Alex Metcalf",
+        "Ariella Blejer",
+        "Dawn Kamoche",
+        "Taylor John Smith",
+        "Iyana Halley",
+        "Joy Jacobson",
+        "Madison Davenport",
+        "Miguel Sandoval",
+        "Sophia Lillis",
+        "Lulu Wilson",
+        "Elizabeth Perkins",
+        "David Sullivan",
+        "Violet Brinson",
+        "April Brinson",
+        "Ericka Kreutz",
+        "Cody Sullivan",
+        "Beth Broderick",
+        "Barbara Eve Harris",
+        "D.B. Sweeney",
+        "Jennifer Aspen",
+        "Stacy Haiduk",
+        "Dylan Schombing",
+        "Catherine Zeta-Jones"
+      ],
+      "titles": [
+        "The Night Of",
+        "The Outsider",
+        "The Undoing",
+        "Mare of Easttown",
+        "Sharp Objects",
+        "Buffy the Vampire Slayer",
+        "Big Little Lies",
+        "True Crime Thriller",
+        "John Wick"
+      ]
+    },
+    "keywords": [
+      "Sharp Objects HBO",
+      "Amy Adams Sharp Objects",
+      "Jean Marc Vallee miniseries",
+      "Patricia Clarkson Golden Globe"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/3d13f7754df68e37cacaad4c2d8533c4ef2cc4d14b8c1631a9c6d270527b411584160627516d30dac5afd64f05e41d92-20-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why HBO's Eight-Episode Psychological Thriller Remains a Masterpiece Years Later",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 14:30:16 GMT"
+  },
+  "15j3rhe": {
+    "id": "15j3rhe",
+    "type": "news",
+    "headline": "Avengers Doomsday Day 2 Box Office Collection: Marvel Film Crosses Major Milestone Despite Sharp Dip in India",
+    "dek": "Avengers: Doomsday witnesses a notable drop on its second day in Indian cinemas yet maintains a commanding lead, surpassing the second-day earnings of Ramayana and nearing the Rs 200 crore net milestone.",
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Simu Liu",
+        "Pedro Pascal",
+        "Shah Rukh Khan",
+        "Anthony Russo",
+        "Joe Russo",
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "King",
+        "Avengers: Endgame",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office collection",
+      "Avengers Doomsday Day 2 India",
+      "Robert Downey Jr Avengers Doomsday",
+      "Avengers Doomsday vs Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-18t195451-531-98531797603896.jpg",
+        "caption": "Avengers Doomsday Day 2 Box Office Collection: Marvel Film Crosses Major Milestone Despite Sharp Dip in India",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 19:55:17 +0530"
+  },
+  "1vusb86": {
+    "id": "1vusb86",
+    "type": "news",
+    "headline": "Picasso Teaser Unveiled: Shiva Rajkumar and Abishan Jeevinth Pair Up for a Laughter-Filled Comedy Featuring Iconic Movie References",
+    "dek": "The official teaser for Picasso has arrived, showcasing a unique pairing between veteran star Shiva Rajkumar and director-turned-actor Abishan Jeevinth in a humor-driven entertainer.",
+    "entities": {
+      "people": [
+        "Shiva Rajkumar",
+        "Abishan Jeevinth",
+        "Suriya",
+        "Vijay",
+        "Gowtham Sivaraman",
+        "Leon James",
+        "Yogyakshimi",
+        "Gaana Vinoth",
+        "Shivani"
+      ],
+      "titles": [
+        "Picasso",
+        "Tourist Family"
+      ]
+    },
+    "keywords": [
+      "Picasso teaser",
+      "Shiva Rajkumar Picasso",
+      "Abishan Jeevinth movie",
+      "Gowtham Sivaraman director"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136852670,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Picasso Teaser Unveiled: Shiva Rajkumar and Abishan Jeevinth Pair Up for a Laughter-Filled Comedy Featuring Iconic Movie",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-18T19:52:11+05:30"
+  },
+  "1x3v63f": {
+    "id": "1x3v63f",
+    "type": "news",
+    "headline": "First-Look Images For Tom Hanks WWII Sequel Greyhound 2 Released",
+    "dek": "Apple TV has unveiled the initial look at Greyhound 2, bringing Tom Hanks back as Ernie Krause for a 2027 release.",
+    "entities": {
+      "people": [
+        "Tom Hanks",
+        "Stephen Graham",
+        "Rob Morgan",
+        "Elisabeth Shue",
+        "Jack Patten",
+        "James Udom",
+        "Jonathan von Mering",
+        "Johnathon Schaech",
+        "Eric Lange",
+        "Aaron Schneider",
+        "C.S. Forester",
+        "Steven Spielberg"
+      ],
+      "titles": [
+        "Greyhound 2",
+        "Greyhound",
+        "The Good Shepherd",
+        "Saving Private Ryan",
+        "Band of Brothers",
+        "The Pacific",
+        "Masters of the Air"
+      ]
+    },
+    "keywords": [
+      "Greyhound 2",
+      "Tom Hanks Greyhound",
+      "Stephen Graham",
+      "Apple TV movies",
+      "Aaron Schneider"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tom-hanks-looking-out-a-broken-window-in-greyhound.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "First-Look Images For Tom Hanks WWII Sequel Greyhound 2 Released",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 14:20:52 GMT"
+  },
   "1yfptus": {
     "id": "1yfptus",
     "type": "news",
@@ -4750,152 +4951,49 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 17 Dec 2026 14:34:49 +0530"
   },
-  "1bc24xj": {
-    "id": "1bc24xj",
+  "bzriz2": {
+    "id": "bzriz2",
     "type": "news",
-    "headline": "Testing the EDT SUKI Care-Dryer: A Month-Long Review of the Smart Hair Tool",
-    "dek": "An in-depth look at how the EDT SUKI Care-Dryer performs over a month of daily use, focusing on its specialized hair care technology, practical features, and overall value.",
+    "headline": "Avengers: Doomsday Lands in Theatres as Sex Pistols Guitarist Steve Jones Faces Health Scare",
+    "dek": "Marvel's massive crossover event hits cinema halls globally alongside major entertainment headlines, including a medical emergency for punk rock icon Steve Jones.",
     "entities": {
       "people": [
-        "Sakshi Singh",
-        "Naiyya Saggi"
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr.",
+        "Victor von Doom",
+        "Steve Jones",
+        "Frank Carter",
+        "Steve Rogers",
+        "Thanos",
+        "Thor",
+        "Magneto",
+        "Shang-Chi",
+        "Gambit"
       ],
       "titles": [
-        "EDT SUKI Care-Dryer"
+        "Avengers: Doomsday",
+        "Avengers: Infinity War",
+        "Avengers: Endgame",
+        "Fantastic Four",
+        "X-Men",
+        "Avengers"
       ]
     },
     "keywords": [
-      "EDT SUKI Care-Dryer",
-      "EDT Hair Dryer",
-      "EDT SUKI",
-      "Frizz Control",
-      "Hair Dryer Review"
+      "Avengers Doomsday",
+      "Robert Downey Jr Doctor Doom",
+      "Steve Jones hospitalised",
+      "Sex Pistols tour cancelled"
     ],
     "images": [
       {
-        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/15132540/Untitled-Design-8-2.jpg",
-        "caption": "Testing the EDT SUKI Care-Dryer: A Month-Long Review of the Smart Hair Tool",
-        "source": "MissMalini"
-      }
-    ],
-    "published": "2026-12-17T08:51:43Z"
-  },
-  "tinzzf": {
-    "id": "tinzzf",
-    "type": "news",
-    "headline": "Priya Bapat Explains Why Director Kept Her Away From Jitendra Kumar On Dalimb Set",
-    "dek": "In an exclusive interview, actress Priya Bapat opens up about working with Jitendra Kumar in the ZEE5 psychological thriller Dalimb and the director's unique strategy.",
-    "entities": {
-      "people": [
-        "Priya Bapat",
-        "Jitendra Kumar",
-        "Priya Aven",
-        "Abhishek Ranjit"
-      ],
-      "titles": [
-        "Dalimb",
-        "Rangbaaz Khauf Ka Khel",
-        "Visfot",
-        "Costao"
-      ]
-    },
-    "keywords": [
-      "Dalimb film",
-      "Priya Bapat Jitendra Kumar",
-      "Dalimb ZEE5 thriller",
-      "Priya Aven Dalimb"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/dalimbjitendrakumarpriyabapat-71671797496407.jpg",
-        "caption": "Priya Bapat Explains Why Director Kept Her Away From Jitendra Kumar On Dalimb Set",
+        "url": "https://images.filmibeat.com/img/2026/12/avengersdoomsday-72371797479764.jpg",
+        "caption": "Avengers: Doomsday Lands in Theatres as Sex Pistols Guitarist Steve Jones Faces Health Scare",
         "source": "FilmiBeat"
       }
     ],
-    "published": "Thu, 17 Dec 2026 14:10:50 +0530"
-  },
-  "om2axe": {
-    "id": "om2axe",
-    "type": "news",
-    "headline": "Nine To Six Episode 8 Release Time Today: When And Where To Watch The K-Drama In India",
-    "dek": "K-drama fans can stream Episode 8 of Nine To Six today on Amazon Prime Video. Here is the schedule, cast details, and plot overview.",
-    "entities": {
-      "people": [
-        "Park Min Young",
-        "Yook Sung Jae",
-        "Go Soo",
-        "Joo Hyun Young",
-        "Kim Mi Kyung",
-        "Choi Ji Su",
-        "Nam Yoon Ho",
-        "Chun Woo Jin",
-        "Jung Hae Kyun",
-        "Jo Bok Rae",
-        "Cha Chung Hwa",
-        "Bae Yoo Ram"
-      ],
-      "titles": [
-        "Nine To Six"
-      ]
-    },
-    "keywords": [
-      "Nine To Six Episode 8",
-      "Nine To Six K-drama",
-      "Park Min Young Nine To Six",
-      "Yook Sung Jae Nine To Six",
-      "Nine To Six Prime Video"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/ninetosixep1timed-72901797496315.jpg",
-        "caption": "Nine To Six Episode 8 Release Time Today: When And Where To Watch The K-Drama In India",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 14:05:43 +0530"
-  },
-  "1nhsr7g": {
-    "id": "1nhsr7g",
-    "type": "news",
-    "headline": "Kerry Washington's Acclaimed Political Thriller Scandal Finds a New Streaming Home on Paramount+",
-    "dek": "All 124 episodes of the hit political drama series are officially leaving Netflix to arrive on Paramount+, joining its library alongside Hulu.",
-    "entities": {
-      "people": [
-        "Kerry Washington",
-        "Shonda Rhimes",
-        "Tony Goldwyn",
-        "Greg MacArthur",
-        "Walter White",
-        "Don Draper"
-      ],
-      "titles": [
-        "Scandal",
-        "Grey's Anatomy",
-        "Breaking Bad",
-        "Mad Men",
-        "Dexter: Resurrection",
-        "MobLand",
-        "Yellowjackets",
-        "Tulsa King",
-        "Frisco King",
-        "The Madison",
-        "Yellowstone"
-      ]
-    },
-    "keywords": [
-      "Scandal streaming Paramount Plus",
-      "Kerry Washington Scandal Netflix",
-      "Shonda Rhimes Scandal episodes",
-      "Scandal TV series watch online"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/kerry-washington-in-scandal-season-7.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Kerry Washington's Acclaimed Political Thriller Scandal Finds a New Streaming Home on Paramount+",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 08:15:18 GMT"
+    "published": "Thu, 17 Dec 2026 10:09:48 +0530"
   },
   "ov9y9l": {
     "id": "ov9y9l",
@@ -4927,6 +5025,45 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 17 Dec 2026 01:45:12 GMT"
+  },
+  "b5t71t": {
+    "id": "b5t71t",
+    "type": "news",
+    "headline": "RIIZE Talks Acoustic Single 'Insomnia', 2027 Album, and Spotify's First U.S. CLOSER Show",
+    "dek": "The K-pop sextet discusses trading high-energy choreography for intimate vocals, preparing for a new album, and performing at the historic Macy's Thanksgiving Day Parade in New York City.",
+    "entities": {
+      "people": [
+        "Sohee",
+        "Anton",
+        "Sungchan",
+        "Eunseok",
+        "Shotaro",
+        "Wonbin",
+        "EJAE"
+      ],
+      "titles": [
+        "Insomnia",
+        "Get A Guitar",
+        "Love 119",
+        "Impossible",
+        "Do Your Dance",
+        "Lowkey"
+      ]
+    },
+    "keywords": [
+      "RIIZE Insomnia single",
+      "RIIZE Spotify CLOSER show",
+      "RIIZE new album 2027",
+      "RIIZE Macys Thanksgiving Day Parade"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/riize-spotify-2026-billboard-1800.jpg?w=1024",
+        "caption": "RIIZE Talks Acoustic Single 'Insomnia', 2027 Album, and Spotify's First U.S. CLOSER Show",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 19:25:11 +0000"
   },
   "vdtv9d": {
     "id": "vdtv9d",
@@ -5040,44 +5177,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-16T15:00:27Z"
   },
-  "12r3y3l": {
-    "id": "12r3y3l",
-    "type": "news",
-    "headline": "Dune: Part Three Cast Applauds Cinema Staff Ahead of Dunesday",
-    "dek": "Anya Taylor-Joy, Timothée Chalamet, and Zendaya released a video thanking cinema employees as a massive double-feature weekend approaches.",
-    "entities": {
-      "people": [
-        "Anya Taylor-Joy",
-        "Timothée Chalamet",
-        "Zendaya",
-        "Denis Villeneuve",
-        "Greta Gerwig",
-        "Christopher Nolan",
-        "Tom Cruise",
-        "Robert Downey Jr."
-      ],
-      "titles": [
-        "Dune: Part Three",
-        "Avengers: Doomsday",
-        "Barbie",
-        "Oppenheimer"
-      ]
-    },
-    "keywords": [
-      "Dune Part Three",
-      "Dunesday",
-      "Timothee Chalamet Dune 3",
-      "Avengers Doomsday box office preview"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2026/12/dune-part-three-anya-timothee-zendaya.jpg?w=1024",
-        "caption": "Dune: Part Three Cast Applauds Cinema Staff Ahead of Dunesday",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 05:01:50 +0000"
-  },
   "b8mwxo": {
     "id": "b8mwxo",
     "type": "news",
@@ -5169,6 +5268,50 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-15T15:00:19Z"
+  },
+  "1hlpni1": {
+    "id": "1hlpni1",
+    "type": "news",
+    "headline": "Chiranjeevi Teases Nagarjuna Regarding Tabu Relationship and House Purchase in New Talk Show Promo",
+    "dek": "Veteran actor Chiranjeevi hosts the premiere episode of his new talk show 'Megaverse', where he playfully interrogates Nagarjuna about long-standing rumors involving Tabu.",
+    "entities": {
+      "people": [
+        "Chiranjeevi",
+        "Nagarjuna",
+        "Tabu",
+        "Naga Chaitanya",
+        "Akhil Akkineni",
+        "RA Karthik",
+        "Puri Jagannadh",
+        "Vijay Sethupathi",
+        "Amala"
+      ],
+      "titles": [
+        "Megaverse",
+        "Ninne Pelladatha",
+        "Aavida Maa Aavide",
+        "King 100",
+        "Kuberaa",
+        "Coolie",
+        "Bhooth Bangla",
+        "Drishyam: The Conclusion",
+        "Slumdog: 33 Temple Road"
+      ]
+    },
+    "keywords": [
+      "Chiranjeevi Megaverse talk show",
+      "Nagarjuna Tabu house relationship",
+      "Ninne Pelladatha Nagarjuna Tabu",
+      "King 100 Nagarjuna film"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136762429,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Chiranjeevi Teases Nagarjuna Regarding Tabu Relationship and House Purchase in New Talk Show Promo",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-15T19:50:51+05:30"
   },
   "1v3ofcz": {
     "id": "1v3ofcz",
@@ -5341,43 +5484,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-14T15:00:16Z"
   },
-  "11sfr4s": {
-    "id": "11sfr4s",
-    "type": "news",
-    "headline": "Bel Powley Reveals HBO's Harry Potter Series Explores Petunia Dursley's Deep, Secret Affection For The Young Wizard",
-    "dek": "Actor Bel Powley discusses how the upcoming HBO adaptation will provide deeper context for Petunia Dursley, showcasing a hidden protective impulse and long-buried fondness for Harry.",
-    "entities": {
-      "people": [
-        "Bel Powley",
-        "Mark Mylod",
-        "Daniel Rigby",
-        "Harry",
-        "Voldemort",
-        "Hermione Granger",
-        "Lily"
-      ],
-      "titles": [
-        "Harry Potter",
-        "The Morning Show",
-        "Batman",
-        "Superman"
-      ]
-    },
-    "keywords": [
-      "Bel Powley Petunia Dursley",
-      "HBO Harry Potter series",
-      "Daniel Rigby Vernon Dursley",
-      "Mark Mylod Harry Potter"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2026/12/daniel-rigby-and-bel-powley-e1797238596235.jpg?w=1024",
-        "caption": "Bel Powley Reveals HBO's Harry Potter Series Explores Petunia Dursley's Deep, Secret Affection For The Young Wizard",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Mon, 14 Dec 2026 09:03:49 +0000"
-  },
   "fjdn7n": {
     "id": "fjdn7n",
     "type": "news",
@@ -5468,36 +5574,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-13T15:00:29Z"
-  },
-  "17lfklt": {
-    "id": "17lfklt",
-    "type": "news",
-    "headline": "JK Rowling Announces She Will Skip the Premiere of the New Harry Potter Television Series",
-    "dek": "The author behind the beloved book series revealed she will not walk the red carpet for the upcoming television adaptation launch, citing personal reasons and a general dislike for high-profile industry events.",
-    "entities": {
-      "people": [
-        "JK Rowling"
-      ],
-      "titles": [
-        "Harry Potter",
-        "Harry Potter and the Philosopher Stone",
-        "Fantastic Beasts: The Secrets of Dumbledore"
-      ]
-    },
-    "keywords": [
-      "JK Rowling Harry Potter TV show premiere",
-      "JK Rowling skipping Harry Potter premiere",
-      "Harry Potter TV series adaptation",
-      "JK Rowling Fantastic Beasts London premiere"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/jk-premiere.jpg",
-        "caption": "JK Rowling Announces She Will Skip the Premiere of the New Harry Potter Television Series",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 01:28:22 +0000"
   },
   "1prri9f": {
     "id": "1prri9f",
@@ -5616,6 +5692,51 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-12T15:00:19Z"
+  },
+  "fr0b3g": {
+    "id": "fr0b3g",
+    "type": "news",
+    "headline": "Netflix Nears Multi-Billion Dollar Agreement for 2030 and 2034 FIFA World Cup Broadcast Rights",
+    "dek": "Streaming giant Netflix is reportedly closing in on a massive deal worth between $3.5 billion and $4 billion to acquire the U.S. broadcasting rights for the upcoming 2030 and 2034 men's FIFA World Cup soccer tournaments.",
+    "entities": {
+      "people": [
+        "Dade Hayes",
+        "Juan Pablo Newman",
+        "Daniel Alegre",
+        "Jennifer Prince",
+        "Ferran Torres",
+        "Michael Regan",
+        "Paolo Sorrentino",
+        "Carrie Healey"
+      ],
+      "titles": [
+        "Malbaie",
+        "Everybody's Right",
+        "Seinfeld",
+        "Family Ties",
+        "Cheers",
+        "Harry Potter",
+        "Avengers: Doomsday",
+        "Spaceballs: The New One",
+        "The Families Stone",
+        "Mistletoe Murders",
+        "GTA VI"
+      ]
+    },
+    "keywords": [
+      "Netflix World Cup rights",
+      "2030 FIFA World Cup",
+      "Fox Sports World Cup",
+      "Netflix sports streaming"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/07/GettyImages-2286805563.jpg?w=1024",
+        "caption": "Netflix Nears Multi-Billion Dollar Agreement for 2030 and 2034 FIFA World Cup Broadcast Rights",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Fri, 11 Dec 2026 17:46:52 +0000"
   },
   "rpzlli": {
     "id": "rpzlli",
