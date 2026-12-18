@@ -35,6 +35,120 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 18 Dec 2026 17:39:10 +0200"
   },
+  "11vhmek": {
+    "id": "11vhmek",
+    "type": "news",
+    "headline": "Mera Ghar Episode 32 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 32 aired on 2026-12-18 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/SWH__uycfyY/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 32",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-18T15:00:12Z"
+  },
+  "rs9qu": {
+    "id": "rs9qu",
+    "type": "news",
+    "headline": "HBO Sets Christmas 2026 Premiere for Massive Harry Potter Television Adaptation",
+    "dek": "HBO is investing heavily in a ten-year television adaptation of J.K. Rowling's beloved book series, featuring an all-new cast, massive production scale, and a December 2026 debut.",
+    "entities": {
+      "people": [
+        "Saikat Nandy",
+        "J.K. Rowling",
+        "Dominic McLaughlin",
+        "Arabella Stanton",
+        "Alastair Stout",
+        "John Lithgow",
+        "Paapa Essiedu",
+        "Janet McTeer",
+        "Nick Frost",
+        "Francesca Gardiner",
+        "Mark Mylod",
+        "David Heyman",
+        "Daniel Radcliffe",
+        "Emma Watson",
+        "Rupert Grint"
+      ],
+      "titles": [
+        "Harry Potter and the Philosopher’s Stone",
+        "Harry Potter and the Chamber of Secrets",
+        "Deathly Hallows",
+        "Succession",
+        "Killing Eve",
+        "Game of Thrones",
+        "The Last of Us",
+        "Harry Potter and the Cursed Child"
+      ]
+    },
+    "keywords": [
+      "HBO Harry Potter series",
+      "Dominic McLaughlin Harry Potter",
+      "Harry Potter release date 2026",
+      "John Lithgow Dumbledore HBO"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/03/Harry_Potter___Image_via__HBO_Entertainment_42kb.webp",
+        "caption": "HBO Sets Christmas 2026 Premiere for Massive Harry Potter Television Adaptation",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 14:42:55 +0000"
+  },
+  "1vwl0l3": {
+    "id": "1vwl0l3",
+    "type": "news",
+    "headline": "Nintendo Direct Scheduled Next Week to Reveal First Trailer for Live-Action The Legend of Zelda Movie",
+    "dek": "Fans can finally mark their calendars as Nintendo announces a Direct presentation for December 22, likely featuring the long-awaited first look at the live-action adaptation.",
+    "entities": {
+      "people": [
+        "Wes Ball",
+        "Benjamin Evan Ainsworth",
+        "Bo Bragason",
+        "Uli Latukefu",
+        "Sam Neill"
+      ],
+      "titles": [
+        "The Legend of Zelda",
+        "Maze Runner",
+        "Kingdom of the Planet of the Apes",
+        "Young Rock",
+        "Breath of the Wild",
+        "Jurassic Park",
+        "The Super Mario Bros. Movie",
+        "The Super Mario Galaxy Movie"
+      ]
+    },
+    "keywords": [
+      "The Legend of Zelda movie",
+      "Nintendo Direct December",
+      "Wes Ball Zelda film",
+      "Benjamin Evan Ainsworth Link"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/FcbMvnhGmaGwqvhfJoeCm4-1920-80.jpg",
+        "caption": "Nintendo Direct Scheduled Next Week to Reveal First Trailer for Live-Action The Legend of Zelda Movie",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 14:40:31 +0000"
+  },
   "1lp3sft": {
     "id": "1lp3sft",
     "type": "news",
@@ -111,6 +225,84 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 18 Dec 2026 14:30:16 GMT"
+  },
+  "y22fkp": {
+    "id": "y22fkp",
+    "type": "news",
+    "headline": "Jack Bender Recalls Directing The Sopranos Christmas Episode",
+    "dek": "Director Jack Bender reflects on the twenty-fifth anniversary of the unusual holiday episode from HBO's iconic mob drama.",
+    "entities": {
+      "people": [
+        "Jack Bender",
+        "David Chase",
+        "Vincent Pastore",
+        "James Gandolfini",
+        "Steve Buscemi",
+        "Steve Schirripa",
+        "Steven Van Zandt",
+        "Edie Falco",
+        "Jamie-Lynn Sigler",
+        "Robert Iler",
+        "Alik Sakharov"
+      ],
+      "titles": [
+        "The Sopranos",
+        "I'll Fly Away",
+        "Pine Barrens",
+        "Northern Exposure"
+      ]
+    },
+    "keywords": [
+      "The Sopranos Christmas episode",
+      "Jack Bender The Sopranos",
+      "Big Pussy return Sopranos",
+      "David Chase Sopranos"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2026/12/SopranosXmas.YD_.jpg?w=650",
+        "caption": "Jack Bender Recalls Directing The Sopranos Christmas Episode",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 14:28:20 +0000"
+  },
+  "1fdsxi4": {
+    "id": "1fdsxi4",
+    "type": "news",
+    "headline": "Ajay Devgn Roasts Himself With Vimal Joke in Golmaal 5 Trailer",
+    "dek": "The trailer for Rohit Shetty's comedy sequel features Ajay Devgn mocking his own viral pan masala advertisements, alongside an all-star ensemble cast.",
+    "entities": {
+      "people": [
+        "Ajay Devgn",
+        "Rohit Shetty",
+        "Shreyas Talpade",
+        "Akshay Kumar",
+        "Arshad Warsi",
+        "Tusshar Kapoor",
+        "Kunal Kemmu",
+        "Sharman Joshi",
+        "Sunil Shetty"
+      ],
+      "titles": [
+        "Golmaal 5",
+        "Golmaal: Fun Unlimited"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5 trailer",
+      "Ajay Devgn Bolo Zubaan Kesari",
+      "Rohit Shetty Golmaal 5",
+      "Akshay Kumar Golmaal 5"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136855418,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ajay Devgn Roasts Himself With Vimal Joke in Golmaal 5 Trailer",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-18T19:56:03+05:30"
   },
   "15j3rhe": {
     "id": "15j3rhe",
@@ -4755,202 +4947,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 17 Dec 2026 17:01:06 +0530"
   },
-  "12wqnf2": {
-    "id": "12wqnf2",
-    "type": "news",
-    "headline": "‘Spectacle - Michael Jackson at the Super Bowl’ OTT release confirmed: Documentary on the King of Pop to release in February 2027",
-    "dek": "A brand new documentary titled 'Spectacle: Michael Jackson at the Super Bowl', directed by Bao Nguyen, is set to arrive on Hulu and ABC in February 2027.",
-    "entities": {
-      "people": [
-        "Michael Jackson",
-        "Bao Nguyen",
-        "Vincent Paterson",
-        "James Earl Jones",
-        "Bad Bunny",
-        "Jay-Z",
-        "Rihanna",
-        "Usher",
-        "Kendrick Lamar",
-        "Lady Gaga",
-        "Ricky Martin",
-        "The Weeknd",
-        "Shakira"
-      ],
-      "titles": [
-        "Spectacle: Michael Jackson at the Super Bowl",
-        "Jam",
-        "Billie Jean",
-        "Black or White",
-        "We Are the World",
-        "Heal the World"
-      ]
-    },
-    "keywords": [
-      "Spectacle Michael Jackson at the Super Bowl",
-      "Michael Jackson documentary Hulu",
-      "Bao Nguyen Michael Jackson film",
-      "Super Bowl 1993 halftime show documentary"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136817420,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "‘Spectacle - Michael Jackson at the Super Bowl’ OTT release confirmed: Documentary on the King of Pop to release in Febr",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-17T17:00:00+05:30"
-  },
-  "mnpp3g": {
-    "id": "mnpp3g",
-    "type": "news",
-    "headline": "Henry Cavill And Mark Hamill Sci-Fi Project Squadron 42 Finally Secures 2027 Release Date After 14 Years In Development",
-    "dek": "After more than a decade of development and significant financial backing, the star-studded sci-fi spin-off Squadron 42 has locked in an official launch date.",
-    "entities": {
-      "people": [
-        "Henry Cavill",
-        "Mark Hamill",
-        "Gary Oldman",
-        "Gillian Anderson",
-        "Mark Strong",
-        "John Rhys-Davies",
-        "Andy Serkis",
-        "Liam Cunningham",
-        "Ben Mendelsohn",
-        "Damson Idris"
-      ],
-      "titles": [
-        "Squadron 42",
-        "Star Citizen"
-      ]
-    },
-    "keywords": [
-      "Squadron 42 release date",
-      "Henry Cavill Squadron 42",
-      "Mark Hamill sci-fi game",
-      "Cloud Imperium Games 2027"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/mark-hamill-squadron-42.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Henry Cavill And Mark Hamill Sci-Fi Project Squadron 42 Finally Secures 2027 Release Date After 14 Years In Development",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 10:45:36 GMT"
-  },
-  "1n7o3ib": {
-    "id": "1n7o3ib",
-    "type": "news",
-    "headline": "MS NOW Veteran Chris Jansing Exits After 28 Years, Leaving Colleague Stephanie Ruhle in Tears",
-    "dek": "Longtime anchor and chief political reporter Chris Jansing has officially retired from journalism after nearly three decades at MS NOW, prompting an emotional farewell from colleague Stephanie Ruhle.",
-    "entities": {
-      "people": [
-        "Chris Jansing",
-        "Stephanie Ruhle",
-        "Ritika Singh",
-        "President Obama",
-        "President Trump"
-      ],
-      "titles": [
-        "MS NOW"
-      ]
-    },
-    "keywords": [
-      "Chris Jansing retirement",
-      "Chris Jansing MS NOW",
-      "Stephanie Ruhle Chris Jansing",
-      "Chris Jansing leaving MS NOW"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-2026-12-17T144149.236.jpg?resize=1200,630",
-        "caption": "MS NOW Veteran Chris Jansing Exits After 28 Years, Leaving Colleague Stephanie Ruhle in Tears",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 09:17:52 +0000"
-  },
-  "kktrm5": {
-    "id": "kktrm5",
-    "type": "news",
-    "headline": "Lewis Pullman and Kaia Gerber Reportedly End Two-Year Relationship",
-    "dek": "Marvel star Lewis Pullman and model Kaia Gerber have reportedly called it quits after dating for nearly two years, according to recent sources.",
-    "entities": {
-      "people": [
-        "Lewis Pullman",
-        "Kaia Gerber",
-        "Cindy Crawford",
-        "Rande Gerber",
-        "Bill Pullman",
-        "Shweta Chakrawarty",
-        "Jake Shane"
-      ],
-      "titles": [
-        "Therapuss with Jake Shane",
-        "Vogue"
-      ]
-    },
-    "keywords": [
-      "Lewis Pullman Kaia Gerber",
-      "Kaia Gerber break up",
-      "Lewis Pullman romance",
-      "Cindy Crawford daughter relationship"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Lewis-Pullman.jpg?resize=1200,630",
-        "caption": "Lewis Pullman and Kaia Gerber Reportedly End Two-Year Relationship",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 09:06:25 +0000"
-  },
-  "1yqa9m1": {
-    "id": "1yqa9m1",
-    "type": "news",
-    "headline": "O.M: Operation Mole Sets Netflix OTT Release Date After Theatrical Run",
-    "dek": "The Tamil spy action thriller starring Dhanush and Mammootty is making its way to digital streaming following its theatrical run last month.",
-    "entities": {
-      "people": [
-        "Dhanush",
-        "Mammootty",
-        "Sai Pallavi",
-        "Sreeleela",
-        "Naseeruddin Shah",
-        "Indrans",
-        "Rajkumar Periasamy",
-        "Sai Abhyankkar",
-        "Ezhil Arasu K",
-        "R. Kalaivanan",
-        "Yannick Ben",
-        "Kecha Khamphakdee",
-        "Rajeevan",
-        "A. Pannerselvam",
-        "Shraddha Agrawal",
-        "Azmat Jagmag",
-        "Sreyas Srinivasan",
-        "Sandesh Agrawal",
-        "Vishu Ramaswamy"
-      ],
-      "titles": [
-        "O.M: Operation Mole"
-      ]
-    },
-    "keywords": [
-      "O.M: Operation Mole",
-      "Dhanush Mammootty movie",
-      "OM Netflix release date",
-      "Rajkumar Periasamy film"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/om-48981797498236.jpg",
-        "caption": "O.M: Operation Mole Sets Netflix OTT Release Date After Theatrical Run",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 14:34:49 +0530"
-  },
   "bzriz2": {
     "id": "bzriz2",
     "type": "news",
@@ -6031,31 +6027,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-08T17:00:19Z"
-  },
-  "1dnk0x": {
-    "id": "1dnk0x",
-    "type": "news",
-    "headline": "Hurmat Episode 20 — Watch Online on HUM TV",
-    "dek": "Hurmat episode 20 aired on 2026-12-08 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Hurmat"
-      ],
-      "people": [
-        "Dananeer Mobeen",
-        "Shahveer Jaffery",
-        "Ali Tahir",
-        "Javed Sheikh",
-        "Anoushay Abbasi"
-      ]
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/rSM8TC6gwE0/hqdefault.jpg",
-        "caption": "Hurmat Episode 20",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-12-08T16:00:25Z"
   }
 };
