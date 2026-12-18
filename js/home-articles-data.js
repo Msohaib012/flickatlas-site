@@ -40,6 +40,153 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 18 Dec 2026 13:06:55 +0200"
   },
+  "cxe3zd": {
+    "id": "cxe3zd",
+    "type": "news",
+    "headline": "DJ Snake Lightheartedly Requests Indian Citizenship After Prime Minister Narendra Modi Features His Track",
+    "dek": "French music producer DJ Snake responded with playful humor after Prime Minister Narendra Modi used his popular song Magenta Riddim in a social media update concerning European and Indian relations.",
+    "entities": {
+      "people": [
+        "DJ Snake",
+        "Narendra Modi",
+        "Antonio Costa",
+        "Ursula von der Leyen"
+      ],
+      "titles": [
+        "Magenta Riddim"
+      ]
+    },
+    "keywords": [
+      "DJ Snake Indian citizenship",
+      "DJ Snake Magenta Riddim",
+      "DJ Snake India visit",
+      "Narendra Modi DJ Snake song"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/17195123/Miss-Malini-Wordpress-Images-2026-12-17T195051.386.jpg",
+        "caption": "DJ Snake Lightheartedly Requests Indian Citizenship After Prime Minister Narendra Modi Features His Track",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-12-18T10:55:56Z"
+  },
+  "1r0qgcf": {
+    "id": "1r0qgcf",
+    "type": "news",
+    "headline": "Everything We Know About Pokémon Winds and Waves",
+    "dek": "A comprehensive look at the upcoming tenth generation Pokémon titles, including anticipated release windows, platform exclusives, and starter details.",
+    "entities": {
+      "people": [
+        "Ben Williams"
+      ],
+      "titles": [
+        "Pokémon Winds and Waves",
+        "Pokémon Winds",
+        "Pokémon Waves",
+        "Pokémon Scarlet and Violet",
+        "Pokémon Legends: Z-A"
+      ]
+    },
+    "keywords": [
+      "Pokémon Winds and Waves",
+      "Pokémon Winds release date",
+      "Pokémon Waves Nintendo Switch 2",
+      "new Pokémon starters Browt Pombon Gecqua"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/04/pokemon-winds-waves-trailer-mr-windychu-ms-wavychu-2f56315.jpg?resize=1200%2C630",
+        "caption": "Everything We Know About Pokémon Winds and Waves",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 10:14:21 GMT"
+  },
+  "11fbion": {
+    "id": "11fbion",
+    "type": "news",
+    "headline": "Arijit Singh Sets Global Music Benchmark by Crossing 200 Million Followers on Spotify",
+    "dek": "Indian playback singer Arijit Singh has made history by becoming the first artist globally to cross 200 million followers on Spotify, extending his lead over international pop star Taylor Swift.",
+    "entities": {
+      "people": [
+        "Arijit Singh",
+        "Taylor Swift",
+        "Billie Eilish",
+        "The Weeknd",
+        "Ed Sheeran"
+      ],
+      "titles": [
+        "Tum Hi Ho",
+        "Channa Mereya",
+        "Agar Tum Saath Ho",
+        "Kesariya"
+      ]
+    },
+    "keywords": [
+      "Arijit Singh Spotify followers",
+      "Arijit Singh 200 million followers",
+      "most followed artist on Spotify",
+      "Arijit Singh Taylor Swift Spotify"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029210.jpg",
+        "caption": "Arijit Singh Sets Global Music Benchmark by Crossing 200 Million Followers on Spotify",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 10:06:12 +0000"
+  },
+  "1c0vw72": {
+    "id": "1c0vw72",
+    "type": "news",
+    "headline": "Mohanlal Unveils Official Trailer For Tharun Moorthy's Malayalam Venture 'Athimanoharam'",
+    "dek": "Malayalam superstar Mohanlal shares the official trailer for his upcoming Christmas release Athimanoharam, directed by Tharun Moorthy and scheduled to arrive in theatres worldwide on December 24.",
+    "entities": {
+      "people": [
+        "Mohanlal",
+        "Tharun Moorthy",
+        "Ratheesh Ravi",
+        "Meera Jasmine",
+        "Nandamuri Balakrishna",
+        "Jagadish",
+        "Siddique",
+        "Mukesh",
+        "Manoj K. Jayan",
+        "Lalu Alex",
+        "Binu Pappu",
+        "Namitha Pramod",
+        "Jakes Bejoy",
+        "Shaji Kumar",
+        "M G Sreekumar"
+      ],
+      "titles": [
+        "Athimanoharam",
+        "Thudarum",
+        "Rasathanthram",
+        "Innathe Chinthavishayam",
+        "Dada",
+        "Drishyam 3",
+        "Patriot",
+        "Khalifa"
+      ]
+    },
+    "keywords": [
+      "Athimanoharam trailer",
+      "Mohanlal Athimanoharam",
+      "Tharun Moorthy film",
+      "Athimanoharam release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029209.jpg",
+        "caption": "Mohanlal Unveils Official Trailer For Tharun Moorthy's Malayalam Venture 'Athimanoharam'",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 09:51:25 +0000"
+  },
   "k027yx": {
     "id": "k027yx",
     "type": "news",
@@ -4821,173 +4968,36 @@ window.FA_HOME_ARTICLES = {
     "images": [],
     "published": "2026-12-17T06:30:31Z"
   },
-  "18usvrq": {
-    "id": "18usvrq",
+  "ov9y9l": {
+    "id": "ov9y9l",
     "type": "news",
-    "headline": "Critically Acclaimed Single-Player Game Back Then Becomes Permanently Free on Steam",
-    "dek": "Developer Octopus Embrace has made its narrative indie title Back Then entirely free to keep forever on Steam, giving players a chance to experience the emotionally gripping story without any cost.",
+    "headline": "Marvel Studios Head Kevin Confirms Early Production Underway for Avengers: Secret Wars",
+    "dek": "As the release of Avengers: Doomsday approaches, Marvel Studios has already begun early work on its massive sequel, Avengers: Secret Wars, utilising a clever crossboarding strategy.",
     "entities": {
       "people": [
-        "Thomas",
-        "Tom Wilson"
+        "Kevin Feige",
+        "Robert Downey Jr."
       ],
       "titles": [
-        "Back Then"
-      ]
-    },
-    "keywords": [
-      "Back Then Steam game",
-      "Octopus Embrace Back Then",
-      "Back Then free game",
-      "Back Then Alzheimer game"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/steam-logo-red-background.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Critically Acclaimed Single-Player Game Back Then Becomes Permanently Free on Steam",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 05:30:18 GMT"
-  },
-  "hvpn3s": {
-    "id": "hvpn3s",
-    "type": "news",
-    "headline": "Prabhas Reaches 86 Kilogram Weight Goal for Sandeep Reddy Vanga's Cop Drama Spirit",
-    "dek": "Telugu superstar Prabhas has successfully completed a major physical transformation, dropping down to 86 kilograms to star as a police officer in the upcoming action film Spirit.",
-    "entities": {
-      "people": [
-        "Prabhas",
-        "Sandeep Reddy Vanga",
-        "Pranay Vanga",
-        "Chiranjeevi",
-        "Triptii Dimri",
-        "Vivek Oberoi",
-        "Aishwarya Desai",
-        "Hanu Raghavapudi",
-        "Jithu Madhavan"
-      ],
-      "titles": [
-        "Spirit",
-        "Fauzi",
-        "Salaar",
-        "Kalki 2898 AD",
-        "Scene",
-        "Aavesham"
-      ]
-    },
-    "keywords": [
-      "Prabhas Spirit weight loss",
-      "Sandeep Reddy Vanga Spirit movie",
-      "Prabhas cop action drama",
-      "Spirit release date October 2027"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136810369,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Prabhas Reaches 86 Kilogram Weight Goal for Sandeep Reddy Vanga's Cop Drama Spirit",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-17T10:56:43+05:30"
-  },
-  "g6ey2g": {
-    "id": "g6ey2g",
-    "type": "news",
-    "headline": "Spider-Man: Brand New Day Extended Version Sets Netflix Streaming Release Date",
-    "dek": "Following its massive box office run, Spider-Man: Brand New Day is bringing its extended cut to Netflix before the end of the year.",
-    "entities": {
-      "people": [
-        "Vansh Mehra",
-        "Yelena Belova",
-        "Rosario Dawson",
-        "Claire Temple",
-        "Ned",
-        "MJ",
-        "The Punisher",
-        "Bill Metzger",
-        "Doctor Strange",
-        "Wong",
-        "Tom Holland",
-        "Peter Parker",
-        "Zendaya",
-        "Jacob Batalon",
-        "Ned Leeds",
-        "Michael Mando",
-        "Mac Gargan",
-        "Scorpion",
-        "Sadie Sink",
-        "Jean Grey",
-        "Jon Bernthal",
-        "Frank Castle",
-        "Mark Ruffalo",
-        "Bruce Banner",
-        "Hulk",
-        "Liza Colón-Zayas",
-        "Jean DeWolff",
-        "Tramell Tillman",
-        "William Bill Metzger"
-      ],
-      "titles": [
-        "Spider-Man: Brand New Day",
-        "Spider-Man: No Way Home",
-        "Avengers: Infinity War",
-        "Star Wars: The Force Awakens",
-        "Titanic",
-        "Avatar: The Way of Water",
-        "Avatar",
-        "Avengers: Endgame",
-        "Daredevil",
-        "Avengers: Doomsday"
-      ]
-    },
-    "keywords": [
-      "Spider-Man Brand New Day Netflix release",
-      "Spider-Man Brand New Day extended version",
-      "Spider-Man Brand New Day box office",
-      "Tom Holland Spider-Man Brand New Day"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/08/spider-man-brand-new-day-image.jpg.webp?resize=1200,630",
-        "caption": "Spider-Man: Brand New Day Extended Version Sets Netflix Streaming Release Date",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 05:03:32 +0000"
-  },
-  "14u8ijm": {
-    "id": "14u8ijm",
-    "type": "news",
-    "headline": "Avengers: Doomsday Post-Credits Scene Tied to Premium Infinity Vision Screenings as Pre-Sales Cross Rs 46 Crore",
-    "dek": "Over 8 lakh ticket buyers in India have secured access to an exclusive post-credits sequence for Avengers: Doomsday through Infinity Vision pre-sales.",
-    "entities": {
-      "people": [
-        "Iron Man",
-        "Nick Fury",
-        "Christa Lincy"
-      ],
-      "titles": [
+        "Avengers: Secret Wars",
         "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Avengers: Endgame",
-        "Avengers: Secret Wars"
+        "WandaVision"
       ]
     },
     "keywords": [
-      "Avengers Doomsday post credits scene",
-      "Avengers Doomsday Infinity Vision pre sales",
-      "Avengers Doomsday advance booking India",
-      "Avengers Doomsday ticket price Sacnilk"
+      "Avengers Secret Wars",
+      "Kevin Feige Secret Wars",
+      "Avengers Doomsday production",
+      "Marvel Studios crossboarding"
     ],
     "images": [
       {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029168.jpg",
-        "caption": "Avengers: Doomsday Post-Credits Scene Tied to Premium Infinity Vision Screenings as Pre-Sales Cross Rs 46 Crore",
-        "source": "Sacnilk"
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/avengers-secret-wars-logo.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Marvel Studios Head Kevin Confirms Early Production Underway for Avengers: Secret Wars",
+        "source": "Collider"
       }
     ],
-    "published": "Thu, 17 Dec 2026 05:02:41 +0000"
+    "published": "Thu, 17 Dec 2026 01:45:12 GMT"
   },
   "vdtv9d": {
     "id": "vdtv9d",
@@ -5101,6 +5111,44 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-16T15:00:27Z"
   },
+  "12r3y3l": {
+    "id": "12r3y3l",
+    "type": "news",
+    "headline": "Dune: Part Three Cast Applauds Cinema Staff Ahead of Dunesday",
+    "dek": "Anya Taylor-Joy, Timothée Chalamet, and Zendaya released a video thanking cinema employees as a massive double-feature weekend approaches.",
+    "entities": {
+      "people": [
+        "Anya Taylor-Joy",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Denis Villeneuve",
+        "Greta Gerwig",
+        "Christopher Nolan",
+        "Tom Cruise",
+        "Robert Downey Jr."
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "Barbie",
+        "Oppenheimer"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three",
+      "Dunesday",
+      "Timothee Chalamet Dune 3",
+      "Avengers Doomsday box office preview"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/dune-part-three-anya-timothee-zendaya.jpg?w=1024",
+        "caption": "Dune: Part Three Cast Applauds Cinema Staff Ahead of Dunesday",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 05:01:50 +0000"
+  },
   "b8mwxo": {
     "id": "b8mwxo",
     "type": "news",
@@ -5192,41 +5240,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-15T15:00:19Z"
-  },
-  "khm36o": {
-    "id": "khm36o",
-    "type": "news",
-    "headline": "Tom Hiddleston and Hayley Atwell Take Quick Trip from Broadway to Attend Avengers: Doomsday Premiere",
-    "dek": "Co-stars Tom Hiddleston and Hayley Atwell took a brief break from their Broadway play to walk the red carpet at the world premiere of Avengers: Doomsday in Los Angeles.",
-    "entities": {
-      "people": [
-        "Tom Hiddleston",
-        "Hayley Atwell",
-        "Zawe Ashton",
-        "Iman Vellani",
-        "Ned Wolfgang Kelly"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Much Ado About Nothing",
-        "The Marvels",
-        "Betrayal"
-      ]
-    },
-    "keywords": [
-      "Tom Hiddleston Hayley Atwell Avengers Doomsday",
-      "Tom Hiddleston Avengers Doomsday premiere",
-      "Hayley Atwell Broadway to Avengers Doomsday",
-      "Avengers Doomsday premiere Intuit Dome"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/tom-hiddleston-hayley-atwell-avengers.jpg",
-        "caption": "Tom Hiddleston and Hayley Atwell Take Quick Trip from Broadway to Attend Avengers: Doomsday Premiere",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 03:37:15 +0000"
   },
   "1uq694v": {
     "id": "1uq694v",
@@ -5320,47 +5333,42 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-14T15:00:16Z"
   },
-  "yhaiex": {
-    "id": "yhaiex",
+  "11sfr4s": {
+    "id": "11sfr4s",
     "type": "news",
-    "headline": "Zendaya, Timothée Chalamet, and Anya Taylor-Joy Headline Futuristic London Photocall for Dune: Part Three",
-    "dek": "The cast of Dune: Part Three turned heads in London with high-fashion archival pieces and custom couture ahead of the film's theatrical release.",
+    "headline": "Bel Powley Reveals HBO's Harry Potter Series Explores Petunia Dursley's Deep, Secret Affection For The Young Wizard",
+    "dek": "Actor Bel Powley discusses how the upcoming HBO adaptation will provide deeper context for Petunia Dursley, showcasing a hidden protective impulse and long-buried fondness for Harry.",
     "entities": {
       "people": [
-        "Zendaya",
-        "Timothee Chalamet",
-        "Anya Taylor-Joy",
-        "Jason Momoa",
-        "Ida Brooke",
-        "Denis Villeneuve",
-        "Law Roach",
-        "Gareth Pugh",
-        "Camille Miceli",
-        "Stephane Rolland",
-        "Lady Gaga",
-        "Nakoa-Wolf Momoa"
+        "Bel Powley",
+        "Mark Mylod",
+        "Daniel Rigby",
+        "Harry",
+        "Voldemort",
+        "Hermione Granger",
+        "Lily"
       ],
       "titles": [
-        "Dune: Part Three",
-        "Dune: Part Two",
-        "Bad Romance"
+        "Harry Potter",
+        "The Morning Show",
+        "Batman",
+        "Superman"
       ]
     },
     "keywords": [
-      "Dune Part Three London photocall",
-      "Zendaya Gareth Pugh outfit",
-      "Timothee Chalamet Dune Part Three",
-      "Anya Taylor Joy Pucci",
-      "Ida Brooke Dune Part Three"
+      "Bel Powley Petunia Dursley",
+      "HBO Harry Potter series",
+      "Daniel Rigby Vernon Dursley",
+      "Mark Mylod Harry Potter"
     ],
     "images": [
       {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/zendaya-london-photo-call.jpg",
-        "caption": "Zendaya, Timothée Chalamet, and Anya Taylor-Joy Headline Futuristic London Photocall for Dune: Part Three",
-        "source": "Just Jared"
+        "url": "https://deadline.com/wp-content/uploads/2026/12/daniel-rigby-and-bel-powley-e1797238596235.jpg?w=1024",
+        "caption": "Bel Powley Reveals HBO's Harry Potter Series Explores Petunia Dursley's Deep, Secret Affection For The Young Wizard",
+        "source": "Deadline"
       }
     ],
-    "published": "Sun, 13 Dec 2026 20:29:21 +0000"
+    "published": "Mon, 14 Dec 2026 09:03:49 +0000"
   },
   "fjdn7n": {
     "id": "fjdn7n",
@@ -5452,6 +5460,36 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-13T15:00:29Z"
+  },
+  "17lfklt": {
+    "id": "17lfklt",
+    "type": "news",
+    "headline": "JK Rowling Announces She Will Skip the Premiere of the New Harry Potter Television Series",
+    "dek": "The author behind the beloved book series revealed she will not walk the red carpet for the upcoming television adaptation launch, citing personal reasons and a general dislike for high-profile industry events.",
+    "entities": {
+      "people": [
+        "JK Rowling"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Philosopher Stone",
+        "Fantastic Beasts: The Secrets of Dumbledore"
+      ]
+    },
+    "keywords": [
+      "JK Rowling Harry Potter TV show premiere",
+      "JK Rowling skipping Harry Potter premiere",
+      "Harry Potter TV series adaptation",
+      "JK Rowling Fantastic Beasts London premiere"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/jk-premiere.jpg",
+        "caption": "JK Rowling Announces She Will Skip the Premiere of the New Harry Potter Television Series",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sun, 13 Dec 2026 01:28:22 +0000"
   },
   "1prri9f": {
     "id": "1prri9f",
@@ -5570,47 +5608,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-12T15:00:19Z"
-  },
-  "huhr3w": {
-    "id": "huhr3w",
-    "type": "news",
-    "headline": "Anya Taylor-Joy and Ralph Fiennes Dark Comedy Thriller The Menu Leaves Netflix Soon",
-    "dek": "The acclaimed dark comedy thriller starring Anya Taylor-Joy and Ralph Fiennes is departing Netflix streaming in the United States at the start of January.",
-    "entities": {
-      "people": [
-        "Anya Taylor-Joy",
-        "Ralph Fiennes",
-        "Mark Mylod",
-        "Nicholas Hoult",
-        "Kit Harington",
-        "J.K. Rowling"
-      ],
-      "titles": [
-        "The Menu",
-        "The Queen's Gambit",
-        "Furiosa: A Mad Max Saga",
-        "Harry Potter",
-        "Conclave",
-        "Succession",
-        "Entourage",
-        "Shameless",
-        "Game of Thrones"
-      ]
-    },
-    "keywords": [
-      "The Menu Netflix leaving",
-      "Anya Taylor-Joy The Menu",
-      "Ralph Fiennes Chef Slowik",
-      "Mark Mylod Succession"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/anya-taylor-joy-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Anya Taylor-Joy and Ralph Fiennes Dark Comedy Thriller The Menu Leaves Netflix Soon",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sat, 12 Dec 2026 09:00:12 GMT"
   },
   "rpzlli": {
     "id": "rpzlli",
