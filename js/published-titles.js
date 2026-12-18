@@ -104949,5 +104949,852 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
+  },
+  "1875670": {
+    "id": 1875670,
+    "type": "movie",
+    "title": "The Apothecary Diaries: The False Consort and the Final Stage",
+    "poster_path": "/6Jr3275VxTe9nRQ6lsJOIonHEEN.jpg",
+    "backdrop_path": "/68JpPprFGwE8E471bUGWkZcFWUh.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Someone target's Jinshi's life again and Maomao vanishes. The malice lurking in the inner palace since the prior emperor's reign finally comes to light.",
+    "industry": "world",
+    "popularity": 2.7577,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "TV Movie",
+      "Mystery",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "G",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 93,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "283220": {
+    "id": 283220,
+    "type": "tv",
+    "title": "Quiztopia",
+    "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+    "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
+    "vote_average": 4.4,
+    "vote_count": 4,
+    "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
+    "industry": "world",
+    "popularity": 21.8347,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "NC16",
+    "first_air_date": "2026-12-17",
+    "networks": [
+      "Netflix"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 8,
+    "channel": "Netflix",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 8,
+        "air_date": "2026-12-17",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1619544": {
+    "id": 1619544,
+    "type": "movie",
+    "title": "Crappy Birthday to You",
+    "poster_path": "/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
+    "backdrop_path": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
+    "industry": "world",
+    "popularity": 1.4685,
+    "original_language": "es",
+    "origin_country": [
+      "AR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "AR",
+      "ES"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "+16",
+    "release_date": "2026-12-18",
+    "date_kind": "release",
+    "runtime": 86,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "279405": {
+    "id": 279405,
+    "type": "tv",
+    "title": "Sentencing",
+    "poster_path": "/t4OXPn833JqUpmOrin4H7M6WD7s.jpg",
+    "backdrop_path": "/cFR6OtsuZLw6lFnP4qOs6HI6unX.jpg",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "overview": "Prosecutor Xu Rulin faces off against his former apprentice, Luo Xun, now a lawyer. As their rivalry unfolds, they come to understand each other’s intentions, finding common ground in their shared pursuit of justice.",
+    "industry": "world",
+    "popularity": 3.2524,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-18",
+    "networks": [
+      "CCTV-8",
+      "iQiyi"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "CCTV-8",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-12-18",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1885337": {
+    "id": 1885337,
+    "type": "movie",
+    "title": "After You",
+    "poster_path": "/2Uoh0A0WrLlq3swZv3TQa7yWBWT.jpg",
+    "backdrop_path": "/k1vas3DLj7Lkm9bVh7KWEvrmWrk.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A man haunted by his past finds comfort in someone new, only to lose her like everyone else. This time, the tears stop, but so does his soul.",
+    "industry": "bollywood",
+    "popularity": 0,
+    "original_language": "en",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "Don’t cry anymore.",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 4,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1884400": {
+    "id": 1884400,
+    "type": "movie",
+    "title": "A Christmas Carol",
+    "poster_path": "/2Vw3VlcSyM7JM10Aok75idqdHEx.jpg",
+    "backdrop_path": "/ahXQqR4xgMh2xOefSH8UTkvkj2m.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A completely faithful adaptation of the novella by Charles Dickens",
+    "industry": "world",
+    "popularity": 0.1359,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 17,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Horror",
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "tagline": "Watch it if you want",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "",
+    "date_kind": "release",
+    "runtime": 28,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1841308": {
+    "id": 1841308,
+    "type": "movie",
+    "title": "Hit-Man Eve",
+    "poster_path": "/mKPVi7TXG6l3UaimszBzTrdEEmf.jpg",
+    "backdrop_path": "/nw8PCuX8WW1YK1Uw3KIGEGlY19z.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On Christmas Eve, two Hitmen with contrasting personalities told to meet up by their mutual boss for a mysterious mission, but as they wait in tense anticipation, their guarded secrets and unspoken conflicts starts to unravel.",
+    "industry": "bollywood",
+    "popularity": 0.3357,
+    "original_language": "en",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "tagline": "ONE NIGHT FOR ANOTHER SHOT.",
+    "status": "Planned",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [],
+    "certification": "U/A 7+",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 63,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1840304": {
+    "id": 1840304,
+    "type": "movie",
+    "title": "Wanda i jej banda",
+    "poster_path": "/wpwBiItQ5aCd6GzMetu8D2ZomHR.jpg",
+    "backdrop_path": "/mG6w21L7K6PlXPnGX3oezrXRsF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.6561,
+    "original_language": "pl",
+    "origin_country": [
+      "PL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "PL"
+    ],
+    "spoken_languages": [
+      "pl"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1828310": {
+    "id": 1828310,
+    "type": "movie",
+    "title": "I've Got It",
+    "poster_path": "/jG3J5b25ovLOh92gkgjzNnPOtyk.jpg",
+    "backdrop_path": "/g0dDFTRNUuz2h2fxRP1b4tSnBja.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A young Nigerian entrepreneur battles systemic insolvency, compromised partnerships, and escalating financial pressure during a high-stakes December in Lagos, fighting to protect his company, his staff, and his integrity without losing everything.",
+    "industry": "world",
+    "popularity": 0.3958,
+    "original_language": "en",
+    "origin_country": [
+      "NG"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Family",
+      "Thriller"
+    ],
+    "tagline": "Integrity has an invoice.",
+    "status": "In Production",
+    "production_countries": [
+      "NG"
+    ],
+    "spoken_languages": [
+      "en",
+      "ig"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "festival",
+    "runtime": 95,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1826016": {
+    "id": 1826016,
+    "type": "movie",
+    "title": "Bye Ol' Dentistry: Heal the Whole",
+    "poster_path": "/opKWdISROHpiIppbXS3fDU2dpNV.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The story follows the Lolli family as they embark on a global journey of biological dentistry, experiencing first-hand the innovative treatments that are reshaping oral and whole-body health. From safe, non-toxic materials to advanced procedures that restore vitality and wellness, every step reveals new possibilities for a healthier future. Bye Ol’ Dentistry brings audiences inside these family transformations, showing how dentistry is evolving into one of the most exciting frontiers in medicine today.",
+    "industry": "world",
+    "popularity": 0.3289,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 108,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1825680": {
+    "id": 1825680,
+    "type": "movie",
+    "title": "キミノオト",
+    "poster_path": "/3q45ehdOez7k8yDG2jhnmkeF85B.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 1.9615,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1824798": {
+    "id": 1824798,
+    "type": "movie",
+    "title": "仮面ライダーマイス with 仮面ライダーエグゼイド",
+    "poster_path": "/S3MLIhP020vWA3o8XnDxhTIBoh.jpg",
+    "backdrop_path": "/vJyjJMlcZpP97BJNY22ueQru8Xv.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.9922,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [],
+    "certification": "PG12",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1823491": {
+    "id": 1823491,
+    "type": "movie",
+    "title": "Dunk the Halls: San Antonio Spurs vs. New York Knicks Rematch",
+    "poster_path": "/m9Dn6m3XtmL3fTi1GLN0yudX82I.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Dunk the Halls is back for year three! This year, Angel joins Stitch and the rest of the Disney crew for a real-time animated rematch of the 2026 NBA Finals.",
+    "industry": "world",
+    "popularity": 0.0496,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1821955": {
+    "id": 1821955,
+    "type": "movie",
+    "title": "Felix Black Xmas",
+    "poster_path": "/pLoQLlDHYiRIkVF8X1kfVvQDFJE.jpg",
+    "backdrop_path": "/xPkUOO7JUPSCO85WvDAAYf3tK0q.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Felix The Cat and Betty Boop are back for a Christmas sequel, which will involve tinsel, baubles, turkey trimmings, and more cranberry sauce than a Toby Carvery.",
+    "industry": "world",
+    "popularity": 0.1177,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 80,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Animation"
+    ],
+    "tagline": "1st came Rudolph the Red-Nosed Reindeer... then A Charlie Brown Christmas... and now this Christmas you better believe in Felix... or he'll slay you.",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "festival",
+    "runtime": 50,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1821149": {
+    "id": 1821149,
+    "type": "movie",
+    "title": "Details",
+    "poster_path": "/fxxqt0b7qiIPpNA5A1pFtLPSLgR.jpg",
+    "backdrop_path": "/skhlNh9CfCc3Mwr27seGOVVempr.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When guilt turns into obsession, every seemingly insignificant detail begins to look like evidence. A young man wages a personal war against evil, determined to prevent crimes before they happen. But as he relies solely on his own judgment, his obsession with justice leads him down a dangerous path where every hasty conclusion comes at a price.",
+    "industry": "world",
+    "popularity": 0.1984,
+    "original_language": "ru",
+    "origin_country": [
+      "KZ"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 250,
+    "revenue": 0,
+    "genres": [
+      "Thriller"
+    ],
+    "tagline": "WATCH CAREFULLY",
+    "status": "Planned",
+    "production_countries": [
+      "KZ"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "festival",
+    "runtime": 28,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1817164": {
+    "id": 1817164,
+    "type": "movie",
+    "title": "Tosca – Oper im Steinbruch 2026",
+    "poster_path": "/btDvUNoqH1iUho8colkwtEFKv6c.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Giacomo Puccini's Tosca on the open-air stage of Steinbruch St. Margarethen",
+    "industry": "world",
+    "popularity": 0.4805,
+    "original_language": "it",
+    "origin_country": [
+      "AT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Music"
+    ],
+    "tagline": "Tosca",
+    "status": "Released",
+    "production_countries": [
+      "AT",
+      "DE"
+    ],
+    "spoken_languages": [
+      "it"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 123,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1816790": {
+    "id": 1816790,
+    "type": "movie",
+    "title": "Mrucha Chiasodpoi",
+    "poster_path": "/q0iuOtHNw3eZHJEQpKD22Ky7hNv.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Mru Festival of Sacrifice",
+    "industry": "world",
+    "popularity": 0.0479,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 6000,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 55,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1815079": {
+    "id": 1815079,
+    "type": "movie",
+    "title": "A Funny Christmas Day",
+    "poster_path": "/3kOqltnARhQu2HP06aebvMh3glv.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A Secret Santa between friends goes wrong.",
+    "industry": "world",
+    "popularity": 0.0732,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 67,
+    "revenue": 0,
+    "genres": [
+      "Horror"
+    ],
+    "tagline": "Be careful what is offered to you...",
+    "status": "Planned",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1813012": {
+    "id": 1813012,
+    "type": "movie",
+    "title": "Happy to Help",
+    "poster_path": "/yHgupv45HlpPUTO2iTWOmnZh42v.jpg",
+    "backdrop_path": "/jCorJ6k1XB7qxdlDki0gqFvrgWp.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Adam must retake his body from the AI occupying it to save his best friend from himself.",
+    "industry": "world",
+    "popularity": 0.2027,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Science Fiction"
+    ],
+    "tagline": "testing the bandwidth of artificial friendship",
+    "status": "In Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "certification": "NR",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 10,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1812681": {
+    "id": 1812681,
+    "type": "movie",
+    "title": "Bartu Barut",
+    "poster_path": "/ugGtNIVttDDkBERUtXrW4Iy6iK7.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The Turkish animation movie directed by Aras Ugur Kilichaslan",
+    "industry": "world",
+    "popularity": 1.9906,
+    "original_language": "tr",
+    "origin_country": [
+      "TR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-18",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "TR"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };

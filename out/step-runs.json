@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-17T19:13:20Z",
-    "run_id": "50135306800",
-    "status": "success",
-    "checked": {
-     "candidates": 330,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Richa Chadha Birthday Special: 5 Instances That Showcase Richa Chadha's Journey Beyond The Ordinary",
-      "ENE Repeat Movie Review: Not Quite The Original, But Team Kanyarasi Still Knows How To Have Fun!",
-      "Patrick Stewart Did A Holiday Special Before His Passing, And You Can Watch It Right Now",
-      "Violent Night 2’s Director Used The Oldest Scheme In Hollywood To Get One Kill Into The Movie",
-      "‘Outlast’ Is Finally Getting a Movie",
-      "5 Classic Detective Books Perfect To Read More Than Once",
-      "Tyler Perry’s Zatima Season 5 Trailer Raises the Stakes & Sets Release Date",
-      "Vanessa Kirby Reveals the Strange Reality of Filming Avengers: Doomsday While Pregnant",
-      "Joey Badass & Russell Hornsby Talk Give Me Some Sugah’s Incredible True Story",
-      "Chris Evans Reveals the Surprising Thing Steve Rogers & Doctor Doom Have in Common",
-      "Spider-Man Gets a 10-Hour New Release Today, But It’s Not Avengers: Doomsday Related",
-      "James Bond Update: Robert Pattinson’s 007 Will Differ From Daniel Craig’s In One Major Way",
-      "‘Cancel Secret Wars’: Avengers: Doomsday Gets a Brutal Reality Check From Fans",
-      "Shang-Chi Fans Finally Achieve a Major Streaming Victory as Avengers: Doomsday Arrives",
-      "Rob Lowe & Crispin Glover in 'The Third Parent' Freaky Horror Trailer",
-      "Donuts & Animals & Chaos in Sequel 'Jumanji: Open World' Trailer #3",
-      "'The Odyssey' & 'Widow's Bay' Lead the Screen Awards 2026 Nominations",
-      "Dwayne Johnson's 'Jumanji' Sequel Drops Action-Packed Final Trailer 1 Week Before Release",
-      "For The First Time In 30 Years, TMNT Unveils New April O’Neil Spin-Off Series",
-      "Marvel Reveals Full Powers Of New Avengers Hero"
-     ],
-     "updated": [],
-     "count": 308,
-     "detail": "330 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-17T20:51:57Z",
     "run_id": "50154585838",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "412 stories, 7 duplicates removed, 67 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-17T19:14:08Z",
-    "run_id": "50135306800",
+    "run_at": "2026-12-18T18:52:00Z",
+    "run_id": "50364822588",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 364,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Richa Chadha Birthday Special: Exploring Her Journey Beyond Conventional Cinema",
-      "2026 Game Awards Reaches Record 205 Million Global Livestreams",
-      "Shang-Chi Fans Celebrate Major Streaming Victory as Avengers: Doomsday Arrives",
-      "Inside the Star-Studded Aspect Filmfare OTT Awards 2026"
+      "Margot Robbie Box Office Report Card 2026: After A Disappointing 2025, Here’s How Her 2026 Turned Out",
+      "Makers of SRK's 'King' introduce Suhana's avatar with motion poster: 'Watch her be ruthless'",
+      "Nagarjuna admits it hurt deeply to see Naga Chaitanya in pain during divorce; Samantha Ruth Prabhu was like a daughter",
+      "Willie Geist Just Signed Off Morning Joe After 19 Years: See His Goodbye Message",
+      "I Have A Lot Of Questions About Who's Dead And Who's Alive After Avengers: Doomsday",
+      "New Batman Sci-Fi Release Officially Confirmed by DC Comics",
+      "Every Dune Movie Directed by Denis Villeneuve, Ranked",
+      "Why Avengers: Doomsday Fans Think Secret Wars Could Finally Fix This Hated Spider-Man Twist",
+      "X-Men Fans Have One Big Unanswered Question Over Monica Rambeau’s Avengers: Doomsday Role",
+      "Shocking Ant-Man Theory Uncovers a Hidden Link to Avengers: Secret Wars",
+      "James Gunn Addresses First 'Man of Tomorrow' Trailer 7 Months Ahead of Release",
+      "'Dune: Part Three' Pulled From Nearly 100 Screenings Ahead of Major International Release",
+      "3 Unmissable Netflix Series to Binge-Watch This Weekend (Dec 19-20)",
+      "Netflix's R-Rated Crime Thriller Is The Biggest Series On Streaming With 1.7 Billion Minutes Viewed",
+      "What The World At The End Of Avengers: Doomsday Is",
+      "Yellowjackets Season 4 Finally Answers The Biggest Wilderness Mystery",
+      "Man Of Tomorrow Trailer Release Update Given By James Gunn",
+      "The Waltons Cast Deaths & Who's Still Alive",
+      "3 Best Movies Streaming For Free This Weekend (December 19-20)",
+      "CBS’s Complete Winter 2027 Schedule"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 339,
+     "detail": "352 stories, 0 duplicates removed, 12 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-18T18:55:53Z",
+    "run_id": "50364822588",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "SHINee Honors Late Member Jonghyun on Ninth Anniversary of His Passing with Heartfelt Social Media Tribute",
+      "Netflix Crime Drama The Hunting Wives Dominates Streaming Charts With 1.7 Billion Viewed Minutes",
+      "Romaisa Khan Appears as Special Guest on ARY Digital Talk Show Buzz Episode 86",
+      "Unexpected Encounters and Emotional Turmoil Grip Viewers in Lagan Lagi"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-17T21:51:49Z",
-    "run_id": "50166082089",
-    "status": "success",
-    "checked": {
-     "candidates": 718,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 714, coming 4"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,35 +1896,27 @@
      "detail": "now 717, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-18T18:55:53Z",
+    "run_id": "50364822588",
+    "status": "success",
+    "checked": {
+     "candidates": 721,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 718, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-17T21:06:19Z",
-    "run_id": "50154585838",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1gk5xw5",
-      "qzczgh",
-      "1nw5vkv",
-      "1nm787v",
-      "1yqa9m1",
-      "y6nrtg",
-      "1pw4ozu",
-      "10f60wa"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2460,27 +2434,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-18T19:04:41Z",
+    "run_id": "50364822588",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "dkezzp",
+      "1yqiawh",
+      "15j3rhe",
+      "1x3v63f",
+      "y6nrtg",
+      "11ub1r8",
+      "o8zb22",
+      "9nzy58"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-17T19:19:09Z",
-    "run_id": "50135306800",
-    "status": "success",
-    "checked": {
-     "candidates": 880,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 825 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2894,26 +2876,27 @@
      "detail": "+0 new rows, 11 updated rows, 826 unchanged"
     },
     "reason": null
-   }
-  ],
-  "gemini_reviews": [
+   },
    {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-17T20:03:11Z",
-    "run_id": "50135306800",
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-18T19:04:31Z",
+    "run_id": "50364822588",
     "status": "success",
     "checked": {
-     "candidates": 1952,
-     "detail": "released movies without a review; Tavily searches: 2352"
+     "candidates": 883,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 826 unchanged"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "gemini_reviews": [
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3150,36 +3133,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-18T19:04:51Z",
+    "run_id": "50364822588",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-17T21:06:18Z",
-    "run_id": "50154585838",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Bigg Boss 20 Mid-Week Eviction: Aamrapali Dubey Exits Ahead of Grand Finale",
-      "Why There Is No New Episode of Georgie & Mandy's First Marriage Tonight",
-      "Avengers: Doomsday Smashes Past $100 Million Internationally on Opening Day",
-      "J.A. Bayona Set to Direct Warner Bros. Live-Action Adaptation of 'Attack on Titan'",
-      "2026 Game Awards Reaches Record 205 Million Global Livestreams",
-      "Richa Chadha Birthday Special: Exploring Her Journey Beyond Conventional Cinema",
-      "Shang-Chi Fans Celebrate Major Streaming Victory as Avengers: Doomsday Arrives",
-      "Inside the Star-Studded Aspect Filmfare OTT Awards 2026"
-     ],
-     "updated": [],
-     "count": 8,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3697,26 +3663,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-18T19:04:40Z",
+    "run_id": "50364822588",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "SHINee Honors Late Member Jonghyun on Ninth Anniversary of His Passing with Heartfelt Social Media Tribute",
+      "Netflix Crime Drama The Hunting Wives Dominates Streaming Charts With 1.7 Billion Viewed Minutes",
+      "Romaisa Khan Appears as Special Guest on ARY Digital Talk Show Buzz Episode 86",
+      "Unexpected Encounters and Emotional Turmoil Grip Viewers in Lagan Lagi"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-17T19:13:24Z",
-    "run_id": "50135306800",
-    "status": "success",
-    "checked": {
-     "candidates": 17,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 7 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3979,19 +3951,19 @@
      "count": 6
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-17T20:03:02Z",
-    "run_id": "50135306800",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-18T19:04:51Z",
+    "run_id": "50364822588",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4267,31 +4239,65 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-17T19:14:07Z",
-    "run_id": "50135306800",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-18T18:52:45Z",
+    "run_id": "50364822588",
     "status": "success",
     "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 308 still unprocessed; today by category: movies 9/6, tv_dramas 13/4, episodes 1/2, box_office 9/6, celebrities_events 19/5, upcoming_releases 6/4, ott_streaming 15/4, trailers 5/3, awards 5/2, music_ost 3/2, viral 3/2"
+     "candidates": 517,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 40,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 45,
+      "pk_movies": 12
+     },
+     "picked": 20,
+     "skipped": 0,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Richa Chadha Birthday Special: Exploring Her Journey Beyond Conventional Cinema",
-      "2026 Game Awards Reaches Record 205 Million Global Livestreams",
-      "Shang-Chi Fans Celebrate Major Streaming Victory as Avengers: Doomsday Arrives",
-      "Inside the Star-Studded Aspect Filmfare OTT Awards 2026"
+      "The Apothecary Diaries: The False Consort and the Final Stage (1875670)",
+      "Quiztopia (283220)",
+      "Crappy Birthday to You (1619544)",
+      "Sentencing (279405)",
+      "After You (1885337)",
+      "A Christmas Carol (1884400)",
+      "Hit-Man Eve (1841308)",
+      "Wanda i jej banda (1840304)",
+      "I've Got It (1828310)",
+      "Bye Ol' Dentistry: Heal the Whole (1826016)",
+      "キミノオト (1825680)",
+      "仮面ライダーマイス with 仮面ライダーエグゼイド (1824798)",
+      "Dunk the Halls: San Antonio Spurs vs. New York Knicks Rematch (1823491)",
+      "Felix Black Xmas (1821955)",
+      "Details (1821149)",
+      "Tosca – Oper im Steinbruch 2026 (1817164)",
+      "Mrucha Chiasodpoi (1816790)",
+      "A Funny Christmas Day (1815079)",
+      "Happy to Help (1813012)",
+      "Bartu Barut (1812681)"
      ],
      "updated": [],
-     "count": 4
+     "count": 20
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4787,19 +4793,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-18T18:55:52Z",
+    "run_id": "50364822588",
+    "status": "success",
+    "checked": {
+     "candidates": 11,
+     "detail": "news queue items drafted this run; 339 still unprocessed; today by category: movies 11/6, tv_dramas 14/4, episodes 1/2, box_office 13/6, celebrities_events 13/5, upcoming_releases 8/4, ott_streaming 7/4, trailers 4/3, awards 5/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "SHINee Honors Late Member Jonghyun on Ninth Anniversary of His Passing with Heartfelt Social Media Tribute",
+      "Netflix Crime Drama The Hunting Wives Dominates Streaming Charts With 1.7 Billion Viewed Minutes",
+      "Romaisa Khan Appears as Special Guest on ARY Digital Talk Show Buzz Episode 86",
+      "Unexpected Encounters and Emotional Turmoil Grip Viewers in Lagan Lagi"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-17T20:03:02Z",
-    "run_id": "50135306800",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5106,24 +5124,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-17T20:03:02Z",
-    "run_id": "50135306800",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-18T18:57:11Z",
+    "run_id": "50364822588",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 81,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5458,19 +5478,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-18T19:04:51Z",
+    "run_id": "50364822588",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 1,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-17T20:03:02Z",
-    "run_id": "50135306800",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5815,19 +5840,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-18T19:04:51Z",
+    "run_id": "50364822588",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 60,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-17T20:03:02Z",
-    "run_id": "50135306800",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6072,19 +6102,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-18T19:04:51Z",
+    "run_id": "50364822588",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 80,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-17T20:03:02Z",
-    "run_id": "50135306800",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6319,19 +6354,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-17T20:03:02Z",
-    "run_id": "50135306800",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-18T19:04:51Z",
+    "run_id": "50364822588",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6620,19 +6655,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-17T20:03:02Z",
-    "run_id": "50135306800",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-18T19:04:51Z",
+    "run_id": "50364822588",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6873,19 +6908,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-17T20:03:02Z",
-    "run_id": "50135306800",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-18T19:04:51Z",
+    "run_id": "50364822588",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7115,19 +7150,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-18T19:04:51Z",
+    "run_id": "50364822588",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-17T20:03:02Z",
-    "run_id": "50135306800",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7380,31 +7415,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-18T19:04:51Z",
+    "run_id": "50364822588",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-16T19:53:28Z",
-    "run_id": "49889376219",
-    "status": "success",
-    "checked": {
-     "candidates": 703,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 690"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7909,19 +7932,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-18T18:56:13Z",
+    "run_id": "50364822588",
+    "status": "success",
+    "checked": {
+     "candidates": 706,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 692"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-17T20:03:02Z",
-    "run_id": "50135306800",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8156,19 +8191,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-18T19:04:51Z",
+    "run_id": "50364822588",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 105,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-17T20:03:02Z",
-    "run_id": "50135306800",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8398,8 +8438,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-18T19:04:51Z",
+    "run_id": "50364822588",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-18T17:56:06Z"
+ "updated_at": "2026-12-18T19:04:51Z"
 }

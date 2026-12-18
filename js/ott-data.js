@@ -54,6 +54,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-12-17",
+      "date_kind": "release",
+      "id": 283220,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2026-12-16",
       "date_kind": "digital",
       "id": 1831555,
