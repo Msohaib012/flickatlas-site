@@ -54,23 +54,42 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-12-16",
       "date_kind": "digital",
       "id": 1831555,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
       "type": "movie"
     },
     {
-      "country": "BR",
       "date": "2026-12-16",
       "date_kind": "digital",
       "id": 1760714,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
       "type": "movie"
     },
     {
-      "country": "US",
+      "date": "2026-12-16",
+      "date_kind": "release",
+      "id": 284200,
+      "providers": [
+        {
+          "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+          "name": "Tencent Video"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2026-12-16",
       "date_kind": "digital",
       "id": 1559982,
@@ -135,11 +154,15 @@ window.FA_OTT = {
       "type": "tv"
     },
     {
-      "country": "US",
       "date": "2026-12-15",
       "date_kind": "digital",
       "id": 1822888,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -1033,6 +1056,10 @@ window.FA_OTT = {
       "date_kind": "release",
       "id": 1682440,
       "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
         {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
@@ -3019,6 +3046,18 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-11-19",
+      "date_kind": "release",
+      "id": 1505644,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
     },
     {
       "date": "2026-11-19",

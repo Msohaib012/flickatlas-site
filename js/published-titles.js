@@ -40448,7 +40448,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-19",
     "date_kind": "release",
     "runtime": 163,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "PK",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1823156": {
@@ -72421,6 +72428,12 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [
       {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
         "region": "US",
@@ -89302,7 +89315,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-16",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1826761": {
@@ -89618,7 +89638,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-16",
     "date_kind": "release",
     "runtime": 65,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1614481": {
@@ -89753,7 +89780,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-16",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1775689": {
@@ -100046,7 +100080,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-14",
     "date_kind": "release",
     "runtime": 57,
-    "providers": [],
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "331822": {
@@ -101576,7 +101617,14 @@ window.FA_PUBLISHED = {
       }
     ],
     "created_by": [],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Tencent Video",
+        "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1879810": {

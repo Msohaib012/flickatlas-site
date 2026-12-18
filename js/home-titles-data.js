@@ -25711,7 +25711,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-12",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "PK",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-19",
     "popularity": 4.3336
   },
@@ -45094,6 +45101,12 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [
       {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
         "region": "US",
@@ -54881,7 +54894,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-09",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-16",
     "popularity": 10.4896
   },
@@ -55085,7 +55105,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-09",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-16",
     "popularity": 6.3116
   },
@@ -55172,7 +55199,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-09",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-16",
     "popularity": 2.6861
   },
@@ -61160,7 +61194,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-15",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-14",
     "popularity": 2.7031
   },
@@ -62073,7 +62114,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-16",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Tencent Video",
+        "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-16",
     "popularity": 5.2487
   },
