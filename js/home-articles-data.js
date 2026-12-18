@@ -35,6 +35,69 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 18 Dec 2026 17:39:10 +0200"
   },
+  "1yfptus": {
+    "id": "1yfptus",
+    "type": "news",
+    "headline": "Fake Eight Hours Sleep With These Expert Party Makeup Tricks",
+    "dek": "Celebrity makeup artist Naoko Scintu shares professional beauty strategies to help tired eyes look bright and wide-awake during party season.",
+    "entities": {
+      "people": [
+        "Naoko Scintu",
+        "Anya-Taylor Joy",
+        "Kate Hudson",
+        "Kate Moss",
+        "Mr. Darcy"
+      ],
+      "titles": [
+        "Fiery Diva palette"
+      ]
+    },
+    "keywords": [
+      "Naoko Scintu makeup tips",
+      "party makeup for tired eyes",
+      "Dolce Gabbana Fiery Diva palette",
+      "celebrity makeup artist eye tips"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/5bd16c252460-gettyimages-2309120848.jpg",
+        "caption": "Fake Eight Hours Sleep With These Expert Party Makeup Tricks",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 12:47:54 GMT"
+  },
+  "e5p9lq": {
+    "id": "e5p9lq",
+    "type": "news",
+    "headline": "Creators of the Viral Dune Popcorn Bucket Admit They Had No Idea It Would Cause a Sensation",
+    "dek": "The promotional marketing agency behind the notorious Dune: Part Two merchandise reveals how an accidental warehouse leak turned into an internet phenomenon.",
+    "entities": {
+      "people": [
+        "Rod Mason",
+        "Marcus Gonzalez"
+      ],
+      "titles": [
+        "Dune: Part Two",
+        "Dune: Part Three",
+        "Dune Part Three"
+      ]
+    },
+    "keywords": [
+      "Dune popcorn bucket",
+      "Zinc Group",
+      "Dune Part Two",
+      "Dune Part Three"
+    ],
+    "images": [
+      {
+        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltcd74acc1d0a99f3a/bltb24f62e001e3987a/6b2529e22f8f3f3cf394eb7b/dune_popcorn_bucket_part_three.png",
+        "caption": "Creators of the Viral Dune Popcorn Bucket Admit They Had No Idea It Would Cause a Sensation",
+        "source": "LADbible"
+      }
+    ],
+    "published": "2026-12-18T12:44:22.125Z"
+  },
   "s79zck": {
     "id": "s79zck",
     "type": "news",
@@ -175,6 +238,77 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-18T11:52:16Z"
+  },
+  "1tklgwa": {
+    "id": "1tklgwa",
+    "type": "news",
+    "headline": "MTV Roadies 21 Episode 19 Release Time And Streaming Details",
+    "dek": "Everything you need to know about the premiere of MTV Roadies 21 Episode 19, featuring the latest gang battles, broadcast schedules, and streaming information.",
+    "entities": {
+      "people": [
+        "Rannvijay Singha",
+        "Prince Narula",
+        "Neha Dhupia",
+        "Nikhil Chinappa",
+        "Abhishek Malhan",
+        "Fukra Insaan",
+        "Bani J",
+        "Baseer Ali",
+        "Raghu Ram"
+      ],
+      "titles": [
+        "MTV Roadies 21",
+        "MTV Roadies Rebirth"
+      ]
+    },
+    "keywords": [
+      "MTV Roadies 21 Episode 19",
+      "MTV Roadies Rebirth",
+      "Abhishek Malhan Fukra Insaan",
+      "Rannvijay Singha MTV Roadies",
+      "MTV Roadies 21 release time"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/mtvroadies21rebirthep1timed1-20791797594468.jpg",
+        "caption": "MTV Roadies 21 Episode 19 Release Time And Streaming Details",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 17:18:53 +0530"
+  },
+  "1xiu1p9": {
+    "id": "1xiu1p9",
+    "type": "news",
+    "headline": "'Avengers: Doomsday' Faces Heavy Refund Wave and Dropping Projections in China",
+    "dek": "Marvel's latest blockbuster sees over a million ticket cancellations in China following negative early buzz, prompting a sharp downgrade in box office forecasts.",
+    "entities": {
+      "people": [
+        "Joe Russo",
+        "Anthony Russo",
+        "Thanos"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Infinity War",
+        "Avengers: Endgame",
+        "Avengers: Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Avengers Doomsday China box office",
+      "Joe Russo Avengers Doomsday",
+      "Avengers Doomsday ticket refunds"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136850833,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "'Avengers: Doomsday' Faces Heavy Refund Wave and Dropping Projections in China",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-18T17:15:24+05:30"
   },
   "1lpvqu3": {
     "id": "1lpvqu3",
@@ -4762,212 +4896,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 17 Dec 2026 08:15:18 GMT"
-  },
-  "y6nrtg": {
-    "id": "y6nrtg",
-    "type": "news",
-    "headline": "Netflix Adaptation of Unaccustomed Earth Brings Jhumpa Lahiri's Bestseller to the Screen",
-    "dek": "Freida Pinto leads a stellar ensemble in the new streaming drama series that reworks multiple short stories into a cohesive narrative.",
-    "entities": {
-      "people": [
-        "Victoria Luxford",
-        "Freida Pinto",
-        "Parul Chaudhury",
-        "Sanath Saji",
-        "Rahul",
-        "Indraneil Sengupta",
-        "Adi Roy",
-        "Sarayu Blue",
-        "Justin Bartha",
-        "Siddharth",
-        "Jhumpa Lahiri",
-        "Ritesh Batra",
-        "Danny Boyle",
-        "Parveen Kaur",
-        "Iyla Sundarsingh McKaig",
-        "Taylor Vollman",
-        "Sam Neill"
-      ],
-      "titles": [
-        "Unaccustomed Earth",
-        "Bridgerton",
-        "One Hundred Years of Solitude",
-        "Pride and Prejudice",
-        "The Lunchbox",
-        "Slumdog Millionaire",
-        "How to Rob a Bank",
-        "In Waves",
-        "The Last Temptation of Becky",
-        "The Beast",
-        "Queen: Hungarian Rhapsody - Live in Budapest '86",
-        "The Transformers: The Movie",
-        "Akira",
-        "Hexed",
-        "The Hunger Games: Sunrise on the Reaping"
-      ]
-    },
-    "keywords": [
-      "Unaccustomed Earth",
-      "Freida Pinto Netflix series",
-      "Unaccustomed Earth release date",
-      "Jhumpa Lahiri adaptation",
-      "Unaccustomed Earth cast"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/unaccustomed-earth.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Netflix Adaptation of Unaccustomed Earth Brings Jhumpa Lahiri's Bestseller to the Screen",
-        "source": "Collider"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 08:01:12 GMT"
-  },
-  "1ar4zd7": {
-    "id": "1ar4zd7",
-    "type": "news",
-    "headline": "Kore-eda Hirokazu and Co-Directors Open Up on Prime Video Documentary Chronicling Arashi's Grand Finale",
-    "dek": "Palme d'Or winner Kore-eda Hirokazu joins filmmakers Imanaka Kohei and Sunada Mami to discuss capturing the final chapter of legendary Japanese idol group Arashi in their exclusive Prime Video documentary.",
-    "entities": {
-      "people": [
-        "Kore-eda Hirokazu",
-        "Imanaka Kohei",
-        "Sunada Mami",
-        "Ohno Satoshi",
-        "Sakurai Sho",
-        "Aiba Masaki",
-        "Ninomiya Kazunari",
-        "Matsumoto Jun",
-        "Naman Ramachandran",
-        "Shinkai Makoto",
-        "Adivi Sesh",
-        "Emraan Hashmi",
-        "Wamiqa Gabbi"
-      ],
-      "titles": [
-        "5 – Our Time as Arashi",
-        "Shoplifters",
-        "That Day: Living Fukushima",
-        "Window Between Us",
-        "G2",
-        "The Kingdom of Dreams and Madness",
-        "Ending Note: Death of a Japanese Salesman"
-      ]
-    },
-    "keywords": [
-      "Arashi farewell documentary",
-      "Kore-eda Hirokazu Arashi",
-      "5 Our Time as Arashi",
-      "Prime Video Arashi documentary"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/Koreeda-and-team.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "Kore-eda Hirokazu and Co-Directors Open Up on Prime Video Documentary Chronicling Arashi's Grand Finale",
-        "source": "Variety"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 07:42:37 +0000"
-  },
-  "11ub1r8": {
-    "id": "11ub1r8",
-    "type": "news",
-    "headline": "PlayStation Plus Adds Critically Acclaimed Platformer and More to December 2026 Lineup",
-    "dek": "Subscribers to PlayStation Plus Extra and Premium tiers can now access a massive 10/10 masterpiece alongside a fresh wave of games for December 2026.",
-    "entities": {
-      "people": [
-        "Austin King"
-      ],
-      "titles": [
-        "Astro Bot",
-        "Mass Effect Legendary Edition",
-        "Dynasty Warriors: Origins",
-        "LEGO Party!",
-        "Marvel Cosmic Invasion",
-        "The Alters",
-        "Tales of the Shire: A Lord of The Rings Game",
-        "Ratchet Clank",
-        "Tetris Forever",
-        "God of War",
-        "The Last of the Us",
-        "Ape Escape",
-        "Jak and Daxter"
-      ]
-    },
-    "keywords": [
-      "PlayStation Plus Astro Bot",
-      "December 2026 PS Plus games",
-      "Astro Bot PlayStation 5",
-      "PlayStation Plus Extra and Premium"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/playstation-plus-logo-icons-background.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "PlayStation Plus Adds Critically Acclaimed Platformer and More to December 2026 Lineup",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 07:00:18 GMT"
-  },
-  "bmb0tf": {
-    "id": "bmb0tf",
-    "type": "news",
-    "headline": "Why ABC's 180-Episode Mystery Series Outperformed Lost in Ratings and Legacy",
-    "dek": "While Lost is frequently celebrated as the defining mystery box show of the 21st century, another 2004 ABC hit quietly achieved superior ratings, longer longevity, and an equally massive cultural footprint.",
-    "entities": {
-      "people": [
-        "Cathal Gunning",
-        "David Lynch",
-        "Mark Frost",
-        "Eva Longoria",
-        "Marc Cherry"
-      ],
-      "titles": [
-        "Lost",
-        "Desperate Housewives",
-        "1899",
-        "Westworld",
-        "The Leftovers",
-        "Twin Peaks",
-        "The X-Files",
-        "Fallout",
-        "Yellowjackets",
-        "Dark",
-        "Severance",
-        "Manifest",
-        "From",
-        "Mr. Robot",
-        "Real Housewives",
-        "Why Women Kill",
-        "Devious Maids",
-        "Pretty Little Liars",
-        "Weeds",
-        "Dead To Me",
-        "Big Little Lies",
-        "Good Girls",
-        "The Hunting Wives",
-        "Jane the Virgin",
-        "Dynasty",
-        "Dallas",
-        "Your Friends and Neighbors",
-        "All Her Fault",
-        "Gone Girl",
-        "The Housemaid"
-      ]
-    },
-    "keywords": [
-      "Desperate Housewives",
-      "Lost ABC mystery series",
-      "Marc Cherry",
-      "Desperate Housewives ratings"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/elizabeth-mitchell-s-juliet-and-matthew-fox-s-jack-in-lost.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Why ABC's 180-Episode Mystery Series Outperformed Lost in Ratings and Legacy",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 07:00:18 GMT"
   },
   "ov9y9l": {
     "id": "ov9y9l",
