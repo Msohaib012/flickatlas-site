@@ -206,6 +206,109 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 18 Dec 2026 13:53:41 +0530"
   },
+  "1to2bw9": {
+    "id": "1to2bw9",
+    "type": "news",
+    "headline": "Viu Expands Microdrama Slate Through Partnerships with Judian Group and Hongzhou Culture",
+    "dek": "The pan-regional streaming platform is growing its short and mid-form content offerings by teaming up with Chinese studios, targeting an expansive catalog for 2027.",
+    "entities": {
+      "people": [
+        "Liz Shackleton",
+        "Eric Roberts",
+        "Nina And Randa Nelson",
+        "Jeff Seid",
+        "Ana Saia",
+        "Janice Lee",
+        "Matthew McConaughey",
+        "Rosamund Pike",
+        "Eddie Murphy",
+        "Meryl Streep",
+        "Elizabeth Holmes",
+        "Aaron Taylor-Johnson",
+        "Joseph Fiennes",
+        "Danny Dyer",
+        "Summer H. Howell",
+        "Ridley Scott",
+        "Peter Greenaway",
+        "Dustin Hoffman"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune 3",
+        "Filipiñana",
+        "Agapito",
+        "Trial Marriage Maid",
+        "The Enchanted Estate",
+        "Good Partner 2",
+        "Hometown Amor",
+        "The The Rules",
+        "The Way Back To You",
+        "Dragon King’s Decree",
+        "There’s A Dragon In My Well",
+        "Command Of The Beasts: The Nation’s Fortune Reawakens",
+        "Sniper Returns",
+        "Three-Body",
+        "I Am NoBody",
+        "Small Town Remedy",
+        "The Early Spring",
+        "Affairs Of State",
+        "The Chairman",
+        "The Traitors",
+        "Werwulf",
+        "Treasure Island",
+        "Lucca Mortis",
+        "Harry Potter"
+      ]
+    },
+    "keywords": [
+      "Viu microdrama",
+      "Judian Group",
+      "Hongzhou Culture",
+      "Viu Shorts",
+      "Janice Lee"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/Trial-Marriage-Maid.jpg?w=1024",
+        "caption": "Viu Expands Microdrama Slate Through Partnerships with Judian Group and Hongzhou Culture",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 08:23:02 +0000"
+  },
+  "94u8h0": {
+    "id": "94u8h0",
+    "type": "news",
+    "headline": "Sara Ali Khan Reflects on Her Viral 'Teri Chachi' Remark Defending Brother Ibrahim",
+    "dek": "Actor Sara Ali Khan shares her thoughts on the massive public praise she received for fiercely protecting her younger brother, Ibrahim Ali Khan, during her appearance on Koffee With Karan Season 9.",
+    "entities": {
+      "people": [
+        "Sara Ali Khan",
+        "Ibrahim Ali Khan",
+        "Alia Bhatt",
+        "Karan Johar",
+        "Ranveer Singh"
+      ],
+      "titles": [
+        "Koffee With Karan",
+        "Gangubai Kathiawadi"
+      ]
+    },
+    "keywords": [
+      "Sara Ali Khan",
+      "Koffee With Karan",
+      "Ibrahim Ali Khan",
+      "Alia Bhatt"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/sara-acknowledges-her-big-sister-moment-on-koffee-with-karan-image-instagramiak-180037401-16x9_0.jpg?VersionId=6A6j8qGkivhGlnZRHhTgqpHRGI4j_Mik",
+        "caption": "Sara Ali Khan Reflects on Her Viral 'Teri Chachi' Remark Defending Brother Ibrahim",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 13:49:15 +0530"
+  },
   "gxcxuv": {
     "id": "gxcxuv",
     "type": "news",
@@ -237,6 +340,36 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-18T13:36:40+05:30"
+  },
+  "4kf5bj": {
+    "id": "4kf5bj",
+    "type": "news",
+    "headline": "Tougen Anki Season 2 Schedule and Streaming Details",
+    "dek": "Everything you need to know about the release schedule for Tougen Anki season 2 on Crunchyroll, including episode breakdowns and streaming platforms.",
+    "entities": {
+      "people": [
+        "Yuji Yoki",
+        "Shiki Ichinose",
+        "Louise Griffin"
+      ],
+      "titles": [
+        "Tougen Anki"
+      ]
+    },
+    "keywords": [
+      "Tougen Anki season 2",
+      "Tougen Anki release schedule",
+      "Shiki Ichinose",
+      "Crunchyroll anime"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/Tougen-AnkiNikko-Kegon-Falls-ArcKV-d9bb57d-e1797523971416.jpeg?resize=1200%2C630",
+        "caption": "Tougen Anki Season 2 Schedule and Streaming Details",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 08:00:50 GMT"
   },
   "1mrv1iq": {
     "id": "1mrv1iq",
@@ -327,6 +460,43 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 18 Dec 2026 07:42:46 +0000"
+  },
+  "1gignj2": {
+    "id": "1gignj2",
+    "type": "news",
+    "headline": "Golmaal 5 Trailer Release Brings Akshay Kumar as Villain and Classic Comedy Chaos",
+    "dek": "The makers of Golmaal 5 have released the official trailer in Mumbai on December 18, 2026, showcasing Akshay Kumar in a villainous avatar alongside returning cast members and signature action sequences.",
+    "entities": {
+      "people": [
+        "Akshay Kumar",
+        "Ajay Devgn",
+        "Rohit Shetty",
+        "Arshad Warsi",
+        "Sharman Joshi",
+        "Tusshar Kapoor",
+        "Shreyas Talpade",
+        "Kunal Kemmu"
+      ],
+      "titles": [
+        "Golmaal 5",
+        "Golmaal",
+        "Golmaal Again"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5 trailer",
+      "Akshay Kumar Golmaal 5",
+      "Rohit Shetty film",
+      "Ajay Devgn Golmaal"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136843483,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Golmaal 5 Trailer Release Brings Akshay Kumar as Villain and Classic Comedy Chaos",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-18T13:10:10+05:30"
   },
   "108zcch": {
     "id": "108zcch",
@@ -4819,147 +4989,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 17 Dec 2026 05:02:41 +0000"
   },
-  "1c3d7hh": {
-    "id": "1c3d7hh",
-    "type": "news",
-    "headline": "Makoto Shinkai Announces New Anime Film Window Between Us for 2027",
-    "dek": "The acclaimed director behind Your Name and Suzume returns with a brand new anime project, slated for a Japanese theatrical release in 2027.",
-    "entities": {
-      "people": [
-        "Makoto Shinkai",
-        "Kurumi Inagaki",
-        "Hayao Miyazaki"
-      ],
-      "titles": [
-        "Window Between Us",
-        "5 Centimeters Per Second",
-        "Your Name",
-        "Suzume",
-        "Spirited Away"
-      ]
-    },
-    "keywords": [
-      "Makoto Shinkai",
-      "Window Between Us",
-      "Kurumi Inagaki",
-      "Crunchyroll anime film"
-    ],
-    "images": [
-      {
-        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-16T154130.677.jpg",
-        "caption": "Makoto Shinkai Announces New Anime Film Window Between Us for 2027",
-        "source": "TheWrap"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 05:00:00 +0000"
-  },
-  "5llg4k": {
-    "id": "5llg4k",
-    "type": "news",
-    "headline": "Hwasa Wraps Up a Stellar 2026 With Record Achievements and Major Milestones",
-    "dek": "The acclaimed artist has capped off an incredible year featuring numerous perfect all-kills, a debut solo concert, and an unforgettable performance at Rock in Rio.",
-    "entities": {
-      "people": [
-        "Hwasa"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Hwasa",
-      "Hwasa 2026",
-      "Hwasa Rock in Rio",
-      "Hwasa solo concert",
-      "Hwasa perfect all kills"
-    ],
-    "images": [],
-    "published": "Thu, 17 Dec 2026 00:00:00 EST"
-  },
-  "17bf8jg": {
-    "id": "17bf8jg",
-    "type": "news",
-    "headline": "Joe Russo Urges Fans to Form Their Own Opinion on Avengers: Doomsday Amid Lowest MCU Rotten Tomatoes Score",
-    "dek": "As Avengers: Doomsday arrives in theaters with a 45 percent score on Rotten Tomatoes, director Joe Russo encourages audiences to skip the safety of conventional judgment, embrace the bold storytelling, and take ownership of the film.",
-    "entities": {
-      "people": [
-        "Joe Russo",
-        "Doug Creutz",
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Pedro Pascal",
-        "Anthony Russo"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Infinity War",
-        "Secret Wars",
-        "Avengers: Endgame",
-        "Spider-Man: Brand New Day",
-        "RRR"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "Joe Russo",
-      "Avengers Doomsday Rotten Tomatoes",
-      "Robert Downey Jr Avengers"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029167.jpg",
-        "caption": "Joe Russo Urges Fans to Form Their Own Opinion on Avengers: Doomsday Amid Lowest MCU Rotten Tomatoes Score",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 04:52:57 +0000"
-  },
-  "1aqofwu": {
-    "id": "1aqofwu",
-    "type": "news",
-    "headline": "Why Malcolm in the Middle: Life's Still Unfair is the Ultimate Sitcom Revival",
-    "dek": "Discover how the four-part Disney+ revival Malcolm in the Middle: Life's Still Unfair brings back the original cast, reignites family chaos, and honors a beloved legacy.",
-    "entities": {
-      "people": [
-        "Collier Jennings",
-        "Frankie Muniz",
-        "Jane Kaczmarek",
-        "Bryan Cranston",
-        "Keeley Karsten",
-        "Justin Berfield",
-        "Vaughan Murrae",
-        "Caleb Ellsworth-Clark",
-        "Erik Per Sullivan",
-        "Linwood Boomer",
-        "Steven Weintraub",
-        "Ken Kwapis",
-        "Alan J. Higgins",
-        "Gary Murphy",
-        "Matthew Carlson"
-      ],
-      "titles": [
-        "Malcolm in the Middle",
-        "Malcolm in the Middle: Life's Still Unfair",
-        "iCarly",
-        "Frasier",
-        "Game of Thrones",
-        "Deadpool"
-      ]
-    },
-    "keywords": [
-      "Malcolm in the Middle Life's Still Unfair",
-      "Frankie Muniz Malcolm in the Middle revival",
-      "Disney+ Malcolm in the Middle miniseries",
-      "Bryan Cranston Malcolm in the Middle revival"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/malcom-in-the-middle-lifes-still-unfair-2.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Why Malcolm in the Middle: Life's Still Unfair is the Ultimate Sitcom Revival",
-        "source": "Collider"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 04:43:12 GMT"
-  },
   "vdtv9d": {
     "id": "vdtv9d",
     "type": "news",
@@ -5071,44 +5100,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-16T15:00:27Z"
-  },
-  "1khx7ce": {
-    "id": "1khx7ce",
-    "type": "news",
-    "headline": "Golmaal 5 Trailer Set for December 18 Launch with Entire Cast Present",
-    "dek": "The highly anticipated trailer for the comedy sequel Golmaal 5, starring Ajay Devgn and Akshay Kumar, is confirmed for a grand release on December 18 at Mumbai's PVR Icon.",
-    "entities": {
-      "people": [
-        "Ajay Devgn",
-        "Akshay Kumar",
-        "Arshad Warsi",
-        "Shreyas Talpade",
-        "Tusshar Kapoor",
-        "Sharman Joshi",
-        "Rohit Shetty",
-        "Shah Rukh Khan"
-      ],
-      "titles": [
-        "Golmaal 5",
-        "Golmaal Again",
-        "King",
-        "Samuk"
-      ]
-    },
-    "keywords": [
-      "Golmaal 5 trailer",
-      "Ajay Devgn Akshay Kumar Golmaal 5",
-      "Rohit Shetty Golmaal 5 release date",
-      "Golmaal 5 trailer launch December 18"
-    ],
-    "images": [
-      {
-        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/Golmaal-5.jpeg",
-        "caption": "Golmaal 5 Trailer Set for December 18 Launch with Entire Cast Present",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 09:21:36 +0200"
   },
   "b8mwxo": {
     "id": "b8mwxo",
