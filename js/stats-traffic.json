@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-18T02:53:13Z",
+  "generated": "2026-12-18T04:37:35Z",
   "realtime": {
-    "active_users": 36
+    "active_users": 30
   },
   "today": {
-    "users": 460,
-    "pageviews": 446,
-    "sessions": 461,
-    "avg_session_seconds": 3.8
+    "users": 613,
+    "pageviews": 592,
+    "sessions": 612,
+    "avg_session_seconds": 3.6
   },
   "last7": {
-    "users": 7039,
-    "pageviews": 7080,
-    "sessions": 7121,
-    "avg_session_seconds": 5.0
+    "users": 7189,
+    "pageviews": 7226,
+    "sessions": 7419,
+    "avg_session_seconds": 5.1
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 4129,
-      "avg_time_seconds": 2.8
+      "views": 4239,
+      "avg_time_seconds": 3.1
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 1289,
+      "views": 1315,
       "avg_time_seconds": 4.5
     },
     {
@@ -39,7 +39,7 @@
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
       "views": 28,
-      "avg_time_seconds": 19.5
+      "avg_time_seconds": 19.3
     },
     {
       "path": "/box-office/",
@@ -63,7 +63,7 @@
       "path": "/ott/",
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
       "views": 24,
-      "avg_time_seconds": 16.9
+      "avg_time_seconds": 13.2
     },
     {
       "path": "/most-awaited/",
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 6909,
-      "users": 6815
+      "sessions": 7191,
+      "users": 6959
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 329,
-      "users": 328
+      "sessions": 274,
+      "users": 273
     },
     {
       "source": "google",
@@ -125,15 +125,15 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1834
+      "users": 1851
     },
     {
       "country": "Singapore",
-      "users": 1569
+      "users": 1616
     },
     {
       "country": "Brazil",
-      "users": 720
+      "users": 760
     },
     {
       "country": "Hong Kong",
@@ -141,23 +141,23 @@
     },
     {
       "country": "Indonesia",
-      "users": 586
+      "users": 591
     },
     {
       "country": "United Kingdom",
-      "users": 480
+      "users": 482
     },
     {
       "country": "Argentina",
-      "users": 228
+      "users": 240
     },
     {
       "country": "Germany",
-      "users": 217
+      "users": 220
     },
     {
       "country": "China",
-      "users": 202
+      "users": 210
     },
     {
       "country": "Canada",
@@ -167,7 +167,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 7004
+      "users": 7153
     },
     {
       "device": "mobile",
