@@ -125,6 +125,235 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-18T05:52:06Z"
   },
+  "1eu0zez": {
+    "id": "1eu0zez",
+    "type": "news",
+    "headline": "Shah Rukh Khan Starrer 'King' Cleared By CBFC With U/A 16+ Rating Amid Ordered Cuts",
+    "dek": "Siddharth Anand's action thriller 'King', starring Shah Rukh Khan alongside Suhana Khan and Deepika Padukone, has received a U/A 16+ certification from the censor board following targeted edits and dialogue changes.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Siddharth Anand",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Abhay Verma",
+        "Raghav Juyal",
+        "Rajkumar Hirani",
+        "Zoya Akhtar"
+      ],
+      "titles": [
+        "King",
+        "Mohabbatein",
+        "Kabhi Khushi Kabhie Gham",
+        "Veer-Zaara",
+        "Animal",
+        "Pushpa 2: The Rule",
+        "Dhurandhar",
+        "Pathaan",
+        "Dunki",
+        "The Archies"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan King",
+      "King movie CBFC certificate",
+      "King release date",
+      "Siddharth Anand King cast",
+      "King runtime"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136840787,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Shah Rukh Khan Starrer 'King' Cleared By CBFC With U/A 16+ Rating Amid Ordered Cuts",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-18T11:08:56+05:30"
+  },
+  "1neyu0i": {
+    "id": "1neyu0i",
+    "type": "news",
+    "headline": "2026 Phoenix Critics Circle Awards Honor 'You Can See Everything' and 'The Odyssey'",
+    "dek": "The Phoenix Critics Circle has announced its 2026 film honors, handing top accolades to 'You Can See Everything' and nomination leader 'The Odyssey.'",
+    "entities": {
+      "people": [
+        "Christopher Nolan",
+        "John Leguizamo",
+        "Samantha Morton",
+        "Nia DaCosta",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Martin McDonagh",
+        "Olivia Wilde",
+        "Matt Damon",
+        "John Malkovich",
+        "Robert Pattinson",
+        "Andrew Scott",
+        "John Turturro",
+        "Emily Blunt",
+        "Jeon Do-yeon",
+        "Julianne Moore",
+        "Inde Navarrette",
+        "Paul Giamatti",
+        "Guitarricadelafuente",
+        "Edward Norton",
+        "Sam Rockwell",
+        "Penélope Cruz",
+        "Anne Hathaway",
+        "Amanda Seyfried",
+        "Merritt Wever",
+        "Kristoffer Borgli",
+        "Jesse Eisenberg",
+        "Will McCormack",
+        "Rashida Jones",
+        "Javier Ambrossi",
+        "Javier Calvo",
+        "Alberto Conejero",
+        "David Bolen",
+        "Ben Davis",
+        "Greig Fraser",
+        "Hoyte van Hoytema",
+        "Gris Jordana",
+        "Ari Balouzian",
+        "Ludwig Göransson",
+        "Dario Marianelli",
+        "Hans Zimmer",
+        "Reggie Absolom",
+        "Anthony Ippolito"
+      ],
+      "titles": [
+        "You Can See Everything",
+        "The Odyssey",
+        "The Debut",
+        "Wild Horse Nine",
+        "Wildwood",
+        "28 Years Later: The Bone Temple",
+        "The Invite",
+        "Coyote vs. Acme",
+        "Hoppers",
+        "Ray Gunn",
+        "The History of Concrete Naza",
+        "Once Upon a Time in Harlem",
+        "All of a Sudden",
+        "La Bola Negra",
+        "Fatherland",
+        "Minotaur",
+        "Possible Love",
+        "Primetime",
+        "Elsinore",
+        "The Only Living Pickpocket in New York",
+        "Disclosure Day",
+        "Obsession",
+        "The Drama",
+        "Project Hail Mary",
+        "Behemoth!",
+        "Dune: Part Three",
+        "The Furious",
+        "Spider-Man: Brand New Day",
+        "Club Kid",
+        "I Play Rocky",
+        "The End of Oak Street",
+        "Godzilla Minus Zero",
+        "Backrooms",
+        "Hokum",
+        "Resident Evil"
+      ]
+    },
+    "keywords": [
+      "Phoenix Critics Circle Awards",
+      "You Can See Everything",
+      "The Odyssey film wins",
+      "Christopher Nolan Best Director"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/https___cdn.sanity.io_images_xq1bjtf4_production_964fa47326a827f12bf336e880b2fdc4665711e6-5973x4480-1-scaled.jpg?fit=3000%2C2250&#038;ssl=1",
+        "caption": "2026 Phoenix Critics Circle Awards Honor 'You Can See Everything' and 'The Odyssey'",
+        "source": "AwardsWatch"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 05:32:45 +0000"
+  },
+  "yjrime": {
+    "id": "yjrime",
+    "type": "news",
+    "headline": "Avengers: Doomsday Day 1 Box Office Collection: Creates HISTORY with Biggest-Ever Hollywood Opening in India!",
+    "dek": "Avengers: Doomsday has recorded a historic opening day at the Indian box office, raking in a massive estimated collection across multiple languages.",
+    "entities": {
+      "people": [],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office collection",
+      "Avengers Doomsday Day 1 India",
+      "Avengers Doomsday language breakdown",
+      "Hollywood opening collection India"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLQ4U7jrQzZVGr3IUNn6U_Hyec009NrAI4onfMUHqI_SnktK_L9IIIwehnovFcb8ipI7mDxvyXlwLw3pFMrXgbhUrTq1fO8DzB5K4_Eg-16dFQoqXuII9wu0UrGiTMEUYaFYLsXU0H16s58WXeMAhYmxmuT_lsd3MStZwwJYGRsmtzP_CjLqimLj6w2KA/w1600/avengers-doomsday-day-1-box-office-collection.jpg",
+        "caption": "Avengers: Doomsday Day 1 Box Office Collection: Creates HISTORY with Biggest-Ever Hollywood Opening in India!",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-12-18T10:47:23.752+05:30"
+  },
+  "15obka5": {
+    "id": "15obka5",
+    "type": "news",
+    "headline": "Why Georgie Mandy’s First Marriage Is Not Airing a New Episode Tonight",
+    "dek": "Find out why Georgie Mandy’s First Marriage Season 3 is skipping a new episode this week and when the comedy series will make its return.",
+    "entities": {
+      "people": [
+        "Montana Jordan",
+        "Emily Osment",
+        "Rachel Bay Jones",
+        "Will Sasso",
+        "Jim",
+        "Audrey",
+        "Georgie Mandy"
+      ],
+      "titles": [
+        "Georgie Mandy’s First Marriage",
+        "Ghosts",
+        "Elsbeth",
+        "Eternally Yours",
+        "Tracker",
+        "Marshals",
+        "NCIS",
+        "NCIS: New York",
+        "NCIS: Origins",
+        "Best Medicine",
+        "Chicago Fire",
+        "Chicago Med",
+        "Chicago P.D.",
+        "Abbott Elementary"
+      ]
+    },
+    "keywords": [
+      "Georgie Mandy’s First Marriage Season 3",
+      "Georgie Mandy’s First Marriage return date",
+      "Montana Jordan Emily Osment",
+      "Georgie Mandy’s First Marriage episode schedule"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-2026-12-18T103707.303.jpg?resize=1200,630",
+        "caption": "Why Georgie Mandy’s First Marriage Is Not Airing a New Episode Tonight",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Fri, 18 Dec 2026 05:10:16 +0000"
+  },
   "is7c79": {
     "id": "is7c79",
     "type": "news",
@@ -4675,156 +4904,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 17 Dec 2026 01:41:39 +0000"
   },
-  "199b37s": {
-    "id": "199b37s",
-    "type": "news",
-    "headline": "Guillermo del Toro’s Frankenstein: The Reborn Cut Arrives on Netflix with Extra Footage and Commentary",
-    "dek": "Netflix is set to release an expanded version of the acclaimed gothic horror film on New Year’s Day, featuring brand-new scenes and an audio track from the director.",
-    "entities": {
-      "people": [
-        "Guillermo del Toro",
-        "Oscar Isaac"
-      ],
-      "titles": [
-        "Frankenstein: The Reborn Cut",
-        "Frankenstein"
-      ]
-    },
-    "keywords": [
-      "Frankenstein The Reborn Cut",
-      "Guillermo del Toro Frankenstein Netflix",
-      "Frankenstein Reborn Cut January 1",
-      "Oscar Isaac Victor Frankenstein"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/16203526/PF_20240823_48778_R1.jpg",
-        "caption": "Guillermo del Toro’s Frankenstein: The Reborn Cut Arrives on Netflix with Extra Footage and Commentary",
-        "source": "The Playlist"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 01:38:53 +0000"
-  },
-  "5aj5d6": {
-    "id": "5aj5d6",
-    "type": "news",
-    "headline": "Hrithik Roshan Applauds King Trailer and Calls Shah Rukh Khan's Film a Rebirth of Hindi Cinema",
-    "dek": "Following the release of the trailer for the upcoming film King, actor Hrithik Roshan shared an enthusiastic review on Instagram, praising the star-studded cast, director Siddharth Anand, and predicting a grand revival for commercial Bollywood.",
-    "entities": {
-      "people": [
-        "Hrithik Roshan",
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Abhishek Bachchan",
-        "Anil Kapoor",
-        "Siddharth Anand",
-        "Deepika Padukone",
-        "Kareena Kapoor Khan",
-        "Rani Mukerji",
-        "Jackie Shroff",
-        "Abhay Verma",
-        "Raghav Juyal",
-        "Arshad Warsi",
-        "Jaideep Ahlawat",
-        "Gauri Khan",
-        "Mamta Anand"
-      ],
-      "titles": [
-        "King"
-      ]
-    },
-    "keywords": [
-      "King trailer",
-      "Hrithik Roshan King",
-      "Shah Rukh Khan King",
-      "Suhana Khan King",
-      "Siddharth Anand King"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/hrithik-roshan-cant-stop-praising-srk--suhana-and-abhishek-in-king-172655398-16x9_0.jpg?VersionId=XtYgjxbVhbDBv19pOJG2umW2dfQYIXYB",
-        "caption": "Hrithik Roshan Applauds King Trailer and Calls Shah Rukh Khan's Film a Rebirth of Hindi Cinema",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 07:06:36 +0530"
-  },
-  "kj6a1h": {
-    "id": "kj6a1h",
-    "type": "news",
-    "headline": "Avengers: Doomsday Opens to Record-Breaking Numbers at the Indian Box Office",
-    "dek": "Marvel's latest blockbuster arrives in theatres with massive midnight celebrations, divided critical reception, and record-shattering box office collections.",
-    "entities": {
-      "people": [
-        "Robert Downey Jr",
-        "Joe Russo",
-        "Anthony Russo",
-        "Kevin Feige"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Avengers: Secret Wars",
-        "Avengers: Endgame",
-        "Avengers: Infinity War"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday box office",
-      "Avengers Doomsday movie review",
-      "Robert Downey Jr Doctor Doom",
-      "Joe Russo Avengers Doomsday"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136806465,width-1280,height-720,imgsize-47310,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Avengers: Doomsday Opens to Record-Breaking Numbers at the Indian Box Office",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-17T06:57:04+05:30"
-  },
-  "1tg0swe": {
-    "id": "1tg0swe",
-    "type": "news",
-    "headline": "Park Bo Gum in Talks to Reunite with Suzy for Upcoming Series Nana and I",
-    "dek": "The acclaimed actors are considering leading roles in the upcoming drama Nana and I, which is slated for a 2028 broadcast.",
-    "entities": {
-      "people": [
-        "Park Bo Gum",
-        "Suzy",
-        "Lee Kang",
-        "Jo Young Min",
-        "Chae Heon Shin",
-        "Shin Na Ri",
-        "E Cha"
-      ],
-      "titles": [
-        "Nana and I",
-        "Wonderland",
-        "Our Unwritten Seoul",
-        "Youth of May",
-        "You and Everything Else",
-        "The Interest of Love",
-        "The Perfect Lie",
-        "The Village Barber 2",
-        "While You Were Sleeping"
-      ]
-    },
-    "keywords": [
-      "Park Bo Gum Nana and I",
-      "Suzy new drama",
-      "Park Bo Gum Suzy reunion",
-      "Nana and I release date"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2024/04/29195258/park-bo-gum-suzy.jpg",
-        "caption": "Park Bo Gum in Talks to Reunite with Suzy for Upcoming Series Nana and I",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 01:18:12 +0000"
-  },
   "vdtv9d": {
     "id": "vdtv9d",
     "type": "news",
@@ -4936,6 +5015,44 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-16T15:00:27Z"
+  },
+  "1khx7ce": {
+    "id": "1khx7ce",
+    "type": "news",
+    "headline": "Golmaal 5 Trailer Set for December 18 Launch with Entire Cast Present",
+    "dek": "The highly anticipated trailer for the comedy sequel Golmaal 5, starring Ajay Devgn and Akshay Kumar, is confirmed for a grand release on December 18 at Mumbai's PVR Icon.",
+    "entities": {
+      "people": [
+        "Ajay Devgn",
+        "Akshay Kumar",
+        "Arshad Warsi",
+        "Shreyas Talpade",
+        "Tusshar Kapoor",
+        "Sharman Joshi",
+        "Rohit Shetty",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Golmaal 5",
+        "Golmaal Again",
+        "King",
+        "Samuk"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5 trailer",
+      "Ajay Devgn Akshay Kumar Golmaal 5",
+      "Rohit Shetty Golmaal 5 release date",
+      "Golmaal 5 trailer launch December 18"
+    ],
+    "images": [
+      {
+        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/Golmaal-5.jpeg",
+        "caption": "Golmaal 5 Trailer Set for December 18 Launch with Entire Cast Present",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Wed, 16 Dec 2026 09:21:36 +0200"
   },
   "aznm9z": {
     "id": "aznm9z",
@@ -5376,48 +5493,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-14T15:00:16Z"
   },
-  "yhaiex": {
-    "id": "yhaiex",
-    "type": "news",
-    "headline": "Zendaya, Timothée Chalamet, and Anya Taylor-Joy Headline Futuristic London Photocall for Dune: Part Three",
-    "dek": "The cast of Dune: Part Three turned heads in London with high-fashion archival pieces and custom couture ahead of the film's theatrical release.",
-    "entities": {
-      "people": [
-        "Zendaya",
-        "Timothee Chalamet",
-        "Anya Taylor-Joy",
-        "Jason Momoa",
-        "Ida Brooke",
-        "Denis Villeneuve",
-        "Law Roach",
-        "Gareth Pugh",
-        "Camille Miceli",
-        "Stephane Rolland",
-        "Lady Gaga",
-        "Nakoa-Wolf Momoa"
-      ],
-      "titles": [
-        "Dune: Part Three",
-        "Dune: Part Two",
-        "Bad Romance"
-      ]
-    },
-    "keywords": [
-      "Dune Part Three London photocall",
-      "Zendaya Gareth Pugh outfit",
-      "Timothee Chalamet Dune Part Three",
-      "Anya Taylor Joy Pucci",
-      "Ida Brooke Dune Part Three"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/zendaya-london-photo-call.jpg",
-        "caption": "Zendaya, Timothée Chalamet, and Anya Taylor-Joy Headline Futuristic London Photocall for Dune: Part Three",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Sun, 13 Dec 2026 20:29:21 +0000"
-  },
   "fjdn7n": {
     "id": "fjdn7n",
     "type": "news",
@@ -5626,47 +5701,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-12T15:00:19Z"
-  },
-  "huhr3w": {
-    "id": "huhr3w",
-    "type": "news",
-    "headline": "Anya Taylor-Joy and Ralph Fiennes Dark Comedy Thriller The Menu Leaves Netflix Soon",
-    "dek": "The acclaimed dark comedy thriller starring Anya Taylor-Joy and Ralph Fiennes is departing Netflix streaming in the United States at the start of January.",
-    "entities": {
-      "people": [
-        "Anya Taylor-Joy",
-        "Ralph Fiennes",
-        "Mark Mylod",
-        "Nicholas Hoult",
-        "Kit Harington",
-        "J.K. Rowling"
-      ],
-      "titles": [
-        "The Menu",
-        "The Queen's Gambit",
-        "Furiosa: A Mad Max Saga",
-        "Harry Potter",
-        "Conclave",
-        "Succession",
-        "Entourage",
-        "Shameless",
-        "Game of Thrones"
-      ]
-    },
-    "keywords": [
-      "The Menu Netflix leaving",
-      "Anya Taylor-Joy The Menu",
-      "Ralph Fiennes Chef Slowik",
-      "Mark Mylod Succession"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/anya-taylor-joy-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Anya Taylor-Joy and Ralph Fiennes Dark Comedy Thriller The Menu Leaves Netflix Soon",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sat, 12 Dec 2026 09:00:12 GMT"
   },
   "rpzlli": {
     "id": "rpzlli",

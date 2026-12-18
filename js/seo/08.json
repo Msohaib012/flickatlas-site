@@ -1,6 +1,6 @@
 {
  "bucket": "08",
- "count": 89,
+ "count": 90,
  "titles": {
   "movie:10208": {
    "d": "Muppets from Space (1999): Family/Comedy film. Story: When Gonzo's breakfast cereal tells him that he's the… See cast, budget $24M, and TMDB rating 6.1/10.",
@@ -324,7 +324,7 @@
   },
   "movie:1170608": {
    "d": "Dune: Part Three (2026): Science Fiction/Adventure film. Story: Nearly two decades after he seized control of the… See cast and budget $200M.",
-   "img": "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+   "img": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
    "industry": "world",
    "k": "Dune: Part Three, Dune: Part Three movie, Dune: Part Three cast, Dune: Part Three story, Dune: Part Three box office collection, Dune: Part Three budget, Dune: Part Three review, Dune: Part Three rating, Dune: Part Three release date, Dune: Part Three trailer, Dune: Part Three Science Fiction, Dune: Part Three Adventure, international movies, FlickAtlas",
    "ld": {
@@ -352,6 +352,13 @@
       "name": "Rebecca Ferguson"
      }
     ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 218,
+     "ratingValue": 7.2,
+     "worstRating": 0
+    },
     "description": "Dune: Part Three (2026): Science Fiction/Adventure film. Story: Nearly two decades after he seized control of the… See cast and budget $200M.",
     "director": [
      {
@@ -359,12 +366,12 @@
       "name": "Denis Villeneuve"
      }
     ],
-    "duration": "PT150M",
+    "duration": "PT151M",
     "genre": [
      "Science Fiction",
      "Adventure"
     ],
-    "image": "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+    "image": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1170608",
     "name": "Dune: Part Three",
     "releasedEvent": {
@@ -375,7 +382,7 @@
    },
    "modified": "",
    "published": "2026-10-28",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Dune: Part Three (2026)</h1>\n<p class=\"ssr-lead\">Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 18 December 2026</li><li>Runtime: 150 minutes</li><li>Director: Denis Villeneuve</li><li>Genres: Science Fiction, Adventure</li><li>Tagline: The epic conclusion.</li><li>Certification: PG-13</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States, United Arab Emirates</li><li>Official trailer: Final Trailer</li><li>Budget: $200M</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Timothée Chalamet as Paul Atreides</li><li>Zendaya as Chani</li><li>Jason Momoa as Hayt</li><li>Florence Pugh as Princess Irulan</li><li>Rebecca Ferguson as Lady Jessica</li><li>Isaach de Bankolé as Farok</li><li>Charlotte Rampling as Reverend Mother Mohiam</li><li>Anya Taylor-Joy as Alia Atreides</li><li>Robert Pattinson as Scytale</li><li>Javier Bardem as Stilgar</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Dune: Part Three (2026)</h1>\n<p class=\"ssr-lead\">Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 18 December 2026</li><li>Runtime: 151 minutes</li><li>Director: Denis Villeneuve</li><li>Genres: Science Fiction, Adventure</li><li>Tagline: The epic conclusion.</li><li>Certification: U/A 16+</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States, United Arab Emirates</li><li>Official trailer: Final Trailer</li><li>Budget: $200M</li><li>TMDB rating: 7.2/10 (218 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Timothée Chalamet as Paul Atreides</li><li>Zendaya as Chani</li><li>Jason Momoa as Hayt</li><li>Florence Pugh as Princess Irulan</li><li>Rebecca Ferguson as Lady Jessica</li><li>Isaach de Bankolé as Farok</li><li>Charlotte Rampling as Reverend Mother Mohiam</li><li>Anya Taylor-Joy as Alia Atreides</li><li>Robert Pattinson as Scytale</li><li>Javier Bardem as Stilgar</li></ul>\n</article>",
    "t": "Dune: Part Three (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
@@ -2019,6 +2026,48 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Yeh Jawaani Hai Deewani (2013)</h1>\n<p class=\"ssr-lead\">On a trekking trip, an introverted Naina falls for a charming ex-classmate, whose thirst for adventure drives them apart. Years later, their paths cross again.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 31 May 2013</li><li>Runtime: 160 minutes</li><li>Director: Ayan Mukerji</li><li>Genres: Romance, Comedy</li><li>Tagline: One cannot be wise and old without being young and crazy.</li><li>Certification: UA</li><li>Original language: Hindi</li><li>Spoken languages: Hindi</li><li>Production countries: India</li><li>Official trailer: Official Theatrical Trailer (English Subtitles)</li><li>Budget: $7.7M</li><li>TMDB rating: 7.3/10 (326 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Ranbir Kapoor as Kabir &#x27;Bunny&#x27; Thapar</li><li>Deepika Padukone as Naina Talwar</li><li>Aditya Roy Kapur as Avinash Arora</li><li>Kalki Koechlin as Aditi Mehra</li><li>Kunaal Roy Kapur as Taran Saxena</li><li>Farooq Shaikh as Sanjay Thapar</li><li>Tanvi Azmi as Shivani Thapar</li><li>Anisa Butt as Preeti</li><li>Evelyn Sharma as Lara Handa</li><li>Poorna Jagannathan as Riyana Sarai</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Netflix</li><li>Rent: Apple TV Store</li><li>Buy: Apple TV Store</li></ul>\n</article>",
    "t": "Yeh Jawaani Hai Deewani (2013) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2013"
+  },
+  "movie:1884308": {
+   "d": "Once Again (2026) is a film. Story: Nearly the same, but it looks quite different. See cast and release date 25 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/oEqzmCAPWzgvX2gOodFL8VcsXsR.jpg",
+   "industry": "world",
+   "k": "Once Again, Once Again movie, Once Again cast, Once Again story, Once Again box office collection, Once Again budget, Once Again review, Once Again rating, Once Again release date, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Mia Lastrella"
+     },
+     {
+      "@type": "Person",
+      "name": "Carter Haskins"
+     }
+    ],
+    "description": "Once Again (2026) is a film. Story: Nearly the same, but it looks quite different. See cast and release date 25 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Carter Haskins"
+     }
+    ],
+    "duration": "PT12M",
+    "image": "https://image.tmdb.org/t/p/w780/oEqzmCAPWzgvX2gOodFL8VcsXsR.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1884308",
+    "name": "Once Again",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-25"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1884308"
+   },
+   "modified": "",
+   "published": "2026-12-18",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Once Again (2026)</h1>\n<p class=\"ssr-lead\">Nearly the same, but it looks quite different.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Runtime: 12 minutes</li><li>Director: Carter Haskins</li><li>Original language: English</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Mia Lastrella</li><li>Carter Haskins</li></ul>\n</article>",
+   "t": "Once Again (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
   },
   "movie:1908": {
    "d": "Inherit the Wind (1960): Drama film. Story: Schoolteacher Bertram Cates is arrested for teaching… See cast, budget $2M, and TMDB rating 7.6/10.",

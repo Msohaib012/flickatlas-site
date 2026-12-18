@@ -1,6 +1,6 @@
 {
  "bucket": "43",
- "count": 86,
+ "count": 87,
  "titles": {
   "movie:10243": {
    "d": "The Flight of the Phoenix (1965): Adventure/Drama film. Story: A cargo aircraft crashes in a sandstorm in the Sahara… See cast and budget $5.36M.",
@@ -2199,6 +2199,60 @@
    "t": "Tana Bana (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1875143": {
+   "d": "FAUST (2026): Horror/Fantasy film. Story: Faust is about a disillusioned scholar who makes a… See cast, budget $300, and release date 25 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/xzDcHKEhdFdWjNR0rEegjoj2lIj.jpg",
+   "industry": "world",
+   "k": "FAUST, FAUST movie, FAUST cast, FAUST story, FAUST box office collection, FAUST budget, FAUST review, FAUST rating, FAUST release date, FAUST Horror, FAUST Fantasy, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Leo Lee"
+     },
+     {
+      "@type": "Person",
+      "name": "Lucky Lee"
+     },
+     {
+      "@type": "Person",
+      "name": "Tyris Xiong"
+     },
+     {
+      "@type": "Person",
+      "name": "Victor Yang"
+     }
+    ],
+    "description": "FAUST (2026): Horror/Fantasy film. Story: Faust is about a disillusioned scholar who makes a… See cast, budget $300, and release date 25 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Tyris Xiong"
+     }
+    ],
+    "duration": "PT15M",
+    "genre": [
+     "Horror",
+     "Fantasy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/xzDcHKEhdFdWjNR0rEegjoj2lIj.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1875143",
+    "name": "FAUST",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-25"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1875143"
+   },
+   "modified": "",
+   "published": "2026-12-18",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>FAUST (2026)</h1>\n<p class=\"ssr-lead\">Faust is about a disillusioned scholar who makes a pact with the devil in exchange for worldly experience and youthful passion.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Runtime: 15 minutes</li><li>Director: Tyris Xiong</li><li>Genres: Horror, Fantasy, Drama</li><li>Certification: PG-13</li><li>Original language: English</li><li>Budget: $300</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Leo Lee as Faust</li><li>Lucky Lee as Mephistopheles</li><li>Tyris Xiong as Michael</li><li>Victor Yang as Wagner</li></ul>\n</article>",
+   "t": "FAUST (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1880443": {
    "d": "Abeer (2026): Drama/Family film. Story: A young woman faces repeated marriage rejections due… See cast and release date 18 December 2026.",
    "img": "https://image.tmdb.org/t/p/w780/jF79zwrcDhO1liMz7PXInRaICrn.jpg",
@@ -2244,7 +2298,7 @@
    "modified": "",
    "published": "2026-12-15",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Abeer (2026)</h1>\n<p class=\"ssr-lead\">A young woman faces repeated marriage rejections due to her dark complexion. Her life transforms when an unconventional photographer arrives who values inner beauty over appearance.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 18 December 2026</li><li>Director: Akash Vishnu Shinde</li><li>Genres: Drama, Family</li><li>Original language: Marathi</li><li>Spoken languages: Marathi, Hindi</li><li>Production countries: India</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Nikhil Chavan</li><li>Devika Daftardar</li><li>Ganesh Deshmukh</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Abeer (2026)</h1>\n<p class=\"ssr-lead\">A young woman faces repeated marriage rejections due to her dark complexion. Her life transforms when an unconventional photographer arrives who values inner beauty over appearance.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 18 December 2026</li><li>Director: Akash Vishnu Shinde</li><li>Genres: Drama, Family</li><li>Certification: U/A 13+</li><li>Original language: Marathi</li><li>Spoken languages: Marathi, Hindi</li><li>Production countries: India</li></ul>\n<h2>Top cast</h2>\n<ul><li>Nikhil Chavan</li><li>Devika Daftardar</li><li>Ganesh Deshmukh</li></ul>\n</article>",
    "t": "Abeer (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
