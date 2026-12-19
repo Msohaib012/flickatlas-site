@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-18T21:54:33Z",
-    "run_id": "50395677925",
-    "status": "success",
-    "checked": {
-     "candidates": 394,
-     "detail": "RSS/Atom items across 137 sources; 13 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Geneviève Bujold, Oscar-nominated star of 'Anne of the Thousand Days,' dies at 84",
-      "Why Aaron Taylor-Johnson Was Silent For 6 Weeks And Ate 500 Calories A Day While Prepping Werwulf",
-      "Ted: The Animated Series Made A Wild Joke About One Of Mark Wahlberg’s Biggest Controversies",
-      "Despite Getting Canceled, One Series Is Making A Major Comeback",
-      "The Russos Have A Hilarious Solution To Working With Tough Personalities On Avengers Sets",
-      "After ‘Avengers: Doomsday,’ Marvel’s Disney+ Masterclass Has Letterboxd Talking",
-      "Collider's Best Movie Performances of 2026",
-      "5 Near-Perfect HBO Miniseries That Hook You in the First Episode",
-      "Days of Thunder 2: Tom Cruise & Anne Hathaway Movie Sequel Gets Great Filming Update",
-      "Thor’s Superpower Upgrade Is Getting Backlash From Avengers: Doomsday Fans, Here’s Why",
-      "Former Scrubs Writer Eric Weinberg Found Guilty on 11 Counts of Sexual Assault & Rape",
-      "Simu Liu Fuels Shang-Chi’s MCU Future Speculation With Avengers: Doomsday Message",
-      "MCU Fans Are Certain an Emotional Avengers: Doomsday Death Didn’t Actually Happen",
-      "Lily Collins Drops Out of Emily in Paris Event After Surprise JD Vance Appearance",
-      "Property Brothers’ Drew Scott Talks Acting Future, New Crime Movie After the Silence",
-      "Longlegs 2 Cast Adds Emmy-Nominated MCU Star to Nicolas Cage Horror Movie Sequel",
-      "Man of Tomorrow: Superman DCU Movie Logo Gets New Look & Details as Fans Want a Trailer",
-      "Man of Tomorrow’s Trailer Release Date Gets Update From James Gunn Fans Will Hate",
-      "Review: Villeneuve's 'Dune: Part Three' is an Emotionally Rich Finale",
-      "Tom Cruise's Long-Awaited Action Sequel Officially Races Toward Major Milestone"
-     ],
-     "updated": [],
-     "count": 316,
-     "detail": "351 stories, 0 duplicates removed, 43 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-18T22:51:12Z",
     "run_id": "50405084163",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "267 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-18T21:55:29Z",
-    "run_id": "50395677925",
+    "run_at": "2026-12-19T19:52:14Z",
+    "run_id": "50532094995",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 318,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "The Surprising Origin of The West Wing's Iconic Final Line",
-      "Geneviève Bujold, Oscar-Nominated Star of Anne of the Thousand Days, Dies at 84",
-      "Five Near-Perfect HBO Miniseries That Hook You From the First Episode",
-      "Golmaal 5 Trailer Released Featuring Ajay Devgn, Sharman Joshi, And Akshay Kumar"
+      "Sylvester says late mother would have wanted him dead after 'Rocky' success",
+      "Producer KS Rama Rao alleges nearly 50 bouncers stormed his Hyderabad house to evict family",
+      "Zendaya (And I) Knew THAT Dune: Part Three Scene Would Get Meme-ed, And They Don’t Disappoint",
+      "Marvel's Failed Disney+ Series Had a Better Setup for the Avengers Than 'Doomsday'",
+      "Snoopy Is ‘A Charlie Brown Christmas’ Biggest Problem",
+      "Toni Collette’s Very Twisted Christmas Horror Movie Is Officially a Streaming Hit",
+      "28 Years Later, Disney’s 8-Part Supernatural Series Is a Streaming Hit",
+      "Netflix's New 7-Part Military Thriller Scores 767 Million Minutes Despite Bombing on Rotten Tomatoes",
+      "Chris Evans’ 8-Episode Apple TV Miniseries Is a Masterclass in Mystery Storytelling",
+      "Chani’s Sandworm Scene In Dune 3's Final Act Goes Viral As Zendaya Breaks Down The Challenges",
+      "Zelda Meets Hades In Action RPG Available For 90% Off",
+      "Stranger Things Meets Over the Garden Wall In Disney's 2-Part Animated Masterpiece",
+      "DC Unveils New Batman Replacement Image Ahead Of Bruce Wayne’s Return",
+      "7 Sci-Fi Books Better Than Dune",
+      "10 Forgotten Classic Novels Worth Revisiting",
+      "Netflix's One Piece Switches Up Its Formula In Season 3",
+      "Warner Bros’ First Post-Merger Flop Removed From 772 Theaters After Dropping Off Top 10 Chart",
+      "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
+      "25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal",
+      "Melania Trump Fires Back at Thomas Massie Over Epstein Files Speculation: ‘Learn to Tell the Truth’"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 226,
+     "detail": "233 stories, 0 duplicates removed, 85 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-19T19:52:40Z",
+    "run_id": "50532094995",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Poonam Pandey Takes Legal Action Against KRK Over Defamation",
+      "Why Chris Evans' 8-Episode Apple TV Miniseries Is a Masterclass in Mystery Storytelling",
+      "Qazi Touseef Suffers Electric Shock During Fan Meet in Govandi Ahead of Bigg Boss 20 Finale",
+      "A'ja Wilson and Bam Adebayo Announce Pregnancy and Engagement"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-18T22:52:03Z",
-    "run_id": "50405084163",
-    "status": "success",
-    "checked": {
-     "candidates": 721,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 718, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,35 +1901,27 @@
      "detail": "now 745, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-19T19:52:41Z",
+    "run_id": "50532094995",
+    "status": "success",
+    "checked": {
+     "candidates": 748,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 745, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-18T21:56:53Z",
-    "run_id": "50395677925",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "yvjhcr",
-      "9tawn6",
-      "1itrhmr",
-      "1nm787v",
-      "15ijlbe",
-      "ov9y9l",
-      "19opj96",
-      "gub843"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2392,27 +2366,19 @@
      "count": 1
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-18T21:56:50Z",
-    "run_id": "50395677925",
-    "status": "success",
-    "checked": {
-     "candidates": 883,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 826 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2826,19 +2792,27 @@
      "detail": "+0 new rows, 11 updated rows, 830 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-19T19:57:41Z",
+    "run_id": "50532094995",
+    "status": "success",
+    "checked": {
+     "candidates": 889,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 830 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-18T23:05:44Z",
-    "run_id": "50405084163",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3082,32 +3056,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-18T21:56:52Z",
-    "run_id": "50395677925",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "The Surprising Origin of The West Wing's Iconic Final Line",
-      "Geneviève Bujold, Oscar-Nominated Star of Anne of the Thousand Days, Dies at 84",
-      "Five Near-Perfect HBO Miniseries That Hook You From the First Episode",
-      "Golmaal 5 Trailer Released Featuring Ajay Devgn, Sharman Joshi, And Akshay Kumar"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3599,19 +3560,19 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3874,19 +3835,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-19T19:52:18Z",
+    "run_id": "50532094995",
+    "status": "success",
+    "checked": {
+     "candidates": 17,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4199,31 +4167,19 @@
      "count": 11
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-18T21:55:28Z",
-    "run_id": "50395677925",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 316 still unprocessed; today by category: movies 12/6, tv_dramas 19/4, episodes 1/2, box_office 15/6, celebrities_events 15/5, upcoming_releases 8/4, ott_streaming 8/4, trailers 5/3, awards 5/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "The Surprising Origin of The West Wing's Iconic Final Line",
-      "Geneviève Bujold, Oscar-Nominated Star of Anne of the Thousand Days, Dies at 84",
-      "Five Near-Perfect HBO Miniseries That Hook You From the First Episode",
-      "Golmaal 5 Trailer Released Featuring Ajay Devgn, Sharman Joshi, And Akshay Kumar"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4724,19 +4680,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-19T19:52:39Z",
+    "run_id": "50532094995",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 226 still unprocessed; today by category: movies 13/6, tv_dramas 17/4, episodes 1/2, box_office 15/6, celebrities_events 15/5, upcoming_releases 6/4, ott_streaming 11/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Poonam Pandey Takes Legal Action Against KRK Over Defamation",
+      "Why Chris Evans' 8-Episode Apple TV Miniseries Is a Masterclass in Mystery Storytelling",
+      "Qazi Touseef Suffers Electric Shock During Fan Meet in Govandi Ahead of Bigg Boss 20 Finale",
+      "A'ja Wilson and Bam Adebayo Announce Pregnancy and Engagement"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5043,24 +5011,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5400,24 +5363,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 25,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5737,19 +5700,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5999,19 +5962,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6246,19 +6209,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6542,19 +6505,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6795,19 +6758,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7037,19 +7000,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7298,6 +7261,16 @@
     "category": "Trending News",
     "run_at": "2026-12-19T19:06:04Z",
     "run_id": "50525990733",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7837,16 +7810,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-18T23:05:44Z",
     "run_id": "50405084163",
     "status": "skipped",
@@ -8083,19 +8046,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-18T21:57:01Z",
-    "run_id": "50395677925",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8325,8 +8288,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-19T20:40:52Z",
+    "run_id": "50532094995",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-19T19:06:04Z"
+ "updated_at": "2026-12-19T20:40:52Z"
 }
