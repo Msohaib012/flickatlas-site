@@ -6519,7 +6519,9 @@ window.FA_DAYWISE = {
     {
       "date": "2026-12-18",
       "day": "Day 14",
-      "collection": 316957
+      "collection": 316957,
+      "shows": 4324,
+      "occupancy": 23.0
     }
   ],
   "1078446": [
@@ -6632,21 +6634,25 @@ window.FA_DAYWISE = {
     {
       "date": "2026-12-17",
       "day": "Day 1",
-      "collection": 12678288,
+      "collection": 1901743,
       "shows": 24391,
       "occupancy": 57.1
     },
     {
       "date": "2026-12-18",
       "day": "Day 2",
-      "collection": 5536186
+      "collection": 5536186,
+      "shows": 18975,
+      "occupancy": 38.8
     }
   ],
   "1170608": [
     {
       "date": "2026-12-18",
       "day": "Day 1",
-      "collection": 531432
+      "collection": 531432,
+      "shows": 3381,
+      "occupancy": 22.6
     }
   ]
 };
