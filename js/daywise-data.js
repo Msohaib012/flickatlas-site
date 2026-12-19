@@ -6634,7 +6634,7 @@ window.FA_DAYWISE = {
     {
       "date": "2026-12-17",
       "day": "Day 1",
-      "collection": 1901743,
+      "collection": 7923930,
       "shows": 24391,
       "occupancy": 57.1
     },
