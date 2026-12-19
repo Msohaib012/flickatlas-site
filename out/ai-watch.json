@@ -1,122 +1,60 @@
 {
- "checked_at": "2026-12-20 00:06 PKT",
+ "checked_at": "2026-12-20 01:41 PKT",
  "overall": "dhyaan-do",
  "status": "ok",
- "pipeline_hour": "2026-12-19T18:00:00Z",
+ "pipeline_hour": "2026-12-19T19:00:00Z",
  "mode": "primary",
  "verdict_source": "gemini",
  "verdicts": [
   {
-   "id": "advance_booking",
-   "kind": "step",
-   "name_ur": "Advance Booking",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aakhri check 2026-12-20 00:06 PKT par successful raha.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Gate ke mutabiq theek chalta hai."
-  },
-  {
-   "id": "apply_auto",
-   "kind": "step",
-   "name_ur": "Apply Auto",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-19 23:52 PKT par successful raha.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Draft articles aur box-office rows apply ho chuke hain."
-  },
-  {
-   "id": "convert_news",
-   "kind": "step",
-   "name_ur": "Convert News",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-20 00:05 PKT par successful raha.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Queue entries convert ho rahi hain."
-  },
-  {
-   "id": "episode_guides",
-   "kind": "step",
-   "name_ur": "Episode Guides",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Gate par skip hua; aakhri real run 2026-12-19 22:49 PKT par successful tha.",
-   "fix": "intezaar",
-   "auto_fixable": false,
-   "note_ur": "6-ghante ke gate ke hisaab se theek hai."
-  },
-  {
    "id": "fetch",
    "kind": "step",
-   "name_ur": "Fetch Sources",
+   "name_ur": "Fetch",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "137 total sources mein se 7 error hain (bot-walled), 259 queue items aaye.",
-   "fix": "source",
+   "evidence_ur": "2026-12-20 00:52 PKT par 137 sources se fetch hua, 66 ok, 3 error (Indian Express, Instant Bollywood, Box Office Pro - bot walled)",
+   "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "7 bot-walled sources owner ke rule ke mutabiq known hain."
+   "note_ur": "3 sources bot-walled hain jo owner ki call par hain"
   },
   {
    "id": "gemini_batch",
    "kind": "step",
-   "name_ur": "Gemini Batch",
+   "name_ur": "Gemini Drafts",
    "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-19 23:52 PKT par hua, 259 items unprocessed hain.",
-   "fix": "koi-nahi",
+   "modes": [
+    "c"
+   ],
+   "evidence_ur": "2026-12-20 00:52 PKT par 4 drafts bane, aaj ke total 4 hain (cap 40/day)",
+   "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Cap aur batch size rule ke mutabiq chal raha hai."
+   "note_ur": "Cap ke andar theek chal raha hai"
   },
   {
    "id": "gemini_reviews",
    "kind": "step",
    "name_ur": "Gemini Reviews",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Gate par skip hua; aakhri real run 2026-12-19 19:37 PKT par chala tha.",
-   "fix": "intezaar",
-   "auto_fixable": false,
-   "note_ur": "Daily gate par hai."
-  },
-  {
-   "id": "home_boxoffice_worldwide",
-   "kind": "step",
-   "name_ur": "Home Box Office Worldwide",
    "status": "update-chahiye",
    "modes": [
     "d"
    ],
-   "evidence_ur": "Aakhri real run 2026-12-20 00:06 PKT par failed ho gaya.",
-   "fix": "dobara-chalao",
-   "auto_fixable": false,
-   "note_ur": "Agla hourly run khud retry karega."
-  },
-  {
-   "id": "keywords_refresh",
-   "kind": "step",
-   "name_ur": "Keywords Refresh",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Gate par skip hua; aakhri real run 2026-12-19 08:57 PKT par successful tha.",
+   "evidence_ur": "2026-12-20 01:40 PKT par step fail ho gaya",
    "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Daily gate schedule par hai."
+   "note_ur": "Agla hourly run khud retry karega"
   },
   {
-   "id": "metadata_refresh",
+   "id": "home_boxoffice_worldwide",
    "kind": "step",
-   "name_ur": "Metadata Refresh",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Gate par skip hua; aakhri real run 2026-12-19 11:52 PKT par successful tha.",
+   "name_ur": "Worldwide Box Office",
+   "status": "update-chahiye",
+   "modes": [
+    "a"
+   ],
+   "evidence_ur": "2026-12-20 00:06 PKT par fail hua, gate ki wajah se skipped",
    "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Weekly/daily schedule par theek hai."
+   "note_ur": "Agle gate par khud retry hoga"
   },
   {
    "id": "multisource_boxoffice",
@@ -124,54 +62,32 @@
    "name_ur": "Multisource Box Office",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "733 staging rows collect hui, 283 averaged hui hain (2026-12-20 00:05 PKT).",
+   "evidence_ur": "2026-12-20 00:57 PKT par 733 staging rows collect huin, 283 averaged",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Theek se data collect ho raha hai."
+   "note_ur": "Box office data theek update ho raha hai"
+  },
+  {
+   "id": "episode_guides",
+   "kind": "step",
+   "name_ur": "Episode Guides",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "2026-12-20 00:52 PKT par check hua, no-new-data",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Gate aur schedule ke mutabiq theek"
   },
   {
    "id": "ott",
    "kind": "step",
-   "name_ur": "OTT Providers",
+   "name_ur": "OTT Catalog",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri run 2026-12-19 23:52 PKT par 'no-new-data' ke saath theek raha.",
+   "evidence_ur": "2026-12-20 00:52 PKT par rebuild hua, no-new-data",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Naya data nahi tha isliye skip hua."
-  },
-  {
-   "id": "overseas_ai",
-   "kind": "step",
-   "name_ur": "Overseas AI",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aakhri run 2026-12-19 23:53 PKT par 'no-new-data' ke saath ruka.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Tavily searches 48 run hui."
-  },
-  {
-   "id": "overseas_sweep",
-   "kind": "step",
-   "name_ur": "Overseas Sweep",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-19 23:52 PKT par successful raha.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Quicknews pages fetched: 14."
-  },
-  {
-   "id": "providers_backfill",
-   "kind": "step",
-   "name_ur": "Providers Backfill",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Gate par skip hua; aakhri real run 2026-12-19 08:04 PKT par successful tha.",
-   "fix": "intezaar",
-   "auto_fixable": false,
-   "note_ur": "07:35 PKT gate ke mutabiq hai."
+   "note_ur": "Catalogue synchronized hai"
   },
   {
    "id": "publish",
@@ -179,32 +95,10 @@
    "name_ur": "Publish",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-20 00:06 PKT par successful raha.",
+   "evidence_ur": "2026-12-20 01:40 PKT par publish step successful",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Manzoori par publishing step theek chal raha hai."
-  },
-  {
-   "id": "stats_health",
-   "kind": "step",
-   "name_ur": "Stats Health",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Gate par skip hua; aakhri real run 2026-12-19 12:05 PKT par successful tha.",
-   "fix": "intezaar",
-   "auto_fixable": false,
-   "note_ur": "11:35 PKT gate par theek hai."
-  },
-  {
-   "id": "stats_pipeline",
-   "kind": "step",
-   "name_ur": "Stats Pipeline",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-20 00:06 PKT par successful raha.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Stats pipeline theek run ho rahi hai."
+   "note_ur": "Manzoori par publishing theek chal rahi hai"
   },
   {
    "id": "stats_traffic",
@@ -212,32 +106,10 @@
    "name_ur": "Stats Traffic",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-20 00:06 PKT par successful raha.",
+   "evidence_ur": "2026-12-20 01:40 PKT par check hua, no-new-data",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Hourly traffic stats theek hain."
-  },
-  {
-   "id": "tavily_boxoffice",
-   "kind": "step",
-   "name_ur": "Tavily Box Office",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aakhri run 2026-12-20 00:06 PKT par 'no-new-data' ke saath theek raha.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Gap-filler ne check kiya, naya data nahi tha."
-  },
-  {
-   "id": "title_seed",
-   "kind": "step",
-   "name_ur": "Title Seed",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-19 23:51 PKT par successful raha.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Hindi recent movies date-ranked p1-5 updated hain."
+   "note_ur": "Hourly stats normal hain"
   },
   {
    "id": "trending_weekly",
@@ -245,21 +117,142 @@
    "name_ur": "Trending Weekly",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-20 00:05 PKT par successful raha.",
+   "evidence_ur": "2026-12-20 01:40 PKT par check hua, no-new-data",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Cached Google RSS trend aur article intersection theek hai."
+   "note_ur": "Google RSS trend proof check ho gaya"
   },
   {
-   "id": "movies",
-   "kind": "category",
-   "name_ur": "Movies",
+   "id": "advance_booking",
+   "kind": "step",
+   "name_ur": "Advance Booking",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Yesterday 100 drafts mein se movies quota achha raha, total posts 7286.",
+   "evidence_ur": "2026-12-20 01:40 PKT par gate ki wajah se skipped",
+   "fix": "intezaar",
+   "auto_fixable": false,
+   "note_ur": "Agli gate timing par chalega"
+  },
+  {
+   "id": "apply_auto",
+   "kind": "step",
+   "name_ur": "Apply Auto",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "2026-12-20 00:52 PKT par articles aur box-office rows apply huin",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Movies category active hai."
+   "note_ur": "Drafts successfully apply ho rahe hain"
+  },
+  {
+   "id": "convert_news",
+   "kind": "step",
+   "name_ur": "Convert News",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "2026-12-20 01:40 PKT par check hua, no-new-data",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Local feed aur RSS normal"
+  },
+  {
+   "id": "keywords_refresh",
+   "kind": "step",
+   "name_ur": "Keywords Refresh",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "2026-12-20 01:40 PKT par gate ki wajah se skipped",
+   "fix": "intezaar",
+   "auto_fixable": false,
+   "note_ur": "Daily gate timing par theek"
+  },
+  {
+   "id": "metadata_refresh",
+   "kind": "step",
+   "name_ur": "Metadata Refresh",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "2026-12-20 01:40 PKT par gate ki wajah se skipped",
+   "fix": "intezaar",
+   "auto_fixable": false,
+   "note_ur": "TMDB metadata refresh scheduled hai"
+  },
+  {
+   "id": "overseas_ai",
+   "kind": "step",
+   "name_ur": "Overseas AI",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "2026-12-20 01:40 PKT par gate ki wajah se skipped",
+   "fix": "intezaar",
+   "auto_fixable": false,
+   "note_ur": "Hourly slot ke mutabiq skip hua"
+  },
+  {
+   "id": "overseas_sweep",
+   "kind": "step",
+   "name_ur": "Overseas Sweep",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "2019-12-19 23:52 PKT par run hua, 14 quicknews pages fetch huin",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Day-wise overseas rows complete ho chuki hain"
+  },
+  {
+   "id": "providers_backfill",
+   "kind": "step",
+   "name_ur": "Providers Backfill",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "2026-12-20 01:40 PKT par gate ki wajah se skipped",
+   "fix": "intezaar",
+   "auto_fixable": false,
+   "note_ur": "Daily 07:35 PKT gate par chalega"
+  },
+  {
+   "id": "stats_health",
+   "kind": "step",
+   "name_ur": "Stats Health",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "2026-12-20 01:40 PKT par gate ki wajah se skipped",
+   "fix": "intezaar",
+   "auto_fixable": false,
+   "note_ur": "Daily gate par theek"
+  },
+  {
+   "id": "stats_pipeline",
+   "kind": "step",
+   "name_ur": "Stats Pipeline",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "2026-12-20 01:40 PKT par gate ki wajah se skipped",
+   "fix": "intezaar",
+   "auto_fixable": false,
+   "note_ur": "6h slot ke mutabiq skipped"
+  },
+  {
+   "id": "tavily_boxoffice",
+   "kind": "step",
+   "name_ur": "Tavily Box Office",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "2026-12-20 01:40 PKT par gate ki wajah se skipped",
+   "fix": "intezaar",
+   "auto_fixable": false,
+   "note_ur": "Gate timing par skip hua"
+  },
+  {
+   "id": "title_seed",
+   "kind": "step",
+   "name_ur": "Title Seed",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "2026-12-20 01:40 PKT par gate ki wajah se skipped",
+   "fix": "intezaar",
+   "auto_fixable": false,
+   "note_ur": "23:35 PKT slot par chalega"
   },
   {
    "id": "box_office",
@@ -267,54 +260,21 @@
    "name_ur": "Box Office",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Box Office items is run mein 8 naye fetch hue hain.",
+   "evidence_ur": "Aaj ke fetch mein 5 box office items mile",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Box office data regular collect ho raha hai."
+   "note_ur": "Collection data theek se fetch ho raha hai"
   },
   {
-   "id": "celebrities",
+   "id": "awards",
    "kind": "category",
-   "name_ur": "Celebrity News & Events",
-   "status": "theek",
+   "name_ur": "Awards",
+   "status": "khaali",
    "modes": [],
-   "evidence_ur": "Is run mein 14 celebrity news items fetch hue hain.",
-   "fix": "koi-nahi",
+   "evidence_ur": "Aaj ke fetch mein 0 awards items mile",
+   "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Celebrity category mein naye items queue ho rahe hain."
-  },
-  {
-   "id": "upcoming",
-   "kind": "category",
-   "name_ur": "Upcoming Releases",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Is run mein 1 upcoming release item fetch hua.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Upcoming releases tracking mein hain."
-  },
-  {
-   "id": "ott",
-   "kind": "category",
-   "name_ur": "OTT / Streaming",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Is run mein 3 OTT items fetch hue hain.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "OTT streaming items queue mein hain."
-  },
-  {
-   "id": "tv_dramas",
-   "kind": "category",
-   "name_ur": "TV & Dramas",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Is run mein 5 TV & Dramas items fetch hue hain.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "TV dramas category theek chal rahi hai."
+   "note_ur": "Koi naya award news nahi hai"
   },
   {
    "id": "trailers",
@@ -322,32 +282,10 @@
    "name_ur": "Trailers",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Is run mein 0 trailer items aaye, jo ki normal variation hai.",
+   "evidence_ur": "Aaj ke fetch mein 1 trailer item mila",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Quota ke mutabiq chal raha hai."
-  },
-  {
-   "id": "episodes",
-   "kind": "category",
-   "name_ur": "Episodes",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Is run mein 3 episodes items fetch hue hain.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Episode guides tracking active hai."
-  },
-  {
-   "id": "awards",
-   "kind": "category",
-   "name_ur": "Awards",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Is run mein 1 awards item fetch hua.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Awards category theek hai."
+   "note_ur": "Trailers category active hai"
   },
   {
    "id": "music",
@@ -355,21 +293,87 @@
    "name_ur": "Music / OST",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Is run mein 4 music items fetch hue hain.",
+   "evidence_ur": "Aaj ke fetch mein 2 music items mile",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Music quota ke mutabiq queue mein hain."
+   "note_ur": "Music quota theek chal raha hai"
+  },
+  {
+   "id": "episodes",
+   "kind": "category",
+   "name_ur": "Episodes",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "Aaj ke fetch mein 1 episode item mila",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Drama episodes track ho rahe hain"
+  },
+  {
+   "id": "upcoming",
+   "kind": "category",
+   "name_ur": "Upcoming releases",
+   "status": "khaali",
+   "modes": [],
+   "evidence_ur": "Aaj ke fetch mein 0 upcoming items mile",
+   "fix": "intezaar",
+   "auto_fixable": false,
+   "note_ur": "Upcoming releases ka data baad mein aayega"
+  },
+  {
+   "id": "ott",
+   "kind": "category",
+   "name_ur": "OTT / Streaming",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "Aaj ke fetch mein 6 OTT items mile",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Streaming updates active hain"
+  },
+  {
+   "id": "tv_dramas",
+   "kind": "category",
+   "name_ur": "TV & Dramas",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "Aaj ke fetch mein 2 TV & Dramas items mile",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Drama coverage theek hai"
+  },
+  {
+   "id": "celebrities",
+   "kind": "category",
+   "name_ur": "Celebrity news & events",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "Aaj ke fetch mein 11 celebrity items mile",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Celebrity news active hai"
+  },
+  {
+   "id": "movies",
+   "kind": "category",
+   "name_ur": "Movies",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "Aaj ke fetch mein 197 movies items mile",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Movies category fully active hai"
   },
   {
    "id": "viral",
    "kind": "category",
-   "name_ur": "Entertainment Viral",
+   "name_ur": "Entertainment viral",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Is run mein viral items 0 hain, jo expected hai.",
+   "evidence_ur": "Aaj ke fetch mein 1 viral item mila",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Viral items category normal hai."
+   "note_ur": "Viral news active hai"
   },
   {
    "id": "titles",
@@ -377,36 +381,37 @@
    "name_ur": "Published Titles",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Total published titles 2263 hain, newest published date 2026-12-19.",
+   "evidence_ur": "Total published titles 2263 hain, newest 2026-12-19 PKT",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Catalogue size aur published count stable hain."
+   "note_ur": "Titles catalogue up to date hai"
   },
   {
    "id": "daywise",
    "kind": "step",
-   "name_ur": "Daywise Box Office Data",
+   "name_ur": "Daywise Data",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "82 titles ke paas daywise rows hain, newest row date 2026-12-19.",
+   "evidence_ur": "82 titles with day-wise rows, newest row date 2026-12-19 PKT",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Purani rows wale kuch titles cinema se utar chuke hain, check karo."
+   "note_ur": "Purane rows wali kuch films cinema se utar chuki hain"
   },
   {
    "id": "tavily",
    "kind": "step",
-   "name_ur": "Tavily Integration",
+   "name_ur": "Tavily Staging",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Tavily staging file {} hai aur aakhri reason 'no-new-data' tha.",
-   "fix": "koi-nahi",
+   "evidence_ur": "Tavily staging file empty hai aur gate ki wajah se skipped",
+   "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Tavily gap-filler theek se run ho raha hai."
+   "note_ur": "Agli gate timing par chalega"
   }
  ],
  "autofixes": [],
  "report_only": [
+  "gemini_reviews fail hua (aakhri real run 2026-12-20 01:40); is ka koi standalone workflow nahi — agla hourly run khud retry karega.",
   "home_boxoffice_worldwide fail hua (aakhri real run 2026-12-20 00:06); is ka koi standalone workflow nahi — agla hourly run khud retry karega."
  ],
  "prune_candidates": {
@@ -414,13 +419,6 @@
  },
  "redispatch": null,
  "history": [
-  {
-   "pipeline_hour": "2026-12-19T12:00:00Z",
-   "status": "ok",
-   "overall": "dhyaan-do",
-   "mode": "primary",
-   "at_pkt": "2026-12-19 18:01 PKT"
-  },
   {
    "pipeline_hour": "2026-12-19T13:00:00Z",
    "status": "ok",
@@ -455,7 +453,14 @@
    "overall": "dhyaan-do",
    "mode": "primary",
    "at_pkt": "2026-12-20 00:06 PKT"
+  },
+  {
+   "pipeline_hour": "2026-12-19T19:00:00Z",
+   "status": "ok",
+   "overall": "dhyaan-do",
+   "mode": "primary",
+   "at_pkt": "2026-12-20 01:41 PKT"
   }
  ],
- "run_id": "50527610283"
+ "run_id": "50537229198"
 }
