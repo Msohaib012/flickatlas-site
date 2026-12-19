@@ -1,6 +1,6 @@
 {
  "bucket": "34",
- "count": 84,
+ "count": 85,
  "titles": {
   "movie:10134": {
    "d": "Cyborg (1989): Science Fiction/Action film. Story: A martial artist hunts a killer in a plague-infested… See cast, budget $500.0k, and TMDB rating 5.7/10.",
@@ -244,6 +244,74 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Return (2023)</h1>\n<p class=\"ssr-lead\">RETURN tells the story of a retired Green Beret who embarks on a healing journey from Montana to Vietnam. There he retraces his steps, shares his wartime experiences with his son, treats his Post-Traumatic Stress Disorder, and seeks out the mountain tribespeople he once lived with and fought alongside as a Special Forces officer.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 19 February 2023</li><li>Runtime: 92 minutes</li><li>Director: Pete Tolton</li><li>Genres: Documentary</li><li>Tagline: A retired Green Beret returns to Vietnam with his son for one last mission.</li><li>Original language: English</li><li>Production countries: United States</li><li>TMDB rating: 6.8/10 (408 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jim Markel Sr. as Self</li><li>Jim Markel Jr. as Self</li></ul>\n</article>",
    "t": "Return (2023) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2023"
+  },
+  "movie:1092934": {
+   "d": "Ministry of Love (2026): Comedy/Romance film. Story: Aldo, an established parliamentary reporter, is going… See cast and TMDB rating 10.0/10.",
+   "img": "https://image.tmdb.org/t/p/w780/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+   "industry": "world",
+   "k": "Ministry of Love, Ministry of Love movie, Ministry of Love cast, Ministry of Love story, Ministry of Love box office collection, Ministry of Love budget, Ministry of Love review, Ministry of Love rating, Ministry of Love release date, Ministry of Love Comedy, Ministry of Love Romance, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Pif"
+     },
+     {
+      "@type": "Person",
+      "name": "Alessandra Mastronardi"
+     },
+     {
+      "@type": "Person",
+      "name": "Corrado Guzzanti"
+     },
+     {
+      "@type": "Person",
+      "name": "Pietro Sermonti"
+     },
+     {
+      "@type": "Person",
+      "name": "Angela Finocchiaro"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 10.0,
+     "worstRating": 0
+    },
+    "description": "Ministry of Love (2026): Comedy/Romance film. Story: Aldo, an established parliamentary reporter, is going… See cast and TMDB rating 10.0/10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Luca Vendruscolo"
+     },
+     {
+      "@type": "Person",
+      "name": "Giacomo Ciarrapico"
+     }
+    ],
+    "duration": "PT1M",
+    "genre": [
+     "Comedy",
+     "Romance"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1092934",
+    "name": "Ministry of Love",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-18"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1092934"
+   },
+   "modified": "",
+   "published": "2026-12-19",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Ministry of Love (2026)</h1>\n<p class=\"ssr-lead\">Aldo, an established parliamentary reporter, is going through a deep crisis. Inside him, a dysfunctional inner government made up of ministers and elections that embody his emotions and flaws makes disastrous decisions. When Aldo sees his love story with Claudia slipping away, in this great chaos where reality and imagination intertwine, he decides to fight to save it.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 18 December 2026</li><li>Runtime: 1 minutes</li><li>Director: Luca Vendruscolo, Giacomo Ciarrapico</li><li>Genres: Comedy, Romance</li><li>Certification: NC16</li><li>Original language: IT</li><li>Spoken languages: IT</li><li>Production countries: Italy</li><li>TMDB rating: 10.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Pif as Aldo Canestri</li><li>Alessandra Mastronardi as Claudia</li><li>Corrado Guzzanti as Presidente del Consiglio</li><li>Pietro Sermonti as Ministro dell&#x27;Amore</li><li>Angela Finocchiaro as Ingrid, leader dell&#x27;opposizione</li><li>Carlo Luca De Ruggieri as Ministro dei Sensi di colpa</li><li>Massimo De Lorenzo as Adolfo, Ministro della Difesa</li><li>Dharma Mangia Woods as Irene</li><li>Federico Cesari as Zeno</li><li>Leonardo Lidi as Sergio, cameraman di Aldo</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Amazon Prime Video, Amazon Prime Video with Ads</li></ul>\n<h2>Where to watch</h2>\n<ul><li>Streaming on Amazon Prime Video (IN)</li><li>Streaming on Amazon Prime Video with Ads (IN)</li></ul>\n</article>",
+   "t": "Ministry of Love (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
   },
   "movie:1110034": {
    "d": "Kraken (2026): Horror/Action film. Story: A marine biologist is doing research on a fish farm… See cast, budget $1M, and TMDB rating 6.1/10.",

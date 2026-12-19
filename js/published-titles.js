@@ -106732,5 +106732,648 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
+  },
+  "297921": {
+    "id": 297921,
+    "type": "tv",
+    "title": "Warriors Brisk in Snow",
+    "poster_path": "/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
+    "backdrop_path": "/4fZU4OJM9WThYgE8PaG1AnywzvO.jpg",
+    "vote_average": 9.0,
+    "vote_count": 2,
+    "overview": "",
+    "industry": "world",
+    "popularity": 27.6653,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-17",
+    "networks": [
+      "Tencent Video"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 9,
+    "channel": "Tencent Video",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 30,
+        "air_date": "2026-12-17",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Chen Zhenghua"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1571521": {
+    "id": 1571521,
+    "type": "movie",
+    "title": "ViQueens",
+    "poster_path": "/2C1Ywrg9hVWinGxUBH3XAbbxTzv.jpg",
+    "backdrop_path": "/h4Et8b9q1CfybgpoffXilm2Rpjt.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Fearless Viking girls Ingrid and Hedvig defy tradition to return a stowaway boy to China. Their journey spans icy fjords, Byzantine intrigue, and the fabled Silk Road, blending Viking grit with ancient Chinese wisdom, unexpected alliances, and a touch of magic.",
+    "industry": "world",
+    "popularity": 1.3034,
+    "original_language": "en",
+    "origin_country": [
+      "NO"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 8000000,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "NO",
+      "DE"
+    ],
+    "spoken_languages": [
+      "en",
+      "no"
+    ],
+    "certification": "U",
+    "release_date": "2026-12-26",
+    "date_kind": "release",
+    "runtime": 90,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1092934": {
+    "id": 1092934,
+    "type": "movie",
+    "title": "Ministry of Love",
+    "poster_path": "/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
+    "backdrop_path": "/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "Aldo, an established parliamentary reporter, is going through a deep crisis. Inside him, a dysfunctional inner government made up of ministers and elections that embody his emotions and flaws makes disastrous decisions. When Aldo sees his love story with Claudia slipping away, in this great chaos where reality and imagination intertwine, he decides to fight to save it.",
+    "industry": "world",
+    "popularity": 2.7308,
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [
+      "it"
+    ],
+    "certification": "NC16",
+    "release_date": "2026-12-18",
+    "date_kind": "release",
+    "runtime": 1,
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1886125": {
+    "id": 1886125,
+    "type": "movie",
+    "title": "La magica Navidad de Pedrito Campeonato",
+    "poster_path": "/zbZUirsSKvKcJJ0lL9iDnGP1GQS.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0388,
+    "original_language": "es",
+    "origin_country": [
+      "AR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1762119": {
+    "id": 1762119,
+    "type": "movie",
+    "title": "Comeback. Into the Summer",
+    "poster_path": "/a0AncCh0zU4gDDIfTDE3nCwCTnb.jpg",
+    "backdrop_path": "/biPCKXABbwezeN74Yb2kzUhI1fE.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Summer 2005. Dasha dreams of attending an Andrei Gubin concert, but she’s unable to make it happen in her hometown. Her friends Ptakha, Yura, Oleg, and Kompot decide to help her get to his next performance in Volgograd. This journey among friends becomes a path toward growing up for each of them; they must face difficult challenges, make crucial choices, and discover what truly matters.",
+    "industry": "world",
+    "popularity": 1.3366,
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "certification": "18+",
+    "release_date": "2026-12-18",
+    "date_kind": "release",
+    "runtime": 103,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "236356": {
+    "id": 236356,
+    "type": "tv",
+    "title": "Family Matters",
+    "poster_path": "/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
+    "backdrop_path": "/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
+    "vote_average": 8.0,
+    "vote_count": 41,
+    "overview": "A group of people with supernatural powers form a surrogate family to protect themselves from a criminal syndicate.",
+    "industry": "world",
+    "popularity": 15.3777,
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Crime",
+      "Comedy",
+      "Mystery"
+    ],
+    "tagline": "Let me show you what kind of family we are.",
+    "status": "Returning Series",
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2024-11-29",
+    "networks": [
+      "Coupang Play"
+    ],
+    "number_of_seasons": 2,
+    "number_of_episodes": 14,
+    "channel": "Coupang Play",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 6,
+        "air_date": "2024-11-29",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 8,
+        "air_date": "2026-12-18",
+        "name": "Season 2"
+      }
+    ],
+    "created_by": [
+      "Kim Jung-min"
+    ],
+    "providers": [
+      {
+        "name": "Channel K Amazon Channel",
+        "logo_path": "/5kfv4d43mQ3cLxUnu2GuHVongrC.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Channel K Amazon Channel",
+        "logo_path": "/5kfv4d43mQ3cLxUnu2GuHVongrC.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "105009": {
+    "id": 105009,
+    "type": "tv",
+    "title": "Tokyo Revengers",
+    "poster_path": "/arB3L9pZZBSzUPSC8BEv8c3X0bF.jpg",
+    "backdrop_path": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
+    "vote_average": 8.4,
+    "vote_count": 1396,
+    "overview": "Takemichi Hanagaki is a freelancer that’s reached the absolute pits of despair in his life. He finds out that the only girlfriend he ever had, in middle school, Hinata Tachibana, had been killed by the ruthless Tokyo Manji Gang. The day after hearing about her death, he’s standing on the station platform and ends up being pushed over onto the tracks by a herd of people. He closes his eyes thinking he’s about to die, but when he opens his eyes back up, he somehow had gone back in time 12 years. Now that he’s back living the best days of his life, Takemichi decides to get revenge on his life.",
+    "industry": "world",
+    "popularity": 48.6431,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": {
+      "key": "idlLFNNpZiI",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Crime",
+      "Drama"
+    ],
+    "tagline": "I'm not gonna let you die.",
+    "status": "Returning Series",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2021-04-11",
+    "networks": [
+      "MBS",
+      "TBS"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 63,
+    "channel": "MBS",
+    "episode_run_time": [
+      24
+    ],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 44,
+        "air_date": "2021-03-30",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 63,
+        "air_date": "2021-04-11",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [
+      {
+        "name": "Crunchyroll",
+        "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Sony Liv",
+        "logo_path": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "VI movies and tv",
+        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Anime Times Amazon Channel",
+        "logo_path": "/e4dDK8VBh4pbdPfwK9aeN9Rc7ar.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Crunchyroll",
+        "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Sony Liv",
+        "logo_path": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "VI movies and tv",
+        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Anime Times Amazon Channel",
+        "logo_path": "/e4dDK8VBh4pbdPfwK9aeN9Rc7ar.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "343610": {
+    "id": 343610,
+    "type": "tv",
+    "title": "I Want To Break Free",
+    "poster_path": "/q0YdL5PCtulqaCZrccwgWUSeIV4.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A story that explores identity, love, relationships, acceptance, friendship and the courage to live life on your own terms.\n\nFeaturing Divya Agarwal, this story takes you into a world where labels don't define people, relationships aren't always simple, and every individual has a story waiting to be heard. Through laughter, emotional moments, unexpected twists and powerful revelations, I WANT TO BREAK FREE reminds us that being true to yourself is one of the bravest things you can do.",
+    "industry": "bollywood",
+    "popularity": 0.3162,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "first_air_date": "2026-11-21",
+    "networks": [
+      "YouTube"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "YouTube",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-11-21",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1788020": {
+    "id": 1788020,
+    "type": "movie",
+    "title": "Crime 302",
+    "poster_path": "/b97ttQGog3TczrAXz9tspdXxNb.jpg",
+    "backdrop_path": "/oHYELYJWiu0bxcvB9NqPOIBA2Oq.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 1.9617,
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "certification": "",
+    "release_date": "2026-10-23",
+    "date_kind": "release",
+    "runtime": 128,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1544033": {
+    "id": 1544033,
+    "type": "movie",
+    "title": "Asareeri",
+    "poster_path": "/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+    "backdrop_path": "/hWJ3zmKTxewsyyNXTBS7mSq3Stm.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Raja Manickyam, a man with violent tendencies, experiences a severe mental breakdown that leads him to undergo shock treatment as he struggles with his eccentric behavior.",
+    "industry": "bollywood",
+    "popularity": 3.1936,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Thriller",
+      "Action",
+      "Crime"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1827631": {
+    "id": 1827631,
+    "type": "movie",
+    "title": "Navoria",
+    "poster_path": "/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Adhi and his friends travel to their native place and enter a mountainous cave, where they discover mystical elements and a Yogi who tells them they've been chosen for a mission by a force called Navoria.",
+    "industry": "bollywood",
+    "popularity": 2.3126,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "tagline": "The Game For Life",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };

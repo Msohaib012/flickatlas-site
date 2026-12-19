@@ -122,6 +122,22 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-12-18",
+      "date_kind": "release",
+      "id": 1092934,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "DK",
       "date": "2026-12-18",
       "date_kind": "digital",
@@ -8868,6 +8884,18 @@ window.FA_OTT = {
       "type": "tv"
     },
     {
+      "date": "2024-11-29",
+      "date_kind": "release",
+      "id": 236356,
+      "providers": [
+        {
+          "logo_path": "/5kfv4d43mQ3cLxUnu2GuHVongrC.png",
+          "name": "Channel K Amazon Channel"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2024-11-08",
       "date_kind": "release",
       "id": 230003,
@@ -9231,6 +9259,34 @@ window.FA_OTT = {
         {
           "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
           "name": "VI movies and tv"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2021-04-11",
+      "date_kind": "release",
+      "id": 105009,
+      "providers": [
+        {
+          "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "name": "Crunchyroll"
+        },
+        {
+          "logo_path": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png",
+          "name": "Sony Liv"
+        },
+        {
+          "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+          "name": "VI movies and tv"
+        },
+        {
+          "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+          "name": "Crunchyroll Amazon Channel"
+        },
+        {
+          "logo_path": "/e4dDK8VBh4pbdPfwK9aeN9Rc7ar.png",
+          "name": "Anime Times Amazon Channel"
         }
       ],
       "type": "tv"
