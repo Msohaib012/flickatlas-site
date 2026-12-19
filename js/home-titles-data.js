@@ -60,7 +60,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-10-23",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-10-23"
   },
   "1400940": {
@@ -3770,12 +3777,6 @@ window.FA_PUBLISHED = {
         "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
         "region": "US",
         "type": "flatrate"
-      },
-      {
-        "name": "Netflix Standard with Ads",
-        "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-        "region": "US",
-        "type": "flatrate"
       }
     ],
     "release_date": "2026-09-25",
@@ -4441,14 +4442,7 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-10-29",
     "status": "Returning Series",
-    "providers": [
-      {
-        "name": "Hulu",
-        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-        "region": "US",
-        "type": "flatrate"
-      }
-    ],
+    "providers": [],
     "first_air_date": "2026-08-05",
     "popularity": 4.3429
   },
@@ -9701,12 +9695,6 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "status": "Released",
     "providers": [
-      {
-        "name": "VIX",
-        "logo_path": "/ieJ55scAVrvboTpeJcZa3JlLIrS.png",
-        "region": "US",
-        "type": "flatrate"
-      },
       {
         "name": "ViX Premium Amazon Channel",
         "logo_path": "/dZn7SR1rarhMVKnO0OXCAvMjbcv.png",
@@ -26918,7 +26906,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-13",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-20",
     "popularity": 36.2408
   },
@@ -46482,14 +46477,7 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-30",
     "status": "Returning Series",
-    "providers": [
-      {
-        "name": "Hulu",
-        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-        "region": "US",
-        "type": "flatrate"
-      }
-    ],
+    "providers": [],
     "first_air_date": "2026-09-23",
     "popularity": 1.2335
   },
@@ -54269,7 +54257,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-08",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Tencent Video",
+        "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-03",
     "popularity": 26.8511
   },
@@ -55568,7 +55563,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-10",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-16",
     "popularity": 24.2901
   },
@@ -57320,7 +57322,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-11",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-18",
     "popularity": 1.5499
   },
@@ -58507,7 +58516,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-12",
     "date_kind": "release",
     "status": "In Production",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Pure Flix",
+        "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Great American Pure Flix Amazon Channel",
+        "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-19",
     "popularity": 0.738
   },
@@ -63036,7 +63058,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-17",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-17",
     "popularity": 3.8762
   },
@@ -63126,7 +63155,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-17",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-17",
     "popularity": 4.1953
   },
@@ -63180,7 +63216,20 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-17",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Peacock Premium",
+        "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Peacock Premium Plus",
+        "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-17",
     "popularity": 5.5714
   },

@@ -33,6 +33,22 @@ window.FA_OTT = {
   ],
   "now": [
     {
+      "date": "2026-12-19",
+      "date_kind": "release",
+      "id": 1754947,
+      "providers": [
+        {
+          "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+          "name": "Pure Flix"
+        },
+        {
+          "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+          "name": "Great American Pure Flix Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2026-12-18",
       "date_kind": "digital",
@@ -41,7 +57,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "IN",
+      "date": "2026-12-18",
+      "date_kind": "release",
+      "id": 1852796,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "date": "2026-12-17",
       "date_kind": "digital",
       "id": 1417487,
@@ -57,6 +84,46 @@ window.FA_OTT = {
       "date": "2026-12-17",
       "date_kind": "release",
       "id": 283220,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-12-17",
+      "date_kind": "release",
+      "id": 291074,
+      "providers": [
+        {
+          "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+          "name": "Peacock Premium"
+        },
+        {
+          "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+          "name": "Peacock Premium Plus"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-12-17",
+      "date_kind": "release",
+      "id": 289729,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-12-17",
+      "date_kind": "release",
+      "id": 320759,
       "providers": [
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
@@ -1344,6 +1411,18 @@ window.FA_OTT = {
     {
       "date": "2026-12-03",
       "date_kind": "release",
+      "id": 304083,
+      "providers": [
+        {
+          "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+          "name": "Tencent Video"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-12-03",
+      "date_kind": "release",
       "id": 1591961,
       "providers": [
         {
@@ -1497,10 +1576,6 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
-        },
-        {
-          "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-          "name": "Netflix Standard with Ads"
         }
       ],
       "type": "movie"
@@ -2934,6 +3009,18 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-11-20",
+      "date_kind": "release",
+      "id": 1384528,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
     },
     {
       "date": "2026-11-20",
@@ -5813,6 +5900,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-10-23",
+      "date_kind": "release",
+      "id": 1375156,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2026-10-23",
       "date_kind": "digital",
@@ -6622,18 +6721,6 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "date": "2026-09-23",
-      "date_kind": "release",
-      "id": 335963,
-      "providers": [
-        {
-          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-          "name": "Hulu"
-        }
-      ],
-      "type": "tv"
-    },
-    {
       "country": "GE",
       "date": "2026-09-22",
       "date_kind": "digital",
@@ -6965,18 +7052,6 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
-        }
-      ],
-      "type": "tv"
-    },
-    {
-      "date": "2026-08-05",
-      "date_kind": "release",
-      "id": 328817,
-      "providers": [
-        {
-          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-          "name": "Hulu"
         }
       ],
       "type": "tv"
@@ -7403,10 +7478,6 @@ window.FA_OTT = {
       "date_kind": "release",
       "id": 1339274,
       "providers": [
-        {
-          "logo_path": "/ieJ55scAVrvboTpeJcZa3JlLIrS.png",
-          "name": "VIX"
-        },
         {
           "logo_path": "/dZn7SR1rarhMVKnO0OXCAvMjbcv.png",
           "name": "ViX Premium Amazon Channel"

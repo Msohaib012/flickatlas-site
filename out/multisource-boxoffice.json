@@ -21918,6 +21918,26 @@
         }
       }
     },
+    "1675315": {
+      "1": {
+        "date": "2026-12-18",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 32.0
+            },
+            "value": 32.0
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 1682
+            },
+            "value": 1682
+          }
+        },
+        "india": false
+      }
+    },
     "1704200": {
       "2": {
         "date": "2026-11-27",

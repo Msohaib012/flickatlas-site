@@ -91,7 +91,14 @@ window.FA_PUBLISHED = {
     "certification": "U/A 13+",
     "release_date": "2026-10-23",
     "runtime": 137,
-    "providers": []
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ]
   },
   "1400940": {
     "id": 1400940,
@@ -5966,12 +5973,6 @@ window.FA_PUBLISHED = {
         "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
         "region": "US",
         "type": "flatrate"
-      },
-      {
-        "name": "Netflix Standard with Ads",
-        "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-        "region": "US",
-        "type": "flatrate"
       }
     ]
   },
@@ -7241,14 +7242,7 @@ window.FA_PUBLISHED = {
     "created_by": [
       "Ved Raj"
     ],
-    "providers": [
-      {
-        "name": "Hulu",
-        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-        "region": "US",
-        "type": "flatrate"
-      }
-    ]
+    "providers": []
   },
   "328402": {
     "id": 328402,
@@ -15249,12 +15243,6 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "runtime": 97,
     "providers": [
-      {
-        "name": "VIX",
-        "logo_path": "/ieJ55scAVrvboTpeJcZa3JlLIrS.png",
-        "region": "US",
-        "type": "flatrate"
-      },
       {
         "name": "ViX Premium Amazon Channel",
         "logo_path": "/dZn7SR1rarhMVKnO0OXCAvMjbcv.png",
@@ -42367,7 +42355,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-20",
     "date_kind": "release",
     "runtime": 178,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1322273": {
@@ -74877,14 +74872,7 @@ window.FA_PUBLISHED = {
       "Ravi Dubey",
       "Sargun Mehta"
     ],
-    "providers": [
-      {
-        "name": "Hulu",
-        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-        "region": "US",
-        "type": "flatrate"
-      }
-    ],
+    "providers": [],
     "providers_wtw": []
   },
   "1564177": {
@@ -87873,7 +87861,14 @@ window.FA_PUBLISHED = {
       }
     ],
     "created_by": [],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Tencent Video",
+        "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1862684": {
@@ -90394,7 +90389,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-16",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1872903": {
@@ -93334,7 +93336,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-18",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1605999": {
@@ -95262,7 +95271,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-19",
     "date_kind": "release",
     "runtime": 84,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Pure Flix",
+        "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Great American Pure Flix Amazon Channel",
+        "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1665941": {
@@ -103156,7 +103178,14 @@ window.FA_PUBLISHED = {
     "created_by": [
       "Ece Yörenç"
     ],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1702274": {
@@ -103323,7 +103352,14 @@ window.FA_PUBLISHED = {
     "created_by": [
       "Nisha Ganatra"
     ],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1690780": {
@@ -103429,7 +103465,20 @@ window.FA_PUBLISHED = {
       "Paul Corrigan",
       "Brad Walsh"
     ],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Peacock Premium",
+        "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Peacock Premium Plus",
+        "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1667828": {
