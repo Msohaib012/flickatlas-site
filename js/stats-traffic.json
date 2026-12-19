@@ -1,8 +1,8 @@
 {
   "connected": true,
-  "generated": "2026-12-19T19:06:01Z",
+  "generated": "2026-12-19T21:11:42Z",
   "realtime": {
-    "active_users": 3
+    "active_users": 1
   },
   "today": {
     "users": 0,
@@ -12,8 +12,8 @@
   },
   "last7": {
     "users": 6728,
-    "pageviews": 6811,
-    "sessions": 6887,
+    "pageviews": 6813,
+    "sessions": 6892,
     "avg_session_seconds": 5.4
   },
   "top_pages": [
@@ -26,7 +26,7 @@
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 1159,
+      "views": 1160,
       "avg_time_seconds": 4.5
     },
     {
@@ -82,7 +82,7 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 6645,
+      "sessions": 6648,
       "users": 6486
     },
     {
@@ -131,7 +131,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1826
+      "users": 1827
     },
     {
       "country": "Singapore",
@@ -163,7 +163,7 @@
     },
     {
       "country": "China",
-      "users": 223
+      "users": 224
     },
     {
       "country": "Japan",
