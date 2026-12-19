@@ -49,6 +49,59 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "country": "MX",
+      "date": "2026-12-19",
+      "date_kind": "digital",
+      "id": 1778509,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-19",
+      "date_kind": "digital",
+      "id": 1665941,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "ES",
+      "date": "2026-12-19",
+      "date_kind": "digital",
+      "id": 1640315,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "BR",
+      "date": "2026-12-19",
+      "date_kind": "digital",
+      "id": 1825852,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-18",
+      "date_kind": "digital",
+      "id": 1619544,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-18",
+      "date_kind": "digital",
+      "id": 1393964,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2026-12-18",
       "date_kind": "digital",
@@ -58,7 +111,7 @@ window.FA_OTT = {
     },
     {
       "date": "2026-12-18",
-      "date_kind": "release",
+      "date_kind": "digital",
       "id": 1852796,
       "providers": [
         {
@@ -66,6 +119,59 @@ window.FA_OTT = {
           "name": "Netflix"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "DK",
+      "date": "2026-12-18",
+      "date_kind": "digital",
+      "id": 1863063,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-18",
+      "date_kind": "digital",
+      "id": 1859842,
+      "providers": [
+        {
+          "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name": "HBO Max"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-18",
+      "date_kind": "digital",
+      "id": 1828875,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "GB",
+      "date": "2026-12-18",
+      "date_kind": "digital",
+      "id": 1874448,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "GT",
+      "date": "2026-12-18",
+      "date_kind": "digital",
+      "id": 1843436,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "GB",
+      "date": "2026-12-18",
+      "date_kind": "digital",
+      "id": 1873412,
+      "providers": [],
       "type": "movie"
     },
     {
@@ -133,6 +239,14 @@ window.FA_OTT = {
       "type": "tv"
     },
     {
+      "country": "JP",
+      "date": "2026-12-17",
+      "date_kind": "digital",
+      "id": 1873175,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "date": "2026-12-16",
       "date_kind": "digital",
       "id": 1831555,
@@ -178,6 +292,27 @@ window.FA_OTT = {
           "name": "Netflix"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-16",
+      "date_kind": "digital",
+      "id": 1879919,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-16",
+      "date_kind": "digital",
+      "id": 1882756,
+      "providers": [],
       "type": "movie"
     },
     {
@@ -374,7 +509,7 @@ window.FA_OTT = {
     },
     {
       "date": "2026-12-14",
-      "date_kind": "release",
+      "date_kind": "digital",
       "id": 1870711,
       "providers": [
         {
@@ -395,6 +530,14 @@ window.FA_OTT = {
           "name": "Netflix"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-14",
+      "date_kind": "digital",
+      "id": 1478573,
+      "providers": [],
       "type": "movie"
     },
     {
@@ -766,6 +909,14 @@ window.FA_OTT = {
       "date": "2026-12-11",
       "date_kind": "digital",
       "id": 1842730,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-11",
+      "date_kind": "digital",
+      "id": 1826877,
       "providers": [],
       "type": "movie"
     },
@@ -6799,6 +6950,19 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "country": "JP",
+      "date": "2026-09-14",
+      "date_kind": "digital",
+      "id": 1769717,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        }
+      ],
+      "type": "movie"
     },
     {
       "date": "2026-09-11",

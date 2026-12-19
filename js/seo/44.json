@@ -1,6 +1,6 @@
 {
  "bucket": "44",
- "count": 100,
+ "count": 101,
  "titles": {
   "movie:10144": {
    "d": "The Little Mermaid (1989): Animation/Family film. Story: This colorful adventure tells the story of an… See cast, budget $40M, and TMDB rating 7.4/10.",
@@ -1457,7 +1457,7 @@
    "year": "2015"
   },
   "movie:1619544": {
-   "d": "Crappy Birthday to You (2026): Comedy film. Story: A husband tries to salvage his marriage with a… See cast and release date 18 December 2026.",
+   "d": "Crappy Birthday to You (2026): Comedy film. Story: A husband tries to salvage his marriage with a… See cast and TMDB rating 7.3/10.",
    "img": "https://image.tmdb.org/t/p/w780/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
    "industry": "world",
    "k": "Crappy Birthday to You, Crappy Birthday to You movie, Crappy Birthday to You cast, Crappy Birthday to You story, Crappy Birthday to You box office collection, Crappy Birthday to You budget, Crappy Birthday to You review, Crappy Birthday to You rating, Crappy Birthday to You release date, Crappy Birthday to You Comedy, international movies, FlickAtlas",
@@ -1486,7 +1486,14 @@
       "name": "Mike Amigorena"
      }
     ],
-    "description": "Crappy Birthday to You (2026): Comedy film. Story: A husband tries to salvage his marriage with a… See cast and release date 18 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 3,
+     "ratingValue": 7.3,
+     "worstRating": 0
+    },
+    "description": "Crappy Birthday to You (2026): Comedy film. Story: A husband tries to salvage his marriage with a… See cast and TMDB rating 7.3/10.",
     "director": [
      {
       "@type": "Person",
@@ -1508,7 +1515,7 @@
    },
    "modified": "",
    "published": "2026-12-18",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Crappy Birthday to You (2026)</h1>\n<p class=\"ssr-lead\">A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 18 December 2026</li><li>Runtime: 86 minutes</li><li>Director: Álex de la Iglesia</li><li>Genres: Comedy</li><li>Certification: +16</li><li>Original language: Spanish</li><li>Spoken languages: Spanish</li><li>Production countries: AR, Spain</li></ul>\n<h2>Top cast</h2>\n<ul><li>Adrián Suar as Julián</li><li>Griselda Siciliani as Felicitas</li><li>Benjamín Vicuña as Pichón</li><li>Violeta Urtizberea as Ayelén</li><li>Mike Amigorena as Christian</li><li>Martín Garabal as Osvaldo</li><li>Mónica Raiola as Olivia</li><li>Diego Capusotto as Ricardo</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Crappy Birthday to You (2026)</h1>\n<p class=\"ssr-lead\">A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 18 December 2026</li><li>Runtime: 86 minutes</li><li>Director: Álex de la Iglesia</li><li>Genres: Comedy</li><li>Certification: +16</li><li>Original language: Spanish</li><li>Spoken languages: Spanish</li><li>Production countries: AR, Spain</li><li>TMDB rating: 7.3/10 (3 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Adrián Suar as Julián</li><li>Griselda Siciliani as Felicitas</li><li>Benjamín Vicuña as Pichón</li><li>Violeta Urtizberea as Ayelén</li><li>Mike Amigorena as Christian</li><li>Martín Garabal as Osvaldo</li><li>Mónica Raiola as Olivia</li><li>Diego Capusotto as Ricardo</li></ul>\n</article>",
    "t": "Crappy Birthday to You (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
@@ -5448,6 +5455,62 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Ball Boy Tactics (2025)</h1>\n<p class=\"ssr-lead\">A quiet ex-gymnast and a playful basketball star fall into a slow-burning romance where every glance and touch speaks louder than words.</p>\n<h2>Key facts</h2>\n<ul><li>First air date: 5 June 2025</li><li>Seasons: 1 · Episodes: 8</li><li>Created by: Ji Seung-hyun</li><li>Director: Kim Eun-hye</li><li>Genres: Drama</li><li>Tagline: Off the court and into our hearts, will these two stick the landing of their college romance?</li><li>Certification: 19</li><li>Original language: Korean</li><li>Spoken languages: Korean</li><li>Production countries: South Korea</li><li>Network: Heavenly</li><li>Episode runtime: 30 minutes</li><li>TMDB rating: 7.7/10 (26 votes)</li><li>Status: Ended</li></ul>\n<h2>Top cast</h2>\n<ul><li>Choi Jae-hyeok as Kwon Jung-woo</li><li>Yeom Min-hyeok as Han Ji-won</li><li>Choi Rak-yeong as Byeon Seung-jin</li><li>Kwak Geon-hee as Yang Eun-oh</li></ul>\n<h2>Seasons</h2>\n<ul><li>Season 1 (8 episodes, 5 June 2025)</li></ul>\n</article>",
    "t": "Ball Boy Tactics (2025) — Seasons, Episodes, Cast & Story | FlickAtlas",
    "year": "2025"
+  },
+  "tv:296244": {
+   "d": "Frisco King (2026) is a Crime and Drama TV series. Explore its story: New Orleans gangster Russell Lee Washington Jr. lands…, cast, 1 season, and 8 episodes.",
+   "img": "https://image.tmdb.org/t/p/w780/6MG430e13pF7hGfI2ke0Luw4sP4.jpg",
+   "industry": "world",
+   "k": "Frisco King, Frisco King TV series, Frisco King cast, Frisco King story, Frisco King seasons, Frisco King episodes, Frisco King season 1, Frisco King 8 episodes, Frisco King first air date, Frisco King trailer, Frisco King Crime, Frisco King Drama, World Cinema TV series, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "TVSeries",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Samuel L. Jackson"
+     },
+     {
+      "@type": "Person",
+      "name": "Asa Germann"
+     },
+     {
+      "@type": "Person",
+      "name": "Kai Caster"
+     },
+     {
+      "@type": "Person",
+      "name": "Savanna Gann"
+     },
+     {
+      "@type": "Person",
+      "name": "Lilah Pate"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 4,
+     "ratingValue": 9.2,
+     "worstRating": 0
+    },
+    "description": "Frisco King (2026) is a Crime and Drama TV series. Explore its story: New Orleans gangster Russell Lee Washington Jr. lands…, cast, 1 season, and 8 episodes.",
+    "genre": [
+     "Crime",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/6MG430e13pF7hGfI2ke0Luw4sP4.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/show?id=296244",
+    "name": "Frisco King",
+    "numberOfEpisodes": 8,
+    "numberOfSeasons": 1,
+    "startDate": "2026-12-18",
+    "url": "https://flickatlas.co.uk/show?id=296244"
+   },
+   "modified": "",
+   "published": "2026-12-19",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Frisco King (2026)</h1>\n<p class=\"ssr-lead\">New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.</p>\n<h2>Key facts</h2>\n<ul><li>First air date: 18 December 2026</li><li>Seasons: 1 · Episodes: 8</li><li>Created by: Taylor Sheridan</li><li>Genres: Crime, Drama, Comedy</li><li>Tagline: All hail the new king.</li><li>Certification: TV-MA</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>Network: Paramount+</li><li>Official trailer: Final Trailer</li><li>TMDB rating: 9.2/10 (4 votes)</li><li>Status: Returning Series</li></ul>\n<h2>Top cast</h2>\n<ul><li>Samuel L. Jackson as Russell Lee Washington Jr.</li><li>Asa Germann as Teddy</li><li>Kai Caster as Keith</li><li>Savanna Gann as Avery</li><li>Lilah Pate as London</li></ul>\n<h2>Seasons</h2>\n<ul><li>Season 1 (8 episodes, 18 December 2026)</li></ul>\n</article>",
+   "t": "Frisco King (2026) — Seasons, Episodes, Cast & Story | FlickAtlas",
+   "year": "2026"
   },
   "tv:301944": {
    "d": "Marriage Toxin (2026) is an Animation and Action & Adventure TV series. Explore its story: For centuries, the deadly arts have been perfected by… and cast.",

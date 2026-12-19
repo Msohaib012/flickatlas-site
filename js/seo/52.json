@@ -1,6 +1,6 @@
 {
  "bucket": "52",
- "count": 105,
+ "count": 106,
  "titles": {
   "movie:10052": {
    "d": "Dragonfly (2002): Thriller/Fantasy film. Story: A grieving doctor is being contacted by his late wife… See cast, budget $60M, and TMDB rating 6.6/10.",
@@ -1573,6 +1573,70 @@
    "t": "Temps Mort (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1717652": {
+   "d": "The Lost Plot (2026): Comedy/Drama film. Story: Artur is a stand-up comedian who plans to turn his… See cast and TMDB rating 6.2/10.",
+   "img": "https://image.tmdb.org/t/p/w780/toYuxPyKVfoCOWZPruwrb0TRQI9.jpg",
+   "industry": "world",
+   "k": "The Lost Plot, The Lost Plot movie, The Lost Plot cast, The Lost Plot story, The Lost Plot box office collection, The Lost Plot budget, The Lost Plot review, The Lost Plot rating, The Lost Plot release date, The Lost Plot Comedy, The Lost Plot Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Alexandre Nero"
+     },
+     {
+      "@type": "Person",
+      "name": "Manoela Aliperti"
+     },
+     {
+      "@type": "Person",
+      "name": "Caio Horowicz"
+     },
+     {
+      "@type": "Person",
+      "name": "Karen Acioly"
+     },
+     {
+      "@type": "Person",
+      "name": "Felipe Frazão"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 3,
+     "ratingValue": 6.2,
+     "worstRating": 0
+    },
+    "description": "The Lost Plot (2026): Comedy/Drama film. Story: Artur is a stand-up comedian who plans to turn his… See cast and TMDB rating 6.2/10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "André Klotzel"
+     }
+    ],
+    "duration": "PT97M",
+    "genre": [
+     "Comedy",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/toYuxPyKVfoCOWZPruwrb0TRQI9.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1717652",
+    "name": "The Lost Plot",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-11-19"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1717652"
+   },
+   "modified": "",
+   "published": "2026-12-19",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Lost Plot (2026)</h1>\n<p class=\"ssr-lead\">Artur is a stand-up comedian who plans to turn his life around and write a book about the story of a female guerrilla fighter from the 1970s. He gets mugged and his computer containing his drafts is stolen, but an app takes photos of the people using the stolen computer and emails them to him.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 19 November 2026</li><li>Runtime: 97 minutes</li><li>Director: André Klotzel</li><li>Genres: Comedy, Drama</li><li>Certification: 14</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>Production countries: Brazil</li><li>TMDB rating: 6.2/10 (3 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Alexandre Nero as Artur</li><li>Manoela Aliperti as Vivi</li><li>Caio Horowicz as Gabriel</li><li>Karen Acioly</li><li>Felipe Frazão</li><li>Julia Ianina</li><li>Pamella Machado as Ticiane</li><li>Luis Miranda</li><li>Rubens Santos</li><li>Paulo Tiefenthaler</li></ul>\n</article>",
+   "t": "The Lost Plot (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1741752": {
    "d": "Super Space Sheriff Gavan Infinity VS Raiya (2026): Action/Adventure film. Story: Seeking the truth behind the \"Biscatonic Cluster… See cast.",
    "img": "https://image.tmdb.org/t/p/w780/jRVz6Q9FP7OAAgQT3oAnIlbJWZs.jpg",
@@ -2202,7 +2266,7 @@
    "modified": "",
    "published": "2026-12-12",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Festival Gorilla (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 19 December 2026</li><li>Director: André Castro</li><li>Certification: L</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>Production countries: Brazil</li><li>Status: In Production</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Festival Gorilla (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 19 December 2026</li><li>Director: André Castro</li><li>Certification: L</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>Production countries: Brazil</li></ul>\n</article>",
    "t": "Festival Gorilla (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

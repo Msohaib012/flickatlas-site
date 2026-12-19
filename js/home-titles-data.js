@@ -3621,8 +3621,8 @@ window.FA_PUBLISHED = {
     "title": "Dune: Part Three",
     "poster_path": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
     "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-    "vote_average": 7.243,
-    "vote_count": 218,
+    "vote_average": 7.278,
+    "vote_count": 268,
     "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "industry": "world",
     "original_language": "en",
@@ -35393,7 +35393,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.5771
+    "popularity": 0.4904
   },
   "1269278": {
     "id": 1269278,
@@ -56738,7 +56738,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 1.0087
+    "popularity": 1.0418
   },
   "1625655": {
     "id": 1625655,
@@ -56793,7 +56793,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.2479
+    "popularity": 0.274
   },
   "1584720": {
     "id": 1584720,
@@ -56880,7 +56880,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.5423
+    "popularity": 0.6502
   },
   "1874390": {
     "id": 1874390,
@@ -56997,7 +56997,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.1322
+    "popularity": 0.0993
   },
   "1630464": {
     "id": 1630464,
@@ -57050,7 +57050,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.2338
+    "popularity": 0.3102
   },
   "1370191": {
     "id": 1370191,
@@ -57102,7 +57102,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 1.0505
+    "popularity": 1.346
   },
   "1473784": {
     "id": 1473784,
@@ -57137,25 +57137,27 @@ window.FA_PUBLISHED = {
   "1863063": {
     "id": 1863063,
     "type": "movie",
-    "title": "Chat",
+    "title": "Chat - A Film About Rasmus Søndergaard",
     "poster_path": "/i9eo7DbNPKTIO8qgbpyFP8gJJWG.jpg",
     "backdrop_path": "/3xT3ViilZJkkA9N1hRAK7y1mYdh.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "",
+    "overview": "CHAT is an honest and intimate portrait of a young man chasing his dreams in a world where the boundaries between private life and public persona are gradually fading. A story about ambition, expectations and the price of wanting to reach the very top.",
     "industry": "world",
     "original_language": "da",
     "origin_country": [
       "DK"
     ],
     "production_countries": [],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "da"
+    ],
     "published_at": "2026-12-11",
     "date_kind": "release",
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.7964
+    "popularity": 1.3579
   },
   "1213643": {
     "id": 1213643,
@@ -57240,7 +57242,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.6572
+    "popularity": 0.7693
   },
   "1566920": {
     "id": 1566920,
@@ -57311,7 +57313,7 @@ window.FA_PUBLISHED = {
     "backdrop_path": "/8zJ7pMb4puV9ocJlrG0Y1yBD4y4.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "It delves into a fraud case allegedly worth 200 Indian rupees and the network of connections involving Bollywood celebrities and politics.",
+    "overview": "A love story, a ₹200-crore scam and a trail of broken trust. This documentary tracks the Sukesh Chandrashekhar case and a system that let him thrive.",
     "industry": "bollywood",
     "original_language": "hi",
     "origin_country": [
@@ -57331,7 +57333,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-18",
-    "popularity": 1.5499
+    "popularity": 2.766
   },
   "1605999": {
     "id": 1605999,
@@ -57385,7 +57387,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.224
+    "popularity": 0.3225
   },
   "1433601": {
     "id": 1433601,
@@ -57439,7 +57441,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.5384
+    "popularity": 0.6681
   },
   "1741752": {
     "id": 1741752,
@@ -57543,7 +57545,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.0739
+    "popularity": 0.1523
   },
   "16130": {
     "id": 16130,
@@ -57595,7 +57597,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 1.3746
+    "popularity": 1.4205
   },
   "1546991": {
     "id": 1546991,
@@ -57648,7 +57650,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.1023
+    "popularity": 0.0647
   },
   "1799520": {
     "id": 1799520,
@@ -57698,7 +57700,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.4119
+    "popularity": 0.4493
   },
   "1875661": {
     "id": 1875661,
@@ -57750,10 +57752,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.6581
+    "popularity": 0.7543
   },
   "1873106": {
     "id": 1873106,
@@ -57777,10 +57779,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.2593
+    "popularity": 0.6938
   },
   "1765857": {
     "id": 1765857,
@@ -57867,10 +57869,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.1534
+    "popularity": 0.5003
   },
   "1316534": {
     "id": 1316534,
@@ -57955,10 +57957,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.1806
+    "popularity": 0.4121
   },
   "927711": {
     "id": 927711,
@@ -58006,10 +58008,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.278
+    "popularity": 0.4727
   },
   "1432706": {
     "id": 1432706,
@@ -58071,10 +58073,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-12",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.2232
+    "popularity": 0.1499
   },
   "1398505": {
     "id": 1398505,
@@ -58126,10 +58128,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.2291
+    "popularity": 0.202
   },
   "1620872": {
     "id": 1620872,
@@ -58182,10 +58184,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.1516
+    "popularity": 0.2419
   },
   "1860468": {
     "id": 1860468,
@@ -58249,10 +58251,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-12",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.539
+    "popularity": 0.3358
   },
   "1858073": {
     "id": 1858073,
@@ -58301,10 +58303,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.3139
+    "popularity": 0.5357
   },
   "1644270": {
     "id": 1644270,
@@ -58354,7 +58356,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.8131
+    "popularity": 0.8476
   },
   "1825852": {
     "id": 1825852,
@@ -58378,10 +58380,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.0444
+    "popularity": 0.0767
   },
   "1815810": {
     "id": 1815810,
@@ -58405,10 +58407,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.242
+    "popularity": 0.0896
   },
   "1803108": {
     "id": 1803108,
@@ -58434,17 +58436,17 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.2214
+    "popularity": 0.0868
   },
   "1778509": {
     "id": 1778509,
     "type": "movie",
-    "title": "AAA Guerra de Titanes 2026",
+    "title": "AAA Guerra de Titanes 2026 - Week 1",
     "poster_path": "/dEXpU9pPb9AaHl042vHm0mCiyLa.jpg",
-    "backdrop_path": "/ySiN14PBpA663zwAW5yh6lTsKyt.jpg",
+    "backdrop_path": "/y2ZkyGi4OGQl7irFbQCw1nQGO9O.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Guerra de Titanes 2026 is a professional wrestling event produced by Lucha Libre AAA Worldwide. It takes place on December 19, 2026, at Arena Guadalajara in Guadalajara, Mexico.",
@@ -58465,7 +58467,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.6473
+    "popularity": 1.0152
   },
   "1773266": {
     "id": 1773266,
@@ -58489,10 +58491,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.9538
+    "popularity": 1.5381
   },
   "1754947": {
     "id": 1754947,
@@ -58515,7 +58517,7 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-12",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [
       {
         "name": "Pure Flix",
@@ -58531,7 +58533,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-19",
-    "popularity": 0.738
+    "popularity": 1.3185
   },
   "1665941": {
     "id": 1665941,
@@ -58551,10 +58553,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-12",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.1472
+    "popularity": 0.1698
   },
   "1640315": {
     "id": 1640315,
@@ -58578,10 +58580,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.0915
+    "popularity": 0.1166
   },
   "1171615": {
     "id": 1171615,
@@ -58605,10 +58607,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-12",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.2388
+    "popularity": 0.1891
   },
   "1873332": {
     "id": 1873332,
@@ -58633,7 +58635,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.2484
+    "popularity": 0.2906
   },
   "1828875": {
     "id": 1828875,
@@ -58660,7 +58662,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.2133
+    "popularity": 0.2789
   },
   "1401586": {
     "id": 1401586,
@@ -59813,7 +59815,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0
+    "popularity": 0.253
   },
   "124364": {
     "id": 124364,
@@ -61287,7 +61289,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 0.2651
+    "popularity": 0.2809
   },
   "1803729": {
     "id": 1803729,
@@ -63592,7 +63594,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 2.0295
+    "popularity": 2.0259
   },
   "1842444": {
     "id": 1842444,
@@ -64149,10 +64151,10 @@ window.FA_PUBLISHED = {
     "id": 1619544,
     "type": "movie",
     "title": "Crappy Birthday to You",
-    "poster_path": "/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
+    "poster_path": "/m7AgRea50I6AAtDuX0trrx6fxWs.jpg",
     "backdrop_path": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 7.3,
+    "vote_count": 3,
     "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
     "industry": "world",
     "original_language": "es",
@@ -64171,14 +64173,14 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-18",
-    "popularity": 1.4685
+    "popularity": 18.5362
   },
   "279405": {
     "id": 279405,
     "type": "tv",
     "title": "Sentencing",
     "poster_path": "/t4OXPn833JqUpmOrin4H7M6WD7s.jpg",
-    "backdrop_path": "/cFR6OtsuZLw6lFnP4qOs6HI6unX.jpg",
+    "backdrop_path": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
     "vote_average": 9.0,
     "vote_count": 1,
     "overview": "Prosecutor Xu Rulin faces off against his former apprentice, Luo Xun, now a lawyer. As their rivalry unfolds, they come to understand each other’s intentions, finding common ground in their shared pursuit of justice.",
@@ -64197,7 +64199,7 @@ window.FA_PUBLISHED = {
     "status": "Returning Series",
     "providers": [],
     "first_air_date": "2026-12-18",
-    "popularity": 3.2524
+    "popularity": 6.7763
   },
   "1885337": {
     "id": 1885337,
@@ -64602,5 +64604,542 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-25",
     "popularity": 1.9906
+  },
+  "296244": {
+    "id": 296244,
+    "type": "tv",
+    "title": "Frisco King",
+    "poster_path": "/os92rN7yuta5okrQGldDIfWDJHk.jpg",
+    "backdrop_path": "/6MG430e13pF7hGfI2ke0Luw4sP4.jpg",
+    "vote_average": 9.25,
+    "vote_count": 4,
+    "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-19",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-18",
+    "popularity": 51.5328
+  },
+  "1395907": {
+    "id": 1395907,
+    "type": "movie",
+    "title": "Adhure Hum Adhure Tum",
+    "poster_path": "/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+    "backdrop_path": "/aHr0QzfhxP6Mp7YOP5KJk4Gv7Rh.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 1.7097
+  },
+  "1885895": {
+    "id": 1885895,
+    "type": "movie",
+    "title": "La Ch'tite Soirée",
+    "poster_path": "/wjcX2qdQPCVvE8FXF2qopuRDdYM.jpg",
+    "backdrop_path": "/pm9kTOfxRtmkFVW3eHjNZ2BiNlV.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-26",
+    "popularity": 0.0776
+  },
+  "1393964": {
+    "id": 1393964,
+    "type": "movie",
+    "title": "After the Silence",
+    "poster_path": "/pqSVjArHQgOcWp0fRlARMCsJJV8.jpg",
+    "backdrop_path": "/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
+    "vote_average": 10.0,
+    "vote_count": 2,
+    "overview": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 5.8961
+  },
+  "1593299": {
+    "id": 1593299,
+    "type": "movie",
+    "title": "The Difficult Bride",
+    "poster_path": "/y4HdnyUE13LgtMovP3nTaI4gJuR.jpg",
+    "backdrop_path": "/vDSlToGFMUmiUrZTixZy38utT8b.jpg",
+    "vote_average": 5.0,
+    "vote_count": 2,
+    "overview": "Zai, a bride-to-be in present-day Dhaka, is in love with her groom and dreams of a fairytale wedding, but secretly struggles with her body’s resistance to wedding rituals. As stress and emotional pain intensify, a mysterious woman with long hair begins appearing in Novera’s imagination.",
+    "industry": "bollywood",
+    "original_language": "bn",
+    "origin_country": [
+      "BD",
+      "FR",
+      "DE",
+      "NO",
+      "PT"
+    ],
+    "production_countries": [
+      "BD",
+      "DE",
+      "FR",
+      "NO",
+      "PT"
+    ],
+    "spoken_languages": [
+      "bn",
+      "en"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-09-06",
+    "popularity": 0.825
+  },
+  "1878137": {
+    "id": 1878137,
+    "type": "movie",
+    "title": "AAA Guerra de Titanes 2026 - Week 2",
+    "poster_path": "/cQ6H7nK4H6hiSxG4YaKYGTmiFys.jpg",
+    "backdrop_path": "/jUokavjW5Tw5LlhTpznbh5DlJUr.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Guerra de Titanes 2026 is a professional wrestling event produced by Lucha Libre AAA Worldwide. It takes place on December 19, 2026, at Arena Guadalajara in Guadalajara, Mexico.",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "MX"
+    ],
+    "production_countries": [
+      "MX"
+    ],
+    "spoken_languages": [
+      "es",
+      "en"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-26",
+    "popularity": 0.138
+  },
+  "1773270": {
+    "id": 1773270,
+    "type": "movie",
+    "title": "Hearts All Aglow",
+    "poster_path": "/x7Yw3QH2StMv9K8wIzxuIGhH1V.jpg",
+    "backdrop_path": "/2kSwFhrVAQxgcY0T6ouZReTxh5P.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Mari is a fiercely intelligent music historian who manages to get an invite to the annual Christmas gala for the local music museum and has one goal: secure an interview with Tasha the legendary Grammy award-winning singer, record producer, and museum’s founder. Mari has to summon the courage to ask the mogul who rarely does interviews these days for this favor, which proves more difficult than anticipated. Also crashing the gala is Julian, a polished and perpetually busy New York attorney on a mission of his own: his late mother received the autograph of Nat King Cole on a piece of sheet music when she was a young girl and he regrettably donated this treasured piece of family history to the DuPree Museum while emotionally numb in the aftermath of his mother’s death. Now his sister tells him she wants to give the framed sheet music to her daughter/his niece, who inherited her grandmother’s musical talent, for Christmas, and Julian is determined to bring it back home.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 2.1007
+  },
+  "1717652": {
+    "id": 1717652,
+    "type": "movie",
+    "title": "The Lost Plot",
+    "poster_path": "/jyIFWy5rIagFB9zGXwugCRKnrJP.jpg",
+    "backdrop_path": "/toYuxPyKVfoCOWZPruwrb0TRQI9.jpg",
+    "vote_average": 6.2,
+    "vote_count": 3,
+    "overview": "Artur is a stand-up comedian who plans to turn his life around and write a book about the story of a female guerrilla fighter from the 1970s. He gets mugged and his computer containing his drafts is stolen, but an app takes photos of the people using the stolen computer and emails them to him.",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-11-19",
+    "popularity": 0.8903
+  },
+  "1857943": {
+    "id": 1857943,
+    "type": "movie",
+    "title": "We Cry Together",
+    "poster_path": "/x3G1hMMC7fj9kKYCWmtUW3Am1uM.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A romantic drama thriller about Ayaan who is frustrated by his constant arguments with his partner Amira. He discovers a mysterious pamphlet promising to fulfil any wish. Upon accepting the offer, he awakens to find that both Ayaan and Amira have shockingly lost all ability to communicate leaving them only with each other to resolve their differences.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi",
+      "en"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-26",
+    "popularity": 0.352
+  },
+  "1530062": {
+    "id": 1530062,
+    "type": "movie",
+    "title": "Order of the Dragon",
+    "poster_path": "/rjLYCeQvDJpQrlT2PGdoBFtGvim.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In a world teetering on chaos, elite assassin John Rico is the go-to solution when the government wants threats removed-quietly and permanently. But when a mission goes sideways, he's given one last shot at redemption: track down and eliminate Mason Ryker, the final ghost of the feared underground unit known as The Order of the Dragon. As Rico's mission leads him to a small, danger-ridden town in Serbia, the lines between good and evil begin to blur. Is Ryker the monster he's made out to be, or is there a deeper conspiracy at play? What begins as a black-and-white hit spirals into a moral storm-and time is running out.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "DE",
+      "HR",
+      "US"
+    ],
+    "production_countries": [
+      "HR",
+      "DE",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 1.5812
+  },
+  "1751682": {
+    "id": 1751682,
+    "type": "movie",
+    "title": "The Night Arezou Disappeared",
+    "poster_path": "/wvqBmq8SvUEjaFL3q62Bkay2yBK.jpg",
+    "backdrop_path": "/hvFNlHGjxGlhUqnUnOn4rMyyhUN.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "During the 2022 protests in Tehran, piano teacher Rana’s teenage sister, Arezou, disappears. With her ex-partner and close friends, Rana searches for her through a long and desperate night, an experience shared by many Iranian families during the Women, Life, Freedom uprising. As the night goes on, they begin to see Arezou in strange, fleeting moments, making it harder to separate what is real from what they fear or remember. When Rana’s conservative sister arrives, tensions inside the family grow, caused by the very different ways the two women have learned to live in Iran.",
+    "industry": "world",
+    "original_language": "fa",
+    "origin_country": [
+      "IR",
+      "DE"
+    ],
+    "production_countries": [
+      "IR"
+    ],
+    "spoken_languages": [
+      "fa"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-10-22",
+    "popularity": 0.8737
+  },
+  "1843733": {
+    "id": 1843733,
+    "type": "movie",
+    "title": "The Trust",
+    "poster_path": "/bzGJOec0N0Qdi00Cni6qulndMMm.jpg",
+    "backdrop_path": "/aWMl2Rg6CSirhiEHpL4knp6gJAk.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-26",
+    "popularity": 1.2619
+  },
+  "1873175": {
+    "id": 1873175,
+    "type": "movie",
+    "title": "Minamo6 Warm Eternity",
+    "poster_path": "/gUkUuJng85ysphdJYpOArcgPrUG.jpg",
+    "backdrop_path": "/3uhpNCPbnsQsbmVrnugf0jBf8T9.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The star of this production is MINAMO!!  With her refined features, passionate gaze, and an overwhelming presence—complemented by a stunning figure—she is a beauty wrapped in an air of mystery.  Although she has announced her retirement from the adult film industry, effective at the end of December 2026, the legacy of MINAMO and REbecca will continue.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 1.2478
+  },
+  "1784204": {
+    "id": 1784204,
+    "type": "movie",
+    "title": "unbearableness",
+    "poster_path": "/9Ks08Rt1Lu43ctKL0LRqoBb4rlJ.jpg",
+    "backdrop_path": "/6AmTFU3rzD9CXJPXDjrvOUT9diw.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When emotional blindness and loneliness collide, bizarre chain of events unravels.",
+    "industry": "world",
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "ru"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-26",
+    "popularity": 0.1041
+  },
+  "1882756": {
+    "id": 1882756,
+    "type": "movie",
+    "title": "'Around the Room' with the cast of Avengers: Doomsday",
+    "poster_path": "/y6HCg7cqEQZdsPCHnym0PGxOCDE.jpg",
+    "backdrop_path": "/A3rvzpG92k4HZmLjaM6X58q2tSg.jpg",
+    "vote_average": 5.0,
+    "vote_count": 1,
+    "overview": "The Avengers: Doomsday cast plays Around the Room, sharing stories and memories.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-16",
+    "popularity": 1.7723
+  },
+  "1739612": {
+    "id": 1739612,
+    "type": "movie",
+    "title": "Sunnyside",
+    "poster_path": "/wuKbbHsdEQWoH83dRgXtaHhNFXN.jpg",
+    "backdrop_path": "/4JiiomXE0M9eJVLqHMF4taeJ1TO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Spanning decades, cultures, and quiet family secrets, Sunnyside is an intimate documentary portrait of Nicholas, a second-generation Greek-American reflecting on a lifetime of memory, identity, and profound transformation. From a cramped childhood bedroom in Sunnyside, Queens, to summers at a Long Island bungalow, the film explores the contrast between a rigid city upbringing and the fleeting freedom of youth. As Nicholas tells stories of his own path—architectural journeys in Paris, coming to terms with his identity in 1970s New York, and finding true partnership—he uncovers unspoken truths about his family's immigrant sacrifices and long-buried grief. Now the sole survivor of his family of seven, Nicholas preserves their fragile legacy, offering a deeply poignant meditation on what it means to hold the key to a forgotten past.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-26",
+    "popularity": 0.199
+  },
+  "1151573": {
+    "id": 1151573,
+    "type": "movie",
+    "title": "MISS UNIVERSO",
+    "poster_path": "/aqvebfcHe2YUyv6FDYkE0hemdHY.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-15",
+    "popularity": 1.2589
+  },
+  "1666330": {
+    "id": 1666330,
+    "type": "movie",
+    "title": "In the Prime of Life",
+    "poster_path": "/d1xMexyYG5r8yX9GTtDqnppcn98.jpg",
+    "backdrop_path": "/pVJVXMFRPmE3ZERebqrKqVqclcF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Set in early 1900s China, this film follows young Mao Zedong, Cai Hesen, Xiang Jingyu, and Yang Kaihui as they study at Hunan First Normal School. It captures their quest for knowledge, purpose, and a revolutionary path to save the country.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-26",
+    "popularity": 1.2753
+  },
+  "1478573": {
+    "id": 1478573,
+    "type": "movie",
+    "title": "Sourdough",
+    "poster_path": "/jfJqR1FDuKqDjPQuwhhKvhAxZLW.jpg",
+    "backdrop_path": "/hqaXsipLRUOTu3evX3oybtgVVvm.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A post college coming of age drama that follows Penn as she navigates the unsaid realities of young adult hood.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 2.3124
+  },
+  "1638257": {
+    "id": 1638257,
+    "type": "movie",
+    "title": "Adam",
+    "poster_path": "/kxeyznneEbg4HUlXQIidU3cna3o.jpg",
+    "backdrop_path": "/2eC6drcjxAR06Pwb5RyXx5NLfzl.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pl",
+    "origin_country": [
+      "PL"
+    ],
+    "production_countries": [
+      "PL"
+    ],
+    "spoken_languages": [
+      "pl"
+    ],
+    "published_at": "2026-12-19",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-22",
+    "popularity": 0.5851
   }
 };

@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-19T05:07:48Z",
+  "generated": "2026-12-19T07:05:08Z",
   "realtime": {
-    "active_users": 0
+    "active_users": 3
   },
   "today": {
-    "users": 294,
-    "pageviews": 274,
-    "sessions": 295,
-    "avg_session_seconds": 3.2
+    "users": 328,
+    "pageviews": 306,
+    "sessions": 329,
+    "avg_session_seconds": 3.4
   },
   "last7": {
-    "users": 7168,
-    "pageviews": 7263,
-    "sessions": 7384,
+    "users": 7209,
+    "pageviews": 7295,
+    "sessions": 7408,
     "avg_session_seconds": 5.2
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 4290,
+      "views": 4309,
       "avg_time_seconds": 3.3
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 1266,
+      "views": 1273,
       "avg_time_seconds": 4.5
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 7115,
-      "users": 6923
+      "sessions": 7141,
+      "users": 6961
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 298,
-      "users": 296
+      "sessions": 303,
+      "users": 301
     },
     {
       "source": "instagram.com",
@@ -137,7 +137,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1912
+      "users": 1932
     },
     {
       "country": "Singapore",
@@ -145,7 +145,7 @@
     },
     {
       "country": "Brazil",
-      "users": 826
+      "users": 827
     },
     {
       "country": "Hong Kong",
@@ -153,7 +153,7 @@
     },
     {
       "country": "Indonesia",
-      "users": 552
+      "users": 553
     },
     {
       "country": "United Kingdom",
@@ -165,11 +165,11 @@
     },
     {
       "country": "China",
-      "users": 236
+      "users": 238
     },
     {
       "country": "Germany",
-      "users": 233
+      "users": 237
     },
     {
       "country": "Canada",
@@ -179,7 +179,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 7119
+      "users": 7159
     },
     {
       "device": "mobile",

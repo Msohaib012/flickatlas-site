@@ -5741,8 +5741,8 @@ window.FA_PUBLISHED = {
     "title": "Dune: Part Three",
     "poster_path": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
     "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-    "vote_average": 7.243,
-    "vote_count": 218,
+    "vote_average": 7.278,
+    "vote_count": 268,
     "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "industry": "world",
     "popularity": 384.7677,
@@ -56609,7 +56609,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A father’s love knows no boundaries,but what happens when the path to his daughter lies beyond the boundaries of reality?  When supernatural forces drag his daughter into an unknown world, he risks everything, venturing into terrifying dimensions where fear, mystery, and impossible truths stand between him and the only person he cannot afford to lose.",
     "industry": "bollywood",
-    "popularity": 0.5771,
+    "popularity": 0.4904,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -92311,7 +92311,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "bollywood",
-    "popularity": 1.0087,
+    "popularity": 1.0418,
     "original_language": "te",
     "origin_country": [
       "IN"
@@ -92403,7 +92403,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A short montage about a woman between the state of death and dreams.",
     "industry": "world",
-    "popularity": 0.2479,
+    "popularity": 0.274,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -92548,7 +92548,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Set against the rustic backdrop of North Karnataka, this heartwarming comedy-drama celebrates community, laughter, and human connections in a joyful ode to living life to the fullest.",
     "industry": "bollywood",
-    "popularity": 0.5423,
+    "popularity": 0.6502,
     "original_language": "kn",
     "origin_country": [
       "IN"
@@ -92754,7 +92754,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The Boys recount some of their favourite chirstmas films while slightly inebriated...",
     "industry": "world",
-    "popularity": 0.1322,
+    "popularity": 0.0993,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -92838,7 +92838,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After being fired from Narrator Inc. The Narrator struggles to find any reasons to be happy until he runs into Santa .",
     "industry": "world",
-    "popularity": 0.2338,
+    "popularity": 0.3102,
     "original_language": "en",
     "origin_country": [
       "NL"
@@ -92925,7 +92925,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 1.0505,
+    "popularity": 1.346,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -93006,14 +93006,14 @@ window.FA_PUBLISHED = {
   "1863063": {
     "id": 1863063,
     "type": "movie",
-    "title": "Chat",
+    "title": "Chat - A Film About Rasmus Søndergaard",
     "poster_path": "/i9eo7DbNPKTIO8qgbpyFP8gJJWG.jpg",
     "backdrop_path": "/3xT3ViilZJkkA9N1hRAK7y1mYdh.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "",
+    "overview": "CHAT is an honest and intimate portrait of a young man chasing his dreams in a world where the boundaries between private life and public persona are gradually fading. A story about ambition, expectations and the price of wanting to reach the very top.",
     "industry": "world",
-    "popularity": 0.7964,
+    "popularity": 1.3579,
     "original_language": "da",
     "origin_country": [
       "DK"
@@ -93032,11 +93032,13 @@ window.FA_PUBLISHED = {
     "tagline": "",
     "status": "Released",
     "production_countries": [],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "da"
+    ],
     "certification": "",
     "release_date": "2026-12-18",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 73,
     "providers": [],
     "providers_wtw": []
   },
@@ -93166,7 +93168,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In his third HBO comedy special, Gary Gulman explores why he feels most comfortable in a room with thousands of strangers laughing at him.",
     "industry": "world",
-    "popularity": 0.6572,
+    "popularity": 0.7693,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -93309,9 +93311,9 @@ window.FA_PUBLISHED = {
     "backdrop_path": "/8zJ7pMb4puV9ocJlrG0Y1yBD4y4.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "It delves into a fraud case allegedly worth 200 Indian rupees and the network of connections involving Bollywood celebrities and politics.",
+    "overview": "A love story, a ₹200-crore scam and a trail of broken trust. This documentary tracks the Sukesh Chandrashekhar case and a system that let him thrive.",
     "industry": "bollywood",
-    "popularity": 1.5499,
+    "popularity": 2.766,
     "original_language": "hi",
     "origin_country": [
       "IN"
@@ -93335,7 +93337,7 @@ window.FA_PUBLISHED = {
     "certification": "NC16",
     "release_date": "2026-12-18",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 95,
     "providers": [
       {
         "name": "Netflix",
@@ -93344,7 +93346,14 @@ window.FA_PUBLISHED = {
         "type": "flatrate"
       }
     ],
-    "providers_wtw": []
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
   },
   "1605999": {
     "id": 1605999,
@@ -93397,7 +93406,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Pallab (20), lives in the quarters of a tea-garden with his father, an officer there, who is a psychiatric patient who turns violent intermittently. Unable to bear the torture, Pallab's mother leaves home with his younger sister 8 years ago. Pallab refused to leave his father. 8 years later, Pallab sets out to find them. He finally finds them in a distant town, living with her new partner and two daughters. Apparently a happy family, their mutual relationships start to crack after his arrival.",
     "industry": "bollywood",
-    "popularity": 0.224,
+    "popularity": 0.3225,
     "original_language": "bn",
     "origin_country": [
       "IN"
@@ -93487,7 +93496,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "On an ordinary late afternoon, a woman receives a visitor who claims to have rented the room she lives in.",
     "industry": "world",
-    "popularity": 0.5384,
+    "popularity": 0.6681,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -93655,7 +93664,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0739,
+    "popularity": 0.1523,
     "original_language": "es",
     "origin_country": [
       "GT"
@@ -93738,7 +93747,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Set in a remote Sri Lankan village, it follows Thilakasiri, shaped by tradition and repression, living with his mother, sister, mute brother, and his equanimous father, Karanduhami. After marrying Kamalavathi, household tensions erupt, fueled by Ariyawathi’s jealousy and accusations. Haunted by rage and doubt, Thilakasiri murders his father. After prison, he becomes a monk seeking redemption, yet guilt and memory persist.",
     "industry": "world",
-    "popularity": 1.3746,
+    "popularity": 1.4205,
     "original_language": "si",
     "origin_country": [
       "LK"
@@ -93818,7 +93827,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "When Bharath, an Indian-origin Cambodian videographer, and his sister Nikki confront their estranged father after fifteen years, a week of healing begins. Just as forgiveness seems possible, they discover he died weeks ago. In a supernatural climax, the family shares a last supper with his spirit, finding redemption through love and forgiveness.",
     "industry": "world",
-    "popularity": 0.1023,
+    "popularity": 0.0647,
     "original_language": "km",
     "origin_country": [
       "KH",
@@ -93954,7 +93963,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Based on August Strindberg's play - The Father, the film unfolds in a quiet hill town in Uttarakhand, India. Gaurav, a former police officer shaped by a violent past, returns home after a forced resignation, carrying wounded pride and buried rage. His wife, Garima, once bound to him by love, now lives in a marriage that has slowly silenced her. Between them stands their teenage daughter, Tanvi, uncertain of her future. Gaurav is determined to shape Tanvi in his image, pushing her towards the police force, seeking redemption through her. Garima, haunted by his violence, fights to keep her daughter from inheriting his violence. Yet, in protecting her, she replaces his dream with one of her own. As their conflict deepens, Garima plants doubt about Gaurav’s fatherhood. Trust collapses. Suspicion consumes him, and reality begins to fracture for Gaurav. The truth comes too late, and silence settles where love once lived.",
     "industry": "bollywood",
-    "popularity": 0.4119,
+    "popularity": 0.4493,
     "original_language": "hi",
     "origin_country": [
       "IN"
@@ -94036,7 +94045,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Paralyzed by creative anxiety, graduate student J crosses paths with Yuna, a 12-year-old runaway. Opening up about her troubled home life, the girl asks J to pose as her mother, and soon brings him to meet Yoshikawa—an elderly man with cognitive impairment whom Yuna claims is her \"grandfather.\" Together, the three slip into a shared reality, spinning absurdly joyful false memories. Yet when their fragile charade unravels, J and Yuna set out to help Yoshikawa uncover the truth about his real family.",
     "industry": "world",
-    "popularity": 0.6581,
+    "popularity": 0.7543,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -94053,7 +94062,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "JP"
     ],
@@ -94077,7 +94086,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "At Rovaniemi in Lapland, it's Christmas all year round. But as winter approaches, the pressure is on to get Santaland ready for thousands of visitors. This documentary goes behind the scenes to meet the people working hard to make Christmas happen, from reindeer herders to huskies pulling sleighs across frozen lakes. As the countdown builds towards opening day, hotel teams prepare to welcome guests from around the world and safari guides head out in search of the Northern Lights.",
     "industry": "world",
-    "popularity": 0.2593,
+    "popularity": 0.6938,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -94096,7 +94105,7 @@ window.FA_PUBLISHED = {
       "TV Movie"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "GB"
     ],
@@ -94217,7 +94226,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The story follows Priya and Aarya's close bond, shifting between her present-day sadness after they drifted apart and warm memories of their past. Flashbacks of their easy laughter and unspoken feelings constantly contrast against the quiet emptiness of her current life. What started as lighthearted closeness now lingers as a bittersweet longing in memories that stay behind long after they have gone their separate ways.",
     "industry": "bollywood",
-    "popularity": 0.1534,
+    "popularity": 0.5003,
     "original_language": "te",
     "origin_country": [
       "IN"
@@ -94234,7 +94243,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "Some bonds never fade—they only echo louder in memory",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "te"
@@ -94354,7 +94363,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1806,
+    "popularity": 0.4121,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -94372,7 +94381,7 @@ window.FA_PUBLISHED = {
       "Family"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -94437,7 +94446,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Set against the stark backdrop of a remote forest in West Bengal, the film unfolds over one night as four men from different professional backgrounds gather to wait for the last rites of a woman who has died by suicide. As the night progresses, their conversations and stories bring buried emotions and human contradictions to the surface.",
     "industry": "bollywood",
-    "popularity": 0.278,
+    "popularity": 0.4727,
     "original_language": "bn",
     "origin_country": [
       "IN"
@@ -94454,7 +94463,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "Badal Sircar's Centenary Tribute by Sekhar Das",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "bn"
@@ -94556,7 +94565,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two siblings set out to make a film about the night their parents' marriage fell apart. In rehearsal, every take turns into a fight over whose memory is right. Meanwhile, the two actors playing their parents grow closer.",
     "industry": "world",
-    "popularity": 0.2232,
+    "popularity": 0.1499,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -94573,7 +94582,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "\"We've been over this.\"",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -94640,7 +94649,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Marginal people of Sundarban, there Moti has many dreams that are too elusive for her. she is low cast lady, very lonely and use to portrayed character of queen on village jatra on stage. She chose to marry higher cast Bramhin Hori but villagers wanted to drive them away. But she did not leave the village at all. Moti practically bonded with the river of this village as a woman. Her name is Dansa, Moti befriends with her. Moti’s dreams of an alternative survival. She used to catch the shrimp from the river by hand-net to live her living hood. Once she found a baby girl on the river. she seems her companion Dasa gifts her a dream. However, that daughter never being her companion, she elopes from the villager. Everyone was against Moti’s living hood. Moti resist all obstacles, she dream with her roots.",
     "industry": "bollywood",
-    "popularity": 0.2291,
+    "popularity": 0.202,
     "original_language": "bn",
     "origin_country": [
       "IN"
@@ -94657,7 +94666,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -94722,7 +94731,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A Filmmaker friend meets a farmer in the Himalayas through a Driver who loves his village and attempts to restore his sense of belonging.",
     "industry": "bollywood",
-    "popularity": 0.1516,
+    "popularity": 0.2419,
     "original_language": "bn",
     "origin_country": [
       "IN"
@@ -94739,7 +94748,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -94840,7 +94849,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Short film",
     "industry": "world",
-    "popularity": 0.539,
+    "popularity": 0.3358,
     "original_language": "tr",
     "origin_country": [
       "TR"
@@ -94855,7 +94864,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -94914,7 +94923,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "High in the Himalayas, Tara, an ageing Gaddi shepherd, leads his herd across perilous mountain passes during seasonal migrations, sustaining a way of life shaped by generations but now slowly fading. Far away in a remote village, his 13-year-old daughter Saiba dreams of continuing her education, though schooling ends after eighth grade. Their parallel journeys reveal two different futures shaped by the same rugged land, where tradition and aspiration quietly meet.",
     "industry": "bollywood",
-    "popularity": 0.3139,
+    "popularity": 0.5357,
     "original_language": "hi",
     "origin_country": [
       "IN"
@@ -94931,7 +94940,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -94996,7 +95005,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two lifelong friends go on a camping and fishing trip in their home state of Wyoming.",
     "industry": "world",
-    "popularity": 0.8131,
+    "popularity": 0.8476,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -95033,7 +95042,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0444,
+    "popularity": 0.0767,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -95048,7 +95057,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "BR"
     ],
@@ -95072,7 +95081,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A surreal and burlesque presentation of football stadiums and the game dynamics they induce.",
     "industry": "world",
-    "popularity": 0.242,
+    "popularity": 0.0896,
     "original_language": "fr",
     "origin_country": [
       "BE"
@@ -95089,7 +95098,7 @@ window.FA_PUBLISHED = {
       "Animation"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "BE"
     ],
@@ -95113,7 +95122,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The year is 2085. Any crime committed lands civilians in prison where they're forced to face their fate as first wave combatants in a futuristic war. Two young men must decide which of them is going to be sent as fodder first, all the while fighting to maintain their humanity.",
     "industry": "world",
-    "popularity": 0.2214,
+    "popularity": 0.0868,
     "original_language": "en",
     "origin_country": [
       "IE",
@@ -95132,7 +95141,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "Who goes first?",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "IE",
       "NL"
@@ -95150,14 +95159,14 @@ window.FA_PUBLISHED = {
   "1778509": {
     "id": 1778509,
     "type": "movie",
-    "title": "AAA Guerra de Titanes 2026",
+    "title": "AAA Guerra de Titanes 2026 - Week 1",
     "poster_path": "/dEXpU9pPb9AaHl042vHm0mCiyLa.jpg",
-    "backdrop_path": "/ySiN14PBpA663zwAW5yh6lTsKyt.jpg",
+    "backdrop_path": "/y2ZkyGi4OGQl7irFbQCw1nQGO9O.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Guerra de Titanes 2026 is a professional wrestling event produced by Lucha Libre AAA Worldwide. It takes place on December 19, 2026, at Arena Guadalajara in Guadalajara, Mexico.",
     "industry": "world",
-    "popularity": 0.6473,
+    "popularity": 1.0152,
     "original_language": "en",
     "origin_country": [
       "MX"
@@ -95199,7 +95208,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Billie is a workaholic realtor who heads home for Christmas but her journey is derailed after a loveable but chaotic canine named Yappy almost causes her car to crash. After talking to Yappy's owner, the mysterious yet oddly familiar Mrs. C, Billie agrees to watch Yappy while she visits her grandchildren for the holidays. Yappy ends up playing the role of matchmaker and new best friend, pulling Billie towards her traveling contractor ex-boyfriend from high school, Hutch. Eager to move on, she's determined to leave Hutch in the past, but when her mother hires him to work on their shed, she finds herself spending more time with him than she ever expected. As the holidays draw closer, Billie begins to question whether chasing her dream of becoming her firm's number one seller is truly what she wants. When the mysterious Mrs. C leaves her cabin for Billie and Hutch to breathe new life into, her answer may come sooner than expected.",
     "industry": "world",
-    "popularity": 0.9538,
+    "popularity": 1.5381,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -95218,7 +95227,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -95242,7 +95251,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Natasha Lloyd has built a unique business helping clients locate thoughtful, one-of-a-kind gifts for the people they love. When overworked surgeon Ryan Bartlett finds himself tasked with purchasing meaningful Christmas gifts for his entire family, he hires Natasha for help. To uncover the perfect presents, Natasha agrees to pose as Ryan’s girlfriend and spend the holiday season getting to know his family. What begins as a professional arrangement soon becomes something much more as Natasha discovers the true meaning of family, belonging, and love at Christmas.",
     "industry": "world",
-    "popularity": 0.738,
+    "popularity": 1.3185,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -95261,7 +95270,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "CA",
       "US"
@@ -95285,7 +95294,20 @@ window.FA_PUBLISHED = {
         "type": "flatrate"
       }
     ],
-    "providers_wtw": []
+    "providers_wtw": [
+      {
+        "name": "Pure Flix",
+        "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Great American Pure Flix Amazon Channel",
+        "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+        "region": "US",
+        "kind": "flatrate"
+      }
+    ]
   },
   "1665941": {
     "id": 1665941,
@@ -95297,7 +95319,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1472,
+    "popularity": 0.1698,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -95312,7 +95334,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -95332,7 +95354,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0915,
+    "popularity": 0.1166,
     "original_language": "es",
     "origin_country": [
       "ES"
@@ -95350,7 +95372,7 @@ window.FA_PUBLISHED = {
       "Science Fiction"
     ],
     "tagline": "",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [
       "ES"
     ],
@@ -95374,7 +95396,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "What begins as an inquiry into a journalist’s disappearance spirals into a stark confrontation with deeply rooted political manipulation and the brutal machinery of control.",
     "industry": "bollywood",
-    "popularity": 0.2388,
+    "popularity": 0.1891,
     "original_language": "bn",
     "origin_country": [
       "IN"
@@ -95391,7 +95413,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "When Truth Is Dirtier Than Dust.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -95415,7 +95437,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A couple navigates the complexities of love, ambition, and heartbreak as their relationship unfolds across three different stages of their lives, revealing how the beginning of something beautiful can become the end of everything.",
     "industry": "world",
-    "popularity": 0.2484,
+    "popularity": 0.2906,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -95455,7 +95477,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2133,
+    "popularity": 0.2789,
     "original_language": "fr",
     "origin_country": [
       "CA"
@@ -97582,7 +97604,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Sera is a lonely young woman whose stagnant life revolves around her roommate Iris. When their co-dependent friendship starts to fall apart, Sera is forced to face the life she’s been avoiding and the possibility that Iris might be the problem.",
     "industry": "world",
-    "popularity": 0,
+    "popularity": 0.253,
     "original_language": "en",
     "origin_country": [
       "BE"
@@ -100190,7 +100212,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A young woman faces repeated marriage rejections due to her dark complexion. Her life transforms when an unconventional photographer arrives who values inner beauty over appearance.",
     "industry": "bollywood",
-    "popularity": 0.2651,
+    "popularity": 0.2809,
     "original_language": "mr",
     "origin_country": [
       "IN"
@@ -104205,7 +104227,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Bullied and isolated at high school, Ishikawa holds on to his love of comedy. He puts everything into a sketch for the school festival, hoping to reclaim a youth that seemed to be slipping away.",
     "industry": "world",
-    "popularity": 2.0295,
+    "popularity": 2.0259,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -105116,13 +105138,13 @@ window.FA_PUBLISHED = {
     "id": 1619544,
     "type": "movie",
     "title": "Crappy Birthday to You",
-    "poster_path": "/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
+    "poster_path": "/m7AgRea50I6AAtDuX0trrx6fxWs.jpg",
     "backdrop_path": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 7.3,
+    "vote_count": 3,
     "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
     "industry": "world",
-    "popularity": 1.4685,
+    "popularity": 18.5362,
     "original_language": "es",
     "origin_country": [
       "AR"
@@ -105159,12 +105181,12 @@ window.FA_PUBLISHED = {
     "type": "tv",
     "title": "Sentencing",
     "poster_path": "/t4OXPn833JqUpmOrin4H7M6WD7s.jpg",
-    "backdrop_path": "/cFR6OtsuZLw6lFnP4qOs6HI6unX.jpg",
+    "backdrop_path": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
     "vote_average": 9.0,
     "vote_count": 1,
     "overview": "Prosecutor Xu Rulin faces off against his former apprentice, Luo Xun, now a lawyer. As their rivalry unfolds, they come to understand each other’s intentions, finding common ground in their shared pursuit of justice.",
     "industry": "world",
-    "popularity": 3.2524,
+    "popularity": 6.7763,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -105196,13 +105218,13 @@ window.FA_PUBLISHED = {
       "iQiyi"
     ],
     "number_of_seasons": 1,
-    "number_of_episodes": 1,
+    "number_of_episodes": 3,
     "channel": "CCTV-8",
     "episode_run_time": [],
     "seasons": [
       {
         "season_number": 1,
-        "episode_count": 1,
+        "episode_count": 30,
         "air_date": "2026-12-18",
         "name": "Season 1"
       }
@@ -105841,6 +105863,871 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "certification": "",
     "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "296244": {
+    "id": 296244,
+    "type": "tv",
+    "title": "Frisco King",
+    "poster_path": "/os92rN7yuta5okrQGldDIfWDJHk.jpg",
+    "backdrop_path": "/6MG430e13pF7hGfI2ke0Luw4sP4.jpg",
+    "vote_average": 9.25,
+    "vote_count": 4,
+    "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+    "industry": "world",
+    "popularity": 51.5328,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "s3EPaBCzwXM",
+      "name": "Final Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Comedy"
+    ],
+    "tagline": "All hail the new king.",
+    "status": "Returning Series",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2026-12-18",
+    "networks": [
+      "Paramount+"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 8,
+    "channel": "Paramount+",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 8,
+        "air_date": "2026-12-18",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Taylor Sheridan"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1395907": {
+    "id": 1395907,
+    "type": "movie",
+    "title": "Adhure Hum Adhure Tum",
+    "poster_path": "/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+    "backdrop_path": "/aHr0QzfhxP6Mp7YOP5KJk4Gv7Rh.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+    "industry": "bollywood",
+    "popularity": 1.7097,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "NC16",
+    "release_date": "2026-12-24",
+    "date_kind": "release",
+    "runtime": 119,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1885895": {
+    "id": 1885895,
+    "type": "movie",
+    "title": "La Ch'tite Soirée",
+    "poster_path": "/wjcX2qdQPCVvE8FXF2qopuRDdYM.jpg",
+    "backdrop_path": "/pm9kTOfxRtmkFVW3eHjNZ2BiNlV.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0776,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "TP",
+    "release_date": "2026-12-26",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1393964": {
+    "id": 1393964,
+    "type": "movie",
+    "title": "After the Silence",
+    "poster_path": "/pqSVjArHQgOcWp0fRlARMCsJJV8.jpg",
+    "backdrop_path": "/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
+    "vote_average": 10.0,
+    "vote_count": 2,
+    "overview": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
+    "industry": "world",
+    "popularity": 5.8961,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "EV2qSXsLT-E",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "tagline": "The truth doesn't hide. It waits.",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "R",
+    "release_date": "2026-12-18",
+    "date_kind": "release",
+    "runtime": 99,
+    "providers": [],
+    "providers_wtw": [
+      {
+        "name": "Amazon Video",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "region": "US",
+        "kind": "rent"
+      }
+    ]
+  },
+  "1593299": {
+    "id": 1593299,
+    "type": "movie",
+    "title": "The Difficult Bride",
+    "poster_path": "/y4HdnyUE13LgtMovP3nTaI4gJuR.jpg",
+    "backdrop_path": "/vDSlToGFMUmiUrZTixZy38utT8b.jpg",
+    "vote_average": 5.0,
+    "vote_count": 2,
+    "overview": "Zai, a bride-to-be in present-day Dhaka, is in love with her groom and dreams of a fairytale wedding, but secretly struggles with her body’s resistance to wedding rituals. As stress and emotional pain intensify, a mysterious woman with long hair begins appearing in Novera’s imagination.",
+    "industry": "bollywood",
+    "popularity": 0.825,
+    "original_language": "bn",
+    "origin_country": [
+      "BD",
+      "FR",
+      "DE",
+      "NO",
+      "PT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Fantasy",
+      "Drama",
+      "Thriller",
+      "Horror"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "BD",
+      "DE",
+      "FR",
+      "NO",
+      "PT"
+    ],
+    "spoken_languages": [
+      "bn",
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-09-06",
+    "date_kind": "festival",
+    "runtime": 87,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1878137": {
+    "id": 1878137,
+    "type": "movie",
+    "title": "AAA Guerra de Titanes 2026 - Week 2",
+    "poster_path": "/cQ6H7nK4H6hiSxG4YaKYGTmiFys.jpg",
+    "backdrop_path": "/jUokavjW5Tw5LlhTpznbh5DlJUr.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Guerra de Titanes 2026 is a professional wrestling event produced by Lucha Libre AAA Worldwide. It takes place on December 19, 2026, at Arena Guadalajara in Guadalajara, Mexico.",
+    "industry": "world",
+    "popularity": 0.138,
+    "original_language": "es",
+    "origin_country": [
+      "MX"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [
+      "MX"
+    ],
+    "spoken_languages": [
+      "es",
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-26",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1773270": {
+    "id": 1773270,
+    "type": "movie",
+    "title": "Hearts All Aglow",
+    "poster_path": "/x7Yw3QH2StMv9K8wIzxuIGhH1V.jpg",
+    "backdrop_path": "/2kSwFhrVAQxgcY0T6ouZReTxh5P.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Mari is a fiercely intelligent music historian who manages to get an invite to the annual Christmas gala for the local music museum and has one goal: secure an interview with Tasha the legendary Grammy award-winning singer, record producer, and museum’s founder. Mari has to summon the courage to ask the mogul who rarely does interviews these days for this favor, which proves more difficult than anticipated. Also crashing the gala is Julian, a polished and perpetually busy New York attorney on a mission of his own: his late mother received the autograph of Nat King Cole on a piece of sheet music when she was a young girl and he regrettably donated this treasured piece of family history to the DuPree Museum while emotionally numb in the aftermath of his mother’s death. Now his sister tells him she wants to give the framed sheet music to her daughter/his niece, who inherited her grandmother’s musical talent, for Christmas, and Julian is determined to bring it back home.",
+    "industry": "world",
+    "popularity": 2.1007,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "TV Movie"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-18",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1717652": {
+    "id": 1717652,
+    "type": "movie",
+    "title": "The Lost Plot",
+    "poster_path": "/jyIFWy5rIagFB9zGXwugCRKnrJP.jpg",
+    "backdrop_path": "/toYuxPyKVfoCOWZPruwrb0TRQI9.jpg",
+    "vote_average": 6.2,
+    "vote_count": 3,
+    "overview": "Artur is a stand-up comedian who plans to turn his life around and write a book about the story of a female guerrilla fighter from the 1970s. He gets mugged and his computer containing his drafts is stolen, but an app takes photos of the people using the stolen computer and emails them to him.",
+    "industry": "world",
+    "popularity": 0.8903,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "14",
+    "release_date": "2026-11-19",
+    "date_kind": "release",
+    "runtime": 97,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1857943": {
+    "id": 1857943,
+    "type": "movie",
+    "title": "We Cry Together",
+    "poster_path": "/x3G1hMMC7fj9kKYCWmtUW3Am1uM.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A romantic drama thriller about Ayaan who is frustrated by his constant arguments with his partner Amira. He discovers a mysterious pamphlet promising to fulfil any wish. Upon accepting the offer, he awakens to find that both Ayaan and Amira have shockingly lost all ability to communicate leaving them only with each other to resolve their differences.",
+    "industry": "bollywood",
+    "popularity": 0.352,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 250,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "tagline": "The only way out is through",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi",
+      "en"
+    ],
+    "certification": "U/A 13+",
+    "release_date": "2026-12-26",
+    "date_kind": "festival",
+    "runtime": 16,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1530062": {
+    "id": 1530062,
+    "type": "movie",
+    "title": "Order of the Dragon",
+    "poster_path": "/rjLYCeQvDJpQrlT2PGdoBFtGvim.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In a world teetering on chaos, elite assassin John Rico is the go-to solution when the government wants threats removed-quietly and permanently. But when a mission goes sideways, he's given one last shot at redemption: track down and eliminate Mason Ryker, the final ghost of the feared underground unit known as The Order of the Dragon. As Rico's mission leads him to a small, danger-ridden town in Serbia, the lines between good and evil begin to blur. Is Ryker the monster he's made out to be, or is there a deeper conspiracy at play? What begins as a black-and-white hit spirals into a moral storm-and time is running out.",
+    "industry": "world",
+    "popularity": 1.5812,
+    "original_language": "en",
+    "origin_country": [
+      "DE",
+      "HR",
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "HR",
+      "DE",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-18",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1751682": {
+    "id": 1751682,
+    "type": "movie",
+    "title": "The Night Arezou Disappeared",
+    "poster_path": "/wvqBmq8SvUEjaFL3q62Bkay2yBK.jpg",
+    "backdrop_path": "/hvFNlHGjxGlhUqnUnOn4rMyyhUN.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "During the 2022 protests in Tehran, piano teacher Rana’s teenage sister, Arezou, disappears. With her ex-partner and close friends, Rana searches for her through a long and desperate night, an experience shared by many Iranian families during the Women, Life, Freedom uprising. As the night goes on, they begin to see Arezou in strange, fleeting moments, making it harder to separate what is real from what they fear or remember. When Rana’s conservative sister arrives, tensions inside the family grow, caused by the very different ways the two women have learned to live in Iran.",
+    "industry": "world",
+    "popularity": 0.8737,
+    "original_language": "fa",
+    "origin_country": [
+      "IR",
+      "DE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IR"
+    ],
+    "spoken_languages": [
+      "fa"
+    ],
+    "certification": "",
+    "release_date": "2026-10-22",
+    "date_kind": "festival",
+    "runtime": 101,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1843733": {
+    "id": 1843733,
+    "type": "movie",
+    "title": "The Trust",
+    "poster_path": "/bzGJOec0N0Qdi00Cni6qulndMMm.jpg",
+    "backdrop_path": "/aWMl2Rg6CSirhiEHpL4knp6gJAk.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his.",
+    "industry": "world",
+    "popularity": 1.2619,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "PG",
+    "release_date": "2026-12-26",
+    "date_kind": "release",
+    "runtime": 67,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1873175": {
+    "id": 1873175,
+    "type": "movie",
+    "title": "Minamo6 Warm Eternity",
+    "poster_path": "/gUkUuJng85ysphdJYpOArcgPrUG.jpg",
+    "backdrop_path": "/3uhpNCPbnsQsbmVrnugf0jBf8T9.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The star of this production is MINAMO!!  With her refined features, passionate gaze, and an overwhelming presence—complemented by a stunning figure—she is a beauty wrapped in an air of mystery.  Although she has announced her retirement from the adult film industry, effective at the end of December 2026, the legacy of MINAMO and REbecca will continue.",
+    "industry": "world",
+    "popularity": 1.2478,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 75,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1784204": {
+    "id": 1784204,
+    "type": "movie",
+    "title": "unbearableness",
+    "poster_path": "/9Ks08Rt1Lu43ctKL0LRqoBb4rlJ.jpg",
+    "backdrop_path": "/6AmTFU3rzD9CXJPXDjrvOUT9diw.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When emotional blindness and loneliness collide, bizarre chain of events unravels.",
+    "industry": "world",
+    "popularity": 0.1041,
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "tagline": "This would be better for us both.",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "ru"
+    ],
+    "certification": "16+",
+    "release_date": "2026-12-26",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1882756": {
+    "id": 1882756,
+    "type": "movie",
+    "title": "'Around the Room' with the cast of Avengers: Doomsday",
+    "poster_path": "/y6HCg7cqEQZdsPCHnym0PGxOCDE.jpg",
+    "backdrop_path": "/A3rvzpG92k4HZmLjaM6X58q2tSg.jpg",
+    "vote_average": 5.0,
+    "vote_count": 1,
+    "overview": "The Avengers: Doomsday cast plays Around the Room, sharing stories and memories.",
+    "industry": "world",
+    "popularity": 1.7723,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "PG-13",
+    "release_date": "2026-12-16",
+    "date_kind": "release",
+    "runtime": 13,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1739612": {
+    "id": 1739612,
+    "type": "movie",
+    "title": "Sunnyside",
+    "poster_path": "/wuKbbHsdEQWoH83dRgXtaHhNFXN.jpg",
+    "backdrop_path": "/4JiiomXE0M9eJVLqHMF4taeJ1TO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Spanning decades, cultures, and quiet family secrets, Sunnyside is an intimate documentary portrait of Nicholas, a second-generation Greek-American reflecting on a lifetime of memory, identity, and profound transformation. From a cramped childhood bedroom in Sunnyside, Queens, to summers at a Long Island bungalow, the film explores the contrast between a rigid city upbringing and the fleeting freedom of youth. As Nicholas tells stories of his own path—architectural journeys in Paris, coming to terms with his identity in 1970s New York, and finding true partnership—he uncovers unspoken truths about his family's immigrant sacrifices and long-buried grief. Now the sole survivor of his family of seven, Nicholas preserves their fragile legacy, offering a deeply poignant meditation on what it means to hold the key to a forgotten past.",
+    "industry": "world",
+    "popularity": 0.199,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Family",
+      "Drama"
+    ],
+    "tagline": "Every Family Has a Story. He Is the Last One Left to Tell It.",
+    "status": "In Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "certification": "NR",
+    "release_date": "2026-12-26",
+    "date_kind": "release",
+    "runtime": 35,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1151573": {
+    "id": 1151573,
+    "type": "movie",
+    "title": "MISS UNIVERSO",
+    "poster_path": "/aqvebfcHe2YUyv6FDYkE0hemdHY.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 1.2589,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 17,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Science Fiction"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "14",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1666330": {
+    "id": 1666330,
+    "type": "movie",
+    "title": "In the Prime of Life",
+    "poster_path": "/d1xMexyYG5r8yX9GTtDqnppcn98.jpg",
+    "backdrop_path": "/pVJVXMFRPmE3ZERebqrKqVqclcF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Set in early 1900s China, this film follows young Mao Zedong, Cai Hesen, Xiang Jingyu, and Yang Kaihui as they study at Hunan First Normal School. It captures their quest for knowledge, purpose, and a revolutionary path to save the country.",
+    "industry": "world",
+    "popularity": 1.2753,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "release_date": "2026-12-26",
+    "date_kind": "release",
+    "runtime": 100,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1478573": {
+    "id": 1478573,
+    "type": "movie",
+    "title": "Sourdough",
+    "poster_path": "/jfJqR1FDuKqDjPQuwhhKvhAxZLW.jpg",
+    "backdrop_path": "/hqaXsipLRUOTu3evX3oybtgVVvm.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A post college coming of age drama that follows Penn as she navigates the unsaid realities of young adult hood.",
+    "industry": "world",
+    "popularity": 2.3124,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-14",
+    "date_kind": "release",
+    "runtime": 24,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1638257": {
+    "id": 1638257,
+    "type": "movie",
+    "title": "Adam",
+    "poster_path": "/kxeyznneEbg4HUlXQIidU3cna3o.jpg",
+    "backdrop_path": "/2eC6drcjxAR06Pwb5RyXx5NLfzl.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.5851,
+    "original_language": "pl",
+    "origin_country": [
+      "PL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-19",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "PL"
+    ],
+    "spoken_languages": [
+      "pl"
+    ],
+    "certification": "",
+    "release_date": "2027-01-22",
     "date_kind": "release",
     "runtime": 0,
     "providers": [],
