@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-18T04:54:35Z",
-    "run_id": "50227659193",
-    "status": "success",
-    "checked": {
-     "candidates": 334,
-     "detail": "RSS/Atom items across 137 sources; 10 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "EXCLUSIVE: Firoz A. Nadiadwallah plans MEGA film Mahabharata from Lord Krishna's point of view; Avengers: Doomsday second unit director, action and creative teams shortlisted",
-      "ENT LIVE Updates Today (Dec 18): Golmaal 5 Trailer Release Today; Avengers Doomsday Earns 155cr Gross On Day 1",
-      "Love Bite X Review: What Audiences Are Saying About Santhanam And Aparna Das Starrer Film",
-      "Mayan Box Office Collection Day 15: Jayasurya's Film Crosses ₹32 Crore India Net, Nears ₹66 Crore Worldwide",
-      "King Advance Booking Box Office: Shah Rukh Khan starrer opens with a bang; 10,000 tickets sold in National Chains in 3 hours",
-      "Dune 3 Ranks 5th in 2026 Hollywood Pre-Sales With 65% of Tickets From South India Despite No Regional Dubs",
-      "aspect filmfare ott awards 2026 inside pictures of candid moments starry interactions and more 87791.html",
-      "aspect filmfare ott awards 2026 abhay verma mona singh and jim sarbh arrive in style 87790.html",
-      "winners of the aspect filmfare ott awards 2026 full list out 87773.html",
-      "South Indian stars with no lead release in 2026: Mahesh Babu, Kamal Haasan and others",
-      "Gautam Ghattamaneni gives ‘Avengers: Doomsday’ 2.5 stars, calls it ‘mid’",
-      "DJ Snake teases possible collaboration with AR Rahman",
-      "‘Harry Potter’ series opens to glowing early reviews",
-      "Amitabh Bachchan recalls meeting Lionel Messi, Cristiano Ronaldo, Neymar; says many Indians would be envious",
-      "James Bond director Denis Villeneuve feels Robert Pattinson will be a ‘rock and roll star’ as 007, with ‘inner darkness and ambiguity inside’",
-      "Swara Bhasker defends VPN remark, says India-Pakistan relations need peace",
-      "11 Years Of Bajirao Mastani: Dialogues That Defined Ranveer Singh’s Iconic Performance",
-      "cricketer ms dhoni sakshi daughter ziva transformation makeup height look fans surprised photo tmovb 2724400 2026 12 18",
-      "disha patani tiger shroff relationship family bond after breakup koffee with karan 9 tmovb 2723500 2026 12 17",
-      "govinda son yashvardhan ahuja bollywood debut star kids first film flop rasha thadani khushi kapoor tmovb 2724388 2026 12 18"
-     ],
-     "updated": [],
-     "count": 241,
-     "detail": "251 stories, 5 duplicates removed, 83 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-18T05:51:12Z",
     "run_id": "50235279097",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "234 stories, 0 duplicates removed, 7 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-18T04:55:09Z",
-    "run_id": "50227659193",
+    "run_at": "2026-12-19T03:51:16Z",
+    "run_id": "50439868352",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 230,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Anne Hathaway and Christopher Nolan’s Sci-Fi Masterpiece Dominates Streaming Charts Over a Decade Later",
-      "Avengers: Doomsday Post-Credits Scenes Explained: Is Tony Stark Alive and What Does Red Hulk on Dinosaurs Mean?",
-      "Jessica Biel Opens Up About Career Jealousy and Marriage Struggles in Apple TV Docuseries",
-      "Thor's Final Moments in Avengers: Doomsday Draw Striking Parallels to Baahubali"
+      "Bigg Boss 20 Finale: Qazi Touqeer's Brother Meets With Accident During Fan Meet; Suffers Electric Shock",
+      "When Salim Khan discussed his fallout with Amitabh Bachchan",
+      "Sex Pistols cancel upcoming shows after Steve Jones is hospitalized and told to rest by doctors",
+      "Actress Geneviève Bujold passes away at 84",
+      "Leftover review: Salim Ahamed delivers a gripping drama about lost identities that does not hold back",
+      "Chiranjeevi says he isn't so petty as to oppose love as he recalls daughter Sreeja Konidela's elopement",
+      "Where have all the good Hindi film songs gone? Why 2026 was a bad year for Bollywood music",
+      "The 10 Most Powerful Characters in ‘Avengers: Doomsday,’ Ranked",
+      "‘Warcraft’ Series Officially in the Works From ‘Fallout’ Team",
+      "James Bond Director Reveals Why Robert Pattinson’s 007 Will Be a “Rock Star”",
+      "Skydance’s Next Major Video Game Adaptations Have Officially Been Revealed",
+      "Only 3 Sci-fi Thriller Books Are As Good As Jurassic Park",
+      "Xbox Game Pass Officially Adds 6 New Freebies From Bethesda",
+      "10 Most Iconic British TV Detectives Of The 21st Century",
+      "‘The Circle’ Season 8 Crowns Winner On Hulu",
+      "Justin Timberlake Doc Director Notes Star “Didn’t Have Final Cut” But “Definitely” Wanted Parts Cut: “That Was Our Deal”",
+      "Sheriff Country - Justice Delayed (2.08) - Rate the Episode!",
+      "Newlyweds - Love and Morning Breath (1.07) - Rate the Episode!",
+      "Lagan Lagi NEW Episode - 43 | Promo | Haris Waheed | Hina Chaudhary | Saad Qureshi | #shorts",
+      "Bano Ne Saas Ka Asli Chehra Dikha Diya 😳 || Bano || Har Pal Geo"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 223,
+     "detail": "230 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-19T03:51:57Z",
+    "run_id": "50439868352",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "What the Oscar Short Lists Reveal About the Best-Picture Race",
+      "Firoz A. Nadiadwallah Reportedly Plans Grand Mahabharata Adaptation With International Technicians",
+      "BTS Lands Their New Record on NME's Top Albums of the Year Compilation",
+      "Adhure Hum Adhure Tum Trailer Out: Imran Khan Returns To Rom-Coms With Bhumi Pednekar And Gurfateh Pirzada"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-18T04:55:09Z",
-    "run_id": "50227659193",
-    "status": "success",
-    "checked": {
-     "candidates": 720,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 717, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,33 +1901,27 @@
      "detail": "now 724, coming 3"
     },
     "reason": null
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-19T03:51:57Z",
+    "run_id": "50439868352",
+    "status": "success",
+    "checked": {
+     "candidates": 727,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 724, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-18T05:09:27Z",
-    "run_id": "50227659193",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "is7c79",
-      "mw0j2t",
-      "o8zb22",
-      "19opj96",
-      "1r2jn54",
-      "zkb8qs"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2471,27 +2447,26 @@
      "count": 5
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-18T05:09:25Z",
-    "run_id": "50227659193",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-19T03:57:56Z",
+    "run_id": "50439868352",
     "status": "success",
     "checked": {
-     "candidates": 881,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 826 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2905,19 +2880,27 @@
      "detail": "+0 new rows, 12 updated rows, 829 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-19T03:57:50Z",
+    "run_id": "50439868352",
+    "status": "success",
+    "checked": {
+     "candidates": 887,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 830 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3147,32 +3130,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-18T05:09:26Z",
-    "run_id": "50227659193",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Avengers: Doomsday Post-Credits Scenes Explained: Is Tony Stark Alive and What Does Red Hulk on Dinosaurs Mean?",
-      "Jessica Biel Opens Up About Career Jealousy and Marriage Struggles in Apple TV Docuseries",
-      "Thor's Final Moments in Avengers: Doomsday Draw Striking Parallels to Baahubali",
-      "Anne Hathaway and Christopher Nolan’s Sci-Fi Masterpiece Dominates Streaming Charts Over a Decade Later"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3691,19 +3661,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-19T03:57:55Z",
+    "run_id": "50439868352",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "What the Oscar Short Lists Reveal About the Best-Picture Race",
+      "Firoz A. Nadiadwallah Reportedly Plans Grand Mahabharata Adaptation With International Technicians",
+      "BTS Lands Their New Record on NME's Top Albums of the Year Compilation",
+      "Adhure Hum Adhure Tum Trailer Out: Imran Khan Returns To Rom-Coms With Bhumi Pednekar And Gurfateh Pirzada"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3973,19 +3956,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4307,31 +4290,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-18T04:55:08Z",
-    "run_id": "50227659193",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 241 still unprocessed; today by category: movies 5/6, tv_dramas 3/4, episodes 0/2, box_office 3/6, celebrities_events 2/5, upcoming_releases 1/4, ott_streaming 2/4, trailers 2/3, awards 2/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Anne Hathaway and Christopher Nolan’s Sci-Fi Masterpiece Dominates Streaming Charts Over a Decade Later",
-      "Avengers: Doomsday Post-Credits Scenes Explained: Is Tony Stark Alive and What Does Red Hulk on Dinosaurs Mean?",
-      "Jessica Biel Opens Up About Career Jealousy and Marriage Struggles in Apple TV Docuseries",
-      "Thor's Final Moments in Avengers: Doomsday Draw Striking Parallels to Baahubali"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4832,26 +4803,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-19T03:51:56Z",
+    "run_id": "50439868352",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 223 still unprocessed; today by category: movies 2/6, tv_dramas 0/4, episodes 0/2, box_office 3/6, celebrities_events 3/5, upcoming_releases 3/4, ott_streaming 2/4, trailers 1/3, awards 1/2, music_ost 1/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "What the Oscar Short Lists Reveal About the Best-Picture Race",
+      "Firoz A. Nadiadwallah Reportedly Plans Grand Mahabharata Adaptation With International Technicians",
+      "BTS Lands Their New Record on NME's Top Albums of the Year Compilation",
+      "Adhure Hum Adhure Tum Trailer Out: Imran Khan Returns To Rom-Coms With Bhumi Pednekar And Gurfateh Pirzada"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-18T04:57:02Z",
-    "run_id": "50227659193",
-    "status": "success",
-    "checked": {
-     "candidates": 80,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5158,24 +5134,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5515,24 +5486,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 25,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5872,19 +5843,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 39,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6134,19 +6110,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6381,19 +6357,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6682,19 +6658,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6935,22 +6911,22 @@
      "count": 1744
     },
     "reason": null
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-12-18T05:52:18Z",
     "run_id": "50235279097",
     "status": "skipped",
@@ -7177,22 +7153,22 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
     "run_at": "2026-12-18T05:52:18Z",
     "run_id": "50235279097",
     "status": "skipped",
@@ -7419,6 +7395,39 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-19T03:57:55Z",
+    "run_id": "50439868352",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "keyword refresh: 15 articles, sources {'gemini': 15}"
+    },
+    "changed": {
+     "added": [],
+     "updated": [
+      "Prabhas Teams Up with Jithu Madhavan for UV Creations' Tentative Project PxJM",
+      "'Tantara' Reaches Netflix Global Top 10 Within Three Days of Premiere",
+      "Avengers: Doomsday Shatters Tamil Nadu Advance Booking Records Ahead of Theatric",
+      "Priyanka Chopra-backed short film We Were Here secures Oscars shortlist spot",
+      "Abhay Verma's Bloodied Appearance in 'King' Trailer Sparks Intense Fan Theories",
+      "How the 2026 Biopic Wave Explores the Complex Legacies of Famous Men",
+      "Jim Caviezel's New Biblical Feature Achieves Box Office Milestone",
+      "Shin Jae Ha Cast Alongside Woo Do Hwan and Chae Soo Bin in SBS Romance Series Fl",
+      "Netflix Streaming Sparks of Tomorrow Introduces Unique Steampunk Anime",
+      "Karan Johar Announces Return to Directorial Chair With an Intense Love Story for",
+      "Star Wars: Knights of the Old Republic Remake Update Clarifies Release Window an",
+      "Year Ender 2026: Top 10 Highest-Grossing Bollywood Movies Led By Ramayana and Dh",
+      "Zero A.D.: The Birth of Christ Claims No. 1 Domestic Box Office Crown in Stunnin",
+      "Avengers Doomsday Shatters Indian Box Office Records with Massive Advance Bookin",
+      "Avengers Doomsday Crosses One Million Advance Tickets In India As 3D Screenings "
+     ],
+     "count": 15
+    },
+    "reason": null
    }
   ],
   "overseas_sweep": [
@@ -7954,16 +7963,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-18T05:52:18Z",
     "run_id": "50235279097",
     "status": "skipped",
@@ -8200,19 +8199,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-18T05:09:35Z",
-    "run_id": "50227659193",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8442,8 +8441,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-19T03:58:05Z",
+    "run_id": "50439868352",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-19T03:09:28Z"
+ "updated_at": "2026-12-19T03:58:05Z"
 }
