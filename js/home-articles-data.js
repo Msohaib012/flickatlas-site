@@ -160,6 +160,52 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-19T03:51:56Z"
   },
+  "19sgjrp": {
+    "id": "19sgjrp",
+    "type": "news",
+    "headline": "Hannah Brown Wins The Circle Season 8 and Takes Home $100,000 Grand Prize",
+    "dek": "Former Bachelorette star Hannah Brown adds another reality television victory to her resume by winning the eighth season of The Circle on Hulu.",
+    "entities": {
+      "people": [
+        "Hannah Brown",
+        "Tinx",
+        "Cyrus Irani",
+        "Dominic DeAngelis",
+        "Jolina Hamdan",
+        "Justin Hinley",
+        "Lisa Vanderpump",
+        "Sasha Farber",
+        "Layla Taylor",
+        "Colton Underwood",
+        "Alan Bersten",
+        "Carli Lloyd",
+        "Adam Woolard"
+      ],
+      "titles": [
+        "The Circle",
+        "Vanderpump Villa",
+        "Dancing with the Stars",
+        "The Secret Lives of Mormon Wives",
+        "The Bachelor",
+        "The Bachelorette",
+        "Special Forces: World's Toughest Test"
+      ]
+    },
+    "keywords": [
+      "The Circle season 8",
+      "Hannah Brown The Circle winner",
+      "The Circle Hulu",
+      "Hannah Brown 100000 grand prize"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/hannah-brown-the-circle-01.jpg",
+        "caption": "Hannah Brown Wins The Circle Season 8 and Takes Home $100,000 Grand Prize",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sat, 19 Dec 2026 03:48:32 +0000"
+  },
   "btgd7u": {
     "id": "btgd7u",
     "type": "news",
@@ -196,6 +242,45 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 19 Dec 2026 09:12:36 +0530"
+  },
+  "qmcl92": {
+    "id": "qmcl92",
+    "type": "news",
+    "headline": "Marvel Actor Salaries Exposed: Discover the Franchise's Biggest Earners and Nine-Figure Payouts",
+    "dek": "A closer look at how Marvel Cinematic Universe star compensation has evolved reveals staggering paychecks, including two actors with reported nine-figure deals.",
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Tom Holland",
+        "Benedict Cumberbatch",
+        "Brie Larson",
+        "Chadwick Boseman",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Jeremy Renner",
+        "Mark Ruffalo",
+        "Scarlett Johansson"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Iron Man",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Marvel actor salaries",
+      "Robert Downey Jr Doctor Doom salary",
+      "Tom Holland Spider-Man Brand New Day",
+      "Avengers Doomsday cast pay"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/mcu-cast-salaries.jpg",
+        "caption": "Marvel Actor Salaries Exposed: Discover the Franchise's Biggest Earners and Nine-Figure Payouts",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sat, 19 Dec 2026 03:20:31 +0000"
   },
   "xpz3yl": {
     "id": "xpz3yl",
@@ -242,6 +327,46 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 19 Dec 2026 08:42:44 +0530"
+  },
+  "101v1v1": {
+    "id": "101v1v1",
+    "type": "news",
+    "headline": "Mamitha Baiju Addresses Casting Rumors For Ram Charan And Sukumar Collaboration",
+    "dek": "Malayalam actress Mamitha Baiju has responded to speculation regarding her potential role in the upcoming Telugu film tentatively titled RC17.",
+    "entities": {
+      "people": [
+        "Mamitha Baiju",
+        "Ram Charan",
+        "Sukumar",
+        "Aneet Padda",
+        "Bhagyashri Borse",
+        "Sathvika Veeravalli",
+        "Vishnu Vishal",
+        "Ram Kumar",
+        "Chiranjeevi"
+      ],
+      "titles": [
+        "RC17",
+        "Irandu Vaanam",
+        "Rendu Aakashalu",
+        "Ratsasan",
+        "Aakasamlo Oka Tara"
+      ]
+    },
+    "keywords": [
+      "Mamitha Baiju RC17",
+      "Ram Charan Sukumar film",
+      "RC17 casting discussions",
+      "Irandu Vaanam release date"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136867462,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Mamitha Baiju Addresses Casting Rumors For Ram Charan And Sukumar Collaboration",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-19T08:20:39+05:30"
   },
   "110lzkq": {
     "id": "110lzkq",
@@ -376,6 +501,39 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 19 Dec 2026 02:45:00 +0000"
+  },
+  "pc1b0y": {
+    "id": "pc1b0y",
+    "type": "news",
+    "headline": "Dune: Part Three Box Office Collection Day 1: Timothée Chalamet Starrer Earns Rs 5.85 Crore",
+    "dek": "Timothée Chalamet returns as Paul Atreides in 'Dune: Part Three', securing a modest opening day at the Indian box office amidst heavy competition.",
+    "entities": {
+      "people": [
+        "Timothée Chalamet",
+        "Frank Herbert",
+        "Paul Atreides"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Dune: Part Two",
+        "Avengers: Doomsday",
+        "Dune"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three box office collection",
+      "Timothee Chalamet Dune 3",
+      "Avengers Doomsday box office",
+      "Dune Part Three Day 1 collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136867352,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Dune: Part Three Box Office Collection Day 1: Timothée Chalamet Starrer Earns Rs 5.85 Crore",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-19T08:11:43+05:30"
   },
   "1f5hslu": {
     "id": "1f5hslu",
@@ -4745,209 +4903,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 18 Dec 2026 00:37:01 GMT"
-  },
-  "1gkrhgv": {
-    "id": "1gkrhgv",
-    "type": "news",
-    "headline": "Avengers: Doomsday Smashes Box Office Records With Tremendous Day One Earnings in India",
-    "dek": "Marvel's latest superhero spectacle achieves a historic opening, racing past the Rs 150 crore gross mark and setting new benchmarks for English-language cinema.",
-    "entities": {
-      "people": [
-        "Robert Downey Jr",
-        "Chris Hemsworth",
-        "Chris Evans"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Spider-Man: Brand New Day",
-        "Dhurandhar: The Revenge",
-        "KGF: Chapter 2",
-        "Baahubali: The Conclusion",
-        "RRR",
-        "Pushpa 2: The Rule"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday box office collection",
-      "Avengers Doomsday Day 1 India",
-      "Robert Downey Jr Avengers Doomsday",
-      "Chris Hemsworth Avengers Doomsday"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136836299,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Avengers: Doomsday Smashes Box Office Records With Tremendous Day One Earnings in India",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-18T05:41:42+05:30"
-  },
-  "u8xchv": {
-    "id": "u8xchv",
-    "type": "news",
-    "headline": "Guy Ritchie Boards Eddie Murphy's New Peacock Drama Series The Chairman",
-    "dek": "Acclaimed filmmaker Guy Ritchie is officially set to direct and executive produce The Chairman, marking comedy icon Eddie Murphy's first-ever live-action scripted TV series.",
-    "entities": {
-      "people": [
-        "Guy Ritchie",
-        "Eddie Murphy",
-        "John Henry-Butterworth",
-        "Georgia Lee",
-        "Matthew McConaughey",
-        "Mike Myers",
-        "Cameron Diaz",
-        "Steve Martin",
-        "Bruce Campbell",
-        "Benedict Cumberbatch",
-        "Greta Lee",
-        "Karl Urban",
-        "Willem Dafoe",
-        "Maggie Q",
-        "Chad Stahelski",
-        "Daniel Syrkin",
-        "Ronan Bennett",
-        "Harry Da Souza",
-        "Conrad Harrigan",
-        "Tom Hardy",
-        "Pierce Brosnan"
-      ],
-      "titles": [
-        "The Chairman",
-        "MobLand",
-        "The Gentlemen",
-        "Young Sherlock",
-        "Shrek",
-        "Shrek 5",
-        "Edge of Tomorrow",
-        "Laird",
-        "The Pink Panther",
-        "Snatch",
-        "Sherlock Holmes",
-        "Saturday Night Live",
-        "Werwulf",
-        "Mr. Irrelevant",
-        "Pendulum",
-        "Ink",
-        "How to Rob a Bank",
-        "In Waves",
-        "The Last Temptation of Becky",
-        "The Beast",
-        "The Fox",
-        "Queen: Hungarian Rhapsody - Live in Budapest '86",
-        "The Transformers: The Movie",
-        "Akira",
-        "Hexed",
-        "Movies",
-        "The Hunger Games: Sunrise on the Reaping",
-        "Ozark"
-      ]
-    },
-    "keywords": [
-      "Guy Ritchie The Chairman",
-      "Eddie Murphy Peacock series",
-      "The Chairman TV show",
-      "Guy Ritchie Eddie Murphy"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/guy-ritchie.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Guy Ritchie Boards Eddie Murphy's New Peacock Drama Series The Chairman",
-        "source": "Collider"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 23:05:28 GMT"
-  },
-  "1v71gw5": {
-    "id": "1v71gw5",
-    "type": "news",
-    "headline": "Why There Is No New Episode of Georgie & Mandy's First Marriage Tonight",
-    "dek": "Fans tuning in on December 17 will find no fresh installment of the hit CBS comedy, as the series has officially entered its winter hiatus.",
-    "entities": {
-      "people": [
-        "Georgie",
-        "Mandy",
-        "Mary",
-        "Fred",
-        "Ruben",
-        "Jim",
-        "Audrey",
-        "Connor"
-      ],
-      "titles": [
-        "Georgie & Mandy's First Marriage",
-        "Young Sheldon",
-        "The Big Bang Theory",
-        "I Love Lucy: 75 Years of Laughter",
-        "I Love Lucy",
-        "Elsbeth",
-        "Eternally Yours",
-        "Ghosts"
-      ]
-    },
-    "keywords": [
-      "Georgie Mandys First Marriage season 3",
-      "Georgie Mandys First Marriage new episode December 17",
-      "Georgie Mandys First Marriage episode 10 return date",
-      "Georgie and Mandy winter break"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/montana-jordan-as-georgie-and-emily-osment-as-mandy-in-georgie-mandy-s-first-marriage-season-3-episode-10-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Why There Is No New Episode of Georgie & Mandy's First Marriage Tonight",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 20:30:18 GMT"
-  },
-  "7ez3f3": {
-    "id": "7ez3f3",
-    "type": "news",
-    "headline": "J.A. Bayona Set to Direct Warner Bros. Live-Action Adaptation of 'Attack on Titan'",
-    "dek": "The Oscar-nominated filmmaker will helm and produce the feature film based on Hajime Isayama's popular dark fantasy manga series, with a screenplay rewrite by Justin Kuritzkes.",
-    "entities": {
-      "people": [
-        "J.A. Bayona",
-        "Hajime Isayama",
-        "Justin Kuritzkes",
-        "Jane Goldman",
-        "Belén Atienza",
-        "David Heyman",
-        "Jeffrey Clifford",
-        "Masi Oka",
-        "Sakiko Yamada",
-        "Rob Silva"
-      ],
-      "titles": [
-        "Attack on Titan",
-        "Challengers",
-        "Queer",
-        "Society of the Snow",
-        "The Orphanage",
-        "A Monster Calls",
-        "The Impossible",
-        "Jurassic World: Fallen Kingdom",
-        "Harry Potter",
-        "Gravity",
-        "Barbie",
-        "Once Upon a Time in Hollywood",
-        "Marriage Story",
-        "Paddington"
-      ]
-    },
-    "keywords": [
-      "Attack on Titan movie",
-      "J.A. Bayona Attack on Titan",
-      "Warner Bros Attack on Titan",
-      "Justin Kuritzkes Attack on Titan"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2026/12/J.A.-Bayona-Attack-on-Titan.jpg?w=1024",
-        "caption": "J.A. Bayona Set to Direct Warner Bros. Live-Action Adaptation of 'Attack on Titan'",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 20:15:00 +0000"
   },
   "1on9ewq": {
     "id": "1on9ewq",
