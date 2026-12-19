@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-18T13:51:16Z",
-    "run_id": "50308833071",
-    "status": "success",
-    "checked": {
-     "candidates": 357,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Dune 3 Full Movie On Dailymotion? Viral Links Spark Panic - Is Watching It On Dailymotion Illegal?",
-      "EXCLUSIVE! Mehek Tere Ishq Ki Actress Jyoti Tiwari Loves Winter For Its Food, Travel And Pleasant Weather",
-      "MTV Roadies 21 Episode 19 Release Time Today: When Will Roadies Rebirth New Ep Air? What To Expect?",
-      "Yeh Rishta Kya Kehlata Hai Written Update December 18: Maira Realises Her Mistake; Will AbhiMaan Forgive Her?",
-      "Tantara Part 2 Ending EXPLAINED: Min Ja Gambles Everything For Her Sister & Dong Gu? How Did It End For Them?",
-      "Avengers: Secret Wars – 3 Major Revelations Hidden in Avengers: Doomsday That You Might Have Missed!",
-      "Werwulf Worldwide Box Office: Can It Outgross Nosferatu To Become Robert Eggers’ Biggest Global Hit?",
-      "Ebenezer Worldwide Box Office: Johnny Depp’s Film Earns Almost 50% More Than Its Break-Even Target",
-      "Mayan: Beyond The Shadows Box Office: Jayasurya’s Film Beats Mammootty’s Patriot In India",
-      "Eetha Worldwide Box Office: Shraddha Kapoor’s Film Needs 32 Crore Globally To Hit Next 3 Milestones In Line!",
-      "Maatrubhumi Box Office Collection Day 14: Suffers A Drop Of 82% In Week 2, Earns 46.36 Crore Less Than Eetha",
-      "Shahid Kapoor Box Office Report Card 2026: Delivers A Year Of Zero Impact With 0% Success Rate!",
-      "Dada North America Box Office: Sells Nearly 9000 Tickets For Premiere Show 6 Days Before Release!",
-      "Vrushakarma Box Office: Naga Chaitanya’s Film Surpasses Akhil Akkineni’s Lenin In India",
-      "Love Bite Twitter Review: 11 Tweets to read before watching Santhanam starrer zombie comedy film",
-      "Nayanthara and husband Vignesh Shivan get mobbed by fans while praying at Annamalaiyar temple; WATCH",
-      "Rukmini Vasanth urges interviewers to stop asking actresses about marriage",
-      "'Avengers: Doomsday' hit by 1.077 million ticket refunds in China due to poor reviews",
-      "Is Silambarasan's 'STR51' with Ashwath Marimuthu shelved? Producer answers",
-      "Dhanush to reunite with Aanand L Rai for Rs 400 crore film"
-     ],
-     "updated": [],
-     "count": 338,
-     "detail": "357 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-18T14:51:48Z",
     "run_id": "50319670043",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "268 stories, 1 duplicates removed, 51 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-18T13:52:58Z",
-    "run_id": "50308833071",
+    "run_at": "2026-12-19T13:30:36Z",
+    "run_id": "50493209578",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 330,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Fake Eight Hours Sleep With These Expert Party Makeup Tricks",
-      "MTV Roadies 21 Episode 19 Release Time And Streaming Details",
-      "Creators of the Viral Dune Popcorn Bucket Admit They Had No Idea It Would Cause a Sensation",
-      "'Avengers: Doomsday' Faces Heavy Refund Wave and Dropping Projections in China"
+      "Bigg Boss 20 Winner Prediction: Qazi Touqeer, Scout, Yung- Who Will Win BB 20? Astrologer Predicts- EXCLUSIVE",
+      "EXCLUSIVE! Mannan Shaah On Turning Actor For Ankahee Baatein, Personal Losses That Inspired Song: Lost Two...",
+      "The Grim Lover Episode 4 Dailymotion Time: Won's Career At Stake? Did Rafah Foresee Their Danger Before Death?",
+      "Chor Nikal Ke Bhaga 2: Sagar Tugnait On Working With Yami-Sunny, Fitness Transformation & More- EXCLUSIVE",
+      "Box Office: Will Shraddha Kapoor Hit The 3000 Crore Worldwide Mark – Eetha Needs 45.13 Crore More For The Milestone!",
+      "Box Office: Can King Director Siddharth Anand Join SS Rajamouli & Two Other Filmmakers In An Elite Club With Another 1000 Crore Film?",
+      "The Hunger Games: Sunrise On The Reaping North America Box Office: Daily Earnings Sink Below $1M Ahead Of Dunesday",
+      "Focker In-Law North America Box Office: Still Chasing Little Fockers As It Struggles To Escape Franchise’s Lowest-Grossing Rank",
+      "Harry Potter And The Philosopher’s Stone: From Ron’s Life At The Burrow To Dumbledore’s Untold Story, Here’s What The HBO’s Makers Revealed",
+      "Athimanoharam Box Office Day 1 Advance Booking: Mohanlal Starrer Sells Over 1.1 Lakh Tickets, Records A Solid Response!",
+      "Top 10 Highest-Grossing Bollywood Actors Of 2026 At The Box Office: Ranveer Singh Rules, Ranbir Kapoor & Yash Tie, Diljit Dosanjh Finds A Spot!",
+      "Deepika not extending her break after welcoming daughter? Likely to begin shooting for 'Raaka' from Jan 2027",
+      "SRK's son AbRam recreates his iconic Raj at annual day",
+      "Firing at Ekta Kapoor's office: Two accused sent to police custody till December 24",
+      "Isha Koppikar takes indirect dig at Alia Bhatt, Ranveer Singh over Koffee With Karan row; says entertainment doesn't mean laughing at someone",
+      "Bigg Boss 20 grand finale: When and where to watch Salman Khan crown this year's winner; top 5 finalists, prize money and guest list",
+      "Rakul Preet Singh says she and Jackky Bhagnani view marriage as a social obligation to live together legally",
+      "Bigg Boss 20 Finale: How digital creators and reality show stars eclipsed TV actors this season",
+      "HT Rewind 2026 | Emraan Hashmi to Samantha Ruth Prabhu, biggest comebacks of Indian actors and film trends",
+      "Exclusive| Bhumi Satish Pednekkar: Love should bring peace, not consume you"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 308,
+     "detail": "316 stories, 2 duplicates removed, 14 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-19T13:31:05Z",
+    "run_id": "50493209578",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Imran Khan returns to rom-coms in Adhure Hum Adhure Tum trailer",
+      "Prince William Confirms Sydney, Australia as the Host City for the 2027 Earthshot Prize Awards",
+      "The Grim Lover Episode 4 Release Details, Timing, and Streaming Guide",
+      "Denzel Washington's Action Thriller Man on Fire Is Leaving Free Streaming Soon"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-18T14:52:53Z",
-    "run_id": "50319670043",
-    "status": "success",
-    "checked": {
-     "candidates": 720,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 717, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 742, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-18T13:53:01Z",
-    "run_id": "50308833071",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-19T13:31:05Z",
+    "run_id": "50493209578",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 745,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 742, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2415,27 +2398,26 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-18T13:52:58Z",
-    "run_id": "50308833071",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-19T13:31:09Z",
+    "run_id": "50493209578",
     "status": "success",
     "checked": {
-     "candidates": 883,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 826 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2849,19 +2831,27 @@
      "detail": "+0 new rows, 11 updated rows, 830 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-19T13:31:06Z",
+    "run_id": "50493209578",
+    "status": "success",
+    "checked": {
+     "candidates": 889,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 830 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-18T15:01:25Z",
-    "run_id": "50319670043",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3098,32 +3088,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-18T13:53:00Z",
-    "run_id": "50308833071",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Fake Eight Hours Sleep With These Expert Party Makeup Tricks",
-      "MTV Roadies 21 Episode 19 Release Time And Streaming Details",
-      "Creators of the Viral Dune Popcorn Bucket Admit They Had No Idea It Would Cause a Sensation",
-      "'Avengers: Doomsday' Faces Heavy Refund Wave and Dropping Projections in China"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3606,26 +3583,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-19T13:31:08Z",
+    "run_id": "50493209578",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Imran Khan returns to rom-coms in Adhure Hum Adhure Tum trailer",
+      "Prince William Confirms Sydney, Australia as the Host City for the 2027 Earthshot Prize Awards",
+      "The Grim Lover Episode 4 Release Details, Timing, and Streaming Guide",
+      "Denzel Washington's Action Thriller Man on Fire Is Leaving Free Streaming Soon"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-18T13:51:20Z",
-    "run_id": "50308833071",
-    "status": "success",
-    "checked": {
-     "candidates": 17,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 7 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3888,19 +3871,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-19T13:30:40Z",
+    "run_id": "50493209578",
+    "status": "success",
+    "checked": {
+     "candidates": 17,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-18T13:53:09Z",
-    "run_id": "50308833071",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4222,31 +4212,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-18T13:52:57Z",
-    "run_id": "50308833071",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 338 still unprocessed; today by category: movies 8/6, tv_dramas 7/4, episodes 1/2, box_office 11/6, celebrities_events 11/5, upcoming_releases 7/4, ott_streaming 5/4, trailers 3/3, awards 3/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Fake Eight Hours Sleep With These Expert Party Makeup Tricks",
-      "MTV Roadies 21 Episode 19 Release Time And Streaming Details",
-      "Creators of the Viral Dune Popcorn Bucket Admit They Had No Idea It Would Cause a Sensation",
-      "'Avengers: Doomsday' Faces Heavy Refund Wave and Dropping Projections in China"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4747,19 +4725,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-19T13:31:04Z",
+    "run_id": "50493209578",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 308 still unprocessed; today by category: movies 7/6, tv_dramas 9/4, episodes 1/2, box_office 9/6, celebrities_events 11/5, upcoming_releases 5/4, ott_streaming 5/4, trailers 3/3, awards 1/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Imran Khan returns to rom-coms in Adhure Hum Adhure Tum trailer",
+      "Prince William Confirms Sydney, Australia as the Host City for the 2027 Earthshot Prize Awards",
+      "The Grim Lover Episode 4 Release Details, Timing, and Streaming Guide",
+      "Denzel Washington's Action Thriller Man on Fire Is Leaving Free Streaming Soon"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-18T13:53:09Z",
-    "run_id": "50308833071",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5073,24 +5063,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-18T13:53:09Z",
-    "run_id": "50308833071",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5430,24 +5415,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-18T13:53:09Z",
-    "run_id": "50308833071",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 21,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5767,19 +5752,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 13,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-18T13:53:09Z",
-    "run_id": "50308833071",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6029,19 +6019,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-18T13:53:09Z",
-    "run_id": "50308833071",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6276,19 +6266,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-18T13:53:09Z",
-    "run_id": "50308833071",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6572,19 +6562,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-18T13:53:09Z",
-    "run_id": "50308833071",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6825,19 +6815,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-18T13:53:09Z",
-    "run_id": "50308833071",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7067,19 +7057,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-18T13:53:09Z",
-    "run_id": "50308833071",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7328,6 +7318,16 @@
     "category": "Trending News",
     "run_at": "2026-12-19T13:00:33Z",
     "run_id": "50489495208",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7867,16 +7867,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-18T13:53:09Z",
-    "run_id": "50308833071",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-18T15:01:25Z",
     "run_id": "50319670043",
     "status": "skipped",
@@ -8113,19 +8103,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-18T13:53:09Z",
-    "run_id": "50308833071",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8355,8 +8345,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-19T13:31:17Z",
+    "run_id": "50493209578",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-19T13:00:33Z"
+ "updated_at": "2026-12-19T13:31:17Z"
 }
