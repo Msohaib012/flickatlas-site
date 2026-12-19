@@ -1,6 +1,6 @@
 {
  "bucket": "48",
- "count": 71,
+ "count": 72,
  "titles": {
   "movie:1032948": {
    "backdrop_path": "/tz2qCTvpGXfYt63QTfIYpjGqsNi.jpg",
@@ -5430,6 +5430,176 @@
    "type": "movie",
    "vote_average": 6.7,
    "vote_count": 454
+  },
+  "movie:428948": {
+   "backdrop_path": "/iYXLgv5NjRn00nyYahnkdaXCm6M.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Frank Lerner",
+     "n": "Christopher Soren Kelly"
+    },
+    {
+     "c": "Gabby",
+     "n": "Cassandra Clark"
+    },
+    {
+     "c": "Fletcher May",
+     "n": "Cajardo Lindsey"
+    },
+    {
+     "c": "Howard (voice) / Patron",
+     "n": "Jesse D. Arrow"
+    },
+    {
+     "c": "Father",
+     "n": "Chuck Klein"
+    },
+    {
+     "c": "Gunman #1",
+     "n": "Brandon Loomis"
+    },
+    {
+     "c": "Gunman #2",
+     "n": "Garrett Behnke"
+    },
+    {
+     "c": "Hiker #1",
+     "n": "Paul Milloy"
+    },
+    {
+     "c": "Hiker #2",
+     "n": "Bode Kirchner"
+    },
+    {
+     "c": "Young Frank",
+     "n": "Harley Flores"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "",
+   "date_kind": "release",
+   "director": [
+    "Travis Milloy"
+   ],
+   "genres": [
+    "Science Fiction",
+    "Mystery",
+    "Thriller"
+   ],
+   "id": 428948,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "A man trapped in an automated prison must outsmart a computer in order to escape and try and find his way back to the outside world that may already be wiped out.",
+   "popularity": 1.1987,
+   "poster_path": "/mSrHOslaoLifXW2wOPbVfwjg7x3.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+     "name": "Amazon Prime Video",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+     "name": "Amazon Prime Video with Ads",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-19",
+   "release_date": "2016-12-03",
+   "revenue": 0,
+   "runtime": 103,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Justice is automated. Your fate is secure.",
+   "title": "Infinity Chamber",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.265,
+   "vote_count": 300
   },
   "movie:4348": {
    "backdrop_path": "/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",

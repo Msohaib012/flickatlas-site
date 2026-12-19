@@ -1,6 +1,6 @@
 {
  "bucket": "08",
- "count": 69,
+ "count": 70,
  "titles": {
   "movie:10208": {
    "backdrop_path": "/4n10DEpEsNOJj5Is1NjpGqrN7Lv.jpg",
@@ -1995,6 +1995,161 @@
    "type": "movie",
    "vote_average": 7.145,
    "vote_count": 83
+  },
+  "movie:17908": {
+   "backdrop_path": "/mrhdbBV44O87ikOObJpIMuHoMNL.jpg",
+   "budget": 6000000,
+   "cast": [
+    {
+     "c": "Willie Morris",
+     "n": "Frankie Muniz"
+    },
+    {
+     "c": "Ellen Morris",
+     "n": "Diane Lane"
+    },
+    {
+     "c": "Dink",
+     "n": "Luke Wilson"
+    },
+    {
+     "c": "Rivers Applewhite",
+     "n": "Caitlin Wachs"
+    },
+    {
+     "c": "Junior Smalls",
+     "n": "Peter Crombie"
+    },
+    {
+     "c": "Millard",
+     "n": "Clint Howard"
+    },
+    {
+     "c": "Jack Morris",
+     "n": "Kevin Bacon"
+    },
+    {
+     "c": "Narrator (voice)",
+     "n": "Harry Connick Jr."
+    },
+    {
+     "c": "Army Buddy",
+     "n": "Mark Beech"
+    },
+    {
+     "c": "Mrs. Jenkins",
+     "n": "Susan Carol Davis"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG",
+   "date_kind": "release",
+   "director": [
+    "Jay Russell"
+   ],
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "id": 17908,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "A shy boy is unable to make friends in Yazoo City, Mississippi in 1942, until his parents give him a terrier puppy for his ninth birthday. The dog, which he names Skip, becomes well known and loved throughout the community and enriches the life of the boy, Willie, as he grows into manhood.",
+   "popularity": 2.5113,
+   "poster_path": "/nnPv7RuSn6UaPjZussIFljZdWS8.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-19",
+   "release_date": "2000-03-03",
+   "revenue": 35547761,
+   "runtime": 95,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Every family needs an optimist.",
+   "title": "My Dog Skip",
+   "trailer": {
+    "key": "NtS1kDW8PEo",
+    "name": "My Dog Skip Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.698,
+   "vote_count": 301
   },
   "movie:181808": {
    "backdrop_path": "/5Iw7zQTHVRBOYpA0V6z0yypOPZh.jpg",
