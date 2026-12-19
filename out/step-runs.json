@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-18T17:52:22Z",
-    "run_id": "50353806754",
-    "status": "success",
-    "checked": {
-     "candidates": 479,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "winners of the aspect filmfare ott awards 2026_ 87798.amp",
-      "did shah rukh khan just confirm his presence at kings first day first show 87797.html",
-      "best dressed men at aspect filmfare ott awards 2026 aryan khan and more 87796.html",
-      "aspect filmfare ott awards 2026 srk reacts to gauri khan recording aryan khans first filmfare win 87795.html",
-      "golmaal 5 trailer ajay devgn and his gang are back akshay kumar adds some fun 87794.html",
-      "aspect filmfare ott award 2026 aryan khans filmfare speech takes us back to srks first win 87793.html",
-      "avengers doomsday box office day 1 mcus latest film gets a roaring response 87792.html",
-      "SRKw shares his key advice for Suhana Khan on the sets of 'King': 'Respect the audience and...'",
-      "SRK, Gauri, Abhishek, Aishwarya at AbRam, Aaradhya's school annual day",
-      "Avengers Doomsday box office collection day 2: Marvel film crosses  ₹190 crore mark in no time, does better than Ramayana",
-      "Dune Part Three box office collection day 1: Timothee Chalamet film swept away by Doomsday craze, opens at just  ₹6 crore",
-      "did aamrapali dubey converted to islam offered namaz early morning bigg boss 20 actress reveals truth tmovh 2724726 2026 12 18",
-      "aaradhya bachchan transformation ambani school annual function looks over the year cheers aishwarya rai abhishek bachchan tmova 2724869 2026 12 18",
-      "lara dutta ex boyfriend stalked her to mahesh bhupathi home breakup trauma tennis star cheated on first wife tmovh 2724583 2026 12 18",
-      "shah rukh khan with gauri khan suhana khan abram annual school event mukesh ambani tmovj 2725182 2026 12 18",
-      "arjun kapoor warns father boney kapoor kapil sharma show kapil reaction sanjay kapoor tmovb dskc 2725172 2026 12 18",
-      "crickter hardik pandya natasa stankovic bold bikini pool photos with son augustya viral fans reacted tmovb dskc 2725229 2026 12 18",
-      "love scam aur dhokha documentary sukesh chandrasekhar jacqueline fernandez 7 crore gifts scam tmovj dskc 2725163 2026 12 18",
-      "malaika arora bought 27 flats in mumbai want to die as rich landlady neha dhupia angad bedi tmovb dskc 2725198 2026 12 18",
-      "saif ali khan goes stargazing with sons ibrahim taimur jeh recalls bhopal purnima nights with amma tmovg dskc 2725174 2026 12 18"
-     ],
-     "updated": [],
-     "count": 387,
-     "detail": "412 stories, 7 duplicates removed, 67 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-18T18:52:00Z",
     "run_id": "50364822588",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "301 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-18T17:55:52Z",
-    "run_id": "50353806754",
+    "run_at": "2026-12-19T16:51:38Z",
+    "run_id": "50513424224",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 329,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "The Aspect Filmfare OTT Awards 2026 Winners List Revealed",
-      "Movie Fans Share The Most Surprising Unscripted-Feeling Nude Scenes That Blindsided Audiences",
-      "Ray-Ban Drops New Harry Potter Eyewear Collection Ahead of HBO Series Premiere",
-      "Best-Dressed Men at Aspect Filmfare OTT Awards 2026: Aryan Khan And More"
+      "The Beekeeper 2 North America Box Office: Can Jason Statham’s Sequel Buzz Past Its Predecessor’s Opening Weekend?",
+      "Sandra Bullock Just Took A U-Turn On One Of Her Biggest Rom-Coms – 3 Reasons Why It Should Be On Your Watch List This Christmas!",
+      "How Yash changed Ravana's ten heads scene in 'Ramayana': Nitesh Tiwari reveals original plan",
+      "Rakul says marriage only made it legally possible to live with Jackky",
+      "Enrique looks back on 25 years with Anna, four children and life without marriage",
+      "Bhumi Pednekkar shares her idea of love: 'Love should bring peace, not consume you'",
+      "Fatherland review: Sandra Hüller’s lightning-bolt performance elevates Paweł Pawlikowski’s sparse drama",
+      "King New Motion Poster Out! Deepika Padukone Sets Hearts Racing As ‘Queen Of Hearts’",
+      "Rohit Shetty’s Golmaal 5 Creates Buzz, Clocks 75 Million Views In 24 Hours",
+      "Alan Ritchson Has One Sweet Similarity With Reacher (And One Very Big Difference)",
+      "Karen Gillan Shared A Corseted Jumanji Moment I Didn’t Get To See Before",
+      "Of All The Changes Percy Jackson Season 3 Made, I Have A Clear Favorite",
+      "Timberlake’s Director Was ‘Terrified’ To Show Justin Timberlake The Doc: ‘It Was One Of The Worst Days Of My Life’",
+      "All 6 Episodes of Netflix's Period Drama Masterpiece Are Perfect From Start to Finish",
+      "‘Landman’ Star’s Legal Thriller From ‘The Lincoln Lawyer’ Creator Hits Netflix",
+      "10 Genuinely Perfect Thriller Movies, Ranked",
+      "Dave Filoni’s Darth Vader Series Is Finally Returning With New Episodes 3+ Years Later",
+      "Robert Pattinson’s Next Movie After Dune 3 Already Has a Release Date & It’s Soon",
+      "'Yellowstone' & 'Marshals' Are Good, but This 10-Episode Crime Thriller Is a #1 Streaming Hit",
+      "'Dune 3' Officially Wins Over Audiences on Rotten Tomatoes After Record-Breaking Debut"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 307,
+     "detail": "319 stories, 3 duplicates removed, 10 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-19T16:52:13Z",
+    "run_id": "50513424224",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Deepika Padukone Unveiled As 'Queen Of Hearts' In New Motion Poster For King",
+      "The Odyssey Dominates 2026 Boston Online Film Critics Association Awards With Seven Wins",
+      "Fatherland Review: Sandra Hüller and Paweł Pawlikowski Deliver a Masterpiece",
+      "Ahsoka Season 2 Confirms Disney+ Return Date With Hayden Christensen Reprising Iconic Star Wars Role"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-18T18:55:53Z",
-    "run_id": "50364822588",
-    "status": "success",
-    "checked": {
-     "candidates": 721,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 718, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,35 +1901,27 @@
      "detail": "now 742, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-19T16:52:13Z",
+    "run_id": "50513424224",
+    "status": "success",
+    "checked": {
+     "candidates": 745,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 742, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-18T17:55:57Z",
-    "run_id": "50353806754",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1yqiawh",
-      "1x3v63f",
-      "ezxiys",
-      "y6nrtg",
-      "11ub1r8",
-      "bzriz2",
-      "b5t71t",
-      "18sg1a8"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2408,27 +2382,28 @@
      "count": 2
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-19T17:06:26Z",
+    "run_id": "50513424224",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1nd9zw2"
+     ],
+     "updated": [],
+     "count": 1
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-18T17:55:53Z",
-    "run_id": "50353806754",
-    "status": "success",
-    "checked": {
-     "candidates": 883,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 826 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2842,19 +2817,27 @@
      "detail": "+0 new rows, 11 updated rows, 830 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-19T17:06:20Z",
+    "run_id": "50513424224",
+    "status": "success",
+    "checked": {
+     "candidates": 889,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 830 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-18T19:04:51Z",
-    "run_id": "50364822588",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3098,35 +3081,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-18T17:55:56Z",
-    "run_id": "50353806754",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Movie Fans Share The Most Surprising Unscripted-Feeling Nude Scenes That Blindsided Audiences",
-      "Ray-Ban Drops New Harry Potter Eyewear Collection Ahead of HBO Series Premiere",
-      "Tere Mere Darmiyan Episode 14 — Watch Online on HUM TV",
-      "Aangan Episode 23 — Watch Online on HUM TV",
-      "Dar-E-Nijaat Episode 39 — Watch Online on ARY Digital",
-      "The Aspect Filmfare OTT Awards 2026 Winners List Revealed",
-      "Best-Dressed Men at Aspect Filmfare OTT Awards 2026: Aryan Khan And More"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3606,34 +3573,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-18T17:53:21Z",
-    "run_id": "50353806754",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-19T17:06:25Z",
+    "run_id": "50513424224",
     "status": "success",
     "checked": {
-     "candidates": 17,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 11 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Tere Mere Darmiyan Ep 14",
-      "Aangan Ep 23",
-      "Dar-E-Nijaat Ep 39"
+      "Deepika Padukone Unveiled As 'Queen Of Hearts' In New Motion Poster For King",
+      "The Odyssey Dominates 2026 Boston Online Film Critics Association Awards With Seven Wins",
+      "Fatherland Review: Sandra Hüller and Paweł Pawlikowski Deliver a Masterpiece",
+      "Ahsoka Season 2 Confirms Disney+ Return Date With Hayden Christensen Reprising Iconic Star Wars Role"
      ],
-     "updated": [
-      "Dar-E-Nijaat Ep 39",
-      "Aangan Ep 23",
-      "Tere Mere Darmiyan Ep 14"
-     ],
-     "count": 6
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3888,19 +3853,19 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-18T17:56:06Z",
-    "run_id": "50353806754",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4222,31 +4187,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-18T17:55:51Z",
-    "run_id": "50353806754",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 387 still unprocessed; today by category: movies 11/6, tv_dramas 11/4, episodes 1/2, box_office 13/6, celebrities_events 12/5, upcoming_releases 8/4, ott_streaming 7/4, trailers 4/3, awards 5/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "The Aspect Filmfare OTT Awards 2026 Winners List Revealed",
-      "Movie Fans Share The Most Surprising Unscripted-Feeling Nude Scenes That Blindsided Audiences",
-      "Ray-Ban Drops New Harry Potter Eyewear Collection Ahead of HBO Series Premiere",
-      "Best-Dressed Men at Aspect Filmfare OTT Awards 2026: Aryan Khan And More"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4747,19 +4700,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-19T16:52:12Z",
+    "run_id": "50513424224",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 307 still unprocessed; today by category: movies 11/6, tv_dramas 13/4, episodes 1/2, box_office 11/6, celebrities_events 12/5, upcoming_releases 6/4, ott_streaming 8/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Deepika Padukone Unveiled As 'Queen Of Hearts' In New Motion Poster For King",
+      "The Odyssey Dominates 2026 Boston Online Film Critics Association Awards With Seven Wins",
+      "Fatherland Review: Sandra Hüller and Paweł Pawlikowski Deliver a Masterpiece",
+      "Ahsoka Season 2 Confirms Disney+ Return Date With Hayden Christensen Reprising Iconic Star Wars Role"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-18T17:56:06Z",
-    "run_id": "50353806754",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5066,24 +5031,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-18T17:56:06Z",
-    "run_id": "50353806754",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-19T16:53:27Z",
+    "run_id": "50513424224",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 82,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5423,24 +5390,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-18T17:56:06Z",
-    "run_id": "50353806754",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5760,19 +5727,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-18T17:56:06Z",
-    "run_id": "50353806754",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6022,19 +5994,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-18T17:56:06Z",
-    "run_id": "50353806754",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6269,19 +6241,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-18T17:56:06Z",
-    "run_id": "50353806754",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6565,19 +6537,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-18T17:56:06Z",
-    "run_id": "50353806754",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6818,19 +6790,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-18T17:56:06Z",
-    "run_id": "50353806754",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7060,19 +7032,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-18T17:56:06Z",
-    "run_id": "50353806754",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7325,31 +7297,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-17T16:54:10Z",
-    "run_id": "50106027476",
-    "status": "success",
-    "checked": {
-     "candidates": 705,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 690"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7854,19 +7814,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-19T16:52:33Z",
+    "run_id": "50513424224",
+    "status": "success",
+    "checked": {
+     "candidates": 710,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 695"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-18T17:56:06Z",
-    "run_id": "50353806754",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8106,19 +8078,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-18T17:56:06Z",
-    "run_id": "50353806754",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8348,8 +8320,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-19T17:06:33Z",
+    "run_id": "50513424224",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-19T15:57:19Z"
+ "updated_at": "2026-12-19T17:06:33Z"
 }
