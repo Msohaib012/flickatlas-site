@@ -43,6 +43,171 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-19T17:49:57Z"
   },
+  "eqxfh": {
+    "id": "eqxfh",
+    "type": "news",
+    "headline": "Young Mazino and Christopher Eccleston to Star in Sci-Fi Thriller 'Starfish'",
+    "dek": "Emmy nominee Young Mazino and International Emmy winner Christopher Eccleston have been cast as the leads in the upcoming independent science-fiction film Starfish, directed by Micah Groenevelt.",
+    "entities": {
+      "people": [
+        "Young Mazino",
+        "Christopher Eccleston",
+        "Micah Groenevelt",
+        "Jeffrey Carabelos",
+        "Lauren Herrel",
+        "Alan Baddeley"
+      ],
+      "titles": [
+        "Starfish",
+        "Honey Bee",
+        "Beef",
+        "The Last Of Us",
+        "The Leftovers",
+        "Doctor Who",
+        "True Detective: Night Country",
+        "Shallow Grave",
+        "28 Days Later",
+        "Thor: The Dark World",
+        "Steps",
+        "Call of Duty: Modern Warfare"
+      ]
+    },
+    "keywords": [
+      "Starfish movie",
+      "Young Mazino Starfish",
+      "Christopher Eccleston Starfish",
+      "Micah Groenevelt"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/Young-Mazino-and-Christopher-Eccleston.jpg?w=1024",
+        "caption": "Young Mazino and Christopher Eccleston to Star in Sci-Fi Thriller 'Starfish'",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Sat, 19 Dec 2026 17:30:00 +0000"
+  },
+  "yqfph3": {
+    "id": "yqfph3",
+    "type": "news",
+    "headline": "Kylie Jenner Debuts Shortest Hair Transformation in Years With Shoulder-Length Cut",
+    "dek": "The reality star and beauty founder showed off a fresh, shoulder-length hairstyle on social media, joining a long list of celebrities who have recently switched up their signature looks.",
+    "entities": {
+      "people": [
+        "Kylie Jenner",
+        "Anastasia Karanikolaou",
+        "Khloe Kardashian",
+        "Sophie Turner",
+        "Ariana Grande",
+        "Billie Eilish",
+        "Whitney Leavitt",
+        "Connor Storrie",
+        "John Cena",
+        "John Oliver",
+        "Kelly Osbourne",
+        "Carrie Underwood",
+        "Sebastian Stan",
+        "Tan France",
+        "Sami Sheen",
+        "Selma Blair",
+        "Jessica Chastain",
+        "Jason Momoa",
+        "Kelly Clarkson",
+        "Chris Pratt",
+        "Finn Wolfhard",
+        "JoJo Siwa",
+        "Emily Ratajkowski",
+        "Gypsy Rose Blanchard",
+        "Whitney Rose",
+        "Hailey Bieber",
+        "Lily Collins",
+        "Katie Holmes",
+        "Lisa Rinna",
+        "Priyanka Chopra",
+        "Jessica Biel",
+        "Megan Fox"
+      ],
+      "titles": [
+        "The Game of Thrones",
+        "What Was I Made For?",
+        "The Secret Lives of Mormon Wives",
+        "Heated Rivalry",
+        "Little Brother",
+        "Last Week Tonight",
+        "General Hospital",
+        "Thunderbolts*",
+        "Queer Eye",
+        "Legally Blonde",
+        "The Help",
+        "Dune: Part Three",
+        "The Voice",
+        "The Terminal List",
+        "Stranger Things",
+        "Karma",
+        "Gypsy Rose: Life After Lockup",
+        "Watch What Happens Live",
+        "MAXXXINE",
+        "7th Heaven",
+        "Transformers"
+      ]
+    },
+    "keywords": [
+      "Kylie Jenner hair",
+      "Kylie Jenner haircut",
+      "Kylie Jenner shoulder-length hair",
+      "Kylie Cosmetics founder hair"
+    ],
+    "images": [
+      {
+        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261219/19a4f01a-9f7e-4dbd-9a8a-14e9550f9813_1797699603.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "caption": "Kylie Jenner Debuts Shortest Hair Transformation in Years With Shoulder-Length Cut",
+        "source": "E! News"
+      }
+    ],
+    "published": "Sat, 19 Dec 2026 17:13:02 GMT"
+  },
+  "ahm1iw": {
+    "id": "ahm1iw",
+    "type": "news",
+    "headline": "Dune Part Three Box Office Collection Day 2: Timothée Chalamet's Film Edges Past Dune Part Two Despite Minimal Growth",
+    "dek": "Timothée Chalamet's Dune: Part Three saw minimal growth on its second day in India, facing a heavy box-office clash with Avengers: Doomsday.",
+    "entities": {
+      "people": [
+        "Timothée Chalamet",
+        "Denis Villeneuve",
+        "Shah Rukh Khan",
+        "Frank Herbert",
+        "Zendaya",
+        "Florence Pugh",
+        "Rebecca Ferguson",
+        "Jason Momoa",
+        "Javier Bardem",
+        "Anya Taylor-Joy",
+        "Robert Pattinson"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "Dune: Part Two",
+        "King",
+        "Dune Messiah"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three box office",
+      "Timothée Chalamet Dune Part Three",
+      "Dune Part Three collection day 2",
+      "Dune Part Three China cancellations"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/Dune_1797699312635_qRne_1797699312756_MOQw_02ca7a5e-d5f4-4cca-bacb-3f33b2dd0ecd_X3TU.png",
+        "caption": "Dune Part Three Box Office Collection Day 2: Timothée Chalamet's Film Edges Past Dune Part Two Despite Minimal Growth",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 19 Dec 2026 22:31:14 +0530"
+  },
   "1ohqlzt": {
     "id": "1ohqlzt",
     "type": "news",
@@ -62,6 +227,59 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-19T17:00:19Z"
+  },
+  "1q21t3o": {
+    "id": "1q21t3o",
+    "type": "news",
+    "headline": "Avengers Doomsday Box Office Collection Day 3: Marvel Film Earns ₹274 Crore and Surpasses Major Hollywood Lifetimes in India",
+    "dek": "Despite facing negative reviews, Avengers: Doomsday has powered through its opening weekend in India, crossing ₹274 crore within three days and beating several major Hollywood lifetimes.",
+    "entities": {
+      "people": [
+        "Vibha Maru",
+        "Christopher Nolan",
+        "James Cameron",
+        "Timothée Chalamet",
+        "Ranbir Kapoor",
+        "Yash",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Paul Rudd"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Baahubali 2",
+        "Dhurandhar 2",
+        "KGF: Chapter 2",
+        "Dhurandhar: The Revenge",
+        "The Odyssey",
+        "Avatar: Fire and Ash",
+        "Spider-Man: No Way Home",
+        "Dune: Part Three",
+        "Pushpa 2: The Rule",
+        "RRR",
+        "Baahubali 2: The Conclusion",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office",
+      "Avengers Doomsday collection day 3",
+      "Marvel film India collection",
+      "Avengers Doomsday India box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/Avengers_1797693607866_ajPm_1797693608197_jXl3_fcce086e-92d6-4e2e-a451-c90ff877494b_TWRG.jpg",
+        "caption": "Avengers Doomsday Box Office Collection Day 3: Marvel Film Earns ₹274 Crore and Surpasses Major Hollywood Lifetimes in I",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 19 Dec 2026 22:16:07 +0530"
   },
   "1186ra2": {
     "id": "1186ra2",
@@ -4812,153 +5030,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 18 Dec 2026 19:55:17 +0530"
-  },
-  "1vusb86": {
-    "id": "1vusb86",
-    "type": "news",
-    "headline": "Picasso Teaser Unveiled: Shiva Rajkumar and Abishan Jeevinth Pair Up for a Laughter-Filled Comedy Featuring Iconic Movie References",
-    "dek": "The official teaser for Picasso has arrived, showcasing a unique pairing between veteran star Shiva Rajkumar and director-turned-actor Abishan Jeevinth in a humor-driven entertainer.",
-    "entities": {
-      "people": [
-        "Shiva Rajkumar",
-        "Abishan Jeevinth",
-        "Suriya",
-        "Vijay",
-        "Gowtham Sivaraman",
-        "Leon James",
-        "Yogyakshimi",
-        "Gaana Vinoth",
-        "Shivani"
-      ],
-      "titles": [
-        "Picasso",
-        "Tourist Family"
-      ]
-    },
-    "keywords": [
-      "Picasso teaser",
-      "Shiva Rajkumar Picasso",
-      "Abishan Jeevinth movie",
-      "Gowtham Sivaraman director"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136852670,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Picasso Teaser Unveiled: Shiva Rajkumar and Abishan Jeevinth Pair Up for a Laughter-Filled Comedy Featuring Iconic Movie",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-18T19:52:11+05:30"
-  },
-  "1x3v63f": {
-    "id": "1x3v63f",
-    "type": "news",
-    "headline": "First-Look Images For Tom Hanks WWII Sequel Greyhound 2 Released",
-    "dek": "Apple TV has unveiled the initial look at Greyhound 2, bringing Tom Hanks back as Ernie Krause for a 2027 release.",
-    "entities": {
-      "people": [
-        "Tom Hanks",
-        "Stephen Graham",
-        "Rob Morgan",
-        "Elisabeth Shue",
-        "Jack Patten",
-        "James Udom",
-        "Jonathan von Mering",
-        "Johnathon Schaech",
-        "Eric Lange",
-        "Aaron Schneider",
-        "C.S. Forester",
-        "Steven Spielberg"
-      ],
-      "titles": [
-        "Greyhound 2",
-        "Greyhound",
-        "The Good Shepherd",
-        "Saving Private Ryan",
-        "Band of Brothers",
-        "The Pacific",
-        "Masters of the Air"
-      ]
-    },
-    "keywords": [
-      "Greyhound 2",
-      "Tom Hanks Greyhound",
-      "Stephen Graham",
-      "Apple TV movies",
-      "Aaron Schneider"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tom-hanks-looking-out-a-broken-window-in-greyhound.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "First-Look Images For Tom Hanks WWII Sequel Greyhound 2 Released",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Fri, 18 Dec 2026 14:20:52 GMT"
-  },
-  "mpo7ic": {
-    "id": "mpo7ic",
-    "type": "news",
-    "headline": "Did Shah Rukh Khan Just Confirm His Presence At King’s First Day, First Show?",
-    "dek": "Shah Rukh Khan recently hinted at potentially joining fans for the first-day celebrations of his upcoming film King at Gaiety Galaxy during an #AskSRK session on X.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Jiya Surana",
-        "Gauri Khan",
-        "Aryan Khan"
-      ],
-      "titles": [
-        "King"
-      ]
-    },
-    "keywords": [
-      "Shah Rukh Khan King",
-      "King first day show Gaiety Galaxy",
-      "Shah Rukh Khan AskSRK King",
-      "King trailer Suhana Khan"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/did-shah-rukh-khan-just-confirm-his-presence-at-king-s-first-day-first-show1797599615.jpg",
-        "caption": "Did Shah Rukh Khan Just Confirm His Presence At King’s First Day, First Show?",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-18T18:50:54+05:30"
-  },
-  "1yfptus": {
-    "id": "1yfptus",
-    "type": "news",
-    "headline": "Fake Eight Hours Sleep With These Expert Party Makeup Tricks",
-    "dek": "Celebrity makeup artist Naoko Scintu shares professional beauty strategies to help tired eyes look bright and wide-awake during party season.",
-    "entities": {
-      "people": [
-        "Naoko Scintu",
-        "Anya-Taylor Joy",
-        "Kate Hudson",
-        "Kate Moss",
-        "Mr. Darcy"
-      ],
-      "titles": [
-        "Fiery Diva palette"
-      ]
-    },
-    "keywords": [
-      "Naoko Scintu makeup tips",
-      "party makeup for tired eyes",
-      "Dolce Gabbana Fiery Diva palette",
-      "celebrity makeup artist eye tips"
-    ],
-    "images": [
-      {
-        "url": "https://images.hellomagazine.com/horizon/landscape/1200/5bd16c252460-gettyimages-2309120848.jpg",
-        "caption": "Fake Eight Hours Sleep With These Expert Party Makeup Tricks",
-        "source": "HELLO! Magazine"
-      }
-    ],
-    "published": "Fri, 18 Dec 2026 12:47:54 GMT"
   },
   "1on9ewq": {
     "id": "1on9ewq",
