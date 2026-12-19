@@ -5080,45 +5080,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-18T16:00:14Z"
   },
-  "1yqiawh": {
-    "id": "1yqiawh",
-    "type": "news",
-    "headline": "Amaal Mallik Backs Qazi Touqeer for Bigg Boss 20 Finale",
-    "dek": "Singer Amaal Mallik has thrown his weight behind Qazi Touqeer as Bigg Boss 20 approaches its grand finale, praising the contestant's journey and resilience.",
-    "entities": {
-      "people": [
-        "Amaal Mallik",
-        "Qazi Touqeer",
-        "Arijit",
-        "Arishfa Khan",
-        "Rhiti Tiwari",
-        "Uditi Singh",
-        "Kanika Mann",
-        "Gullu",
-        "Amrapali",
-        "Yung DSA",
-        "ScoutOP",
-        "Santanu Das"
-      ],
-      "titles": [
-        "Bigg Boss 20"
-      ]
-    },
-    "keywords": [
-      "Bigg Boss 20",
-      "Qazi Touqeer",
-      "Amaal Mallik",
-      "Bigg Boss 20 finale"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/amaal_1797608668820_0ThR_1797608669025_0zQX_0b272be6-9ce0-4840-a42d-a15468ac9ded_9cVb.jpg",
-        "caption": "Amaal Mallik Backs Qazi Touqeer for Bigg Boss 20 Finale",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Fri, 18 Dec 2026 21:22:38 +0530"
-  },
   "11vhmek": {
     "id": "11vhmek",
     "type": "news",
