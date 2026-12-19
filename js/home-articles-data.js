@@ -37,6 +37,91 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-19T13:31:04Z"
   },
+  "1p3oyts": {
+    "id": "1p3oyts",
+    "type": "news",
+    "headline": "Bigg Boss 20 Grand Finale: Salman Khan to Crown Winner, Date, Top 5 Finalists, and Guest Lineup",
+    "dek": "As Bigg Boss 20 reaches its climax, host Salman Khan prepares to crown the winner. Here is everything to know about the grand finale date, streaming details, top five finalists, prize money, and celebrity guests.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Qazi Touqeer",
+        "ScoutOP",
+        "Arishfa Khan",
+        "Yung DSA",
+        "Gullu",
+        "Shilpa Shetty",
+        "Rohit Shetty",
+        "Aly Goni",
+        "Karan Kundrra"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Pyaar Ka Pressure Cooker",
+        "Golmaal 5",
+        "Laughter Chefs 4"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20 grand finale",
+      "Salman Khan Bigg Boss 20",
+      "Bigg Boss 20 top five finalists",
+      "Qazi Touqeer ScoutOP Arishfa Khan"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/BB20_1797684068056_XzNO_1797684076763_89UF_2461811e-f3fd-482b-98a4-49979cfa99e2_U6T2.png",
+        "caption": "Bigg Boss 20 Grand Finale: Salman Khan to Crown Winner, Date, Top 5 Finalists, and Guest Lineup",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 19 Dec 2026 18:54:48 +0530"
+  },
+  "oxdf6e": {
+    "id": "oxdf6e",
+    "type": "news",
+    "headline": "Why The Queen's Gambit Remains a Masterpiece That Combines Mad Men and The Bear",
+    "dek": "Discover how Netflix's seven-part miniseries blends historical drama with high-stakes technical mastery through the unforgettable journey of Beth Harmon.",
+    "entities": {
+      "people": [
+        "Michael Block",
+        "Scott Frank",
+        "Allan Scott",
+        "Walter Tevis",
+        "Anya Taylor-Joy",
+        "Chloe Pirrie",
+        "Bill Camp",
+        "Marielle Heller",
+        "Patrick Kennedy",
+        "Jon Hamm",
+        "Jeremy Allen White",
+        "Elisabeth Moss",
+        "Moses Ingram",
+        "Thomas Brodie-Sangster",
+        "Jacob Fortune-Lloyd"
+      ],
+      "titles": [
+        "The Queen's Gambit",
+        "Mad Men",
+        "The Bear",
+        "Block Talk"
+      ]
+    },
+    "keywords": [
+      "The Queen's Gambit Netflix",
+      "Anya Taylor-Joy Beth Harmon",
+      "Scott Frank Allan Scott",
+      "The Queen's Gambit miniseries"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-bear-jeremy-allen-white-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why The Queen's Gambit Remains a Masterpiece That Combines Mad Men and The Bear",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 19 Dec 2026 13:03:12 GMT"
+  },
   "1wpfeoq": {
     "id": "1wpfeoq",
     "type": "news",
@@ -113,6 +198,62 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 19 Dec 2026 13:00:16 GMT"
+  },
+  "zwdqpo": {
+    "id": "zwdqpo",
+    "type": "news",
+    "headline": "How the Kardashian Empire Was Built on Fame, Drama, and Multi-Billion-Dollar Ventures",
+    "dek": "From humble retail beginnings to a multi-billion-dollar media and business dynasty, the Kardashian-Jenner family has turned public scrutiny into unmatched commercial success.",
+    "entities": {
+      "people": [
+        "Kim Kardashian",
+        "Khloé Kardashian",
+        "Kourtney Kardashian",
+        "Kylie Jenner",
+        "Kendall Jenner",
+        "Kris Jenner",
+        "Ray J",
+        "Eric Schiffer",
+        "Simon Huck",
+        "Nir Liberboim",
+        "Caitlyn Jenner",
+        "Rob Kardashian",
+        "Kanye West",
+        "Lamar Odom",
+        "Tyga",
+        "Pete Davidson",
+        "Scott Disick",
+        "Kris Humphries",
+        "Timothée Chalamet",
+        "Chase Peterson-Withorn",
+        "Emma Grede",
+        "Brooke Sassa",
+        "Serena Williams",
+        "Jacob Elordi",
+        "Ryan Seacrest"
+      ],
+      "titles": [
+        "Keeping Up with the Kardashians",
+        "Kim’s Fairytale Wedding: A Kardashian Event",
+        "Untold: The Death Life of Lamar Odom",
+        "Marty Supreme",
+        "The Kardashians"
+      ]
+    },
+    "keywords": [
+      "Kris Jenner business empire",
+      "Kourtney Kardashian Lemme acquisition",
+      "Kim Kardashian Skims net worth",
+      "Kylie Jenner cosmetics brand"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/newspress-collage-uxyr7xhll-1797633946030.jpg?quality=75&amp;strip=all&amp;1797616022&amp;w=1024",
+        "caption": "How the Kardashian Empire Was Built on Fame, Drama, and Multi-Billion-Dollar Ventures",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Sat, 19 Dec 2026 08:00:00 -0500"
   },
   "167ist1": {
     "id": "167ist1",
@@ -217,6 +358,46 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-19T12:52:41Z"
+  },
+  "nyhvz3": {
+    "id": "nyhvz3",
+    "type": "news",
+    "headline": "Netflix Expands International Slate with Crime Thriller Series Umthetho",
+    "dek": "Drawing comparisons to Ozark and Prison Break, the seven-episode South African drama explores corruption, family loyalty, and the carceral system.",
+    "entities": {
+      "people": [
+        "Kelcie Mattson",
+        "Mandla N",
+        "Nqobile Khumalo",
+        "Tony Kgoroge",
+        "Sindi Dlathu",
+        "Molefi Monaisa",
+        "Given Stuurman",
+        "Giovana Gelhoren"
+      ],
+      "titles": [
+        "Ozark",
+        "Prison Break",
+        "Brotherhood",
+        "Umthetho",
+        "Breaking Bad",
+        "Lockdown"
+      ]
+    },
+    "keywords": [
+      "Umthetho Netflix series",
+      "Mandla N Umthetho",
+      "Brotherhood adaptation Umthetho",
+      "Nqobile Khumalo Umthetho"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/umthetho-tony-kgoroge-2.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "Netflix Expands International Slate with Crime Thriller Series Umthetho",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 19 Dec 2026 12:47:12 GMT"
   },
   "p3ezbt": {
     "id": "p3ezbt",
@@ -4719,171 +4900,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 18 Dec 2026 13:53:41 +0530"
   },
-  "1to2bw9": {
-    "id": "1to2bw9",
-    "type": "news",
-    "headline": "Viu Expands Microdrama Slate Through Partnerships with Judian Group and Hongzhou Culture",
-    "dek": "The pan-regional streaming platform is growing its short and mid-form content offerings by teaming up with Chinese studios, targeting an expansive catalog for 2027.",
-    "entities": {
-      "people": [
-        "Liz Shackleton",
-        "Eric Roberts",
-        "Nina And Randa Nelson",
-        "Jeff Seid",
-        "Ana Saia",
-        "Janice Lee",
-        "Matthew McConaughey",
-        "Rosamund Pike",
-        "Eddie Murphy",
-        "Meryl Streep",
-        "Elizabeth Holmes",
-        "Aaron Taylor-Johnson",
-        "Joseph Fiennes",
-        "Danny Dyer",
-        "Summer H. Howell",
-        "Ridley Scott",
-        "Peter Greenaway",
-        "Dustin Hoffman"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Dune 3",
-        "Filipiñana",
-        "Agapito",
-        "Trial Marriage Maid",
-        "The Enchanted Estate",
-        "Good Partner 2",
-        "Hometown Amor",
-        "The The Rules",
-        "The Way Back To You",
-        "Dragon King’s Decree",
-        "There’s A Dragon In My Well",
-        "Command Of The Beasts: The Nation’s Fortune Reawakens",
-        "Sniper Returns",
-        "Three-Body",
-        "I Am NoBody",
-        "Small Town Remedy",
-        "The Early Spring",
-        "Affairs Of State",
-        "The Chairman",
-        "The Traitors",
-        "Werwulf",
-        "Treasure Island",
-        "Lucca Mortis",
-        "Harry Potter"
-      ]
-    },
-    "keywords": [
-      "Viu microdrama",
-      "Judian Group",
-      "Hongzhou Culture",
-      "Viu Shorts",
-      "Janice Lee"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2026/12/Trial-Marriage-Maid.jpg?w=1024",
-        "caption": "Viu Expands Microdrama Slate Through Partnerships with Judian Group and Hongzhou Culture",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Fri, 18 Dec 2026 08:23:02 +0000"
-  },
-  "94u8h0": {
-    "id": "94u8h0",
-    "type": "news",
-    "headline": "Sara Ali Khan Reflects on Her Viral 'Teri Chachi' Remark Defending Brother Ibrahim",
-    "dek": "Actor Sara Ali Khan shares her thoughts on the massive public praise she received for fiercely protecting her younger brother, Ibrahim Ali Khan, during her appearance on Koffee With Karan Season 9.",
-    "entities": {
-      "people": [
-        "Sara Ali Khan",
-        "Ibrahim Ali Khan",
-        "Alia Bhatt",
-        "Karan Johar",
-        "Ranveer Singh"
-      ],
-      "titles": [
-        "Koffee With Karan",
-        "Gangubai Kathiawadi"
-      ]
-    },
-    "keywords": [
-      "Sara Ali Khan",
-      "Koffee With Karan",
-      "Ibrahim Ali Khan",
-      "Alia Bhatt"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/sara-acknowledges-her-big-sister-moment-on-koffee-with-karan-image-instagramiak-180037401-16x9_0.jpg?VersionId=6A6j8qGkivhGlnZRHhTgqpHRGI4j_Mik",
-        "caption": "Sara Ali Khan Reflects on Her Viral 'Teri Chachi' Remark Defending Brother Ibrahim",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Fri, 18 Dec 2026 13:49:15 +0530"
-  },
-  "gxcxuv": {
-    "id": "gxcxuv",
-    "type": "news",
-    "headline": "Aaron Taylor-Johnson Reveals Extreme Preparation for Robert Eggers’ ‘Werwulf’",
-    "dek": "The acclaimed actor went to extreme lengths for his role in 'Werwulf', adopting a severe diet, stopping speech for six weeks, and studying wolf mannerisms.",
-    "entities": {
-      "people": [
-        "Aaron Taylor-Johnson",
-        "Robert Eggers",
-        "Mary Gabrielle",
-        "Lily-Rose Depp"
-      ],
-      "titles": [
-        "Werwulf",
-        "Nosferatu"
-      ]
-    },
-    "keywords": [
-      "Aaron Taylor-Johnson Werwulf",
-      "Robert Eggers Werwulf",
-      "Werwulf movie plot",
-      "Aaron Taylor-Johnson diet"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136844355,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Aaron Taylor-Johnson Reveals Extreme Preparation for Robert Eggers’ ‘Werwulf’",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-18T13:36:40+05:30"
-  },
-  "4kf5bj": {
-    "id": "4kf5bj",
-    "type": "news",
-    "headline": "Tougen Anki Season 2 Schedule and Streaming Details",
-    "dek": "Everything you need to know about the release schedule for Tougen Anki season 2 on Crunchyroll, including episode breakdowns and streaming platforms.",
-    "entities": {
-      "people": [
-        "Yuji Yoki",
-        "Shiki Ichinose",
-        "Louise Griffin"
-      ],
-      "titles": [
-        "Tougen Anki"
-      ]
-    },
-    "keywords": [
-      "Tougen Anki season 2",
-      "Tougen Anki release schedule",
-      "Shiki Ichinose",
-      "Crunchyroll anime"
-    ],
-    "images": [
-      {
-        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/Tougen-AnkiNikko-Kegon-Falls-ArcKV-d9bb57d-e1797523971416.jpeg?resize=1200%2C630",
-        "caption": "Tougen Anki Season 2 Schedule and Streaming Details",
-        "source": "Radio Times"
-      }
-    ],
-    "published": "Fri, 18 Dec 2026 08:00:50 GMT"
-  },
   "1on9ewq": {
     "id": "1on9ewq",
     "type": "news",
@@ -5215,46 +5231,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-15T15:00:19Z"
   },
-  "14s6xq0": {
-    "id": "14s6xq0",
-    "type": "news",
-    "headline": "Avengers Doomsday Crushes Dune Part 3 in Indian Advance Bookings With Massive Pre-Sales",
-    "dek": "Marvel Studios' superhero blockbuster leaves the sci-fi epic far behind in early ticket sales across India ahead of their December theatrical showdowns.",
-    "entities": {
-      "people": [
-        "Anthony Russo",
-        "Joe Russo",
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Pedro Pascal",
-        "Robert Pattinson",
-        "Timothée Chalamet",
-        "Zendaya",
-        "Kevin Feige",
-        "Ashish Chanchlani"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Avengers Secret Wars"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday advance booking India",
-      "Avengers Doomsday vs Dune Part 3",
-      "Dune Part 3 advance booking collection",
-      "Avengers Doomsday box office collection day 1"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-15t180713-756-89451797338253.jpg",
-        "caption": "Avengers Doomsday Crushes Dune Part 3 in Indian Advance Bookings With Massive Pre-Sales",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Tue, 15 Dec 2026 18:07:55 +0530"
-  },
   "131csua": {
     "id": "131csua",
     "type": "news",
@@ -5469,6 +5445,37 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-13T15:00:29Z"
+  },
+  "ew21vl": {
+    "id": "ew21vl",
+    "type": "news",
+    "headline": "Maya Hawke and Lewis Pullman Navigate Supernatural Relationship Trouble in 'Wishful Thinking' Trailer",
+    "dek": "Graham Parkes' feature directorial debut blends romantic comedy with apocalyptic stakes as a couple's therapy session yields extraordinary, reality-bending consequences.",
+    "entities": {
+      "people": [
+        "Maya Hawke",
+        "Lewis Pullman",
+        "Graham Parkes",
+        "Josh Halpern"
+      ],
+      "titles": [
+        "Wishful Thinking"
+      ]
+    },
+    "keywords": [
+      "Wishful Thinking film",
+      "Maya Hawke Wishful Thinking",
+      "Lewis Pullman movie",
+      "Graham Parkes director"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/03/11113350/Wishful-Thinking.jpg",
+        "caption": "Maya Hawke and Lewis Pullman Navigate Supernatural Relationship Trouble in 'Wishful Thinking' Trailer",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Sat, 12 Dec 2026 17:22:47 +0000"
   },
   "1prri9f": {
     "id": "1prri9f",
