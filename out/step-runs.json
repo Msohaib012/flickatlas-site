@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-18T23:51:43Z",
-    "run_id": "50413450546",
-    "status": "success",
-    "checked": {
-     "candidates": 344,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Nagarjuna on his own divorce and Chaitanya’s separation from Samantha",
-      "Ray Gunn Has Been So Long In The Making A Lot Of The Actors Brad Bird Wanted Are Sadly Dead Now",
-      "Zendaya Revealed One Thing She Does That ‘Annoys’ Tom Holland (And Sassy Response Is A+)",
-      "I Like To Think Of All The Avengers As Famous, But One Crashed The Set Just To See Robert Downey Jr.",
-      "Yellowstone’s Jimmy Is Returning On Marshals, And I Can’t Get Over One Star’s Reaction",
-      "5 Best Thriller Shows To Watch With Your Family, Ranked",
-      "In Just 24 Hours, ‘Avengers: Doomsday’ and ‘Dune: Part 3’ Have Demolished Box Office Expectations",
-      "10 Best Movie Endings That Are Open to Interpretation",
-      "The 10 Most Unwatchable Netflix Shows, Ranked",
-      "Netflix’s ‘White Lotus’ Replacement Officially Begins Casting for Season 3",
-      "3 Best Movies on Prime Video To Watch This Weekend (Dec 19-20)",
-      "3 Best Sci-Fi Audiobooks To Listen to Right Now",
-      "Collider’s Best TV Shows of 2026",
-      "Why MCU Fans Still Need to Rewatch This Critically-Panned Movie Before Avengers: Doomsday",
-      "Moon Knight’s Avengers: Doomsday Easter Egg Could Be Great News for Secret Wars’ Cast",
-      "MCU Fans Think Avengers: Doomsday Got Its Biggest Character Focus Completely Wrong",
-      "Fantastic Four Fans Want Avengers: Secret Wars to Redeem One of Marvel’s Worst Movies",
-      "All Avengers Movies Ranked Best to Worst Including Doomsday",
-      "Pedro Pascal’s Most Important Avengers: Doomsday Scene Is Causing Controversy, Here’s Why",
-      "MCU Fans Theorize a Kang Dynasty Twist That Would Have Made Avengers: Doomsday Better"
-     ],
-     "updated": [],
-     "count": 298,
-     "detail": "316 stories, 0 duplicates removed, 28 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-19T00:50:51Z",
     "run_id": "50420918271",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "238 stories, 0 duplicates removed, 97 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2026-12-19T21:37:00Z",
+    "run_id": "50542751599",
+    "status": "success",
+    "checked": {
+     "candidates": 229,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "45 year old sambhavna seth twins yuga gunnu annaprashan ceremony 6 months after birth husband avinash dwivedi bhojpuri cinema tmovj 2726021 2026 12 19",
+      "ajay devgn golmaal 5 child artist yami khandelwal bollywood debut at 8 years age look like kareena kapoor tmovb 2725915 2026 12 19",
+      "ibrahim ali khan life style december photo dump saif ali khan family time sara ali amrita rao tmovg 2726045 2026 12 19",
+      "navya naveli nanda iim ahmedabad graduation jaya bachchan skips granddaughter aaradhya annual function tmovg 2725980 2026 12 19",
+      "tushar kapoor single father at 50 age surrogacy no marriage kids jeetendra ekta kapoor tmovb 2725339 2026 12 19",
+      "ammy virk beats delhi traffic taking metro gives passengers unexpected musical performance tmovg dskc 2726008 2026 12 19",
+      "rakul preet singh says marriage with jackky bhagnani was social obligation faces criticism tmovj dskc 2726003 2026 12 19",
+      "justin timberlake sexual molestation abused church documentary rttm strc 2725720 2026 12 19",
+      "aditi rao hydari siddharth neha dhupia show double date covid special moment rttm dskc 2716665 2026 12 19",
+      "gen z 10 iconic 2000s bollywood romantic movies gen z should watch srss dskc 2724040 2026 12 19",
+      "pakistani actor sheheryar munawar abu bakar on men wife rttm dskc 2725652 2026 12 19",
+      "mahesh babu son gautam ghattamaneni calls avengers doomsday mid movie review tmovj dskc 2725904 2026 12 19",
+      "comedian bharti singh emotional son kaju first birthday harsh limbachiya party tmovb dskc 2726009 2026 12 19",
+      "multiverse theory avengers doomsday science explained dskc 2725705 2026 12 19",
+      "akhilesh yadav targets bjp over kamal yojana alleges corruption ytvd 2725716 2026 12 19",
+      "abram khan takes on father shah rukh khan iconic role from dilwale dulhania le jayenge at annual day fans say cutest raj article 156699022",
+      "king abhishek bachchan thanks shah rukh khan for always believing in him jaideep ahlawat calls suhana amazing article 156700070",
+      "king advance booking shah rukh khan film crosses rs 8 crore in 24 hours amid avengers doomsday bo clash article 156698496",
+      "king new queen of hearts motion poster released for deepika padukone as advance bookings rise article 156700079",
+      "king suhana khan calls dad shah rukh khan best co star reveals martial arts kickboxing training for her role article 156700149"
+     ],
+     "updated": [],
+     "count": 208,
+     "detail": "229 stories, 0 duplicates removed, 0 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-12-18T23:51:44Z",
-    "run_id": "50413450546",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-19T21:37:30Z",
+    "run_id": "50542751599",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "NCIS Franchise Sets 2027 Return Date on CBS With Full Lineup Lineup",
+      "Shah Rukh Khan Starrer King Crosses Rs 8 Crore In Pre-Release Ticket Sales",
+      "Mark Wahlberg and Michael Keaton's Hit Comedy Exits Netflix Soon",
+      "Deepika Padukone Unveiled As 'Queen Of Hearts' In New Motion Poster For Shah Rukh Khan's King"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-19T01:52:18Z",
-    "run_id": "50427820175",
-    "status": "success",
-    "checked": {
-     "candidates": 721,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 718, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1906,27 @@
      "detail": "now 745, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-18T23:56:48Z",
-    "run_id": "50413450546",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-19T21:37:31Z",
+    "run_id": "50542751599",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 748,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 745, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2377,27 +2365,26 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-18T23:56:45Z",
-    "run_id": "50413450546",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-19T21:37:33Z",
+    "run_id": "50542751599",
     "status": "success",
     "checked": {
-     "candidates": 883,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 826 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2811,19 +2798,27 @@
      "detail": "+0 new rows, 11 updated rows, 830 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-19T21:37:31Z",
+    "run_id": "50542751599",
+    "status": "success",
+    "checked": {
+     "candidates": 889,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 830 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-19T01:03:58Z",
-    "run_id": "50420918271",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3067,27 +3062,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-18T23:56:47Z",
-    "run_id": "50413450546",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3575,19 +3562,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-19T21:37:32Z",
+    "run_id": "50542751599",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "NCIS Franchise Sets 2027 Return Date on CBS With Full Lineup Lineup",
+      "Shah Rukh Khan Starrer King Crosses Rs 8 Crore In Pre-Release Ticket Sales",
+      "Mark Wahlberg and Michael Keaton's Hit Comedy Exits Netflix Soon",
+      "Deepika Padukone Unveiled As 'Queen Of Hearts' In New Motion Poster For Shah Rukh Khan's King"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3857,19 +3857,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4182,26 +4182,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-18T23:51:44Z",
-    "run_id": "50413450546",
-    "status": "success",
-    "checked": {
-     "candidates": 0,
-     "detail": "daily cap 96/96 reached; batch skipped"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "cap"
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4707,19 +4700,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-19T21:37:29Z",
+    "run_id": "50542751599",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 208 still unprocessed; today by category: movies 15/6, tv_dramas 19/4, episodes 1/2, box_office 17/6, celebrities_events 15/5, upcoming_releases 6/4, ott_streaming 13/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "NCIS Franchise Sets 2027 Return Date on CBS With Full Lineup Lineup",
+      "Shah Rukh Khan Starrer King Crosses Rs 8 Crore In Pre-Release Ticket Sales",
+      "Mark Wahlberg and Michael Keaton's Hit Comedy Exits Netflix Soon",
+      "Deepika Padukone Unveiled As 'Queen Of Hearts' In New Motion Poster For Shah Rukh Khan's King"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5026,19 +5031,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5383,24 +5388,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 21,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5715,19 +5720,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5977,19 +5987,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6224,19 +6234,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6520,19 +6530,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6773,19 +6783,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7015,19 +7025,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7276,6 +7286,16 @@
     "category": "Trending News",
     "run_at": "2026-12-19T21:11:43Z",
     "run_id": "50538154000",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7815,16 +7835,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-19T01:03:58Z",
     "run_id": "50420918271",
     "status": "skipped",
@@ -8061,19 +8071,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-18T23:56:57Z",
-    "run_id": "50413450546",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8303,8 +8313,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-19T21:37:40Z",
+    "run_id": "50542751599",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-19T21:11:43Z"
+ "updated_at": "2026-12-19T21:37:40Z"
 }
