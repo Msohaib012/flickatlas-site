@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-19T13:51:11Z",
-    "run_id": "50495223296",
-    "status": "success",
-    "checked": {
-     "candidates": 308,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Bigg Boss 20 Winner Prediction: Qazi Touqeer, Scout, Yung- Who Will Win BB 20? Astrologer Predicts- EXCLUSIVE",
-      "EXCLUSIVE! Mannan Shaah On Turning Actor For Ankahee Baatein, Personal Losses That Inspired Song: Lost Two...",
-      "Chor Nikal Ke Bhaga 2: Sagar Tugnait On Working With Yami-Sunny, Fitness Transformation & More- EXCLUSIVE",
-      "Box Office: Will Shraddha Kapoor Hit The 3000 Crore Worldwide Mark – Eetha Needs 45.13 Crore More For The Milestone!",
-      "Box Office: Can King Director Siddharth Anand Join SS Rajamouli & Two Other Filmmakers In An Elite Club With Another 1000 Crore Film?",
-      "The Hunger Games: Sunrise On The Reaping North America Box Office: Daily Earnings Sink Below $1M Ahead Of Dunesday",
-      "Focker In-Law North America Box Office: Still Chasing Little Fockers As It Struggles To Escape Franchise’s Lowest-Grossing Rank",
-      "Harry Potter And The Philosopher’s Stone: From Ron’s Life At The Burrow To Dumbledore’s Untold Story, Here’s What The HBO’s Makers Revealed",
-      "Athimanoharam Box Office Day 1 Advance Booking: Mohanlal Starrer Sells Over 1.1 Lakh Tickets, Records A Solid Response!",
-      "Top 10 Highest-Grossing Bollywood Actors Of 2026 At The Box Office: Ranveer Singh Rules, Ranbir Kapoor & Yash Tie, Diljit Dosanjh Finds A Spot!",
-      "Deepika not extending her break after welcoming daughter? Likely to begin shooting for 'Raaka' from Jan 2027",
-      "SRK's son AbRam recreates his iconic Raj at annual day",
-      "Firing at Ekta Kapoor's office: Two accused sent to police custody till December 24",
-      "Isha Koppikar takes indirect dig at Alia Bhatt, Ranveer Singh over Koffee With Karan row; says entertainment doesn't mean laughing at someone",
-      "Bigg Boss 20 grand finale: When and where to watch Salman Khan crown this year's winner; top 5 finalists, prize money and guest list",
-      "Rakul Preet Singh says she and Jackky Bhagnani view marriage as a social obligation to live together legally",
-      "Bigg Boss 20 Finale: How digital creators and reality show stars eclipsed TV actors this season",
-      "HT Rewind 2026 | Emraan Hashmi to Samantha Ruth Prabhu, biggest comebacks of Indian actors and film trends",
-      "Exclusive| Bhumi Satish Pednekkar: Love should bring peace, not consume you",
-      "Exclusive| Armani White: I have experienced Mumbai's culture, Delhi is next on my list"
-     ],
-     "updated": [],
-     "count": 303,
-     "detail": "308 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-19T14:51:54Z",
     "run_id": "50501152448",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "305 stories, 9 duplicates removed, 76 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-19T14:52:42Z",
-    "run_id": "50501152448",
+    "run_at": "2026-12-20T10:51:16Z",
+    "run_id": "50615548549",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 288,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Xbox and Skydance Develop Warcraft TV Series and Halo Movie",
-      "A Wild Fan Theory Connects Ant-Man's Final Phone Call in Avengers: Doomsday to a Secret Escape Plan",
-      "Netflix Is Removing The Deer Hunter Starring Robert De Niro",
-      "Yeto Ka Naay Teaser Unveiled: Badshah and Marathi Rap Voices Bring Mumbai Underground Hip-Hop to Cinema"
+      "Hail Mary OTT Release Date: When And Where To Watch Kunchacko Boban's Crime Drama Online",
+      "I've Watched 100+ Crime Movies- My FAV 5 Hollywood Films With Unexpected Twists- How to Make a Killing &...",
+      "Eetha Box Office Collection Day 16: Jumps By 57%, Enters Shraddha Kapoor’s Top 6 Grossers Of All Time In India!",
+      "Dada North America Box Office: Crosses $200K, But Can Balakrishna Break Into His Top 5 Premieres?",
+      "King Box Office Day 1 Advance Booking (4 Days To Go): Records Bollywood’s 6th-Best Opening Day Pre-Sales Of 2026!",
+      "Jeetendra reveals he would have died within two months had he continued drinking",
+      "‘Dare Devil’ star Ajith and Shalini’s love story",
+      "Chevy Chase cancels recent appearance after coming down with the flu",
+      "Sohail turns 56: From childhood stone injury, to street brawl, wild anecdotes you may not know",
+      "Meghan Markle’s father, Thomas Markle Sr.'s appeal for release prior to his February case hearing denied",
+      "‘The View’ star Rosie O’Donnell celebrates daughter Chelsea’s return home from prison",
+      "The Chainsmokers' Drew Taggart gets hit by stray drone during Gurugram concert - Watch",
+      "‘Avengers: Doomsday’ post-credit scenes explained",
+      "Amitabh Bachchan’s former sister-in-law Ramola Bachchan says Jalsa bungalow's transfer to Jaya ‘fraudulent’, challenges it",
+      "Actor Vihaan Samat says he wants to move beyond urban roles",
+      "Only Hrithik Roshan could direct Krrish 4, says Rakesh Roshan: ‘Krrish is in his DNA’",
+      "‘I wouldn’t have survived another two months’: Jeetendra recalls quitting alcohol 27 years ago",
+      "Rakul Preet says she married Jackky Bhagnani for society: ‘Legally we can live in same house’",
+      "King advance booking: Shah Rukh Khan film sells over 4 lakh tickets, earns Rs 15.79 cr in India",
+      "amitabh bachchan granddaughter navya naveli nanda iim ahmedabad graduation why left bollywood dream for family business tmovj 2726049 2026 12 20"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 272,
+     "detail": "288 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1447,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-20T10:52:23Z",
+    "run_id": "50615548549",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Prime Video's The Wheel of Time Stands Out as the Ultimate Fantasy Series for Worldbuilding and Magic Systems",
+      "Kit Harington Explains Why The New Adaptation of A Tale of Two Cities Feels So Modern",
+      "Frazer Hines Expresses Surprise Over Anneke Wills's Longstanding Criticism",
+      "Kumar Vishwas's Eldest Daughter Agrata Sharma Highlights Entrepreneurial Journey and Teases Upcoming Venture"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-19T16:52:13Z",
-    "run_id": "50513424224",
-    "status": "success",
-    "checked": {
-     "candidates": 745,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 742, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,26 +1886,27 @@
      "detail": "now 752, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-19T15:01:27Z",
-    "run_id": "50501152448",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-20T10:52:23Z",
+    "run_id": "50615548549",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 755,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 752, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2363,27 +2346,34 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-20T10:59:23Z",
+    "run_id": "50615548549",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1dgggtx",
+      "12wkzhj",
+      "1p3oyts",
+      "167ist1",
+      "pezcjz",
+      "ov9y9l",
+      "12r3y3l"
+     ],
+     "updated": [],
+     "count": 7
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-19T13:51:48Z",
-    "run_id": "50495223296",
-    "status": "success",
-    "checked": {
-     "candidates": 889,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 830 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2797,26 +2787,27 @@
      "detail": "+0 new rows, 11 updated rows, 832 unchanged"
     },
     "reason": null
-   }
-  ],
-  "gemini_reviews": [
+   },
    {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-19T14:37:16Z",
-    "run_id": "50495223296",
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-20T10:59:20Z",
+    "run_id": "50615548549",
     "status": "success",
     "checked": {
-     "candidates": 2009,
-     "detail": "released movies without a review; Tavily searches: 2434"
+     "candidates": 893,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 832 unchanged"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "gemini_reviews": [
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3046,32 +3037,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-19T15:01:26Z",
-    "run_id": "50501152448",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Xbox and Skydance Develop Warcraft TV Series and Halo Movie",
-      "A Wild Fan Theory Connects Ant-Man's Final Phone Call in Avengers: Doomsday to a Secret Escape Plan",
-      "Netflix Is Removing The Deer Hunter Starring Robert De Niro",
-      "Yeto Ka Naay Teaser Unveiled: Badshah and Marathi Rap Voices Bring Mumbai Underground Hip-Hop to Cinema"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3575,19 +3553,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-20T10:59:22Z",
+    "run_id": "50615548549",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Kit Harington Explains Why The New Adaptation of A Tale of Two Cities Feels So Modern",
+      "Frazer Hines Expresses Surprise Over Anneke Wills's Longstanding Criticism",
+      "Kumar Vishwas's Eldest Daughter Agrata Sharma Highlights Entrepreneurial Journey and Teases Upcoming Venture",
+      "Prime Video's The Wheel of Time Stands Out as the Ultimate Fantasy Series for Worldbuilding and Magic Systems"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3850,19 +3841,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4175,31 +4166,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-19T13:51:46Z",
-    "run_id": "50495223296",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 303 still unprocessed; today by category: movies 7/6, tv_dramas 11/4, episodes 1/2, box_office 9/6, celebrities_events 12/5, upcoming_releases 5/4, ott_streaming 6/4, trailers 3/3, awards 1/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Bigg Boss 20 Grand Finale: Salman Khan to Crown Winner, Date, Top 5 Finalists, and Guest Lineup",
-      "Netflix Expands International Slate with Crime Thriller Series Umthetho",
-      "Why The Queen's Gambit Remains a Masterpiece That Combines Mad Men and The Bear",
-      "How the Kardashian Empire Was Built on Fame, Drama, and Multi-Billion-Dollar Ventures"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4690,19 +4669,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-20T10:52:22Z",
+    "run_id": "50615548549",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 272 still unprocessed; today by category: movies 5/6, tv_dramas 9/4, episodes 0/2, box_office 2/6, celebrities_events 11/5, upcoming_releases 7/4, ott_streaming 4/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Prime Video's The Wheel of Time Stands Out as the Ultimate Fantasy Series for Worldbuilding and Magic Systems",
+      "Kit Harington Explains Why The New Adaptation of A Tale of Two Cities Feels So Modern",
+      "Frazer Hines Expresses Surprise Over Anneke Wills's Longstanding Criticism",
+      "Kumar Vishwas's Eldest Daughter Agrata Sharma Highlights Entrepreneurial Journey and Teases Upcoming Venture"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5002,24 +4993,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-20T10:53:47Z",
+    "run_id": "50615548549",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 82,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5349,24 +5342,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5696,19 +5689,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5953,19 +5951,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6200,19 +6198,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6497,19 +6495,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6750,19 +6748,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6992,19 +6990,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7257,31 +7255,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-18T10:56:17Z",
-    "run_id": "50279796448",
-    "status": "success",
-    "checked": {
-     "candidates": 706,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 691"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7787,19 +7773,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-20T10:52:50Z",
+    "run_id": "50615548549",
+    "status": "success",
+    "checked": {
+     "candidates": 712,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 22; attempt cooldown deferred: 690"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8039,19 +8037,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-19T14:37:30Z",
-    "run_id": "50495223296",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8281,8 +8279,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-20T10:59:32Z",
+    "run_id": "50615548549",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-20T09:55:59Z"
+ "updated_at": "2026-12-20T10:59:32Z"
 }
