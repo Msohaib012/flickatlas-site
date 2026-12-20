@@ -1,6 +1,6 @@
 {
  "bucket": "26",
- "count": 71,
+ "count": 72,
  "titles": {
   "movie:1010826": {
    "backdrop_path": "/lEMO9pVODhiWLgJzuCaYlfJkdNz.jpg",
@@ -2989,6 +2989,114 @@
    "type": "movie",
    "vote_average": 5.172,
    "vote_count": 305
+  },
+  "movie:27526": {
+   "backdrop_path": "/oi9RFxqb5Tncm7VvDnVT6sZUWyH.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Freddy Gale",
+     "n": "Jack Nicholson"
+    },
+    {
+     "c": "John Booth",
+     "n": "David Morse"
+    },
+    {
+     "c": "Mary",
+     "n": "Anjelica Huston"
+    },
+    {
+     "c": "Jojo",
+     "n": "Robin Wright"
+    },
+    {
+     "c": "Helen Booth",
+     "n": "Piper Laurie"
+    },
+    {
+     "c": "Stuart Booth",
+     "n": "Richard Bradford"
+    },
+    {
+     "c": "Verna",
+     "n": "Priscilla Barnes"
+    },
+    {
+     "c": "Peter",
+     "n": "David Baerwald"
+    },
+    {
+     "c": "Roger",
+     "n": "Robbie Robertson"
+    },
+    {
+     "c": "Bobby",
+     "n": "John Savage"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Sean Penn"
+   ],
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "id": 27526,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Unable to move on from the loss of his daughter, Freddy, now a shell of the person he was before, swears to kill the man responsible for her death.",
+   "popularity": 2.4738,
+   "poster_path": "/kogaCIIylHmWQo2gJrrdq8Br8b8.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-20",
+   "release_date": "1995-01-26",
+   "revenue": 0,
+   "runtime": 111,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "...some lives cross, others collide.",
+   "title": "The Crossing Guard",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.003,
+   "vote_count": 300
   },
   "movie:283726": {
    "backdrop_path": "/gi88gFtqxVRZPT5AIWwwKzAuzHF.jpg",
