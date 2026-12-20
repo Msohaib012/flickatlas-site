@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-20T01:20:42Z",
-    "run_id": "50564233389",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan Discusses Female-Centric Appeal and High-Octane Action of Upcoming Film King",
-      "How Zendaya Used 'Euphoria' to Convince Denis Villeneuve She Belonged in 'Dune'",
-      "Aspect Filmfare OTT Awards 2026: Winners Celebrate Major Tributes and Personal Milestones",
-      "Good Partner 2 Climbs to 15.6% and Tops Miniseries on Saturday"
-     ],
-     "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-20T01:51:50Z",
     "run_id": "50567062068",
     "status": "success",
@@ -1483,6 +1460,24 @@
      "updated": [],
      "count": 7,
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-20T23:31:44Z",
+    "run_id": "50689916415",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
    }
@@ -8296,5 +8291,5 @@
    }
   ]
  },
- "updated_at": "2026-12-20T22:40:50Z"
+ "updated_at": "2026-12-20T23:31:44Z"
 }
