@@ -1,8 +1,884 @@
 {
  "source": "google-rss",
- "checked_at": "2026-12-20T03:06:27.170031Z",
+ "checked_at": "2026-12-20T05:01:48.338028Z",
  "status": "ok",
  "items": [
+  {
+   "q": "sports",
+   "traffic": "5000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-20T04:40:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Dear College Football Playoff: Please give us more on-campus games, because they are the peak of this sport",
+     "url": "https://sports.yahoo.com/college-football/article/dear-college-football-playoff-please-give-us-more-on-campus-games-because-they-are-the-peak-of-this-sport-011247252.html"
+    },
+    {
+     "title": "The Largest College Football Stadiums In America",
+     "url": "https://www.worldatlas.com/sports/the-largest-college-football-stadiums-in-america.html"
+    },
+    {
+     "title": "Ranking the 15 toughest college football home playoff atmospheres imaginable in a 24-team College Football Playoff",
+     "url": "https://atozsports.com/college-football/ranking-the-15-toughest-college-football-home-playoff-atmospheres-imaginable-in-a-24-team-college-football-playoff/"
+    }
+   ]
+  },
+  {
+   "q": "lions schedule",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-20T04:40:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Bobby Wagner's Pickup Games with Jamal Crawford, Isaiah Thomas Revealed After NFL Return with Lions",
+     "url": "https://bleacherreport.com/articles/25546678-bobby-wagners-pickup-games-jamal-crawford-isaiah-thomas-revealed-after-nfl-return-lions"
+    },
+    {
+     "title": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
+     "url": "https://www.espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball"
+    },
+    {
+     "title": "How Bobby Wagner has been 'tremendous' in short time with Lions",
+     "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/18/bobby-wagner-detroit-lions-minnesota-vikings-kelvin-sheppard-devin-white-derrick-barnes/93279375007/"
+    }
+   ]
+  },
+  {
+   "q": "ben roberts",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-20T04:40:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Ben Roberts-Smith living in Rinehart-owned luxury home",
+     "url": "https://www.smh.com.au/national/ben-roberts-smith-living-in-rinehart-owned-luxury-home-20261219-p61n8b.html"
+    },
+    {
+     "title": "Accused War Criminal Ben Roberts-Smith's New Brisbane Address Is a Rinehart-Owned Mansion — Trial Due in March",
+     "url": "https://www.mcgoo.com.au/accused-war-criminal-ben-roberts-smiths-new-brisbane-address-is-a-rinehart-owned-mansion-trial-due-in-march/"
+    }
+   ]
+  },
+  {
+   "q": "denver broncos schedule",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-20T04:40:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Broncos elevate WR Lil’Jordan Humphrey ahead of Week 15 game vs. Raiders",
+     "url": "https://www.denverbroncos.com/news/broncos-elevate-wr-lil-jordan-humphrey-ahead-of-week-15-game-vs-raiders"
+    },
+    {
+     "title": "Recapping the 2 roster moves Broncos made ahead of Raiders game",
+     "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/19/denver-broncos-news-2-roster-moves-before-raiders-game/93089187007/"
+    },
+    {
+     "title": "Broncos' Lil'Jordan Humphrey: Elevated to 53-man roster",
+     "url": "https://www.cbssports.com/fantasy/football/news/broncos-liljordan-humphrey-elevated-to-53-man-roster/"
+    }
+   ]
+  },
+  {
+   "q": "michael b jordan",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-20T04:40:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Exclusive | Meet the lucky makeup artist responsible for making Austin Butler sweaty on the set of ‘Miami Vice ‘85’",
+     "url": "https://pagesix.com/2026/12/17/style/miami-vice-85-makeup-artist-talks-making-austin-butler-sweaty-on-set/"
+    },
+    {
+     "title": "The Austin Butler Body Oil Department Is No Longer Hiring",
+     "url": "https://www.jezebel.com/austin-butler-body-oil-miami-vice-85"
+    },
+    {
+     "title": "Wait, What’s Being Slathered All Over Austin Butler’s Abs?",
+     "url": "https://www.allure.com/story/austin-butler-abs-miami-vice-egyptian-magic"
+    }
+   ]
+  },
+  {
+   "q": "bears schedule 2026",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-20T04:40:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "BLEAV in Bills: NFL insider Tom Pelissero previews Bills next two games",
+     "url": "https://www.democratandchronicle.com/videos/sports/football/nfl/bills/2026/12/17/bleav-in-bills-nfl-insider-tom-pelissero-previews-bills-next-two-games/93275927007/"
+    },
+    {
+     "title": "When and who do Bears play next after 2026 NFL Week 15 vs Bills?",
+     "url": "https://bolavip.com/en/nfl/when-and-who-do-bears-play-next-after-2026-nfl-week-15-vs-bills"
+    },
+    {
+     "title": "Bills Schedule Leaves Buffalo Short 2 Weeks in a Row",
+     "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-schedule-leaves-buffalo-short-2-weeks-in-a-row/"
+    }
+   ]
+  },
+  {
+   "q": "nfl standings",
+   "traffic": "50000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-20T04:30:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+     "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15"
+    },
+    {
+     "title": "Were the Patriots eliminated from the AFC East race on Saturday?",
+     "url": "https://sports.yahoo.com/nfl/articles/were-patriots-eliminated-afc-east-043535851.html"
+    },
+    {
+     "title": "Four division titles could be clinched, with three weeks left",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-division-titles-could-be-clinched-with-three-weeks-left"
+    }
+   ]
+  },
+  {
+   "q": "nfc north standings",
+   "traffic": "5000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-20T04:30:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Chicago Bears up-to-date playoff scenarios",
+     "url": "https://www.chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division"
+    },
+    {
+     "title": "How the Chicago Bears can clinch a playoff spot this weekend: The possible scenarios",
+     "url": "https://www.nbcchicago.com/news/local/how-the-chicago-bears-can-clinch-a-playoff-spot-this-weekend-the-possible-scenarios/4031226/"
+    },
+    {
+     "title": "2026 NFL playoff race: NFC North slugfest headlines high-stakes Week 15 - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7868140/2026/12/18/nfl-playoff-race-bears-vikings-lions-packers/"
+    }
+   ]
+  },
+  {
+   "q": "bills schedule",
+   "traffic": "10000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-20T04:30:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Buffalo Bills inactives vs. Bears | Week 15",
+     "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15"
+    },
+    {
+     "title": "Bills OLB Greg Rousseau is officially inactive vs. Bears",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears"
+    },
+    {
+     "title": "NFL news roundup: Greg Rousseau questionable for Bears-Bills; Joe Burrow limited with ribs injury",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17"
+    }
+   ]
+  },
+  {
+   "q": "walker kessler",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-20T04:30:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "How Walker Kessler has transformed the Lakers defense",
+     "url": "https://www.latimes.com/sports/lakers/newsletter/2026-12-15/walker-kessler-lakers"
+    },
+    {
+     "title": "It's early but Walker Kessler and Matisse Thybulle are making strong All-Defensive cases",
+     "url": "https://lakeshowlife.com/its-early-but-walker-kessler-matisse-thybulle-making-strong-all-defensive-cases"
+    },
+    {
+     "title": "Walker Kessler rises up for the dunk",
+     "url": "https://www.nba.com/watch/video/walker-kessler-rises-up-for-the-dunk-17"
+    }
+   ]
+  },
+  {
+   "q": "राशियाँ",
+   "traffic": "2000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-20T04:40:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Aaj ka Rashifal 20 दिसंबर 2026: कुंभ राशि वालों को प्रोपर्टी का होगा लाभ, जानें क्या कहती है आपकी राशि",
+     "url": "https://www.aajtak.in/religion/rashiphal/story/aaj-ka-rashifal-20-december-2026-mesh-to-meen-ravivaar-rashi-daily-horoscope-today-in-hindi-dskc-2725828-2026-12-20"
+    },
+    {
+     "title": "लव राशिफल 20 दिसंबर 2026: तुला और धनु वालों को पार्टनर से मिल सकता है सरप्राइज, प्रेम जीवन में सुखद बदलाव आ",
+     "url": "https://www.indiatv.in/rashifal/20-december-2026-sunday-love-rashifal-ravivar-ka-prem-rashifal-mesh-to-meen-all-12-zodiac-signs-today-love-horoscope-2026-12-20-1260528"
+    },
+    {
+     "title": "मूलांक 2 और 6 के लिए लकी रहेगा रविवार, दूसरों से ज्यादा उम्मीदें न करें; पढ़ें 20 दिसंबर का अंक राशिफल",
+     "url": "https://www.jagran.com/astrology/numerology-aaj-ka-ank-rashifal-20-december-2026-ravivaar-daily-numerology-horoscope-mulank-1-to-9-40474195.html"
+    }
+   ]
+  },
+  {
+   "q": "ડિસેમ્બર ૨૦",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-20T04:40:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "અમદાવાદમાં 20મીએ પ્રથમવાર ગુજરાત રાજ્ય શિક્ષણ સંમેલન: 2500થી વધુ અધ્યાપકો જોડાશે",
+     "url": "https://www.divyabhaskar.co.in/local/gujarat/patan/news/more-than-2500-teachers-will-join-dbp-140028759.html"
+    },
+    {
+     "title": "વિકસિત ભારત 2047ના નિર્માણમાં અધ્યાપકોની ભૂમિકા પર થશે મંથન, અમદાવાદમાં પ્રથમવાર રાજ્યકક્ષાનું સંમેલન યોજાશે",
+     "url": "https://www.gstv.in/news/gujarat/ahmedabad/the-role-of-teachers-in-building-a-developed-india-by-2047-will-be-discussed-and-for-the-first-time-a-state-level-conference-will-be-held-in-ahmedabad"
+    },
+    {
+     "title": "Gujarat News Today : આજે 20 ડિસેમ્બર 2026 ના દિવસે શું થશે ગુજરાતમાં?",
+     "url": "https://www.gujaratfirst.com/gandhinagar/gujarat-news-today-latest-news-from-gujarat-news-20-december-2026-read-full-article-on-gujarat-first/361653/"
+    }
+   ]
+  },
+  {
+   "q": "nlu consortium answer key dispute",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-20T04:30:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "CLAT 2027 candidates demand re-test after allegations of answer key errors",
+     "url": "https://www.thehindu.com/news/national/clat-2027-candidates-demand-re-test-after-allegations-of-answer-key-errors/article71832574.ece"
+    },
+    {
+     "title": "CLAT 2027 Toppers List Announced, Tanmay Aggarwal Secures AIR 1! Check All Names and Rankings",
+     "url": "https://www.telegraphindia.com/edugraph/news/consortium-of-nlus-announces-clat-2027-toppers-list-tanmay-aggarwal-secures-air-1/cid/2195113"
+    },
+    {
+     "title": "CLAT 2027 Result: LPT Students Secure 7 of Top 20 Ranks, Including AIR-2, 4, 8",
+     "url": "https://m.thewire.in/article/ptiprnews/clat-2027-result-lpt-students-secure-7-of-top-20-ranks-including-air-2-4-8"
+    }
+   ]
+  },
+  {
+   "q": "daredevil ajith kumar",
+   "traffic": "1000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-20T04:20:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Ajith Kumar is fire and fury in Dare Devil first look, film locks October release",
+     "url": "https://www.indiatoday.in/movies/regional-cinema/story/ajith-kumar-is-fire-and-fury-in-dare-devil-first-look-film-locks-october-release-3065158-2026-12-20"
+    },
+    {
+     "title": "Daredevil First Look: Ajith Kumar Sports Rugged Look, Makes Rare Move With Disclaimer In Poster",
+     "url": "https://www.timesnownews.com/entertainment-news/south/daredevil-first-look-ajith-kumar-sports-rugged-look-makes-rare-move-with-disclaimer-in-poster-release-window-article-156700793"
+    },
+    {
+     "title": "Ajith Kumar recreates Mankatha moment with Arjun at Chennai airport",
+     "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/13/ajith-kumar-recreates-mankatha-moment-with-arjun-at-chennai-airport"
+    }
+   ]
+  },
+  {
+   "q": "au-w vs sl-w",
+   "traffic": "1000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-20T04:20:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "VIDEO: Roger Cook faced a series of challenges in 2026 but remains optimistic.",
+     "url": "https://www.abc.net.au/news/2026-12-20/roger-cook-end-of-year-interview/107518932"
+    },
+    {
+     "title": "After her stepbrother's death, Wini Heatley wants to talk about mental illness",
+     "url": "https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762"
+    },
+    {
+     "title": "VIDEO: Prince William announces Sydney as 2027 Earthshot Prize host",
+     "url": "https://www.abc.net.au/news/2026-12-20/prince-william-announces-sydney-as-2027-earthshot-prize-host/107519842"
+    }
+   ]
+  },
+  {
+   "q": "భారత ప్రధాన న్యాయమూర్తి",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-20T04:20:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Justice BV Nagarathna | భారత్‌ తొలి మహిళా సీజేఐగా జస్టిస్‌ బీవీ నాగరత్న.. 77 ఏండ్ల సుప్రీంకోర్టు చరిత్రలో రికార్డు",
+     "url": "https://www.ntnews.com/national/justice-b-v-nagarathna-set-to-become-indias-first-woman-cji-in-september-2027-for-a-36-day-term-2588458"
+    },
+    {
+     "title": "వచ్చే ఏడాది తొలి మహిళా సీజేఐగా జస్టిస్ బీవీ నాగరత్న- కానీ పదవిలో ఎన్ని రోజులంటే..!",
+     "url": "https://telugu.oneindia.com/news/india/bv-nagarathna-to-become-india-s-first-woman-chief-justice-in-2027-the-significance-of-her-36-day-te-519935.html"
+    },
+    {
+     "title": "స్వతంత్ర భారతదేశ చరిత్రలో తొలి మహిళా ప్రధాన న్యాయమూర్తిగా ఆవిర్భావం, పరిమిత పదవీకాలం",
+     "url": "https://prime9news.com/latest-news/first-woman-cji-india-short-tenure"
+    }
+   ]
+  },
+  {
+   "q": "शिमला",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-20T04:20:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "क्रिसमस पर हिमाचल प्रदेश में होगी बर्फबारी! शिमला से मनाली तक व्हाइट क्रिसमस की उम्मीद",
+     "url": "https://www.aajtak.in/india/himachal-pradesh/story/himachal-pradesh-cold-wave-snowfall-white-christmas-tourism-alert-ntc-acwi-dskc-2725998-2026-12-19"
+    },
+    {
+     "title": "हिमाचल में -15.4°C तक पहुंचा पारा, 52 सड़कें...",
+     "url": "https://dainik.bhaskar.com/WsF6lIDjZ8b"
+    },
+    {
+     "title": "Himachal Weather: हिमाचल में वेस्टर्न डिस्टर्बेंस एक्टिव, 4 जिलों के लिए भारी बर्फबारी का ऑरेंज अलर्ट",
+     "url": "https://www.jagran.com/himachal-pradesh/shimla-himachal-weather-20th-december-aaj-ka-mausam-snowfall-rain-orange-alert-40474426.html"
+    }
+   ]
+  },
+  {
+   "q": "australia women's national cricket team vs sri lanka women's national cricket team match scorecard",
+   "traffic": "10000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-20T04:10:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "SLW vs AUSW, 2nd ODI, Australia Women tour of Sri Lanka, 2026 - Commentary",
+     "url": "https://www.cricbuzz.com/live-cricket-scores/178480/slw-vs-ausw-2nd-odi-australia-women-tour-of-sri-lanka-2026"
+    },
+    {
+     "title": "SLW vs AUSW, 1st ODI, Australia Women tour of Sri Lanka, 2026 - Scorecard",
+     "url": "https://www.cricbuzz.com/live-cricket-scorecard/178471/slw-vs-ausw-1st-odi-australia-women-tour-of-sri-lanka-2026"
+    },
+    {
+     "title": "SL W vs AUS W Dream11 Prediction, 3rd ODI, Fantasy Cricket Tips, Playing XI, Injury Updates, Pitch Report",
+     "url": "https://www.crictracker.com/fantasy-cricket-tips/dream11-sl-w-vs-aus-w-dream11-prediction-3rd-odi-fantasy-cricket-tips-playing-xi-injury-updates-pitch-report/"
+    }
+   ]
+  },
+  {
+   "q": "डिसेंबर २६",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-20T04:10:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Aer Lingus: Staff call off strike action over Christmas",
+     "url": "https://www.bbc.com/news/articles/cvx2xxzd3w3ko"
+    },
+    {
+     "title": "Fórsa and Aer Lingus to attend exploratory talks at WRC",
+     "url": "https://www.rte.ie/news/2026/1217/1603189-aer-lingus-strike/"
+    },
+    {
+     "title": "American Airlines Issues Travel Alert As Two Christmas Strikes Put European Flights At Risk",
+     "url": "https://www.thetravel.com/american-airlines-travel-alert-two-christmas-strikes-put-european-flights-at-risk/"
+    }
+   ]
+  },
+  {
+   "q": "പ്രവചനം",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-20T04:10:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "സ്വർ‌ണവില 2027ൽ എവിടെ എത്തും? കേരളത്തിൽ റെക്കോർഡ് തകർക്കുമോ? പുതിയ പ്രവചനം എത്തി, 3 സാധ്യതകൾ",
+     "url": "https://www.manoramaonline.com/business/commodity/2026/12/19/gold-price-2027-prediction-aks.html"
+    },
+    {
+     "title": "Kerala Gold Price| സ്വർണവില കൂടിയോ കുറഞ്ഞോ? അറിയാം ഇന്നത്തെ നിരക്ക്",
+     "url": "https://malayalam.news18.com/news/money/kerala-gold-price-update-19th-december-2026-know-the-rates-srr-ws-l-799011.html"
+    },
+    {
+     "title": "സ്വർണവില വീണ്ടും താഴ്ന്നിറങ്ങി; ഡോളർ വീണിട്ടും പിടിച്ചുനിൽക്കാതെ സ്വർണം, പവൻ 90,000ലേക്ക്?",
+     "url": "https://www.manoramaonline.com/business/commodity/2026/12/18/kerala-gold-price-drop-aks.html"
+    }
+   ]
+  },
+  {
+   "q": "nfl standings",
+   "traffic": "2000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-20T04:30:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+     "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
+    },
+    {
+     "title": "Eagles vs. Seahawks live chat",
+     "url": "https://www.bleedinggreennation.com/philadelphia-eagles-discussion/194199/eagles-vs-seahawks-live-chat"
+    },
+    {
+     "title": "Eagles vs. Seahawks takeaways: Seattle avoids disaster, rides second-half comeback to win",
+     "url": "https://www.cbssports.com/nfl/news/eagles-vs-seahawks-live-updates-score-highlights/live/"
+    }
+   ]
+  },
+  {
+   "q": "stock market today",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-20T04:00:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+    },
+    {
+     "title": "MARKETS LIVE: Wall Street pauses after rally as Micron warning weighs on technology stocks",
+     "url": "https://www.proactiveinvestors.com/companies/news/1103799/markets-live-wall-street-pauses-after-rally-as-micron-warning-weighs-on-technology-stocks-1103799.html"
+    },
+    {
+     "title": "US stocks are drifting in mixed trading after Wall Street's euphoria fades",
+     "url": "http://www.reflector.com/news/national/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades/article_bfdc0161-2b31-5562-9257-3cecfd0a9ff9.html"
+    }
+   ]
+  },
+  {
+   "q": "government migrant crime data",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-20T03:30:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Government publishes data on foreign national convictions after legal challenge",
+     "url": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o"
+    },
+    {
+     "title": "Conviction data by nationality: fact sheet",
+     "url": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet"
+    },
+    {
+     "title": "Crime data links foreign nationals to 1 in 4 rape convictions",
+     "url": "https://www.thetimes.com/uk/crime/article/foreign-nationals-crime-figures-rape-w0s32fgh6"
+    }
+   ]
+  },
+  {
+   "q": "james marsden",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-20T02:20:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
+     "url": "https://www.imdb.com/news/ni66159793/?ref_=nwc_art_perm"
+    },
+    {
+     "title": "Original X-Men Star Says Goodbye to Marvel After Avengers: Doomsday",
+     "url": "https://www.cbr.com/original-x-men-star-says-goodbye-to-marvel-after-avengers-doomsday/"
+    },
+    {
+     "title": "‘Avengers: Doomsday’ Cast Share Never-Before-Seen BTS Photos from the Movie’s Set",
+     "url": "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567"
+    }
+   ]
+  },
+  {
+   "q": "nuggets vs lakers",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-20T01:50:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
+     "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers"
+    },
+    {
+     "title": "Rui Hachimura will start in Denver debut",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/rui-hachimura-will-start-in-denver-debut"
+    },
+    {
+     "title": "Lakers Nuggets Basketball",
+     "url": "https://www.dailyrecordnews.com/ap_news/sports/lakers-nuggets-basketball/image_63f7012a-66d7-5eac-a498-8f7563618315.html"
+    }
+   ]
+  },
+  {
+   "q": "car",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-20T01:30:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers",
+     "url": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff"
+    },
+    {
+     "title": "Tesla Begins Taking Orders For Personal Cybercabs",
+     "url": "https://www.legal500.com/intelligence/united-states/technology/tesla-begins-taking-orders-for-personal-cybercabs"
+    },
+    {
+     "title": "Touring a car that cannot be driven in over a dozen cities, what is Tesla fighting for?",
+     "url": "https://autonews.gasgoo.com/articles/news/touring-a-car-that-cannot-be-driven-in-over-a-dozen-cities-what-is-tesla-fighting-for-2131426694069936129"
+    }
+   ]
+  },
+  {
+   "q": "aew worlds end 2026",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-20T01:30:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Catch the AEW Worlds End Buy-In LIVE on WatchAEW This Saturday!",
+     "url": "https://www.allelitewrestling.com/news/watch-the-aew-worlds-end-buy-in-live-on-watchaew-this-saturday"
+    },
+    {
+     "title": "MJF Eyes History at AEW Worlds End and Reflects on Wrestling's 'Difficult' Losses in 2026 (Exclusive)",
+     "url": "https://www.mensjournal.com/sports/mjf-aew-worlds-end-wrestling-losses-2026-interview-exclusive"
+    },
+    {
+     "title": "AEW Worlds End 2026 results, live match coverage",
+     "url": "https://www.cagesideseats.com/aew/492695/aew-worlds-end-2026-results-live-match-coverage"
+    }
+   ]
+  },
+  {
+   "q": "bills",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-20T01:20:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Josh Allen takes off on 21-yard sprint through Bears defenders",
+     "url": "https://www.nfl.com/videos/josh-allen-takes-off-on-21-yard-sprint-through-bears-defenders"
+    },
+    {
+     "title": "Can't-Miss Play: Khalil Shakir turns on the jets for 50-yard catch-and-run | Bills vs. Bears",
+     "url": "https://www.buffalobills.com/video/can-t-miss-play-khalil-shakir-turns-on-the-jets-for-50-yard-catch-and-run-bills-vs-bears"
+    },
+    {
+     "title": "Touchdown Buffalo Bills! Keon Coleman 10 yd pass from Josh Allen 21-31 Q4 4:48",
+     "url": "https://www.hitc.com/talkingpoints/buffalo-bills-vs-chicago-bears-nfl-261220/401873126-td-4018731263779/"
+    }
+   ]
+  },
+  {
+   "q": "mavericks vs bulls",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-20T01:10:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Mavericks 128-107 Bulls (20 Dec, 2026) Game Recap",
+     "url": "https://www.espn.co.uk/nba/recap/_/gameId/401910147"
+    },
+    {
+     "title": "Cooper Flagg Breaks LeBron James' NBA Record With 48-Point Game for Mavs Before 20th Birthday",
+     "url": "https://bleacherreport.com/articles/25547192-cooper-flagg-breaks-lebron-james-nba-record-48-point-game-mavs-20th-birthday"
+    },
+    {
+     "title": "Flagg drops season-high 48 points vs. Chicago",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/flagg-drops-season-high-48-points-vs-chicago"
+    }
+   ]
+  },
+  {
+   "q": "chicago bears",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-20T01:00:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "2026 NFL playoff race: NFC North slugfest headlines high-stakes Week 15 - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7868140/2026/12/18/nfl-playoff-race-bears-vikings-lions-packers/"
+    },
+    {
+     "title": "What would a Week 15 win mean for the Bears? | 'GMFB'",
+     "url": "https://www.nfl.com/videos/what-would-a-week-15-win-mean-for-the-bears-gmfb"
+    },
+    {
+     "title": "NFC Playoff Picture: Where the Bears stand after Thursday Night Football",
+     "url": "https://www.windycitygridiron.com/chicago-bears-nfl-playoffs/130083/nfc-playoff-picture-bears-thursday-night-one-seed"
+    }
+   ]
+  },
+  {
+   "q": "cfb",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-20T04:40:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "College Football Playoff: Live updates, schedule, scores for the first round",
+     "url": "https://www.ncaa.com/live-updates/football/fbs/college-football-playoff-live-updates-schedule-scores-first-round"
+    },
+    {
+     "title": "CFP First Round Preview: No. 10 Texas Tech at No. 7 Miami",
+     "url": "https://collegefootballplayoff.com/sports/2026/12/12/R1-ttu-at-mia"
+    },
+    {
+     "title": "Mario Cristobal says 'no change' to Miami's game plan for Texas Tech CFP game",
+     "url": "https://www.espn.com/college-football/story/_/id/50800359/mario-cristobal-no-change-miami-plan-texas-tech"
+    }
+   ]
+  },
+  {
+   "q": "australia vs sri lanka",
+   "traffic": "1000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-20T04:30:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Garth returns as Australia seek ODI series win in Dambulla",
+     "url": "https://www.cricket.com.au/news/4626437/australia-sri-lanka-third-odi-dambulla-toss-teams-selection-garth-schutt-knott-learoyd"
+    },
+    {
+     "title": "SL-W vs AUS-W, 2nd ODI: Rain voids Australia's stronghold in Dambulla damp squib",
+     "url": "https://www.cricbuzz.com/cricket-news/141348/sl-w-vs-aus-w-2nd-odi-rain-voids-australias-stronghold-in-dambulla-damp-squib-cricbuzzcom"
+    },
+    {
+     "title": "Rain spoils Australia's party after Litchfield, Voll cash in",
+     "url": "https://www.cricinfo.com/series/australia-women-in-sri-lanka-2026-27-1563429/sri-lanka-women-vs-australia-women-2nd-odi-1563432/match-report"
+    }
+   ]
+  },
+  {
+   "q": "au-w vs sl-w",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-20T04:30:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "VIDEO: Anti-government protesters clash with police in Tel Aviv",
+     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-protesters-clash-with-police-in-tel-aviv/107521056"
+    },
+    {
+     "title": "VIDEO: Roger Cook faced a series of challenges in 2026 but remains optimistic.",
+     "url": "https://www.abc.net.au/news/2026-12-20/roger-cook-end-of-year-interview/107518932"
+    },
+    {
+     "title": "VIDEO: Is there an appetite for lab-grown meat?",
+     "url": "https://www.abc.net.au/news/2026-12-19/lab-grown-meat/107498062"
+    }
+   ]
+  },
+  {
+   "q": "santa claus rally",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-20T04:30:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "The stronger the \"Santa Claus rally\" in U.S. stocks, the more likely the Federal Reserve is to raise rates in January? Goldman Sachs warns: four major pillars supporting the market surge will withdraw simultaneously in early January.",
+     "url": "https://news.futunn.com/en/post/1007855028/the-stronger-the-santa-claus-rally-in-us-stocks-the"
+    },
+    {
+     "title": "Too Much to Bear: McElligott on a Market Fighting Three Fires at Once",
+     "url": "https://thedarksideoftheboom.substack.com/p/too-much-to-bear-mcelligott-on-a"
+    },
+    {
+     "title": "A Rally Without Participation: Goldman Sachs Trading Desk Chief Notes Current Move Resembles Oversold Bounce, With Bond Market as the True Litmus Test",
+     "url": "https://news.futunn.com/en/post/1007675846/a-rally-without-participation-goldman-sachs-trading-desk-chief-notes"
+    }
+   ]
+  },
+  {
+   "q": "devon conway",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-20T04:00:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Carey’s brilliance helps Aussies remove Nicholls",
+     "url": "https://www.theaustralian.com.au/sport/cricket/careys-brilliance-helps-aussies-remove-nicholls/video/ef09700952442cb9bdd4acd8e08d82b8"
+    },
+    {
+     "title": "Carey's keeping elevates Australia when its bowling couldn't in Adelaide",
+     "url": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280"
+    },
+    {
+     "title": "‘Bro, you are sick': Rival's epic stump mic reaction as 'stunning' Aussie star leaves greats in awe",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/alex-carey-devon-conway-exchange-interview-video-day-one-second-test-australia-new-zealand/10n0betjbp30j1dx4rhuuladgz"
+    }
+   ]
+  },
+  {
+   "q": "daryl mitchell",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-20T04:00:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Bracewell, Mitchell sign PSL deals despite being in IPL auction; Brook declines Sultans offer",
+     "url": "https://www.cricinfo.com/story/ipl-vs-psl-michael-bracewell-signs-psl-deal-harry-brook-turns-down-multan-sultans-offer-1567079"
+    },
+    {
+     "title": "NZ’s Bracewell signs PSL deal despite being on IPL auction list | How is PSL luring foreign players away from IPL? | Inshorts",
+     "url": "https://inshorts.com/en/news/nz-s-bracewell-signs-psl-deal-despite-being-on-ipl-auction-list-1797335637430"
+    },
+    {
+     "title": "Now, New Zealand all-rounder signs Pakistan Super League deal despite being listed for IPL 2027 auction",
+     "url": "https://sports.yahoo.com/cricket/articles/now-zealand-rounder-signs-pakistan-180300976.html"
+    }
+   ]
+  },
+  {
+   "q": "milwaukee bucks",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-20T04:00:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "NBA finds Bucks guilty of circumventing cap with Gary Trent Jr.'s deal",
+     "url": "https://www.espn.com.au/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention"
+    },
+    {
+     "title": "BREAKING: NBA team stripped TWO first round picks, GM banned for illegal contract",
+     "url": "https://www.foxsports.com.au/en-AU/news/basketball/nba-2026-milwaukee-bucks-stripped-two-first-round-picks-after-salary-cap-circumvention-gary-trent-jr-contract-what-punishment/1vsq2qiveg0w01teucktx0oe8w"
+    },
+    {
+     "title": "NBA announces penalties and findings arising from investigation of Milwaukee Bucks and Gary Trent Jr.",
+     "url": "https://www.nba.com/news/nba-announces-penalties-milwaukee-bucks"
+    }
+   ]
+  },
+  {
+   "q": "thor",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-20T04:00:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "'Avengers: Doomsday': A Complete Accounting of Everyone Who Dies",
+     "url": "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/"
+    },
+    {
+     "title": "Why Ant-Man And Possibly Thor Don’t Really Die In ‘Avengers: Doomsday’",
+     "url": "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/"
+    },
+    {
+     "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
+     "url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/"
+    }
+   ]
+  },
+  {
+   "q": "harry grant titans transfer news",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-20T03:50:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Grant truth after young gun's early exit; twist as new team set to sign Knights star",
+     "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/herbie-farnworth-roosters-broncos-dolphins-jack-bostock-lehi-hopoate-dragons-bulldogs/14zxgm0k8hdbe1o1xdhtsyy76s"
+    },
+    {
+     "title": "Harry Grant Transfer: Titans Lead Race to Sign NRL Star",
+     "url": "https://karlobag.eu/en/sports/harry-grant-edges-closer-to-melbourne-storm-exit-as-gold-coast-titans-lead-the-r-hq3ej/"
+    },
+    {
+     "title": "Grant set to quit Storm as Titans close in on greatest signing coup",
+     "url": "https://www.theaustralian.com.au/sport/nrl/harry-grant-poised-to-reject-melbourne-storm-extension-sign-with-gold-coast-titans-from-2028/news-story/ffb34fd9fbf4d5003ebdc1c24d5d7afd"
+    }
+   ]
+  },
+  {
+   "q": "brisbane broncos new signing recovery",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-20T03:50:00Z",
+   "observed_at": "2026-12-20T05:01:48.338028Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Recruit breaks silence on Broncos move; Tigers sign legend's grandson - Around the Grounds",
+     "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/recruit-breaks-silence-on-broncos-move-beetson-legacy-to-continue-at-tigers-around-the-grounds/on44m2xaaruw1f4l5v2k6dvxj"
+    },
+    {
+     "title": "Broncos recruit targets NRL revival after injury setback",
+     "url": "https://www.zerotackle.com/broncos-recruit-targets-nrl-revival-after-injury-setback-262584/"
+    },
+    {
+     "title": "Shawn Blore Targets Broncos Revival After Injury Hit 2026",
+     "url": "https://www.suaralandak.co.id/en/shawn-blore-broncos-revival"
+    }
+   ]
+  },
   {
    "q": "harry potter tv series",
    "traffic": "2000+",
@@ -428,138 +1304,6 @@
     {
      "title": "Nepal v Namibia | Match Highlights | Cricket World Cup Qualifier Play-off 2026",
      "url": "https://www.icc-cricket.com/videos/nepal-v-namibia-match-highlights-cricket-world-cup-qualifier-play-off-2026"
-    }
-   ]
-  },
-  {
-   "q": "james marsden",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-20T02:20:00Z",
-   "observed_at": "2026-12-20T03:06:27.170031Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
-     "url": "https://www.imdb.com/news/ni66159793/?ref_=nwc_art_perm"
-    },
-    {
-     "title": "Original X-Men Star Says Goodbye to Marvel After Avengers: Doomsday",
-     "url": "https://www.cbr.com/original-x-men-star-says-goodbye-to-marvel-after-avengers-doomsday/"
-    },
-    {
-     "title": "‘Avengers: Doomsday’ Cast Share Never-Before-Seen BTS Photos from the Movie’s Set",
-     "url": "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567"
-    }
-   ]
-  },
-  {
-   "q": "nuggets vs lakers",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-20T01:50:00Z",
-   "observed_at": "2026-12-20T03:06:27.170031Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out",
-     "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers"
-    },
-    {
-     "title": "Rui Hachimura will start in Denver debut",
-     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/rui-hachimura-will-start-in-denver-debut"
-    },
-    {
-     "title": "Who starts for Nuggets after trade for Rui Hachimura, Derrick Jones Jr., Kris Dunn?",
-     "url": "https://www.denverpost.com/2026/12/19/nuggets-starting-lineup-trade-rui-hachimura-aaron-gordon/"
-    }
-   ]
-  },
-  {
-   "q": "aew worlds end 2026",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-20T01:30:00Z",
-   "observed_at": "2026-12-20T03:06:27.170031Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "AEW Worlds End Preview: Match Card, Start Time, How to Watch, More",
-     "url": "https://www.allelitewrestling.com/news/aew-worlds-end-preview-match-card-start-time-how-to-watch-more"
-    },
-    {
-     "title": "MJF Eyes History at AEW Worlds End and Reflects on Wrestling's 'Difficult' Losses in 2026 (Exclusive)",
-     "url": "https://www.mensjournal.com/sports/mjf-aew-worlds-end-wrestling-losses-2026-interview-exclusive"
-    },
-    {
-     "title": "AEW Worlds End 2026 results, live match coverage",
-     "url": "https://www.cagesideseats.com/aew/492695/aew-worlds-end-2026-results-live-match-coverage"
-    }
-   ]
-  },
-  {
-   "q": "bills",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-20T01:20:00Z",
-   "observed_at": "2026-12-20T03:06:27.170031Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "James Cook Goes Off on Bills' Sideline After Failed Goal-Line Series vs. Bears",
-     "url": "https://www.si.com/nfl/bills/onsi/james-cook-goes-off-bills-sideline-failed-goal-line-series-bears"
-    },
-    {
-     "title": "Bills’ Josh Allen’s sneak gets stuffed on the goal line again and James Cook is absolutely livid",
-     "url": "https://clutchpoints.com/nfl/buffalo-bills/bills-news-josh-allen-qb-sneak-stuffed-goal-line-james-cook-livid"
-    },
-    {
-     "title": "Bills RB James Cook Furious After Joe Brady Decision",
-     "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-rb-james-cook-furious-joe-brady-decision/"
-    }
-   ]
-  },
-  {
-   "q": "mavericks vs bulls",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-20T01:10:00Z",
-   "observed_at": "2026-12-20T03:06:27.170031Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Chicago Bulls vs Dallas Mavericks Prediction, Picks & Odds | NBA Saturday",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-dallas-mavericks-prediction-odds-6019951/"
-    },
-    {
-     "title": "Bulls Mavericks Basketball",
-     "url": "https://www.itemonline.com/sports/national_sports/bulls-mavericks-basketball/image_437f2db2-1c96-5f1c-96ce-aa30d61598f6.html"
-    },
-    {
-     "title": "Cooper Flagg, Mavericks bid to slow down charging Bulls",
-     "url": "https://www.thesportsleader.com/2026/12/19/cooper-flagg-mavericks-bid-to-slow-down-charging-bulls/"
-    }
-   ]
-  },
-  {
-   "q": "chicago bears",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-20T01:00:00Z",
-   "observed_at": "2026-12-20T03:06:27.170031Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
-     "url": "https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins"
-    },
-    {
-     "title": "Buffalo Bills vs. Chicago Bears | Where to watch, stream and listen | Week 15",
-     "url": "https://www.buffalobills.com/news/buffalo-bills-vs-chicago-bears-where-to-watch-stream-and-listen-week-15"
-    },
-    {
-     "title": "Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs",
-     "url": "https://www.cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs/"
     }
    ]
   },
@@ -1432,754 +2176,6 @@
     {
      "title": "Eagles vs. Seahawks live updates: Seattle, Philly neck and neck in the fourth quarter",
      "url": "https://www.cbssports.com/nfl/news/eagles-vs-seahawks-live-updates-score-highlights/live/"
-    }
-   ]
-  },
-  {
-   "q": "will smith",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-20T00:00:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Will Smith makes candid admission about 29-year marriage to wife Jada",
-     "url": "https://www.independent.co.uk/life-style/will-smith-2026-jada-pinkett-b3105643.html"
-    },
-    {
-     "title": "Will Smith Reveals Where He Stands With Jada Pinkett Smith 3 Years After Separation News",
-     "url": "https://www.eonline.com/news/1438947/will-smith-jada-pinkett-smiths-relationship-update-after-separation-news"
-    },
-    {
-     "title": "Will Smith Calls Wife Jada Pinkett Smith ‘the Greatest Partner’ but Admits Their Relationship ‘Hasn’t Been Easy’",
-     "url": "https://people.com/will-smith-jada-pinkett-smith-is-greatest-partner-ive-ever-had-12392596"
-    }
-   ]
-  },
-  {
-   "q": "national lottery results",
-   "traffic": "10000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-19T23:50:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "National Lottery results: Winning Lotto and Thunderball numbers for Saturday 19 December",
-     "url": "https://www.independent.co.uk/bulletin/news/national-lottery-results-winning-numbers-saturday-19-december-b3105777.html"
-    },
-    {
-     "title": "Full Lotto results with Thunderball on December 19 as £8.4m jackpot ‘must be won’",
-     "url": "https://www.express.co.uk/news/uk/2275614/national-lottery-winning-numbers-december-19-live"
-    },
-    {
-     "title": "Lotto results LIVE: National Lottery numbers tonight, December 19, 2026",
-     "url": "https://www.thesun.co.uk/news/41442382/lotto-thunderball-results-december-19-2026/"
-    }
-   ]
-  },
-  {
-   "q": "joe hart",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-19T23:40:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Fleetwood 0-4 Everton: Carabao Cup semi-final draw after Toffees reach last four",
-     "url": "https://www.bbc.co.uk/sport/football/live/c6g7lmm95dx5t"
-    },
-    {
-     "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
-     "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
-    },
-    {
-     "title": "LIVE: Fleetwood Town 0-0 Everton",
-     "url": "https://www.evertonfc.com/news/2026/december/17/live-blog--fleetwood-town-v-everton/"
-    }
-   ]
-  },
-  {
-   "q": "mitchell marsh",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-20T00:50:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
-     "url": "https://www.cricinfo.com/story/cricket-australia-chief-offers-support-to-mitchell-marsh-amid-ipl-vs-psl-power-struggle-1567596"
-    },
-    {
-     "title": "Aussie cricket boss responds as former Test star faces lifetime ban after announcing retirement",
-     "url": "https://au.news.yahoo.com/aussie-cricket-boss-responds-as-former-test-star-faces-lifetime-ban-after-announcing-retirement-222908596.html"
-    },
-    {
-     "title": "Cricket rocked by millionaire’s Marsh reveal",
-     "url": "https://www.news.com.au/sport/cricket/mitch-marsh-already-paid-millions-in-full-in-wild-psl-contract-reveal/news-story/8eb6277c9c2a1e38bdb389d41a7c1412"
-    }
-   ]
-  },
-  {
-   "q": "united nations",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-20T00:50:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
-     "url": "https://www.cnn.com/2026/12/19/middleeast/syria-nepal-israel-investigation-intl"
-    },
-    {
-     "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-     "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria"
-    },
-    {
-     "title": "‘Human error’ in preventive strike caused peacekeepers’ deaths: IDF",
-     "url": "https://www.theaustralian.com.au/world/human-error-in-preventive-strike-caused-peacekeepers-deaths-idf/news-story/19698834f8e8d40124bd5ec506723867"
-    }
-   ]
-  },
-  {
-   "q": "bills vs bears",
-   "traffic": "1000+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-20T00:30:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
-     "url": "https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins"
-    },
-    {
-     "title": "NFL Saturday Week 15 preview: NFL got a massive win when it scheduled Bears vs. Bills for primetime",
-     "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-15-preview-nfl-got-a-massive-win-when-it-scheduled-bears-vs-bills-for-primetime-191653092.html"
-    },
-    {
-     "title": "Bills vs. Bears weather: How cold will it feel at kickoff?",
-     "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/19/bills-bears-weather-forecast-dec-19-2026/93308070007/"
-    }
-   ]
-  },
-  {
-   "q": "australia",
-   "traffic": "50000+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-20T00:20:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Live: Aussies desperate for wickets as Black Caps build lead on day four",
-     "url": "https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090"
-    },
-    {
-     "title": "99 problems: Inglis makes giant strides despite falling one short",
-     "url": "https://www.cricket.com.au/news/4626132/josh-inglis-99-runs-australia-new-zealand-adelaide-oval-test-day-three-one-short-century-reaction-record"
-    },
-    {
-     "title": "‘Not got the answer’: The Smith problem no one can solve",
-     "url": "https://www.codesports.com.au/cricket/australia-vs-new-zealand-day-4-scorecard-latest-news-from-adelaide-oval/live-coverage/1038971c4289b18f6798cb6ff93aeafa"
-    }
-   ]
-  },
-  {
-   "q": "mavericks vs bulls",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-20T00:10:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Chicago Bulls @ Dallas Mavericks Odds",
-     "url": "https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-dallas-mavericks-36446938"
-    },
-    {
-     "title": "Mavericks vs Bulls Preview and Injury Update: Bounce back against Chicago?",
-     "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64694/mavericks-vs-bulls-preview-start-time-tv-stream-injury-report-how-to-watch"
-    },
-    {
-     "title": "Chicago takes on Dallas, seeks 5th straight road win",
-     "url": "https://www.foxsports.com/articles/nba/chicago-takes-on-dallas-seeks-5th-straight-road-win"
-    }
-   ]
-  },
-  {
-   "q": "hawks vs magic",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-20T00:10:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Orlando Magic vs Atlanta Hawks Prediction, Picks & Odds | NBA Saturday",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-atlanta-hawks-prediction-odds-6019950/"
-    },
-    {
-     "title": "Three Bold Predictions For Today's Hawks-Magic Showdown in Atlanta",
-     "url": "https://sports.yahoo.com/nba/articles/three-bold-predictions-todays-hawks-203000428.html"
-    },
-    {
-     "title": "Magic vs Hawks Picks, Prop Bets For December 19, 2026 - NBA Predictions",
-     "url": "https://www.covers.com/sport/basketball/nba/matchup/388883/picks"
-    }
-   ]
-  },
-  {
-   "q": "ben stokes",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-20T00:10:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "‘Bring it on’: Legal fight brews as Indian league threatens life bans for ‘retired’ players",
-     "url": "https://www.theage.com.au/sport/cricket/bring-it-on-legal-fight-brews-as-indian-league-threatens-life-bans-for-retired-players-20261218-p61nhz.html"
-    },
-    {
-     "title": "'Doors to IPL and BCCI closed forever' - BCCI secretary on Jansen, Marsh, Livingstone",
-     "url": "https://www.cricinfo.com/story/ipl-2027-auction-doors-closed-forever-bcci-secretary-on-marco-jansen-mitchell-marsh-liam-livingstone-1567273"
-    },
-    {
-     "title": "Mitch Marsh and others facing lifetime ban from IPL",
-     "url": "https://www.abc.net.au/news/2026-12-17/mitch-marsh-facing-lifetime-ipl-ban-liam-marsh-marco-jansen/107513986"
-    }
-   ]
-  },
-  {
-   "q": "liam lawson",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-20T00:10:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Is there a new player in the race to sign Liam Lawson from Racing Bulls?",
-     "url": "https://www.nzherald.co.nz/sport/motorsport/formula-1/formula-1-is-there-a-new-player-in-the-race-to-sign-liam-lawson-opinion/premium/R6D5R5JECRAJLL364PX6KRQ2AM/"
-    },
-    {
-     "title": "Liam Lawson urged to force McLaren move in Red Bull family exit circumstance",
-     "url": "https://racingnews365.com/liam-lawson-urged-to-force-mclaren-move-in-red-bull-family-exit-circumstance"
-    },
-    {
-     "title": "Only one F1 team would have dithered over re-signing Lawson after a season like that",
-     "url": "https://www.racefans.net/2026/12/19/only-one-f1-team-would-have-dithered-over-re-signing-lawson-after-a-season-like-that/"
-    }
-   ]
-  },
-  {
-   "q": "seahawks",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-20T00:00:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Seahawks' Zach Charbonnet set to face Eagles as knee issue not deemed serious",
-     "url": "https://www.espn.com.au/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles"
-    },
-    {
-     "title": "Week 15 Injury Report: Seahawks at Eagles",
-     "url": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles"
-    },
-    {
-     "title": "Beat expects Charbonnet (knee) to play in Week 15",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/beat-expects-charbonnet-knee-to-play-in-week-15"
-    }
-   ]
-  },
-  {
-   "q": "big bash league schedule",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-19T23:50:00Z",
-   "observed_at": "2026-12-20T01:07:31.321322Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Vintage Maxwell gives Stars ideal start in hunt for elusive BBL title",
-     "url": "https://www.cricket.com.au/news/4625562/match-report-melbourne-stars-v-adelaide-strikers-bbl16-stats-highlights-latest-news"
-    },
-    {
-     "title": "Melbourne Stars vs Adelaide Strikers BBL Highlights",
-     "url": "https://www.theaustralian.com.au/sport/cricket/melbourne-stars-vs-adelaide-strikers-bbl-highlights/video/18a56e2d14ca6305d9ca54b2dcc3d848"
-    },
-    {
-     "title": "Adelaide Strikers name squad for MCG blockbuster",
-     "url": "https://www.adelaidestrikers.com.au/news/4625157/adelaide-strikers-name-squad-for-mcg-blockbuster"
-    }
-   ]
-  },
-  {
-   "q": "ozark",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-19T22:40:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "'Ozark' Meets 'Prison Break' in Netflix’s 7-Part Crime Thriller",
-     "url": "https://collider.com/umthetho-netflix-crime-thriller-breaking-bad-meets-prison-break/"
-    },
-    {
-     "title": "‘Breaking Bad’ Meets ‘The Sopranos’ in Netflix’s Perfect 4-Part Crime Series",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/breaking-bad-meets-sopranos-netflix-013912859.html"
-    },
-    {
-     "title": "Forget ‘MobLand,’ Jason Bateman’s 4-Part Netflix Thriller Tells a Better Crime Story",
-     "url": "https://movieweb.com/ozark-mobland-comparison/"
-    }
-   ]
-  },
-  {
-   "q": "seattle seahawks game today",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-19T22:40:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Zach Charbonnet & Jarran Reed Active For Seahawks’ Week 15 Game at Philadelphia",
-     "url": "https://www.seahawks.com/news/zach-charbonnet-jarran-reed-active-for-seahawks-week-15-game-at-philadelphia"
-    },
-    {
-     "title": "Zach Charbonnet is active for Seahawks-Eagles",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-is-active-for-seahawks-eagles"
-    },
-    {
-     "title": "Seahawks' Zach Charbonnet set to face Eagles as knee issue not deemed serious",
-     "url": "https://www.espn.com/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles"
-    }
-   ]
-  },
-  {
-   "q": "river vs belgrano",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-19T22:40:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "◉ River vs. Belgrano, por el Trofeo de Campeones: seguilo EN VIVO",
-     "url": "https://www.tycsports.com/competencias-y-deportes/argentina-trofeo-de-campeones-2026-belgrano-vs-river-plate-final-id775731.html"
-    },
-    {
-     "title": "¡Reunion de arquerazos! Olave, Barovero y Beltrán juntos en la previa al trofeo de campeones",
-     "url": "https://www.ole.com.ar/river-plate/reunion-arquerazos-olave-barovero-beltran-juntos-previa-trofeo-campeones_3_TrSQt94kro.html"
-    },
-    {
-     "title": "River Plate iguala 0-0 con Belgrano en la final del Trofeo de Campeones en Córdoba",
-     "url": "https://www.infobae.com/deportes/2026/12/19/river-plate-y-belgrano-disputaran-la-final-del-trofeo-de-campeones-en-cordoba-hora-tv-posibles-formaciones-y-lo-que-hay-que-saber/"
-    }
-   ]
-  },
-  {
-   "q": "jalen hurts",
-   "traffic": "2000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-19T22:30:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Jalen Hurts Reportedly Begins 'Light Workouts' After Returning to Eagles amid Blood Clot Recovery",
-     "url": "https://bleacherreport.com/articles/25546437-jalen-hurts-reportedly-begins-light-workouts-after-returning-eagles-amid-blood-clot-recovery"
-    },
-    {
-     "title": "QB CHAOS: Jalen Hurts IS DONE with Philadelphia Eagles & Dak Prescott TRADE TALKS for Dallas Cowboys",
-     "url": "https://www.wthr.com/video/sports/locked-on/lo-national/locked-on-nfl/qb-chaos-jalen-hurts-is-done-with-philadelphia-eagles-dak-prescott-trade-talks-for-dallas-cowboys/535-5dfeefa7-85f6-489c-b981-0c211dd007af"
-    },
-    {
-     "title": "Jalen Hurts has reportedly been back in the Eagles’ weight room",
-     "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193842/jalen-hurts-has-reportedly-been-back-in-the-eagles-weight-room"
-    }
-   ]
-  },
-  {
-   "q": "smu basketball",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-19T22:30:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "SMU vs. UNLV: Mustangs Chase Fifth Straight Win In Phoenix",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/smu-vs-unlv-mustangs-chase-181047346.html"
-    },
-    {
-     "title": "SMU vs UNLV Prediction 12/19/2026 Today’s College Basketball Picks",
-     "url": "https://pickdawgz.com/college-basketball-picks/smu-vs-unlv-prediction-12-19-2026-todays-college-basketball-picks/"
-    },
-    {
-     "title": "Rebels look to snap 2-game slide against SMU in Phoenix",
-     "url": "https://www.reviewjournal.com/sports/unlv/unlv-basketball/rebels-look-to-snap-2-game-slide-against-smu-in-phoenix-3928959/"
-    }
-   ]
-  },
-  {
-   "q": "can the eagles still make the playoffs",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-19T22:30:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Texans-Eagles Christmas Eve could be a rare prime time game with no playoff implications",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-eagles-christmas-eve-could-be-a-rare-prime-time-game-with-no-playoff-implications"
-    },
-    {
-     "title": "Texans vs Eagles Prediction & Odds (Dec. 24, 2026)",
-     "url": "https://og.com/learn/texans-at-eagles-prediction-dec-24-2026"
-    },
-    {
-     "title": "Texans vs Eagles: Predictions, Picks and Odds (Dec. 24)",
-     "url": "https://defirate.com/odds/nfl/houston-vs-philadelphia-12-24-2026/"
-    }
-   ]
-  },
-  {
-   "q": "bill hader movie pulled theaters",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-19T22:30:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Warner Bros’ First Post-Merger Flop Removed From 772 Theaters After Dropping Off Top 10 Chart",
-     "url": "https://www.imdb.com/news/ni66161174/?ref_=tt_nwr_1"
-    },
-    {
-     "title": "Bill Hader’s New Fantasy Remake Removed From Over 3,500 Theaters",
-     "url": "https://collider.com/cat-in-the-hat-removed-from-3500-theaters/"
-    },
-    {
-     "title": "Warner Bros.' $86 Million Fantasy Flop Gets an Unexpected Box Office Boost",
-     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/warner-bros-86-million-fantasy-010012383.html"
-    }
-   ]
-  },
-  {
-   "q": "nfl games today",
-   "traffic": "50000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-19T22:20:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-     "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026"
-    },
-    {
-     "title": "NFL Week 15 picks: Upset and score predictions, matchup breakdowns for every game",
-     "url": "https://www.nfl.com/news/nfl-picks-week-15-2026-nfl-season"
-    },
-    {
-     "title": "NFL Week 15 expert picks, best bets, odds: Bears or Bills in Buffalo? Can Vikings get revenge vs. Lions?",
-     "url": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/"
-    }
-   ]
-  },
-  {
-   "q": "iowa state vs kansas state",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-19T22:20:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Cyclones head to Manhattan to open Big 12 play",
-     "url": "https://sports.yahoo.com/womens-college-basketball/articles/cyclones-head-manhattan-open-big-210852813.html"
-    },
-    {
-     "title": "Arianna Jackson returns to ISU’s lineup for Big 12 season opener at K-State",
-     "url": "https://cyclonefanatic.com/2026/12/arianna-jackson-returns-to-isus-lineup-for-big-12-season-opener-at-k-state/"
-    },
-    {
-     "title": "Tornabane: Iowa State is outmatched for successful Big 12 play.",
-     "url": "https://iowastatedaily.com/350553/sports/tornabane-iowa-state-is-outmatched-for-successful-big-12-play/"
-    }
-   ]
-  },
-  {
-   "q": "thomas müller comments on mls",
-   "traffic": "5000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-19T22:20:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Thomas Müller says some MLS players 'wouldn't play here' if they worked harder",
-     "url": "https://www.espn.com/soccer/story/_/id/50829342/thomas-muller-mls-players-work-cup-final-vancouver-whitecaps"
-    },
-    {
-     "title": "Thomas Muller questions work rate of some MLS players: ‘They just don’t care’ - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7874795/2026/12/19/thomas-muller-vancouver-whitecaps-mls-work-rate-comments/"
-    },
-    {
-     "title": "Thomas Müller has harsh truth for MLS after winning MLS Cup",
-     "url": "https://awfulannouncing.com/soccer/thomas-muller-has-harsh-truth-for-mls-after-winning-mls-cup.html"
-    }
-   ]
-  },
-  {
-   "q": "ai mode",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-19T22:20:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-     "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
-    },
-    {
-     "title": "Providing schools and parents controls for AI products",
-     "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
-    },
-    {
-     "title": "Google pushed Gemini to children despite internal safety warnings, FTC complaint alleges",
-     "url": "https://www.livemint.com/ai/google-pushed-gemini-to-children-despite-internal-safety-warnings-ftc-complaint-alleges-11797573432884.html"
-    }
-   ]
-  },
-  {
-   "q": "pakistani drama dar e nijaat episode 40",
-   "traffic": "2000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-19T22:00:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Dar-e-Nijaat watch party in Tolichowki, Hyderabad this weekend",
-     "url": "https://www.siasat.com/dar-e-nijaat-watch-party-in-tolichowki-hyderabad-this-weekend-3597726/"
-    },
-    {
-     "title": "Dar-e-Nijaat episode 40: Abu Bakar already knew",
-     "url": "https://www.urdupoint.com/showbiz/en/drama/dar-e-nijaat/episode-40.html"
-    },
-    {
-     "title": "Dar-e-Nijaat Episode 40 Review – A Powerful Return to the Present",
-     "url": "https://reviewit.pk/dar-e-nijaat-episode-40-review-a-powerful-return-to-the-present/"
-    }
-   ]
-  },
-  {
-   "q": "joan garcía",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-19T21:40:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "🔴 Barça-R. Sociedad: Joan García se retira con un golpe",
-     "url": "https://onefootball.com/es/noticias/barca-r-sociedad-joan-garcia-se-retira-con-un-golpe-43992919"
-    },
-    {
-     "title": "Joan Garcia apunta a fractura nasal: cambio y entra Livakovic",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265105/joan-garcia-lesionado-golpe-cara-entra-livakovic.html"
-    },
-    {
-     "title": "Joan García recibió un rodillazo de Pau Cubarsí y Barcelona debió cambiar de arquero",
-     "url": "https://es-us.noticias.yahoo.com/deportes/joan-garc%C3%ADa-recibi%C3%B3-rodillazo-pau-214300492.html"
-    }
-   ]
-  },
-  {
-   "q": "dominik livaković",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-19T21:30:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Dominik Livakovic’s agent responds to talk of January exit from Barcelona",
-     "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141334/dominik-livakovics-agent-responds-to-talk-of-january-exit"
-    },
-    {
-     "title": "Not Balde: Barcelona star considering exit after Flick decision",
-     "url": "https://www.goal.com/en-in/news/not-balde-barcelona-star-considering-exit-after-flick-decision/blt82f51a5b7ceb295b"
-    },
-    {
-     "title": "Barcelona summer signing considering January exit amid lack of opportunities – report",
-     "url": "https://barcauniversal.com/barcelona-summer-signing-considering-january-exit-amid-lack-of-opportunities-report/"
-    }
-   ]
-  },
-  {
-   "q": "fc barcelona vs real sociedad standings",
-   "traffic": "10000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-19T21:10:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Barcelona 3-0 Real Sociedad: Raphinha shines as 10-man Barça finish 2026 with hard-fought home win",
-     "url": "https://www.barcablaugranes.com/barcelona-la-liga/141331/barcelona-real-sociedad-la-liga-final-score-match-report-recap-reactions"
-    },
-    {
-     "title": "Video: A year-end finale fit only for magicians as Barcelona perform a symphony of revenge and history",
-     "url": "https://www.goal.com/en-in/news/video-a-year-end-finale-fit-only-for-magicians-as-barcelona-perform-a-symphony-of-revenge-and-history/blt4622188ec5faa253"
-    },
-    {
-     "title": "Raphinha got on Márquez’s motorbike",
-     "url": "https://www.marca.com/en/football/spanish-football/2026/12/19/raphinha-got-on-marquez-s-motorbike.html"
-    }
-   ]
-  },
-  {
-   "q": "secret wars comic",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-19T21:10:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "'Avengers: Doomsday': What is Battleworld?",
-     "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld"
-    },
-    {
-     "title": "What’s Doom’s Deal in Avengers: Doomsday?",
-     "url": "https://www.vulture.com/article/avengers-doomsday-ending-post-credits-scene-explained-secret-wars-easter-eggs.html"
-    },
-    {
-     "title": "Doctor Doom's Backstory In Avengers: Doomsday, Explained",
-     "url": "https://www.slashfilm.com/2350802/doctor-doom-backstory-avengers-doomsday-explained/"
-    }
-   ]
-  },
-  {
-   "q": "will thor return in avengers secret wars",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-19T21:00:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "What Happens To Thor In Avengers: Doomsday?",
-     "url": "https://www.slashfilm.com/2348484/avengers-doomsday-thor-death-explained/"
-    },
-    {
-     "title": "Avengers: Doomsday's most heartbreaking moment might be an Age of Ultron Easter egg",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsdays-most-heartbreaking-moment-122305762.html"
-    },
-    {
-     "title": "Thor's Death Scene In Avengers Doomsday Reminds Of Amarendra Baahubali; Indian Fans React 'Rajamouli Is GOAT'",
-     "url": "https://www.timesnownews.com/entertainment-news/hollywood/thor-death-scene-avengers-doomsday-amarendra-baahubali-comparison-marvel-indan-fans-react-article-156690041"
-    }
-   ]
-  },
-  {
-   "q": "barcelona vs",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-19T20:50:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Pedri, Espart set to return for Barcelona: Flick",
-     "url": "https://sportstar.thehindu.com/incoming/pedri-xavi-espart-return-barcelona-hansi-flick-la-liga/article71832099.ece"
-    },
-    {
-     "title": "Morale boost: key changes to Barcelona squad before Real Sociedad clash",
-     "url": "https://www.goal.com/en-in/news/morale-boost-key-changes-to-barcelona-squad-before-real-sociedad-clash/blt9849b6332571ef37"
-    },
-    {
-     "title": "Flick and Raphinha's chat catches the eye after Barcelona's double boost",
-     "url": "https://www.goal.com/en-in/news/flick-and-raphinha-s-chat-catches-the-eye-after-barcelona-s-double-boost/blt58c5a02ee73734ee"
-    }
-   ]
-  },
-  {
-   "q": "gerard martín",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-19T20:40:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "📸 ¡Antes Dortmund, ahora Barça! Roja a un crack por patada en la cara",
-     "url": "https://onefootball.com/es/noticias/antes-dortmund-ahora-barca-roja-a-un-crack-por-patada-en-la-cara-43993681"
-    },
-    {
-     "title": "El VAR salva a Hernández Maeso y expulsa a Gerard Martín por una patada en la cara a Gorrotxategi",
-     "url": "https://okdiario.com/deportes/var-salva-hernandez-maeso-expulsa-gerard-martin-patada-cara-gorrotxategi-21436441"
-    },
-    {
-     "title": "¿Se libró el jugador de la Real Sociedad de la expulsión ante el Barcelona?",
-     "url": "https://es-us.noticias.yahoo.com/deportes/libr%C3%B3-jugador-real-sociedad-expulsi%C3%B3n-214958532.html"
-    }
-   ]
-  },
-  {
-   "q": "barca match",
-   "traffic": "2000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-19T20:40:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Bayern 4-2 Barça: Tough night in Munich",
-     "url": "https://www.fcbarcelona.com/en/football/womens-football/news/4624944/bayern-4-2-barca-tough-night-in-munich"
-    },
-    {
-     "title": "Bayern rout Barça in League Phase finale; Yohannes helps Lyonnes seal top spot",
-     "url": "https://www.espn.in/football/story/_/id/50802814/bayern-munich-barcelona-league-phase-lyonnes-top-spot"
-    },
-    {
-     "title": "What is at stake for Barcelona Femení in Women’s Champions League league phase finale against Bayern Munich?",
-     "url": "https://www.barcablaugranes.com/barcelona-women/141100/what-is-at-stake-barcelona-femeni-womens-champions-league-league-phase-finale-bayern-munich"
-    }
-   ]
-  },
-  {
-   "q": "highgrove",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-19T22:30:00Z",
-   "observed_at": "2026-12-19T23:00:39.192988Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "King's Christmas message to come from Highgrove for first time",
-     "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o"
-    },
-    {
-     "title": "King films Christmas message at Highgrove for the first time",
-     "url": "https://www.telegraph.co.uk/royal-family/2026/12/19/king-films-christmas-message-sanctuary-highgrove/"
-    },
-    {
-     "title": "King Charles makes historic first as he films Christmas speech at personal home",
-     "url": "https://www.hellomagazine.com/royalty/941927/king-charles-records-christmas-broadcast-highgrove/"
     }
    ]
   }

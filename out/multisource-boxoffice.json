@@ -10270,6 +10270,30 @@
         },
         "india": false
       },
+      "59": {
+        "date": "2026-12-20",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 2.1
+            },
+            "value": 2.1
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 9
+            },
+            "value": 9
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 40
+            },
+            "value": 40
+          }
+        },
+        "india": false
+      },
       "6": {
         "ai_first": false,
         "collection_currency": "USD",
