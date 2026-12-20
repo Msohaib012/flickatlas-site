@@ -113,18 +113,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "ES",
-      "date": "2026-12-19",
-      "date_kind": "digital",
-      "id": 1640315,
-      "providers": [],
-      "type": "movie"
-    },
-    {
       "country": "BR",
       "date": "2026-12-19",
       "date_kind": "digital",
       "id": 1825852,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "ES",
+      "date": "2026-12-19",
+      "date_kind": "digital",
+      "id": 1640315,
       "providers": [],
       "type": "movie"
     },
@@ -234,18 +234,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "CA",
-      "date": "2026-12-18",
-      "date_kind": "digital",
-      "id": 1828875,
-      "providers": [],
-      "type": "movie"
-    },
-    {
       "country": "GB",
       "date": "2026-12-18",
       "date_kind": "digital",
       "id": 1874448,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-18",
+      "date_kind": "digital",
+      "id": 1828875,
       "providers": [],
       "type": "movie"
     },
@@ -9030,6 +9030,18 @@ window.FA_OTT = {
         {
           "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
           "name": "JioHotstar"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2024-10-06",
+      "date_kind": "release",
+      "id": 259140,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
         }
       ],
       "type": "tv"
