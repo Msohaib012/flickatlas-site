@@ -9,11 +9,11 @@
    "detail": "valid top 20 snapshot"
   },
   "sacnilk_boxoffice": {
-   "last_attempt_at": "2026-12-20T11:57:01Z",
-   "last_run": "2026-12-20T11:57:01Z",
+   "last_attempt_at": "2026-12-20T15:57:51Z",
+   "last_run": "2026-12-20T15:57:51Z",
    "last_status": "failed",
    "last_success": "2026-11-08T11:57:48Z",
-   "consecutive_failures": 255,
+   "consecutive_failures": 256,
    "detail": "reader timed out; last-good staging retained"
   },
   "fnn_boxoffice": {
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-20T14:59:17Z"
+ "updated_at": "2026-12-20T15:57:51Z"
 }
