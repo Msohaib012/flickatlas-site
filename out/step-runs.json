@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-19T09:51:19Z",
-    "run_id": "50472835481",
-    "status": "success",
-    "checked": {
-     "candidates": 243,
-     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Chiranjeevi’s Mega-Verse Ep 1 Review: Nagarjuna Opens Up & We Get All The Tea As The Megastar Ditches Diplomatic Niceness As The Host!",
-      "Avengers: Doomsday India Box Office Day 2: Enters Hollywood’s Top 6 Grossers Of All Time, Beats The Odyssey",
-      "Marlyne Barrett was embroiled in a divorce battle with estranged husband Gavin Barrett before her demise",
-      "Ramkumar Balakrishnan clarifies copyright dispute over Sivakarthikeyan's 'SK27'",
-      "Mrunal Thakur gives witty reply to questions about marriage",
-      "Naveen Kasturia and wife Shubhanjali welcome baby girl",
-      "AbRam recreates Raj from DDLJ for school annual day, Shah Rukh Khan dances to Deewangi Deewangi with kids",
-      "'Talk to the studio': Letitia Wright says all her fight scenes were cut from Avengers Doomsday after extensive physical prep for Black Panther role",
-      "Neetu Kapoor says she always gives daughter-in-law Alia Bhatt priority: ‘Whatever she wants’",
-      "She was like a daughter: Nagarjuna on Naga Chaitanya-Samantha Ruth Prabhu divorce",
-      "21 Years Later, No Batman Movie Has Ever Topped This Iconic Quote",
-      "HBO’s 6-Part Dystopian Sci-Fi Thriller Is The Perfect One-Night Weekend Binge",
-      "13 Years Later, Naruto’s Anime Is Officially Returning With New Series",
-      "NBC’s Classic 19-Part Sci-Fi Thriller Features Peak TV Body Horror",
-      "Shaada Gujjri Ka Khauf!🤯 | Dar e Nijaat | ARY Digital Drama",
-      "Bella Ke Saath Insaaf Hi Karunga!🤯 | Dar e Nijaat | ARY Digital Drama",
-      "Sitaron Ki Baat Humayun Ke Saath | 19 Dec 2026 | ARY Digital",
-      "#DareNijaat Upcoming Episode 40 | #SheheryarMunawar | #DureFishan | #shorts",
-      "BAZAAR —Starting Tonigt at 9:00 PM | ARY Digital",
-      "#MeraGhar Upcoming Episode 33 | #ZubabRana | #ShahrozSabzwari | #shorts"
-     ],
-     "updated": [],
-     "count": 234,
-     "detail": "243 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-19T10:51:53Z",
     "run_id": "50478321958",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "212 stories, 0 duplicates removed, 5 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-19T09:52:50Z",
-    "run_id": "50472835481",
+    "run_at": "2026-12-20T05:51:11Z",
+    "run_id": "50587962490",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 208,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Aditya Birla Group-Led Consortium Completes Historic Rs 16,660 Crore Takeover of Royal Challengers Bengaluru",
-      "Beabadoobee Discusses Her Alt-Rock Ascent, Fourth Album Pylon, and Life on Tour",
-      "Karan Johar Opens Up About Loneliness, Personal Evolution, and His Evolving Views on Love",
-      "Lidl Launches £40 LED Floor Lamp That Rivals High-End John Lewis Options"
+      "Vidyut Jammwal attends the Hindu Media Conference and talks about the importance of sacred scriptures",
+      "'Athimanoharam' Day 1 advance booking far behind 'Drishyam 3'",
+      "Small gems that dominated south Indian cinema in 2026",
+      "Aaron Taylor-Johnson stayed silent for six weeks, learned to run on all fours in brutal preparation for Robert Eggers' Werwulf",
+      "Soha Ali Khan says she wants to protect daughter Inaaya from the public eye in the age of AI and photo morphing on social media",
+      "Avengers Doomsday Collection Day 3 Live Updates: Robert Downey Jr film earns Rs 326.90 cr in India, beats The Odyssey and Avatar 3",
+      "Ajith Kumar is fire and fury in Dare Devil first look, film locks October release",
+      "8 Most Quotable Movies of the 2010s, Ranked",
+      "18 Years Later, Russell Crowe’s Netflix Action Thriller Is Still a Perfect Rewatch",
+      "‘Lost’ Meets Taylor Sheridan’s ‘1923’ in HBO's Twisted 2-Season Fantasy Series",
+      "10 Major 'Dune' Events From the Books That Happen After ‘Part Three’",
+      "10 Doctor Doom Magical Feats That Prove He Could Rival Doctor Strange",
+      "Disney+'s Non-Canon Star Wars Series Is So Good, It Has 3 Seasons & A Spinoff",
+      "All 39 Episodes Of HBO's Modern Classic Are Perfect From Start To Finish",
+      "Nintendo Teases More Remakes Following Zelda: Ocarina Of Time's Success",
+      "John Grisham’s The Rainmaker Season 3 Status Addressed By Creator",
+      "All 217 Episodes Of This Near-Perfect Action Series Deliver Unapologetic Sci-Fi",
+      "Netflix’s 5-Part Nordic Noir Thriller Is About To Get Even Better In Season 2",
+      "10 Most Catastrophic Multiversal Crises in Marvel Comics History",
+      "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 197,
+     "detail": "208 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-20T05:51:41Z",
+    "run_id": "50587962490",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ajith Kumar Unleashes Fire and Fury in Dare Devil First Look Poster, Targeting October 2027 Release",
+      "Han Hyo Joo and Gong Myoung Ignite Nostalgia in New Teaser for Romance K-Drama On Your Ground",
+      "Ammy Virk Surprises Delhi Metro Passengers With Impromptu Musical Performance",
+      "How Smallville Perfected the Blend of Action and Sci-Fi Across 217 Episodes"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-19T12:52:49Z",
-    "run_id": "50489495208",
-    "status": "success",
-    "checked": {
-     "candidates": 745,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 742, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,19 +1891,27 @@
      "detail": "now 751, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-20T05:51:41Z",
+    "run_id": "50587962490",
+    "status": "success",
+    "checked": {
+     "candidates": 754,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 751, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2368,27 +2358,26 @@
      "count": 5
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-19T09:52:51Z",
-    "run_id": "50472835481",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-20T05:51:43Z",
+    "run_id": "50587962490",
     "status": "success",
     "checked": {
-     "candidates": 889,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 830 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2802,19 +2791,27 @@
      "detail": "+0 new rows, 11 updated rows, 832 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-20T05:51:41Z",
+    "run_id": "50587962490",
+    "status": "success",
+    "checked": {
+     "candidates": 892,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 832 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3051,19 +3048,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3567,19 +3564,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-20T05:51:42Z",
+    "run_id": "50587962490",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Ajith Kumar Unleashes Fire and Fury in Dare Devil First Look Poster, Targeting October 2027 Release",
+      "Han Hyo Joo and Gong Myoung Ignite Nostalgia in New Teaser for Romance K-Drama On Your Ground",
+      "Ammy Virk Surprises Delhi Metro Passengers With Impromptu Musical Performance",
+      "How Smallville Perfected the Blend of Action and Sci-Fi Across 217 Episodes"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3849,19 +3859,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4128,31 +4138,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-19T09:52:49Z",
-    "run_id": "50472835481",
-    "status": "success",
-    "checked": {
-     "candidates": 8,
-     "detail": "news queue items drafted this run; 234 still unprocessed; today by category: movies 6/6, tv_dramas 5/4, episodes 0/2, box_office 6/6, celebrities_events 8/5, upcoming_releases 4/4, ott_streaming 4/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Aditya Birla Group-Led Consortium Completes Historic Rs 16,660 Crore Takeover of Royal Challengers Bengaluru",
-      "Beabadoobee Discusses Her Alt-Rock Ascent, Fourth Album Pylon, and Life on Tour",
-      "Karan Johar Opens Up About Loneliness, Personal Evolution, and His Evolving Views on Love",
-      "Lidl Launches £40 LED Floor Lamp That Rivals High-End John Lewis Options"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4643,19 +4641,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-20T05:51:40Z",
+    "run_id": "50587962490",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 197 still unprocessed; today by category: movies 3/6, tv_dramas 4/4, episodes 0/2, box_office 0/6, celebrities_events 8/5, upcoming_releases 6/4, ott_streaming 4/4, trailers 0/3, awards 1/2, music_ost 0/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Ajith Kumar Unleashes Fire and Fury in Dare Devil First Look Poster, Targeting October 2027 Release",
+      "Han Hyo Joo and Gong Myoung Ignite Nostalgia in New Teaser for Romance K-Drama On Your Ground",
+      "Ammy Virk Surprises Delhi Metro Passengers With Impromptu Musical Performance",
+      "How Smallville Perfected the Blend of Action and Sci-Fi Across 217 Episodes"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4955,24 +4965,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5302,19 +5307,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 1,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5644,19 +5654,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 14,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5901,19 +5916,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6139,6 +6154,16 @@
     "category": "Stats / Health",
     "run_at": "2026-12-20T05:01:58Z",
     "run_id": "50582797076",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -6149,16 +6174,6 @@
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
     "run_at": "2026-12-19T11:03:07Z",
     "run_id": "50478321958",
     "status": "skipped",
@@ -6385,19 +6400,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6638,19 +6653,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6880,19 +6895,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7141,6 +7156,16 @@
     "category": "Trending News",
     "run_at": "2026-12-20T05:01:58Z",
     "run_id": "50582797076",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7681,16 +7706,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-19T11:03:07Z",
     "run_id": "50478321958",
     "status": "skipped",
@@ -7922,19 +7937,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-19T10:40:51Z",
-    "run_id": "50472835481",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8164,8 +8179,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-20T05:51:51Z",
+    "run_id": "50587962490",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-20T05:01:58Z"
+ "updated_at": "2026-12-20T05:51:51Z"
 }
