@@ -129,7 +129,34 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
+      "date": "2026-12-18",
+      "date_kind": "release",
+      "id": 296244,
+      "providers": [
+        {
+          "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name": "Paramount Plus Premium"
+        },
+        {
+          "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name": "Paramount Plus Essential"
+        },
+        {
+          "logo_path": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png",
+          "name": "Paramount Plus Apple TV channel"
+        },
+        {
+          "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name": "Paramount+ Amazon Channel"
+        },
+        {
+          "logo_path": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name": "Paramount+ Roku Premium Channel"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2026-12-18",
       "date_kind": "digital",
       "id": 1619544,
@@ -372,11 +399,15 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-12-16",
       "date_kind": "digital",
       "id": 1882756,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -1783,6 +1814,18 @@ window.FA_OTT = {
         {
           "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
           "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-02",
+      "date_kind": "release",
+      "id": 940009,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
         }
       ],
       "type": "movie"
@@ -4073,6 +4116,18 @@ window.FA_OTT = {
     {
       "date": "2026-11-13",
       "date_kind": "release",
+      "id": 1434462,
+      "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-13",
+      "date_kind": "release",
       "id": 1445172,
       "providers": [
         {
@@ -5844,8 +5899,8 @@ window.FA_OTT = {
       "id": 1384216,
       "providers": [
         {
-          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-          "name": "Hulu"
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
         }
       ],
       "type": "movie"
@@ -6912,6 +6967,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-09-23",
+      "date_kind": "release",
+      "id": 335963,
+      "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "country": "GE",
       "date": "2026-09-22",
       "date_kind": "digital",
@@ -7256,6 +7323,18 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-08-05",
+      "date_kind": "release",
+      "id": 328817,
+      "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
         }
       ],
       "type": "tv"
