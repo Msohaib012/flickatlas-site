@@ -33,6 +33,54 @@ window.FA_OTT = {
   ],
   "now": [
     {
+      "date": "2026-12-20",
+      "date_kind": "digital",
+      "id": 1773280,
+      "providers": [
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "name": "Hallmark+ Amazon Channel"
+        },
+        {
+          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "name": "Hallmark+ Apple TV channel"
+        },
+        {
+          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "name": "Hallmark TV Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-20",
+      "date_kind": "release",
+      "id": 1656137,
+      "providers": [
+        {
+          "logo_path": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png",
+          "name": "MUBI"
+        },
+        {
+          "logo_path": "/w1hl8HszsPf5aAGT0mVY0O6LYP4.png",
+          "name": "MUBI Amazon Channel"
+        },
+        {
+          "logo_path": "/c8H4Jp8qInInqkPSryR80rb7jYO.png",
+          "name": "Film Movement Plus"
+        },
+        {
+          "logo_path": "/zy8e5KYnkpB8qbLJUvzMnaynBSZ.png",
+          "name": "Film Movement Plus Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "date": "2026-12-19",
       "date_kind": "release",
       "id": 1754947,
@@ -1271,30 +1319,6 @@ window.FA_OTT = {
       "date_kind": "digital",
       "id": 1695466,
       "providers": [],
-      "type": "movie"
-    },
-    {
-      "date": "2026-12-06",
-      "date_kind": "release",
-      "id": 1773280,
-      "providers": [
-        {
-          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-          "name": "Philo"
-        },
-        {
-          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
-          "name": "Hallmark+ Amazon Channel"
-        },
-        {
-          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
-          "name": "Hallmark+ Apple TV channel"
-        },
-        {
-          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
-          "name": "Hallmark TV Amazon Channel"
-        }
-      ],
       "type": "movie"
     },
     {
