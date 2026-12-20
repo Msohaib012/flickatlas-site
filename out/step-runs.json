@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-19T23:51:49Z",
-    "run_id": "50555909019",
-    "status": "success",
-    "checked": {
-     "candidates": 224,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "I Just Watched Another Austen-y Series After Netflix’s Pride And Prejudice, And It’s SO Much Better",
-      "I Got Very Emotional Watching Home Alone After Catherine O’Hara’s Death This Year, And I’m Not The Only One",
-      "HBO’s Sci-Fi Answer to ‘Game of Thrones’ Is Taking Over Streaming Ahead of the Next ‘Dune’",
-      "Michael Bay’s Very Divisive WWII Blockbuster Says Goodbye to Free Streaming",
-      "‘John Wick’ Meets ‘Jason Bourne’ in Jon Bernthal’s 122-Minute Spy Sensation on HBO Max",
-      "6 Fantasy Movies From the 2010s That Defined a Generation of Moviegoers",
-      "5 Greatest Video Games You Didn't Realize Were Sequels",
-      "‘Ready or Not’ Meets ‘Happy Death Day’ in Goodreads’ Best Horror Book of 2026",
-      "12 Best RPGs You Need To Play This Winter",
-      "All 8 Episodes Of Prime Video's Hit Mystery Series Give One Of The Year's Best Genre Mashups",
-      "GTA 6: Should You Disarm DWNPLY Or Do Nothing In \"Headliners\"?",
-      "10 Superheroes Who Got 10x Better After Their Powers Were Nerfed",
-      "'The Expanse Meets Battlestar Galactica' In New Adaptation Of Acclaimed Space Opera Series",
-      "New Resident Evil Remakes Teased Following Veronica",
-      "Zendaya Felt “Inherently Protective” Playing Mother Of Teens In ‘Dune: Part Three’: “It Wasn’t Hard At All”",
-      "Where to Stream Timothée Chalamet’s 2026 ‘SNL’ Christmas Episode Live Online",
-      "2026 Philadelphia Film Critics Circle (PFCC) Winners: ‘You Can See Everything,’ ‘Obsession,’ ‘Wild Horse Nine’",
-      "9 Dramas To Watch If You Love The 2PM Members",
-      "G-Dragon reacts affectionately after learning why Jung Hyung Don secretly deleted his phone number",
-      "INFINITE’s Kim Sung Kyu releases new single ‘Break the Silence,’ celebrating 15 years since his solo debut"
-     ],
-     "updated": [],
-     "count": 211,
-     "detail": "211 stories, 0 duplicates removed, 13 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-20T00:52:17Z",
     "run_id": "50561550300",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "198 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T00:52:47Z",
-    "run_id": "50561550300",
+    "run_at": "2026-12-20T21:51:47Z",
+    "run_id": "50684632095",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 260,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Why Peacock's All Her Fault Delivers a Psychological Thriller Masterclass",
-      "Abhishek Bachchan Appreciates Shah Rukh Khan's Guidance While Jaideep Ahlawat Applauds Suhana Khan Ahead Of King",
-      "Prime Video Prepares For Joseph of Egypt As The Chosen Nears Its Conclusion",
-      "Nitesh Tiwari Reveals Ramayana Part 2 Is Much Bigger Than The First Film"
+      "90 Day Fiancé: The Other Way And The Florida Spinoff Had A Strange Crossover Fans Pointed Out",
+      "Tom Cruise’s Jerry Maguire Co-Star Just Dropped A God-Tier Story About What A Legend He Is",
+      "It’s Highly Satisfying To See Ori’s Reaction To Landing The Sia Prize After Survivor 51's Emotional Nighttime Scene",
+      "I Finally Get The Hint Paul Rudd Was Trying To Give Fans Before Doomsday's Premiere",
+      "HBO’s ‘Harry Potter’ Reboot Will Explore Scenes the Original Films Left Behind",
+      "9 Movie Trilogies That Are Better Than Dune",
+      "Taylor Sheridan’s ‘Yellowstone’ Spin-Off Is Officially Out of Paramount+’s Top 10",
+      "2 Years Later, Chris Evans’ $250 Million Fantasy Adventure Is Winning on Prime Video",
+      "All 6 Episodes of Netflix’s Thriller Masterpiece Are Perfect From Start to Finish",
+      "Pedro Pascal’s Awards Season Contender Removed From 1,800 Theaters as ‘Doomsday’ Dominates",
+      "10 Characters in 'Avengers: Doomsday' Who Were Wasted",
+      "Taylor Sheridan’s New ‘Tulsa King’ Spin-Off Suffers a Major Setback",
+      "Taylor Sheridan's Action Thriller Spin-off Is Officially 2026's Most-Watched Show With 18.6M Viewers",
+      "'Ted Lasso' & 'Shrinking' Are Great, But Their Creator's New Crime Hit Is Already Beating Both on Apple TV",
+      "\"Get Off My Lawn\": 8 Great Clint Eastwood Lines That Outlived Their Movies",
+      "'Landman' Is Good, But Billy Bob Thornton's 4-Part Hit Just Landed on Netflix",
+      "Robert De Niro's New 105-Minute Sequel Sets Digital Release After Losing 500+ Theaters",
+      "Netflix's 100% RT Thriller Miniseries Is the Perfect Blend of Agatha Christie & Sherlock Holmes",
+      "Justin Hartley's 4-Part Action Hit Officially Ends 2026 as TV's Second Most-Watched Show",
+      "Florence Pugh Officially Breaks an All-Time Box Office Record as the Biggest Winner of 'Dunesday'"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 228,
+     "detail": "240 stories, 0 duplicates removed, 20 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-20T21:52:15Z",
+    "run_id": "50684632095",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Australian Cricketers Association CEO Backs Mitchell Marsh Over IPL Exit",
+      "Netflix Thriller Miniseries His Hers Captivates Viewership With 104 Million Global Views",
+      "Yash, Shah Rukh Khan, And Ranveer Singh Among Superstars Who Defined Iconic Villain Roles",
+      "U.S. Box Office Nears $10 Billion Milestone for 2026 Driven by Blockbuster Releases"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-20T00:52:47Z",
-    "run_id": "50561550300",
-    "status": "success",
-    "checked": {
-     "candidates": 749,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 746, coming 3"
-    },
-    "reason": null
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,35 +1901,27 @@
      "detail": "now 752, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-20T21:52:16Z",
+    "run_id": "50684632095",
+    "status": "success",
+    "checked": {
+     "candidates": 755,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 752, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-20T01:07:32Z",
-    "run_id": "50561550300",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "13mml80",
-      "1wpfeoq",
-      "1yja3th",
-      "pc1b0y",
-      "1tmvqar",
-      "1de6p0i",
-      "1yqiawh",
-      "rs9qu"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2382,27 +2356,19 @@
      "count": 6
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-19T23:57:53Z",
-    "run_id": "50555909019",
-    "status": "success",
-    "checked": {
-     "candidates": 889,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 830 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2816,19 +2782,27 @@
      "detail": "+0 new rows, 11 updated rows, 833 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-20T21:57:16Z",
+    "run_id": "50684632095",
+    "status": "success",
+    "checked": {
+     "candidates": 895,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 833 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3058,32 +3032,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-20T01:07:31Z",
-    "run_id": "50561550300",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Why Peacock's All Her Fault Delivers a Psychological Thriller Masterclass",
-      "Abhishek Bachchan Appreciates Shah Rukh Khan's Guidance While Jaideep Ahlawat Applauds Suhana Khan Ahead Of King",
-      "Prime Video Prepares For Joseph of Egypt As The Chosen Nears Its Conclusion",
-      "Nitesh Tiwari Reveals Ramayana Part 2 Is Much Bigger Than The First Film"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3586,19 +3547,19 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3866,19 +3827,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4184,26 +4145,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-19T23:51:49Z",
-    "run_id": "50555909019",
-    "status": "success",
-    "checked": {
-     "candidates": 0,
-     "detail": "daily cap 96/96 reached; batch skipped"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "cap"
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4709,19 +4663,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-20T21:52:14Z",
+    "run_id": "50684632095",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 228 still unprocessed; today by category: movies 9/6, tv_dramas 19/4, episodes 1/2, box_office 9/6, celebrities_events 20/5, upcoming_releases 8/4, ott_streaming 14/4, trailers 4/3, awards 4/2, music_ost 4/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Australian Cricketers Association CEO Backs Mitchell Marsh Over IPL Exit",
+      "Netflix Thriller Miniseries His Hers Captivates Viewership With 104 Million Global Views",
+      "Yash, Shah Rukh Khan, And Ranveer Singh Among Superstars Who Defined Iconic Villain Roles",
+      "U.S. Box Office Nears $10 Billion Milestone for 2026 Driven by Blockbuster Releases"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5028,19 +4994,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5385,24 +5351,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 13,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5727,19 +5693,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5989,19 +5955,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6236,19 +6202,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6533,19 +6499,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6786,19 +6752,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7028,19 +6994,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7289,6 +7255,16 @@
     "category": "Trending News",
     "run_at": "2026-12-20T20:56:37Z",
     "run_id": "50678270163",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7829,16 +7805,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-20T01:07:43Z",
     "run_id": "50561550300",
     "status": "skipped",
@@ -8075,19 +8041,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-19T23:58:05Z",
-    "run_id": "50555909019",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8317,8 +8283,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-20T22:40:50Z",
+    "run_id": "50684632095",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-20T20:56:37Z"
+ "updated_at": "2026-12-20T22:40:50Z"
 }
