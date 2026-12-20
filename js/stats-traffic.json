@@ -1,20 +1,20 @@
 {
   "connected": true,
-  "generated": "2026-12-20T17:11:20Z",
+  "generated": "2026-12-20T18:52:04Z",
   "realtime": {
-    "active_users": 0
+    "active_users": 2
   },
   "today": {
-    "users": 68,
-    "pageviews": 84,
-    "sessions": 68,
-    "avg_session_seconds": 10.7
+    "users": 79,
+    "pageviews": 111,
+    "sessions": 80,
+    "avg_session_seconds": 12.4
   },
   "last7": {
-    "users": 6796,
-    "pageviews": 6900,
-    "sessions": 6962,
-    "avg_session_seconds": 5.4
+    "users": 6808,
+    "pageviews": 6927,
+    "sessions": 6975,
+    "avg_session_seconds": 5.5
   },
   "top_pages": [
     {
@@ -32,64 +32,64 @@
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 45,
-      "avg_time_seconds": 172.5
+      "views": 48,
+      "avg_time_seconds": 162.6
     },
     {
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
-      "views": 30,
-      "avg_time_seconds": 12.7
+      "views": 32,
+      "avg_time_seconds": 12.6
     },
     {
       "path": "/box-office/",
       "title": "Box Office Collections: Today, 7-Day & Totals | FlickAtlas",
-      "views": 28,
-      "avg_time_seconds": 24.1
+      "views": 30,
+      "avg_time_seconds": 23.8
     },
     {
       "path": "/most-awaited/",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 27,
-      "avg_time_seconds": 13.9
+      "views": 29,
+      "avg_time_seconds": 13.6
     },
     {
       "path": "/episode-guides/",
       "title": "Pakistani Drama Episode Guides | FlickAtlas",
-      "views": 26,
-      "avg_time_seconds": 22.0
+      "views": 28,
+      "avg_time_seconds": 21.7
     },
     {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
-      "views": 26,
-      "avg_time_seconds": 12.3
+      "views": 28,
+      "avg_time_seconds": 12.4
     },
     {
       "path": "/ott/",
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
-      "views": 26,
-      "avg_time_seconds": 13.1
+      "views": 28,
+      "avg_time_seconds": 13.0
     },
     {
       "path": "/tv/",
       "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
-      "views": 26,
-      "avg_time_seconds": 12.6
+      "views": 28,
+      "avg_time_seconds": 12.4
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 6696,
-      "users": 6551
+      "sessions": 6711,
+      "users": 6562
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 249,
-      "users": 247
+      "sessions": 252,
+      "users": 250
     },
     {
       "source": "google",
@@ -131,7 +131,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1852
+      "users": 1855
     },
     {
       "country": "Singapore",
@@ -139,7 +139,7 @@
     },
     {
       "country": "Brazil",
-      "users": 761
+      "users": 762
     },
     {
       "country": "Hong Kong",
@@ -147,7 +147,7 @@
     },
     {
       "country": "Indonesia",
-      "users": 508
+      "users": 509
     },
     {
       "country": "United Kingdom",
@@ -158,12 +158,12 @@
       "users": 241
     },
     {
-      "country": "Germany",
-      "users": 235
+      "country": "China",
+      "users": 237
     },
     {
-      "country": "China",
-      "users": 231
+      "country": "Germany",
+      "users": 235
     },
     {
       "country": "Japan",
@@ -173,11 +173,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 6740
+      "users": 6751
     },
     {
       "device": "mobile",
-      "users": 51
+      "users": 53
     },
     {
       "device": "tablet",

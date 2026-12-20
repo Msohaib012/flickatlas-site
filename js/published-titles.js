@@ -108382,5 +108382,195 @@ window.FA_PUBLISHED = {
         "kind": "flatrate"
       }
     ]
+  },
+  "320513": {
+    "id": 320513,
+    "type": "tv",
+    "title": "kiDnap GAME",
+    "poster_path": "/lyZFkKaeDlR3pghgHH6b4Uty1AQ.jpg",
+    "backdrop_path": "/f2XoQ4503j04kyPFIA6qqweZaRE.jpg",
+    "vote_average": 6.0,
+    "vote_count": 2,
+    "overview": "Across seven Asian cities, strangers are forced into a deadly game where only one can save their loved one by beating the others.",
+    "industry": "world",
+    "popularity": 20.1251,
+    "original_language": "ja",
+    "origin_country": [
+      "JP",
+      "KR"
+    ],
+    "trailer": {
+      "key": "MrpDLW_DT6Q",
+      "name": "Trailer [ENG SUB]",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-20",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "tagline": "How Far Are You Willing To Go To Save Her(Him)? Only One Can Be Saved.",
+    "status": "Ended",
+    "production_countries": [
+      "JP",
+      "KR"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "15",
+    "first_air_date": "2026-10-06",
+    "networks": [
+      "Fuji TV",
+      "Channel A"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 11,
+    "channel": "Fuji TV",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 11,
+        "air_date": "2026-10-06",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1771335": {
+    "id": 1771335,
+    "type": "movie",
+    "title": "Manikanda",
+    "poster_path": "/yLv1P8Er0KkQzyomlbRXNCjcFDj.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 1.8384,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-20",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1607621": {
+    "id": 1607621,
+    "type": "movie",
+    "title": "Arjunan Per Paththu",
+    "poster_path": "/pZiRQ7hVuDzFkCVmzw9slhjSLhO.jpg",
+    "backdrop_path": "/bI9hY9LOpegpsDCXq4B4UFf5ukr.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Arjunan, who witnessed his parents being killed by lightning in front of his eyes, cannot bear the shock and arrives in Chennai from his hometown Madurai. Arjunan, who joined a kayalang shop in Chennai, starts to love a woman. Before marrying that woman, he was a worker and wanted to become an entrepreneur. He gave away all the money he had saved up until then and bought an old Tata Ace and married the woman he loved. Arjuna happily starts driving the vehicle, thinking that his life has become as happy as he thought it would be. Arjuna, who has been facing constant problems with that old vehicle, realizes that he has been completely cheated in buying the vehicle. He brings together all those who have been affected like him and exposes all the frauds in buying and selling old vehicles, seeking justice for himself and all those who have been cheated like him.",
+    "industry": "bollywood",
+    "popularity": 0.7182,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-20",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1079927": {
+    "id": 1079927,
+    "type": "movie",
+    "title": "Vedaat Marathe Veer Daudale Saat",
+    "poster_path": "/4yBdRdcY07MTyb78OCCqszRbN2z.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "It shows the inspirational story of the extraordinary bravery of seven Maratha warriors of Maratha Empire to achieve dream of Swaraj in 1674.",
+    "industry": "bollywood",
+    "popularity": 0.7338,
+    "original_language": "mr",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-20",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Action",
+      "History",
+      "War"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi",
+      "mr"
+    ],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };

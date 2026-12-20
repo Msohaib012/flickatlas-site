@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-19T21:37:00Z",
-    "run_id": "50542751599",
-    "status": "success",
-    "checked": {
-     "candidates": 229,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "45 year old sambhavna seth twins yuga gunnu annaprashan ceremony 6 months after birth husband avinash dwivedi bhojpuri cinema tmovj 2726021 2026 12 19",
-      "ajay devgn golmaal 5 child artist yami khandelwal bollywood debut at 8 years age look like kareena kapoor tmovb 2725915 2026 12 19",
-      "ibrahim ali khan life style december photo dump saif ali khan family time sara ali amrita rao tmovg 2726045 2026 12 19",
-      "navya naveli nanda iim ahmedabad graduation jaya bachchan skips granddaughter aaradhya annual function tmovg 2725980 2026 12 19",
-      "tushar kapoor single father at 50 age surrogacy no marriage kids jeetendra ekta kapoor tmovb 2725339 2026 12 19",
-      "ammy virk beats delhi traffic taking metro gives passengers unexpected musical performance tmovg dskc 2726008 2026 12 19",
-      "rakul preet singh says marriage with jackky bhagnani was social obligation faces criticism tmovj dskc 2726003 2026 12 19",
-      "justin timberlake sexual molestation abused church documentary rttm strc 2725720 2026 12 19",
-      "aditi rao hydari siddharth neha dhupia show double date covid special moment rttm dskc 2716665 2026 12 19",
-      "gen z 10 iconic 2000s bollywood romantic movies gen z should watch srss dskc 2724040 2026 12 19",
-      "pakistani actor sheheryar munawar abu bakar on men wife rttm dskc 2725652 2026 12 19",
-      "mahesh babu son gautam ghattamaneni calls avengers doomsday mid movie review tmovj dskc 2725904 2026 12 19",
-      "comedian bharti singh emotional son kaju first birthday harsh limbachiya party tmovb dskc 2726009 2026 12 19",
-      "multiverse theory avengers doomsday science explained dskc 2725705 2026 12 19",
-      "akhilesh yadav targets bjp over kamal yojana alleges corruption ytvd 2725716 2026 12 19",
-      "abram khan takes on father shah rukh khan iconic role from dilwale dulhania le jayenge at annual day fans say cutest raj article 156699022",
-      "king abhishek bachchan thanks shah rukh khan for always believing in him jaideep ahlawat calls suhana amazing article 156700070",
-      "king advance booking shah rukh khan film crosses rs 8 crore in 24 hours amid avengers doomsday bo clash article 156698496",
-      "king new queen of hearts motion poster released for deepika padukone as advance bookings rise article 156700079",
-      "king suhana khan calls dad shah rukh khan best co star reveals martial arts kickboxing training for her role article 156700149"
-     ],
-     "updated": [],
-     "count": 208,
-     "detail": "229 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-19T21:51:12Z",
     "run_id": "50544143619",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "244 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2026-12-20T18:45:01Z",
+    "run_id": "50664892378",
+    "status": "success",
+    "checked": {
+     "candidates": 301,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "Bigg Boss 20 Finale Voting LIVE Results: Qazi Touqeer Vs Yung DSA- Who Will Get Highest Votes?",
+      "Tencent Video All Star Night 2026 Awards Winners List: Pursuit Of Jade Duo Sweeps BIG; WHO Won What?",
+      "King Box Office: Can Suhana Khan Score The Biggest Theatrical Opening Among The Archies Co-Stars? A Look At Their Big Screen Debuts",
+      "Mysaa trailer: Rashmika Mandanna unleashes her fiercest avatar as she sets out on a mission to find her missing father",
+      "Avengers Doomsday box office collection day 4: Marvel film surpasses Spider-Man Brand New Day's first weekend haul in India, crosses  ₹350 crore",
+      "Dune Part Three box office collection day 3: Timothée Chalamet and Robert Pattinson's sci-fi saga shows no growth on first Sunday, crosses  ₹24 crore",
+      "That Parting Gift Stephen Colbert Gave To Jimmy Kimmel Is Getting Great Use This Week",
+      "It’s Been More Than 20 Years, And Jack Black Still Can’t Believe One Beloved Movie Cast Him",
+      "2 Broke Girls Wasn’t The Only Time Kat Dennings Dealt With An Uncomfortable Body Incident",
+      "To The Surprise Of No One, Avengers: Doomsday Made Outrageous Money At The Weekend Box Office",
+      "How To Watch The Other Bennet Sister: Becoming Mrs Hayward Episode 1 Online And Stream Christmas Special For Free",
+      "‘Sunrise on the Reaping’ Sets Digital Release Date After Being Removed from 1,000 Theaters",
+      "6 Near-Perfect Thriller Books That Defined the 1990s",
+      "Ben Stiller’s ‘Meet the Parents’ Sequel Officially Sets Digital Release Date",
+      "10 Greatest Easter Eggs in 'Avengers: Doomsday,' Ranked",
+      "Disney+’s 2-Part Sci-Fi Series Is Easily the Best Show on the Streamer",
+      "MrBeast’s $547M Action Movie & More Peacock Releases This Week",
+      "Brad Pitt’s Huge Sequel, Emily in Paris & More Netflix Releases This Week",
+      "'Avengers: Doomsday' Officially Dethrones Marvel's Biggest Hero of 2026 at the Box Office",
+      "25 Years Later, Jake Gyllenhaal's Cult-Classic Sci-Fi Thriller Gets Official Sequel Update"
+     ],
+     "updated": [],
+     "count": 270,
+     "detail": "292 stories, 0 duplicates removed, 9 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-12-19T21:51:13Z",
-    "run_id": "50544143619",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-20T18:45:40Z",
+    "run_id": "50664892378",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Rashmika Mandanna Unleashes Fiercest Avatar in Mysaa Trailer",
+      "Ruth Langsford Shares Poignant Christmas Preparations Following Eamonn Holmes' Passing",
+      "Tencent Video All Star Night 2026 Awards Winners List: Zhang Linghe, Tian Xi Wei, and Song Weilong Take Top Honors",
+      "Willie Geist Bids Farewell to 'Morning Joe' After Nearly Two Decades"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-19T22:51:52Z",
-    "run_id": "50550107785",
-    "status": "success",
-    "checked": {
-     "candidates": 748,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 745, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,26 +1891,27 @@
      "detail": "now 752, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-19T21:51:17Z",
-    "run_id": "50544143619",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-20T18:45:41Z",
+    "run_id": "50664892378",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 755,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 752, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2368,27 +2356,34 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-20T18:51:55Z",
+    "run_id": "50664892378",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1bxbq6l",
+      "1t784sb",
+      "1t2mb3z",
+      "1q21t3o",
+      "1p3oyts",
+      "1vvib9w",
+      "1hlpni1"
+     ],
+     "updated": [],
+     "count": 7
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-19T21:37:31Z",
-    "run_id": "50542751599",
-    "status": "success",
-    "checked": {
-     "candidates": 889,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 830 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2802,19 +2797,27 @@
      "detail": "+0 new rows, 11 updated rows, 833 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-20T18:51:47Z",
+    "run_id": "50664892378",
+    "status": "success",
+    "checked": {
+     "candidates": 895,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "+0 new rows, 11 updated rows, 833 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3044,27 +3047,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-20T18:52:07Z",
+    "run_id": "50664892378",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-19T21:51:16Z",
-    "run_id": "50544143619",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3560,19 +3555,38 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-20T18:51:54Z",
+    "run_id": "50664892378",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Tencent Video All Star Night 2026 Awards Winners List: Zhang Linghe, Tian Xi Wei, and Song Weilong Take Top Honors",
+      "Willie Geist Bids Farewell to 'Morning Joe' After Nearly Two Decades",
+      "Rashmika Mandanna Unleashes Fiercest Avatar in Mysaa Trailer",
+      "Ruth Langsford Shares Poignant Christmas Preparations Following Eamonn Holmes' Passing",
+      "Rupees 2026 Journey: From Record Low To Recovery And Turnaround",
+      "Minibus Skids Off Snowbound Road in Sonamarg, 12 Tourists Among 13 Injured",
+      "Zehar-e-Mohabbat Episode 36 — Watch Online on HUM TV",
+      "The 'Dunesday' Phenomenon Smashes Global Box Office Records with $1.16 Billion Opening",
+      "Percy Jackson and the Olympians Season 3 Nears Half a Billion Minutes on Streaming",
+      "Mohabbat Mukhtasir Episode 13 — Watch Online on HUM TV"
+     ],
+     "updated": [],
+     "count": 10,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3833,19 +3847,19 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-20T18:52:07Z",
+    "run_id": "50664892378",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4121,31 +4135,49 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-19T21:37:29Z",
-    "run_id": "50542751599",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-20T18:45:16Z",
+    "run_id": "50664892378",
     "status": "success",
     "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 208 still unprocessed; today by category: movies 15/6, tv_dramas 19/4, episodes 1/2, box_office 17/6, celebrities_events 15/5, upcoming_releases 6/4, ott_streaming 13/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 3/2"
+     "candidates": 508,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 35,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 42,
+      "pk_movies": 11
+     },
+     "picked": 5,
+     "skipped": 1,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "NCIS Franchise Sets 2027 Return Date on CBS With Full Lineup Lineup",
-      "Shah Rukh Khan Starrer King Crosses Rs 8 Crore In Pre-Release Ticket Sales",
-      "Mark Wahlberg and Michael Keaton's Hit Comedy Exits Netflix Soon",
-      "Deepika Padukone Unveiled As 'Queen Of Hearts' In New Motion Poster For Shah Rukh Khan's King"
+      "kiDnap GAME (320513)",
+      "Manikanda (1771335)",
+      "Arjunan Per Paththu (1607621)",
+      "Vedaat Marathe Veer Daudale Saat (1079927)"
      ],
      "updated": [],
      "count": 4
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4636,19 +4668,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-20T18:45:39Z",
+    "run_id": "50664892378",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 270 still unprocessed; today by category: movies 7/6, tv_dramas 17/4, episodes 1/2, box_office 8/6, celebrities_events 18/5, upcoming_releases 7/4, ott_streaming 10/4, trailers 4/3, awards 4/2, music_ost 4/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Rashmika Mandanna Unleashes Fiercest Avatar in Mysaa Trailer",
+      "Ruth Langsford Shares Poignant Christmas Preparations Following Eamonn Holmes' Passing",
+      "Tencent Video All Star Night 2026 Awards Winners List: Zhang Linghe, Tian Xi Wei, and Song Weilong Take Top Honors",
+      "Willie Geist Bids Farewell to 'Morning Joe' After Nearly Two Decades"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4948,24 +4992,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-20T18:46:56Z",
+    "run_id": "50664892378",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 82,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5295,24 +5341,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-20T18:52:07Z",
+    "run_id": "50664892378",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 15,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5642,19 +5688,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-20T18:52:07Z",
+    "run_id": "50664892378",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 39,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5899,19 +5950,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-20T18:52:07Z",
+    "run_id": "50664892378",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 86,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6146,19 +6202,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-20T18:52:07Z",
+    "run_id": "50664892378",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6443,19 +6499,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-20T18:52:07Z",
+    "run_id": "50664892378",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6696,19 +6752,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-20T18:52:07Z",
+    "run_id": "50664892378",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6938,19 +6994,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-20T18:52:07Z",
+    "run_id": "50664892378",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7203,31 +7259,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-20T18:52:07Z",
+    "run_id": "50664892378",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-18T18:56:13Z",
-    "run_id": "50364822588",
-    "status": "success",
-    "checked": {
-     "candidates": 706,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 692"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7733,19 +7777,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-20T18:46:01Z",
+    "run_id": "50664892378",
+    "status": "success",
+    "checked": {
+     "candidates": 713,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 699"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -7980,19 +8036,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-20T18:52:07Z",
+    "run_id": "50664892378",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 65,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-19T21:37:40Z",
-    "run_id": "50542751599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8222,8 +8283,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-20T18:52:07Z",
+    "run_id": "50664892378",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-20T18:40:52Z"
+ "updated_at": "2026-12-20T18:52:07Z"
 }
