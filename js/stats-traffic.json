@@ -1,26 +1,26 @@
 {
   "connected": true,
-  "generated": "2026-12-21T16:53:02Z",
+  "generated": "2026-12-21T18:12:54Z",
   "realtime": {
-    "active_users": 1
+    "active_users": 2
   },
   "today": {
-    "users": 58,
-    "pageviews": 76,
-    "sessions": 58,
-    "avg_session_seconds": 10.5
+    "users": 67,
+    "pageviews": 94,
+    "sessions": 68,
+    "avg_session_seconds": 10.6
   },
   "last7": {
-    "users": 6023,
-    "pageviews": 6167,
-    "sessions": 6178,
-    "avg_session_seconds": 5.4
+    "users": 6032,
+    "pageviews": 6185,
+    "sessions": 6182,
+    "avg_session_seconds": 5.5
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 3591,
+      "views": 3593,
       "avg_time_seconds": 3.5
     },
     {
@@ -32,58 +32,58 @@
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 43,
-      "avg_time_seconds": 149.4
+      "views": 44,
+      "avg_time_seconds": 142.9
     },
     {
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
-      "views": 30,
-      "avg_time_seconds": 13.0
+      "views": 31,
+      "avg_time_seconds": 12.5
     },
     {
       "path": "/box-office/",
       "title": "Box Office Collections: Today, 7-Day & Totals | FlickAtlas",
-      "views": 27,
-      "avg_time_seconds": 24.6
+      "views": 28,
+      "avg_time_seconds": 24.1
     },
     {
       "path": "/most-awaited/",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 27,
-      "avg_time_seconds": 13.7
+      "views": 28,
+      "avg_time_seconds": 12.8
     },
     {
       "path": "/episode-guides/",
       "title": "Pakistani Drama Episode Guides | FlickAtlas",
-      "views": 26,
-      "avg_time_seconds": 22.3
+      "views": 27,
+      "avg_time_seconds": 21.6
     },
     {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
-      "views": 26,
-      "avg_time_seconds": 13.0
+      "views": 27,
+      "avg_time_seconds": 12.5
     },
     {
       "path": "/ott/",
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
-      "views": 26,
-      "avg_time_seconds": 13.8
+      "views": 27,
+      "avg_time_seconds": 13.6
     },
     {
       "path": "/tv/",
       "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
-      "views": 26,
-      "avg_time_seconds": 11.1
+      "views": 27,
+      "avg_time_seconds": 10.7
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 5954,
-      "users": 5855
+      "sessions": 5957,
+      "users": 5864
     },
     {
       "source": "(not set)",
@@ -131,15 +131,15 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1681
+      "users": 1685
     },
     {
       "country": "Singapore",
-      "users": 1237
+      "users": 1238
     },
     {
       "country": "Brazil",
-      "users": 716
+      "users": 718
     },
     {
       "country": "Hong Kong",
@@ -147,7 +147,7 @@
     },
     {
       "country": "Indonesia",
-      "users": 425
+      "users": 426
     },
     {
       "country": "United Kingdom",
@@ -173,7 +173,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 6020
+      "users": 6029
     },
     {
       "device": "mobile",

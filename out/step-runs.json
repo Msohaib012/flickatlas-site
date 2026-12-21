@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T16:54:42Z",
-    "run_id": "50652763009",
-    "status": "success",
-    "checked": {
-     "candidates": 269,
-     "detail": "RSS/Atom items across 137 sources; 11 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Werwulf: The 500-Calorie Diet & One Major Habit Change Aaron Taylor-Johnson Did For Robert Eggers’ Dark Movie",
-      "'Adhure Hum Adhure Tum' OTT release: Here's when and where you can watch",
-      "'Monica Bedi was married to Abu Salem,' confirms Rahul Mahajan",
-      "Salman Khan declares Bigg Boss 20 the biggest season ever as it clocks 200 crore watch hours, reveals being unsure about returning next year as host",
-      "‘Victory for Indian cinema’: Santosh Davakhar on Gondhal’s Oscar journey",
-      "Holy Birkin, Batman, It’s A VERY Merry Christmas For Kim Kardashian’s Staff",
-      "How Justin Timberlake And Jessica Biel Allegedly Feel About Way ‘People Interpret’ His Docuseries",
-      "’Dune: Part Three’ Opens to Massive Box Office Total",
-      "Johnny Depp’s Christmas Movie Sets Digital Release Date After Losing Nearly 2K Theaters",
-      "Cillian Murphy's '28 Years Later 3' Gets a Major Change of Plans After $58M Box Office Flop",
-      "Disney Scores Big With Its Perfect-Scoring Fantasy Adventure as It Nears Half a Billion Minutes on Streaming",
-      "Netflix's (Very) R-Rated 8-Part Thriller Remains One of the Biggest Shows on Streaming",
-      "'Reacher' & 'Terminal List' Are Great, But Amazon's 8-Part Sci-Fi Thriller Remains a Global Streaming Hit",
-      "In Just 4 Words, Hobbes Delivered the Most Unforgettable Quote in ‘Calvin and Hobbes’ History",
-      "MCU’s X-Men Reboot Hits Major Writing Milestone As Marvel Prepares For Reset",
-      "30 Years Later, Scream's Best Scene Is Still One Of The Greatest Moments In Horror History",
-      "Star Trek Is Switching Villains In 2027",
-      "Avatar: The Last Airbender's Lowest-Rated Episode Is Nowhere Near As Bad As Everyone Says",
-      "Invisible Woman’s MALICE Persona Explained, All Fantastic Four Comic Lore",
-      "Reacher's New Book Breaks A 30-Year Tradition"
-     ],
-     "updated": [],
-     "count": 244,
-     "detail": "260 stories, 0 duplicates removed, 9 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-20T17:51:12Z",
     "run_id": "50659163809",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "452 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T19:55:54Z",
-    "run_id": "50671941450",
+    "run_at": "2026-12-21T17:53:20Z",
+    "run_id": "50862317891",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 492,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Geralt of Rivia Confirmed for Return in The Witcher 4",
-      "First Look At Johnny Flynn As Lucius Malfoy Revealed For Upcoming HBO Harry Potter Series",
-      "Denis Villeneuve Clarifies Major Hayt Ending Change in Dune: Part Three",
-      "Quentin Tarantino’s The Further Mis-Adventures of Cliff Booth Wraps Theatrical Run and Arrives on Netflix"
+      "Ramayana Box Office: Ranbir's Film Has Achieved A Milestone In South India Which Jawan & Animal Couldn't",
+      "The Global Music Industry Comes Together to Create a One-of-a-Kind Musical Universe for KING",
+      "King Overseas Advance Booking Nears $2 Million, Eyes SRK's Biggest North American Opening",
+      "Nora to record statement in Rs 200-crore Sukesh Chandrasekhar extortion case virtually",
+      "Samay Raina takes a dig at Malaika Arora's stand-up act: 'Sharam hi nahi aayi aapko'",
+      "Avengers Doomsday box office collection day 5: MCU film collects  ₹11 crore despite Monday dip, crosses  ₹368 crore",
+      "Dune Part Three box office collection day 4: Timothée Chalamet and Zendaya film shows expected dip, collects  ₹2 crore",
+      "Jason Momoa Found Out Mid-Interview With Z That Shrek 5 Is Happening, & His Reaction Is Full Momoa",
+      "That Time Tom Holland Got Punched And Mistook Paul McCartney For Jon Bernthal",
+      "Will James Bond Still Be Funny With Robert Pattinson And Denis At The Helm?",
+      "The Pitt Season 3 Trailer Is Giving Me Something I’ve Been Wanting For Years",
+      "Looks Like The Harry Potter Show Is Making A Change To The Big Platform Scene",
+      "25 Years Later, Jake Gyllenhaal’s Cult Sci-Fi Classic Gets an Exciting Sequel Update",
+      "‘Yellowstone’ Star Officially Confirms They’re Not \"Acting\" Any More in Spin-Off Series",
+      "6 Elite Movie Musicals That Defined the 1960s",
+      "Apple TV’s Crime Thriller Gets Intense Look at Finale After Early Renewal",
+      "Disney+ Officially Settles the ‘Die Hard’ Christmas Movie Debate With One Staggering Statistic",
+      "Hulu’s Very Dark ‘Prison Break’ Reboot Debuts First Official Images",
+      "Billy Bob Thornton’s ‘The Lincoln Lawyer’ Meets ‘Bosch’ Crime Drama Is Officially a Very Big Streaming Hit",
+      "‘The Pitt’ Officially Returns With Very Intense Season 3 Trailer"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 462,
+     "detail": "479 stories, 1 duplicates removed, 13 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1447,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-21T17:55:09Z",
+    "run_id": "50862317891",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Box Office: Ranbir Kapoor Starrer Sets Historical Milestone in South India",
+      "Jason Momoa Learns About Shrek 5 Mid-Interview With Co-Star Zendaya",
+      "The Global Music Industry Unites for an Ambitious Musical Universe in King",
+      "Tom Holland Recalls Getting Punched in the Back by Paul McCartney and Mistaking Him for Jon Bernthal"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-20T17:52:30Z",
-    "run_id": "50659163809",
-    "status": "success",
-    "checked": {
-     "candidates": 755,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 752, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,33 +1886,27 @@
      "detail": "now 752, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-21T17:55:09Z",
+    "run_id": "50862317891",
+    "status": "success",
+    "checked": {
+     "candidates": 755,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 752, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-20T17:11:11Z",
-    "run_id": "50652763009",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1bxbq6l",
-      "1t2mb3z",
-      "tk3tm9",
-      "1p3oyts",
-      "rzpwv",
-      "1hlpni1"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2321,27 +2297,29 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-21T18:12:46Z",
+    "run_id": "50862317891",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1p1jvd0",
+      "12r3y3l"
+     ],
+     "updated": [],
+     "count": 2
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-20T17:11:08Z",
-    "run_id": "50652763009",
-    "status": "success",
-    "checked": {
-     "candidates": 895,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 833 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2755,19 +2733,27 @@
      "detail": "+0 new rows, 12 updated rows, 836 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T18:12:21Z",
+    "run_id": "50862317891",
+    "status": "success",
+    "checked": {
+     "candidates": 902,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 836 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3004,38 +2990,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-21T18:12:55Z",
+    "run_id": "50862317891",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-20T17:11:11Z",
-    "run_id": "50652763009",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Why Avatar: The Last Airbender's Lowest-Rated Episode Is Underrated",
-      "Santosh Davakhar Reflects on Gondhal and Its Oscar Journey",
-      "Shreya Ghoshal Visits Kamakhya Devi Temple Ahead of Guwahati Concert",
-      "Johnny Depp’s Ebenezer Sets Digital Premiere Following Strong Theatrical Run",
-      "Bigg Boss 20 Grand Finale: Salman Khan Hosts Milestone Season Closer As Top 5 Battle For Palace-Inspired Trophy",
-      "O.M: Operation Mole OTT Release Brings Mixed Reactions and Fan Appeals for Dhanush",
-      "When Does 'Tracker' Return to CBS? Season 4 Episode 10 Release Date and Streaming Details",
-      "Mera Ghar Episode 34 — Watch Online on ARY Digital",
-      "When Does 'Marshals' Return? Season 2 Episode 10 Release Date and Jimmy's Debut",
-      "Gauri Khan Withdraws High Court Petition Regarding Restaurant Licensing Dispute"
-     ],
-     "updated": [],
-     "count": 10,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3481,19 +3448,34 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-21T18:12:45Z",
+    "run_id": "50862317891",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Box Office: Ranbir Kapoor Starrer Sets Historical Milestone in South India",
+      "Jason Momoa Learns About Shrek 5 Mid-Interview With Co-Star Zendaya",
+      "The Global Music Industry Unites for an Ambitious Musical Universe in King",
+      "Tom Holland Recalls Getting Punched in the Back by Paul McCartney and Mistaking Him for Jon Bernthal",
+      "Tere Mere Darmiyan Episode 15 — Watch Online on HUM TV",
+      "Hurmat Episode 23 — Watch Online on HUM TV"
+     ],
+     "updated": [],
+     "count": 6,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3761,19 +3743,32 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-21T17:54:16Z",
+    "run_id": "50862317891",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 11 new detected"
+    },
+    "changed": {
+     "added": [
+      "Tere Mere Darmiyan Ep 15",
+      "Hurmat Ep 23"
+     ],
+     "updated": [
+      "Hurmat Ep 23",
+      "Tere Mere Darmiyan Ep 15"
+     ],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4077,31 +4072,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T18:12:55Z",
+    "run_id": "50862317891",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-20T16:55:28Z",
-    "run_id": "50652763009",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 244 still unprocessed; today by category: movies 7/6, tv_dramas 16/4, episodes 1/2, box_office 7/6, celebrities_events 17/5, upcoming_releases 7/4, ott_streaming 9/4, trailers 3/3, awards 3/2, music_ost 4/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Why Avatar: The Last Airbender's Lowest-Rated Episode Is Underrated",
-      "Santosh Davakhar Reflects on Gondhal and Its Oscar Journey",
-      "Shreya Ghoshal Visits Kamakhya Devi Temple Ahead of Guwahati Concert",
-      "Johnny Depp’s Ebenezer Sets Digital Premiere Following Strong Theatrical Run"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4602,26 +4585,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-21T17:55:08Z",
+    "run_id": "50862317891",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 462 still unprocessed; today by category: movies 10/6, tv_dramas 13/4, episodes 0/2, box_office 8/6, celebrities_events 20/5, upcoming_releases 5/4, ott_streaming 7/4, trailers 2/3, awards 2/2, music_ost 3/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Box Office: Ranbir Kapoor Starrer Sets Historical Milestone in South India",
+      "Jason Momoa Learns About Shrek 5 Mid-Interview With Co-Star Zendaya",
+      "The Global Music Industry Unites for an Ambitious Musical Universe in King",
+      "Tom Holland Recalls Getting Punched in the Back by Paul McCartney and Mistaking Him for Jon Bernthal"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-20T16:56:51Z",
-    "run_id": "50652763009",
-    "status": "success",
-    "checked": {
-     "candidates": 82,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4928,24 +4916,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-21T17:56:30Z",
+    "run_id": "50862317891",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 82,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5285,24 +5275,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-21T18:12:55Z",
+    "run_id": "50862317891",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 18,
+     "count": 6,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5597,19 +5587,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T18:12:55Z",
+    "run_id": "50862317891",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 34,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5859,19 +5854,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
+    "run_at": "2026-12-21T18:12:55Z",
+    "run_id": "50862317891",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6106,19 +6101,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T18:12:55Z",
+    "run_id": "50862317891",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6405,19 +6400,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T18:12:55Z",
+    "run_id": "50862317891",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6658,19 +6653,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-21T18:12:55Z",
+    "run_id": "50862317891",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6900,19 +6895,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T18:12:55Z",
+    "run_id": "50862317891",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7175,31 +7170,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-21T18:12:55Z",
+    "run_id": "50862317891",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-19T16:52:33Z",
-    "run_id": "50513424224",
-    "status": "success",
-    "checked": {
-     "candidates": 710,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 695"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7704,19 +7687,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-21T17:55:28Z",
+    "run_id": "50862317891",
+    "status": "success",
+    "checked": {
+     "candidates": 716,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 702"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -7956,19 +7951,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-21T18:12:55Z",
+    "run_id": "50862317891",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-20T17:11:21Z",
-    "run_id": "50652763009",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8198,8 +8193,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-21T18:12:55Z",
+    "run_id": "50862317891",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-21T16:53:03Z"
+ "updated_at": "2026-12-21T18:12:55Z"
 }
