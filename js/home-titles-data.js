@@ -45685,10 +45685,10 @@ window.FA_PUBLISHED = {
     "type": "tv",
     "title": "Munawwara Ka Khadim",
     "poster_path": "/5WJr9LpLukDgUmd97biSqFDiSuK.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/1uWhBc5ZwvDnAulM2S0gBuX4qen.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "Munawwara Ka Khadim is an upcoming Pakistani television drama series on HUM TV that stars the popular on-screen reunion of Hamza Sohail and Sehar Khan.",
+    "overview": "Munawwara Ka Khadim is a beautiful Pakistani drama filled with love, emotions, relationships, and unexpected twists. A heartwarming story where destiny brings people together and every encounter creates a lasting memory.",
     "industry": "pakistani",
     "original_language": "ur",
     "origin_country": [
@@ -45703,8 +45703,8 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-30",
     "status": "Returning Series",
     "providers": [],
-    "first_air_date": "2026-12-21",
-    "popularity": 0.6969
+    "first_air_date": "2026-12-16",
+    "popularity": 0.7802
   },
   "1795167": {
     "id": 1795167,
@@ -57795,7 +57795,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.8462
+    "popularity": 0.8284
   },
   "1873106": {
     "id": 1873106,
@@ -57822,7 +57822,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 1.3346
+    "popularity": 1.3357
   },
   "1765857": {
     "id": 1765857,
@@ -57912,7 +57912,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.5003
+    "popularity": 0.6409
   },
   "1316534": {
     "id": 1316534,
@@ -58000,7 +58000,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.4258
+    "popularity": 0.4549
   },
   "927711": {
     "id": 927711,
@@ -58051,7 +58051,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.489
+    "popularity": 0.4986
   },
   "1432706": {
     "id": 1432706,
@@ -58116,7 +58116,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.1694
+    "popularity": 0.1256
   },
   "1398505": {
     "id": 1398505,
@@ -58171,7 +58171,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.277
+    "popularity": 0.2023
   },
   "1620872": {
     "id": 1620872,
@@ -58227,7 +58227,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.2919
+    "popularity": 0.237
   },
   "1860468": {
     "id": 1860468,
@@ -58294,7 +58294,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.2741
+    "popularity": 0.1672
   },
   "1858073": {
     "id": 1858073,
@@ -58346,7 +58346,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.6169
+    "popularity": 0.5909
   },
   "1644270": {
     "id": 1644270,
@@ -58396,7 +58396,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.8476
+    "popularity": 1.1145
   },
   "1825852": {
     "id": 1825852,
@@ -58423,7 +58423,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.1765
+    "popularity": 0.2488
   },
   "1815810": {
     "id": 1815810,
@@ -58450,7 +58450,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.1307
+    "popularity": 0.1241
   },
   "1803108": {
     "id": 1803108,
@@ -58479,7 +58479,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.2235
+    "popularity": 0.1815
   },
   "1778509": {
     "id": 1778509,
@@ -58491,7 +58491,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Guerra de Titanes 2026 is a professional wrestling event produced by Lucha Libre AAA Worldwide. It takes place on December 19, 2026, at Arena Guadalajara in Guadalajara, Mexico.",
     "industry": "world",
-    "original_language": "en",
+    "original_language": "es",
     "origin_country": [
       "MX"
     ],
@@ -58507,7 +58507,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.9685
+    "popularity": 1.0909
   },
   "1773266": {
     "id": 1773266,
@@ -58534,7 +58534,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 2.1217
+    "popularity": 9.4332
   },
   "1754947": {
     "id": 1754947,
@@ -58563,6 +58563,12 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [
       {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
         "region": "US",
@@ -58576,7 +58582,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-19",
-    "popularity": 2.1777
+    "popularity": 3.2805
   },
   "1665941": {
     "id": 1665941,
@@ -58599,7 +58605,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.3437
+    "popularity": 0.2623
   },
   "1640315": {
     "id": 1640315,
@@ -59132,7 +59138,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.2128
+    "popularity": 0.477
   },
   "1770811": {
     "id": 1770811,
@@ -59178,7 +59184,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.0867
+    "popularity": 0.2237
   },
   "1829507": {
     "id": 1829507,
@@ -59242,7 +59248,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.1474
+    "popularity": 0.181
   },
   "1873133": {
     "id": 1873133,
@@ -59294,7 +59300,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.695
+    "popularity": 0.8432
   },
   "1300926": {
     "id": 1300926,
@@ -59352,7 +59358,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.1072
+    "popularity": 0.1654
   },
   "1825223": {
     "id": 1825223,
@@ -59379,7 +59385,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.3601
+    "popularity": 0.5323
   },
   "1817161": {
     "id": 1817161,
@@ -59402,7 +59408,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.4811
+    "popularity": 0.4394
   },
   "1791771": {
     "id": 1791771,
@@ -59450,7 +59456,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 1.7447
+    "popularity": 2.423
   },
   "1772690": {
     "id": 1772690,
@@ -59475,7 +59481,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.7872
+    "popularity": 1.1407
   },
   "1709696": {
     "id": 1709696,
@@ -59500,7 +59506,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.0918
+    "popularity": 0.2584
   },
   "1656137": {
     "id": 1656137,
@@ -59548,7 +59554,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-20",
-    "popularity": 0.1356
+    "popularity": 0.2367
   },
   "1629285": {
     "id": 1629285,
@@ -59571,7 +59577,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.1438
+    "popularity": 0.2956
   },
   "1609560": {
     "id": 1609560,
@@ -59649,7 +59655,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.7505
+    "popularity": 0.7115
   },
   "1733866": {
     "id": 1733866,
@@ -59727,7 +59733,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.3455
+    "popularity": 0.3291
   },
   "1876373": {
     "id": 1876373,
@@ -59781,7 +59787,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.2686
+    "popularity": 0.3527
   },
   "1874806": {
     "id": 1874806,
@@ -60051,10 +60057,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-14",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.4365
+    "popularity": 0.242
   },
   "1863404": {
     "id": 1863404,
@@ -60152,10 +60158,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-14",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.0526
+    "popularity": 0.2391
   },
   "1830827": {
     "id": 1830827,
@@ -60177,10 +60183,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-14",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.1189
+    "popularity": 0.062
   },
   "1824339": {
     "id": 1824339,
@@ -60206,7 +60212,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.3776
+    "popularity": 0.2904
   },
   "1824324": {
     "id": 1824324,
@@ -60229,7 +60235,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.6062
+    "popularity": 0.3549
   },
   "1791122": {
     "id": 1791122,
@@ -60253,10 +60259,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-14",
     "date_kind": "festival",
-    "status": "Canceled",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.3139
+    "popularity": 0.3718
   },
   "1771756": {
     "id": 1771756,
@@ -60280,10 +60286,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-14",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.39
+    "popularity": 0.3744
   },
   "1727718": {
     "id": 1727718,
@@ -60305,10 +60311,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-14",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.4701
+    "popularity": 0.376
   },
   "1364546": {
     "id": 1364546,
@@ -60333,10 +60339,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-14",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.8852
+    "popularity": 0.8651
   },
   "1878019": {
     "id": 1878019,
@@ -60363,7 +60369,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.1633
+    "popularity": 0.1716
   },
   "1877917": {
     "id": 1877917,
@@ -60388,7 +60394,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.2315
+    "popularity": 0.2479
   },
   "1421903": {
     "id": 1421903,
@@ -61119,20 +61125,26 @@ window.FA_PUBLISHED = {
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "Plot TBA...",
+    "overview": "Donald is the owner of a small company. Through his shrewd way, he manages to get his dream contract. But he faces a new threat that could destroy all he has built.",
     "industry": "world",
     "original_language": "en",
     "origin_country": [
-      "US"
+      "US",
+      "AE"
     ],
-    "production_countries": [],
-    "spoken_languages": [],
+    "production_countries": [
+      "AE"
+    ],
+    "spoken_languages": [
+      "en",
+      "ta"
+    ],
     "published_at": "2026-12-15",
     "date_kind": "release",
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0
+    "popularity": 0.2466
   },
   "1826006": {
     "id": 1826006,
@@ -62211,10 +62223,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-16",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.2073
+    "popularity": 0.2031
   },
   "249522": {
     "id": 249522,
@@ -66237,5 +66249,479 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-01",
     "popularity": 0.7338
+  },
+  "981361": {
+    "id": 981361,
+    "type": "movie",
+    "title": "13",
+    "poster_path": "/nWv5ZIy54nN3D3egowA2kLBb2BE.jpg",
+    "backdrop_path": "/kL43eS5GTD7YiN0deVfbMrNTifB.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 0.5489
+  },
+  "1887268": {
+    "id": 1887268,
+    "type": "movie",
+    "title": "Il était une fois La Belle au bois dormant",
+    "poster_path": "/c474udkJt6m2gPolK0ndwSWgFpU.jpg",
+    "backdrop_path": "/imoZL1MbmdB5fvqCKJfVyZQFal6.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-28",
+    "popularity": 0.0776
+  },
+  "1799092": {
+    "id": 1799092,
+    "type": "movie",
+    "title": "Dark Christmas",
+    "poster_path": "/llT7fMuV7B4BdPkMHZqNnyTpMRl.jpg",
+    "backdrop_path": "/lJSfPJex7IN6AOtTU16gTp2Tebw.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When a mysterious stand-in Santa is humiliated at a luxury influencer Christmas gala, he unleashes a brutal killing spree inside a remote manor—forcing a rising social media star to fight for survival while confronting her past.",
+    "industry": "world",
+    "original_language": "fi",
+    "origin_country": [
+      "FI"
+    ],
+    "production_countries": [
+      "FI"
+    ],
+    "spoken_languages": [
+      "fi",
+      "en"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 1.4114
+  },
+  "1887259": {
+    "id": 1887259,
+    "type": "movie",
+    "title": "Renosu 62, l'autre tragédie du sport corse",
+    "poster_path": "/aL6C8vuiT7GzPN11reIsgdFuEDq.jpg",
+    "backdrop_path": "/ds3LSzfTJxeMjrm6YG6wJXNUW1v.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "co",
+      "fr"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-28",
+    "popularity": 0.0388
+  },
+  "1874417": {
+    "id": 1874417,
+    "type": "movie",
+    "title": "Found You",
+    "poster_path": "/60U0r7ddIYwTvzvCQHLgN9QURJ7.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After accidentally killing her abusive husband and hiding his body, a woman starts a fragile new romance, only for her past to come back to haunt her.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 1.1919
+  },
+  "1885928": {
+    "id": 1885928,
+    "type": "movie",
+    "title": "Pour le Jura, un clap",
+    "poster_path": "/gyntVkXcwVytoX8kpdV6cnQOvtT.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-28",
+    "popularity": 0.0717
+  },
+  "1783597": {
+    "id": 1783597,
+    "type": "movie",
+    "title": "Eclipse",
+    "poster_path": "/vjxdRkjeESvHiJBSXqvISM0mFrz.jpg",
+    "backdrop_path": "/rkqRXqTciw34Y2Y5J4ruL7fTKut.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In a near future, humanity has blotted out the sun with an artificial cloud in an attempt to stop climate collapse, and the world has lost its color. A photographer wanders this gray, lifeless landscape, obsessively searching for one last sign of life. When he meets a mysterious girl, he may finally have the chance to take the photograph he has been chasing all his life.",
+    "industry": "world",
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [
+      "it"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-16",
+    "popularity": 1.4868
+  },
+  "1849862": {
+    "id": 1849862,
+    "type": "movie",
+    "title": "Eli",
+    "poster_path": "/6UoAOMTCBMYBVspyARMfjQnb1O9.jpg",
+    "backdrop_path": "/nkX8sIpNOQHmF0NU1wtfa6Kr3oY.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A decade in the life of a close-knit family, seen through the eyes of their dog.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-21",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-28",
+    "popularity": 0.3743
+  },
+  "1833922": {
+    "id": 1833922,
+    "type": "movie",
+    "title": "Thursday Nights at The Regency Tavern or: How I Learned To Stop Worrying And Love Their Songs",
+    "poster_path": "/jXsb03LeO7HSTHwwUxd24LQTOhu.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The Memory Pencils document an evening of karaoke at The Regency Tavern",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-28",
+    "popularity": 0.3874
+  },
+  "1833576": {
+    "id": 1833576,
+    "type": "movie",
+    "title": "Clowns",
+    "poster_path": "/16txF8MRUdM5VSqUZNxA1Tr2zJT.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Ten strangers who have been kidnapped by an unknown assailant awaken to find themselves dressed like clowns and trapped inside an abandoned warehouse. What ensues is a horrifying tale inspired by true events whereby the strangers must face their inner demons if they are to survive a terrifying nightmare of revenge.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-28",
+    "popularity": 0.1919
+  },
+  "1804654": {
+    "id": 1804654,
+    "type": "movie",
+    "title": "Lucky Lacki 2",
+    "poster_path": "/z1YjnavCCaDPxtM8B42iWz8eFzO.jpg",
+    "backdrop_path": "/W0WAwqthmHMMecaLfWduqgYyfO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Hopeless romantic Lacki finds himself lost in Sydney, Australia after missing his connecting flight. Desperate for money to book another plane home to Slovakia, Lacki falls in with the wrong crowd, coming close to love and death in the harbour city.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-28",
+    "popularity": 0.222
+  },
+  "1712392": {
+    "id": 1712392,
+    "type": "movie",
+    "title": "Luke And Callum Hit The Road",
+    "poster_path": "/jRpF4g4RLXp3nFHAAMZ0i60KsR7.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two friends, Luke Turvil and Callum Read, take a break from hectic city life one Thursday for a journey, equal in distance and emotional breadth, they will never forget.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-28",
+    "popularity": 0.0815
+  },
+  "1531947": {
+    "id": 1531947,
+    "type": "movie",
+    "title": "Until the Day Ends",
+    "poster_path": "/hi0q4uZCs0n1cXcoZZ8LhaJnTnG.jpg",
+    "backdrop_path": "/sW083GisGr7ddcAlsbPuEGVwJdg.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two teenagers protesting political repression must flee, taking with them only their love and a dog.",
+    "industry": "world",
+    "original_language": "sr",
+    "origin_country": [
+      "RS",
+      "BG",
+      "HR",
+      "ME",
+      "SI",
+      "DE"
+    ],
+    "production_countries": [
+      "RS",
+      "BG",
+      "SI",
+      "DE",
+      "ME",
+      "HR"
+    ],
+    "spoken_languages": [
+      "sr"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-28",
+    "popularity": 0.5836
+  },
+  "1886120": {
+    "id": 1886120,
+    "type": "movie",
+    "title": "The winner takes it all kerstspecial 2026",
+    "poster_path": "/mt0xss9osb4EfjZEGoSMJ8KqY3W.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-26",
+    "popularity": 0.1813
+  },
+  "1819995": {
+    "id": 1819995,
+    "type": "movie",
+    "title": "Sangeetha Bar & Restaurant",
+    "poster_path": "/sLJPottU7v9YHKL8TFolRd9opDO.jpg",
+    "backdrop_path": "/2OYWup9tkeWEB8aSU7yTluYu4f9.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An ancient king's invasion of a sacred Ganesha temple buries deep secrets across history. Centuries later, these hidden truths unexpectedly resurface inside a modern local bar, sparking a thrilling hunt for a lost heritage.",
+    "industry": "bollywood",
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.5488
+  },
+  "1403738": {
+    "id": 1403738,
+    "type": "movie",
+    "title": "VISA - Vintara Saradaga",
+    "poster_path": "/xFtZJlvvdYn4sU7YyoxQNpLdpua.jpg",
+    "backdrop_path": "/hEM5xBJhcAZO0M42pN7UySg973Z.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.557
+  },
+  "1424261": {
+    "id": 1424261,
+    "type": "movie",
+    "title": "UK Holiday",
+    "poster_path": "/4y6dhG9XPTMeO8IcaMjROJp5gGU.jpg",
+    "backdrop_path": "/h4UtXeYGHyMjQB930nRN8nteHTF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A UK Holiday is not just a journey; it’s an adventure filled with love, laughter, and unforgettable memories. The story revolves around Aakash, a kind-hearted and adventurous young man, who invites his sister Rekha from the USA to visit the UK for a long-awaited family reunion. Rekha, excited to escape her routine, is thrilled to meet their mother, Subhadra, and sisters Priyanka and Deepika, who already reside in the UK. Aakash ensures this holiday becomes a truly special experience. Together, they explore London’s iconic landmarks like the London Eye and Tower Bridge. The journey takes them to the natural wonder of Durdle Door in Dorset and the charming town of Aldershot. Along the way, they share stories, laughter, and moments of deep connection. This feature film captures the essence of holidays—taking a break, reconnecting with loved ones, and creating memories that last a lifetime. UK Holiday is a celebration of family, adventure, and the joy of togetherness.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.5538
+  },
+  "1873541": {
+    "id": 1873541,
+    "type": "movie",
+    "title": "Premaku Namaskaram",
+    "poster_path": "/3v0rbwZbXzzONpgK8ZUFej3S8vK.jpg",
+    "backdrop_path": "/zlmfSverKvsKLOsBHEE6YM4tGXF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.3795
   }
 };

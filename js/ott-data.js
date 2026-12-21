@@ -86,6 +86,10 @@ window.FA_OTT = {
       "id": 1754947,
       "providers": [
         {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
         },
@@ -1015,6 +1019,14 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "country": "US",
+      "date": "2026-12-11",
+      "date_kind": "digital",
+      "id": 1826877,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "date": "2026-12-11",
       "date_kind": "release",
       "id": 303313,
@@ -1031,14 +1043,6 @@ window.FA_OTT = {
       "date": "2026-12-11",
       "date_kind": "digital",
       "id": 1842730,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "US",
-      "date": "2026-12-11",
-      "date_kind": "digital",
-      "id": 1826877,
       "providers": [],
       "type": "movie"
     },

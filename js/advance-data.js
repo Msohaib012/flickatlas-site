@@ -4,14 +4,21 @@ window.FA_ADVANCE = {
     {
       "date": "2026-12-24",
       "day": "",
-      "collection": 1684099
+      "collection": 2743793
     }
   ],
   "1504729": [
     {
       "date": "2026-12-24",
       "day": "",
-      "collection": 353936
+      "collection": 510301
+    }
+  ],
+  "1494621": [
+    {
+      "date": "2026-12-24",
+      "day": "",
+      "collection": 8537
     }
   ]
 };

@@ -2326,10 +2326,10 @@
    "year": "2026"
   },
   "movie:1879810": {
-   "d": "The Best Present (2026) is a film. Story: When Charlie’s parents buy him a giant Christmas… See cast, budget $2.0k, and release date 21 December 2026.",
+   "d": "The Best Present (2026): Comedy/Drama film. Story: When Charlie’s parents buy him a giant Christmas… See cast, budget $2.0k, and release date 21 December 2026.",
    "img": "https://image.tmdb.org/t/p/w780/xpPcMQBhm9vKhwgvfJisPnytND0.jpg",
    "industry": "world",
-   "k": "The Best Present, The Best Present movie, The Best Present cast, The Best Present story, The Best Present box office collection, The Best Present budget, The Best Present review, The Best Present rating, The Best Present release date, international movies, FlickAtlas",
+   "k": "The Best Present, The Best Present movie, The Best Present cast, The Best Present story, The Best Present box office collection, The Best Present budget, The Best Present review, The Best Present rating, The Best Present release date, The Best Present Comedy, The Best Present Drama, international movies, FlickAtlas",
    "ld": {
     "@context": "https://schema.org",
     "@type": "Movie",
@@ -2351,7 +2351,7 @@
       "name": "Peter Hynds"
      }
     ],
-    "description": "The Best Present (2026) is a film. Story: When Charlie’s parents buy him a giant Christmas… See cast, budget $2.0k, and release date 21 December 2026.",
+    "description": "The Best Present (2026): Comedy/Drama film. Story: When Charlie’s parents buy him a giant Christmas… See cast, budget $2.0k, and release date 21 December 2026.",
     "director": [
      {
       "@type": "Person",
@@ -2359,6 +2359,10 @@
      }
     ],
     "duration": "PT8M",
+    "genre": [
+     "Comedy",
+     "Drama"
+    ],
     "image": "https://image.tmdb.org/t/p/w780/xpPcMQBhm9vKhwgvfJisPnytND0.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1879810",
     "name": "The Best Present",
@@ -2370,7 +2374,7 @@
    },
    "modified": "",
    "published": "2026-12-16",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>The Best Present (2026)</h1>\n<p class=\"ssr-lead\">When Charlie’s parents buy him a giant Christmas teddy, he realises how the power of festive cheer could help him find a real friend. The Best Present is a heartwarming short Christmas film about friendship, kindness and discovering that sometimes the greatest gift of all isn’t something you can wrap.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 21 December 2026</li><li>Runtime: 8 minutes</li><li>Director: Alex Beije</li><li>Tagline: The power of festive cheer can help him find a real friend.</li><li>Certification: PG</li><li>Original language: English</li><li>Budget: $2.0k</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Sebastian Roberts as Charlie</li><li>Grace Birch as Sophie</li><li>Dee Taylor-Thompson as Mum</li><li>Peter Hynds as Dad</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Best Present (2026)</h1>\n<p class=\"ssr-lead\">When Charlie’s parents buy him a giant Christmas teddy, he realises how the power of festive cheer could help him find a real friend. The Best Present is a heartwarming short Christmas film about friendship, kindness and discovering that sometimes the greatest gift of all isn’t something you can wrap.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 21 December 2026</li><li>Runtime: 8 minutes</li><li>Director: Alex Beije</li><li>Genres: Comedy, Drama</li><li>Tagline: The power of festive cheer can help him find a real friend.</li><li>Certification: PG</li><li>Original language: English</li><li>Budget: $2.0k</li></ul>\n<h2>Top cast</h2>\n<ul><li>Sebastian Roberts as Charlie</li><li>Grace Birch as Sophie</li><li>Dee Taylor-Thompson as Mum</li><li>Peter Hynds as Dad</li></ul>\n</article>",
    "t": "The Best Present (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

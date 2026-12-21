@@ -1,19 +1,19 @@
 {
   "connected": true,
-  "generated": "2026-12-21T05:04:34Z",
+  "generated": "2026-12-21T06:57:21Z",
   "realtime": {
-    "active_users": 3
+    "active_users": 1
   },
   "today": {
-    "users": 28,
-    "pageviews": 27,
-    "sessions": 28,
-    "avg_session_seconds": 3.6
+    "users": 31,
+    "pageviews": 48,
+    "sessions": 31,
+    "avg_session_seconds": 13.0
   },
   "last7": {
-    "users": 6041,
-    "pageviews": 6118,
-    "sessions": 6148,
+    "users": 6043,
+    "pageviews": 6139,
+    "sessions": 6153,
     "avg_session_seconds": 5.4
   },
   "top_pages": [
@@ -32,64 +32,64 @@
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 40,
-      "avg_time_seconds": 148.4
+      "views": 43,
+      "avg_time_seconds": 149.4
     },
     {
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
-      "views": 28,
-      "avg_time_seconds": 12.6
+      "views": 30,
+      "avg_time_seconds": 13.0
     },
     {
       "path": "/box-office/",
       "title": "Box Office Collections: Today, 7-Day & Totals | FlickAtlas",
-      "views": 25,
-      "avg_time_seconds": 24.7
+      "views": 27,
+      "avg_time_seconds": 24.6
     },
     {
       "path": "/most-awaited/",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 25,
+      "views": 27,
       "avg_time_seconds": 13.7
     },
     {
       "path": "/episode-guides/",
       "title": "Pakistani Drama Episode Guides | FlickAtlas",
-      "views": 24,
-      "avg_time_seconds": 22.1
+      "views": 26,
+      "avg_time_seconds": 22.3
     },
     {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
-      "views": 24,
-      "avg_time_seconds": 13.1
+      "views": 26,
+      "avg_time_seconds": 13.0
     },
     {
       "path": "/ott/",
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
-      "views": 24,
-      "avg_time_seconds": 13.5
+      "views": 26,
+      "avg_time_seconds": 13.8
     },
     {
       "path": "/tv/",
       "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
-      "views": 24,
-      "avg_time_seconds": 11.3
+      "views": 26,
+      "avg_time_seconds": 11.1
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 5932,
-      "users": 5829
+      "sessions": 5937,
+      "users": 5831
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 206,
-      "users": 204
+      "sessions": 207,
+      "users": 205
     },
     {
       "source": "google",
@@ -131,7 +131,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1663
+      "users": 1664
     },
     {
       "country": "Singapore",
@@ -163,7 +163,7 @@
     },
     {
       "country": "Germany",
-      "users": 199
+      "users": 200
     },
     {
       "country": "Canada",
@@ -173,7 +173,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 5994
+      "users": 5996
     },
     {
       "device": "mobile",

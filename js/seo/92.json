@@ -1,6 +1,6 @@
 {
  "bucket": "92",
- "count": 86,
+ "count": 88,
  "titles": {
   "movie:1008392": {
    "d": "The Blackening (2023): Horror/Comedy film. Story: Seven black friends go away for the weekend, only to… See cast, budget $5M, and TMDB rating 5.8/10.",
@@ -1652,6 +1652,47 @@
    "t": "The Boxer (1997) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "1997"
   },
+  "movie:1712392": {
+   "d": "Luke And Callum Hit The Road (2026) is a film. Story: Two friends, Luke Turvil and Callum Read, take a… See cast and release date 28 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/jRpF4g4RLXp3nFHAAMZ0i60KsR7.jpg",
+   "industry": "world",
+   "k": "Luke And Callum Hit The Road, Luke And Callum Hit The Road movie, Luke And Callum Hit The Road cast, Luke And Callum Hit The Road story, Luke And Callum Hit The Road box office collection, Luke And Callum Hit The Road budget, Luke And Callum Hit The Road review, Luke And Callum Hit The Road rating, Luke And Callum Hit The Road release date, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Luke Turvil"
+     },
+     {
+      "@type": "Person",
+      "name": "Callum Read"
+     }
+    ],
+    "description": "Luke And Callum Hit The Road (2026) is a film. Story: Two friends, Luke Turvil and Callum Read, take a… See cast and release date 28 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Luke Turvil"
+     }
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/jRpF4g4RLXp3nFHAAMZ0i60KsR7.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1712392",
+    "name": "Luke And Callum Hit The Road",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-28"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1712392"
+   },
+   "modified": "",
+   "published": "2026-12-21",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Luke And Callum Hit The Road (2026)</h1>\n<p class=\"ssr-lead\">Two friends, Luke Turvil and Callum Read, take a break from hectic city life one Thursday for a journey, equal in distance and emotional breadth, they will never forget.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 28 December 2026</li><li>Director: Luke Turvil</li><li>Tagline: They&#x27;re goin&#x27; to Petersfield Railway Station</li><li>Original language: English</li><li>Spoken languages: English</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Luke Turvil as Self</li><li>Callum Read as Self</li></ul>\n</article>",
+   "t": "Luke And Callum Hit The Road (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1715492": {
    "d": "Shipwrecked: Nightmare at Sea (2026): Documentary film. Story: Never-before-seen footage and survivor accounts trace… See cast and TMDB rating 7.2/10.",
    "img": "https://image.tmdb.org/t/p/w780/n6TYhOl8NYSoIl8q6dI16IZiodB.jpg",
@@ -1912,6 +1953,62 @@
    "published": "2026-11-03",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Kordell Stewart / Slash &amp; Burn (2026)</h1>\n<p class=\"ssr-lead\">For a generation of football fans, former Pittsburgh Steelers quarterback Kordell &quot;Slash&quot; Stewart was one of the most electrifying players of the 1990s. But just as he became one of football&#x27;s biggest stars, a malicious rumor upended his life. Through candid interviews with Stewart and others who witnessed his brightest and darkest moments, explore the personal toll of scrutiny beyond the football field while searching for the truth behind a story that followed Stewart for decades.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 27 October 2026</li><li>Runtime: 40 minutes</li><li>Director: Brian Rivera</li><li>Genres: Documentary</li><li>Tagline: The star. The rumor. The story.</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>Official trailer: Official Trailer</li></ul>\n<h2>Top cast</h2>\n<ul><li>Kordell Stewart as Self</li><li>Bill Cowher as Self</li><li>Jerome Bettis as Self</li><li>Mike Mularkey as Self</li><li>Bob Pompeani as Self</li><li>LZ Granderson as Self</li></ul>\n<h2>Where to watch</h2>\n<ul><li>Streaming on JioHotstar (IN)</li></ul>\n</article>",
    "t": "Kordell Stewart / Slash & Burn (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1799092": {
+   "d": "Dark Christmas (2026): Horror film. Story: When a mysterious stand-in Santa is humiliated at a… See cast, budget $337.6k, and release date 18 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/lJSfPJex7IN6AOtTU16gTp2Tebw.jpg",
+   "industry": "world",
+   "k": "Dark Christmas, Dark Christmas movie, Dark Christmas cast, Dark Christmas story, Dark Christmas box office collection, Dark Christmas budget, Dark Christmas review, Dark Christmas rating, Dark Christmas release date, Dark Christmas Horror, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Tiia Weckström"
+     },
+     {
+      "@type": "Person",
+      "name": "Kastanja Rauhala"
+     },
+     {
+      "@type": "Person",
+      "name": "Sampsa Tuomala"
+     },
+     {
+      "@type": "Person",
+      "name": "Paula Joukanen"
+     },
+     {
+      "@type": "Person",
+      "name": "Kris Gummerus"
+     }
+    ],
+    "description": "Dark Christmas (2026): Horror film. Story: When a mysterious stand-in Santa is humiliated at a… See cast, budget $337.6k, and release date 18 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Keke Soikkeli"
+     }
+    ],
+    "duration": "PT94M",
+    "genre": [
+     "Horror"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/lJSfPJex7IN6AOtTU16gTp2Tebw.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1799092",
+    "name": "Dark Christmas",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-18"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1799092"
+   },
+   "modified": "",
+   "published": "2026-12-21",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Dark Christmas (2026)</h1>\n<p class=\"ssr-lead\">When a mysterious stand-in Santa is humiliated at a luxury influencer Christmas gala, he unleashes a brutal killing spree inside a remote manor—forcing a rising social media star to fight for survival while confronting her past.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 18 December 2026</li><li>Runtime: 94 minutes</li><li>Director: Keke Soikkeli</li><li>Genres: Horror</li><li>Original language: FI</li><li>Spoken languages: FI, English</li><li>Production countries: FI</li><li>Budget: $337.6k</li></ul>\n<h2>Top cast</h2>\n<ul><li>Tiia Weckström as Katariina</li><li>Kastanja Rauhala as Ella</li><li>Sampsa Tuomala</li><li>Paula Joukanen</li><li>Kris Gummerus</li><li>Aki Manninen</li><li>Kardo Gomaey</li><li>Saara Elina as Tiina</li><li>Kerli Kyllönen</li><li>Joni Hesselgren</li></ul>\n</article>",
+   "t": "Dark Christmas (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1803692": {
@@ -2408,7 +2505,7 @@
    },
    "modified": "",
    "published": "2026-12-14",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Coyote (2026)</h1>\n<p class=\"ssr-lead\">A troubled young country musician, haunted by the loss of the woman he once loved, hitchhikes across the American South in search of someone he left behind. Along the way, he is picked up by April, a free-spirited young woman, and Hunter, her wealthy but insecure musician boyfriend. As the three travel toward Florida, an unlikely friendship develops through music, shared experiences, and conversations. But as old wounds resurface, Coyote is forced to confront the past he has spent years running from.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 21 December 2026</li><li>Runtime: 93 minutes</li><li>Director: Gabe Brucato</li><li>Genres: Western, Music, Drama</li><li>Tagline: Till&#x27; the road ends</li><li>Certification: PG-13</li><li>Original language: English</li><li>Budget: $1.0k</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Gabe Brucato as Coyote</li><li>James Sobota as Hunter</li><li>Katherine Kiker as April</li><li>Dylan Jack as Linty Larry</li><li>Aubrey Icard as Grace</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Coyote (2026)</h1>\n<p class=\"ssr-lead\">A troubled young country musician, haunted by the loss of the woman he once loved, hitchhikes across the American South in search of someone he left behind. Along the way, he is picked up by April, a free-spirited young woman, and Hunter, her wealthy but insecure musician boyfriend. As the three travel toward Florida, an unlikely friendship develops through music, shared experiences, and conversations. But as old wounds resurface, Coyote is forced to confront the past he has spent years running from.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 21 December 2026</li><li>Runtime: 93 minutes</li><li>Director: Gabe Brucato</li><li>Genres: Western, Music, Drama</li><li>Tagline: &#x27;Till the road ends</li><li>Certification: PG-13</li><li>Original language: English</li><li>Budget: $1.0k</li></ul>\n<h2>Top cast</h2>\n<ul><li>Gabe Brucato as Coyote</li><li>James Sobota as Hunter</li><li>Katherine Kiker as April</li><li>Dylan Jack as Linty Larry</li><li>Aubrey Icard as Grace</li></ul>\n</article>",
    "t": "Coyote (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
