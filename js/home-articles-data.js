@@ -155,6 +155,40 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 21 Dec 2026 13:53:59 +0530"
   },
+  "lmrk3y": {
+    "id": "lmrk3y",
+    "type": "news",
+    "headline": "Lee Sung Min Portrays a Dedicated Family Man in Upcoming Sequel",
+    "dek": "New promotional stills highlight the veteran actor's transformation across decades in the highly anticipated drama.",
+    "entities": {
+      "people": [
+        "Lee Sung Min",
+        "Kang Ha Neul",
+        "Yoon Je Kyoon",
+        "Jin Man",
+        "Se Joo"
+      ],
+      "titles": [
+        "Ode to My Father",
+        "Ode to My Father 2",
+        "The Queen Who Crowns"
+      ]
+    },
+    "keywords": [
+      "Ode to My Father 2",
+      "Lee Sung Min Ode to My Father 2",
+      "Kang Ha Neul Ode to My Father 2",
+      "Yoon Je Kyoon film"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/21170441/Ode-to-My-Father-2-2.jpg",
+        "caption": "Lee Sung Min Portrays a Dedicated Family Man in Upcoming Sequel",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 08:04:51 +0000"
+  },
   "19xbzlr": {
     "id": "19xbzlr",
     "type": "news",
@@ -253,6 +287,146 @@ window.FA_HOME_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-21T07:51:59Z"
+  },
+  "16degws": {
+    "id": "16degws",
+    "type": "news",
+    "headline": "King is a Shah Rukh Khan Film, but Can It Be Suhana Khan's Moment?",
+    "dek": "As Shah Rukh Khan and Suhana Khan prepare to share the screen for the first time in the upcoming action film King, questions arise about whether the project can help Suhana carve out an individual identity.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Siddharth Anand",
+        "Zoya Akhtar",
+        "Khushi Kapoor",
+        "Agastya Nanda",
+        "Vedang Raina",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Rani Mukerji",
+        "Anil Kapoor",
+        "Jaideep Ahlawat"
+      ],
+      "titles": [
+        "King",
+        "Dunki",
+        "Pathaan",
+        "The Archies"
+      ]
+    },
+    "keywords": [
+      "King film",
+      "Suhana Khan King",
+      "Shah Rukh Khan Suhana Khan",
+      "King release date"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/bigg-boss-20-213628452-16x9_0.jpg?VersionId=dVv8HUCpBC_.Gzu0mRTwgJmkIKdI2_1D",
+        "caption": "King is a Shah Rukh Khan Film, but Can It Be Suhana Khan's Moment?",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 13:08:42 +0530"
+  },
+  "16ajj73": {
+    "id": "16ajj73",
+    "type": "news",
+    "headline": "Ross Wilkes's Lies About Ruby Dobbs's Pregnancy Exposed in Coronation Street",
+    "dek": "Tyrone Dobbs finally sees his father's true colours on Coronation Street as Ross Wilkes's secret involvement in Ruby Dobbs's clinic visit comes to light.",
+    "entities": {
+      "people": [
+        "Ross Wilkes",
+        "Ruby Dobbs",
+        "Tyrone Dobbs",
+        "Fiz Dobbs",
+        "Gary Windass",
+        "Marco Rhodes",
+        "Hope Dobbs",
+        "Jake Windass",
+        "Maria Connor",
+        "Izzy Armstrong",
+        "Tracy Barlow",
+        "Alan Halsall",
+        "Ian Burfield",
+        "Jennie McAlpine",
+        "Mikey North",
+        "Will Teasdale",
+        "Billie Naylor",
+        "Isabella Flanagan",
+        "Bobby Bradshaw",
+        "Samia Longchambon",
+        "Cherylee Houston",
+        "Kate Ford"
+      ],
+      "titles": [
+        "Coronation Street"
+      ]
+    },
+    "keywords": [
+      "Coronation Street",
+      "Ross Wilkes",
+      "Ruby Dobbs",
+      "Tyrone Dobbs",
+      "Fiz Dobbs"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/2212corohoperubyross02-59f0cef.jpg?resize=1200%2C630",
+        "caption": "Ross Wilkes's Lies About Ruby Dobbs's Pregnancy Exposed in Coronation Street",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 07:30:12 GMT"
+  },
+  "x833bq": {
+    "id": "x833bq",
+    "type": "news",
+    "headline": "Ahaan Panday and Aneet Padda to Reunite with Director Mohit Suri for an Untitled Romantic Drama",
+    "dek": "Following the success of Saiyaara, lead actors Ahaan Panday and Aneet Padda are teaming up again with director Mohit Suri for an intense romantic drama slated for a December 2027 theatrical release.",
+    "entities": {
+      "people": [
+        "Ahaan Panday",
+        "Aneet Padda",
+        "Mohit Suri",
+        "Aditya Chopra",
+        "Akshaye Widhani",
+        "Anil Mehta",
+        "Sharvari",
+        "Ali Abbas Zafar",
+        "Aditya Sarpotdar",
+        "Dinesh Vijan"
+      ],
+      "titles": [
+        "Saiyaara",
+        "King",
+        "Veer-Zaara",
+        "Rockstar",
+        "Kal Ho Naa Ho",
+        "Jab Tak Hai Jaan",
+        "Beparwah",
+        "Shakti Shalini",
+        "Salaam Venky",
+        "Big Girls Don't Cry",
+        "Hunkkaar: The Roar"
+      ]
+    },
+    "keywords": [
+      "Ahaan Panday",
+      "Aneet Padda",
+      "Mohit Suri",
+      "Saiyaara",
+      "Yash Raj Films"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/21/1600x900/logo/aneet_1797835572665_UsxC_1797835573095_vwq6_0630b83b-28ba-4bca-82ea-e17a05cd2ed5_vcxO.jpeg",
+        "caption": "Ahaan Panday and Aneet Padda to Reunite with Director Mohit Suri for an Untitled Romantic Drama",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 12:20:48 +0530"
   },
   "pu1udd": {
     "id": "pu1udd",
@@ -4735,160 +4909,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-20T02:52:08Z"
-  },
-  "tk3tm9": {
-    "id": "tk3tm9",
-    "type": "news",
-    "headline": "Exploring the Television and Sitcom Influences Behind Grand Theft Auto VI",
-    "dek": "Rockstar's long-awaited open-world sequel features numerous Easter eggs, parodies, and direct references to iconic television shows, crime dramas, and classic sitcoms.",
-    "entities": {
-      "people": [
-        "Ben Gibbons",
-        "Benjamin Blogs",
-        "Clyde Phillips",
-        "Bryan Cranston",
-        "Bob Odenkirk",
-        "Vince Gilligan",
-        "Martin Lawrence",
-        "Jamie Foxx",
-        "Steve Harvey",
-        "Dr. Oz"
-      ],
-      "titles": [
-        "Grand Theft Auto VI",
-        "GTA V",
-        "The Simpsons",
-        "Family Guy",
-        "The Johnsons",
-        "Barnyard Blue",
-        "Cops",
-        "Martin",
-        "The Jamie Foxx Show",
-        "Senile Isle",
-        "The Doctor Will See You Now",
-        "WCTR",
-        "Dexter",
-        "Breaking Bad",
-        "Better Call Saul",
-        "The X-Files",
-        "Seinfeld"
-      ]
-    },
-    "keywords": [
-      "Grand Theft Auto VI",
-      "GTA 6 TV show references",
-      "Grand Theft Auto 6 Easter eggs",
-      "GTA VI Breaking Bad Dexter"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/ed-o-neill-as-arthur-lawson-in-miami-vice.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Exploring the Television and Sitcom Influences Behind Grand Theft Auto VI",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 02:46:17 GMT"
-  },
-  "15zb556": {
-    "id": "15zb556",
-    "type": "news",
-    "headline": "Kat Dennings Recalls Studio Body-Shaming During Costume Fitting for Romantic Lead Role",
-    "dek": "The actress shared a TikTok video detailing how a studio representative was sent to ensure she did not look too heavy in her costume for her film role.",
-    "entities": {
-      "people": [
-        "Kat Dennings"
-      ],
-      "titles": [
-        "Nick and Norah's Infinite Playlist",
-        "2 Broke Girls"
-      ]
-    },
-    "keywords": [
-      "Kat Dennings",
-      "Nick and Norah's Infinite Playlist",
-      "Kat Dennings costume fitting",
-      "Sony Pictures"
-    ],
-    "images": [
-      {
-        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDNIAN_EC056-e1797733846753.jpg?w=1440&#038;h=810&#038;crop=1",
-        "caption": "Kat Dennings Recalls Studio Body-Shaming During Costume Fitting for Romantic Lead Role",
-        "source": "The Hollywood Reporter"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 02:42:25 +0000"
-  },
-  "1r6kj7d": {
-    "id": "1r6kj7d",
-    "type": "news",
-    "headline": "Amitabh Bachchan and Maharashtra Leaders Targeted in Fresh Nagpur Court Bomb Threat",
-    "dek": "Authorities have stepped up security around Amitabh Bachchan's residence after an email sent to a Nagpur court issued bomb threats against the veteran actor, Maharashtra Chief Minister Devendra Fadnavis, and Deputy Chief Minister Eknath Shinde.",
-    "entities": {
-      "people": [
-        "Amitabh Bachchan",
-        "Devendra Fadnavis",
-        "Eknath Shinde",
-        "Diljit Dosanjh",
-        "Ritu Tawde",
-        "Goldy Dhillon",
-        "Abhishek Bachchan",
-        "Lawrence Bishnoi",
-        "Brian Thompson"
-      ],
-      "titles": [
-        "Jalsa",
-        "KBC"
-      ]
-    },
-    "keywords": [
-      "Amitabh Bachchan",
-      "Nagpur court",
-      "Devendra Fadnavis",
-      "Diljit Dosanjh",
-      "Goldy Dhillon"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/04/8541-amitabh-bachchan.jpg",
-        "caption": "Amitabh Bachchan and Maharashtra Leaders Targeted in Fresh Nagpur Court Bomb Threat",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-20T01:51:49Z"
-  },
-  "nhwdai": {
-    "id": "nhwdai",
-    "type": "news",
-    "headline": "Child Star Yami Khandelwal Set for Bollywood Debut in Golmaal 5",
-    "dek": "Eight-year-old child artist Yami Khandelwal is generating buzz ahead of her big-screen debut in Ajay Devgn starrer Golmaal 5, following the trailer release.",
-    "entities": {
-      "people": [
-        "Yami Khandelwal",
-        "Ajay Devgn",
-        "Rohit Shetty",
-        "Janhvi Khandelwal",
-        "Kareena Kapoor"
-      ],
-      "titles": [
-        "Golmaal 5",
-        "Mannat: Har Khushi Pane Ki",
-        "Tu Dhadkan Main Dil"
-      ]
-    },
-    "keywords": [
-      "Yami Khandelwal Golmaal 5",
-      "Ajay Devgn Golmaal 5",
-      "Yami Khandelwal child artist",
-      "Golmaal 5 trailer release"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b267f6f7c82f-yami-khandelwal-195822263-16x9.jpg",
-        "caption": "Child Star Yami Khandelwal Set for Bollywood Debut in Golmaal 5",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-20T01:51:49Z"
   },
   "1ohqlzt": {
     "id": "1ohqlzt",
