@@ -1187,6 +1187,19 @@ def home_ssr(published, articles):
         total = _number(record.get("total_usd"))
         if total <= 0:
             continue
+        # Freshness: a stale seed total must never present as current
+        # on the homepage (Oct-2026 seed figures were still rendering
+        # in Dec-2026). Only reports from the last 45 days show here;
+        # the live homepage cards read the KV snapshot separately.
+        as_of = plain_text(record.get("as_of"))
+        if anchor_date and as_of:
+            try:
+                fresh_cutoff = (datetime.fromisoformat(anchor_date)
+                                - timedelta(days=45)).date().isoformat()
+            except ValueError:
+                fresh_cutoff = ""
+            if fresh_cutoff and as_of < fresh_cutoff:
+                continue
         entry = (published or {}).get(str(key))
         title = (plain_text(entry.get("title")) if isinstance(entry, dict)
                  else "") or plain_text(record.get("title"))
