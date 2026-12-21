@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-21 19:17 PKT",
+ "checked_at": "2026-12-21 19:23 PKT",
  "overall": "dhyaan-do",
  "status": "ok",
- "pipeline_hour": "2026-12-21T13:00:00Z",
+ "pipeline_hour": "2026-12-21T14:00:00Z",
  "mode": "primary",
- "verdict_source": "rules",
+ "verdict_source": "gemini",
  "verdicts": [
   {
    "id": "advance_booking",
@@ -12,10 +12,10 @@
    "name_ur": "Advance Booking",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 11:57 (success); gate 11:35 / 23:35 PKT slots.",
+   "evidence_ur": "Gate par hai (last run 2026-12-21 11:57 PKT), agla slot 23:35 PKT.",
    "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Gate ke mutabiq theek hai."
   },
   {
    "id": "apply_auto",
@@ -23,10 +23,10 @@
    "name_ur": "Apply Auto",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:03 (success); gate har ghante.",
+   "evidence_ur": "Abhi run hua 2026-12-21 19:22 PKT, status success.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Drafts aur box-office rows apply ho chuke hain."
   },
   {
    "id": "convert_news",
@@ -34,10 +34,10 @@
    "name_ur": "Convert News",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:16 (success); gate local feed + Google RSS hourly; paid fallback daily.",
+   "evidence_ur": "Abhi run hua 2026-12-21 19:22 PKT, queue items convert hue.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Feed entries kamyaabi se convert huin."
   },
   {
    "id": "episode_guides",
@@ -45,21 +45,21 @@
    "name_ur": "Episode Guides",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 18:34 (success); gate 18:35 / 20:35 / 22:35 / 00:35 PKT slots.",
+   "evidence_ur": "Gate par hai (last run 2026-12-21 18:34 PKT), agla slot 20:35 PKT.",
    "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Scheduled gate hai."
   },
   {
    "id": "fetch",
    "kind": "step",
-   "name_ur": "Fetch",
+   "name_ur": "Fetch Sources",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:00 (success); gate working RSS hourly; slow RSS 6h; sitemap/homepage 12h; blocked daily.",
+   "evidence_ur": "2026-12-21 19:20 PKT par chala, 137 sources theek hain, 0 error.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Saare working RSS sources fetch ho gaye."
   },
   {
    "id": "gemini_batch",
@@ -67,10 +67,10 @@
    "name_ur": "Gemini Batch",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:03 (success); gate har ghante (cap 40/day unchanged).",
+   "evidence_ur": "2026-12-21 19:22 PKT run, aaj ke total drafts 72, 316 queue mein hain.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Batch drafting normal chal rahi hai."
   },
   {
    "id": "gemini_reviews",
@@ -78,23 +78,23 @@
    "name_ur": "Gemini Reviews",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:16 (success); gate 00:35 PKT slots.",
-   "fix": "koi-nahi",
+   "evidence_ur": "Gate par hai (last run 2026-12-21 19:16 PKT).",
+   "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Daily review slot gate."
   },
   {
    "id": "home_boxoffice_worldwide",
    "kind": "step",
-   "name_ur": "Home Boxoffice Worldwide",
+   "name_ur": "Home Box Office Worldwide",
    "status": "update-chahiye",
    "modes": [
     "d"
    ],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:16 (failed); gate 05:35 / 08:35 / 11:35 / 14:35 / 17:35 / 20:35 / 23:35 / 02:35 PKT slots.",
+   "evidence_ur": "Aakhri run 2026-12-21 19:16 PKT fail ho gaya.",
    "fix": "dobara-chalao",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Standalone workflow nahi hai, agle hourly run par khud retry hoga."
   },
   {
    "id": "keywords_refresh",
@@ -102,10 +102,10 @@
    "name_ur": "Keywords Refresh",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 11:57 (success); gate 08:35 PKT slots.",
+   "evidence_ur": "Gate par hai (last run 2026-12-21 11:57 PKT).",
    "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Scheduled slot par hai."
   },
   {
    "id": "metadata_refresh",
@@ -113,43 +113,43 @@
    "name_ur": "Metadata Refresh",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 11:53 (success); gate 11:35 PKT slots.",
+   "evidence_ur": "Gate par hai (last run 2026-12-21 11:53 PKT).",
    "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Weekly/daily gate check."
   },
   {
    "id": "multisource_boxoffice",
    "kind": "step",
-   "name_ur": "Multisource Boxoffice",
+   "name_ur": "Multisource Box Office",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:15 (success); gate local averaging hourly; direct sources 3h/4h/6h/daily.",
+   "evidence_ur": "2026-12-21 19:22 PKT run, 733 staging rows collect huin, 283 averaged.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Readers ne data theek collect kiya hai."
   },
   {
    "id": "ott",
    "kind": "step",
-   "name_ur": "Ott",
+   "name_ur": "OTT Providers",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:03 (success); gate cached local rebuild hourly; digital 12h; providers daily.",
+   "evidence_ur": "2026-12-21 19:22 PKT run, reason: no-new-data.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Catalog rebuild theek hai."
   },
   {
    "id": "overseas_ai",
    "kind": "step",
-   "name_ur": "Overseas Ai",
+   "name_ur": "Overseas AI",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:05 (success); gate 05:35 / 06:35 / 07:35 / 08:35 / 09:35 / 10:35 / 11:35 / 12:35 / 13:35 / 14:35 / 15:35 / 16:35 / 17:35 / 18:35 / 19:35 / 20:35 / 21:35 / 22:35 / 23:35 / 00:35 / 01:35 / 02:35 / 03:35 / 04:35 PKT slots.",
-   "fix": "koi-nahi",
+   "evidence_ur": "Gate par hai (last run 2026-12-21 19:05 PKT).",
+   "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Slot ke mutabiq skip hua."
   },
   {
    "id": "overseas_sweep",
@@ -157,10 +157,10 @@
    "name_ur": "Overseas Sweep",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:04 (success); gate ?.",
+   "evidence_ur": "2026-12-21 19:04 PKT run, 48 pages fetched, 664 deferred.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Sweep normal chal raha hai."
   },
   {
    "id": "providers_backfill",
@@ -168,10 +168,10 @@
    "name_ur": "Providers Backfill",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 10:04 (success); gate 07:35 PKT slots.",
+   "evidence_ur": "Gate par hai (last run 2026-12-21 10:04 PKT), agla slot 07:35 PKT.",
    "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Daily schedule gate hai."
   },
   {
    "id": "publish",
@@ -179,10 +179,10 @@
    "name_ur": "Publish",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:16 (success); gate har ghante (manzoori par).",
+   "evidence_ur": "2026-12-21 19:23 PKT run success, aaj 81 articles publish hue.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Manzoori shuda articles publish ho rahe hain."
   },
   {
    "id": "stats_health",
@@ -190,10 +190,10 @@
    "name_ur": "Stats Health",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 11:57 (success); gate 11:35 PKT slots.",
+   "evidence_ur": "Gate par hai (last run 2026-12-21 11:57 PKT).",
    "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Daily 11:35 slot gate."
   },
   {
    "id": "stats_pipeline",
@@ -201,10 +201,10 @@
    "name_ur": "Stats Pipeline",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:16 (success); gate 05:35 / 11:35 / 17:35 / 23:35 PKT slots.",
-   "fix": "koi-nahi",
+   "evidence_ur": "Gate par hai (last run 2026-12-21 19:16 PKT).",
+   "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Scheduled slot gate."
   },
   {
    "id": "stats_traffic",
@@ -212,21 +212,21 @@
    "name_ur": "Stats Traffic",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:16 (success); gate har ghante.",
+   "evidence_ur": "2026-12-21 19:23 PKT run success.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Hourly traffic stats recorded."
   },
   {
    "id": "tavily_boxoffice",
    "kind": "step",
-   "name_ur": "Tavily Boxoffice",
+   "name_ur": "Tavily Box Office",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:16 (success); gate 05:35 / 06:35 / 07:35 / 08:35 / 09:35 / 10:35 / 11:35 / 12:35 / 13:35 / 14:35 / 15:35 / 16:35 / 17:35 / 18:35 / 19:35 / 20:35 / 21:35 / 22:35 / 23:35 / 00:35 / 01:35 / 02:35 / 03:35 / 04:35 PKT slots.",
-   "fix": "koi-nahi",
+   "evidence_ur": "Gate par hai (last run 2026-12-21 19:16 PKT).",
+   "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Gate ke mutabiq skip hua."
   },
   {
    "id": "title_seed",
@@ -234,10 +234,10 @@
    "name_ur": "Title Seed",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 11:52 (success); gate 11:35 / 23:35 PKT slots.",
+   "evidence_ur": "Gate par hai (last run 2026-12-21 11:52 PKT).",
    "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Scheduled 23:35 / 11:35 slots."
   },
   {
    "id": "trending_weekly",
@@ -245,164 +245,164 @@
    "name_ur": "Trending Weekly",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aakhri real run 2026-12-21 19:16 (success); gate local published-article intersection hourly; only fresh Google RSS trend proof.",
+   "evidence_ur": "2026-12-21 19:22 PKT run, reason: no-new-data.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
-  },
-  {
-   "id": "movies",
-   "kind": "category",
-   "name_ur": "Movies",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aaj 3199 naye items fetch hue.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Cached Google RSS trend intersection theek hai."
   },
   {
    "id": "box_office",
    "kind": "category",
-   "name_ur": "Box Office",
+   "name_ur": "Box Office Category",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aaj 154 naye items fetch hue.",
+   "evidence_ur": "Aaj fetch hue 163 items, naye 9 items is run mein.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
-  },
-  {
-   "id": "celebrities",
-   "kind": "category",
-   "name_ur": "Celebrity news",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aaj 79 naye items fetch hue.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
-  },
-  {
-   "id": "upcoming",
-   "kind": "category",
-   "name_ur": "Upcoming releases",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aaj 62 naye items fetch hue.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
-  },
-  {
-   "id": "ott",
-   "kind": "category",
-   "name_ur": "OTT / Streaming",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aaj 70 naye items fetch hue.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
-  },
-  {
-   "id": "tv_dramas",
-   "kind": "category",
-   "name_ur": "TV & Dramas",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aaj 158 naye items fetch hue.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
-  },
-  {
-   "id": "trailers",
-   "kind": "category",
-   "name_ur": "Trailers",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aaj 34 naye items fetch hue.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
-  },
-  {
-   "id": "episodes",
-   "kind": "category",
-   "name_ur": "Episodes",
-   "status": "theek",
-   "modes": [],
-   "evidence_ur": "Aaj 57 naye items fetch hue.",
-   "fix": "koi-nahi",
-   "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Box Office category active hai."
   },
   {
    "id": "awards",
    "kind": "category",
-   "name_ur": "Awards",
+   "name_ur": "Awards Category",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aaj 29 naye items fetch hue.",
+   "evidence_ur": "Aaj fetch hue 31 items, naye 2 items is run mein.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Awards category normal hai."
+  },
+  {
+   "id": "trailers",
+   "kind": "category",
+   "name_ur": "Trailers Category",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "Aaj fetch hue 39 items, naye 5 items is run mein.",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Trailers category theek hai."
   },
   {
    "id": "music",
    "kind": "category",
-   "name_ur": "Music / OST",
+   "name_ur": "Music / OST Category",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aaj 85 naye items fetch hue.",
+   "evidence_ur": "Aaj fetch hue 93 items, naye 8 items is run mein.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Music category theek hai."
+  },
+  {
+   "id": "episodes",
+   "kind": "category",
+   "name_ur": "Episodes Category",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "Aaj fetch hue 62 items, naye 5 items is run mein.",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Episodes category active hai."
+  },
+  {
+   "id": "upcoming",
+   "kind": "category",
+   "name_ur": "Upcoming Releases Category",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "Aaj fetch hue 67 items, naye 5 items is run mein.",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Upcoming category theek hai."
+  },
+  {
+   "id": "ott",
+   "kind": "category",
+   "name_ur": "OTT / Streaming Category",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "Aaj fetch hue 78 items, naye 8 items is run mein.",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "OTT category theek hai."
+  },
+  {
+   "id": "tv_dramas",
+   "kind": "category",
+   "name_ur": "TV & Dramas Category",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "Aaj fetch hue 169 items, naye 11 items is run mein.",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "TV & Dramas category active hai."
+  },
+  {
+   "id": "celebrities",
+   "kind": "category",
+   "name_ur": "Celebrity News Category",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "Aaj fetch hue 82 items, naye 3 items is run mein.",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Celebrities category theek hai."
+  },
+  {
+   "id": "movies",
+   "kind": "category",
+   "name_ur": "Movies Category",
+   "status": "theek",
+   "modes": [],
+   "evidence_ur": "Aaj fetch hue 3458 items, naye 259 items is run mein.",
+   "fix": "koi-nahi",
+   "auto_fixable": false,
+   "note_ur": "Movies category bharpoor chal rahi hai."
   },
   {
    "id": "viral",
    "kind": "category",
-   "name_ur": "Viral",
+   "name_ur": "Entertainment Viral Category",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Aaj 8 naye items fetch hue.",
+   "evidence_ur": "Aaj fetch hue 9 items, naye 1 item is run mein.",
    "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Viral category theek hai."
   },
   {
    "id": "titles",
    "kind": "step",
-   "name_ur": "Titles",
+   "name_ur": "Published Titles Catalogue",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Kul 2305 titles; aaj 18 naye (seeder 23:00 PKT).",
-   "fix": "intezaar",
+   "evidence_ur": "Total 2305 titles published hain, newest published date 2026-12-21 PKT.",
+   "fix": "koi-nahi",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Catalogue count aur newest date theek hain."
   },
   {
    "id": "daywise",
    "kind": "step",
-   "name_ur": "Day-wise box office",
+   "name_ur": "Day-wise Box Office Rows",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "82 titles ke rows; naya row 2026-12-21.",
-   "fix": "koi-nahi",
+   "evidence_ur": "82 titles with rows, newest row date 2026-12-21 PKT. Purani rows wale titles cinema se utar chuke ho sakte hain, check karo.",
+   "fix": "search",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Kuch titles ki last row purani hai, jo ke normal theatrical lifecycle hai."
   },
   {
    "id": "tavily",
    "kind": "step",
-   "name_ur": "Tavily gap-filler",
+   "name_ur": "Tavily Staging Data",
    "status": "theek",
    "modes": [],
-   "evidence_ur": "Staging file khaali hai (abhi tak koi figure nahi).",
-   "fix": "koi-nahi",
+   "evidence_ur": "Staging file empty {} hai, reason gate tha.",
+   "fix": "intezaar",
    "auto_fixable": false,
-   "note_ur": "Rule-based verdict (Gemini nahi chala)."
+   "note_ur": "Tavily gap-filler schedule ke mutabiq hai."
   }
  ],
  "autofixes": [],
@@ -414,13 +414,6 @@
  },
  "redispatch": null,
  "history": [
-  {
-   "pipeline_hour": "2026-12-21T08:00:00Z",
-   "status": "ok",
-   "overall": "dhyaan-do",
-   "mode": "primary",
-   "at_pkt": "2026-12-21 14:00 PKT"
-  },
   {
    "pipeline_hour": "2026-12-21T09:00:00Z",
    "status": "ok",
@@ -455,7 +448,14 @@
    "overall": "dhyaan-do",
    "mode": "primary",
    "at_pkt": "2026-12-21 19:17 PKT"
+  },
+  {
+   "pipeline_hour": "2026-12-21T14:00:00Z",
+   "status": "ok",
+   "overall": "dhyaan-do",
+   "mode": "primary",
+   "at_pkt": "2026-12-21 19:23 PKT"
   }
  ],
- "run_id": "50820157576"
+ "run_id": "50821435474"
 }
