@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T23:52:19Z",
-    "run_id": "50697016652",
-    "status": "success",
-    "checked": {
-     "candidates": 314,
-     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "2026 best movies web series ramayana dhurandhar hanuman ansh tmovj 2726585 2026 12 20",
-      "ayesha khan buys new house mumbai fulfills 16 year old dream kusha kapila emotional congratulate tmovb dskc 2726668 2026 12 20",
-      "crime patrol actor shamim khan bids quit bollywood after 17 years of struggle gets emotional tmovb dskc 2726723 2026 12 20",
-      "namit malhotra reacts ramayana box office collection 4000 crore budget claims tmovj dskc 2726801 2026 12 20",
-      "namit malhotra reacts to ramayana critics ranbir kapoor yash 1900 crore record collection tmovj dskc 2726752 2026 12 20",
-      "ramola bachchan challenges amitabh bachchan jalsa bungalow transfer to jaya bachchan property dispute tmovj dskc 2726653 2026 12 20",
-      "shraddha kapoor eetha success release delay director laxman utekar yash toxic avoided clash tmovj dskc 2726703 2026 12 20",
-      "nusrat jahan actress former mp revealing bikini sensuous photos interfaith marriage mother of 1 son tmovf 2726575 2026 12 20",
-      "dance india dance contestant khushboo panchal dies in road accident activa crushed between two cars tmovg dskc 2726727 2026 12 20",
-      "pakistani actress mahira khan react india ban jo bachay hain sang samait lo show tmovg dskc 2726782 2026 12 20",
-      "shah rukh khan reveals funniest rumour aryan khan film king tmov dskc 2725646 2026 12 21",
-      "vedang raina naomika saran jaan hai tu meri title track romance tmov dskc 2725927 2026 12 21",
-      "bigg boss 20 finale salman khan yung dsa mc stan ki vaat laga di aapne qazi touqeer deserving praises tmovg dskc 2726810 2026 12 20",
-      "bigg boss 20 finale scout op mother fight love gill video kashvi salman khan tmovg dskc 2726834 2026 12 20",
-      "bigg boss 20 finale yung dsa wins trophy pune rapper beat qazi touqeer salman khan tmovg dskc 2726876 2026 12 21",
-      "bigg boss 20 finale winner live updates salman khan qazi touqeer scout op yung dsa gullu arishfa khan tmovj 2726729 2026 12 20",
-      "mine accident probe intensifies as company md among six arrested ytvd 2726481 2026 12 20",
-      "amitabh bachchan jalsa ownership row ramola bachchan files complaint against jaya bachchan in rajya sabha article 156703403",
-      "aneet padda blushes as ahaan panday romances her in new mohit suri film see exclusive pictures article 156703884",
-      "bhagyashrees father vijaysinh patwardhan meets with car accident sangli royal family head unhurt article 156703770"
-     ],
-     "updated": [],
-     "count": 223,
-     "detail": "236 stories, 8 duplicates removed, 78 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-21T00:51:58Z",
     "run_id": "50703500773",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "300 stories, 0 duplicates removed, 19 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-21T01:52:11Z",
-    "run_id": "50710116394",
+    "run_at": "2026-12-21T22:54:50Z",
+    "run_id": "50918613157",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 315,
+     "detail": "RSS/Atom items across 137 sources; 12 source(s) errored"
     },
     "changed": {
      "added": [
-      "Shah Rukh Khan's King Crosses Rs 15 Crore In Advance Bookings Ahead Of December Release",
-      "A Comprehensive Look at Character Fates and Casualties in Avengers: Doomsday",
-      "Rashmika Mandanna Unveils Gritty Persona in First Trailer for Telugu Action Drama Mysaa",
-      "Amazon Black Friday 2026 Video Game Deals Offer Major Discounts on Top Titles"
+      "'Doomsday' crosses Rs 450 crore; surpasses 'Endgame’ lifetime haul",
+      "Why Bari Weiss’ Recent London Trip Is Reportedly Rubbing CBS News Staffers The Wrong Way",
+      "Ken Jennings Finally Answered Why Celebrity Jeopardy Has A Perk Regular Jeopardy Doesn’t",
+      "Win Tickets to Our Early Screening of Netflix's 'The Take' With Screenwriter Q&A",
+      "10 Greatest Mystery Shows of 2026, Ranked",
+      "Alan Ritchson’s New ‘Reacher’ Replacement Draws 1.1 Billion Minutes Watched on Prime Video",
+      "6 Classic '60s Movies That Are Still Perfect Today",
+      "Anya Taylor-Joy’s Very Fun Sci-Fi Movie Scores 860 Million Minutes Watched in Netflix Debut",
+      "Big Brother Alum Amber Siyavus’ Cause of Death Confirmed by Officials",
+      "James Bond: Javier Bardem Has Great Idea for Robert Pattinson’s 007 Villain After Skyfall Role",
+      "Kim Kardashian Gets a Holiday Makeover in Bizarre Video Game Crossover, Watch Video",
+      "Kevin Feige Wants Avengers: Doomsday & Secret Wars to Fix Marvel’s Biggest MCU Problem",
+      "Primetime HBO Max Streaming Release Date Set for Robert Pattinson’s Chris Hansen Movie",
+      "‘No Interest’: Dungeon Crawler Carl Movie’s Director Causes Backlash Ahead of Seth MacFarlane Show",
+      "Percy Jackson Star’s Sci-Fi Fantasy TV Show Returns in New Season’s Epic Trailer",
+      "Jeremy Renner’s Hawkeye Seemingly Confirmed for Avengers: Secret Wars Cast, Here’s Why",
+      "Werwulf Horror Movie Gets Hour-Long Spin-off That’s Full of Jump Scares",
+      "HBO’s Harry Potter Reboot Is Getting an Unexpected 8-Episode HBO Spin-off",
+      "New 90-Minute \"Iron Man Meets Yellowstone\" Action Thriller Officially Sets New Release",
+      "Ben Affleck Addresses AI Backlash Over Netflix Action Thriller With 29% RT Score"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 296,
+     "detail": "300 stories, 0 duplicates removed, 15 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-21T22:55:26Z",
+    "run_id": "50918613157",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Pluribus Season 2 Expands Episode Count, Rhea Seehorn Confirms",
+      "Jerax Secures Two Wins at the Filmfare OTT Awards",
+      "A Good Girl's Guide to Murder Season 3 Set for 2027 Release on Netflix and BBC",
+      "Asim Riaz Slams Entertainment Industry After Qazi Touqeer's Bigg Boss 20 Finale Loss"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-21T00:52:23Z",
-    "run_id": "50703500773",
-    "status": "success",
-    "checked": {
-     "candidates": 755,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 752, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,19 +1896,27 @@
      "detail": "now 754, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-21T22:55:26Z",
+    "run_id": "50918613157",
+    "status": "success",
+    "checked": {
+     "candidates": 757,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 754, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2347,27 +2337,34 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-21T23:13:00Z",
+    "run_id": "50918613157",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "a4j6fx",
+      "1nrzb4p",
+      "1k16oxn",
+      "1xj9xv",
+      "bh3ici",
+      "1w0q8wl",
+      "d5l6gn"
+     ],
+     "updated": [],
+     "count": 7
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-21T00:05:49Z",
-    "run_id": "50697016652",
-    "status": "success",
-    "checked": {
-     "candidates": 895,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 833 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2781,19 +2778,27 @@
      "detail": "+0 new rows, 12 updated rows, 836 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T23:12:57Z",
+    "run_id": "50918613157",
+    "status": "success",
+    "checked": {
+     "candidates": 902,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 836 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3037,19 +3042,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3540,19 +3545,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-21T23:12:59Z",
+    "run_id": "50918613157",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Asim Riaz Slams Entertainment Industry After Qazi Touqeer's Bigg Boss 20 Finale Loss",
+      "Pluribus Season 2 Expands Episode Count, Rhea Seehorn Confirms",
+      "A Good Girl's Guide to Murder Season 3 Set for 2027 Release on Netflix and BBC",
+      "Jerax Secures Two Wins at the Filmfare OTT Awards"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3820,19 +3838,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4140,26 +4158,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-20T23:52:20Z",
-    "run_id": "50697016652",
-    "status": "success",
-    "checked": {
-     "candidates": 0,
-     "detail": "daily cap 96/96 reached; batch skipped"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "cap"
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4665,26 +4676,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-21T22:55:25Z",
+    "run_id": "50918613157",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 296 still unprocessed; today by category: movies 12/6, tv_dramas 20/4, episodes 0/2, box_office 10/6, celebrities_events 22/5, upcoming_releases 9/4, ott_streaming 9/4, trailers 4/3, awards 4/2, music_ost 3/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Pluribus Season 2 Expands Episode Count, Rhea Seehorn Confirms",
+      "Jerax Secures Two Wins at the Filmfare OTT Awards",
+      "A Good Girl's Guide to Murder Season 3 Set for 2027 Release on Netflix and BBC",
+      "Asim Riaz Slams Entertainment Industry After Qazi Touqeer's Bigg Boss 20 Finale Loss"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-20T23:53:39Z",
-    "run_id": "50697016652",
-    "status": "success",
-    "checked": {
-     "candidates": 82,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4991,19 +5007,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-21T22:57:24Z",
+    "run_id": "50918613157",
+    "status": "success",
+    "checked": {
+     "candidates": 82,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5348,19 +5371,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 4,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5675,19 +5703,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 18,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5937,19 +5970,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6184,19 +6217,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6483,19 +6516,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6736,19 +6769,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6978,19 +7011,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7253,31 +7286,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-19T22:52:12Z",
-    "run_id": "50550107785",
-    "status": "success",
-    "checked": {
-     "candidates": 710,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 695"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7781,19 +7802,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-21T22:56:24Z",
+    "run_id": "50918613157",
+    "status": "success",
+    "checked": {
+     "candidates": 716,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 665"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 11
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8033,19 +8066,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-21T00:40:51Z",
-    "run_id": "50697016652",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8280,8 +8313,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-21T23:13:11Z",
+    "run_id": "50918613157",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-21T21:53:00Z"
+ "updated_at": "2026-12-21T23:13:11Z"
 }
