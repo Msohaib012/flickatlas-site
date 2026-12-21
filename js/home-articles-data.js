@@ -70,6 +70,93 @@ window.FA_HOME_ARTICLES = {
     "images": [],
     "published": "2026-12-21T19:26:22Z"
   },
+  "1xb2qjf": {
+    "id": "1xb2qjf",
+    "type": "news",
+    "headline": "Tulsa King Season 4 Finale Delivers Shocking Deaths and a Bizarre Souvenir",
+    "dek": "Taylor Sheridan's hit crime drama wrapped up its fourth season with a bloody finale titled Exit Interview, featuring major character casualties and an unconventional keepsake for star Sylvester Stallone.",
+    "entities": {
+      "people": [
+        "Taylor Sheridan",
+        "Chris McPherson",
+        "Hans Zimmer",
+        "Barry Levinson",
+        "Neil Jordan",
+        "James McTeigue",
+        "Baz Luhrmann",
+        "Chuck Russell",
+        "Karen Gillan",
+        "Titus Welliver",
+        "Maggie Q",
+        "Gil Birmingham",
+        "Anthony Russo",
+        "Joe Russo",
+        "Michael Connelly",
+        "Lee Child",
+        "Tom Cruise",
+        "The Undertaker",
+        "Drew McIntyre",
+        "Kevin Owens",
+        "Sheamus",
+        "Christopher Nolan",
+        "Sylvester Stallone",
+        "Rocky Balboa",
+        "John Rambo",
+        "Kevin Pollak",
+        "Robert Davi",
+        "John Musso",
+        "Bart Turco",
+        "Dwight Manfredi",
+        "Martin Starr",
+        "Bodhi",
+        "Vince Antonacci",
+        "Vincent Piazza",
+        "Dave Erickson",
+        "Terence Winter",
+        "Lawrence 'Bodhi' Geigerman",
+        "Allen Coulter",
+        "Benjamin Semanoff",
+        "David Semel",
+        "Guy Ferland",
+        "Joshua Marston",
+        "Kevin Dowling",
+        "Lodge Kerrigan",
+        "Jim McKay",
+        "Joseph Riccobene",
+        "David Flebotte",
+        "William Schmidt",
+        "Taylor Elmore",
+        "Tom Sierchio",
+        "Regina Corrado",
+        "Stephen Scaia"
+      ],
+      "titles": [
+        "Tulsa King",
+        "Harry Potter",
+        "Band of Brothers",
+        "Jack Reacher",
+        "James Bond",
+        "Mission: Impossible",
+        "Bosch",
+        "Reacher",
+        "The Expendables 3"
+      ]
+    },
+    "keywords": [
+      "Tulsa King",
+      "Sylvester Stallone",
+      "Taylor Sheridan",
+      "Tulsa King Season 4 finale"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/tulsa-king-season-4-flula-borg.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Tulsa King Season 4 Finale Delivers Shocking Deaths and a Bizarre Souvenir",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 19:20:12 GMT"
+  },
   "dlt57e": {
     "id": "dlt57e",
     "type": "news",
@@ -1742,6 +1829,41 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 21 Dec 2026 10:28:59 GMT"
   },
+  "sd52u": {
+    "id": "sd52u",
+    "type": "news",
+    "headline": "Rashmika Mandanna Defies Hip Injury at Mysaa Trailer Launch",
+    "dek": "The actress braved persistent discomfort and medication to present the fierce new trailer for her upcoming action drama Mysaa.",
+    "entities": {
+      "people": [
+        "Rashmika Mandanna",
+        "Samuthirakani",
+        "Gowtam Tinnanuri",
+        "Anirudh Ravichander",
+        "MS Subbulakshmi",
+        "Sashidhar Adivi"
+      ],
+      "titles": [
+        "Mysaa",
+        "MS – A Legacy on Screen",
+        "Jersey"
+      ]
+    },
+    "keywords": [
+      "Mysaa trailer",
+      "Rashmika Mandanna hip injury",
+      "Mysaa movie release date",
+      "Samuthirakani Mysaa"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/mysaa-trailer-rashmika-mandanna-battles-hip-injury-to-unleash-fury1797846852.jpg",
+        "caption": "Rashmika Mandanna Defies Hip Injury at Mysaa Trailer Launch",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-21T15:38:42+05:30"
+  },
   "ddy08x": {
     "id": "ddy08x",
     "type": "news",
@@ -1780,6 +1902,45 @@ window.FA_HOME_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-21T10:00:23+00:00"
+  },
+  "13eypwe": {
+    "id": "13eypwe",
+    "type": "news",
+    "headline": "Frankie Valli, Iconic Frontman of The Four Seasons and Pop Legend, Passes Away at 92",
+    "dek": "The legendary singer whose soaring baritone and unmistakable falsetto shaped 1960s pop and inspired Jersey Boys leaves behind a timeless six-decade musical legacy.",
+    "entities": {
+      "people": [
+        "Frankie Valli",
+        "Francesco Stephen Castelluccio",
+        "Khushi Mundhwa"
+      ],
+      "titles": [
+        "Can't Take My Eyes Off You",
+        "Jersey Boys",
+        "Sherry",
+        "Big Girls Don't Cry",
+        "Walk Like a Man",
+        "Rag Doll",
+        "December, 1963 (Oh What a Night)",
+        "My Eyes Adored You",
+        "Grease"
+      ]
+    },
+    "keywords": [
+      "Frankie Valli",
+      "The Four Seasons",
+      "Jersey Boys",
+      "Can't Take My Eyes Off You",
+      "Francesco Stephen Castelluccio"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/frankie-valli-passes-away-at-92-the-four-seasons-frontman-and-pop-legend-leaves1797846855.jpg",
+        "caption": "Frankie Valli, Iconic Frontman of The Four Seasons and Pop Legend, Passes Away at 92",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-21T15:27:53+05:30"
   },
   "17s720d": {
     "id": "17s720d",
@@ -2223,6 +2384,45 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 21 Dec 2026 13:08:42 +0530"
+  },
+  "430oe6": {
+    "id": "430oe6",
+    "type": "news",
+    "headline": "Ahaan Panday and Aneet Padda Secure Christmas 2027 Release for Their Next Musical Romance",
+    "dek": "Yash Raj Films has officially slated the untitled romantic drama directed by Mohit Suri for a worldwide theatrical release on December 24, 2027.",
+    "entities": {
+      "people": [
+        "Ahaan Panday",
+        "Aneet Padda",
+        "Mohit Suri",
+        "Aditya Chopra",
+        "Akshaye Widhani",
+        "Taran Adarsh",
+        "Aditya Sarpotdar",
+        "Ali Abbas Zafar",
+        "Sharvari"
+      ],
+      "titles": [
+        "Saiyaara",
+        "Shakti Shalini",
+        "Beparwah"
+      ]
+    },
+    "keywords": [
+      "Ahaan Panday",
+      "Aneet Padda",
+      "Mohit Suri",
+      "Saiyaara",
+      "Beparwah"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/ahaan-panday-and-aneet-padda-s-next-locks-christmas-2027-for-release1797838454.jpg",
+        "caption": "Ahaan Panday and Aneet Padda Secure Christmas 2027 Release for Their Next Musical Romance",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-21T13:06:20+05:30"
   },
   "16ajj73": {
     "id": "16ajj73",
@@ -4828,153 +5028,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-20T12:55:42Z"
-  },
-  "pr72ya": {
-    "id": "pr72ya",
-    "type": "news",
-    "headline": "Santhanam's Zombie Comedy Love Bite Witnesses Impressive 62 Percent Growth on Day 2",
-    "dek": "Actor Santhanam's latest release Love Bite experienced a substantial surge in its box office earnings on Saturday, pulling in an estimated Rs 3 crore in India net collections.",
-    "entities": {
-      "people": [
-        "Santhanam",
-        "Selvin Raj Xavier",
-        "Raisa Nasreen"
-      ],
-      "titles": [
-        "Love Bite",
-        "Avengers: Doomsday",
-        "DD Next Level"
-      ]
-    },
-    "keywords": [
-      "Love Bite box office",
-      "Santhanam Love Bite",
-      "Love Bite Day 2 collection",
-      "Love Bite zombie comedy"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156700623,thumbsize-563022,width-1280,height-720,resizemode-75/156700623.jpg",
-        "caption": "Santhanam's Zombie Comedy Love Bite Witnesses Impressive 62 Percent Growth on Day 2",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-20T12:55:42Z"
-  },
-  "e44pp6": {
-    "id": "e44pp6",
-    "type": "news",
-    "headline": "Denzel Washington's R-Rated Drama 'Flight' Becomes a Streaming Success",
-    "dek": "Robert Zemeckis's 2012 thriller starring Denzel Washington has climbed into the Paramount+ top ten streaming charts.",
-    "entities": {
-      "people": [
-        "Denzel Washington",
-        "Robert Zemeckis",
-        "John Gatins",
-        "Kelly Reilly",
-        "Taylor Sheridan"
-      ],
-      "titles": [
-        "Flight",
-        "Back to the Future",
-        "Tulsa King"
-      ]
-    },
-    "keywords": [
-      "Flight film streaming",
-      "Denzel Washington Flight",
-      "Robert Zemeckis Flight",
-      "Paramount Plus Flight"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/kelly-reilly-flight.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Denzel Washington's R-Rated Drama 'Flight' Becomes a Streaming Success",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 12:30:12 GMT"
-  },
-  "1bau1ze": {
-    "id": "1bau1ze",
-    "type": "news",
-    "headline": "Shah Rukh Khan's King Crosses Rs 16 Crore in Advance Sales Ahead of December Release",
-    "dek": "The Siddharth Anand directorial action thriller King has sold 4.35 lakh tickets, crossing Rs 16 crore in advance bookings with four days remaining until its theatrical rollout.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Abhishek Bachchan",
-        "Rani Mukerji",
-        "Anil Kapoor"
-      ],
-      "titles": [
-        "King",
-        "Jawan",
-        "Dunki",
-        "Pathaan",
-        "Awarapan 2",
-        "Mirzapur: The Movie",
-        "Border 2",
-        "Drishyam 3: The Conclusion",
-        "Ramayana",
-        "Dhurandhar 2"
-      ]
-    },
-    "keywords": [
-      "King advance sales",
-      "Shah Rukh Khan King",
-      "King box office collection",
-      "Siddharth Anand King film"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/shah-rukh-khan-in-a-still-from-king-trailer-181152563-original-sixteen-to-nine.jpg?VersionId=gBrrgLSUCVJsGGFJuLPka9IRTI7FLWtK",
-        "caption": "Shah Rukh Khan's King Crosses Rs 16 Crore in Advance Sales Ahead of December Release",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 17:37:39 +0530"
-  },
-  "tiqyr1": {
-    "id": "tiqyr1",
-    "type": "news",
-    "headline": "Ridley Scott's Acclaimed $466M Action Masterpiece Leaves Major Platforms This Month",
-    "dek": "Fans have only a short window left to stream the 2000 epic before its licenses expire across Netflix, Paramount+, and Peacock.",
-    "entities": {
-      "people": [
-        "Ridley Scott",
-        "James Melzer",
-        "Russell Crowe",
-        "Marcus Aurelius",
-        "Richard Harris",
-        "Commodus",
-        "Joaquin Phoenix",
-        "David Franzoni",
-        "John Logan",
-        "William Nicholson"
-      ],
-      "titles": [
-        "Gladiator",
-        "Gladiator II"
-      ]
-    },
-    "keywords": [
-      "Gladiator leaving streaming",
-      "Ridley Scott Gladiator Netflix",
-      "Russell Crowe Maximus Decimus Meridius",
-      "Gladiator Peacock Paramount"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/gladiator-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Ridley Scott's Acclaimed $466M Action Masterpiece Leaves Major Platforms This Month",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 12:00:16 GMT"
   },
   "1ohqlzt": {
     "id": "1ohqlzt",

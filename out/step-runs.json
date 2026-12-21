@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T19:54:31Z",
-    "run_id": "50671941450",
-    "status": "success",
-    "checked": {
-     "candidates": 235,
-     "detail": "RSS/Atom items across 137 sources; 13 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Bigg Boss 20 Winner: Yung DSA Lifts The Trophy On Salman's BB20; Calls His Victory ‘Unbelievable’",
-      "Jumanji: Open World Worldwide Box Office: Can Karen Gillan’s Threequel Outgross Guardians Of The Galaxy Vol. 3?",
-      "Jaafar Jackson Box Office Report Card 2026: How Successful Was His Big-Screen Debut With Michael?",
-      "The Hunger Games: Sunrise On The Reaping North America Box Office: Set To Cross $300 Million, Survives Dunesday With Strong Hold",
-      "Tamannaah breaks silence on ozympic rumours and her physical transformation",
-      "How To Watch Dynamo Vs Houdini Online And Stream Magician's Spectacular New Series",
-      "5 Prime Video Thriller Shows With No Bad Seasons, Ranked",
-      "‘The Witcher’ Officially Confirms Geralt of Rivia’s Return in New 2028 Release",
-      "The 10 Most Disturbing Fantasy Books of All Time, Ranked",
-      "Removed From 200 Theaters, Quentin Tarantino’s New Movie Officially Hits Netflix This Week",
-      "Dune 3's Major Change To Hayt’s Book Ending Clarified By Denis Villeneuve",
-      "Barry Windsor-Smith’s Hulk Story Became Monsters",
-      "'Peaky Blinders Meets Poirot' Series With 8 Episodes Is Hands Down Guy Ritchie's Best Show",
-      "Atomic Heart: The Cube Takes The Extraction Shooter And Flips It On Its Head - Literally",
-      "David Tennant’s Unmade Doctor Who Story Was Reworked 20 Years Later Into A Hit Crime Series",
-      "Harry Potter Season 1 Unveils First Look At Lucius Malfoy",
-      "Rachel Gillig Meets Harry Potter In This Stunning Upcoming Gothic Fantasy",
-      "25-Episode HBO Series Delivered The Best Monologue In TV History",
-      "GTA 6 Multiplayer Mode Release Window Rumor Leaves Gamers Disappointed",
-      "21 Years Later, One Cartoon Network Anime Is Aging Worse Than Any Other"
-     ],
-     "updated": [],
-     "count": 198,
-     "detail": "208 stories, 0 duplicates removed, 27 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-20T20:51:13Z",
     "run_id": "50678270163",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "279 stories, 0 duplicates removed, 156 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2026-12-21T19:54:22Z",
+    "run_id": "50885369130",
+    "status": "success",
+    "checked": {
+     "candidates": 275,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "Colman Domingo Had A Big Reaction To Kenan Thompson Playing Him On SNL",
+      "Taylor Sheridan’s Best Crime Show Officially Kills Off 2 Major Characters",
+      "Taylor Sheridan Is Officially Changing His Winning Formula With New Crime Series",
+      "Denzel Washington & Josh Brolin's 157-Minute Crime Thriller Is Officially Being Cut From Streaming",
+      "Sylvester Stallone Biopic Removed From 1,772 Theaters",
+      "32 Years Later, George Clooney Still Has The Best Opening Scene In Medical Drama History",
+      "10 Sci-Fi Books Everybody Should Read At Least Once In Their Life",
+      "FromSoftware Officially Breaks A 30-Year Tradition In 2027",
+      "BookTok Has Changed One Element Of Publishing Forever",
+      "ScreenRant's Best Books Of 2026",
+      "Jackie Tohn To Host 2027 Writers Guild Awards West Coast Ceremony",
+      "The 11 Buzziest Reality Shows Premiering in 2027",
+      "Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda",
+      "Quentin Tarantino Recalls How ‘Reservoir Dogs’ Was Originally Part Of ‘Pulp Fiction’ & Recalls His Plans For A $30,000 Version Of His Debut",
+      "Rot: Mike Flanagan-produced horror movie adds four actors, reuniting Carrie stars",
+      "A year full of AI, layoffs, and closures hasn't snuffed out the fire at the heart of PC gaming",
+      "IU goes fishing in new teasers for her sixth full album ‘Unknown Person’",
+      "11 Last-Minute Amazon Gifts That Actually Feel Thoughtful",
+      "Is Taylor Swift Going to Travis Kelce’s Chiefs Game Today?",
+      "Prince Harry still has 'a place in the monarchy' despite rift with Prince William, says Diana's close friend"
+     ],
+     "updated": [],
+     "count": 258,
+     "detail": "275 stories, 0 duplicates removed, 0 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-12-20T23:31:44Z",
-    "run_id": "50689916415",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-21T19:55:22Z",
+    "run_id": "50885369130",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Frankie Valli, Iconic Frontman of The Four Seasons and Pop Legend, Passes Away at 92",
+      "Tulsa King Season 4 Finale Delivers Shocking Deaths and a Bizarre Souvenir",
+      "Rashmika Mandanna Defies Hip Injury at Mysaa Trailer Launch",
+      "Ahaan Panday and Aneet Padda Secure Christmas 2027 Release for Their Next Musical Romance"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-20T20:51:42Z",
-    "run_id": "50678270163",
-    "status": "success",
-    "checked": {
-     "candidates": 755,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 752, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,19 +1891,27 @@
      "detail": "now 754, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-21T19:55:22Z",
+    "run_id": "50885369130",
+    "status": "success",
+    "checked": {
+     "candidates": 757,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 754, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2323,27 +2318,26 @@
      "count": 6
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-20T20:05:01Z",
-    "run_id": "50671941450",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-21T19:55:25Z",
+    "run_id": "50885369130",
     "status": "success",
     "checked": {
-     "candidates": 895,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 833 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2757,19 +2751,27 @@
      "detail": "+0 new rows, 12 updated rows, 836 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T19:55:23Z",
+    "run_id": "50885369130",
+    "status": "success",
+    "checked": {
+     "candidates": 902,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 836 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3013,19 +3015,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3494,26 +3496,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-21T19:55:24Z",
+    "run_id": "50885369130",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Tulsa King Season 4 Finale Delivers Shocking Deaths and a Bizarre Souvenir",
+      "Rashmika Mandanna Defies Hip Injury at Mysaa Trailer Launch",
+      "Frankie Valli, Iconic Frontman of The Four Seasons and Pop Legend, Passes Away at 92",
+      "Ahaan Panday and Aneet Padda Secure Christmas 2027 Release for Their Next Musical Romance"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-20T19:54:34Z",
-    "run_id": "50671941450",
-    "status": "success",
-    "checked": {
-     "candidates": 16,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3781,19 +3789,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4101,31 +4109,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-20T19:55:53Z",
-    "run_id": "50671941450",
-    "status": "success",
-    "checked": {
-     "candidates": 8,
-     "detail": "news queue items drafted this run; 198 still unprocessed; today by category: movies 8/6, tv_dramas 18/4, episodes 1/2, box_office 8/6, celebrities_events 18/5, upcoming_releases 8/4, ott_streaming 11/4, trailers 4/3, awards 4/2, music_ost 4/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Geralt of Rivia Confirmed for Return in The Witcher 4",
-      "First Look At Johnny Flynn As Lucius Malfoy Revealed For Upcoming HBO Harry Potter Series",
-      "Denis Villeneuve Clarifies Major Hayt Ending Change in Dune: Part Three",
-      "Quentin Tarantino’s The Further Mis-Adventures of Cliff Booth Wraps Theatrical Run and Arrives on Netflix"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4626,19 +4622,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-21T19:55:21Z",
+    "run_id": "50885369130",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 258 still unprocessed; today by category: movies 11/6, tv_dramas 16/4, episodes 0/2, box_office 9/6, celebrities_events 21/5, upcoming_releases 7/4, ott_streaming 8/4, trailers 4/3, awards 2/2, music_ost 3/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Frankie Valli, Iconic Frontman of The Four Seasons and Pop Legend, Passes Away at 92",
+      "Tulsa King Season 4 Finale Delivers Shocking Deaths and a Bizarre Souvenir",
+      "Rashmika Mandanna Defies Hip Injury at Mysaa Trailer Launch",
+      "Ahaan Panday and Aneet Padda Secure Christmas 2027 Release for Their Next Musical Romance"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4952,24 +4960,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5309,19 +5312,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 4,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5626,19 +5634,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5888,19 +5901,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6135,19 +6148,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6434,19 +6447,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6687,19 +6700,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6929,19 +6942,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7200,6 +7213,16 @@
     "category": "Trending News",
     "run_at": "2026-12-21T19:37:21Z",
     "run_id": "50879251338",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7738,16 +7761,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-20T20:56:37Z",
     "run_id": "50678270163",
     "status": "skipped",
@@ -7984,19 +7997,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-20T20:40:51Z",
-    "run_id": "50671941450",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8231,8 +8244,18 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-21T19:55:34Z",
+    "run_id": "50885369130",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-21T19:37:21Z"
+ "updated_at": "2026-12-21T19:55:34Z"
 }
