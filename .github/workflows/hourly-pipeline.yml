@@ -508,7 +508,7 @@ jobs:
         id: bump
         continue-on-error: true
         run: |
-          if git diff --quiet -- js/articles-data.js js/home-articles-data.js js/published-titles.js js/home-titles-data.js js/daywise-data.js js/advance-data.js js/worldwide-data.js js/ott-data.js js/trending-data.js js/trending-topics.js js/reviews-data.js; then
+          if git diff --quiet -- 'js/articles-data-*.js' js/home-articles-data.js js/published-titles.js js/home-titles-data.js js/daywise-data.js js/advance-data.js js/worldwide-data.js js/ott-data.js js/trending-data.js js/trending-topics.js js/reviews-data.js; then
             echo "public data assets unchanged, keeping ?v="
           else
             NEWV="fa-$(date -u +%Y%m%d%H%M)"

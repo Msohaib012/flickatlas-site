@@ -24,7 +24,8 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from news_scope import off_topic_reason  # noqa: E402
+from news_scope import off_topic_reason
+import articles_store  # noqa: E402
 
 try:
     # Per-run record for the stats dashboard (out/step-runs.json).
@@ -106,14 +107,8 @@ def published_article_ids():
     must not show auto-fetched headlines as posts without any writing.
     Returns an empty set if the articles file is missing/unreadable, so a
     broken articles file yields an empty feed rather than unwritten posts."""
-    path = os.path.join(ROOT, "js", "articles-data.js")
     try:
-        with open(path, encoding="utf-8") as f:
-            raw = f.read()
-        start = raw.index("{")
-        end = raw.rindex("}")
-        data = json.loads(raw[start:end + 1])
-        return set(data.keys())
+        return set(articles_store.read_articles(ROOT).keys())
     except Exception as e:
         print(f"published ids: could not read articles-data.js ({e})")
         return set()
@@ -275,9 +270,7 @@ def build_news(queue_path, registry_path):
     # unregistered sources.
     backfilled = 0
     try:
-        with open(os.path.join(ROOT, "js", "articles-data.js"), encoding="utf-8") as f:
-            raw = f.read()
-        archive = json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
+        archive = articles_store.read_articles(ROOT)
         have_ids = {i["id"] for i in items}
         for aid, art in archive.items():
             if aid in have_ids or not isinstance(art, dict):

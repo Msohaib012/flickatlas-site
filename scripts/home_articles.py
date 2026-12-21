@@ -63,7 +63,8 @@ from datetime import timezone
 from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ARTICLES_JS = os.path.join(ROOT, "js", "articles-data.js")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import articles_store  # noqa: E402
 HOME_JS = os.path.join(ROOT, "js", "home-articles-data.js")
 TOPICS_JS = os.path.join(ROOT, "js", "trending-topics.js")
 
@@ -187,8 +188,7 @@ def write_home_articles(root=ROOT, articles=None):
     the file changed. `articles` may pass the caller's in-memory
     FA_ARTICLES map; otherwise the map is read from disk."""
     if articles is None:
-        articles = read_js_map(os.path.join(root, "js", "articles-data.js"),
-                               "FA_ARTICLES")
+        articles = articles_store.read_articles(root)
     subset = build_home_articles(articles,
                                  extra_ids=read_topic_article_ids(root))
     content = (HEADER + "\nwindow.FA_HOME_ARTICLES = " +
@@ -206,7 +206,7 @@ def write_home_articles(root=ROOT, articles=None):
 
 
 def main():
-    articles = read_js_map(ARTICLES_JS, "FA_ARTICLES")
+    articles = articles_store.read_articles(ROOT)
     extra_ids = read_topic_article_ids(ROOT)
     changed = write_home_articles(ROOT, articles)
     subset = build_home_articles(articles, extra_ids=extra_ids)

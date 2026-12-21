@@ -43,7 +43,7 @@ stage_all() {
   # fails ENTIRELY when one pathspec is missing, which would leave
   # other files unstaged and break the pull --rebase below.
   local f
-  for f in js/articles-data.js js/home-articles-data.js js/home-titles-data.js js/daywise-data.js js/published-titles.js js/trending-data.js js/advance-data.js js/ott-data.js js/reviews-data.js js/trending-topics.js js/worldwide-data.js \
+  for f in js/articles-data-1.js js/articles-data-2.js js/articles-data-3.js js/articles-data-4.js js/articles-data-5.js js/articles-data-6.js js/articles-data-7.js js/articles-data-8.js js/articles-data.js js/home-articles-data.js js/home-titles-data.js js/daywise-data.js js/published-titles.js js/trending-data.js js/advance-data.js js/ott-data.js js/reviews-data.js js/trending-topics.js js/worldwide-data.js \
            js/seo-meta.json sitemap.xml robots.txt llms-full.txt \
            api-news.json api-trends.json \
            js/stats-pipeline.json js/stats-traffic.json js/stats-health.json \
@@ -132,7 +132,7 @@ resolve_and_continue() {
           git checkout --ours -- "$f"
           regen_title=1
           ;;
-        js/articles-data.js)
+        js/articles-data-*.js|js/articles-data.js)
           git checkout --ours -- "$f"
           regen_apply=1
           ;;
@@ -198,9 +198,9 @@ resolve_and_continue() {
       echo "commit-retry: regenerating articles-data.js via apply-auto.py"
       if ! python3 scripts/apply-auto.py; then
         echo "commit-retry: WARNING apply-auto.py failed — articles-data.js stays at origin/main's version"
-        git checkout --ours -- js/articles-data.js 2>/dev/null || true
+        git checkout --ours -- 'js/articles-data-*.js' js/articles-data.js 2>/dev/null || true
       fi
-      git add js/articles-data.js js/home-articles-data.js 2>/dev/null || true
+      git add js/articles-data-*.js js/home-articles-data.js 2>/dev/null || true
     fi
     if [ -n "$regen_home" ]; then
       echo "commit-retry: regenerating home-articles-data.js via home_articles.py"

@@ -300,8 +300,10 @@ def reconcile_tracker_dramas(key, published, pt, out_dir):
     only on a verified alias or an unambiguous single TMDB match."""
     added = []
     try:
-        arts_path = os.path.join(out_dir, "articles-data.js")
-        articles = pt.read_js_map(arts_path, "FA_ARTICLES")
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import articles_store
+        articles = articles_store.read_articles(
+            os.path.dirname(os.path.abspath(out_dir)))
     except Exception as e:
         print(f"  reconcile dramas: cannot read articles-data.js ({e})")
         return added

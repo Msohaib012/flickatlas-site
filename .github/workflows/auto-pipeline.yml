@@ -61,7 +61,7 @@ jobs:
           # Browsers cache static assets immutably per ?v= URL, so a new
           # articles-data.js behind the same ?v= would keep serving the old
           # file. Bump ?v= only when the articles file actually changed.
-          if git diff --quiet js/articles-data.js; then
+          if git diff --quiet -- 'js/articles-data-*.js'; then
             echo "articles unchanged, keeping ?v="
           else
             NEWV="fa-$(date -u +%Y%m%d%H%M)"
@@ -73,7 +73,7 @@ jobs:
         # regenerate via apply-auto.py from this run's out/gemini-batch.json
         # (gemini_batch.py is deliberately NOT re-run — no double cap spend).
         env:
-          RETRY_ADD: "js/articles-data.js js/home-articles-data.js js/daywise-data.js api-news.json api-trends.json out/gemini-batch.json out/processed.json out/auto-feed.json"
+          RETRY_ADD: "js/articles-data-1.js js/articles-data-2.js js/articles-data-3.js js/articles-data-4.js js/articles-data-5.js js/articles-data-6.js js/articles-data-7.js js/articles-data-8.js js/home-articles-data.js js/daywise-data.js api-news.json api-trends.json out/gemini-batch.json out/processed.json out/auto-feed.json"
           RETRY_REGEN: "python3 scripts/apply-auto.py && python3 scripts/convert-news.py"
           RETRY_MESSAGE: "auto: gemini batch"
           RETRY_HTML_BUMP: "1"

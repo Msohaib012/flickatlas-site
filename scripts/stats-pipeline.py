@@ -38,6 +38,8 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import articles_store  # noqa: E402
 REPO = os.environ.get("GITHUB_REPOSITORY", "Msohaib012/flickatlas-site")
 API = "https://api.github.com"
 PKT = timezone(timedelta(hours=5))
@@ -145,8 +147,7 @@ def main():
     auto_feed = load_json(os.path.join(ROOT, "out", "auto-feed.json"), {})
     processed = load_json(os.path.join(ROOT, "out", "processed.json"), {})
     registry = load_json(os.path.join(ROOT, "scripts", "registry.json"), [])
-    articles = read_js_map(os.path.join(ROOT, "js", "articles-data.js"),
-                           "FA_ARTICLES")
+    articles = articles_store.read_articles(ROOT)
     titles = read_js_map(os.path.join(ROOT, "js", "published-titles.js"),
                          "FA_PUBLISHED")
 

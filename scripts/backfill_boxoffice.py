@@ -39,6 +39,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import boxoffice_extract
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import articles_store  # noqa: E402
 OUT_DIR = os.path.join(ROOT, "out")
 
 
@@ -56,8 +58,7 @@ def main():
                     help="write out/boxoffice-backfill.json and run apply-auto.py")
     args = ap.parse_args()
 
-    articles = read_js_map(os.path.join(ROOT, "js", "articles-data.js"),
-                           "FA_ARTICLES")
+    articles = articles_store.read_articles(ROOT)
     published = boxoffice_extract.load_published(ROOT)
     rows = boxoffice_extract.extract_all(articles, published)
     print(f"backfill: {len(articles)} articles, {len(published)} published "

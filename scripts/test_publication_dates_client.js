@@ -46,8 +46,17 @@ const generated = (() => {
 })();
 let checked = 0;
 for (const [file, family] of [['published-titles.js','title'],['articles-data.js','news']]) {
-  const text = fs.readFileSync(path.join(__dirname,'..','js',file),'utf8');
-  const records = JSON.parse(text.slice(text.indexOf('{'),text.lastIndexOf('}')+1));
+  // Articles are chunked (js/articles-data-1..8.js, 2026-12-21 split);
+  // merge the chunks, falling back to the legacy single file.
+  let records = {};
+  const chunkFiles = family === 'news'
+    ? Array.from({length: 8}, (_, i) => `articles-data-${i + 1}.js`)
+        .filter(f => fs.existsSync(path.join(__dirname,'..','js',f)))
+    : [];
+  for (const f of (chunkFiles.length ? chunkFiles : [file])) {
+    const text = fs.readFileSync(path.join(__dirname,'..','js',f),'utf8');
+    Object.assign(records, JSON.parse(text.slice(text.indexOf('{'),text.lastIndexOf('}')+1)));
+  }
   for (const [id, record] of Object.entries(records)) {
     const key = family === 'title' ? `${record.type === 'tv' ? 'tv' : 'movie'}:${id}` : `news:${id}`;
     const dates = JSON.parse(JSON.stringify(UI.publicationDates(record)));

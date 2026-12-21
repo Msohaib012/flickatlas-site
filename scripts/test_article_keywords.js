@@ -28,7 +28,13 @@ assert.ok(shell.indexOf("/js/article-keywords.js?") < shell.indexOf("/js/page-ne
   "keyword helper must load before the article renderer");
 
 const sandbox = { window: {}, console };
-vm.runInNewContext(fs.readFileSync(path.join(root, "js/articles-data.js"), "utf8"), sandbox);
+for (let i = 1; i <= 8; i++) {
+  const chunk = path.join(root, `js/articles-data-${i}.js`);
+  if (fs.existsSync(chunk)) vm.runInNewContext(fs.readFileSync(chunk, "utf8"), sandbox);
+}
+if (!sandbox.window.FA_ARTICLES) {
+  vm.runInNewContext(fs.readFileSync(path.join(root, "js/articles-data.js"), "utf8"), sandbox);
+}
 const records = Object.values(sandbox.window.FA_ARTICLES || {});
 const saved = records.find(x => Array.isArray(x.keywords) && x.keywords.length);
 assert.ok(saved, "current catalog fixture should include a saved article keyword list");

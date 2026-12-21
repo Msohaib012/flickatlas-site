@@ -85,6 +85,11 @@ def is_excluded(rel_path):
         return True  # any dotfile / dotdir (incl. .git)
     if parts[0] in EXCLUDED_TOP_DIRS:
         return True
+    # out/ is pipeline state (seen.json alone was 19.9 MB on
+    # 2026-12-21 and grows daily toward the 25 MiB asset limit).
+    # The only out/ file any page fetches is episodes.json.
+    if parts[0] == "out" and rel_path != "out/episodes.json":
+        return True
     base = parts[-1]
     if base == "README.md" or base.startswith("LICENSE"):
         return True

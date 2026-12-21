@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import scripts.seo_assets as seo  # noqa: E402
+import scripts.articles_store as articles_store  # noqa: E402
 seo.PUBLISHED = {}
 seo.ARTICLES = {}
 seo.DAYWISE = {}
@@ -151,7 +152,7 @@ news_titles = [value["t"] for key, value in generated_meta.items()
 assert len(news_titles) == len(set(news_titles)), (
     "compacted article metadata titles must remain unique")
 published_for_titles = seo.read_js_map(ROOT / "js/published-titles.js", "FA_PUBLISHED")
-articles_for_titles = seo.read_js_map(ROOT / "js/articles-data.js", "FA_ARTICLES")
+articles_for_titles = articles_store.read_articles(str(ROOT))
 for key, value in generated_meta.items():
     assert all(isinstance(value.get(field), str) and value[field].strip()
                for field in ("t", "d", "k")), f"{key}: missing title/description/keywords"
@@ -394,7 +395,7 @@ assert "Sitemap: https://flickatlas.co.uk/sitemap.xml" in robots
 assert (ROOT / "robots.txt").read_text(encoding="utf-8") == robots
 
 seo.PUBLISHED = seo.read_js_map(ROOT / "js/published-titles.js", "FA_PUBLISHED")
-seo.ARTICLES = seo.read_js_map(ROOT / "js/articles-data.js", "FA_ARTICLES")
+seo.ARTICLES = articles_store.read_articles(str(ROOT))
 seo.DAYWISE = seo.read_js_map(ROOT / "js/daywise-data.js", "FA_DAYWISE")
 for entry in seo.ARTICLES.values():
     entry["_pub"] = seo.parse_date(entry.get("published"))

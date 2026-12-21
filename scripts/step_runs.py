@@ -69,7 +69,7 @@ KEEP_PER_STEP = 24
 STEP_FILES = {
     "fetch": ("Trending News", ["out/queue.json", "out/seen.json",
                                 "out/state.json"]),
-    "episode_guides": ("Drama Episodes", ["js/articles-data.js",
+    "episode_guides": ("Drama Episodes", ["js/articles-data-1.js", "js/articles-data-2.js", "js/articles-data-3.js", "js/articles-data-4.js", "js/articles-data-5.js", "js/articles-data-6.js", "js/articles-data-7.js", "js/articles-data-8.js",
                                           "out/episode-feed.json",
                                           "out/episodes.json"]),
     "title_seed": ("Spotlight / Coming Soon / Most Awaited",
@@ -77,7 +77,7 @@ STEP_FILES = {
                     "js/ott-data.js"]),
     "gemini_batch": ("Trending News", ["out/gemini-batch.json",
                                        "out/auto-feed.json"]),
-    "apply_auto": ("Trending News", ["js/articles-data.js"]),
+    "apply_auto": ("Trending News", ["js/articles-data-1.js", "js/articles-data-2.js", "js/articles-data-3.js", "js/articles-data-4.js", "js/articles-data-5.js", "js/articles-data-6.js", "js/articles-data-7.js", "js/articles-data-8.js"]),
     "ott": ("OTT", ["js/ott-data.js"]),
     "trending_weekly": ("Trending Topics", ["js/trending-topics.js"]),
     "overseas_ai": ("Box Office", ["out/boxoffice-staging/overseas-ai.json"]),
@@ -92,7 +92,7 @@ STEP_FILES = {
                                              "out/multisource-boxoffice.json",
                                              "out/boxoffice-staging"]),
     "gemini_reviews": ("Reviews", ["js/reviews-data.js"]),
-    "publish": ("Trending News", ["js/articles-data.js"]),
+    "publish": ("Trending News", ["js/articles-data-1.js", "js/articles-data-2.js", "js/articles-data-3.js", "js/articles-data-4.js", "js/articles-data-5.js", "js/articles-data-6.js", "js/articles-data-7.js", "js/articles-data-8.js"]),
     "convert_news": ("Trending News", ["api-news.json", "api-trends.json"]),
     "stats_traffic": ("Stats / Health", ["js/stats-traffic.json"]),
     "stats_pipeline": ("Stats / Health", ["js/stats-pipeline.json"]),
@@ -100,7 +100,7 @@ STEP_FILES = {
     "metadata_refresh": ("Spotlight / Coming Soon / Most Awaited",
                          ["js/published-titles.js"]),
     "providers_backfill": ("OTT", ["js/published-titles.js"]),
-    "keywords_refresh": ("Trending News", ["js/articles-data.js",
+    "keywords_refresh": ("Trending News", ["js/articles-data-1.js", "js/articles-data-2.js", "js/articles-data-3.js", "js/articles-data-4.js", "js/articles-data-5.js", "js/articles-data-6.js", "js/articles-data-7.js", "js/articles-data-8.js",
                                            "out/keyword-refresh.json"]),
 }
 

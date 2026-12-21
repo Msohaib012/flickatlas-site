@@ -80,7 +80,7 @@ except Exception as e:  # noqa: BLE001 - refresh must never fail the run
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.environ.get("OUT_DIR", os.path.join(ROOT, "out"))
-ART_PATH = os.path.join(ROOT, "js", "articles-data.js")
+import articles_store
 STATE_PATH = os.path.join(OUT_DIR, "keyword-refresh.json")
 
 MAX_PER_DAY = int(os.environ.get("KEYWORDS_MAX_PER_DAY", "15"))
@@ -400,13 +400,13 @@ def main(argv=None):
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     now_ts = time.time()
 
-    if not os.path.exists(ART_PATH):
-        print(f"refresh-keywords: no articles file: {ART_PATH}")
+    if not articles_store.articles_exist(ROOT):
+        print("refresh-keywords: no articles files on disk")
         record("success", {"candidates": 0,
                            "detail": "js/articles-data.js missing"},
                {"added": [], "updated": [], "count": 0}, "no-new-data")
         return 0
-    header, articles = read_js_articles(ART_PATH)
+    articles = articles_store.read_articles(ROOT)
     state = load_state(STATE_PATH)
     candidates = select_candidates(articles, state, now_ts)
     print(f"refresh-keywords: {len(articles)} articles, "
@@ -467,7 +467,7 @@ def main(argv=None):
             "refreshed_at": now, "source": source}
         refreshed.append(aid)
         sources[source] = sources.get(source, 0) + 1
-    changed = write_js_articles(ART_PATH, header, articles)
+    changed = articles_store.write_articles(ROOT, articles)
     # Homepage subset (js/home-articles-data.js) carries keywords too —
     # rebuild it from the refreshed map (scripts/home_articles.py).
     # Best-effort: the hourly workflow rebuilds it before commit.

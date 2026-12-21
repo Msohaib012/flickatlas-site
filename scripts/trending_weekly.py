@@ -8,6 +8,7 @@ import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 try:
+    import articles_store
     import step_runs
 except Exception:
     step_runs = None
@@ -140,7 +141,7 @@ def subject_match(term, headline, related):
     return shared >= 1 or len(tw & context_words) >= 2
 
 def published_articles(root, clock):
-    try: data = load_js_window(os.path.join(root, "js", "articles-data.js"), "FA_ARTICLES")
+    try: data = articles_store.read_articles(root)
     except Exception as e: log("could not read articles: " + str(e)); return []
     items = list(data.values()) if isinstance(data, dict) else data if isinstance(data, list) else []
     out, seen = [], set()

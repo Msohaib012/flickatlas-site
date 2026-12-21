@@ -70,6 +70,8 @@ from email.utils import parsedate_to_datetime
 from html import escape as html_escape, unescape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import articles_store  # noqa: E402
 BASE = "https://flickatlas.co.uk"
 IMG = "https://image.tmdb.org/t/p"
 
@@ -2011,8 +2013,7 @@ def main():
     global PUBLISHED, ARTICLES, DAYWISE, REVIEWS, WORLDWIDE, EPISODE_TRACKER, CREDITS
     PUBLISHED = read_js_map(os.path.join(ROOT, "js", "published-titles.js"),
                             "FA_PUBLISHED")
-    ARTICLES = read_js_map(os.path.join(ROOT, "js", "articles-data.js"),
-                           "FA_ARTICLES")
+    ARTICLES = articles_store.read_articles(ROOT)
     DAYWISE = read_js_map(os.path.join(ROOT, "js", "daywise-data.js"),
                           "FA_DAYWISE")
     REVIEWS = read_js_map(os.path.join(ROOT, "js", "reviews-data.js"),
