@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T15:51:57Z",
-    "run_id": "50646300062",
-    "status": "success",
-    "checked": {
-     "candidates": 259,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Bachelor Party D'eux OTT Release Date: When And Where To Watch Naslen And Kunchacko Boban's Film Online",
-      "Vrushakarma OTT Release Date: When And Where To Watch Naga Chaitanya And Meenakshi Chaudhary's Film Online",
-      "Namit Malhotra hits back at Ramayana criticism: 'You make a better version'",
-      "La Bola Negra review: Los Javis' sweeping saga of impossible gay love is extraordinary to behold",
-      "More Fans Than You’d Think Missed THAT Fantastic Four Joke Made In Front Of Chris Evans In Doomsday",
-      "David Corenswet Says His Squat Goals Are ‘Nothing Impressive,’ But C'mon Bro",
-      "10 Essential Sebastian Stan Movies, Ranked",
-      "Jim Caviezel’s Military Thriller Sets Digital Release Date After Being Removed From 2,500 Theaters",
-      "Reboot of Robert Pattinson’s $7.8B Franchise & More HBO Max Releases This Week",
-      "2026’s Hard R-Rated NSFW Comedy & More Hulu Releases This Week",
-      "Walton Goggins’ 6-Part Crime Masterpiece Delivers the Perfect Blend of Action & Drama",
-      "Law & Order Officially Recasts Dick Wolf Actor After Playing The Franchise's Most Heinous Criminal",
-      "Charlie Sheen’s Two And A Half Men Co-Star’s Fight For Role Unveiled",
-      "Every Incursion That's Happened In The MCU, Including Avengers: Doomsday",
-      "9 Classic '90s Video Games That Aged Like Milk",
-      "All 7 Ridley Scott Sci-Fi TV Shows, Ranked",
-      "James Cameron's New Movie Deal Could End His 17-Year Avatar Era",
-      "Avengers: Doomsday's Biggest MCU Cameo Is A F**k You To The Infinity Saga",
-      "10 Best A24 Movies Of 2026, Ranked",
-      "20 Best Anime For Beginners To Binge"
-     ],
-     "updated": [],
-     "count": 235,
-     "detail": "250 stories, 1 duplicates removed, 9 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-20T16:54:42Z",
     "run_id": "50652763009",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "484 stories, 2 duplicates removed, 42 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T18:45:40Z",
-    "run_id": "50664892378",
+    "run_at": "2026-12-21T16:51:17Z",
+    "run_id": "50850673413",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 452,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Rashmika Mandanna Unleashes Fiercest Avatar in Mysaa Trailer",
-      "Ruth Langsford Shares Poignant Christmas Preparations Following Eamonn Holmes' Passing",
-      "Tencent Video All Star Night 2026 Awards Winners List: Zhang Linghe, Tian Xi Wei, and Song Weilong Take Top Honors",
-      "Willie Geist Bids Farewell to 'Morning Joe' After Nearly Two Decades"
+      "Is Katy Perry PREGNANT? Singer Expecting First Baby With Justin Trudeau? Brazil Show Sparks Baby Bump Rumours",
+      "Siddharth Mahadevan Fiancée Name, Photo: Shankar Mahadevan's Son Gets ENGAGED; Shares Dreamy Proposal Pics",
+      "Russo Brothers Once Called This Avenger Installment Their Best Film – Here’s Why I Totally Agree & No, It Is Not Avengers: Doomsday [Opinion]",
+      "Shankar Mahadevan's son Siddharth gets engaged to longtime girlfriend Aahana",
+      "Rajinikanth unveils Prabhu Deva and Simran's 'Kamal Sridevi' glimpse",
+      "Lance James Henriksen, actor of 'Aliens', 'The Terminator' passes away at 86",
+      "Kalaiyarasan and Anandhi's romantic comedy 'Titanic' OTT release date",
+      "Anirudh says MS Subbulakshmi biopic will fulfil his long-standing request",
+      "Anushka-Virat spotted at Delhi airport after Gateway of India jetty: VIDEO",
+      "Timothee Chalamet urges AI guardrails: Calls on those in power to act",
+      "71-year-old Chiranjeevi says he would like to retire from acting, but everybody asks him to still dance and fight",
+      "article actor and cricketer raja bherwani dies at 55 after massive cardiac arrest report 3165509",
+      "article dipika kakar hospitalised in mumbai with severe stomach infection shares health update in vlog 3165529",
+      "article latest ott releases this week december 21 to december 27 2026 what to watch on netflix zee5 more 3165420",
+      "article rishab shetty visits balaji temple with wife pragathi shetty ahead of new year 3165497",
+      "article zee news real heroes 2026 anupam kher reacts to naseeruddin shahs remarks 3165469",
+      "article zee news real heroes 2026 rohit shetty to make a film on gadchiroli and its real life heroes 3165501",
+      "article zee news real heroes 2026 shobhinav satya recalls toughest hanuman ansh scene 3165535",
+      "article zee news real heroes 2026 urvashi rautela recalls winning pageant title before turning 18 3165519",
+      "article asim riaz reacts to qazi touqeers bigg boss 20 finale loss accuses industry of making hollow promises to jk talent 3165506"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 446,
+     "detail": "452 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1447,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-21T16:52:51Z",
+    "run_id": "50850673413",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Val Chmerkovskiy's Shocking Backstage Flatulence Caused Fellow DWTS Pro to Vomit",
+      "Siddharth Mahadevan Announces Engagement to Longtime Girlfriend Aahana Khanna",
+      "Win a Limited Edition Release of Cult Horror Film Who Can Kill A Child?",
+      "Capturing the Shock: Mikey Day's Viral Reaction to Timothée Chalamet's Unexpected SNL F-Bomb"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-20T16:55:29Z",
-    "run_id": "50652763009",
-    "status": "success",
-    "checked": {
-     "candidates": 755,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 752, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,19 +1886,27 @@
      "detail": "now 752, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-21T16:52:52Z",
+    "run_id": "50850673413",
+    "status": "success",
+    "checked": {
+     "candidates": 755,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 752, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2314,27 +2304,26 @@
      "count": 6
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-20T15:57:51Z",
-    "run_id": "50646300062",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-21T16:52:55Z",
+    "run_id": "50850673413",
     "status": "success",
     "checked": {
-     "candidates": 895,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 833 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2748,19 +2737,27 @@
      "detail": "+0 new rows, 12 updated rows, 836 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T16:52:52Z",
+    "run_id": "50850673413",
+    "status": "success",
+    "checked": {
+     "candidates": 902,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 836 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -2997,19 +2994,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3461,30 +3458,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-20T15:52:19Z",
-    "run_id": "50646300062",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-21T16:52:54Z",
+    "run_id": "50850673413",
     "status": "success",
     "checked": {
-     "candidates": 17,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 10 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Mera Ghar Ep 34"
+      "Val Chmerkovskiy's Shocking Backstage Flatulence Caused Fellow DWTS Pro to Vomit",
+      "Siddharth Mahadevan Announces Engagement to Longtime Girlfriend Aahana Khanna",
+      "Win a Limited Edition Release of Cult Horror Film Who Can Kill A Child?",
+      "Capturing the Shock: Mikey Day's Viral Reaction to Timothée Chalamet's Unexpected SNL F-Bomb"
      ],
-     "updated": [
-      "Mera Ghar Ep 34"
-     ],
-     "count": 2
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3752,19 +3751,19 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4068,31 +4067,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-20T15:52:50Z",
-    "run_id": "50646300062",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 235 still unprocessed; today by category: movies 6/6, tv_dramas 15/4, episodes 1/2, box_office 7/6, celebrities_events 16/5, upcoming_releases 7/4, ott_streaming 9/4, trailers 3/3, awards 2/2, music_ost 4/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Bigg Boss 20 Grand Finale: Salman Khan Hosts Milestone Season Closer As Top 5 Battle For Palace-Inspired Trophy",
-      "When Does 'Tracker' Return to CBS? Season 4 Episode 10 Release Date and Streaming Details",
-      "When Does 'Marshals' Return? Season 2 Episode 10 Release Date and Jimmy's Debut",
-      "O.M: Operation Mole OTT Release Brings Mixed Reactions and Fan Appeals for Dhanush"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4593,19 +4580,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-21T16:52:51Z",
+    "run_id": "50850673413",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 446 still unprocessed; today by category: movies 10/6, tv_dramas 13/4, episodes 0/2, box_office 7/6, celebrities_events 18/5, upcoming_releases 5/4, ott_streaming 7/4, trailers 2/3, awards 2/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Val Chmerkovskiy's Shocking Backstage Flatulence Caused Fellow DWTS Pro to Vomit",
+      "Siddharth Mahadevan Announces Engagement to Longtime Girlfriend Aahana Khanna",
+      "Win a Limited Edition Release of Cult Horror Film Who Can Kill A Child?",
+      "Capturing the Shock: Mikey Day's Viral Reaction to Timothée Chalamet's Unexpected SNL F-Bomb"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4919,24 +4918,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5276,19 +5270,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5583,19 +5582,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5845,19 +5849,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6092,19 +6096,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6391,19 +6395,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6644,19 +6648,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6886,19 +6890,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7157,6 +7161,16 @@
     "category": "Trending News",
     "run_at": "2026-12-21T16:13:28Z",
     "run_id": "50838665981",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7696,16 +7710,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-20T17:11:21Z",
     "run_id": "50652763009",
     "status": "skipped",
@@ -7942,19 +7946,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-20T16:40:51Z",
-    "run_id": "50646300062",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8184,8 +8188,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-21T16:53:03Z",
+    "run_id": "50850673413",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-21T16:13:28Z"
+ "updated_at": "2026-12-21T16:53:03Z"
 }
