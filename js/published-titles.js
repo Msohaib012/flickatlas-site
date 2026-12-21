@@ -109409,5 +109409,486 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
+  },
+  "1887418": {
+    "id": 1887418,
+    "type": "movie",
+    "title": "Kasi Express",
+    "poster_path": "/vBsbgZHfAbeMqSd1Oy4PeHOr9Oh.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.0776,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-21",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "",
+    "release_date": "2026-12-24",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1827575": {
+    "id": 1827575,
+    "type": "movie",
+    "title": "Untold: One Giant Upset",
+    "poster_path": "/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
+    "backdrop_path": "/ZjygaxMqgOoev3Y17QDvHbxqAW.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+    "industry": "world",
+    "popularity": 2.1498,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "z2GG7kWp5P8",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-21",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "NC16",
+    "release_date": "2026-12-21",
+    "date_kind": "release",
+    "runtime": 92,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1884452": {
+    "id": 1884452,
+    "type": "movie",
+    "title": "Premières traces",
+    "poster_path": "/1lP7yRo5UuGJJMiR6okr9SCU8sW.jpg",
+    "backdrop_path": "/1OPT9STR8pCw024TptvMQhQEx12.jpg",
+    "vote_average": 7.5,
+    "vote_count": 2,
+    "overview": "",
+    "industry": "world",
+    "popularity": 1.4415,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-21",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Adventure"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "TP",
+    "release_date": "2026-12-18",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "207863": {
+    "id": 207863,
+    "type": "tv",
+    "title": "Mayfair Witches",
+    "poster_path": "/izvjj53bs0XpMxHNuh80hE31AxA.jpg",
+    "backdrop_path": "/9DHo5qXkG0titQmr2PF92N3aYYk.jpg",
+    "vote_average": 7.3,
+    "vote_count": 381,
+    "overview": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
+    "industry": "world",
+    "popularity": 17.3235,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "xscoUU7AeY8",
+      "name": "Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-21",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "tagline": "Payback is a witch.",
+    "status": "Returning Series",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2023-01-08",
+    "networks": [
+      "AMC"
+    ],
+    "number_of_seasons": 3,
+    "number_of_episodes": 24,
+    "channel": "AMC",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 8,
+        "air_date": "2023-01-08",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 8,
+        "air_date": "2025-01-05",
+        "name": "Season 2"
+      },
+      {
+        "season_number": 3,
+        "episode_count": 8,
+        "air_date": "2026-12-30",
+        "name": "Salem Coven"
+      }
+    ],
+    "created_by": [
+      "Esta Spalding",
+      "Michelle Ashford"
+    ],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "298505": {
+    "id": 298505,
+    "type": "tv",
+    "title": "Coven Academy",
+    "poster_path": "/f4R4YGeMQrXEu6jm3oAbSPeGC3M.jpg",
+    "backdrop_path": "/mGFtH5pUXDd4hSXUfl8HnHlRWJV.jpg",
+    "vote_average": 7.664,
+    "vote_count": 64,
+    "overview": "A coven protects their magic school from a dark fate.",
+    "industry": "world",
+    "popularity": 23.3505,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-21",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Mystery",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-PG",
+    "first_air_date": "2026-10-01",
+    "networks": [
+      "Freeform"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 10,
+    "channel": "Freeform",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 10,
+        "air_date": "2026-10-01",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Tim Federle"
+    ],
+    "providers": [
+      {
+        "name": "Disney Plus",
+        "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Disney Plus",
+        "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Video",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "Apple TV Store",
+        "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "Fandango At Home",
+        "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+        "region": "US",
+        "kind": "buy"
+      }
+    ]
+  },
+  "336825": {
+    "id": 336825,
+    "type": "tv",
+    "title": "Junoon",
+    "poster_path": "/i5bM6rc6U7cECaK5Us1uiTtTjHq.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "introducing Sheroz Khan, a smooth and calculating operator who knows exactly how to command a room, protect his public image and keep people guessing about the man behind it.",
+    "industry": "pakistani",
+    "popularity": 0.1997,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-21",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "first_air_date": "2026-09-28",
+    "networks": [
+      "HEY Tv"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "HEY Tv",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-09-28",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1767020": {
+    "id": 1767020,
+    "type": "movie",
+    "title": "Vidiyum Kaathiru",
+    "poster_path": "/sAsPblpgHLMbTonTfOjGPIT7yaJ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two police officers, sent to protect the bodies of a doctor and his family at their home, are confronted by a series of chilling, unexplained occurrences.",
+    "industry": "bollywood",
+    "popularity": 0.1858,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-21",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "U/A 16+",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 127,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1887213": {
+    "id": 1887213,
+    "type": "movie",
+    "title": "Life of Nitin",
+    "poster_path": "/itDQSZC5aXK0xdCK7RI1GStBSWk.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Nitin, a young man from a middle-class family, sees a supermarket for rent as his last chance after a string of business failures. He borrows 15 lakh and pays the owner, only to find himself caught in a trap that threatens to destroy his dream. Suspecting Smruthi is behind his troubles, Nitin sets out to fight back and turn his fortunes around.",
+    "industry": "bollywood",
+    "popularity": 0.1553,
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": {
+      "key": "ng33ufOtY8I",
+      "name": "Official Trailer | Life of Nitin | Arjun | Harshitha | Dhani | Vineesh Vattamkulath",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-21",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };

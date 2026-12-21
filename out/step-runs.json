@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T17:51:12Z",
-    "run_id": "50659163809",
-    "status": "success",
-    "checked": {
-     "candidates": 244,
-     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Werwulf: The 500-Calorie Diet & One Major Habit Change Aaron Taylor-Johnson Did For Robert Eggers’ Dark Movie",
-      "'Monica Bedi was married to Abu Salem,' confirms Rahul Mahajan",
-      "Salman Khan declares Bigg Boss 20 the biggest season ever as it clocks 200 crore watch hours, reveals being unsure about returning next year as host",
-      "Holy Birkin, Batman, It’s A VERY Merry Christmas For Kim Kardashian’s Staff",
-      "How Justin Timberlake And Jessica Biel Allegedly Feel About Way ‘People Interpret’ His Docuseries",
-      "Cillian Murphy's '28 Years Later 3' Gets a Major Change of Plans After $58M Box Office Flop",
-      "Disney Scores Big With Its Perfect-Scoring Fantasy Adventure as It Nears Half a Billion Minutes on Streaming",
-      "Netflix's (Very) R-Rated 8-Part Thriller Remains One of the Biggest Shows on Streaming",
-      "In Just 4 Words, Hobbes Delivered the Most Unforgettable Quote in ‘Calvin and Hobbes’ History",
-      "MCU’s X-Men Reboot Hits Major Writing Milestone As Marvel Prepares For Reset",
-      "30 Years Later, Scream's Best Scene Is Still One Of The Greatest Moments In Horror History",
-      "Star Trek Is Switching Villains In 2027",
-      "Invisible Woman’s MALICE Persona Explained, All Fantastic Four Comic Lore",
-      "Reacher's New Book Breaks A 30-Year Tradition",
-      "10 Scenes From Lost That Have Aged Like Milk",
-      "7 Non-Horror Movies Scarier Than Most Horror Movies",
-      "‘Dunesday’ Smashes Records, Earning Astounding $1.16 Billion at Global Box Office",
-      "How Avengers: Doomsday Changes Reed Richards And Doctor Doom's Relationship",
-      "The Witcher 4 devs will \"still really, really focus on\" the RPG series' beloved side quests",
-      "Babu Jee, Dheere Chalna! ❤️ | Lahore Special | Fahad Mustafa | ARY Digital"
-     ],
-     "updated": [],
-     "count": 231,
-     "detail": "244 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-20T18:45:01Z",
     "run_id": "50664892378",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "479 stories, 1 duplicates removed, 13 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T20:51:42Z",
-    "run_id": "50678270163",
+    "run_at": "2026-12-21T18:51:15Z",
+    "run_id": "50873628325",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 462,
+     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
     },
     "changed": {
      "added": [
-      "How 2026 Reshaped West Bengal: Mamata Banerjee's Ouster, BJP Ascendancy, and Major Policy Overhauls",
-      "Why Young Sherlock Stands Out as Guy Ritchie's Finest Television Achievement",
-      "Why The 25-Episode HBO Series Features The Best Monologue In TV History",
-      "How to Stream the Death in Paradise Christmas Special Online from Anywhere"
+      "King Overseas Advance Booking Nears $2 Million, Eyes SRK's Biggest North American Opening",
+      "Nora to record statement in Rs 200-crore Sukesh Chandrasekhar extortion case virtually",
+      "Samay Raina takes a dig at Malaika Arora's stand-up act: 'Sharam hi nahi aayi aapko'",
+      "Avengers Doomsday box office collection day 5: MCU film collects  ₹11 crore despite Monday dip, crosses  ₹368 crore",
+      "Dune Part Three box office collection day 4: Timothée Chalamet and Zendaya film shows expected dip, collects  ₹2 crore",
+      "Will James Bond Still Be Funny With Robert Pattinson And Denis At The Helm?",
+      "The Pitt Season 3 Trailer Is Giving Me Something I’ve Been Wanting For Years",
+      "Looks Like The Harry Potter Show Is Making A Change To The Big Platform Scene",
+      "25 Years Later, Jake Gyllenhaal’s Cult Sci-Fi Classic Gets an Exciting Sequel Update",
+      "‘Yellowstone’ Star Officially Confirms They’re Not \"Acting\" Any More in Spin-Off Series",
+      "6 Elite Movie Musicals That Defined the 1960s",
+      "Apple TV’s Crime Thriller Gets Intense Look at Finale After Early Renewal",
+      "Disney+ Officially Settles the ‘Die Hard’ Christmas Movie Debate With One Staggering Statistic",
+      "Hulu’s Very Dark ‘Prison Break’ Reboot Debuts First Official Images",
+      "Billy Bob Thornton’s ‘The Lincoln Lawyer’ Meets ‘Bosch’ Crime Drama Is Officially a Very Big Streaming Hit",
+      "‘The Pitt’ Officially Returns With Very Intense Season 3 Trailer",
+      "Alan Ritchson Moves on From 'Reacher' With Stunning Career Change",
+      "Robert Patrick Mourns Lance Henriksen With Touching Tribute to Their 35-Year Friendship",
+      "New Black Panther David Jonsson’s $350M Sci-Fi Hit Lands on HBO Max Today",
+      "X-Men: Inde Navarrette Reveals Big Similarity Between Her Obsession Role & Rogue"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 458,
+     "detail": "462 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1447,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-21T18:52:39Z",
+    "run_id": "50873628325",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Aaradhya Bachchan Faces Social Media Backlash Over Heavy Makeup Look at School Annual Function",
+      "Scarlett Johansson Hunts A Satanic Serial Killer In Mike Flanagan's 'The Exorcist: Martyrs' Trailer",
+      "Shah Rukh Khan's King Nears $2 Million in Overseas Advance Bookings Ahead of Christmas Release",
+      "The Pitt Season 3 Trailer Drops Ahead of HBO Premiere"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-20T18:45:41Z",
-    "run_id": "50664892378",
-    "status": "success",
-    "checked": {
-     "candidates": 755,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 752, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,19 +1886,27 @@
      "detail": "now 752, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-21T18:52:39Z",
+    "run_id": "50873628325",
+    "status": "success",
+    "checked": {
+     "candidates": 757,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 754, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2317,27 +2307,26 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-20T17:57:30Z",
-    "run_id": "50659163809",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-21T18:57:46Z",
+    "run_id": "50873628325",
     "status": "success",
     "checked": {
-     "candidates": 895,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 833 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2751,19 +2740,27 @@
      "detail": "+0 new rows, 12 updated rows, 836 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T18:57:40Z",
+    "run_id": "50873628325",
+    "status": "success",
+    "checked": {
+     "candidates": 902,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 836 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3000,19 +2997,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3473,32 +3470,33 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-20T17:51:52Z",
-    "run_id": "50659163809",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-21T18:57:46Z",
+    "run_id": "50873628325",
     "status": "success",
     "checked": {
-     "candidates": 16,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 11 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Zehar-e-Mohabbat Ep 36",
-      "Mohabbat Mukhtasir Ep 13"
+      "Aaradhya Bachchan Faces Social Media Backlash Over Heavy Makeup Look at School Annual Function",
+      "Scarlett Johansson Hunts A Satanic Serial Killer In Mike Flanagan's 'The Exorcist: Martyrs' Trailer",
+      "Shah Rukh Khan's King Nears $2 Million in Overseas Advance Bookings Ahead of Christmas Release",
+      "The Pitt Season 3 Trailer Drops Ahead of HBO Premiere",
+      "Ajay Devgn and Luv Films Lock May 2027 Release for Action Film Ranger"
      ],
-     "updated": [
-      "Mohabbat Mukhtasir Ep 13",
-      "Zehar-e-Mohabbat Ep 36"
-     ],
-     "count": 4
+     "updated": [],
+     "count": 5,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3766,19 +3764,19 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4082,31 +4080,53 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-20T17:52:28Z",
-    "run_id": "50659163809",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T18:51:35Z",
+    "run_id": "50873628325",
     "status": "success",
     "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 231 still unprocessed; today by category: movies 7/6, tv_dramas 16/4, episodes 1/2, box_office 8/6, celebrities_events 17/5, upcoming_releases 7/4, ott_streaming 10/4, trailers 3/3, awards 3/2, music_ost 4/2, viral 4/2"
+     "candidates": 513,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 40,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 41,
+      "pk_movies": 12
+     },
+     "picked": 9,
+     "skipped": 1,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "The 'Dunesday' Phenomenon Smashes Global Box Office Records with $1.16 Billion Opening",
-      "Rupees 2026 Journey: From Record Low To Recovery And Turnaround",
-      "Percy Jackson and the Olympians Season 3 Nears Half a Billion Minutes on Streaming",
-      "Minibus Skids Off Snowbound Road in Sonamarg, 12 Tourists Among 13 Injured"
+      "Kasi Express (1887418)",
+      "Untold: One Giant Upset (1827575)",
+      "Premières traces (1884452)",
+      "Mayfair Witches (207863)",
+      "Coven Academy (298505)",
+      "Junoon (336825)",
+      "Vidiyum Kaathiru (1767020)",
+      "Life of Nitin (1887213)"
      ],
      "updated": [],
-     "count": 4
+     "count": 8
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4607,19 +4627,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-21T18:52:39Z",
+    "run_id": "50873628325",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 458 still unprocessed; today by category: movies 10/6, tv_dramas 14/4, episodes 0/2, box_office 9/6, celebrities_events 20/5, upcoming_releases 5/4, ott_streaming 7/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Aaradhya Bachchan Faces Social Media Backlash Over Heavy Makeup Look at School Annual Function",
+      "Scarlett Johansson Hunts A Satanic Serial Killer In Mike Flanagan's 'The Exorcist: Martyrs' Trailer",
+      "Shah Rukh Khan's King Nears $2 Million in Overseas Advance Bookings Ahead of Christmas Release",
+      "The Pitt Season 3 Trailer Drops Ahead of HBO Premiere"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4933,24 +4965,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5290,19 +5317,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 4,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5602,19 +5634,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 18,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5864,19 +5901,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 74,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6111,19 +6153,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6410,19 +6452,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6663,19 +6705,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6905,19 +6947,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7176,6 +7218,16 @@
     "category": "Trending News",
     "run_at": "2026-12-21T18:12:55Z",
     "run_id": "50862317891",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7715,16 +7767,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-20T18:52:07Z",
     "run_id": "50664892378",
     "status": "success",
@@ -7961,19 +8003,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 73,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-20T18:40:52Z",
-    "run_id": "50659163809",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8203,8 +8250,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-21T18:57:54Z",
+    "run_id": "50873628325",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-21T18:12:55Z"
+ "updated_at": "2026-12-21T18:57:54Z"
 }

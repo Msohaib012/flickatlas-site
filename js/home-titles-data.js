@@ -66723,5 +66723,246 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-01",
     "popularity": 0.3795
+  },
+  "1887418": {
+    "id": 1887418,
+    "type": "movie",
+    "title": "Kasi Express",
+    "poster_path": "/vBsbgZHfAbeMqSd1Oy4PeHOr9Oh.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 0.0776
+  },
+  "1827575": {
+    "id": 1827575,
+    "type": "movie",
+    "title": "Untold: One Giant Upset",
+    "poster_path": "/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
+    "backdrop_path": "/ZjygaxMqgOoev3Y17QDvHbxqAW.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 2.1498
+  },
+  "1884452": {
+    "id": 1884452,
+    "type": "movie",
+    "title": "Premières traces",
+    "poster_path": "/1lP7yRo5UuGJJMiR6okr9SCU8sW.jpg",
+    "backdrop_path": "/1OPT9STR8pCw024TptvMQhQEx12.jpg",
+    "vote_average": 7.5,
+    "vote_count": 2,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 1.4415
+  },
+  "207863": {
+    "id": 207863,
+    "type": "tv",
+    "title": "Mayfair Witches",
+    "poster_path": "/izvjj53bs0XpMxHNuh80hE31AxA.jpg",
+    "backdrop_path": "/9DHo5qXkG0titQmr2PF92N3aYYk.jpg",
+    "vote_average": 7.3,
+    "vote_count": 381,
+    "overview": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-21",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2023-01-08",
+    "popularity": 17.3235
+  },
+  "298505": {
+    "id": 298505,
+    "type": "tv",
+    "title": "Coven Academy",
+    "poster_path": "/f4R4YGeMQrXEu6jm3oAbSPeGC3M.jpg",
+    "backdrop_path": "/mGFtH5pUXDd4hSXUfl8HnHlRWJV.jpg",
+    "vote_average": 7.664,
+    "vote_count": 64,
+    "overview": "A coven protects their magic school from a dark fate.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-21",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Disney Plus",
+        "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-10-01",
+    "popularity": 23.3505
+  },
+  "336825": {
+    "id": 336825,
+    "type": "tv",
+    "title": "Junoon",
+    "poster_path": "/i5bM6rc6U7cECaK5Us1uiTtTjHq.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "introducing Sheroz Khan, a smooth and calculating operator who knows exactly how to command a room, protect his public image and keep people guessing about the man behind it.",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-21",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-09-28",
+    "popularity": 0.1997
+  },
+  "1767020": {
+    "id": 1767020,
+    "type": "movie",
+    "title": "Vidiyum Kaathiru",
+    "poster_path": "/sAsPblpgHLMbTonTfOjGPIT7yaJ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two police officers, sent to protect the bodies of a doctor and his family at their home, are confronted by a series of chilling, unexplained occurrences.",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.1858
+  },
+  "1887213": {
+    "id": 1887213,
+    "type": "movie",
+    "title": "Life of Nitin",
+    "poster_path": "/itDQSZC5aXK0xdCK7RI1GStBSWk.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Nitin, a young man from a middle-class family, sees a supermarket for rent as his last chance after a string of business failures. He borrows 15 lakh and pays the owner, only to find himself caught in a trap that threatens to destroy his dream. Suspecting Smruthi is behind his troubles, Nitin sets out to fight back and turn his fortunes around.",
+    "industry": "bollywood",
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "published_at": "2026-12-21",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.1553
   }
 };
