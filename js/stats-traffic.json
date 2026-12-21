@@ -1,8 +1,8 @@
 {
   "connected": true,
-  "generated": "2026-12-21T19:55:33Z",
+  "generated": "2026-12-21T21:04:35Z",
   "realtime": {
-    "active_users": 1
+    "active_users": 2
   },
   "today": {
     "users": 0,
@@ -11,16 +11,16 @@
     "avg_session_seconds": 0
   },
   "last7": {
-    "users": 5044,
-    "pageviews": 5144,
-    "sessions": 5131,
+    "users": 5050,
+    "pageviews": 5149,
+    "sessions": 5139,
     "avg_session_seconds": 5.5
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 3109,
+      "views": 3111,
       "avg_time_seconds": 3.5
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 4932,
-      "users": 4864
+      "sessions": 4938,
+      "users": 4869
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 179,
-      "users": 177
+      "sessions": 180,
+      "users": 178
     },
     {
       "source": "instagram.com",
@@ -125,11 +125,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1460
+      "users": 1463
     },
     {
       "country": "Singapore",
-      "users": 963
+      "users": 964
     },
     {
       "country": "Brazil",
@@ -141,7 +141,7 @@
     },
     {
       "country": "United Kingdom",
-      "users": 323
+      "users": 324
     },
     {
       "country": "Indonesia",
@@ -167,7 +167,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 4998
+      "users": 5004
     },
     {
       "device": "mobile",
