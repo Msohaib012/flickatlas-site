@@ -379,43 +379,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 21 Dec 2026 11:03:12 +0000"
   },
-  "kb3qsk": {
-    "id": "kb3qsk",
-    "type": "news",
-    "headline": "Tomasz Schafernaker Delivers Final BBC Weather Forecast After 26 Years",
-    "dek": "The well-known meteorologist concluded his long broadcasting career during a final appearance on the News at Ten.",
-    "entities": {
-      "people": [
-        "Tomasz Schafernaker",
-        "Jane Hill",
-        "Chris Fawkes",
-        "Carol Kirkwood",
-        "Katelyn Mensah"
-      ],
-      "titles": [
-        "BBC Weather",
-        "News at Ten",
-        "Radio Times",
-        "BBC South East",
-        "BBC iPlayer"
-      ]
-    },
-    "keywords": [
-      "Tomasz Schafernaker",
-      "BBC Weather",
-      "News at Ten",
-      "Chris Fawkes",
-      "Carol Kirkwood"
-    ],
-    "images": [
-      {
-        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2018/02/13838908-high_res-bbc-news-fd3e7aa.jpg?resize=1200%2C630",
-        "caption": "Tomasz Schafernaker Delivers Final BBC Weather Forecast After 26 Years",
-        "source": "Radio Times"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 10:42:29 GMT"
-  },
   "otqhe6": {
     "id": "otqhe6",
     "type": "news",
@@ -1108,44 +1071,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 21 Dec 2026 12:20:48 +0530"
-  },
-  "1gqlpg4": {
-    "id": "1gqlpg4",
-    "type": "news",
-    "headline": "Democratic Lawmakers Back Timothée Chalamet's Call for AI Regulation",
-    "dek": "Hollywood actor Timothée Chalamet's appeal on Saturday Night Live for artificial intelligence guardrails has drawn strong support from US Democratic leaders, including Chuck Schumer.",
-    "entities": {
-      "people": [
-        "Timothée Chalamet",
-        "Chuck Schumer",
-        "John Hickenlooper",
-        "Elizabeth Warren",
-        "Elissa Slotkin",
-        "Mark Kelly",
-        "Sara Jacobs",
-        "Yassamin Ansari",
-        "Kylie Jenner",
-        "Akshat Trivedi"
-      ],
-      "titles": [
-        "Saturday Night Live",
-        "SAFE AI Act"
-      ]
-    },
-    "keywords": [
-      "Timothee Chalamet AI guardrails",
-      "Chuck Schumer AI regulation",
-      "Saturday Night Live AI appeal",
-      "SAFE AI Act Sara Jacobs"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/actor-timothee-chalamet-urges-ai-curbs--top-democrat-leader-backs-his-call-214533593-16x9_0.jpg?VersionId=p3OcnxM0yFRkf73mBx5Odm_cGQCQSojX",
-        "caption": "Democratic Lawmakers Back Timothée Chalamet's Call for AI Regulation",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 12:20:28 +0530"
   },
   "pu1udd": {
     "id": "pu1udd",
@@ -1902,42 +1827,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-21T01:52:11Z"
   },
-  "z46gr1": {
-    "id": "z46gr1",
-    "type": "news",
-    "headline": "Amazon Black Friday 2026 Video Game Deals Offer Major Discounts on Top Titles",
-    "dek": "Amazon has launched a surprisingly strong lineup of Black Friday discounts for 2026, offering substantial price cuts on physical copies of major video games across PlayStation 5, Xbox, and Nintendo platforms.",
-    "entities": {
-      "people": [],
-      "titles": [
-        "007 First Light",
-        "Marvel's Wolverine",
-        "Call Of Duty: Modern Warfare 4",
-        "EA Sports FC 27",
-        "Marvel's Spider-Man 2",
-        "Astro Bot",
-        "Gran Turismo 7",
-        "Ace Combat 8: Wings Of Theve",
-        "Star Wars Outlaws Limited Edition",
-        "Ghost Of Yōtei Complete Edition",
-        "Nintendo Switch Sports Resort"
-      ]
-    },
-    "keywords": [
-      "Amazon Black Friday 2026 video game deals",
-      "007 First Light Black Friday",
-      "Marvel's Wolverine Amazon price",
-      "Call Of Duty Modern Warfare 4 deals"
-    ],
-    "images": [
-      {
-        "url": "https://metro.co.uk/wp-content/uploads/2019/11/Metro-profile-pic-8565-rotated.jpg?quality=90&strip=all&w=960&resize=200,200&zoom=1",
-        "caption": "Amazon Black Friday 2026 Video Game Deals Offer Major Discounts on Top Titles",
-        "source": "Metro — Entertainment"
-      }
-    ],
-    "published": "2026-12-21T01:52:11Z"
-  },
   "9mtmc9": {
     "id": "9mtmc9",
     "type": "news",
@@ -2176,82 +2065,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-20T21:52:15Z"
-  },
-  "uqxutv": {
-    "id": "uqxutv",
-    "type": "news",
-    "headline": "Australian Cricketers Association CEO Backs Mitchell Marsh Over IPL Exit",
-    "dek": "Paul Marsh defends Mitchell Marsh's departure from the Indian Premier League to sign with the Pakistan Super League, emphasizing player rights amidst growing tensions with the BCCI.",
-    "entities": {
-      "people": [
-        "Mitchell Marsh",
-        "Paul Marsh",
-        "Jake Fraser-McGurk",
-        "Pathum Nissanka",
-        "Kusal Mendis",
-        "Liam Livingstone",
-        "Marco Jansen",
-        "Devajit Saikia"
-      ],
-      "titles": [
-        "Indian Premier League",
-        "Pakistan Super League",
-        "Hyderabad Kingsmen",
-        "Lucknow Super Giants",
-        "Multan Sultans",
-        "Karachi Kings",
-        "Punjab Kings"
-      ]
-    },
-    "keywords": [
-      "Mitchell Marsh",
-      "Lucknow Super Giants",
-      "Pakistan Super League",
-      "Paul Marsh",
-      "Devajit Saikia"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/20/10393-ipl-franchises-call-for-higher-base-prices-after-psl-poaching-raises-red-flag.jpg",
-        "caption": "Australian Cricketers Association CEO Backs Mitchell Marsh Over IPL Exit",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-20T21:52:15Z"
-  },
-  "elzpf4": {
-    "id": "elzpf4",
-    "type": "news",
-    "headline": "How 2026 Reshaped West Bengal: Mamata Banerjee's Ouster, BJP Ascendancy, and Major Policy Overhauls",
-    "dek": "A comprehensive look at the landmark political shifts, internal party crises, infrastructure pushes, and industrial transformations that defined West Bengal in 2026.",
-    "entities": {
-      "people": [
-        "Mamata Banerjee",
-        "Suvendu Adhikari",
-        "Ritabrata Banerjee",
-        "Sellur Raju",
-        "Keerthana",
-        "Mitchell Marsh",
-        "Subhrajit Roy"
-      ],
-      "titles": [
-        "Operation Sindoor"
-      ]
-    },
-    "keywords": [
-      "Mamata Banerjee defeat West Bengal",
-      "Suvendu Adhikari chief minister 2026",
-      "BJP government West Bengal assembly",
-      "Trinamool Congress internal crisis symbol"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/20/10400-1280-x-720-2026-12-20t183207422.jpg",
-        "caption": "How 2026 Reshaped West Bengal: Mamata Banerjee's Ouster, BJP Ascendancy, and Major Policy Overhauls",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-20T20:51:41Z"
   },
   "1emsnyp": {
     "id": "1emsnyp",
@@ -2742,78 +2555,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 20 Dec 2026 23:31:26 +0530"
-  },
-  "1u0dzc5": {
-    "id": "1u0dzc5",
-    "type": "news",
-    "headline": "Minibus Skids Off Snowbound Road in Sonamarg, 12 Tourists Among 13 Injured",
-    "dek": "A minibus carrying visitors from Kerala and Tamil Nadu veered off a slippery snowbound route near Sonamarg, prompting a swift joint rescue operation by local residents, police, and CRPF forces.",
-    "entities": {
-      "people": [
-        "Syed Khalid Hussain",
-        "Mini",
-        "Fida Fatima",
-        "Sajna Saleem",
-        "Rijwan",
-        "Saleem",
-        "Shahji",
-        "David",
-        "Khadeeja",
-        "Farhan",
-        "Rizwan Nassir",
-        "Basit Zaman",
-        "Janag Raj",
-        "Rouf Wani",
-        "Masood Azhar",
-        "Manoj Sinha"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Sonamarg minibus accident",
-      "Jammu and Kashmir tourist accident",
-      "Sonamarg snowbound road crash",
-      "tourists injured Sonamarg Kerala"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/20/10402-1280-x-720-2026-12-20t182028054.jpg",
-        "caption": "Minibus Skids Off Snowbound Road in Sonamarg, 12 Tourists Among 13 Injured",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-20T17:52:29Z"
-  },
-  "fbpe7o": {
-    "id": "fbpe7o",
-    "type": "news",
-    "headline": "Rupees 2026 Journey: From Record Low To Recovery And Turnaround",
-    "dek": "An overview of how the Indian rupee navigated a volatile year in 2026, recovering from record lows against the US dollar through foreign inflows, central bank interventions, and trade agreements.",
-    "entities": {
-      "people": [
-        "Sanjay Malhotra",
-        "PM Modi",
-        "Mohsin Naqvi",
-        "Hasina"
-      ],
-      "titles": [
-        "Operation Sindoor"
-      ]
-    },
-    "keywords": [
-      "Rupees 2026 journey",
-      "Indian rupee dollar rate",
-      "RBI governor Sanjay Malhotra",
-      "India US interim trade agreement"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/20/10397-rupee-3.png",
-        "caption": "Rupees 2026 Journey: From Record Low To Recovery And Turnaround",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-20T17:52:29Z"
   },
   "ub6oft": {
     "id": "ub6oft",
@@ -4160,34 +3901,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 20 Dec 2026 11:00:45 +0000"
   },
-  "gz18h9": {
-    "id": "gz18h9",
-    "type": "news",
-    "headline": "Kumar Vishwas's Eldest Daughter Agrata Sharma Highlights Entrepreneurial Journey and Teases Upcoming Venture",
-    "dek": "Agrata Sharma, the eldest daughter of renowned poet Kumar Vishwas, has shared a retrospective look at her business journey, celebrating the milestone of her venture 'Digital Khidki' and hinting at an upcoming project.",
-    "entities": {
-      "people": [
-        "Kumar Vishwas",
-        "Agrata Sharma",
-        "Kuhu Sharma"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Agrata Sharma",
-      "Kumar Vishwas daughter",
-      "Digital Khidki",
-      "Kuhu Sharma"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b27509c9c14f-kumar-vishwas-gets-emotional-205051404-16x9.jpg",
-        "caption": "Kumar Vishwas's Eldest Daughter Agrata Sharma Highlights Entrepreneurial Journey and Teases Upcoming Venture",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-20T10:52:22Z"
-  },
   "8muflv": {
     "id": "8muflv",
     "type": "news",
@@ -4904,6 +4617,342 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 20 Dec 2026 06:30:17 GMT"
+  },
+  "9okgtu": {
+    "id": "9okgtu",
+    "type": "news",
+    "headline": "Ammy Virk Surprises Delhi Metro Passengers With Impromptu Musical Performance",
+    "dek": "Punjabi singer and actor Ammy Virk turned a routine Delhi Metro commute into a mini-concert after taking the train to escape heavy road traffic, leaving fellow passengers thrilled.",
+    "entities": {
+      "people": [
+        "Ammy Virk",
+        "Balwinder Singh Sandhu",
+        "Ranveer Singh",
+        "Kabir Khan"
+      ],
+      "titles": [
+        "Jattizm",
+        "Kismat",
+        "Tara",
+        "Haan Karde",
+        "Zindabaad Yaariyan",
+        "Dariya",
+        "Bambukat",
+        "Laung Laachi",
+        "Sufna",
+        "83",
+        "Bhuj: The Pride of India",
+        "Bad Newz",
+        "Khel Khel Mein"
+      ]
+    },
+    "keywords": [
+      "Ammy Virk Delhi Metro",
+      "Ammy Virk viral video",
+      "Ammy Virk Punjabi songs",
+      "Ammy Virk Bollywood films"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b269d3496d5b-ammy-virk-delhi-metro-190523192-16x9.jpg",
+        "caption": "Ammy Virk Surprises Delhi Metro Passengers With Impromptu Musical Performance",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-20T05:51:40Z"
+  },
+  "1d57cfw": {
+    "id": "1d57cfw",
+    "type": "news",
+    "headline": "Yelawolf Talks Creative Freedom, New Album 45, and the Art of Restraint",
+    "dek": "In a candid discussion, the Alabama artist breaks down his vocal-driven latest release, his skepticism of viral marketing, and why he refuses to be boxed in by the hip-hop industry's obsession with youth.",
+    "entities": {
+      "people": [
+        "Yelawolf",
+        "Malay",
+        "Frank Ocean",
+        "Shooter Jennings",
+        "Johnny Cash",
+        "Willie Nelson",
+        "Eminem",
+        "Portishead",
+        "Beck",
+        "Mac Miller",
+        "Edward Crowe"
+      ],
+      "titles": [
+        "45",
+        "Channel Orange",
+        "Blonde",
+        "Love Story",
+        "Trunk Muzik",
+        "Falling Star",
+        "Pop the Trunk",
+        "The Rainbow Goblins"
+      ]
+    },
+    "keywords": [
+      "Yelawolf 45 album",
+      "Yelawolf Malay interview",
+      "Yelawolf new music Billboard",
+      "Yelawolf Love Story Shady Records"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-18-at-11.30.15-am-e1797557764386.png?w=1024",
+        "caption": "Yelawolf Talks Creative Freedom, New Album 45, and the Art of Restraint",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Sun, 20 Dec 2026 05:48:42 +0000"
+  },
+  "1at7ejf": {
+    "id": "1at7ejf",
+    "type": "news",
+    "headline": "Michael B. Jordan Crashes Timothée Chalamet's SNL Monologue to Joke About Winning Oscar",
+    "dek": "Timothée Chalamet hosted the final Saturday Night Live show of the year, featuring surprise appearances from Michael B. Jordan, Jason Momoa, and Tina Fey.",
+    "entities": {
+      "people": [
+        "Timothée Chalamet",
+        "Michael B. Jordan",
+        "Jason Momoa",
+        "Tina Fey"
+      ],
+      "titles": [
+        "Call Me By Your Name",
+        "A Complete Unknown",
+        "Marty Supreme",
+        "Sinners",
+        "Dune"
+      ]
+    },
+    "keywords": [
+      "Timothée Chalamet",
+      "Michael B. Jordan",
+      "Saturday Night Live",
+      "Sinners"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/SNL-1.jpg",
+        "caption": "Michael B. Jordan Crashes Timothée Chalamet's SNL Monologue to Joke About Winning Oscar",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Sun, 20 Dec 2026 05:25:00 +0000"
+  },
+  "ggo1be": {
+    "id": "ggo1be",
+    "type": "news",
+    "headline": "Johnny Lever maintains his smile after producer snubs his handshake twice at the Golmaal 5 trailer launch",
+    "dek": "Veteran comedian Johnny Lever faced an awkward moment during the trailer launch event of Golmaal 5 when a producer seemingly ignored his attempts to shake hands, yet the actor continued to smile through the incident.",
+    "entities": {
+      "people": [
+        "Johnny Lever"
+      ],
+      "titles": [
+        "Golmaal 5"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5",
+      "Johnny Lever",
+      "Golmaal 5 trailer launch",
+      "Johnny Lever handshake"
+    ],
+    "images": [],
+    "published": "2026-12-20T10:54:47+05:30"
+  },
+  "1dgggtx": {
+    "id": "1dgggtx",
+    "type": "news",
+    "headline": "Shah Rukh Khan, Suhana and Cast Illuminate Dubai's Burj Khalifa for King Trailer Launch",
+    "dek": "The final promotional push for the action thriller King took place in Dubai, where the cast watched the trailer light up the Burj Khalifa ahead of the December release.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Siddharth Anand",
+        "Jackie Shroff",
+        "Jaideep Ahlawat",
+        "Abhay Verma",
+        "Abhishek Bachchan",
+        "Raghav Juyal",
+        "Deepika Padukone",
+        "Zoya Akhtar",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Kareena Kapoor Khan",
+        "Arshad Warsi",
+        "Sachin-Jigar",
+        "Arijit Singh",
+        "Madhubanti Bagchi",
+        "Ed Sheeran",
+        "Shilpa Rao",
+        "Anirudh Ravichander",
+        "Nagarjuna",
+        "Rajkumar Hirani"
+      ],
+      "titles": [
+        "King",
+        "The Archies",
+        "Tu Mil Jaaye",
+        "Daddy Cool (King Version)",
+        "They Call Him King",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "King100",
+        "Dunki"
+      ]
+    },
+    "keywords": [
+      "King Shah Rukh Khan",
+      "Suhana Khan King film",
+      "King trailer Burj Khalifa",
+      "Shah Rukh Khan Siddharth Anand"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/king-in-dubai-203650599-16x9_0.jpg?VersionId=6mTgQj0.Cx1RxI6UleRaAJCvU6jYYsV3",
+        "caption": "Shah Rukh Khan, Suhana and Cast Illuminate Dubai's Burj Khalifa for King Trailer Launch",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Sun, 20 Dec 2026 10:11:22 +0530"
+  },
+  "18a9buu": {
+    "id": "18a9buu",
+    "type": "news",
+    "headline": "Han Hyo Joo and Gong Myoung Ignite Nostalgia in New Teaser for Romance K-Drama On Your Ground",
+    "dek": "MBC has dropped an emotional new preview for its upcoming drama On Your Ground, highlighting a fateful second chance at romance between a struggling former baseball star and his high school first love.",
+    "entities": {
+      "people": [
+        "Han Hyo Joo",
+        "Gong Myoung",
+        "Jeon So Young",
+        "Yoo Ji Hoon",
+        "Kang Hae Hwan",
+        "Seo Hee Seung"
+      ],
+      "titles": [
+        "On Your Ground"
+      ]
+    },
+    "keywords": [
+      "On Your Ground teaser",
+      "Han Hyo Joo On Your Ground",
+      "Gong Myoung baseball player",
+      "On Your Ground release date"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/20132018/On-Your-Ground-6.jpg",
+        "caption": "Han Hyo Joo and Gong Myoung Ignite Nostalgia in New Teaser for Romance K-Drama On Your Ground",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Sun, 20 Dec 2026 04:22:20 +0000"
+  },
+  "1ctmsri": {
+    "id": "1ctmsri",
+    "type": "news",
+    "headline": "A Complete Guide to Upcoming Isekai Anime Premiering on Crunchyroll Through Early 2027",
+    "dek": "Crunchyroll prepares a diverse lineup of otherworldly anime series, light novels, and donghua adaptations set to debut across late 2026 and early 2027.",
+    "entities": {
+      "people": [
+        "Vanessa Piña",
+        "Cuttlefish That Loves Diving",
+        "Kotoko",
+        "Satoshi Osako",
+        "Heihachi Okura",
+        "Yukito Kirihara",
+        "Zephyrus",
+        "Lumitea"
+      ],
+      "titles": [
+        "Welcome to Demon School! Iruma-kun",
+        "Lord of Mysteries Season 2",
+        "The Reincarnated Elf Left on a Journey to Master His Magic",
+        "Frieren: Beyond Journey's End",
+        "To Your Eternity",
+        "The Final Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+        "An Observation Log of My Fiancée Who Calls Herself a Villainess",
+        "Plus-sized Misadventures in Love!",
+        "Uncle from Another World",
+        "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+        "Multi-Mind Mayhem",
+        "Gacha Girls Corps",
+        "Farming Life in Another World",
+        "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+        "Reincarnated in a World of Roleplaying Game Dan-Katsu a Gamer Starts a New Game of Advices to Progress Through the Dungeons",
+        "Arcanadea"
+      ]
+    },
+    "keywords": [
+      "Lord of Mysteries Season 2",
+      "The Reincarnated Elf Left on a Journey to Master His Magic",
+      "The Final Boss Prince Is Somehow Obsessed with energy",
+      "Crunchyroll anime Winter 2027"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/i-got-a-cheat-skill-in-another-world-the-world-s-best-assassin-and-lord-of-mysteries.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "A Complete Guide to Upcoming Isekai Anime Premiering on Crunchyroll Through Early 2027",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 20 Dec 2026 04:16:28 GMT"
+  },
+  "1no8688": {
+    "id": "1no8688",
+    "type": "news",
+    "headline": "Ajith Kumar Unleashes Fire and Fury in Dare Devil First Look Poster, Targeting October 2027 Release",
+    "dek": "Actor Ajith Kumar returns to the silver screen in the action entertainer Dare Devil directed by Adhik Ravichandran, featuring an ensemble cast and a newly revealed poster.",
+    "entities": {
+      "people": [
+        "Ajith Kumar",
+        "Adhik Ravichandran",
+        "Shiva Rajkumar",
+        "Shalini Ajithkumar",
+        "Anirudh Ravichander",
+        "Prabhu",
+        "Parthiban",
+        "Unni Mukundan",
+        "Sreeleela",
+        "Sunil",
+        "Redin Kingsley",
+        "Abinandhan Ramanujam",
+        "Vijay Velukutty",
+        "Supreme Sundar",
+        "Suren",
+        "Narain Karthikeyan",
+        "Rajinikanth"
+      ],
+      "titles": [
+        "Dare Devil",
+        "Good Bad Ugly",
+        "Vidaamuyarchi",
+        "Meiyazhagan",
+        "Jailer 2",
+        "Asura",
+        "Amarkkalam",
+        "Gladiators"
+      ]
+    },
+    "keywords": [
+      "Dare Devil film",
+      "Ajith Kumar Dare Devil",
+      "Adhik Ravichandran Dare Devil",
+      "Shiva Rajkumar Dare Devil"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/dare-devil-200103495-16x9_0.jpg?VersionId=Uq7efMnUxMAZB1Mr2o7LpUzhxrfzy.pu",
+        "caption": "Ajith Kumar Unleashes Fire and Fury in Dare Devil First Look Poster, Targeting October 2027 Release",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Sun, 20 Dec 2026 09:41:30 +0530"
   },
   "1ohqlzt": {
     "id": "1ohqlzt",

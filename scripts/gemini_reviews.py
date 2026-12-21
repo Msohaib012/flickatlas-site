@@ -51,10 +51,25 @@ Modes:
 Usage:
   python3 scripts/gemini_reviews.py --published js/published-titles.js \
       --reviews-out js/reviews-data.js [--bmr out/bmr-reviews.json] \
-      [--limit N] [--dry-run]
+      [--limit N] [--max-candidates N] [--time-budget-seconds N] \
+      [--dry-run]
 Exit 0 always unless the input files are unreadable (never fail the
 pipeline run over reviews). Deterministic output (sorted keys) so an
 unchanged reviews-data.js never triggers a spurious commit.
+
+Bounded by design (2026-12-21 timeout fix): the backlog is 1,200+
+released movies without a review, and every candidate costs two Tavily
+searches plus a Gemini call. The old default (--limit 0 = no limit, no
+step timeout in the workflows, results written only at the very end)
+let this step eat the whole 50-minute hourly job, so the commit and
+deploy steps were skipped and the next run started the same backlog
+from zero. Now every run is capped three ways — new reviews per run,
+candidates searched per run, and a wall-clock budget — candidates are
+taken newest-first (homepage/trending titles before the old backlog),
+each finished review is written to disk immediately, and the workflow
+steps carry their own timeout-minutes as a backstop. The caps also
+protect scripts/commit_with_retry.sh, which re-runs this script with
+no --limit when reviews-data.js conflicts during its rebase.
 """
 
 import argparse
@@ -89,6 +104,81 @@ except Exception:  # noqa: BLE001 - record helper is best-effort
 MODEL_FALLBACK = "gemini-3.5-flash"
 MIN_OVERVIEW = 100
 TMDB_API = "https://api.themoviedb.org/3"
+
+# Per-run caps (see module docstring). Env overrides let the workflows
+# tune them without a code change; --limit/--max-candidates/
+# --time-budget-seconds override both. A cap of 0 or less never means
+# "unlimited" any more — it falls back to the default, so no caller
+# (including commit_with_retry.sh) can re-open the unbounded backlog.
+DEFAULT_LIMIT = 6            # new reviews written per run
+DEFAULT_MAX_CANDIDATES = 12  # movies searched (2 Tavily calls each)
+DEFAULT_TIME_BUDGET = 480    # seconds of wall clock for the whole run
+# Per-call HTTP timeouts. gemini_batch.call_gemini (pipeline mode) has
+# its own 90s timeout and tries every key it is handed, so main()
+# hands it at most MAX_KEYS_PER_ATTEMPT keys per attempt.
+TAVILY_TIMEOUT = 25
+CREDITS_TIMEOUT = 15
+LOCAL_GEMINI_TIMEOUT = 60
+MAX_KEYS_PER_ATTEMPT = 3
+
+
+def _env_int(name):
+    try:
+        return int(os.environ.get(name, "").strip())
+    except ValueError:
+        return None
+
+
+def resolve_caps(limit=None, max_candidates=None, time_budget=None):
+    """Effective (limit, max_candidates, time_budget_seconds).
+
+    Explicit argument wins, then the REVIEWS_* env var, then the
+    default. Non-positive values fall back to the default instead of
+    meaning "no cap" (the old --limit 0 behaviour that timed out).
+    """
+    def pick(arg, env_name, default):
+        for value in (arg, _env_int(env_name)):
+            if value is not None and value > 0:
+                return value
+        return default
+    return (pick(limit, "REVIEWS_PER_RUN", DEFAULT_LIMIT),
+            pick(max_candidates, "REVIEWS_MAX_CANDIDATES",
+                 DEFAULT_MAX_CANDIDATES),
+            pick(time_budget, "REVIEWS_TIME_BUDGET_SECONDS",
+                 DEFAULT_TIME_BUDGET))
+
+
+def eligible_movies(movies, reviews, today):
+    """Split published movies into (eligible, skipped).
+
+    Eligible = released, overview thick enough, and NO existing review
+    entry (existing entries are never overwritten or re-searched),
+    ordered newest release first, then popularity, so the titles
+    readers actually see on the homepage/trending rails get reviews
+    before the years-old backlog. Skipped carries (title, id, reason)
+    for the run log.
+    """
+    eligible, skipped = [], []
+    for movie in movies:
+        tid = str(movie["id"])
+        if tid in reviews:
+            continue
+        rel = (movie.get("release_date") or "")
+        if rel and rel > today:
+            skipped.append((movie.get("title"), tid,
+                            "unreleased (%s)" % rel))
+            continue
+        ov = (movie.get("overview") or "").strip()
+        if len(ov) < MIN_OVERVIEW:
+            skipped.append((movie.get("title"), tid,
+                            "overview too thin (%d chars)" % len(ov)))
+            continue
+        eligible.append(movie)
+    eligible.sort(key=lambda m: (str(m.get("release_date") or ""),
+                                 m.get("popularity") or 0,
+                                 m.get("vote_count") or 0),
+                  reverse=True)
+    return eligible, skipped
 
 CAT_LABELS = {
     "story": "Story & Screenplay",
@@ -195,7 +285,7 @@ def tmdb_credits(tmdb_id, key):
     url = "%s/movie/%s/credits?api_key=%s" % (TMDB_API, tmdb_id, key)
     try:
         req = urllib.request.Request(url, headers={"Accept": "application/json"})
-        with urllib.request.urlopen(req, timeout=25) as r:
+        with urllib.request.urlopen(req, timeout=CREDITS_TIMEOUT) as r:
             data = json.load(r)
     except Exception as e:
         log("  credits fetch failed for %s: %s" % (tmdb_id, e))
@@ -239,7 +329,7 @@ def tavily_search_http(query, max_results):
             headers={"Authorization": "Bearer " + key,
                      "Content-Type": "application/json"})
         try:
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=TAVILY_TIMEOUT) as r:
                 return json.load(r).get("results") or []
         except Exception as e:
             last_err = e
@@ -448,7 +538,7 @@ def call_local(prompt, schema):
         try:
             add_surrogate_to_request(req, "custom.gemini",
                                      allowed_hosts=["generativelanguage.googleapis.com"])
-            with urllib.request.urlopen(req, timeout=90) as r:
+            with urllib.request.urlopen(req, timeout=LOCAL_GEMINI_TIMEOUT) as r:
                 resp = read_json_response(r)
             text = resp["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(text)
@@ -457,7 +547,7 @@ def call_local(prompt, schema):
     return None
 
 
-def main():
+def main(argv=None):
     ap = argparse.ArgumentParser(description="FlickAtlas review generator")
     ap.add_argument("--published", default="js/published-titles.js")
     ap.add_argument("--reviews-out", default="js/reviews-data.js")
@@ -465,12 +555,23 @@ def main():
                     help="BollyMovieReviewz critic averages JSON "
                          "(out/bmr-reviews.json from wp_boxoffice.py)")
     ap.add_argument("--key", default=None, help="TMDB API key")
-    ap.add_argument("--limit", type=int, default=0,
-                    help="max new reviews this run (0 = no limit)")
+    ap.add_argument("--limit", type=int, default=None,
+                    help="max new reviews this run (default %d, env "
+                         "REVIEWS_PER_RUN; 0 = default, never unlimited)"
+                         % DEFAULT_LIMIT)
+    ap.add_argument("--max-candidates", type=int, default=None,
+                    help="max movies searched this run (default %d, env "
+                         "REVIEWS_MAX_CANDIDATES)" % DEFAULT_MAX_CANDIDATES)
+    ap.add_argument("--time-budget-seconds", type=int, default=None,
+                    help="wall-clock budget for the run (default %d, env "
+                         "REVIEWS_TIME_BUDGET_SECONDS)" % DEFAULT_TIME_BUDGET)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-credits", action="store_true",
                     help="skip TMDB credits fetch (overview-only grounding)")
-    args = ap.parse_args()
+    args = ap.parse_args(argv)
+    limit, max_candidates, time_budget = resolve_caps(
+        args.limit, args.max_candidates, args.time_budget_seconds)
+    deadline = time.monotonic() + time_budget
 
     try:
         published = load_js_object(args.published, "FA_PUBLISHED")
@@ -500,30 +601,33 @@ def main():
     local_tavily = not tavily_keys()
     log("tavily mode: %s" % ("local connector surrogate" if local_tavily
                              else "env keys (primary + backup)"))
+    log("caps: limit=%d max_candidates=%d time_budget=%ds"
+        % (limit, max_candidates, time_budget))
 
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
     movies = [v for v in published.values()
               if v and v.get("type") == "movie" and v.get("id") is not None]
-    movies.sort(key=lambda v: str(v.get("title") or ""))
+    eligible, skipped = eligible_movies(movies, reviews, today)
+    log("eligible=%d (released, no review yet); this run searches at "
+        "most %d, newest first" % (len(eligible), max_candidates))
     key = tmdb_key(args)
-    made, skipped, failed = [], [], []
+    made, failed = [], []
     searches_total = 0
-    for movie in movies:
+    examined = 0
+    stop_reason = None
+    for movie in eligible:
         tid = str(movie["id"])
-        if tid in reviews:
-            continue
-        rel = (movie.get("release_date") or "")
-        if rel and rel > today:
-            skipped.append((movie.get("title"), tid, "unreleased (%s)" % rel))
-            continue
-        ov = (movie.get("overview") or "").strip()
-        if len(ov) < MIN_OVERVIEW:
-            skipped.append((movie.get("title"), tid,
-                            "overview too thin (%d chars)" % len(ov)))
-            continue
-        if args.limit and len(made) >= args.limit:
-            skipped.append((movie.get("title"), tid, "limit reached"))
-            continue
+        if len(made) >= limit:
+            stop_reason = "limit reached (%d new reviews)" % limit
+            break
+        if examined >= max_candidates:
+            stop_reason = ("candidate cap reached (%d searched)"
+                           % max_candidates)
+            break
+        if time.monotonic() >= deadline:
+            stop_reason = "time budget reached (%ds)" % time_budget
+            break
+        examined += 1
         # Search-first: no usable review coverage yet -> skip and retry
         # tomorrow (reviews typically appear 2-3 days after release).
         snippets, n_searches = search_reviews(
@@ -535,13 +639,24 @@ def main():
                             "no review coverage yet (%d usable snippets, "
                             "%d chars)" % (len(snippets), usable_chars)))
             continue
+        if time.monotonic() >= deadline:
+            stop_reason = "time budget reached (%ds)" % time_budget
+            break
         cast, director = ([], "") if args.no_credits else tmdb_credits(tid, key)
         b = bmr.get(tid) or bmr.get(int(movie["id"])) if isinstance(bmr, dict) else None
         prompt = build_prompt(movie, cast, director, b, snippets)
         entry = None
         for attempt in range(2):
+            if attempt and time.monotonic() >= deadline:
+                break
             if keys and PIPELINE_CALL:
-                raw = PIPELINE_CALL(keys, prompt, REVIEW_SCHEMA)
+                # call_gemini tries every key it is handed at 90s each;
+                # hand it a bounded slice (attempt 2 gets the next
+                # keys) so one movie can never burn 6 keys x 2 tries.
+                start = attempt * MAX_KEYS_PER_ATTEMPT
+                slice_keys = keys[start:start + MAX_KEYS_PER_ATTEMPT] \
+                    or keys[:MAX_KEYS_PER_ATTEMPT]
+                raw = PIPELINE_CALL(slice_keys, prompt, REVIEW_SCHEMA)
             else:
                 raw = call_local(prompt, REVIEW_SCHEMA)
             if raw is None:
@@ -568,10 +683,20 @@ def main():
         reviews[tid] = entry
         made.append((movie.get("title"), tid, entry["overall"]))
         log("  + %s (%s): overall %s" % (movie.get("title"), tid, entry["overall"]))
+        # Write immediately: if the step is killed at its timeout, the
+        # reviews finished so far survive instead of the whole run
+        # being redone from zero next time.
+        if not args.dry_run:
+            write_reviews(args.reviews_out, reviews)
         time.sleep(2)
 
-    log("generated=%d skipped=%d failed=%d total_reviews=%d tavily_searches=%d"
-        % (len(made), len(skipped), len(failed), len(reviews), searches_total))
+    if stop_reason:
+        log("stopped: %s; %d eligible left for the next run"
+            % (stop_reason, len(eligible) - examined))
+    log("generated=%d examined=%d skipped=%d failed=%d "
+        "total_reviews=%d tavily_searches=%d"
+        % (len(made), examined, len(skipped), len(failed),
+           len(reviews), searches_total))
     for title, tid, why in skipped:
         log("  skip %s (%s): %s" % (title, tid, why))
     for title, tid, why in failed:
@@ -580,10 +705,7 @@ def main():
         log("dry-run: not writing %s" % args.reviews_out)
         return 0
     if made:
-        if write_reviews(args.reviews_out, reviews):
-            log("wrote %s (%d entries)" % (args.reviews_out, len(reviews)))
-        else:
-            log("%s unchanged" % args.reviews_out)
+        log("wrote %s (%d entries)" % (args.reviews_out, len(reviews)))
     else:
         log("no new reviews; %s untouched" % args.reviews_out)
     if step_runs is not None:
@@ -592,9 +714,10 @@ def main():
             reason = "error" if failed else "no-new-data"
         step_runs.record(
             "gemini_reviews",
-            checked={"candidates": len(movies),
+            checked={"candidates": len(eligible),
                      "detail": "released movies without a review; "
-                               "Tavily searches: %d" % searches_total},
+                               "examined %d, Tavily searches: %d"
+                               % (examined, searches_total)},
             changed={"added": ["%s (%s)" % (t, i) for t, i, _ in made],
                      "updated": [], "count": len(made)},
             reason=reason)
@@ -603,4 +726,3 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

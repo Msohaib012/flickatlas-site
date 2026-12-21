@@ -429,6 +429,23 @@ const unproven = helper.selectHomeTitles(
   {}, {}, { schema_version: 1, reports }, today, today, ui, { USD: 1 }, 8);
 assert.equal(unproven.world.length, 0,
   'a world title with no verified total is excluded while the snapshot is populated');
+// A seed total without a source URL can never render (explicitWorldwideTotal
+// rejects it), so it must not qualify a world title either — otherwise the
+// card's Total cell is permanently "Not reported" (2026-12-21).
+const seedOnly = helper.selectHomeTitles(
+  [movieItem('w-seed', 'world', today, { popularity: 999, vote_count: 999 })],
+  {}, { 'w-seed': { scope: 'worldwide', total_usd: 16600000, as_of: '2026-10-28',
+                    source: 'Koimoi / Zoom TV (Rentrak estimates)' } },
+  { schema_version: 1, reports }, today, today, ui, { USD: 1 }, 8);
+assert.equal(seedOnly.world.length, 0,
+  'an undisplayable seed total (no source URL) does not qualify a world title');
+const seedDisplayable = helper.selectHomeTitles(
+  [movieItem('w-seed-ok', 'world', today, { popularity: 999, vote_count: 999 })],
+  {}, { 'w-seed-ok': { scope: 'worldwide', total_usd: 16600000, as_of: today,
+                       source: 'https://fixture.example/worldwide' } },
+  { schema_version: 1, reports }, today, today, ui, { USD: 1 }, 8);
+assert.equal(seedDisplayable.world.length, 1,
+  'a displayable seed total (source URL present) still qualifies a world title');
 const boundary = [
   movieItem('day14', 'bollywood', '2026-10-17', { vote_average: 1 }),
   movieItem('day15', 'bollywood', '2026-10-16', { vote_average: 99 }),

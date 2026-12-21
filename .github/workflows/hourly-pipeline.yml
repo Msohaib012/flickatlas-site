@@ -366,11 +366,21 @@ jobs:
       # the next day — reviews typically appear 2-3 days after release).
       # Runs 19:00 UTC (after the 18:00 title seeder) + 24h overdue
       # catch-up. No Gemini keys -> SKIP exit 0.
+      # BOUNDED (2026-12-21): this step used to have no timeout and the
+      # script no per-run cap, so the 1,200+ movie backlog could eat
+      # the whole 50-minute job and the commit/deploy steps were
+      # skipped. The script now caps itself (6 new / 12 searched /
+      # 480s, newest first, writes each review immediately); the
+      # step timeout below is the backstop so deploy always runs.
       - name: Movie reviews (Gemini)
         id: reviews
         if: steps.decide.outputs.run_reviews == 'true'
+        timeout-minutes: 12
         continue-on-error: true
         env:
+          REVIEWS_PER_RUN: '6'
+          REVIEWS_MAX_CANDIDATES: '12'
+          REVIEWS_TIME_BUDGET_SECONDS: '480'
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}

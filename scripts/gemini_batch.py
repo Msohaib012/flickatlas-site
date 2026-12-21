@@ -92,6 +92,7 @@ from email.utils import parsedate_to_datetime
 # fallback when Gemini's box_office object is empty/incomplete).
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import boxoffice_extract
+from news_scope import off_topic_reason
 
 try:
     # Per-run record for the stats dashboard (out/step-runs.json).
@@ -552,6 +553,11 @@ def quality_check(result):
     headline = (result.get("headline") or "").strip()
     if len(headline) < 10:
         return False, "headline-too-short"
+    # Scope gate: drafted headline bhi film/TV/entertainment hi ho —
+    # source title saaf ho tab bhi draft off-topic nahi ja sakta.
+    scope_reason = off_topic_reason(headline)
+    if scope_reason:
+        return False, scope_reason
     body = result.get("body") or []
     sections = [s for s in body if isinstance(s, dict) and s.get("h")]
     if len(sections) < MIN_SECTIONS:
@@ -1259,6 +1265,20 @@ def main():
             continue
         title = item.get("title") or ""
         url = item.get("url") or ""
+        # Scope gate candidate par bhi (fetch.py se purani queue aaye
+        # to bhi): off-topic par Gemini call/quota kharch nahi hota,
+        # aur processed me quality-rejected mark ho kar dobara nahi aata.
+        scope_reason = off_topic_reason(title)
+        if scope_reason:
+            print(f"  scope gate rejected candidate: {scope_reason} — {title[:80]}")
+            skipped.append({"url": url, "reason": scope_reason})
+            processed[fp] = {
+                "url": url, "title": title, "article_id": None,
+                "category": item.get("category") or "movies",
+                "quality_rejected": True, "quality_reason": scope_reason,
+                "processed_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            }
+            continue
         print(f"[{len(articles)+1}/{batch_size}] {title[:80]}")
         text, page_image = fetch_article_text(url)
         if not page_image:

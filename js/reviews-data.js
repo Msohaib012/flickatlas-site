@@ -12,6 +12,29 @@
    entry. A critic average from BollyMovieReviewz is stored under
    "critic" (score_10 = raw/5 * 10) and shown beside the review. */
 window.FA_REVIEWS = {
+  "1003596": {
+    "categories": {
+      "Action & Cinematography": 8.0,
+      "Comedy & Entertainment": 6.5,
+      "Direction": 7.0,
+      "Music & BGM": 7.0,
+      "Performances": 7.5,
+      "Story & Screenplay": 6.5
+    },
+    "comedy": "The entertainment here is scale and reunion value more than jokes. With this many heroes in one frame, the lighter moments come from clashing personalities, but the film's centre of gravity is spectacle and stakes.",
+    "overall": 7.0,
+    "performances": "Robert Downey Jr. returns on the other side of the board as Victor von Doom, opposite Chris Evans, Chris Hemsworth and Pedro Pascal. That casting alone gives the film its charge: the most familiar face in the franchise is now the problem everyone else must solve.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Three separate universes of heroes are pushed onto a collision course, with a threat big enough that no single team can face it alone. At 152 minutes this is built as an event film rather than a standalone story, so the pleasure is in watching familiar faces share the screen under real pressure.",
+    "strengths": [
+      "Downey Jr. as Doom is a genuine event casting",
+      "Three-universe premise raises the stakes",
+      "Ensemble of franchise leads in one film",
+      "Built for the big screen"
+    ],
+    "verdict": "Watch it if you follow the Marvel films and want the big crossover chapter; the Doom casting and the scale are the draw. Casual viewers should catch up on the recent entries first, or the collisions will mean less.",
+    "weaknesses": "A premise this crowded risks giving every hero too little room, and viewers who have skipped the recent series entries may feel the homework. The early audience score on this page is solid rather than ecstatic, which fits a film carrying this much setup."
+  },
   "1007757": {
     "categories": {
       "Action & Cinematography": 7.0,
@@ -220,6 +243,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "Eko is a solid mystery thriller that offers a fog-soaked journey into the misty hills of Kaattukunnu with an intriguing animal-centered premise. While it has some pacing issues and leaves certain questions hanging, it remains an accomplished watch for fans of suspenseful Malayalam cinema. Recommended for viewers looking for a moody thriller.",
     "weaknesses": "Despite the strong setup and mysterious characters, the film falters as it leaves many questions unanswered and can feel very slow. Some viewers may find that the story leaves lingering doubts about its ultimate narrative direction."
+  },
+  "1078446": {
+    "categories": {
+      "Action & Cinematography": 7.5,
+      "Comedy & Entertainment": 7.5,
+      "Direction": 7.0,
+      "Music & BGM": 6.5,
+      "Performances": 7.5,
+      "Story & Screenplay": 6.5
+    },
+    "comedy": "Action and comedy share the load here, as they did in the first film: festive warmth on one side, brawling on the other. At 110 minutes it keeps the formula moving without padding.",
+    "overall": 7.0,
+    "performances": "David Harbour returns as Santa, with Kristen Bell as Mrs. Claus and Jared Harris in the cast, directed by Tommy Wirkola. Harbour's weary, physical Santa was the first film's engine, and Bell gives the sequel a new dynamic to play with.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Santa is running on empty, his magic faded and his belief in Christmas shaken, when a mall community under threat from goons needs him. To save them he has to find his faith again, and reinforcements arrive in the form of Mrs. Claus.",
+    "strengths": [
+      "David Harbour's Santa returns",
+      "Kristen Bell as Mrs. Claus",
+      "Christmas action-comedy formula",
+      "Mall setting keeps it contained"
+    ],
+    "verdict": "Watch it if you enjoyed the first Violent Night and want an adults' Christmas action-comedy. Keep it for after the children are in bed, and it does its job well.",
+    "weaknesses": "Sequels to a surprise hit often repeat the joke louder, and viewers who found the first film too violent for a Christmas movie will feel the same here. It is not a children's film despite the Santa on the poster."
   },
   "1078605": {
     "categories": {
@@ -502,6 +548,29 @@ window.FA_REVIEWS = {
     "verdict": "Stree 2 is a headless wonder that delivers plenty of laughs and makes for an ambitious horror comedy experience. While the second half is a bit disappointing, the strong performances and entertaining humour make it worth a watch for fans of the franchise.",
     "weaknesses": "Despite a fantastic start, the screenplay starts to feel disappointing in the second half. Reviewers note that while the first half establishes the premise at a languorous pace, the later portions do not quite maintain that initial momentum."
   },
+  "1117898": {
+    "categories": {
+      "Action & Cinematography": 7.0,
+      "Comedy & Entertainment": 7.5,
+      "Direction": 7.0,
+      "Music & BGM": 7.0,
+      "Performances": 7.5,
+      "Story & Screenplay": 7.0
+    },
+    "comedy": "Comedy is the engine here, built on the Cat's rule-breaking energy against two children who need the opposite of chaos. At 108 minutes it is sized for a family sitting without testing younger viewers' patience.",
+    "overall": 7.0,
+    "performances": "Bill Hader voices the Cat, with Xochitl Gomez and Tiago Martinez as the siblings and Matt Berry in support. Hader's comic timing is the main attraction, and the children's roles give the mischief an emotional reason to exist.",
+    "source": "FlickAtlas Review",
+    "story_plot": "The Cat is given his toughest mission yet: lift the spirits of brother and sister Gabby and Sebastian, who are struggling to settle in a new town. An agent of chaos who pushes every boundary, he has to prove himself or lose his magical hat for good.",
+    "strengths": [
+      "Bill Hader as the Cat",
+      "A story about moving to a new town",
+      "Family-sized runtime",
+      "Classic character, new mission"
+    ],
+    "verdict": "Watch it with children, especially any who have recently moved home or changed schools, since that is the story under the jokes. Families wanting a light animated outing are exactly who this is for.",
+    "weaknesses": "Adults who grew up with the book may compare every scene, and chaos-comedy can wear thin if the jokes repeat. The emotional thread about settling in has to do real work between the set pieces."
+  },
   "1122030": {
     "categories": {
       "Action & Cinematography": 7.0,
@@ -710,6 +779,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "Welcome to the Jungle offers an ambitious setup and a few bright spots from its lead cast, but it ultimately stumbles under the weight of disjointed sketch comedy and low-effort dialogue. Fans of the franchise may find some curiosity in its fresh storyline and meta-premise, but viewers looking for a tightly executed comedy might want to temper their expectations.",
     "weaknesses": "The narrative urgency is often buried under low-effort rhyming dialogues and disjointed sketch comedy. The film-within-a-film scam fails to fully exploit its inherent situational irony, leaving the project struggling with a messy execution as it goes over budget."
+  },
+  "1170608": {
+    "categories": {
+      "Action & Cinematography": 8.0,
+      "Comedy & Entertainment": 6.0,
+      "Direction": 8.0,
+      "Music & BGM": 7.5,
+      "Performances": 8.0,
+      "Story & Screenplay": 7.5
+    },
+    "comedy": "There is little comedy in this world and the film does not pretend otherwise. Its entertainment is immersion: court intrigue, betrayal in every shadow and a hero whose visions of collapse keep tightening the screws.",
+    "overall": 7.5,
+    "performances": "Timothée Chalamet now has to play Paul as a ruler rather than a boy becoming one, with Zendaya's Chani carrying the emotional counterweight. Jason Momoa and Florence Pugh return in a cast that gives the politics real faces.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Nearly twenty years after taking the Imperium, Paul Atreides rules as a hardened Emperor and starts paying for the way he won power. Old allies return, a conspiracy closes in, and Chani sits at the centre of the mystery, so this chapter is about the cost of the throne rather than winning it.",
+    "strengths": [
+      "Paul's arc turns from rise to consequence",
+      "Denis Villeneuve's world-building",
+      "Chalamet and Zendaya at the centre",
+      "Conspiracy plot with personal stakes"
+    ],
+    "verdict": "Essential for anyone who has followed the Dune films, and best seen after the first two parts. If you like science fiction with politics, betrayal and consequences, this is the chapter where the bill comes due.",
+    "weaknesses": "At 151 minutes and this deep into the saga, it asks a lot of anyone starting here. The tone is deliberately heavy, so viewers wanting the adventure rush of the first film may find this chapter colder and more political."
   },
   "1176962": {
     "categories": {
@@ -1411,6 +1503,29 @@ window.FA_REVIEWS = {
     "verdict": "Sector 36 is a disturbing, horrific, and brutal movie that delivers a stark and necessary story about dark themes. Backed by great direction and stellar performances from Vikrant Massey and the cast, it is recommended for mature audiences who can stomach its graphic violence. Viewer discretion is strongly advised.",
     "weaknesses": "The film features extremely graphic violent scenes and a brutal narrative that makes it hard to watch for many viewers. Some viewers note that the dialogues are too simplistic and the editing can feel choppy at places. Additionally, it may not fully capture the raw horror of the real events and is definitely not suitable for children."
   },
+  "1248832": {
+    "categories": {
+      "Action & Cinematography": 7.0,
+      "Comedy & Entertainment": 7.0,
+      "Direction": 8.0,
+      "Music & BGM": 6.5,
+      "Performances": 8.0,
+      "Story & Screenplay": 7.5
+    },
+    "comedy": "The humour is satirical rather than slapstick: a man who caused the problem appointing himself the solution. That premise gives the film its bite, and the drama underneath keeps it from being only a joke.",
+    "overall": 7.5,
+    "performances": "Tom Cruise leads, with Riz Ahmed, John Goodman and Sandra Hüller in the cast, directed by Alejandro G. Iñárritu. Cruise in an Iñárritu film is an unusual pairing, and the audience score on this page, from over five hundred votes, is encouraging.",
+    "source": "FlickAtlas Review",
+    "story_plot": "A man with enormous power has set a disaster in motion, and now races to rebrand himself as the saviour who will stop it. The comedy and the drama both come from that gap between what he caused and what he claims.",
+    "strengths": [
+      "Tom Cruise with Iñárritu directing",
+      "A satire of power and ego",
+      "Ahmed, Goodman and Hüller in support",
+      "Strong early audience score"
+    ],
+    "verdict": "Watch it if you like satirical comedy-dramas and want to see Cruise outside his usual franchise mode. It suits viewers who enjoy films with something to say about power.",
+    "weaknesses": "Satire about the powerful can feel broad if the target is too obvious, and Iñárritu's style is demanding. Viewers expecting a standard Cruise action film should adjust their expectations."
+  },
   "1251608": {
     "categories": {
       "Action & Cinematography": 6.0,
@@ -1433,6 +1548,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "The Blood Countess is a delightfully preposterous and campy vampire comedy that marks a terrific return for director Ulrike Ottinger. Anchored by fabulous lead performances and exquisite costumes, it delivers an eccentric and visually striking experience despite some haphazard plotting. Recommended for fans of queer cinema, campy horror, and distinctive auteur visions.",
     "weaknesses": "Despite its visual flair and entertaining premise, the film occasionally proves heavy-handed and devolves into haphazard, nonsensical plotting. Reviewers note that the narrative can feel like people simply playing dress-up while crashing fancy dinners and balls. Additionally, the resolution ultimately feels far more rushed than satisfying."
+  },
+  "1255833": {
+    "categories": {
+      "Action & Cinematography": 7.5,
+      "Comedy & Entertainment": 5.0,
+      "Direction": 7.0,
+      "Music & BGM": 6.0,
+      "Performances": 7.0,
+      "Story & Screenplay": 6.5
+    },
+    "comedy": "The entertainment is a single, extreme situation played for survival tension, with a father-son story underneath it. The one-hour oxygen limit gives the film a built-in clock that keeps the pressure on.",
+    "overall": 6.5,
+    "performances": "Austin Abrams plays Jay, with Josh Brolin as his father and Elisabeth Shue also in the cast. Brolin's presence matters even in memory and flashback terms, since the father's lessons drive the escape.",
+    "source": "FlickAtlas Review",
+    "story_plot": "After his father's death, Jay Gardiner dives off the California coast searching for his remains and ends up inside a huge sperm whale. Trapped inside with one hour of oxygen, he realises the lessons his father taught him may be the key to escape.",
+    "strengths": [
+      "A survival premise with a real clock",
+      "Father-son story under the spectacle",
+      "Josh Brolin and Elisabeth Shue",
+      "Contained 106-minute thriller"
+    ],
+    "verdict": "Watch it if you like contained survival thrillers and can accept a wild premise played straight. It suits viewers who enjoy one-situation films where ingenuity matters more than scale.",
+    "weaknesses": "A premise this extreme will test some viewers' belief, and a film set largely inside a whale has limited visual variety. The audience score on this page is middling, which fits a high-concept gamble."
   },
   "1257960": {
     "categories": {
@@ -1478,6 +1616,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "Good Bad Ugly serves as a fun and engaging ride that delivers heavily on fan expectations with its stylish presentation and charismatic lead. While the basic writing might appeal more strongly to dedicated followers of the star, casual moviegoers may find it a mixed experience. Overall, it is recommended as an entertaining watch for fans looking for classic heroic high points.",
     "weaknesses": "The writing is described as absolutely basic, offering a very simple and familiar setup that resembles typical genre tropes. Reviewers point out that these foundational narrative limitations can make parts of the experience feel somewhat standard for casual viewers."
+  },
+  "1263337": {
+    "categories": {
+      "Action & Cinematography": 8.0,
+      "Comedy & Entertainment": 5.5,
+      "Direction": 7.5,
+      "Music & BGM": 6.5,
+      "Performances": 8.0,
+      "Story & Screenplay": 7.0
+    },
+    "comedy": "This is a survival thriller, so the entertainment is endurance and landscape rather than humour. At 105 minutes it stays lean, which suits a story about two creatures against the cold.",
+    "overall": 7.5,
+    "performances": "Brad Pitt leads, with J.K. Simmons also in the cast, directed by David Ayer. Pitt carrying a film largely opposite a dog is the test, and the audience score on this page, from several hundred votes, says it works.",
+    "source": "FlickAtlas Review",
+    "story_plot": "A plane goes down in the Alaskan wilds, leaving James Belmont and Odin, his combat dog, alone against the cold. Getting out means trusting each other completely, and that partnership is what the film is really about.",
+    "strengths": [
+      "Brad Pitt in a survival lead",
+      "Man-and-dog bond at the centre",
+      "Alaskan wilderness setting",
+      "Lean 105-minute runtime"
+    ],
+    "verdict": "Watch it if you like survival thrillers, dog stories, or Brad Pitt in a physical role. It suits viewers who want tension and emotion without a complicated plot to track.",
+    "weaknesses": "Survival stories can turn repetitive once the situation is established, and animal-in-peril scenes will be hard for some viewers. The plot is simple by design, so expectations should match."
   },
   "1265609": {
     "categories": {
@@ -1595,6 +1756,29 @@ window.FA_REVIEWS = {
     "verdict": "Disclosure Day offers an entertaining and visually sweeping science-fiction ride that brings director Steven Spielberg back to familiar cosmic territory. Though it occasionally stumbles in its broader narrative ambitions and focus, it remains a worthwhile spectacle for fans of alien thrillers. Recommended for viewers looking for an enjoyable, high-stakes cinematic adventure.",
     "weaknesses": "Some reviewers note that the film falls short of the big ideas found in earlier alien classics and unfocused rumination can undermine its own intrigue. The narrative runs into structural issues, with a familiar setup and second half that struggle to maintain the tight momentum of the opening acts."
   },
+  "1281331": {
+    "categories": {
+      "Action & Cinematography": 6.0,
+      "Comedy & Entertainment": 5.5,
+      "Direction": 7.5,
+      "Music & BGM": 6.0,
+      "Performances": 7.5,
+      "Story & Screenplay": 7.5
+    },
+    "comedy": "The entertainment is procedural tension: meetings, leaks and the slow closing of a net. Aaron Sorkin's dialogue is the engine, so viewers who enjoy talk as action will feel at home.",
+    "overall": 7.0,
+    "performances": "Mikey Madison plays Haugen, Jeremy Allen White plays Horwitz and Jeremy Strong plays Mark Zuckerberg. Strong as Zuckerberg is the casting everyone will judge, and Madison gives the whistleblower a human face rather than a headline.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Engineer Frances Haugen decides the public deserves to know what Facebook knows about itself, and takes her evidence to reporter Jeff Horwitz. Their work together leads to the disclosures that forced the company to answer for its secrets.",
+    "strengths": [
+      "Mikey Madison as Frances Haugen",
+      "Jeremy Strong as Zuckerberg",
+      "Aaron Sorkin writing and directing",
+      "A real whistleblower story"
+    ],
+    "verdict": "Watch it if you follow tech, media or whistleblower stories, or simply like Sorkin's dialogue-driven films. It is a good pick for viewers who enjoy arguments as much as action.",
+    "weaknesses": "Films about recent tech scandals risk feeling like illustrated news, especially for viewers who followed the story live. The subject is talk-heavy, so anyone wanting visual spectacle should look elsewhere."
+  },
   "1283515": {
     "categories": {
       "Action & Cinematography": 6.0,
@@ -1616,6 +1800,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "Michael Showalter's adaptation of Colleen Hoover's novel is a woeful endeavor that struggles to engage beyond its pulpy premise. Despite some campy elements and Anne Hathaway's presence, the film delivers a vapid experience with an eye-rolling plot. Most viewers are advised to skip this dismal psychosexual drama.",
     "weaknesses": "The film suffers from bumpy pacing, an eye-rolling plot, and paper-thin characters. Reviewers describe it as a shallow approximation of an erotic thriller with a protagonist who lacks inner life or stakes, resulting in a vapid psychosexual drama that blinks right when it should bite."
+  },
+  "1286656": {
+    "categories": {
+      "Action & Cinematography": 6.5,
+      "Comedy & Entertainment": 7.0,
+      "Direction": 7.5,
+      "Music & BGM": 7.0,
+      "Performances": 8.0,
+      "Story & Screenplay": 8.0
+    },
+    "comedy": "This is an underdog story with warmth rather than heavy tragedy. The entertainment is watching a man with no leverage negotiate like he has all of it, which gives the film a natural crowd-pleasing rhythm.",
+    "overall": 8.0,
+    "performances": "Anthony Ippolito carries the film as the young Sylvester Stallone, with AnnaSophia Robb and P.J. Byrne around him. Playing a living, famous man without turning it into an impression is the challenge, and the early audience response suggests it lands.",
+    "source": "FlickAtlas Review",
+    "story_plot": "An unknown actor writes a script and refuses every offer that would take the lead role away from him, betting his whole future on playing Rocky Balboa himself. The drama is not whether Rocky succeeds, since everyone knows that story, but what it cost Stallone to hold his line.",
+    "strengths": [
+      "True story with a built-in underdog hook",
+      "A fresh angle on a famous film",
+      "Strong early audience score",
+      "Peter Farrelly directing drama"
+    ],
+    "verdict": "Watch it if you love Rocky, boxing films, or stories about backing yourself when nobody else will. It suits a family audience too, since the appeal is determination rather than anything graphic.",
+    "weaknesses": "Biopics of living stars can soften the rough edges, and viewers with no attachment to Rocky may feel the stakes less. At 128 minutes it also has to sustain a story whose ending is public knowledge."
   },
   "1288069": {
     "categories": {
@@ -1829,6 +2036,29 @@ window.FA_REVIEWS = {
     "verdict": "GOAT is a charming, family-friendly animated adventure that pairs a gorgeous visual style with an inspiring message about dreaming big against the odds. Though it relies on a familiar sports fable formula and occasionally stumbles in its pacing, its warmth and strong performances make it a satisfying watch. Families and animation fans looking for a fun underdog story will find it well worth checking out.",
     "weaknesses": "While the movie is satisfying to watch, some parts come up a little shorter than others, and critics point out that it takes a fairly boilerplate premise of underdog aspiration that audiences have seen many times before in sports films. Additionally, some of its narrative parts struggle to maintain momentum as the film progresses, leaving certain sections feeling a bit weaker."
   },
+  "1300968": {
+    "categories": {
+      "Action & Cinematography": 8.0,
+      "Comedy & Entertainment": 5.5,
+      "Direction": 7.5,
+      "Music & BGM": 7.0,
+      "Performances": 7.5,
+      "Story & Screenplay": 7.5
+    },
+    "comedy": "There is no comedy to speak of; the entertainment is dread, spectacle and recognition. Familiar names in younger forms give long-time viewers a particular kind of tension that new viewers will feel differently.",
+    "overall": 7.5,
+    "performances": "Joseph Zada plays the young Haymitch, with Mckenna Grace, Ralph Fiennes and Jesse Plemons in the cast, directed by Francis Lawrence, who knows this world well. Fiennes as Snow is the casting that will draw many viewers by itself.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Panem, twenty-four years before the original story, as the reaping begins for the 50th Hunger Games, the Second Quarter Quell. Returning to Haymitch Abernathy's Games means the audience already knows he survives, so the drama is what surviving cost him.",
+    "strengths": [
+      "Haymitch's Games finally on screen",
+      "Ralph Fiennes as President Snow",
+      "Francis Lawrence returns to Panem",
+      "A Quarter Quell raises the cruelty"
+    ],
+    "verdict": "Watch it if you have followed the Hunger Games films and want the missing chapter. It is made for existing fans first, and for them the reaping morning alone will carry real charge.",
+    "weaknesses": "At 159 minutes it is a long sit, and a prequel whose survivor is known must work harder for suspense. New viewers should really start with the original films to feel the weight of the names."
+  },
   "1301421": {
     "categories": {
       "Action & Cinematography": 7.0,
@@ -1945,6 +2175,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "Hoppers is a visually striking animated feature that offers a tender story about empathy and connection alongside a creative premise. While it may not match the emotional depth of the studio's finest works, its standout voice performances and imaginative setup make it a worthwhile watch.",
     "weaknesses": "Reviewers note that the film lacks emotional depth and features a surprisingly dark tone that prevents it from reaching the heights of other Pixar stories. Some feel it lacks the necessary wit and suffers from a script that can feel tame."
+  },
+  "1327835": {
+    "categories": {
+      "Action & Cinematography": 7.0,
+      "Comedy & Entertainment": 7.0,
+      "Direction": 6.5,
+      "Music & BGM": 7.0,
+      "Performances": 7.0,
+      "Story & Screenplay": 6.5
+    },
+    "comedy": "Fantasy, drama and comedy are mixed in the way Tamil family entertainers do best, with the goddess's presence giving both spectacle and humour. At 144 minutes it is sized as a full family outing.",
+    "overall": 6.5,
+    "performances": "Nayanthara returns as Mookuthi Amman, with Urvashi, Regena Cassandrra and Yogi Babu in the cast, directed by Sundar C. Nayanthara in this role was the first film's draw, and Yogi Babu carries much of the comedy load.",
+    "source": "FlickAtlas Review",
+    "story_plot": "A queen gives her life shielding her young son from invaders, and the goddess Mookuthi Amman returns to guard the child. A mysterious woman carrying a new kind of evil stands against her, setting up a divine confrontation.",
+    "strengths": [
+      "Nayanthara returns as the goddess",
+      "Yogi Babu for the comedy",
+      "A mother protecting her child at the centre",
+      "Fantasy family entertainer"
+    ],
+    "verdict": "Watch it with family if you enjoyed the first Mookuthi Amman or like Tamil fantasy entertainers with comedy. Devotional audiences and Nayanthara fans are exactly who it is made for.",
+    "weaknesses": "Sequels to devotional-fantasy hits can lean on the first film's goodwill, and viewers outside the Tamil audience may miss some of the humour's flavour. The evil-versus-goddess plot is familiar by design."
   },
   "1339274": {
     "categories": {
@@ -2233,6 +2486,29 @@ window.FA_REVIEWS = {
     "verdict": "Udta Teer is a fun and entertaining spy comedy with a genuinely interesting premise. It doesn't maintain the same freshness throughout, but the performances and first-half humour make it a worthwhile watch. If you enjoy Ayushmann's comedy and quirky Bollywood entertainers, this one is worth giving a chance.",
     "weaknesses": "The second half becomes more serious and complicated, with multiple twists and identity changes that can become difficult to follow. Some songs slow down the momentum, and the film doesn't maintain the same comedic energy throughout."
   },
+  "1375441": {
+    "categories": {
+      "Action & Cinematography": 6.0,
+      "Comedy & Entertainment": 6.0,
+      "Direction": 7.5,
+      "Music & BGM": 6.0,
+      "Performances": 7.5,
+      "Story & Screenplay": 7.5
+    },
+    "comedy": "This is a drama-thriller about television itself, so the entertainment is unease: watching a man who staged morality for ratings lose control of his own show. There is little relief in it, by design.",
+    "overall": 7.0,
+    "performances": "Robert Pattinson plays Hansen, with Merritt Wever and Skyler Gisondo in the cast, directed by Lance Oppenheim. Pattinson in a role about performance and fame is a pointed piece of casting.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Chris Hansen built a television empire on confronting predators in front of cameras, and in 2006 he pushes for his biggest operation yet. It ends in a death, and the fame he was chasing turns into a reckoning over justice performed for ratings.",
+    "strengths": [
+      "Robert Pattinson as Chris Hansen",
+      "A story about TV justice gone wrong",
+      "Based on a notorious real operation",
+      "Merritt Wever in support"
+    ],
+    "verdict": "Watch it if you are interested in media ethics, true-crime television, or Pattinson's dramatic work. Go in expecting a sobering film, not a thriller that lets you relax.",
+    "weaknesses": "The subject matter is grim, and viewers who remember the original show may find the film's judgement of it uncomfortable in either direction. It is not light viewing despite the television setting."
+  },
   "1375646": {
     "categories": {
       "Action & Cinematography": 8.5,
@@ -2326,6 +2602,29 @@ window.FA_REVIEWS = {
     "verdict": "Shutterspeed is a compelling 25-minute Belgian drama that benefits greatly from Jasper De Maeseneer's direction and Lou Goossens' standout performance. It offers a tense look at power dynamics and makes for a worthwhile watch. Recommended for fans of character-driven short films.",
     "weaknesses": "While the dramatic premise is strong, viewers might find that short-form dramas exploring psychological power struggles carry a familiar narrative setup. The brevity of a 25-minute runtime leaves limited room to fully expand on every nuance of the evolving relationship between Cas and Jard."
   },
+  "1381071": {
+    "categories": {
+      "Action & Cinematography": 8.5,
+      "Comedy & Entertainment": 5.5,
+      "Direction": 8.0,
+      "Music & BGM": 7.5,
+      "Performances": 7.5,
+      "Story & Screenplay": 7.5
+    },
+    "comedy": "There is no comedy here and none is needed. The entertainment is scale with a human cost attached, which is what separated the previous film from routine monster movies.",
+    "overall": 7.5,
+    "performances": "Ryunosuke Kamiki and Minami Hamabe return, directed by Takashi Yamazaki, who made the previous chapter. Keeping the same human centre is the right call, since the audience's investment is in these people as much as the monster.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Japan has spent two years rebuilding after war and Godzilla together drove it below zero, and ordinary life has only just returned. Then a fresh threat arrives to crush that recovery, and this time the film promises an ending, one way or the other.",
+    "strengths": [
+      "Yamazaki and the lead cast return",
+      "Post-war Japan setting with real stakes",
+      "A sequel that raises the threat",
+      "Monster spectacle with a human core"
+    ],
+    "verdict": "Watch it if the previous Godzilla film moved you, or if you like monster movies where the people matter. See the earlier chapter first; this one builds directly on its ending.",
+    "weaknesses": "A sequel must match a predecessor that surprised the world, which is a high bar. Viewers coming only for destruction scenes should know the human story carries equal weight and screen time."
+  },
   "1381078": {
     "categories": {
       "Action & Cinematography": 6.0,
@@ -2350,6 +2649,29 @@ window.FA_REVIEWS = {
     "verdict": "Love of Your Life is a tender, melancholic romantic drama that serves as a comforting watch for a heart needing a hug. While it hits a slow patch in its second half and may not leave a lasting emotional impact for everyone, the strong performances and genuine emotional core make it worth your time. Recommended for fans of mature romantic dramas looking for a comforting cinematic experience.",
     "weaknesses": "Despite a surprisingly amazing first half, the film eventually slows down and leaves its promise only half-fulfilled. For the average viewer, it is ultimately a serviceable romantic drama that is more likely to occupy two hours of your time than leave much of a lasting emotional impact."
   },
+  "1381273": {
+    "categories": {
+      "Action & Cinematography": 7.0,
+      "Comedy & Entertainment": 6.0,
+      "Direction": 7.5,
+      "Music & BGM": 6.5,
+      "Performances": 8.0,
+      "Story & Screenplay": 7.5
+    },
+    "comedy": "This is a crime drama, not a caper, so the entertainment is tension rather than laughs. The question driving it is how far family loyalty stretches once money and fear enter the room.",
+    "overall": 7.5,
+    "performances": "Miles Teller and Adam Driver play the brothers, with Scarlett Johansson also in the cast, under director James Gray. That pairing gives the family conflict weight, since both actors are good at men who cannot say what they feel.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Two brothers get pulled into a scheme that looks too good to be true and find themselves dealing with the Russian mafia, where every favour has a price. As the danger grows, the real damage is to the bond between the brothers themselves.",
+    "strengths": [
+      "Teller and Driver as brothers",
+      "James Gray's grounded crime style",
+      "Family stakes inside a mafia story",
+      "Tight 115-minute runtime"
+    ],
+    "verdict": "Watch it if you like serious crime dramas where the family story matters as much as the danger. It is a good choice for viewers who prefer tension and acting over shootouts.",
+    "weaknesses": "Crime stories about a deal gone wrong are familiar territory, so the film lives or dies on character rather than surprise. Viewers wanting fast action may find the pace deliberate."
+  },
   "1384216": {
     "categories": {
       "Action & Cinematography": 6.0,
@@ -2372,6 +2694,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "Ridley Scott's post-apocalyptic thriller offers solid acting and flashes of visual acumen, but a weak and paint-by-numbers script ultimately holds it back. While it may feel too slow and bleak for those expecting a high-octane action film, it still holds some merit for fans of atmospheric survival dramas. Recommended with reservations for viewers willing to overlook narrative shortcomings in favor of strong performances.",
     "weaknesses": "The film is hampered by a surface-level, weak script that relies on well-worn post-apocalyptic tropes without enough psychological tension. Reviewers noted that it suffers from clunky dialogue, a muddy timeline, and a slow, bleak pace that can make the future setting feel boring and cluttered with symbolic gimmicks."
+  },
+  "1384528": {
+    "categories": {
+      "Action & Cinematography": 8.0,
+      "Comedy & Entertainment": 6.0,
+      "Direction": 7.5,
+      "Music & BGM": 7.0,
+      "Performances": 8.0,
+      "Story & Screenplay": 7.5
+    },
+    "comedy": "This is an action thriller, so the entertainment is infiltration tension and set pieces rather than comedy. At 178 minutes it is built as a large-scale star vehicle, and viewers should settle in accordingly.",
+    "overall": 7.5,
+    "performances": "Dhanush and Mammootty headline, with Sai Pallavi also in the cast, directed by Rajkumar Periasamy. Dhanush opposite Mammootty is the event here: two generations of South Indian stardom in one undercover story.",
+    "source": "FlickAtlas Review",
+    "story_plot": "An undercover operative works his way inside a red sanders smuggling network that stretches across borders, moving through the temple towns of Tirupati and Tiruvannamalai. A covert task force, Operation Mole, aims to bring the cartel down from the inside.",
+    "strengths": [
+      "Dhanush and Mammootty together",
+      "Undercover operative inside a syndicate",
+      "Temple-town settings of Tirupati",
+      "Sai Pallavi in the cast"
+    ],
+    "verdict": "Watch it if you follow Dhanush or Mammootty, or like big South Indian action thrillers with an undercover hook. Fans of either star are the audience this was made for.",
+    "weaknesses": "Nearly three hours is a long runtime for a thriller, and undercover-cop stories are familiar, so pacing matters. Viewers new to Dhanush's work may find the star treatment takes some getting used to."
   },
   "1389149": {
     "categories": {
@@ -2464,6 +2809,29 @@ window.FA_REVIEWS = {
     "verdict": "Cocktail 2 offers a breezy relationship drama set against the stunning backdrop of Sicily, anchored by strong performances from its star cast. However, it struggles with emotional depth and leans too heavily into melodrama and a messy love triangle. Watch it some day for the gorgeous locations and the lead performances, but temper your expectations.",
     "weaknesses": "The film leans heavily into melodrama and emotional excess, moving away from the breezy charm of the original. Reviewers note it reduces relationships to a joke and can feel like a confused and tedious love triangle. The ends of philosophy and non-trivial conversations do not always justify the means."
   },
+  "1395627": {
+    "categories": {
+      "Action & Cinematography": 7.5,
+      "Comedy & Entertainment": 6.0,
+      "Direction": 7.0,
+      "Music & BGM": 7.0,
+      "Performances": 7.0,
+      "Story & Screenplay": 7.0
+    },
+    "comedy": "The entertainment is adventure-mystery: carvings, prophecy and a race against time. With three seekers who want different things from the treasure, the film has natural conflict built into its team.",
+    "overall": 7.0,
+    "performances": "Naga Chaitanya Akkineni leads, with Meenakshi Chaudhary, Sparsh Shrivastava and Jayaram in the cast, directed by Karthik Varma Dandu. Jayaram's presence gives the archaeology side a familiar, trusted face.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Ancient cave carvings point to a prophecy about royal blood and the end of the world, and three very different people chase it: a treasure hunter after riches, an archaeologist who cannot let go, and a history student who believes. Their race is against time and each other.",
+    "strengths": [
+      "Treasure hunt with a prophecy hook",
+      "Three seekers, three motives",
+      "Naga Chaitanya leading an adventure",
+      "Ancient carvings and royal lineage"
+    ],
+    "verdict": "Watch it if you like treasure-hunt adventures with mythology and mystery mixed in. Fans of Naga Chaitanya and of Indian adventure films are the natural audience.",
+    "weaknesses": "At 174 minutes the adventure has to keep moving to justify its length, and prophecy plots can tangle. Viewers wanting a tight thriller may find the scale large."
+  },
   "1396869": {
     "categories": {
       "Action & Cinematography": 6.0,
@@ -2486,6 +2854,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "Diés Iraé is a mixed horror thriller that offers interesting ideas about trauma and hauntings, anchored by capable performances. While it promises a lot through its chilling premise and atmospheric direction, it ultimately stumbles in its execution. Horror fans may find it worth a watch for its unique handling of grief, but temper expectations regarding its overall delivery.",
     "weaknesses": "Despite promising so much with its eerie setup and strong thematic foundations, the film ultimately struggles to maintain its momentum. Reviewers point out that the project is a disappointing film that failed to deliver fully on its early potential. Some pacing issues and narrative execution flaws hold it back from greatness."
+  },
+  "1400336": {
+    "categories": {
+      "Action & Cinematography": 6.0,
+      "Comedy & Entertainment": 7.5,
+      "Direction": 7.0,
+      "Music & BGM": 6.0,
+      "Performances": 7.5,
+      "Story & Screenplay": 6.5
+    },
+    "comedy": "The comedy is the old Focker machinery with a new part fitted: Jack's approval, once impossible to earn, is now given to the wrong person too easily. That reversal is a smart way to restart the series' favourite joke.",
+    "overall": 7.0,
+    "performances": "Ben Stiller and Robert De Niro return as Greg and Jack, with Ariana Grande as Olivia and Skyler Gisondo as Henry. Grande joining this cast is the novelty, and the Stiller-De Niro dynamic remains the reason the series exists.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Henry Focker has chosen Olivia, a former hostage negotiator with a will of iron, and on paper they look like a terrible match. The shock for Greg is that Jack Byrnes adores her on sight, welcoming her into his Circle of Trust and upending the family before his 80th birthday.",
+    "strengths": [
+      "Stiller and De Niro together again",
+      "Ariana Grande joins the Fockers",
+      "The Circle of Trust joke, reversed",
+      "A family comedy for a broad audience"
+    ],
+    "verdict": "Watch it with family if the earlier Focker films are shared favourites in your house. It is built for that audience, and for a relaxed comedy evening it asks very little of you.",
+    "weaknesses": "Franchise comedy sequels live on nostalgia, and viewers who tired of the formula will not be converted. The humour depends heavily on how much affection you still have for these characters."
   },
   "1400940": {
     "categories": {
@@ -2510,6 +2901,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "Clayface is a gritty, R-rated horror throwback that gets the job done for Halloween with plenty of delicious squirms. Though it takes some time to find its groove, horror fans looking for a grotesque comic book adaptation should check it out.",
     "weaknesses": "Reviewers note that the film is underbaked and takes a while to find its groove. It can feel a bit tentative in exploring its horror territory and wants to tell a sympathetic villain origin story without fully trusting the audience to handle moral complexity."
+  },
+  "1402181": {
+    "categories": {
+      "Action & Cinematography": 7.5,
+      "Comedy & Entertainment": 8.0,
+      "Direction": 7.5,
+      "Music & BGM": 7.0,
+      "Performances": 7.5,
+      "Story & Screenplay": 7.0
+    },
+    "comedy": "Comedy is built into the team dynamic: an officer who wants order, handed colleagues who bring chaos. Mixing crime, romance and action around that gives the film several ways to entertain at once.",
+    "overall": 7.5,
+    "performances": "Suriya plays Inbaraj, with Nazriya Nazim and Naslen in the cast, directed by Jithu Madhavan. Suriya in a lighter, team-based police story is a change of pace from his intense roles, and that contrast is part of the appeal.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Officer Inbaraj is ordered back onto a case he abandoned years earlier, and this time he is saddled with a team that cannot stop causing trouble. Solving the case means first surviving his own colleagues, which is where much of the fun sits.",
+    "strengths": [
+      "Suriya in a comic police role",
+      "Chaotic-team investigation hook",
+      "Nazriya Nazim and Naslen in support",
+      "Crime, comedy and romance together"
+    ],
+    "verdict": "Watch it if you are a Suriya fan or like police stories with humour and a team dynamic. It suits a family audience that wants crime without heaviness.",
+    "weaknesses": "At 149 minutes with this many genres, the film has a lot to balance, and tonal shifts may not suit everyone. An unfinished-case plot also needs its twists to land."
   },
   "1408162": {
     "categories": {
@@ -2700,6 +3114,29 @@ window.FA_REVIEWS = {
     "verdict": "Kara is a soaring heist drama that works wonderfully for the longest time before shifting into more predictable territory. It is worth a watch for Dhanush's grounded performance and the stylish 1991 period atmosphere, even if its second half falters.",
     "weaknesses": "The film is pegged down by a few dramatic blotches and suffers from a weak second half that takes a rather safe route to conformity. Predictable melodrama and familiar plotting limit its overall impact, preventing the narrative from feeling entirely fresh despite its stylish wrapper."
   },
+  "1437511": {
+    "categories": {
+      "Action & Cinematography": 8.0,
+      "Comedy & Entertainment": 7.0,
+      "Direction": 7.5,
+      "Music & BGM": 6.5,
+      "Performances": 7.5,
+      "Story & Screenplay": 7.0
+    },
+    "comedy": "The entertainment is the modern twist on the heist formula: the robbers want an audience, which is both their brand and their biggest risk. That tension between showing off and staying hidden drives the fun.",
+    "overall": 7.5,
+    "performances": "Nicholas Hoult and Zoë Kravitz lead the crew, with Anna Sawai also in the cast, directed by David Leitch. Leitch's background is action choreography, so the heists are the set pieces to judge the film by.",
+    "source": "FlickAtlas Review",
+    "story_plot": "This crew does not hide its bank jobs; it livestreams them, building a following with every heist. Fame, though, is evidence, and an experienced FBI agent working with a gifted engineer begins closing the net while the robbers plan the biggest job of their run.",
+    "strengths": [
+      "Heists broadcast live is a fresh hook",
+      "David Leitch directing action",
+      "Hoult and Kravitz leading the crew",
+      "Cat-and-mouse with an FBI duo"
+    ],
+    "verdict": "Watch it if you enjoy heist movies and action with a modern, online twist. It suits viewers who want pace and style over realism, and it pairs well with a popcorn evening.",
+    "weaknesses": "Heist films stand on their twists, and a premise this high-concept has to keep topping itself. Viewers who prefer grounded crime may find the social-media angle too glossy."
+  },
   "1437703": {
     "categories": {
       "Action & Cinematography": 6.5,
@@ -2859,6 +3296,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "Gajab Raat is a worthwhile watch primarily for fans of intense crime thrillers and stellar lead acting. Manoj Bajpayee saves the day and keeps viewers hooked even when the film meanders. It earns a solid recommendation for anyone looking for an engaging night-time thriller on Netflix.",
     "weaknesses": "Despite a strong start and engaging lead performances, the film occasionally meanders as it develops its narrative. Some parts of the plot feel familiar and derivative of previous sagas about bent cops and greedy politicians, leading to an uneven pacing that holds the overall experience back."
+  },
+  "1458099": {
+    "categories": {
+      "Action & Cinematography": 6.5,
+      "Comedy & Entertainment": 6.5,
+      "Direction": 7.5,
+      "Music & BGM": 6.5,
+      "Performances": 8.0,
+      "Story & Screenplay": 8.0
+    },
+    "comedy": "The entertainment is character and jeopardy in equal measure. There is dry humour in a craftsman whose world has gone cashless, but the film keeps the danger close enough that the laughs never relax you fully.",
+    "overall": 7.5,
+    "performances": "John Turturro leads, with Steve Buscemi and Giancarlo Esposito in the cast, which is exactly the kind of line-up a New York crime story wants. At only 88 minutes, every performance has to count, and these actors rarely waste a scene.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Harry Lehman is an ageing pickpocket in a New York that no longer carries cash, caring for his disabled wife while his trade dries up. When he steals a USB stick and sells it on, not knowing its value, he has to get it back before a crime family collects its debt.",
+    "strengths": [
+      "John Turturro in a tailor-made role",
+      "A pickpocket in a cashless city is a sharp hook",
+      "Buscemi and Esposito in support",
+      "Tight 88-minute runtime"
+    ],
+    "verdict": "Watch it if you like New York crime stories, character actors, and films that finish before they outstay their welcome. It is an easy recommendation for an evening when you want tension without a three-hour commitment.",
+    "weaknesses": "A small, character-led crime film will not satisfy viewers wanting large set pieces. Its pleasures are quiet ones, and the stakes are personal rather than spectacular."
   },
   "1458300": {
     "categories": {
@@ -3024,6 +3484,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "Ikka relies heavily on its leading stars and a few riveting dramatic confrontations to keep viewers engaged. While the performances by Sunny Deol and Tillotama Shome stand out, the overall execution feels dated and uneven. It is a mixed watch suited mainly for fans of traditional courtroom dramas.",
     "weaknesses": "The writing suffers at several places, making the screenplay a mixed bag. Furthermore, the film unfolds like a quintessential nineties courtroom potboiler that is often at odds with contemporary sensibilities."
+  },
+  "1489396": {
+    "categories": {
+      "Action & Cinematography": 5.5,
+      "Comedy & Entertainment": 6.0,
+      "Direction": 7.0,
+      "Music & BGM": 7.5,
+      "Performances": 8.0,
+      "Story & Screenplay": 7.5
+    },
+    "comedy": "The entertainment is performance itself: Tamasha and Lavani are vibrant, musical traditions, so the film's energy comes from the stage. Drama carries the journey between the performances.",
+    "overall": 7.0,
+    "performances": "Shraddha Kapoor plays Vithabai, with Randeep Hooda, Mohammed Zeeshan Ayyub and Siddharth Jadhav in the cast, directed by Laxman Utekar. Kapoor in a folk-performer biopic is a demanding, transformative role, and the supporting cast is strong.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Vithabai Narayangaonkar came from modest beginnings and rose and became a celebrated name in Maharashtra's Tamasha and Lavani tradition. Her story is about folk theatre, ambition, and what it took for a woman to own that stage.",
+    "strengths": [
+      "Shraddha Kapoor as Vithabai",
+      "Marathi folk theatre on the big screen",
+      "Randeep Hooda and Zeeshan Ayyub",
+      "A celebrated artist's life story"
+    ],
+    "verdict": "Watch it if you are interested in Marathi culture, folk theatre, or strong female-led biopics. It suits viewers who enjoy performance-driven dramas and stories of artists rising from nothing.",
+    "weaknesses": "At 172 minutes it asks patience, and viewers unfamiliar with Tamasha may need the film to teach them why it matters. Biopics of performers also risk becoming a chain of stage numbers."
   },
   "1497970": {
     "categories": {
@@ -3236,6 +3719,29 @@ window.FA_REVIEWS = {
     "verdict": "We Were Here is a brief, imaginative short that uses a strange form of protest to highlight modern anxieties about automation. Led by a capable cast including Satish Kashyap and Kalpana Gagdekar, it provides a quick and memorable watch. Recommended for viewers looking for concise and unconventional drama.",
     "weaknesses": "The extremely short 10-minute runtime leaves very little room to deeply explore the characters or the complexities of the automated threat. Additionally, the premise might stretch suspension of disbelief for some viewers who expect a more traditional narrative structure."
   },
+  "1538497": {
+    "categories": {
+      "Action & Cinematography": 7.0,
+      "Comedy & Entertainment": 7.0,
+      "Direction": 6.5,
+      "Music & BGM": 6.5,
+      "Performances": 7.0,
+      "Story & Screenplay": 6.5
+    },
+    "comedy": "The comedy comes from the mother-daughter mismatch: one reckless, one careful, both out of their depth. At 103 minutes it keeps the pace family-friendly, with the spectacle aimed at younger viewers.",
+    "overall": 6.5,
+    "performances": "Hailee Steinfeld voices Billie and Rashida Jones voices Alice, with Jodie Foster as Queen Celeste. That is a strong voice cast for an animated family film, and the mother-daughter pairing gives it heart beyond the magic.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Billie is a teenager whose newly discovered magic blows up her ordinary suburban life and drops her into Hexe, a realm of witches. Her careful mother Alice is dragged along, and together they dig into family secrets with consequences for that whole world.",
+    "strengths": [
+      "Mother-daughter story at the centre",
+      "Steinfeld, Jones and Foster voice cast",
+      "A whole witch realm to explore",
+      "Family-friendly runtime"
+    ],
+    "verdict": "Watch it with children who like magic and adventure, especially mothers and daughters together. Families wanting a gentle animated outing will be well served; adults going alone may find it familiar.",
+    "weaknesses": "Magical-girl-discovers-her-powers is well-trodden ground, so the film needs its family story to stand out. The early audience score on this page is the softest of the season's animated titles, which suggests it charms more than it dazzles."
+  },
   "1541477": {
     "categories": {
       "Action & Cinematography": 6.0,
@@ -3396,6 +3902,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "Baramulla is an atmospheric and thrilling Netflix mystery that offers a unique look at Kashmir through a dark, supernatural lens. While the narrative suffers from scattered plotting and holding back too many answers in the middle, strong performances and a gripping atmosphere make it worth a stream for fans of slow-burning horror-thrillers.",
     "weaknesses": "Reviewers note that when the supernatural enters the frame, it raises more questions than it answers, holding back too much and leaving viewers slightly in the dark. Some audience feedback also suggests that the storytelling was somewhat mediocre with scattered plots where characters lost the plot mid-movie before the last thirty minutes saved the sequence."
+  },
+  "1567605": {
+    "categories": {
+      "Action & Cinematography": 6.5,
+      "Comedy & Entertainment": 7.0,
+      "Direction": 7.5,
+      "Music & BGM": 7.0,
+      "Performances": 8.0,
+      "Story & Screenplay": 7.5
+    },
+    "comedy": "The entertainment is in watching a hard man crack open, with the spirits giving the film its structure and its scares. A fantasy-comedy label promises some lightness around a story that is, at heart, about regret.",
+    "overall": 7.5,
+    "performances": "Johnny Depp plays Ebenezer Scrooge, with Rupert Grint as Bob Cratchit and Daisy Ridley also in the cast, directed by Ti West. Depp in a role this theatrical is the draw, and Grint is a natural fit for Cratchit's warmth.",
+    "source": "FlickAtlas Review",
+    "story_plot": "A miserly old man receives a series of night visitors: first his dead business partner, then three spirits showing him Christmas past, present and still to come. Each visit strips away another excuse, until he must decide whether he can change.",
+    "strengths": [
+      "Johnny Depp as Scrooge",
+      "A classic Christmas story retold",
+      "Rupert Grint as Bob Cratchit",
+      "Ti West directing outside horror"
+    ],
+    "verdict": "Watch it in the Christmas season with family, or if you collect versions of A Christmas Carol. Depp's Scrooge is the reason to choose this one over the others on the shelf.",
+    "weaknesses": "Everyone knows how this story ends, so the film must win on performance and atmosphere rather than surprise. Viewers who have seen many versions may need the casting to justify one more."
   },
   "1568063": {
     "categories": {
@@ -5123,6 +5652,29 @@ window.FA_REVIEWS = {
     "verdict": "The Fantastic Four: First Steps serves as a solid foundation and a successful course correction for the team. With strong performances and a vibrant retro-futuristic world, it comes recommended as a fun adventure for fans of the genre.",
     "weaknesses": "While the movie is largely enjoyable, reviewers note that it is a flawed production with a familiar setup that tosses viewers straight into the deep end from the first frame. Some viewers may find the heavy reliance on multiverse lore and comic book-style action to be a standard formula."
   },
+  "656908": {
+    "categories": {
+      "Action & Cinematography": 8.0,
+      "Comedy & Entertainment": 6.0,
+      "Direction": 7.5,
+      "Music & BGM": 7.5,
+      "Performances": 7.5,
+      "Story & Screenplay": 7.0
+    },
+    "comedy": "Entertainment here is grandeur rather than humour. A 208-minute runtime tells you the film wants immersion in the world and its rituals, not a quick retelling, and viewers should plan for that length.",
+    "overall": 7.0,
+    "performances": "Ranbir Kapoor plays Prince Rama, Yash plays Ravana and Sai Pallavi plays Sita, directed by Nitesh Tiwari. The casting is the headline: three stars carrying roles the audience already has deep feelings about.",
+    "source": "FlickAtlas Review",
+    "story_plot": "A young prince and princess marry, are exiled, and begin the legendary journey that the whole country knows by heart. This first chapter is about love, duty and destiny setting the stage, so it plays as the opening movement of a much larger epic.",
+    "strengths": [
+      "Ranbir, Yash and Sai Pallavi in iconic roles",
+      "Epic scale and production ambition",
+      "A story every Indian viewer knows",
+      "Directed by Nitesh Tiwari"
+    ],
+    "verdict": "Watch it if you want the Ramayana told as a big-screen epic and can give it the time it asks for. Devotees of the story and fans of the three leads are the natural audience; go in expecting chapter one, not the whole journey.",
+    "weaknesses": "Three and a half hours is a real commitment, and a first chapter that sets the stage can feel like preparation for a later payoff. Comparisons with earlier versions are unavoidable for a story this loved."
+  },
   "687163": {
     "categories": {
       "Action & Cinematography": 7.5,
@@ -5331,6 +5883,29 @@ window.FA_REVIEWS = {
     "verdict": "Titans (2026) is an ambitious fantasy and thriller directed by Prince Joy that showcases great production quality and a strong cast including Jayasurya and Vinayakan. While some aspects of the writing and execution feel inadequate, its unique blend of a heist and blurring reality makes it worth a look for fans of fantasy. Viewers looking for an unpredictable genre experiment may find it interesting despite its flaws.",
     "weaknesses": "Reviewers of similar projects point out that inadequate or weak writing can hinder an ambitious concept. The execution occasionally struggles to maintain its momentum as the reality-blurring journey unfolds. This can lead to a preachy tone at its core that might not resonate with every viewer."
   },
+  "891621": {
+    "categories": {
+      "Action & Cinematography": 6.5,
+      "Comedy & Entertainment": 7.0,
+      "Direction": 8.5,
+      "Music & BGM": 6.5,
+      "Performances": 8.5,
+      "Story & Screenplay": 8.0
+    },
+    "comedy": "Martin McDonagh's comedy is the dry, dark kind that sits inside serious material rather than relieving it. The entertainment is in the dialogue and the discomfort, which is exactly his signature.",
+    "overall": 8.0,
+    "performances": "John Malkovich and Sam Rockwell play the agents, with Steve Buscemi as their chief. That is a cast built for McDonagh's writing, and the early audience score on this page is among the strongest of the season.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Easter Island, 1973, with Chile on the edge of a coup: two CIA men, Chris and Lee, are sent there by their chief MJ on business that is never quite explained. Old secrets between the partners and Chris's friendship with two rebellious students put the whole trip at risk.",
+    "strengths": [
+      "Martin McDonagh writing and directing",
+      "Malkovich, Rockwell and Buscemi",
+      "Easter Island as a setting",
+      "Strong early audience score"
+    ],
+    "verdict": "Watch it if you liked McDonagh's earlier films or enjoy dark comedy with real acting weight. It is a film for adults who like their humour with an edge.",
+    "weaknesses": "McDonagh's tone divides viewers: some find the darkness funny, others find it bleak. The historical backdrop also asks for patience rather than action."
+  },
   "911430": {
     "categories": {
       "Action & Cinematography": 8.5,
@@ -5399,6 +5974,29 @@ window.FA_REVIEWS = {
     ],
     "verdict": "Christmas at the Kringles strands a talented cast in a cheap and unfunny holiday horror-comedy that fails to live up to its fun premise. With bad acting, uninspired action, and haphazard plotting, this is a yuletide gift best left unopened. Viewers are better off holding out for a better holiday horror favorite instead.",
     "weaknesses": "The film suffers from haphazard plotting, horrible lighting, and uninspired action that comes too late to matter. Reviewers call it a ghastly mess and one of the worst movies of the year, pointing out that its cheap horror-comedy blend is terribly directed and ultimately a miserable experience."
+  },
+  "940009": {
+    "categories": {
+      "Action & Cinematography": 7.5,
+      "Comedy & Entertainment": 7.0,
+      "Direction": 8.0,
+      "Music & BGM": 7.0,
+      "Performances": 7.5,
+      "Story & Screenplay": 7.5
+    },
+    "comedy": "The fun is in the collision of old-school noir habits with a science-fiction city. Animation lets the film lean into that contrast visually, so the entertainment value is as much design as plot.",
+    "overall": 7.5,
+    "performances": "Sam Rockwell voices Gunn and Scarlett Johansson voices Venus Nova, with Tom Waits in the cast as well. That is a strong voice line-up for a film where character has to come through performance and drawing together.",
+    "source": "FlickAtlas Review",
+    "story_plot": "Metropia is a vast city built from a 1939 imagination of the future, and private detective Raymond Gunn works its streets. A case pulling together alien visitors, a killing and a famous media personality named Venus Nova lands on his desk, and the noir machinery starts turning.",
+    "strengths": [
+      "Brad Bird directing animation again",
+      "Noir mystery in a retro-future city",
+      "Rockwell and Johansson voice leads",
+      "A premise unlike the usual family animation"
+    ],
+    "verdict": "Watch it if you like detective stories, Brad Bird's earlier work, or animation made for adults. It is a good pick for viewers who want a mystery with a distinctive look rather than another superhero cartoon.",
+    "weaknesses": "A 120-minute animated noir is aimed at an older audience than most animation, so families expecting a simple kids' film may be surprised. The mystery also has to compete with the world-building for attention."
   },
   "950028": {
     "categories": {

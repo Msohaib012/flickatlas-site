@@ -13,6 +13,12 @@ concurrency:
 jobs:
   reviews:
     runs-on: ubuntu-latest
+    # Bounded (2026-12-21): no timeout here meant a stuck reviews run
+    # could hold the shared flickatlas-site-writes concurrency group
+    # for hours and block the hourly pipeline. The script caps itself
+    # (6 new / 12 searched / 480s); these timeouts are the backstop
+    # so the commit + deploy tail always runs.
+    timeout-minutes: 25
     permissions:
       contents: write
     steps:
@@ -22,8 +28,12 @@ jobs:
           python-version: '3.12'
       - name: Movie reviews (Gemini)
         id: reviews
+        timeout-minutes: 12
         continue-on-error: true
         env:
+          REVIEWS_PER_RUN: '6'
+          REVIEWS_MAX_CANDIDATES: '12'
+          REVIEWS_TIME_BUDGET_SECONDS: '480'
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}

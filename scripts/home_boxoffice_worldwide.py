@@ -916,14 +916,9 @@ def mojo_worldwide(html: str) -> tuple[int, int, int] | None:
                 return int(lines[j].replace("$", "").replace(",", ""))
         return None
 
-    for i, line in enumerate(lines):
-        if line != "Worldwide":
-            continue
-        worldwide = amount_at(i + 1)
-        if worldwide is None:
-            continue
+    def components(indices) -> tuple[int | None, int | None]:
         domestic = international = None
-        for k in range(max(0, i - 10), i):
+        for k in indices:
             label = lines[k]
             if label == "Domestic" or label.startswith("Domestic ("):
                 value = amount_at(k + 1)
@@ -933,11 +928,32 @@ def mojo_worldwide(html: str) -> tuple[int, int, int] | None:
                 value = amount_at(k + 1)
                 if value is not None:
                     international = value
-        if domestic is not None and international is not None \
-                and domestic + international == worldwide:
-            return domestic, international, worldwide
-        if domestic is not None and international is None and domestic == worldwide:
-            return domestic, 0, worldwide
+        return domestic, international
+
+    for i, line in enumerate(lines):
+        if line != "Worldwide":
+            continue
+        worldwide = amount_at(i + 1)
+        if worldwide is None:
+            continue
+        # Mojo's summary block has carried the components on BOTH sides
+        # of the Worldwide row: Domestic/International first (the layout
+        # this lane was built on), then — from late November 2026 —
+        # Worldwide first with Domestic/International below it. That
+        # reorder silently zeroed every Mojo read and froze the
+        # homepage World totals at their 2026-11-27 values. Try the
+        # rows above first (original layout), then the rows below; the
+        # sum-check below still decides, so a stray amount elsewhere on
+        # the page can never be accepted either way.
+        for indices in (range(max(0, i - 10), i),
+                        range(i + 1, min(len(lines), i + 13))):
+            domestic, international = components(indices)
+            if domestic is not None and international is not None \
+                    and domestic + international == worldwide:
+                return domestic, international, worldwide
+            if domestic is not None and international is None \
+                    and domestic == worldwide:
+                return domestic, 0, worldwide
     return None
 
 
@@ -1305,8 +1321,19 @@ def run_refresh(*, tavily_fn=None, gemini_fn=None, kv_read=None, kv_write=None,
         existing = snapshot["reports"].get(movie_id, {}).get("cumulative_total")
         if isinstance(existing, dict) and existing.get("method") == "paired_components":
             continue
-        if isinstance(existing, dict) and search_failures < search_attempts:
-            continue  # search lane is alive; its stored figure stands
+        if isinstance(existing, dict):
+            existing_date = existing.get("observed_date") or existing.get("as_of")
+            if isinstance(existing_date, str) and existing_date >= today_pkt:
+                continue  # already observed today; nothing fresher to read
+            if existing.get("method") != "mojo_direct" \
+                    and search_failures < search_attempts:
+                # A search-lane figure stands while that lane is alive.
+                # A stale Mojo figure does NOT: it is this lane's own
+                # record, and skipping it whenever searches merely
+                # succeed (even with zero accepted) froze candidate
+                # totals indefinitely — the stale-refresh lane below
+                # only covers titles that left the selection.
+                continue
         metric = mojo_direct_metric(item, now_iso, today_pkt)
         if metric:
             report = snapshot["reports"].setdefault(movie_id, {})

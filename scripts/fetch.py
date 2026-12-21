@@ -65,6 +65,9 @@ from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from urllib.parse import urljoin, urlparse
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from news_scope import off_topic_reason  # noqa: E402
+
 try:
     # Per-run record for the stats dashboard (out/step-runs.json).
     # A missing/broken helper must never break this script.
@@ -533,6 +536,19 @@ def main():
                                 "published": pub_raw, "via": via, "reason": "sports-livestream"})
                 seen[url] = now_iso()
                 return False
+            # Scope gate (scripts/news_scope.py): politics / sports /
+            # shopping deals / weather / business / ghair-entertainment
+            # crime-accident queue me ghus hi nahi sakte — chahe koi
+            # category keyword (tour, crore, finale...) match kar jaye.
+            # Entertainment signal wali adjacent story (film par
+            # minister ka bayan, OTT deal) gate se guzar jati hai.
+            scope_reason = off_topic_reason(title)
+            if scope_reason:
+                dropped.append({"source": source, "title": title, "url": url,
+                                "published": pub_raw, "via": via,
+                                "reason": scope_reason})
+                seen[url] = now_iso()
+                return False
             cat, is_fallback = classify(title, url)
             if is_fallback and is_non_entertainment_source(entry):
                 # Tech/viral-general source ki unmatched story: Movies fallback nahi.
@@ -623,7 +639,8 @@ def main():
                 previous_queue = json.load(f)
             queued_urls = {q.get("url") for q in queue}
             for old in previous_queue:
-                if old.get("source") in skipped_sources and old.get("url") not in queued_urls:
+                if old.get("source") in skipped_sources and old.get("url") not in queued_urls \
+                        and not off_topic_reason(old.get("title")):
                     queue.append(old)
                     queued_urls.add(old.get("url"))
         except (OSError, ValueError, TypeError):

@@ -39,6 +39,7 @@ import time
 # Sibling module: the shared box-office row gate (validate_box_row).
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import boxoffice_extract
+from news_scope import off_topic_reason
 
 try:
     # Per-run record for the stats dashboard (out/step-runs.json).
@@ -258,6 +259,15 @@ def main():
     feed = []
     added, skipped = 0, 0
     for a in articles:
+        # Scope gate — merge last gate hai: off-topic headline
+        # articles-data.js me kabhi nahi likhi jayegi, chahe upar
+        # ke kisi stage se nikal aayi ho. Har rejection log hoti hai.
+        scope_reason = off_topic_reason(a.get("headline"))
+        if scope_reason:
+            print(f"articles: scope gate rejected ({scope_reason}): "
+                  f"{(a.get('headline') or '')[:80]}")
+            skipped += 1
+            continue
         url = (a.get("source_url") or "").strip()
         if not url:
             skipped += 1

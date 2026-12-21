@@ -23,6 +23,9 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from news_scope import off_topic_reason  # noqa: E402
+
 try:
     # Per-run record for the stats dashboard (out/step-runs.json).
     # A missing/broken helper must never break this script.
@@ -302,6 +305,13 @@ def build_news(queue_path, registry_path):
     # writing. An article reaches the feed only after it is actually
     # published (present in js/articles-data.js); the publish-export merge
     # above supplies the entry, this filter enforces the gate.
+    # Scope gate: feed film/TV/entertainment hi rakhe — carry-forward
+    # aur archive backfill se purani off-topic entries bhi yahin girti
+    # hain, warna wo 15 din tak homepage/news par rehti.
+    before_scope = len(items)
+    items = [i for i in items if not off_topic_reason(i.get("title"))]
+    if before_scope != len(items):
+        print(f"scope filter: dropped {before_scope - len(items)} off-topic feed items")
     published = published_article_ids()
     before_filter = len(items)
     items = [i for i in items if i["id"] in published]

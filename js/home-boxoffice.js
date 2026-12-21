@@ -630,7 +630,12 @@
           const rep = reps[String(x.id)] || {};
           const hasVerified = rep.cumulative_total && Number(rep.cumulative_total.amount) > 0;
           const ww = worldwide && worldwide[String(x.id)];
-          const hasWorldwide = ww && Number(ww.total_usd) > 0;
+          // The seed total must be DISPLAYABLE, not merely present:
+          // explicitWorldwideTotal rejects records without a source URL
+          // (every worldwide-seed.json entry), so a bare total_usd check
+          // admitted titles whose Total cell could only ever render
+          // "Not reported" (Wildwood/Klara and the Sun, 2026-12-21).
+          const hasWorldwide = !!explicitWorldwideTotal(ww, todayIST);
           if (!hasVerified && !hasWorldwide) continue;
         }
       }

@@ -683,6 +683,81 @@ class WorldCumulativeAcceptanceTests(unittest.TestCase):
                          "the snapshot keeps the exact schema the worker route consumes")
 
 
+class MojoDirectLaneTests(unittest.TestCase):
+    """Mojo summary-block parser + stale candidate refresh (2026-12-21).
+
+    Mojo reordered its summary block in late November 2026 (Worldwide
+    first, Domestic/International below). The parser only looked above
+    the Worldwide row, so every Mojo read returned None and the
+    homepage World totals froze at their 2026-11-27 values while the
+    snapshot timestamp kept updating."""
+
+    def test_parser_reads_components_below_worldwide(self):
+        # Current Mojo layout, as served 2026-12-21 (Heart of the Beast).
+        html = ("<div>Worldwide</div><div>$195,790,758</div>"
+                "<div>Domestic (</div><div>35.1%</div><div>)</div>"
+                "<div>$68,681,218</div>"
+                "<div>International (</div><div>64.9%</div><div>)</div>"
+                "<div>$127,109,540</div>")
+        self.assertEqual(bo.mojo_worldwide(html),
+                         (68_681_218, 127_109_540, 195_790_758))
+
+    def test_parser_still_reads_components_above_worldwide(self):
+        html = ("<div>Domestic (55.1%)</div><div>$10,145,000</div>"
+                "<div>International (44.9%)</div><div>$8,255,000</div>"
+                "<div>Worldwide</div><div>$18,400,000</div>")
+        self.assertEqual(bo.mojo_worldwide(html),
+                         (10_145_000, 8_255_000, 18_400_000))
+
+    def test_parser_rejects_components_that_do_not_sum(self):
+        html = ("<div>Worldwide</div><div>$99,000,000</div>"
+                "<div>Domestic</div><div>$10,000,000</div>"
+                "<div>International</div><div>$8,000,000</div>")
+        self.assertIsNone(bo.mojo_worldwide(html))
+
+    def test_stale_mojo_candidate_refreshes_even_when_search_lane_alive(self):
+        # Search succeeds but accepts nothing; the candidate's stored
+        # Mojo total is weeks old. It must still be re-read — before
+        # the fix this lane skipped whenever searches merely succeeded.
+        now = dt.datetime(2026, 12, 21, 12, 0, tzinfo=dt.timezone.utc)
+        manifest = {"selections": {"bollywood": [], "world": ["42"]},
+                    "candidates": [{"id": "42", "title": "Fixture World Film",
+                                    "industry": "world",
+                                    "windows_to_refresh": ["cumulative_total"],
+                                    "paired": {}}]}
+        previous = {"schema_version": 1, "selections": {"bollywood": [], "world": []},
+                    "reports": {"42": {"title": "Fixture World Film",
+                                       "industry": "world",
+                                       "cumulative_total": {
+                                           "scope": "worldwide",
+                                           "window": "cumulative_total",
+                                           "method": "mojo_direct",
+                                           "amount": 100_000_000,
+                                           "currency": "USD",
+                                           "as_of": "2026-11-27",
+                                           "observed_date": "2026-11-27"}}}}
+        fresh = {"scope": "worldwide", "window": "cumulative_total",
+                 "method": "mojo_direct", "amount": 110_000_000,
+                 "currency": "USD", "as_of": "2026-12-21",
+                 "observed_date": "2026-12-21",
+                 "observed_at": "2026-12-21T12:00:00Z"}
+        writes = []
+        with patch.dict(os.environ, {"TAVILY_API_KEY": "test-key",
+                                     "CLOUDFLARE_API_TOKEN": "test-token"}), \
+             patch.object(bo, "run_selector", return_value=manifest), \
+             patch.object(bo, "mojo_direct_metric", return_value=fresh) as mojo:
+            summary = bo.run_refresh(tavily_fn=lambda query: [],
+                                     gemini_fn=lambda prompt: {"reviews": []},
+                                     kv_read=lambda: previous,
+                                     kv_write=writes.append, now=now)
+        self.assertTrue(mojo.called,
+                        "a stale Mojo total on a selected title is re-read")
+        self.assertEqual(summary["search_health"]["mojo_fills"], 1)
+        self.assertEqual(
+            writes[0]["reports"]["42"]["cumulative_total"]["amount"],
+            110_000_000)
+
+
 class TotalDeltaTests(unittest.TestCase):
     """Differencing of verified cumulative totals (2026-11-09): the only
     honest worldwide 2-day/7-day source, since no free daily worldwide
