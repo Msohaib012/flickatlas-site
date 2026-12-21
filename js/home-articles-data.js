@@ -38,6 +38,49 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 21 Dec 2026 11:12:25 +0200"
   },
+  "suvjp0": {
+    "id": "suvjp0",
+    "type": "news",
+    "headline": "Dharma Productions Highlights Aryan Khan's Journey From Child Actor To Award-Winning Director",
+    "dek": "As Dharma Productions commemorates 25 years of Kabhi Khushi Kabhie Gham, the studio shared a nostalgic snapshot of Aryan Khan following his recent victory at the Aspect Filmfare OTT Awards 2026.",
+    "entities": {
+      "people": [
+        "Aryan Khan",
+        "Shah Rukh Khan",
+        "Amitabh Bachchan",
+        "Jaya Bachchan",
+        "Karan Johar",
+        "Bobby Deol",
+        "Lakshya",
+        "Raghav Juyal",
+        "Sahher Bambba",
+        "Anya Singh",
+        "Mona Singh",
+        "Hrithik Roshan",
+        "Kajol",
+        "Kareena Kapoor"
+      ],
+      "titles": [
+        "The Ba***ds Of Bollywood",
+        "Kabhi Khushi Kabhie Gham"
+      ]
+    },
+    "keywords": [
+      "Aryan Khan",
+      "The Ba***ds Of Bollywood",
+      "Kabhi Khushi Kabhie Gham",
+      "Aspect Filmfare OTT Awards 2026",
+      "Dharma Productions"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156703643,thumbsize-680003,width-1280,height-720,resizemode-75/156703643.jpg",
+        "caption": "Dharma Productions Highlights Aryan Khan's Journey From Child Actor To Award-Winning Director",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-21T08:55:23Z"
+  },
   "154ju4x": {
     "id": "154ju4x",
     "type": "news",
@@ -76,6 +119,108 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 21 Dec 2026 10:32:13 +0200"
+  },
+  "1uzr2u5": {
+    "id": "1uzr2u5",
+    "type": "news",
+    "headline": "Janet McTeer Speaks on J.K. Rowling Controversy Ahead of HBO's Harry Potter Debut",
+    "dek": "The actor cast as Professor McGonagall in the upcoming television series has voiced her strong backing for the transgender community while discussing her involvement in the project.",
+    "entities": {
+      "people": [
+        "Janet McTeer",
+        "J.K. Rowling",
+        "Monica Yadav",
+        "Paapa Essiedu"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Albert Nobbs",
+        "Ozark",
+        "The Honourable Woman",
+        "Harry Potter and the Philosopher’s Stone"
+      ]
+    },
+    "keywords": [
+      "Janet McTeer Harry Potter",
+      "Professor McGonagall HBO series",
+      "Paapa Essiedu Severus Snape",
+      "Harry Potter and The Philosopher’s Stone premiere"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/21/1600x900/logo/janet-mcteer_0_1797834580187_gwRa_1797834583599_TK9p_81dbffb5-92b8-47eb-abfa-d3cd11afa8a8_6M6E.jpg",
+        "caption": "Janet McTeer Speaks on J.K. Rowling Controversy Ahead of HBO's Harry Potter Debut",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 13:53:59 +0530"
+  },
+  "19xbzlr": {
+    "id": "19xbzlr",
+    "type": "news",
+    "headline": "Sam Thompson and Pete Wicks Tease New Music Plans After Christmas Single Debut",
+    "dek": "The Staying Relevant podcast hosts discuss their unlikely pop venture with Pride of Britain winner Florrie Bark, future musical ambitions, and upcoming television projects.",
+    "entities": {
+      "people": [
+        "Sam Thompson",
+        "Pete Wicks",
+        "Florrie Bark",
+        "Talitha Balinska",
+        "Olivia Attwood"
+      ],
+      "titles": [
+        "Christmassy",
+        "Staying Relevant",
+        "Sam Pete: Dying to Look Good",
+        "Strictly Come Dancing",
+        "I'm a Celebrity... Get Me Out of Here!"
+      ]
+    },
+    "keywords": [
+      "Sam Thompson Pete Wicks",
+      "Christmassy single",
+      "Florrie Bark Be More Fab",
+      "Sam Pete Dying to Look Good"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/c881e956-124d-4409-8df7-2f0c2a64ce5e.jpeg?crop=1.00xw:0.281xh;0,0.291xh&amp;resize=1200:*",
+        "caption": "Sam Thompson and Pete Wicks Tease New Music Plans After Christmas Single Debut",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 08:00:00 +0000"
+  },
+  "1hrbog": {
+    "id": "1hrbog",
+    "type": "news",
+    "headline": "RESCENE Member Woni, Agency CEO, and YouTube Producer Address Hiatus Rumors",
+    "dek": "Key figures behind RESCENE and the popular web series 'Hello, This Is Woni, Please Take Care of Me' step forward to clarify that rumors of an internal conflict are completely unfounded.",
+    "entities": {
+      "people": [
+        "Woni",
+        "Lee Joo Heon",
+        "Yoon Sung Won"
+      ],
+      "titles": [
+        "RESCENE",
+        "Hello, This Is Woni, Please Take Care of Me"
+      ]
+    },
+    "keywords": [
+      "RESCENE Woni YouTube hiatus",
+      "Hello This Is Woni Please Take Care of Me",
+      "Lee Joo Heon The Muze Entertainment",
+      "Yoon Sung Won RESCENE feud rumors"
+    ],
+    "images": [
+      {
+        "url": "https://www.allkpop.com/upload/2026/12/content/210138/web_data/allkpop_1797835123_hdr.jpg",
+        "caption": "RESCENE Member Woni, Agency CEO, and YouTube Producer Address Hiatus Rumors",
+        "source": "allkpop"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 03:00:00 EST"
   },
   "1a2y120": {
     "id": "1a2y120",
@@ -4745,154 +4890,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-20T01:51:49Z"
   },
-  "oingfe": {
-    "id": "oingfe",
-    "type": "news",
-    "headline": "Mahira Khan Faces Online Backlash Following Comments On India's Ban Of Pakistani Series",
-    "dek": "Pakistani actress Mahira Khan has drawn criticism from social media users over her remarks regarding India's restriction on Netflix projects, leading to intense debates concerning reciprocal entertainment bans.",
-    "entities": {
-      "people": [
-        "Mahira Khan",
-        "Mehdi Hasan",
-        "Aditya Dhar",
-        "Shah Rukh Khan",
-        "Suresh Shyamlal Gupta",
-        "Narendra Modi",
-        "Arpita Sarkar"
-      ],
-      "titles": [
-        "Jo Bachay Hain Sang Samait Lo",
-        "Dhurandhar",
-        "Raees",
-        "We're Not Kidding"
-      ]
-    },
-    "keywords": [
-      "Mahira Khan Jo Bachay Hain Sang Samait Lo",
-      "Mahira Khan podcast Mehdi Hasan",
-      "Jo Bachay Hain Sang Samait Lo Netflix ban",
-      "Mahira Khan Dhurandhar controversy"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156699808,thumbsize-279240,width-1280,height-720,resizemode-75/156699808.jpg",
-        "caption": "Mahira Khan Faces Online Backlash Following Comments On India's Ban Of Pakistani Series",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-20T01:51:49Z"
-  },
-  "1bm3a9v": {
-    "id": "1bm3a9v",
-    "type": "news",
-    "headline": "Shah Rukh Khan Discusses Female-Centric Appeal and High-Octane Action of Upcoming Film King",
-    "dek": "During a promotional appearance in Dubai, Bollywood superstar Shah Rukh Khan shared fresh insights into his highly anticipated project King, highlighting its female-driven narrative and directorial vision.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Deepika Padukone",
-        "Suhana Khan",
-        "Rani Mukerji",
-        "Kareena Kapoor Khan",
-        "Abhishek Bachchan",
-        "Jaideep Ahlawat"
-      ],
-      "titles": [
-        "King"
-      ]
-    },
-    "keywords": [
-      "Shah Rukh King",
-      "Siddharth Anand film",
-      "King movie release date",
-      "Shah Rukh Khan Dubai event"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156700308,thumbsize-218757,width-1280,height-720,resizemode-75/156700308.jpg",
-        "caption": "Shah Rukh Khan Discusses Female-Centric Appeal and High-Octane Action of Upcoming Film King",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-20T01:20:42Z"
-  },
-  "u76yrw": {
-    "id": "u76yrw",
-    "type": "news",
-    "headline": "Aspect Filmfare OTT Awards 2026: Winners Celebrate Major Tributes and Personal Milestones",
-    "dek": "At the Aspect Filmfare OTT Awards 2026 in Mumbai, stars like Mahima Makwana, Vedika Pinto, and Rasika Dugal shared their excitement after securing wins for their acclaimed streaming series.",
-    "entities": {
-      "people": [
-        "Mahima Makwana",
-        "Vedika Pinto",
-        "Rasika Dugal",
-        "Manisha Koirala",
-        "Konkona Sensharma",
-        "Vicky Kaushal",
-        "Karan Johar",
-        "Barun Sobti",
-        "Aditi Rao Hydari",
-        "Madhuri Dixit",
-        "Huma Qureshi",
-        "Mona Singh",
-        "Sonal Pandya"
-      ],
-      "titles": [
-        "Musafir Cafe",
-        "Delhi Crime",
-        "Heeramandi",
-        "Accused",
-        "Welcome to Khoya Mahal",
-        "Mirzapur"
-      ]
-    },
-    "keywords": [
-      "Aspect Filmfare OTT Awards 2026",
-      "Musafir Cafe",
-      "Mahima Makwana",
-      "Vedika Pinto",
-      "Rasika Dugal Delhi Crime"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156699841,thumbsize-943028,width-1280,height-720,resizemode-75/156699841.jpg",
-        "caption": "Aspect Filmfare OTT Awards 2026: Winners Celebrate Major Tributes and Personal Milestones",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-20T01:20:42Z"
-  },
-  "cak5ln": {
-    "id": "cak5ln",
-    "type": "news",
-    "headline": "Denis Villeneuve Confirms 'Dune: Part Three' Features No Artificial Intelligence",
-    "dek": "The acclaimed director clarifies his stance on artificial intelligence during a recent interview while discussing his upcoming trilogy closer.",
-    "entities": {
-      "people": [
-        "Denis Villeneuve",
-        "Javier Bardem"
-      ],
-      "titles": [
-        "Dune: Part Three",
-        "Dune"
-      ]
-    },
-    "keywords": [
-      "Denis Villeneuve Dune 3",
-      "Dune Part Three AI",
-      "Javier Bardem Stilgar Dune",
-      "Dune Part Three box office"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308463175.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "Denis Villeneuve Confirms 'Dune: Part Three' Features No Artificial Intelligence",
-        "source": "Variety"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 01:08:40 +0000"
-  },
   "1ohqlzt": {
     "id": "1ohqlzt",
     "type": "news",
@@ -4987,64 +4984,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-19T15:00:30Z"
-  },
-  "clauk6": {
-    "id": "clauk6",
-    "type": "news",
-    "headline": "Russo Brothers Clarify How Avengers: Doomsday and Secret Wars Differ From Endgame",
-    "dek": "Directors Joe and Anthony Russo discuss why their upcoming two-part Marvel event functions differently than their previous conclusion with Avengers: Endgame.",
-    "entities": {
-      "people": [
-        "Joe Russo",
-        "Anthony Russo",
-        "Robert Downey Jr.",
-        "Pedro Pascal",
-        "Chris Hemsworth",
-        "Vanessa Kirby",
-        "Stephen McFeely",
-        "Michael Waldron",
-        "Kevin Feige",
-        "Louis D'Esposito",
-        "Jonathan Schwartz"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Avengers: Secret Wars",
-        "Avengers: Endgame",
-        "Avengers: Infinity War",
-        "Captain America: The Winter Soldier",
-        "Civil War",
-        "Spider-Man: Brand New Day",
-        "Fantastic Four",
-        "Black Panther",
-        "Thor",
-        "X-Men",
-        "She-Hulk",
-        "Moon Knight",
-        "Eternals",
-        "Doctor Strange",
-        "Captain Marvel",
-        "Ghost Rider",
-        "Black Panther III",
-        "Nova",
-        "Shang-Chi",
-        "Devil Dinosaur"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "Avengers Secret Wars",
-      "Russo brothers Avengers",
-      "Avengers Doomsday Rotten Tomatoes"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-in-avengers-doomsday-3.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Russo Brothers Clarify How Avengers: Doomsday and Secret Wars Differ From Endgame",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Sat, 19 Dec 2026 14:31:17 GMT"
   },
   "qmcl92": {
     "id": "qmcl92",
