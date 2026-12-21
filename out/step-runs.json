@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T13:51:21Z",
-    "run_id": "50633559303",
-    "status": "success",
-    "checked": {
-     "candidates": 258,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "article rupees 2026 journey from record low to recovery what drove the turnaround 3165331",
-      "article shreya ghoshal visits kamakhya devi temple in ahead of guwahati concert 3165259",
-      "article sidhu moose walas phantom ferrari released after legal row ends father confirms video is original not ai generated 3165334",
-      "article dunesday box office avengers doomsday smashes opening day record dune part three opens at second spot 3165320",
-      "live updates bigg boss 20 grand finale live voting qazi touqeer tanmay singh kushal tanwar arishfa khan harsh vijay machare winner salman khan 3165280",
-      "article sonamarg minibus accident 13 injured 12 tourists kerala tamil nadu snowfall jammu kashmir 3165335",
-      "article west bengal politics 2026 mamata banerjee defeat tmc split bjp development industrial investment 3165333",
-      "article hes got every right to do what hes done australian cricketers association ceo backs mitchell marshs ipl exit 3165329",
-      "photo gallery yash ravana ramayana shah rukh khan don ranveer singh padmaavat hrithik roshan dhoom 2 5 superstars who stole the show as villains 3225776",
-      "did you know denim synthetic fabrics making eczema worse",
-      "did you know you can get stretch mark tattoo here what it means",
-      "diljit dosanjhs kolkata concert gets bomb threat security tightened at salt lake stadium report",
-      "director fisher stevens says justin timberlake wasnt happy with his documentarys final cut details inside",
-      "expert decodes reason why women overeat during winter season details",
-      "how emotionally detox past year according to psychotherapist details",
-      "marriage is something you do for society rakul preet singh on her equation with jackky bhagnani",
-      "my stay at elivaas signature casa ritzy became the best part of my goa trip heres why",
-      "office air apparently destroying skin hair how escape it details",
-      "rakul preet singh says marriage was a social obligation for her and jackky bhagnani heres why",
-      "the hottest dating trend you need to be aware of is sugar dating heres why"
-     ],
-     "updated": [],
-     "count": 216,
-     "detail": "226 stories, 0 duplicates removed, 32 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-20T14:51:48Z",
     "run_id": "50639827999",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "329 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T16:55:29Z",
-    "run_id": "50652763009",
+    "run_at": "2026-12-21T14:20:45Z",
+    "run_id": "50820751852",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 321,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Why Avatar: The Last Airbender's Lowest-Rated Episode Is Underrated",
-      "Santosh Davakhar Reflects on Gondhal and Its Oscar Journey",
-      "Shreya Ghoshal Visits Kamakhya Devi Temple Ahead of Guwahati Concert",
-      "Johnny Depp’s Ebenezer Sets Digital Premiere Following Strong Theatrical Run"
+      "King North America Box Office Day 1 Advance Sales: Heading Towards $1 Million Mark – 3rd Biggest Opener Of 2026 In The USA!",
+      "Jumanji: Open World Early Reviews Out: Kevin Hart Steals The Show, But The Threequel Struggles To Impress",
+      "Salman Khan's Monster Eyes December 2027 Release Amid Fresh Rumours",
+      "randeep hooda heads south with paraak role inspired by ashwatthama 87825.html",
+      "filmfare exclusive sayani gupta on directing aasmani working with revathy and her filmmaking dream 87820.html",
+      "warner bros pictures unveils exciting projects for 2027 minecraft man of tomorrow more 87826.html",
+      "thiagarajan kumararajas pocket novel set gets visits from leading tamil filmmakers 87824.html",
+      "ayushmann khurrana reveals his philanthropic experiences have inspired his upcoming film mupapa 87823.html",
+      "mammoottys mattancherry mafia officially goes on floors 87822.html",
+      "asif ali shine tom chacko and bobby kurian feature in kottayam belt first look 87821.html",
+      "twin joy for jerax at filmfare ott awards 87819.html",
+      "is salman khan done with bigg boss superstar hints at uncertainty over season 21_ 87818.html",
+      "mysaa trailer rashmika mandanna battles hip injury to unleash fury 87814.html",
+      "suhana khan trained in martial arts and kickboxing for two years before filming king 87817.html",
+      "photos virat kohli and anushka sharma return from alibaug 87816.html",
+      "frankie valli passes away at 92 the four seasons frontman and pop legend leaves timeless legacy 87815.html",
+      "salman khan faces backlash over his gana wana gawa dunga remark to qazi touqeer after defeat 87812.html",
+      "yung dsas win over qazi touqeer receives major backlash 87811.html",
+      "ayushmann khurranas style file from the promotions of yeh prem mol liya 87810.html",
+      "ahaan panday and aneet paddas next locks christmas 2027 for release 87809.html"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 316,
+     "detail": "321 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1447,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-21T14:22:52Z",
+    "run_id": "50820751852",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Carrie Ann Inaba Shares Big Wishes For Dancing With The Stars Judging Panel",
+      "Salman Khan's Monster Eyes December 2027 Release Amid Fresh Rumours",
+      "Randeep Hooda Steps Into Kannada Cinema With Paraak, Portraying an Ashwatthama-Inspired Character",
+      "Exploring Romantic Period Pieces and Literary Adaptations Inspired by Jane Austen"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-20T14:52:58Z",
-    "run_id": "50639827999",
-    "status": "success",
-    "checked": {
-     "candidates": 755,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 752, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,26 +1886,27 @@
      "detail": "now 752, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-20T13:52:00Z",
-    "run_id": "50633559303",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-21T14:22:52Z",
+    "run_id": "50820751852",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 755,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 752, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2312,27 +2295,26 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-20T13:51:57Z",
-    "run_id": "50633559303",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-21T14:22:56Z",
+    "run_id": "50820751852",
     "status": "success",
     "checked": {
-     "candidates": 895,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 833 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2746,19 +2728,27 @@
      "detail": "+0 new rows, 12 updated rows, 836 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T14:22:53Z",
+    "run_id": "50820751852",
+    "status": "success",
+    "checked": {
+     "candidates": 902,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 836 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -2995,34 +2985,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-20T13:51:59Z",
-    "run_id": "50633559303",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Avengers: Doomsday Smashes Opening Records During Dunesday Box Office Clash",
-      "Suranne Jones Teases Explosive Return of Doctor Foster for Season Three",
-      "Diljit Dosanjh Kolkata Concert Faces Bomb Threat As Security Is Tightened At Salt Lake Stadium",
-      "Kylie Jenner Channels a Secret Agent in New York to Cheer on Timothée Chalamet",
-      "Salman Khan and Vamshi Paidipally's Monster Postponed From Eid 2027 Window",
-      "Akshay Kumar and Anees Bazmee Lock March 5, 2027 Release Date for Their New Family Entertainer"
-     ],
-     "updated": [],
-     "count": 6,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3460,19 +3435,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-21T14:22:55Z",
+    "run_id": "50820751852",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Carrie Ann Inaba Shares Big Wishes For Dancing With The Stars Judging Panel",
+      "Salman Khan's Monster Eyes December 2027 Release Amid Fresh Rumours",
+      "Exploring Romantic Period Pieces and Literary Adaptations Inspired by Jane Austen",
+      "Randeep Hooda Steps Into Kannada Cinema With Paraak, Portraying an Ashwatthama-Inspired Character"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3740,19 +3728,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4056,31 +4044,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-20T13:51:55Z",
-    "run_id": "50633559303",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 216 still unprocessed; today by category: movies 6/6, tv_dramas 11/4, episodes 1/2, box_office 6/6, celebrities_events 15/5, upcoming_releases 7/4, ott_streaming 8/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Avengers: Doomsday Smashes Opening Records During Dunesday Box Office Clash",
-      "Suranne Jones Teases Explosive Return of Doctor Foster for Season Three",
-      "Diljit Dosanjh Kolkata Concert Faces Bomb Threat As Security Is Tightened At Salt Lake Stadium",
-      "Kylie Jenner Channels a Secret Agent in New York to Cheer on Timothée Chalamet"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4581,19 +4557,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-21T14:22:51Z",
+    "run_id": "50820751852",
+    "status": "success",
+    "checked": {
+     "candidates": 8,
+     "detail": "news queue items drafted this run; 316 still unprocessed; today by category: movies 9/6, tv_dramas 11/4, episodes 0/2, box_office 7/6, celebrities_events 14/5, upcoming_releases 4/4, ott_streaming 7/4, trailers 2/3, awards 2/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Carrie Ann Inaba Shares Big Wishes For Dancing With The Stars Judging Panel",
+      "Salman Khan's Monster Eyes December 2027 Release Amid Fresh Rumours",
+      "Randeep Hooda Steps Into Kannada Cinema With Paraak, Portraying an Ashwatthama-Inspired Character",
+      "Exploring Romantic Period Pieces and Literary Adaptations Inspired by Jane Austen"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4907,24 +4895,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5264,24 +5247,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 2,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5571,19 +5554,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5833,19 +5821,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6080,19 +6068,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6379,19 +6367,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6632,19 +6620,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6874,19 +6862,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7145,6 +7133,16 @@
     "category": "Trending News",
     "run_at": "2026-12-21T14:16:24Z",
     "run_id": "50816678241",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7684,16 +7682,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-20T15:07:17Z",
     "run_id": "50639827999",
     "status": "skipped",
@@ -7930,19 +7918,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-20T13:52:08Z",
-    "run_id": "50633559303",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8172,8 +8160,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-21T14:23:05Z",
+    "run_id": "50820751852",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-21T14:16:24Z"
+ "updated_at": "2026-12-21T14:23:05Z"
 }

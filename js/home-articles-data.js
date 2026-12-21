@@ -123,6 +123,82 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 21 Dec 2026 18:50:56 +0530"
   },
+  "qxasuj": {
+    "id": "qxasuj",
+    "type": "news",
+    "headline": "Carrie Ann Inaba Shares Big Wishes For Dancing With The Stars Judging Panel",
+    "dek": "Longtime judge Carrie Ann Inaba has voiced her desire for a major shake-up on the hit dance competition series, including adding a fourth permanent seat to the table.",
+    "entities": {
+      "people": [
+        "Carrie Ann Inaba",
+        "Shirley Ballas",
+        "Len Goodman",
+        "Derek Hough",
+        "Bruno Tonioli",
+        "Mark Ballas"
+      ],
+      "titles": [
+        "Dancing with the Stars",
+        "Strictly Come Dancing"
+      ]
+    },
+    "keywords": [
+      "Dancing with the Stars",
+      "Carrie Ann Inaba",
+      "Shirley Ballas",
+      "Derek Hough",
+      "Mark Ballas"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/UzbUjyKEkxtjEQgpvGRuyU-2000-80.jpg",
+        "caption": "Carrie Ann Inaba Shares Big Wishes For Dancing With The Stars Judging Panel",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 12:57:12 +0000"
+  },
+  "yhelzm": {
+    "id": "yhelzm",
+    "type": "news",
+    "headline": "Randeep Hooda Steps Into Kannada Cinema With Paraak, Portraying an Ashwatthama-Inspired Character",
+    "dek": "Bollywood actor Randeep Hooda is venturing into Kannada cinema with the upcoming film Paraak, taking on a unique role influenced by the mythology of Ashwatthama.",
+    "entities": {
+      "people": [
+        "Randeep Hooda",
+        "Halesh Kogundi",
+        "Sri Murali",
+        "Amitabh Bachchan",
+        "Mira Nair"
+      ],
+      "titles": [
+        "Paraak",
+        "Kalki 2898 AD",
+        "D",
+        "Saheb, Biwi Aur Gangster",
+        "Highway",
+        "Sarbjit",
+        "Sultan",
+        "Extraction",
+        "Swatantrya Veer Savarkar",
+        "Monsoon Wedding"
+      ]
+    },
+    "keywords": [
+      "Randeep Hooda Paraak",
+      "Paraak Kannada film",
+      "Randeep Hooda Ashwatthama",
+      "Halesh Kogundi Paraak"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/randeep-hooda-heads-south-with-paraak-role-inspired-by-ashwatthama1797856079.jpeg",
+        "caption": "Randeep Hooda Steps Into Kannada Cinema With Paraak, Portraying an Ashwatthama-Inspired Character",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-21T18:23:36+05:30"
+  },
   "1ylxeyb": {
     "id": "1ylxeyb",
     "type": "news",
@@ -155,6 +231,81 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 21 Dec 2026 12:45:30 +0000"
+  },
+  "e73h8h": {
+    "id": "e73h8h",
+    "type": "news",
+    "headline": "Exploring Romantic Period Pieces and Literary Adaptations Inspired by Jane Austen",
+    "dek": "A comprehensive look at classic and modern period dramas, literary adaptations, and romantic films that capture the satirical wit and emotional depth of Jane Austen's Pride and Prejudice.",
+    "entities": {
+      "people": [
+        "Jane Austen",
+        "Kacie Cooper Stotler",
+        "Lisa Nordin",
+        "JJ Feild",
+        "Felicity Jones",
+        "Ben Whishaw",
+        "Abbie Cornish",
+        "Christina Ricci",
+        "Catherine O'Hara",
+        "James McAvoy",
+        "Amy Adams",
+        "Matthew Goode",
+        "Amanda Root",
+        "Susan Fleetwood",
+        "Ciarán Hinds",
+        "Gemma Arterton",
+        "Elizabeth Debicki",
+        "Vita Sackville-West",
+        "Virginia Woolf",
+        "Maddie P",
+        "Martin Scorsese",
+        "Edith Wharton",
+        "Daniel Day-Lewis",
+        "Michelle Pfeiffer",
+        "Winona Ryder",
+        "Keira Knightley",
+        "Matthew Macfadyen",
+        "Jom Elauria",
+        "E.M. Forster",
+        "James Ivory",
+        "Helena Bonham Carter",
+        "Julian Sands",
+        "Maggie Smith",
+        "Emily Blunt",
+        "Rupert Friend",
+        "Lily James"
+      ],
+      "titles": [
+        "Pride and Prejudice",
+        "Dune",
+        "Northanger Abbey",
+        "Bright Star",
+        "Penelope",
+        "Leap Year",
+        "Persuasion",
+        "Vita and Virginia",
+        "The Age of Innocence",
+        "A Room with a View",
+        "The Young Victoria",
+        "The Guernsey Literary and Potato Peel Pie Society"
+      ]
+    },
+    "keywords": [
+      "Pride Prejudice film adaptations",
+      "Northanger Abbey movie 2007",
+      "Bright Star John Keats film",
+      "Penelope Christina Ricci movie",
+      "Leap Year Amy Adams movie"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/pride-and-prejudice-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Exploring Romantic Period Pieces and Literary Adaptations Inspired by Jane Austen",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 12:38:12 GMT"
   },
   "cnpapj": {
     "id": "cnpapj",
@@ -364,6 +515,41 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 21 Dec 2026 17:45:23 +0530"
+  },
+  "yldh1v": {
+    "id": "yldh1v",
+    "type": "news",
+    "headline": "Salman Khan's Monster Eyes December 2027 Release Amid Fresh Rumours",
+    "dek": "Fresh speculation suggests Salman Khan's action entertainer Monster is eyeing a December 2027 theatrical launch, potentially setting up a major festive box office clash.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Vamshi Paidipally",
+        "Mohit Suri",
+        "Ahaan Panday",
+        "Aneet Padda",
+        "Dil Raju",
+        "Nayanthara"
+      ],
+      "titles": [
+        "Monster",
+        "Tiger Zinda Hai"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Monster",
+      "Monster release date",
+      "Monster December 2027",
+      "Salman Khan Vamshi Paidipally"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029265.jpg",
+        "caption": "Salman Khan's Monster Eyes December 2027 Release Amid Fresh Rumours",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 11:55:21 +0000"
   },
   "fb84p3": {
     "id": "fb84p3",
@@ -4792,151 +4978,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 20 Dec 2026 06:30:17 GMT"
-  },
-  "9okgtu": {
-    "id": "9okgtu",
-    "type": "news",
-    "headline": "Ammy Virk Surprises Delhi Metro Passengers With Impromptu Musical Performance",
-    "dek": "Punjabi singer and actor Ammy Virk turned a routine Delhi Metro commute into a mini-concert after taking the train to escape heavy road traffic, leaving fellow passengers thrilled.",
-    "entities": {
-      "people": [
-        "Ammy Virk",
-        "Balwinder Singh Sandhu",
-        "Ranveer Singh",
-        "Kabir Khan"
-      ],
-      "titles": [
-        "Jattizm",
-        "Kismat",
-        "Tara",
-        "Haan Karde",
-        "Zindabaad Yaariyan",
-        "Dariya",
-        "Bambukat",
-        "Laung Laachi",
-        "Sufna",
-        "83",
-        "Bhuj: The Pride of India",
-        "Bad Newz",
-        "Khel Khel Mein"
-      ]
-    },
-    "keywords": [
-      "Ammy Virk Delhi Metro",
-      "Ammy Virk viral video",
-      "Ammy Virk Punjabi songs",
-      "Ammy Virk Bollywood films"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b269d3496d5b-ammy-virk-delhi-metro-190523192-16x9.jpg",
-        "caption": "Ammy Virk Surprises Delhi Metro Passengers With Impromptu Musical Performance",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-20T05:51:40Z"
-  },
-  "1d57cfw": {
-    "id": "1d57cfw",
-    "type": "news",
-    "headline": "Yelawolf Talks Creative Freedom, New Album 45, and the Art of Restraint",
-    "dek": "In a candid discussion, the Alabama artist breaks down his vocal-driven latest release, his skepticism of viral marketing, and why he refuses to be boxed in by the hip-hop industry's obsession with youth.",
-    "entities": {
-      "people": [
-        "Yelawolf",
-        "Malay",
-        "Frank Ocean",
-        "Shooter Jennings",
-        "Johnny Cash",
-        "Willie Nelson",
-        "Eminem",
-        "Portishead",
-        "Beck",
-        "Mac Miller",
-        "Edward Crowe"
-      ],
-      "titles": [
-        "45",
-        "Channel Orange",
-        "Blonde",
-        "Love Story",
-        "Trunk Muzik",
-        "Falling Star",
-        "Pop the Trunk",
-        "The Rainbow Goblins"
-      ]
-    },
-    "keywords": [
-      "Yelawolf 45 album",
-      "Yelawolf Malay interview",
-      "Yelawolf new music Billboard",
-      "Yelawolf Love Story Shady Records"
-    ],
-    "images": [
-      {
-        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-18-at-11.30.15-am-e1797557764386.png?w=1024",
-        "caption": "Yelawolf Talks Creative Freedom, New Album 45, and the Art of Restraint",
-        "source": "Billboard"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 05:48:42 +0000"
-  },
-  "1at7ejf": {
-    "id": "1at7ejf",
-    "type": "news",
-    "headline": "Michael B. Jordan Crashes Timothée Chalamet's SNL Monologue to Joke About Winning Oscar",
-    "dek": "Timothée Chalamet hosted the final Saturday Night Live show of the year, featuring surprise appearances from Michael B. Jordan, Jason Momoa, and Tina Fey.",
-    "entities": {
-      "people": [
-        "Timothée Chalamet",
-        "Michael B. Jordan",
-        "Jason Momoa",
-        "Tina Fey"
-      ],
-      "titles": [
-        "Call Me By Your Name",
-        "A Complete Unknown",
-        "Marty Supreme",
-        "Sinners",
-        "Dune"
-      ]
-    },
-    "keywords": [
-      "Timothée Chalamet",
-      "Michael B. Jordan",
-      "Saturday Night Live",
-      "Sinners"
-    ],
-    "images": [
-      {
-        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/SNL-1.jpg",
-        "caption": "Michael B. Jordan Crashes Timothée Chalamet's SNL Monologue to Joke About Winning Oscar",
-        "source": "TheWrap"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 05:25:00 +0000"
-  },
-  "ggo1be": {
-    "id": "ggo1be",
-    "type": "news",
-    "headline": "Johnny Lever maintains his smile after producer snubs his handshake twice at the Golmaal 5 trailer launch",
-    "dek": "Veteran comedian Johnny Lever faced an awkward moment during the trailer launch event of Golmaal 5 when a producer seemingly ignored his attempts to shake hands, yet the actor continued to smile through the incident.",
-    "entities": {
-      "people": [
-        "Johnny Lever"
-      ],
-      "titles": [
-        "Golmaal 5"
-      ]
-    },
-    "keywords": [
-      "Golmaal 5",
-      "Johnny Lever",
-      "Golmaal 5 trailer launch",
-      "Johnny Lever handshake"
-    ],
-    "images": [],
-    "published": "2026-12-20T10:54:47+05:30"
   },
   "1ohqlzt": {
     "id": "1ohqlzt",
