@@ -213,6 +213,34 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-12-18",
+      "date_kind": "release",
+      "id": 1773270,
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "name": "Hallmark+ Amazon Channel"
+        },
+        {
+          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "name": "Hallmark+ Apple TV channel"
+        },
+        {
+          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "name": "Hallmark TV Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "DK",
       "date": "2026-12-18",
       "date_kind": "digital",
@@ -221,14 +249,13 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-12-18",
       "date_kind": "digital",
       "id": 1859842,
       "providers": [
         {
-          "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
-          "name": "HBO Max"
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
         }
       ],
       "type": "movie"
@@ -4377,18 +4404,6 @@ window.FA_OTT = {
     },
     {
       "date": "2026-11-12",
-      "date_kind": "release",
-      "id": 1801282,
-      "providers": [
-        {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "name": "fuboTV"
-        }
-      ],
-      "type": "movie"
-    },
-    {
-      "date": "2026-11-12",
       "date_kind": "digital",
       "id": 1234139,
       "providers": [
@@ -6109,6 +6124,10 @@ window.FA_OTT = {
         {
           "logo_path": "/w4gcxwOsvrlWQ2nhQ3Rk6xdS4VW.png",
           "name": "Lionsgate Play Amazon Channel"
+        },
+        {
+          "logo_path": "/x6trBIuWWDrMAiOb1UwXSZx9E5t.png",
+          "name": "ManoramaMAX Amazon Channel"
         },
         {
           "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",

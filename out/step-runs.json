@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-20T04:55:00Z",
-    "run_id": "50582797076",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan, Suhana and Cast Illuminate Dubai's Burj Khalifa for King Trailer Launch",
-      "A Complete Guide to Upcoming Isekai Anime Premiering on Crunchyroll Through Early 2027",
-      "Abhishek Bachchan Issues Playful Warning Regarding Suhana Khan as King Team Gathers in Dubai",
-      "Why The Magicians Remains a Rare Fantasy Series That Never Dips in Quality"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-20T05:51:41Z",
     "run_id": "50587962490",
     "status": "success",
@@ -1473,6 +1450,24 @@
      "updated": [],
      "count": 7,
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-21T03:31:44Z",
+    "run_id": "50714638257",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
    }
@@ -8238,5 +8233,5 @@
    }
   ]
  },
- "updated_at": "2026-12-21T02:40:52Z"
+ "updated_at": "2026-12-21T03:31:44Z"
 }
