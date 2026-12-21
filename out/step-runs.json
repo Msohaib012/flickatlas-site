@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-20T13:51:56Z",
-    "run_id": "50633559303",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Avengers: Doomsday Smashes Opening Records During Dunesday Box Office Clash",
-      "Suranne Jones Teases Explosive Return of Doctor Foster for Season Three",
-      "Diljit Dosanjh Kolkata Concert Faces Bomb Threat As Security Is Tightened At Salt Lake Stadium",
-      "Kylie Jenner Channels a Secret Agent in New York to Cheer on Timothée Chalamet"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-20T14:52:58Z",
     "run_id": "50639827999",
     "status": "success",
@@ -1473,6 +1450,24 @@
      "updated": [],
      "count": 7,
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-21T13:31:42Z",
+    "run_id": "50799814605",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
    }
@@ -8164,5 +8159,5 @@
    }
   ]
  },
- "updated_at": "2026-12-21T12:40:51Z"
+ "updated_at": "2026-12-21T13:31:42Z"
 }
