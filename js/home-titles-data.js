@@ -2680,6 +2680,12 @@ window.FA_PUBLISHED = {
         "type": "flatrate"
       },
       {
+        "name": "ManoramaMAX Amazon Channel",
+        "logo_path": "/x6trBIuWWDrMAiOb1UwXSZx9E5t.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
         "name": "Amazon Prime Video with Ads",
         "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
         "region": "IN",
@@ -17582,14 +17588,7 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-05",
     "date_kind": "release",
     "status": "Released",
-    "providers": [
-      {
-        "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
-        "type": "flatrate"
-      }
-    ],
+    "providers": [],
     "release_date": "2026-11-12",
     "popularity": 0.186
   },
@@ -24037,6 +24036,12 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "status": "Released",
     "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
       {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
@@ -57268,7 +57273,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-11",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-18",
     "popularity": 0.7693
   },
@@ -64864,7 +64876,38 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-19",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Amazon Channel",
+        "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Apple TV channel",
+        "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark TV Amazon Channel",
+        "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-18",
     "popularity": 2.1007
   },
