@@ -1064,6 +1064,14 @@
       "occupancy_pct": 17.0,
       "shows": 1370,
       "source": "overseas-backfill"
+    },
+    {
+      "date": "2026-12-20",
+      "day": 17,
+      "occupancy_pct": 26.0,
+      "overseas_inr_cr": 13.45,
+      "shows": 582,
+      "source": "overseas-backfill"
     }
   ],
   "1400940": [
@@ -2440,6 +2448,13 @@
       "day": 40,
       "occupancy_pct": 11.3,
       "shows": 3000,
+      "source": "overseas-backfill"
+    },
+    {
+      "date": "2026-12-20",
+      "day": 46,
+      "occupancy_pct": 37.2,
+      "shows": 592,
       "source": "overseas-backfill"
     }
   ],

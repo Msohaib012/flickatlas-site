@@ -12953,6 +12953,35 @@
         },
         "india": false
       },
+      "17": {
+        "date": "2026-12-20",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 26.0
+            },
+            "value": 26.0
+          },
+          "overseas": {
+            "crore": 13.45,
+            "currency": "USD",
+            "date": "2026-12-20",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-backfill": 13.45
+            },
+            "value": 1421025
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 582
+            },
+            "value": 582
+          }
+        },
+        "india": false
+      },
       "3": {
         "date": "2026-12-06",
         "extras": {
@@ -26910,6 +26939,24 @@
               "overseas-backfill": 3000
             },
             "value": 3000
+          }
+        },
+        "india": false
+      },
+      "46": {
+        "date": "2026-12-20",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 37.2
+            },
+            "value": 37.2
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 592
+            },
+            "value": 592
           }
         },
         "india": false
