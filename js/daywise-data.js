@@ -6656,6 +6656,11 @@ window.FA_DAYWISE = {
       "collection": 8346540,
       "shows": 19073,
       "occupancy": 44.2
+    },
+    {
+      "date": "2026-12-20",
+      "day": "Day 4",
+      "collection": 8716323
     }
   ],
   "1170608": [
