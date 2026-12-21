@@ -1,6 +1,6 @@
 {
  "bucket": "85",
- "count": 75,
+ "count": 76,
  "titles": {
   "movie:10885": {
    "backdrop_path": "/nzievM20bSwmUMV6ELFA3w2uKtz.jpg",
@@ -1620,6 +1620,120 @@
    "type": "movie",
    "vote_average": 7.9,
    "vote_count": 20
+  },
+  "movie:15785": {
+   "backdrop_path": "/2EUOCvS8VcvP45JuSfdY6zFOJ9J.jpg",
+   "budget": 10000000,
+   "cast": [
+    {
+     "c": "Sam Treadwell",
+     "n": "David Andrews"
+    },
+    {
+     "c": "Edith 'E.' Johnson",
+     "n": "Melanie Griffith"
+    },
+    {
+     "c": "Cherry 2000",
+     "n": "Pamela Gidley"
+    },
+    {
+     "c": "Six Fingered Jake",
+     "n": "Ben Johnson"
+    },
+    {
+     "c": "Bill",
+     "n": "Marshall Bell"
+    },
+    {
+     "c": "Snappy Tom",
+     "n": "Harry Carey Jr."
+    },
+    {
+     "c": "Glu Glu Lawyer",
+     "n": "Laurence Fishburne"
+    },
+    {
+     "c": "Slim",
+     "n": "Michael C. Gwynne"
+    },
+    {
+     "c": "Stacy",
+     "n": "Brion James"
+    },
+    {
+     "c": "Marty",
+     "n": "Jeff Levine"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG-13",
+   "date_kind": "release",
+   "director": [
+    "Steve De Jarnatt"
+   ],
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "id": 15785,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "When successful businessman Sam Treadwell finds that his android wife, Cherry model 2000 has blown a fuse, he hires sexy renegade tracker E. Johnson to find her exact duplicate. But as their journey to replace his perfect mate leads them into the treacherous and lawless region of 'The Zone', Treadwell learns the hard way that the perfect woman is made not of computer chips and diodes.",
+   "popularity": 1.9887,
+   "poster_path": "/t3uds00MHLsibhKLCL0BbCEGxXb.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "fuboTV"
+    },
+    {
+     "name": "MGM+ Amazon Channel"
+    },
+    {
+     "name": "Philo"
+    },
+    {
+     "name": "MGM Plus Roku Premium Channel"
+    },
+    {
+     "name": "MGM Plus"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-21",
+   "release_date": "1987-11-10",
+   "revenue": 14000,
+   "runtime": 99,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en",
+    "es"
+   ],
+   "status": "Released",
+   "tagline": "Need A Bounty Hunter? She's Your Man.",
+   "title": "Cherry 2000",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 5.952,
+   "vote_count": 300
   },
   "movie:1598785": {
    "backdrop_path": "/wG2VyZvBjXwuZUvqK00UcUNIpCG.jpg",
