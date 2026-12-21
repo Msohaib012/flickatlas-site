@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T11:51:39Z",
-    "run_id": "50621335108",
-    "status": "success",
-    "checked": {
-     "candidates": 322,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "DADA Pre Release Event Date Time And Venue: Nandamuri Balakrishna's Film Team Announces Hyderabad Event",
-      "King North America Advance Booking: Shah Rukh Khan's Film Records Massive $725K Pre-Sales, Beats Pathaan",
-      "Avengers: Doomsday Japan Box Office: Russo Brothers-Helmed Registers 3rd Biggest Opening Day For The MCU Post-COVID",
-      "Eetha Worldwide Box Office Day 16: Becomes Shraddha Kapoor’s 8th Film To Hit The 150 Crore Milestone",
-      "Dune 3 India Box Office Day 2: Surpasses Dune 2’s Entire Week 1 Collection!",
-      "Idupu Kayitham Worldwide Box Office: All Set To Surpass Varun Tej’s 2026 Horror Drama",
-      "Kaaka North America Box Office (24 Days To Go): Chiranjeevi Begins Sankranthi 2027 With A Strong Start, Sells 2K+ Tickets!",
-      "Paper Tiger Ending Explained: What Happens To Gary & The Pearl Family?",
-      "Mattancherry Mafia: Mammootty joins shoot for Khalid Rahman’s action comedy with Naslen and Asif Ali; PICS",
-      "Vrushakarma Final Box Office: Naga Chaitanya's film set to wind up entire run at Rs 58 crore in India",
-      "Gunmaaster G9 Final Box Office Collections: Emraan Hashmi and Genelia starrer closes theatrical run at Rs 21 crore in India",
-      "Eetha Box Office Collections: Shraddha Kapoor's film registers 65 per cent spike on 3rd Saturday, nets Rs 111 crore in 16 days",
-      "King Overseas Advance Box Office: Shah Rukh Khan starrer rakes in USD 2 million in presales four days before release",
-      "Dune Part 3 Box Office Collections: Timothée Chalamet and Zendaya starrer collects Rs 7.50 crore on Saturday, cume hits Rs 19.50 crore",
-      "Avengers Doomsday Box Office Collections: Marvel superhero epic soars to Rs. 322 Cr in three days in India",
-      "Dare Devil: Ajith Kumar’s next film by Adhik Ravichandran locks release for October 2027 with first look",
-      "Dulquer Salmaan's 'Aakasamlo Oka Tara' To Stream On Netflix From December 25",
-      "Abhishek Bachchan Asks Fans Not To Whistle At Suhana Khan At King Event In Dubai",
-      "'Maatrubhumi' director Apoorva broke both legs; still limping 9 weeks later",
-      "'Married people can be miserable too': Shilpa Shetty feels 'happiness is state of mind'"
-     ],
-     "updated": [],
-     "count": 299,
-     "detail": "310 stories, 0 duplicates removed, 12 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-20T12:55:03Z",
     "run_id": "50627412741",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "265 stories, 2 duplicates removed, 11 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-20T13:40:54Z",
-    "run_id": "50632450717",
+    "run_at": "2026-12-21T11:51:53Z",
+    "run_id": "50794262254",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 205,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Veteran Actor Jeetendra Opens Up About Overcoming Severe Alcohol Addiction and the Turning Point in His Life",
-      "Russell Crowe Reclaims Streaming Crown Thanks to New Hit Western The Weight",
-      "Ridley Scott's Acclaimed $466M Action Masterpiece Leaves Major Platforms This Month",
-      "Bigg Boss Tamil 10 Grand Finale: Date, Time, Finalists And All You Need To Know About Vijay Sethupathi's Show"
+      "Will Salman Khan NOT Return As Bigg Boss 21 Host Amid Backlash? Actor's Remark Sparks Uncertainty",
+      "Eetha Box Office Day 17: Surpasses Border 2 To Become The 8th Most Profitable Bollywood Film Of 2026!",
+      "Dune 3 IMAX Box Office: Denis Villeneuve Beats Christopher Nolan As Timothée Chalamet’s Film Scores 2nd Biggest Global Debut Ever!",
+      "Latest OTT Releases This Week (December 21-December 27): Adhure Hum Adhure Tum, Harry Potter & Philosopher’s Stone, Vrushakarma & More To Stream Online",
+      "Idupu Kayitham Box Office: Priyadarshi Pulikonda Starrer Enters Safe Zone In 10 Days!",
+      "Aamrapali Dubey breaks silence on Islam conversion rumours",
+      "Richa Chadha slams Bollywood's hate campaign culture",
+      "Sebastian Stan recalls how he felt ‘scared’ and ‘terrified’ of Ty Burrell",
+      "Adivi Sesh's Agent Gopi goes into James Bond mode in G2 promo with Porsche and yacht after only  ₹4 crore budget for Goodachari",
+      "KING: Abhay Verma’s Bloody Motion Poster From Shah Rukh Khan, Suhana Khan’s Next Is Intense",
+      "6 Essential Thriller Books of the 2000s, Ranked",
+      "Taylor Sheridan Confirms Quentin Tarantino Influence on New Crime Series",
+      "'Avengers: Doomsday' Just Set Up 7 Unexpected 'Secret Wars' Mysteries",
+      "Marvel’s X-Men Are Officially Facing a Major Leadership Shake-Up",
+      "Tom Hanks' 91-Minute WWII Epic Is One of the Biggest Streaming Hits of the Year Ahead of 2027 Sequel",
+      "PlayStation Officially Shutting Down 9 Games Before The End Of December",
+      "30 Years Later, A Game of Thrones' Best Line Still Lands",
+      "New Dark Souls Release Teased By Legend Of Zelda Leaker",
+      "A Popular Pokémon Game Is Officially Becoming Unplayable In 2027",
+      "‘BBC Breakfast’ Announces Tina Daheley As Naga Munchetty’s Successor"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 187,
+     "detail": "195 stories, 0 duplicates removed, 10 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-21T11:52:15Z",
+    "run_id": "50794262254",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Aakasamlo Oka Tara OTT Release Date: Dulquer Salmaan and Satvika Veeravalli's Drama Heads to Netflix",
+      "Kim Seon Ho and Kim Yoon Seok Headline New tvN Weekend Series My Ghostly Running Mate",
+      "KING: Abhay Verma’s Bloody Motion Poster From Shah Rukh Khan, Suhana Khan’s Next Is Intense",
+      "Artios Awards 2027 Nominations Feature The Odyssey, Michael, and I Play Rocky"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-20T12:55:43Z",
-    "run_id": "50627412741",
-    "status": "success",
-    "checked": {
-     "candidates": 755,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 752, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,26 +1891,27 @@
      "detail": "now 752, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-20T11:57:04Z",
-    "run_id": "50621335108",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-21T11:52:15Z",
+    "run_id": "50794262254",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 755,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 752, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2325,27 +2308,19 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-20T11:57:01Z",
-    "run_id": "50621335108",
-    "status": "success",
-    "checked": {
-     "candidates": 893,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 832 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2759,19 +2734,27 @@
      "detail": "+0 new rows, 12 updated rows, 836 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T12:06:05Z",
+    "run_id": "50794262254",
+    "status": "success",
+    "checked": {
+     "candidates": 901,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 836 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3001,32 +2984,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-20T11:57:03Z",
-    "run_id": "50621335108",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "King Shatters North America Presales Records Ahead of Christmas Release",
-      "Tantara Part 3 Final Episodes Arrive on Netflix This Christmas",
-      "Mammootty Unveils Fresh Persona as Production Begins on Khalid Rahman's Action-Comedy Project",
-      "Makoto’s Royal Gathering Interrupted by Sudden Monster Assault in Zero Believers Episode 11"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3468,19 +3438,19 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3748,19 +3718,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4064,31 +4034,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-20T11:52:00Z",
-    "run_id": "50621335108",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 299 still unprocessed; today by category: movies 6/6, tv_dramas 9/4, episodes 1/2, box_office 3/6, celebrities_events 11/5, upcoming_releases 7/4, ott_streaming 5/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "King Shatters North America Presales Records Ahead of Christmas Release",
-      "Tantara Part 3 Final Episodes Arrive on Netflix This Christmas",
-      "Mammootty Unveils Fresh Persona as Production Begins on Khalid Rahman's Action-Comedy Project",
-      "Makoto’s Royal Gathering Interrupted by Sudden Monster Assault in Zero Believers Episode 11"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4589,19 +4547,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-21T11:52:14Z",
+    "run_id": "50794262254",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 187 still unprocessed; today by category: movies 7/6, tv_dramas 10/4, episodes 0/2, box_office 6/6, celebrities_events 11/5, upcoming_releases 2/4, ott_streaming 5/4, trailers 2/3, awards 2/2, music_ost 2/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Aakasamlo Oka Tara OTT Release Date: Dulquer Salmaan and Satvika Veeravalli's Drama Heads to Netflix",
+      "Kim Seon Ho and Kim Yoon Seok Headline New tvN Weekend Series My Ghostly Running Mate",
+      "KING: Abhay Verma’s Bloody Motion Poster From Shah Rukh Khan, Suhana Khan’s Next Is Intense",
+      "Artios Awards 2027 Nominations Feature The Odyssey, Michael, and I Play Rocky"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -4908,24 +4878,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-21T11:53:34Z",
+    "run_id": "50794262254",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 82,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5265,24 +5237,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 13,
+     "count": 1,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5577,19 +5549,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5839,19 +5811,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6086,19 +6058,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6385,19 +6357,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6638,19 +6610,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -6880,19 +6852,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7155,31 +7127,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-19T10:53:38Z",
-    "run_id": "50478321958",
-    "status": "success",
-    "checked": {
-     "candidates": 710,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 16; attempt cooldown deferred: 694"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7685,19 +7645,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-21T11:52:36Z",
+    "run_id": "50794262254",
+    "status": "success",
+    "checked": {
+     "candidates": 716,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 702"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -7937,19 +7909,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-20T11:57:13Z",
-    "run_id": "50621335108",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8179,8 +8151,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-21T12:40:51Z",
+    "run_id": "50794262254",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-21T10:58:21Z"
+ "updated_at": "2026-12-21T12:40:51Z"
 }
