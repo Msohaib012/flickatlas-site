@@ -83,6 +83,46 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 21 Dec 2026 08:30:00 -0500"
   },
+  "1dmec4s": {
+    "id": "1dmec4s",
+    "type": "news",
+    "headline": "Tujhe Meri Kasam and Mumbai Mirror Actor Raja Bherwani Passes Away at 55",
+    "dek": "Actor Raja Bherwani, known for his roles in Tujhe Meri Kasam and Mumbai Mirror and as a member of the Celebrity Cricket League team Mumbai Heroes, has died at 55 due to a cardiac arrest.",
+    "entities": {
+      "people": [
+        "Raja Bherwani",
+        "Riteish Deshmukh",
+        "Genelia D'Souza",
+        "Rajniesh Duggal",
+        "Karthik Jayaram",
+        "Nasir Khan",
+        "Abrar Zahoor Dhar"
+      ],
+      "titles": [
+        "Tujhe Meri Kasam",
+        "Mumbai Mirror",
+        "Daanveer",
+        "Dil Kitna Nadan Hai",
+        "Maine Dil Tujhko Diya",
+        "Ata Pata Lapatta",
+        "Gollu Aur Pappu"
+      ]
+    },
+    "keywords": [
+      "Raja Bherwani",
+      "Tujhe Meri Kasam",
+      "Mumbai Heroes",
+      "Mumbai Mirror"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/raja-bherwani-211103318-16x9_0.jpg?VersionId=Jwe4fbCAdlTZUPjzV0CjhSYWKqgclFs1",
+        "caption": "Tujhe Meri Kasam and Mumbai Mirror Actor Raja Bherwani Passes Away at 55",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 18:50:56 +0530"
+  },
   "1ylxeyb": {
     "id": "1ylxeyb",
     "type": "news",
@@ -115,6 +155,141 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 21 Dec 2026 12:45:30 +0000"
+  },
+  "cnpapj": {
+    "id": "cnpapj",
+    "type": "news",
+    "headline": "Avengers Doomsday Faces Crucial Monday Test at the Indian Box Office",
+    "dek": "The latest Marvel Cinematic Universe blockbuster encounters its first weekday examination across theatres in India following a record-breaking opening weekend.",
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Simu Liu",
+        "Pedro Pascal"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Avengers: Endgame"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office collection",
+      "Avengers Doomsday Monday collection",
+      "Avengers Doomsday India early update",
+      "Robert Downey Jr Avengers Doomsday"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-21t180552-078-23051797856557.jpg",
+        "caption": "Avengers Doomsday Faces Crucial Monday Test at the Indian Box Office",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 18:06:32 +0530"
+  },
+  "1xvxj5o": {
+    "id": "1xvxj5o",
+    "type": "news",
+    "headline": "What 7 Beloved Christmas Movie Child Stars Look Like Today",
+    "dek": "Take a look at seven unforgettable child actors from 90s and 00s holiday classics and discover where their careers and lives have taken them over the years.",
+    "entities": {
+      "people": [
+        "Olivia Wheeler",
+        "Macaulay Culkin",
+        "Kieran Culkin",
+        "Thomas Brodie-Sangster",
+        "Taylor Momsen",
+        "Benjamin Benji Kaplan",
+        "Jennifer Jenny Humphrey",
+        "Talulah Riley",
+        "Mara Wilson",
+        "Eric Lloyd",
+        "Paige Tamada",
+        "Jason Priestley",
+        "Brandon Walsh"
+      ],
+      "titles": [
+        "Home Alone",
+        "Home Alone 2: Lost in New York",
+        "The Santa Clause",
+        "Love Actually",
+        "Fallout",
+        "Running Point",
+        "Zootopia 2",
+        "Father of the Bride",
+        "She's All That",
+        "Succession",
+        "A Real Pain",
+        "How the Grinch Stole Christmas",
+        "Gossip Girl",
+        "Dear God",
+        "Nanny McPhee",
+        "Phineas and Ferb",
+        "Maze Runner",
+        "Game of Thrones",
+        "The Artful Dodger",
+        "Matilda",
+        "Mrs. Doubtfire",
+        "Miracle on 34th Street",
+        "Jesse",
+        "Dunston Checks In",
+        "Ally McBeal",
+        "The Santa Clauses",
+        "Rudolph the Red-Nosed Reindeer",
+        "School of Rock"
+      ]
+    },
+    "keywords": [
+      "Christmas movie child stars",
+      "Macaulay Culkin Home Alone",
+      "Kieran Culkin Succession",
+      "Taylor Momsen Grinch",
+      "The Santa Clause cast"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/05f2dcaa718d-gettyimages-1495426133.jpg",
+        "caption": "What 7 Beloved Christmas Movie Child Stars Look Like Today",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 12:30:00 GMT"
+  },
+  "10tkrw8": {
+    "id": "10tkrw8",
+    "type": "news",
+    "headline": "It Takes Another Two: Everything We Know About the Upcoming Sequel",
+    "dek": "Discover the latest details regarding the release window, playable characters, platforms, and teaser footage for Hazelight Studios' upcoming co-op adventure sequel.",
+    "entities": {
+      "people": [
+        "Cody",
+        "May",
+        "Rose",
+        "Belle Law"
+      ],
+      "titles": [
+        "It Takes Two",
+        "It Takes Another Two"
+      ]
+    },
+    "keywords": [
+      "It Takes Another Two",
+      "It Takes Another Two release date",
+      "Hazelight It Takes Another Two",
+      "It Takes Another Two platforms"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/ss2ec52f036e2e25eabd10715b41986ed9c7beea56.1920x1080-resized-1600x1066-18ebe48.jpg?resize=1200%2C630",
+        "caption": "It Takes Another Two: Everything We Know About the Upcoming Sequel",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 12:24:31 GMT"
   },
   "l7ch96": {
     "id": "l7ch96",
@@ -4762,197 +4937,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-20T10:54:47+05:30"
-  },
-  "1dgggtx": {
-    "id": "1dgggtx",
-    "type": "news",
-    "headline": "Shah Rukh Khan, Suhana and Cast Illuminate Dubai's Burj Khalifa for King Trailer Launch",
-    "dek": "The final promotional push for the action thriller King took place in Dubai, where the cast watched the trailer light up the Burj Khalifa ahead of the December release.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Siddharth Anand",
-        "Jackie Shroff",
-        "Jaideep Ahlawat",
-        "Abhay Verma",
-        "Abhishek Bachchan",
-        "Raghav Juyal",
-        "Deepika Padukone",
-        "Zoya Akhtar",
-        "Anil Kapoor",
-        "Rani Mukerji",
-        "Kareena Kapoor Khan",
-        "Arshad Warsi",
-        "Sachin-Jigar",
-        "Arijit Singh",
-        "Madhubanti Bagchi",
-        "Ed Sheeran",
-        "Shilpa Rao",
-        "Anirudh Ravichander",
-        "Nagarjuna",
-        "Rajkumar Hirani"
-      ],
-      "titles": [
-        "King",
-        "The Archies",
-        "Tu Mil Jaaye",
-        "Daddy Cool (King Version)",
-        "They Call Him King",
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "King100",
-        "Dunki"
-      ]
-    },
-    "keywords": [
-      "King Shah Rukh Khan",
-      "Suhana Khan King film",
-      "King trailer Burj Khalifa",
-      "Shah Rukh Khan Siddharth Anand"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/king-in-dubai-203650599-16x9_0.jpg?VersionId=6mTgQj0.Cx1RxI6UleRaAJCvU6jYYsV3",
-        "caption": "Shah Rukh Khan, Suhana and Cast Illuminate Dubai's Burj Khalifa for King Trailer Launch",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 10:11:22 +0530"
-  },
-  "18a9buu": {
-    "id": "18a9buu",
-    "type": "news",
-    "headline": "Han Hyo Joo and Gong Myoung Ignite Nostalgia in New Teaser for Romance K-Drama On Your Ground",
-    "dek": "MBC has dropped an emotional new preview for its upcoming drama On Your Ground, highlighting a fateful second chance at romance between a struggling former baseball star and his high school first love.",
-    "entities": {
-      "people": [
-        "Han Hyo Joo",
-        "Gong Myoung",
-        "Jeon So Young",
-        "Yoo Ji Hoon",
-        "Kang Hae Hwan",
-        "Seo Hee Seung"
-      ],
-      "titles": [
-        "On Your Ground"
-      ]
-    },
-    "keywords": [
-      "On Your Ground teaser",
-      "Han Hyo Joo On Your Ground",
-      "Gong Myoung baseball player",
-      "On Your Ground release date"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/12/20132018/On-Your-Ground-6.jpg",
-        "caption": "Han Hyo Joo and Gong Myoung Ignite Nostalgia in New Teaser for Romance K-Drama On Your Ground",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 04:22:20 +0000"
-  },
-  "1ctmsri": {
-    "id": "1ctmsri",
-    "type": "news",
-    "headline": "A Complete Guide to Upcoming Isekai Anime Premiering on Crunchyroll Through Early 2027",
-    "dek": "Crunchyroll prepares a diverse lineup of otherworldly anime series, light novels, and donghua adaptations set to debut across late 2026 and early 2027.",
-    "entities": {
-      "people": [
-        "Vanessa Piña",
-        "Cuttlefish That Loves Diving",
-        "Kotoko",
-        "Satoshi Osako",
-        "Heihachi Okura",
-        "Yukito Kirihara",
-        "Zephyrus",
-        "Lumitea"
-      ],
-      "titles": [
-        "Welcome to Demon School! Iruma-kun",
-        "Lord of Mysteries Season 2",
-        "The Reincarnated Elf Left on a Journey to Master His Magic",
-        "Frieren: Beyond Journey's End",
-        "To Your Eternity",
-        "The Final Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-        "An Observation Log of My Fiancée Who Calls Herself a Villainess",
-        "Plus-sized Misadventures in Love!",
-        "Uncle from Another World",
-        "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
-        "Multi-Mind Mayhem",
-        "Gacha Girls Corps",
-        "Farming Life in Another World",
-        "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-        "Reincarnated in a World of Roleplaying Game Dan-Katsu a Gamer Starts a New Game of Advices to Progress Through the Dungeons",
-        "Arcanadea"
-      ]
-    },
-    "keywords": [
-      "Lord of Mysteries Season 2",
-      "The Reincarnated Elf Left on a Journey to Master His Magic",
-      "The Final Boss Prince Is Somehow Obsessed with energy",
-      "Crunchyroll anime Winter 2027"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/i-got-a-cheat-skill-in-another-world-the-world-s-best-assassin-and-lord-of-mysteries.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "A Complete Guide to Upcoming Isekai Anime Premiering on Crunchyroll Through Early 2027",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 04:16:28 GMT"
-  },
-  "1no8688": {
-    "id": "1no8688",
-    "type": "news",
-    "headline": "Ajith Kumar Unleashes Fire and Fury in Dare Devil First Look Poster, Targeting October 2027 Release",
-    "dek": "Actor Ajith Kumar returns to the silver screen in the action entertainer Dare Devil directed by Adhik Ravichandran, featuring an ensemble cast and a newly revealed poster.",
-    "entities": {
-      "people": [
-        "Ajith Kumar",
-        "Adhik Ravichandran",
-        "Shiva Rajkumar",
-        "Shalini Ajithkumar",
-        "Anirudh Ravichander",
-        "Prabhu",
-        "Parthiban",
-        "Unni Mukundan",
-        "Sreeleela",
-        "Sunil",
-        "Redin Kingsley",
-        "Abinandhan Ramanujam",
-        "Vijay Velukutty",
-        "Supreme Sundar",
-        "Suren",
-        "Narain Karthikeyan",
-        "Rajinikanth"
-      ],
-      "titles": [
-        "Dare Devil",
-        "Good Bad Ugly",
-        "Vidaamuyarchi",
-        "Meiyazhagan",
-        "Jailer 2",
-        "Asura",
-        "Amarkkalam",
-        "Gladiators"
-      ]
-    },
-    "keywords": [
-      "Dare Devil film",
-      "Ajith Kumar Dare Devil",
-      "Adhik Ravichandran Dare Devil",
-      "Shiva Rajkumar Dare Devil"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/dare-devil-200103495-16x9_0.jpg?VersionId=Uq7efMnUxMAZB1Mr2o7LpUzhxrfzy.pu",
-        "caption": "Ajith Kumar Unleashes Fire and Fury in Dare Devil First Look Poster, Targeting October 2027 Release",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 09:41:30 +0530"
   },
   "1ohqlzt": {
     "id": "1ohqlzt",

@@ -10412,21 +10412,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 1.8
+              "filmynewsnetwork": 2.1
             },
-            "value": 1.8
+            "value": 2.1
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 25
+              "filmynewsnetwork": 30
             },
-            "value": 25
+            "value": 30
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 100
+              "filmynewsnetwork": 139
             },
-            "value": 100
+            "value": 139
           }
         },
         "india": false
