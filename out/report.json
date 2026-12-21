@@ -2,22 +2,23 @@
  "today_pkt": "2026-12-21",
  "sources": 137,
  "status": {
-  "not_due": 137
+  "not_due": 136,
+  "error": 1
  },
- "queue_total": 224,
- "stories_total": 245,
+ "queue_total": 212,
+ "stories_total": 224,
  "duplicates_removed": 0,
  "categories": {
-  "Box Office": 15,
+  "Box Office": 14,
   "Awards": 0,
-  "Trailers": 1,
+  "Trailers": 0,
   "Music / OST": 2,
-  "Episodes": 8,
-  "Upcoming releases": 3,
+  "Episodes": 7,
+  "Upcoming releases": 2,
   "OTT / Streaming": 2,
   "TV & Dramas": 8,
   "Celebrity news & events": 4,
-  "Movies": 181,
+  "Movies": 173,
   "Entertainment viral": 0
  },
  "dropped": {},
@@ -108,10 +109,10 @@
   },
   {
    "source": "Tellychakkar",
-   "status": "not_due",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "6h cadence: check not due"
+   "note": "HTTP 403 (bot-block ho sakta hai)"
   },
   {
    "source": "Hindustan Times — Entertainment",
