@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-21T18:51:15Z",
-    "run_id": "50873628325",
-    "status": "success",
-    "checked": {
-     "candidates": 462,
-     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "King Overseas Advance Booking Nears $2 Million, Eyes SRK's Biggest North American Opening",
-      "Nora to record statement in Rs 200-crore Sukesh Chandrasekhar extortion case virtually",
-      "Samay Raina takes a dig at Malaika Arora's stand-up act: 'Sharam hi nahi aayi aapko'",
-      "Avengers Doomsday box office collection day 5: MCU film collects  ₹11 crore despite Monday dip, crosses  ₹368 crore",
-      "Dune Part Three box office collection day 4: Timothée Chalamet and Zendaya film shows expected dip, collects  ₹2 crore",
-      "Will James Bond Still Be Funny With Robert Pattinson And Denis At The Helm?",
-      "The Pitt Season 3 Trailer Is Giving Me Something I’ve Been Wanting For Years",
-      "Looks Like The Harry Potter Show Is Making A Change To The Big Platform Scene",
-      "25 Years Later, Jake Gyllenhaal’s Cult Sci-Fi Classic Gets an Exciting Sequel Update",
-      "‘Yellowstone’ Star Officially Confirms They’re Not \"Acting\" Any More in Spin-Off Series",
-      "6 Elite Movie Musicals That Defined the 1960s",
-      "Apple TV’s Crime Thriller Gets Intense Look at Finale After Early Renewal",
-      "Disney+ Officially Settles the ‘Die Hard’ Christmas Movie Debate With One Staggering Statistic",
-      "Hulu’s Very Dark ‘Prison Break’ Reboot Debuts First Official Images",
-      "Billy Bob Thornton’s ‘The Lincoln Lawyer’ Meets ‘Bosch’ Crime Drama Is Officially a Very Big Streaming Hit",
-      "‘The Pitt’ Officially Returns With Very Intense Season 3 Trailer",
-      "Alan Ritchson Moves on From 'Reacher' With Stunning Career Change",
-      "Robert Patrick Mourns Lance Henriksen With Touching Tribute to Their 35-Year Friendship",
-      "New Black Panther David Jonsson’s $350M Sci-Fi Hit Lands on HBO Max Today",
-      "X-Men: Inde Navarrette Reveals Big Similarity Between Her Obsession Role & Rogue"
-     ],
-     "updated": [],
-     "count": 458,
-     "detail": "462 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-21T19:24:36Z",
     "run_id": "50879251338",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "347 stories, 4 duplicates removed, 66 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-21T18:52:39Z",
-    "run_id": "50873628325",
+    "run_at": "2026-12-22T16:51:49Z",
+    "run_id": "51114736639",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 536,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Aaradhya Bachchan Faces Social Media Backlash Over Heavy Makeup Look at School Annual Function",
-      "Scarlett Johansson Hunts A Satanic Serial Killer In Mike Flanagan's 'The Exorcist: Martyrs' Trailer",
-      "Shah Rukh Khan's King Nears $2 Million in Overseas Advance Bookings Ahead of Christmas Release",
-      "The Pitt Season 3 Trailer Drops Ahead of HBO Premiere"
+      "Maxton Hall 3 Finale SPOILERS: How Does The Novel 'Save Us' End? Do Ruby & James Get Their Happily Ever After?",
+      "Ranveer Allahbadia Gets ENGAGED! BeerBiceps Proposes To GF Juhi Bhatt In Finland; Shares Romantic Pics",
+      "Box Office: Russo Brothers Make History In India, Hit The 1000 Crore Net Milestone!",
+      "Box Office: Can Mamitha Baiju Hit The 1000 Crore Worldwide Milestone In 2026?",
+      "Naseeruddin Shah faces heat as FWICE, IFTDA demand apology over 'Dhurandhar' comment",
+      "Vijay Deverakonda calls Rashmika his ‘Superstar’ ahead of 'Mysaa'",
+      "'Offer kisne ki hai?': Rakesh Bedi REACTS to Naseeruddin Shah's remark about 'Dhurandhar'",
+      "Madhuri Dixit moves to Delhi HC seeking protection of personality rights",
+      "Avengers Doomsday box office collection day 6: Marvel film beats Dangal lifetime at  ₹396 crore, shows further dip on Tuesday",
+      "Dune Part Three box office collection day 5: Timothée Chalamet and Zendaya film struggles to show growth amid Doomsday craze, yet to cross  ₹30 crore",
+      "Kamal Haasan says he thought Chiranjeevi was a bodybuilder when he first met him, talks about working together in Marudhanayagam if its made",
+      "Minotaur review: Andrey Zvyagintsev delivers a bleak and unsparing portrait of complicity in modern Russia",
+      "I Just Found Out The Parks & Rec Cast Threw Out 'Dark' Jokes When They Were Over A Scene",
+      "I’ve Been On The Fence About Mr. Irrelevant, But These Reviews Have Me Lining Up Already",
+      "The Rock Wants To Erase One Image Of Him Off The Internet (And You KNOW The One)",
+      "Brad Pitt And Angelina’s Divorce Is Finalized Now, But He (Allegedly) Has One Regret",
+      "I Wasn’t Surprised About Jumanji Reviews, Down To The One Thing Everyone Is Praising",
+      "Jeff Probst Explained What Survivor Is Doing With The Longer Runtimes, And I Didn’t Love His Answer",
+      "Sydney Sweeney's Christmas Decorations Are Giving The Kardashians A Run For Their Money",
+      "Jenna Ortega’s New Movie Removed From 99% of Theaters in Just 2 Weeks"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 449,
+     "detail": "473 stories, 1 duplicates removed, 63 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-22T16:52:45Z",
+    "run_id": "51114736639",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Avengers Doomsday Box Office Collection Day 6: Marvel Film Beats Dangal Lifetime At ₹396 Crore",
+      "Stray Kids Member Lee Know Drops Cinematic Trailer for Upcoming Solo Debut Release 'KNOW'",
+      "Dune Part Three box office collection day 5: Timothée Chalamet and Zendaya film struggles to show growth amid Doomsday craze, yet to cross ₹30 crore",
+      "Battle Spirits [Re] Zekkai No Ku Episode 11: Global Streaming Schedule and Character Arcs"
+     ],
+     "updated": [],
+     "count": 9,
+     "detail": "+4 articles, +2 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-21T18:52:39Z",
-    "run_id": "50873628325",
-    "status": "success",
-    "checked": {
-     "candidates": 757,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 754, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 757, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-21T18:57:46Z",
-    "run_id": "50873628325",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-22T16:52:45Z",
+    "run_id": "51114736639",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 759,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 757, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2403,27 +2386,26 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-21T18:57:40Z",
-    "run_id": "50873628325",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-22T17:03:04Z",
+    "run_id": "51114736639",
     "status": "success",
     "checked": {
-     "candidates": 902,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 836 unchanged"
+     "count": 0
     },
     "reason": null
-   },
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2837,19 +2819,27 @@
      "detail": "+0 new rows, 12 updated rows, 838 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-22T17:02:49Z",
+    "run_id": "51114736639",
+    "status": "success",
+    "checked": {
+     "candidates": 906,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 838 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3086,33 +3076,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-21T18:57:46Z",
-    "run_id": "50873628325",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Aaradhya Bachchan Faces Social Media Backlash Over Heavy Makeup Look at School Annual Function",
-      "Scarlett Johansson Hunts A Satanic Serial Killer In Mike Flanagan's 'The Exorcist: Martyrs' Trailer",
-      "Shah Rukh Khan's King Nears $2 Million in Overseas Advance Bookings Ahead of Christmas Release",
-      "The Pitt Season 3 Trailer Drops Ahead of HBO Premiere",
-      "Ajay Devgn and Luv Films Lock May 2027 Release for Action Film Ranger"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3640,19 +3616,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-22T17:03:03Z",
+    "run_id": "51114736639",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Avengers Doomsday Box Office Collection Day 6: Marvel Film Beats Dangal Lifetime At ₹396 Crore",
+      "Stray Kids Member Lee Know Drops Cinematic Trailer for Upcoming Solo Debut Release 'KNOW'",
+      "Dune Part Three box office collection day 5: Timothée Chalamet and Zendaya film struggles to show growth amid Doomsday craze, yet to cross ₹30 crore",
+      "Battle Spirits [Re] Zekkai No Ku Episode 11: Global Streaming Schedule and Character Arcs"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3907,53 +3896,19 @@
      "count": 2
     },
     "reason": null
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-21T18:51:35Z",
-    "run_id": "50873628325",
-    "status": "success",
-    "checked": {
-     "candidates": 513,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 40,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 41,
-      "pk_movies": 12
-     },
-     "picked": 9,
-     "skipped": 1,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
-    },
-    "changed": {
-     "added": [
-      "Kasi Express (1887418)",
-      "Untold: One Giant Upset (1827575)",
-      "Premières traces (1884452)",
-      "Mayfair Witches (207863)",
-      "Coven Academy (298505)",
-      "Junoon (336825)",
-      "Vidiyum Kaathiru (1767020)",
-      "Life of Nitin (1887213)"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4223,31 +4178,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-21T18:52:39Z",
-    "run_id": "50873628325",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 458 still unprocessed; today by category: movies 10/6, tv_dramas 14/4, episodes 0/2, box_office 9/6, celebrities_events 20/5, upcoming_releases 5/4, ott_streaming 7/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Aaradhya Bachchan Faces Social Media Backlash Over Heavy Makeup Look at School Annual Function",
-      "Scarlett Johansson Hunts A Satanic Serial Killer In Mike Flanagan's 'The Exorcist: Martyrs' Trailer",
-      "Shah Rukh Khan's King Nears $2 Million in Overseas Advance Bookings Ahead of Christmas Release",
-      "The Pitt Season 3 Trailer Drops Ahead of HBO Premiere"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4748,19 +4691,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-22T16:52:45Z",
+    "run_id": "51114736639",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 449 still unprocessed; today by category: movies 9/6, tv_dramas 9/4, episodes 2/2, box_office 12/6, celebrities_events 9/5, upcoming_releases 9/4, ott_streaming 9/4, trailers 5/3, awards 3/2, music_ost 3/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Avengers Doomsday Box Office Collection Day 6: Marvel Film Beats Dangal Lifetime At ₹396 Crore",
+      "Stray Kids Member Lee Know Drops Cinematic Trailer for Upcoming Solo Debut Release 'KNOW'",
+      "Dune Part Three box office collection day 5: Timothée Chalamet and Zendaya film struggles to show growth amid Doomsday craze, yet to cross ₹30 crore",
+      "Battle Spirits [Re] Zekkai No Ku Episode 11: Global Streaming Schedule and Character Arcs"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5067,24 +5022,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-22T16:54:08Z",
+    "run_id": "51114736639",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 82,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5424,24 +5381,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 18,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5781,24 +5738,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 74,
+     "count": 14,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6043,19 +6000,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6290,19 +6247,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6584,19 +6541,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6837,19 +6794,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7079,19 +7036,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7344,31 +7301,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-20T16:55:48Z",
-    "run_id": "50652763009",
-    "status": "success",
-    "checked": {
-     "candidates": 713,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 699"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7872,24 +7817,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-22T16:53:11Z",
+    "run_id": "51114736639",
+    "status": "success",
+    "checked": {
+     "candidates": 718,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 17; attempt cooldown deferred: 701"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 73,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8124,19 +8076,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-21T18:57:54Z",
-    "run_id": "50873628325",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8371,8 +8323,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-22T17:03:11Z",
+    "run_id": "51114736639",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-22T15:52:43Z"
+ "updated_at": "2026-12-22T17:03:11Z"
 }
