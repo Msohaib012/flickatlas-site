@@ -67375,5 +67375,272 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-08",
     "popularity": 1.8154
+  },
+  "1735225": {
+    "id": 1735225,
+    "type": "movie",
+    "title": "Tamma Sukhagamana Bayasuva",
+    "poster_path": "/c3Fd5rxTSWoCFY9JIM6mPM5V3D7.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Tamma Sukhagamana Bayasuva is a Kannada romantic comedy drama movie written and directed by Ramenahalli Jagannath,starring Golden Star Ganesh in the lead role.",
+    "industry": "bollywood",
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 0.4307
+  },
+  "1881182": {
+    "id": 1881182,
+    "type": "movie",
+    "title": "Tholi Prema Katha",
+    "poster_path": "/8VG1tTPCcUqxcXM0DdZ6hIQ0sFt.jpg",
+    "backdrop_path": "/n9sf0ti3dsnoNdVrhBDaBT7gGQO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A couple on the same bus are caught in a crash after a diary slips from one of their hands. When the man wakes from a coma nearly a month later, the woman from his village acts as if she has never met him. As family pressure mounts and old memories clash with new suspicions, the truth behind the mystery slowly comes to light.",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0.9611
+  },
+  "1380163": {
+    "id": 1380163,
+    "type": "movie",
+    "title": "Pendulum",
+    "poster_path": "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
+    "backdrop_path": "/zD8AaOuVE0YCXixuTztxsWnIGfM.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it’s too late.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 3.8269
+  },
+  "1887601": {
+    "id": 1887601,
+    "type": "movie",
+    "title": "The Sacrifice",
+    "poster_path": "/skSylRzLp2MH8yMHxXEwdJo0n1Y.jpg",
+    "backdrop_path": "/xz5uaMxePU8AlzshUl9UflXIN3K.jpg",
+    "vote_average": 8.0,
+    "vote_count": 2,
+    "overview": "In the 1980s, a young woman named A-Ling is trafficked to Yunbian Village, where she allies with Lin Shuping to overthrow the village boss Shi Dezhu and the mastermind Liu Xi.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-20",
+    "popularity": 1.475
+  },
+  "1883269": {
+    "id": 1883269,
+    "type": "movie",
+    "title": "La nation tricolore",
+    "poster_path": "/3feAZb1yteDWFmfO1ZTcCrOiSag.jpg",
+    "backdrop_path": "/tKUCg6q8n8trEFvVRvTZaXz7hXJ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 1.4112
+  },
+  "1177369": {
+    "id": 1177369,
+    "type": "movie",
+    "title": "The Legend of Zelda",
+    "poster_path": "/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg",
+    "backdrop_path": "/7iHZruybsGB7g9vrm9eeypzmpV1.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "JP",
+      "US"
+    ],
+    "production_countries": [
+      "JP",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-04-28",
+    "popularity": 6.4807
+  },
+  "336822": {
+    "id": 336822,
+    "type": "tv",
+    "title": "Haal e Dil",
+    "poster_path": "/z7BRYfQkouBvsLBsB6rRezZCplG.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "He never took life too seriously. Then his heart gave him more than one reason to.",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-22",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-10-01",
+    "popularity": 0.2884
+  },
+  "1711229": {
+    "id": 1711229,
+    "type": "movie",
+    "title": "MissMatch",
+    "poster_path": "/8MOMAEziwdrH1bXlFG7N0RHMHGP.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Set in a small Malnad town, two people realise they are meant for each other, just not at the same time, sparking a humorous family tale of love, ego, friendship, and chaos.",
+    "industry": "bollywood",
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 0.629
+  },
+  "1632665": {
+    "id": 1632665,
+    "type": "movie",
+    "title": "January 12 Vidudala",
+    "poster_path": "/m6QQ7RcgG0Hw8jyvBDFfVmIx5Qd.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two army officers and best friends, Venkat Reddy and Bal Reddy, are very efficient in handling crises situations regarding national defense. When Bal Reddy returns to his native village, he encounters an unexpected rift in within a family divided by tradition, identity, and pride. Venkat Reddy steps in to heal the growing rift, but faces unimaginable difficulties in the process.",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-12",
+    "popularity": 2.2634
+  },
+  "1424955": {
+    "id": 1424955,
+    "type": "movie",
+    "title": "Sambarala Yetti Gattu",
+    "poster_path": "/bTpvKKqCAxoGVnAOK9yBlqZ0OTK.jpg",
+    "backdrop_path": "/nZqPWueiqAYIrm47yJM9etU9sQe.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In a land ruled by a ruthless tyrant, a young man embarks on a dangerous quest to dismantle the warlords empire and free his people from oppression.",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-12",
+    "popularity": 0.9174
   }
 };

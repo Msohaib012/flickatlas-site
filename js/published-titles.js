@@ -110568,5 +110568,450 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
+  },
+  "1735225": {
+    "id": 1735225,
+    "type": "movie",
+    "title": "Tamma Sukhagamana Bayasuva",
+    "poster_path": "/c3Fd5rxTSWoCFY9JIM6mPM5V3D7.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Tamma Sukhagamana Bayasuva is a Kannada romantic comedy drama movie written and directed by Ramenahalli Jagannath,starring Golden Star Ganesh in the lead role.",
+    "industry": "bollywood",
+    "popularity": 0.4307,
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1881182": {
+    "id": 1881182,
+    "type": "movie",
+    "title": "Tholi Prema Katha",
+    "poster_path": "/8VG1tTPCcUqxcXM0DdZ6hIQ0sFt.jpg",
+    "backdrop_path": "/n9sf0ti3dsnoNdVrhBDaBT7gGQO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A couple on the same bus are caught in a crash after a diary slips from one of their hands. When the man wakes from a coma nearly a month later, the woman from his village acts as if she has never met him. As family pressure mounts and old memories clash with new suspicions, the truth behind the mystery slowly comes to light.",
+    "industry": "bollywood",
+    "popularity": 0.9611,
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Family",
+      "Romance",
+      "Music"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "certification": "U/A 13+",
+    "release_date": "2026-12-18",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1380163": {
+    "id": 1380163,
+    "type": "movie",
+    "title": "Pendulum",
+    "poster_path": "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
+    "backdrop_path": "/zD8AaOuVE0YCXixuTztxsWnIGfM.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it’s too late.",
+    "industry": "world",
+    "popularity": 3.8269,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "0z9o6EP6wvw",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "tagline": "Surrender completely.",
+    "status": "Post Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "R",
+    "release_date": "2026-12-31",
+    "date_kind": "release",
+    "runtime": 109,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1887601": {
+    "id": 1887601,
+    "type": "movie",
+    "title": "The Sacrifice",
+    "poster_path": "/skSylRzLp2MH8yMHxXEwdJo0n1Y.jpg",
+    "backdrop_path": "/xz5uaMxePU8AlzshUl9UflXIN3K.jpg",
+    "vote_average": 8.0,
+    "vote_count": 2,
+    "overview": "In the 1980s, a young woman named A-Ling is trafficked to Yunbian Village, where she allies with Lin Shuping to overthrow the village boss Shi Dezhu and the mastermind Liu Xi.",
+    "industry": "world",
+    "popularity": 1.475,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 110,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1883269": {
+    "id": 1883269,
+    "type": "movie",
+    "title": "La nation tricolore",
+    "poster_path": "/3feAZb1yteDWFmfO1ZTcCrOiSag.jpg",
+    "backdrop_path": "/tKUCg6q8n8trEFvVRvTZaXz7hXJ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 1.4112,
+    "original_language": "fr",
+    "origin_country": [
+      "CA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "G",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1177369": {
+    "id": 1177369,
+    "type": "movie",
+    "title": "The Legend of Zelda",
+    "poster_path": "/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg",
+    "backdrop_path": "/7iHZruybsGB7g9vrm9eeypzmpV1.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+    "industry": "world",
+    "popularity": 6.4807,
+    "original_language": "en",
+    "origin_country": [
+      "JP",
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "JP",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "ATP",
+    "release_date": "2027-04-28",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "336822": {
+    "id": 336822,
+    "type": "tv",
+    "title": "Haal e Dil",
+    "poster_path": "/z7BRYfQkouBvsLBsB6rRezZCplG.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "He never took life too seriously. Then his heart gave him more than one reason to.",
+    "industry": "pakistani",
+    "popularity": 0.2884,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "first_air_date": "2026-10-01",
+    "networks": [
+      "HEY Tv"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "HEY Tv",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-10-01",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1711229": {
+    "id": 1711229,
+    "type": "movie",
+    "title": "MissMatch",
+    "poster_path": "/8MOMAEziwdrH1bXlFG7N0RHMHGP.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Set in a small Malnad town, two people realise they are meant for each other, just not at the same time, sparking a humorous family tale of love, ego, friendship, and chaos.",
+    "industry": "bollywood",
+    "popularity": 0.629,
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 200000,
+    "revenue": 0,
+    "genres": [
+      "Family",
+      "Drama",
+      "Romance",
+      "Music",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 135,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1632665": {
+    "id": 1632665,
+    "type": "movie",
+    "title": "January 12 Vidudala",
+    "poster_path": "/m6QQ7RcgG0Hw8jyvBDFfVmIx5Qd.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two army officers and best friends, Venkat Reddy and Bal Reddy, are very efficient in handling crises situations regarding national defense. When Bal Reddy returns to his native village, he encounters an unexpected rift in within a family divided by tradition, identity, and pride. Venkat Reddy steps in to heal the growing rift, but faces unimaginable difficulties in the process.",
+    "industry": "bollywood",
+    "popularity": 2.2634,
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "certification": "NR",
+    "release_date": "2027-01-12",
+    "date_kind": "release",
+    "runtime": 150,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1424955": {
+    "id": 1424955,
+    "type": "movie",
+    "title": "Sambarala Yetti Gattu",
+    "poster_path": "/bTpvKKqCAxoGVnAOK9yBlqZ0OTK.jpg",
+    "backdrop_path": "/nZqPWueiqAYIrm47yJM9etU9sQe.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In a land ruled by a ruthless tyrant, a young man embarks on a dangerous quest to dismantle the warlords empire and free his people from oppression.",
+    "industry": "bollywood",
+    "popularity": 0.9174,
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": {
+      "key": "u3Zm6AwpCyQ",
+      "name": "Glimpse",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "certification": "",
+    "release_date": "2027-01-12",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };
