@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-21T03:51:47Z",
-    "run_id": "50723906238",
-    "status": "success",
-    "checked": {
-     "candidates": 203,
-     "detail": "RSS/Atom items across 137 sources; 9 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Mayan Box Office Collection Day 18: Jayasurya's Film Sees Weekend Growth, Worldwide Gross Nears ₹70 Crore",
-      "‘Mysaa’ trailer: Rashmika Mandanna is on a mission to find her father",
-      "‘Dune: Part Three’ box office collection day 3",
-      "Shalini Passi shares top fashion priorities; criticises fast-fashion influencer culture",
-      "The Chainsmokers’ Drew Taggart gets hit in the face during the Gurugram concert with an aerial drone",
-      "‘Love Bite’ BO day 3: Santhanam’s film earns Rs. 8.55 crore",
-      "Shah Rukh Khan plants kisses on young fans' foreheads during promotions as King trailer takes over Burj Khalifa",
-      "The Chainsmokers' Drew Taggart hit on head by unauthorised drone during Gurugram concert, organisers apologise and launch investigation",
-      "Avengers: Doomsday box office Day 4: Film eyes Rs 450 crore in India, beats Endgame",
-      "‘The Gilded Age’s Carrie Coon and Morgan Spector Officially Confirm Where Bertha and George Stand After Season 4",
-      "‘The Gilded Age’ Stars Unpack Marian and Larry’s Game-Changing Season 4 Finale Moment",
-      "‘Aliens’ Icon Lance Henriksen Dead at 86",
-      "7 Sci-Fi Thrillers With Terrifying Villains That Beat 'The Terminator' At Its Own Game",
-      "Netflix’s 8-Episode Dystopian Sci-Fi Thriller Masterpiece Is Perfect From Start To Finish",
-      "The Gilded Age Season 4 Finale Gives (Almost) Everyone A Happy Ending",
-      "30 Years Later, A Classic Cyberpunk RPG Is Finally Available In English Thanks To Fans",
-      "Randeep Hooda Makes South Indian Debut With Kannada Film ‘Paraak’ Opposite Sriimurali (EXCLUSIVE)",
-      "Lance Henriksen, Star of ‘Aliens,’ ‘Millennium,’ Dies at 86",
-      "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
-      "‘The Gilded Age’ Star Cynthia Nixon Talks Ada’s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline"
-     ],
-     "updated": [],
-     "count": 191,
-     "detail": "197 stories, 0 duplicates removed, 6 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-21T04:51:53Z",
     "run_id": "50730879841",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "343 stories, 0 duplicates removed, 14 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-21T04:52:20Z",
-    "run_id": "50730879841",
+    "run_at": "2026-12-22T01:46:26Z",
+    "run_id": "50947543024",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 338,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ramayana Reaches Rs 1,100 Crore India Net in Seventh Weekend, Setting a Record for Non-Sequels",
-      "Yung DSA Wins Bigg Boss 20 Grand Finale as Youngest-Ever Champion",
-      "Timothée Chalamet Brings Back Viral Meme Character in Saturday Night Live Sketch",
-      "Ramola Bachchan challenges ownership of Amitabh and Jaya Bachchan's Jalsa bungalow"
+      "Kanye West and Bianca Censori renew wedding vows - PICS",
+      "Richard Portnow, The Sopranos and Boston Legal actor, dies at 79",
+      "After Milly Alcock’s Supergirl Struggled At The Box Office, Melissa Benoist Comments On A Return",
+      "Seth Meyers Brought His Daughter On Late Night, And It’s  Christmas Content I Didn’t Know I Needed",
+      "Vanessa Kirby Called Pedro Pascal Mid-Interview To Prove A Sweet Point, And I Love The Video",
+      "The Beast Games Season 3 Theme Has Added Unexpected Excitement For The Season",
+      "I Didn't Know The Voice Season 30 Finale Would Spoil Riley Green’s Holiday Plans (But They Sound Great)",
+      "Star Wars Officially Celebrates 50th Anniversary With 2 New George Lucas Releases",
+      "Forget ‘Mare of Easttown,’ Netflix’s 2-Season Psychological Thriller Is Your Next Binge",
+      "3 Best Movies on Prime Video This Week (Dec 21-25)",
+      "CBS’ ‘Sheriff Country’ Officially Introduces a Major New Character Ahead of Its Next Spin-Off",
+      "‘Boston Blue’ Sets ‘CSI’ Icon Return To Conclude 3-Part Event",
+      "We Officially Ranked the 25 Best Video Games of All Time",
+      "The Gilded Age Finale’s Post-Credits Scene Sets Up Massive Season 5, Here’s How",
+      "Tom Holland Reveals ‘Horrendous’ Spider-Man: Brand New Day Cut: ‘Real Learning Curve’",
+      "‘Always Be in Our Hearts’: Why Avengers: Secret Wars May Not Undo These Big Doomsday Deaths",
+      "New Titanic Movie Announced With Scream’s Melissa Barrera, But There’s a Big Twist",
+      "The Conjuring Universe Spin-off Sequel Director Reveals Details About Franchise’s New Monster",
+      "Holly Robinson Peete Makes Samuel L. Jackson’s 78th Birthday Special With Touching Tribute",
+      "Spaceballs 2 Steals Credit for Avengers: Doomsday & Dune 3’s Biggest Box Office Weekend Ever"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 313,
+     "detail": "338 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-22T01:47:06Z",
+    "run_id": "50947543024",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Faces Fan Backlash Over 'Gaana Wana' Remark to Qazi Touqeer After Bigg Boss 20 Finale",
+      "Actor and Cricketer Raja Bherwani Passes Away at 55 Following Cardiac Arrest",
+      "Taika Waititi to Direct Dungeon Crawler Carl Movie for NBCUniversal",
+      "Sayani Gupta Explores Directing Debut With Aasmani and Working Alongside Revathy"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-21T05:04:20Z",
-    "run_id": "50730879841",
-    "status": "success",
-    "checked": {
-     "candidates": 755,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 752, coming 3"
-    },
-    "reason": null
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,19 +1896,27 @@
      "detail": "now 755, coming 2"
     },
     "reason": null
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-22T01:47:06Z",
+    "run_id": "50947543024",
+    "status": "success",
+    "checked": {
+     "candidates": 757,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 755, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2369,27 +2359,26 @@
      "count": 6
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-21T04:09:11Z",
-    "run_id": "50723906238",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-22T01:47:28Z",
+    "run_id": "50947543024",
     "status": "success",
     "checked": {
-     "candidates": 897,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 11,
-     "detail": "+0 new rows, 11 updated rows, 835 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2803,19 +2792,27 @@
      "detail": "+0 new rows, 13 updated rows, 836 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-22T01:47:07Z",
+    "run_id": "50947543024",
+    "status": "success",
+    "checked": {
+     "candidates": 903,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 837 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3059,19 +3056,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3579,19 +3576,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-22T01:47:27Z",
+    "run_id": "50947543024",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Actor and Cricketer Raja Bherwani Passes Away at 55 Following Cardiac Arrest",
+      "Taika Waititi to Direct Dungeon Crawler Carl Movie for NBCUniversal",
+      "Sayani Gupta Explores Directing Debut With Aasmani and Working Alongside Revathy",
+      "Salman Khan Faces Fan Backlash Over 'Gaana Wana' Remark to Qazi Touqeer After Bigg Boss 20 Finale"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3859,19 +3869,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4179,31 +4189,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-21T03:52:18Z",
-    "run_id": "50723906238",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 191 still unprocessed; today by category: movies 1/6, tv_dramas 2/4, episodes 0/2, box_office 3/6, celebrities_events 2/5, upcoming_releases 0/4, ott_streaming 1/4, trailers 1/3, awards 0/2, music_ost 1/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Avengers: Doomsday Eyes Rs 450 Crore in India After Breaking Global Opening Records",
-      "Lance Henriksen, Iconic Star of Aliens and The Terminator, Passes Away at 86",
-      "Shah Rukh Khan Greets Young Fans and Lights Up Burj Khalifa During King Promotional Tour in Dubai",
-      "The Chainsmokers' Drew Taggart Hit on Head by Unauthorised Drone During Gurugram Concert"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4704,26 +4702,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-22T01:47:06Z",
+    "run_id": "50947543024",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 313 still unprocessed; today by category: movies 2/6, tv_dramas 1/4, episodes 0/2, box_office 0/6, celebrities_events 3/5, upcoming_releases 1/4, ott_streaming 1/4, trailers 0/3, awards 0/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Faces Fan Backlash Over 'Gaana Wana' Remark to Qazi Touqeer After Bigg Boss 20 Finale",
+      "Actor and Cricketer Raja Bherwani Passes Away at 55 Following Cardiac Arrest",
+      "Taika Waititi to Direct Dungeon Crawler Carl Movie for NBCUniversal",
+      "Sayani Gupta Explores Directing Debut With Aasmani and Working Alongside Revathy"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-21T03:53:48Z",
-    "run_id": "50723906238",
-    "status": "success",
-    "checked": {
-     "candidates": 82,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5030,24 +5033,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5387,19 +5385,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5724,19 +5727,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5986,19 +5994,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6233,19 +6241,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6532,19 +6540,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6785,19 +6793,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7027,24 +7035,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7298,6 +7301,16 @@
     "category": "Trending News",
     "run_at": "2026-12-22T01:10:25Z",
     "run_id": "50938912353",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7836,16 +7849,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-21T05:04:35Z",
     "run_id": "50730879841",
     "status": "skipped",
@@ -8082,19 +8085,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-21T04:40:52Z",
-    "run_id": "50723906238",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8329,8 +8332,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-22T01:47:38Z",
+    "run_id": "50947543024",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-22T01:10:25Z"
+ "updated_at": "2026-12-22T01:47:38Z"
 }
