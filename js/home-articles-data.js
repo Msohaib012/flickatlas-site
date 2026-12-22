@@ -234,6 +234,174 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 22 Dec 2026 16:48:16 +0530"
   },
+  "1scqoha": {
+    "id": "1scqoha",
+    "type": "news",
+    "headline": "Lily James and Jack Reynor Confront Ancient Spirits in Creepy Teaser for Horror Film Seasons",
+    "dek": "Amazon MGM Studios has released the first teaser trailer for the cabin-in-the-woods horror film Seasons, starring Lily James and Jack Reynor and directed by Drew Hancock.",
+    "entities": {
+      "people": [
+        "Lily James",
+        "Jack Reynor",
+        "Matt Query",
+        "Harrison Query",
+        "Drew Hancock",
+        "Ron Perlman",
+        "Elizabeth McGovern",
+        "Dane DiLiegro",
+        "Wes Studi"
+      ],
+      "titles": [
+        "Seasons",
+        "Old Country",
+        "Companion"
+      ]
+    },
+    "keywords": [
+      "Seasons movie trailer",
+      "Lily James Jack Reynor Seasons",
+      "Old Country book adaptation",
+      "Drew Hancock Seasons horror"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/Seasons-teaser.jpg",
+        "caption": "Lily James and Jack Reynor Confront Ancient Spirits in Creepy Teaser for Horror Film Seasons",
+        "source": "Flickering Myth"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 11:17:58 +0000"
+  },
+  "1380gft": {
+    "id": "1380gft",
+    "type": "news",
+    "headline": "Shraddha Kapoor's Eetha Surpasses 3 Million BookMyShow Ticket Sales in 2026",
+    "dek": "Shraddha Kapoor's standalone theatrical release Eetha has crossed 3 million ticket sales on BookMyShow, becoming the seventh Bollywood film of 2026 to reach the milestone.",
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Akshay Kumar",
+        "Pankaj Tripathi",
+        "Ajay Devgn",
+        "R Madhavan",
+        "Aamir Khan",
+        "Shah Rukh Khan",
+        "Laxman Utekar"
+      ],
+      "titles": [
+        "Eetha",
+        "OMG 2",
+        "Shaitaan",
+        "Sitaare Zameen Par",
+        "Ramayana: Part One",
+        "Dhurandhar 2: The Revenge",
+        "Hanuman Ansh",
+        "Drishyam 3: The Conclusion",
+        "Border 2",
+        "Mirzapur: The Movie",
+        "Avengers: Doomsday",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Eetha film",
+      "Shraddha Kapoor Eetha",
+      "Eetha BookMyShow sales",
+      "Eetha box office 2026",
+      "Laxman Utekar Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029287.jpg",
+        "caption": "Shraddha Kapoor's Eetha Surpasses 3 Million BookMyShow Ticket Sales in 2026",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 11:12:00 +0000"
+  },
+  "y11u9p": {
+    "id": "y11u9p",
+    "type": "news",
+    "headline": "Trade Analysts Forecast Massive Box Office Opening For Shah Rukh Khan Starrer King",
+    "dek": "Industry experts express immense confidence in the upcoming theatrical release of King, predicting a thunderous debut for Shah Rukh Khan.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Taran Adarsh",
+        "Girish Johar",
+        "Vishek Chauhan",
+        "Siddharth Anand",
+        "Deepika Padukone",
+        "Suhana Khan",
+        "Samay Raina",
+        "Anirudh Ravichander",
+        "Siddharth Mahadevan",
+        "Aahana Khanna",
+        "Naseeruddin Shah",
+        "Ranveer Singh"
+      ],
+      "titles": [
+        "King",
+        "Pathaan",
+        "Jawan",
+        "Dunki",
+        "Golmaal 5",
+        "Dhurandhar"
+      ]
+    },
+    "keywords": [
+      "King movie release date",
+      "Shah Rukh Khan King film",
+      "Siddharth Anand King box office",
+      "King advance bookings"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.bollywoodbubble.com/wp-content/uploads/2026/12/Trade-Experts-Predicts-King-Blockbuster-Opening-At-The-Box-Office-.webp",
+        "caption": "Trade Analysts Forecast Massive Box Office Opening For Shah Rukh Khan Starrer King",
+        "source": "Bollywood Bubble"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 11:10:19 +0000"
+  },
+  "wtmaii": {
+    "id": "wtmaii",
+    "type": "news",
+    "headline": "Prabhas Launches 'Soul Of Yellamma' Song Marking Devi Sri Prasad's Acting Debut",
+    "dek": "Rebel Star Prabhas has launched the first promotional track titled 'Soul Of Yellamma' from Devi Sri Prasad's upcoming acting debut, setting the stage for the multilingual film's global theatrical arrival.",
+    "entities": {
+      "people": [
+        "Prabhas",
+        "Devi Sri Prasad",
+        "Venu Yeldandi",
+        "Shirish",
+        "Dil Raju",
+        "Kasarla Shyam",
+        "Jangi Reddy",
+        "Prakash Raj"
+      ],
+      "titles": [
+        "Yellamma",
+        "Balagam",
+        "The Raja Saab",
+        "Kalki 2898 AD"
+      ]
+    },
+    "keywords": [
+      "Prabhas Soul Of Yellamma",
+      "Devi Sri Prasad acting debut Yellamma",
+      "Yellamma release date",
+      "Venu Yeldandi director"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029285.jpg",
+        "caption": "Prabhas Launches 'Soul Of Yellamma' Song Marking Devi Sri Prasad's Acting Debut",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 10:51:51 +0000"
+  },
   "1azn0pe": {
     "id": "1azn0pe",
     "type": "news",
@@ -5161,150 +5329,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 21 Dec 2026 08:00:00 +0000"
   },
-  "1hrbog": {
-    "id": "1hrbog",
-    "type": "news",
-    "headline": "RESCENE Member Woni, Agency CEO, and YouTube Producer Address Hiatus Rumors",
-    "dek": "Key figures behind RESCENE and the popular web series 'Hello, This Is Woni, Please Take Care of Me' step forward to clarify that rumors of an internal conflict are completely unfounded.",
-    "entities": {
-      "people": [
-        "Woni",
-        "Lee Joo Heon",
-        "Yoon Sung Won"
-      ],
-      "titles": [
-        "RESCENE",
-        "Hello, This Is Woni, Please Take Care of Me"
-      ]
-    },
-    "keywords": [
-      "RESCENE Woni YouTube hiatus",
-      "Hello This Is Woni Please Take Care of Me",
-      "Lee Joo Heon The Muze Entertainment",
-      "Yoon Sung Won RESCENE feud rumors"
-    ],
-    "images": [
-      {
-        "url": "https://www.allkpop.com/upload/2026/12/content/210138/web_data/allkpop_1797835123_hdr.jpg",
-        "caption": "RESCENE Member Woni, Agency CEO, and YouTube Producer Address Hiatus Rumors",
-        "source": "allkpop"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 03:00:00 EST"
-  },
-  "1a2y120": {
-    "id": "1a2y120",
-    "type": "news",
-    "headline": "Niall Horan Cancels Five US Dates on Dinner Party Tour",
-    "dek": "Pop singer Niall Horan has abruptly cancelled five upcoming performances on the US leg of his Dinner Party tour, leaving ticket holders confused and concerned.",
-    "entities": {
-      "people": [
-        "Niall Horan",
-        "Harry Styles",
-        "Louis Tomlinson"
-      ],
-      "titles": [
-        "Dinner Party",
-        "The Show",
-        "Harry Styles",
-        "Fine Line",
-        "Harry's House",
-        "Kiss All The Time. Disco Occasionally.",
-        "Watermelon Sugar",
-        "As It Was"
-      ]
-    },
-    "keywords": [
-      "Niall Horan tour",
-      "Dinner Party tour dates",
-      "Niall Horan cancelled shows",
-      "Ticketmaster concert cancellation",
-      "Niall Horan US leg"
-    ],
-    "images": [],
-    "published": "2026-12-21T07:51:59Z"
-  },
-  "16degws": {
-    "id": "16degws",
-    "type": "news",
-    "headline": "King is a Shah Rukh Khan Film, but Can It Be Suhana Khan's Moment?",
-    "dek": "As Shah Rukh Khan and Suhana Khan prepare to share the screen for the first time in the upcoming action film King, questions arise about whether the project can help Suhana carve out an individual identity.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Siddharth Anand",
-        "Zoya Akhtar",
-        "Khushi Kapoor",
-        "Agastya Nanda",
-        "Vedang Raina",
-        "Deepika Padukone",
-        "Abhishek Bachchan",
-        "Rani Mukerji",
-        "Anil Kapoor",
-        "Jaideep Ahlawat"
-      ],
-      "titles": [
-        "King",
-        "Dunki",
-        "Pathaan",
-        "The Archies"
-      ]
-    },
-    "keywords": [
-      "King film",
-      "Suhana Khan King",
-      "Shah Rukh Khan Suhana Khan",
-      "King release date"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/bigg-boss-20-213628452-16x9_0.jpg?VersionId=dVv8HUCpBC_.Gzu0mRTwgJmkIKdI2_1D",
-        "caption": "King is a Shah Rukh Khan Film, but Can It Be Suhana Khan's Moment?",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 13:08:42 +0530"
-  },
-  "430oe6": {
-    "id": "430oe6",
-    "type": "news",
-    "headline": "Ahaan Panday and Aneet Padda Secure Christmas 2027 Release for Their Next Musical Romance",
-    "dek": "Yash Raj Films has officially slated the untitled romantic drama directed by Mohit Suri for a worldwide theatrical release on December 24, 2027.",
-    "entities": {
-      "people": [
-        "Ahaan Panday",
-        "Aneet Padda",
-        "Mohit Suri",
-        "Aditya Chopra",
-        "Akshaye Widhani",
-        "Taran Adarsh",
-        "Aditya Sarpotdar",
-        "Ali Abbas Zafar",
-        "Sharvari"
-      ],
-      "titles": [
-        "Saiyaara",
-        "Shakti Shalini",
-        "Beparwah"
-      ]
-    },
-    "keywords": [
-      "Ahaan Panday",
-      "Aneet Padda",
-      "Mohit Suri",
-      "Saiyaara",
-      "Beparwah"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/ahaan-panday-and-aneet-padda-s-next-locks-christmas-2027-for-release1797838454.jpg",
-        "caption": "Ahaan Panday and Aneet Padda Secure Christmas 2027 Release for Their Next Musical Romance",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-21T13:06:20+05:30"
-  },
   "1by6zuh": {
     "id": "1by6zuh",
     "type": "news",
@@ -5375,82 +5399,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-20T15:00:33Z"
-  },
-  "1t9p0s6": {
-    "id": "1t9p0s6",
-    "type": "news",
-    "headline": "Greg Davies Confirms Return as Mr Gilbert in the Upcoming Inbetweeners Movie",
-    "dek": "The actor has verified he will reprise his iconic role in the new Netflix film, though strict secrecy rules prevent him from sharing plot details.",
-    "entities": {
-      "people": [
-        "Greg Davies",
-        "Alex Jones",
-        "Roman Kemp",
-        "James Buckley",
-        "Simon Bird",
-        "Blake Harrison",
-        "Joe Thomas",
-        "Emily Atack"
-      ],
-      "titles": [
-        "The Inbetweeners",
-        "The One Show",
-        "Rivals"
-      ]
-    },
-    "keywords": [
-      "Greg Davies Inbetweeners movie",
-      "Inbetweeners film Netflix",
-      "Mr Gilbert Inbetweeners 3",
-      "Simon Bird Joe Thomas Inbetweeners"
-    ],
-    "images": [],
-    "published": "2026-12-20T08:52:27Z"
-  },
-  "9auf32": {
-    "id": "9auf32",
-    "type": "news",
-    "headline": "Brad Bird Returns With Animated Sci-Fi Noir Ray Gunn On Netflix",
-    "dek": "Acclaimed filmmaker Brad Bird brings his distinct style to Netflix with Ray Gunn, an animated sci-fi noir feature starring Sam Rockwell and Scarlett Johansson.",
-    "entities": {
-      "people": [
-        "Brad Bird",
-        "Sam Rockwell",
-        "Scarlett Johansson",
-        "Tom Waits",
-        "Bobby Cannavale",
-        "Alan Tudyk",
-        "Matt Berry",
-        "Kathryn Hunter",
-        "Matthew Robbins",
-        "Michael Giacchino",
-        "Alden Ehrenreich"
-      ],
-      "titles": [
-        "Ray Gunn",
-        "Notting Hill",
-        "Her",
-        "Spider-Noir",
-        "The Incredibles",
-        "Ratatouille",
-        "Bullet Train"
-      ]
-    },
-    "keywords": [
-      "Ray Gunn",
-      "Brad Bird Ray Gunn",
-      "Sam Rockwell Ray Gunn",
-      "Scarlett Johansson Ray Gunn",
-      "Ray Gunn Netflix animation"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156699403,thumbsize-1190600,width-1280,height-720,resizemode-75/156699403.jpg",
-        "caption": "Brad Bird Returns With Animated Sci-Fi Noir Ray Gunn On Netflix",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-19T20:55:14Z"
   },
   "1ohqlzt": {
     "id": "1ohqlzt",

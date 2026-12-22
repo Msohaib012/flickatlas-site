@@ -1,19 +1,19 @@
 {
   "connected": true,
-  "generated": "2026-12-22T11:02:45Z",
+  "generated": "2026-12-22T13:05:53Z",
   "realtime": {
-    "active_users": 0
+    "active_users": 1
   },
   "today": {
-    "users": 106,
-    "pageviews": 117,
-    "sessions": 106,
-    "avg_session_seconds": 6.0
+    "users": 112,
+    "pageviews": 124,
+    "sessions": 112,
+    "avg_session_seconds": 6.1
   },
   "last7": {
-    "users": 5157,
-    "pageviews": 5268,
-    "sessions": 5260,
+    "users": 5163,
+    "pageviews": 5275,
+    "sessions": 5272,
     "avg_session_seconds": 5.5
   },
   "top_pages": [
@@ -32,8 +32,8 @@
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 44,
-      "avg_time_seconds": 122.3
+      "views": 45,
+      "avg_time_seconds": 118.3
     },
     {
       "path": "/news/",
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 5056,
-      "users": 4973
+      "sessions": 5068,
+      "users": 4978
     },
     {
       "source": "(not set)",
@@ -94,8 +94,8 @@
     {
       "source": "instagram.com",
       "medium": "referral",
-      "sessions": 6,
-      "users": 6
+      "sessions": 7,
+      "users": 7
     },
     {
       "source": "m.facebook.com",
@@ -125,7 +125,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1506
+      "users": 1508
     },
     {
       "country": "Singapore",
@@ -141,11 +141,11 @@
     },
     {
       "country": "United Kingdom",
-      "users": 332
+      "users": 333
     },
     {
       "country": "Indonesia",
-      "users": 317
+      "users": 318
     },
     {
       "country": "Argentina",
@@ -153,25 +153,25 @@
     },
     {
       "country": "China",
-      "users": 186
+      "users": 187
     },
     {
       "country": "Germany",
-      "users": 147
+      "users": 148
     },
     {
       "country": "Pakistan",
-      "users": 116
+      "users": 117
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 5107
+      "users": 5112
     },
     {
       "device": "mobile",
-      "users": 49
+      "users": 50
     },
     {
       "device": "tablet",
