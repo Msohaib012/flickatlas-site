@@ -52,6 +52,38 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 22 Dec 2026 13:25:42 +0200"
   },
+  "1h7ob31": {
+    "id": "1h7ob31",
+    "type": "news",
+    "headline": "Bigg Boss 20 Finale Sparks Political Controversy Following Qazi Touqeer's Defeat to Young DSA",
+    "dek": "The conclusion of Bigg Boss 20 has ignited a major political row after Kashmiri singer Qazi Touqeer lost the trophy to Pune rapper Young DSA, drawing allegations of religious bias from legislators.",
+    "entities": {
+      "people": [
+        "Qazi Touqeer",
+        "Young DSA",
+        "Omar Abdullah",
+        "Navika Kumar"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Qazi Touqeer",
+      "Young DSA",
+      "Omar Abdullah",
+      "Navika Kumar"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156709230,thumbsize-1191781,width-1280,height-720,resizemode-75/156709230.jpg",
+        "caption": "Bigg Boss 20 Finale Sparks Political Controversy Following Qazi Touqeer's Defeat to Young DSA",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-22T09:20:45Z"
+  },
   "19qbznj": {
     "id": "19qbznj",
     "type": "news",
@@ -187,6 +219,143 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 22 Dec 2026 13:38:35 +0530"
+  },
+  "rkmbtb": {
+    "id": "rkmbtb",
+    "type": "news",
+    "headline": "Rohit Shetty Unveils Golmaal 5 Title Track Ahead of January Theatrical Premiere",
+    "dek": "The musical promotional campaign for the highly anticipated comedy Golmaal 5 has officially commenced with the release of its energetic title track, setting the stage for its January 8, 2027 theatrical release.",
+    "entities": {
+      "people": [
+        "Rohit Shetty",
+        "Ajay Devgn",
+        "Akshay Kumar",
+        "Arshad Warsi",
+        "Kunal Kemmu",
+        "Tusshar Kapoor",
+        "Shreyas Talpade",
+        "Sharman Joshi",
+        "Lijo George",
+        "Dev Negi",
+        "Brijesh Shandilya",
+        "Mohsin Shaikh",
+        "Ganesh Acharya",
+        "Divy Sanjay Dangi",
+        "Druhi Alpana Dangi",
+        "Shibasish Sarkar"
+      ],
+      "titles": [
+        "Golmaal 5",
+        "Dhamaal 4",
+        "Raid 2",
+        "Son of Sardaar 2",
+        "De De Pyaar De 2",
+        "Azaad"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5 title track",
+      "Rohit Shetty Golmaal 5",
+      "Ajay Devgn Akshay Kumar Golmaal 5",
+      "Golmaal 5 release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029278.jpg",
+        "caption": "Rohit Shetty Unveils Golmaal 5 Title Track Ahead of January Theatrical Premiere",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 08:06:51 +0000"
+  },
+  "uf1lxa": {
+    "id": "uf1lxa",
+    "type": "news",
+    "headline": "Pokémon TCG Confirms New Mega Evolution Stacking Tins for March 2027",
+    "dek": "The Pokémon Trading Card Game has officially announced a brand-new wave of collectible Stacking Tins arriving in March 2027, featuring popular Mega Evolution creatures and returning favorites.",
+    "entities": {
+      "people": [
+        "Austin King"
+      ],
+      "titles": [
+        "Pokémon Legends: Z-A",
+        "Flowing Fists",
+        "Delta Reign",
+        "Pokémon Winds and Waves"
+      ]
+    },
+    "keywords": [
+      "Pokemon TCG Mega Evolution",
+      "Pokemon Stacking Tins March 2027",
+      "Flowing Fists expansion Pokemon",
+      "Pokemon Legends Z-A cards"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/pokemon-tcg-new-mega-gengar-special-illustration-rare-card-mega-dream-ex-valuable.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Pokémon TCG Confirms New Mega Evolution Stacking Tins for March 2027",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 08:00:18 GMT"
+  },
+  "dk9mi4": {
+    "id": "dk9mi4",
+    "type": "news",
+    "headline": "D Awards 2027 Unveils Its Initial Wave of Celebrity Presenters",
+    "dek": "The upcoming ceremony has revealed its first group of presenters, alongside a packed artist performance lineup and hosts.",
+    "entities": {
+      "people": [
+        "Park Ji Hoon",
+        "Kim Hye Jun",
+        "Bae In Hyuk",
+        "Park Seo Ham",
+        "Kim Ji Yeon",
+        "Bona",
+        "Chung Seung Je",
+        "Mimiminu",
+        "Kang Hyung Uk",
+        "Kangnam",
+        "Jihyo",
+        "Yena",
+        "Ten",
+        "Xiaojun",
+        "Yeonjun",
+        "Hanbin",
+        "Shin Ye Eun",
+        "Lee Jong Won"
+      ],
+      "titles": [
+        "D Awards 2027",
+        "WayV",
+        "TXT",
+        "P1Harmony",
+        "TEMPEST",
+        "Hi-Fi Un!corn",
+        "AMPERS ONE",
+        "RESCENE",
+        "KiiiKiii",
+        "IDID",
+        "ALPHA DRIVE ONE",
+        "AND2BLE",
+        "EVAN",
+        "A2O LITE"
+      ]
+    },
+    "keywords": [
+      "D Awards 2027",
+      "D Awards presenter lineup",
+      "Park Ji Hoon Kim Hye Jun",
+      "D Awards 2027 date venue"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/22165534/d-awards-2027-presenter-lineup.jpg",
+        "caption": "D Awards 2027 Unveils Its Initial Wave of Celebrity Presenters",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 07:56:09 +0000"
   },
   "1oy6m6y": {
     "id": "1oy6m6y",
@@ -5079,152 +5248,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 21 Dec 2026 04:30:18 GMT"
-  },
-  "wnepuu": {
-    "id": "wnepuu",
-    "type": "news",
-    "headline": "Timothée Chalamet Brings Back Viral Meme Character in Saturday Night Live Sketch",
-    "dek": "The actor returned to Studio 8H to host Saturday Night Live for the fourth time, reviving his famous Marshall John William III character alongside Pete Davidson.",
-    "entities": {
-      "people": [
-        "Timothée Chalamet",
-        "Kenan Thompson",
-        "Colman Domingo",
-        "Pete Davidson",
-        "Barack Obama"
-      ],
-      "titles": [
-        "Saturday Night Live",
-        "Dune: Part Three",
-        "Rap Roundtable"
-      ]
-    },
-    "keywords": [
-      "Timothée Chalamet Saturday Night Live",
-      "Marshall John William III sketch",
-      "Pete Davidson Guaplord return",
-      "Actors on Actors SNL parody"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/timothee-chalamet-smiling-while-attending-the-actor-awards.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Timothée Chalamet Brings Back Viral Meme Character in Saturday Night Live Sketch",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 04:13:24 GMT"
-  },
-  "111bqix": {
-    "id": "111bqix",
-    "type": "news",
-    "headline": "Yung DSA Wins Bigg Boss 20 Grand Finale as Youngest-Ever Champion",
-    "dek": "Rapper Yung DSA emerged victorious on Bigg Boss 20, defeating Qazi Touqeer and ScoutOP in a star-studded finale hosted by Salman Khan.",
-    "entities": {
-      "people": [
-        "Yung DSA",
-        "Salman Khan",
-        "Qazi Touqeer",
-        "ScoutOP",
-        "Arishfa Khan",
-        "Rohit Shetty",
-        "Krushna Abhishek",
-        "Shilpa Shetty",
-        "Riya Sharma"
-      ],
-      "titles": [
-        "Bigg Boss 20",
-        "Golmaal 5"
-      ]
-    },
-    "keywords": [
-      "Yung DSA Bigg Boss 20",
-      "Bigg Boss 20 winner",
-      "Salman Khan Bigg Boss 20",
-      "Qazi Touqeer Bigg Boss 20"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/21/1600x900/logo/6eebf105-8e48-4c47-ace7-2aa5a853c6a6_1797824876167_Pg2q_1797824888988_dCY8_1e5e5f4a-ae89-4de2-b8b6-af94703a2fbe_Tfom.jpg",
-        "caption": "Yung DSA Wins Bigg Boss 20 Grand Finale as Youngest-Ever Champion",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 09:31:27 +0530"
-  },
-  "15ulzi6": {
-    "id": "15ulzi6",
-    "type": "news",
-    "headline": "Vrushakarma Box Office Collection Day 17: Naga Chaitanya Starrer Crosses Rs 52 Crore Net",
-    "dek": "Telugu supernatural mystery thriller Vrushakarma witnesses a jump in earnings on its seventeenth day in theatres, pushing its cumulative domestic net collections past the Rs 52 crore threshold.",
-    "entities": {
-      "people": [
-        "Naga Chaitanya",
-        "Karthik Varma Dandu",
-        "Sukumar",
-        "Meenakshi Chaudhary",
-        "Jayaram",
-        "Sparsh Shrivastava",
-        "Baby Kiara Khanna",
-        "Satya",
-        "B. V. S. N. Prasad",
-        "Ragul D. Herian",
-        "B. Ajaneesh Loknath",
-        "Navin Nooli"
-      ],
-      "titles": [
-        "Vrushakarma"
-      ]
-    },
-    "keywords": [
-      "Vrushakarma box office collection",
-      "Naga Chaitanya Vrushakarma",
-      "Vrushakarma Day 17 collection",
-      "Vrushakarma India net collection"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/vrushakarma-89331797825202.jpg",
-        "caption": "Vrushakarma Box Office Collection Day 17: Naga Chaitanya Starrer Crosses Rs 52 Crore Net",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 09:24:04 +0530"
-  },
-  "1qysdfx": {
-    "id": "1qysdfx",
-    "type": "news",
-    "headline": "Ramayana Reaches Rs 1,100 Crore India Net in Seventh Weekend, Setting a Record for Non-Sequels",
-    "dek": "Namit Malhotra's Ramayana has crossed Rs 1,100 crore at the Indian box office on its 46th day, making history as the first-ever non-sequel to achieve the milestone.",
-    "entities": {
-      "people": [
-        "Namit Malhotra",
-        "Ranbir Kapoor",
-        "Yash",
-        "Sai Pallavi",
-        "Nitesh Tiwari"
-      ],
-      "titles": [
-        "Ramayana",
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Pushpa 2: The Rule",
-        "Dhurandhar 2: The Revenge"
-      ]
-    },
-    "keywords": [
-      "Ramayana film box office",
-      "Ramayana India net Rs 1100 crore",
-      "Namit Malhotra Ramayana",
-      "Ramayana seventh weekend collection"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029248.jpg",
-        "caption": "Ramayana Reaches Rs 1,100 Crore India Net in Seventh Weekend, Setting a Record for Non-Sequels",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 03:44:26 +0000"
   },
   "1by6zuh": {
     "id": "1by6zuh",
