@@ -1,26 +1,26 @@
 {
   "connected": true,
-  "generated": "2026-12-22T03:19:15Z",
+  "generated": "2026-12-22T03:53:02Z",
   "realtime": {
-    "active_users": 3
+    "active_users": 5
   },
   "today": {
-    "users": 48,
-    "pageviews": 47,
-    "sessions": 48,
-    "avg_session_seconds": 3.9
+    "users": 55,
+    "pageviews": 54,
+    "sessions": 55,
+    "avg_session_seconds": 4.3
   },
   "last7": {
-    "users": 5100,
-    "pageviews": 5198,
-    "sessions": 5191,
+    "users": 5107,
+    "pageviews": 5205,
+    "sessions": 5222,
     "avg_session_seconds": 5.5
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 3120,
+      "views": 3123,
       "avg_time_seconds": 3.5
     },
     {
@@ -51,7 +51,7 @@
       "path": "/most-awaited/",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
       "views": 24,
-      "avg_time_seconds": 13.2
+      "avg_time_seconds": 13.6
     },
     {
       "path": "/episode-guides/",
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 4988,
-      "users": 4918
+      "sessions": 5018,
+      "users": 4925
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 181,
-      "users": 179
+      "sessions": 170,
+      "users": 168
     },
     {
       "source": "instagram.com",
@@ -125,7 +125,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1478
+      "users": 1484
     },
     {
       "country": "Singapore",
@@ -141,7 +141,7 @@
     },
     {
       "country": "United Kingdom",
-      "users": 327
+      "users": 328
     },
     {
       "country": "Indonesia",
@@ -167,7 +167,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 5053
+      "users": 5060
     },
     {
       "device": "mobile",
