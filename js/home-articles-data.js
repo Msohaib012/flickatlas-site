@@ -5176,6 +5176,39 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-21T15:00:25Z"
   },
+  "1ylxeyb": {
+    "id": "1ylxeyb",
+    "type": "news",
+    "headline": "Sydney Sweeney’s Viral Nude Ad Faces Fresh Scrutiny at New York City Council Hearing",
+    "dek": "The promotional campaign for sports prediction platform Novig featuring Sydney Sweeney has drawn renewed political controversy over its marketing strategy.",
+    "entities": {
+      "people": [
+        "Sydney Sweeney",
+        "Virginia Maloney",
+        "Adam Warrington",
+        "Disheeta Maheshwari"
+      ],
+      "titles": [
+        "Novig",
+        "Kalshi",
+        "Polymarket"
+      ]
+    },
+    "keywords": [
+      "Sydney Sweeney Novig ad",
+      "Sydney Sweeney nude advertisement",
+      "Novig sports prediction platform",
+      "Virginia Maloney City Council hearing"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/sweeney.webp?resize=1200,630",
+        "caption": "Sydney Sweeney’s Viral Nude Ad Faces Fresh Scrutiny at New York City Council Hearing",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 12:45:30 +0000"
+  },
   "1by6zuh": {
     "id": "1by6zuh",
     "type": "news",
@@ -5246,6 +5279,94 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-20T15:00:33Z"
+  },
+  "nzye7i": {
+    "id": "nzye7i",
+    "type": "news",
+    "headline": "Charli XCX Returns to Saturday Night Live With Wuthering Heights and Music, Fashion, Film Performances",
+    "dek": "The British pop artist showcased tracks from her recent albums on the late-night sketch show.",
+    "entities": {
+      "people": [
+        "Charli XCX",
+        "Emerald Fennell",
+        "John Cale",
+        "A. G. Cook",
+        "Finn Keane",
+        "George"
+      ],
+      "titles": [
+        "Wuthering Heights",
+        "Music, Fashion, Film",
+        "Brat",
+        "Crash",
+        "SUCKER"
+      ]
+    },
+    "keywords": [
+      "Charli XCX Saturday Night Live",
+      "Music Fashion Film album",
+      "Wuthering Heights soundtrack",
+      "Charli XCX Camera performance"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-3.11.55-AM.png?w=1365&#038;h=767&#038;crop=1",
+        "caption": "Charli XCX Returns to Saturday Night Live With Wuthering Heights and Music, Fashion, Film Performances",
+        "source": "Rolling Stone Music"
+      }
+    ],
+    "published": "Sun, 20 Dec 2026 08:17:17 +0000"
+  },
+  "y17xi5": {
+    "id": "y17xi5",
+    "type": "news",
+    "headline": "Charli xcx Closes Out SNL's 2026 Run with Dynamic Performances alongside Host Timothée Chalamet",
+    "dek": "The pop star took to the Studio 8H stage for the final Saturday Night Live episode of the year, showcasing hits from her recent album and film soundtrack projects.",
+    "entities": {
+      "people": [
+        "Charli xcx",
+        "Timothée Chalamet",
+        "Vincent Cassel",
+        "John Cale",
+        "Mikey Day",
+        "Axl Rose",
+        "Goyo",
+        "Niall Horan",
+        "Keith Richards",
+        "Mick Jagger",
+        "Nick Cannon",
+        "Mariah Carey",
+        "Elton John",
+        "Slayyyter",
+        "Don Toliver",
+        "LISA"
+      ],
+      "titles": [
+        "Music, Fashion, Film",
+        "Wuthering Heights",
+        "Camera",
+        "Wall of Sound",
+        "House",
+        "Dune: Part Three",
+        "Step Into Christmas",
+        "Beautiful Delilah"
+      ]
+    },
+    "keywords": [
+      "Charli xcx SNL",
+      "Timothée Chalamet SNL",
+      "Charli xcx Music Fashion Film",
+      "Charli xcx Wuthering Heights",
+      "Saturday Night Live December 2026"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-5.04.13-pm-e1797752621401.png?w=1024",
+        "caption": "Charli xcx Closes Out SNL's 2026 Run with Dynamic Performances alongside Host Timothée Chalamet",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Sun, 20 Dec 2026 07:44:00 +0000"
   },
   "1ohqlzt": {
     "id": "1ohqlzt",
@@ -5599,39 +5720,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-17T15:00:02Z"
-  },
-  "14u8ijm": {
-    "id": "14u8ijm",
-    "type": "news",
-    "headline": "Avengers: Doomsday Post-Credits Scene Tied to Premium Infinity Vision Screenings as Pre-Sales Cross Rs 46 Crore",
-    "dek": "Over 8 lakh ticket buyers in India have secured access to an exclusive post-credits sequence for Avengers: Doomsday through Infinity Vision pre-sales.",
-    "entities": {
-      "people": [
-        "Iron Man",
-        "Nick Fury",
-        "Christa Lincy"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Avengers: Endgame",
-        "Avengers: Secret Wars"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday post credits scene",
-      "Avengers Doomsday Infinity Vision pre sales",
-      "Avengers Doomsday advance booking India",
-      "Avengers Doomsday ticket price Sacnilk"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029168.jpg",
-        "caption": "Avengers: Doomsday Post-Credits Scene Tied to Premium Infinity Vision Screenings as Pre-Sales Cross Rs 46 Crore",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Thu, 17 Dec 2026 05:02:41 +0000"
   },
   "vdtv9d": {
     "id": "vdtv9d",
