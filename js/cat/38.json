@@ -1,6 +1,6 @@
 {
  "bucket": "38",
- "count": 72,
+ "count": 73,
  "titles": {
   "movie:10138": {
    "backdrop_path": "/7lmBufEG7P7Y1HClYK3gCxYrkgS.jpg",
@@ -5057,6 +5057,113 @@
    "type": "movie",
    "vote_average": 6.78,
    "vote_count": 371
+  },
+  "movie:429238": {
+   "backdrop_path": "/5UglmSDS7B775KwqC65tJofwTe5.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Jason Hodges",
+     "n": "Alex Saxon"
+    },
+    {
+     "c": "Alice Drake",
+     "n": "Alexis G. Zall"
+    },
+    {
+     "c": "Dakota Cunningham",
+     "n": "Sasha Pieterse"
+    },
+    {
+     "c": "Benny",
+     "n": "Jay Walker"
+    },
+    {
+     "c": "Mr. Todd Rankin",
+     "n": "Michael Cyril Creighton"
+    },
+    {
+     "c": "Mr. Smerconish",
+     "n": "Mark Blum"
+    },
+    {
+     "c": "Greg",
+     "n": "David Thompson"
+    },
+    {
+     "c": "Mr. Hodges",
+     "n": "Neal Huff"
+    },
+    {
+     "c": "Mrs. Hodges",
+     "n": "Olivia Birkelund"
+    },
+    {
+     "c": "Mrs. Cunningham",
+     "n": "Blanche Baker"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG",
+   "date_kind": "release",
+   "director": [
+    "Emily Hagins"
+   ],
+   "genres": [
+    "Family",
+    "Crime"
+   ],
+   "id": 429238,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "When a crisis threatens to destroy their high school, four teens hatch a daring plan to raise $10 million. Step one? Breaking into the U.S. Mint.",
+   "popularity": 1.0369,
+   "poster_path": "/6xnUDsQT2PoIdmdmh8jngh5Wacj.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Netflix"
+    },
+    {
+     "name": "Netflix Standard with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+     "name": "Netflix",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-22",
+   "release_date": "2017-01-06",
+   "revenue": 0,
+   "runtime": 97,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Coin Heist",
+   "trailer": {
+    "key": "xUyTRSlmXf4",
+    "name": "Official Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 5.378,
+   "vote_count": 300
   },
   "movie:46138": {
    "backdrop_path": "/tEZ7LpbILQAbabjqJXvRzB9mF2L.jpg",

@@ -1,6 +1,6 @@
 {
  "bucket": "83",
- "count": 64,
+ "count": 65,
  "titles": {
   "movie:10083": {
    "backdrop_path": "/9F6zZuETJWUtkcSEnOc0JLqBHAK.jpg",
@@ -3140,6 +3140,140 @@
    "type": "movie",
    "vote_average": 6.1,
    "vote_count": 365
+  },
+  "movie:18983": {
+   "backdrop_path": "/cVE52iLZDjCkF9I59qfUQkgmOf3.jpg",
+   "budget": 25000,
+   "cast": [
+    {
+     "c": "Steve Martin",
+     "n": "Raymond Burr"
+    },
+    {
+     "c": "Dr. Yamane",
+     "n": "Takashi Shimura"
+    },
+    {
+     "c": "Emiko Yamane",
+     "n": "Momoko Kôchi"
+    },
+    {
+     "c": "Ogata",
+     "n": "Akira Takarada"
+    },
+    {
+     "c": "Dr. Serizawa",
+     "n": "Akihiko Hirata"
+    },
+    {
+     "c": "Hagiwara",
+     "n": "Sachio Sakai"
+    },
+    {
+     "c": "Dr. Tabata",
+     "n": "Fuyuki Murakami"
+    },
+    {
+     "c": "Seiji",
+     "n": "Ren Yamamoto"
+    },
+    {
+     "c": "Shinkichi",
+     "n": "Toyoaki Suzuki"
+    },
+    {
+     "c": "Dr. Tabata's Assistant",
+     "n": "Tadashi Okabe"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Ishirō Honda",
+    "Terry O. Morse"
+   ],
+   "genres": [
+    "Science Fiction",
+    "Horror"
+   ],
+   "id": 18983,
+   "industry": "world",
+   "origin_country": [
+    "JP",
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "During an assignment, foreign correspondent Steve Martin spends a layover in Tokyo and is caught amid the rampage of an unstoppable prehistoric monster the Japanese call 'Godzilla'. The only hope for both Japan and the world lies on a secret weapon, which may prove more destructive than the monster itself.",
+   "popularity": 3.0925,
+   "poster_path": "/19RDmhX6LtzMxv0KXXAU1IBIvvA.jpg",
+   "production_countries": [
+    "JP",
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Criterion Channel"
+    },
+    {
+     "name": "Cinemax Amazon Channel"
+    },
+    {
+     "name": "Cinemax Apple TV channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+     "name": "Criterion Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/vJBXVX2REOqNrWlwgnBuQX4pQK6.png",
+     "name": "Cinemax Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/eArBCdklkA9DKiESboGkyv3rVQ7.png",
+     "name": "Cinemax Apple TV channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-22",
+   "release_date": "1956-05-18",
+   "revenue": 2000000,
+   "runtime": 81,
+   "source": "catalogue",
+   "spoken_languages": [
+    "ja",
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Incredible, unstoppable titan of terror!",
+   "title": "Godzilla, King of the Monsters!",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.485,
+   "vote_count": 300
   },
   "movie:20083": {
    "backdrop_path": "/7JubXPFBKGpJ7mvpMJQ7M0s8DG7.jpg",

@@ -1,6 +1,6 @@
 {
  "bucket": "83",
- "count": 84,
+ "count": 85,
  "titles": {
   "movie:10083": {
    "d": "No Way Out (1987): Thriller/Drama film. Story: Navy Lt. Tom Farrell meets a young woman, Susan… See cast, budget $15M, and TMDB rating 6.9/10.",
@@ -2282,6 +2282,74 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Wild Horse (2026)</h1>\n<p class=\"ssr-lead\">Set against the stark backdrop of a remote forest in West Bengal, the film unfolds over one night as four men from different professional backgrounds gather to wait for the last rites of a woman who has died by suicide. As the night progresses, their conversations and stories bring buried emotions and human contradictions to the surface.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 19 December 2026</li><li>Runtime: 106 minutes</li><li>Director: Sekhar Das</li><li>Genres: Drama</li><li>Tagline: Badal Sircar&#x27;s Centenary Tribute by Sekhar Das</li><li>Original language: Bengali</li><li>Spoken languages: Bengali</li></ul>\n<h2>Top cast</h2>\n<ul><li>Gargee RoyChowdhury</li><li>Rajatabha Dutta</li><li>Sujan Mukhopadhyay</li><li>Jayanta Hore</li><li>Rwitobroto Mukherjee</li></ul>\n</article>",
    "t": "Wild Horse (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:18983": {
+   "d": "Godzilla, King of the Monsters! (1956): Science Fiction/Horror film. Story: During an assignment, foreign correspondent Steve… See cast and budget $25.0k.",
+   "img": "https://image.tmdb.org/t/p/w780/cVE52iLZDjCkF9I59qfUQkgmOf3.jpg",
+   "industry": "world",
+   "k": "Godzilla, King of the Monsters!, Godzilla, King of the Monsters! movie, Godzilla, King of the Monsters! cast, Godzilla, King of the Monsters! story, Godzilla, King of the Monsters! box office collection, Godzilla, King of the Monsters! budget, Godzilla, King of the Monsters! review, Godzilla, King of the Monsters! rating, Godzilla, King of the Monsters! release date, Godzilla, King of the Monsters! Science Fiction, Godzilla, King of the Monsters! Horror, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Raymond Burr"
+     },
+     {
+      "@type": "Person",
+      "name": "Takashi Shimura"
+     },
+     {
+      "@type": "Person",
+      "name": "Momoko Kôchi"
+     },
+     {
+      "@type": "Person",
+      "name": "Akira Takarada"
+     },
+     {
+      "@type": "Person",
+      "name": "Akihiko Hirata"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 300,
+     "ratingValue": 6.5,
+     "worstRating": 0
+    },
+    "description": "Godzilla, King of the Monsters! (1956): Science Fiction/Horror film. Story: During an assignment, foreign correspondent Steve… See cast and budget $25.0k.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Ishirō Honda"
+     },
+     {
+      "@type": "Person",
+      "name": "Terry O. Morse"
+     }
+    ],
+    "duration": "PT81M",
+    "genre": [
+     "Science Fiction",
+     "Horror"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/cVE52iLZDjCkF9I59qfUQkgmOf3.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=18983",
+    "name": "Godzilla, King of the Monsters!",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "1956-05-18"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=18983"
+   },
+   "modified": "",
+   "published": "2026-12-22",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Godzilla, King of the Monsters! (1956)</h1>\n<p class=\"ssr-lead\">During an assignment, foreign correspondent Steve Martin spends a layover in Tokyo and is caught amid the rampage of an unstoppable prehistoric monster the Japanese call &#x27;Godzilla&#x27;. The only hope for both Japan and the world lies on a secret weapon, which may prove more destructive than the monster itself.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 18 May 1956</li><li>Runtime: 81 minutes</li><li>Director: Ishirō Honda, Terry O. Morse</li><li>Genres: Science Fiction, Horror</li><li>Tagline: Incredible, unstoppable titan of terror!</li><li>Certification: NR</li><li>Original language: English</li><li>Spoken languages: Japanese, English</li><li>Production countries: Japan, United States</li><li>Budget: $25.0k</li><li>TMDB rating: 6.5/10 (300 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Raymond Burr as Steve Martin</li><li>Takashi Shimura as Dr. Yamane</li><li>Momoko Kôchi as Emiko Yamane</li><li>Akira Takarada as Ogata</li><li>Akihiko Hirata as Dr. Serizawa</li><li>Sachio Sakai as Hagiwara</li><li>Fuyuki Murakami as Dr. Tabata</li><li>Ren Yamamoto as Seiji</li><li>Toyoaki Suzuki as Shinkichi</li><li>Tadashi Okabe as Dr. Tabata&#x27;s Assistant</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Criterion Channel, Cinemax Amazon Channel, Cinemax Apple TV channel</li><li>Rent: Apple TV Store</li><li>Buy: Apple TV Store</li></ul>\n</article>",
+   "t": "Godzilla, King of the Monsters! (1956) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "1956"
   },
   "movie:20083": {
    "d": "Shinjuku Incident (2009): Drama/Action film. Story: A simple Chinese immigrant wages a perilous war… See cast, budget $15M, and TMDB rating 6.7/10.",
