@@ -52,6 +52,128 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 22 Dec 2026 13:25:42 +0200"
   },
+  "1azn0pe": {
+    "id": "1azn0pe",
+    "type": "news",
+    "headline": "HBO's Harry Potter Series Sets Christmas Day Premiere Followed by a Wait for Episode 3",
+    "dek": "The upcoming television adaptation of J.K. Rowling's legendary wizarding saga prepares for a festive debut on HBO Max, bringing a unique rollout schedule for fans.",
+    "entities": {
+      "people": [
+        "Daniel Radcliffe",
+        "Dominic McLaughlin",
+        "Arabella Stanton",
+        "Alastair Stout",
+        "Janet McTeer",
+        "J.K. Rowling"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Philosopher's Stone"
+      ]
+    },
+    "keywords": [
+      "Harry Potter HBO series",
+      "Harry Potter episode 3 release date",
+      "Harry Potter HBO Max Christmas Day",
+      "Dominic McLaughlin Harry Potter"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/harry-potter.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "HBO's Harry Potter Series Sets Christmas Day Premiere Followed by a Wait for Episode 3",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 10:30:12 GMT"
+  },
+  "19swtvm": {
+    "id": "19swtvm",
+    "type": "news",
+    "headline": "The Pitt Season 3 Trailer Teases Emotional Reunions and Fresh Hospital Crises on HBO Max",
+    "dek": "A newly released trailer for The Pitt season 3 highlights Dr Robby's return from sabbatical, dramatic medical emergencies, and a major hospital inspection.",
+    "entities": {
+      "people": [
+        "James Hibbs",
+        "Warrick Page",
+        "Patrick Ball",
+        "Noah Wyle",
+        "Katherine LaNasa",
+        "Sepideh Moafi",
+        "Fiona Dourif",
+        "Taylor Dearden",
+        "Isa Briones",
+        "Gerran Howell",
+        "Shabana Azeez",
+        "Shawn Hatosy",
+        "Ayesha Harris"
+      ],
+      "titles": [
+        "The Pitt"
+      ]
+    },
+    "keywords": [
+      "The Pitt season 3",
+      "Noah Wyle The Pitt trailer",
+      "The Pitt HBO Max release date",
+      "Dr Robby The Pitt"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/noah-wyle0-4-be1275c.jpg?resize=1200%2C630",
+        "caption": "The Pitt Season 3 Trailer Teases Emotional Reunions and Fresh Hospital Crises on HBO Max",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 10:22:57 GMT"
+  },
+  "3m7sf4": {
+    "id": "3m7sf4",
+    "type": "news",
+    "headline": "Dulquer Salmaan and Satvika Veeravalli's Aakasamlo Oka Tara Gets Netflix OTT Release Date",
+    "dek": "After completing an impressive ₹82 crore worldwide box office run and receiving praise from critics and industry veterans, the science fiction drama Aakasamlo Oka Tara is heading to Netflix.",
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Satvika Veeravalli",
+        "Pavan Sadineni",
+        "Gunnam Gangaraju",
+        "Vasanth Jurru",
+        "Sandeep Gunnam",
+        "Ramya Gunnam",
+        "Shruti Haasan",
+        "Ruhani Sharma",
+        "SS Rajamouli",
+        "Sridevi",
+        "Jayaprada",
+        "Jayasudha",
+        "Santanu Das"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara",
+        "Baahubali",
+        "Aparajito",
+        "Ponyo",
+        "The Double Life of Veronique",
+        "The Corrections",
+        "The God of Small Things",
+        "A Room of One's Own"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara",
+      "Dulquer Salmaan",
+      "Satvika Veeravalli",
+      "Pavan Sadineni"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/22/1600x900/logo/Aakasamlo_Oka_Tara_1797932840333_bCEz_1797932840549_o1Kc_67cb0081-dda2-420f-ab2e-69fb400f571b_P8VJ.jpg",
+        "caption": "Dulquer Salmaan and Satvika Veeravalli's Aakasamlo Oka Tara Gets Netflix OTT Release Date",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 15:36:49 +0530"
+  },
   "fkab7f": {
     "id": "fkab7f",
     "type": "news",
@@ -214,6 +336,45 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-22T09:20:45Z"
+  },
+  "tgfesh": {
+    "id": "tgfesh",
+    "type": "news",
+    "headline": "Shah Rukh Khan's King Surpasses All 2023 US Pre-Sales Benchmarks Ahead of Christmas Premiere",
+    "dek": "The highly anticipated action film King has crossed $2 million in international advance bookings, outperforming the final opening-day pre-sales of Shah Rukh Khan's entire 2023 slate in the United States.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Rajkumar Hirani",
+        "Christa Lincy"
+      ],
+      "titles": [
+        "King",
+        "Jawan",
+        "Pathaan",
+        "Dunki",
+        "Jana Nayagan",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Om Shanti Om",
+        "Animal"
+      ]
+    },
+    "keywords": [
+      "King movie advance booking",
+      "Shah Rukh Khan King USA pre-sales",
+      "King box office collection",
+      "Siddharth Anand King film"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029281.jpg",
+        "caption": "Shah Rukh Khan's King Surpasses All 2023 US Pre-Sales Benchmarks Ahead of Christmas Premiere",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 09:08:02 +0000"
   },
   "19qbznj": {
     "id": "19qbznj",
@@ -5126,171 +5287,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 21 Dec 2026 06:37:29 +0000"
   },
-  "c1iab6": {
-    "id": "c1iab6",
-    "type": "news",
-    "headline": "Why Netflix’s Avatar: The Last Airbender Features One of the Greatest Magic Systems in Fantasy",
-    "dek": "Exploring how the elemental bending mechanics and martial arts choreography of Netflix's fantasy hit create a uniquely balanced magic system.",
-    "entities": {
-      "people": [
-        "Angel Shaw",
-        "Brandon Sanderson",
-        "Albert Kim",
-        "Jet Wilkinson",
-        "Joshua Hale Fialkov",
-        "Christine Boylan",
-        "Michael Dante DiMartino",
-        "Bryan Konietzko",
-        "Gordon Cormier",
-        "Kiawentiio",
-        "Aang",
-        "Katara"
-      ],
-      "titles": [
-        "Harry Potter",
-        "The Lord of the Rings",
-        "Friends",
-        "Game of Thrones",
-        "Avatar: The Last Airbender",
-        "Yellowstone"
-      ]
-    },
-    "keywords": [
-      "Avatar The Last Airbender Netflix",
-      "Avatar The Last Airbender magic system",
-      "Gordon Cormier Aang",
-      "Albert Kim Avatar series"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/two-men-frozen-together-in-netflix-s-avatar-the-last-airbender.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Why Netflix’s Avatar: The Last Airbender Features One of the Greatest Magic Systems in Fantasy",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 06:30:17 GMT"
-  },
-  "399ebp": {
-    "id": "399ebp",
-    "type": "news",
-    "headline": "Rakesh Roshan Says Hrithik Roshan Is Not Getting Enough Acting Opportunities, Gives Krrish 4 Update",
-    "dek": "Veteran filmmaker Rakesh Roshan has expressed that his son Hrithik Roshan is not receiving enough acting opportunities, while also revealing that the script for Krrish 4 is nearly complete.",
-    "entities": {
-      "people": [
-        "Hrithik Roshan",
-        "Rakesh Roshan",
-        "Sudhir Chaudhary",
-        "Ayan Mukerji",
-        "Jr NTR",
-        "Kiara Advani",
-        "Deepika Padukone",
-        "Anil Kapoor",
-        "Saif Ali Khan"
-      ],
-      "titles": [
-        "Krrish 4",
-        "War 2",
-        "Fighter",
-        "Vikram Vedha",
-        "Krrish"
-      ]
-    },
-    "keywords": [
-      "Hrithik Roshan",
-      "Rakesh Roshan",
-      "Krrish 4",
-      "War 2",
-      "Sudhir Chaudhary"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156703600,thumbsize-90881,width-1280,height-720,resizemode-75/156703600.jpg",
-        "caption": "Rakesh Roshan Says Hrithik Roshan Is Not Getting Enough Acting Opportunities, Gives Krrish 4 Update",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-21T05:52:13Z"
-  },
-  "ow1vcn": {
-    "id": "ow1vcn",
-    "type": "news",
-    "headline": "Marvel Honors Late Rapper MF DOOM in Avengers: Doomsday with Special Monument",
-    "dek": "Avengers: Doomsday features a tribute to late rapper MF DOOM's son, Malachi, sparking gratitude from the artist's widow Jasmine Dumile.",
-    "entities": {
-      "people": [
-        "Malachi von Doom",
-        "MF DOOM",
-        "Jasmine Dumile",
-        "King Malachi Ezekiel Dumile",
-        "Daniel Dumile",
-        "Viktor Vaughn",
-        "Robert Downey Jr.",
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Operation: Doomsday",
-        "All Caps"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday Malachi von Doom",
-      "MF DOOM son Marvel tribute",
-      "Jasmine Dumile Marvel Studios",
-      "Avengers Doomsday MF DOOM connection"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156703423,thumbsize-253523,width-1280,height-720,resizemode-75/156703423.jpg",
-        "caption": "Marvel Honors Late Rapper MF DOOM in Avengers: Doomsday with Special Monument",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-21T05:52:13Z"
-  },
-  "pm3ory": {
-    "id": "pm3ory",
-    "type": "news",
-    "headline": "Jim Caviezel's Action Film Ghost Soldier Sets Home Video Release After Theatrical Drop",
-    "dek": "Following a sharp decline in theater counts, Jim Caviezel's military action project is transitioning to digital platforms on Prime Video.",
-    "entities": {
-      "people": [
-        "Jim Caviezel",
-        "Devanshi Basu",
-        "William Eubank",
-        "Chris Papasadero",
-        "Olivia Thirlby",
-        "Beau Knapp",
-        "Garret Dillahunt",
-        "Shea Whigham",
-        "Mel Gibson"
-      ],
-      "titles": [
-        "Ghost Soldier",
-        "Zero A.D.: The Birth of Christ",
-        "The Thin Red Line",
-        "The Passion of the Christ",
-        "Person of Interest",
-        "Sound of Freedom",
-        "The Resurrection of the Christ: Part One"
-      ]
-    },
-    "keywords": [
-      "Jim Caviezel Ghost Soldier",
-      "Ghost Soldier digital release date",
-      "Ghost Soldier Prime Video",
-      "Jim Caviezel Zero A.D."
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-2026-12-21T111958.337.jpg?resize=1200,630",
-        "caption": "Jim Caviezel's Action Film Ghost Soldier Sets Home Video Release After Theatrical Drop",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 05:51:10 +0000"
-  },
   "1by6zuh": {
     "id": "1by6zuh",
     "type": "news",
@@ -5832,40 +5828,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-16T15:00:27Z"
   },
-  "o8zb22": {
-    "id": "o8zb22",
-    "type": "news",
-    "headline": "Fisher Stevens Reveals Why Justin Timberlake Was 'Still Angry' Over Britney Spears Memoir During Docuseries",
-    "dek": "Director Fisher Stevens opens up about Justin Timberlake's visible irritation and frustration regarding Britney Spears' 2023 memoir while filming the Apple TV docuseries Timberlake.",
-    "entities": {
-      "people": [
-        "Justin Timberlake",
-        "Britney Spears",
-        "Fisher Stevens",
-        "Andy Cohen",
-        "Rishabh Shandilya"
-      ],
-      "titles": [
-        "Timberlake",
-        "The Woman in Me",
-        "Cry Me a River"
-      ]
-    },
-    "keywords": [
-      "Justin Timberlake docuseries",
-      "Fisher Stevens Timberlake interview",
-      "Justin Timberlake Britney Spears memoir",
-      "The Woman in Me Justin Timberlake"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-91.jpg?resize=1200,630",
-        "caption": "Fisher Stevens Reveals Why Justin Timberlake Was 'Still Angry' Over Britney Spears Memoir During Docuseries",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Wed, 16 Dec 2026 07:05:01 +0000"
-  },
   "b8mwxo": {
     "id": "b8mwxo",
     "type": "news",
@@ -5905,35 +5867,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-15T17:00:14Z"
-  },
-  "793jy9": {
-    "id": "793jy9",
-    "type": "news",
-    "headline": "ABC's The Rookie: North Adopts the Winning Ensemble Formula of NCIS",
-    "dek": "The upcoming spin-off starring Alex Holland aims to avoid past mistakes by focusing on a strong supporting cast inspired by long-running crime dramas.",
-    "entities": {
-      "people": [
-        "Nathan Fillion",
-        "Jay Ellis",
-        "Alex Holland",
-        "John Nolan"
-      ],
-      "titles": [
-        "The Rookie",
-        "The Rookie: North",
-        "NCIS",
-        "Brooklyn Nine-Nine",
-        "The Rookie: Feds"
-      ]
-    },
-    "keywords": [
-      "The Rookie North",
-      "Alex Holland",
-      "Jay Ellis",
-      "Pierce County Police Department"
-    ],
-    "images": [],
-    "published": "Tue, 15 Dec 2026 16:27:58 +0000"
   },
   "1o14m0g": {
     "id": "1o14m0g",
