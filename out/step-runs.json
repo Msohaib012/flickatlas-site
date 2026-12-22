@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-21T11:51:53Z",
-    "run_id": "50794262254",
-    "status": "success",
-    "checked": {
-     "candidates": 205,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Will Salman Khan NOT Return As Bigg Boss 21 Host Amid Backlash? Actor's Remark Sparks Uncertainty",
-      "Eetha Box Office Day 17: Surpasses Border 2 To Become The 8th Most Profitable Bollywood Film Of 2026!",
-      "Dune 3 IMAX Box Office: Denis Villeneuve Beats Christopher Nolan As Timothée Chalamet’s Film Scores 2nd Biggest Global Debut Ever!",
-      "Latest OTT Releases This Week (December 21-December 27): Adhure Hum Adhure Tum, Harry Potter & Philosopher’s Stone, Vrushakarma & More To Stream Online",
-      "Idupu Kayitham Box Office: Priyadarshi Pulikonda Starrer Enters Safe Zone In 10 Days!",
-      "Aamrapali Dubey breaks silence on Islam conversion rumours",
-      "Richa Chadha slams Bollywood's hate campaign culture",
-      "Sebastian Stan recalls how he felt ‘scared’ and ‘terrified’ of Ty Burrell",
-      "Adivi Sesh's Agent Gopi goes into James Bond mode in G2 promo with Porsche and yacht after only  ₹4 crore budget for Goodachari",
-      "KING: Abhay Verma’s Bloody Motion Poster From Shah Rukh Khan, Suhana Khan’s Next Is Intense",
-      "6 Essential Thriller Books of the 2000s, Ranked",
-      "Taylor Sheridan Confirms Quentin Tarantino Influence on New Crime Series",
-      "'Avengers: Doomsday' Just Set Up 7 Unexpected 'Secret Wars' Mysteries",
-      "Marvel’s X-Men Are Officially Facing a Major Leadership Shake-Up",
-      "Tom Hanks' 91-Minute WWII Epic Is One of the Biggest Streaming Hits of the Year Ahead of 2027 Sequel",
-      "PlayStation Officially Shutting Down 9 Games Before The End Of December",
-      "30 Years Later, A Game of Thrones' Best Line Still Lands",
-      "New Dark Souls Release Teased By Legend Of Zelda Leaker",
-      "A Popular Pokémon Game Is Officially Becoming Unplayable In 2027",
-      "‘BBC Breakfast’ Announces Tina Daheley As Naga Munchetty’s Successor"
-     ],
-     "updated": [],
-     "count": 187,
-     "detail": "195 stories, 0 duplicates removed, 10 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-21T13:34:30Z",
     "run_id": "50812029532",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "256 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2026-12-22T09:25:56Z",
+    "run_id": "51021725326",
+    "status": "success",
+    "checked": {
+     "candidates": 247,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "SCOOP: Sajid Nadiadwala teams up with R Balki for an ambitious superhero saga; eyes Aamir Khan to play the superhero",
+      "Hail Mary OTT Release Date Confirmed: When & Where To Watch Kunchacko Boban & Suraj Venjaramoodu's Film Online",
+      "Ailee-Choi Sihun Divorce: Single's Inferno Star Felt 'Out Of Place' After Marriage? Past Confession Resurfaces",
+      "Killing Castro Ending Explained: Who Controls The Final Shot & What Does The Airport Warning Mean?",
+      "Baawri OTT Release Date Update: When & Where To Watch Taapsee Pannu & Sakshi Tanwar’s Crime Drama!",
+      "Actor Raja Bherwani, Known For Tujhe Meri Kasam And Mumbai Mirror, Dies At 55",
+      "King BookMyShow Ticket Sales Jump 113% in an Hour Amid Amazon Pay Cashback Offer",
+      "Dhanush's Thiruparankundram temple visit turns chaotic",
+      "Call Me Bae: Director says Ananya handled criticism with confidence",
+      "Prabhu Deva praises Allu Arjun's dedication to 'Pushpa 2' climax",
+      "Pune police files FIR against Bigg Boss 20 winner Yung DSA fans after they disrupt traffic, burst firecrackers and perform dangerous vehicle stunts",
+      "Sanam Saeed criticises Dhurandhar for 'agenda-based' portrayal of Pakistan, says she backs blanket ban on Indian content",
+      "A woman's body keeps changing: Tamannaah shuts down Ozempic buzz, body scrutiny",
+      "After Eetha, Randeep Hooda to play Ashwatthama-inspired role in Paraak",
+      "Ramayana: Part One To Student Of The Year: After Dark, Best OTT Releases of 2026 To Catch Before The Year Ends",
+      "Everything We Know About He Who Fights With Monsters Book 14",
+      "Netflix’s Best Psychological Thriller Highlights What Criminal Minds Was Missing",
+      "Good Morning Pakistan | Bachon Ka Career Special Show | 22 December 2026 | ARY Digital",
+      "Baray Police Walay Dekhe Hain Main Ne Aik Se Barh Kar Aik 🔥 | Rutba | Mehwish Hayat | ARY Digital",
+      "Bas Rona Nahi, Khud Ko Sambhalna Hai | Mera Ghar"
+     ],
+     "updated": [],
+     "count": 242,
+     "detail": "247 stories, 0 duplicates removed, 0 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-12-21T13:31:42Z",
-    "run_id": "50799814605",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-22T09:26:38Z",
+    "run_id": "51021725326",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "King BookMyShow Ticket Sales Surge Following Cashback Promotion",
+      "Crash 2 Finale Preview: Lee Min Ki, Kwak Sun Young, And Heo Sung Tae Face Final Investigation",
+      "The Pitt Season 3 Trailer: HBO Max Medical Drama Returns With A Changed Dr Robby And Closure Threats",
+      "Navigating the Chaos of 2026: Authenticity, AI Anxiety, and the Year in Pop Culture"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-21T11:52:15Z",
-    "run_id": "50794262254",
-    "status": "success",
-    "checked": {
-     "candidates": 755,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 752, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,19 +1901,27 @@
      "detail": "now 757, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-22T09:26:38Z",
+    "run_id": "51021725326",
+    "status": "success",
+    "checked": {
+     "candidates": 759,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 757, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2405,27 +2400,26 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-21T12:06:05Z",
-    "run_id": "50794262254",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-22T09:26:41Z",
+    "run_id": "51021725326",
     "status": "success",
     "checked": {
-     "candidates": 901,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 836 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2839,19 +2833,27 @@
      "detail": "+0 new rows, 12 updated rows, 838 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-22T09:26:39Z",
+    "run_id": "51021725326",
+    "status": "success",
+    "checked": {
+     "candidates": 905,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 838 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3095,19 +3097,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3646,19 +3648,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-22T09:26:40Z",
+    "run_id": "51021725326",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "The Pitt Season 3 Trailer: HBO Max Medical Drama Returns With A Changed Dr Robby And Closure Threats",
+      "Navigating the Chaos of 2026: Authenticity, AI Anxiety, and the Year in Pop Culture",
+      "King BookMyShow Ticket Sales Surge Following Cashback Promotion",
+      "Crash 2 Finale Preview: Lee Min Ki, Kwak Sun Young, And Heo Sung Tae Face Final Investigation"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3926,19 +3941,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4242,31 +4257,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-21T11:52:14Z",
-    "run_id": "50794262254",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 187 still unprocessed; today by category: movies 7/6, tv_dramas 10/4, episodes 0/2, box_office 6/6, celebrities_events 11/5, upcoming_releases 2/4, ott_streaming 5/4, trailers 2/3, awards 2/2, music_ost 2/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Aakasamlo Oka Tara OTT Release Date: Dulquer Salmaan and Satvika Veeravalli's Drama Heads to Netflix",
-      "Kim Seon Ho and Kim Yoon Seok Headline New tvN Weekend Series My Ghostly Running Mate",
-      "KING: Abhay Verma’s Bloody Motion Poster From Shah Rukh Khan, Suhana Khan’s Next Is Intense",
-      "Artios Awards 2027 Nominations Feature The Odyssey, Michael, and I Play Rocky"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4767,26 +4770,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-22T09:26:37Z",
+    "run_id": "51021725326",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 242 still unprocessed; today by category: movies 6/6, tv_dramas 4/4, episodes 1/2, box_office 6/6, celebrities_events 8/5, upcoming_releases 6/4, ott_streaming 7/4, trailers 0/3, awards 2/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "King BookMyShow Ticket Sales Surge Following Cashback Promotion",
+      "Crash 2 Finale Preview: Lee Min Ki, Kwak Sun Young, And Heo Sung Tae Face Final Investigation",
+      "The Pitt Season 3 Trailer: HBO Max Medical Drama Returns With A Changed Dr Robby And Closure Threats",
+      "Navigating the Chaos of 2026: Authenticity, AI Anxiety, and the Year in Pop Culture"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-21T11:53:34Z",
-    "run_id": "50794262254",
-    "status": "success",
-    "checked": {
-     "candidates": 82,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5093,24 +5101,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5450,19 +5453,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 4,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5807,19 +5815,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6069,19 +6082,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6316,19 +6329,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6610,19 +6623,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6863,19 +6876,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7105,19 +7118,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7366,6 +7379,16 @@
     "category": "Trending News",
     "run_at": "2026-12-22T09:20:57Z",
     "run_id": "51020498423",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7904,16 +7927,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-21T13:35:38Z",
     "run_id": "50812029532",
     "status": "skipped",
@@ -8150,19 +8163,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-21T12:40:51Z",
-    "run_id": "50794262254",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8397,8 +8410,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-22T09:26:49Z",
+    "run_id": "51021725326",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-22T09:20:57Z"
+ "updated_at": "2026-12-22T09:26:49Z"
 }

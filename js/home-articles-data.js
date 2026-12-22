@@ -52,6 +52,137 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 22 Dec 2026 13:25:42 +0200"
   },
+  "fkab7f": {
+    "id": "fkab7f",
+    "type": "news",
+    "headline": "The Pitt Season 3 Trailer: HBO Max Medical Drama Returns With A Changed Dr Robby And Closure Threats",
+    "dek": "Noah Wyle reprises his role as Dr Robby for the third season of The Pitt on HBO Max, featuring a transformed protagonist, fresh faces, and an impending hospital inspection.",
+    "entities": {
+      "people": [
+        "Noah Wyle",
+        "Sonal Pandya",
+        "Patrick Ball",
+        "Sepideh Moafi",
+        "LaNasa",
+        "Shawn Hatosy",
+        "Fiona Dourif",
+        "Taylor Dearden",
+        "Isa Briones",
+        "Gerran Howell",
+        "Shabana Azeez",
+        "Ayesha Harris",
+        "Chris Diamantopoulos",
+        "JB Tadena",
+        "Malachi Beasley",
+        "Cheyenne Perez",
+        "Rosanny Zayas",
+        "Stephen Chang",
+        "Barry Clifton",
+        "Lawrence Kao",
+        "Jeremy Radin",
+        "Brent Sexton",
+        "Pruitt Taylor Vince",
+        "Hannah Ware",
+        "Charlz Williams"
+      ],
+      "titles": [
+        "The Pitt"
+      ]
+    },
+    "keywords": [
+      "The Pitt Season 3",
+      "Noah Wyle The Pitt",
+      "The Pitt HBO Max",
+      "The Pitt trailer release"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156709101,thumbsize-547826,width-1280,height-720,resizemode-75/156709101.jpg",
+        "caption": "The Pitt Season 3 Trailer: HBO Max Medical Drama Returns With A Changed Dr Robby And Closure Threats",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-22T09:26:38Z"
+  },
+  "xix1g1": {
+    "id": "xix1g1",
+    "type": "news",
+    "headline": "Navigating the Chaos of 2026: Authenticity, AI Anxiety, and the Year in Pop Culture",
+    "dek": "A look back at 2026 through the lens of Rolling Stone's Voices of the Year, examining how audiences and artists rejected AI-driven perfection in favor of raw humanity, messy art, and bold risks.",
+    "entities": {
+      "people": [
+        "Allen Iverson",
+        "Elizabeth Holmes",
+        "Billy Evans",
+        "Nathan Fielder",
+        "Curry Barker",
+        "Bruce Springsteen",
+        "Drake",
+        "Kevin Parker",
+        "Phoebe Bridgers",
+        "Charli XCX",
+        "John Cale",
+        "Marc Jacobs",
+        "Martin Scorsese",
+        "Jake LaMotta",
+        "Ryan Gosling",
+        "Tom Cruise",
+        "Neil Young",
+        "Tinashe",
+        "Adéla",
+        "Slayyyter",
+        "Harry Styles",
+        "Olivia Rodrigo",
+        "Dolly Parton",
+        "Keith Richards",
+        "Mick Jagger",
+        "Justin Trudeau",
+        "Katy Perry",
+        "Nancy Mace",
+        "Geneviève Bujold"
+      ],
+      "titles": [
+        "The Great Gatsby",
+        "The Odyssey",
+        "Obsession",
+        "Backrooms",
+        "Widow’s Bay",
+        "Furious",
+        "The Pitt",
+        "Beef",
+        "The Lowdown",
+        "Music, Fashion, Film",
+        "Toy Story 5",
+        "Super Mario Whatever",
+        "Again With the Spider-Man?",
+        "Project Hail Mary",
+        "Digger",
+        "Showgirls",
+        "Human Highway",
+        "Popstar",
+        "Pop Star Academy",
+        "Wildworld Tour",
+        "Confessions II",
+        "Land of Hope and Dreams American Tour",
+        "Dead Ringers",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Curry Barker Obsession",
+      "Tom Cruise Digger",
+      "Tinashe Popstar",
+      "Dolly Parton legacy"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/ROLLSTONE-Voices-WEB-final-2.1.jpg?w=1200&#038;h=900&#038;crop=1",
+        "caption": "Navigating the Chaos of 2026: Authenticity, AI Anxiety, and the Year in Pop Culture",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-22T09:26:38Z"
+  },
   "1h7ob31": {
     "id": "1h7ob31",
     "type": "news",
@@ -123,6 +254,42 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-22T08:53:26Z"
+  },
+  "1w6nab1": {
+    "id": "1w6nab1",
+    "type": "news",
+    "headline": "Crash 2 Finale Preview: Lee Min Ki, Kwak Sun Young, And Heo Sung Tae Face Final Investigation",
+    "dek": "The T.C.I. team gets ready for their final case as Crash 2 prepares to air its dramatic conclusion.",
+    "entities": {
+      "people": [
+        "Lee Min Ki",
+        "Kwak Sun Young",
+        "Heo Sung Tae",
+        "Cha Yeon Ho",
+        "Min So Hee",
+        "Jung Chae Man",
+        "M Lim"
+      ],
+      "titles": [
+        "Crash 2",
+        "Crash"
+      ]
+    },
+    "keywords": [
+      "Crash 2 finale",
+      "Lee Min Ki Crash 2",
+      "Kwak Sun Young",
+      "Heo Sung Tae",
+      "Mabu Tunnel accident"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/22173555/crash-2-12.jpg",
+        "caption": "Crash 2 Finale Preview: Lee Min Ki, Kwak Sun Young, And Heo Sung Tae Face Final Investigation",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 08:36:05 +0000"
   },
   "mknonj": {
     "id": "mknonj",
@@ -298,6 +465,42 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 22 Dec 2026 08:00:18 GMT"
+  },
+  "1o36kha": {
+    "id": "1o36kha",
+    "type": "news",
+    "headline": "King BookMyShow Ticket Sales Surge Following Cashback Promotion",
+    "dek": "Shah Rukh Khan's upcoming Christmas release King recorded a massive spike in hourly advance bookings on BookMyShow, coinciding with a flash cashback campaign.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Christa Lincy"
+      ],
+      "titles": [
+        "King",
+        "Avengers: Doomsday",
+        "Jana Nayagan",
+        "Badla",
+        "Dunki",
+        "Om Shanti Om",
+        "Animal"
+      ]
+    },
+    "keywords": [
+      "King advance booking",
+      "Shah Rukh Khan King",
+      "King BookMyShow sales",
+      "Amazon Pay movie cashback"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029276.jpg",
+        "caption": "King BookMyShow Ticket Sales Surge Following Cashback Promotion",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 07:58:52 +0000"
   },
   "dk9mi4": {
     "id": "dk9mi4",
@@ -5087,167 +5290,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 21 Dec 2026 05:51:10 +0000"
-  },
-  "e9lrez": {
-    "id": "e9lrez",
-    "type": "news",
-    "headline": "Casper Smart Arrested on Felony Domestic Violence Charges, Legal Representation Denies Allegations",
-    "dek": "Actor and dancer Casper Smart was taken into custody following a 911 call from his residence, though his attorney maintains the claims are entirely fabricated.",
-    "entities": {
-      "people": [
-        "Casper Smart",
-        "Brandon Sua",
-        "Michelle Saules",
-        "Jennifer Lopez"
-      ],
-      "titles": [
-        "Latin Grammy Awards",
-        "Minions Monsters"
-      ]
-    },
-    "keywords": [
-      "Casper Smart arrested",
-      "Casper Smart domestic violence",
-      "Brandon Sua lawyer",
-      "Michelle Saules Casper Smart",
-      "Jennifer Lopez Casper Smart"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/casper-arrested.jpg",
-        "caption": "Casper Smart Arrested on Felony Domestic Violence Charges, Legal Representation Denies Allegations",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 05:43:50 +0000"
-  },
-  "19n59yw": {
-    "id": "19n59yw",
-    "type": "news",
-    "headline": "Doctor Who Spin-Off The War Between the Land and the Sea Sets Disney+ Release Date",
-    "dek": "Following months of silence and the conclusion of Ncuti Gatwa's Doctor Who run, the sci-fi spin-off series has finally scheduled its international premiere on Disney+.",
-    "entities": {
-      "people": [
-        "Shazmeen Navrange",
-        "Ncuti Gatwa",
-        "Russell Tovey",
-        "Gugu Mbatha-Raw",
-        "Jemma Redgrave",
-        "Colin McFarlane",
-        "Alexander Devrient",
-        "Ruth Madeley",
-        "Adrian Lukis",
-        "Vincent Franklin",
-        "Pete McTighe",
-        "Russell T Davies",
-        "Anthony Mackie",
-        "Steve Rogers",
-        "Jonathan Majors",
-        "Dave Filoni",
-        "Ryan Gosling",
-        "Amy Adams",
-        "David Tennant"
-      ],
-      "titles": [
-        "Doctor Who",
-        "The War Between the Land and the Sea",
-        "Avengers: Doomsday",
-        "Ahsoka",
-        "Star Wars: Starfighter"
-      ]
-    },
-    "keywords": [
-      "The War Between the Land and the Sea",
-      "Doctor Who spin off Disney plus",
-      "Russell Tovey Barclay",
-      "The War Between the Land and the Sea release date"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-2026-12-21T110835.742.jpg?resize=1200,630",
-        "caption": "Doctor Who Spin-Off The War Between the Land and the Sea Sets Disney+ Release Date",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 05:41:00 +0000"
-  },
-  "1iongj7": {
-    "id": "1iongj7",
-    "type": "news",
-    "headline": "Ramola Bachchan challenges ownership of Amitabh and Jaya Bachchan's Jalsa bungalow",
-    "dek": "Amitabh Bachchan's famous Mumbai bungalow Jalsa is embroiled in a fresh property dispute after his former sister-in-law Ramola Bachchan alleged that the house was transferred to Jaya Bachchan through a fraudulent gift deed in 1993.",
-    "entities": {
-      "people": [
-        "Amitabh Bachchan",
-        "Jaya Bachchan",
-        "Ramola Bachchan",
-        "Ajitabh Bachchan",
-        "N.C. Sippy"
-      ],
-      "titles": [
-        "Anand",
-        "Namak Haram",
-        "Chupke Chupke",
-        "Satte Pe Satta"
-      ]
-    },
-    "keywords": [
-      "Ramola Bachchan Jalsa property",
-      "Amitabh Bachchan Jalsa bungalow",
-      "Jaya Bachchan Jalsa dispute",
-      "Jalsa property transfer 1993"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b27b5c9b7c7f-amitabh-bachchan-jalsa-property-dispute-200232573-16x9.jpg",
-        "caption": "Ramola Bachchan challenges ownership of Amitabh and Jaya Bachchan's Jalsa bungalow",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-21T04:52:19Z"
-  },
-  "qfolql": {
-    "id": "qfolql",
-    "type": "news",
-    "headline": "Why Bloodhounds Is the Grittier Netflix Alternative to Cobra Kai",
-    "dek": "For viewers seeking the martial arts excitement of Cobra Kai without the whimsical sports-drama tone, Netflix's crime thriller Bloodhounds delivers higher stakes and more visceral combat.",
-    "entities": {
-      "people": [
-        "Tom Russell",
-        "Johnny Lawrence",
-        "Daniel LaRusso",
-        "William Zabka",
-        "Ralph Macchio",
-        "Kim Gun-woo",
-        "Hong Woo-jin",
-        "Woo Do-hwan",
-        "Lee Sang-yi",
-        "John Kreese",
-        "Terry Silver",
-        "Martin Kove",
-        "Thomas Ian Griffith",
-        "Jason Kim"
-      ],
-      "titles": [
-        "Cobra Kai",
-        "Karate Kid",
-        "Bloodhounds"
-      ]
-    },
-    "keywords": [
-      "Bloodhounds Netflix series",
-      "Cobra Kai comparison",
-      "Woo Do-hwan Bloodhounds",
-      "Lee Sang-yi Netflix show"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/jung-ji-hoon-as-im-baek-jeong-in-bloodhounds-2.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Why Bloodhounds Is the Grittier Netflix Alternative to Cobra Kai",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 04:30:18 GMT"
   },
   "1by6zuh": {
     "id": "1by6zuh",
