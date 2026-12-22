@@ -83,6 +83,34 @@ window.FA_OTT = {
     {
       "date": "2026-12-19",
       "date_kind": "release",
+      "id": 1773266,
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "name": "Hallmark+ Amazon Channel"
+        },
+        {
+          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "name": "Hallmark+ Apple TV channel"
+        },
+        {
+          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "name": "Hallmark TV Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-19",
+      "date_kind": "release",
       "id": 1754947,
       "providers": [
         {
@@ -5071,6 +5099,10 @@ window.FA_OTT = {
       "date_kind": "release",
       "id": 1803837,
       "providers": [
+        {
+          "logo_path": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png",
+          "name": "Sony Liv"
+        },
         {
           "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
           "name": "Sonyliv Amazon Channel"
