@@ -9026,6 +9026,22 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2025-01-09",
+      "date_kind": "release",
+      "id": 250307,
+      "providers": [
+        {
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
+        },
+        {
+          "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+          "name": "VI movies and tv"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2025-01-07",
       "date_kind": "release",
       "id": 249023,

@@ -94103,7 +94103,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Paralyzed by creative anxiety, graduate student J crosses paths with Yuna, a 12-year-old runaway. Opening up about her troubled home life, the girl asks J to pose as her mother, and soon brings him to meet Yoshikawa—an elderly man with cognitive impairment whom Yuna claims is her \"grandfather.\" Together, the three slip into a shared reality, spinning absurdly joyful false memories. Yet when their fragile charade unravels, J and Yuna set out to help Yoshikawa uncover the truth about his real family.",
     "industry": "world",
-    "popularity": 0.8284,
+    "popularity": 0.7933,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -94144,7 +94144,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "At Rovaniemi in Lapland, it's Christmas all year round. But as winter approaches, the pressure is on to get Santaland ready for thousands of visitors. This documentary goes behind the scenes to meet the people working hard to make Christmas happen, from reindeer herders to huskies pulling sleighs across frozen lakes. As the countdown builds towards opening day, hotel teams prepare to welcome guests from around the world and safari guides head out in search of the Northern Lights.",
     "industry": "world",
-    "popularity": 1.3357,
+    "popularity": 1.0474,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -94284,7 +94284,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The story follows Priya and Aarya's close bond, shifting between her present-day sadness after they drifted apart and warm memories of their past. Flashbacks of their easy laughter and unspoken feelings constantly contrast against the quiet emptiness of her current life. What started as lighthearted closeness now lingers as a bittersweet longing in memories that stay behind long after they have gone their separate ways.",
     "industry": "bollywood",
-    "popularity": 0.6409,
+    "popularity": 0.6825,
     "original_language": "te",
     "origin_country": [
       "IN"
@@ -94623,7 +94623,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two siblings set out to make a film about the night their parents' marriage fell apart. In rehearsal, every take turns into a fight over whose memory is right. Meanwhile, the two actors playing their parents grow closer.",
     "industry": "world",
-    "popularity": 0.1256,
+    "popularity": 0.0777,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -94707,7 +94707,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Marginal people of Sundarban, there Moti has many dreams that are too elusive for her. she is low cast lady, very lonely and use to portrayed character of queen on village jatra on stage. She chose to marry higher cast Bramhin Hori but villagers wanted to drive them away. But she did not leave the village at all. Moti practically bonded with the river of this village as a woman. Her name is Dansa, Moti befriends with her. Moti’s dreams of an alternative survival. She used to catch the shrimp from the river by hand-net to live her living hood. Once she found a baby girl on the river. she seems her companion Dasa gifts her a dream. However, that daughter never being her companion, she elopes from the villager. Everyone was against Moti’s living hood. Moti resist all obstacles, she dream with her roots.",
     "industry": "bollywood",
-    "popularity": 0.2023,
+    "popularity": 0.1842,
     "original_language": "bn",
     "origin_country": [
       "IN"
@@ -94907,7 +94907,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Short film",
     "industry": "world",
-    "popularity": 0.1672,
+    "popularity": 0.2972,
     "original_language": "tr",
     "origin_country": [
       "TR"
@@ -96515,7 +96515,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The Brothers Who Broke Bread, is a short jazz documentary that captures the story of saxophonist Joshua Peeler, as he finds his voice in the Philadelphia jazz scene with the guidance of Yesseh Furaha-Ali.",
     "industry": "world",
-    "popularity": 0.477,
+    "popularity": 0.3667,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -96621,7 +96621,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "When Finn Morton discovers a mysterious line in the heart of Toronto promising everything he desires, his curiosity forces him to confront his fear of uncertainty and the invisible barriers keeping him from moving forward.",
     "industry": "world",
-    "popularity": 0.2237,
+    "popularity": 0.2284,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -96710,7 +96710,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Set in the unforgiving, arid borderlands of Chittoor, the narrative centers on Raja, a resilient local whose life is inextricably tied to the harsh realities of his environment. When a fragile peace is shattered by escalating friction between rival factions vying for control over the region's borders, Raja is violently dragged into the crossfire. Pitted against a formidable and ruthless adversary, Gnanendra, the conflict quickly spirals from a localized dispute over territory into a deeply personal, inescapable blood feud. As the violence escalates, Raja must navigate a treacherous landscape of moral ambiguity, fighting not just for dominance, but for fundamental survival.",
     "industry": "bollywood",
-    "popularity": 0.181,
+    "popularity": 0.2326,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -96789,7 +96789,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "inspired by Syed Abdul Malik’s acclaimed bio-fiction novel, the film traces the life and legacy of Assam's first filmmaker - Jyoti Prasad Agarwala. Returning from Germany after studying filmmaking, Jyotiprasad aspires to make his debut film 'Joymoti' despite Assam’s lack of filmmaking infrastructure and his family’s opposition. The film also explores the women who shape his personal and creative life, including Miranda, Sili, Rachana, and his wife Devajani, while examining the personal sacrifices demanded by his unwavering devotion to art. As the freedom movement grows,  Jyoti Prasad turns to resistance, composing songs and living underground. His life ends early, but his vision endures through his art, ideals, and legacy.",
     "industry": "bollywood",
-    "popularity": 0.8432,
+    "popularity": 1.0015,
     "original_language": "as",
     "origin_country": [
       "IN"
@@ -96884,7 +96884,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A group of painfully self-absorbed friends travel to a remote cabin for a weekend getaway, only to find themselves stalked by a mysterious local legend.",
     "industry": "world",
-    "popularity": 0.1654,
+    "popularity": 0.1115,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -96923,7 +96923,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Set along the fragile coast of Odisha ravaged by the 1999 Super Cyclone, the story follows Urmi, whose husband and children were swept away during the storm surge. Years later, as rising sea levels and coastal erosion threaten her village, she battles bureaucratic apathy after being denied government cyclone relief due to a lack of official disaster records. Alongside her desperate fight for compensation, the film follows Dada, an aging fisherman forced by depleting marine resources to give up his rusted trawler and work as a net weaver.",
     "industry": "bollywood",
-    "popularity": 0.5323,
+    "popularity": 0.3943,
     "original_language": "or",
     "origin_country": [
       "IN"
@@ -96964,7 +96964,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two wannabe musicians navigate the road to discovery on Christmas Eve.",
     "industry": "world",
-    "popularity": 0.4394,
+    "popularity": 0.4026,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -97034,11 +97034,11 @@ window.FA_PUBLISHED = {
     "title": "Save the Date for Christmas",
     "poster_path": "/u0umSuAH4a94lcpWaXdmJHZK8yZ.jpg",
     "backdrop_path": "/uzF4Lb0UuucbRyNb0UauSSqyvIG.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 1.0,
+    "vote_count": 1,
     "overview": "Susie has checked out on dating while Alec is a hopeless romantic, and these longtime friends have both struck out in the love department after failing to meet the right man. After being each other's plus-one to what feels like the twentieth wedding this year, they vow to take a break from attending weddings and looking for their respective prince charming. That break doesn't last long. The next day, Susie's sister announces a last-minute Christmas wedding... and Susie convinces Alec to tag along. The objective for the week? Survive as the two lone single people and avoid family matchmaking. Over time, the Christmas wedding duties and time with family during the holidays force these two best friends to forge a new appreciation for love and marriage. Susie finds herself turning over a new leaf in pursuing romance while Alec discovers love can walk into your life when you least expect it.",
     "industry": "world",
-    "popularity": 2.423,
+    "popularity": 9.5706,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -97059,11 +97059,13 @@ window.FA_PUBLISHED = {
     "production_countries": [
       "CA"
     ],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "en"
+    ],
     "certification": "",
     "release_date": "2026-12-20",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 84,
     "providers": [],
     "providers_wtw": []
   },
@@ -97077,7 +97079,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Over the course of one stagnant day in a small town, two directionless, codependent dorks stumble through friendship, insecurity, and love while doing everything they can to avoid growing up.",
     "industry": "world",
-    "popularity": 1.1407,
+    "popularity": 1.1886,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -97118,7 +97120,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Lyubo is having a rough day. Lyubov believes some meetings are bound by destiny. Together they encounter a tricky challenge and the outcome prompts Lyubo to look at chance encounters differently.",
     "industry": "world",
-    "popularity": 0.2584,
+    "popularity": 0.185,
     "original_language": "bg",
     "origin_country": [
       "BG"
@@ -97158,7 +97160,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2367,
+    "popularity": 0.237,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -97243,7 +97245,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "\"I can’t put words to you, I can’t put labels to you; but what I can put are a whole ton of emotions and feelings to you, and even then I can’t put words to those.\"",
     "industry": "world",
-    "popularity": 0.2956,
+    "popularity": 0.2344,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -97372,7 +97374,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "This is footage recorded in 2005 and released years later. It concerns a low-budget paranormal show that was investigating the possible existence of a mysterious creature from local folklore in the forests of Thailand.",
     "industry": "world",
-    "popularity": 0.7115,
+    "popularity": 0.706,
     "original_language": "th",
     "origin_country": [
       "TH"
@@ -97505,7 +97507,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3291,
+    "popularity": 0.3412,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -97591,7 +97593,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3527,
+    "popularity": 0.3344,
     "original_language": "es",
     "origin_country": [
       "MX"
@@ -98097,7 +98099,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A troubled young country musician, haunted by the loss of the woman he once loved, hitchhikes across the American South in search of someone he left behind. Along the way, he is picked up by April, a free-spirited young woman, and Hunter, her wealthy but insecure musician boyfriend. As the three travel toward Florida, an unlikely friendship develops through music, shared experiences, and conversations. But as old wounds resurface, Coyote is forced to confront the past he has spent years running from.",
     "industry": "world",
-    "popularity": 0.242,
+    "popularity": 0.3544,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -98296,7 +98298,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two silly friends discuss their differing methods of creating clones.",
     "industry": "world",
-    "popularity": 0.2391,
+    "popularity": 0.7063,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -98322,7 +98324,7 @@ window.FA_PUBLISHED = {
     "certification": "NR",
     "release_date": "2026-12-21",
     "date_kind": "release",
-    "runtime": 5,
+    "runtime": 6,
     "providers": [],
     "providers_wtw": []
   },
@@ -98336,7 +98338,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A successful businessman, consumed by city life, returns to his ancestral village in Coorg with his daughter, hoping to give her a glimpse of a world far removed from modern distractions. As she embraces its people, traditions, and breathtaking landscapes, he begins rediscovering the family, faith, and heritage he unknowingly left behind.",
     "industry": "bollywood",
-    "popularity": 0.062,
+    "popularity": 0.1777,
     "original_language": "kn",
     "origin_country": [
       "IN"
@@ -98375,7 +98377,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "While ten-year-old Joran looks after his sick mother, he dreams of being able to play football with other boys. When the moment finally arrives, his dreams and reality seem to clash.",
     "industry": "world",
-    "popularity": 0.2904,
+    "popularity": 0.3356,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -98415,7 +98417,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3549,
+    "popularity": 0.7049,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -98452,7 +98454,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A young journalist investigates a film student's claim that the corpse of a 125-year-old director continues to direct the crew on set, and gradually uncovers evidence that casts doubt not only on the student's sanity but also on the veracity of the story itself.",
     "industry": "world",
-    "popularity": 0.3718,
+    "popularity": 0.3837,
     "original_language": "uk",
     "origin_country": [
       "UA"
@@ -98496,7 +98498,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Four film students are searching for ideas for their original documentaries. They sift through topics, argue, harbor doubts, and try to find a story that has never been told before. Will they manage to come up with something truly unique—and will they ultimately find their film?",
     "industry": "world",
-    "popularity": 0.3744,
+    "popularity": 0.4768,
     "original_language": "uk",
     "origin_country": [
       "UA"
@@ -98538,7 +98540,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Daring hero Captain Bonanza -- né Hudson Hill -- uncovers a sinister plot surrounding three magic idols in the mystic Hudson Valley. But this scheme is far greater, and far deadlier, than he ever could have imagined.",
     "industry": "world",
-    "popularity": 0.376,
+    "popularity": 0.5763,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -98580,7 +98582,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A woman, struggling to find courage in her troubled life, fights for survival, after a skydiving accident leaves her hanging from a 1000-foot-high ledge in the Grand Canyon.",
     "industry": "world",
-    "popularity": 0.8651,
+    "popularity": 0.8887,
     "original_language": "en",
     "origin_country": [
       "NZ",
@@ -98623,7 +98625,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In the indigenous heartland of southeast Turkey, Meryem and her family begin the annual olive harvest. For generations, this sacred practice has sustained the village women’s livelihoods, but this year the harvest unfolds under a shadow of fear. As the government seizes their centuries-old land, Meryem picks up a camera to document the slow unraveling of her community and their fight to protect the place they call home.",
     "industry": "world",
-    "popularity": 0.1716,
+    "popularity": 0.0867,
     "original_language": "tr",
     "origin_country": [
       "TR",
@@ -98664,7 +98666,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2479,
+    "popularity": 0.3754,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -99152,7 +99154,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Petr and Míša are best friends whose paths unexpectedly diverge. Their bond faces a severe test caused by changes in their lives, relationships, and identities... We follow them through three New Year’s Eve celebrations, where they meet each time as somewhat different people—forced to come to terms with these changes.",
     "industry": "world",
-    "popularity": 0.2316,
+    "popularity": 0.3208,
     "original_language": "cs",
     "origin_country": [
       "CZ"
@@ -99485,7 +99487,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "At a packed show, a celebrated artist steps onto the stage to perform what may be his most personal piece yet. Through fragments of memory, longing, and unhealed silence, he revisits the story of a love that once defined him and the quiet devastation it left behind.",
     "industry": "world",
-    "popularity": 0.1992,
+    "popularity": 0.434,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -99503,7 +99505,7 @@ window.FA_PUBLISHED = {
       "Fantasy"
     ],
     "tagline": "",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -99655,7 +99657,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0582,
+    "popularity": 0.2971,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -99672,7 +99674,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -99745,7 +99747,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0582,
+    "popularity": 0.4527,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -99762,7 +99764,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -99786,7 +99788,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A tracing of uneven futures. Exploring relationships of land, labour and longing among different individuals and groups in Jagdishpur, in whose farmland resides a university campus. Sapne Kiske ultimately asks not only who development is for, but whose dreams are legitimized, protected and allowed to exist within its boundaries.",
     "industry": "bollywood",
-    "popularity": 0.3651,
+    "popularity": 0.2482,
     "original_language": "hi",
     "origin_country": [
       "IN"
@@ -99803,7 +99805,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "What is left unseen becomes as telling as what is visible.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -99828,7 +99830,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In 2021, Covid pandemic times were not just hard times with pains, losses and despair but realisation of emptiness it left behind, was tough to overcome for many. Like millions of jobless youth of bengal, Roddur of Loharpara has gone through similar pains of economic turmoil. The political changes that happened decade ago has engulfed Roddur's friend Niladri to oblivion. The memories of childhood, nuances at the physics classes, celebration at gajan melas and id, cycling races and childhood romances are all lost with time. Amongst all fading memories with passage of time, Ushashi still waits for someone.",
     "industry": "bollywood",
-    "popularity": 0.2121,
+    "popularity": 0.1637,
     "original_language": "bn",
     "origin_country": [
       "IN"
@@ -99845,7 +99847,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -99869,7 +99871,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Hugh Bonneville returns to narrate this cosy Christmas treat, as we go behind the scenes of The ÖBB Südbahn, one of the most revered and beautiful train journeys in the world. We meet the staff and passengers enjoying the Christmas wonderland of Austria, as well as the locals who live and work along the route of the famous red train. Spanning 207km between Graz and Vienna, the railway which began its construction in 1841, traverses 14 tunnels and over 100 bridges. The journey provides breathtaking views, ranging from the lofty peaks of the Austrian Alps, to the frosty viaducts along the UNESCO world heritage site of the Semmering Pass, ending in the architecturally diverse capital city of Vienna.",
     "industry": "world",
-    "popularity": 0.408,
+    "popularity": 1.0361,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -99887,7 +99889,7 @@ window.FA_PUBLISHED = {
       "TV Movie"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "GB"
     ],
@@ -99912,7 +99914,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After an explosive first encounter, two business owners become rivals. Their all-out war may cost them everything they've worked for.",
     "industry": "world",
-    "popularity": 1.9127,
+    "popularity": 3.899,
     "original_language": "tl",
     "origin_country": [
       "PH"
@@ -99933,7 +99935,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "PH"
     ],
@@ -99957,7 +99959,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Donald is the owner of a small company. Through his shrewd way, he manages to get his dream contract. But he faces a new threat that could destroy all he has built.",
     "industry": "world",
-    "popularity": 0.2466,
+    "popularity": 0.5514,
     "original_language": "en",
     "origin_country": [
       "US",
@@ -109493,12 +109495,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Untold: One Giant Upset",
     "poster_path": "/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
-    "backdrop_path": "/ZjygaxMqgOoev3Y17QDvHbxqAW.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "backdrop_path": "/xKfmRlZxkoXzgCIZKMMnGj5zPiO.jpg",
+    "vote_average": 6.0,
+    "vote_count": 1,
     "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
     "industry": "world",
-    "popularity": 2.1498,
+    "popularity": 6.5922,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -109526,7 +109528,7 @@ window.FA_PUBLISHED = {
     "spoken_languages": [
       "en"
     ],
-    "certification": "NC16",
+    "certification": "12",
     "release_date": "2026-12-21",
     "date_kind": "release",
     "runtime": 92,
@@ -109923,6 +109925,645 @@ window.FA_PUBLISHED = {
     ],
     "certification": "",
     "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "346490": {
+    "id": 346490,
+    "type": "tv",
+    "title": "Pyaar Ka Pressure Cooker",
+    "poster_path": "/dZwhUMSJCuBldVVRlwWhGKaL51m.jpg",
+    "backdrop_path": "/swLrIKDOWnTzgHRoG9kHGdAh939.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Ten couples share one house for seven weeks, testing their relationships under pressure as parents enter the picture. Will love survive the challenges or will tensions explode?",
+    "industry": "bollywood",
+    "popularity": 0.0582,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "first_air_date": "2026-12-21",
+    "networks": [],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-12-21",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1883014": {
+    "id": 1883014,
+    "type": "movie",
+    "title": "Until the sun rises again",
+    "poster_path": "/eFhZJknLu893cpyin1zWnMKncYf.jpg",
+    "backdrop_path": "/zKjoIdZNjMEnQe7Jh3xrIQMKpxg.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "are we the person we show or the person we hide?",
+    "industry": "world",
+    "popularity": 0.1679,
+    "original_language": "en",
+    "origin_country": [
+      "GE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-29",
+    "date_kind": "release",
+    "runtime": 2,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1886502": {
+    "id": 1886502,
+    "type": "movie",
+    "title": "The Other Bennet Sister: Becoming Mrs Hayward",
+    "poster_path": "/pe0j1jc04hA69O9Yi0O4llOFICb.jpg",
+    "backdrop_path": "/asjy6Ly4BSPLRIauZcoN0XRrU4Y.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A year after her wedding, Mary is determined to excel in her new role as Mrs Hayward and throws herself into the preparations for an important dinner. But when an old rival arrives at her door in trouble, the evening descends into crisis, and Mary is forced to enlist the help of an unlikely ally.",
+    "industry": "world",
+    "popularity": 3.0351,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": {
+      "key": "-B9ew7Yp7wI",
+      "name": "The Other Bennet Sister: Becoming Mrs Hayward | Second-look trailer – BBC",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-20",
+    "date_kind": "release",
+    "runtime": 90,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1870500": {
+    "id": 1870500,
+    "type": "movie",
+    "title": "Helena : Le Hélé Tour la dernière",
+    "poster_path": "/z4GpEZECSiBbt1LYfWoGUBOCB22.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.3206,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Music"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "",
+    "release_date": "2026-12-29",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1870361": {
+    "id": 1870361,
+    "type": "movie",
+    "title": "De film van het jaar 2026",
+    "poster_path": "/6gBSteEUJahaa3oB7EYpJdD3H39.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2012,
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-29",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1820088": {
+    "id": 1820088,
+    "type": "movie",
+    "title": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+    "poster_path": "/gEMCs6RPDJFSAFkc9JXxhaL0AGV.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "End the year with a spectacular finale: BTS LIVE in cinemas. The record-breaking journey continues as BTS’s history-making tour across Asia makes its way to the big screen. Join BTS for the grand year-end finale in Jakarta in December and experience the breathtaking performances and electrifying energy of BTS’s stadium tour. Don't miss your chance to witness BTS WORLD TOUR 'ARIRANG' in all its glory in cinemas worldwide.",
+    "industry": "world",
+    "popularity": 4.4041,
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Music"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko",
+      "en"
+    ],
+    "certification": "10-12PG",
+    "release_date": "2026-12-29",
+    "date_kind": "release",
+    "runtime": 180,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1705787": {
+    "id": 1705787,
+    "type": "movie",
+    "title": "VM-krönika 2026",
+    "poster_path": "/iV2sTNcGJOb5mLlZ42KJfVCx8B5.jpg",
+    "backdrop_path": "/54YrIQ9I2xt1TznYsO7uKfkgHCI.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "2026 brought another World Cup on the other side of the Atlantic, with Swedish hopes of repeating the feat from the magical \"bronze summer\" of 1994. Relive the story of an island nation that won everyone over, Lionel Messi’s quest for yet another World Cup title, and the Norwegian team that went further than they ever had before in a tournament. Emil Eiman Roslund and Alexander Ahlkvist take us back to the biggest moments from this summer’s World Cup in the USA, Canada, and Mexico.",
+    "industry": "world",
+    "popularity": 1.5749,
+    "original_language": "sv",
+    "origin_country": [
+      "SE",
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "SE"
+    ],
+    "spoken_languages": [
+      "en",
+      "sv"
+    ],
+    "certification": "",
+    "release_date": "2026-12-29",
+    "date_kind": "release",
+    "runtime": 59,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1624314": {
+    "id": 1624314,
+    "type": "movie",
+    "title": "The Stolen Tape",
+    "poster_path": "/46x3aeMXHUPqi8JBjT1Zz0iUFKO.jpg",
+    "backdrop_path": "/g0rdaqLZyEVVdx7UhVia7V8f6LL.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A detective tries to retrieve a stolen tape that can't be allowed to go public.",
+    "industry": "world",
+    "popularity": 0.1072,
+    "original_language": "en",
+    "origin_country": [
+      "TW"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 40,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Action",
+      "Drama",
+      "Mystery"
+    ],
+    "tagline": "Why did you have to say the word?",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "R",
+    "release_date": "2026-12-29",
+    "date_kind": "release",
+    "runtime": 29,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1882998": {
+    "id": 1882998,
+    "type": "movie",
+    "title": "Fairy Rort",
+    "poster_path": "/AaSBFlmoZEIVrUC5IWAkSf9Xd8J.jpg",
+    "backdrop_path": "/6XoJYw3P0CdxtLgJmpRd6R5FXox.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A trio of vexatious fairies keep playing tricks on a young park worker who continues to visit the fairies for his own greedy gain. He'll learn that fairies aren't to be messed with and their tricks can be deadly!",
+    "industry": "world",
+    "popularity": 0.2122,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 500,
+    "revenue": 0,
+    "genres": [
+      "Fantasy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-28",
+    "date_kind": "release",
+    "runtime": 16,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "250307": {
+    "id": 250307,
+    "type": "tv",
+    "title": "The Pitt",
+    "poster_path": "/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+    "backdrop_path": "/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
+    "vote_average": 8.704,
+    "vote_count": 1133,
+    "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
+    "industry": "world",
+    "popularity": 62.6421,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "ufR_08V38sQ",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "Rise above the chaos.",
+    "status": "Returning Series",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2025-01-09",
+    "networks": [
+      "Max",
+      "HBO Max"
+    ],
+    "number_of_seasons": 3,
+    "number_of_episodes": 45,
+    "channel": "Max",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 15,
+        "air_date": "2025-01-09",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 15,
+        "air_date": "2026-01-08",
+        "name": "Season 2"
+      },
+      {
+        "season_number": 3,
+        "episode_count": 15,
+        "air_date": "2027-01-07",
+        "name": "Season 3"
+      }
+    ],
+    "created_by": [
+      "R. Scott Gemmill"
+    ],
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "VI movies and tv",
+        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "VI movies and tv",
+        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1528042": {
+    "id": 1528042,
+    "type": "movie",
+    "title": "Mouthwashing : The Film",
+    "poster_path": "/tBeQoLRLMKdiqh1K5KdjXwfv18N.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The Indian Film Adaptation Of The Bone-Chilling Video Game - Mouthwashing",
+    "industry": "bollywood",
+    "popularity": 0.7219,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-05",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1214368": {
+    "id": 1214368,
+    "type": "movie",
+    "title": "Golmaal 5",
+    "poster_path": "/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
+    "backdrop_path": "/q1MAIU5EZPgd5qwVef0NmgNiI3y.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
+    "industry": "bollywood",
+    "popularity": 11.1946,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Horror"
+    ],
+    "tagline": "Five friends. One dream. A whole lot of chaos!",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "NR",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 150,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1874510": {
+    "id": 1874510,
+    "type": "movie",
+    "title": "Saagaavaram",
+    "poster_path": "/vmkxAsqUofM1ZRWQpPtvMrKGhT4.jpg",
+    "backdrop_path": "/29rTfK8Wl4W5yJ39o5gL5SFTmBv.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A man who believes money is the only thing that matters, ignores people, family and nature.  A miraculous event in his life opens his eyes to the greatness and power of love.  Not just him... but it changes the world around him.  “Love is the Greatest Wealth in Life.”",
+    "industry": "bollywood",
+    "popularity": 1.4771,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 161822,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "UA",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 109,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1370456": {
+    "id": 1370456,
+    "type": "movie",
+    "title": "Mahakāli",
+    "poster_path": "/mdhA07y3oAROaJ46Bwt0fi5XGFJ.jpg",
+    "backdrop_path": "/jJZ1odIVUQpfnpHCqQAHKth5mFF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An epic journey of empowerment, faith, and resilience, inspired by the fierce and compassionate nature of the Goddess Kali.",
+    "industry": "bollywood",
+    "popularity": 1.8154,
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-22",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
     "date_kind": "release",
     "runtime": 0,
     "providers": [],

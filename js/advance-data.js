@@ -4,21 +4,42 @@ window.FA_ADVANCE = {
     {
       "date": "2026-12-24",
       "day": "",
-      "collection": 2743793
+      "collection": 4155309
     }
   ],
   "1504729": [
     {
       "date": "2026-12-24",
       "day": "",
-      "collection": 510301
+      "collection": 682515
     }
   ],
   "1494621": [
     {
       "date": "2026-12-24",
       "day": "",
-      "collection": 8537
+      "collection": 85209
+    }
+  ],
+  "1739918": [
+    {
+      "date": "2026-12-24",
+      "day": "",
+      "collection": 8420
+    }
+  ],
+  "1443139": [
+    {
+      "date": "2026-12-25",
+      "day": "",
+      "collection": 4342
+    }
+  ],
+  "1603656": [
+    {
+      "date": "2026-12-24",
+      "day": "",
+      "collection": 2303
     }
   ]
 };

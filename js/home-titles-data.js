@@ -57801,7 +57801,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.8284
+    "popularity": 0.7933
   },
   "1873106": {
     "id": 1873106,
@@ -57828,7 +57828,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 1.3357
+    "popularity": 1.0474
   },
   "1765857": {
     "id": 1765857,
@@ -57918,7 +57918,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.6409
+    "popularity": 0.6825
   },
   "1316534": {
     "id": 1316534,
@@ -58122,7 +58122,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.1256
+    "popularity": 0.0777
   },
   "1398505": {
     "id": 1398505,
@@ -58177,7 +58177,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.2023
+    "popularity": 0.1842
   },
   "1620872": {
     "id": 1620872,
@@ -58300,7 +58300,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-19",
-    "popularity": 0.1672
+    "popularity": 0.2972
   },
   "1858073": {
     "id": 1858073,
@@ -59175,7 +59175,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.477
+    "popularity": 0.3667
   },
   "1770811": {
     "id": 1770811,
@@ -59221,7 +59221,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.2237
+    "popularity": 0.2284
   },
   "1829507": {
     "id": 1829507,
@@ -59285,7 +59285,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.181
+    "popularity": 0.2326
   },
   "1873133": {
     "id": 1873133,
@@ -59337,7 +59337,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.8432
+    "popularity": 1.0015
   },
   "1300926": {
     "id": 1300926,
@@ -59395,7 +59395,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.1654
+    "popularity": 0.1115
   },
   "1825223": {
     "id": 1825223,
@@ -59422,7 +59422,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.5323
+    "popularity": 0.3943
   },
   "1817161": {
     "id": 1817161,
@@ -59445,7 +59445,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.4394
+    "popularity": 0.4026
   },
   "1791771": {
     "id": 1791771,
@@ -59476,8 +59476,8 @@ window.FA_PUBLISHED = {
     "title": "Save the Date for Christmas",
     "poster_path": "/u0umSuAH4a94lcpWaXdmJHZK8yZ.jpg",
     "backdrop_path": "/uzF4Lb0UuucbRyNb0UauSSqyvIG.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 1.0,
+    "vote_count": 1,
     "overview": "Susie has checked out on dating while Alec is a hopeless romantic, and these longtime friends have both struck out in the love department after failing to meet the right man. After being each other's plus-one to what feels like the twentieth wedding this year, they vow to take a break from attending weddings and looking for their respective prince charming. That break doesn't last long. The next day, Susie's sister announces a last-minute Christmas wedding... and Susie convinces Alec to tag along. The objective for the week? Survive as the two lone single people and avoid family matchmaking. Over time, the Christmas wedding duties and time with family during the holidays force these two best friends to forge a new appreciation for love and marriage. Susie finds herself turning over a new leaf in pursuing romance while Alec discovers love can walk into your life when you least expect it.",
     "industry": "world",
     "original_language": "en",
@@ -59487,13 +59487,15 @@ window.FA_PUBLISHED = {
     "production_countries": [
       "CA"
     ],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "en"
+    ],
     "published_at": "2026-12-13",
     "date_kind": "release",
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 2.423
+    "popularity": 9.5706
   },
   "1772690": {
     "id": 1772690,
@@ -59518,7 +59520,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 1.1407
+    "popularity": 1.1886
   },
   "1709696": {
     "id": 1709696,
@@ -59543,7 +59545,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.2584
+    "popularity": 0.185
   },
   "1656137": {
     "id": 1656137,
@@ -59591,7 +59593,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-20",
-    "popularity": 0.2367
+    "popularity": 0.237
   },
   "1629285": {
     "id": 1629285,
@@ -59614,7 +59616,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.2956
+    "popularity": 0.2344
   },
   "1609560": {
     "id": 1609560,
@@ -59692,7 +59694,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.7115
+    "popularity": 0.706
   },
   "1733866": {
     "id": 1733866,
@@ -59770,7 +59772,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.3291
+    "popularity": 0.3412
   },
   "1876373": {
     "id": 1876373,
@@ -59824,7 +59826,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.3527
+    "popularity": 0.3344
   },
   "1874806": {
     "id": 1874806,
@@ -60097,7 +60099,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.242
+    "popularity": 0.3544
   },
   "1863404": {
     "id": 1863404,
@@ -60198,7 +60200,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.2391
+    "popularity": 0.7063
   },
   "1830827": {
     "id": 1830827,
@@ -60223,7 +60225,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.062
+    "popularity": 0.1777
   },
   "1824339": {
     "id": 1824339,
@@ -60249,7 +60251,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.2904
+    "popularity": 0.3356
   },
   "1824324": {
     "id": 1824324,
@@ -60272,7 +60274,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.3549
+    "popularity": 0.7049
   },
   "1791122": {
     "id": 1791122,
@@ -60299,7 +60301,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.3718
+    "popularity": 0.3837
   },
   "1771756": {
     "id": 1771756,
@@ -60326,7 +60328,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.3744
+    "popularity": 0.4768
   },
   "1727718": {
     "id": 1727718,
@@ -60351,7 +60353,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.376
+    "popularity": 0.5763
   },
   "1364546": {
     "id": 1364546,
@@ -60379,7 +60381,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.8651
+    "popularity": 0.8887
   },
   "1878019": {
     "id": 1878019,
@@ -60406,7 +60408,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.1716
+    "popularity": 0.0867
   },
   "1877917": {
     "id": 1877917,
@@ -60431,7 +60433,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.2479
+    "popularity": 0.3754
   },
   "1421903": {
     "id": 1421903,
@@ -60713,7 +60715,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.2316
+    "popularity": 0.3208
   },
   "1605164": {
     "id": 1605164,
@@ -60875,10 +60877,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-14",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 0.1992
+    "popularity": 0.434
   },
   "1713187": {
     "id": 1713187,
@@ -60983,10 +60985,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-15",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 0.0582
+    "popularity": 0.2971
   },
   "1492198": {
     "id": 1492198,
@@ -61039,10 +61041,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-15",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 0.0582
+    "popularity": 0.4527
   },
   "1863462": {
     "id": 1863462,
@@ -61067,10 +61069,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-15",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 0.3651
+    "popularity": 0.2482
   },
   "1851920": {
     "id": 1851920,
@@ -61094,10 +61096,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-15",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 0.2121
+    "popularity": 0.1637
   },
   "1826770": {
     "id": 1826770,
@@ -61122,10 +61124,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-15",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 0.408
+    "popularity": 1.0361
   },
   "1726370": {
     "id": 1726370,
@@ -61149,10 +61151,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-15",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 1.9127
+    "popularity": 3.899
   },
   "1879768": {
     "id": 1879768,
@@ -61181,7 +61183,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.2466
+    "popularity": 0.5514
   },
   "1826006": {
     "id": 1826006,
@@ -66793,9 +66795,9 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Untold: One Giant Upset",
     "poster_path": "/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
-    "backdrop_path": "/ZjygaxMqgOoev3Y17QDvHbxqAW.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "backdrop_path": "/xKfmRlZxkoXzgCIZKMMnGj5zPiO.jpg",
+    "vote_average": 6.0,
+    "vote_count": 1,
     "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
     "industry": "world",
     "original_language": "en",
@@ -66813,7 +66815,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 2.1498
+    "popularity": 6.5922
   },
   "1884452": {
     "id": 1884452,
@@ -67001,5 +67003,377 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-01",
     "popularity": 0.1553
+  },
+  "346490": {
+    "id": 346490,
+    "type": "tv",
+    "title": "Pyaar Ka Pressure Cooker",
+    "poster_path": "/dZwhUMSJCuBldVVRlwWhGKaL51m.jpg",
+    "backdrop_path": "/swLrIKDOWnTzgHRoG9kHGdAh939.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Ten couples share one house for seven weeks, testing their relationships under pressure as parents enter the picture. Will love survive the challenges or will tensions explode?",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-22",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-21",
+    "popularity": 0.0582
+  },
+  "1883014": {
+    "id": 1883014,
+    "type": "movie",
+    "title": "Until the sun rises again",
+    "poster_path": "/eFhZJknLu893cpyin1zWnMKncYf.jpg",
+    "backdrop_path": "/zKjoIdZNjMEnQe7Jh3xrIQMKpxg.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "are we the person we show or the person we hide?",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GE"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-29",
+    "popularity": 0.1679
+  },
+  "1886502": {
+    "id": 1886502,
+    "type": "movie",
+    "title": "The Other Bennet Sister: Becoming Mrs Hayward",
+    "poster_path": "/pe0j1jc04hA69O9Yi0O4llOFICb.jpg",
+    "backdrop_path": "/asjy6Ly4BSPLRIauZcoN0XRrU4Y.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A year after her wedding, Mary is determined to excel in her new role as Mrs Hayward and throws herself into the preparations for an important dinner. But when an old rival arrives at her door in trouble, the evening descends into crisis, and Mary is forced to enlist the help of an unlikely ally.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-20",
+    "popularity": 3.0351
+  },
+  "1870500": {
+    "id": 1870500,
+    "type": "movie",
+    "title": "Helena : Le Hélé Tour la dernière",
+    "poster_path": "/z4GpEZECSiBbt1LYfWoGUBOCB22.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-29",
+    "popularity": 0.3206
+  },
+  "1870361": {
+    "id": 1870361,
+    "type": "movie",
+    "title": "De film van het jaar 2026",
+    "poster_path": "/6gBSteEUJahaa3oB7EYpJdD3H39.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-29",
+    "popularity": 0.2012
+  },
+  "1820088": {
+    "id": 1820088,
+    "type": "movie",
+    "title": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+    "poster_path": "/gEMCs6RPDJFSAFkc9JXxhaL0AGV.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "End the year with a spectacular finale: BTS LIVE in cinemas. The record-breaking journey continues as BTS’s history-making tour across Asia makes its way to the big screen. Join BTS for the grand year-end finale in Jakarta in December and experience the breathtaking performances and electrifying energy of BTS’s stadium tour. Don't miss your chance to witness BTS WORLD TOUR 'ARIRANG' in all its glory in cinemas worldwide.",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko",
+      "en"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-29",
+    "popularity": 4.4041
+  },
+  "1705787": {
+    "id": 1705787,
+    "type": "movie",
+    "title": "VM-krönika 2026",
+    "poster_path": "/iV2sTNcGJOb5mLlZ42KJfVCx8B5.jpg",
+    "backdrop_path": "/54YrIQ9I2xt1TznYsO7uKfkgHCI.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "2026 brought another World Cup on the other side of the Atlantic, with Swedish hopes of repeating the feat from the magical \"bronze summer\" of 1994. Relive the story of an island nation that won everyone over, Lionel Messi’s quest for yet another World Cup title, and the Norwegian team that went further than they ever had before in a tournament. Emil Eiman Roslund and Alexander Ahlkvist take us back to the biggest moments from this summer’s World Cup in the USA, Canada, and Mexico.",
+    "industry": "world",
+    "original_language": "sv",
+    "origin_country": [
+      "SE",
+      "US"
+    ],
+    "production_countries": [
+      "SE"
+    ],
+    "spoken_languages": [
+      "en",
+      "sv"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-29",
+    "popularity": 1.5749
+  },
+  "1624314": {
+    "id": 1624314,
+    "type": "movie",
+    "title": "The Stolen Tape",
+    "poster_path": "/46x3aeMXHUPqi8JBjT1Zz0iUFKO.jpg",
+    "backdrop_path": "/g0rdaqLZyEVVdx7UhVia7V8f6LL.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A detective tries to retrieve a stolen tape that can't be allowed to go public.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "TW"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-29",
+    "popularity": 0.1072
+  },
+  "1882998": {
+    "id": 1882998,
+    "type": "movie",
+    "title": "Fairy Rort",
+    "poster_path": "/AaSBFlmoZEIVrUC5IWAkSf9Xd8J.jpg",
+    "backdrop_path": "/6XoJYw3P0CdxtLgJmpRd6R5FXox.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A trio of vexatious fairies keep playing tricks on a young park worker who continues to visit the fairies for his own greedy gain. He'll learn that fairies aren't to be messed with and their tricks can be deadly!",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-28",
+    "popularity": 0.2122
+  },
+  "250307": {
+    "id": 250307,
+    "type": "tv",
+    "title": "The Pitt",
+    "poster_path": "/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+    "backdrop_path": "/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
+    "vote_average": 8.704,
+    "vote_count": 1133,
+    "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-22",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "VI movies and tv",
+        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2025-01-09",
+    "popularity": 62.6421
+  },
+  "1528042": {
+    "id": 1528042,
+    "type": "movie",
+    "title": "Mouthwashing : The Film",
+    "poster_path": "/tBeQoLRLMKdiqh1K5KdjXwfv18N.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The Indian Film Adaptation Of The Bone-Chilling Video Game - Mouthwashing",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-05",
+    "popularity": 0.7219
+  },
+  "1214368": {
+    "id": 1214368,
+    "type": "movie",
+    "title": "Golmaal 5",
+    "poster_path": "/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
+    "backdrop_path": "/q1MAIU5EZPgd5qwVef0NmgNiI3y.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 11.1946
+  },
+  "1874510": {
+    "id": 1874510,
+    "type": "movie",
+    "title": "Saagaavaram",
+    "poster_path": "/vmkxAsqUofM1ZRWQpPtvMrKGhT4.jpg",
+    "backdrop_path": "/29rTfK8Wl4W5yJ39o5gL5SFTmBv.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A man who believes money is the only thing that matters, ignores people, family and nature.  A miraculous event in his life opens his eyes to the greatness and power of love.  Not just him... but it changes the world around him.  “Love is the Greatest Wealth in Life.”",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 1.4771
+  },
+  "1370456": {
+    "id": 1370456,
+    "type": "movie",
+    "title": "Mahakāli",
+    "poster_path": "/mdhA07y3oAROaJ46Bwt0fi5XGFJ.jpg",
+    "backdrop_path": "/jJZ1odIVUQpfnpHCqQAHKth5mFF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An epic journey of empowerment, faith, and resilience, inspired by the fierce and compassionate nature of the Goddess Kali.",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-22",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 1.8154
   }
 };
