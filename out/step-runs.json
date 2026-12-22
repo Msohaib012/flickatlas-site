@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-21T15:52:45Z",
-    "run_id": "50838665981",
-    "status": "success",
-    "checked": {
-     "candidates": 526,
-     "detail": "RSS/Atom items across 137 sources; 8 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Is Katy Perry PREGNANT? Singer Expecting First Baby With Justin Trudeau? Brazil Show Sparks Baby Bump Rumours",
-      "Raja Bherwani Death Reason: WHO Was Raja? Naagin Actor Dies At 55; A Day After Attending Sohail Khan's Party",
-      "Siddharth Mahadevan Fiancée Name, Photo: Shankar Mahadevan's Son Gets ENGAGED; Shares Dreamy Proposal Pics",
-      "Russo Brothers Once Called This Avenger Installment Their Best Film – Here’s Why I Totally Agree & No, It Is Not Avengers: Doomsday [Opinion]",
-      "Shankar Mahadevan's son Siddharth gets engaged to longtime girlfriend Aahana",
-      "Rajinikanth unveils Prabhu Deva and Simran's 'Kamal Sridevi' glimpse",
-      "Lance James Henriksen, actor of 'Aliens', 'The Terminator' passes away at 86",
-      "Kalaiyarasan and Anandhi's romantic comedy 'Titanic' OTT release date",
-      "Anirudh says MS Subbulakshmi biopic will fulfil his long-standing request",
-      "Anushka-Virat spotted at Delhi airport after Gateway of India jetty: VIDEO",
-      "Timothee Chalamet urges AI guardrails: Calls on those in power to act",
-      "Actor Raja Bherwani dies; son Jahaan calls him ‘bestest papa ever’, Sohail Khan's CCL team Mumbai Heroes pays tribute",
-      "71-year-old Chiranjeevi says he would like to retire from acting, but everybody asks him to still dance and fight",
-      "article actor and cricketer raja bherwani dies at 55 after massive cardiac arrest report 3165509",
-      "article dipika kakar hospitalised in mumbai with severe stomach infection shares health update in vlog 3165529",
-      "article latest ott releases this week december 21 to december 27 2026 what to watch on netflix zee5 more 3165420",
-      "article rishab shetty visits balaji temple with wife pragathi shetty ahead of new year 3165497",
-      "article zee news real heroes 2026 anupam kher reacts to naseeruddin shahs remarks 3165469",
-      "article zee news real heroes 2026 rohit shetty to make a film on gadchiroli and its real life heroes 3165501",
-      "article zee news real heroes 2026 shobhinav satya recalls toughest hanuman ansh scene 3165535"
-     ],
-     "updated": [],
-     "count": 452,
-     "detail": "484 stories, 2 duplicates removed, 42 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-21T16:51:17Z",
     "run_id": "50850673413",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "271 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-21T15:55:01Z",
-    "run_id": "50838665981",
+    "run_at": "2026-12-22T13:51:57Z",
+    "run_id": "51074165839",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 343,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Hulu Unveils First Look and Release Window for Prison Break Spinoff Black Creek",
-      "The Wayfinders Returns for Season 2 With an Iconic Fantasy Star",
-      "Actor Raja Bherwani Passes Away at 55, Remembered by Family and Mumbai Heroes",
-      "Six Near-Perfect Doctor Who Christmas Specials to Stream Instead of the Canceled 2026 Special"
+      "End Of Friendship? Did ScoutOP Unfollow Yung DSA On Instagram? Qazi & MC Stan Now In His Following List",
+      "Vrushakarma OTT Release Date And Platform: When & Where To Watch Naga Chaitanya's Mystery Thriller Film Online",
+      "King Tickets Advance Booking (Day 1): Mumbai Vs Kolkata Vs Delhi; Which City Is Leading In Pre-Sales?",
+      "Idupu Kayitham Box Office Collection Day 11: Holds Strong On 2nd Monday, Beats Nari Nari Naduma Murari",
+      "King Worldwide Box Office Advance Booking: Shah Rukh Khan Has Already Delivered The 4th Biggest Opener Of 2026, Axing Border 2!",
+      "Eetha Worldwide Box Office: 2nd Highest & 7th Highest Grosser For Laxman Utekar & Shraddha Kapoor’s Career, 6th Highest For Maddock Films Post-COVID!",
+      "King North America Box Office Advance Booking Day 1: Shah Rukh Khan Surpasses Opening Day Pre-Sales Of All His Post-COVID Releases In USA!",
+      "Ebenezer Box Office: Johnny Depp’s Film Finally Outgrosses Avengers: Endgame Encore Worldwide!",
+      "Aahana Kumra wishes rumoured BF Danish Pandor aka 'Dhurandhar's Uzair on his birthday",
+      "Bhumi Pednekar buys a luxury apartment for Rs 5 crore in Andheri West - Report",
+      "Fahadh Faasil's 'Asareeri' gets adults-only rating in Singapore",
+      "Mohanlal explains why he moved Delhi High Court over personality rights: 'Someone starts...'",
+      "Naseeruddin Shah recalls strained relationship with father, wasn't there for his burial",
+      "Who was Bollu Venkata Krishna Rao? Telugu actor passes away at 86",
+      "Simi Garewal reveals Ratan Tata was the first man she dated: 'I knew he cared for me'",
+      "In 1984, Jane Seymour bought her 14 acre estate; now its back on the market for $15.8M",
+      "Madhur Bhandarkar says Naseeruddin Shah's comment on kicking Dhurandhar maker is completely inappropriate",
+      "Rakesh Bedi reacts to Naseeruddin Shah's ‘will kick the guy out if offered a film like Dhurandhar’ jibe, asks ‘Who offered him a role?’",
+      "Fahadh Faasil's Asareeri rated 21+ by Singapore certification board; fans surprised by C Prem Kumar's ‘violence and gore’ turn",
+      "Lee Byung Hun, Han Ji Min lead The Americans' remake The Koreans; Park Seo Joon, Nam Joo Hyuk, Suzy headline Disney+'s star-studded 2027 K-drama slate"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 322,
+     "detail": "326 stories, 1 duplicates removed, 17 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-22T13:53:28Z",
+    "run_id": "51074165839",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Exploring Taylor Sheridan's Acclaimed Television Universes",
+      "Irina Shayk Stuns in Black Dress by Magic Atelier",
+      "Analyzing the Oscar Odds and Awards Season Journey for Luca Guadagnino's 'Artificial'",
+      "Salman Khan Hosted Bigg Boss 20 Crosses 200 Crore Watch Hours on JioHotstar"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-21T15:55:01Z",
-    "run_id": "50838665981",
-    "status": "success",
-    "checked": {
-     "candidates": 755,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 752, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,33 +1901,27 @@
      "detail": "now 757, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-22T13:53:29Z",
+    "run_id": "51074165839",
+    "status": "success",
+    "checked": {
+     "candidates": 759,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 757, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-21T16:13:19Z",
-    "run_id": "50838665981",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1to00ur",
-      "1uez16c",
-      "1r3o8ey",
-      "1i6dxsd",
-      "12r3y3l",
-      "1in64o3"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2413,27 +2389,26 @@
      "count": 0
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-21T16:12:58Z",
-    "run_id": "50838665981",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-22T13:53:32Z",
+    "run_id": "51074165839",
     "status": "success",
     "checked": {
-     "candidates": 902,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 836 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2847,19 +2822,27 @@
      "detail": "+0 new rows, 12 updated rows, 838 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-22T13:53:29Z",
+    "run_id": "51074165839",
+    "status": "success",
+    "checked": {
+     "candidates": 906,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 838 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-21T16:13:28Z",
-    "run_id": "50838665981",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3096,33 +3079,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-21T16:13:18Z",
-    "run_id": "50838665981",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Hulu Unveils First Look and Release Window for Prison Break Spinoff Black Creek",
-      "The Wayfinders Returns for Season 2 With an Iconic Fantasy Star",
-      "Actor Raja Bherwani Passes Away at 55, Remembered by Family and Mumbai Heroes",
-      "Six Near-Perfect Doctor Who Christmas Specials to Stream Instead of the Canceled 2026 Special",
-      "Mera Ghar Episode 35 — Watch Online on ARY Digital"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3652,30 +3621,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-21T15:53:33Z",
-    "run_id": "50838665981",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-22T13:53:31Z",
+    "run_id": "51074165839",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Mera Ghar Ep 35"
+      "Exploring Taylor Sheridan's Acclaimed Television Universes",
+      "Irina Shayk Stuns in Black Dress by Magic Atelier",
+      "Analyzing the Oscar Odds and Awards Season Journey for Luca Guadagnino's 'Artificial'",
+      "Salman Khan Hosted Bigg Boss 20 Crosses 200 Crore Watch Hours on JioHotstar"
      ],
-     "updated": [
-      "Mera Ghar Ep 35"
-     ],
-     "count": 2
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3925,19 +3896,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-22T13:52:01Z",
+    "run_id": "51074165839",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-21T16:13:28Z",
-    "run_id": "50838665981",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4241,31 +4219,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-21T15:55:00Z",
-    "run_id": "50838665981",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 452 still unprocessed; today by category: movies 9/6, tv_dramas 13/4, episodes 0/2, box_office 7/6, celebrities_events 15/5, upcoming_releases 5/4, ott_streaming 7/4, trailers 2/3, awards 2/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Hulu Unveils First Look and Release Window for Prison Break Spinoff Black Creek",
-      "The Wayfinders Returns for Season 2 With an Iconic Fantasy Star",
-      "Actor Raja Bherwani Passes Away at 55, Remembered by Family and Mumbai Heroes",
-      "Six Near-Perfect Doctor Who Christmas Specials to Stream Instead of the Canceled 2026 Special"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4766,26 +4732,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-22T13:53:28Z",
+    "run_id": "51074165839",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 322 still unprocessed; today by category: movies 8/6, tv_dramas 7/4, episodes 1/2, box_office 9/6, celebrities_events 9/5, upcoming_releases 7/4, ott_streaming 9/4, trailers 3/3, awards 3/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Exploring Taylor Sheridan's Acclaimed Television Universes",
+      "Irina Shayk Stuns in Black Dress by Magic Atelier",
+      "Analyzing the Oscar Odds and Awards Season Journey for Luca Guadagnino's 'Artificial'",
+      "Salman Khan Hosted Bigg Boss 20 Crosses 200 Crore Watch Hours on JioHotstar"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-21T15:56:19Z",
-    "run_id": "50838665981",
-    "status": "success",
-    "checked": {
-     "candidates": 82,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5092,24 +5063,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-21T16:13:28Z",
-    "run_id": "50838665981",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5449,24 +5415,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-21T16:13:28Z",
-    "run_id": "50838665981",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 17,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5806,19 +5772,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 14,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-21T16:13:28Z",
-    "run_id": "50838665981",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6068,19 +6039,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-21T16:13:28Z",
-    "run_id": "50838665981",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6315,19 +6286,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-21T16:13:28Z",
-    "run_id": "50838665981",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6609,19 +6580,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-21T16:13:28Z",
-    "run_id": "50838665981",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6862,19 +6833,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-21T16:13:28Z",
-    "run_id": "50838665981",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7104,19 +7075,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-21T16:13:28Z",
-    "run_id": "50838665981",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7365,6 +7336,16 @@
     "category": "Trending News",
     "run_at": "2026-12-22T13:05:56Z",
     "run_id": "51061862860",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7903,16 +7884,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-21T16:13:28Z",
-    "run_id": "50838665981",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-21T16:53:03Z",
     "run_id": "50850673413",
     "status": "skipped",
@@ -8149,19 +8120,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-21T16:13:28Z",
-    "run_id": "50838665981",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8396,8 +8367,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-22T13:53:42Z",
+    "run_id": "51074165839",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-22T13:05:56Z"
+ "updated_at": "2026-12-22T13:53:42Z"
 }
