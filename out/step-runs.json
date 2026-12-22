@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-21T19:24:36Z",
-    "run_id": "50879251338",
-    "status": "success",
-    "checked": {
-     "candidates": 435,
-     "detail": "RSS/Atom items across 137 sources; 15 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Colman Domingo Had A Big Reaction To Kenan Thompson Playing Him On SNL",
-      "Taylor Sheridan’s Best Crime Show Officially Kills Off 2 Major Characters",
-      "Taylor Sheridan Is Officially Changing His Winning Formula With New Crime Series",
-      "Denzel Washington & Josh Brolin's 157-Minute Crime Thriller Is Officially Being Cut From Streaming",
-      "Sylvester Stallone Biopic Removed From 1,772 Theaters",
-      "32 Years Later, George Clooney Still Has The Best Opening Scene In Medical Drama History",
-      "10 Sci-Fi Books Everybody Should Read At Least Once In Their Life",
-      "FromSoftware Officially Breaks A 30-Year Tradition In 2027",
-      "BookTok Has Changed One Element Of Publishing Forever",
-      "ScreenRant's Best Books Of 2026",
-      "‘Titanique’ Live Capture Movie in the Works From Universal, Bleecker Street and LD Entertainment",
-      "‘Dungeon Crawler Carl’ To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi & Plans TV Universe Expansion",
-      "Jackie Tohn To Host 2027 Writers Guild Awards West Coast Ceremony",
-      "The 11 Buzziest Reality Shows Premiering in 2027",
-      "‘Dungeon Crawler Carl’ Movie in the Works From Taika Waititi, Universal to Join Peacock Series",
-      "Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda",
-      "Quentin Tarantino Recalls How ‘Reservoir Dogs’ Was Originally Part Of ‘Pulp Fiction’ & Recalls His Plans For A $30,000 Version Of His Debut",
-      "Taika Waititi to Direct Dungeon Crawler Carl Feature Film Alongside Peacock TV Series",
-      "Rot: Mike Flanagan-produced horror movie adds four actors, reuniting Carrie stars",
-      "A year full of AI, layoffs, and closures hasn't snuffed out the fire at the heart of PC gaming"
-     ],
-     "updated": [],
-     "count": 275,
-     "detail": "279 stories, 0 duplicates removed, 156 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-21T19:54:22Z",
     "run_id": "50885369130",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "473 stories, 1 duplicates removed, 63 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-21T19:26:23Z",
-    "run_id": "50879251338",
+    "run_at": "2026-12-22T17:06:53Z",
+    "run_id": "51118230747",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 470,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "The Gilded Age Season 4 Finale Delivers High Drama And Resolution",
-      "Latest OTT Releases For Christmas Week Bring High-Profile Series and Films to Netflix, JioHotstar, and More",
-      "‘Titanique’ Musical Heads to the Big Screen in Live Capture Film From Universal",
-      "Asif Ali, Shine Tom Chacko and Bobby Kurian featured in Kottayam Belt first look"
+      "article actor sreenath bhasi taken into custody after car crashes into road divider in kochi 3165564",
+      "article ektaa kapoor office firing case mumbai court sends accused sunil prajapati to one day police custody 3165539",
+      "article exclusive vivek agnihotri says ai will democratise filmmaking calls vfx a tool and not storytelling itself 3165540",
+      "article jacqueline fernandez hosts christmas get together with sonam bajwa and disha patani 3165590",
+      "article raghav chadha raises concern in rajya sabha over fake copyright strikes targeting indian content creators 3165629",
+      "article raja bherwanis last public appearance naagin actor attended sohail khans birthday party a day before his death 3165585",
+      "article rohit shetty clarifies that he is not on facebook or x and is active only on instagram 3165631",
+      "article superstar rajinikanth makes a surprise visit to sri ramana ashram in tiruvannamalai 3165606",
+      "article centres team holds stakeholder talks on 11200 mw siang project amid protests 3165636",
+      "article sangam vihar dtc bus crash driver had previous accident case in 2019 says delhi police 3165635",
+      "gigi bombay sets the mood for a nostalgic christmas with its holly jolly christmas menu details inside",
+      "hombale films first marathi movie yeto ka naay brings mumbais rap culture to the big screen details inside",
+      "mc stan reportedly deletes all bigg boss 16 posts from instagram after yung dsas win heres what we know",
+      "sadhak bamakhyapa story man whose unusual ways were rooted devotion to maa tara",
+      "society expects more morality from women rasika dugal on playing beena tripathi in mirzapur",
+      "chef tini tiktok mac and cheese cooking 1235680735",
+      "clavicular pleads not guilty two counts rape 1235680707",
+      "the democrats straight a agenda 1235680488",
+      "robert eggers werwulf interview",
+      "Remember Weve picked BEST WORST showbiz scandals embarrassments star turns 2026 vote favourites Spotlight Awards.html"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 433,
+     "detail": "456 stories, 0 duplicates removed, 14 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +2 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-22T17:08:32Z",
+    "run_id": "51118230747",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Maxton Hall Season 3 Finale Approaches: What to Expect from the Conclusion",
+      "Hollywood Studio Report Card: 2026 Box Office Winners and Losers",
+      "Massive Fire Breaks Out at Greater Noida Company Facility",
+      "Tom Cruise's Digger Digital Release Date Confirmed by Warner Bros."
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-21T19:26:23Z",
-    "run_id": "50879251338",
-    "status": "success",
-    "checked": {
-     "candidates": 757,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 754, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,33 +1901,27 @@
      "detail": "now 757, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-22T17:08:32Z",
+    "run_id": "51118230747",
+    "status": "success",
+    "checked": {
+     "candidates": 759,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 757, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-21T19:37:13Z",
-    "run_id": "50879251338",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1nrzb4p",
-      "1p1jvd0",
-      "1k16oxn",
-      "1xj9xv",
-      "1w0q8wl",
-      "12r3y3l"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2403,27 +2379,26 @@
      "count": 0
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-21T19:36:36Z",
-    "run_id": "50879251338",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-22T17:08:36Z",
+    "run_id": "51118230747",
     "status": "success",
     "checked": {
-     "candidates": 902,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 836 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2837,26 +2812,27 @@
      "detail": "+0 new rows, 12 updated rows, 838 unchanged"
     },
     "reason": null
-   }
-  ],
-  "gemini_reviews": [
+   },
    {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-21T19:37:10Z",
-    "run_id": "50879251338",
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-22T17:08:33Z",
+    "run_id": "51118230747",
     "status": "success",
     "checked": {
-     "candidates": 1224,
-     "detail": "released movies without a review; examined 12, Tavily searches: 24"
+     "candidates": 906,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 838 unchanged"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "gemini_reviews": [
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3086,32 +3062,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-21T19:37:12Z",
-    "run_id": "50879251338",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Latest OTT Releases For Christmas Week Bring High-Profile Series and Films to Netflix, JioHotstar, and More",
-      "‘Titanique’ Musical Heads to the Big Screen in Live Capture Film From Universal",
-      "Asif Ali, Shine Tom Chacko and Bobby Kurian featured in Kottayam Belt first look",
-      "The Gilded Age Season 4 Finale Delivers High Drama And Resolution"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3639,26 +3602,34 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-22T17:08:35Z",
+    "run_id": "51118230747",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Maxton Hall Season 3 Finale Approaches: What to Expect from the Conclusion",
+      "Hollywood Studio Report Card: 2026 Box Office Winners and Losers",
+      "Massive Fire Breaks Out at Greater Noida Company Facility",
+      "Tom Cruise's Digger Digital Release Date Confirmed by Warner Bros.",
+      "Tere Mere Darmiyan Episode 16 — Watch Online on HUM TV",
+      "Hurmat Episode 24 — Watch Online on HUM TV"
+     ],
+     "updated": [],
+     "count": 6,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-21T19:24:39Z",
-    "run_id": "50879251338",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3906,19 +3877,32 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-22T17:07:40Z",
+    "run_id": "51118230747",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 10 new detected"
+    },
+    "changed": {
+     "added": [
+      "Tere Mere Darmiyan Ep 16",
+      "Hurmat Ep 24"
+     ],
+     "updated": [
+      "Hurmat Ep 24",
+      "Tere Mere Darmiyan Ep 16"
+     ],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-21T19:37:21Z",
-    "run_id": "50879251338",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4188,31 +4172,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-21T19:26:22Z",
-    "run_id": "50879251338",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 275 still unprocessed; today by category: movies 11/6, tv_dramas 15/4, episodes 0/2, box_office 9/6, celebrities_events 20/5, upcoming_releases 6/4, ott_streaming 8/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "The Gilded Age Season 4 Finale Delivers High Drama And Resolution",
-      "Latest OTT Releases For Christmas Week Bring High-Profile Series and Films to Netflix, JioHotstar, and More",
-      "‘Titanique’ Musical Heads to the Big Screen in Live Capture Film From Universal",
-      "Asif Ali, Shine Tom Chacko and Bobby Kurian featured in Kottayam Belt first look"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4713,26 +4685,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-22T17:08:32Z",
+    "run_id": "51118230747",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 433 still unprocessed; today by category: movies 9/6, tv_dramas 10/4, episodes 2/2, box_office 13/6, celebrities_events 9/5, upcoming_releases 9/4, ott_streaming 10/4, trailers 5/3, awards 3/2, music_ost 3/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Maxton Hall Season 3 Finale Approaches: What to Expect from the Conclusion",
+      "Hollywood Studio Report Card: 2026 Box Office Winners and Losers",
+      "Massive Fire Breaks Out at Greater Noida Company Facility",
+      "Tom Cruise's Digger Digital Release Date Confirmed by Warner Bros."
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-21T19:28:24Z",
-    "run_id": "50879251338",
-    "status": "success",
-    "checked": {
-     "candidates": 82,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5039,24 +5016,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-21T19:37:21Z",
-    "run_id": "50879251338",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5396,24 +5368,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-21T19:37:21Z",
-    "run_id": "50879251338",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 52,
+     "count": 5,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5753,19 +5725,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-21T19:37:21Z",
-    "run_id": "50879251338",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6010,19 +5982,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-21T19:37:21Z",
-    "run_id": "50879251338",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6257,19 +6229,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-21T19:37:21Z",
-    "run_id": "50879251338",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6551,19 +6523,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-21T19:37:21Z",
-    "run_id": "50879251338",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6804,19 +6776,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-21T19:37:21Z",
-    "run_id": "50879251338",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7046,19 +7018,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-21T19:37:21Z",
-    "run_id": "50879251338",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7307,6 +7279,16 @@
     "category": "Trending News",
     "run_at": "2026-12-22T17:03:11Z",
     "run_id": "51114736639",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7845,16 +7827,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-21T19:37:21Z",
-    "run_id": "50879251338",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-21T19:55:34Z",
     "run_id": "50885369130",
     "status": "skipped",
@@ -8086,24 +8058,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-21T19:37:21Z",
-    "run_id": "50879251338",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6262,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8333,8 +8300,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-22T17:08:44Z",
+    "run_id": "51118230747",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-22T17:03:11Z"
+ "updated_at": "2026-12-22T17:08:44Z"
 }
