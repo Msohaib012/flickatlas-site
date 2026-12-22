@@ -1,267 +1,259 @@
 {
- "generated": "2026-12-22T21:57:12.844231Z",
+ "generated": "2026-12-22T22:32:48.320458Z",
  "items": [
   {
-   "q": "houston weather",
+   "q": "nasdaq composite",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-22T22:10:00Z",
+   "observed_at": "2026-12-22T22:32:47.786042Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Nasdaq Composite Today: What Investors Need to Know Before the Opening Bell",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-composite-today-investors-know-142002784.html"
+    },
+    {
+     "title": "Markets at a glance - Nasdaq Composite index rose 1.5 percent on Wednesday",
+     "url": "https://www.marketscreener.com/news/markets-at-a-glance-nasdaq-composite-index-rose-1-5-percent-on-wednesday-ce7850dcde88f02c"
+    },
+    {
+     "title": "Nasdaq Composite Erases 2026 Gains as Nvidia Falls",
+     "url": "https://thedefiant.io/frontier/markets/nasdaq-composite-erases-2026-gains-as-nvidia-falls"
+    }
+   ]
+  },
+  {
+   "q": "mississippi valley state delta devils men's basketball vs ohio state buckeyes men's basketball",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-22T22:10:00Z",
+   "observed_at": "2026-12-22T22:32:47.786042Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "What To Watch: Ohio State wraps nonleague play vs. Mississippi Valley State",
+     "url": "https://247sports.com/college/ohio-state/longformarticle/ohio-state-buckeyes-mens-basketball-hosts-mississippi-valley-state-for-holiday-matinee-294743327/"
+    },
+    {
+     "title": "Dispatch writer Adam Jardy previews Ohio State vs Mississippi Valley State",
+     "url": "https://www.yahoo.com/news/videos/dispatch-writer-adam-jardy-previews-194524958.html"
+    },
+    {
+     "title": "How to watch Ohio State vs MVSU basketball: See time, TV channel for game",
+     "url": "https://www.dispatch.com/story/sports/college/basketball/2026/12/22/ohio-state-mississippi-valley-state-basketball-how-to-watch-stream-game/93331972007/"
+    }
+   ]
+  },
+  {
+   "q": "max johnson",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-22T22:00:00Z",
+   "observed_at": "2026-12-22T22:32:47.786042Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Georgia Southern QB Max Johnson’s path from Oconee County to the Cure Bowl",
+     "url": "https://www.ajc.com/sports/2026/12/georgia-southern-max-johnson/"
+    }
+   ]
+  },
+  {
+   "q": "brian burns",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-22T22:00:00Z",
+   "observed_at": "2026-12-22T22:32:47.786042Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "🎥 Highlights: New York Giants 21, Cleveland Browns 13",
+     "url": "https://www.giants.com/video/highlights-new-york-giants-21-cleveland-browns-13"
+    },
+    {
+     "title": "Is Browns vs. Giants the biggest game at MetLife Stadium in a decade?",
+     "url": "https://www.espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade"
+    },
+    {
+     "title": "Shedeur Sanders commits 3 turnovers as Giants rally past Browns to maintain control of NFC East",
+     "url": "https://sports.yahoo.com/nfl/breaking-news/live/giants-browns-score-live-updates-highlights-stats-week-15-155311742.html"
+    }
+   ]
+  },
+  {
+   "q": "school closings mn",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-22T22:00:00Z",
+   "observed_at": "2026-12-22T22:32:47.786042Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Minnesota school closings for Wednesday, Dec. 23, 2026",
+     "url": "https://www.fox9.com/news/minnesota-school-closings-wednesday-dec-23-2026"
+    },
+    {
+     "title": "Minnesota, western Wisconsin schools announce closures due to Wednesday snowstorm",
+     "url": "https://www.cbsnews.com/minnesota/news/minnesota-wisconsin-school-closures-winter-storm-dec-23/"
+    },
+    {
+     "title": "Closures and cancellations due to Christmas week storm",
+     "url": "https://www.wdio.com/top-stories/closures-and-cancellations-due-to-christmas-week-storm/"
+    }
+   ]
+  },
+  {
+   "q": "social security benefit cuts forecast",
+   "traffic": "5000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-22T21:50:00Z",
+   "observed_at": "2026-12-22T22:32:47.786042Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Social Security's retirement fund could run dry earlier than expected, researchers warn",
+     "url": "https://www.cbsnews.com/news/social-security-insolvency-2032-penn-wharton-forecast/"
+    },
+    {
+     "title": "Steep Social Security cuts may come sooner than predicted: What retirees in each state could lose",
+     "url": "https://www.al.com/news/2026/12/steep-social-security-cuts-may-come-sooner-than-predicted-what-retirees-in-each-state-could-lose.html"
+    },
+    {
+     "title": "Social Security could run dry sooner than expected, according to new analysis",
+     "url": "https://fox8.com/news/social-security-could-run-dry-sooner-than-expected-according-to-new-analysis/"
+    }
+   ]
+  },
+  {
+   "q": "full moon december",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-22T21:50:00Z",
+   "observed_at": "2026-12-22T22:32:47.786042Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "This Week’s Christmas Eve Supermoon Will Be the Closest Dec. 24 Full Moon to Earth in Nearly 240 Years—What to Know",
+     "url": "https://www.travelandleisure.com/how-to-see-the-christmas-eve-supermoon-in-2026-12392773"
+    },
+    {
+     "title": "Full Moon December 2026: When to see the supermoon, what it's called",
+     "url": "https://mashable.com/science/december-full-moon-2026-cold-moon-supermoon"
+    },
+    {
+     "title": "Starwatch: Christmas Eve will bring the gift of a ‘super-supermoon’",
+     "url": "https://www.theguardian.com/science/2026/dec/21/christmas-eve-supermoon-starwatch"
+    }
+   ]
+  },
+  {
+   "q": "roberto clemente",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-22T21:50:00Z",
+   "observed_at": "2026-12-22T22:32:47.786042Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "HAM Christmas in July | Daily Gate City - Keokuk, Iowa",
+     "url": "https://www.mississippivalleypublishing.com/daily_gate/ham-christmas-in-july/image_d548720a-af7c-46e8-b01b-94ae28c7f78e.html"
+    },
+    {
+     "title": "Founders & Guardians",
+     "url": "https://www.shipnc.com/community/article_68c0bca3-84b7-481e-a925-0bb5c3da8d5f.html"
+    },
+    {
+     "title": "Lozano wins photography award | Daily Gate City - Keokuk, Iowa",
+     "url": "https://www.mississippivalleypublishing.com/daily_gate/lozano-wins-photography-award/article_4220fa09-7ff3-4d6e-81e7-b86f0cfc9dad.html"
+    }
+   ]
+  },
+  {
+   "q": "bam margera",
    "traffic": "2000+",
    "geo": "US",
-   "trending_started_at": "2026-12-22T20:50:00Z",
-   "observed_at": "2026-12-22T21:02:39.252112Z",
+   "trending_started_at": "2026-12-22T21:40:00Z",
+   "observed_at": "2026-12-22T22:32:47.786042Z",
    "feed_url": "https://trends.google.com/trending/rss?geo=US",
    "news": [
     {
-     "title": "Houston weather: FOX 26 Storm Alert for Tuesday afternoon, rounds of strong rain",
-     "url": "https://www.fox26houston.com/weather/houston-weather-tuesday-dec-22-2026"
+     "title": "Bam Margera Arrested At Florida Gas Station",
+     "url": "https://www.tmz.com/2026/12/22/bam-margera-arrested-in-florida/"
     },
     {
-     "title": "Tornado watch in effect for Houston and most of SE Texas",
-     "url": "https://www.click2houston.com/weather/2026/12/22/tornado-watch-in-effect-for-houston-and-most-of-se-texas/"
+     "title": "Bam Margera Arrested at Florida Gas Station",
+     "url": "https://www.complex.com/pop-culture/a/treyalston/bam-margera-arrested-florida"
     },
     {
-     "title": "Weather Impact Alert: Strong storms possible in Houston Tuesday afternoon and Tuesday night",
-     "url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-2e186796-0369-457c-acbe-b7141480fec7"
+     "title": "‘Jackass’ Star Bam Margera Arrested Again, This Time at a Florida Gas Station",
+     "url": "https://www.wideopencountry.com/jackass-star-bam-margera-arrested-again-this-time-at-a-florida-gas-station/"
     }
    ]
   },
   {
-   "q": "post-credits scene",
+   "q": "andy cohen",
    "traffic": "200+",
    "geo": "US",
-   "trending_started_at": "2026-12-22T20:50:00Z",
-   "observed_at": "2026-12-22T21:02:39.252112Z",
+   "trending_started_at": "2026-12-22T21:40:00Z",
+   "observed_at": "2026-12-22T22:32:47.786042Z",
    "feed_url": "https://trends.google.com/trending/rss?geo=US",
    "news": [
     {
-     "title": "‘Doomsday’ Post-Credits Scene Now Included On Standard Non-Infinity Vision Screens",
-     "url": "https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088/"
+     "title": "‘RHOBH’ star Bozoma Saint John still hospitalized 21 days after devastating honeymoon fall",
+     "url": "https://www.latimes.com/entertainment-arts/story/2026-12-21/rhobh-star-bozoma-saint-john-still-hospitalized-21-days-after-honeymoon-fall"
     },
     {
-     "title": "'Avengers: Doomsday' post-credits scene heads to all theaters after Marvel fan complaints",
-     "url": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-post-credits-scene-is-coming-to-all-theaters-after-marvel-fan-complaints-101154748.html"
+     "title": "Andy Cohen Shares Bozoma Saint John Has ‘Long Road of Recovery’ Ahead After Fall",
+     "url": "https://people.com/andy-cohen-says-bozoma-saint-john-long-road-recovery-honeymoon-fall-12403999"
     },
     {
-     "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-     "url": "https://www.bbc.com/news/articles/cwy7780gjj2do"
+     "title": "‘Real Housewives of Beverly Hills’ star suffers three-story fall during honeymoon",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/real-housewives-beverly-hills-star-suffers-fall-honeymoon-rcna615668"
     }
    ]
   },
   {
-   "q": "sheridan refunded jennifer lawrence lessons",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-22T20:40:00Z",
-   "observed_at": "2026-12-22T21:02:39.252112Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Taylor Sheridan Refunded a 17-Year-Old Jennifer Lawrence’s Acting Lessons and Predicted She’d Win an Oscar",
-     "url": "https://people.com/taylor-sheridan-refunded-17-year-old-jennifer-lawrence-acting-lessons-12406971"
-    },
-    {
-     "title": "Taylor Sheridan Predicted This Actress Would Win an Oscar. He Was Proven Right.",
-     "url": "https://www.wideopencountry.com/taylor-sheridan-predicted-this-actress-would-win-an-oscar-he-was-proven-right/"
-    },
-    {
-     "title": "Taylor Sheridan saw Jennifer Lawrence’s talent early, refunded acting lessons",
-     "url": "https://www.newsnationnow.com/entertainment-news/taylor-sheridan-jennifer-lawrences-acting-oscar/"
-    }
-   ]
-  },
-  {
-   "q": "sporting cp",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-22T20:40:00Z",
-   "observed_at": "2026-12-22T21:02:39.252112Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Preview: Sporting Lisbon vs Estoril Praia - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/sporting-lisbon/preview/sporting-lisbon-vs-estoril-prediction-team-news-lineups_611584.html"
-    },
-    {
-     "title": "Luis Suárez at risk of suspension: Fonseca asks for calm",
-     "url": "https://www.tufutbolero.com/en/news/luis-suarez-at-risk-of-suspension-fonseca-asks-for-calm-5a49b7"
-    },
-    {
-     "title": "December 22, 2026: Sporting CP vs Estoril Praia Soccer Prediction Market",
-     "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/1ae671c6-25ea-4aeb-9682-f800e27ce866/"
-    }
-   ]
-  },
-  {
-   "q": "trump eisenkot first meeting",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-22T20:40:00Z",
-   "observed_at": "2026-12-22T21:02:39.252112Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html"
-    },
-    {
-     "title": "Eisenkot Heads to Mar-a-Lago",
-     "url": "https://foreignpolicy.com/2026/12/22/eisenkot-trump-meeting-us-israel-gaza-iran-security-military-aid-iraq-north-korea/?tpcc=recirc_latest062921"
-    },
-    {
-     "title": "Israeli leader to pivot away from Iran regime change strategy in first meeting with Trump, official says",
-     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
-    }
-   ]
-  },
-  {
-   "q": "blizzard warning",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-22T20:30:00Z",
-   "observed_at": "2026-12-22T21:02:39.252112Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Blizzard Warning Meaning: Criteria and What to Do",
-     "url": "https://adigitalboom.com/guides/blizzard-warning-meaning/"
-    },
-    {
-     "title": "Iowa weather: Winter storm expected to bring heavy snow, gusty winds",
-     "url": "https://www.kcci.com/article/iowa-weather-snow-outlook-white-christmas-snowstorm-winter-forecast/74751052"
-    },
-    {
-     "title": "FIRST ALERT: Significant winter storm to bring hazardous travel",
-     "url": "https://www.kcrg.com/2026/12/21/first-alert-impactful-winter-weather-way/"
-    }
-   ]
-  },
-  {
-   "q": "bank",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-22T20:30:00Z",
-   "observed_at": "2026-12-22T21:02:39.252112Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Bank Loses $235 Million in Cyberattack",
-     "url": "https://futurism.com/future-society/bank-loses-235-million-cyberattack"
-    },
-    {
-     "title": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final",
-     "url": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/"
-    },
-    {
-     "title": "Hackers Hit French Bank in Massive Cyberattack, Causing €220 Million in Losses",
-     "url": "https://www.yahoo.com/news/world/articles/hackers-hit-french-bank-massive-192113130.html"
-    }
-   ]
-  },
-  {
-   "q": "chris johnson",
+   "q": "bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard",
    "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-22T20:30:00Z",
-   "observed_at": "2026-12-22T21:02:39.252112Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Titans Induct RB Chris Johnson Into Ring of Honor In Private Ceremony at His Home in Orlando",
-     "url": "https://www.tennesseetitans.com/news/titans-induct-rb-chris-johnson-into-ring-of-honor-in-private-ceremony-at-his-home-in-orlando"
-    },
-    {
-     "title": "Titans induct Chris Johnson into team's Ring of Honor after initial ceremony was postponed for health reasons",
-     "url": "https://sports.yahoo.com/nfl/article/titans-induct-chris-johnson-into-teams-ring-of-honor-after-initial-ceremony-was-postponed-for-health-reasons-204450738.html"
-    },
-    {
-     "title": "Chris Johnson Inducted into Titans Ring of Honor in Private Ceremony at Home",
-     "url": "https://bleacherreport.com/articles/25548312-chris-johnson-inducted-titans-ring-honor-private-ceremony-home"
-    }
-   ]
-  },
-  {
-   "q": "morgan freeman",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-22T20:30:00Z",
-   "observed_at": "2026-12-22T21:02:39.252112Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Morgan Freeman's R-Rated 99-Minute Sci-Fi Thriller Flop Is Shooting Up the Global Streaming Charts",
-     "url": "https://movieweb.com/57-seconds-prime-video-december-2026/"
-    },
-    {
-     "title": "Morgan Freeman's 99-Minute Time-Travel Thriller Is a Global Streaming Hit 3 Years Later",
-     "url": "https://www.cbr.com/57-seconds-sci-fi-thriller-prime-video-success-december-2026/"
-    },
-    {
-     "title": "Morgan Freeman’s 99-Minute Flop Becomes World’s #1 Time Travel Thriller 3 Years Later",
-     "url": "https://www.imdb.com/news/ni66160974/?ref_=nmnw_art_perm"
-    }
-   ]
-  },
-  {
-   "q": "annabel bowlen",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-22T20:30:00Z",
-   "observed_at": "2026-12-22T21:02:39.252112Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Annabel Bowlen, wife of late former Broncos owner Pat Bowlen, dies at 74",
-     "url": "https://www.denverpost.com/2026/12/22/annabel-bowlen-obituary-denver-broncos/"
-    },
-    {
-     "title": "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74",
-     "url": "https://www.espn.com/nfl/story/_/id/50861198/annabel-bowlen-wife-late-broncos-owner-pat-dies-74"
-    },
-    {
-     "title": "Annabel Bowlen dies at 74",
-     "url": "https://www.9news.com/article/sports/nfl/denver-broncos/mike-klis/denver-broncos-annabel-bowlen-death/73-d54ee86d-b62a-4834-8c42-591fc74142e4"
-    }
-   ]
-  },
-  {
-   "q": "meta ai",
-   "traffic": "200+",
    "geo": "IN",
-   "trending_started_at": "2026-12-22T20:10:00Z",
-   "observed_at": "2026-12-22T21:02:39.252112Z",
+   "trending_started_at": "2026-12-22T21:40:00Z",
+   "observed_at": "2026-12-22T22:32:47.786042Z",
    "feed_url": "https://trends.google.com/trending/rss?geo=IN",
    "news": [
     {
-     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+     "title": "NZ-W vs BAN-W Cricket Scorecard, 2nd ODI at Mount Maunganui, December 21, 2026",
+     "url": "https://www.cricinfo.com/series/icc-women-s-championship-2025-26-2029-1525333/new-zealand-women-vs-bangladesh-women-2nd-odi-1539525/full-scorecard"
     },
     {
-     "title": "Meta Muses can now talk to each other",
-     "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+     "title": "Maddy Green stars again as New Zealand wrap up series against Bangladesh",
+     "url": "https://www.cricbuzz.com/cricket-news/141390/maddy-green-stars-again-as-new-zealand-wrap-up-series-against-bangladesh"
     },
     {
-     "title": "Meta AI agents can now coordinate plans through Muse Network",
-     "url": "https://yourstory.com/ai-story/meta-ai-agents-coordinate-plans-muse-network"
+     "title": "Winter work pays off as young White Ferns opener Georgia Plimmer goes big against Bangladesh",
+     "url": "https://www.thepost.co.nz/sport/361138080/winter-work-pays-young-white-ferns-opener-georgia-plimmer-goes-big-against-bangladesh"
     }
    ]
   },
   {
-   "q": "fabrizio romano",
+   "q": "sporting vs estoril",
    "traffic": "100+",
    "geo": "IN",
-   "trending_started_at": "2026-12-22T20:10:00Z",
-   "observed_at": "2026-12-22T21:02:39.252112Z",
+   "trending_started_at": "2026-12-22T21:30:00Z",
+   "observed_at": "2026-12-22T22:32:47.786042Z",
    "feed_url": "https://trends.google.com/trending/rss?geo=IN",
    "news": [
     {
-     "title": "Liverpool accelerate huge £59m January transfer as FSG green light double sale",
-     "url": "https://www.teamtalk.com/liverpool/lamine-camara-latest-deal-on-fsg-green-light-double-sale"
+     "title": "Aí está o onze do Sporting: Paulo Fonseca muda oito e com uma grande surpresa",
+     "url": "https://www.abola.pt/noticias/ai-esta-o-onze-do-sporting-paulo-fonseca-muda-oito-e-com-uma-grande-surpresa-2026122219411475001"
     },
     {
-     "title": "Monaco 'ready to sell' Lamine Camara to Liverpool now",
-     "url": "https://www.liverpoolfc.com/news/monaco-ready-to-sell-lamine-camara-to-liverpool-now"
+     "title": "▶️ Contra a corrente do jogo, Yanis Begraoui abre o marcador para o Estoril",
+     "url": "https://www.sporttv.pt/noticias/920639/-contra-a-corrente-do-jogo-yanis-begraoui-abre-o-marcador-para-o-estoril"
     },
     {
-     "title": "Liverpool strike agreement for marquee January signing as Reds sanction double sale for £59m arrival",
-     "url": "https://www.football365.com/news/liverpool-agreement-marquee-january-signing-reds-double-sale-59m-arrival"
+     "title": "Sporting-Estoril (equipas): Salvador Blopa em estreia no lugar de Maxi Araújo",
+     "url": "https://tvi.iol.pt/noticias/liga/sporting/sporting-estoril-equipas-salvador-blopa-estreia-se-na-liga"
     }
    ]
   }
