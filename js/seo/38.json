@@ -1,6 +1,6 @@
 {
  "bucket": "38",
- "count": 100,
+ "count": 101,
  "titles": {
   "movie:10138": {
    "d": "Iron Man 2 (2010): Adventure/Action film. Story: With the world now aware of his dual life as the… See cast, budget $200M, and TMDB rating 6.9/10.",
@@ -2263,6 +2263,63 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>The Last Days (2013)</h1>\n<p class=\"ssr-lead\">A mysterious epidemic spreads across the planet. Humanity develops an irrational fear of open spaces that causes instant death. Soon, the world population is trapped inside buildings. As Barcelona descends into chaos, Marc sets off on a quest to find Julia, his missing girlfriend, without ever going outside.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 27 March 2013</li><li>Runtime: 103 minutes</li><li>Director: David Pastor, Àlex Pastor</li><li>Genres: Science Fiction, Adventure, Thriller</li><li>Tagline: When the world is over, there is still hope</li><li>Certification: 12</li><li>Original language: Spanish</li><li>Spoken languages: Spanish, CA</li><li>Production countries: Spain, France</li><li>TMDB rating: 6.0/10 (398 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Quim Gutiérrez as Marc Delgado</li><li>Jose Coronado as Enrique</li><li>Marta Etura as Julia</li><li>Leticia Dolera as Andrea</li><li>Mikel Iglesias as Dani</li><li>Ivan Massagué as Lucas</li><li>Pere Ventura as Rovira</li><li>Lluís Soler as Vecino</li><li>Abdelatif Hwidar as Hombre Extranjero</li><li>Farah Hamed as Mujer Extranjera</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Philo, AMC+ Amazon Channel, AMC+ Roku Premium Channel, Sundance Now</li><li>Rent: Apple TV Store, Google Play Movies, YouTube</li><li>Buy: Apple TV Store, Google Play Movies, YouTube</li></ul>\n</article>",
    "t": "The Last Days (2013) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2013"
+  },
+  "movie:1716938": {
+   "d": "Possessed (2026): Horror/Mystery film. Story: A group of young people embark on an exploratory… See cast and release date 30 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/iVhI1fOjOtuYfd7ZgpFrJYj9onk.jpg",
+   "industry": "world",
+   "k": "Possessed, Possessed movie, Possessed cast, Possessed story, Possessed box office collection, Possessed budget, Possessed review, Possessed rating, Possessed release date, Possessed Horror, Possessed Mystery, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Yasmina El Abd"
+     },
+     {
+      "@type": "Person",
+      "name": "Omar Rozik"
+     },
+     {
+      "@type": "Person",
+      "name": "Tara Abboud"
+     },
+     {
+      "@type": "Person",
+      "name": "Youssef Raafat"
+     },
+     {
+      "@type": "Person",
+      "name": "Abdelrahman Mohamed"
+     }
+    ],
+    "description": "Possessed (2026): Horror/Mystery film. Story: A group of young people embark on an exploratory… See cast and release date 30 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Yasser Al Yasseri"
+     }
+    ],
+    "duration": "PT100M",
+    "genre": [
+     "Horror",
+     "Mystery"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/iVhI1fOjOtuYfd7ZgpFrJYj9onk.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1716938",
+    "name": "Possessed",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-30"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1716938"
+   },
+   "modified": "",
+   "published": "2026-12-23",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Possessed (2026)</h1>\n<p class=\"ssr-lead\">A group of young people embark on an exploratory adventure to investigate Egypt&#x27;s most famous locations rumored to be haunted by jinn, aiming to uncover the truth behind the legends surrounding them. As their journey unfolds, they encounter a series of mysterious incidents and inexplicable events that alter the course of their adventure, confronting them with secrets that stir up doubt and fear.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 30 December 2026</li><li>Runtime: 100 minutes</li><li>Director: Yasser Al Yasseri</li><li>Genres: Horror, Mystery</li><li>Original language: AR</li><li>Spoken languages: AR</li><li>Production countries: EG</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Yasmina El Abd</li><li>Omar Rozik</li><li>Tara Abboud</li><li>Youssef Raafat</li><li>Abdelrahman Mohamed</li><li>Salma Zaki</li><li>Eyad Nassar</li></ul>\n</article>",
+   "t": "Possessed (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
   },
   "movie:1788638": {
    "d": "Nice to Meet You, Amigo (2026): Comedy/Science Fiction film. Story: TTFC-exclusive movie of Super Space Sheriff Gavan… See cast.",

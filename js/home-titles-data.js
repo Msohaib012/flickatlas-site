@@ -41253,7 +41253,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-23",
-    "popularity": 1.4334
+    "popularity": 2.6445
   },
   "1598798": {
     "id": 1598798,
@@ -59181,7 +59181,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.3667
+    "popularity": 0.395
   },
   "1770811": {
     "id": 1770811,
@@ -59227,7 +59227,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.2284
+    "popularity": 0.1777
   },
   "1829507": {
     "id": 1829507,
@@ -59291,7 +59291,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.2326
+    "popularity": 0.3005
   },
   "1873133": {
     "id": 1873133,
@@ -59343,7 +59343,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 1.0015
+    "popularity": 1.0363
   },
   "1300926": {
     "id": 1300926,
@@ -59401,7 +59401,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.1115
+    "popularity": 0.1216
   },
   "1825223": {
     "id": 1825223,
@@ -59526,7 +59526,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-20",
-    "popularity": 9.5706
+    "popularity": 8.9091
   },
   "1772690": {
     "id": 1772690,
@@ -59551,7 +59551,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 1.1886
+    "popularity": 1.4416
   },
   "1709696": {
     "id": 1709696,
@@ -59576,7 +59576,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.185
+    "popularity": 0.1728
   },
   "1656137": {
     "id": 1656137,
@@ -59624,7 +59624,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-20",
-    "popularity": 0.237
+    "popularity": 0.2919
   },
   "1629285": {
     "id": 1629285,
@@ -59647,7 +59647,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-20",
-    "popularity": 0.2344
+    "popularity": 0.2297
   },
   "1609560": {
     "id": 1609560,
@@ -59722,10 +59722,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-13",
     "date_kind": "festival",
-    "status": "Released",
+    "status": "In Production",
     "providers": [],
-    "release_date": "2026-12-20",
-    "popularity": 0.706
+    "release_date": "2027-02-27",
+    "popularity": 0.7909
   },
   "1733866": {
     "id": 1733866,
@@ -60130,7 +60130,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.3544
+    "popularity": 0.3721
   },
   "1863404": {
     "id": 1863404,
@@ -60256,7 +60256,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.1777
+    "popularity": 0.0799
   },
   "1824339": {
     "id": 1824339,
@@ -60282,7 +60282,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.3356
+    "popularity": 0.351
   },
   "1824324": {
     "id": 1824324,
@@ -60305,7 +60305,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.7049
+    "popularity": 0.4893
   },
   "1791122": {
     "id": 1791122,
@@ -60332,7 +60332,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.3837
+    "popularity": 0.2545
   },
   "1771756": {
     "id": 1771756,
@@ -60359,7 +60359,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.4768
+    "popularity": 0.5841
   },
   "1727718": {
     "id": 1727718,
@@ -60384,7 +60384,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.5763
+    "popularity": 0.5743
   },
   "1364546": {
     "id": 1364546,
@@ -60412,7 +60412,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.8887
+    "popularity": 0.8126
   },
   "1878019": {
     "id": 1878019,
@@ -60911,7 +60911,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 0.434
+    "popularity": 0.4441
   },
   "1713187": {
     "id": 1713187,
@@ -61019,7 +61019,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 0.2971
+    "popularity": 0.3153
   },
   "1492198": {
     "id": 1492198,
@@ -61103,7 +61103,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 0.2482
+    "popularity": 0.1965
   },
   "1851920": {
     "id": 1851920,
@@ -61130,7 +61130,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 0.1637
+    "popularity": 0.2294
   },
   "1826770": {
     "id": 1826770,
@@ -61158,7 +61158,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 1.0361
+    "popularity": 2.3558
   },
   "1726370": {
     "id": 1726370,
@@ -61185,7 +61185,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-22",
-    "popularity": 3.899
+    "popularity": 3.756
   },
   "1879768": {
     "id": 1879768,
@@ -61214,7 +61214,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.5514
+    "popularity": 0.3533
   },
   "1826006": {
     "id": 1826006,
@@ -61649,10 +61649,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-16",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-23",
-    "popularity": 0.3043
+    "popularity": 0.5527
   },
   "1870711": {
     "id": 1870711,
@@ -61708,10 +61708,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-16",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-23",
-    "popularity": 0.2368
+    "popularity": 0.1184
   },
   "1856524": {
     "id": 1856524,
@@ -61733,10 +61733,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-16",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
-    "release_date": "2026-12-23",
-    "popularity": 0.1762
+    "release_date": "2026-12-22",
+    "popularity": 0.3491
   },
   "1835391": {
     "id": 1835391,
@@ -61758,10 +61758,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-16",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-23",
-    "popularity": 0.2561
+    "popularity": 0.7911
   },
   "1816487": {
     "id": 1816487,
@@ -61783,10 +61783,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-16",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-23",
-    "popularity": 0.1019
+    "popularity": 0.0939
   },
   "1708311": {
     "id": 1708311,
@@ -61810,10 +61810,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-16",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-23",
-    "popularity": 0.8418
+    "popularity": 0.548
   },
   "1677491": {
     "id": 1677491,
@@ -61835,10 +61835,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-16",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-23",
-    "popularity": 0.0372
+    "popularity": 0.1886
   },
   "1620334": {
     "id": 1620334,
@@ -61862,10 +61862,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-16",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-23",
-    "popularity": 0.8147
+    "popularity": 1.2075
   },
   "1511292": {
     "id": 1511292,
@@ -61892,7 +61892,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-23",
-    "popularity": 0.9413
+    "popularity": 0.9189
   },
   "1482879": {
     "id": 1482879,
@@ -61916,10 +61916,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-16",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-23",
-    "popularity": 0.184
+    "popularity": 0.1281
   },
   "1302994": {
     "id": 1302994,
@@ -61950,7 +61950,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-23",
-    "popularity": 1.2634
+    "popularity": 1.8659
   },
   "1276686": {
     "id": 1276686,
@@ -61977,7 +61977,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-23",
-    "popularity": 0.7009
+    "popularity": 0.8426
   },
   "1260649": {
     "id": 1260649,
@@ -62296,7 +62296,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-21",
-    "popularity": 0.2031
+    "popularity": 0.2687
   },
   "249522": {
     "id": 249522,
@@ -66853,7 +66853,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-21",
-    "popularity": 6.5922
+    "popularity": 7.4388
   },
   "1884452": {
     "id": 1884452,
@@ -67062,7 +67062,7 @@ window.FA_PUBLISHED = {
     "status": "Returning Series",
     "providers": [],
     "first_air_date": "2026-12-21",
-    "popularity": 0.0582
+    "popularity": 0.2527
   },
   "1883014": {
     "id": 1883014,
@@ -67680,5 +67680,529 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-12",
     "popularity": 0.9174
+  },
+  "1888713": {
+    "id": 1888713,
+    "type": "movie",
+    "title": "Les trésors du palais de l'Élysée",
+    "poster_path": "/25APM3kQLnSIhUGMeigyW4XpTtb.jpg",
+    "backdrop_path": "/pkmQubXN0WHyoQr3G5fRxkqmJnJ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.0194
+  },
+  "1800399": {
+    "id": 1800399,
+    "type": "movie",
+    "title": "The Voice Still Carries: The Aimee Mann Story",
+    "poster_path": "/5UkwEtAtRVB4vVc9Uy4J3pPf6uA.jpg",
+    "backdrop_path": "/f5ZURi8tmUi35twqXrlqqzUoZSv.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Chronicles the life of singer-songwriter Aimee Mann; from her early life to her eventual triumph over the music industry as the tentpole indie artist of her generation, and how she continues to inspire artists to this day.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en",
+      "de"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 2.6948
+  },
+  "1888679": {
+    "id": 1888679,
+    "type": "movie",
+    "title": "Caroline Vigneaux - In Vigneaux Veritas",
+    "poster_path": "/gbdmO5bMFWxrDI8QwTCvsQUniGp.jpg",
+    "backdrop_path": "/4G2XoR3y7FSAYy1Frg3eEoR0vVW.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.0194
+  },
+  "1885561": {
+    "id": 1885561,
+    "type": "movie",
+    "title": "The Jinkx And Dela Holiday Show 2026",
+    "poster_path": "/b9PZVuhkyrtqUeoOf6iFb2HSLhI.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "This year's show promises to be the most spectacular yet. Jinkx and DeLa are pulling out all the stops with brand new original songs, jaw-dropping costumes, and their signature blend of comedy and heart.  Expect the unexpected as our favorite queens take you on a wild holiday adventure. With surprise twists, celebrity cameos, and moments that will have you laughing, crying, and singing along.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-22",
+    "popularity": 1.1035
+  },
+  "1888616": {
+    "id": 1888616,
+    "type": "movie",
+    "title": "Pierre et le loup raconté par Alex Vizorek",
+    "poster_path": "/fzP1j1nTCM7EG5vcJCUu2Do13qI.jpg",
+    "backdrop_path": "/wJ9DY1K3lV0smsWzFFrorEnBT4z.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.0388
+  },
+  "1888580": {
+    "id": 1888580,
+    "type": "movie",
+    "title": "Les années 90, une génération de tubes",
+    "poster_path": "/9G92M3KfGaEmRXiLFA3G4EhRlnI.jpg",
+    "backdrop_path": "/kNeiES1xU7BwEX0y8Ozxu20pGEF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.0388
+  },
+  "1870366": {
+    "id": 1870366,
+    "type": "movie",
+    "title": "Tien Om Te Zien - Back to the 90s",
+    "poster_path": "/sSdLKt6pWtuH4AvCzOye1jmy3yb.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.5469
+  },
+  "1856357": {
+    "id": 1856357,
+    "type": "movie",
+    "title": "Shimi Jordan: King of rap",
+    "poster_path": "/5BNq7MOf1nJPPWszoFD96yi98us.jpg",
+    "backdrop_path": "/hnqIN7DcefPorUuBqMCC7yL4XHj.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Shimi Jordan drops out of school at 16 and sets out on a mission to become the biggest rapper alive to save everyone from the trash mainstream music polluting their ears, and most importantly, surpass his arch nemesis: Shtivi Bitcoin.  But just as he's about to perform his concert debut, everything goes wrong. he gets into trouble with the Furry Mafia, he gets trapped inside of Dizengoff center, will he make it to the show in time?",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "he"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.1936
+  },
+  "1849854": {
+    "id": 1849854,
+    "type": "movie",
+    "title": "Hemligheten bakom Solsidan",
+    "poster_path": "/oOcwn2SkSTIqGNRFACDWhmvhcW2.jpg",
+    "backdrop_path": "/jecr2qkrjimhK1jrCyghoU6B1WM.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "How did Solsidan become such a hit with viewers? In this documentary, we meet actors Felix Herngren, Mia Skäringer, Johan Rheborg, Josephine Bornebusch, Henrik Dorsin, and Malin Cederbladh, who share memories and stories from their time working on the series. We also go behind the scenes to meet the people who helped create Solsidan.",
+    "industry": "world",
+    "original_language": "sv",
+    "origin_country": [
+      "SE"
+    ],
+    "production_countries": [
+      "SE"
+    ],
+    "spoken_languages": [
+      "sv"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.8831
+  },
+  "1849682": {
+    "id": 1849682,
+    "type": "movie",
+    "title": "Luca di Mert's The Wielandstreifen Massacre",
+    "poster_path": "/AsPGiOcUGrRbBBl20OmyRGU7rj6.jpg",
+    "backdrop_path": "/vi1CGGJorWyL2hfs6iovmJ5OIQ3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A single gesture is enough to bring the truth to light. Don Bosco waves his finger, and with every movement, another fragment of a dark mystery is revealed. Piece by piece, the abyss of the Wielandstreifen unfolds: a hidden underworld built upon silence, guilt, betrayal, and long-forgotten truths.  What initially appears to be an inexplicable mystery gradually becomes a poetically dark journey through a web of secrets and sinister entanglements. Yet behind every shadow lies another revelation.  All clues lead to a single name: Sun Hacemolgu – The Finite Sun.  A mysterious thriller about the darkness lurking behind the truth, and a massacre whose true scale no one has yet begun to comprehend.",
+    "industry": "world",
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "production_countries": [
+      "DE"
+    ],
+    "spoken_languages": [
+      "de"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.4559
+  },
+  "1845503": {
+    "id": 1845503,
+    "type": "movie",
+    "title": "Unknown Presence",
+    "poster_path": "/7vLxD84M1HKiFTBaxqmmCUJ0aHY.jpg",
+    "backdrop_path": "/dSBGdQ6cN8hZ1co4mznFHrqqQQ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Adrian is in a troubling part of his life when a mysterious child turns out to be possessed, chasing Adrian to no end, making him question his life, his identity, and whether he should deserve to exist in the first place.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.1573
+  },
+  "1825954": {
+    "id": 1825954,
+    "type": "movie",
+    "title": "Lego Spiderman united",
+    "poster_path": "/iHYPZFRTmUuv9ihipX60ZCZL34q.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-23",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.0631
+  },
+  "1816371": {
+    "id": 1816371,
+    "type": "movie",
+    "title": "It's gonna get far worse before it gets better",
+    "poster_path": "/sHrmHcaGGcherzZYs3bJDFPm4r6.jpg",
+    "backdrop_path": "/wYovTkLOOVMa4cv9d3hGZ3vnzto.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "xx",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "xx"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.4147
+  },
+  "1802863": {
+    "id": 1802863,
+    "type": "movie",
+    "title": "Sisters",
+    "poster_path": "/jKgvSin3HWX0Y33k02SmYOYmHgi.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "This film depicts the story of two Latter-day Saint sister missionaries serving in the Oregon Portland Mission, learning about life and how to help other people, mainly following the story of a Sister Roker.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 1.2493
+  },
+  "1753167": {
+    "id": 1753167,
+    "type": "movie",
+    "title": "Snack",
+    "poster_path": "/sNXGJ0JHA0UNh38kazQGNfpuajt.jpg",
+    "backdrop_path": "/ihQ7SVWfAJzDq7EzAryQhL94lRr.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After asking an AI what to eat, a lonely 30-year-old man begins questioning a life built entirely around temporary satisfaction.",
+    "industry": "world",
+    "original_language": "ar",
+    "origin_country": [
+      "EG"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "ar"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.2295
+  },
+  "1737842": {
+    "id": 1737842,
+    "type": "movie",
+    "title": "The Daughters of Abraham",
+    "poster_path": "/nv7zcx3Xg6R5lkHR0tmlGYa0BBj.jpg",
+    "backdrop_path": "/zwNiItq4KmxN8tv8CptrbMx2q7I.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After several years apart, Myriam, a young woman from a Muslim background who grew up in Marseille, reconnects with Eva, who comes from a Jewish family, during the summer vacation. Together, they live out their youth outside the imposed norms. But this carefree summer begins to unravel when a tragedy upends the balance of their social and family circles—and soon, their own destinies.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR",
+      "MA",
+      "DE"
+    ],
+    "spoken_languages": [
+      "fr",
+      "ar"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 1.1002
+  },
+  "1716938": {
+    "id": 1716938,
+    "type": "movie",
+    "title": "Possessed",
+    "poster_path": "/3kkH4YGqBTkGY8pg67zqGyjNY3A.jpg",
+    "backdrop_path": "/iVhI1fOjOtuYfd7ZgpFrJYj9onk.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A group of young people embark on an exploratory adventure to investigate Egypt's most famous locations rumored to be haunted by jinn, aiming to uncover the truth behind the legends surrounding them. As their journey unfolds, they encounter a series of mysterious incidents and inexplicable events that alter the course of their adventure, confronting them with secrets that stir up doubt and fear.",
+    "industry": "world",
+    "original_language": "ar",
+    "origin_country": [
+      "EG"
+    ],
+    "production_countries": [
+      "EG"
+    ],
+    "spoken_languages": [
+      "ar"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.7382
+  },
+  "1691865": {
+    "id": 1691865,
+    "type": "movie",
+    "title": "New Recruit: Haunted Military Hospital",
+    "poster_path": "/nF0W4DlRDSsKKWgKKXcS9mui4vL.jpg",
+    "backdrop_path": "/5HM1Hjj83d3wjypOnQY5P4uGM62.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Seeking a sweet escape, a group of rookie soldiers is admitted to what they believe is a paradise-like military hospital, only to uncover its dark secrets as they confront a series of terrifying rumors.",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 2.0258
+  },
+  "1588900": {
+    "id": 1588900,
+    "type": "movie",
+    "title": "The Man Who Flew Away",
+    "poster_path": "/cLebcaDS18ZKNxoX4Go4CzJpMul.jpg",
+    "backdrop_path": "/9QVeKcUvWtRsf1KU8ilSTdgsp2d.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Sarah Chardonnet is 45 years old and has three children. She was also the wife of Paul Chardonnet—nicknamed “Walker”—who has just died in a plane crash while piloting his own aircraft. A brilliant entrepreneur with an increasingly bright future ahead of him, Walker is suddenly gone. Now a widow, Sarah finds herself left in charge of FlyEuropExpress, a logistics firm that has become the European leader in express transport—a company that must somehow be kept running. It is with anger that she receives François Schneider, a private investigator specializing in missing persons, who has been commissioned by FlyEuropExpress’s insurance company to confirm that Walker is indeed dead. The fact is, no body has been recovered…",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 1.3403
+  },
+  "1552265": {
+    "id": 1552265,
+    "type": "movie",
+    "title": "Avis de tempête",
+    "poster_path": "/bKNSX1bHJv9mlTa77CwqWQ9pDsC.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "BE",
+      "FR"
+    ],
+    "production_countries": [
+      "FR",
+      "BE"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.9598
   }
 };

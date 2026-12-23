@@ -1,6 +1,6 @@
 {
  "bucket": "65",
- "count": 86,
+ "count": 88,
  "titles": {
   "movie:1001865": {
    "d": "Scrooge: A Christmas Carol (2022): Animation/Family film. Story: On a cold Christmas Eve, selfish miser Ebenezer… See cast and TMDB rating 6.8/10.",
@@ -1100,6 +1100,63 @@
    "t": "The Red Balloon (1956) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "1956"
   },
+  "movie:1552265": {
+   "d": "Avis de tempête (2026): Comedy/History film. See cast and release date 30 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/bKNSX1bHJv9mlTa77CwqWQ9pDsC.jpg",
+   "industry": "world",
+   "k": "Avis de tempête, Avis de tempête movie, Avis de tempête cast, Avis de tempête story, Avis de tempête box office collection, Avis de tempête budget, Avis de tempête review, Avis de tempête rating, Avis de tempête release date, Avis de tempête Comedy, Avis de tempête History, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Christian Clavier"
+     },
+     {
+      "@type": "Person",
+      "name": "Elsa Zylberstein"
+     },
+     {
+      "@type": "Person",
+      "name": "Maxime Gasteuil"
+     },
+     {
+      "@type": "Person",
+      "name": "François Berléand"
+     },
+     {
+      "@type": "Person",
+      "name": "Sarah Stern"
+     }
+    ],
+    "description": "Avis de tempête (2026): Comedy/History film. See cast and release date 30 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Ludovic Bernard"
+     }
+    ],
+    "genre": [
+     "Comedy",
+     "History"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/bKNSX1bHJv9mlTa77CwqWQ9pDsC.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1552265",
+    "name": "Avis de tempête",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-30"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1552265"
+   },
+   "modified": "",
+   "published": "2026-12-23",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Avis de tempête (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 30 December 2026</li><li>Director: Ludovic Bernard</li><li>Genres: Comedy, History</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France, BE</li></ul>\n<h2>Top cast</h2>\n<ul><li>Christian Clavier as André Malraux</li><li>Elsa Zylberstein as Suzanne</li><li>Maxime Gasteuil as Vincent</li><li>François Berléand as Captain</li><li>Sarah Stern as Gemma</li><li>Stéphane De Groodt</li><li>David Salles as Raymond</li><li>Victor Meutelet</li><li>Jérémie Laheurte</li><li>Cédric Fouda as kitchen assistant</li></ul>\n</article>",
+   "t": "Avis de tempête (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1567265": {
    "d": "Onwards and Sideways (2026): Comedy/Drama film. Story: Tony Evans is the deputy head of a local primary… See cast and release date 6 November 2026.",
    "img": "https://image.tmdb.org/t/p/w500/9GrdyiydFaa0OP7bjQrp8exlcPi.jpg",
@@ -1468,6 +1525,63 @@
    "t": "Last Days (2005) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2005"
   },
+  "movie:1691865": {
+   "d": "New Recruit: Haunted Military Hospital (2026): Comedy/Horror film. Story: Seeking a sweet escape, a group of rookie soldiers is… See cast.",
+   "img": "https://image.tmdb.org/t/p/w780/5HM1Hjj83d3wjypOnQY5P4uGM62.jpg",
+   "industry": "world",
+   "k": "New Recruit: Haunted Military Hospital, New Recruit: Haunted Military Hospital movie, New Recruit: Haunted Military Hospital cast, New Recruit: Haunted Military Hospital story, New Recruit: Haunted Military Hospital box office collection, New Recruit: Haunted Military Hospital budget, New Recruit: Haunted Military Hospital review, New Recruit: Haunted Military Hospital rating, New Recruit: Haunted Military Hospital release date, New Recruit: Haunted Military Hospital Comedy, New Recruit: Haunted Military Hospital Horror, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Kim Min-ho"
+     },
+     {
+      "@type": "Person",
+      "name": "Ryu Kyung-soo"
+     },
+     {
+      "@type": "Person",
+      "name": "JEONGYEON"
+     },
+     {
+      "@type": "Person",
+      "name": "Nam Tae-woo"
+     },
+     {
+      "@type": "Person",
+      "name": "Kim Yo-han"
+     }
+    ],
+    "description": "New Recruit: Haunted Military Hospital (2026): Comedy/Horror film. Story: Seeking a sweet escape, a group of rookie soldiers is… See cast.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Min Jin-ki"
+     }
+    ],
+    "duration": "PT97M",
+    "genre": [
+     "Comedy",
+     "Horror"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/5HM1Hjj83d3wjypOnQY5P4uGM62.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1691865",
+    "name": "New Recruit: Haunted Military Hospital",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-30"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1691865"
+   },
+   "modified": "",
+   "published": "2026-12-23",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>New Recruit: Haunted Military Hospital (2026)</h1>\n<p class=\"ssr-lead\">Seeking a sweet escape, a group of rookie soldiers is admitted to what they believe is a paradise-like military hospital, only to uncover its dark secrets as they confront a series of terrifying rumors.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 30 December 2026</li><li>Runtime: 97 minutes</li><li>Director: Min Jin-ki</li><li>Genres: Comedy, Horror</li><li>Certification: 15</li><li>Original language: Korean</li><li>Spoken languages: Korean</li><li>Production countries: South Korea</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Kim Min-ho as Park Min-seok</li><li>Ryu Kyung-soo as Yoo Jae-hoon</li><li>JEONGYEON as Jeong-yeon</li><li>Nam Tae-woo as Choi Il-gu</li><li>Kim Yo-han as Moon Bit-na-ri</li><li>Lee Jung-hyun as Kang Chan-seok</li><li>Jeon Seung-hoon as Lim Da-hye</li><li>Kim Hyun-kyu as Sung Yoon-mo</li><li>Jang Seong-beom as Kim Dong-woo</li><li>Kim Hee-su as Choi Byeong-nam</li></ul>\n</article>",
+   "t": "New Recruit: Haunted Military Hospital (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1702665": {
    "d": "Traveler's Hell (2026): Horror/Thriller film. Story: On an isolated road late at night, a young woman… See cast and release date 19 November 2026.",
    "img": "https://image.tmdb.org/t/p/w780/ad1AoWcd42SYBXC3cVuDvuJeDWj.jpg",
@@ -1648,7 +1762,7 @@
    },
    "modified": "",
    "published": "2026-12-13",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Save the Date for Christmas (2026)</h1>\n<p class=\"ssr-lead\">Susie has checked out on dating while Alec is a hopeless romantic, and these longtime friends have both struck out in the love department after failing to meet the right man. After being each other&#x27;s plus-one to what feels like the twentieth wedding this year, they vow to take a break from attending weddings and looking for their respective prince charming. That break doesn&#x27;t last long. The next day, Susie&#x27;s sister announces a last-minute Christmas wedding... and Susie convinces Alec to tag along. The objective for the week? Survive as the two lone single people and avoid family matchmaking. Over time, the Christmas wedding duties and time with family during the holidays force these two best friends to forge a new appreciation for love and marriage. Susie finds herself turning over a new leaf in pursuing romance while Alec discovers love can walk into your life when you least expect it.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 20 December 2026</li><li>Runtime: 84 minutes</li><li>Director: Jeff Beesley</li><li>Genres: Romance</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Canada</li><li>TMDB rating: 1.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jonathan Bennett as Alec</li><li>Italia Ricci as Susie</li><li>Scott Angus as Julien</li><li>Sydney Sabiston as Kate</li><li>Michael Strickland as Parker</li></ul>\n<h2>Where to watch</h2>\n<ul><li>Streaming on Philo (US)</li><li>Streaming on Hallmark+ Amazon Channel (US)</li><li>Streaming on Hallmark+ Apple TV channel (US)</li><li>Streaming on Hallmark TV Amazon Channel (US)</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Save the Date for Christmas (2026)</h1>\n<p class=\"ssr-lead\">Susie has checked out on dating while Alec is a hopeless romantic, and these longtime friends have both struck out in the love department after failing to meet the right man. After being each other&#x27;s plus-one to what feels like the twentieth wedding this year, they vow to take a break from attending weddings and looking for their respective prince charming. That break doesn&#x27;t last long. The next day, Susie&#x27;s sister announces a last-minute Christmas wedding... and Susie convinces Alec to tag along. The objective for the week? Survive as the two lone single people and avoid family matchmaking. Over time, the Christmas wedding duties and time with family during the holidays force these two best friends to forge a new appreciation for love and marriage. Susie finds herself turning over a new leaf in pursuing romance while Alec discovers love can walk into your life when you least expect it.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 20 December 2026</li><li>Runtime: 84 minutes</li><li>Director: Jeff Beesley</li><li>Genres: Romance</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Canada</li><li>TMDB rating: 1.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jonathan Bennett as Alec</li><li>Italia Ricci as Susie</li><li>Scott Angus as Julien</li><li>Sydney Sabiston as Kate</li><li>Michael Strickland as Parker</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Philo, Hallmark+ Amazon Channel, Hallmark+ Apple TV channel, Hallmark TV Amazon Channel</li></ul>\n<h2>Where to watch</h2>\n<ul><li>Streaming on Philo (US)</li><li>Streaming on Hallmark+ Amazon Channel (US)</li><li>Streaming on Hallmark+ Apple TV channel (US)</li><li>Streaming on Hallmark TV Amazon Channel (US)</li></ul>\n</article>",
    "t": "Save the Date for Christmas (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
