@@ -180,7 +180,7 @@
    ],
    "interval_hours": 3,
    "last_success": "2026-11-08T11:57:48Z",
-   "last_attempt": "2026-12-23T18:02:27Z",
+   "last_attempt": "2026-12-23T21:59:12Z",
    "status": "failed"
   },
   "fnn_boxoffice": {
@@ -220,7 +220,7 @@
    ],
    "interval_hours": 6,
    "last_success": "2026-11-13T12:53:06Z",
-   "last_attempt": "2026-12-23T15:55:02Z",
+   "last_attempt": "2026-12-23T21:59:16Z",
    "status": "failed"
   },
   "bollybourse_boxoffice": {
@@ -238,7 +238,7 @@
    ],
    "interval_hours": 6,
    "last_success": "2026-12-14T18:03:38Z",
-   "last_attempt": "2026-12-23T15:55:48Z",
+   "last_attempt": "2026-12-23T22:00:01Z",
    "status": "failed"
   },
   "filmibeat_boxoffice": {
@@ -256,7 +256,7 @@
    ],
    "interval_hours": 6,
    "last_success": "2026-11-12T06:55:58Z",
-   "last_attempt": "2026-12-23T15:55:49Z",
+   "last_attempt": "2026-12-23T22:00:02Z",
    "status": "failed"
   },
   "bollywoodhungama_boxoffice": {
@@ -343,8 +343,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2026-12-23T20:12:58Z",
-   "last_attempt": "2026-12-23T20:12:58Z",
+   "last_success": "2026-12-23T22:07:38Z",
+   "last_attempt": "2026-12-23T22:07:38Z",
    "status": "success"
   },
   "home_boxoffice_worldwide": {
@@ -370,8 +370,8 @@
    ],
    "interval_hours": 3,
    "last_success": "2026-12-23T20:12:58Z",
-   "last_attempt": "2026-12-23T20:12:58Z",
-   "status": "success"
+   "last_attempt": "2026-12-23T22:07:38Z",
+   "status": "failure"
   },
   "gemini_reviews": {
    "hours_utc": [
@@ -439,8 +439,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2026-12-23T20:12:48Z",
-   "last_attempt": "2026-12-23T20:12:48Z",
+   "last_success": "2026-12-23T22:07:29Z",
+   "last_attempt": "2026-12-23T22:07:29Z",
    "status": "success"
   },
   "overseas_ai": {
@@ -497,8 +497,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2026-12-23T20:12:58Z",
-   "last_attempt": "2026-12-23T20:12:58Z",
+   "last_success": "2026-12-23T22:07:38Z",
+   "last_attempt": "2026-12-23T22:07:38Z",
    "status": "success"
   },
   "advance_booking": {
