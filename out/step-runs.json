@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-22T05:52:07Z",
-    "run_id": "50984601899",
-    "status": "success",
-    "checked": {
-     "candidates": 295,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "BREAKING: Emraan Hashmi-starrer Rooh goes on floor today; actor set to surprise audiences with a NEVER-BEFORE-SEEN avatar",
-      "Jim Sarbh joins Varun Dhawan in Yash Raj Films' first horror film, set for March 2028 release",
-      "Govinda to make reality show debut with Komal Rani Swarnkar in Alliance 2: Report",
-      "King Advance Booking Day 1: SRK’s Film Eyes To Beat Dunki But Jawan, Pathan Is Still A Far Fetched Dream",
-      "Love Bite Box Office Collection Day 4: Santhanam's Film Sees 53% Drop, Nears ₹11 Crore India Net",
-      "Sreenath Bhasi Detained After Car Crashes Into Divider In Kochi; Actor Suspected Of Drunk Driving",
-      "Avengers Doomsday BO Day 5: Dr Doom Beats Endgame Lifetime Number; Will It Touch 400cr Before King Releases?",
-      "King Box Office Day 1 Advance Booking (2 Days To Go): Enters Bollywood’s Top 4 Opening Day Pre-Sales Of 2026, Beats Border 2",
-      "Naseeruddin Shah's Bitter Remarks on Dhurandhar Spark Debate Amid Film's Historic Success",
-      "Amanda Bynes seen allegedly inhaling nitrous oxide in public in California",
-      "Javier Bardem says his wife, Penélope Cruz, could play the next James Bond villain",
-      "Britney Spears tells fans to ‘stop hating’ Justin Timberlake following backlash over his docuseries",
-      "How a neighbourhood cat decided Radhika Apte’s first date",
-      "Sreenath Bhasi's luxury car crashes into divider",
-      "Actor Tom Holland says test-screenings led to 'horrendous' edits of 'Spider-Man: Brand New Day'",
-      "Chinese movie-goers still hoping to see 'Dune' after Dalai Lama costume clash",
-      "Asim Riaz says Jammu & Kashmir youth are used for TRP after Qazi Touqeer's Bigg Boss 20 defeat, recalls promise made to him after losing season 13",
-      "Sreenath Bhasi in trouble again as Kochi police take Malayalam actor into custody on suspicion of drunk driving after car crashes into divider",
-      "Dipika Kakar says she is feeling better after 3 days in hospital due to severe infection; reveals she had sleepless nights, couldn't even walk",
-      "Actor Dhanush mobbed by fans during Thiruparankundram temple visit"
-     ],
-     "updated": [],
-     "count": 274,
-     "detail": "281 stories, 2 duplicates removed, 14 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-22T06:51:16Z",
     "run_id": "50994148082",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "327 stories, 3 duplicates removed, 22 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-22T05:52:59Z",
-    "run_id": "50984601899",
+    "run_at": "2026-12-23T04:51:29Z",
+    "run_id": "51250578055",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 296,
+     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
     },
     "changed": {
      "added": [
-      "Avengers Doomsday Crosses Endgame Lifetime Collection In India Within Five Days",
-      "Jamie Dornan Recalls Ian McKellen Calling Him Aragorn on Set of Middle-earth Prequel",
-      "Squid Game Star Gong Yoo and Song Hye-kyo Spark Intense Reactions With Bold Bedroom Scene in Tantara",
-      "Naseeruddin Shah Slams Blockbuster Dhurandhar, Vows to Reject Such Roles"
+      "Srikanth Odela says he feels blank about his next film after ‘The Paradise’",
+      "Suhana and Ananya filmed a crowd scene",
+      "Sangram Singh says rejection drove him to acting: 'Every door was slammed shut in my face'",
+      "Kamal Haasan recalls mistaking Chiranjeevi for a bodybuilder",
+      "Six BIG south Indian films that FAILED in 2026",
+      "Bam Margera was arrested in Florida",
+      "MC Stan throws Bigg Boss 16 trophy in toilet after Yung DSA's Bigg Boss 20 win, deletes pics with Salman Khan after his remarks against him",
+      "Two film bodies demand apology from Naseeruddin Shah over 'remarks against Aditya Dhar'",
+      "Netflix’s Ray Gunn Apparently Has An Incredibles Easter Egg (And I Can’t Believe I Missed It)",
+      "The Debut Stars Got Real With Me About Being Up Against Taylor Swift During Awards Season",
+      "Netflix’s 5-Part Mystery Miniseries Is So Good, You’ll Watch It in a Single Weekend",
+      "The 10 Best Punk Songs of All Time, Ranked",
+      "‘Avengers: Doomsday’ Star’s Sci-Fi Masterpiece Finds New Life 4 Years After Cancellation",
+      "Prime Video’s 6-Part Crime Thriller Is the Perfect Weekend Binge",
+      "‘Slow Horses’ Author Admits Robert Pattinson Was Not His Pick for James Bond",
+      "Harry Potter’s New Snape Officially Speaks Out on “Impatience with People” Ahead of HBO Premiere",
+      "HBO’s ‘Downton Abbey’ Replacement Officially Adds Television’s Best Dad to Season 5 Cast",
+      "7 Hunger Games Characters Who Deserve Their Own Book, Ranked",
+      "General Hospital’s December 24 & 25 Schedule Reveals if New Episodes Are Coming",
+      "Marvel Studios Confirms 'Avengers: Secret Wars' Is Officially the End of an Era for the MCU"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 269,
+     "detail": "295 stories, 0 duplicates removed, 1 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-23T04:52:34Z",
+    "run_id": "51250578055",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "MC Stan Flushes Bigg Boss 16 Trophy Following Yung DSA's Bigg Boss 20 Victory",
+      "Chris Hemsworth Shares Deep Gratitude for Thor Role Amid Avengers: Doomsday Box Office Milestone",
+      "Marvel Studios Confirms Avengers: Secret Wars Marks the Definitive Conclusion of the Multiverse Era",
+      "Charli XCX Issues Detailed Response to Sky Ferreira Over Soundtrack Credits"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-22T05:53:00Z",
-    "run_id": "50984601899",
-    "status": "success",
-    "checked": {
-     "candidates": 758,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 756, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 759, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-22T05:53:54Z",
-    "run_id": "50984601899",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-23T04:52:34Z",
+    "run_id": "51250578055",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 761,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 759, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2398,27 +2381,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-23T05:00:34Z",
+    "run_id": "51250578055",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1tkueez",
+      "k79wze",
+      "u18ruz",
+      "ayjeuv",
+      "p7xq22",
+      "1x4g4f8",
+      "1ylxeyb",
+      "1ij4ehl"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-22T05:53:52Z",
-    "run_id": "50984601899",
-    "status": "success",
-    "checked": {
-     "candidates": 904,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 837 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2832,19 +2823,27 @@
      "detail": "+0 new rows, 13 updated rows, 840 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-23T05:00:31Z",
+    "run_id": "51250578055",
+    "status": "success",
+    "checked": {
+     "candidates": 910,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 841 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3081,32 +3080,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-22T05:53:53Z",
-    "run_id": "50984601899",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Jamie Dornan Recalls Ian McKellen Calling Him Aragorn on Set of Middle-earth Prequel",
-      "Squid Game Star Gong Yoo and Song Hye-kyo Spark Intense Reactions With Bold Bedroom Scene in Tantara",
-      "Naseeruddin Shah Slams Blockbuster Dhurandhar, Vows to Reject Such Roles",
-      "Avengers Doomsday Crosses Endgame Lifetime Collection In India Within Five Days"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3636,19 +3622,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-23T05:00:33Z",
+    "run_id": "51250578055",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Marvel Studios Confirms Avengers: Secret Wars Marks the Definitive Conclusion of the Multiverse Era",
+      "Charli XCX Issues Detailed Response to Sky Ferreira Over Soundtrack Credits",
+      "MC Stan Flushes Bigg Boss 16 Trophy Following Yung DSA's Bigg Boss 20 Victory",
+      "Chris Hemsworth Shares Deep Gratitude for Thor Role Amid Avengers: Doomsday Box Office Milestone"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3916,19 +3915,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4234,31 +4233,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-22T05:52:59Z",
-    "run_id": "50984601899",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 274 still unprocessed; today by category: movies 4/6, tv_dramas 3/4, episodes 0/2, box_office 3/6, celebrities_events 6/5, upcoming_releases 4/4, ott_streaming 2/4, trailers 0/3, awards 1/2, music_ost 0/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Avengers Doomsday Crosses Endgame Lifetime Collection In India Within Five Days",
-      "Jamie Dornan Recalls Ian McKellen Calling Him Aragorn on Set of Middle-earth Prequel",
-      "Squid Game Star Gong Yoo and Song Hye-kyo Spark Intense Reactions With Bold Bedroom Scene in Tantara",
-      "Naseeruddin Shah Slams Blockbuster Dhurandhar, Vows to Reject Such Roles"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4759,19 +4746,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-23T04:52:33Z",
+    "run_id": "51250578055",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 269 still unprocessed; today by category: movies 3/6, tv_dramas 5/4, episodes 0/2, box_office 4/6, celebrities_events 3/5, upcoming_releases 2/4, ott_streaming 0/4, trailers 1/3, awards 0/2, music_ost 2/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "MC Stan Flushes Bigg Boss 16 Trophy Following Yung DSA's Bigg Boss 20 Victory",
+      "Chris Hemsworth Shares Deep Gratitude for Thor Role Amid Avengers: Doomsday Box Office Milestone",
+      "Marvel Studios Confirms Avengers: Secret Wars Marks the Definitive Conclusion of the Multiverse Era",
+      "Charli XCX Issues Detailed Response to Sky Ferreira Over Soundtrack Credits"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5085,24 +5084,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5442,24 +5436,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 28,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5794,19 +5788,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 20,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6056,19 +6055,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6303,19 +6302,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6597,19 +6596,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6850,19 +6849,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7092,19 +7091,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7357,6 +7356,16 @@
      "count": 15
     },
     "reason": null
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
@@ -7891,16 +7900,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-22T07:07:09Z",
     "run_id": "50994148082",
     "status": "success",
@@ -8137,19 +8136,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-22T05:54:07Z",
-    "run_id": "50984601899",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8384,8 +8383,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-23T05:00:47Z",
+    "run_id": "51250578055",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-23T03:58:49Z"
+ "updated_at": "2026-12-23T05:00:47Z"
 }

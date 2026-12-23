@@ -36,6 +36,119 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 23 Dec 2026 03:33:41 +0000"
   },
+  "k79wze": {
+    "id": "k79wze",
+    "type": "news",
+    "headline": "Chris Hemsworth Shares Deep Gratitude for Thor Role Amid Avengers: Doomsday Box Office Milestone",
+    "dek": "The actor celebrates the massive success of the latest Marvel blockbuster and looks back on nearly two decades of wielding Mjolnir.",
+    "entities": {
+      "people": [
+        "Chris Hemsworth"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Spider-Man: Brand New Day",
+        "Avengers: Endgame"
+      ]
+    },
+    "keywords": [
+      "Chris Hemsworth Thor",
+      "Avengers Doomsday box office",
+      "Spider-Man Brand New Day",
+      "Avengers Endgame"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/chris-hemsworth-thor-avengers-doomsday_a32184.jpg?w=1024",
+        "caption": "Chris Hemsworth Shares Deep Gratitude for Thor Role Amid Avengers: Doomsday Box Office Milestone",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 03:21:27 +0000"
+  },
+  "19q60vz": {
+    "id": "19q60vz",
+    "type": "news",
+    "headline": "Marvel Studios Confirms Avengers: Secret Wars Marks the Definitive Conclusion of the Multiverse Era",
+    "dek": "Marvel Studios president Kevin Feige shares new details on how Avengers: Secret Wars will reshape the cinematic universe, condense timelines, and lead into a simplified single-universe structure by 2028.",
+    "entities": {
+      "people": [
+        "Richard Nebens",
+        "Joe Russo",
+        "Anthony Russo",
+        "Robert Downey Jr.",
+        "Cleo Abram",
+        "Jonathan Hickman",
+        "Jack Kirby",
+        "Stan Lee",
+        "Stephen McFeely",
+        "Kevin Feige",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach"
+      ],
+      "titles": [
+        "Avengers: Secret Wars",
+        "Avengers: Doomsday",
+        "Ray Gunn",
+        "Insidious: Out of the Further",
+        "Avengers: Endgame Encore",
+        "X-Men",
+        "Ghost Rider",
+        "Black Panther 3"
+      ]
+    },
+    "keywords": [
+      "Avengers: Secret Wars",
+      "Avengers: Doomsday",
+      "Kevin Feige",
+      "Robert Downey Jr",
+      "Multiverse Saga"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/robert-downey-as-doctor-doom-in-avengers-doomsday.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Marvel Studios Confirms Avengers: Secret Wars Marks the Definitive Conclusion of the Multiverse Era",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 03:14:40 GMT"
+  },
+  "12d36yd": {
+    "id": "12d36yd",
+    "type": "news",
+    "headline": "MC Stan Flushes Bigg Boss 16 Trophy Following Yung DSA's Bigg Boss 20 Victory",
+    "dek": "Rapper MC Stan has posted an image of his Bigg Boss 16 trophy inside a toilet and removed photographs of Salman Khan after remarks made during the Bigg Boss 20 grand finale.",
+    "entities": {
+      "people": [
+        "MC Stan",
+        "Yung DSA",
+        "Salman Khan",
+        "Priyanka Chahar Choudhary",
+        "Shiv Thakre",
+        "Qazi Touqeer",
+        "Riya Sharma"
+      ],
+      "titles": [
+        "Bigg Boss 16",
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "MC Stan Bigg Boss 16 trophy",
+      "Yung DSA Bigg Boss 20 win",
+      "Salman Khan Bigg Boss remarks",
+      "MC Stan deletes pics Salman Khan"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/logo/MC_Stan_1797989068125_KVT4_1797989080251_AvWV_250518e8-2060-4320-800d-c62e892df44f_KRJZ.jpg",
+        "caption": "MC Stan Flushes Bigg Boss 16 Trophy Following Yung DSA's Bigg Boss 20 Victory",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 08:38:28 +0530"
+  },
   "jcjymc": {
     "id": "jcjymc",
     "type": "news",
@@ -116,6 +229,45 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 23 Dec 2026 02:49:41 +0000"
+  },
+  "u18ruz": {
+    "id": "u18ruz",
+    "type": "news",
+    "headline": "Charli XCX Issues Detailed Response to Sky Ferreira Over Soundtrack Credits",
+    "dek": "Charli XCX has addressed Sky Ferreira's allegations regarding uncredited work on the Wuthering Heights soundtrack, defending the origins of the song Chains of Love.",
+    "entities": {
+      "people": [
+        "Charli XCX",
+        "Sky Ferreira",
+        "Justin Raisen",
+        "Ariel Rechtshaid",
+        "Finn Keane",
+        "Charisma Madarang"
+      ],
+      "titles": [
+        "Wuthering Heights",
+        "Chains of Love",
+        "Eyes of the World",
+        "Masochism",
+        "True Romance",
+        "Ancient Idols",
+        "Guardians"
+      ]
+    },
+    "keywords": [
+      "Charli XCX Sky Ferreira",
+      "Chains of Love song",
+      "Wuthering Heights soundtrack",
+      "Eyes of the World credits"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/charli-xcx-Sky-Ferreira-wuthering-heights.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Charli XCX Issues Detailed Response to Sky Ferreira Over Soundtrack Credits",
+        "source": "Rolling Stone Music"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 02:45:04 +0000"
   },
   "qjgeli": {
     "id": "qjgeli",
@@ -4831,220 +4983,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 21 Dec 2026 22:31:20 GMT"
   },
-  "uhxxsw": {
-    "id": "uhxxsw",
-    "type": "news",
-    "headline": "Inside the Precision and Security of SAG Awards Voting and Its Oscar-Predicting Power",
-    "dek": "An exploration of how SAG-AFTRA manages its voting process, why its nominators and ballot security matter, and its unrivaled track record as an acting Oscar predictor.",
-    "entities": {
-      "people": [
-        "Clayton Davis",
-        "Kate O'Flynn",
-        "Mike Leigh",
-        "Edward Norton",
-        "Olivia Wilde",
-        "Ben Affleck",
-        "Al Pacino",
-        "Carol Burnett",
-        "Samuel L. Jackson",
-        "Sylvester Stallone",
-        "Melissa McCarthy",
-        "Matt Johnson",
-        "Christopher Nolan",
-        "Emily Blunt",
-        "Lily Gladstone",
-        "Demi Moore",
-        "Emma Stone",
-        "Mikey Madison",
-        "Michael B. Jordan",
-        "Jessie Buckley",
-        "Sean Penn",
-        "Amy Madigan",
-        "Marcia Gay Harden",
-        "Christoph Waltz",
-        "Regina King",
-        "Idris Elba",
-        "Mark Rylance",
-        "Zendaya"
-      ],
-      "titles": [
-        "The Invite",
-        "Oppenheimer",
-        "Killers of the Flower Moon",
-        "The Substance",
-        "Poor Things",
-        "Anora",
-        "Sinners",
-        "Hamnet",
-        "One Battle After Another",
-        "Weapons",
-        "Pollock",
-        "Django Unchained",
-        "If Beale Street Could Talk",
-        "Beasts of No Nation",
-        "A Quiet Place",
-        "Bridge of Spies",
-        "Braveheart",
-        "The Shape of Water",
-        "Green Book",
-        "Nomadland",
-        "Conclave",
-        "La La Land",
-        "Moonlight"
-      ]
-    },
-    "keywords": [
-      "SAG Awards voting",
-      "Integrity Voting Systems",
-      "SAG-AFTRA nominators",
-      "Actor Awards Oscar predictor"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/ballots.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "Inside the Precision and Security of SAG Awards Voting and Its Oscar-Predicting Power",
-        "source": "Variety"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 21:50:00 +0000"
-  },
-  "1vhkpe5": {
-    "id": "1vhkpe5",
-    "type": "news",
-    "headline": "Battlestar Galactica Resurfaces on Streaming Charts",
-    "dek": "The acclaimed 76-episode sci-fi military action epic Battlestar Galactica climbs to the top tiers of the Apple TV Store charts.",
-    "entities": {
-      "people": [
-        "Glen A. Larson",
-        "Edward James Olmos",
-        "Mary McDonnell",
-        "Ronald D. Moore"
-      ],
-      "titles": [
-        "Battlestar Galactica",
-        "Star Trek",
-        "Doctor Who",
-        "Firefly",
-        "Quantum Leap",
-        "Twin Peaks",
-        "Westworld",
-        "The Expanse",
-        "The 100",
-        "Terminator"
-      ]
-    },
-    "keywords": [
-      "Battlestar Galactica",
-      "Battlestar Galactica streaming",
-      "Battlestar Galactica Apple TV",
-      "Battlestar Galactica 76 episodes"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2025/12/battlestar-galactica.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Battlestar Galactica Resurfaces on Streaming Charts",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 21:00:18 GMT"
-  },
-  "qoiabk": {
-    "id": "qoiabk",
-    "type": "news",
-    "headline": "Avengers: Doomsday Dominates Domestic Box Office With Record Opening Weekend",
-    "dek": "Despite mixed critical reactions and a B CinemaScore, the latest Marvel blockbuster pulls in massive numbers and outgrosses dozens of predecessors in just three days.",
-    "entities": {
-      "people": [
-        "Rohan Naahar",
-        "Robert Downey Jr."
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Deadpool",
-        "Project Hail Mary",
-        "Jurassic World Rebirth",
-        "The Marvels",
-        "Eternals",
-        "Ant-Man and the Wasp: Quantumania",
-        "Spider-Man: Brand New Day"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday box office",
-      "Avengers Doomsday opening weekend",
-      "Robert Downey Jr Doctor Doom",
-      "Dune Part Three box office"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-robert-downey-jr.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Avengers: Doomsday Dominates Domestic Box Office With Record Opening Weekend",
-        "source": "Collider"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 20:00:12 GMT"
-  },
-  "1r2rt1w": {
-    "id": "1r2rt1w",
-    "type": "news",
-    "headline": "Ricardo Arjona Wraps 2026 Tour Leg With Spectacular Shows in Mexico City",
-    "dek": "The Guatemalan star concluded the current leg of his Lo Que El Seco No Dijo Tour with two massive performances at Estadio Banorte.",
-    "entities": {
-      "people": [
-        "Ricardo Arjona",
-        "Mijares",
-        "Gaby Moreno",
-        "Los Ángeles Azules",
-        "Frankie Valli",
-        "Stray Kids",
-        "Olivia Rodrigo",
-        "Slayyyter",
-        "Don Toliver",
-        "LISA",
-        "Charli xcx"
-      ],
-      "titles": [
-        "Lo Que El Seco No Dijo Tour",
-        "Seco",
-        "Mi Novia Se Me Está Poniendo Vieja",
-        "Cómo Te Voy a Olvidar",
-        "Fuiste Tú",
-        "Hot Latin Songs",
-        "Latin Pop Airplay",
-        "Billboard Boxscore",
-        "Historia de un Taxi",
-        "Dime Que No",
-        "Te Conozco",
-        "Tarde (Sin Daños a Terceros)",
-        "Cabaret",
-        "La Vie en Rose",
-        "Gritas",
-        "Ella",
-        "El Problema",
-        "Can't Take My Eyes Off You",
-        "you seem pretty sad for a girl so in love",
-        "Billboard 200",
-        "Camera",
-        "Wall of Sound",
-        "House"
-      ]
-    },
-    "keywords": [
-      "Ricardo Arjona Mexico City",
-      "Lo Que El Seco No Dijo Tour",
-      "Estadio Banorte Ricardo Arjona",
-      "Gaby Moreno Mijares Los Angeles Azules"
-    ],
-    "images": [
-      {
-        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Ricardo-Arjona-Mijares-cr-Chule-Valerga-billboard-1800.jpg?w=1024",
-        "caption": "Ricardo Arjona Wraps 2026 Tour Leg With Spectacular Shows in Mexico City",
-        "source": "Billboard"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 19:26:54 +0000"
-  },
   "c9222i": {
     "id": "c9222i",
     "type": "news",
@@ -5316,94 +5254,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-20T15:00:33Z"
-  },
-  "nzye7i": {
-    "id": "nzye7i",
-    "type": "news",
-    "headline": "Charli XCX Returns to Saturday Night Live With Wuthering Heights and Music, Fashion, Film Performances",
-    "dek": "The British pop artist showcased tracks from her recent albums on the late-night sketch show.",
-    "entities": {
-      "people": [
-        "Charli XCX",
-        "Emerald Fennell",
-        "John Cale",
-        "A. G. Cook",
-        "Finn Keane",
-        "George"
-      ],
-      "titles": [
-        "Wuthering Heights",
-        "Music, Fashion, Film",
-        "Brat",
-        "Crash",
-        "SUCKER"
-      ]
-    },
-    "keywords": [
-      "Charli XCX Saturday Night Live",
-      "Music Fashion Film album",
-      "Wuthering Heights soundtrack",
-      "Charli XCX Camera performance"
-    ],
-    "images": [
-      {
-        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-3.11.55-AM.png?w=1365&#038;h=767&#038;crop=1",
-        "caption": "Charli XCX Returns to Saturday Night Live With Wuthering Heights and Music, Fashion, Film Performances",
-        "source": "Rolling Stone Music"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 08:17:17 +0000"
-  },
-  "y17xi5": {
-    "id": "y17xi5",
-    "type": "news",
-    "headline": "Charli xcx Closes Out SNL's 2026 Run with Dynamic Performances alongside Host Timothée Chalamet",
-    "dek": "The pop star took to the Studio 8H stage for the final Saturday Night Live episode of the year, showcasing hits from her recent album and film soundtrack projects.",
-    "entities": {
-      "people": [
-        "Charli xcx",
-        "Timothée Chalamet",
-        "Vincent Cassel",
-        "John Cale",
-        "Mikey Day",
-        "Axl Rose",
-        "Goyo",
-        "Niall Horan",
-        "Keith Richards",
-        "Mick Jagger",
-        "Nick Cannon",
-        "Mariah Carey",
-        "Elton John",
-        "Slayyyter",
-        "Don Toliver",
-        "LISA"
-      ],
-      "titles": [
-        "Music, Fashion, Film",
-        "Wuthering Heights",
-        "Camera",
-        "Wall of Sound",
-        "House",
-        "Dune: Part Three",
-        "Step Into Christmas",
-        "Beautiful Delilah"
-      ]
-    },
-    "keywords": [
-      "Charli xcx SNL",
-      "Timothée Chalamet SNL",
-      "Charli xcx Music Fashion Film",
-      "Charli xcx Wuthering Heights",
-      "Saturday Night Live December 2026"
-    ],
-    "images": [
-      {
-        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-5.04.13-pm-e1797752621401.png?w=1024",
-        "caption": "Charli xcx Closes Out SNL's 2026 Run with Dynamic Performances alongside Host Timothée Chalamet",
-        "source": "Billboard"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 07:44:00 +0000"
   },
   "1ohqlzt": {
     "id": "1ohqlzt",
