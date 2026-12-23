@@ -1,34 +1,39 @@
 {
- "today_pkt": "2026-12-23",
+ "today_pkt": "2026-12-24",
  "sources": 137,
  "status": {
-  "ok": 66,
-  "not_due": 48,
-  "error": 7,
-  "unchanged": 16
+  "ok": 99,
+  "not_due": 16,
+  "error": 14,
+  "unchanged": 6,
+  "baseline": 2
  },
- "queue_total": 278,
- "stories_total": 292,
- "duplicates_removed": 1,
+ "queue_total": 264,
+ "stories_total": 282,
+ "duplicates_removed": 3,
  "categories": {
-  "Box Office": 4,
-  "Awards": 3,
-  "Trailers": 5,
-  "Music / OST": 6,
-  "Episodes": 4,
+  "Box Office": 6,
+  "Awards": 2,
+  "Trailers": 3,
+  "Music / OST": 2,
+  "Episodes": 3,
   "Upcoming releases": 1,
-  "OTT / Streaming": 12,
-  "TV & Dramas": 8,
-  "Celebrity news & events": 6,
+  "OTT / Streaming": 0,
+  "TV & Dramas": 5,
+  "Celebrity news & events": 12,
   "Movies": 228,
-  "Entertainment viral": 1
+  "Entertainment viral": 2
  },
  "dropped": {
-  "slug-title": 29,
-  "section-page": 1,
-  "no-date": 10,
-  "off-topic:sports": 1,
-  "fallback-blocked-non-entertainment": 4
+  "not-today": 198,
+  "section-page": 46,
+  "off-topic:weather": 1,
+  "off-topic:politics": 3,
+  "slug-title": 4,
+  "slug-junk": 13,
+  "sports-section": 5,
+  "off-topic:sports": 2,
+  "fallback-blocked-non-entertainment": 3
  },
  "per_source": [
   {
@@ -48,7 +53,7 @@
   {
    "source": "FilmiBeat",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 30,
    "note": ""
   },
@@ -62,7 +67,7 @@
   {
    "source": "Koimoi",
    "status": "ok",
-   "new": 2,
+   "new": 1,
    "total": 20,
    "note": ""
   },
@@ -89,29 +94,29 @@
   },
   {
    "source": "ShowPulp",
-   "status": "unchanged",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "304, feed badli nahi"
+   "note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "source": "UpcomingZone",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "total": 4,
+   "note": ""
   },
   {
    "source": "Filmfare",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "total": 1333,
+   "note": ""
   },
   {
    "source": "Times of India — Entertainment",
    "status": "ok",
-   "new": 1,
+   "new": 2,
    "total": 20,
    "note": ""
   },
@@ -125,16 +130,16 @@
   {
    "source": "Hindustan Times — Entertainment",
    "status": "ok",
-   "new": 2,
+   "new": 0,
    "total": 30,
    "note": ""
   },
   {
    "source": "Indian Express — Entertainment",
-   "status": "error",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "HTTP 403 (bot-block ho sakta hai)"
+   "total": 30,
+   "note": ""
   },
   {
    "source": "India Today — Movies",
@@ -159,24 +164,24 @@
   },
   {
    "source": "Zee News — Entertainment",
+   "status": "ok",
+   "new": 7,
+   "total": 63,
+   "note": ""
+  },
+  {
+   "source": "Mid-Day — Entertainment",
+   "status": "ok",
+   "new": 0,
+   "total": 500,
+   "note": ""
+  },
+  {
+   "source": "DNA India — Entertainment",
    "status": "not_due",
    "new": 0,
    "total": 0,
    "note": "daily cadence: check not due"
-  },
-  {
-   "source": "Mid-Day — Entertainment",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
-  },
-  {
-   "source": "DNA India — Entertainment",
-   "status": "ok",
-   "new": 0,
-   "total": 74,
-   "note": ""
   },
   {
    "source": "Bollywood Bubble",
@@ -187,31 +192,31 @@
   },
   {
    "source": "MissMalini",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 7,
+   "total": 30,
+   "note": ""
   },
   {
    "source": "Instant Bollywood",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "6h cadence: check not due"
+   "total": 10,
+   "note": ""
   },
   {
    "source": "IndiaGlitz",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "total": 11,
+   "note": ""
   },
   {
    "source": "Aaj Tak — Entertainment",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "status": "ok",
+   "new": 16,
+   "total": 230,
+   "note": ""
   },
   {
    "source": "NDTV Movies",
@@ -222,10 +227,10 @@
   },
   {
    "source": "Times Now — Entertainment",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "status": "ok",
+   "new": 34,
+   "total": 120,
+   "note": ""
   },
   {
    "source": "Film Companion",
@@ -236,17 +241,17 @@
   },
   {
    "source": "OTTplay",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
    "total": 0,
-   "note": "12h cadence: check not due"
+   "note": ""
   },
   {
    "source": "Box Office Mojo",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "status": "ok",
+   "new": 5,
+   "total": 116,
+   "note": ""
   },
   {
    "source": "CinemaBlend",
@@ -258,86 +263,86 @@
   {
    "source": "Collider",
    "status": "ok",
-   "new": 7,
+   "new": 3,
    "total": 10,
    "note": ""
   },
   {
    "source": "ComingSoon.net",
    "status": "ok",
-   "new": 10,
+   "new": 9,
    "total": 20,
    "note": ""
   },
   {
    "source": "FirstShowing.net",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 20,
    "note": ""
   },
   {
    "source": "IMDb",
-   "status": "not_due",
+   "status": "baseline",
    "new": 0,
    "total": 0,
-   "note": "daily cadence: check not due"
+   "note": "pehli run: baseline set, queue khaali"
   },
   {
    "source": "MovieWeb",
-   "status": "ok",
-   "new": 2,
-   "total": 10,
-   "note": ""
-  },
-  {
-   "source": "Screen Rant",
-   "status": "ok",
-   "new": 10,
-   "total": 10,
-   "note": ""
-  },
-  {
-   "source": "The Numbers",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
-  },
-  {
-   "source": "Variety",
    "status": "ok",
    "new": 3,
    "total": 10,
    "note": ""
   },
   {
+   "source": "Screen Rant",
+   "status": "ok",
+   "new": 6,
+   "total": 10,
+   "note": ""
+  },
+  {
+   "source": "The Numbers",
+   "status": "ok",
+   "new": 0,
+   "total": 47,
+   "note": ""
+  },
+  {
+   "source": "Variety",
+   "status": "ok",
+   "new": 2,
+   "total": 10,
+   "note": ""
+  },
+  {
    "source": "Deadline",
    "status": "ok",
-   "new": 7,
+   "new": 1,
    "total": 12,
    "note": ""
   },
   {
    "source": "The Hollywood Reporter",
    "status": "ok",
-   "new": 4,
+   "new": 1,
    "total": 10,
    "note": ""
   },
   {
    "source": "Rotten Tomatoes",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "total": 62673,
+   "note": ""
   },
   {
    "source": "TheWrap",
-   "status": "error",
-   "new": 0,
-   "total": 0,
-   "note": "ParseError: unbound prefix: line 1747, column 2"
+   "status": "ok",
+   "new": 4,
+   "total": 10,
+   "note": ""
   },
   {
    "source": "Box Office Pro",
@@ -362,31 +367,31 @@
   },
   {
    "source": "Vulture",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "total": 32915,
+   "note": ""
   },
   {
    "source": "The Playlist",
    "status": "ok",
-   "new": 3,
+   "new": 0,
    "total": 25,
    "note": ""
   },
   {
    "source": "JoBlo",
    "status": "ok",
-   "new": 4,
+   "new": 2,
    "total": 30,
    "note": ""
   },
   {
    "source": "SlashFilm",
-   "status": "unchanged",
-   "new": 0,
-   "total": 0,
-   "note": "304, feed badli nahi"
+   "status": "ok",
+   "new": 2,
+   "total": 20,
+   "note": ""
   },
   {
    "source": "Empire",
@@ -398,7 +403,7 @@
   {
    "source": "Total Film (GamesRadar)",
    "status": "ok",
-   "new": 4,
+   "new": 1,
    "total": 30,
    "note": ""
   },
@@ -411,31 +416,31 @@
   },
   {
    "source": "The Futon Critic",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "total": 585,
+   "note": ""
   },
   {
    "source": "TV Guide",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "total": 38,
+   "note": ""
   },
   {
    "source": "Gold Derby",
    "status": "ok",
-   "new": 1,
+   "new": 2,
    "total": 12,
    "note": ""
   },
   {
    "source": "AwardsWatch",
-   "status": "ok",
-   "new": 1,
-   "total": 10,
-   "note": ""
+   "status": "error",
+   "new": 0,
+   "total": 0,
+   "note": "HTTP 415 (bot-block ho sakta hai)"
   },
   {
    "source": "Decider",
@@ -446,10 +451,10 @@
   },
   {
    "source": "JustWatch",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "status": "ok",
+   "new": 6,
+   "total": 320,
+   "note": ""
   },
   {
    "source": "Reelgood",
@@ -460,10 +465,10 @@
   },
   {
    "source": "What's on Netflix",
-   "status": "unchanged",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "304, feed badli nahi"
+   "note": "HTTP 415 (bot-block ho sakta hai)"
   },
   {
    "source": "Trailer Addict",
@@ -475,72 +480,72 @@
   {
    "source": "SpoilerTV",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 25,
    "note": ""
   },
   {
    "source": "Rolling Stone",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 10,
+   "total": 105,
+   "note": ""
   },
   {
    "source": "Vanity Fair",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 4,
+   "total": 78,
+   "note": ""
   },
   {
    "source": "ARY Digital HD (YouTube)",
    "status": "ok",
-   "new": 10,
+   "new": 0,
    "total": 15,
    "note": ""
   },
   {
    "source": "BrieflyShort",
-   "status": "not_due",
+   "status": "baseline",
    "new": 0,
    "total": 0,
-   "note": "daily cadence: check not due"
+   "note": "pehli run: baseline set, queue khaali"
   },
   {
    "source": "Daily Showbiz",
-   "status": "unchanged",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "304, feed badli nahi"
+   "note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "source": "Dawn — Images/ICON",
    "status": "ok",
-   "new": 2,
+   "new": 0,
    "total": 26,
    "note": ""
   },
   {
    "source": "DramaFlight",
-   "status": "error",
-   "new": 0,
-   "total": 0,
-   "note": "URLError: <urlopen error [Errno -2] Name or service not known>"
-  },
-  {
-   "source": "DramaPur",
    "status": "not_due",
    "new": 0,
    "total": 0,
    "note": "6h cadence: check not due"
   },
   {
-   "source": "Dramas.pk",
-   "status": "not_due",
+   "source": "DramaPur",
+   "status": "unchanged",
    "new": 0,
    "total": 0,
-   "note": "12h cadence: check not due"
+   "note": "304, feed badli nahi"
+  },
+  {
+   "source": "Dramas.pk",
+   "status": "ok",
+   "new": 0,
+   "total": 1392,
+   "note": ""
   },
   {
    "source": "Green TV Entertainment (YouTube)",
@@ -552,21 +557,21 @@
   {
    "source": "HAR PAL GEO (YouTube)",
    "status": "ok",
-   "new": 3,
+   "new": 0,
    "total": 15,
    "note": ""
   },
   {
    "source": "HUM TV (YouTube)",
    "status": "ok",
-   "new": 15,
+   "new": 0,
    "total": 15,
    "note": ""
   },
   {
    "source": "Parhlo",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 6,
    "note": ""
   },
@@ -579,10 +584,10 @@
   },
   {
    "source": "Showbiz Secret",
-   "status": "not_due",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "6h cadence: check not due"
+   "note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "source": "HUM TV (official site)",
@@ -593,17 +598,17 @@
   },
   {
    "source": "ARY Digital (official site)",
-   "status": "ok",
-   "new": 0,
-   "total": 13,
-   "note": ""
-  },
-  {
-   "source": "GEO TV",
    "status": "not_due",
    "new": 0,
    "total": 0,
    "note": "12h cadence: check not due"
+  },
+  {
+   "source": "GEO TV",
+   "status": "ok",
+   "new": 0,
+   "total": 100,
+   "note": ""
   },
   {
    "source": "Green Entertainment (official site)",
@@ -642,10 +647,10 @@
   },
   {
    "source": "Dramabeans",
-   "status": "unchanged",
-   "new": 0,
-   "total": 0,
-   "note": "304, feed badli nahi"
+   "status": "ok",
+   "new": 1,
+   "total": 7,
+   "note": ""
   },
   {
    "source": "DramaWiki (D-Addicts)",
@@ -656,59 +661,59 @@
   },
   {
    "source": "HanCinema",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "6h cadence: check not due"
-  },
-  {
-   "source": "Kdrama Kisses",
-   "status": "unchanged",
-   "new": 0,
-   "total": 0,
-   "note": "304, feed badli nahi"
-  },
-  {
-   "source": "MyDramaList",
    "status": "ok",
    "new": 0,
    "total": 30,
    "note": ""
   },
   {
-   "source": "Soompi",
-   "status": "unchanged",
+   "source": "Kdrama Kisses",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "304, feed badli nahi"
+   "note": "HTTP 415 (bot-block ho sakta hai)"
   },
   {
-   "source": "VVIP Times",
-   "status": "ok",
-   "new": 0,
-   "total": 10,
-   "note": ""
-  },
-  {
-   "source": "allkpop",
+   "source": "MyDramaList",
    "status": "ok",
    "new": 1,
    "total": 30,
    "note": ""
   },
   {
+   "source": "Soompi",
+   "status": "ok",
+   "new": 2,
+   "total": 30,
+   "note": ""
+  },
+  {
+   "source": "VVIP Times",
+   "status": "error",
+   "new": 0,
+   "total": 0,
+   "note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+  },
+  {
+   "source": "allkpop",
+   "status": "ok",
+   "new": 2,
+   "total": 30,
+   "note": ""
+  },
+  {
    "source": "Koreaboo",
    "status": "ok",
-   "new": 3,
+   "new": 1,
    "total": 10,
    "note": ""
   },
   {
    "source": "Yonhap News Agency — Entertainment",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "status": "ok",
+   "new": 8,
+   "total": 71,
+   "note": ""
   },
   {
    "source": "British Comedy Guide",
@@ -719,10 +724,10 @@
   },
   {
    "source": "British Period Dramas",
-   "status": "unchanged",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "304, feed badli nahi"
+   "note": "HTTP 415 (bot-block ho sakta hai)"
   },
   {
    "source": "Digital Spy",
@@ -734,28 +739,28 @@
   {
    "source": "Flickering Myth",
    "status": "ok",
-   "new": 0,
+   "new": 1,
    "total": 30,
    "note": ""
   },
   {
    "source": "Geektown",
-   "status": "ok",
+   "status": "error",
    "new": 0,
-   "total": 10,
-   "note": ""
+   "total": 0,
+   "note": "HTTP 415 (bot-block ho sakta hai)"
   },
   {
    "source": "I Talk Telly",
-   "status": "unchanged",
-   "new": 0,
-   "total": 0,
-   "note": "304, feed badli nahi"
+   "status": "ok",
+   "new": 1,
+   "total": 20,
+   "note": ""
   },
   {
    "source": "Radio Times",
    "status": "ok",
-   "new": 3,
+   "new": 0,
    "total": 30,
    "note": ""
   },
@@ -775,36 +780,36 @@
   },
   {
    "source": "Daily Mail — TV & Showbiz",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 33,
+   "total": 84,
+   "note": ""
   },
   {
    "source": "Metro — Entertainment",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 11,
+   "total": 108,
+   "note": ""
   },
   {
    "source": "Mirror — Showbiz",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 41,
+   "total": 129,
+   "note": ""
   },
   {
    "source": "E! News",
    "status": "ok",
-   "new": 2,
+   "new": 3,
    "total": 30,
    "note": ""
   },
   {
    "source": "Just Jared",
    "status": "ok",
-   "new": 3,
+   "new": 4,
    "total": 25,
    "note": ""
   },
@@ -818,30 +823,30 @@
   {
    "source": "TMZ",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 20,
    "note": ""
   },
   {
    "source": "Entertainment Weekly",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
    "total": 0,
-   "note": "daily cadence: check not due"
+   "note": ""
   },
   {
    "source": "Famous Birthdays",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "status": "ok",
+   "new": 2,
+   "total": 24,
+   "note": ""
   },
   {
    "source": "The Famous People",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "total": 73,
+   "note": ""
   },
   {
    "source": "Page Six",
@@ -852,10 +857,10 @@
   },
   {
    "source": "US Weekly",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 31,
+   "total": 66,
+   "note": ""
   },
   {
    "source": "Entertainment Tonight",
@@ -873,31 +878,31 @@
   },
   {
    "source": "HELLO! Pakistan (H! Pakistan Magazine)",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "total": 1,
+   "note": ""
   },
   {
    "source": "HELLO! Magazine",
    "status": "ok",
-   "new": 3,
+   "new": 1,
    "total": 30,
    "note": ""
   },
   {
    "source": "OK! Magazine UK",
    "status": "ok",
-   "new": 0,
+   "new": 1,
    "total": 25,
    "note": ""
   },
   {
    "source": "Oddity Central",
-   "status": "error",
+   "status": "not_due",
    "new": 0,
    "total": 0,
-   "note": "ParseError: syntax error: line 1, column 0"
+   "note": "6h cadence: check not due"
   },
   {
    "source": "Interesting Engineering",
@@ -916,16 +921,16 @@
   {
    "source": "Futurism",
    "status": "ok",
-   "new": 0,
+   "new": 1,
    "total": 30,
    "note": ""
   },
   {
    "source": "ScienceAlert",
-   "status": "unchanged",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "304, feed badli nahi"
+   "total": 10,
+   "note": ""
   },
   {
    "source": "Bored Panda",
@@ -937,35 +942,35 @@
   {
    "source": "Hindustan Times — Trending",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 30,
    "note": ""
   },
   {
    "source": "Storypick",
-   "status": "not_due",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "6h cadence: check not due"
+   "note": "HTTP 415 (bot-block ho sakta hai)"
   },
   {
    "source": "Mangobaaz",
-   "status": "unchanged",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "304, feed badli nahi"
+   "note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "source": "LADbible",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 25,
    "note": ""
   },
   {
    "source": "UNILAD",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 25,
    "note": ""
   },
@@ -979,7 +984,7 @@
   {
    "source": "Billboard",
    "status": "ok",
-   "new": 4,
+   "new": 3,
    "total": 10,
    "note": ""
   },
