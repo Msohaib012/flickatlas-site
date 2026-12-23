@@ -10538,21 +10538,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 1.9
+              "filmynewsnetwork": 2.2
             },
-            "value": 1.9
+            "value": 2.2
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 20
+              "filmynewsnetwork": 25
             },
-            "value": 20
+            "value": 25
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 89
+              "filmynewsnetwork": 125
             },
-            "value": 89
+            "value": 125
           }
         },
         "india": false
