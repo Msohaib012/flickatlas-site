@@ -33,6 +33,42 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-12-21",
+      "date_kind": "release",
+      "id": 1827575,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-20",
+      "date_kind": "release",
+      "id": 1773265,
+      "providers": [
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "name": "Hallmark+ Amazon Channel"
+        },
+        {
+          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "name": "Hallmark+ Apple TV channel"
+        },
+        {
+          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "name": "Hallmark TV Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "date": "2026-12-20",
       "date_kind": "digital",
       "id": 1773280,
@@ -9626,6 +9662,10 @@ window.FA_OTT = {
       "date_kind": "release",
       "id": 72748,
       "providers": [
+        {
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
+        },
         {
           "logo_path": "/vmBE15FtFOa5RDcH5LEy5TftBLI.png",
           "name": "Shahid VIP"

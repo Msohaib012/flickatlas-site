@@ -161,6 +161,139 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-23T01:00:31+00:00"
   },
+  "1ffupnp": {
+    "id": "1ffupnp",
+    "type": "news",
+    "headline": "Kim Seon Ho and Kim Yun Seok Lead tvN's My Ghostly Running Mate",
+    "dek": "A fresh teaser for the upcoming tvN drama My Ghostly Running Mate showcases Kim Yun Seok as a political ghost mentoring Kim Seon Ho's rookie civil servant.",
+    "entities": {
+      "people": [
+        "Kim Seon Ho",
+        "Kim Yun Seok",
+        "E Cha",
+        "Goo Young Jin",
+        "Cha Jae Rim"
+      ],
+      "titles": [
+        "My Ghostly Running Mate",
+        "Bonjour Bakery",
+        "Escape from Mogadishu"
+      ]
+    },
+    "keywords": [
+      "My Ghostly Running Mate",
+      "Kim Seon Ho",
+      "Kim Yun Seok",
+      "My Ghostly Running Mate teaser"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/23095013/My-Ghostly-Running-Mate-6.jpg",
+        "caption": "Kim Seon Ho and Kim Yun Seok Lead tvN's My Ghostly Running Mate",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 00:53:05 +0000"
+  },
+  "pbyr10": {
+    "id": "pbyr10",
+    "type": "news",
+    "headline": "Daniel Radcliffe Sets the Record Straight on Returning to the Wizarding World",
+    "dek": "The iconic actor who brought the Boy Who Lived to life clears the air about whether he will ever step back into the robes for Harry Potter and the Cursed Child.",
+    "entities": {
+      "people": [
+        "Daniel Radcliffe",
+        "Tom Felton",
+        "Rupert Grint",
+        "Sam Roberts",
+        "Albus Severus Potter"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Cursed Child",
+        "Harry Potter and the Deathly Hallows"
+      ]
+    },
+    "keywords": [
+      "Daniel Radcliffe Harry Potter",
+      "Harry Potter and the Cursed Child",
+      "Tom Felton Draco Malfoy",
+      "Rupert Grint Ron Weasley"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/harry-potter-and-the-deathly-hallows-part-2-daniel-radcliffe.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Daniel Radcliffe Sets the Record Straight on Returning to the Wizarding World",
+        "source": "Collider"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 00:45:12 GMT"
+  },
+  "41trvv": {
+    "id": "41trvv",
+    "type": "news",
+    "headline": "Leadership Support and Workplace Dynamics Take Center Stage in Hurmat",
+    "dek": "Recent developments in the television drama highlight workplace mentoring and supportive leadership as a boss drops in to greet a new team member.",
+    "entities": {
+      "people": [
+        "Dananeer Mobeen",
+        "Shahveer Jafry",
+        "Ali Tahir",
+        "Javed Sheikh",
+        "Anoushay Abbasi",
+        "Farah Hussain",
+        "Mohja Kashif",
+        "Raheen Basharat",
+        "Mohammad Ahmed",
+        "Sana Humayun",
+        "Kashif Anwar",
+        "Nadeem Siddique",
+        "Hurmat"
+      ],
+      "titles": [
+        "Hurmat"
+      ]
+    },
+    "keywords": [
+      "Hurmat tv drama",
+      "Dananeer Mobeen Hurmat",
+      "Shahveer Jafry Hurmat",
+      "HUM TV Hurmat episode"
+    ],
+    "images": [],
+    "published": "2026-12-23T00:15:24+00:00"
+  },
+  "er0h59": {
+    "id": "er0h59",
+    "type": "news",
+    "headline": "Hamilton Stars Daveed Diggs and Emmy Raver-Lampman Welcome Second Child",
+    "dek": "The Broadway couple, who met during the original run of Hamilton, have announced the birth of their second son.",
+    "entities": {
+      "people": [
+        "Daveed Diggs",
+        "Emmy Raver-Lampman",
+        "Iddo Goldberg"
+      ],
+      "titles": [
+        "Hamilton",
+        "Snowpiercer"
+      ]
+    },
+    "keywords": [
+      "Daveed Diggs",
+      "Emmy Raver-Lampman",
+      "Hamilton stars second child",
+      "Daveed Diggs Emmy Raver-Lampman baby"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/daveed-diggs-baby.jpg",
+        "caption": "Hamilton Stars Daveed Diggs and Emmy Raver-Lampman Welcome Second Child",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 23:56:28 +0000"
+  },
   "trglkg": {
     "id": "trglkg",
     "type": "news",
@@ -5024,161 +5157,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-21T18:52:39Z"
-  },
-  "8zhtxo": {
-    "id": "8zhtxo",
-    "type": "news",
-    "headline": "The Pitt Season 3 Trailer Drops Ahead of HBO Premiere",
-    "dek": "HBO has unveiled the official trailer for Season 3 of the hit medical drama The Pitt, revealing new shifts, cast changes, and a winter setting.",
-    "entities": {
-      "people": [
-        "Noah Wyle",
-        "Sepideh Moafi",
-        "Patrick Ball",
-        "Katherine LaNasa",
-        "Supriya Ganesh",
-        "Ayesha Harris",
-        "Taylor Dearden",
-        "Fiona Dourif",
-        "Isa Briones",
-        "Gerran Howell",
-        "Shabana Azeez",
-        "R. Scott Gemmill",
-        "Joe Sachs",
-        "Cynthia Adarkwa",
-        "Amanda Marsalis",
-        "Tracy Ifeachor"
-      ],
-      "titles": [
-        "The Pitt",
-        "Dune: Prophecy",
-        "The Rings of Power",
-        "Mortal Kombat II",
-        "Law and Order: SVU",
-        "Scrubs"
-      ]
-    },
-    "keywords": [
-      "The Pitt Season 3",
-      "The Pitt HBO trailer",
-      "Noah Wyle The Pitt",
-      "The Pitt release date"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/noah-wyle_0-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "The Pitt Season 3 Trailer Drops Ahead of HBO Premiere",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 17:30:51 GMT"
-  },
-  "1bf5ur8": {
-    "id": "1bf5ur8",
-    "type": "news",
-    "headline": "Jason Momoa Learns About Shrek 5 Mid-Interview With Co-Star Zendaya",
-    "dek": "During a promotional interview for Dune, Jason Momoa was completely stunned to discover that Shrek 5 is happening and that his co-star Zendaya is part of the cast.",
-    "entities": {
-      "people": [
-        "Jason Momoa",
-        "Zendaya",
-        "Mike Myers",
-        "Eddie Murphy",
-        "Cameron Diaz",
-        "Marcello Hernández",
-        "Skyler Gisondo"
-      ],
-      "titles": [
-        "Shrek 5",
-        "Dune",
-        "Shrek",
-        "Shrek Forever After"
-      ]
-    },
-    "keywords": [
-      "Jason Momoa Shrek 5",
-      "Zendaya Shrek 5 cast",
-      "Jason Momoa Zendaya interview",
-      "Shrek 5 release date"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.mos.cms.futurecdn.net/2RJRy6Ur3iUx6ysJgawN8n-2000-80.jpg",
-        "caption": "Jason Momoa Learns About Shrek 5 Mid-Interview With Co-Star Zendaya",
-        "source": "CinemaBlend"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 17:28:04 +0000"
-  },
-  "1nrzb4p": {
-    "id": "1nrzb4p",
-    "type": "news",
-    "headline": "Tom Holland Recalls Getting Punched in the Back by Paul McCartney and Mistaking Him for Jon Bernthal",
-    "dek": "During a recent cooking series appearance, the Spider-Man star shared a hilarious story about a New York dinner encounter involving a surprise physical greeting from a music legend.",
-    "entities": {
-      "people": [
-        "Tom Holland",
-        "Paul McCartney",
-        "Jon Bernthal",
-        "Sam Holland",
-        "Christopher Nolan",
-        "Robert Downey Jr.",
-        "Sam Mendes"
-      ],
-      "titles": [
-        "Pilgrimage",
-        "The Odyssey",
-        "Spider-Man: Brand New Day"
-      ]
-    },
-    "keywords": [
-      "Tom Holland Paul McCartney",
-      "Tom Holland Jon Bernthal",
-      "Grill the Guest Tom Holland",
-      "Spider-Man Brand New Day cast"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.mos.cms.futurecdn.net/EKcZbMEr8YZWZBpGyyqHmY-2000-80.jpg",
-        "caption": "Tom Holland Recalls Getting Punched in the Back by Paul McCartney and Mistaking Him for Jon Bernthal",
-        "source": "CinemaBlend"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 17:07:12 +0000"
-  },
-  "a4arzl": {
-    "id": "a4arzl",
-    "type": "news",
-    "headline": "Scarlett Johansson Hunts A Satanic Serial Killer In Mike Flanagan's 'The Exorcist: Martyrs' Trailer",
-    "dek": "The Midnight Mass filmmaker reinvents the iconic horror franchise as a supernatural serial-killer procedural, hitting theaters March 12.",
-    "entities": {
-      "people": [
-        "Mike Flanagan",
-        "Scarlett Johansson",
-        "John Leguizamo",
-        "David Gordon Green"
-      ],
-      "titles": [
-        "The Exorcist: Martyrs",
-        "The Exorcist",
-        "The Exorcist: Believer"
-      ]
-    },
-    "keywords": [
-      "The Exorcist: Martyrs",
-      "Mike Flanagan",
-      "Scarlett Johansson",
-      "John Leguizamo",
-      "Father Sunday"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/21115247/exorcist-martyrs-excl.jpg",
-        "caption": "Scarlett Johansson Hunts A Satanic Serial Killer In Mike Flanagan's 'The Exorcist: Martyrs' Trailer",
-        "source": "The Playlist"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 17:00:43 +0000"
   },
   "c9222i": {
     "id": "c9222i",

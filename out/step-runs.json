@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-22T03:52:00Z",
-    "run_id": "50966647985",
-    "status": "success",
-    "checked": {
-     "candidates": 253,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Chiranjeevi Gets Candid About His Retirement Plans; Says 'Nobody Is Letting Me Retire'",
-      "Bigg Boss 20: Qazi Reacts To Salman's 'Gaana Gawa Dunga' Remark; Says 'He Didn't Disrespect Me'",
-      "Anil Kapoor Remembers Late Nana Patekar As 'Welcome' Turns 19 Years",
-      "Disney Allows Avengers: Doomsday Post-Credits Scene In All Showtimes After Fan Complaints",
-      "Mohit Raina reacts to 'Ramayana Part 2' casting rumours",
-      "New trailer dropped for ‘The Exorcist: Martyrs'",
-      "Shankar Mahadevan's son Siddharth gets engaged to longtime girlfriend Aahana Khanna; see romantic proposal pics",
-      "Rajinikanth-starrer Kabali returns to theatres on December 31, 10 years after its release; film gets a shorter cut",
-      "Qazi Touqeer recalls sensing ‘something fishy’ before losing Bigg Boss 20 trophy to Yung DSA",
-      "Raja Bherwani dies at 55: Riteish Deshmukh, Sohail Khan, Sonu Sood mourn actor",
-      "90 Day Florida’s Cast Blew Up Over Yara Rumors, And I’m Not Surprised By Who’s At The Center Of It",
-      "Apple TV’s Overlooked 24-Episode Spy Thriller Is the Perfect Weekend Binge",
-      "Rockstar’s ‘Grand Theft Auto VI’ Is Officially Expanding With an Unexpected New Release",
-      "HBO’s ‘Harry Potter’ Just Ran Into the One Problem Fans Saw Coming",
-      "Blade Runner 2099 Embraces The Philip K. Dick Book That Inspired Ridley Scott",
-      "Best New Comic Books of 2026",
-      "12 Best Avengers: Doomsday Moments That Prove It's Better Than Its 39% Rotten Tomatoes Score, Ranked",
-      "The Boys Has 1 Last Chance To Fix Soldier Boy’s Ridiculous Season 5 Twist",
-      "Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter",
-      "Liam Neeson On Future Of ‘Taken’ Franchise As He Finds Storyline Is “Exhausted”"
-     ],
-     "updated": [],
-     "count": 242,
-     "detail": "251 stories, 0 duplicates removed, 2 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-22T04:51:14Z",
     "run_id": "50975547319",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "308 stories, 0 duplicates removed, 11 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-22T03:52:43Z",
-    "run_id": "50966647985",
+    "run_at": "2026-12-23T02:47:34Z",
+    "run_id": "51231328587",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 304,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Shah Rukh Khan Prepares For The Ultimate Box-Office Test With Upcoming Christmas Release King",
-      "Rockstar Games Partners With Sideshow for Officially Licensed Grand Theft Auto VI Collectibles",
-      "Macaulay Culkin Confirms Adult Kevin McCallister Will Return in New Home Alone Film",
-      "Jay-Z Super Bowl Halftime Teased in New Trailer With Rumi Carter"
+      "Samay slams 'fake news' about 'Love & War' star's 'India’s Got Latent' season 2 episode",
+      "Prabhas stuns with lean new look; netizens react - VIDEO",
+      "Tragedy Khadafi passes away at 55",
+      "Sreenath Bhasi found to have used synthetic drugs",
+      "SRK's 'King' advance booking crosses Rs 55 crore",
+      "'Maatrubhumi' box office collections day 19: Salman Khan starrer reaches Rs. 35.61 cr net in India",
+      "'Love Bite' BO day 5: Santhanam’s zombie comedy reaches Rs. 12.25 cr",
+      "'Vrushakarma' BO day 19: Naga Chaitanya's film earns Rs 36 lakh",
+      "Mamitha Baiju says she was told early on in her career that she had an ugly cry; actor questions why she must always look good on screen",
+      "Mohanlal opens up on his decision to take action against AI misuse of his personality and voice, calls it professional hazard",
+      "I Just Learned David Letterman Would Give An Unusual Gift To Guests If An Interview Went Wrong",
+      "Celebrities Often Get Fit For Roles. Jason Momoa Hitting The Pasta After Is Refreshing",
+      "There’s One Thing I Wish Hallmark’s Christmas Movies Would Do Differently With Their Endings",
+      "Emma Stone’s Four-Word Take On La La Land's Ending Just Answered A Question I’ve Always Had",
+      "'Avengers: Doomsday' Star’s Acclaimed Thriller Officially Removed From 96% of Theaters",
+      "All 5 Avengers Movies, Ranked",
+      "’Yellowstone’s Best Character Is Officially Returning for Taylor Sheridan's Spin-Off",
+      "One of the Best British Shows of the Decade Returns in Less Than a Month",
+      "HBO’s ‘Harry Potter’ Star Pushes Back on Reports He Considered Quitting",
+      "10 Years Later, Prison Break Is Back From the Dead With Reboot Release"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 283,
+     "detail": "304 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-23T02:49:23Z",
+    "run_id": "51231328587",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Kim Seon Ho and Kim Yun Seok Lead tvN's My Ghostly Running Mate",
+      "Daniel Radcliffe Sets the Record Straight on Returning to the Wizarding World",
+      "Hamilton Stars Daveed Diggs and Emmy Raver-Lampman Welcome Second Child",
+      "Leadership Support and Workplace Dynamics Take Center Stage in Hurmat"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-22T03:52:44Z",
-    "run_id": "50966647985",
-    "status": "success",
-    "checked": {
-     "candidates": 758,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 756, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 757, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-22T03:52:53Z",
-    "run_id": "50966647985",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-23T03:00:45Z",
+    "run_id": "51231328587",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 761,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 759, coming 2"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2398,27 +2381,26 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-22T03:52:44Z",
-    "run_id": "50966647985",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-23T03:00:48Z",
+    "run_id": "51231328587",
     "status": "success",
     "checked": {
-     "candidates": 903,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 837 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2832,19 +2814,27 @@
      "detail": "+0 new rows, 14 updated rows, 838 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-23T03:00:45Z",
+    "run_id": "51231328587",
+    "status": "success",
+    "checked": {
+     "candidates": 908,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 840 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3081,32 +3071,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-22T03:52:52Z",
-    "run_id": "50966647985",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Macaulay Culkin Confirms Adult Kevin McCallister Will Return in New Home Alone Film",
-      "Jay-Z Super Bowl Halftime Teased in New Trailer With Rumi Carter",
-      "Shah Rukh Khan Prepares For The Ultimate Box-Office Test With Upcoming Christmas Release King",
-      "Rockstar Games Partners With Sideshow for Officially Licensed Grand Theft Auto VI Collectibles"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3636,19 +3613,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-23T03:00:48Z",
+    "run_id": "51231328587",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Kim Seon Ho and Kim Yun Seok Lead tvN's My Ghostly Running Mate",
+      "Daniel Radcliffe Sets the Record Straight on Returning to the Wizarding World",
+      "Hamilton Stars Daveed Diggs and Emmy Raver-Lampman Welcome Second Child",
+      "Leadership Support and Workplace Dynamics Take Center Stage in Hurmat"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3916,19 +3906,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4234,31 +4224,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-22T03:52:43Z",
-    "run_id": "50966647985",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 242 still unprocessed; today by category: movies 3/6, tv_dramas 1/4, episodes 0/2, box_office 1/6, celebrities_events 4/5, upcoming_releases 3/4, ott_streaming 2/4, trailers 0/3, awards 1/2, music_ost 0/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan Prepares For The Ultimate Box-Office Test With Upcoming Christmas Release King",
-      "Rockstar Games Partners With Sideshow for Officially Licensed Grand Theft Auto VI Collectibles",
-      "Macaulay Culkin Confirms Adult Kevin McCallister Will Return in New Home Alone Film",
-      "Jay-Z Super Bowl Halftime Teased in New Trailer With Rumi Carter"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4759,19 +4737,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-23T02:49:22Z",
+    "run_id": "51231328587",
+    "status": "success",
+    "checked": {
+     "candidates": 10,
+     "detail": "news queue items drafted this run; 283 still unprocessed; today by category: movies 3/6, tv_dramas 4/4, episodes 0/2, box_office 1/6, celebrities_events 2/5, upcoming_releases 1/4, ott_streaming 0/4, trailers 1/3, awards 0/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Kim Seon Ho and Kim Yun Seok Lead tvN's My Ghostly Running Mate",
+      "Daniel Radcliffe Sets the Record Straight on Returning to the Wizarding World",
+      "Hamilton Stars Daveed Diggs and Emmy Raver-Lampman Welcome Second Child",
+      "Leadership Support and Workplace Dynamics Take Center Stage in Hurmat"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5085,24 +5075,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 7,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5442,24 +5427,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 18,
+     "count": 2,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5794,19 +5779,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 23,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6056,19 +6046,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6303,19 +6293,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6597,22 +6587,22 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
     "run_at": "2026-12-22T05:01:14Z",
     "run_id": "50975547319",
     "status": "skipped",
@@ -6839,22 +6829,33 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-23T03:00:44Z",
+    "run_id": "51231328587",
+    "status": "success",
+    "checked": {
+     "candidates": 1826,
+     "processed": 1826,
+     "succeeded": 1826,
+     "failed": 0,
+     "already_have_providers": 511,
+     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 1826
+    },
+    "reason": null
    }
   ],
   "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-12-22T05:01:14Z",
     "run_id": "50975547319",
     "status": "success",
@@ -7081,45 +7082,22 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
-    "run_at": "2026-12-22T03:52:51Z",
-    "run_id": "50966647985",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "keyword refresh: 15 articles, sources {'gemini': 15}"
-    },
-    "changed": {
-     "added": [],
-     "updated": [
-      "What the Oscar Short Lists Reveal About the Best-Picture Race",
-      "Adhure Hum Adhure Tum Trailer Out: Imran Khan Returns To Rom-Coms With Bhumi Ped",
-      "Firoz A. Nadiadwallah Reportedly Plans Grand Mahabharata Adaptation With Interna",
-      "Hannah Brown Wins The Circle Season 8 and Takes Home $100,000 Grand Prize",
-      "Dunesday Mania Grips Box Office As Avengers Doomsday And Dune Part Three Pull In",
-      "Marvel Actor Salaries Exposed: Discover the Franchise's Biggest Earners and Nine",
-      "Dune Part Three China Screenings Halted Following Costume Controversy",
-      "Mamitha Baiju Addresses Casting Rumors For Ram Charan And Sukumar Collaboration",
-      "Shah Rukh Khan dismisses box office fear regarding King clash with Avengers Doom",
-      "A Look Back at the Most Memorable K-Drama Superlatives and Character Journeys of",
-      "Dune: Part Three Box Office Collection Day 1: Timothée Chalamet Starrer Earns Rs",
-      "BTS Lands Their New Record on NME's Top Albums of the Year Compilation",
-      "Skydance and Xbox Partner for New Halo and Warcraft Screen Adaptations",
-      "Skydance and Xbox Deepen Collaboration to Bring Halo to the Big Screen and Warcr",
-      "Amitabh Bachchan faces fresh death threat sent via Nagpur Court email targeting "
-     ],
-     "count": 15
-    },
-    "reason": null
-   },
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
     "run_at": "2026-12-22T05:01:14Z",
     "run_id": "50975547319",
     "status": "skipped",
@@ -7342,6 +7320,16 @@
     "category": "Trending News",
     "run_at": "2026-12-23T02:06:29Z",
     "run_id": "51222232516",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7881,16 +7869,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-22T05:01:14Z",
     "run_id": "50975547319",
     "status": "skipped",
@@ -8127,19 +8105,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-22T03:53:03Z",
-    "run_id": "50966647985",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8374,8 +8352,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-23T03:00:58Z",
+    "run_id": "51231328587",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-23T02:06:29Z"
+ "updated_at": "2026-12-23T03:00:58Z"
 }
