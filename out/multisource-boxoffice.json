@@ -10514,21 +10514,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 2.4
+              "filmynewsnetwork": 2.6
             },
-            "value": 2.4
+            "value": 2.6
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 7
+              "filmynewsnetwork": 13
             },
-            "value": 7
+            "value": 13
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 36
+              "filmynewsnetwork": 76
             },
-            "value": 36
+            "value": 76
           }
         },
         "india": false
