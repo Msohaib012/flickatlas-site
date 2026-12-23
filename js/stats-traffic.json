@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-23T10:09:09Z",
+  "generated": "2026-12-23T10:44:41Z",
   "realtime": {
-    "active_users": 14
+    "active_users": 18
   },
   "today": {
-    "users": 163,
-    "pageviews": 170,
-    "sessions": 163,
-    "avg_session_seconds": 4.9
+    "users": 197,
+    "pageviews": 202,
+    "sessions": 197,
+    "avg_session_seconds": 4.6
   },
   "last7": {
-    "users": 4590,
-    "pageviews": 4695,
-    "sessions": 4764,
+    "users": 4624,
+    "pageviews": 4727,
+    "sessions": 4797,
     "avg_session_seconds": 5.5
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 2817,
-      "avg_time_seconds": 3.6
+      "views": 2837,
+      "avg_time_seconds": 3.5
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 845,
+      "views": 851,
       "avg_time_seconds": 4.3
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 4560,
-      "users": 4414
+      "sessions": 4590,
+      "users": 4446
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 168,
-      "users": 165
+      "sessions": 171,
+      "users": 168
     },
     {
       "source": "instagram.com",
@@ -125,11 +125,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1429
+      "users": 1447
     },
     {
       "country": "Singapore",
-      "users": 842
+      "users": 847
     },
     {
       "country": "Brazil",
@@ -141,7 +141,7 @@
     },
     {
       "country": "Indonesia",
-      "users": 252
+      "users": 260
     },
     {
       "country": "Hong Kong",
@@ -153,11 +153,11 @@
     },
     {
       "country": "China",
-      "users": 181
+      "users": 183
     },
     {
       "country": "Germany",
-      "users": 129
+      "users": 130
     },
     {
       "country": "Pakistan",
@@ -167,7 +167,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 4540
+      "users": 4574
     },
     {
       "device": "mobile",
