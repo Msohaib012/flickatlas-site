@@ -3750,6 +3750,30 @@
           "sacnilk": 28.15
         }
       },
+      "70": {
+        "date": "2026-12-23",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 0.1
+            },
+            "value": 0.1
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 20
+            },
+            "value": 20
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 5
+            },
+            "value": 5
+          }
+        },
+        "india": false
+      },
       "8": {
         "ai_first": false,
         "collection_currency": "USD",
@@ -10514,21 +10538,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 2.6
+              "filmynewsnetwork": 1.9
             },
-            "value": 2.6
+            "value": 1.9
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 13
+              "filmynewsnetwork": 20
             },
-            "value": 13
+            "value": 20
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 76
+              "filmynewsnetwork": 89
             },
-            "value": 76
+            "value": 89
           }
         },
         "india": false

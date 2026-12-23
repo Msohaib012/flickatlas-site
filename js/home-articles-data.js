@@ -45,6 +45,50 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 23 Dec 2026 15:40:25 +0200"
   },
+  "f5i7bh": {
+    "id": "f5i7bh",
+    "type": "news",
+    "headline": "Dil Darwaish Episode 05 Promo Drops Ahead of Television Broadcast",
+    "dek": "The promotional clip for the fifth episode of the television drama Dil Darwaish has been released, highlighting an upcoming broadcast on Har Pal Geo.",
+    "entities": {
+      "people": [
+        "AbdullahKadwani",
+        "AsadQureshi",
+        "ShehrazadeSheikh",
+        "JahanzebQamar",
+        "MadihaImam",
+        "AaghaAli",
+        "RahatGhani",
+        "KinzaMalik",
+        "AdnanJaffar",
+        "TaraMahmood",
+        "ZainAfzal",
+        "MahamAmir",
+        "HamzaAli",
+        "MominDurrani",
+        "RabiaRizwan",
+        "MuhammadHunbal"
+      ],
+      "titles": [
+        "Dil Darwaish"
+      ]
+    },
+    "keywords": [
+      "Dil Darwaish",
+      "Dil Darwaish Episode 05",
+      "MadihaImam",
+      "AaghaAli",
+      "Har Pal Geo"
+    ],
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/yIfVFDS5w7k/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&amp;rs=AOn4CLDe9HABMkNxcCJNjnsr-7yxfygpcA",
+        "caption": "Dil Darwaish Episode 05 Promo Drops Ahead of Television Broadcast",
+        "source": "HAR PAL GEO (YouTube)"
+      }
+    ],
+    "published": "2026-12-23T11:47:51+00:00"
+  },
   "17btb3m": {
     "id": "17btb3m",
     "type": "news",
@@ -97,6 +141,80 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 23 Dec 2026 11:45:20 GMT"
+  },
+  "8osyb5": {
+    "id": "8osyb5",
+    "type": "news",
+    "headline": "Prime Video Confirms Season 2 Release Date for American Gladiators Reboot",
+    "dek": "The action-packed competition series hosted by WWE star Mike The Miz is returning to Amazon Prime Video for a second season with all episodes dropping at once.",
+    "entities": {
+      "people": [
+        "Mike The Miz Mizanin",
+        "Rocsi Diaz",
+        "Johnny Ferraro",
+        "Daniel Calin",
+        "Barry Poznick"
+      ],
+      "titles": [
+        "American Gladiators"
+      ]
+    },
+    "keywords": [
+      "American Gladiators Season 2",
+      "Mike The Miz American Gladiators",
+      "Prime Video American Gladiators release date",
+      "Rocsi Diaz American Gladiators"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/The-Miz.jpg?resize=1200,630",
+        "caption": "Prime Video Confirms Season 2 Release Date for American Gladiators Reboot",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 11:45:00 +0000"
+  },
+  "3wv6ji": {
+    "id": "3wv6ji",
+    "type": "news",
+    "headline": "Marvel Cinematic Universe to Conclude Multiverse Saga and Return to Single Timeline Following Secret Wars",
+    "dek": "Kevin Feige confirms that the upcoming Avengers film will wrap up the multiverse era, paving the way for a simplified storytelling approach where character choices carry direct consequences.",
+    "entities": {
+      "people": [
+        "Kevin Feige",
+        "Ryan Gosling",
+        "Ryan Coogler",
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "titles": [
+        "Avengers: Secret Wars",
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "Loki",
+        "WandaVision",
+        "Spider-Man: No Way Home",
+        "Doctor Strange in the Multiverse of Madness",
+        "Deadpool and Wolverine",
+        "Ghost Rider",
+        "Black Panther 3",
+        "X-Men"
+      ]
+    },
+    "keywords": [
+      "Avengers Secret Wars",
+      "Kevin Feige multiverse",
+      "Avengers Doomsday box office",
+      "Marvel cinematic universe reset"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/how-avengers-secret-wars-could-save-marvel-after-doomsday--not-just-its-heroes-222432579-16x9_1.jpg?VersionId=a4mhnVqRplwghPytYKMEECJqJ9avyEp4",
+        "caption": "Marvel Cinematic Universe to Conclude Multiverse Saga and Return to Single Timeline Following Secret Wars",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 17:10:14 +0530"
   },
   "1kp10uz": {
     "id": "1kp10uz",
@@ -226,6 +344,78 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-23T10:44:29Z"
+  },
+  "6pves9": {
+    "id": "6pves9",
+    "type": "news",
+    "headline": "Inside the Holiday Viewing Habits of Anonymous Awards Voters",
+    "dek": "An exclusive panel of anonymous industry voters shares how they manage the massive surge of eligible films, their thoughts on post-screening Q&As, and the sleeper hits they believe deserve recognition this season.",
+    "entities": {
+      "people": [
+        "Sophie Okonedo",
+        "John Madden",
+        "Rhys Ifans",
+        "John Turturro",
+        "Anthony Ippolito",
+        "Jesse Eisenberg",
+        "Julianne Moore",
+        "Lance Hammer",
+        "Pawel Pawlikowski",
+        "Lukas Dhont",
+        "Clio Barnard"
+      ],
+      "titles": [
+        "The Death Of Robin Hood",
+        "Club Kid",
+        "Tutu",
+        "Minotaur",
+        "All Of A Sudden",
+        "Ben’Imana",
+        "La Gradiva",
+        "Queer Edward II",
+        "Mouse",
+        "Clarissa",
+        "You Can See Everything",
+        "The Further Mis-Adventures Of Cliff Booth",
+        "Queen At Sea",
+        "Ballast",
+        "Everytime",
+        "La Bola Negra",
+        "Fatherland",
+        "Dune: Part Three",
+        "Filipiñana",
+        "California Schemin",
+        "Possible Love",
+        "Musk",
+        "Elsinore",
+        "Everest: The Other Side",
+        "I See Buildings Fall Like Lightning",
+        "Ink",
+        "Primetime",
+        "Onwards And Sideways",
+        "The Only Living Pickpocket In New York",
+        "Paper Tiger",
+        "The Invite",
+        "Coward",
+        "Project Hail Mary",
+        "The Odyssey",
+        "I Play Rocky"
+      ]
+    },
+    "keywords": [
+      "awards voter panel hidden gems",
+      "bafta viewing priorities films",
+      "awards season anonymous voters",
+      "holiday viewing list movies"
+    ],
+    "images": [
+      {
+        "url": "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/1/5/6/1495156_awardswhispers_red_152349.jpg",
+        "caption": "Inside the Holiday Viewing Habits of Anonymous Awards Voters",
+        "source": "Screen Daily"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 10:20:00 GMT"
   },
   "13vrnrj": {
     "id": "13vrnrj",
@@ -4913,175 +5103,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 22 Dec 2026 06:39:38 +0000"
-  },
-  "wjtcau": {
-    "id": "wjtcau",
-    "type": "news",
-    "headline": "Taapsee Pannu and Sakshi Tanwar to Headline Prime Video Crime Drama Baawri",
-    "dek": "The acclaimed actors join forces for a rural Rajasthan-set thriller produced by Anubhav Sinha and directed by Anupam Sinha and Maqbool Khan.",
-    "entities": {
-      "people": [
-        "Taapsee Pannu",
-        "Sakshi Tanwar",
-        "Anubhav Sinha",
-        "Anupam Sinha",
-        "Maqbool Khan",
-        "Dhrub Kumar Dubey",
-        "Sagar Ravindra Shirgaonkar",
-        "Manoj Tripathi",
-        "Saurabh Shukla",
-        "Nikhil Madhok"
-      ],
-      "titles": [
-        "Baawri",
-        "Jolly LLB",
-        "Mulk",
-        "Thappad",
-        "Assi",
-        "Mirzapur",
-        "Paatal Lok",
-        "The Family Man"
-      ]
-    },
-    "keywords": [
-      "Baawri Prime Video",
-      "Taapsee Pannu Baawri",
-      "Sakshi Tanwar Baawri",
-      "Anubhav Sinha Baawri"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/Baawri-poster.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "Taapsee Pannu and Sakshi Tanwar to Headline Prime Video Crime Drama Baawri",
-        "source": "Variety"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 06:24:00 +0000"
-  },
-  "ayjeuv": {
-    "id": "ayjeuv",
-    "type": "news",
-    "headline": "A2O LITE, i-dle's Soyeon, and Kian84 to Perform Special Sets at the 2026 MBC Entertainment Awards",
-    "dek": "The upcoming year-end ceremony has confirmed high-profile celebratory performances, featuring rookie group sensation A2O LITE and a unique collaboration between Soyeon and Kian84.",
-    "entities": {
-      "people": [
-        "Soyeon",
-        "Kian84",
-        "Kwak Bum",
-        "Yoo Young Woo",
-        "Lee Sun Min",
-        "Jun Hyun Moo",
-        "Jang Do Yeon",
-        "Minami",
-        "WONI",
-        "Lee Soo Man",
-        "Rada"
-      ],
-      "titles": [
-        "A2O LITE",
-        "i-dle",
-        "RESCENE",
-        "NewJeans",
-        "ILLIT",
-        "A2O MAY",
-        "A2O SOUL"
-      ]
-    },
-    "keywords": [
-      "A2O LITE",
-      "Soyeon Kian84 Toesahalgeyeo",
-      "2026 MBC Entertainment Awards",
-      "A2O LITE NEON Melon chart"
-    ],
-    "images": [
-      {
-        "url": "https://www.allkpop.com/upload/2026/12/content/212051/1797904286-hdr.jpg",
-        "caption": "A2O LITE, i-dle's Soyeon, and Kian84 to Perform Special Sets at the 2026 MBC Entertainment Awards",
-        "source": "allkpop"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 01:00:00 EST"
-  },
-  "18ixi3h": {
-    "id": "18ixi3h",
-    "type": "news",
-    "headline": "Shah Rukh Khan-starrer King races past ₹30 crore in advance bookings ahead of Christmas release",
-    "dek": "Shah Rukh Khan returns to the big screen with King, pulling in strong pre-sales ahead of its December 24 premiere while chasing previous blockbuster benchmarks.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Siddharth Anand",
-        "Abhishek Bachchan",
-        "Anil Kapoor",
-        "Deepika Padukone",
-        "Rani Mukerji",
-        "Jackie Shroff",
-        "Arshad Warsi",
-        "Jaideep Ahlawat",
-        "Raghav Juyal",
-        "Abhay Verma",
-        "Monica Yadav"
-      ],
-      "titles": [
-        "King",
-        "Dunki",
-        "Jawan",
-        "Pathaan",
-        "Léon: The Professional"
-      ]
-    },
-    "keywords": [
-      "King film advance bookings",
-      "Shah Rukh Khan King release date",
-      "King box office collection",
-      "Siddharth Anand King movie"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/22/1600x900/logo/Screenshot_2026-12-22_110824_1797917917912_Qkdk_1797917923139_ndxc_7537d3bd-3778-4a2f-b828-d5304884ae5c_qSWe.png",
-        "caption": "Shah Rukh Khan-starrer King races past ₹30 crore in advance bookings ahead of Christmas release",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 11:26:42 +0530"
-  },
-  "jemj05": {
-    "id": "jemj05",
-    "type": "news",
-    "headline": "Game Of Thrones: Dragonfire Officially Confirms Aemond Targaryen As The One Eyed King",
-    "dek": "Warner Bros. Games and HBO have announced the upcoming addition of Aemond Targaryen to their popular 4X strategy role-playing mobile game.",
-    "entities": {
-      "people": [
-        "James Lynch",
-        "George RR Martin",
-        "Aemond Targaryen",
-        "King Viserys I",
-        "Queen Alicent Hightower",
-        "Queen Visenya"
-      ],
-      "titles": [
-        "Game Of Thrones",
-        "House of the Dragon",
-        "A Knight of the Seven Kingdoms",
-        "The Winds of Winter",
-        "Game Of Thrones: Dragonfire"
-      ]
-    },
-    "keywords": [
-      "Game Of Thrones Dragonfire",
-      "Aemond Targaryen One Eyed King",
-      "House of the Dragon game",
-      "Warner Bros Games mobile"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/game-of-thrones-dragonfire-announcement-trailer.png?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Game Of Thrones: Dragonfire Officially Confirms Aemond Targaryen As The One Eyed King",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 05:30:19 GMT"
   },
   "1nrzb4p": {
     "id": "1nrzb4p",
