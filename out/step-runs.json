@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-22T13:51:57Z",
-    "run_id": "51074165839",
-    "status": "success",
-    "checked": {
-     "candidates": 343,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "End Of Friendship? Did ScoutOP Unfollow Yung DSA On Instagram? Qazi & MC Stan Now In His Following List",
-      "Vrushakarma OTT Release Date And Platform: When & Where To Watch Naga Chaitanya's Mystery Thriller Film Online",
-      "King Tickets Advance Booking (Day 1): Mumbai Vs Kolkata Vs Delhi; Which City Is Leading In Pre-Sales?",
-      "Idupu Kayitham Box Office Collection Day 11: Holds Strong On 2nd Monday, Beats Nari Nari Naduma Murari",
-      "King Worldwide Box Office Advance Booking: Shah Rukh Khan Has Already Delivered The 4th Biggest Opener Of 2026, Axing Border 2!",
-      "Eetha Worldwide Box Office: 2nd Highest & 7th Highest Grosser For Laxman Utekar & Shraddha Kapoor’s Career, 6th Highest For Maddock Films Post-COVID!",
-      "King North America Box Office Advance Booking Day 1: Shah Rukh Khan Surpasses Opening Day Pre-Sales Of All His Post-COVID Releases In USA!",
-      "Ebenezer Box Office: Johnny Depp’s Film Finally Outgrosses Avengers: Endgame Encore Worldwide!",
-      "Aahana Kumra wishes rumoured BF Danish Pandor aka 'Dhurandhar's Uzair on his birthday",
-      "Bhumi Pednekar buys a luxury apartment for Rs 5 crore in Andheri West - Report",
-      "Fahadh Faasil's 'Asareeri' gets adults-only rating in Singapore",
-      "Mohanlal explains why he moved Delhi High Court over personality rights: 'Someone starts...'",
-      "Naseeruddin Shah recalls strained relationship with father, wasn't there for his burial",
-      "Who was Bollu Venkata Krishna Rao? Telugu actor passes away at 86",
-      "Simi Garewal reveals Ratan Tata was the first man she dated: 'I knew he cared for me'",
-      "In 1984, Jane Seymour bought her 14 acre estate; now its back on the market for $15.8M",
-      "Madhur Bhandarkar says Naseeruddin Shah's comment on kicking Dhurandhar maker is completely inappropriate",
-      "Rakesh Bedi reacts to Naseeruddin Shah's ‘will kick the guy out if offered a film like Dhurandhar’ jibe, asks ‘Who offered him a role?’",
-      "Fahadh Faasil's Asareeri rated 21+ by Singapore certification board; fans surprised by C Prem Kumar's ‘violence and gore’ turn",
-      "Lee Byung Hun, Han Ji Min lead The Americans' remake The Koreans; Park Seo Joon, Nam Joo Hyuk, Suzy headline Disney+'s star-studded 2027 K-drama slate"
-     ],
-     "updated": [],
-     "count": 322,
-     "detail": "326 stories, 1 duplicates removed, 17 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-22T14:52:20Z",
     "run_id": "51087361068",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "313 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-22T13:53:28Z",
-    "run_id": "51074165839",
+    "run_at": "2026-12-23T13:51:54Z",
+    "run_id": "51348351763",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 342,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Exploring Taylor Sheridan's Acclaimed Television Universes",
-      "Irina Shayk Stuns in Black Dress by Magic Atelier",
-      "Analyzing the Oscar Odds and Awards Season Journey for Luca Guadagnino's 'Artificial'",
-      "Salman Khan Hosted Bigg Boss 20 Crosses 200 Crore Watch Hours on JioHotstar"
+      "SCOOP: Monster to be Salman Khan's first A Rated film since Wanted; insiders promise OG Salman Khan experience",
+      "Koffee With Karan Season 9 Ep11 Release Time: Samay Raina Roasts KJo; Here’s When Full Episode Will Stream",
+      "Bigg Boss 20 Success Party: Bouncers Stop Ajaz Khan From Entering? Viral Video Triggers 'Uninvited' Jokes",
+      "Maatrubhumi Worldwide Box Office: Records An Undesirable Feat Among Post-COVID December First-Week Releases",
+      "5 Most Expensive MCU Superhero Suits & Their Real-Life Price Tags That Could Make Even Tony Stark Think Twice!",
+      "King Advance Booking: Shah Rukh Khan starrer on course to Rs. 20 Cr plus advance for first day, Set for a very good opening",
+      "Inji Vellam 2nd Single Cuckoo: AR Rahman serenades with romantic number from Vijay Sethupathi, Sai Pallavi starrer",
+      "Asareeri Plot: Fahadh Faasil’s film with 96 director to tell a tale of violent revenge by a mysterious woman? Find out",
+      "6 Tamil, Telugu OTT Releases to Watch This Week: Naga Chaitanya’s Vrushakarma, Vishaka to Aakasamlo Oka Tara",
+      "Dune Part 3 Box Office: Timothée Chalamet's film collects Rs 3 crore on Tuesday, grosses Rs 32 crore in 5 days",
+      "Eetha Box Office: Shraddha Kapoor starrer records 25 per cent spike on 3rd Tuesday, nets Rs 123 crore in 19 days",
+      "Megaverse on OTT: Kamal Haasan recalls 1st impression of Chiranjeevi, says ‘Thought he was a bodybuilder’",
+      "EXCLUSIVE: Yung DSA reveals about Bigg Boss 20, friendship with ScoutOP, missing Arishfa Khan; Says ‘I can’t believe that...’",
+      "Avengers Doomsday Box Office Collections: Holds well on Tuesday soaring to Rs. 466 Cr in six days",
+      "Dhurandhar Bags Four Awards as Jio Studios Wins Game-Changer Honour for Second Straight Year",
+      "King Box Office: Siddharth Anand Must Outgross Pathaan by Rs 183 Cr to Overtake Aditya Dhar for No. 2 Among 2026's Directors",
+      "Why Reducing Aditya Dhar's Dhurandhar to a Propaganda Film May Be Unfair",
+      "Ashoke Pandit slams Naseeruddin for comments on 'Dhurandhar', calls it 'insecurity'",
+      "Pa Ranjith says Arivu was wrong to speak about SA NA and Aadhi publicly",
+      "Pak actor Nadia Afgan from 'Dar-e-Nijaat' opens up about losing out on two Indian Punjabi films"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 317,
+     "detail": "324 stories, 2 duplicates removed, 18 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-23T13:52:31Z",
+    "run_id": "51348351763",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan's Next Action Venture Monster Set to Break Censor Trend With Adult Rating",
+      "The Master and Margarita Movie Cleared for US Theatrical Release After Avoiding Russian Censorship",
+      "Ajaz Khan Stopped By Bouncers at Bigg Boss 20 Success Bash in Viral Video",
+      "Curry Barker Returns With New Horror Comedy 'Anything but Ghosts' Trailer"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-22T13:53:29Z",
-    "run_id": "51074165839",
-    "status": "success",
-    "checked": {
-     "candidates": 759,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 757, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 759, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-22T13:53:32Z",
-    "run_id": "51074165839",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-23T13:52:31Z",
+    "run_id": "51348351763",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 761,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 759, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2421,27 +2404,33 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-23T14:06:44Z",
+    "run_id": "51348351763",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "gy8vad",
+      "1oup6l5",
+      "1x4g4f8",
+      "19n59yw",
+      "1ij4ehl",
+      "1at7ejf"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-22T13:53:29Z",
-    "run_id": "51074165839",
-    "status": "success",
-    "checked": {
-     "candidates": 906,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 838 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2855,19 +2844,27 @@
      "detail": "+0 new rows, 12 updated rows, 841 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-23T14:06:23Z",
+    "run_id": "51348351763",
+    "status": "success",
+    "checked": {
+     "candidates": 911,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 841 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3104,32 +3101,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-23T14:06:51Z",
+    "run_id": "51348351763",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-22T13:53:31Z",
-    "run_id": "51074165839",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Exploring Taylor Sheridan's Acclaimed Television Universes",
-      "Irina Shayk Stuns in Black Dress by Magic Atelier",
-      "Analyzing the Oscar Odds and Awards Season Journey for Luca Guadagnino's 'Artificial'",
-      "Salman Khan Hosted Bigg Boss 20 Crosses 200 Crore Watch Hours on JioHotstar"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3656,26 +3640,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-23T14:06:42Z",
+    "run_id": "51348351763",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan's Next Action Venture Monster Set to Break Censor Trend With Adult Rating",
+      "Ajaz Khan Stopped By Bouncers at Bigg Boss 20 Success Bash in Viral Video",
+      "Curry Barker Returns With New Horror Comedy 'Anything but Ghosts' Trailer",
+      "The Master and Margarita Movie Cleared for US Theatrical Release After Avoiding Russian Censorship"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-22T13:52:01Z",
-    "run_id": "51074165839",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3936,19 +3926,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-23T13:51:58Z",
+    "run_id": "51348351763",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4260,31 +4257,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-23T14:06:51Z",
+    "run_id": "51348351763",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-22T13:53:28Z",
-    "run_id": "51074165839",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 322 still unprocessed; today by category: movies 8/6, tv_dramas 7/4, episodes 1/2, box_office 9/6, celebrities_events 9/5, upcoming_releases 7/4, ott_streaming 9/4, trailers 3/3, awards 3/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Exploring Taylor Sheridan's Acclaimed Television Universes",
-      "Irina Shayk Stuns in Black Dress by Magic Atelier",
-      "Analyzing the Oscar Odds and Awards Season Journey for Luca Guadagnino's 'Artificial'",
-      "Salman Khan Hosted Bigg Boss 20 Crosses 200 Crore Watch Hours on JioHotstar"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4785,19 +4770,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-23T13:52:30Z",
+    "run_id": "51348351763",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 317 still unprocessed; today by category: movies 5/6, tv_dramas 14/4, episodes 1/2, box_office 6/6, celebrities_events 14/5, upcoming_releases 4/4, ott_streaming 4/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan's Next Action Venture Monster Set to Break Censor Trend With Adult Rating",
+      "The Master and Margarita Movie Cleared for US Theatrical Release After Avoiding Russian Censorship",
+      "Ajaz Khan Stopped By Bouncers at Bigg Boss 20 Success Bash in Viral Video",
+      "Curry Barker Returns With New Horror Comedy 'Anything but Ghosts' Trailer"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5111,24 +5108,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-23T13:53:50Z",
+    "run_id": "51348351763",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 82,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5468,24 +5467,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-23T14:06:51Z",
+    "run_id": "51348351763",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 14,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5825,19 +5824,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-23T14:06:51Z",
+    "run_id": "51348351763",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 29,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6087,19 +6091,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
+    "run_at": "2026-12-23T14:06:51Z",
+    "run_id": "51348351763",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6334,19 +6338,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-23T14:06:51Z",
+    "run_id": "51348351763",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6628,19 +6632,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-23T14:06:51Z",
+    "run_id": "51348351763",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6881,19 +6885,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-23T14:06:51Z",
+    "run_id": "51348351763",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7123,19 +7127,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-23T14:06:51Z",
+    "run_id": "51348351763",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7388,31 +7392,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-23T14:06:51Z",
+    "run_id": "51348351763",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-21T15:55:20Z",
-    "run_id": "50838665981",
-    "status": "success",
-    "checked": {
-     "candidates": 716,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 702"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7917,19 +7909,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-23T13:52:51Z",
+    "run_id": "51348351763",
+    "status": "success",
+    "checked": {
+     "candidates": 721,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 707"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8169,19 +8173,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-22T13:53:42Z",
-    "run_id": "51074165839",
+    "run_at": "2026-12-23T14:06:51Z",
+    "run_id": "51348351763",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8416,8 +8420,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-23T14:06:51Z",
+    "run_id": "51348351763",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-23T12:56:17Z"
+ "updated_at": "2026-12-23T14:06:51Z"
 }
