@@ -157,6 +157,175 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 23 Dec 2026 13:30:36 +0000"
   },
+  "cdv1k9": {
+    "id": "cdv1k9",
+    "type": "news",
+    "headline": "Stephen Graham Breaks Down The Intense 'Nocturne' Finale And Teases Potential Season 2 Return",
+    "dek": "The star of the serial killer thriller discusses Jurek Walter's ambiguous fate, working with young cast members, and the show's early renewal.",
+    "entities": {
+      "people": [
+        "Stephen Graham",
+        "Hannah Walters",
+        "Liev Schreiber",
+        "Rowan Joffé",
+        "John Hlavin",
+        "Zazie",
+        "Chrissy Metz",
+        "Landon",
+        "Owen Cooper",
+        "Poorna Jagannathan",
+        "Karl",
+        "Rory"
+      ],
+      "titles": [
+        "Nocturne",
+        "Lazarus",
+        "Adolescence"
+      ]
+    },
+    "keywords": [
+      "Nocturne finale",
+      "Stephen Graham Nocturne",
+      "Jurek Walter fate",
+      "Nocturne Season 2"
+    ],
+    "images": [
+      {
+        "url": "https://decider.com/wp-content/uploads/2026/12/stephen-graham_c552e8.jpg?quality=75&amp;strip=all&amp;w=680&amp;h=356&amp;crop=1",
+        "caption": "Stephen Graham Breaks Down The Intense 'Nocturne' Finale And Teases Potential Season 2 Return",
+        "source": "Decider"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 08:30:00 -0500"
+  },
+  "1rcu8r6": {
+    "id": "1rcu8r6",
+    "type": "news",
+    "headline": "Siddharth Anand Eyes Major Box Office Milestones with the Release of Shah Rukh Khan Starrer King",
+    "dek": "As Shah Rukh Khan's King hits theatres, director Siddharth Anand has a chance to climb the 2026 filmmaker rankings and approach the Rs 3,000 crore cumulative worldwide club.",
+    "entities": {
+      "people": [
+        "Siddharth Anand",
+        "Shah Rukh Khan",
+        "Nitesh Tiwari",
+        "Aditya Dhar",
+        "Abhishek Pathak",
+        "Vishal Chaturvedi",
+        "Anurag Singh"
+      ],
+      "titles": [
+        "King",
+        "Pathaan",
+        "Ramayana",
+        "Dhurandhar 2",
+        "Drishyam 3",
+        "Hanuman Ansh",
+        "Border 2",
+        "Bang Bang",
+        "Dunki"
+      ]
+    },
+    "keywords": [
+      "King film",
+      "Siddharth Anand",
+      "Shah Rukh Khan King",
+      "King box office 2026"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029312.jpg",
+        "caption": "Siddharth Anand Eyes Major Box Office Milestones with the Release of Shah Rukh Khan Starrer King",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 12:51:31 +0000"
+  },
+  "bb7lu6": {
+    "id": "bb7lu6",
+    "type": "news",
+    "headline": "Jeremy Saulnier Aims for a Generational Halloween Classic with Slayground",
+    "dek": "The acclaimed director behind Green Room and Rebel Ridge discusses his upcoming A24 crime thriller, Slayground, and his ambition to craft a lasting seasonal staple.",
+    "entities": {
+      "people": [
+        "Jeremy Saulnier",
+        "Cory Michael Smith",
+        "Chase Sui Wonders",
+        "Sophie Wilde",
+        "Stanley Simons",
+        "Skei Saulnier",
+        "Eli Bush",
+        "Richard Peete",
+        "Trent Reznor",
+        "Atticus Ross"
+      ],
+      "titles": [
+        "Rebel Ridge",
+        "Green Room",
+        "Blue Ruin",
+        "Murder Party",
+        "Slayground",
+        "Se7en",
+        "Manhunter"
+      ]
+    },
+    "keywords": [
+      "Jeremy Saulnier Slayground",
+      "Cory Michael Smith Slayground",
+      "Slayground release date",
+      "A24 Slayground movie"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/cory-michael-smith-in-slayground.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Jeremy Saulnier Aims for a Generational Halloween Classic with Slayground",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 12:45:09 GMT"
+  },
+  "18jntab": {
+    "id": "18jntab",
+    "type": "news",
+    "headline": "Chinmayi Sripaada Criticizes Anil Kapoor Over Roundtable Language Controversy",
+    "dek": "Singer Chinmayi Sripaada has joined the online debate against Anil Kapoor, accusing the actor of lacking social graces after he refused to switch to English during a multi-industry actors' roundtable.",
+    "entities": {
+      "people": [
+        "Chinmayi Sripaada",
+        "Anil Kapoor",
+        "Sananth",
+        "Rishikanth",
+        "Anupama Chopra",
+        "Parvathy Thiruvothu",
+        "Kartik Subbaraj",
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Rani Mukerji",
+        "Kareena Kapoor",
+        "Abhishek Bachchan"
+      ],
+      "titles": [
+        "Dorothy",
+        "Modha Rathri",
+        "Subedaar",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Chinmayi Sripaada Anil Kapoor",
+      "Anil Kapoor roundtable controversy",
+      "Anil Kapoor English language backlash",
+      "Rishikanth Sananth Dorothy"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/logo/anil_kapoor_1798027560487_Hv5V_1798027560703_Ae6f_850d1a17-4446-48a3-9d09-2dc91a6beafb_guqA.jpg",
+        "caption": "Chinmayi Sripaada Criticizes Anil Kapoor Over Roundtable Language Controversy",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 17:59:53 +0530"
+  },
   "11bmhe6": {
     "id": "11bmhe6",
     "type": "news",
@@ -4892,188 +5061,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 22 Dec 2026 08:36:05 +0000"
-  },
-  "9jpex": {
-    "id": "9jpex",
-    "type": "news",
-    "headline": "Prabhas Unveils the First Single 'Soul of Yellamma' Composed and Headlined by Devi Sri Prasad",
-    "dek": "Superstar Prabhas has launched the inaugural track from the upcoming Telugu film Yellamma, marking a major milestone for composer Devi Sri Prasad as he steps into a lead acting role.",
-    "entities": {
-      "people": [
-        "Prabhas",
-        "Devi Sri Prasad",
-        "Sashidhar Adivi",
-        "Kasarla Shyam",
-        "Jangi Reddy",
-        "Venu Yeldandi",
-        "Dil Raju",
-        "Adivi Sesh"
-      ],
-      "titles": [
-        "Yellamma",
-        "Soul of Yellamma",
-        "Balagam",
-        "Goodachari 2"
-      ]
-    },
-    "keywords": [
-      "Soul of Yellamma",
-      "Prabhas Yellamma",
-      "Devi Sri Prasad",
-      "Yellamma movie release"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/prabhas-launches-rockstar-devi-sri-prasad-s-soul-of-yellamma1797927671.jpg",
-        "caption": "Prabhas Unveils the First Single 'Soul of Yellamma' Composed and Headlined by Devi Sri Prasad",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-22T14:01:19+05:30"
-  },
-  "mknonj": {
-    "id": "mknonj",
-    "type": "news",
-    "headline": "Disney+ and Hulu Reveal First Look at Lee Byung-hun Led 'The Koreans' and 2027 Slate",
-    "dek": "The streaming platforms have dropped a sizzle reel previewing upcoming Korean dramas and reality shows, including adaptations of popular webtoons and international remakes.",
-    "entities": {
-      "people": [
-        "Lee Byung-hun",
-        "Park Seo-joon",
-        "Um Tae-goo",
-        "Nam Joo-hyuk",
-        "Lee E-dam",
-        "Kim Hee-won",
-        "Park Jeong-min",
-        "Bae Seong-woo",
-        "Ryu Seung-ryong",
-        "Higashino Keigo",
-        "Suzy",
-        "Kim Seon-ho",
-        "Han Ji-min"
-      ],
-      "titles": [
-        "The Koreans",
-        "The Americans",
-        "Born Guilty",
-        "Code",
-        "A Man's Man",
-        "The Miracles of the Namiya General Store",
-        "House of Fates",
-        "Love Training Camp",
-        "Battle of Fates",
-        "Portraits of Delusion",
-        "Wolves in Suits",
-        "Wednesday, Thursday, Friday",
-        "Mind Doctor",
-        "Love Cloud"
-      ]
-    },
-    "keywords": [
-      "The Koreans",
-      "Lee Byung-hun The Koreans",
-      "Born Guilty Disney Hulu",
-      "Disney plus Korea slate 2027"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/The-Koreans.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "Disney+ and Hulu Reveal First Look at Lee Byung-hun Led 'The Koreans' and 2027 Slate",
-        "source": "Variety"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 08:18:29 +0000"
-  },
-  "jl93xg": {
-    "id": "jl93xg",
-    "type": "news",
-    "headline": "King Advance Booking Crosses Rs 39 Crore Ahead of Christmas Release",
-    "dek": "Shah Rukh Khan's upcoming film King records strong pre-sales, nearing Dunki's numbers while trailing Pathaan and Jawan.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Siddharth Anand",
-        "Abhishek Bachchan",
-        "Anil Kapoor",
-        "Deepika Padukone",
-        "Rani Mukerji",
-        "Jackie Shroff",
-        "Shweta Keshri",
-        "Randeep Hooda"
-      ],
-      "titles": [
-        "King",
-        "Pathaan",
-        "Jawan",
-        "Dunki",
-        "Animal",
-        "Tiger 3",
-        "Paraak"
-      ]
-    },
-    "keywords": [
-      "King advance booking",
-      "Shah Rukh Khan King",
-      "King box office collection",
-      "King movie release date"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/shah-rukh-khan-in-a-still-from-king-trailer-181152563-original_0-sixteen-to-nine.jpg?VersionId=km7DAZ0OZdMtJEDfL9usQikFtmOwDRSR",
-        "caption": "King Advance Booking Crosses Rs 39 Crore Ahead of Christmas Release",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 13:38:35 +0530"
-  },
-  "rkmbtb": {
-    "id": "rkmbtb",
-    "type": "news",
-    "headline": "Rohit Shetty Unveils Golmaal 5 Title Track Ahead of January Theatrical Premiere",
-    "dek": "The musical promotional campaign for the highly anticipated comedy Golmaal 5 has officially commenced with the release of its energetic title track, setting the stage for its January 8, 2027 theatrical release.",
-    "entities": {
-      "people": [
-        "Rohit Shetty",
-        "Ajay Devgn",
-        "Akshay Kumar",
-        "Arshad Warsi",
-        "Kunal Kemmu",
-        "Tusshar Kapoor",
-        "Shreyas Talpade",
-        "Sharman Joshi",
-        "Lijo George",
-        "Dev Negi",
-        "Brijesh Shandilya",
-        "Mohsin Shaikh",
-        "Ganesh Acharya",
-        "Divy Sanjay Dangi",
-        "Druhi Alpana Dangi",
-        "Shibasish Sarkar"
-      ],
-      "titles": [
-        "Golmaal 5",
-        "Dhamaal 4",
-        "Raid 2",
-        "Son of Sardaar 2",
-        "De De Pyaar De 2",
-        "Azaad"
-      ]
-    },
-    "keywords": [
-      "Golmaal 5 title track",
-      "Rohit Shetty Golmaal 5",
-      "Ajay Devgn Akshay Kumar Golmaal 5",
-      "Golmaal 5 release date"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029278.jpg",
-        "caption": "Rohit Shetty Unveils Golmaal 5 Title Track Ahead of January Theatrical Premiere",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 08:06:51 +0000"
   },
   "c9222i": {
     "id": "c9222i",

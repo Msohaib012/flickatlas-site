@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-23T14:06:50Z",
+  "generated": "2026-12-23T14:52:31Z",
   "realtime": {
-    "active_users": 19
+    "active_users": 15
   },
   "today": {
-    "users": 330,
-    "pageviews": 341,
-    "sessions": 329,
+    "users": 342,
+    "pageviews": 353,
+    "sessions": 341,
     "avg_session_seconds": 5.2
   },
   "last7": {
-    "users": 4757,
-    "pageviews": 4866,
-    "sessions": 4922,
+    "users": 4769,
+    "pageviews": 4878,
+    "sessions": 4934,
     "avg_session_seconds": 5.5
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 2925,
+      "views": 2931,
       "avg_time_seconds": 3.5
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 867,
+      "views": 869,
       "avg_time_seconds": 4.3
     },
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 4709,
-      "users": 4576
+      "sessions": 4718,
+      "users": 4588
     },
     {
       "source": "(not set)",
@@ -125,15 +125,15 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1477
+      "users": 1481
     },
     {
       "country": "Singapore",
-      "users": 863
+      "users": 866
     },
     {
       "country": "Brazil",
-      "users": 675
+      "users": 677
     },
     {
       "country": "United Kingdom",
@@ -141,7 +141,7 @@
     },
     {
       "country": "Indonesia",
-      "users": 270
+      "users": 271
     },
     {
       "country": "Hong Kong",
@@ -149,7 +149,7 @@
     },
     {
       "country": "Argentina",
-      "users": 192
+      "users": 194
     },
     {
       "country": "China",
@@ -161,13 +161,13 @@
     },
     {
       "country": "Pakistan",
-      "users": 109
+      "users": 110
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 4706
+      "users": 4718
     },
     {
       "device": "mobile",
