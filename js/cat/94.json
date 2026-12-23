@@ -1,6 +1,6 @@
 {
  "bucket": "94",
- "count": 74,
+ "count": 75,
  "titles": {
   "movie:10694": {
    "backdrop_path": "/4mopIaKwC0RBK0kGVjgSnkLYn1m.jpg",
@@ -6607,6 +6607,200 @@
    "type": "movie",
    "vote_average": 6.722,
    "vote_count": 352
+  },
+  "movie:608994": {
+   "backdrop_path": "/xsQF3UkgtFVdp4zOIysMwDVFRT5.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Max",
+     "n": "Ryan Guzman"
+    },
+    {
+     "c": "Drew",
+     "n": "Kyle Gallner"
+    },
+    {
+     "c": "Lane",
+     "n": "Alix Angelis"
+    },
+    {
+     "c": "Chris",
+     "n": "Chris Lew Kum Hoi"
+    },
+    {
+     "c": "Riley",
+     "n": "Emma Holzer"
+    },
+    {
+     "c": "Tommy",
+     "n": "Daniel Hoffmann-Gill"
+    },
+    {
+     "c": "Schoolmarm",
+     "n": "Joanna David"
+    },
+    {
+     "c": "Voice of Possessed Lane (voice)",
+     "n": "Tara Karsian"
+    },
+    {
+     "c": "Mom",
+     "n": "Giulia Nahmany"
+    },
+    {
+     "c": "Dante",
+     "n": "Amrou Al-Kadhi"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Damien LeVeck"
+   ],
+   "genres": [
+    "Horror"
+   ],
+   "id": 608994,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Two entrepreneurs stage elaborate fake exorcisms on social media until one of their girlfriends becomes possessed by a demon.",
+   "popularity": 1.7685,
+   "poster_path": "/hH0UjBCxwoXADMbWfBdc2DCf8d3.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "AMC+ Amazon Channel"
+    },
+    {
+     "name": "Shudder"
+    },
+    {
+     "name": "Shudder Amazon Channel"
+    },
+    {
+     "name": "Shudder Apple TV channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png",
+     "name": "AMC+ Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/58O6yqUFM6qoOiBNAddJs7xNKc.png",
+     "name": "Shudder",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/yb4PbHPVpvJ2JizOuZoJSLXsjcG.png",
+     "name": "Shudder Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/56UClPygDruoT7kvuPeIMJC59Zx.png",
+     "name": "Shudder Apple TV channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-23",
+   "release_date": "2020-01-03",
+   "revenue": 139355,
+   "runtime": 91,
+   "source": "catalogue",
+   "spoken_languages": [
+    "es",
+    "la",
+    "ar",
+    "en",
+    "ko"
+   ],
+   "status": "Released",
+   "tagline": "The perfect internet hoax just went to hell",
+   "title": "The Cleansing Hour",
+   "trailer": {
+    "key": "mUGfkayica4",
+    "name": "The Cleansing Hour - Official Trailer [HD] | A Shudder Original",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.322,
+   "vote_count": 300
   },
   "movie:649394": {
    "backdrop_path": "/AbDiTqEu8hVA6a9BaD1mciHRkLk.jpg",
