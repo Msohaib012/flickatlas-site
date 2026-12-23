@@ -68498,5 +68498,168 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-01",
     "popularity": 0.0582
+  },
+  "1888314": {
+    "id": 1888314,
+    "type": "movie",
+    "title": "Oz Pearlman: Magic of the Mind",
+    "poster_path": "/jE7euG4PvnvhbyO6M0skihguHLm.jpg",
+    "backdrop_path": "/1L6ubMYh9pT5EOyL6sopXP78zXP.jpg",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "overview": "Oz, the world's top mentalist famed for reading minds, now brings his talent to a groundbreaking interactive experience, engaging both the live studio audience and viewers watching at home.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-22",
+    "popularity": 2.9306
+  },
+  "1842029": {
+    "id": 1842029,
+    "type": "movie",
+    "title": "Cracking Job, Gromit: Aardman at 50",
+    "poster_path": "/9PhKGl3w9vx2hrxnwGo6vygkQU6.jpg",
+    "backdrop_path": "/rfCYQqOIazBXYxXBXrym51Y2gpN.jpg",
+    "vote_average": 8.25,
+    "vote_count": 2,
+    "overview": "From the early adventures of Wallace & Gromit to Shaun the Sheep, Chicken Run and beyond, the film reveals the imagination that has brought generations of beloved characters to life. Audiences are invited into the wonderfully imaginative world of Aardman as the iconic studio celebrates 50 years of creativity packed with charm, laughter, and more than a sprinkling of movie magic. Drawing on some special never-before-seen footage and all new animations, alongside rare archive material including early sketches, character designs and development artwork and offering unprecedented behind-the-scenes access, it opens the doors to the studio’s extraordinary world like never before.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 2.3774
+  },
+  "1754975": {
+    "id": 1754975,
+    "type": "movie",
+    "title": "Ruby",
+    "poster_path": "/cZk9K4QwtafHuIPsh3QcMIVaHhs.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 0.2698
+  },
+  "1533741": {
+    "id": 1533741,
+    "type": "movie",
+    "title": "Kaaka",
+    "poster_path": "/mqwifEnbEAAD134Noz6Eq0q1Rlx.jpg",
+    "backdrop_path": "/243G4qiHdzlga6sKtYPoLElcWZH.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-13",
+    "popularity": 2.6872
+  },
+  "1606196": {
+    "id": 1606196,
+    "type": "movie",
+    "title": "Gladiators",
+    "poster_path": "/p1BZNU4reLqjecKIm89qjBfMmCL.jpg",
+    "backdrop_path": "/kQSHzIU7hg2utflBOAtbSypgc3N.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An inspiring journey of passion, perseverance, and the relentless pursuit of greatness.",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "en",
+      "ta"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-14",
+    "popularity": 1.7962
+  },
+  "1618208": {
+    "id": 1618208,
+    "type": "movie",
+    "title": "George Krish",
+    "poster_path": "/dgm73Z88OhL9zBw9OmLrWjB4n0p.jpg",
+    "backdrop_path": "/hMC6cwS7vnKG1dJps3t0bw7oPUD.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-14",
+    "popularity": 1.4596
   }
 };
