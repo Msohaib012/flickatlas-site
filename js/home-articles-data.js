@@ -31,6 +31,172 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 23 Dec 2026 18:08:58 +0200"
   },
+  "16esj9f": {
+    "id": "16esj9f",
+    "type": "news",
+    "headline": "The Russo Brothers Break Down Why Major Marvel Heroes Met Their End in 'Avengers: Doomsday'",
+    "dek": "Directors Joe and Anthony Russo explain the emotional reasoning behind the shocking demises of Thor and Scott Lang in the latest blockbuster.",
+    "entities": {
+      "people": [
+        "Steven Weintraub",
+        "Chris McPherson",
+        "Chris Hemsworth",
+        "Taika Waititi",
+        "Paul Rudd",
+        "Robert Downey Jr.",
+        "Joe Russo",
+        "Anthony Russo",
+        "Pedro Pascal",
+        "Vanessa Kirby"
+      ],
+      "titles": [
+        "Thor: Love and Thunder",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Thor death",
+      "Russo Brothers Avengers Doomsday",
+      "Chris Hemsworth Avengers Doomsday",
+      "Paul Rudd Scott Lang Doomsday"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-why-certain-avengers-had-to-die.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Russo Brothers Break Down Why Major Marvel Heroes Met Their End in 'Avengers: Doomsday'",
+        "source": "Collider"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 15:43:50 GMT"
+  },
+  "ko3yol": {
+    "id": "ko3yol",
+    "type": "news",
+    "headline": "Taylor Swift Surprises Arrowhead Stadium Crew With Cash Gifts",
+    "dek": "Pop superstar Taylor Swift handed out one hundred dollar bills to hardworking staff members at Arrowhead Stadium following a Kansas City Chiefs game.",
+    "entities": {
+      "people": [
+        "Taylor Swift",
+        "Robyn Gentry",
+        "Travis Kelce"
+      ],
+      "titles": [
+        "Monday Night Football"
+      ]
+    },
+    "keywords": [
+      "Taylor Swift Arrowhead Stadium",
+      "Taylor Swift stadium workers cash",
+      "Taylor Swift Kansas City Chiefs",
+      "Taylor Swift Christmas gifts"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/7b/16by9/2026/12/23/7bb8e1b8f31d447eb477248cb79bd502_xl.jpg",
+        "caption": "Taylor Swift Surprises Arrowhead Stadium Crew With Cash Gifts",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-12-23T07:28:22-08:00"
+  },
+  "1y34pww": {
+    "id": "1y34pww",
+    "type": "news",
+    "headline": "Mera Ghar Episode 37 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 37 aired on 2026-12-23 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/7YSQihezKr0/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 37",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-23T15:00:25Z"
+  },
+  "hjj3x3": {
+    "id": "hjj3x3",
+    "type": "news",
+    "headline": "Samay Raina Addresses Dating Rumors With Medha Shankr on Koffee With Karan Season 9",
+    "dek": "Popular YouTuber Samay Raina found himself in the hot seat during the latest episode of Koffee With Karan Season 9, where host Karan Johar directly questioned him about his rumored relationship with 12th Fail actress Medha Shankr.",
+    "entities": {
+      "people": [
+        "Samay Raina",
+        "Medha Shankr",
+        "Karan Johar",
+        "Farah Khan",
+        "Tanmay Bhat"
+      ],
+      "titles": [
+        "Koffee With Karan",
+        "12th Fail"
+      ]
+    },
+    "keywords": [
+      "Samay Raina",
+      "Medha Shankr",
+      "Koffee With Karan 9",
+      "Samay Raina Medha Shankr relationship status"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-23t193833-780-64831798034933.jpg",
+        "caption": "Samay Raina Addresses Dating Rumors With Medha Shankr on Koffee With Karan Season 9",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 19:46:11 +0530"
+  },
+  "11ani0s": {
+    "id": "11ani0s",
+    "type": "news",
+    "headline": "Shah Rukh Khan Starrer King Faces Early Criticism Online",
+    "dek": "Early social media reactions and critical tweets surface regarding the upcoming action thriller King, starring Shah Rukh Khan and directed by Siddharth Anand, ahead of its theatrical release.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Rinhee Suberwal",
+        "Abhishek Ranjit",
+        "Anil Kapoor",
+        "Abhishek Bachchan",
+        "Suhana Khan",
+        "Rani Mukerji"
+      ],
+      "titles": [
+        "King",
+        "Pathaan",
+        "Jawan",
+        "Dunki"
+      ]
+    },
+    "keywords": [
+      "King film",
+      "Shah Rukh Khan King",
+      "Siddharth Anand King",
+      "King early review",
+      "Suhana Khan King"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/addasubheading-2026-12-23t193922-685-75001798034980.jpg",
+        "caption": "Shah Rukh Khan Starrer King Faces Early Criticism Online",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 19:42:57 +0530"
+  },
   "1xtgcsx": {
     "id": "1xtgcsx",
     "type": "news",
@@ -4836,232 +5002,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-22T09:26:38Z"
   },
-  "xix1g1": {
-    "id": "xix1g1",
-    "type": "news",
-    "headline": "Navigating the Chaos of 2026: Authenticity, AI Anxiety, and the Year in Pop Culture",
-    "dek": "A look back at 2026 through the lens of Rolling Stone's Voices of the Year, examining how audiences and artists rejected AI-driven perfection in favor of raw humanity, messy art, and bold risks.",
-    "entities": {
-      "people": [
-        "Allen Iverson",
-        "Elizabeth Holmes",
-        "Billy Evans",
-        "Nathan Fielder",
-        "Curry Barker",
-        "Bruce Springsteen",
-        "Drake",
-        "Kevin Parker",
-        "Phoebe Bridgers",
-        "Charli XCX",
-        "John Cale",
-        "Marc Jacobs",
-        "Martin Scorsese",
-        "Jake LaMotta",
-        "Ryan Gosling",
-        "Tom Cruise",
-        "Neil Young",
-        "Tinashe",
-        "Adéla",
-        "Slayyyter",
-        "Harry Styles",
-        "Olivia Rodrigo",
-        "Dolly Parton",
-        "Keith Richards",
-        "Mick Jagger",
-        "Justin Trudeau",
-        "Katy Perry",
-        "Nancy Mace",
-        "Geneviève Bujold"
-      ],
-      "titles": [
-        "The Great Gatsby",
-        "The Odyssey",
-        "Obsession",
-        "Backrooms",
-        "Widow’s Bay",
-        "Furious",
-        "The Pitt",
-        "Beef",
-        "The Lowdown",
-        "Music, Fashion, Film",
-        "Toy Story 5",
-        "Super Mario Whatever",
-        "Again With the Spider-Man?",
-        "Project Hail Mary",
-        "Digger",
-        "Showgirls",
-        "Human Highway",
-        "Popstar",
-        "Pop Star Academy",
-        "Wildworld Tour",
-        "Confessions II",
-        "Land of Hope and Dreams American Tour",
-        "Dead Ringers",
-        "Dune: Part Three"
-      ]
-    },
-    "keywords": [
-      "Curry Barker Obsession",
-      "Tom Cruise Digger",
-      "Tinashe Popstar",
-      "Dolly Parton legacy"
-    ],
-    "images": [
-      {
-        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/ROLLSTONE-Voices-WEB-final-2.1.jpg?w=1200&#038;h=900&#038;crop=1",
-        "caption": "Navigating the Chaos of 2026: Authenticity, AI Anxiety, and the Year in Pop Culture",
-        "source": "Rolling Stone"
-      }
-    ],
-    "published": "2026-12-22T09:26:38Z"
-  },
-  "1h7ob31": {
-    "id": "1h7ob31",
-    "type": "news",
-    "headline": "Bigg Boss 20 Finale Sparks Political Controversy Following Qazi Touqeer's Defeat to Young DSA",
-    "dek": "The conclusion of Bigg Boss 20 has ignited a major political row after Kashmiri singer Qazi Touqeer lost the trophy to Pune rapper Young DSA, drawing allegations of religious bias from legislators.",
-    "entities": {
-      "people": [
-        "Qazi Touqeer",
-        "Young DSA",
-        "Omar Abdullah",
-        "Navika Kumar"
-      ],
-      "titles": [
-        "Bigg Boss 20"
-      ]
-    },
-    "keywords": [
-      "Bigg Boss 20",
-      "Qazi Touqeer",
-      "Young DSA",
-      "Omar Abdullah",
-      "Navika Kumar"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156709230,thumbsize-1191781,width-1280,height-720,resizemode-75/156709230.jpg",
-        "caption": "Bigg Boss 20 Finale Sparks Political Controversy Following Qazi Touqeer's Defeat to Young DSA",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-22T09:20:45Z"
-  },
-  "tgfesh": {
-    "id": "tgfesh",
-    "type": "news",
-    "headline": "Shah Rukh Khan's King Surpasses All 2023 US Pre-Sales Benchmarks Ahead of Christmas Premiere",
-    "dek": "The highly anticipated action film King has crossed $2 million in international advance bookings, outperforming the final opening-day pre-sales of Shah Rukh Khan's entire 2023 slate in the United States.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Rajkumar Hirani",
-        "Christa Lincy"
-      ],
-      "titles": [
-        "King",
-        "Jawan",
-        "Pathaan",
-        "Dunki",
-        "Jana Nayagan",
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Om Shanti Om",
-        "Animal"
-      ]
-    },
-    "keywords": [
-      "King movie advance booking",
-      "Shah Rukh Khan King USA pre-sales",
-      "King box office collection",
-      "Siddharth Anand King film"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029281.jpg",
-        "caption": "Shah Rukh Khan's King Surpasses All 2023 US Pre-Sales Benchmarks Ahead of Christmas Premiere",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 09:08:02 +0000"
-  },
-  "19qbznj": {
-    "id": "19qbznj",
-    "type": "news",
-    "headline": "Pushpak Vimaan Trailer Review: Sudeep Sharma Shifts Gears from Gritty Thrillers to Comedy and Chaos",
-    "dek": "Netflix drops the trailer for Pushpak Vimaan, created by Sudeep Sharma, featuring an ensemble cast including Jaideep Ahlawat, Barun Sobti, and Abhishek Banerjee.",
-    "entities": {
-      "people": [
-        "Sudeep Sharma",
-        "Jaideep Ahlawat",
-        "Barun Sobti",
-        "Abhishek Banerjee",
-        "Saurabh Shukla",
-        "Sumit Gulati",
-        "Nidhi Bisht",
-        "Abha Ranta",
-        "Radhika Mehrotra",
-        "पर्व जैन"
-      ],
-      "titles": [
-        "Pushpak Vimaan",
-        "Paatal Lok",
-        "Kohrra"
-      ]
-    },
-    "keywords": [
-      "Pushpak Vimaan",
-      "Sudeep Sharma",
-      "Jaideep Ahlawat",
-      "Abhishek Banerjee",
-      "Barun Sobti"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b292c119f7d8-pushpak-vimaan-trailer-review-213928516-16x9.jpg",
-        "caption": "Pushpak Vimaan Trailer Review: Sudeep Sharma Shifts Gears from Gritty Thrillers to Comedy and Chaos",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-22T08:53:26Z"
-  },
-  "1w6nab1": {
-    "id": "1w6nab1",
-    "type": "news",
-    "headline": "Crash 2 Finale Preview: Lee Min Ki, Kwak Sun Young, And Heo Sung Tae Face Final Investigation",
-    "dek": "The T.C.I. team gets ready for their final case as Crash 2 prepares to air its dramatic conclusion.",
-    "entities": {
-      "people": [
-        "Lee Min Ki",
-        "Kwak Sun Young",
-        "Heo Sung Tae",
-        "Cha Yeon Ho",
-        "Min So Hee",
-        "Jung Chae Man",
-        "M Lim"
-      ],
-      "titles": [
-        "Crash 2",
-        "Crash"
-      ]
-    },
-    "keywords": [
-      "Crash 2 finale",
-      "Lee Min Ki Crash 2",
-      "Kwak Sun Young",
-      "Heo Sung Tae",
-      "Mabu Tunnel accident"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/12/22173555/crash-2-12.jpg",
-        "caption": "Crash 2 Finale Preview: Lee Min Ki, Kwak Sun Young, And Heo Sung Tae Face Final Investigation",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 08:36:05 +0000"
-  },
   "c9222i": {
     "id": "c9222i",
     "type": "news",
@@ -5234,51 +5174,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 21 Dec 2026 05:41:00 +0000"
-  },
-  "1ij4ehl": {
-    "id": "1ij4ehl",
-    "type": "news",
-    "headline": "Quentin Tarantino’s The Further Mis-Adventures of Cliff Booth Wraps Theatrical Run and Arrives on Netflix",
-    "dek": "After completing a limited IMAX screening engagement, the Brad Pitt starrer directed by David Fincher transitions to its streaming home.",
-    "entities": {
-      "people": [
-        "Quentin Tarantino",
-        "David Fincher",
-        "Brad Pitt",
-        "Elizabeth Debicki",
-        "Peter Weller",
-        "Greta Gerwig",
-        "Ceán Chaffin",
-        "Peter Mavromates"
-      ],
-      "titles": [
-        "The Further Mis-Adventures of Cliff Booth",
-        "Once Upon a Time in Hollywood",
-        "Dune: Part Three",
-        "La Bola Negra",
-        "The Mosquito Coast",
-        "Narnia: The Magician's Nephew",
-        "Glass Onion: A Knives Out Mystery",
-        "The Popinjay Cavalier",
-        "The Killer",
-        "Mank",
-        "Mindhunter"
-      ]
-    },
-    "keywords": [
-      "The Further Mis-Adventures of Cliff Booth",
-      "Quentin Tarantino Cliff Booth Netflix",
-      "David Fincher Cliff Booth release",
-      "Brad Pitt Cliff Booth movie"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-further-mis-adventures-of-cliff-booth-2026.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Quentin Tarantino’s The Further Mis-Adventures of Cliff Booth Wraps Theatrical Run and Arrives on Netflix",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 19:00:12 GMT"
   },
   "1by6zuh": {
     "id": "1by6zuh",
@@ -5481,6 +5376,40 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-19T15:00:30Z"
   },
+  "1sa1x90": {
+    "id": "1sa1x90",
+    "type": "news",
+    "headline": "Malaika Arora reveals she wants to die as a rich landlady with 27 flats in Mumbai",
+    "dek": "During an appearance on Neha Dhupia and Angad Bedi's show, Malaika Arora discussed her expanding business ventures and her real estate investments in Mumbai.",
+    "entities": {
+      "people": [
+        "Malaika Arora",
+        "Vikram Fadnis",
+        "Amrita Arora",
+        "Neha Dhupia",
+        "Angad Bedi"
+      ],
+      "titles": [
+        "Double Date",
+        "It's Easy to Be Healthy: Malaika's Guide to Living a Good Life",
+        "Pitch to Get Rich"
+      ]
+    },
+    "keywords": [
+      "Malaika Arora 27 flats Mumbai",
+      "Malaika Arora Bandra property",
+      "Malaika Arora rich landlady",
+      "Neha Dhupia Angad Bedi Double Date Malaika Arora"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b256498e3c52-malaika-arora-on-social-media-trolling-290841497-16x9.jpg",
+        "caption": "Malaika Arora reveals she wants to die as a rich landlady with 27 flats in Mumbai",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-19T00:51:22Z"
+  },
   "3rred": {
     "id": "3rred",
     "type": "news",
@@ -5575,6 +5504,88 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-18T15:00:12Z"
+  },
+  "gxcxuv": {
+    "id": "gxcxuv",
+    "type": "news",
+    "headline": "Aaron Taylor-Johnson Reveals Extreme Preparation for Robert Eggers’ ‘Werwulf’",
+    "dek": "The acclaimed actor went to extreme lengths for his role in 'Werwulf', adopting a severe diet, stopping speech for six weeks, and studying wolf mannerisms.",
+    "entities": {
+      "people": [
+        "Aaron Taylor-Johnson",
+        "Robert Eggers",
+        "Mary Gabrielle",
+        "Lily-Rose Depp"
+      ],
+      "titles": [
+        "Werwulf",
+        "Nosferatu"
+      ]
+    },
+    "keywords": [
+      "Aaron Taylor-Johnson Werwulf",
+      "Robert Eggers Werwulf",
+      "Werwulf movie plot",
+      "Aaron Taylor-Johnson diet"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136844355,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Aaron Taylor-Johnson Reveals Extreme Preparation for Robert Eggers’ ‘Werwulf’",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-18T13:36:40+05:30"
+  },
+  "3e9dru": {
+    "id": "3e9dru",
+    "type": "news",
+    "headline": "Seven Near-Perfect Thriller Miniseries That Hook You Right From the First Episode",
+    "dek": "Discover a curated list of seven gripping thriller miniseries that waste no time with slow setups, immediately drawing audiences into unforgettable mysteries.",
+    "entities": {
+      "people": [
+        "Safwan Azeem",
+        "Jamie",
+        "Owen Cooper",
+        "Eddie",
+        "Stephen Graham",
+        "Chloe",
+        "Jessica Biel",
+        "Adam",
+        "Corey Stoll",
+        "Nicky",
+        "Elizabeth Banks",
+        "Tom Ripley",
+        "Andrew Scott",
+        "Dickie",
+        "Johnny Flynn",
+        "Marge",
+        "Dakota Fanning"
+      ],
+      "titles": [
+        "Adolescence",
+        "The Better Sister",
+        "Ripley",
+        "The Silence of the Lambs",
+        "The Dark Knight",
+        "No Country for Old Men",
+        "The Night Of"
+      ]
+    },
+    "keywords": [
+      "Adolescence Netflix miniseries",
+      "The Better Sister Prime Video",
+      "Ripley Netflix Andrew Scott",
+      "thriller miniseries first episode"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/05/the-better-sister-jessica-biel-03.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Seven Near-Perfect Thriller Miniseries That Hook You Right From the First Episode",
+        "source": "Collider"
+      }
+    ],
+    "published": "Thu, 17 Dec 2026 18:18:12 GMT"
   },
   "1on9ewq": {
     "id": "1on9ewq",
@@ -6074,25 +6085,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-12T17:00:38Z"
-  },
-  "1ozaur3": {
-    "id": "1ozaur3",
-    "type": "news",
-    "headline": "Zehar-e-Mohabbat Episode 33 — Watch Online on HUM TV",
-    "dek": "Zehar-e-Mohabbat episode 33 aired on 2026-12-12 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Zehar-e-Mohabbat"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/ULxkEN8Nyj8/hqdefault.jpg",
-        "caption": "Zehar-e-Mohabbat Episode 33",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-12-12T17:00:36Z"
   }
 };
