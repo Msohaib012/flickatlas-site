@@ -39,6 +39,85 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-23T06:54:07Z"
   },
+  "18sir96": {
+    "id": "18sir96",
+    "type": "news",
+    "headline": "EastEnders Airs Dramatic Linda Carter Clashes and Major Exit Clues",
+    "dek": "An early BBC iPlayer release of EastEnders delivered dramatic scenes as Linda Carter clashed with Sharon Watts at her hen do, while a surprise encounter pointed towards a potential exit storyline.",
+    "entities": {
+      "people": [
+        "Linda Carter",
+        "Sharon Watts",
+        "Max Branning",
+        "Mick Carter",
+        "Elaine Peacock",
+        "Johnny Carter",
+        "Callum Highway",
+        "Janine Carter",
+        "Denise Fox",
+        "Phil Mitchell",
+        "Clive Masters",
+        "Lee Carter",
+        "Jess Fang",
+        "Michael Carter",
+        "Nancy Carter"
+      ],
+      "titles": [
+        "EastEnders"
+      ]
+    },
+    "keywords": [
+      "EastEnders",
+      "Linda Carter",
+      "Sharon Watts",
+      "Max Branning",
+      "Clive Masters"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/582696-58fca50-e1797951490147.jpg?resize=1200%2C630",
+        "caption": "EastEnders Airs Dramatic Linda Carter Clashes and Major Exit Clues",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 06:30:41 GMT"
+  },
+  "8kkra0": {
+    "id": "8kkra0",
+    "type": "news",
+    "headline": "New Free Steam Action RPG Ascenfell Draws Comparisons to Dungeon Crawler Carl and Hades",
+    "dek": "A brand-new indie action RPG on Steam titled Ascenfell offers floor-based dungeon crawling and co-op multiplayer reminiscent of popular titles like Hades and Diablo.",
+    "entities": {
+      "people": [
+        "Matt Dinniman",
+        "Nicholas Becher"
+      ],
+      "titles": [
+        "Dungeon Crawler Carl",
+        "Ascenfell",
+        "Hades",
+        "Diablo",
+        "Clair Obscur",
+        "Civ",
+        "Elden Ring",
+        "Halo 2"
+      ]
+    },
+    "keywords": [
+      "Ascenfell Steam game",
+      "Ascenfell free action RPG",
+      "Aeroenix xs10 Ascenfell",
+      "Dungeon Crawler Carl RPG"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/ascenfell-steam-cover-image.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "New Free Steam Action RPG Ascenfell Draws Comparisons to Dungeon Crawler Carl and Hades",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 06:30:18 GMT"
+  },
   "1a7yhme": {
     "id": "1a7yhme",
     "type": "news",
@@ -150,6 +229,87 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 23 Dec 2026 11:28:25 +0530"
+  },
+  "dvjkq7": {
+    "id": "dvjkq7",
+    "type": "news",
+    "headline": "Sanam Saeed Changes Stance on Indian Content Restrictions Following Dhurandhar",
+    "dek": "Pakistani actress Sanam Saeed states that her viewpoint on content restrictions shifted after watching Ranveer Singh's film Dhurandhar, citing a need for national self-respect.",
+    "entities": {
+      "people": [
+        "Sanam Saeed",
+        "Ranveer Singh",
+        "Fawad Khan",
+        "Mahira Khan",
+        "Hania Aamir",
+        "Ahad Raza Mir"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Zindagi Gulzar Hai",
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Sanam Saeed",
+      "Dhurandhar",
+      "Jo Bachay Hain Sang Samait Lo",
+      "Ranveer Singh"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/sanamdhurandharfeature-33561798005337.jpg",
+        "caption": "Sanam Saeed Changes Stance on Indian Content Restrictions Following Dhurandhar",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 11:27:39 +0530"
+  },
+  "gy8vad": {
+    "id": "gy8vad",
+    "type": "news",
+    "headline": "Shah Rukh Khan's King Surpasses Salman Khan's Maatrubhumi Lifetime Earnings Before Release Through Pre-Sales",
+    "dek": "Siddharth Anand's directorial venture King has raked in ₹60 crore globally through advance bookings alone, already overtaking the lifetime theatrical tally of Salman Khan's Maatrubhumi ahead of its premiere.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Salman Khan",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Jackie Shroff",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Deepika Padukone",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Abhay Verma",
+        "Raghav Juyal",
+        "Kareena Kapoor"
+      ],
+      "titles": [
+        "King",
+        "Maatrubhumi",
+        "Dhurandhar The Revenge",
+        "Pathaan",
+        "Jawan"
+      ]
+    },
+    "keywords": [
+      "King movie advance booking",
+      "Shah Rukh Khan King box office",
+      "King vs Maatrubhumi collection",
+      "Siddharth Anand King film",
+      "Suhana Khan debut King"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/logo/King_box_office__1798003750251_Nfxa_1798003750397_O7Fd_25b1a2e4-53e4-4cbb-bd3c-c4cca920a840_US5r.png",
+        "caption": "Shah Rukh Khan's King Surpasses Salman Khan's Maatrubhumi Lifetime Earnings Before Release Through Pre-Sales",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 11:24:59 +0530"
   },
   "1oup6l5": {
     "id": "1oup6l5",
@@ -4847,202 +5007,41 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-22T08:09:36+05:30"
   },
-  "156defj": {
-    "id": "156defj",
+  "1nrzb4p": {
+    "id": "1nrzb4p",
     "type": "news",
-    "headline": "Netflix Set to Remove M. Night Shyamalan's Psychological Thriller Hit Split",
-    "dek": "As the acclaimed thriller prepares to depart the streaming platform, viewers have a final opportunity to revisit the film that revitalized a famed director's career and launched a major star.",
+    "headline": "Tom Holland Recalls Getting Punched in the Back by Paul McCartney and Mistaking Him for Jon Bernthal",
+    "dek": "During a recent cooking series appearance, the Spider-Man star shared a hilarious story about a New York dinner encounter involving a surprise physical greeting from a music legend.",
     "entities": {
       "people": [
-        "M. Night Shyamalan",
-        "James McAvoy",
-        "Anya Taylor-Joy",
-        "Joaquin Phoenix",
-        "Bruce Willis",
-        "Liam Gaughan",
-        "Ryan O'Rourke",
-        "Mark Wahlberg",
-        "Jesse Plemons",
-        "Sam Mendes",
-        "Billy Eichner",
-        "Dylan O'Brien",
-        "Luke Wilson",
-        "B.J. Novak"
+        "Tom Holland",
+        "Paul McCartney",
+        "Jon Bernthal",
+        "Sam Holland",
+        "Christopher Nolan",
+        "Robert Downey Jr.",
+        "Sam Mendes"
       ],
       "titles": [
-        "Split",
-        "The Visit",
-        "Signs",
-        "The Sixth Sense",
-        "Glass",
-        "Unbreakable",
-        "The Witch"
+        "Pilgrimage",
+        "The Odyssey",
+        "Spider-Man: Brand New Day"
       ]
     },
     "keywords": [
-      "Split movie Netflix",
-      "Anya Taylor Joy Split",
-      "James McAvoy Split",
-      "M Night Shyamalan Split"
+      "Tom Holland Paul McCartney",
+      "Tom Holland Jon Bernthal",
+      "Grill the Guest Tom Holland",
+      "Spider-Man Brand New Day cast"
     ],
     "images": [
       {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/split.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Netflix Set to Remove M. Night Shyamalan's Psychological Thriller Hit Split",
-        "source": "Collider"
+        "url": "https://cdn.mos.cms.futurecdn.net/EKcZbMEr8YZWZBpGyyqHmY-2000-80.jpg",
+        "caption": "Tom Holland Recalls Getting Punched in the Back by Paul McCartney and Mistaking Him for Jon Bernthal",
+        "source": "CinemaBlend"
       }
     ],
-    "published": "Tue, 22 Dec 2026 02:38:12 GMT"
-  },
-  "12t6jpu": {
-    "id": "12t6jpu",
-    "type": "news",
-    "headline": "Sanjay Mishra Transforms into Sai Baba in Upcoming Devotional Film Tera Sai",
-    "dek": "The teaser for Tera Sai has been released, featuring Sanjay Mishra in the lead role as Sai Baba alongside an ensemble cast, with a theatrical release scheduled for February 5, 2027.",
-    "entities": {
-      "people": [
-        "Sanjay Mishra",
-        "Palash Muchhal",
-        "Sayaji Shinde",
-        "Avika Gor",
-        "Manoj Joshi",
-        "Omkar Das Manikpuri",
-        "Rohan Mehra",
-        "Sonu Nigam",
-        "Shailesh S. Sanghvi"
-      ],
-      "titles": [
-        "Tera Sai",
-        "Tera Sab Mein Hai Naam"
-      ]
-    },
-    "keywords": [
-      "Tera Sai film",
-      "Sanjay Mishra Sai Baba",
-      "Palash Muchhal Tera Sai",
-      "Tera Sai teaser release date"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/tera-sai-221202468-16x9_0.jpg?VersionId=Yo8YsyYs5nKuAdSMGfSpM5I3TzdEeCXM",
-        "caption": "Sanjay Mishra Transforms into Sai Baba in Upcoming Devotional Film Tera Sai",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 07:53:24 +0530"
-  },
-  "shghmu": {
-    "id": "shghmu",
-    "type": "news",
-    "headline": "2026 San Quentin Film Festival Announces Winners with Ryan Coogler in Attendance",
-    "dek": "The third annual San Quentin Film Festival concluded its two-day event inside the California rehabilitation center, celebrating winning filmmakers and recognizing prominent industry figures.",
-    "entities": {
-      "people": [
-        "Ryan Coogler",
-        "Gavin Newsom",
-        "Eric Allen",
-        "Sean Penn",
-        "Karen Pittman",
-        "Boots Riley",
-        "Piper Perabo",
-        "Daveed Diggs",
-        "Darrell Britt-Gibson",
-        "Ryan Pagan",
-        "Cori Thomas",
-        "Abby Pierce",
-        "Tiffany Cruz",
-        "Michael Bell",
-        "Rachel McMillian",
-        "Jason Johnson",
-        "Jessie Milo",
-        "Adam Meeks",
-        "Robe Imbriano",
-        "Valerie Hong",
-        "Reginald Dwayne Betts",
-        "Linda Catherine Freund",
-        "Joaquin José Martinez",
-        "Sophear Om",
-        "Louis Sále",
-        "Kerwin Pittman",
-        "Kenyatta Leal",
-        "Raphaele Casale",
-        "Vernell M. Crittendon, Jr."
-      ],
-      "titles": [
-        "Sinners",
-        "Black Panther",
-        "Black Panther: Wakanda Forever",
-        "Creed",
-        "Fruitvale Station",
-        "So, Boom",
-        "Run It Back",
-        "Life Letter",
-        "Lyric",
-        "Bald-Headed Hispanic: I Became What She Saw",
-        "Union County",
-        "March Forth",
-        "The Window on Death Row",
-        "Prolung Khmer"
-      ]
-    },
-    "keywords": [
-      "San Quentin Film Festival",
-      "Ryan Coogler",
-      "Gavin Newsom",
-      "Run It Back film",
-      "SQFF 2026 winners"
-    ],
-    "images": [
-      {
-        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/20261023_sqff26_XZ_001-scaled.jpg?fit=3000%2C2000&#038;ssl=1",
-        "caption": "2026 San Quentin Film Festival Announces Winners with Ryan Coogler in Attendance",
-        "source": "AwardsWatch"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 02:00:22 +0000"
-  },
-  "cnmm0u": {
-    "id": "cnmm0u",
-    "type": "news",
-    "headline": "Actor and Cricketer Raja Bherwani Passes Away at 55 Following Cardiac Arrest",
-    "dek": "The entertainment and sports community mourns the sudden passing of actor and Celebrity Cricket League player Raja Bherwani at age 55.",
-    "entities": {
-      "people": [
-        "Raja Bherwani",
-        "Vickey Lalwani",
-        "Sohail Khan",
-        "Riteish Deshmukh",
-        "Genelia D'Souza",
-        "Jahaan Bherwani",
-        "Salman Khan",
-        "Chitrangada Singh",
-        "Anoop Bikram Shahi",
-        "Zeyn Shaw",
-        "Ankur Bhatia",
-        "Prashant Tamang"
-      ],
-      "titles": [
-        "Tujhe Meri Kasam",
-        "Mumbai Mirror",
-        "Daanveer",
-        "Dil Kitna Nadan Hai",
-        "Maine Dil Tujhko Diya",
-        "Ata Pata Lapatta",
-        "Gollu Aur Pappu",
-        "Kumkum",
-        "Naagin",
-        "Gunahon Ka Devta",
-        "Maatrubhumi: May War Rest in Peace"
-      ]
-    },
-    "keywords": [
-      "Raja Bherwani",
-      "Raja Bherwani actor",
-      "Tujhe Meri Kasam cast",
-      "Celebrity Cricket League Mumbai Heroes"
-    ],
-    "images": [],
-    "published": "2026-12-22T01:47:06Z"
+    "published": "Mon, 21 Dec 2026 17:07:12 +0000"
   },
   "c9222i": {
     "id": "c9222i",
@@ -5186,6 +5185,43 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-20T15:00:33Z"
+  },
+  "nzye7i": {
+    "id": "nzye7i",
+    "type": "news",
+    "headline": "Charli XCX Returns to Saturday Night Live With Wuthering Heights and Music, Fashion, Film Performances",
+    "dek": "The British pop artist showcased tracks from her recent albums on the late-night sketch show.",
+    "entities": {
+      "people": [
+        "Charli XCX",
+        "Emerald Fennell",
+        "John Cale",
+        "A. G. Cook",
+        "Finn Keane",
+        "George"
+      ],
+      "titles": [
+        "Wuthering Heights",
+        "Music, Fashion, Film",
+        "Brat",
+        "Crash",
+        "SUCKER"
+      ]
+    },
+    "keywords": [
+      "Charli XCX Saturday Night Live",
+      "Music Fashion Film album",
+      "Wuthering Heights soundtrack",
+      "Charli XCX Camera performance"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-3.11.55-AM.png?w=1365&#038;h=767&#038;crop=1",
+        "caption": "Charli XCX Returns to Saturday Night Live With Wuthering Heights and Music, Fashion, Film Performances",
+        "source": "Rolling Stone Music"
+      }
+    ],
+    "published": "Sun, 20 Dec 2026 08:17:17 +0000"
   },
   "1at7ejf": {
     "id": "1at7ejf",
