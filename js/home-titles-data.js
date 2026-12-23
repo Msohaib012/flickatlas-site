@@ -68204,5 +68204,299 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-30",
     "popularity": 0.9598
+  },
+  "342075": {
+    "id": 342075,
+    "type": "tv",
+    "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+    "poster_path": "/62yzhQbEABzWWXeXitW0ZQBr1UV.jpg",
+    "backdrop_path": "/oXzfnl28Bv4ynwRUIO1mCaJVfc9.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-23",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-23",
+    "popularity": 8.77
+  },
+  "1532388": {
+    "id": 1532388,
+    "type": "movie",
+    "title": "Winter Days",
+    "poster_path": "/9TeqppbRVmAjNOXlmuU7MXHmHgi.jpg",
+    "backdrop_path": "/xrtnQqKsJ4G5GLNXyyM5z8lMVVU.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Captures the lives of city dwellers during their winter days in different places.",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.2005
+  },
+  "1451417": {
+    "id": 1451417,
+    "type": "movie",
+    "title": "All Is Well, I Love You.",
+    "poster_path": "/hGOe8tQssVroCL5WcMxDbLCCPqT.jpg",
+    "backdrop_path": "/3WHnnHyqJ9EbR6DGZ4mcFwB5h9U.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Married theater actors Jun-seok and So-ra take a career break to focus on raising their newborn son, Ha-ram, while working as valet parkers. One day, So-ra receives a casting offer just as Ha-ram's health issues arise, sparking conflicts with her mother-in-law. Meanwhile, Jun-seok also gets a casting offer. As subtle tensions build between the couple, they begin their own private auditions.",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.4964
+  },
+  "1369229": {
+    "id": 1369229,
+    "type": "movie",
+    "title": "Tie Man",
+    "poster_path": "/ceWmX8ma7ZGntJK9WQlVt2KLjyf.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Marjolaine, model police officer, hasn't been the same since her parents were murdered and her sister kidnapped. She joins forces with TIE MAN, a disfigured vigilante to seek revenge against the man responsible, the power mad Franz DeMann.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.2625
+  },
+  "1366585": {
+    "id": 1366585,
+    "type": "movie",
+    "title": "The \"Set-Up\" Boxer",
+    "poster_path": "/2eLjBiygkqxQiWlyE75zSblAxB7.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Tired of being the punching bag of Alexandria's worst boxers, A young boxer decides to confront a money collector that works in the corrupted betting business in the underground boxing championships.",
+    "industry": "world",
+    "original_language": "ar",
+    "origin_country": [
+      "EG"
+    ],
+    "production_countries": [
+      "EG"
+    ],
+    "spoken_languages": [
+      "ar"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 0.103
+  },
+  "1294380": {
+    "id": 1294380,
+    "type": "movie",
+    "title": "Seven O'Clock Breakfast Club for the Brokenhearted",
+    "poster_path": "/mgKStC3O7jOURJJcMqasAgHnT7B.jpg",
+    "backdrop_path": "/i4dxI5YmktpgEGxdaCuUZSmFPv9.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "\"I just got dumped. Will you have breakfast with me?\" At a breakfast club, heartbroken Sa-gang and Ji-hoon stumble upon mysterious \"breakup souvenirs.\" Each item holds a secret pain, reflecting their own. Will they find the souvenir's owner?",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 2.0276
+  },
+  "1286030": {
+    "id": 1286030,
+    "type": "movie",
+    "title": "Apophis 2029",
+    "poster_path": "/m4XqrmHjRXtsWLtxDO974LA4yIE.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On April 13, 2029, the asteroid Apophis will pass close enough to Earth, it will be below our satellites. It will dip below and pop back out.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Rumored",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 2.5012
+  },
+  "1708655": {
+    "id": 1708655,
+    "type": "movie",
+    "title": "Himalayan Gold",
+    "poster_path": "/oco5P3x0Ifj7INuDSguWTTRGc33.jpg",
+    "backdrop_path": "/f4RxVC5SGFmzxZ1QkBp7UcdmI55.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A young village girl's journey to collect the rare Himalayan herb Yarsagumba turns into a desperate fight for survival when she encounters a ruthless gang of robbers in the mountains.",
+    "industry": "world",
+    "original_language": "ne",
+    "origin_country": [
+      "NP"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "ne"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-11-20",
+    "popularity": 2.5537
+  },
+  "1244547": {
+    "id": 1244547,
+    "type": "movie",
+    "title": "Udumbanchola Vision",
+    "poster_path": "/il0Dcehjz3cjBRwqlGW34RcgFto.jpg",
+    "backdrop_path": "/5gWIT2xAtosvaHgfskoIUNfKNiq.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When album designer Midhun takes over a struggling local TV channel, he uncovers a deadly rivalry behind its downfall. Using secrets and manipulation, he rises to power, but his ambition quickly turns to greed. Just as he dominates the industry, a dangerous international threat emerges.",
+    "industry": "bollywood",
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-10-23",
+    "popularity": 1.0667
+  },
+  "1887457": {
+    "id": 1887457,
+    "type": "movie",
+    "title": "Dear Astronaut",
+    "poster_path": "/vXG8WVb7UU2xu9QqOf9sbApKbNd.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.2857
+  },
+  "1888647": {
+    "id": 1888647,
+    "type": "movie",
+    "title": "Jhimma 3",
+    "poster_path": "/9Bq1lm9xkEgQks3Mm0bci3MpiwV.jpg",
+    "backdrop_path": "/hmUQ8D1VTQ6utqLVXwFHwZHzphr.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The third installment of the superhit Jhimma franchise, Jhimma 3, celebrates friendship, self-discovery, and the beautiful surprises life brings along the way",
+    "industry": "bollywood",
+    "original_language": "mr",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "mr"
+    ],
+    "published_at": "2026-12-23",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.0582
   }
 };

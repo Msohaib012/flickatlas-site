@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-22T18:53:00Z",
-    "run_id": "51141017028",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Tarot Reader Shares Box Office Predictions For Shah Rukh Khan's Upcoming Movie King",
-      "The Odyssey Dominates 2026 Black Film Critics Circle Awards with Five Wins",
-      "12 Standout Acting Performances Deserving of Oscar Recognition This Season",
-      "Noah Schnapp's Wild European Vacation Video Sparks Social Media Buzz"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-22T19:52:42Z",
     "run_id": "51153881788",
     "status": "success",
@@ -1484,6 +1461,24 @@
      "detail": "+3 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-23T18:38:28Z",
+    "run_id": "51402275306",
+    "status": "success",
+    "checked": {
+     "candidates": 13,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
@@ -1921,25 +1916,6 @@
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-22T19:11:06Z",
-    "run_id": "51141017028",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "17beagx"
-     ],
-     "updated": [],
-     "count": 1
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2461,6 +2437,23 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-23T18:38:29Z",
+    "run_id": "51402275306",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
@@ -3150,29 +3143,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-22T19:11:06Z",
-    "run_id": "51141017028",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Tarot Reader Shares Box Office Predictions For Shah Rukh Khan's Upcoming Movie King",
-      "The Odyssey Dominates 2026 Black Film Critics Circle Awards with Five Wins",
-      "12 Standout Acting Performances Deserving of Oscar Recognition This Season",
-      "Noah Schnapp's Wild European Vacation Video Sparks Social Media Buzz"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-22T19:53:12Z",
     "run_id": "51153881788",
     "status": "success",
@@ -3694,6 +3664,27 @@
      ],
      "updated": [],
      "count": 6,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-23T18:38:29Z",
+    "run_id": "51402275306",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Mera Ghar Continues to Captivate Audiences on ARY Digital with Intense Family Drama",
+      "HBO Reveals Book-Accurate Titles for First Two Episodes of Harry Potter Season 1"
+     ],
+     "updated": [],
+     "count": 2,
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
@@ -8474,5 +8465,5 @@
    }
   ]
  },
- "updated_at": "2026-12-23T18:15:20Z"
+ "updated_at": "2026-12-23T18:38:29Z"
 }
