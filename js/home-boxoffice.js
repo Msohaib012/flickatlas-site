@@ -588,6 +588,20 @@
       || String(b.published_at || "").localeCompare(String(a.published_at || ""))
       || titleOrder || idOrder;
   }
+  function hasDisplayFigure(item, bucket, daywise, worldwide, snapshot, todayIST) {
+    // A title "has a figure" when any homepage window resolves to a
+    // displayable metric (verified worldwide, or the Bollywood tracked
+    // daywise fallback). Figure-less titles render "Not reported" in
+    // every cell, so they must never crowd figure-having titles out
+    // of the rail (2026-12-24: new releases with no figures yet took
+    // all 8 Bollywood slots by popularity; the only 2 titles with
+    // figures ranked 9th/10th and the rail showed 0/8 figures).
+    const id = String(item.id);
+    const report = snapshot && snapshot.reports ? snapshot.reports[id] : null;
+    return ["last_2_days", "last_7_days", "cumulative_total"].some(windowKey =>
+      resolveMetric(item, daywise && daywise[id], worldwide && worldwide[id],
+        report, windowKey, todayIST, bucket));
+  }
   function candidatePools(catalog, daywise, worldwide, snapshot, todayPKT, todayIST, ui, rates, limit) {
     const cap = Number.isInteger(limit) && limit > 0 ? limit : 8;
     const cutoff = shiftDate(todayPKT, -13); // bollywood: exactly 14 calendar dates, including today
@@ -642,9 +656,14 @@
       pools[bucket].push({ item: x, id: String(x.id) });
     }
     for (const bucket of ["bollywood", "world"]) {
-      // Popularity is the only ranking: TMDB popularity, then vote count,
-      // then vote average. Collection figures never outrank popularity.
-      pools[bucket].sort((a, b) => popularSort(a.item, b.item, ui));
+      // Figure-first ranking (owner order 2026-12-24): titles with a
+      // displayable figure rank ahead of figure-less titles; popularity
+      // (TMDB popularity, then vote count, then vote average) orders
+      // each group and fills the remaining slots. The eligibility
+      // windows above are unchanged (Bollywood hard 14 days, World 90).
+      for (const rec of pools[bucket])
+        rec.hasFigure = hasDisplayFigure(rec.item, bucket, daywise, worldwide, snapshot, todayIST);
+      pools[bucket].sort((a, b) => (b.hasFigure - a.hasFigure) || popularSort(a.item, b.item, ui));
       pools[bucket] = pools[bucket].slice(0, cap);
     }
     return pools;
@@ -677,6 +696,15 @@
         if (out[bucket].length >= cap) break;
         if (!out[bucket].some(x => String(x.id) === rec.id)) out[bucket].push(rec.item);
       }
+      // A fresh stored selection may predate the figure-first ranking
+      // (or a title gaining its first figure), so figure-having titles
+      // move ahead of figure-less ones here too; order inside each
+      // group is preserved.
+      const figureById = new Map(computed[bucket].map(x => [x.id, x.hasFigure]));
+      out[bucket] = [
+        ...out[bucket].filter(x => figureById.get(String(x.id))),
+        ...out[bucket].filter(x => !figureById.get(String(x.id))),
+      ];
     }
     return out;
   }
