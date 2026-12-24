@@ -489,6 +489,30 @@ const staleSelection = helper.selectionForDisplay(
   today, today, ui, { USD: 1 }, 8);
 assert(!staleSelection.world.some(x => x.id === 'ancient'),
   'a stored selection cannot resurrect a title outside the eligibility window (world: 90 days, fix 2026-11-02)');
+// Figure-first ranking (2026-12-24): figure-less new releases must not
+// crowd figure-having titles out of the Bollywood rail by popularity.
+// Only the two least popular titles have tracked daywise figures.
+const figureFirst = Array.from({ length: 10 }, (_, i) => movieItem(`f${i}`, 'bollywood', today,
+  { popularity: 100 - i, vote_count: 100 - i }));
+const figureDaywise = {
+  f8: [{ day: 'Day 1', date: today, collection: 1000, overseas: 100 }],
+  f9: [{ day: 'Day 1', date: today, collection: 2000, overseas: 200 }],
+};
+const figurePicks = helper.selectHomeTitles(figureFirst, figureDaywise, {},
+  { schema_version: 1, reports: {} }, today, today, ui, { USD: 1 }, 8);
+assert.deepEqual(figurePicks.bollywood.map(x => x.id),
+  ['f8', 'f9', 'f0', 'f1', 'f2', 'f3', 'f4', 'f5'],
+  'titles with a figure rank first (popularity inside the group); remaining slots fill by popularity, 8 cards kept');
+// A fresh stored selection in the old popularity order must not push
+// figure-having titles back below figure-less ones on display.
+const figureDisplay = helper.selectionForDisplay(figureFirst, figureDaywise, {},
+  { schema_version: 1, selected_at: new Date().toISOString(),
+    selections: { bollywood: ['f0', 'f1', 'f2', 'f3', 'f4', 'f5', 'f6', 'f7'], world: [] },
+    reports: {} },
+  today, today, ui, { USD: 1 }, 8);
+assert.deepEqual(figureDisplay.bollywood.map(x => x.id),
+  ['f8', 'f9', 'f0', 'f1', 'f2', 'f3', 'f4', 'f5'],
+  'stored popularity order cannot bury figure-having titles below figure-less ones');
 
 // Frontend uses the shared selector/metric helper and does not sum a homemade worldwide amount.
 assert.match(pageSource, /FAHomeBoxOffice/);
