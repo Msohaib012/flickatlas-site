@@ -28,6 +28,98 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 24 Dec 2026 18:11:11 +0200"
   },
+  "79fwxc": {
+    "id": "79fwxc",
+    "type": "news",
+    "headline": "Superstars Face Holiday Box Office Crash as King, Dada, and Athimanoharam Open to Cold Reception",
+    "dek": "Three major releases led by Shah Rukh Khan, Nandamuri Balakrishna, and Mohanlal stumbled at the box office after premiering ahead of the long Christmas weekend.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Nandamuri Balakrishna",
+        "Gopichand Malineni",
+        "Tharun Moorthy",
+        "Mohanlal",
+        "Manchu Manoj",
+        "Sunny Deol",
+        "Boyapati Srinu"
+      ],
+      "titles": [
+        "King",
+        "Dada",
+        "Athimanoharam",
+        "Pathaan",
+        "Jawan",
+        "Jaat",
+        "Veera Simha Reddy",
+        "Akhanda 2",
+        "Thudarum",
+        "Drishyam"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan King",
+      "Nandamuri Balakrishna Dada",
+      "Mohanlal Athimanoharam",
+      "Christmas weekend box office 2026"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/24/1600x900/logo/christmas_movies_1798120457388_aHlN_1798120468792_nEah_55513af3-28da-484f-8ba6-bac93958b6de_9UrY.jpg",
+        "caption": "Superstars Face Holiday Box Office Crash as King, Dada, and Athimanoharam Open to Cold Reception",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 19:57:37 +0530"
+  },
+  "1lg7ylo": {
+    "id": "1lg7ylo",
+    "type": "news",
+    "headline": "Scott Adkins' Action Thriller One Last Shot Rises to Netflix Top 10 with a Perfect Score",
+    "dek": "The final installment of the continuous-shot action franchise starring Scott Adkins has quickly climbed the streaming charts and earned universal critical acclaim.",
+    "entities": {
+      "people": [
+        "Scott Adkins",
+        "Dolph Lundgren",
+        "Kane Kosugi",
+        "James Nunn",
+        "Jamie Russell",
+        "Ben Jacques",
+        "Steven Cree",
+        "Elliot Carter",
+        "Hannah Ware",
+        "Iko Uwais",
+        "Marko Zaror"
+      ],
+      "titles": [
+        "One Last Shot",
+        "John Wick: Chapter 4",
+        "One Shot",
+        "One More Shot",
+        "Ninja 2: Shadow of a Tear",
+        "Brawler",
+        "Skyline: Warpath",
+        "Bedlam",
+        "Brutal Justice",
+        "Last Fight"
+      ]
+    },
+    "keywords": [
+      "One Last Shot Netflix",
+      "Scott Adkins One Last Shot",
+      "One Last Shot action thriller",
+      "Scott Adkins Netflix movies"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/09/hsxz4x2boaapuqt.jpeg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Scott Adkins' Action Thriller One Last Shot Rises to Netflix Top 10 with a Perfect Score",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 14:00:16 GMT"
+  },
   "1ii8eri": {
     "id": "1ii8eri",
     "type": "news",
@@ -57,6 +149,102 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-24T13:52:27Z"
+  },
+  "1g1iuvx": {
+    "id": "1g1iuvx",
+    "type": "news",
+    "headline": "Exploring the Greatest Books Authored by Iconic Film Directors",
+    "dek": "From guerrilla filmmaking memoirs to deep analytical dialogues, legendary directors have penned some of the most insightful books about cinema ever published.",
+    "entities": {
+      "people": [
+        "Quentin Tarantino",
+        "François Truffaut",
+        "Sidney Lumet",
+        "Robert Rodriguez",
+        "Alfred Hitchcock",
+        "Peter Bogdanovich",
+        "Orson Welles",
+        "David Mamet",
+        "Spike Lee"
+      ],
+      "titles": [
+        "Cinema Speculation",
+        "Rebel Without a Crew",
+        "El Mariachi",
+        "Hitchcock",
+        "This is Orson Welles",
+        "Glengarry Glen Ross",
+        "The Untouchables",
+        "House of Games",
+        "State and Main",
+        "On Directing Film",
+        "Spike Lee s Gotta Have It",
+        "She's Gotta Have It"
+      ]
+    },
+    "keywords": [
+      "Rebel Without a Crew Robert Rodriguez",
+      "Hitchcock Francois Truffaut",
+      "This is Orson Welles Peter Bogdanovich",
+      "On Directing Film David Mamet",
+      "Spike Lee s Gotta Have It Spike Lee"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/i-remember-nothing-and-other-reflections-by-nora-ephron.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Exploring the Greatest Books Authored by Iconic Film Directors",
+        "source": "Collider"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 13:32:12 GMT"
+  },
+  "ma0jze": {
+    "id": "ma0jze",
+    "type": "news",
+    "headline": "Music Director Reuel Benedict on Crafting the Gen Z Sound for Call Me Bae Season 2",
+    "dek": "Composer Reuel Benedict, also known as RUUH, discusses his creative process, multi-artist collaborations, and aspirations to define a generation through the music of Prime Video's Call Me Bae season 2.",
+    "entities": {
+      "people": [
+        "Reuel Benedict",
+        "RUUH",
+        "Ananya Panday",
+        "Abhishek Ranjit",
+        "Anuv Jain",
+        "Rashmeet Kaur",
+        "Jonita Gandhi",
+        "Hardy Sandhu",
+        "Jaskaran",
+        "Sukriti Kakkar",
+        "Azeem Dayani",
+        "Taylor Swift",
+        "A.R. Rahman",
+        "Pritam",
+        "Bappi Lahiri",
+        "Vijay Benedict"
+      ],
+      "titles": [
+        "Call Me Bae",
+        "Royals",
+        "Four More Shots Please!",
+        "Mismatched",
+        "Ishq Gunaah Hai",
+        "Sanjh"
+      ]
+    },
+    "keywords": [
+      "Call Me Bae 2",
+      "Reuel Benedict",
+      "RUUH music director",
+      "Call Me Bae season 2 music"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/callmebaeinterview-61281798117745.jpg",
+        "caption": "Music Director Reuel Benedict on Crafting the Gen Z Sound for Call Me Bae Season 2",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 18:59:58 +0530"
   },
   "1gsc52c": {
     "id": "1gsc52c",
@@ -4776,202 +4964,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-23T09:52:38Z"
   },
-  "3jffou": {
-    "id": "3jffou",
-    "type": "news",
-    "headline": "Govinda Joins Prime Video Reality Series Alliance Season 2",
-    "dek": "Iconic star Govinda has been revealed as the first contestant, dubbed Ally No. 1, for the upcoming second season of the daily reality show Alliance on Prime Video.",
-    "entities": {
-      "people": [
-        "Govinda",
-        "John de Mol"
-      ],
-      "titles": [
-        "Alliance Season 2",
-        "Alliance",
-        "Jodi No. 1",
-        "Coolie No. 1",
-        "Hero No. 1"
-      ]
-    },
-    "keywords": [
-      "Govinda Alliance Season 2",
-      "Alliance Season 2 Prime Video",
-      "Govinda Ally No 1",
-      "Alliance Season 2 release date"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.bollywoodbubble.com/wp-content/uploads/2026/12/Govinda-Joins-Alliance-Season-2.webp",
-        "caption": "Govinda Joins Prime Video Reality Series Alliance Season 2",
-        "source": "Bollywood Bubble"
-      }
-    ],
-    "published": "Wed, 23 Dec 2026 09:37:20 +0000"
-  },
-  "15062n0": {
-    "id": "15062n0",
-    "type": "news",
-    "headline": "Rena Sofer Departs General Hospital Once Again Following a Two-Episode Appearance",
-    "dek": "Fan-favorite character Lois Cerullo made a brief comeback to Port Charles, lasting only two days before her exit.",
-    "entities": {
-      "people": [
-        "Rena Sofer",
-        "Frank Valentini",
-        "Randolph Mantooth",
-        "Brook Lynn",
-        "Phoebe",
-        "Gio",
-        "Emma",
-        "Jude Jacks"
-      ],
-      "titles": [
-        "General Hospital"
-      ]
-    },
-    "keywords": [
-      "General Hospital",
-      "Rena Sofer",
-      "Lois Cerullo",
-      "Frank Valentini",
-      "Port Charles"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/MixCollage-03-Nov-2026-10-41-AM-3888.jpg?resize=1200,630",
-        "caption": "Rena Sofer Departs General Hospital Once Again Following a Two-Episode Appearance",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Wed, 23 Dec 2026 09:00:27 +0000"
-  },
-  "6s6t1q": {
-    "id": "6s6t1q",
-    "type": "news",
-    "headline": "Clint Eastwood Passes Away at Age 96",
-    "dek": "The legendary Hollywood actor, director, and four-time Oscar winner has died at his ranch in Carmel, California.",
-    "entities": {
-      "people": [
-        "Clint Eastwood",
-        "Sergio Leone",
-        "Harry Callahan",
-        "Joe"
-      ],
-      "titles": [
-        "Creature from the Black Lagoon",
-        "Revenge of the Creature",
-        "Rawhide",
-        "A Fistful of Dollars",
-        "For a Few Dollars More",
-        "The Good, the Bad and the Ugly",
-        "Hang 'Em High",
-        "Coogan's Buff",
-        "Where Eagles Dare",
-        "Paint Your Wagon",
-        "Kelly's Heroes",
-        "The Beguiled",
-        "Play Misty for Me",
-        "Dirty Harry",
-        "Magnum Force",
-        "The Enforcer",
-        "Sudden Impact",
-        "The Dead Pool",
-        "Bird",
-        "Unforgiven",
-        "Million Dollar Baby",
-        "Mystic River",
-        "Letters from Iwo Jima",
-        "American Sniper",
-        "High Plains Drifter",
-        "Thunderbolt and Lightfoot",
-        "The Outlaw Josey Wales",
-        "Every Which Way but Loose",
-        "Escape from Alcatraz",
-        "Pale Rider",
-        "Heartbreak Ridge",
-        "In the Line of Fire",
-        "The Bridges of Madison County",
-        "Flags of Our Fathers",
-        "Changeling",
-        "Gran Torino",
-        "Invictus",
-        "J. Edgar",
-        "Jersey Boys",
-        "Sully",
-        "The Mule",
-        "Cry Macho",
-        "Juror #2"
-      ]
-    },
-    "keywords": [
-      "Clint Eastwood",
-      "Clint Eastwood death",
-      "Clint Eastwood 1930 2026",
-      "Clint Eastwood career"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/unforgiven-william-munny.jpg",
-        "caption": "Clint Eastwood Passes Away at Age 96",
-        "source": "Flickering Myth"
-      }
-    ],
-    "published": "Wed, 23 Dec 2026 08:45:51 +0000"
-  },
-  "1och87n": {
-    "id": "1och87n",
-    "type": "news",
-    "headline": "G.O.A.T OTT Release Speculation Points to January 2027 Premiere on Netflix",
-    "dek": "Telugu action comedy drama G.O.A.T starring Sudigali Sudheer and Divya Bharathi faces digital streaming speculations for early next year.",
-    "entities": {
-      "people": [
-        "Sudigali Sudheer",
-        "Divya Bharathi",
-        "Vedavyas",
-        "Sudheer Anand",
-        "Mogulla Chandrashekar",
-        "Rasool Ellore",
-        "Sunny Korapati",
-        "Vijay M",
-        "Leon James",
-        "Rajeev Nair",
-        "Eshwar Master",
-        "Srihitha Kotagiri",
-        "Ravinder Reddy N",
-        "Prasuna Mandava",
-        "Swamy T",
-        "Srikanth Kola",
-        "Vn Rao",
-        "Ramesh",
-        "Rabin Subbu",
-        "Stunt Jashuva",
-        "Pruthvi Master",
-        "Pradeep Pudi",
-        "Srisailam",
-        "Raghu Tammareddy",
-        "Shakthi Graphiste",
-        "Eluru Sreenu",
-        "Madhuri Madhu"
-      ],
-      "titles": [
-        "G.O.A.T"
-      ]
-    },
-    "keywords": [
-      "G.O.A.T OTT Release",
-      "Sudigali Sudheer GOAT movie",
-      "Divya Bharathi GOAT Telugu",
-      "GOAT Netflix release date"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/goat-22411798014961.jpg",
-        "caption": "G.O.A.T OTT Release Speculation Points to January 2027 Premiere on Netflix",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Wed, 23 Dec 2026 14:07:13 +0530"
-  },
   "b7zz0f": {
     "id": "b7zz0f",
     "type": "news",
@@ -5044,49 +5036,39 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-22T15:00:18Z"
   },
-  "1u11bjk": {
-    "id": "1u11bjk",
+  "1azn0pe": {
+    "id": "1azn0pe",
     "type": "news",
-    "headline": "Jennifer Aniston Concludes Filming on Olivia Wilde's Festive Comedy Naughty",
-    "dek": "The Hollywood star has officially finished shooting the holiday caper in London, describing the project as an eccentric and thrilling seasonal adventure ahead of its late 2027 theatrical release.",
+    "headline": "HBO's Harry Potter Series Sets Christmas Day Premiere Followed by a Wait for Episode 3",
+    "dek": "The upcoming television adaptation of J.K. Rowling's legendary wizarding saga prepares for a festive debut on HBO Max, bringing a unique rollout schedule for fans.",
     "entities": {
       "people": [
-        "Jennifer Aniston",
-        "Olivia Wilde",
-        "Peter Dinklage",
-        "Jimmy Warden",
-        "Margot Robbie",
-        "Tom Ackerley",
-        "Chase Sui Wonders",
-        "Regina Hall",
-        "Ike Barinholtz",
-        "Samara Weaving",
-        "Kate Berlant",
-        "John Early",
-        "Kate O'Flynn",
-        "Jamie Demetriou",
-        "Dexter Sol Ansell"
+        "Daniel Radcliffe",
+        "Dominic McLaughlin",
+        "Arabella Stanton",
+        "Alastair Stout",
+        "Janet McTeer",
+        "J.K. Rowling"
       ],
       "titles": [
-        "Naughty",
-        "Cocaine Bear",
-        "The Invite"
+        "Harry Potter",
+        "Harry Potter and the Philosopher's Stone"
       ]
     },
     "keywords": [
-      "Jennifer Aniston Naughty",
-      "Olivia Wilde film Naughty",
-      "Peter Dinklage Santa Claus movie",
-      "Naughty release date 2027"
+      "Harry Potter HBO series",
+      "Harry Potter episode 3 release date",
+      "Harry Potter HBO Max Christmas Day",
+      "Dominic McLaughlin Harry Potter"
     ],
     "images": [
       {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/jennifer-aniston-wraps-olivia-wilde-s-naughty-calls-it-a-wild-and-wacky1797942949.jpg",
-        "caption": "Jennifer Aniston Concludes Filming on Olivia Wilde's Festive Comedy Naughty",
-        "source": "Filmfare"
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/harry-potter.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "HBO's Harry Potter Series Sets Christmas Day Premiere Followed by a Wait for Episode 3",
+        "source": "Collider"
       }
     ],
-    "published": "2026-12-22T18:07:08+05:30"
+    "published": "Tue, 22 Dec 2026 10:30:12 GMT"
   },
   "c9222i": {
     "id": "c9222i",
@@ -5345,6 +5327,53 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-18T17:00:08Z"
+  },
+  "dkezzp": {
+    "id": "dkezzp",
+    "type": "news",
+    "headline": "Avengers: Doomsday Post-Credit Scene Explained as Film Becomes Lowest Rated Marvel Film Ever",
+    "dek": "Robert Downey Jr. appears to be playing both Iron Man and Doom in the next Marvel film, setting up a face-off against himself.",
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Thomas Bamford-Sidwell",
+        "Harrison Ford",
+        "Mark Ruffalo",
+        "Chris Evans",
+        "Pedro Pascal",
+        "Peggy Carter",
+        "Tom Hiddleston",
+        "Sandra Hüller",
+        "Elizabeth Olsen",
+        "Benedict Cumberbatch",
+        "Benedict Wong",
+        "Brie Larson",
+        "Chris Hemsworth",
+        "Dan Bongino",
+        "Nick Cannon",
+        "Mariah Carey"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Captain America: Brave New World",
+        "Raising the Cannons"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday post credit scene",
+      "Robert Downey Jr Doctor Doom Tony Stark",
+      "Avengers Doomsday lowest rated Marvel film",
+      "Avengers Secret Wars Battleworld"
+    ],
+    "images": [
+      {
+        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/blt949ea8e16e463049/blt644ee5f4babc209f/6b2547f8e2873445563ec879/images_(2).jpeg",
+        "caption": "Avengers: Doomsday Post-Credit Scene Explained as Film Becomes Lowest Rated Marvel Film Ever",
+        "source": "UNILAD"
+      }
+    ],
+    "published": "2026-12-18T16:26:09.351Z"
   },
   "1broqkd": {
     "id": "1broqkd",

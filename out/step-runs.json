@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T13:51:54Z",
-    "run_id": "51348351763",
-    "status": "success",
-    "checked": {
-     "candidates": 342,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "SCOOP: Monster to be Salman Khan's first A Rated film since Wanted; insiders promise OG Salman Khan experience",
-      "Koffee With Karan Season 9 Ep11 Release Time: Samay Raina Roasts KJo; Here’s When Full Episode Will Stream",
-      "Bigg Boss 20 Success Party: Bouncers Stop Ajaz Khan From Entering? Viral Video Triggers 'Uninvited' Jokes",
-      "Maatrubhumi Worldwide Box Office: Records An Undesirable Feat Among Post-COVID December First-Week Releases",
-      "5 Most Expensive MCU Superhero Suits & Their Real-Life Price Tags That Could Make Even Tony Stark Think Twice!",
-      "King Advance Booking: Shah Rukh Khan starrer on course to Rs. 20 Cr plus advance for first day, Set for a very good opening",
-      "Inji Vellam 2nd Single Cuckoo: AR Rahman serenades with romantic number from Vijay Sethupathi, Sai Pallavi starrer",
-      "Asareeri Plot: Fahadh Faasil’s film with 96 director to tell a tale of violent revenge by a mysterious woman? Find out",
-      "6 Tamil, Telugu OTT Releases to Watch This Week: Naga Chaitanya’s Vrushakarma, Vishaka to Aakasamlo Oka Tara",
-      "Dune Part 3 Box Office: Timothée Chalamet's film collects Rs 3 crore on Tuesday, grosses Rs 32 crore in 5 days",
-      "Eetha Box Office: Shraddha Kapoor starrer records 25 per cent spike on 3rd Tuesday, nets Rs 123 crore in 19 days",
-      "Megaverse on OTT: Kamal Haasan recalls 1st impression of Chiranjeevi, says ‘Thought he was a bodybuilder’",
-      "EXCLUSIVE: Yung DSA reveals about Bigg Boss 20, friendship with ScoutOP, missing Arishfa Khan; Says ‘I can’t believe that...’",
-      "Avengers Doomsday Box Office Collections: Holds well on Tuesday soaring to Rs. 466 Cr in six days",
-      "Dhurandhar Bags Four Awards as Jio Studios Wins Game-Changer Honour for Second Straight Year",
-      "King Box Office: Siddharth Anand Must Outgross Pathaan by Rs 183 Cr to Overtake Aditya Dhar for No. 2 Among 2026's Directors",
-      "Why Reducing Aditya Dhar's Dhurandhar to a Propaganda Film May Be Unfair",
-      "Ashoke Pandit slams Naseeruddin for comments on 'Dhurandhar', calls it 'insecurity'",
-      "Pa Ranjith says Arivu was wrong to speak about SA NA and Aadhi publicly",
-      "Pak actor Nadia Afgan from 'Dar-e-Nijaat' opens up about losing out on two Indian Punjabi films"
-     ],
-     "updated": [],
-     "count": 317,
-     "detail": "324 stories, 2 duplicates removed, 18 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-23T14:51:18Z",
     "run_id": "51360838792",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "249 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T15:53:44Z",
-    "run_id": "51373764369",
+    "run_at": "2026-12-24T14:51:55Z",
+    "run_id": "51608461718",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 339,
+     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
     },
     "changed": {
      "added": [
-      "The Russo Brothers Break Down Why Major Marvel Heroes Met Their End in 'Avengers: Doomsday'",
-      "Samay Raina Addresses Dating Rumors With Medha Shankr on Koffee With Karan Season 9",
-      "Shah Rukh Khan Starrer King Faces Early Criticism Online",
-      "Taylor Swift Surprises Arrowhead Stadium Crew With Cash Gifts"
+      "Janhvi Kapoor and Nitanshi Goel come together for Rahi Anil Barve’s horror film? Here’s what we know!",
+      "Pyaar Ka Pressure Cooker X Review: Yay Or Nay! Fans REACT To Karan Veer Mehra's Hosting: Bole Toh...",
+      "Call Me Bae 2 EXCLUSIVE! Music Director RUUH On Decoding Gen Z's Taste For 2nd Season: I Take Music...",
+      "Hail Mary Movie Review: Kunchacko Boban’s Film Has A Little Bit Of Drishyam, A Whole Lot Of Mystery & An Emotional Core!",
+      "Prabhas Box Office Report Card 2026: Suffers A Major Setback After Enjoying A 100% Success Rate In 2024!",
+      "Athimanoharam X Review: Slow Burn, Lalettan At His Best, & Satisfying End—Netizens Give Mixed Response To Mohanlal’s Latest Film",
+      "‘G2’: Adivi Sesh hints at March 25, 2027 release date",
+      "Chinmayi backs Naseeruddin Shah amid ‘Dhurandhar’ controversy",
+      "Darshan’s Tamil film ‘Thedal’ begins shooting with grand pooja ceremony",
+      "'That infectious smile': Padmini Kolhapure's warm wish for Anil Kapoor on his 70th birthday",
+      "‘Dragon’: Jr NTR wishes Anil Kapoor on his ‘17th Birthday’ with a joke",
+      "3 superstars, one holiday crash: Shah Rukh Khan's King, Balakrishna's Dada, Mohanlal's Athimanoharam open to cold reception",
+      "Bosco Martis: You’re responsible for making actors and stars shine",
+      "Genelia D'Souza draws ire after saying she is not a feminist and does not relate to the word which can be associated with male-bashing",
+      "Karan Johar reviews Shah Rukh Khan's King, says it made him emotional seeing Suhana Khan on screen: ‘I felt like a proud parent’",
+      "Malayalam actor Siju Wilson calls Anurag Kashyap inspiring after catching-up over dinner and movie",
+      "Genelia Deshmukh says she's no feminist, thinks it means 'going against men'",
+      "Kanye West drops unseen wedding photo with Bianca Censori, puts rumours to rest",
+      "We shared young dreams: Simi Garewal reveals her love story with Ratan Tata",
+      "‘Merry Christmas’ A Big Brother Legend Went Off On ‘Mentally Unwell’ Fans That Won’t Get Over It"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 305,
+     "detail": "317 stories, 0 duplicates removed, 22 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1479,27 +1456,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-24T14:52:37Z",
+    "run_id": "51608461718",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Superstars Face Holiday Box Office Crash as King, Dada, and Athimanoharam Open to Cold Reception",
+      "Scott Adkins' Action Thriller One Last Shot Rises to Netflix Top 10 with a Perfect Score",
+      "Exploring the Greatest Books Authored by Iconic Film Directors",
+      "Music Director Reuel Benedict on Crafting the Gen Z Sound for Call Me Bae Season 2"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-23T15:53:45Z",
-    "run_id": "51373764369",
-    "status": "success",
-    "checked": {
-     "candidates": 761,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 759, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1913,33 +1895,27 @@
      "detail": "now 790, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-24T14:52:38Z",
+    "run_id": "51608461718",
+    "status": "success",
+    "checked": {
+     "candidates": 793,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 790, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-23T14:52:25Z",
-    "run_id": "51360838792",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1rcu8r6",
-      "gy8vad",
-      "1x4g4f8",
-      "19n59yw",
-      "1ij4ehl",
-      "1at7ejf"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2443,27 +2419,31 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-24T15:07:59Z",
+    "run_id": "51608461718",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1de04ly",
+      "1p06ho7",
+      "1azn0pe",
+      "dkezzp"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T14:06:23Z",
-    "run_id": "51348351763",
-    "status": "success",
-    "checked": {
-     "candidates": 911,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 841 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2877,19 +2857,27 @@
      "detail": "+0 new rows, 12 updated rows, 842 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T15:07:38Z",
+    "run_id": "51608461718",
+    "status": "success",
+    "checked": {
+     "candidates": 912,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 842 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-23T14:06:51Z",
-    "run_id": "51348351763",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3126,33 +3114,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-23T16:00:12Z",
-    "run_id": "51373764369",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "The Russo Brothers Break Down Why Major Marvel Heroes Met Their End in 'Avengers: Doomsday'",
-      "Samay Raina Addresses Dating Rumors With Medha Shankr on Koffee With Karan Season 9",
-      "Shah Rukh Khan Starrer King Faces Early Criticism Online",
-      "Taylor Swift Surprises Arrowhead Stadium Crew With Cash Gifts",
-      "Mera Ghar Episode 37 — Watch Online on ARY Digital"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3681,26 +3655,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-24T15:07:58Z",
+    "run_id": "51608461718",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Music Director Reuel Benedict on Crafting the Gen Z Sound for Call Me Bae Season 2",
+      "Superstars Face Holiday Box Office Crash as King, Dada, and Athimanoharam Open to Cold Reception",
+      "Scott Adkins' Action Thriller One Last Shot Rises to Netflix Top 10 with a Perfect Score",
+      "Exploring the Greatest Books Authored by Iconic Film Directors"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-23T13:51:58Z",
-    "run_id": "51348351763",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3970,19 +3950,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T14:06:51Z",
-    "run_id": "51348351763",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4290,31 +4270,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-23T13:52:30Z",
-    "run_id": "51348351763",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 317 still unprocessed; today by category: movies 5/6, tv_dramas 14/4, episodes 1/2, box_office 6/6, celebrities_events 14/5, upcoming_releases 4/4, ott_streaming 4/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan's Next Action Venture Monster Set to Break Censor Trend With Adult Rating",
-      "The Master and Margarita Movie Cleared for US Theatrical Release After Avoiding Russian Censorship",
-      "Ajaz Khan Stopped By Bouncers at Bigg Boss 20 Success Bash in Viral Video",
-      "Curry Barker Returns With New Horror Comedy 'Anything but Ghosts' Trailer"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4819,26 +4787,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-24T14:52:37Z",
+    "run_id": "51608461718",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 305 still unprocessed; today by category: movies 15/6, tv_dramas 11/4, episodes 1/2, box_office 6/6, celebrities_events 14/5, upcoming_releases 2/4, ott_streaming 5/4, trailers 0/3, awards 1/2, music_ost 1/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Superstars Face Holiday Box Office Crash as King, Dada, and Athimanoharam Open to Cold Reception",
+      "Scott Adkins' Action Thriller One Last Shot Rises to Netflix Top 10 with a Perfect Score",
+      "Exploring the Greatest Books Authored by Iconic Film Directors",
+      "Music Director Reuel Benedict on Crafting the Gen Z Sound for Call Me Bae Season 2"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-23T13:53:50Z",
-    "run_id": "51348351763",
-    "status": "success",
-    "checked": {
-     "candidates": 82,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5152,24 +5125,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-23T14:06:51Z",
-    "run_id": "51348351763",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-24T14:53:56Z",
+    "run_id": "51608461718",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 82,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5514,24 +5489,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T14:06:51Z",
-    "run_id": "51348351763",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 29,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5871,19 +5846,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T14:06:51Z",
-    "run_id": "51348351763",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6133,19 +6113,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-23T14:06:51Z",
-    "run_id": "51348351763",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6380,19 +6360,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T14:06:51Z",
-    "run_id": "51348351763",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6679,19 +6659,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-23T14:06:51Z",
-    "run_id": "51348351763",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6932,19 +6912,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T14:06:51Z",
-    "run_id": "51348351763",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7174,19 +7154,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-23T14:06:51Z",
-    "run_id": "51348351763",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7439,31 +7419,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-22T16:53:11Z",
-    "run_id": "51114736639",
-    "status": "success",
-    "checked": {
-     "candidates": 718,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 17; attempt cooldown deferred: 701"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7969,19 +7937,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-24T14:52:57Z",
+    "run_id": "51608461718",
+    "status": "success",
+    "checked": {
+     "candidates": 722,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 708"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-23T14:06:51Z",
-    "run_id": "51348351763",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8221,19 +8201,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-23T14:06:51Z",
-    "run_id": "51348351763",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8468,8 +8448,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-24T15:08:07Z",
+    "run_id": "51608461718",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-24T13:57:39Z"
+ "updated_at": "2026-12-24T15:08:07Z"
 }

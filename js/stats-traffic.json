@@ -1,26 +1,26 @@
 {
   "connected": true,
-  "generated": "2026-12-24T13:57:38Z",
+  "generated": "2026-12-24T15:08:07Z",
   "realtime": {
-    "active_users": 1
+    "active_users": 5
   },
   "today": {
-    "users": 393,
-    "pageviews": 415,
-    "sessions": 394,
-    "avg_session_seconds": 4.5
+    "users": 397,
+    "pageviews": 420,
+    "sessions": 398,
+    "avg_session_seconds": 4.6
   },
   "last7": {
-    "users": 4462,
-    "pageviews": 4574,
-    "sessions": 4620,
+    "users": 4466,
+    "pageviews": 4579,
+    "sessions": 4625,
     "avg_session_seconds": 5.4
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 2762,
+      "views": 2763,
       "avg_time_seconds": 3.6
     },
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 4432,
-      "users": 4294
+      "sessions": 4438,
+      "users": 4298
     },
     {
       "source": "(not set)",
@@ -125,7 +125,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1486
+      "users": 1489
     },
     {
       "country": "Singapore",
@@ -161,13 +161,13 @@
     },
     {
       "country": "Pakistan",
-      "users": 105
+      "users": 106
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 4415
+      "users": 4419
     },
     {
       "device": "mobile",
