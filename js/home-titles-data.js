@@ -69225,5 +69225,528 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-31",
     "popularity": 0.7351
+  },
+  "294484": {
+    "id": 294484,
+    "type": "tv",
+    "title": "Us in Wonderland",
+    "poster_path": "/mkWgTOVB5WUNMoLnhdtvaTrOnP7.jpg",
+    "backdrop_path": "/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Lin Sanjiu and her companions are evolved humans with superhuman abilities who travel through different instances in search of the truth behind the crisis and a way to save humanity.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-24",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-24",
+    "popularity": 3.4407
+  },
+  "1889749": {
+    "id": 1889749,
+    "type": "movie",
+    "title": "Neang Botum",
+    "poster_path": "/A26qcFjec6EjTBMtvGyD7cxIKgv.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Khmer horror movie",
+    "industry": "world",
+    "original_language": "km",
+    "origin_country": [
+      "KH"
+    ],
+    "production_countries": [
+      "KH"
+    ],
+    "spoken_languages": [
+      "km"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0
+  },
+  "1234054": {
+    "id": 1234054,
+    "type": "movie",
+    "title": "Rafadan Tayfa: Gordion",
+    "poster_path": "/rxmeK2viKGiLWachtO6tJ89hP08.jpg",
+    "backdrop_path": "/caMs8TijeNCfxCgs38hubTgvGCp.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "tr",
+    "origin_country": [
+      "TR"
+    ],
+    "production_countries": [
+      "TR"
+    ],
+    "spoken_languages": [
+      "tr"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 4.1126
+  },
+  "297430": {
+    "id": 297430,
+    "type": "tv",
+    "title": "Purple Dahlia",
+    "poster_path": "/26EALpY7vBaaboL9YE9HMopp5LE.jpg",
+    "backdrop_path": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "overview": "After her marriage collapses and family schemes come to light, Xin Lihua, a glamorous middle-aged woman, becomes involved with a younger man harboring hidden secrets. Their relationship, marked by deception and betrayal, ultimately transforms into a journey of healing and unexpected love.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-24",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-24",
+    "popularity": 4.8237
+  },
+  "1787605": {
+    "id": 1787605,
+    "type": "movie",
+    "title": "Never Since",
+    "poster_path": "/fzVvNtxSp42E80HvSU0jRrKfaAm.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "NEVER SINCE is a short film about a man who, eight years after a breakup, remains trapped in the memory of a woman he once loved.  Unable to let go, he repeatedly reenacts the same conversation with different women, each encounter taking place at a different stage of his life. Beneath these changing faces is the same search: he is trying to find something of the woman he lost, in someone else.  As the years pass, the reenactments reveal not only his inability to move forward, but the ways in which memory has preserved a version of himself that no longer exists. The film gradually returns to the beginning, to a younger version of him sitting with the love of his life, fully aware that the ordinary moment he is living will one day become the memory he cannot escape.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "bn",
+      "hi",
+      "en"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.104
+  },
+  "1882629": {
+    "id": 1882629,
+    "type": "movie",
+    "title": "Pesantren Kilat",
+    "poster_path": "/zLyMLCqJ9xa2dlPUCZnEbBGOJ0f.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A devout muslim teenage girl who’s also an undercover punk rocker has to race against time when her beloved Uncle’s funeral and her first opening punk gig fall on the same evening.",
+    "industry": "world",
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 2.0217
+  },
+  "1769785": {
+    "id": 1769785,
+    "type": "movie",
+    "title": "The Breath Of Freedom",
+    "poster_path": "/o798MJZTU941YrQuTX8DLxKVPbl.jpg",
+    "backdrop_path": "/SmIrNoHrZJkEHKM0zz41uexIbP.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Because taming and caring for the wild horses is demanding, they are released back into the mountains before winter arrives, left to their fate in the hope of capturing them again the following year. Witnessed through the eyes of a young boy, this story explores, through images, the delicate balance between nature and humanity, and the tension between ownership and freedom.",
+    "industry": "world",
+    "original_language": "tr",
+    "origin_country": [
+      "TR"
+    ],
+    "production_countries": [
+      "TR"
+    ],
+    "spoken_languages": [
+      "tr"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.2704
+  },
+  "1881287": {
+    "id": 1881287,
+    "type": "movie",
+    "title": "Crawling",
+    "poster_path": "/4hWfD0RODNnxoxpnq6WI5QpiXzk.jpg",
+    "backdrop_path": "/hzTMFcjhWeCtZgQj1oPJlKlUo2S.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "On the eve of leaving for college, a recent high school graduate struggles to pry her mother from a giant web of depression.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-24",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 1.7475
+  },
+  "1753579": {
+    "id": 1753579,
+    "type": "movie",
+    "title": "Bone Singer",
+    "poster_path": "/fLBZZv64ShpqudfSCYyFN5TuyHN.jpg",
+    "backdrop_path": "/kOmxtG8TYZTgpLvYNXqABkDfmem.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Kaia, a struggling artist, has been making things happen that she can't explain. Sadie, a young witch, must carry out a cruel ritual, or risk her coven's death. As Kaia and Sadie's fates become increasingly intertwined, the two will go down a path that will irreversibly alter both of their lives.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-24",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.7565
+  },
+  "1884602": {
+    "id": 1884602,
+    "type": "movie",
+    "title": "Pop ou Rien : Spéciale Dune 3",
+    "poster_path": "/rym0mF55U7tyaOyUE7ya5MZT9sR.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-24",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-17",
+    "popularity": 1.6558
+  },
+  "1739299": {
+    "id": 1739299,
+    "type": "movie",
+    "title": "Tra le righe",
+    "poster_path": "/k4ue4KZb2oIBg1jLllUzn4RfkuZ.jpg",
+    "backdrop_path": "/mIzZFVQ5J8s9wEMZvNp6e0kXeRb.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-24",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.2317
+  },
+  "1727763": {
+    "id": 1727763,
+    "type": "movie",
+    "title": "MOVA",
+    "poster_path": "/2ObIxg5osDUKAN5f6P37EvFaWeA.jpg",
+    "backdrop_path": "/cDFpMKqameggqqAy3dbL1lr3AVM.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Evicted from his rental apartment, a Belarusian migrant finds himself distant among friends who have integrated into Polish society. Holding onto his mother tongue he's trying to find a way to move forward without losing his past.",
+    "industry": "world",
+    "original_language": "ru",
+    "origin_country": [
+      "PL"
+    ],
+    "production_countries": [
+      "PL"
+    ],
+    "spoken_languages": [
+      "en",
+      "ru",
+      "pl",
+      "be"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.1651
+  },
+  "1726816": {
+    "id": 1726816,
+    "type": "movie",
+    "title": "Make or Break",
+    "poster_path": "/wdVux0n2YCk3z1pIQDYhi3YqStW.jpg",
+    "backdrop_path": "/lUmk7t31ITYbcgfTArxYUgFo1TC.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After being offered a record label deal before one of their gigs, a band ponders how this could change their lives, for better or for worse.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [
+      "AU"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.2985
+  },
+  "1723435": {
+    "id": 1723435,
+    "type": "movie",
+    "title": "Bow and Apple",
+    "poster_path": "/vUi0pdy7NBkUORnAmjtG0EFHtWx.jpg",
+    "backdrop_path": "/ZVSyt95iJ0gBFOOSU7esfpauGX.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After a scientist crash-lands in a remote jungle, he is found by a solitary runaway hunter who has built her life deep in the forest. Despite their differences, the two form an uneasy alliance when they discover they’re hunted by the same enemy—the brutal president who possesses the mythical Golden Apple, a relic said to hold immense, world-shaping power.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [
+      "AU"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.7656
+  },
+  "1723238": {
+    "id": 1723238,
+    "type": "movie",
+    "title": "New Times",
+    "poster_path": "/tAXUrH0CPQgeqVpUiNVlInwZixA.jpg",
+    "backdrop_path": "/bqGgd5esdxfJD77vebpMEceBL96.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A young and outgoing African-American boy living under the skies of 1950s Jim Crow Kentucky finds himself lost when he wakes up in the year 2026, where he must discover where he truly belongs.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.528
+  },
+  "1713003": {
+    "id": 1713003,
+    "type": "movie",
+    "title": "Người Mẹ Xấu",
+    "poster_path": "/1mIBRf50HB4qAoxvpjmGmZdfDiD.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "vi",
+    "origin_country": [
+      "VN"
+    ],
+    "production_countries": [
+      "VN"
+    ],
+    "spoken_languages": [
+      "vi"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.5917
+  },
+  "1711927": {
+    "id": 1711927,
+    "type": "movie",
+    "title": "New Year’s Eve Concert with Berliner Philharmoniker",
+    "poster_path": "/tfYidkyEKTIiVsvQIEnL4CZyOCv.jpg",
+    "backdrop_path": "/4i7ZkAYounkc80E2drwg8fY4gsq.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Can classical music be humorous? Absolutely!  The Berliner Philharmoniker and their chief conductor Kirill Petrenko will demonstrate this at the 2026 New Year’s Eve Concert: in his sparkling Symphonie classique, Sergei Prokofiev parodies the music of Haydn and Mozart.  Dmitri Shostakovich also had the First Viennese School in mind when he wrote his witty Double Concerto for Piano and Trumpet.  In this performance, pianist Alexander Malofeev, born in 2001, makes his debut alongside principal trumpeter David Guerrier.  Kirill Petrenko also sets off a fireworks display of mischief with Richard Strauss’s Till Eulenspiegel’s Merry Pranks.",
+    "industry": "world",
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-24",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.4968
+  },
+  "1711813": {
+    "id": 1711813,
+    "type": "movie",
+    "title": "Lostnilght",
+    "poster_path": "/liU7ODbyzl7Igd0uybI0RlJfsR5.jpg",
+    "backdrop_path": "/mDYKm59O5ccDAqFGA104YS4s8BG.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "production_countries": [
+      "ES"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.6827
+  },
+  "1710414": {
+    "id": 1710414,
+    "type": "movie",
+    "title": "活久久",
+    "poster_path": "/3apeYCnkOcYabQZlygwPzP2MO26.jpg",
+    "backdrop_path": "/chIJtnP7JytFSi34ty8XPRhvoKx.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 1.6174
+  },
+  "1702398": {
+    "id": 1702398,
+    "type": "movie",
+    "title": "Limerence",
+    "poster_path": "/ZqMHbuXVDxQAcUrBjfvMUelmUd.jpg",
+    "backdrop_path": "/74r3bNCPJRX96xgqMhHIIjQ4oRW.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Nora is an eccentric young woman with a debilitating infatuation with her newspaper delivery man — a man she has never even dared to speak to... Things begin to change when one fateful night, he appears to her in a dreamlike vision where he promises her everything she has ever longed for. Convinced this is her chance at true love, Nora decides to take a leap of faith in pursuit of her prince charming’s undivided affection.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-24",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 0.8942
   }
 };

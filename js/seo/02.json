@@ -1,6 +1,6 @@
 {
  "bucket": "02",
- "count": 90,
+ "count": 91,
  "titles": {
   "movie:10002": {
    "d": "Mona Lisa (1986): Crime/Drama film. Story: George is a small-time crook just out of prison who… See cast, TMDB rating 6.9/10, and release date 13 June 1986.",
@@ -1684,6 +1684,57 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>L&#x27;Ultimo Tiziano (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 15 December 2026</li><li>Director: Valeria Parisi</li><li>Genres: Documentary</li><li>Original language: IT</li></ul>\n<h2>Top cast</h2>\n<ul><li>Toni Servillo</li><li>Marina Abramović</li><li>Jenny Saville</li><li>Massimo Cacciari</li><li>Miguel Falomir</li><li>David Quammen</li></ul>\n</article>",
    "t": "L'Ultimo Tiziano (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1884602": {
+   "d": "Pop ou Rien : Spéciale Dune 3 (2026): Family/Documentary film. See cast and release date 17 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/rym0mF55U7tyaOyUE7ya5MZT9sR.jpg",
+   "industry": "world",
+   "k": "Pop ou Rien : Spéciale Dune 3, Pop ou Rien : Spéciale Dune 3 movie, Pop ou Rien : Spéciale Dune 3 cast, Pop ou Rien : Spéciale Dune 3 story, Pop ou Rien : Spéciale Dune 3 box office collection, Pop ou Rien : Spéciale Dune 3 budget, Pop ou Rien : Spéciale Dune 3 review, Pop ou Rien : Spéciale Dune 3 rating, Pop ou Rien : Spéciale Dune 3 release date, Pop ou Rien : Spéciale Dune 3 Family, Pop ou Rien : Spéciale Dune 3 Documentary, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Marie-Josée Gauvin"
+     },
+     {
+      "@type": "Person",
+      "name": "Denis Villeneuve"
+     },
+     {
+      "@type": "Person",
+      "name": "Tanya Lapointe"
+     },
+     {
+      "@type": "Person",
+      "name": "Alex Perron"
+     },
+     {
+      "@type": "Person",
+      "name": "Marika Simard"
+     }
+    ],
+    "description": "Pop ou Rien : Spéciale Dune 3 (2026): Family/Documentary film. See cast and release date 17 December 2026.",
+    "genre": [
+     "Family",
+     "Documentary"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/rym0mF55U7tyaOyUE7ya5MZT9sR.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1884602",
+    "name": "Pop ou Rien : Spéciale Dune 3",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-17"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1884602"
+   },
+   "modified": "",
+   "published": "2026-12-24",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Pop ou Rien : Spéciale Dune 3 (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 17 December 2026</li><li>Genres: Family, Documentary</li><li>Certification: PG</li><li>Original language: French</li><li>Production countries: Canada</li></ul>\n<h2>Top cast</h2>\n<ul><li>Marie-Josée Gauvin</li><li>Denis Villeneuve</li><li>Tanya Lapointe</li><li>Alex Perron</li><li>Marika Simard</li></ul>\n</article>",
+   "t": "Pop ou Rien : Spéciale Dune 3 (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1886102": {
