@@ -1738,7 +1738,20 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-10-26",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-10-23"
   },
   "1606527": {
@@ -22841,6 +22854,12 @@ window.FA_PUBLISHED = {
     "status": "Returning Series",
     "providers": [
       {
+        "name": "Rakuten Viki",
+        "logo_path": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Kocowa Amazon Channel",
         "logo_path": "/aH7G4UQLcj4DQwK5mVhXfVTUzR2.png",
         "region": "US",
@@ -27259,7 +27278,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-13",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Zee5",
+        "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-20",
     "popularity": 1.8412
   },
@@ -42623,7 +42649,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-27",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Zee5",
+        "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-04",
     "popularity": 13.2799
   },
@@ -50776,6 +50809,12 @@ window.FA_PUBLISHED = {
         "type": "flatrate"
       },
       {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Hallmark+ Amazon Channel",
         "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
         "region": "US",
@@ -56346,7 +56385,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-10",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "UP Faith & Family Apple TV channel",
+        "logo_path": "/j7y1nRXVZIqco9GgZv5cv7CpFSG.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "UP Faith & Family Amazon Channel",
+        "logo_path": "/okzVQmpdFwtSRTvkIUr8vSSWNCj.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-17",
     "popularity": 1.2732
   },

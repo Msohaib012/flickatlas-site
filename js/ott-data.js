@@ -453,6 +453,22 @@ window.FA_OTT = {
       "type": "tv"
     },
     {
+      "date": "2026-12-17",
+      "date_kind": "release",
+      "id": 1786205,
+      "providers": [
+        {
+          "logo_path": "/j7y1nRXVZIqco9GgZv5cv7CpFSG.png",
+          "name": "UP Faith & Family Apple TV channel"
+        },
+        {
+          "logo_path": "/okzVQmpdFwtSRTvkIUr8vSSWNCj.png",
+          "name": "UP Faith & Family Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "JP",
       "date": "2026-12-17",
       "date_kind": "digital",
@@ -1565,6 +1581,10 @@ window.FA_OTT = {
           "name": "fuboTV"
         },
         {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
           "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
           "name": "Hallmark+ Amazon Channel"
         },
@@ -1575,6 +1595,18 @@ window.FA_OTT = {
         {
           "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
           "name": "Hallmark TV Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-04",
+      "date_kind": "release",
+      "id": 1395627,
+      "providers": [
+        {
+          "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+          "name": "Zee5"
         }
       ],
       "type": "movie"
@@ -3466,6 +3498,18 @@ window.FA_OTT = {
     {
       "date": "2026-11-20",
       "date_kind": "release",
+      "id": 1540824,
+      "providers": [
+        {
+          "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+          "name": "Zee5"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-20",
+      "date_kind": "release",
       "id": 1015887,
       "providers": [
         {
@@ -4776,6 +4820,10 @@ window.FA_OTT = {
       "date_kind": "release",
       "id": 313738,
       "providers": [
+        {
+          "logo_path": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
+          "name": "Rakuten Viki"
+        },
         {
           "logo_path": "/aH7G4UQLcj4DQwK5mVhXfVTUzR2.png",
           "name": "Kocowa Amazon Channel"
@@ -6199,6 +6247,22 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-10-23",
+      "date_kind": "release",
+      "id": 1785611,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
     },
     {
       "date": "2026-10-23",

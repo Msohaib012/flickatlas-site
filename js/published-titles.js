@@ -2754,7 +2754,20 @@ window.FA_PUBLISHED = {
     "certification": "NR",
     "release_date": "2026-10-23",
     "runtime": 140,
-    "providers": []
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ]
   },
   "1606527": {
     "id": 1606527,
@@ -35802,6 +35815,12 @@ window.FA_PUBLISHED = {
     ],
     "providers": [
       {
+        "name": "Rakuten Viki",
+        "logo_path": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Kocowa Amazon Channel",
         "logo_path": "/aH7G4UQLcj4DQwK5mVhXfVTUzR2.png",
         "region": "US",
@@ -42895,7 +42914,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-20",
     "date_kind": "release",
     "runtime": 136,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Zee5",
+        "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1823052": {
@@ -68536,7 +68562,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-04",
     "date_kind": "release",
     "runtime": 174,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Zee5",
+        "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1846354": {
@@ -81984,6 +82017,12 @@ window.FA_PUBLISHED = {
         "type": "flatrate"
       },
       {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Hallmark+ Amazon Channel",
         "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
         "region": "US",
@@ -91687,7 +91726,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-17",
     "date_kind": "release",
     "runtime": 87,
-    "providers": [],
+    "providers": [
+      {
+        "name": "UP Faith & Family Apple TV channel",
+        "logo_path": "/j7y1nRXVZIqco9GgZv5cv7CpFSG.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "UP Faith & Family Amazon Channel",
+        "logo_path": "/okzVQmpdFwtSRTvkIUr8vSSWNCj.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1782294": {
