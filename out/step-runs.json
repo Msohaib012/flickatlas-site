@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T21:51:55Z",
-    "run_id": "51446403341",
-    "status": "success",
-    "checked": {
-     "candidates": 349,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "King Day 1 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
-      "King Exclusive: Will Abhishek Bachchan Finally Taste Success As A Villain? Trade Expert Answers",
-      "King North America Box Office Advance Sales (Final): Shah Rukh Khan Already Delivers 9th Biggest All-Time Bollywood Opener In The USA With Pre-Sales!",
-      "Russo bros defend Downey Jr's Doctor Doom casting amid Avengers: Doomsday criticism",
-      "Abhishek-Aishwarya twin in black, SRK makes a rare appearance at Anil Kapoor's 70th birthday",
-      "It’s Been Rough For U.S. Doctor Who Fans, So I’m Thrilled There’s Good News For The New Year",
-      "I’ve Been Eager For A Verity Rewatch, And I Just Got A Streaming Surprise This Holiday Season",
-      "The Season 5 Conflict I’m Hoping The Gilded Age’s Post-Credits Scene Is Setting Up",
-      "I’d Be Mortified If My Mom Dropped Awkward Hat Pics, But Zendaya’s Mom Totally Did It For Dune",
-      "Taylor Sheridan Reveals the Unbelievable Reason HBO Passed on ‘Yellowstone’",
-      "8 Greatest Thriller Books of the Last 40 Years, Ranked",
-      "’Landman’s Taylor Sheridan Reveals How ‘Lioness’ Created Billy Bob Thornton’s Hit Series",
-      "One of ’Doctor Who’s Darkest Stories Is Even Better on the Page",
-      "ABC Debuts First Look at ‘High Potential’ Season 3 After 3 Month Delay",
-      "‘An Absolute Original’: Leonardo DiCaprio Shares Clint Eastwood Memories in Heartfelt Tribute",
-      "Doctor Doom’s Avengers: Secret Wars Plan Hides a Massive Twist That Changes Everything",
-      "James Gunn Tributes Clint Eastwood With Heartwarming Richard Jewell Story: ‘Meet Your Heroes’",
-      "‘Same Smutty Show’: Heated Rivalry Season 2 Isn’t Toning Down Its NSFW Sex Scenes, Here’s Why",
-      "Heat 2: Michael Mann Gives Great Filming Update on Sequel, Shares New Image",
-      "Will Ferrell & Zac Efron’s Judgment Day Movie First Look Announces Streaming Release Date"
-     ],
-     "updated": [],
-     "count": 290,
-     "detail": "321 stories, 0 duplicates removed, 28 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-23T22:51:14Z",
     "run_id": "51457248020",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "242 stories, 0 duplicates removed, 28 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T22:51:38Z",
-    "run_id": "51457248020",
+    "run_at": "2026-12-24T21:52:05Z",
+    "run_id": "51673186667",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 297,
+     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
     },
     "changed": {
      "added": [
-      "Shah Rukh Khan Returns to Cinemas Worldwide in Siddharth Anand's Action Thriller King",
-      "Ryan Reynolds' Animal Friends Pulled From Warner Bros Release Calendar",
-      "Shubman Gill Purchases Luxury Juhu Apartment for Rs 20.7 Crore With Bollywood Ties",
-      "First Trailer Released for Ira Sachs' 'The Man I Love' Starring Rami Malek"
+      "King: SRK's Film To Be Trimmed & Revised Just 24 Hours After Release; New Version To Premiere From Sunday",
+      "Where to See Werwulf in 35mm This Christmas: All 17 US Theaters",
+      "Netflix NFL Christmas 2026 Kickoff Times in India and Pakistan",
+      "King Box Office Day 1 Estimates Put Shah Rukh Khan Near ₹50 Crore",
+      "article arbaaz khan sshura khan reveal daughter sipaaras face on wedding anniversary 3165725",
+      "article divya agarwal confirms divorce from husband apurva padgaonkar after living separately for over two years 3165762",
+      "article ektaa kapoor office firing attempt to murder assault charges filed against tushar khokhariya 3165754",
+      "article jr ntr cannot believe his dragon co star anil kapoor is 70 says happy 17th 3165776",
+      "article sunny leone gets rs 10 cr extortion threat caller allegedly linked to lawrence bishnoi gang 3165731",
+      "article imtiaz ali backs naseeruddin shah amid dhurandhar controversy recalls working with him on main vaapas aaunga 3165759",
+      "article king movie review does shah rukh khans return suhana khans dream debut live up to all the hype or is it just nostalgia bait 3165739",
+      "article clint eastwood dies at 96 former daughter in law laura remembers hollywood legend as humble kind and generous 3165751",
+      "article youth congress gaddar e azam gaddar queen rahul gandhi opposition delimitation controversy explained 3165785",
+      "article antim panghal to sujeet kalkal full list of captains for 6th edition of pro wrestling league 3165784",
+      "article 2nd t20i ishan kishans heroics fine bowling help india beat sri lanka by 30 runs take unassailable 2 0 series lead 3165786",
+      "article arshdeep singh creates history surpasses tim southee for most wickets in powerplay in t20is 3165788",
+      "karan johar says carryminati mimicry hurt many men warns of returning to court",
+      "meet sipaara arbaaz khan and sshura khan share first clear photos of their daughter",
+      "skip the party 10 offbeat places near mumbai to spend a slow new year",
+      "Julianne Moore And The Debut Cast Are Amazing, Precisely Because They're Not Amazing"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 216,
+     "detail": "236 stories, 0 duplicates removed, 61 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-24T21:52:46Z",
+    "run_id": "51673186667",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "King Box Office Day 1: Early Estimates Near ₹50 Crore",
+      "Curry Barker's 'Anything But Ghosts' Trailer Sets Focus Features Record",
+      "King Film Review: Shah Rukh Khan and Suhana Khan Star in Siddharth Anand's Big Holiday Release",
+      "Clint Eastwood's Most Memorable Movie Quotes That Defined Action Cinema"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-23T23:26:39Z",
-    "run_id": "51463036800",
-    "status": "success",
-    "checked": {
-     "candidates": 761,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 759, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,35 +1901,27 @@
      "detail": "now 790, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-24T21:52:46Z",
+    "run_id": "51673186667",
+    "status": "success",
+    "checked": {
+     "candidates": 793,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 790, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-23T22:07:31Z",
-    "run_id": "51446403341",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1udtah0",
-      "1p06ho7",
-      "12gptxt",
-      "18jntab",
-      "1azn0pe",
-      "17423m",
-      "r37d05",
-      "1ylxeyb"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2419,27 +2393,26 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T22:07:11Z",
-    "run_id": "51446403341",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-24T21:57:49Z",
+    "run_id": "51673186667",
     "status": "success",
     "checked": {
-     "candidates": 911,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 841 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2853,19 +2826,27 @@
      "detail": "+0 new rows, 12 updated rows, 842 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T21:57:47Z",
+    "run_id": "51673186667",
+    "status": "success",
+    "checked": {
+     "candidates": 912,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 842 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3102,32 +3083,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-23T22:51:41Z",
-    "run_id": "51457248020",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Shubman Gill Purchases Luxury Juhu Apartment for Rs 20.7 Crore With Bollywood Ties",
-      "First Trailer Released for Ira Sachs' 'The Man I Love' Starring Rami Malek",
-      "Shah Rukh Khan Returns to Cinemas Worldwide in Siddharth Anand's Action Thriller King",
-      "Ryan Reynolds' Animal Friends Pulled From Warner Bros Release Calendar"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3661,19 +3629,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-24T21:57:48Z",
+    "run_id": "51673186667",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Curry Barker's 'Anything But Ghosts' Trailer Sets Focus Features Record",
+      "King Film Review: Shah Rukh Khan and Suhana Khan Star in Siddharth Anand's Big Holiday Release",
+      "Clint Eastwood's Most Memorable Movie Quotes That Defined Action Cinema",
+      "King Box Office Day 1: Early Estimates Near ₹50 Crore"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3943,19 +3924,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4277,31 +4258,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-23T21:52:52Z",
-    "run_id": "51446403341",
-    "status": "success",
-    "checked": {
-     "candidates": 9,
-     "detail": "news queue items drafted this run; 290 still unprocessed; today by category: movies 7/6, tv_dramas 18/4, episodes 2/2, box_office 12/6, celebrities_events 22/5, upcoming_releases 5/4, ott_streaming 5/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Black Clover Season 2 Episode 13 Release Date, Time, and What to Expect",
-      "Avengers Doomsday Dominates Christmas Box Office While Jumanji Open World Targets $50 Million Debut",
-      "Malaika Arora Reminisces About Filming Chaiyya Chaiyya on a Moving Train",
-      "Entering 2027: The Global Landscape of Unresolved Conflicts and Fragile Ceasefires"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4807,26 +4776,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-24T21:52:45Z",
+    "run_id": "51673186667",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 216 still unprocessed; today by category: movies 17/6, tv_dramas 14/4, episodes 1/2, box_office 10/6, celebrities_events 23/5, upcoming_releases 4/4, ott_streaming 8/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "King Box Office Day 1: Early Estimates Near ₹50 Crore",
+      "Curry Barker's 'Anything But Ghosts' Trailer Sets Focus Features Record",
+      "King Film Review: Shah Rukh Khan and Suhana Khan Star in Siddharth Anand's Big Holiday Release",
+      "Clint Eastwood's Most Memorable Movie Quotes That Defined Action Cinema"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-23T21:54:12Z",
-    "run_id": "51446403341",
-    "status": "success",
-    "checked": {
-     "candidates": 82,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5140,24 +5114,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5502,24 +5471,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 24,
+     "count": 2,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5859,19 +5828,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6121,19 +6095,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6368,19 +6342,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6667,19 +6641,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6920,19 +6894,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7162,19 +7136,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7423,6 +7397,16 @@
     "category": "Trending News",
     "run_at": "2026-12-24T21:10:21Z",
     "run_id": "51664784897",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7963,16 +7947,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-23T22:51:52Z",
     "run_id": "51457248020",
     "status": "skipped",
@@ -8209,19 +8183,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-23T22:07:38Z",
-    "run_id": "51446403341",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8456,8 +8430,18 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-24T21:57:58Z",
+    "run_id": "51673186667",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-24T21:10:21Z"
+ "updated_at": "2026-12-24T21:57:58Z"
 }
