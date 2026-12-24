@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T05:52:12Z",
-    "run_id": "51259927315",
-    "status": "success",
-    "checked": {
-     "candidates": 341,
-     "detail": "RSS/Atom items across 137 sources; 7 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Ahaan Panday's intense, bloodied look takes centre stage in new Beparwah poster",
-      "Nushrratt Bharuccha rents Vishal Bhardwaj's Juhu apartment for Rs 4.33 lakh monthly",
-      "Entertainment News Live: Hollywood Legend Clint Eastwood Dies At 96; Tributes Pour In",
-      "Athimanoharam Box Office Day 1 Advance Booking (1 Day To Go): Earns 58% Of Lucifer’s Opening Day, Eyes A Spot In Actor’s Top 5 Openers!",
-      "King Day 1 Advance Booking Nears Ramayana's Final Tally Outside National Chains",
-      "Rakesh Bedi Destroys Naseeruddin Shah for His Bitter Remarks on Dhurandhar",
-      "Shah Rukh Khan's King Advance Booking Crosses Rs 10 Crore in National Chains, Nears Dunki's Final Tally With a Day to Go",
-      "YRF Unveils Ahaan Panday's Beparwah First Look Ahead of March 26, 2027 Release",
-      "Oscar-Winning Director And Actor Clint Eastwood Dies At 96 In Carmel, California",
-      "Shah Rukh Khan's King Advance Booking: Can It Beat Stree 2 to Enter Bollywood's All-Time Top 5 on BMS?",
-      "Let's look INSIDE Shah Rukh Khan and Gauri Khan’s ICONIC HOMES",
-      "Chiranjeevi once called Clint Eastwood an inspiration",
-      "The post-credit scene from ‘Doomsday’ will be available across all film formats now",
-      "‘G2’: Adivi Sesh wraps shooting, shares action-packed BTS video",
-      "'Doomsday' nears Rs 500 crore in India ahead of 'King' clash",
-      "Fans share tributes for Clint Eastwood after his demise at 96",
-      "Alia Bhatt was ‘easiest guest to work with’ says Samay Raina as he dismisses claims about her ‘controlling’ India's Got Latent 2 episode",
-      "'He barely said a word, and you couldn't look at anybody else': Arnold Schwarzenegger, Steven Spielberg and others remember Clint Eastwood",
-      "Yung DSA’s Bigg Boss 20 victory brings pride to Yerawada, but celebrations lead to police action",
-      "SRK's King crosses Rs 56 crore in advance sales, but Day 1 is just Rs 24 crore yet"
-     ],
-     "updated": [],
-     "count": 262,
-     "detail": "273 stories, 1 duplicates removed, 68 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-23T06:51:57Z",
     "run_id": "51269797766",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "231 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T06:54:08Z",
-    "run_id": "51269797766",
+    "run_at": "2026-12-24T06:51:55Z",
+    "run_id": "51530223523",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 232,
+     "detail": "RSS/Atom items across 137 sources; 8 source(s) errored"
     },
     "changed": {
      "added": [
-      "Clint Eastwood Passes Away at 96: Remembering the Legendary Filmmaker and Actor",
-      "Why Ridley Scott's Underrated Sci-Fi Series Remains a Lost Masterpiece on Streaming",
-      "Hollywood Mourns Cinema Legend Clint Eastwood Following His Passing at Age 96",
-      "Reviewing Apple TV's Timberlake Docuseries and Its Soft Approach to Its Subject"
+      "BREAKING: Shah Rukh Khan’s King ends with the promise of a sequel",
+      "King Audience Review: Netizens Find SRK's Film 'Unbearable' With Disappointing VFX; Suhana Fails To Impress",
+      "Athimanoharam Hit Or Flop? Early Audience Verdict On Mohanlal's Crime Thriller Film",
+      "King End Credit Scene LEAKED: Aryan Khan Makes A Cameo In Dad Shah Rukh Khan's Film! King 2 CONFIRMED?",
+      "Dada Box Office Day 1 Advance Booking (Final): Over 3.7 Lakh Tickets Booked, Likely To Register Tollywood’s 7th Biggest Opening Of 2026",
+      "Zendaya vs. Sydney Sweeney Euphoria Salary: Did Cassie Finally Outearn Rue? Sweeney’s Hollywood Glow-Up May Have Changed HBO’s Salary Game!",
+      "Ranbir Kapoor Reportedly Signs Dhoom 4 After Earlier Denying His Involvement",
+      "Bam Margera mentioned the late Hulk Hogan during his arrest and posted $2,500 bail",
+      "Sayani Gupta stands firmly by Naseeruddin Shah amid backlash over his 'Dhurandhar' remarks",
+      "Aryan Khan to make acting debut with dad Shah Rukh Khan?",
+      "Anand Mahindra shares tribute for Clint Eastwood and reveals what the actor taught him",
+      "'Athimanoharam' Twitter review: Mohanlal takes over SRK’s 'King'",
+      "'King' X review: From 'solid entertainer' to 'epic disappointment', SRK's film leaves X users divided",
+      "Priyanka joins Nick on stage at Jonas Brothers’ concert - WATCH",
+      "Leonardo DiCaprio shares tribute post for Clint Eastwood",
+      "SRK's fans celebrate 'King' release in theatres- WATCH",
+      "Sunny Leone allegedly receives Rs 10 cr extortion threat with caller claiming to be from Bishnoi gang",
+      "Christina Ricci talks about ‘insane’ plastic surgery procedures being normalised: ‘I’m just saying it’s crazy'",
+      "South Korea opens door to royalties for AI-assisted K-pop",
+      "Bruce Willis can no longer say Die Hard's ‘yippee-ki-yay’ line, wife makes revelation amid dementia battle"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 214,
+     "detail": "222 stories, 0 duplicates removed, 10 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1484,27 +1461,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-24T06:53:46Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Early Morning Shows, Dhols, And Fireworks Mark The Theatrical Arrival Of King",
+      "Steam Unveils Eight New Free Games For December Holiday Sessions",
+      "Aryan Khan Makes Surprise Cameo in Shah Rukh Khan's King, Sparking Sequel Speculation",
+      "Dungeons and Dragons 2026 Subclass Sorrow Knight Receives Official Buff"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-23T06:54:08Z",
-    "run_id": "51269797766",
-    "status": "success",
-    "checked": {
-     "candidates": 761,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 759, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1918,33 +1900,27 @@
      "detail": "now 764, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-24T06:53:46Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": {
+     "candidates": 793,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 790, coming 3"
+    },
+    "reason": null
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-23T06:54:19Z",
-    "run_id": "51269797766",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "bpx7b3",
-      "j3y6x1",
-      "k79wze",
-      "17beagx",
-      "1at7ejf",
-      "gxcxuv"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2464,27 +2440,33 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-24T07:03:06Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "2xiaui",
+      "1p06ho7",
+      "15062n0",
+      "1azn0pe",
+      "17beagx",
+      "15ijlbe"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T06:06:11Z",
-    "run_id": "51259927315",
-    "status": "success",
-    "checked": {
-     "candidates": 910,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 841 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2898,19 +2880,27 @@
      "detail": "+0 new rows, 12 updated rows, 841 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T07:02:43Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": {
+     "candidates": 911,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 841 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3147,32 +3137,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-24T07:03:18Z",
+    "run_id": "51530223523",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-23T06:54:18Z",
-    "run_id": "51269797766",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Hollywood Mourns Cinema Legend Clint Eastwood Following His Passing at Age 96",
-      "Clint Eastwood Passes Away at 96: Remembering the Legendary Filmmaker and Actor",
-      "Why Ridley Scott's Underrated Sci-Fi Series Remains a Lost Masterpiece on Streaming",
-      "Reviewing Apple TV's Timberlake Docuseries and Its Soft Approach to Its Subject"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3703,19 +3680,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-24T07:03:06Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Steam Unveils Eight New Free Games For December Holiday Sessions",
+      "Aryan Khan Makes Surprise Cameo in Shah Rukh Khan's King, Sparking Sequel Speculation",
+      "Dungeons and Dragons 2026 Subclass Sorrow Knight Receives Official Buff",
+      "Early Morning Shows, Dhols, And Fireworks Mark The Theatrical Arrival Of King"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3985,19 +3975,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-24T07:03:18Z",
+    "run_id": "51530223523",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4305,31 +4295,65 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-23T05:52:47Z",
-    "run_id": "51259927315",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T06:52:42Z",
+    "run_id": "51530223523",
     "status": "success",
     "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 262 still unprocessed; today by category: movies 3/6, tv_dramas 6/4, episodes 0/2, box_office 5/6, celebrities_events 5/5, upcoming_releases 2/4, ott_streaming 0/4, trailers 1/3, awards 0/2, music_ost 2/2, viral 0/2"
+     "candidates": 514,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 40,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 40,
+      "pk_movies": 14
+     },
+     "picked": 20,
+     "skipped": 0,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Entertainment Round-Up: Clint Eastwood Passes Away at 96, Hema Malini Honoured, and Shah Rukh Khan's King Breaks Booking Records",
-      "Remembering Hollywood Legend Clint Eastwood: How to Stream the Iconic 'Dirty Harry' Franchise",
-      "Yung DSA’s Bigg Boss 20 Triumph Sparks Massive Celebrations in Yerawada and Subsequent Police Action",
-      "Avengers: Doomsday Promotional Campaign Sets Hollywood Record With Over $355M in Media Value"
+      "May God Help You (1887891)",
+      "Cookery School Schwarz (1470039)",
+      "Begin Again (1887718)",
+      "Разыскивается Дед Мороз (1667739)",
+      "Postcode Loterij: Spel van het Jaar (1887456)",
+      "The Desperate (1644513)",
+      "Relicario (1886802)",
+      "TUMINDAK (1881269)",
+      "Stars on stage oud & nieuw 2026 (1886102)",
+      "见春天 (1866931)",
+      "Psycho Pizza 2 (1862437)",
+      "Summer leaves (1861975)",
+      "骗我一辈子 (1858780)",
+      "MAYDAYLAND: Encore of Yesterday (1858633)",
+      "Une sexualité filmée (1849155)",
+      "Ruby Moon (1848240)",
+      "The Backs of My Eyelids (1822928)",
+      "El Arroyo de la Miel (1821180)",
+      "MOBIUS (1794130)",
+      "Fallout (1792335)"
      ],
      "updated": [],
-     "count": 4
+     "count": 20
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4834,26 +4858,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-24T06:53:45Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 214 still unprocessed; today by category: movies 9/6, tv_dramas 3/4, episodes 0/2, box_office 2/6, celebrities_events 6/5, upcoming_releases 0/4, ott_streaming 2/4, trailers 0/3, awards 1/2, music_ost 1/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Early Morning Shows, Dhols, And Fireworks Mark The Theatrical Arrival Of King",
+      "Steam Unveils Eight New Free Games For December Holiday Sessions",
+      "Aryan Khan Makes Surprise Cameo in Shah Rukh Khan's King, Sparking Sequel Speculation",
+      "Dungeons and Dragons 2026 Subclass Sorrow Knight Receives Official Buff"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-23T05:54:17Z",
-    "run_id": "51259927315",
-    "status": "success",
-    "checked": {
-     "candidates": 82,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5167,24 +5196,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-24T06:55:17Z",
+    "run_id": "51530223523",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 82,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5529,24 +5560,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-24T07:03:18Z",
+    "run_id": "51530223523",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 17,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5891,19 +5922,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T07:03:18Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 36,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6153,19 +6189,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T07:03:18Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 75,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6400,19 +6441,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T07:03:18Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "metadata_refresh": [
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6694,19 +6740,76 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T06:53:19Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": {
+     "candidates": 50,
+     "valid": 50,
+     "failed": 0,
+     "detail": "published titles in the 90-day window, newest first; counts are valid detail responses and failed detail requests"
+    },
+    "changed": {
+     "added": [],
+     "updated": [
+      "King (1145110)",
+      "Elsinore (1599230)",
+      "Werwulf (1421903)",
+      "Thagappan (1713187)",
+      "Athimanoharam (1504729)",
+      "Dada (1494621)",
+      "King 100 (1511403)",
+      "Anna From Mexico (1739918)",
+      "Bike Ambulance Dada (1603656)",
+      "FamilyWala (1624216)",
+      "Paripadi (1514013)",
+      "Coimbatore Mappillaii (1635193)",
+      "Paint (1882881)",
+      "Le Père Noël aime les bêtises... et Bruno Guillon (1882657)",
+      "La Dame aux camélias (1882645)",
+      "Tempo : Cirque d'hiver Bouglione (1882605)",
+      "ROSALÍA: The LUX TOUR - Live from Miami (1879724)",
+      "2026 SBS Gayo Daejeon (1876736)",
+      "Block № 2 (1876538)",
+      "Operazione Cintola (1855051)",
+      "Monki Christmas (1839700)",
+      "Gabriel Iglesias: Lone Star Fluffy (1837248)",
+      "Com'era (1836267)",
+      "A la velocidad de la luz (1829437)",
+      "Choose Me (1823876)",
+      "Nitroglicerina e Baraccopoli (1812209)",
+      "Krakonoš a básník (1804333)",
+      "Poppy McCorn in \"Just a Movie\" (1795956)",
+      "The Alfred Eulogy (1779591)",
+      "Tony's Loop (1768416)",
+      "A GRCmas Carol (1761463)",
+      "Faithless (1720187)",
+      "Hak: Tuntut atau Tunduk (1702274)",
+      "BASTA: Start of the Game (1667828)",
+      "Philosophy of the Porch (1642283)",
+      "Tristan Forever (1616138)",
+      "5 cm: Revolution of the Heart (1607692)",
+      "The Trip (1602431)",
+      "Who Killed Artur Falcão? (1591264)",
+      "What They Left Us (1589636)",
+      "The Secret of Christmas (1575314)",
+      "Melt My Heart This Christmas (1547917)",
+      "Adhure Hum Adhure Tum (1395907)",
+      "Kasi Express (1887418)",
+      "The Education of Jane Cumming (1609274)",
+      "Si Versailles m'était filmé (1878541)",
+      "América Souza Especial 2 ANOS! (1877093)"
+     ],
+     "count": 47
+    },
+    "reason": null
    }
   ],
   "providers_backfill": [
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6947,19 +7050,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-24T07:03:18Z",
+    "run_id": "51530223523",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7189,19 +7292,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T07:03:18Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7454,31 +7557,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-24T07:03:18Z",
+    "run_id": "51530223523",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-22T08:54:21Z",
-    "run_id": "51015011319",
-    "status": "success",
-    "checked": {
-     "candidates": 718,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 670"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7984,19 +8075,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-24T06:54:19Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": {
+     "candidates": 721,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 20; attempt cooldown deferred: 701"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8236,19 +8339,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-24T07:03:18Z",
+    "run_id": "51530223523",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 262,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-23T06:06:35Z",
-    "run_id": "51259927315",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8483,8 +8591,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-24T07:03:18Z",
+    "run_id": "51530223523",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-24T05:56:57Z"
+ "updated_at": "2026-12-24T07:03:18Z"
 }

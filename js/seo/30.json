@@ -1,6 +1,6 @@
 {
  "bucket": "30",
- "count": 92,
+ "count": 93,
  "titles": {
   "movie:1024530": {
    "d": "Grimcutty (2022): Horror film. Story: A suburban teen girl and her little brother must stop… See cast, TMDB rating 5.0/10, and release date 10 October 2022.",
@@ -1456,7 +1456,7 @@
    "year": "2012"
   },
   "movie:1599230": {
-   "d": "Elsinore (2026): Drama film. Story: The deeply emotional and inspirational true story of… See cast and release date 24 December 2026.",
+   "d": "Elsinore (2027): Drama film. Story: The true story of a gifted actor who faces his own… See cast, budget $18.5M, and TMDB rating 8.1/10.",
    "img": "https://image.tmdb.org/t/p/w780/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
    "industry": "world",
    "k": "Elsinore, Elsinore movie, Elsinore cast, Elsinore story, Elsinore box office collection, Elsinore budget, Elsinore review, Elsinore rating, Elsinore release date, Elsinore trailer, Elsinore Drama, international movies, FlickAtlas",
@@ -1485,7 +1485,14 @@
       "name": "Luke Thompson"
      }
     ],
-    "description": "Elsinore (2026): Drama film. Story: The deeply emotional and inspirational true story of… See cast and release date 24 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 11,
+     "ratingValue": 8.1,
+     "worstRating": 0
+    },
+    "description": "Elsinore (2027): Drama film. Story: The true story of a gifted actor who faces his own… See cast, budget $18.5M, and TMDB rating 8.1/10.",
     "director": [
      {
       "@type": "Person",
@@ -1501,15 +1508,15 @@
     "name": "Elsinore",
     "releasedEvent": {
      "@type": "PublicationEvent",
-     "startDate": "2026-12-24"
+     "startDate": "2027-01-14"
     },
     "url": "https://flickatlas.co.uk/movie?id=1599230"
    },
    "modified": "",
    "published": "2026-11-20",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Elsinore (2026)</h1>\n<p class=\"ssr-lead\">The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 24 December 2026</li><li>Runtime: 111 minutes</li><li>Director: Simon Stone</li><li>Genres: Drama</li><li>Tagline: Live. Gloriously.</li><li>Certification: R</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Italy, United Kingdom, United States</li><li>Official trailer: International Trailer</li></ul>\n<h2>Top cast</h2>\n<ul><li>Andrew Scott as Ian Charleson</li><li>Olivia Colman as Margaret Johnson</li><li>Billie Piper as Patsy</li><li>Johnny Flynn as Richard Eyre</li><li>Luke Thompson as Georgie Randall</li><li>David Dawson as Derek Jarman</li><li>Matthew Beard as Sean</li><li>Joe Locke as Nicholas</li><li>Monica Dolan as Linda</li><li>Georgie Glen as Jean Charleson</li></ul>\n</article>",
-   "t": "Elsinore (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
-   "year": "2026"
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Elsinore (2027)</h1>\n<p class=\"ssr-lead\">The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 14 January 2027</li><li>Runtime: 111 minutes</li><li>Director: Simon Stone</li><li>Genres: Drama</li><li>Tagline: Live. Gloriously.</li><li>Certification: R</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Italy, United Kingdom, United States</li><li>Official trailer: Official Trailer 2</li><li>Budget: $18.5M</li><li>TMDB rating: 8.1/10 (11 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Andrew Scott as Ian Charleson</li><li>Olivia Colman as Margaret Johnson</li><li>Billie Piper as Patsy</li><li>Johnny Flynn as Richard Eyre</li><li>Luke Thompson as Georgie Randall</li><li>David Dawson as Derek Jarman</li><li>Matthew Beard as Sean</li><li>Joe Locke as Nicholas</li><li>Monica Dolan as Linda</li><li>Georgie Glen as Jean Charleson</li></ul>\n</article>",
+   "t": "Elsinore (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:16130": {
    "d": "La Classe américaine (2026): Comedy/TV Movie film. Story: George Abitbol, the classiest man in the world, dies… See cast and release date 8 December 2026.",
@@ -1915,6 +1922,56 @@
    "published": "2026-11-21",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Primetime Preacher$ (2026)</h1>\n<p class=\"ssr-lead\">Chronicles the 1980s golden age of Christian broadcasting, detailing how three of America&#x27;s most prominent televangelists shifted evangelical Christianity into a massive political force.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 14 November 2026</li><li>Director: Joe Berlinger</li><li>Genres: Documentary</li><li>Certification: 14</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>Official trailer: Primetime Preacher$ | Official Trailer | Netflix</li><li>TMDB rating: 6.0/10 (1 votes)</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Netflix</li></ul>\n<h2>Where to watch</h2>\n<ul><li>Streaming on Netflix (IN)</li></ul>\n</article>",
    "t": "Primetime Preacher$ (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1794130": {
+   "d": "MOBIUS (2026): Mystery/Thriller film. Story: Trapped in his isolated apartment during a late-night… See cast and release date 31 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/l6iq7Y3oT2crzzRlAZFjwEYBpwL.jpg",
+   "industry": "world",
+   "k": "MOBIUS, MOBIUS movie, MOBIUS cast, MOBIUS story, MOBIUS box office collection, MOBIUS budget, MOBIUS review, MOBIUS rating, MOBIUS release date, MOBIUS Mystery, MOBIUS Thriller, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Ivan Gonzales"
+     },
+     {
+      "@type": "Person",
+      "name": "Renson Pauline G. Macatuggal"
+     },
+     {
+      "@type": "Person",
+      "name": "Erah"
+     }
+    ],
+    "description": "MOBIUS (2026): Mystery/Thriller film. Story: Trapped in his isolated apartment during a late-night… See cast and release date 31 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Arckiel Nocete"
+     }
+    ],
+    "duration": "PT6M",
+    "genre": [
+     "Mystery",
+     "Thriller"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/l6iq7Y3oT2crzzRlAZFjwEYBpwL.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1794130",
+    "name": "MOBIUS",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-31"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1794130"
+   },
+   "modified": "",
+   "published": "2026-12-24",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>MOBIUS (2026)</h1>\n<p class=\"ssr-lead\">Trapped in his isolated apartment during a late-night writing session, a struggling author finds himself unable to finish the book he is writing.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 31 December 2026</li><li>Runtime: 6 minutes</li><li>Director: Arckiel Nocete</li><li>Genres: Mystery, Thriller</li><li>Original language: English</li><li>Production countries: PH</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Ivan Gonzales as Jo</li><li>Renson Pauline G. Macatuggal as Entity</li><li>Erah as Daisy The Dog</li></ul>\n</article>",
+   "t": "MOBIUS (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1794830": {

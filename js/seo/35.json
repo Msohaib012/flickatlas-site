@@ -1,6 +1,6 @@
 {
  "bucket": "35",
- "count": 91,
+ "count": 92,
  "titles": {
   "movie:1001835": {
    "d": "Wifelike (2022): Science Fiction/Mystery film. Story: A grieving detective in the near-future hunts down… See cast and TMDB rating 6.5/10.",
@@ -1821,6 +1821,67 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Ženy v lihu (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 November 2026</li><li>Director: Lukáš Vokoun</li><li>Genres: Comedy</li><li>Original language: CS</li><li>Spoken languages: CS</li><li>Production countries: CZ</li></ul>\n<h2>Top cast</h2>\n<ul><li>Lucie Benešová</li><li>Iva Kubelková</li><li>Zuzana Norisová</li><li>Adela Stroffekova</li><li>Natálie Jirásková</li><li>Amelie Pokorná</li><li>Marek Němec</li><li>Richard Genzer</li><li>Aleš Procházka</li><li>Pavel Nový</li></ul>\n</article>",
    "t": "Ženy v lihu (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1792335": {
+   "d": "Fallout (2026): Comedy/Drama film. Story: Spencer arrives in England to reunite with his… See cast, budget $350, and release date 31 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/9t7MiBXfB4IrysnjgTEGc4QKZfG.jpg",
+   "industry": "world",
+   "k": "Fallout, Fallout movie, Fallout cast, Fallout story, Fallout box office collection, Fallout budget, Fallout review, Fallout rating, Fallout release date, Fallout Comedy, Fallout Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Astrid Conlan"
+     },
+     {
+      "@type": "Person",
+      "name": "Will Bannerman"
+     },
+     {
+      "@type": "Person",
+      "name": "Gareth Griffiths"
+     },
+     {
+      "@type": "Person",
+      "name": "Charlie Brayn"
+     },
+     {
+      "@type": "Person",
+      "name": "Emily Loizou"
+     }
+    ],
+    "description": "Fallout (2026): Comedy/Drama film. Story: Spencer arrives in England to reunite with his… See cast, budget $350, and release date 31 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Will Bannerman"
+     },
+     {
+      "@type": "Person",
+      "name": "Nidal Nasir"
+     }
+    ],
+    "duration": "PT19M",
+    "genre": [
+     "Comedy",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/9t7MiBXfB4IrysnjgTEGc4QKZfG.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1792335",
+    "name": "Fallout",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-31"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1792335"
+   },
+   "modified": "",
+   "published": "2026-12-24",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Fallout (2026)</h1>\n<p class=\"ssr-lead\">Spencer arrives in England to reunite with his estranged sister Joan on the evening of her fiancé&#x27;s funeral. At dinner, tensions rise between the siblings and their close friends.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 31 December 2026</li><li>Runtime: 19 minutes</li><li>Director: Will Bannerman, Nidal Nasir</li><li>Genres: Comedy, Drama</li><li>Tagline: IT&#x27;S NOT A FUNERAL, IT&#x27;S A DINNER.</li><li>Original language: English</li><li>Production countries: United Kingdom, Canada</li><li>Budget: $350</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Astrid Conlan as Joan</li><li>Will Bannerman as Spencer</li><li>Gareth Griffiths as Freddie</li><li>Charlie Brayn as Marcus</li><li>Emily Loizou as Amelia</li><li>Joud Kazma as Shopkeeper</li><li>Leo Thorpe as Taxi Driver</li><li>Tommy Tratt as Homeless man</li></ul>\n</article>",
+   "t": "Fallout (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1822935": {

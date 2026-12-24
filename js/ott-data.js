@@ -3,6 +3,14 @@ window.FA_OTT = {
   "coming": [
     {
       "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1761463,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
       "date": "2027-01-08",
       "date_kind": "digital",
       "id": 1532610,
@@ -24,6 +32,30 @@ window.FA_OTT = {
     }
   ],
   "now": [
+    {
+      "country": "IN",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1395907,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1667739,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1644513,
+      "providers": [],
+      "type": "movie"
+    },
     {
       "date": "2026-12-24",
       "date_kind": "release",
@@ -50,6 +82,202 @@ window.FA_OTT = {
           "name": "Hallmark TV Amazon Channel"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1795956,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "NL",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1835391,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1837248,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "MX",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1839700,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1879724,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "IN",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1779591,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "DE",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1575314,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1882645,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1882605,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "PT",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1591264,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1855051,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1882657,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1720187,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1812209,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1882881,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IQ",
+      "date": "2026-12-24",
+      "date_kind": "digital",
+      "id": 1602431,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-23",
+      "date_kind": "digital",
+      "id": 1800399,
+      "providers": [
+        {
+          "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name": "YouTube"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-23",
+      "date_kind": "digital",
+      "id": 1620334,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-23",
+      "date_kind": "digital",
+      "id": 1677491,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "BR",
+      "date": "2026-12-23",
+      "date_kind": "digital",
+      "id": 1877093,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-23",
+      "date_kind": "digital",
+      "id": 1482879,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-23",
+      "date_kind": "digital",
+      "id": 1816487,
+      "providers": [],
       "type": "movie"
     },
     {
@@ -473,6 +701,14 @@ window.FA_OTT = {
       "date": "2026-12-17",
       "date_kind": "digital",
       "id": 1873175,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "GB",
+      "date": "2026-12-17",
+      "date_kind": "digital",
+      "id": 1836267,
       "providers": [],
       "type": "movie"
     },

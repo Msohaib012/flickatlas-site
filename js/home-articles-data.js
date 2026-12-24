@@ -152,6 +152,79 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 24 Dec 2026 08:47:35 +0200"
   },
+  "rn4hb4": {
+    "id": "rn4hb4",
+    "type": "news",
+    "headline": "Early Morning Shows, Dhols, And Fireworks Mark The Theatrical Arrival Of King",
+    "dek": "Fans across India turned the release day of Shah Rukh Khan's new action thriller into a festive celebration with early screenings, giant cut-outs, and cultural displays.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Siddharth Anand",
+        "Gauri Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Raghav Juyal"
+      ],
+      "titles": [
+        "King"
+      ]
+    },
+    "keywords": [
+      "King movie release",
+      "Shah Rukh Khan King",
+      "Suhana Khan debut",
+      "King FDFS celebration",
+      "Siddharth Anand King"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/king-released-in-theatres-today--december-24--2026-image-xanmoljaiswal333--teamsrkwarriors--teams-240042766-16x9_0.jpg?VersionId=tRl9nUk6AYHBY.1i669Rqx_r9zDDbtIr",
+        "caption": "Early Morning Shows, Dhols, And Fireworks Mark The Theatrical Arrival Of King",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 12:09:39 +0530"
+  },
+  "1d28mr8": {
+    "id": "1d28mr8",
+    "type": "news",
+    "headline": "Dungeons and Dragons 2026 Subclass Sorrow Knight Receives Official Buff",
+    "dek": "Wizards of the Coast has issued an official errata updating the Sorrow Knight Fighter subclass in Dungeons and Dragons, removing its rest restrictions while introducing a minor radius reduction to its Dreaded Appearance feature.",
+    "entities": {
+      "people": [
+        "Bruno Yonezawa",
+        "Marcela Medeiros",
+        "E. Gary Gygax",
+        "Dave Arneson"
+      ],
+      "titles": [
+        "Dungeons and Dragons",
+        "Ravenloft: The Horrors Within",
+        "World of Warcraft"
+      ]
+    },
+    "keywords": [
+      "Sorrow Knight subclass",
+      "Dungeons and Dragons Sorrow Knight",
+      "D and D Beyond Drops",
+      "Sorrow Knight buff"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/dungeons-and-dragons-ramya-vasavadan-darklord-ravenloft-the-horrors-within-camille-alquier.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Dungeons and Dragons 2026 Subclass Sorrow Knight Receives Official Buff",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 06:01:18 GMT"
+  },
   "2zj7ch": {
     "id": "2zj7ch",
     "type": "news",
@@ -185,6 +258,72 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-24T05:51:47Z"
+  },
+  "106oyfx": {
+    "id": "106oyfx",
+    "type": "news",
+    "headline": "Aryan Khan Makes Surprise Cameo in Shah Rukh Khan's King, Sparking Sequel Speculation",
+    "dek": "A leaked end-credit sequence from Shah Rukh Khan's new action film King reveals a surprise appearance by his son Aryan Khan, driving fans into a frenzy and triggering rumors of a potential sequel.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Aryan Khan"
+      ],
+      "titles": [
+        "King",
+        "Dunki",
+        "King 2"
+      ]
+    },
+    "keywords": [
+      "King Aryan Khan cameo",
+      "Shah Rukh Khan King movie",
+      "Aryan Khan acting debut",
+      "Will there be King 2"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-24t105004-129-34971798089619.jpg",
+        "caption": "Aryan Khan Makes Surprise Cameo in Shah Rukh Khan's King, Sparking Sequel Speculation",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 11:09:46 +0530"
+  },
+  "18pdxu8": {
+    "id": "18pdxu8",
+    "type": "news",
+    "headline": "Steam Unveils Eight New Free Games For December Holiday Sessions",
+    "dek": "Valve's digital PC storefront adds another eight free-to-play titles for players to download during the expensive holiday season, spanning genres from action RPGs to cozy multiplayer fishing.",
+    "entities": {
+      "people": [],
+      "titles": [
+        "Unbelievaboom!",
+        "Pickle Biscuit",
+        "Bullet Speed",
+        "Grandpa's Basement",
+        "Fishpals",
+        "Chess Pit",
+        "Deepest Maze",
+        "Billard Masters Legacy"
+      ]
+    },
+    "keywords": [
+      "Steam free games December",
+      "Unbelievaboom Steam",
+      "Fishpals multiplayer fishing",
+      "Chess Pit action strategy",
+      "Billard Masters Legacy"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/steam-logo-on-horizon-style-background.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Steam Unveils Eight New Free Games For December Holiday Sessions",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 05:30:17 GMT"
   },
   "169sxe8": {
     "id": "169sxe8",
@@ -4882,170 +5021,6 @@ window.FA_HOME_ARTICLES = {
     "images": [],
     "published": "2026-12-23T00:15:24+00:00"
   },
-  "er0h59": {
-    "id": "er0h59",
-    "type": "news",
-    "headline": "Hamilton Stars Daveed Diggs and Emmy Raver-Lampman Welcome Second Child",
-    "dek": "The Broadway couple, who met during the original run of Hamilton, have announced the birth of their second son.",
-    "entities": {
-      "people": [
-        "Daveed Diggs",
-        "Emmy Raver-Lampman",
-        "Iddo Goldberg"
-      ],
-      "titles": [
-        "Hamilton",
-        "Snowpiercer"
-      ]
-    },
-    "keywords": [
-      "Daveed Diggs",
-      "Emmy Raver-Lampman",
-      "Hamilton stars second child",
-      "Daveed Diggs Emmy Raver-Lampman baby"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/daveed-diggs-baby.jpg",
-        "caption": "Hamilton Stars Daveed Diggs and Emmy Raver-Lampman Welcome Second Child",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 23:56:28 +0000"
-  },
-  "trglkg": {
-    "id": "trglkg",
-    "type": "news",
-    "headline": "Kim Hye Yoon And Yoon Kyung Ho Star In Comedy-Action Film Teen Cop",
-    "dek": "Upcoming comedy-action film Teen Cop has released a new trailer and posters, featuring an undercover detective and a mature-looking high school student.",
-    "entities": {
-      "people": [
-        "Kim Hye Yoon",
-        "Yoon Kyung Ho",
-        "Lee Seo Hwan",
-        "Yoo Su Bin",
-        "E Cha"
-      ],
-      "titles": [
-        "Teen Cop",
-        "Good Partner 2",
-        "The Legend of Kitchen Soldier"
-      ]
-    },
-    "keywords": [
-      "Teen Cop film",
-      "Kim Hye Yoon Teen Cop",
-      "Yoon Kyung Ho Teen Cop trailer",
-      "Teen Cop release date"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/12/23085214/Yoon-Kyung-Ho-Kim-Hye-Yoon.jpeg",
-        "caption": "Kim Hye Yoon And Yoon Kyung Ho Star In Comedy-Action Film Teen Cop",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 23:52:38 +0000"
-  },
-  "wb935s": {
-    "id": "wb935s",
-    "type": "news",
-    "headline": "Kevin Feige Confirms MCU Will Return to a Single Universe After Avengers Secret Wars",
-    "dek": "Marvel Studios head Kevin Feige has revealed that the franchise will reset to a singular universe following Avengers: Secret Wars in 2027.",
-    "entities": {
-      "people": [
-        "Kevin Feige",
-        "Cleo Abram",
-        "Sadie Sink",
-        "Kit Connor",
-        "Christopher Abbott",
-        "Samara Weaving",
-        "Inde Navarrette",
-        "Maya Boyd",
-        "Adam Driver",
-        "Ryan Coogler",
-        "David Jonsson",
-        "Chadwick Boseman",
-        "Lupita Nyong'o",
-        "Ryan Gosling",
-        "Shawn Levy"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Avengers: Secret Wars",
-        "X-Men",
-        "Spider-Man: Brand New Day",
-        "Black Panther 3",
-        "Ghost Rider"
-      ]
-    },
-    "keywords": [
-      "Kevin Feige MCU singular universe",
-      "Avengers Secret Wars 2027",
-      "X Men reboot cast D23",
-      "Black Panther 3 David Jonsson",
-      "Ryan Gosling Ghost Rider"
-    ],
-    "images": [
-      {
-        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-22T150159.944.jpg",
-        "caption": "Kevin Feige Confirms MCU Will Return to a Single Universe After Avengers Secret Wars",
-        "source": "TheWrap"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 23:31:32 +0000"
-  },
-  "jddajr": {
-    "id": "jddajr",
-    "type": "news",
-    "headline": "Reacher Season 5 Is Set to Rewite Prime Video's Action Formula",
-    "dek": "Prime Video's hit action series Reacher is shifting its traditional opening formula for Season 5, adapting Lee Child's novel Make Me with a brand-new approach.",
-    "entities": {
-      "people": [
-        "Jake Dee",
-        "Lee Child",
-        "Alan Ritchson",
-        "Maria Sten",
-        "Amanda Ip",
-        "Nick Santora",
-        "Cait Duffy",
-        "Michael J. Gutierrez",
-        "Lillian L Wang",
-        "Scott Sullivan",
-        "Nora Jobling",
-        "Sam Hill",
-        "Gary Fleder",
-        "Omar Madha",
-        "Carol Banker",
-        "Julian Holmes",
-        "Lin Oeding",
-        "M.J. Bassett",
-        "Norberto Barba",
-        "Stephen Surjik",
-        "Thomas Vincent"
-      ],
-      "titles": [
-        "Reacher",
-        "Make Me",
-        "Neagley",
-        "Jack Reacher"
-      ]
-    },
-    "keywords": [
-      "Reacher Season 5",
-      "Alan Ritchson Reacher",
-      "Michelle Chang Reacher",
-      "Make Me Lee Child"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/reacher-prime.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Reacher Season 5 Is Set to Rewite Prime Video's Action Formula",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 22:00:17 GMT"
-  },
   "b7zz0f": {
     "id": "b7zz0f",
     "type": "news",
@@ -5256,39 +5231,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-21T15:00:25Z"
-  },
-  "1ylxeyb": {
-    "id": "1ylxeyb",
-    "type": "news",
-    "headline": "Sydney Sweeney’s Viral Nude Ad Faces Fresh Scrutiny at New York City Council Hearing",
-    "dek": "The promotional campaign for sports prediction platform Novig featuring Sydney Sweeney has drawn renewed political controversy over its marketing strategy.",
-    "entities": {
-      "people": [
-        "Sydney Sweeney",
-        "Virginia Maloney",
-        "Adam Warrington",
-        "Disheeta Maheshwari"
-      ],
-      "titles": [
-        "Novig",
-        "Kalshi",
-        "Polymarket"
-      ]
-    },
-    "keywords": [
-      "Sydney Sweeney Novig ad",
-      "Sydney Sweeney nude advertisement",
-      "Novig sports prediction platform",
-      "Virginia Maloney City Council hearing"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/sweeney.webp?resize=1200,630",
-        "caption": "Sydney Sweeney’s Viral Nude Ad Faces Fresh Scrutiny at New York City Council Hearing",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 12:45:30 +0000"
   },
   "1by6zuh": {
     "id": "1by6zuh",

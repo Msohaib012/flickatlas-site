@@ -2795,7 +2795,7 @@
    "year": "2027"
   },
   "movie:1878541": {
-   "d": "Si Versailles m'était filmé (2026): Documentary film. See cast and release date 23 December 2026.",
+   "d": "Si Versailles m'était filmé (2026): Documentary film. See cast, TMDB rating 7.0/10, and release date 23 December 2026.",
    "img": "https://image.tmdb.org/t/p/w780/2Kdynu2BBBZSsz3RJUI54drx7b1.jpg",
    "industry": "world",
    "k": "Si Versailles m'était filmé, Si Versailles m'était filmé movie, Si Versailles m'était filmé cast, Si Versailles m'était filmé story, Si Versailles m'était filmé box office collection, Si Versailles m'était filmé budget, Si Versailles m'était filmé review, Si Versailles m'était filmé rating, Si Versailles m'était filmé release date, Si Versailles m'était filmé Documentary, international movies, FlickAtlas",
@@ -2824,7 +2824,14 @@
       "name": "Gérard Corbiau"
      }
     ],
-    "description": "Si Versailles m'était filmé (2026): Documentary film. See cast and release date 23 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 7.0,
+     "worstRating": 0
+    },
+    "description": "Si Versailles m'était filmé (2026): Documentary film. See cast, TMDB rating 7.0/10, and release date 23 December 2026.",
     "director": [
      {
       "@type": "Person",
@@ -2845,7 +2852,7 @@
    },
    "modified": "",
    "published": "2026-12-16",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Si Versailles m&#x27;était filmé (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 23 December 2026</li><li>Director: Antoine De Meaux</li><li>Genres: Documentary</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li></ul>\n<h2>Top cast</h2>\n<ul><li>Loïc Corbery as Self : Narrator</li><li>Sofia Coppola as Self : Filmmaker</li><li>Anne Seibel as Self : Decorator</li><li>Dominique Blanc as Self : Actress</li><li>Gérard Corbiau as Self : Filmmaker</li><li>Pierre Schoeller as Self : Filmmaker</li><li>Patrice Leconte as Self : Filmmaker</li><li>Antoine de Baecque as Self : Historian &amp; Film criticism</li><li>Christophe Leribault as Self : President of the Palace of Versailles (2024–2026)</li><li>Laurent Salomé as Self : Director of the National Museum of the Palaces of Versailles and Trianon</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Si Versailles m&#x27;était filmé (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 23 December 2026</li><li>Director: Antoine De Meaux</li><li>Genres: Documentary</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>TMDB rating: 7.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Loïc Corbery as Self : Narrator</li><li>Sofia Coppola as Self : Filmmaker</li><li>Anne Seibel as Self : Decorator</li><li>Dominique Blanc as Self : Actress</li><li>Gérard Corbiau as Self : Filmmaker</li><li>Pierre Schoeller as Self : Filmmaker</li><li>Patrice Leconte as Self : Filmmaker</li><li>Antoine de Baecque as Self : Historian &amp; Film criticism</li><li>Christophe Leribault as Self : President of the Palace of Versailles (2024–2026)</li><li>Laurent Salomé as Self : Director of the National Museum of the Palaces of Versailles and Trianon</li></ul>\n</article>",
    "t": "Si Versailles m'était filmé (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
