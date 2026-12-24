@@ -2,36 +2,38 @@
  "today_pkt": "2026-12-24",
  "sources": 137,
  "status": {
-  "ok": 54,
-  "not_due": 52,
-  "error": 8,
-  "unchanged": 23
+  "ok": 51,
+  "not_due": 49,
+  "error": 9,
+  "unchanged": 28
  },
- "queue_total": 214,
- "stories_total": 222,
+ "queue_total": 191,
+ "stories_total": 196,
  "duplicates_removed": 0,
  "categories": {
-  "Box Office": 5,
-  "Awards": 2,
+  "Box Office": 3,
+  "Awards": 0,
   "Trailers": 0,
-  "Music / OST": 3,
-  "Episodes": 2,
-  "Upcoming releases": 4,
+  "Music / OST": 0,
+  "Episodes": 1,
+  "Upcoming releases": 3,
   "OTT / Streaming": 2,
-  "TV & Dramas": 3,
-  "Celebrity news & events": 5,
-  "Movies": 187,
-  "Entertainment viral": 1
+  "TV & Dramas": 2,
+  "Celebrity news & events": 4,
+  "Movies": 176,
+  "Entertainment viral": 0
  },
  "dropped": {
+  "off-topic:crime-accident": 1,
+  "section-page": 1,
   "off-topic:politics": 1,
-  "fallback-blocked-non-entertainment": 9
+  "fallback-blocked-non-entertainment": 6
  },
  "per_source": [
   {
    "source": "AddaToday",
    "status": "ok",
-   "new": 0,
+   "new": 2,
    "total": 25,
    "note": ""
   },
@@ -45,7 +47,7 @@
   {
    "source": "FilmiBeat",
    "status": "ok",
-   "new": 4,
+   "new": 2,
    "total": 30,
    "note": ""
   },
@@ -59,7 +61,7 @@
   {
    "source": "Koimoi",
    "status": "ok",
-   "new": 3,
+   "new": 2,
    "total": 20,
    "note": ""
   },
@@ -80,7 +82,7 @@
   {
    "source": "Sacnilk",
    "status": "ok",
-   "new": 2,
+   "new": 1,
    "total": 30,
    "note": ""
   },
@@ -108,7 +110,7 @@
   {
    "source": "Times of India — Entertainment",
    "status": "ok",
-   "new": 11,
+   "new": 2,
    "total": 20,
    "note": ""
   },
@@ -122,7 +124,7 @@
   {
    "source": "Hindustan Times — Entertainment",
    "status": "ok",
-   "new": 8,
+   "new": 3,
    "total": 30,
    "note": ""
   },
@@ -136,7 +138,7 @@
   {
    "source": "India Today — Movies",
    "status": "ok",
-   "new": 4,
+   "new": 1,
    "total": 20,
    "note": ""
   },
@@ -178,7 +180,7 @@
   {
    "source": "Bollywood Bubble",
    "status": "ok",
-   "new": 2,
+   "new": 1,
    "total": 15,
    "note": ""
   },
@@ -255,7 +257,7 @@
   {
    "source": "Collider",
    "status": "ok",
-   "new": 4,
+   "new": 0,
    "total": 10,
    "note": ""
   },
@@ -283,14 +285,14 @@
   {
    "source": "MovieWeb",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 10,
    "note": ""
   },
   {
    "source": "Screen Rant",
    "status": "ok",
-   "new": 6,
+   "new": 3,
    "total": 10,
    "note": ""
   },
@@ -303,10 +305,10 @@
   },
   {
    "source": "Variety",
-   "status": "ok",
-   "new": 1,
-   "total": 10,
-   "note": ""
+   "status": "unchanged",
+   "new": 0,
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "Deadline",
@@ -317,10 +319,10 @@
   },
   {
    "source": "The Hollywood Reporter",
-   "status": "ok",
-   "new": 1,
-   "total": 10,
-   "note": ""
+   "status": "unchanged",
+   "new": 0,
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "Rotten Tomatoes",
@@ -352,10 +354,10 @@
   },
   {
    "source": "IndieWire",
-   "status": "ok",
+   "status": "unchanged",
    "new": 0,
-   "total": 12,
-   "note": ""
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "Vulture",
@@ -436,10 +438,10 @@
   },
   {
    "source": "Decider",
-   "status": "ok",
+   "status": "unchanged",
    "new": 0,
-   "total": 10,
-   "note": ""
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "JustWatch",
@@ -514,16 +516,16 @@
   {
    "source": "Dawn — Images/ICON",
    "status": "ok",
-   "new": 7,
-   "total": 26,
+   "new": 2,
+   "total": 25,
    "note": ""
   },
   {
    "source": "DramaFlight",
-   "status": "not_due",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "6h cadence: check not due"
+   "note": "URLError: <urlopen error [Errno -2] Name or service not known>"
   },
   {
    "source": "DramaPur",
@@ -562,10 +564,10 @@
   },
   {
    "source": "Parhlo",
-   "status": "error",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "HTTP 502 (bot-block ho sakta hai)"
+   "total": 6,
+   "note": ""
   },
   {
    "source": "Showbiz Daily (Blogspot)",
@@ -590,10 +592,10 @@
   },
   {
    "source": "ARY Digital (official site)",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "12h cadence: check not due"
+   "total": 13,
+   "note": ""
   },
   {
    "source": "GEO TV",
@@ -639,10 +641,10 @@
   },
   {
    "source": "Dramabeans",
-   "status": "unchanged",
-   "new": 0,
-   "total": 0,
-   "note": "304, feed badli nahi"
+   "status": "ok",
+   "new": 1,
+   "total": 7,
+   "note": ""
   },
   {
    "source": "DramaWiki (D-Addicts)",
@@ -675,7 +677,7 @@
   {
    "source": "Soompi",
    "status": "ok",
-   "new": 1,
+   "new": 2,
    "total": 30,
    "note": ""
   },
@@ -689,7 +691,7 @@
   {
    "source": "allkpop",
    "status": "ok",
-   "new": 4,
+   "new": 1,
    "total": 30,
    "note": ""
   },
@@ -724,16 +726,16 @@
   {
    "source": "Digital Spy",
    "status": "ok",
-   "new": 0,
+   "new": 4,
    "total": 30,
    "note": ""
   },
   {
    "source": "Flickering Myth",
-   "status": "ok",
+   "status": "unchanged",
    "new": 0,
-   "total": 30,
-   "note": ""
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "Geektown",
@@ -744,15 +746,15 @@
   },
   {
    "source": "I Talk Telly",
-   "status": "unchanged",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "304, feed badli nahi"
+   "total": 20,
+   "note": ""
   },
   {
    "source": "Radio Times",
    "status": "ok",
-   "new": 1,
+   "new": 8,
    "total": 30,
    "note": ""
   },
@@ -801,7 +803,7 @@
   {
    "source": "Just Jared",
    "status": "ok",
-   "new": 4,
+   "new": 3,
    "total": 25,
    "note": ""
   },
@@ -878,23 +880,23 @@
   {
    "source": "HELLO! Magazine",
    "status": "ok",
-   "new": 0,
+   "new": 1,
    "total": 30,
    "note": ""
   },
   {
    "source": "OK! Magazine UK",
    "status": "ok",
-   "new": 0,
+   "new": 2,
    "total": 25,
    "note": ""
   },
   {
    "source": "Oddity Central",
-   "status": "not_due",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "6h cadence: check not due"
+   "note": "ParseError: syntax error: line 1, column 0"
   },
   {
    "source": "Interesting Engineering",
@@ -919,22 +921,22 @@
   },
   {
    "source": "ScienceAlert",
+   "status": "unchanged",
+   "new": 0,
+   "total": 0,
+   "note": "304, feed badli nahi"
+  },
+  {
+   "source": "Bored Panda",
    "status": "ok",
    "new": 0,
    "total": 10,
    "note": ""
   },
   {
-   "source": "Bored Panda",
-   "status": "ok",
-   "new": 1,
-   "total": 10,
-   "note": ""
-  },
-  {
    "source": "Hindustan Times — Trending",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 30,
    "note": ""
   },
@@ -975,10 +977,10 @@
   },
   {
    "source": "Billboard",
-   "status": "ok",
+   "status": "unchanged",
    "new": 0,
-   "total": 10,
-   "note": ""
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "TechCrunch",
