@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T16:52:25Z",
-    "run_id": "51386624008",
-    "status": "success",
-    "checked": {
-     "candidates": 315,
-     "detail": "RSS/Atom items across 137 sources; 8 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "King Advance Booking Collection Day 1: SRK's Film Set To Beat Drishyam 3 Presales; Will It Surpass Ramayana?",
-      "Kaaka North America Box Office (24 Days To Go): Chiranjeevi’s Film Sells 3,000+ Tickets, Off To An Impressive Start!",
-      "'Shobha nahi deta': Raza Murad criticises Naseeruddin Shah over his 'Dhurandhar' remarks",
-      "'Good for her': Mandy Moore reacts to Taylor Swift's pregnancy rumours",
-      "Karan Johar says he will take CarryMinati to court again if he attempts similar defamatory content: Problem with people making that kind of fun of me",
-      "Why We Haven't Heard More About Jelly Roll And Bunnie Xo’s Divorce",
-      "Jennifer Aniston’s Hair In Her New Holiday Movie Is So Good I’m Having Flashbacks To The Rachel",
-      "Florence Pugh's 'Small Potatoes' Scene Was Improvised In Spider-Man (And That's Not The Only Moment)",
-      "Sydney Sweeney’s $400 Million Thriller Sequel Is Officially Ready for a 2027 Release",
-      "Scarlett Johansson’s Near-Perfect Sci-Fi Mystery Is Officially a Netflix Streaming Hit",
-      "Samuel L. Jackson Officially Finds His Next Hustle in Taylor Sheridan’s ‘Tulsa King’ Spin-Off",
-      "25 Years Later, Daniel Radcliffe’s $1 Billion Fantasy Classic Is a Streaming Hit Again",
-      "How MCU Movies Serve a Bigger Purpose Beyond Superhero Entertainment, Kevin Feige Explains",
-      "Ryan Reynolds’ Return in Wolverine Suit Comes With a Hugh Jackman Twist",
-      "Walker Scobell’s New Action-Packed Sequel Movie With MrBeast Releases Today",
-      "Margot Robbie’s New Quentin Tarantino Movie Is Finally Now Streaming on Netflix",
-      "Epic 'Avengers: Secret Wars' Runtime Confirmed by Russo Bros After 'Doomsday' Backlash",
-      "Robert Eggers' 'Werwulf' Debuts Howling Rotten Tomatoes Score",
-      "Netflix's Sci-Fi Thriller Series Releases Epic New Trailer Ahead of Next Month's Streaming Debut",
-      "Jane Levy & Jessica Rothe’s New Thriller Is Already a Near-Perfect 2027 Hit on Rotten Tomatoes"
-     ],
-     "updated": [],
-     "count": 281,
-     "detail": "296 stories, 1 duplicates removed, 19 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-23T17:51:59Z",
     "run_id": "51399137100",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "312 stories, 1 duplicates removed, 26 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2026-12-24T17:52:13Z",
+    "run_id": "51638018364",
+    "status": "success",
+    "checked": {
+     "candidates": 279,
+     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "Sunny Leone Receives A 10cr Extortion Threat From Bishnoi Gang Days After Attack At Balaji Telefilms Office",
+      "Mr Irrelevant North America Box Office: Can David Corenswet’s Sports Drama Surprise With Its Debut Weekend Amid Fierce Competition?",
+      "Werwulf North America Box Office: Robert Eggers’ R-Rated Horror Could Emerge As A Solid Counter-Programming Choice This Christmas",
+      "G2: Adivi Sesh hints at March 25, 2027, as release date for action thriller? Here’s what we know",
+      "King Early Box Office Trends: Shah Rukh Khan film set for Rs. 45 Cr plus first day, Sights on Rs. 50 Cr",
+      "Thagappan Twitter Review: 7 Tweets to read before watching Jiiva starrer family drama movie",
+      "Box Office: Shah Rukh Khan's King records EXCELLENT previews in North America, All eyes now on weekend growth",
+      "Kanye West Confirms Wedding With Bianca Censori, Shares First Glimpse Of Their Long-Awaited Ceremony",
+      "Athimanoharam Twitter Review: 11 Tweets to read before watching Mohanlal starrer procedural action comedy",
+      "Eetha Box Office Collections: Shraddha Kapoor starrer collects Rs 2.25 crore on 3rd Wednesday, set to face King from today onwards",
+      "Avengers Doomsday India Box Office: Marvel Juggernaut adds Rs 23 crore on Wednesday, set to enter Rs 500 crore club",
+      "King Adds Post-Midnight Shows Amid Strong Christmas Demand",
+      "King Day 1 Early Estimates: Shah Rukh Khan Scores His 3rd Biggest Opening",
+      "Avengers Doomsday box office collection day 8: Marvel film sees huge dip owing to King release, crosses  ₹430 crore mark in India",
+      "Survivor Polled Fans About Season 51 Changes, And It's So Clear What We All Want",
+      "‘12 12 12’ Creators Address Season 2 After That Unexpected Finale Twist",
+      "I'm Not Ready To Say Goodbye to 'The Other Bennet Sister' After Christmas | Review",
+      "Sandbox Trailer Sees a Drug Dealer Uncover a Massive Conspiracy in New Thriller Movie | Exclusive",
+      "Full Trailer for 'Whatcha Want' Vancouver Dance Film w/ Isabella Wei",
+      "Ryan Reynolds' New R-Rated Movie Faces Major Release Setback After 4 Years in Development"
+     ],
+     "updated": [],
+     "count": 257,
+     "detail": "272 stories, 1 duplicates removed, 7 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-12-23T18:38:28Z",
-    "run_id": "51402275306",
-    "status": "success",
-    "checked": {
-     "candidates": 13,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1462,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-24T17:53:56Z",
+    "run_id": "51638018364",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Adivi Sesh Hints at March 25, 2027 Release Date for Action Thriller G2",
+      "Sandbox Trailer Spotlights a Young Drug Dealer Entangled in a Large Conspiracy",
+      "Spider-Man: Brand New Day Netflix Release Date And Streaming Details Revealed",
+      "Kanye West Confirms Official Wedding Celebration With Bianca Censori After Years of Secrecy"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-23T19:56:58Z",
-    "run_id": "51423449056",
-    "status": "success",
-    "checked": {
-     "candidates": 761,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 759, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,35 +1901,27 @@
      "detail": "now 790, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-24T17:53:57Z",
+    "run_id": "51638018364",
+    "status": "success",
+    "checked": {
+     "candidates": 793,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 790, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-23T18:15:12Z",
-    "run_id": "51399137100",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "6imw7n",
-      "12gptxt",
-      "1teudbw",
-      "18jntab",
-      "1288tc",
-      "dl39e3",
-      "1at7ejf",
-      "x9c1lf"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2427,27 +2406,26 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T16:57:53Z",
-    "run_id": "51386624008",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-24T17:59:48Z",
+    "run_id": "51638018364",
     "status": "success",
     "checked": {
-     "candidates": 911,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 841 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2861,19 +2839,27 @@
      "detail": "+0 new rows, 12 updated rows, 842 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T17:59:46Z",
+    "run_id": "51638018364",
+    "status": "success",
+    "checked": {
+     "candidates": 912,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 842 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3110,30 +3096,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-23T18:38:29Z",
-    "run_id": "51402275306",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Mera Ghar Continues to Captivate Audiences on ARY Digital with Intense Family Drama",
-      "HBO Reveals Book-Accurate Titles for First Two Episodes of Harry Potter Season 1"
-     ],
-     "updated": [],
-     "count": 2,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3663,19 +3638,35 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-24T17:59:47Z",
+    "run_id": "51638018364",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Adivi Sesh Hints at March 25, 2027 Release Date for Action Thriller G2",
+      "Sandbox Trailer Spotlights a Young Drug Dealer Entangled in a Large Conspiracy",
+      "Spider-Man: Brand New Day Netflix Release Date And Streaming Details Revealed",
+      "Kanye West Confirms Official Wedding Celebration With Bianca Censori After Years of Secrecy",
+      "Tere Mere Darmiyan Episode 18 — Watch Online on HUM TV",
+      "Hey Fam Episode 30 — Watch Online on ARY Digital",
+      "Munawwara Ka Khadim Episode 4 — Watch Online on HUM TV"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3945,19 +3936,34 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-24T17:53:33Z",
+    "run_id": "51638018364",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 11 new detected"
+    },
+    "changed": {
+     "added": [
+      "Tere Mere Darmiyan Ep 18",
+      "Hey Fam Ep 30",
+      "Munawwara Ka Khadim Ep 4"
+     ],
+     "updated": [
+      "Munawwara Ka Khadim Ep 4",
+      "Tere Mere Darmiyan Ep 18",
+      "Hey Fam Ep 30"
+     ],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4265,31 +4271,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-23T16:54:56Z",
-    "run_id": "51386624008",
-    "status": "success",
-    "checked": {
-     "candidates": 8,
-     "detail": "news queue items drafted this run; 281 still unprocessed; today by category: movies 7/6, tv_dramas 16/4, episodes 1/2, box_office 8/6, celebrities_events 17/5, upcoming_releases 5/4, ott_streaming 4/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan Starrer King Pulls Massive Numbers in Advance Bookings Ahead of Christmas Eve Release",
-      "iShowSpeed and BTS Reunite Backstage in Singapore for Impromptu Dance",
-      "How a Small-Town Movie Theater Employee Created a Homemade Avengers Doomsday Post-Credits Scene",
-      "Groom Divides Internet After Dancing Down Aisle Into His Own Wedding As He Responds To Backlash"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4794,19 +4788,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-24T17:53:56Z",
+    "run_id": "51638018364",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 257 still unprocessed; today by category: movies 16/6, tv_dramas 12/4, episodes 1/2, box_office 7/6, celebrities_events 17/5, upcoming_releases 4/4, ott_streaming 7/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Adivi Sesh Hints at March 25, 2027 Release Date for Action Thriller G2",
+      "Sandbox Trailer Spotlights a Young Drug Dealer Entangled in a Large Conspiracy",
+      "Spider-Man: Brand New Day Netflix Release Date And Streaming Details Revealed",
+      "Kanye West Confirms Official Wedding Celebration With Bianca Censori After Years of Secrecy"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5127,24 +5133,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5489,24 +5490,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 16,
+     "count": 5,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5846,19 +5847,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 29,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6108,19 +6114,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6355,19 +6361,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6654,19 +6660,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6907,19 +6913,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7149,19 +7155,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7410,6 +7416,16 @@
     "category": "Trending News",
     "run_at": "2026-12-24T17:00:03Z",
     "run_id": "51628481077",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7950,16 +7966,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-23T18:15:20Z",
     "run_id": "51399137100",
     "status": "skipped",
@@ -8196,19 +8202,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-23T16:58:06Z",
-    "run_id": "51386624008",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8443,8 +8449,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-24T17:59:58Z",
+    "run_id": "51638018364",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-24T17:00:03Z"
+ "updated_at": "2026-12-24T17:59:58Z"
 }
