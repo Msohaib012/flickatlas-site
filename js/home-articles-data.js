@@ -28,6 +28,36 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 24 Dec 2026 18:11:11 +0200"
   },
+  "1ii8eri": {
+    "id": "1ii8eri",
+    "type": "news",
+    "headline": "Bollywood Actor Sunny Leone Faces Rs 10 Crore Extortion Threat Linked to Lawrence Bishnoi Gang",
+    "dek": "Mumbai Police Crime Branch launches an investigation after Bollywood actress Sunny Leone's personal assistant receives menacing phone calls demanding a massive payout.",
+    "entities": {
+      "people": [
+        "Sunny Leone",
+        "Lawrence Bishnoi",
+        "Hrithik Boxer"
+      ],
+      "titles": [
+        "Balaji Telefilms"
+      ]
+    },
+    "keywords": [
+      "Sunny Leone extortion threat",
+      "Sunny Leone Lawrence Bishnoi gang",
+      "Hrithik Boxer Mumbai Police",
+      "Sunny Leone personal assistant threat"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156719005,thumbsize-84059,width-1280,height-720,resizemode-75/156719005.jpg",
+        "caption": "Bollywood Actor Sunny Leone Faces Rs 10 Crore Extortion Threat Linked to Lawrence Bishnoi Gang",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-24T13:52:27Z"
+  },
   "1gsc52c": {
     "id": "1gsc52c",
     "type": "news",
@@ -109,6 +139,46 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 24 Dec 2026 12:46:30 +0000"
   },
+  "1g6l4gb": {
+    "id": "1g6l4gb",
+    "type": "news",
+    "headline": "Taylor Sheridan's New Series Frisco King Breaks Paramount+ Records With Millions of Viewers",
+    "dek": "The latest crime thriller from Taylor Sheridan starring Samuel L. Jackson has achieved massive global viewership numbers upon its streaming debut.",
+    "entities": {
+      "people": [
+        "Taylor Sheridan",
+        "Samuel L. Jackson",
+        "Asa Germann",
+        "Kai Caster",
+        "Lilah Pate",
+        "Savanna Gann",
+        "Sylvester Stallone"
+      ],
+      "titles": [
+        "Yellowstone",
+        "Tulsa King",
+        "Frisco King",
+        "Dutton Ranch",
+        "The Madison",
+        "Lioness",
+        "Marshals"
+      ]
+    },
+    "keywords": [
+      "Frisco King",
+      "Taylor Sheridan",
+      "Samuel L. Jackson",
+      "Tulsa King"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/frisco-king_da4lrg.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Taylor Sheridan's New Series Frisco King Breaks Paramount+ Records With Millions of Viewers",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 12:31:13 GMT"
+  },
   "68ovw": {
     "id": "68ovw",
     "type": "news",
@@ -142,6 +212,36 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 24 Dec 2026 12:07:00 GMT"
+  },
+  "1d7db6": {
+    "id": "1d7db6",
+    "type": "news",
+    "headline": "ZEROBASEONE Trade Traditional Comeback Broadcasts for Immersive Theatrical Experience The Invitation",
+    "dek": "The boy group is taking a novel route for their seventh mini album release, opting for an interactive stage production instead of standard television broadcasts.",
+    "entities": {
+      "people": [
+        "Sung Han Bin",
+        "Kim Ji Woong",
+        "Seok Matthew",
+        "Kim Tae Rae",
+        "Park Gun Wook"
+      ],
+      "titles": [
+        "The Invitation",
+        "FINE CONTROL",
+        "Ascend-",
+        "Boys Planet",
+        "INTO THE V"
+      ]
+    },
+    "keywords": [
+      "ZEROBASEONE The Invitation",
+      "FINE CONTROL mini album",
+      "Sung Han Bin ZEROBASEONE",
+      "ZEROBASEONE comeback theater"
+    ],
+    "images": [],
+    "published": "Thu, 24 Dec 2026 07:00:00 EST"
   },
   "11zudrw": {
     "id": "11zudrw",
@@ -1776,6 +1876,50 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 24 Dec 2026 07:36:25 +0530"
+  },
+  "1px56xa": {
+    "id": "1px56xa",
+    "type": "news",
+    "headline": "The Real Housewives of Salt Lake City Season 7 Episode 15 Recap",
+    "dek": "Bronwyn steals the spotlight at Lisa’s song-release party while Angie retaliates with her own televised setup and drama unfolds on the streets.",
+    "entities": {
+      "people": [
+        "Lisa",
+        "Bronwyn",
+        "Angie",
+        "Whitney",
+        "Heather",
+        "Tripp",
+        "Justin",
+        "Gavin",
+        "Brandon",
+        "Muzzy",
+        "Quai",
+        "Timothy",
+        "Olivia Rodrigo",
+        "Meredith",
+        "Seth"
+      ],
+      "titles": [
+        "The Real Housewives of Salt Lake City",
+        "Dirty Rotten Scoundrels",
+        "Baby Gorgeous"
+      ]
+    },
+    "keywords": [
+      "The Real Housewives of Salt Lake City",
+      "RHOSLC Season 7 Episode 15",
+      "Lisa song release party Premiere",
+      "Bronwyn Brandon breakup financial details"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/767/acd/f45cb23f855f594dba3ef7ae4fe15b2e53-rhoslc-15.1x.rsocial.w1200.png",
+        "caption": "The Real Housewives of Salt Lake City Season 7 Episode 15 Recap",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-12-24T02:00:25.062Z"
   },
   "2xiaui": {
     "id": "2xiaui",
@@ -4827,157 +4971,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 23 Dec 2026 14:07:13 +0530"
-  },
-  "1ude0ts": {
-    "id": "1ude0ts",
-    "type": "news",
-    "headline": "The Quirky Streamers Growing Twice As Fast As Netflix And Co",
-    "dek": "While Hollywood giants struggle for subscriber growth, niche streaming platforms focusing on equestrian sports, drag culture, horror, and more are thriving by building passionate communities.",
-    "entities": {
-      "people": [
-        "Priyanka"
-      ],
-      "titles": [
-        "Harry Potter",
-        "Pride and Prejudice",
-        "Horse Country",
-        "Priyanka! What’s My Name?",
-        "Unholy Night",
-        "I Dated a Psycho",
-        "Baddies Gone Wild"
-      ]
-    },
-    "keywords": [
-      "Priyanka What's My Name",
-      "Unholy Night Shudder",
-      "Horse Country streaming",
-      "streaming services Antenna data"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/logo/priyanka_1798008967996_CWEr_1798008978396_fJIl_a2be7226-ebc1-4db5-a211-fcfdae6e5d8d_HTTF.jpg",
-        "caption": "The Quirky Streamers Growing Twice As Fast As Netflix And Co",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Wed, 23 Dec 2026 14:01:04 +0530"
-  },
-  "r82g70": {
-    "id": "r82g70",
-    "type": "news",
-    "headline": "Bollywood Star Govinda Confirmed for 'Alliance' Season 2 as Prime Video Unveils First Look",
-    "dek": "Prime Video has announced that veteran Bollywood actor Govinda will join the second season of its daily reality series 'Alliance', revealing a first look ahead of the January premiere.",
-    "entities": {
-      "people": [
-        "Govinda",
-        "David Dhawan",
-        "Mini Mathur",
-        "Kunal Kemmu",
-        "John de Mol"
-      ],
-      "titles": [
-        "Alliance",
-        "Coolie No. 1",
-        "Hero No. 1",
-        "Jodi No. 1"
-      ]
-    },
-    "keywords": [
-      "Govinda Alliance Season 2",
-      "Prime Video Alliance reality series",
-      "Alliance Season 2 premiere date",
-      "Kunal Kemmu Alliance host"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/Govinda-Alliance.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "Bollywood Star Govinda Confirmed for 'Alliance' Season 2 as Prime Video Unveils First Look",
-        "source": "Variety"
-      }
-    ],
-    "published": "Wed, 23 Dec 2026 08:16:59 +0000"
-  },
-  "bpx7b3": {
-    "id": "bpx7b3",
-    "type": "news",
-    "headline": "Clint Eastwood Passes Away at 96: Remembering the Legendary Filmmaker and Actor",
-    "dek": "The Hollywood icon, celebrated for his exceptional work both in front of and behind the camera, has died at the age of 96 in California.",
-    "entities": {
-      "people": [
-        "Clint Eastwood",
-        "Susie Aron"
-      ],
-      "titles": [
-        "Dirty Harry",
-        "Unforgiven",
-        "Million Dollar Baby",
-        "Mystic River",
-        "Letters From Iwo Jima",
-        "American Sniper",
-        "The Good, the Bad and the Ugly",
-        "A Fistful of Dollars",
-        "For a Few Dollars More",
-        "Pale Rider"
-      ]
-    },
-    "keywords": [
-      "Clint Eastwood",
-      "Clint Eastwood death",
-      "Unforgiven",
-      "Million Dollar Baby",
-      "Susie Aron"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156714117,thumbsize-146290,width-1280,height-720,resizemode-75/156714117.jpg",
-        "caption": "Clint Eastwood Passes Away at 96: Remembering the Legendary Filmmaker and Actor",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-23T06:54:07Z"
-  },
-  "18sir96": {
-    "id": "18sir96",
-    "type": "news",
-    "headline": "EastEnders Airs Dramatic Linda Carter Clashes and Major Exit Clues",
-    "dek": "An early BBC iPlayer release of EastEnders delivered dramatic scenes as Linda Carter clashed with Sharon Watts at her hen do, while a surprise encounter pointed towards a potential exit storyline.",
-    "entities": {
-      "people": [
-        "Linda Carter",
-        "Sharon Watts",
-        "Max Branning",
-        "Mick Carter",
-        "Elaine Peacock",
-        "Johnny Carter",
-        "Callum Highway",
-        "Janine Carter",
-        "Denise Fox",
-        "Phil Mitchell",
-        "Clive Masters",
-        "Lee Carter",
-        "Jess Fang",
-        "Michael Carter",
-        "Nancy Carter"
-      ],
-      "titles": [
-        "EastEnders"
-      ]
-    },
-    "keywords": [
-      "EastEnders",
-      "Linda Carter",
-      "Sharon Watts",
-      "Max Branning",
-      "Clive Masters"
-    ],
-    "images": [
-      {
-        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/582696-58fca50-e1797951490147.jpg?resize=1200%2C630",
-        "caption": "EastEnders Airs Dramatic Linda Carter Clashes and Major Exit Clues",
-        "source": "Radio Times"
-      }
-    ],
-    "published": "Wed, 23 Dec 2026 06:30:41 GMT"
   },
   "b7zz0f": {
     "id": "b7zz0f",

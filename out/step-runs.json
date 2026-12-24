@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T12:51:19Z",
-    "run_id": "51336494098",
-    "status": "success",
-    "checked": {
-     "candidates": 313,
-     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Deep Money On Badshah-Honey Singh Controversy, Nalayak Aulad Comment: I Don't Think It's...- EXCLUSIVE",
-      "King Music Review: Emiway Bantai Crowns ‘Sheher Ka Raja’ Shah Rukh Khan As Sonu Nigam, Arijit Singh, Ed Sheeran & Diljit Dosanjh Roll Out A Royal Musical Red Carpet!",
-      "Dhanush Box Office Report Card 2026: Endures A Highly Disappointing Year With A 0% Success Rate!",
-      "Dada Box Office Day 1 Advance Booking (1 Day To Go): Beats Bhagavanth Kesari’s Final Pre-Sales, Targets Nandamuri Balakrishna’s 5th Biggest Opening",
-      "Robert Downey Jr. Fuels Iron Man 4 Rumors – Tony Stark’s Entry In Avengers: Doomsday Sets The Stage Already, In Case You Missed It!",
-      "Alliance S2: After Wife Sunita Ahuja’s Lock Upp Stint, Govinda Joins Reality Show World As The 1st Contestant Of Prime Video’s Show!",
-      "Call Me Bae S2 OTT Verdict: Ananya Panday Trends At The Top On Prime Video’s Weekly Top 10 – Bae Is Slaying The Pop Culture On OTT For Sure!",
-      "Dune 3 Box Office: Becomes The Fastest Film In The Franchise To Cross $200 Million Worldwide!",
-      "Athimanoharam Advance Booking Crosses Rs 4 Cr, Eyes a Top 5 Malayalam Opening of 2026",
-      "King vs Avengers Doomsday: Nearing Rs 400 Cr Net, How Many Shows Could Marvel Lose?",
-      "Imtiaz Ali reacts to Naseeruddin Shah's 'Dhurandhar' remarks: 'He does not mince his words'",
-      "Udit Narayan kisses Pakistani actress Fiza Ali, netizes react - WATCH VIDEO",
-      "'Ghilli' producer AM Rathnam lands in legal trouble",
-      "Samay Raina dismisses viral claim of Bollywood actress offering to pay his rent",
-      "'Moonwalk' X review: Fans call Prabhu Deva starrer a 'waste of time'",
-      "Govinda joins ‘Alliance Season 2’ as Ally No. 1",
-      "Mamitha Baiju says she was told she ‘doesn't look good’ while crying",
-      "Naseeruddin Shah says father never approved of his acting career, recalls how he missed his funeral and found closure at his grave",
-      "Welcome to the world of patriarchy: Simi Garewal on her dismay at being replaced in 'Woh Kaun Thi?'",
-      "Rewind 2026: From Operation Safed Sagar to Adarsh Baal Vidyalaya and Raakh, 7 best Indian web series of the year"
-     ],
-     "updated": [],
-     "count": 294,
-     "detail": "313 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-23T13:51:54Z",
     "run_id": "51348351763",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "263 stories, 1 duplicates removed, 12 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T14:52:21Z",
-    "run_id": "51360838792",
+    "run_at": "2026-12-24T13:51:17Z",
+    "run_id": "51598415632",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 249,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Siddharth Anand Eyes Major Box Office Milestones with the Release of Shah Rukh Khan Starrer King",
-      "Jeremy Saulnier Aims for a Generational Halloween Classic with Slayground",
-      "Stephen Graham Breaks Down The Intense 'Nocturne' Finale And Teases Potential Season 2 Return",
-      "Chinmayi Sripaada Criticizes Anil Kapoor Over Roundtable Language Controversy"
+      "Bigg Boss 20 Finale: Isha Rikhi Stuns In Peach-Orange Embellished Gown, Seen Her Glamorous Look Yet?",
+      "Bigg Boss Kannada 13 Finale Voting Trends: Who Is Leading With Highest Votes- Asiya, Dhanush, Tandav, Ganavi",
+      "Year Ender 2026: Ramayana Part 1, Dhurandhar 2, Hanuman Ansh: Box Office Hits Of 2026- Where To Watch On OTT",
+      "What To Watch On Christmas 2026? My Fav 9 Feel-Good Movies & Shows For Cosy Holiday Specials",
+      "Jumanji: Open World Box Office: How Much Does Dwayne Johnson’s Threequel Need To Earn To Break Even?",
+      "Dune 3 India Box Office Day 6: Surpasses Dune 2, Enters Hollywood’s Top 8 Grossers Of 2026",
+      "The Angry Birds Movie 3 North America Box Office: Animated Threequel Eyes Just $18M Debut Despite The Holiday Advantage",
+      "Dada X Review: Disaster, Outdated, & Patience Tester— Netizens React To Nandamuri Balakrishna’s Actioner!",
+      "Sukesh claims he gifted Queen Victoria's necklace to Jacqueline",
+      "Farah on why she stopped making movies: 'Can't tolerate fools anymore'",
+      "Ajith Kumar fans create huge ruckus as he shoots DareDevil in Chennai, actor leaves spot with police",
+      "Athimanoharam review: Mohanlal cracks the role, but film cracks under its runtime",
+      "How Does Alexandra Daddario Stay Baywatch Fit Almost A Decade Later? I Investigated",
+      "Guy Ritchie’s Fantasy Epic Plays Better as a ‘Snatch’-Style Crime Story on Netflix",
+      "’Sons of Anarchy’s Charlie Hunnam Officially Returns to the Crime Genre in 2027",
+      "Ahead of Henry Cavill’s ‘Warhammer 40,000’ Series, Amazon Prime Is Giving Away a Sci-Fi Classic",
+      "The 20 Best TV Shows of the 20th Century, Ranked",
+      "5 Sci-Fi Books Perfect for Fans Missing Apple TV’s ‘Severance’",
+      "Netflix Officially Says Goodbye to NBC’s 2-Part Crime Series",
+      "Forget ‘The Lincoln Lawyer,’ Netflix Viewers Spent 146M Hours on This Supernatural Legal Drama"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 238,
+     "detail": "249 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1479,27 +1456,32 @@
      "detail": "+4 articles, +0 box-office rows, 0 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-24T13:52:27Z",
+    "run_id": "51598415632",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Taylor Sheridan's New Series Frisco King Breaks Paramount+ Records With Millions of Viewers",
+      "Bollywood Actor Sunny Leone Faces Rs 10 Crore Extortion Threat Linked to Lawrence Bishnoi Gang",
+      "The Real Housewives of Salt Lake City Season 7 Episode 15 Recap",
+      "ZEROBASEONE Trade Traditional Comeback Broadcasts for Immersive Theatrical Experience The Invitation"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-23T14:52:21Z",
-    "run_id": "51360838792",
-    "status": "success",
-    "checked": {
-     "candidates": 761,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 759, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1913,33 +1895,27 @@
      "detail": "now 790, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-24T13:52:28Z",
+    "run_id": "51598415632",
+    "status": "success",
+    "checked": {
+     "candidates": 793,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 790, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-23T14:06:44Z",
-    "run_id": "51348351763",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "gy8vad",
-      "1oup6l5",
-      "1x4g4f8",
-      "19n59yw",
-      "1ij4ehl",
-      "1at7ejf"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2450,27 +2426,26 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T12:56:04Z",
-    "run_id": "51336494098",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-24T13:57:31Z",
+    "run_id": "51598415632",
     "status": "success",
     "checked": {
-     "candidates": 911,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 841 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2884,19 +2859,27 @@
      "detail": "+0 new rows, 12 updated rows, 842 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T13:57:28Z",
+    "run_id": "51598415632",
+    "status": "success",
+    "checked": {
+     "candidates": 912,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 842 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3133,33 +3116,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-23T14:52:24Z",
-    "run_id": "51360838792",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Siddharth Anand Eyes Major Box Office Milestones with the Release of Shah Rukh Khan Starrer King",
-      "Jeremy Saulnier Aims for a Generational Halloween Classic with Slayground",
-      "Stephen Graham Breaks Down The Intense 'Nocturne' Finale And Teases Potential Season 2 Return",
-      "Chinmayi Sripaada Criticizes Anil Kapoor Over Roundtable Language Controversy",
-      "Dhurandhar The Revenge Sets Sight On Japan With April 2027 Theatrical Launch"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3689,19 +3658,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-24T13:57:30Z",
+    "run_id": "51598415632",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Taylor Sheridan's New Series Frisco King Breaks Paramount+ Records With Millions of Viewers",
+      "Bollywood Actor Sunny Leone Faces Rs 10 Crore Extortion Threat Linked to Lawrence Bishnoi Gang",
+      "ZEROBASEONE Trade Traditional Comeback Broadcasts for Immersive Theatrical Experience The Invitation",
+      "The Real Housewives of Salt Lake City Season 7 Episode 15 Recap"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3971,19 +3953,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-24T13:51:20Z",
+    "run_id": "51598415632",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4291,31 +4280,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-23T12:53:14Z",
-    "run_id": "51336494098",
-    "status": "success",
-    "checked": {
-     "candidates": 10,
-     "detail": "news queue items drafted this run; 294 still unprocessed; today by category: movies 4/6, tv_dramas 14/4, episodes 1/2, box_office 6/6, celebrities_events 14/5, upcoming_releases 3/4, ott_streaming 4/4, trailers 2/3, awards 2/2, music_ost 2/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Marvel Cinematic Universe to Conclude Multiverse Saga and Return to Single Timeline Following Secret Wars",
-      "Prime Video Confirms Season 2 Release Date for American Gladiators Reboot",
-      "Inside the Holiday Viewing Habits of Anonymous Awards Voters",
-      "Dil Darwaish Episode 05 Promo Drops Ahead of Television Broadcast"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4820,19 +4797,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-24T13:52:27Z",
+    "run_id": "51598415632",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 238 still unprocessed; today by category: movies 14/6, tv_dramas 11/4, episodes 1/2, box_office 5/6, celebrities_events 14/5, upcoming_releases 2/4, ott_streaming 3/4, trailers 0/3, awards 1/2, music_ost 1/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Taylor Sheridan's New Series Frisco King Breaks Paramount+ Records With Millions of Viewers",
+      "Bollywood Actor Sunny Leone Faces Rs 10 Crore Extortion Threat Linked to Lawrence Bishnoi Gang",
+      "The Real Housewives of Salt Lake City Season 7 Episode 15 Recap",
+      "ZEROBASEONE Trade Traditional Comeback Broadcasts for Immersive Theatrical Experience The Invitation"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5153,24 +5142,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5515,24 +5499,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 17,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5872,24 +5856,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 78,
+     "count": 11,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6139,19 +6123,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6386,19 +6370,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6685,19 +6669,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6938,19 +6922,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7180,19 +7164,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7441,6 +7425,16 @@
     "category": "Trending News",
     "run_at": "2026-12-24T13:07:16Z",
     "run_id": "51588634739",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7981,16 +7975,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-23T14:06:51Z",
     "run_id": "51348351763",
     "status": "skipped",
@@ -8227,19 +8211,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-23T12:56:17Z",
-    "run_id": "51336494098",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8474,8 +8458,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-24T13:57:39Z",
+    "run_id": "51598415632",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-24T13:07:16Z"
+ "updated_at": "2026-12-24T13:57:39Z"
 }
