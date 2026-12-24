@@ -1,31 +1,31 @@
 {
-  "generated": "2026-12-23T20:55:27Z",
+  "generated": "2026-12-24T01:12:26Z",
   "fetch": {
     "status": "success",
-    "run_id": 51423449056,
-    "started_at": "2026-12-23T19:50:30Z",
-    "finished_at": "2026-12-23T20:13:27Z",
-    "run_url": "https://github.com/Msohaib012/flickatlas-site/actions/runs/51423449056",
+    "run_id": 51463036800,
+    "started_at": "2026-12-23T23:24:37Z",
+    "finished_at": "2026-12-23T23:36:32Z",
+    "run_url": "https://github.com/Msohaib012/flickatlas-site/actions/runs/51463036800",
     "sources_total": 137,
-    "sources_ok": 0,
-    "sources_error": 0,
-    "sources_unchanged": 0,
-    "sources_other": 137,
-    "stories_queued": 246,
-    "stories_new": 0,
+    "sources_ok": 55,
+    "sources_error": 7,
+    "sources_unchanged": 27,
+    "sources_other": 48,
+    "stories_queued": 220,
+    "stories_new": 50,
     "duplicates_removed": 0,
     "per_category": {
-      "Box Office": 3,
-      "Awards": 2,
-      "Trailers": 3,
-      "Music / OST": 2,
+      "Box Office": 1,
+      "Awards": 0,
+      "Trailers": 2,
+      "Music / OST": 1,
       "Episodes": 3,
-      "Upcoming releases": 1,
-      "OTT / Streaming": 0,
-      "TV & Dramas": 5,
-      "Celebrity news & events": 10,
-      "Movies": 216,
-      "Entertainment viral": 1
+      "Upcoming releases": 2,
+      "OTT / Streaming": 2,
+      "TV & Dramas": 2,
+      "Celebrity news & events": 5,
+      "Movies": 202,
+      "Entertainment viral": 0
     },
     "per_scope": {
       "Bollywood / India": 30,
@@ -46,40 +46,40 @@
       "Music": 2,
       "Tech": 1
     },
-    "next_run": "2026-12-23T21:35:00Z"
+    "next_run": "2026-12-24T01:35:00Z"
   },
   "gemini": {
     "status": "success",
-    "run_id": 51423449056,
-    "started_at": "2026-12-23T19:50:30Z",
-    "finished_at": "2026-12-23T20:13:27Z",
-    "run_url": "https://github.com/Msohaib012/flickatlas-site/actions/runs/51423449056",
-    "generated_at": "2026-12-23T20:52:21Z",
+    "run_id": 51463036800,
+    "started_at": "2026-12-23T23:24:37Z",
+    "finished_at": "2026-12-23T23:36:32Z",
+    "run_url": "https://github.com/Msohaib012/flickatlas-site/actions/runs/51463036800",
+    "generated_at": "2026-12-24T00:52:19Z",
     "picked": 4,
-    "read": 100,
-    "unprocessed": 246,
+    "read": 102,
+    "unprocessed": 220,
     "per_category": {
-      "box_office": 1,
-      "celebrities_events": 1,
-      "tv_dramas": 2
+      "celebrities_events": 2,
+      "viral": 1,
+      "ott_streaming": 1
     },
     "skipped": 1,
     "posts_created": 4,
-    "next_run": "2026-12-23T21:35:00Z"
+    "next_run": "2026-12-24T01:35:00Z"
   },
   "publish": {
     "status": "success",
-    "run_id": 51423449056,
-    "started_at": "2026-12-23T19:50:30Z",
-    "finished_at": "2026-12-23T20:13:27Z",
-    "run_url": "https://github.com/Msohaib012/flickatlas-site/actions/runs/51423449056",
-    "next_run": "2026-12-23T21:35:00Z"
+    "run_id": 51463036800,
+    "started_at": "2026-12-23T23:24:37Z",
+    "finished_at": "2026-12-23T23:36:32Z",
+    "run_url": "https://github.com/Msohaib012/flickatlas-site/actions/runs/51463036800",
+    "next_run": "2026-12-24T01:35:00Z"
   },
   "posts": {
-    "total": 7756,
-    "articles": 5382,
+    "total": 7772,
+    "articles": 5398,
     "titles": 2374,
-    "today": 8,
+    "today": 24,
     "article_categories": {
       "glx1ay": "celebrities_events",
       "1bzs50a": "ott_streaming",
@@ -5150,22 +5150,37 @@
       "1udtah0": "box_office",
       "wdfw9p": "celebrities_events",
       "1p06ho7": "tv_dramas",
-      "19tttqv": "tv_dramas"
+      "19tttqv": "tv_dramas",
+      "12yp90k": "episodes",
+      "4z1552": "box_office",
+      "166slja": "celebrities_events",
+      "mjbn8b": "viral",
+      "1n1o07t": "movies",
+      "jmdd7z": "upcoming_releases",
+      "1ekmrhe": "celebrities_events",
+      "19ii856": "trailers",
+      "1ul78tp": "box_office",
+      "1xaxtrv": "ott_streaming",
+      "3wphlv": "awards",
+      "1xffbxa": "celebrities_events",
+      "1o41lns": "celebrities_events",
+      "n7b7mj": "viral",
+      "ulelr4": "celebrities_events",
+      "8bhzge": "ott_streaming"
     }
   },
   "queue": {
-    "total": 246,
+    "total": 220,
     "per_category": {
-      "Movies": 216,
-      "Celebrity news & events": 10,
-      "Box Office": 3,
-      "Entertainment viral": 1,
-      "Trailers": 3,
+      "Box Office": 1,
+      "Movies": 202,
       "Episodes": 3,
-      "Upcoming releases": 1,
-      "Awards": 2,
-      "Music / OST": 2,
-      "TV & Dramas": 5
+      "OTT / Streaming": 2,
+      "Upcoming releases": 2,
+      "Music / OST": 1,
+      "Trailers": 2,
+      "Celebrity news & events": 5,
+      "TV & Dramas": 2
     }
   }
 }
