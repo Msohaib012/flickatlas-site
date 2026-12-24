@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T09:51:58Z",
-    "run_id": "51302234689",
-    "status": "success",
-    "checked": {
-     "candidates": 246,
-     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Balaji Telefilms Firing Case: Alleged main shooter Himanshu Goswami's brother arrested, eighth accused held",
-      "CONFIRMED! Govinda joins Prime Video's Alliance season 2 as first ally",
-      "Dada Advance Booking Day 1: Nandamuri Balakrishna's Film Crosses ₹10 Crore Worldwide Pre-Sales",
-      "Rangbaaz Khauf Ka Khel EXCLUSIVE! Kanikka Kapur On Playing A Rule-Breaking Daughter: Ranu Is Crazy In...",
-      "Double Shuffle Episode 6 Release Timings TODAY: Time Travel & Rebirth Twist Alert! When & Where To Watch?",
-      "EXCLUSIVE! Tum Se Tum Tak's Niharika Chouksey On Playing Lead At 17, Facing Rejections: You Are Vulnerable...",
-      "Avengers: Doomsday India Box Office Day 6: Knocks Down Avatar: The Way Of Water, Becomes Hollywood’s 2nd Highest-Grossing Film",
-      "Box Office: Shraddha Kapoor Hits 2000 Crore Milestone In Her Career With 1000 Crore Profit & 65% Success Ratio – Decoding Her ROI Journey!",
-      "King Runtime Is 3 Hours 17 Minutes: Where It Ranks Among Shah Rukh Khan's Longest Films",
-      "Can King Break Into 2026's Top 3 Pre-Sales? Ramayana, Dhurandhar 2 and Drishyam 3 Compared",
-      "Kangana Ranaut calls Clint Eastwood her ‘forever inspiration’",
-      "The Trust documentary: King Charles and Idris Elba join viral trend",
-      "Karan pens cryptic note amid Naseeruddin-Dhurandhar row: 'Seniority deserves respect'",
-      "Karthi, Vikram Prabhu, Karthik Subbaraj, others pay tribute to Clint Eastwood",
-      "Malaika Arora recalls feeling ‘Numb’ during ‘Chaiyya Chaiyya’ shoot",
-      "Seniority deserves respect: Karan Johar's post amid row over Naseeruddin Shah's 'Dhurandhar' remark",
-      "Jimmy Shergill recalls family not speaking to him after he cut his hair at 18 despite being a Sikh, says he doesn't regret it",
-      "Govinda joins Kunal Kemmu-hosted Alliance season 2, makes his reality TV debut",
-      "Shakira shares rare childhood picture in belly dancing outfit, fans can't get enough",
-      "Maxton Hall Season 3 ending explained: Ruby Bell and James Beaufort choose love and freedom as Mortimer's reign finally comes to an end"
-     ],
-     "updated": [],
-     "count": 237,
-     "detail": "239 stories, 0 duplicates removed, 7 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-23T10:43:28Z",
     "run_id": "51312293850",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "281 stories, 8 duplicates removed, 72 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T10:44:30Z",
-    "run_id": "51312293850",
+    "run_at": "2026-12-24T10:51:48Z",
+    "run_id": "51569307345",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 333,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Rena Sofer Departs General Hospital Once Again Following a Two-Episode Appearance",
-      "Govinda Joins Prime Video Reality Series Alliance Season 2",
-      "Enforcement Directorate Conducts Raids at Punjabi Star Gippy Grewal's Residence",
-      "Chef Tini Younger Shares Her Culinary Journey and Cookbook Success"
+      "BREAKING: Genelia Deshmukh has a cute special appearance in Adhure Hum Adhure Tum",
+      "Divya Agarwal Confirms Divorce From Apurva Just 2 Years After Marriage; Reveals What Went Wrong",
+      "King Critics Review: SRK-Deepika-Suhana's Film Gets Mixed Response; Leaves Critics Divided",
+      "King Ending Explained: Shah Rukh Khan Promised The Biggest ‘Family Film’ In The Post-Credit, & I Can’t Say More Else You’ll Hate Me!",
+      "Avengers: Doomsday India Box Office Day 7: Becomes Fastest Hollywood Film To Enter 400 Crore Net Club!",
+      "Dada Box Office Day 1 Morning Occupancy: Records A Solid Occupancy Of Above 40%, Higher Than Akhanda 2",
+      "The Hunger Games: Sunrise On The Reaping North America Box Office: Eyes MCU’s First-Ever Film, Iron Man’s $315M+ Domestic Run!",
+      "King: Siddharth Anand Thanks Sajid Nadiadwala For This Grand Gesture For Shah Rukh Khan’s Action Biggie",
+      "Athimanoharam Box Office Day 1 Morning Occupancy: Off To A Fantastic Start, Surpassing Drishyam 3 & Thudarum!",
+      "Dune 3 North America Box Office: Misses The $100M Mark Despite Scoring 2026’s 6th Biggest Tuesday!",
+      "Ramayana Completes 50 Days in Theatres With Rs 1955+ Cr Worldwide Gross",
+      "'King' box office collection day 1 (LIVE)",
+      "Hansal Mehta calls outrage over Naseeruddin Shah's 'Dhurandhar' remarks nothing but noise",
+      "Brittany Snow on getting fired from 'Harry's Law' and the pressure in her early years as an actress: 'I was not ready to be back on a show'",
+      "In July 2026, Malin Akerman moved to Connecticut; now she’s welcoming her first holidays there",
+      "Inside the terrifying plane crash Clint Eastwood survived at 21",
+      "Kichcha Sudeep’s ‘Billa Ranga Baashaa’ eyes 2027 release",
+      "'Why would he say something like this?': Rakesh Bedi frustrated by Naseeruddin Shah's harsh 'Dhurandhar' remark",
+      "Harry Potter’ series director Mark Mylod answers why the show was made",
+      "Allu Arjun shares son Ayaan’s Ayyappa Deeksha video, says he is proud"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 294,
+     "detail": "317 stories, 2 duplicates removed, 16 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1484,27 +1461,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-24T10:53:57Z",
+    "run_id": "51569307345",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Officially Cancels Multi-Cam Sitcom 'Leanne' After Two Seasons",
+      "Nocturne Season 1 Ending Explained: Is Jurek Walter Dead?",
+      "Dil Darwaish Episode 06 Promo Released by Har Pal Geo",
+      "Lagan Lagi Episode 45 Brings New Dramatic Twists on ARY Digital"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-23T10:44:30Z",
-    "run_id": "51312293850",
-    "status": "success",
-    "checked": {
-     "candidates": 761,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 759, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1918,26 +1900,27 @@
      "detail": "now 790, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-23T10:44:33Z",
-    "run_id": "51312293850",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-24T10:53:57Z",
+    "run_id": "51569307345",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 793,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 790, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2452,27 +2435,33 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-24T11:00:03Z",
+    "run_id": "51569307345",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1de04ly",
+      "2xiaui",
+      "1u11bjk",
+      "191js5a",
+      "1gqie1n",
+      "1de6p0i"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T10:08:36Z",
-    "run_id": "51302234689",
-    "status": "success",
-    "checked": {
-     "candidates": 910,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 841 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2886,19 +2875,27 @@
      "detail": "+0 new rows, 12 updated rows, 842 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T10:59:52Z",
+    "run_id": "51569307345",
+    "status": "success",
+    "checked": {
+     "candidates": 912,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 842 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3135,32 +3132,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-23T10:44:32Z",
-    "run_id": "51312293850",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Govinda Joins Prime Video Reality Series Alliance Season 2",
-      "Enforcement Directorate Conducts Raids at Punjabi Star Gippy Grewal's Residence",
-      "Chef Tini Younger Shares Her Culinary Journey and Cookbook Success",
-      "Rena Sofer Departs General Hospital Once Again Following a Two-Episode Appearance"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3691,19 +3675,33 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-24T11:00:03Z",
+    "run_id": "51569307345",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Officially Cancels Multi-Cam Sitcom 'Leanne' After Two Seasons",
+      "Nocturne Season 1 Ending Explained: Is Jurek Walter Dead?",
+      "Dil Darwaish Episode 06 Promo Released by Har Pal Geo",
+      "Lagan Lagi Episode 45 Brings New Dramatic Twists on ARY Digital",
+      "Firoz A. Nadiadwallah Announces Massive Cinematic Adaptation of Mahabharata Told Through Lord Krishna"
+     ],
+     "updated": [],
+     "count": 5,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3973,19 +3971,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4293,31 +4291,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-23T09:52:37Z",
-    "run_id": "51302234689",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 237 still unprocessed; today by category: movies 3/6, tv_dramas 11/4, episodes 0/2, box_office 6/6, celebrities_events 11/5, upcoming_releases 2/4, ott_streaming 3/4, trailers 2/3, awards 0/2, music_ost 2/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Madhuri Dixit Files Plea In Delhi High Court To Safeguard Personality Rights And Signature Dance Steps",
-      "Alpaca Yoga, Wild Ayahuasca Tales, and Reddit Dramas on RHONY Season 16 Episode 15",
-      "The Legend Of Zelda Trailer Unleashes First Look At Live-Action Hyrule",
-      "Remembering Oscar Peterson: The Life and Legacy of the Maharaja of the Keyboard"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4822,26 +4808,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-24T10:53:56Z",
+    "run_id": "51569307345",
+    "status": "success",
+    "checked": {
+     "candidates": 10,
+     "detail": "news queue items drafted this run; 294 still unprocessed; today by category: movies 12/6, tv_dramas 9/4, episodes 1/2, box_office 4/6, celebrities_events 9/5, upcoming_releases 1/4, ott_streaming 2/4, trailers 0/3, awards 1/2, music_ost 1/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Netflix Officially Cancels Multi-Cam Sitcom 'Leanne' After Two Seasons",
+      "Nocturne Season 1 Ending Explained: Is Jurek Walter Dead?",
+      "Dil Darwaish Episode 06 Promo Released by Har Pal Geo",
+      "Lagan Lagi Episode 45 Brings New Dramatic Twists on ARY Digital"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-23T09:54:00Z",
-    "run_id": "51302234689",
-    "status": "success",
-    "checked": {
-     "candidates": 82,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5155,24 +5146,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-24T10:55:36Z",
+    "run_id": "51569307345",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 82,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 2,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5517,24 +5510,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5879,19 +5872,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6141,19 +6139,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6388,19 +6386,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6687,19 +6685,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6940,19 +6938,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7182,19 +7180,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7447,31 +7445,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-22T12:53:01Z",
-    "run_id": "51061862860",
-    "status": "success",
-    "checked": {
-     "candidates": 718,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 41; attempt cooldown deferred: 677"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7977,19 +7963,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-24T10:54:41Z",
+    "run_id": "51569307345",
+    "status": "success",
+    "checked": {
+     "candidates": 722,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 35; attempt cooldown deferred: 687"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8229,19 +8227,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-23T10:09:10Z",
-    "run_id": "51302234689",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8476,8 +8474,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-24T11:00:14Z",
+    "run_id": "51569307345",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-24T09:57:37Z"
+ "updated_at": "2026-12-24T11:00:14Z"
 }
