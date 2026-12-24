@@ -1,6 +1,6 @@
 {
  "bucket": "19",
- "count": 66,
+ "count": 68,
  "titles": {
   "movie:10019": {
    "backdrop_path": "/rbYlmgMV96GcvTe700peiTH5JcS.jpg",
@@ -2589,6 +2589,249 @@
    "type": "movie",
    "vote_average": 7.487,
    "vote_count": 302
+  },
+  "movie:23719": {
+   "backdrop_path": "/jNIqlHr5cYvYbtf5k5PlbsCG0mo.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Bill Firpo",
+     "n": "Nicolas Cage"
+    },
+    {
+     "c": "Dave Firpo",
+     "n": "Jon Lovitz"
+    },
+    {
+     "c": "Alvin Firpo",
+     "n": "Dana Carvey"
+    },
+    {
+     "c": "Sarah Collins",
+     "n": "Mädchen Amick"
+    },
+    {
+     "c": "Edna 'Ma' Firpo",
+     "n": "Florence Stanley"
+    },
+    {
+     "c": "Clifford Anderson",
+     "n": "Donald Moffat"
+    },
+    {
+     "c": "Hattie Anderson",
+     "n": "Angela Paton"
+    },
+    {
+     "c": "Ed Dawson",
+     "n": "John Ashton"
+    },
+    {
+     "c": "Agent Shaddus Peyser",
+     "n": "Richard Jenkins"
+    },
+    {
+     "c": "Timmy",
+     "n": "Paul Lazar"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG-13",
+   "date_kind": "release",
+   "director": [
+    "George Gallo"
+   ],
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Adventure",
+    "Romance"
+   ],
+   "id": 23719,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Residents of a friendly Pennsylvania town foil three brothers' plan to rob a bank on Christmas Eve.",
+   "popularity": 2.575,
+   "poster_path": "/dK4yUlzV2pG1p8oBZP6CuIUO6yg.jpg",
+   "production_countries": [
+    "US",
+    "CA"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-24",
+   "release_date": "1994-12-02",
+   "revenue": 5777916,
+   "runtime": 111,
+   "source": "catalogue",
+   "spoken_languages": [
+    "it",
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "The Firpo Brothers can get away with anything. They just can't get away!",
+   "title": "Trapped in Paradise",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 5.641,
+   "vote_count": 300
+  },
+  "movie:23919": {
+   "backdrop_path": "/cWNL9H7wz0VDAAUjVFM83VDzu3R.jpg",
+   "budget": 9000000,
+   "cast": [
+    {
+     "c": "Pee Wee Morris",
+     "n": "Dan Monahan"
+    },
+    {
+     "c": "Tommy Turner",
+     "n": "Wyatt Knight"
+    },
+    {
+     "c": "Meat Tuperello",
+     "n": "Tony Ganios"
+    },
+    {
+     "c": "Billy",
+     "n": "Mark Herrier"
+    },
+    {
+     "c": "Wendy Williams",
+     "n": "Kaki Hunter"
+    },
+    {
+     "c": "Brian Schwartz",
+     "n": "Scott Colomby"
+    },
+    {
+     "c": "Beulah Balbricker",
+     "n": "Nancy Parsons"
+    },
+    {
+     "c": "Mr. Dobish",
+     "n": "Fred Buch"
+    },
+    {
+     "c": "Mr. Carter",
+     "n": "Eric Christmas"
+    },
+    {
+     "c": "Actor",
+     "n": "Dan Hewitt Owens"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "James Komack"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "id": 23919,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "As graduation nears for the class of 1955 at Angel Beach High, the gang once again faces off against their old enemy, Porky, who wants them to throw the school's championship basketball game since he has bet on the opposing team.",
+   "popularity": 1.3214,
+   "poster_path": "/Ad3F9Fm7zdZmBqBSvJIAJRfac9m.jpg",
+   "production_countries": [
+    "CA",
+    "US"
+   ],
+   "providers": [],
+   "providers_wtw": [],
+   "published_at": "2026-12-24",
+   "release_date": "1985-03-22",
+   "revenue": 20518905,
+   "runtime": 92,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "The pig strikes back!",
+   "title": "Porky's Revenge",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 5.477,
+   "vote_count": 300
   },
   "movie:25319": {
    "backdrop_path": "/oHVfPPSlii66NTQpOrRurivfrDW.jpg",

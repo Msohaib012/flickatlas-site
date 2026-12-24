@@ -1,6 +1,6 @@
 {
  "bucket": "57",
- "count": 79,
+ "count": 80,
  "titles": {
   "movie:10857": {
    "backdrop_path": "/lnOGnHqDlZMRGQTEukwWBu5s7fd.jpg",
@@ -6289,6 +6289,150 @@
    "type": "movie",
    "vote_average": 6.55,
    "vote_count": 310
+  },
+  "movie:51857": {
+   "backdrop_path": "/sc600L1efonWcAm1HDA6WMAAmn0.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Ana",
+     "n": "Ana Torrent"
+    },
+    {
+     "c": "Irene",
+     "n": "Conchita Pérez"
+    },
+    {
+     "c": "Maite",
+     "n": "Mayte Sánchez"
+    },
+    {
+     "c": "María",
+     "n": "Geraldine Chaplin"
+    },
+    {
+     "c": "Paulina",
+     "n": "Mónica Randall"
+    },
+    {
+     "c": "Rosa",
+     "n": "Florinda Chico"
+    },
+    {
+     "c": "Grandmother",
+     "n": "Josefina Díaz"
+    },
+    {
+     "c": "Nicolás",
+     "n": "Germán Cobos"
+    },
+    {
+     "c": "Anselmo",
+     "n": "Héctor Alterio"
+    },
+    {
+     "c": "Amelia",
+     "n": "Mirta Miller"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "16",
+   "date_kind": "release",
+   "director": [
+    "Carlos Saura"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "id": 51857,
+   "industry": "world",
+   "origin_country": [
+    "ES"
+   ],
+   "original_language": "es",
+   "overview": "Ana, an eight-year-old girl living in Madrid with her grandmother and two sisters, mourns the death of her mother.",
+   "popularity": 1.841,
+   "poster_path": "/dzgMW3wK3WJITovR9BZBnGRUlI7.jpg",
+   "production_countries": [
+    "ES"
+   ],
+   "providers": [
+    {
+     "name": "Criterion Channel"
+    },
+    {
+     "name": "Darkroom"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+     "name": "Criterion Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/naf5wQA91UCj0OetKOEYZgWZLqe.png",
+     "name": "Darkroom",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-24",
+   "release_date": "1976-06-03",
+   "revenue": 0,
+   "runtime": 105,
+   "source": "catalogue",
+   "spoken_languages": [
+    "es"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Cria!",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.507,
+   "vote_count": 300
   },
   "movie:525657": {
    "backdrop_path": "/pGzUGy5EJFfZudzKXXc2kyQN4mu.jpg",

@@ -1,6 +1,6 @@
 {
  "bucket": "06",
- "count": 79,
+ "count": 80,
  "titles": {
   "movie:10206": {
    "backdrop_path": "/qMf1MuY9u6BfBYTscEjWbIlWMrg.jpg",
@@ -5468,6 +5468,122 @@
    "type": "movie",
    "vote_average": 7.675,
    "vote_count": 12901
+  },
+  "movie:42006": {
+   "backdrop_path": "/4bjVA2NrkrdNPPpKUt7eR2P3xlf.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Jiu'er",
+     "n": "Gong Li"
+    },
+    {
+     "c": "Yu",
+     "n": "Jiang Wen"
+    },
+    {
+     "c": "Uncle Luohan",
+     "n": "Teng Rujun"
+    },
+    {
+     "c": "Jiu'er's Son",
+     "n": "Liu Ji"
+    },
+    {
+     "c": "Jiu'er's Grandmother",
+     "n": "Qian Ming"
+    },
+    {
+     "c": "Sanpao",
+     "n": "Ji Chunhua"
+    },
+    {
+     "c": "Hu Er",
+     "n": "Zhai Chunhua"
+    },
+    {
+     "c": "",
+     "n": "Jia Zhaoji"
+    },
+    {
+     "c": "",
+     "n": "Zhang Yuxiang"
+    },
+    {
+     "c": "",
+     "n": "Zhou Guiyun"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "U",
+   "date_kind": "release",
+   "director": [
+    "Zhang Yimou"
+   ],
+   "genres": [
+    "Drama",
+    "Romance",
+    "History"
+   ],
+   "id": 42006,
+   "industry": "world",
+   "origin_country": [
+    "CN"
+   ],
+   "original_language": "zh",
+   "overview": "An old leper who owned a remote sorghum winery dies. Jiu'er, the wife bought by the leper, and her lover, identified only as \"my Grandpa\" by the narrator, take over the winery and set up an idealized quasi-matriarchal community headed by Jiu'er. When the Japanese invaders subject the area to their rule and cut down the sorghum to make way for a road, the community rises up and resists as the sorghum grows anew.",
+   "popularity": 3.0648,
+   "poster_path": "/2CP2eazEBKJ3njm4HM63pMfs5tW.jpg",
+   "production_countries": [
+    "CN"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "GB"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "GB"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "GB"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "GB"
+    }
+   ],
+   "published_at": "2026-12-24",
+   "release_date": "1988-10-10",
+   "revenue": 0,
+   "runtime": 91,
+   "source": "catalogue",
+   "spoken_languages": [
+    "ja",
+    "zh"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Red Sorghum",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.455,
+   "vote_count": 300
   },
   "movie:458506": {
    "backdrop_path": "/eI6rWwBFY2LpT6pgi8INY0i3APD.jpg",
