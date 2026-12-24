@@ -1,19 +1,19 @@
 {
   "connected": true,
-  "generated": "2026-12-24T11:00:13Z",
+  "generated": "2026-12-24T13:07:14Z",
   "realtime": {
     "active_users": 1
   },
   "today": {
-    "users": 389,
-    "pageviews": 410,
-    "sessions": 390,
-    "avg_session_seconds": 4.4
+    "users": 391,
+    "pageviews": 413,
+    "sessions": 392,
+    "avg_session_seconds": 4.5
   },
   "last7": {
-    "users": 4458,
-    "pageviews": 4569,
-    "sessions": 4618,
+    "users": 4460,
+    "pageviews": 4572,
+    "sessions": 4619,
     "avg_session_seconds": 5.4
   },
   "top_pages": [
@@ -32,8 +32,8 @@
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 45,
-      "avg_time_seconds": 65.8
+      "views": 46,
+      "avg_time_seconds": 64.0
     },
     {
       "path": "/box-office/",
@@ -83,7 +83,7 @@
       "source": "(direct)",
       "medium": "(none)",
       "sessions": 4428,
-      "users": 4291
+      "users": 4292
     },
     {
       "source": "(not set)",
@@ -106,8 +106,8 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 4,
-      "users": 3
+      "sessions": 5,
+      "users": 4
     },
     {
       "source": "facebook.com",
@@ -133,7 +133,7 @@
     },
     {
       "country": "Brazil",
-      "users": 573
+      "users": 574
     },
     {
       "country": "Indonesia",
@@ -167,11 +167,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 4412
+      "users": 4413
     },
     {
       "device": "mobile",
-      "users": 46
+      "users": 47
     }
   ],
   "per_post": {}
