@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-23T12:53:15Z",
-    "run_id": "51336494098",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Marvel Cinematic Universe to Conclude Multiverse Saga and Return to Single Timeline Following Secret Wars",
-      "Prime Video Confirms Season 2 Release Date for American Gladiators Reboot",
-      "Inside the Holiday Viewing Habits of Anonymous Awards Voters",
-      "Dil Darwaish Episode 05 Promo Drops Ahead of Television Broadcast"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-23T13:52:31Z",
     "run_id": "51348351763",
     "status": "success",
@@ -1482,6 +1459,24 @@
      "updated": [],
      "count": 7,
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-24T12:00:13Z",
+    "run_id": "51579095712",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
    }
@@ -3139,29 +3134,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-23T12:56:06Z",
-    "run_id": "51336494098",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Marvel Cinematic Universe to Conclude Multiverse Saga and Return to Single Timeline Following Secret Wars",
-      "Prime Video Confirms Season 2 Release Date for American Gladiators Reboot",
-      "Inside the Holiday Viewing Habits of Anonymous Awards Voters",
-      "Dil Darwaish Episode 05 Promo Drops Ahead of Television Broadcast"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-23T14:06:42Z",
     "run_id": "51348351763",
     "status": "success",
@@ -3687,6 +3659,28 @@
      ],
      "updated": [],
      "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-24T12:00:14Z",
+    "run_id": "51579095712",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Shah Rukh Khan Starrer King Earns Rs 27 Crore on Opening Day",
+      "Silent Witness season 30: Release date and latest news",
+      "Goldy Dhillon Claims Responsibility for Firing at Guru Randhawa's Punjab Home"
+     ],
+     "updated": [],
+     "count": 3,
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
@@ -8473,5 +8467,5 @@
    }
   ]
  },
- "updated_at": "2026-12-24T11:53:49Z"
+ "updated_at": "2026-12-24T12:00:14Z"
 }

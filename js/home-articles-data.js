@@ -89,6 +89,90 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-24T11:52:44Z"
   },
+  "1b8kwes": {
+    "id": "1b8kwes",
+    "type": "news",
+    "headline": "Shah Rukh Khan Starrer King Earns Rs 27 Crore on Opening Day",
+    "dek": "Siddharth Anand directs the new action thriller King, featuring Shah Rukh Khan alongside his daughter Suhana Khan, which opens to solid box office numbers and crosses Rs 20 crore in Christmas advance bookings.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Siddharth Anand",
+        "Ranveer Singh",
+        "Ranbir Kapoor",
+        "Ajay Devgn",
+        "Robert Downey Jr.",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Raghav Juyal",
+        "Abhay Verma",
+        "Shubhra Gupta"
+      ],
+      "titles": [
+        "King",
+        "Dhurandhar 2",
+        "Ramayana",
+        "Drishyam 3",
+        "Jawan",
+        "Pathaan",
+        "Dunki",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "King box office collection",
+      "Shah Rukh Khan King film",
+      "King advance booking Christmas",
+      "Suhana Khan King movie"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/srkking.jpg",
+        "caption": "Shah Rukh Khan Starrer King Earns Rs 27 Crore on Opening Day",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 11:39:25 +0000"
+  },
+  "d3h3w4": {
+    "id": "d3h3w4",
+    "type": "news",
+    "headline": "Silent Witness Season 30 Confirmed: Release Date, Cast, and Plot Details",
+    "dek": "The BBC long-running forensic crime drama returns for a milestone thirtieth season, featuring ten episodes, returning stars Emilia Fox and David Caves, and five new cases starting in January.",
+    "entities": {
+      "people": [
+        "Abby Robinson",
+        "Emilia Fox",
+        "David Caves",
+        "Maggie Steed",
+        "Francesca Mills"
+      ],
+      "titles": [
+        "Silent Witness",
+        "Five Seconds to Midnight"
+      ]
+    },
+    "keywords": [
+      "Silent Witness season 30",
+      "Silent Witness release date",
+      "Emilia Fox Silent Witness",
+      "Five Seconds to Midnight Silent Witness"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/588656-76b5108.jpg?resize=1200%2C630",
+        "caption": "Silent Witness Season 30 Confirmed: Release Date, Cast, and Plot Details",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 11:15:42 GMT"
+  },
   "ykg01w": {
     "id": "ykg01w",
     "type": "news",
@@ -4934,100 +5018,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 23 Dec 2026 11:27:39 +0530"
-  },
-  "gy8vad": {
-    "id": "gy8vad",
-    "type": "news",
-    "headline": "Shah Rukh Khan's King Surpasses Salman Khan's Maatrubhumi Lifetime Earnings Before Release Through Pre-Sales",
-    "dek": "Siddharth Anand's directorial venture King has raked in ₹60 crore globally through advance bookings alone, already overtaking the lifetime theatrical tally of Salman Khan's Maatrubhumi ahead of its premiere.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Salman Khan",
-        "Siddharth Anand",
-        "Suhana Khan",
-        "Abhishek Bachchan",
-        "Jackie Shroff",
-        "Anil Kapoor",
-        "Rani Mukerji",
-        "Deepika Padukone",
-        "Arshad Warsi",
-        "Jaideep Ahlawat",
-        "Abhay Verma",
-        "Raghav Juyal",
-        "Kareena Kapoor"
-      ],
-      "titles": [
-        "King",
-        "Maatrubhumi",
-        "Dhurandhar The Revenge",
-        "Pathaan",
-        "Jawan"
-      ]
-    },
-    "keywords": [
-      "King movie advance booking",
-      "Shah Rukh Khan King box office",
-      "King vs Maatrubhumi collection",
-      "Siddharth Anand King film",
-      "Suhana Khan debut King"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/logo/King_box_office__1798003750251_Nfxa_1798003750397_O7Fd_25b1a2e4-53e4-4cbb-bd3c-c4cca920a840_US5r.png",
-        "caption": "Shah Rukh Khan's King Surpasses Salman Khan's Maatrubhumi Lifetime Earnings Before Release Through Pre-Sales",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Wed, 23 Dec 2026 11:24:59 +0530"
-  },
-  "1oup6l5": {
-    "id": "1oup6l5",
-    "type": "news",
-    "headline": "Entertainment Round-Up: Clint Eastwood Passes Away at 96, Hema Malini Honoured, and Shah Rukh Khan's King Breaks Booking Records",
-    "dek": "A comprehensive look at recent entertainment developments, featuring the passing of legendary Hollywood filmmaker Clint Eastwood, Hema Malini's recognition in Chennai, Naseeruddin Shah's controversy, and massive advance ticket sales for Shah Rukh Khan's upcoming film.",
-    "entities": {
-      "people": [
-        "Clint Eastwood",
-        "Sergio Leone",
-        "Hema Malini",
-        "Dr. L. Subramaniam",
-        "Kavita Krishnamurti Subramaniam",
-        "Ambi Subramaniam",
-        "Mahati Subramaniam",
-        "V. V. Subrahmanyam",
-        "Naseeruddin Shah",
-        "Aditya Dhar",
-        "Shah Rukh Khan"
-      ],
-      "titles": [
-        "Dirty Harry",
-        "Dollars Trilogy",
-        "Unforgiven",
-        "Million Dollar Baby",
-        "Mystic River",
-        "Gran Torino",
-        "American Sniper",
-        "Sully",
-        "Juror No. 2",
-        "Dhurandhar",
-        "King"
-      ]
-    },
-    "keywords": [
-      "Clint Eastwood death",
-      "Hema Malini award",
-      "Naseeruddin Shah Dhurandhar",
-      "Shah Rukh Khan King advance booking"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/clint-75501798001759.jpg",
-        "caption": "Entertainment Round-Up: Clint Eastwood Passes Away at 96, Hema Malini Honoured, and Shah Rukh Khan's King Breaks Booking",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Wed, 23 Dec 2026 11:06:05 +0530"
   },
   "b7zz0f": {
     "id": "b7zz0f",
