@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-24T05:02:59Z",
+  "generated": "2026-12-24T05:56:56Z",
   "realtime": {
-    "active_users": 3
+    "active_users": 0
   },
   "today": {
-    "users": 333,
-    "pageviews": 335,
-    "sessions": 333,
-    "avg_session_seconds": 3.4
+    "users": 357,
+    "pageviews": 367,
+    "sessions": 357,
+    "avg_session_seconds": 4.1
   },
   "last7": {
-    "users": 4403,
-    "pageviews": 4494,
-    "sessions": 4568,
-    "avg_session_seconds": 5.3
+    "users": 4427,
+    "pageviews": 4526,
+    "sessions": 4589,
+    "avg_session_seconds": 5.4
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 2728,
+      "views": 2746,
       "avg_time_seconds": 3.6
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 764,
+      "views": 768,
       "avg_time_seconds": 4.2
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 4380,
-      "users": 4237
+      "sessions": 4398,
+      "users": 4260
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 182,
-      "users": 181
+      "sessions": 185,
+      "users": 184
     },
     {
       "source": "instagram.com",
@@ -125,11 +125,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 1463
+      "users": 1471
     },
     {
       "country": "Singapore",
-      "users": 803
+      "users": 809
     },
     {
       "country": "Brazil",
@@ -137,7 +137,7 @@
     },
     {
       "country": "Indonesia",
-      "users": 302
+      "users": 310
     },
     {
       "country": "United Kingdom",
@@ -161,17 +161,17 @@
     },
     {
       "country": "Pakistan",
-      "users": 103
+      "users": 105
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 4359
+      "users": 4382
     },
     {
       "device": "mobile",
-      "users": 44
+      "users": 45
     }
   ],
   "per_post": {}

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T04:51:29Z",
-    "run_id": "51250578055",
-    "status": "success",
-    "checked": {
-     "candidates": 296,
-     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Srikanth Odela says he feels blank about his next film after ‘The Paradise’",
-      "Suhana and Ananya filmed a crowd scene",
-      "Sangram Singh says rejection drove him to acting: 'Every door was slammed shut in my face'",
-      "Kamal Haasan recalls mistaking Chiranjeevi for a bodybuilder",
-      "Six BIG south Indian films that FAILED in 2026",
-      "Bam Margera was arrested in Florida",
-      "MC Stan throws Bigg Boss 16 trophy in toilet after Yung DSA's Bigg Boss 20 win, deletes pics with Salman Khan after his remarks against him",
-      "Two film bodies demand apology from Naseeruddin Shah over 'remarks against Aditya Dhar'",
-      "Netflix’s Ray Gunn Apparently Has An Incredibles Easter Egg (And I Can’t Believe I Missed It)",
-      "The Debut Stars Got Real With Me About Being Up Against Taylor Swift During Awards Season",
-      "Netflix’s 5-Part Mystery Miniseries Is So Good, You’ll Watch It in a Single Weekend",
-      "The 10 Best Punk Songs of All Time, Ranked",
-      "‘Avengers: Doomsday’ Star’s Sci-Fi Masterpiece Finds New Life 4 Years After Cancellation",
-      "Prime Video’s 6-Part Crime Thriller Is the Perfect Weekend Binge",
-      "‘Slow Horses’ Author Admits Robert Pattinson Was Not His Pick for James Bond",
-      "Harry Potter’s New Snape Officially Speaks Out on “Impatience with People” Ahead of HBO Premiere",
-      "HBO’s ‘Downton Abbey’ Replacement Officially Adds Television’s Best Dad to Season 5 Cast",
-      "7 Hunger Games Characters Who Deserve Their Own Book, Ranked",
-      "General Hospital’s December 24 & 25 Schedule Reveals if New Episodes Are Coming",
-      "Marvel Studios Confirms 'Avengers: Secret Wars' Is Officially the End of an Era for the MCU"
-     ],
-     "updated": [],
-     "count": 269,
-     "detail": "295 stories, 0 duplicates removed, 1 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-23T05:52:12Z",
     "run_id": "51259927315",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "238 stories, 0 duplicates removed, 7 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-23T05:52:47Z",
-    "run_id": "51259927315",
+    "run_at": "2026-12-24T05:51:15Z",
+    "run_id": "51521161698",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 231,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "Entertainment Round-Up: Clint Eastwood Passes Away at 96, Hema Malini Honoured, and Shah Rukh Khan's King Breaks Booking Records",
-      "Remembering Hollywood Legend Clint Eastwood: How to Stream the Iconic 'Dirty Harry' Franchise",
-      "Yung DSA’s Bigg Boss 20 Triumph Sparks Massive Celebrations in Yerawada and Subsequent Police Action",
-      "Avengers: Doomsday Promotional Campaign Sets Hollywood Record With Over $355M in Media Value"
+      "SHOCKING: King’s most talked-about trailer shot undergoes a change; Goddess Durga idol no longer visible behind Shah Rukh Khan",
+      "Kartik Aaryan and Sreeleela’s film to get first glimpse with Love & War: Report",
+      "In a RAREST OF RARE move, Maratha Mandir to screen FIVE shows a day of King, DDLJ and Avengers: Doomsday; Hollywood biggie’s 8 am show could be the EARLIEST in the cinema hall’s history",
+      "Moonwalk X Review: What Audiences Are Saying About Prabhudeva And Yogi Babu's Musical Comedy Film",
+      "Anil Kapoor Birthday Bash: SRK-Anil's King Reunion; Abhishek-Aishwarya Arrive Together! Salman Joins The Party",
+      "Athimanoharam X Review: What Audiences Are Saying About Mohanlal's Crime Thriller Film",
+      "Athimanoharam Box Office Day 1 Advance Booking (Final): Mohanlal Beats I’m Game, Registers 3rd Biggest Mollywood Opener Of 2026 Ahead Of FDFS!",
+      "Vrushakarma Worldwide Box Office: Surpasses Lifetime Of Venkatesh Daggubati’s Aadarsha Kutumbam House No. 47",
+      "Jonathan Majors Says He Will Support 'Avengers: Doomsday' After Marvel Firing",
+      "Lily Collins looks back on working with Julia Roberts on ‘Mirror Mirror'",
+      "Jon Hamm says he had to undergo surgery because of prop cigarettes from ‘Mad Men'",
+      "Meghan Markle shares a video of her and Lilibet taking out decor for the Christmas tree",
+      "'Dada' X review: Viewers criticize outdated template",
+      "Amanda Bynes and boyfriend Zachary Khan spotted emptying their Hollywood home",
+      "'it’s absolutely not normal': Vijay on Rashmika’s underwater shoot",
+      "Manjummel Boys actor Sreenath Bhasi tests positive for cocaine after car accident in Kochi",
+      "Samay Raina calls Medha Shankr 'very good friend' on Koffee With Karan 9 amid dating rumours, says he prefers keeping relationships private",
+      "Mohammed Zeeshan Ayyub says Bollywood's Excel-sheet approach is killing originality in films and shows, questions the obsession with algorithms",
+      "Aamir Khan heads to Japan after nine years as Sitaare Zameen Par locks March 26, 2027 release date",
+      "Throw him out, he should be fine: Raees director on Naseeruddin Shah-Dhurandhar row"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 214,
+     "detail": "231 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1484,27 +1461,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-24T05:51:47Z",
+    "run_id": "51521161698",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Maratha Mandir Sets Historic Schedule With Five Daily Screenings Including Avengers: Doomsday and King",
+      "Major Visual Change Discovered in Shah Rukh Khan's King Theatrical Cut",
+      "Celebrating Two Decades: 10 Major Korean Stars Who Made Their Screen Debuts 20 Years Ago",
+      "Karan Johar Revisits CarryMinati Defamation Dispute on Koffee With Karan 9"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-23T05:52:47Z",
-    "run_id": "51259927315",
-    "status": "success",
-    "checked": {
-     "candidates": 761,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 759, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1918,33 +1900,27 @@
      "detail": "now 764, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-24T05:51:47Z",
+    "run_id": "51521161698",
+    "status": "success",
+    "checked": {
+     "candidates": 766,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 764, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-23T06:06:27Z",
-    "run_id": "51259927315",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1oup6l5",
-      "6aefnp",
-      "k79wze",
-      "17beagx",
-      "1at7ejf",
-      "gxcxuv"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2471,27 +2447,26 @@
      "count": 6
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T05:00:31Z",
-    "run_id": "51250578055",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-24T05:56:50Z",
+    "run_id": "51521161698",
     "status": "success",
     "checked": {
-     "candidates": 910,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 841 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2905,19 +2880,27 @@
      "detail": "+0 new rows, 12 updated rows, 841 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T05:56:48Z",
+    "run_id": "51521161698",
+    "status": "success",
+    "checked": {
+     "candidates": 911,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 841 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3154,32 +3137,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-23T06:06:26Z",
-    "run_id": "51259927315",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Entertainment Round-Up: Clint Eastwood Passes Away at 96, Hema Malini Honoured, and Shah Rukh Khan's King Breaks Booking Records",
-      "Remembering Hollywood Legend Clint Eastwood: How to Stream the Iconic 'Dirty Harry' Franchise",
-      "Yung DSA’s Bigg Boss 20 Triumph Sparks Massive Celebrations in Yerawada and Subsequent Police Action",
-      "Avengers: Doomsday Promotional Campaign Sets Hollywood Record With Over $355M in Media Value"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3710,19 +3680,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-24T05:56:49Z",
+    "run_id": "51521161698",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Maratha Mandir Sets Historic Schedule With Five Daily Screenings Including Avengers: Doomsday and King",
+      "Major Visual Change Discovered in Shah Rukh Khan's King Theatrical Cut",
+      "Celebrating Two Decades: 10 Major Korean Stars Who Made Their Screen Debuts 20 Years Ago",
+      "Karan Johar Revisits CarryMinati Defamation Dispute on Koffee With Karan 9"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3992,19 +3975,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4312,31 +4295,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-23T04:52:33Z",
-    "run_id": "51250578055",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 269 still unprocessed; today by category: movies 3/6, tv_dramas 5/4, episodes 0/2, box_office 4/6, celebrities_events 3/5, upcoming_releases 2/4, ott_streaming 0/4, trailers 1/3, awards 0/2, music_ost 2/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "MC Stan Flushes Bigg Boss 16 Trophy Following Yung DSA's Bigg Boss 20 Victory",
-      "Chris Hemsworth Shares Deep Gratitude for Thor Role Amid Avengers: Doomsday Box Office Milestone",
-      "Marvel Studios Confirms Avengers: Secret Wars Marks the Definitive Conclusion of the Multiverse Era",
-      "Charli XCX Issues Detailed Response to Sky Ferreira Over Soundtrack Credits"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4841,19 +4812,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-24T05:51:46Z",
+    "run_id": "51521161698",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 214 still unprocessed; today by category: movies 7/6, tv_dramas 3/4, episodes 0/2, box_office 2/6, celebrities_events 6/5, upcoming_releases 0/4, ott_streaming 2/4, trailers 0/3, awards 1/2, music_ost 1/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Maratha Mandir Sets Historic Schedule With Five Daily Screenings Including Avengers: Doomsday and King",
+      "Major Visual Change Discovered in Shah Rukh Khan's King Theatrical Cut",
+      "Celebrating Two Decades: 10 Major Korean Stars Who Made Their Screen Debuts 20 Years Ago",
+      "Karan Johar Revisits CarryMinati Defamation Dispute on Koffee With Karan 9"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5174,24 +5157,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5536,24 +5514,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5898,19 +5876,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 22,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6160,19 +6143,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6407,19 +6390,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6701,19 +6684,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6954,19 +6937,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7196,19 +7179,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7457,6 +7440,16 @@
     "category": "Trending News",
     "run_at": "2026-12-24T05:03:00Z",
     "run_id": "51512467615",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7997,16 +7990,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-23T06:06:35Z",
     "run_id": "51259927315",
     "status": "skipped",
@@ -8243,19 +8226,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-23T05:00:47Z",
-    "run_id": "51250578055",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8490,8 +8473,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-24T05:56:57Z",
+    "run_id": "51521161698",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-24T05:03:00Z"
+ "updated_at": "2026-12-24T05:56:57Z"
 }
