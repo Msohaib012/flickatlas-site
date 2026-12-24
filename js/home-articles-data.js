@@ -28,6 +28,32 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 24 Dec 2026 18:11:11 +0200"
   },
+  "42j2q9": {
+    "id": "42j2q9",
+    "type": "news",
+    "headline": "Mera Ghar Episode 38 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 38 aired on 2026-12-24 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/v5ztok-pwtc/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 38",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-24T15:00:25Z"
+  },
   "79fwxc": {
     "id": "79fwxc",
     "type": "news",
@@ -72,6 +98,160 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 24 Dec 2026 19:57:37 +0530"
+  },
+  "1xehqde": {
+    "id": "1xehqde",
+    "type": "news",
+    "headline": "G2 Production Wraps Up As Adivi Sesh Hints At A March 2027 Theatrical Launch",
+    "dek": "Principal photography for the anticipated sequel G2 has officially concluded, with lead star Adivi Sesh pointing fans toward a March 25, 2027 release window.",
+    "entities": {
+      "people": [
+        "Adivi Sesh",
+        "Wamiqa Gabbi",
+        "Emraan Hashmi"
+      ],
+      "titles": [
+        "G2"
+      ]
+    },
+    "keywords": [
+      "G2 film",
+      "Adivi Sesh G2 release",
+      "Wamiqa Gabbi Emraan Hashmi",
+      "G2 wrap shoot March 2027"
+    ],
+    "images": [],
+    "published": "2026-12-24T19:40:47+05:30"
+  },
+  "i5d54g": {
+    "id": "i5d54g",
+    "type": "news",
+    "headline": "Widow's Bay Season 2 Faces Slight Filming Delay According to Star Kate O'Flynn",
+    "dek": "Production on Apple TV's hit horror-comedy series Widow's Bay season 2 is now expected to begin in April, shifting slightly from an earlier March window.",
+    "entities": {
+      "people": [
+        "Grant Hermanns",
+        "Katie Dippold",
+        "Tom Loftis",
+        "Matthew Rhys",
+        "Kate O'Flynn",
+        "Stephen Root",
+        "Jeff Hiller",
+        "Dale Dickey",
+        "Kevin Carroll",
+        "Robert Clark",
+        "Dalton Norman",
+        "Sam Donovan",
+        "Andrew DeYoung",
+        "Hiro Murai",
+        "Ti West",
+        "Alberto Rold&aacute;n",
+        "Neil Casey",
+        "Kelly Galuska",
+        "Colton Dunn",
+        "Dave Harris",
+        "Mackenzie Dohr",
+        "Carver Karaszewski",
+        "Claudia Shin",
+        "Christian Sprenger",
+        "Kaitlin Waldron",
+        "Guy Ritchie",
+        "Tom Hardy",
+        "Rhea Seehorn"
+      ],
+      "titles": [
+        "Tender Loving Care",
+        "Widow's Bay",
+        "Pluribus"
+      ]
+    },
+    "keywords": [
+      "Widow's Bay season 2",
+      "Kate O'Flynn Widow's Bay",
+      "Widow's Bay filming timeline",
+      "Katie Dippold Widow's Bay"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/widows_bay_photo_010606.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Widow's Bay Season 2 Faces Slight Filming Delay According to Star Kate O'Flynn",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 14:09:17 GMT"
+  },
+  "3pxa5k": {
+    "id": "3pxa5k",
+    "type": "news",
+    "headline": "Jenna Ortega's 'Nasty' Secures September 2027 Release Date Following Title Dispute With Jennifer Aniston's 'Naughty'",
+    "dek": "Warner Bros. and Universal Pictures resolve a months-long naming standoff between two LuckyChap-produced films by shifting the psychological sports drama Nasty to September 2027.",
+    "entities": {
+      "people": [
+        "Jenna Ortega",
+        "Jennifer Aniston",
+        "Margot Robbie",
+        "Mary Bronstein",
+        "Rose Byrne",
+        "Isabella Jarosz",
+        "Justin Long",
+        "Tom Ackerley",
+        "Bronte Payne",
+        "Morgan Begg",
+        "Olivia Wilde",
+        "Jimmy Warden",
+        "Peter Dinklage",
+        "Chase Sui Wonders",
+        "Regina Hall",
+        "Ike Barinholtz",
+        "Samara Weaving",
+        "Jamie Demetriou",
+        "Dexter Sol Ansell",
+        "Kate Berlant",
+        "John Early",
+        "Kate O'Flynn",
+        "Saikat Nandy"
+      ],
+      "titles": [
+        "Nasty",
+        "Naughty",
+        "If I Had Legs I’d Kick You",
+        "Cocaine Bear",
+        "Wednesday",
+        "Scream",
+        "The Gallerist",
+        "Lily May B",
+        "The Morning Show",
+        "South Park",
+        "One Piece",
+        "Frisco King",
+        "A Kingfisher Christmas",
+        "Home Alone",
+        "Avengers: Doomsday",
+        "Kingdom Hearts 4",
+        "Germany's Got Talent",
+        "Nocturne",
+        "Werwulf",
+        "Sasaki and Peeps",
+        "Disney Twisted-Wonderland Savanaclaw",
+        "Dandivine",
+        "The Detective Is Already Dead"
+      ]
+    },
+    "keywords": [
+      "Jenna Ortega Nasty",
+      "Jennifer Aniston Naughty",
+      "Nasty release date",
+      "Naughty release date",
+      "LuckyChap films title dispute"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/nexus-image_49kb-13.webp",
+        "caption": "Jenna Ortega's 'Nasty' Secures September 2027 Release Date Following Title Dispute With Jennifer Aniston's 'Naughty'",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 14:07:19 +0000"
   },
   "1lg7ylo": {
     "id": "1lg7ylo",
@@ -119,6 +299,43 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 24 Dec 2026 14:00:16 GMT"
+  },
+  "1i90hfs": {
+    "id": "1i90hfs",
+    "type": "news",
+    "headline": "Genelia D'Souza Faces Backlash Following Remarks on Feminism at Actors' Roundtable",
+    "dek": "Actor Genelia D'Souza has sparked widespread debate online after stating during a recent actors' roundtable discussion that she is not a feminist and does not relate to the term, associating it with potential male-bashing.",
+    "entities": {
+      "people": [
+        "Genelia D'Souza",
+        "Parvathy Thiruvothu",
+        "Taapsee Pannu",
+        "Rasika Dugal",
+        "Riteish Deshmukh",
+        "Santanu Das"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Ved",
+        "Raja Shivaji",
+        "Sairat"
+      ]
+    },
+    "keywords": [
+      "Genelia D'Souza",
+      "Genelia D'Souza feminism",
+      "Taapsee Pannu",
+      "Parvathy Thiruvothu",
+      "Gunmaaster G9"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/24/1600x900/logo/genelia_1798119647076_J0JY_1798119647274_PaHw_b2c0d4d3-5b88-4eaa-972b-5e6e5d88b44f_x8XZ.jpg",
+        "caption": "Genelia D'Souza Faces Backlash Following Remarks on Feminism at Actors' Roundtable",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 19:24:32 +0530"
   },
   "1ii8eri": {
     "id": "1ii8eri",
@@ -4703,267 +4920,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-23T10:44:29Z"
   },
-  "6pves9": {
-    "id": "6pves9",
-    "type": "news",
-    "headline": "Inside the Holiday Viewing Habits of Anonymous Awards Voters",
-    "dek": "An exclusive panel of anonymous industry voters shares how they manage the massive surge of eligible films, their thoughts on post-screening Q&As, and the sleeper hits they believe deserve recognition this season.",
-    "entities": {
-      "people": [
-        "Sophie Okonedo",
-        "John Madden",
-        "Rhys Ifans",
-        "John Turturro",
-        "Anthony Ippolito",
-        "Jesse Eisenberg",
-        "Julianne Moore",
-        "Lance Hammer",
-        "Pawel Pawlikowski",
-        "Lukas Dhont",
-        "Clio Barnard"
-      ],
-      "titles": [
-        "The Death Of Robin Hood",
-        "Club Kid",
-        "Tutu",
-        "Minotaur",
-        "All Of A Sudden",
-        "Ben’Imana",
-        "La Gradiva",
-        "Queer Edward II",
-        "Mouse",
-        "Clarissa",
-        "You Can See Everything",
-        "The Further Mis-Adventures Of Cliff Booth",
-        "Queen At Sea",
-        "Ballast",
-        "Everytime",
-        "La Bola Negra",
-        "Fatherland",
-        "Dune: Part Three",
-        "Filipiñana",
-        "California Schemin",
-        "Possible Love",
-        "Musk",
-        "Elsinore",
-        "Everest: The Other Side",
-        "I See Buildings Fall Like Lightning",
-        "Ink",
-        "Primetime",
-        "Onwards And Sideways",
-        "The Only Living Pickpocket In New York",
-        "Paper Tiger",
-        "The Invite",
-        "Coward",
-        "Project Hail Mary",
-        "The Odyssey",
-        "I Play Rocky"
-      ]
-    },
-    "keywords": [
-      "awards voter panel hidden gems",
-      "bafta viewing priorities films",
-      "awards season anonymous voters",
-      "holiday viewing list movies"
-    ],
-    "images": [
-      {
-        "url": "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/1/5/6/1495156_awardswhispers_red_152349.jpg",
-        "caption": "Inside the Holiday Viewing Habits of Anonymous Awards Voters",
-        "source": "Screen Daily"
-      }
-    ],
-    "published": "Wed, 23 Dec 2026 10:20:00 GMT"
-  },
-  "13vrnrj": {
-    "id": "13vrnrj",
-    "type": "news",
-    "headline": "India’s Oscar Entry ‘Gondhal’ Explores Rural Power Dynamics Through an Overnight Festival",
-    "dek": "Debuting director Santosh Davakhar presents a magnetic Marathi-language drama structured around a traditional overnight wedding ritual.",
-    "entities": {
-      "people": [
-        "Santosh Davakhar",
-        "Yogesh Sohoni",
-        "Ishita Deshmukh",
-        "Nishad Bhoir",
-        "Anuj Prabhu",
-        "Amalendu Chaudhary",
-        "Ashish Mhatre",
-        "Ilaiyaraaja",
-        "Kishor Kadam",
-        "Diksha Davakhar"
-      ],
-      "titles": [
-        "Gondhal",
-        "Jagran Gondhal",
-        "Angh"
-      ]
-    },
-    "keywords": [
-      "Gondhal film",
-      "Santosh Davakhar Gondhal",
-      "Gondhal Oscar submission",
-      "Jagran Gondhal movie Marathi"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/still-03-gondhal-performance.avif?w=1000&#038;h=563&#038;crop=1",
-        "caption": "India’s Oscar Entry ‘Gondhal’ Explores Rural Power Dynamics Through an Overnight Festival",
-        "source": "Variety"
-      }
-    ],
-    "published": "Wed, 23 Dec 2026 10:08:42 +0000"
-  },
-  "1qr7naa": {
-    "id": "1qr7naa",
-    "type": "news",
-    "headline": "Remembering Oscar Peterson: The Life and Legacy of the Maharaja of the Keyboard",
-    "dek": "Explore the remarkable journey of legendary jazz pianist Oscar Peterson, from his early childhood in Montreal to his global acclaim and enduring impact on music.",
-    "entities": {
-      "people": [
-        "Oscar Peterson",
-        "Daniel Peterson",
-        "Kathleen Olivia John Peterson",
-        "Paul de Marky",
-        "Teddy Wilson",
-        "Nat King Cole",
-        "Art Tatum",
-        "Norman Granz",
-        "Ray Brown",
-        "Barney Kessel",
-        "Austin Ozzie Roberts",
-        "Clarence Jones",
-        "Ben Johnson",
-        "Johnny Holmes",
-        "Martin Luther King Jr.",
-        "Herbie Hancock",
-        "Benny Green",
-        "Charlotte Huber",
-        "Sandra King",
-        "Lillian Fraser",
-        "Kelly Peterson",
-        "Celine Peterson",
-        "Gay Peterson",
-        "Joel Peterson Jr.",
-        "Lyn Peterson",
-        "Norman Peterson",
-        "Sharon Peterson",
-        "Daisy Peterson"
-      ],
-      "titles": [
-        "Fifteen Minutes Piano Rambling",
-        "Rhythm Time",
-        "Light Up and Listen",
-        "The Happy Gang",
-        "Hymn To Freedom",
-        "Big North",
-        "The Silent Partner"
-      ]
-    },
-    "keywords": [
-      "Oscar Peterson jazz pianist",
-      "Oscar Peterson biography",
-      "Oscar Peterson Grammy awards",
-      "Oscar Peterson Montreal"
-    ],
-    "images": [
-      {
-        "url": "https://www.thefamouspeople.com/profiles/images/og-oscar-peterson-4034.jpg",
-        "caption": "Remembering Oscar Peterson: The Life and Legacy of the Maharaja of the Keyboard",
-        "source": "The Famous People"
-      }
-    ],
-    "published": "2026-12-23T09:52:38Z"
-  },
-  "iiq7ug": {
-    "id": "iiq7ug",
-    "type": "news",
-    "headline": "The Legend Of Zelda Trailer Unleashes First Look At Live-Action Hyrule",
-    "dek": "Sony Pictures drops the debut trailer for the live-action video game adaptation, introducing Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda ahead of the April 2027 release.",
-    "entities": {
-      "people": [
-        "Sonal Pandya",
-        "Benjamin Evan Ainsworth",
-        "Bo Bragason",
-        "Wes Bell",
-        "Uli Latukefu",
-        "Dichen Lachman",
-        "Simon Helberg",
-        "Sam Neill",
-        "Yvonne Strahovski",
-        "Lydia Peckham",
-        "Shigeru Miyamoto",
-        "TS Nowlin"
-      ],
-      "titles": [
-        "The Legend of Zelda",
-        "House of the Dragon",
-        "Sterling Point",
-        "Ocarina of Time",
-        "Breath of the Wild",
-        "Tears of the Kingdom",
-        "Twilight Princess",
-        "The Big Bang Theory",
-        "Severance",
-        "Kingdom of the Planet of the Apes",
-        "Maze Runner"
-      ]
-    },
-    "keywords": [
-      "The Legend of Zelda trailer",
-      "Benjamin Evan Ainsworth Link",
-      "Bo Bragason Princess Zelda",
-      "Wes Bell The Legend of Zelda film"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156713316,thumbsize-934482,width-1280,height-720,resizemode-75/156713316.jpg",
-        "caption": "The Legend Of Zelda Trailer Unleashes First Look At Live-Action Hyrule",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-23T09:52:38Z"
-  },
-  "kwiigh": {
-    "id": "kwiigh",
-    "type": "news",
-    "headline": "Madhuri Dixit Files Plea In Delhi High Court To Safeguard Personality Rights And Signature Dance Steps",
-    "dek": "Veteran actress Madhuri Dixit has taken legal action in the Delhi High Court, filing a commercial suit against Meta Inc and others to protect her name, likeness, voice, and iconic choreography from unauthorized commercial exploitation and AI-driven misuse.",
-    "entities": {
-      "people": [
-        "Madhuri Dixit",
-        "Salman Khan",
-        "Abhishek Bachchan",
-        "Aishwarya Rai Bachchan",
-        "Hrithik Roshan"
-      ],
-      "titles": [
-        "Abodh",
-        "Tezaab",
-        "Ram Lakhan",
-        "Khalnayak",
-        "Dil To Pagal Hai",
-        "Hum Aapke Hain Koun",
-        "Saajan",
-        "Kon Honaar Crorepati",
-        "Maa Behen"
-      ]
-    },
-    "keywords": [
-      "Madhuri Dixit Delhi High Court",
-      "Madhuri Dixit personality rights",
-      "Madhuri Dixit signature dance steps",
-      "Madhuri Dixit Meta lawsuit"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156714088,thumbsize-275862,width-1280,height-720,resizemode-75/156714088.jpg",
-        "caption": "Madhuri Dixit Files Plea In Delhi High Court To Safeguard Personality Rights And Signature Dance Steps",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-23T09:52:38Z"
-  },
   "b7zz0f": {
     "id": "b7zz0f",
     "type": "news",
@@ -5857,25 +5813,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-13T17:00:37Z"
-  },
-  "jy3o27": {
-    "id": "jy3o27",
-    "type": "news",
-    "headline": "Zehar-e-Mohabbat Episode 34 — Watch Online on HUM TV",
-    "dek": "Zehar-e-Mohabbat episode 34 aired on 2026-12-13 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Zehar-e-Mohabbat"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/dbSx1fO7lb8/hqdefault.jpg",
-        "caption": "Zehar-e-Mohabbat Episode 34",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-12-13T17:00:11Z"
   }
 };
