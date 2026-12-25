@@ -2,6 +2,14 @@
 window.FA_OTT = {
   "coming": [
     {
+      "country": "CA",
+      "date": "2026-12-26",
+      "date_kind": "digital",
+      "id": 1883535,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2027-01-08",
       "date_kind": "digital",
@@ -42,6 +50,144 @@ window.FA_OTT = {
       "date_kind": "digital",
       "id": 1761463,
       "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "SE",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1873316,
+      "providers": [
+        {
+          "logo_path": "/vMU9xqjyIsOplkdSCRveond8fxV.png",
+          "name": "SVT Play"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "BR",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1866258,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IN",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1841308,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "RU",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1874934,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1813012,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1858686,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1883526,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1863473,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1883667,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1815079,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "BD",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1816790,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "AR",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1886125,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1884176,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1884308,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1883023,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IN",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1885337,
+      "providers": [
+        {
+          "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name": "YouTube"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -304,6 +450,19 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "country": "US",
+      "date": "2026-12-22",
+      "date_kind": "digital",
+      "id": 1888314,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "GB",
       "date": "2026-12-22",
       "date_kind": "digital",
@@ -321,6 +480,22 @@ window.FA_OTT = {
           "name": "Netflix"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "SE",
+      "date": "2026-12-21",
+      "date_kind": "digital",
+      "id": 1364546,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-21",
+      "date_kind": "digital",
+      "id": 1870672,
+      "providers": [],
       "type": "movie"
     },
     {

@@ -1,8 +1,8 @@
 {
   "connected": true,
-  "generated": "2026-12-25T03:13:23Z",
+  "generated": "2026-12-25T03:58:02Z",
   "realtime": {
-    "active_users": 3
+    "active_users": 0
   },
   "today": {
     "users": 10,
@@ -13,21 +13,21 @@
   "last7": {
     "users": 2933,
     "pageviews": 3080,
-    "sessions": 2977,
-    "avg_session_seconds": 5.6
+    "sessions": 2969,
+    "avg_session_seconds": 5.7
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
       "views": 1686,
-      "avg_time_seconds": 3.1
+      "avg_time_seconds": 3.2
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
       "views": 454,
-      "avg_time_seconds": 3.9
+      "avg_time_seconds": 4.0
     },
     {
       "path": "/",
@@ -45,7 +45,7 @@
       "path": "/episode-guides/",
       "title": "Pakistani Drama Episode Guides | FlickAtlas",
       "views": 19,
-      "avg_time_seconds": 19.0
+      "avg_time_seconds": 20.0
     },
     {
       "path": "/most-awaited/",
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 2853,
+      "sessions": 2849,
       "users": 2816
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 138,
-      "users": 137
+      "sessions": 100,
+      "users": 99
     },
     {
       "source": "instagram.com",
