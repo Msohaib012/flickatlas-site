@@ -1544,7 +1544,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-10-26",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "PK",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-10-23"
   },
   "858035": {
@@ -2588,7 +2595,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-10-27",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-10-23"
   },
   "1728425": {
@@ -32373,7 +32393,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-18",
     "date_kind": "release",
     "status": "Post Production",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-24",
     "popularity": 17.2595
   },
@@ -33554,7 +33581,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-19",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "PK",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-26",
     "popularity": 1.6299
   },
@@ -35770,7 +35804,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-21",
     "date_kind": "festival",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Lifetime",
+        "logo_path": "/qZrPlzjZWFHSmvE3bQdRlFGy8iW.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-21",
     "popularity": 1.7022
   },
@@ -41917,7 +41964,20 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-26",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-11-26",
     "popularity": 0
   },
@@ -45079,6 +45139,12 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [
       {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Philo",
         "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
         "region": "US",
@@ -45420,7 +45486,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-29",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-28",
     "popularity": 2.2749
   },
@@ -52445,12 +52524,6 @@ window.FA_PUBLISHED = {
       {
         "name": "fuboTV",
         "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
-        "type": "flatrate"
-      },
-      {
-        "name": "Philo",
-        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
         "region": "US",
         "type": "flatrate"
       },
@@ -61915,7 +61988,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-16",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-23",
     "popularity": 1.2075
   },
@@ -68280,7 +68360,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-23",
     "popularity": 8.77
   },

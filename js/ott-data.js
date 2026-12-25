@@ -235,6 +235,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-12-23",
+      "date_kind": "release",
+      "id": 342075,
+      "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "country": "US",
       "date": "2026-12-23",
       "date_kind": "digital",
@@ -248,7 +260,6 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-12-23",
       "date_kind": "digital",
       "id": 1620334,
@@ -341,6 +352,10 @@ window.FA_OTT = {
       "date_kind": "digital",
       "id": 1773280,
       "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
         {
           "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
           "name": "Philo"
@@ -1074,10 +1089,6 @@ window.FA_OTT = {
         {
           "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
           "name": "fuboTV"
-        },
-        {
-          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-          "name": "Philo"
         },
         {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
@@ -2674,6 +2685,22 @@ window.FA_OTT = {
     {
       "date": "2026-11-28",
       "date_kind": "release",
+      "id": 1795677,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-28",
+      "date_kind": "release",
       "id": 1773316,
       "providers": [
         {
@@ -3158,12 +3185,40 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-11-26",
+      "date_kind": "release",
+      "id": 1704200,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "CA",
       "date": "2026-11-26",
       "date_kind": "digital",
       "id": 1822090,
       "providers": [],
       "type": "movie"
+    },
+    {
+      "date": "2026-11-26",
+      "date_kind": "release",
+      "id": 343711,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "tv"
     },
     {
       "date": "2026-11-25",
@@ -3306,6 +3361,18 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-11-24",
+      "date_kind": "release",
+      "id": 1457866,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
     },
     {
       "country": "US",
@@ -3571,6 +3638,22 @@ window.FA_OTT = {
         {
           "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
           "name": "Hallmark TV Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-21",
+      "date_kind": "release",
+      "id": 1814779,
+      "providers": [
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/qZrPlzjZWFHSmvE3bQdRlFGy8iW.png",
+          "name": "Lifetime"
         }
       ],
       "type": "movie"
@@ -6499,6 +6582,22 @@ window.FA_OTT = {
     {
       "date": "2026-10-23",
       "date_kind": "release",
+      "id": 1794929,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-10-23",
+      "date_kind": "release",
       "id": 1785611,
       "providers": [
         {
@@ -6516,6 +6615,18 @@ window.FA_OTT = {
       "date": "2026-10-23",
       "date_kind": "digital",
       "id": 1780005,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-10-23",
+      "date_kind": "release",
+      "id": 1772549,
       "providers": [
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
