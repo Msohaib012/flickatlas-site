@@ -38,6 +38,136 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 25 Dec 2026 10:13:51 +0200"
   },
+  "h2x8ur": {
+    "id": "h2x8ur",
+    "type": "news",
+    "headline": "Yashraj Mukhate Makes Film Music Debut With Satya Hai From Golmaal 5",
+    "dek": "Popular content creator Yashraj Mukhate has stepped into mainstream cinema music by singing and composing Satya Hai, the second track released from Rohit Shetty's upcoming comedy Golmaal 5.",
+    "entities": {
+      "people": [
+        "Yashraj Mukhate",
+        "Rohit Shetty",
+        "Alok Ranajan Srivastav",
+        "Ganesh Acharya",
+        "Ajay Devgn",
+        "Akshay Kumar",
+        "Arshad Warsi",
+        "Kunal Kemmu",
+        "Tusshar Kapoor",
+        "Shreyas Talpade",
+        "Sharman Joshi"
+      ],
+      "titles": [
+        "Golmaal 5",
+        "Dhamaal 4",
+        "De De Pyaar De 2",
+        "Raid 2",
+        "Son of Sardaar 2",
+        "Azaad"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5",
+      "Yashraj Mukhate",
+      "Satya Hai song",
+      "Rohit Shetty",
+      "Ajay Devgn"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029336.jpg",
+        "caption": "Yashraj Mukhate Makes Film Music Debut With Satya Hai From Golmaal 5",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 07:09:40 +0000"
+  },
+  "c99svf": {
+    "id": "c99svf",
+    "type": "news",
+    "headline": "IVE Member An Yujin Targeted by Laser Pointer Attack During Live Broadcast of Major Music Event",
+    "dek": "An Yujin of the K-pop group IVE experienced a dangerous safety violation when a laser pointer was directed at her face during a live broadcast.",
+    "entities": {
+      "people": [
+        "An Yujin",
+        "Yeonjun",
+        "Sungchan",
+        "Haewon",
+        "Felix",
+        "JJ Lin"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "An Yujin SBS Gayo Daejeon",
+      "IVE An Yujin laser attack",
+      "An Yujin laser pointer",
+      "2026 SBS Gayo Daejeon"
+    ],
+    "images": [
+      {
+        "url": "https://image.koreaboo.com/2026/12/IVE-An-Yujin-FI-1.jpg",
+        "caption": "IVE Member An Yujin Targeted by Laser Pointer Attack During Live Broadcast of Major Music Event",
+        "source": "Koreaboo"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 06:38:32 +0000"
+  },
+  "plero8": {
+    "id": "plero8",
+    "type": "news",
+    "headline": "Pachinko to Conclude With Season 2 Following Breakdown in Netflix Discussions",
+    "dek": "The acclaimed Apple TV series Pachinko is reportedly wrapping up its run after failing to secure a third season deal with Netflix.",
+    "entities": {
+      "people": [
+        "YKang",
+        "Min Jin Lee",
+        "Youn Yuh Jung",
+        "Lee Min Ho",
+        "Kim Min Ha",
+        "Noh Sang Hyun",
+        "Jin Ha",
+        "Anna Sawai",
+        "Soo Hugh",
+        "Cha Seung Won",
+        "Seolhyun",
+        "Jang Na Ra",
+        "Kim Hye Yoon",
+        "Yu Shu Xin",
+        "Rong Zi Shan",
+        "Kim Soo Hyun",
+        "Dylan Wang",
+        "Xu Ruo Han"
+      ],
+      "titles": [
+        "Pachinko",
+        "Pachinko Season 2",
+        "Tantara",
+        "Good Partner 2",
+        "Pursuit of Jade",
+        "Sunshine Through the Rain",
+        "Where the Mask Ends",
+        "Soul Judgement of Jiu Chuan",
+        "The Bad Kids",
+        "Love You as Love Life"
+      ]
+    },
+    "keywords": [
+      "Pachinko",
+      "Pachinko Season 2",
+      "Netflix Pachinko",
+      "Lee Min Ho Pachinko",
+      "Youn Yuh Jung Pachinko"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/zvnxmW_2d.jpg",
+        "caption": "Pachinko to Conclude With Season 2 Following Breakdown in Netflix Discussions",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 06:33:19 +0000"
+  },
   "15qs7ac": {
     "id": "15qs7ac",
     "type": "news",
@@ -170,6 +300,50 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 25 Dec 2026 05:51:12 GMT"
+  },
+  "aiecvi": {
+    "id": "aiecvi",
+    "type": "news",
+    "headline": "Anurag Kashyap Transforms into a Terrifying Antagonist in Chiranjeevi's Kaaka Teaser",
+    "dek": "Filmmaker Anurag Kashyap steps into a chilling acting role as Anwar Malik, facing off against Chiranjeevi in Bobby Kolli's upcoming Telugu action film Kaaka.",
+    "entities": {
+      "people": [
+        "Anurag Kashyap",
+        "Chiranjeevi",
+        "Bobby Kolli",
+        "Thaman S",
+        "Dhanush",
+        "Anaswara Rajan",
+        "Nivetha Pethuraj",
+        "Sunil",
+        "Getup Srinu",
+        "Venkat K Narayana",
+        "Vijay Kartik Kannan",
+        "Avinash Kolla",
+        "Antony L Ruben",
+        "Kona Venkat",
+        "K Chakravarthy Reddy",
+        "Monica Yadav"
+      ],
+      "titles": [
+        "Kaaka",
+        "Waltair Veerayya"
+      ]
+    },
+    "keywords": [
+      "Kaaka film",
+      "Chiranjeevi Kaaka",
+      "Anurag Kashyap Anwar Malik",
+      "Bobby Kolli Kaaka teaser"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/Screenshot_2026-12-25_095454_1798173103479_lr65_1798173112038_9NLm_056efd65-79a6-4abe-bf52-f3262ec8876d_03Vz.png",
+        "caption": "Anurag Kashyap Transforms into a Terrifying Antagonist in Chiranjeevi's Kaaka Teaser",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 11:18:42 +0530"
   },
   "1mer211": {
     "id": "1mer211",
@@ -4619,80 +4793,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 23 Dec 2026 21:20:00 EST"
   },
-  "1r082ek": {
-    "id": "1r082ek",
-    "type": "news",
-    "headline": "12th APAN Star Awards 2026 Complete Winners List: Agent Kim Reactivated and So Ji-sub Take Top Honors",
-    "dek": "The 12th APAN Star Awards concluded in Seoul, honoring the best in Korean television dramas with Agent Kim Reactivated leading the wins and So Ji-sub securing the prestigious Daesang.",
-    "entities": {
-      "people": [
-        "Park Sun-young",
-        "Kim Seung-woo",
-        "So Ji-sub",
-        "Jin Ki-joo",
-        "Yim Siwan",
-        "Seol In-ah",
-        "Byeon Woo-seok",
-        "Ryu Bo-ri",
-        "Park Si Woo",
-        "Kim Woon Sik",
-        "Lee Seung Young",
-        "Lee So Eun",
-        "Kim Moo Yul",
-        "Park Ki Woong",
-        "Hahm Eun Jung",
-        "Choi Dae Hoon",
-        "Son Naeun",
-        "Lee Hyun Kyun",
-        "Lee Hong Nae",
-        "Kang Mal Geum",
-        "Park Bo Kyung",
-        "Kim Dong Hyun",
-        "Lee Jae In",
-        "Kim Kyu Won",
-        "Cho Han Gyul",
-        "Seo Su Min",
-        "Jeon So Young",
-        "Anton",
-        "Clara",
-        "Kouri Yuka"
-      ],
-      "titles": [
-        "Agent Kim Reactivated",
-        "Teach You a Lesson",
-        "100 Days of Deception",
-        "The Prosecutor's Proposal",
-        "Semantic Error",
-        "Recipe For Love",
-        "First Man",
-        "Love On The Menu",
-        "New Recruit 4: Sabotage, The Ordinary Jackpot",
-        "The Legend Of Kitchen Soldier, The East Palace",
-        "Surely Tomorrow, We Are All Trying Here",
-        "The Art Of Sarah, The Ordinary Jackpot",
-        "Someday Of Me",
-        "Concrete Market",
-        "The Apartment Job",
-        "Undercover Miss Hong",
-        "If Wishes Could Kill, The Legend Of Kitchen Soldier",
-        "Yumi's Cells 3"
-      ]
-    },
-    "keywords": [
-      "12th APAN Star Awards 2026",
-      "Agent Kim Reactivated",
-      "So Ji-sub APAN Star Awards",
-      "The Prosecutor's Proposal Best Couple"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-24t074510-477-82011798078515.jpg",
-        "caption": "12th APAN Star Awards 2026 Complete Winners List: Agent Kim Reactivated and So Ji-sub Take Top Honors",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 07:45:49 +0530"
-  },
   "125mnkt": {
     "id": "125mnkt",
     "type": "news",
@@ -4721,115 +4821,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 24 Dec 2026 02:12:36 +0000"
-  },
-  "1cir7qh": {
-    "id": "1cir7qh",
-    "type": "news",
-    "headline": "Anil Kapoor Turns 70 with a Star-Studded Mumbai Celebration",
-    "dek": "Bollywood icon Anil Kapoor marked his 70th birthday with a grand party in Mumbai, surrounded by industry royalty, family members, and co-stars from his latest film.",
-    "entities": {
-      "people": [
-        "Anil Kapoor",
-        "Shah Rukh Khan",
-        "Salman Khan",
-        "Hrithik Roshan",
-        "Aishwarya Rai Bachchan",
-        "Abhishek Bachchan",
-        "Farah Khan",
-        "Lara Dutta",
-        "Saba Azad",
-        "Hrehaan",
-        "Rakesh Roshan",
-        "Pinkie Roshan",
-        "Sonam Kapoor",
-        "Anand Ahuja",
-        "Akshay Kumar",
-        "R Madhavan",
-        "Disha Patani",
-        "Kartik Aaryan",
-        "Janhvi Kapoor",
-        "Farhan Akhtar",
-        "Suniel Shetty",
-        "Sanjay Dutt",
-        "Vidya Balan",
-        "Neena Gupta",
-        "Surinder Kapoor",
-        "Siddharth Anand",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Rani Mukerji",
-        "Jackie Shroff",
-        "Arshad Warsi",
-        "Abhay Verma",
-        "Raghav Juyal",
-        "Jaideep Ahlawat",
-        "Alia Bhatt",
-        "Sharvari"
-      ],
-      "titles": [
-        "King",
-        "Partner",
-        "Alpha"
-      ]
-    },
-    "keywords": [
-      "Anil Kapoor 70th birthday",
-      "Anil Kapoor birthday bash",
-      "Shah Rukh Khan King",
-      "Anil Kapoor birthday party"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/24/1600x900/logo/anil_1798077329724_m2ob_1798077329830_ai6J_12e26f24-3f68-4a64-bcb1-ac19c3f51639_vSSi.jpg",
-        "caption": "Anil Kapoor Turns 70 with a Star-Studded Mumbai Celebration",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 07:36:25 +0530"
-  },
-  "1px56xa": {
-    "id": "1px56xa",
-    "type": "news",
-    "headline": "The Real Housewives of Salt Lake City Season 7 Episode 15 Recap",
-    "dek": "Bronwyn steals the spotlight at Lisa’s song-release party while Angie retaliates with her own televised setup and drama unfolds on the streets.",
-    "entities": {
-      "people": [
-        "Lisa",
-        "Bronwyn",
-        "Angie",
-        "Whitney",
-        "Heather",
-        "Tripp",
-        "Justin",
-        "Gavin",
-        "Brandon",
-        "Muzzy",
-        "Quai",
-        "Timothy",
-        "Olivia Rodrigo",
-        "Meredith",
-        "Seth"
-      ],
-      "titles": [
-        "The Real Housewives of Salt Lake City",
-        "Dirty Rotten Scoundrels",
-        "Baby Gorgeous"
-      ]
-    },
-    "keywords": [
-      "The Real Housewives of Salt Lake City",
-      "RHOSLC Season 7 Episode 15",
-      "Lisa song release party Premiere",
-      "Bronwyn Brandon breakup financial details"
-    ],
-    "images": [
-      {
-        "url": "https://pyxis.nymag.com/v1/imgs/767/acd/f45cb23f855f594dba3ef7ae4fe15b2e53-rhoslc-15.1x.rsocial.w1200.png",
-        "caption": "The Real Housewives of Salt Lake City Season 7 Episode 15 Recap",
-        "source": "Vulture"
-      }
-    ],
-    "published": "2026-12-24T02:00:25.062Z"
   },
   "13qkz8v": {
     "id": "13qkz8v",

@@ -41,27 +41,27 @@
    "detail": "401 digital titles; registry 915; checked 64 this run"
   },
   "wp_boxoffice": {
-   "last_attempt_at": "2026-12-25T00:57:12Z",
-   "last_run": "2026-12-25T00:57:12Z",
+   "last_attempt_at": "2026-12-25T07:52:38Z",
+   "last_run": "2026-12-25T07:52:38Z",
    "last_status": "failed",
    "last_success": "2026-11-13T12:53:06Z",
-   "consecutive_failures": 150,
+   "consecutive_failures": 151,
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollybourse_boxoffice": {
-   "last_attempt_at": "2026-12-25T00:58:04Z",
-   "last_run": "2026-12-25T00:58:04Z",
+   "last_attempt_at": "2026-12-25T07:53:21Z",
+   "last_run": "2026-12-25T07:53:21Z",
    "last_status": "failed",
    "last_success": "2026-12-14T18:03:38Z",
-   "consecutive_failures": 37,
+   "consecutive_failures": 38,
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "filmibeat_boxoffice": {
-   "last_attempt_at": "2026-12-25T00:58:05Z",
-   "last_run": "2026-12-25T00:58:05Z",
+   "last_attempt_at": "2026-12-25T07:53:22Z",
+   "last_run": "2026-12-25T07:53:22Z",
    "last_status": "failed",
    "last_success": "2026-11-12T06:55:58Z",
-   "consecutive_failures": 155,
+   "consecutive_failures": 156,
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollywoodhungama_boxoffice": {
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-25T06:49:47Z"
+ "updated_at": "2026-12-25T07:53:22Z"
 }
