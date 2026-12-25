@@ -1,7 +1,112 @@
 {
  "bucket": "03",
- "count": 73,
+ "count": 74,
  "titles": {
+  "movie:1021803": {
+   "backdrop_path": "/p3ptZJtmzjpE9jvvi4NzJvuWALp.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Cammello",
+     "n": "Pierfrancesco Favino"
+    },
+    {
+     "c": "Daytona",
+     "n": "Toni Servillo"
+    },
+    {
+     "c": "Polniuman",
+     "n": "Valerio Mastandrea"
+    },
+    {
+     "c": "Vasco",
+     "n": "Adriano Giannini"
+    },
+    {
+     "c": "Manuel Coretti",
+     "n": "Gianmarco Franchini"
+    },
+    {
+     "c": "Bruno",
+     "n": "Francesco Di Leva"
+    },
+    {
+     "c": "Massimo",
+     "n": "Lorenzo Adorni"
+    },
+    {
+     "c": "Silvia",
+     "n": "Silvia Salvatori"
+    },
+    {
+     "c": "Ragazza festa",
+     "n": "Bianca Attiani"
+    },
+    {
+     "c": "Addetto Sala controllo",
+     "n": "Thomas Basilico"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Stefano Sollima"
+   ],
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Action"
+   ],
+   "id": 1021803,
+   "industry": "world",
+   "origin_country": [
+    "IT"
+   ],
+   "original_language": "it",
+   "overview": "Tangled up with blackmail and crooked cops, the son of a former gangster seeks out his father's old friends, who risk everything to save him.",
+   "popularity": 1.4078,
+   "poster_path": "/x9kLSGl1q6T4IKjXpJ8I6O8U873.jpg",
+   "production_countries": [
+    "FR",
+    "IT"
+   ],
+   "providers": [
+    {
+     "name": "Netflix"
+    },
+    {
+     "name": "Netflix Standard with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+     "name": "Netflix",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-25",
+   "release_date": "2023-12-14",
+   "revenue": 0,
+   "runtime": 127,
+   "source": "catalogue",
+   "spoken_languages": [
+    "it"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Adagio",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.612,
+   "vote_count": 300
+  },
   "movie:103": {
    "backdrop_path": "/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
    "budget": 1900000,

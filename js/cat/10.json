@@ -1,6 +1,6 @@
 {
  "bucket": "10",
- "count": 77,
+ "count": 78,
  "titles": {
   "movie:1020910": {
    "backdrop_path": "/ABuIGbnT6uQtHULIst9DiR7pyG.jpg",
@@ -6781,6 +6781,137 @@
    "type": "movie",
    "vote_average": 7.9,
    "vote_count": 325
+  },
+  "movie:778810": {
+   "backdrop_path": "/rEX8tOPvdgWqURQWx6oEzQqSWsM.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Georgia Holden (voice)",
+     "n": "Olivia Cooke"
+    },
+    {
+     "c": "Shawn Nolan (voice)",
+     "n": "Kenneth Branagh"
+    },
+    {
+     "c": "Mayor of New York (voice)",
+     "n": "William Shatner"
+    },
+    {
+     "c": "Pauline (voice)",
+     "n": "Laurie Holden"
+    },
+    {
+     "c": "Reporter (voice)",
+     "n": "Kevin Dennis"
+    },
+    {
+     "c": "Ricardo (voice)",
+     "n": "Ryan W. Garcia"
+    },
+    {
+     "c": "Laura Devine (voice)",
+     "n": "Mara Junot"
+    },
+    {
+     "c": "Jim (voice)",
+     "n": "Wilex Ly"
+    },
+    {
+     "c": "Young Georgia (voice)",
+     "n": "Maya Misaljevic"
+    },
+    {
+     "c": "Captain Neil (voice)",
+     "n": "Scott Humphrey"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG",
+   "date_kind": "release",
+   "director": [
+    "Theodore Anthony Lee Ty",
+    "Laurent Zeitoun"
+   ],
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Comedy"
+   ],
+   "id": 778810,
+   "industry": "world",
+   "origin_country": [
+    "CA",
+    "FR",
+    "GB"
+   ],
+   "original_language": "en",
+   "overview": "The film explores the world of firefighters in 1920s New York City and tells the story of a 16-year-old girl who will have to become a hero in order to save her city.",
+   "popularity": 2.6585,
+   "poster_path": "/vYAUgsoel6slydF6y4NCPLW96ah.jpg",
+   "production_countries": [
+    "CA",
+    "FR",
+    "GB"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    },
+    {
+     "name": "Hulu"
+    },
+    {
+     "name": "Sky Go"
+    },
+    {
+     "name": "Now TV Cinema"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+     "name": "Amazon Prime Video",
+     "region": "IN"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+     "name": "Amazon Prime Video with Ads",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-25",
+   "release_date": "2022-02-02",
+   "revenue": 0,
+   "runtime": 92,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "status": "Released",
+   "tagline": "Every dream starts with a spark.",
+   "title": "Fireheart",
+   "trailer": {
+    "key": "GDz3qdVQtSI",
+    "name": "Official Sky Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 7.187,
+   "vote_count": 300
   },
   "movie:810": {
    "backdrop_path": "/wvXxKpFGXvQJRB0nvvfURhRD3C0.jpg",

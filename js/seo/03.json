@@ -1,7 +1,71 @@
 {
  "bucket": "03",
- "count": 96,
+ "count": 97,
  "titles": {
+  "movie:1021803": {
+   "d": "Adagio (2023): Crime/Thriller film. Story: Tangled up with blackmail and crooked cops, the son… See cast, TMDB rating 6.6/10, and release date 14 December 2023.",
+   "img": "https://image.tmdb.org/t/p/w780/p3ptZJtmzjpE9jvvi4NzJvuWALp.jpg",
+   "industry": "world",
+   "k": "Adagio, Adagio movie, Adagio cast, Adagio story, Adagio box office collection, Adagio budget, Adagio review, Adagio rating, Adagio release date, Adagio Crime, Adagio Thriller, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Pierfrancesco Favino"
+     },
+     {
+      "@type": "Person",
+      "name": "Toni Servillo"
+     },
+     {
+      "@type": "Person",
+      "name": "Valerio Mastandrea"
+     },
+     {
+      "@type": "Person",
+      "name": "Adriano Giannini"
+     },
+     {
+      "@type": "Person",
+      "name": "Gianmarco Franchini"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 300,
+     "ratingValue": 6.6,
+     "worstRating": 0
+    },
+    "description": "Adagio (2023): Crime/Thriller film. Story: Tangled up with blackmail and crooked cops, the son… See cast, TMDB rating 6.6/10, and release date 14 December 2023.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Stefano Sollima"
+     }
+    ],
+    "duration": "PT127M",
+    "genre": [
+     "Crime",
+     "Thriller"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/p3ptZJtmzjpE9jvvi4NzJvuWALp.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1021803",
+    "name": "Adagio",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2023-12-14"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1021803"
+   },
+   "modified": "",
+   "published": "2026-12-25",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Adagio (2023)</h1>\n<p class=\"ssr-lead\">Tangled up with blackmail and crooked cops, the son of a former gangster seeks out his father&#x27;s old friends, who risk everything to save him.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 14 December 2023</li><li>Runtime: 127 minutes</li><li>Director: Stefano Sollima</li><li>Genres: Crime, Thriller, Action</li><li>Certification: NR</li><li>Original language: IT</li><li>Spoken languages: IT</li><li>Production countries: France, Italy</li><li>TMDB rating: 6.6/10 (300 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Pierfrancesco Favino as Cammello</li><li>Toni Servillo as Daytona</li><li>Valerio Mastandrea as Polniuman</li><li>Adriano Giannini as Vasco</li><li>Gianmarco Franchini as Manuel Coretti</li><li>Francesco Di Leva as Bruno</li><li>Lorenzo Adorni as Massimo</li><li>Silvia Salvatori as Silvia</li><li>Bianca Attiani as Ragazza festa</li><li>Thomas Basilico as Addetto Sala controllo</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Netflix</li></ul>\n</article>",
+   "t": "Adagio (2023) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2023"
+  },
   "movie:103": {
    "d": "Taxi Driver (1976): Crime/Drama film. Story: Suffering from insomnia, disturbed loner Travis… See cast, budget $1.9M, and TMDB rating 8.1/10.",
    "img": "https://image.tmdb.org/t/p/w780/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",

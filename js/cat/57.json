@@ -1,6 +1,6 @@
 {
  "bucket": "57",
- "count": 80,
+ "count": 81,
  "titles": {
   "movie:10857": {
    "backdrop_path": "/lnOGnHqDlZMRGQTEukwWBu5s7fd.jpg",
@@ -5428,6 +5428,95 @@
    "type": "movie",
    "vote_average": 5.969,
    "vote_count": 376
+  },
+  "movie:43557": {
+   "backdrop_path": "/c8wI18BP6jYPceEKMTgmTBIN37X.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Enrico Carli",
+     "n": "Massimo Boldi"
+    },
+    {
+     "c": "Fabio Trivellone",
+     "n": "Christian De Sica"
+    },
+    {
+     "c": "Cesare Mandrione",
+     "n": "Enzo Salvi"
+    },
+    {
+     "c": "Ciro",
+     "n": "Biagio Izzo"
+    },
+    {
+     "c": "Bruno",
+     "n": "Bruno Arena"
+    },
+    {
+     "c": "Max",
+     "n": "Max Cavallari"
+    },
+    {
+     "c": "Serena Trivellone",
+     "n": "Emanuela Folliero"
+    },
+    {
+     "c": "Selvaggia Trivellone",
+     "n": "Paula Vázquez"
+    },
+    {
+     "c": "Martina Trivellone",
+     "n": "Sarah Calogero"
+    },
+    {
+     "c": "Matteo Trivellone",
+     "n": "Marco Iannone"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "",
+   "date_kind": "release",
+   "director": [
+    "Neri Parenti"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "id": 43557,
+   "industry": "world",
+   "origin_country": [
+    "IT"
+   ],
+   "original_language": "it",
+   "overview": "Four Italian men are suddenly involved in awkward situations, while they are spending the Christmas holiday, stuck in Amsterdam.",
+   "popularity": 1.1339,
+   "poster_path": "/jNK5WEGYYKXio2DFsGHNlpEo0sU.jpg",
+   "production_countries": [
+    "IT",
+    "ES"
+   ],
+   "providers": [],
+   "providers_wtw": [],
+   "published_at": "2026-12-25",
+   "release_date": "2001-12-21",
+   "revenue": 0,
+   "runtime": 98,
+   "source": "catalogue",
+   "spoken_languages": [
+    "it"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Merry Christmas",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 5.557,
+   "vote_count": 300
   },
   "movie:452557": {
    "backdrop_path": "/mjudUA3QNsJCtuDeXUx55MLzuKM.jpg",

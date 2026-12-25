@@ -1,6 +1,6 @@
 {
  "bucket": "08",
- "count": 70,
+ "count": 71,
  "titles": {
   "movie:10208": {
    "backdrop_path": "/4n10DEpEsNOJj5Is1NjpGqrN7Lv.jpg",
@@ -4592,6 +4592,158 @@
    "type": "movie",
    "vote_average": 7.129,
    "vote_count": 8215
+  },
+  "movie:41608": {
+   "backdrop_path": "/bGjSG8LTmliQkGAWGedMpaBO9eW.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Cat Stevens",
+     "n": "Terence Hill"
+    },
+    {
+     "c": "Hutch Bessy",
+     "n": "Bud Spencer"
+    },
+    {
+     "c": "Bill San Antonio",
+     "n": "Frank Wolff"
+    },
+    {
+     "c": "Rose",
+     "n": "Gina Rovere"
+    },
+    {
+     "c": "Bud",
+     "n": "José Manuel Martín"
+    },
+    {
+     "c": "Lou",
+     "n": "Frank Braña"
+    },
+    {
+     "c": "Card Player",
+     "n": "Joaquín Blanco"
+    },
+    {
+     "c": "Woman",
+     "n": "Antonietta Fiorito"
+    },
+    {
+     "c": "Saloon Informant",
+     "n": "Francisco Sanz"
+    },
+    {
+     "c": "Gravedigger / Clockmaker",
+     "n": "Franco Gulà"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "16",
+   "date_kind": "release",
+   "director": [
+    "Giuseppe Colizzi"
+   ],
+   "genres": [
+    "Western",
+    "Drama"
+   ],
+   "id": 41608,
+   "industry": "world",
+   "origin_country": [
+    "IT"
+   ],
+   "original_language": "it",
+   "overview": "In this violent spaghetti western a murderous robber hijacks a payroll train, murders everyone aboard and then stashes his loot. A gunslinger learns about it and decides he wants the money for himself and so hatches an elaborate plot to get at it. He lures the crook into a rigged poker game, and afterward a gunfight ensues. The quick-drawing gunman makes short work of the robber, then teams up with an insurance agent to look for the hidden fortune. Unbeknownst to them, the robber had an ace up his sleeve...",
+   "popularity": 2.5073,
+   "poster_path": "/mEhoHmnwxpGeLdSOfqJHFGmcWqv.jpg",
+   "production_countries": [
+    "IT",
+    "ES"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "ScreenPix Apple TV channel"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    },
+    {
+     "name": "ScreenPix Amazon Channel "
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+     "name": "Amazon Prime Video",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/qUSKopZ7YFZ6N1dUpTbNhgZd5FH.png",
+     "name": "ScreenPix Apple TV channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+     "name": "Amazon Prime Video with Ads",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/xu1q89warmeMRwZRMgWQSl6GIYV.png",
+     "name": "ScreenPix Amazon Channel ",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-25",
+   "release_date": "1967-10-31",
+   "revenue": 0,
+   "runtime": 113,
+   "source": "catalogue",
+   "spoken_languages": [
+    "it"
+   ],
+   "status": "Released",
+   "tagline": "They call him PRETTY FACE! ...and his credo is simple and short and sweet!",
+   "title": "God Forgives... I Don't!",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.588,
+   "vote_count": 300
   },
   "movie:423108": {
    "backdrop_path": "/p26c040MErns7DJYhisa1CpVB5i.jpg",
