@@ -38,6 +38,154 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 25 Dec 2026 10:13:51 +0200"
   },
+  "15qs7ac": {
+    "id": "15qs7ac",
+    "type": "news",
+    "headline": "Looking Back at the 1988 Classic Scrooged and Where Its Iconic Cast Members Are Today",
+    "dek": "Discover the journey of the actors who brought the beloved holiday comedy Scrooged to life, from Bill Murray and Carol Kane to Karen Allen, and what their careers look like decades later.",
+    "entities": {
+      "people": [
+        "Bill Murray",
+        "Carol Kane",
+        "Karen Allen",
+        "Richard Donner",
+        "Charles Dickens",
+        "Aziz Ansari",
+        "Naomi Watts",
+        "Shelley Duvall",
+        "James Mangold"
+      ],
+      "titles": [
+        "Scrooged",
+        "A Christmas Carol",
+        "Rushmore",
+        "Olive Kitteridge",
+        "The Jungle Book",
+        "Ghostbusters: Frozen Empire",
+        "Being Mortal",
+        "The Friend",
+        "Taxi",
+        "Unbreakable Kimmy Schmidt",
+        "Star Trek: Strange New Worlds",
+        "Between the Temples",
+        "The Shining",
+        "Faerie Tale Theater",
+        "The Perfect Storm",
+        "Colewell",
+        "Other Mommy",
+        "Indiana Jones and the Dial of Destiny"
+      ]
+    },
+    "keywords": [
+      "Scrooged cast",
+      "Bill Murray Scrooged",
+      "Carol Kane Ghost of Christmas Present",
+      "Karen Allen Claire Phillips"
+    ],
+    "images": [],
+    "published": "2026-12-25T05:55:52Z"
+  },
+  "9dm33g": {
+    "id": "9dm33g",
+    "type": "news",
+    "headline": "Govinda and Namrata Malla Ignite Internet With Viral Dance Video Collaboration",
+    "dek": "Bollywood icon Govinda and prominent Bhojpuri star Namrata Malla have taken the internet by storm with a newly surfaced dance collaboration showcasing their incredible energy.",
+    "entities": {
+      "people": [
+        "Govinda",
+        "Namrata Malla",
+        "Katrina Kaif"
+      ],
+      "titles": [
+        "Chikni Chameli"
+      ]
+    },
+    "keywords": [
+      "Govinda Namrata Malla dance video",
+      "Govinda viral dance 2026",
+      "Namrata Malla Bhojpuri actress",
+      "Govinda Dadri Mela crowd"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2d3b831a044-govinda-namrta-malla-243425990-16x9.jpg",
+        "caption": "Govinda and Namrata Malla Ignite Internet With Viral Dance Video Collaboration",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-25T05:55:52Z"
+  },
+  "1a94o6m": {
+    "id": "1a94o6m",
+    "type": "news",
+    "headline": "King Box Office Collections: Shah Rukh Khan Starrer Earns Rs. 48 Cr on Opening Day in India",
+    "dek": "Shah Rukh Khan's latest action movie King has registered a strong opening day collection at the Indian box office, emerging as the third-highest opener for a Bollywood release this year.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "King",
+        "Dhurandhar: The Revenge",
+        "Drishyam: The Conclusion",
+        "Ramayana: Part One",
+        "Border 2",
+        "Pushpa 2",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "King box office",
+      "Shah Rukh Khan King film",
+      "King opening day collection",
+      "King movie India collections"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/1668031053_king-2.jpg",
+        "caption": "King Box Office Collections: Shah Rukh Khan Starrer Earns Rs. 48 Cr on Opening Day in India",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 11:08:52 +0530"
+  },
+  "al37bj": {
+    "id": "al37bj",
+    "type": "news",
+    "headline": "Red Rising Digital Card Game Adaptation Scheduled for 2027 Launch on Steam",
+    "dek": "Pierce Brown's celebrated dystopian sci-fi book series is expanding further into the gaming world with an upcoming digital adaptation developed by Emerald City Games.",
+    "entities": {
+      "people": [
+        "Pierce Brown",
+        "Darrow",
+        "Angharad Redden"
+      ],
+      "titles": [
+        "Red Rising",
+        "The Hunger Games",
+        "Divergent",
+        "Red God",
+        "Cyberpunk 2077",
+        "Fourth Wing",
+        "Blood Strike",
+        "Pokémon"
+      ]
+    },
+    "keywords": [
+      "Red Rising",
+      "Pierce Brown",
+      "Emerald City Games",
+      "Red Rising Steam game"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/red-rising-background.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Red Rising Digital Card Game Adaptation Scheduled for 2027 Launch on Steam",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 05:00:18 GMT"
+  },
   "1y9jsep": {
     "id": "1y9jsep",
     "type": "news",
@@ -4690,187 +4838,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 24 Dec 2026 01:08:17 +0000"
-  },
-  "1o41lns": {
-    "id": "1o41lns",
-    "type": "news",
-    "headline": "Clint Eastwood Passes Away at 96",
-    "dek": "The legendary Oscar-winning actor and director, who shaped modern cinematic storytelling and defined stoic screen masculinity over a seven-decade career, has died at his California ranch.",
-    "entities": {
-      "people": [
-        "Clint Eastwood",
-        "Susie Arons",
-        "Sergio Leone",
-        "Harry Callahan",
-        "Rowdy Yates",
-        "Don Siegel",
-        "Charlie Parker",
-        "John Huston",
-        "William Munny",
-        "Hilary Swank",
-        "Chris Kyle",
-        "Chesley Sully Sullenberger",
-        "Richard Schickel"
-      ],
-      "titles": [
-        "High Plains Drifter",
-        "American Sniper",
-        "Rawhide",
-        "A Fistful of Dollars",
-        "For a Few Dollars More",
-        "The Good, the Bad and the Ugly",
-        "Dirty Harry",
-        "Sudden Impact",
-        "Play Misty for Me",
-        "The Outlaw Josey Wales",
-        "Firefox",
-        "Bird",
-        "White Hunter Black Heart",
-        "Unforgiven",
-        "Mystic River",
-        "Flags of Our Fathers",
-        "Letters From Iwo Jima",
-        "Million Dollar Baby",
-        "Gran Torino",
-        "Sully",
-        "Hand of Doom"
-      ]
-    },
-    "keywords": [
-      "Clint Eastwood",
-      "Clint Eastwood dead",
-      "Clint Eastwood obituary",
-      "Clint Eastwood movies",
-      "Clint Eastwood director"
-    ],
-    "images": [
-      {
-        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/clint-eastwood-obit.jpg?w=1600&#038;h=900&#038;crop=1",
-        "caption": "Clint Eastwood Passes Away at 96",
-        "source": "Rolling Stone"
-      }
-    ],
-    "published": "2026-12-24T00:52:19Z"
-  },
-  "8bhzge": {
-    "id": "8bhzge",
-    "type": "news",
-    "headline": "Govinda Makes Reality Television Debut As First Confirmed Contestant On Alliance Season 2",
-    "dek": "The veteran Bollywood actor is officially joining the Prime Video reality series as Ally No. 1, with the new season scheduled to premiere in January 2027.",
-    "entities": {
-      "people": [
-        "Govinda",
-        "Kunal Kemmu",
-        "Mini Mathur",
-        "Arpita Sarkar"
-      ],
-      "titles": [
-        "Alliance Season 2",
-        "Alliance",
-        "Jodi No. 1",
-        "Coolie No. 1",
-        "Hero No. 1"
-      ]
-    },
-    "keywords": [
-      "Alliance Season 2",
-      "Govinda Alliance Season 2",
-      "Kunal Kemmu Alliance",
-      "Alliance Season 2 release date"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156716267,thumbsize-147930,width-1280,height-720,resizemode-75/156716267.jpg",
-        "caption": "Govinda Makes Reality Television Debut As First Confirmed Contestant On Alliance Season 2",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-24T00:52:19Z"
-  },
-  "n7b7mj": {
-    "id": "n7b7mj",
-    "type": "news",
-    "headline": "Ajit Doval and Saudi Arabia Collaborate on Delhi Manifesto to Combat Religious Extremism",
-    "dek": "India's Vivekananda International Foundation and Saudi Arabia's Muslim World League have launched a joint declaration in New Delhi to counter radicalisation and promote social harmony.",
-    "entities": {
-      "people": [
-        "Ajit Doval",
-        "Rahul Sinha",
-        "Udhayanidhi Stalin",
-        "Swami Vivekananda",
-        "Sheikh Dr Mohammed bin Abdul Karim Al-Issa",
-        "Swaminathan Gurumurthy",
-        "Mohammed bin Salman",
-        "Qamar Cheema",
-        "Hafiz Saeed"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Delhi Manifesto",
-      "Ajit Doval",
-      "Muslim World League",
-      "Vivekananda International Foundation",
-      "Sheikh Dr Mohammed bin Abdul Karim Al-Issa"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/23/10774-1280-x-720-2026-12-23t230404037.jpg",
-        "caption": "Ajit Doval and Saudi Arabia Collaborate on Delhi Manifesto to Combat Religious Extremism",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-24T00:52:19Z"
-  },
-  "ttes8t": {
-    "id": "ttes8t",
-    "type": "news",
-    "headline": "Alan Ritchson's Action Thriller 'Runner' Finds New Life on Prime Video After Box Office Struggles",
-    "dek": "Despite underperforming during its theatrical run, the 98-minute action film Runner starring Alan Ritchson and Owen Wilson has surged into the top 10 on Amazon's streaming platform.",
-    "entities": {
-      "people": [
-        "Alan Ritchson",
-        "Scott Waugh",
-        "Owen Wilson",
-        "Ben Bishop",
-        "Hank Malone",
-        "Guy Ritchie",
-        "Arnold Schwarzenegger",
-        "Tommy White",
-        "Miles Hubley",
-        "Deborah Glover",
-        "Jeffrey Greenstein",
-        "Mark Fasano",
-        "Todd Garner",
-        "Federico Furzan"
-      ],
-      "titles": [
-        "Reacher",
-        "Runner",
-        "Need for Speed",
-        "Expend4bles",
-        "War Machine",
-        "Motor City",
-        "The Ministry of Ungentlemanly Warfare",
-        "Neagley",
-        "The Man with the Bag"
-      ]
-    },
-    "keywords": [
-      "Runner film",
-      "Alan Ritchson Runner",
-      "Owen Wilson Runner movie",
-      "Scott Waugh Runner",
-      "Runner Prime Video streaming"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/09/runner.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Alan Ritchson's Action Thriller 'Runner' Finds New Life on Prime Video After Box Office Struggles",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 00:30:16 GMT"
   },
   "13qkz8v": {
     "id": "13qkz8v",
