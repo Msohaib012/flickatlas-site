@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-24T17:52:13Z",
-    "run_id": "51638018364",
-    "status": "success",
-    "checked": {
-     "candidates": 279,
-     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Sunny Leone Receives A 10cr Extortion Threat From Bishnoi Gang Days After Attack At Balaji Telefilms Office",
-      "Mr Irrelevant North America Box Office: Can David Corenswet’s Sports Drama Surprise With Its Debut Weekend Amid Fierce Competition?",
-      "Werwulf North America Box Office: Robert Eggers’ R-Rated Horror Could Emerge As A Solid Counter-Programming Choice This Christmas",
-      "G2: Adivi Sesh hints at March 25, 2027, as release date for action thriller? Here’s what we know",
-      "King Early Box Office Trends: Shah Rukh Khan film set for Rs. 45 Cr plus first day, Sights on Rs. 50 Cr",
-      "Thagappan Twitter Review: 7 Tweets to read before watching Jiiva starrer family drama movie",
-      "Box Office: Shah Rukh Khan's King records EXCELLENT previews in North America, All eyes now on weekend growth",
-      "Kanye West Confirms Wedding With Bianca Censori, Shares First Glimpse Of Their Long-Awaited Ceremony",
-      "Athimanoharam Twitter Review: 11 Tweets to read before watching Mohanlal starrer procedural action comedy",
-      "Eetha Box Office Collections: Shraddha Kapoor starrer collects Rs 2.25 crore on 3rd Wednesday, set to face King from today onwards",
-      "Avengers Doomsday India Box Office: Marvel Juggernaut adds Rs 23 crore on Wednesday, set to enter Rs 500 crore club",
-      "King Adds Post-Midnight Shows Amid Strong Christmas Demand",
-      "King Day 1 Early Estimates: Shah Rukh Khan Scores His 3rd Biggest Opening",
-      "Avengers Doomsday box office collection day 8: Marvel film sees huge dip owing to King release, crosses  ₹430 crore mark in India",
-      "Survivor Polled Fans About Season 51 Changes, And It's So Clear What We All Want",
-      "‘12 12 12’ Creators Address Season 2 After That Unexpected Finale Twist",
-      "I'm Not Ready To Say Goodbye to 'The Other Bennet Sister' After Christmas | Review",
-      "Sandbox Trailer Sees a Drug Dealer Uncover a Massive Conspiracy in New Thriller Movie | Exclusive",
-      "Full Trailer for 'Whatcha Want' Vancouver Dance Film w/ Isabella Wei",
-      "Ryan Reynolds' New R-Rated Movie Faces Major Release Setback After 4 Years in Development"
-     ],
-     "updated": [],
-     "count": 257,
-     "detail": "272 stories, 1 duplicates removed, 7 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-24T18:51:21Z",
     "run_id": "51647284185",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "291 stories, 2 duplicates removed, 11 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-24T17:53:56Z",
-    "run_id": "51638018364",
+    "run_at": "2026-12-25T17:51:18Z",
+    "run_id": "51824644678",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 277,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Adivi Sesh Hints at March 25, 2027 Release Date for Action Thriller G2",
-      "Sandbox Trailer Spotlights a Young Drug Dealer Entangled in a Large Conspiracy",
-      "Spider-Man: Brand New Day Netflix Release Date And Streaming Details Revealed",
-      "Kanye West Confirms Official Wedding Celebration With Bianca Censori After Years of Secrecy"
+      "The Grim Lover Episode 5 Timings: Will Won Finally Get A CLUE To Clear His Name In The Patient Death Scandal?",
+      "Celebrity Detox Trends DECODED: Are Juice Cleanses, Crash Diets Really Worth It? Expert Explains- EXCLUSIVE",
+      "Dada vs Athimanoharam Day 1 Box Office: Which South Star Won Christmas in His Home State?",
+      "Shah Rukh Khan's King Day 2 Sees Strong Christmas Occupancy Surge Across Key Cities",
+      "Adhure Hum Adhure Tum review: Imran Khan, Bhumi Pednekar's love triangle drama is watchable, just too vanilla for any emotional impact",
+      "Christmas 2026: Kartik Aaryan poses with giant teddy bears while Malaika Arora hopes Santa is extra kind; Janhvi Kapoor celebrates with Orry",
+      "King Actor Abhay Verma Shares Emotional Post For His ‘Guru’ Shah Rukh Khan; Says, “Sab Sapna Lagta Hai”",
+      "Khloé Kardashian Leveled Up Christmas, Matched Her Gorgeous Satin Dress To Her Wrapping Paper",
+      "I Bet You Can Guess Which Home Alone Movie President Trump Likes The Best",
+      "John Carpenter & William Shatner’s Public Feud Is A Saga I’m Still Trying To Wrap My Head Around",
+      "Netflix’s Sci-Fi Masterpiece Officially Returns in 1 Month After a Nearly 3-Year Wait",
+      "Marvel Teases the Return of Thanos in ‘Avengers: Secret Wars’",
+      "Marvel Teases One ‘Avengers: Doomsday’ Death May Not Be Permanent",
+      "Disney Is Officially Replacing Mickey Mouse With a Rabbit",
+      "Forget Cozy Winter Binges, HBO's 6-Episode Detective Thriller Is a Nightmare",
+      "‘NCIS: Origins’ Season 3 Officially Ends One Week After It Returns",
+      "Marvel Hints at Live Action Miles Morales Debut in ‘Avengers: Secret Wars’ After ‘Beyond the Spider-Verse’",
+      "Marvel Is Giving the Fantastic Four a Wild New Makeover",
+      "‘The Walking Dead: The Ones Who Live’ Returns to Netflix Next Month",
+      "Robert Downey Jr. Hints at All 3 Spider-Men Returning in ‘Avengers: Secret Wars’"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 255,
+     "detail": "277 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,45 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-25T17:52:43Z",
+    "run_id": "51824644678",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "The Grim Lover Episode 5 Release Timings and Spoilers: What to Expect from the Thai BL Series",
+      "Why True Detective: Night Country Is the Ultimate Chilling Winter Watch",
+      "Shah Rukh Khan's King Experiences Major Christmas Day Occupancy Surge Across Indian Cities",
+      "Devils’ Crest Episode 9 Global Release Schedule, Episode 8 Recap, and Class Power Struggles"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-24T20:52:32Z",
-    "run_id": "51664784897",
-    "status": "success",
-    "checked": {
-     "candidates": 793,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 790, coming 3"
-    },
-    "reason": "no-new-data"
-   },
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-24T21:52:46Z",
-    "run_id": "51673186667",
-    "status": "success",
-    "checked": {
-     "candidates": 793,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 790, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,26 +1888,45 @@
      "detail": "now 818, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-24T17:59:48Z",
-    "run_id": "51638018364",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-25T17:52:49Z",
+    "run_id": "51824644678",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 821,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 818, coming 3"
     },
     "reason": "no-new-data"
    },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-25T17:52:50Z",
+    "run_id": "51824644678",
+    "status": "success",
+    "checked": {
+     "candidates": 821,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 818, coming 3"
+    },
+    "reason": "no-new-data"
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2430,27 +2413,26 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-24T17:59:46Z",
-    "run_id": "51638018364",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-25T17:57:53Z",
+    "run_id": "51824644678",
     "status": "success",
     "checked": {
-     "candidates": 912,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 842 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2864,19 +2846,27 @@
      "detail": "+0 new rows, 12 updated rows, 846 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-25T17:57:50Z",
+    "run_id": "51824644678",
+    "status": "success",
+    "checked": {
+     "candidates": 916,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 846 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3113,35 +3103,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-24T17:59:47Z",
-    "run_id": "51638018364",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Adivi Sesh Hints at March 25, 2027 Release Date for Action Thriller G2",
-      "Sandbox Trailer Spotlights a Young Drug Dealer Entangled in a Large Conspiracy",
-      "Spider-Man: Brand New Day Netflix Release Date And Streaming Details Revealed",
-      "Kanye West Confirms Official Wedding Celebration With Bianca Censori After Years of Secrecy",
-      "Tere Mere Darmiyan Episode 18 — Watch Online on HUM TV",
-      "Hey Fam Episode 30 — Watch Online on ARY Digital",
-      "Munawwara Ka Khadim Episode 4 — Watch Online on HUM TV"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3672,34 +3646,35 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-24T17:53:33Z",
-    "run_id": "51638018364",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-25T17:57:52Z",
+    "run_id": "51824644678",
     "status": "success",
     "checked": {
-     "candidates": 16,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 11 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Tere Mere Darmiyan Ep 18",
-      "Hey Fam Ep 30",
-      "Munawwara Ka Khadim Ep 4"
+      "The Grim Lover Episode 5 Release Timings and Spoilers: What to Expect from the Thai BL Series",
+      "Why True Detective: Night Country Is the Ultimate Chilling Winter Watch",
+      "Shah Rukh Khan's King Experiences Major Christmas Day Occupancy Surge Across Indian Cities",
+      "Devils’ Crest Episode 9 Global Release Schedule, Episode 8 Recap, and Class Power Struggles",
+      "Tere Mere Darmiyan Episode 19 — Watch Online on HUM TV",
+      "Aangan Episode 25 — Watch Online on HUM TV",
+      "Dar-E-Nijaat Episode 41 — Watch Online on ARY Digital"
      ],
-     "updated": [
-      "Munawwara Ka Khadim Ep 4",
-      "Tere Mere Darmiyan Ep 18",
-      "Hey Fam Ep 30"
-     ],
-     "count": 6
+     "updated": [],
+     "count": 7,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3954,19 +3929,34 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-25T17:52:12Z",
+    "run_id": "51824644678",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 11 new detected"
+    },
+    "changed": {
+     "added": [
+      "Tere Mere Darmiyan Ep 19",
+      "Aangan Ep 25",
+      "Dar-E-Nijaat Ep 41"
+     ],
+     "updated": [
+      "Dar-E-Nijaat Ep 41",
+      "Aangan Ep 25",
+      "Tere Mere Darmiyan Ep 19"
+     ],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4286,31 +4276,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-24T17:53:56Z",
-    "run_id": "51638018364",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 257 still unprocessed; today by category: movies 16/6, tv_dramas 12/4, episodes 1/2, box_office 7/6, celebrities_events 17/5, upcoming_releases 4/4, ott_streaming 7/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Adivi Sesh Hints at March 25, 2027 Release Date for Action Thriller G2",
-      "Sandbox Trailer Spotlights a Young Drug Dealer Entangled in a Large Conspiracy",
-      "Spider-Man: Brand New Day Netflix Release Date And Streaming Details Revealed",
-      "Kanye West Confirms Official Wedding Celebration With Bianca Censori After Years of Secrecy"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4816,19 +4794,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-25T17:52:42Z",
+    "run_id": "51824644678",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 255 still unprocessed; today by category: movies 10/6, tv_dramas 14/4, episodes 3/2, box_office 11/6, celebrities_events 14/5, upcoming_releases 4/4, ott_streaming 8/4, trailers 1/3, awards 2/2, music_ost 3/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "The Grim Lover Episode 5 Release Timings and Spoilers: What to Expect from the Thai BL Series",
+      "Why True Detective: Night Country Is the Ultimate Chilling Winter Watch",
+      "Shah Rukh Khan's King Experiences Major Christmas Day Occupancy Surge Across Indian Cities",
+      "Devils’ Crest Episode 9 Global Release Schedule, Episode 8 Recap, and Class Power Struggles"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5142,24 +5132,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5504,24 +5489,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 29,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5851,19 +5836,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6113,19 +6103,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6360,19 +6350,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6656,19 +6646,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6909,19 +6899,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7151,19 +7141,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7412,6 +7402,16 @@
     "category": "Trending News",
     "run_at": "2026-12-25T17:13:05Z",
     "run_id": "51817308105",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7953,16 +7953,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-24T18:59:01Z",
     "run_id": "51647284185",
     "status": "success",
@@ -8199,19 +8189,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-24T17:59:58Z",
-    "run_id": "51638018364",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8446,8 +8436,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-25T17:13:05Z"
+ "updated_at": "2026-12-25T17:58:07Z"
 }
