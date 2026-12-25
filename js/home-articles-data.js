@@ -35,6 +35,196 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 25 Dec 2026 18:16:52 +0200"
   },
+  "kfllmh": {
+    "id": "kfllmh",
+    "type": "news",
+    "headline": "Mera Ghar Episode 39 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 39 aired on 2026-12-25 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/7epIemIGekQ/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 39",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-25T15:00:19Z"
+  },
+  "1vdbdvp": {
+    "id": "1vdbdvp",
+    "type": "news",
+    "headline": "Top Christmas Movies and Holiday Specials to Stream on Netflix in December 2026",
+    "dek": "Explore the finest festive films, nostalgic rom-coms, and holiday specials available on Netflix this December 2026, featuring everything from classic ensemble pieces to quirky modern originals.",
+    "entities": {
+      "people": [
+        "Alan Rickman",
+        "Emma Thompson",
+        "Hugh Grant",
+        "Liam Neeson",
+        "Colin Firth",
+        "Laura Linney",
+        "Keira Knightley",
+        "Andrew Lincoln",
+        "Chiwetel Ejiofor",
+        "Bill Nighy",
+        "Rowan Atkinson",
+        "Richard Curtis",
+        "Genevieve Padalecki",
+        "Jared Padalecki",
+        "Leighton Meester",
+        "Benedict Cumberbatch",
+        "Rashida Jones",
+        "Mindy Sterling",
+        "Angela Lansbury",
+        "Keenan Thompson",
+        "Pharrell Williams",
+        "Jason Schwartzman",
+        "J.K. Simmons",
+        "David Harbour",
+        "Sabrina Carpenter",
+        "Shania Twain",
+        "Chappell Roan",
+        "Tyla",
+        "Kali Uchis",
+        "Bill Murray",
+        "Vanessa Hudgens",
+        "Lacey Chabert",
+        "Dustin Milligan",
+        "Dolly Parton",
+        "Christine Baranski",
+        "Nina Dobrev",
+        "Jimmy O. Yang"
+      ],
+      "titles": [
+        "Love Actually",
+        "Notting Hill",
+        "Four Weddings and a Funeral",
+        "Guarding Stars",
+        "Virgin River",
+        "The Grinch",
+        "Doctor Strange",
+        "Sherlock",
+        "Klaus",
+        "Violent Night",
+        "Stranger Things",
+        "Die Hard",
+        "John Wick",
+        "Home Alone",
+        "A Nonsense Christmas With Sabrina Carpenter",
+        "fruitcake",
+        "A Very Murray Christmas",
+        "The Princess Switch",
+        "Hot Frosty",
+        "Elf",
+        "Dolly Parton's Christmas on the Square",
+        "Love Hard",
+        "The Vampire Diaries"
+      ]
+    },
+    "keywords": [
+      "Love Actually Netflix",
+      "Klaus Netflix movie",
+      "The Grinch 2018 streaming",
+      "Guarding Stars Netflix",
+      "Best Christmas Movies on Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/best-christmas-movies-on-netflix-2026.jpg",
+        "caption": "Top Christmas Movies and Holiday Specials to Stream on Netflix in December 2026",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 15:00:00 +0000"
+  },
+  "lzlt1w": {
+    "id": "lzlt1w",
+    "type": "news",
+    "headline": "Exploring the Major Book Deviations in HBO's Harry Potter Adaptation",
+    "dek": "HBO's new television adaptation of the beloved wizarding series makes several notable changes and expansions from J.K. Rowling's first book across its initial episodes.",
+    "entities": {
+      "people": [
+        "J.K. Rowling",
+        "Mark Mylod",
+        "Janet McTeer",
+        "John Lithgow",
+        "Daniel Radcliffe",
+        "Arabella Stanton",
+        "Dominic McLaughlin",
+        "Alastair Stout"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Philosopher's Stone",
+        "How the Grinch Stole Christmas!",
+        "Home Alone",
+        "It's a Wonderful Life",
+        "Elf",
+        "Gremlins"
+      ]
+    },
+    "keywords": [
+      "Harry Potter HBO series book changes",
+      "Harry Potter episodes 1 and 2 differences",
+      "Janet McTeer Professor McGonagall Harry Potter",
+      "John Lithgow Dumbledore Harry Potter"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/janet-mcteer-john-lithgow.jpg",
+        "caption": "Exploring the Major Book Deviations in HBO's Harry Potter Adaptation",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 15:00:00 +0000"
+  },
+  "ht6pvs": {
+    "id": "ht6pvs",
+    "type": "news",
+    "headline": "Lukas Dhont Returns with Sensuous WWI Drama 'Coward'",
+    "dek": "Belgian director Lukas Dhont explores wartime queer yearning and repression in his third feature film, starring newcomers Valentin Campagne and Emmanuel Macchia.",
+    "entities": {
+      "people": [
+        "Lukas Dhont",
+        "Valentin Campagne",
+        "Emmanuel Macchia",
+        "Frank van den Eeden",
+        "Ryan Lattanzio"
+      ],
+      "titles": [
+        "Coward",
+        "Girl",
+        "Close",
+        "Carol",
+        "Mrs. Dalloway"
+      ]
+    },
+    "keywords": [
+      "Coward film",
+      "Lukas Dhont",
+      "Valentin Campagne",
+      "Emmanuel Macchia"
+    ],
+    "images": [
+      {
+        "url": "https://www.indiewire.com/wp-content/uploads/2026/05/Screenshot-2026-05-21-at-6.23.47 PM.png?w=650",
+        "caption": "Lukas Dhont Returns with Sensuous WWI Drama 'Coward'",
+        "source": "IndieWire"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 14:02:00 +0000"
+  },
   "e1ksbi": {
     "id": "e1ksbi",
     "type": "news",
@@ -1239,6 +1429,51 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 25 Dec 2026 08:00:00 GMT"
+  },
+  "qnksia": {
+    "id": "qnksia",
+    "type": "news",
+    "headline": "King Box Office Collection Day 1: Shah Rukh Khan's Film Earns Rs 99 Crore Worldwide",
+    "dek": "Shah Rukh Khan and Suhana Khan's action thriller King registers a massive global opening on its first day in theatres.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Siddharth Anand",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Rani Mukerji",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Raghav Juyal",
+        "Abhay Verma",
+        "Mahek",
+        "Srijita Sen"
+      ],
+      "titles": [
+        "King",
+        "Jawan",
+        "Pathaan",
+        "Dunki",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "King box office collection Day 1",
+      "Shah Rukh Khan",
+      "Suhana Khan",
+      "Siddharth Anand King"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/king-box-office-collection-day-1-shah-rukh-khan-s-film-earns-rs-99-crore1798184180.jpg",
+        "caption": "King Box Office Collection Day 1: Shah Rukh Khan's Film Earns Rs 99 Crore Worldwide",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-25T13:08:05+05:30"
   },
   "24xyl4": {
     "id": "24xyl4",
@@ -4816,206 +5051,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 24 Dec 2026 10:58:31 GMT"
   },
-  "1b39bcg": {
-    "id": "1b39bcg",
-    "type": "news",
-    "headline": "Kanye West Confirms Official Wedding Celebration With Bianca Censori After Years of Secrecy",
-    "dek": "Rapper Kanye West clarifies that his recent Beverly Hills gathering was not a vow renewal, but his actual wedding ceremony with Bianca Censori, sharing the first glimpse of their long-awaited nuptials on social media.",
-    "entities": {
-      "people": [
-        "Kanye West",
-        "Bianca Censori",
-        "Kim Kardashian",
-        "Ty Dolla Sign",
-        "Don Toliver",
-        "Big Sean",
-        "Freddie Gibbs",
-        "Christian Combs",
-        "Tony Williams",
-        "Bobby Shmurda"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Kanye West",
-      "Bianca Censori",
-      "Kanye West wedding",
-      "Bianca Censori wedding celebration"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2026-12/852633113_kanye-west-declares-wedding-with-bianca-censori.webp",
-        "caption": "Kanye West Confirms Official Wedding Celebration With Bianca Censori After Years of Secrecy",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 16:22:23 +0530"
-  },
-  "sx4tmh": {
-    "id": "sx4tmh",
-    "type": "news",
-    "headline": "Netflix Officially Cancels Multi-Cam Sitcom 'Leanne' After Two Seasons",
-    "dek": "The comedy series co-created by Chuck Lorre, Susan McMartin, and Leanne Morgan will not return for a third season on Netflix, though studio talks could potentially lead to a network rescue.",
-    "entities": {
-      "people": [
-        "Lade Omotade",
-        "Nellie Andreeva",
-        "Chuck Lorre",
-        "Susan McMartin",
-        "Leanne Morgan",
-        "Will Ferrell"
-      ],
-      "titles": [
-        "Shifting Gears",
-        "Big Mistakes",
-        "A Different World",
-        "Tires",
-        "Nobody Wants This",
-        "A Man on the Inside",
-        "Running Point",
-        "The Four Seasons",
-        "The Vince Staples Show",
-        "The Hawk",
-        "Georgie Mandy’s First Marriage",
-        "Leanne"
-      ]
-    },
-    "keywords": [
-      "Leanne Netflix cancelled",
-      "Leanne Season 3",
-      "Chuck Lorre Leanne",
-      "Leanne Morgan sitcom"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/netflix.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Netflix Officially Cancels Multi-Cam Sitcom 'Leanne' After Two Seasons",
-        "source": "Collider"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 10:45:12 GMT"
-  },
-  "6u5pvq": {
-    "id": "6u5pvq",
-    "type": "news",
-    "headline": "Nocturne Season 1 Ending Explained: Is Jurek Walter Dead?",
-    "dek": "A detailed episode-by-episode breakdown of the Apple TV thriller series, exploring the gripping cat-and-mouse game, the shocking twin twist, and the ambiguous finale fate of Jurek Walter.",
-    "entities": {
-      "people": [
-        "Jonah Lynn",
-        "Jurek Walter",
-        "Stephen Graham",
-        "Liev Schreiber",
-        "Saga Bauer",
-        "Zazie Beetz",
-        "Nikolai",
-        "Michael Frost",
-        "Ida Frost",
-        "Felicia",
-        "Lars Kepler",
-        "Saikat Nandy",
-        "Rowan Joffé"
-      ],
-      "titles": [
-        "Nocturne",
-        "The Sandman"
-      ]
-    },
-    "keywords": [
-      "Nocturne Season 1 ending explained",
-      "Jurek Walter dead Nocturne",
-      "Jonah Lynn and Saga Bauer",
-      "Lars Kepler The Sandman adaptation",
-      "Apple TV Nocturne thriller series"
-    ],
-    "images": [
-      {
-        "url": "https://vviptimes.com/wp-content/uploads/2026/12/image-2026-12-23T190311.938.webp",
-        "caption": "Nocturne Season 1 Ending Explained: Is Jurek Walter Dead?",
-        "source": "VVIP Times"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 10:40:07 +0000"
-  },
-  "7syix0": {
-    "id": "7syix0",
-    "type": "news",
-    "headline": "Dil Darwaish Episode 06 Promo Released by Har Pal Geo",
-    "dek": "The latest promotional teaser for the sixth episode of Dil Darwaish has been released, highlighting its scheduled broadcast on Geo Entertainment.",
-    "entities": {
-      "people": [
-        "AbdullahKadwani",
-        "AsadQureshi",
-        "ShehrazadeSheikh",
-        "JahanzebQamar",
-        "MadihaImam",
-        "AaghaAli",
-        "RahatGhani",
-        "KinzaMalik",
-        "AdnanJaffar",
-        "TaraMahmood",
-        "ZainAfzal",
-        "MahamAmir",
-        "HamzaAli",
-        "MominDurrani",
-        "RabiaRizwan",
-        "MuhammadHunbal"
-      ],
-      "titles": [
-        "Dil Darwaish"
-      ]
-    },
-    "keywords": [
-      "Dil Darwaish Episode 06",
-      "Har Pal Geo",
-      "Geo Entertainment",
-      "MadihaImam AaghaAli",
-      "7th Sky Entertainment"
-    ],
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/6s81PRe4Qh0/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&amp;rs=AOn4CLAQzfkM4w4G1QCyGcGvSaWpwG_0tw",
-        "caption": "Dil Darwaish Episode 06 Promo Released by Har Pal Geo",
-        "source": "HAR PAL GEO (YouTube)"
-      }
-    ],
-    "published": "2026-12-24T10:33:16+00:00"
-  },
-  "ziec22": {
-    "id": "ziec22",
-    "type": "news",
-    "headline": "Lagan Lagi Episode 45 Brings New Dramatic Twists on ARY Digital",
-    "dek": "As relationships face mounting pressure and difficult choices arise, the latest installment of Lagan Lagi on ARY Digital continues to captivate television audiences.",
-    "entities": {
-      "people": [
-        "Hina Chaudhary",
-        "Saad Qureshi",
-        "Haris Waheed",
-        "Jaweria Ali",
-        "Hamza Majeed Khan",
-        "Kinza Malik",
-        "Ayesha Toor",
-        "Salma Zafar",
-        "Imran Aslam",
-        "Maham Amir",
-        "Momina Bajwa",
-        "Rabia Razzaque",
-        "Bilawal Hussain Abbassi"
-      ],
-      "titles": [
-        "Lagan Lagi"
-      ]
-    },
-    "keywords": [
-      "Lagan Lagi Episode 45",
-      "Hina Chaudhary Lagan Lagi",
-      "Haris Waheed ARY Digital",
-      "Saad Qureshi drama",
-      "Lagan Lagi ARY Digital"
-    ],
-    "images": [],
-    "published": "2026-12-24T10:31:10+00:00"
-  },
   "13qkz8v": {
     "id": "13qkz8v",
     "type": "news",
@@ -5902,25 +5937,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-14T17:00:39Z"
-  },
-  "3kak2z": {
-    "id": "3kak2z",
-    "type": "news",
-    "headline": "Tere Mere Darmiyan Episode 10 — Watch Online on HUM TV",
-    "dek": "Tere Mere Darmiyan episode 10 aired on 2026-12-14 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Tere Mere Darmiyan"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/aHkD7-xIweo/hqdefault.jpg",
-        "caption": "Tere Mere Darmiyan Episode 10",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-12-14T17:00:33Z"
   }
 };
