@@ -38,6 +38,145 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 25 Dec 2026 15:12:53 +0530"
   },
+  "1khgpb": {
+    "id": "1khgpb",
+    "type": "news",
+    "headline": "Naseeruddin Shah refuses to apologise for Dhurandhar remarks, targets film bodies and Karan Johar",
+    "dek": "Naseeruddin Shah has doubled down on his critical comments about the film Dhurandhar, responding to industry backlash with a sharp column while film bodies demand an unconditional apology.",
+    "entities": {
+      "people": [
+        "Naseeruddin Shah",
+        "Aditya Dhar",
+        "Karan Johar",
+        "Rakesh Bedi",
+        "Madhur Bhandarkar",
+        "Hansal Mehta",
+        "Rahul Dholakia",
+        "Sayani Gupta",
+        "Chinmayi Sripada",
+        "Monica Yadav"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Main Vaapas Aaunga"
+      ]
+    },
+    "keywords": [
+      "Naseeruddin Shah Dhurandhar",
+      "Naseeruddin Shah apology",
+      "Dhurandhar film controversy",
+      "Aditya Dhar Dhurandhar",
+      "Naseeruddin Shah Karan Johar"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/Naseer_Shah_1798189608724_5iKC_1798189614553_5i2J_ec147cfb-e6a1-49f6-89ee-b21f434b5183_HfKS.jpg",
+        "caption": "Naseeruddin Shah refuses to apologise for Dhurandhar remarks, targets film bodies and Karan Johar",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 14:47:04 +0530"
+  },
+  "1oi1peb": {
+    "id": "1oi1peb",
+    "type": "news",
+    "headline": "Shah Rukh Khan Starrer King Crosses ₹60 Crore Following Christmas Holiday Surge",
+    "dek": "Raking in strong collections at the domestic box office, Shah Rukh Khan's action entertainer King benefits from a Christmas holiday boost on day two.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Siddharth Anand",
+        "Abhishek Bachchan",
+        "Jackie Shroff",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Deepika Padukone",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Abhay Verma",
+        "Raghav Juyal",
+        "Kareena Kapoor",
+        "Alia Bhatt",
+        "Sharvari"
+      ],
+      "titles": [
+        "King",
+        "Dhurandhar",
+        "Chhaava",
+        "Ramayana",
+        "Drishyam: The Conclusion",
+        "Pathaan",
+        "Jawan",
+        "Alpha",
+        "Dhurandhar: The Revenge"
+      ]
+    },
+    "keywords": [
+      "King box office collection",
+      "Shah Rukh Khan King film",
+      "King day 2 collection",
+      "Siddharth Anand King movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/King_1798186740442_mrPP_1798186740691_PaaX_5507dd7c-8ffa-4dbe-8758-304ed3cbdde7_4XMH.jpg",
+        "caption": "Shah Rukh Khan Starrer King Crosses ₹60 Crore Following Christmas Holiday Surge",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 14:43:41 +0530"
+  },
+  "1mlgcro": {
+    "id": "1mlgcro",
+    "type": "news",
+    "headline": "HBO's New Harry Potter Series Highlights 48 Differences Across Its First Two Episodes Compared to the 2001 Film",
+    "dek": "With an expanded runtime and an episodic format, HBO's television adaptation of Harry Potter introduces numerous distinct narrative choices, expanded character perspectives, and world-building alterations that set it apart from the classic feature film.",
+    "entities": {
+      "people": [
+        "Nick Frost",
+        "Harry Potter",
+        "Voldemort",
+        "James",
+        "Lily",
+        "Dursleys",
+        "Petunia",
+        "Ron",
+        "McGonagall",
+        "Hermione",
+        "Hagrid",
+        "Dudley",
+        "Albus Dumbledore",
+        "Draco Malfoy",
+        "Ollivander",
+        "Vernon",
+        "Weasley twins",
+        "Ginny",
+        "Neville",
+        "Seamus",
+        "Patels",
+        "Snape",
+        "Fat Lady"
+      ],
+      "titles": [
+        "Harry Potter and the Philosopher's Stone"
+      ]
+    },
+    "keywords": [
+      "Harry Potter HBO TV show",
+      "Harry Potter series differences movie",
+      "Nick Frost Hagrid Harry Potter",
+      "Harry Potter episode 1 2 HBO"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/VJYnuzsmVUS3yyLyMDFspa-1920-80.jpg",
+        "caption": "HBO's New Harry Potter Series Highlights 48 Differences Across Its First Two Episodes Compared to the 2001 Film",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 09:00:00 +0000"
+  },
   "pl7v2m": {
     "id": "pl7v2m",
     "type": "news",
@@ -245,6 +384,72 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 25 Dec 2026 08:00:18 GMT"
+  },
+  "tr2m7u": {
+    "id": "tr2m7u",
+    "type": "news",
+    "headline": "A Holiday Naughty List Featuring the Worst Christmas Movies Ever Made",
+    "dek": "While everyone loves cozy holiday classics, some seasonal films end up as a lump of coal rather than a cherished annual tradition.",
+    "entities": {
+      "people": [
+        "Keira Knightley",
+        "Michael Keaton",
+        "Emilia Clarke",
+        "Henry Golding",
+        "Emma Thompson",
+        "George Michael",
+        "Matthew Broderick",
+        "Danny DeVito",
+        "Reese Witherspoon",
+        "Vince Vaughn",
+        "Tim Allen",
+        "Jamie Lee Curtis",
+        "Billy Bob Thornton",
+        "Diane Keaton",
+        "John Goodman",
+        "Olivia Wilde",
+        "Anthony Mackie",
+        "Alan Arkin",
+        "Richard Attenborough",
+        "Dylan McDermott",
+        "Elizabeth Perkins",
+        "Mara Wilson"
+      ],
+      "titles": [
+        "Home Alone",
+        "Christmas Vacation",
+        "Elf",
+        "Love Actually",
+        "The Santa Clause",
+        "The Nutcracker and the Four Realms",
+        "Last Christmas",
+        "Deck the Halls",
+        "Four Christmases",
+        "Fred Claus",
+        "Jack Frost",
+        "Christmas With the Kranks",
+        "Bad Santa 2",
+        "Love the Coopers",
+        "Miracle on 34th Street",
+        "A Christmas Prince: The Royal Wedding",
+        "A Christmas Prince"
+      ]
+    },
+    "keywords": [
+      "The Nutcracker and the Four Realms",
+      "Four Christmases",
+      "Christmas With the Kranks",
+      "Jack Frost",
+      "worst Christmas movies"
+    ],
+    "images": [
+      {
+        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20211120/rs_1200x1200-211220035925-1200-Last-Christmas-Henry-Golding-Emilia-Clark-2-movies-122021.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "caption": "A Holiday Naughty List Featuring the Worst Christmas Movies Ever Made",
+        "source": "E! News"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 08:00:00 GMT"
   },
   "24xyl4": {
     "id": "24xyl4",
@@ -4657,126 +4862,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 24 Dec 2026 12:09:39 +0530"
-  },
-  "1d28mr8": {
-    "id": "1d28mr8",
-    "type": "news",
-    "headline": "Dungeons and Dragons 2026 Subclass Sorrow Knight Receives Official Buff",
-    "dek": "Wizards of the Coast has issued an official errata updating the Sorrow Knight Fighter subclass in Dungeons and Dragons, removing its rest restrictions while introducing a minor radius reduction to its Dreaded Appearance feature.",
-    "entities": {
-      "people": [
-        "Bruno Yonezawa",
-        "Marcela Medeiros",
-        "E. Gary Gygax",
-        "Dave Arneson"
-      ],
-      "titles": [
-        "Dungeons and Dragons",
-        "Ravenloft: The Horrors Within",
-        "World of Warcraft"
-      ]
-    },
-    "keywords": [
-      "Sorrow Knight subclass",
-      "Dungeons and Dragons Sorrow Knight",
-      "D and D Beyond Drops",
-      "Sorrow Knight buff"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/dungeons-and-dragons-ramya-vasavadan-darklord-ravenloft-the-horrors-within-camille-alquier.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Dungeons and Dragons 2026 Subclass Sorrow Knight Receives Official Buff",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 06:01:18 GMT"
-  },
-  "fc1478": {
-    "id": "fc1478",
-    "type": "news",
-    "headline": "Dune: Part Three Holds Steady on Day 6 at the Indian Box Office",
-    "dek": "Dune: Part Three maintained its weekday momentum in India, adding ₹2.5 crore net on its sixth day to bring its total past the ₹31 crore mark.",
-    "entities": {
-      "people": [],
-      "titles": [
-        "Dune: Part Three"
-      ]
-    },
-    "keywords": [
-      "Dune Part Three India collection",
-      "Dune Part Three Day 6",
-      "Dune Part Three box office",
-      "Dune: Part Three",
-      "Dune"
-    ],
-    "images": [],
-    "published": "2026-12-24T11:23:52.442+05:30"
-  },
-  "2zj7ch": {
-    "id": "2zj7ch",
-    "type": "news",
-    "headline": "Karan Johar Revisits CarryMinati Defamation Dispute on Koffee With Karan 9",
-    "dek": "Filmmaker Karan Johar opens up about his legal battle with YouTuber CarryMinati on Koffee With Karan Season 9, explaining his objections to insult comedy and warning of future court action.",
-    "entities": {
-      "people": [
-        "Karan Johar",
-        "CarryMinati",
-        "Ajey Nagar",
-        "Samay Raina",
-        "Deepak Char",
-        "Pandurang Bhosale"
-      ],
-      "titles": [
-        "Koffee With Karan",
-        "Coffee with Jalan"
-      ]
-    },
-    "keywords": [
-      "Koffee With Karan 9",
-      "Karan Johar CarryMinati",
-      "Coffee with Jalan",
-      "Ajey Nagar defamation suit"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156718057,thumbsize-204728,width-1280,height-720,resizemode-75/156718057.jpg",
-        "caption": "Karan Johar Revisits CarryMinati Defamation Dispute on Koffee With Karan 9",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-24T05:51:47Z"
-  },
-  "106oyfx": {
-    "id": "106oyfx",
-    "type": "news",
-    "headline": "Aryan Khan Makes Surprise Cameo in Shah Rukh Khan's King, Sparking Sequel Speculation",
-    "dek": "A leaked end-credit sequence from Shah Rukh Khan's new action film King reveals a surprise appearance by his son Aryan Khan, driving fans into a frenzy and triggering rumors of a potential sequel.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Aryan Khan"
-      ],
-      "titles": [
-        "King",
-        "Dunki",
-        "King 2"
-      ]
-    },
-    "keywords": [
-      "King Aryan Khan cameo",
-      "Shah Rukh Khan King movie",
-      "Aryan Khan acting debut",
-      "Will there be King 2"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-24t105004-129-34971798089619.jpg",
-        "caption": "Aryan Khan Makes Surprise Cameo in Shah Rukh Khan's King, Sparking Sequel Speculation",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 11:09:46 +0530"
   },
   "125mnkt": {
     "id": "125mnkt",
