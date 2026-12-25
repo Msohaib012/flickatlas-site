@@ -1,8 +1,875 @@
 {
  "source": "google-rss",
- "checked_at": "2026-12-25T13:00:53.865254Z",
+ "checked_at": "2026-12-25T14:01:21.778495Z",
  "status": "ok",
  "items": [
+  {
+   "q": "fox news politics",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-25T13:40:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Trump says he’ll sign bill restricting export of advanced chips",
+     "url": "https://edition.cnn.com/2026/12/24/politics/trump-chip-bill"
+    },
+    {
+     "title": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/m-going-sign-trump-folds-121715542.html"
+    },
+    {
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+     "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+    }
+   ]
+  },
+  {
+   "q": "eviction",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-12-25T13:40:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Detroit narrows access to free eviction lawyers as funding falls short",
+     "url": "https://www.freep.com/story/news/local/michigan/detroit/2026/12/25/detroit-adds-restrictions-to-get-free-legal-help-during-an-eviction/93351527007/"
+    },
+    {
+     "title": "🏠 Rights? Whose rights?",
+     "url": "https://outliermedia.org/newsletter/rights-whose-rights/"
+    },
+    {
+     "title": "Detroit narrows access to free eviction lawyers as funding falls short",
+     "url": "https://outliermedia.org/detroit-eviction-help-lawyers-right-to-counsel/"
+    }
+   ]
+  },
+  {
+   "q": "hank williams jr fan prayers",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-25T13:30:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Prayers pouring in for country music legend Hank Williams Jr. Here’s why",
+     "url": "https://www.pennlive.com/entertainment/2026/12/prayers-pouring-in-for-country-music-legend-hank-williams-jr-heres-why.html"
+    },
+    {
+     "title": "Walter Richard Willey Obituary Dec 16, 2026",
+     "url": "https://www.mcmillanmortuary.com/obituaries/walter-willey"
+    },
+    {
+     "title": "Hank Williams Jr. Mourns the Death of a Man Who Once Saved His Life",
+     "url": "https://tasteofcountry.com/hank-williams-jr-mourns-friend-death-ajax-peak-fall/"
+    }
+   ]
+  },
+  {
+   "q": "flash flooding",
+   "traffic": "500000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-25T13:30:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
+     "url": "https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record"
+    },
+    {
+     "title": "Peak Christmas travel disrupted by storm systems on each coast",
+     "url": "https://weather.com/2026/12/25/travel/christmas-travel-forecast-storm"
+    },
+    {
+     "title": "Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide",
+     "url": "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm"
+    }
+   ]
+  },
+  {
+   "q": "the hacker news",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-25T13:30:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+     "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    },
+    {
+     "title": "Lazarus Rewrites BLINDINGCAN Backdoor, Targets Chrome and Edge Passwords",
+     "url": "https://sqmagazine.co.uk/lazarus-blindingcan-backdoor-chrome-edge-passwords/"
+    },
+    {
+     "title": "Lazarus Group deploys rewritten BLINDINGCAN backdoor against target in Japan",
+     "url": "https://cryptonews.net/news/security/33947689/"
+    }
+   ]
+  },
+  {
+   "q": "nfl games today",
+   "traffic": "20000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-25T13:20:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
+     "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+     "title": "Tailgate forecast: Christmas NFL games and college bowl games",
+     "url": "https://weather.com/2026/12/25/sports-recreation/christmas-nfl-bowl-games-tailgate-forecast"
+    },
+    {
+     "title": "Week 16 Naughty or Nice List: Start Jordan Love and Emanuel Wilson on Christmas",
+     "url": "https://www.nbcsports.com/fantasy/football/news/week-16-naughty-or-nice-list-start-jordan-love-and-emanuel-wilson-on-christmas"
+    }
+   ]
+  },
+  {
+   "q": "russia serbia",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-25T13:20:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+    },
+    {
+     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+     "url": "https://apnews.com/article/trump-serbia-explosions-russia-sabotage-drones-583b23ec4ef260ee358d07103f3134a4"
+    },
+    {
+     "title": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, sources say",
+     "url": "https://www.nbcnews.com/world/europe/russian-sabotage-suspected-deadly-blasts-serbian-explosives-plant-sour-rcna616224"
+    }
+   ]
+  },
+  {
+   "q": "is giant eagle open on christmas",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-25T13:20:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Are grocery stores open? Acme, ALDI, Giant Eagle adjust Christmas Eve hours",
+     "url": "https://www.beaconjournal.com/story/grocery/shopping/2026/12/24/acme-aldi-giant-eagle-grocery-store-hours-christmas-eve-akron-area/93362713007/"
+    },
+    {
+     "title": "Summit County Grocers Change Christmas Eve Hours",
+     "url": "https://beritajejaring.co.id/en/summit-grocers-christmas-hours"
+    },
+    {
+     "title": "These stores and restaurants will be open on Christmas Day 2026",
+     "url": "https://www.wusa9.com/article/news/nation-world/stores-restaurants-open-christmas-day-2026/507-53d5dd8a-76c1-4f02-944f-99a390261b15"
+    }
+   ]
+  },
+  {
+   "q": "is price chopper open on christmas day",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-12-25T13:20:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Forgot an ingredient? These Iowa grocery stores open Christmas Day",
+     "url": "https://www.desmoinesregister.com/story/grocery/stores/2026/12/25/grocery-stores-open-on-christmas-day-in-des-moines-iowa-hyvee-walmart/93374343007/"
+    },
+    {
+     "title": "Amana Colonies sees more shoppers amid record warmth, little snow",
+     "url": "https://www.kcrg.com/2026/12/24/amana-colonies-sees-more-shoppers-amid-record-warmth-little-snow/"
+    },
+    {
+     "title": "Forgot an ingredient? These Iowa grocery stores open Christmas Day",
+     "url": "https://shopping.yahoo.com/home-garden/kitchen/articles/forgot-ingredient-iowa-grocery-stores-110343949.html"
+    }
+   ]
+  },
+  {
+   "q": "manny manuel",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-25T13:10:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Manny Manuel irá a juicio tras arresto por conducir bajo los efectos del alcohol en Puerto Rico",
+     "url": "https://www.telemundo.com/shows/al-rojo-vivo/famosos/video/manny-manuel-ira-a-juicio-tras-arresto-por-conducir-bajo-los-efectos-del-alcohol-en-puerto-rico-tmvo13257525"
+    },
+    {
+     "title": "Causa para juicio contra Manny Manuel por conducir en estado de embriaguez",
+     "url": "https://www.primerahora.com/noticias/policia-tribunales/notas/causa-para-juicio-contra-manny-manuel-por-conducir-en-estado-de-embriaguez/"
+    },
+    {
+     "title": "Hallan causa para arresto contra Manny Manuel por conducir ebrio",
+     "url": "https://www.telemundopr.com/entretenimiento/hallan-causa-para-arresto-contra-manny-manuel-por-conducir-ebrio/2872086/"
+    }
+   ]
+  },
+  {
+   "q": "നിതിന് ഗഡ്കരി",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-25T13:30:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "ഇനി വാഹനം നിർത്താതെയുള്ള ടോൾ; ആറ് മാസത്തിനുള്ള രാജ്യമെങ്ങും-മന്ത്രി നിതിൻ ഗഡ്കരി | രാജ്യത്ത് ടോള്‍ പ്ലാസകളില്‍ നിര്‍ത്താതെ വാഹനങ്ങള്‍ പോകാം; പുതിയ ഉപഗ്രഹ സംവിധാനവുമായി കേന്ദ്രസര്‍ക്ക",
+     "url": "https://www.mathrubhumi.com/auto/news/satellite-toll-system-india-nithin-gadkari-taylnyvv"
+    },
+    {
+     "title": "ബാരിയർ രഹിത ടോളിൽ നിന്ന് രക്ഷപ്പെടാൻ നമ്പർ പ്ലേറ്റിൽ ചാണകം; തട്ടിപ്പ് പിടികൂടാൻ Al !",
+     "url": "https://www.manoramanews.com/india/latest/2026/12/24/cow-dung-number-plates-toll-evasion-ai-barrier-free-toll-plazas.html"
+    },
+    {
+     "title": "‘ബ്രേക്ക് ചവിട്ടേണ്ട, 80 കിലോമീറ്റർ വേഗത്തിൽ ടോൾ കടക്കാം’, ഫാസ്ടാഗിൽ പണമില്ലെങ്കിൽ നോട്ടീസ്; ആറ് മാസത്തിനകം രാജ്യമെങ്ങും നടപ്പിലാക്കും",
+     "url": "https://www.southlive.in/no-need-to-hit-the-brakes-you-can-pass-through-the-toll-plaza-at-80-km-h-if-there-are-insufficient-funds-in-your-fastag-you-will-receive-a-notice/"
+    }
+   ]
+  },
+  {
+   "q": "bajaj pulsar 220f 2027 launch",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-25T13:30:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Next Gen Bajaj Pulsar 220F Launch In Early 2027 - TFT, Maps, USD",
+     "url": "https://www.rushlane.com/next-gen-bajaj-pulsar-220f-launch-in-early-2027-tft-maps-usd-12563976.html"
+    },
+    {
+     "title": "SCOOP! New Bajaj Pulsar 220F to launch in early 2027",
+     "url": "https://www.autocarindia.com/bike-news/scoop-new-bajaj-pulsar-220f-to-launch-in-early-2027-441686"
+    },
+    {
+     "title": "New-Gen Bajaj Pulsar 220F India Launch in Q1 2027",
+     "url": "https://bikeadvice.in/new-gen-bajaj-pulsar-220f-india-launch-in-q1-2027/"
+    }
+   ]
+  },
+  {
+   "q": "भगवंत मान",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-25T13:30:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "पीएम मोदी का किसानों को नमन, पंजाब में AAP ने जारी की सभी 117 उम्मीदवारों की लिस्ट",
+     "url": "https://www.aajtak.in/india/news/video/pm-modi-pays-tribute-to-farmers-on-chaudhary-charan-singh-jayanti-aap-releases-punjab-candidate-list-and-other-top-headlines-ytvd-2729223-2026-12-23"
+    },
+    {
+     "title": "फिरोजपुर में AAP के चारों विधायकों के टिकट कटे: शहरी-ग्रामीण सीटों पर नए चेहरे उतारे, 2 चेयरमैन को टिकट",
+     "url": "https://www.bhaskar.com/local/punjab/firozpur/news/ferozepur-aap-assembly-election-candidates-list-sharminder-khinda-140081822.html"
+    },
+    {
+     "title": "टिकट मिलने के बाद फिरोजपुर पहुंचे शामिंदर सिंह खिंडा, चुनावी कार्यालय का किया उद्घघाटन",
+     "url": "https://www.amarujala.com/video/punjab/chandigarh-punjab/video-shaminder-singh-khinda-reached-ferozepur-after-receiving-the-ticket-2026-12-24"
+    }
+   ]
+  },
+  {
+   "q": "multibagger stock",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-25T13:20:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Multibagger rewards: 93 stocks more than double in 2026 even as Sensex, Nifty struggle to swing into green",
+     "url": "https://m.economictimes.com/markets/stocks/news/multibagger-rewards-93-stocks-more-than-double-in-2026-even-as-sensex-nifty-struggle-to-swing-into-green-whats-ahead-in-2027/articleshow/137032702.cms"
+    },
+    {
+     "title": "NSE 500 gains just 1% in 2026, but these large, mid & smallcap stocks gain up to 415% – Full list",
+     "url": "https://www.zeebiz.com/market-news/news-nse-500-gains-just-1-in-2026-but-these-large-mid-small-cap-stocks-gain-up-to-415-full-list-407551"
+    },
+    {
+     "title": "Multibagger count climbs to 215 in 2026 even as 64% of stocks remain in red",
+     "url": "https://www.moneycontrol.com/news/business/markets/multibagger-count-climbs-to-215-in-2026-even-as-64-of-stocks-remain-in-red-14108464.html"
+    }
+   ]
+  },
+  {
+   "q": "arjun erigaisi",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-25T13:10:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "FIDE World Rapid and Blitz Championships 2026: All you need to know, schedule, Indians in action, live streaming info",
+     "url": "https://sportstar.thehindu.com/chess/fide-rapid-blitz-2026-schedule-indians-in-action-live-streaming-when-where-all-the-information/article71856323.ece"
+    },
+    {
+     "title": "Indian Chess Contingent Poised For World Rapid And Blitz Championships",
+     "url": "https://www.rediff.com/sports/report/indian-chess-stars-aim-for-redemption-at-world-rapid-and-blitz/20261225.htm"
+    },
+    {
+     "title": "FIDE World Rapid and Blitz Chess Championship: Arjun Erigaisi’s time has come; what about Nihal Sarin and",
+     "url": "https://timesofindia.indiatimes.com/sports/chess/fide-world-rapid-and-blitz-chess-championship-arjun-erigaisis-time-has-come-what-about-nihal-sarin-and-praggnanandhaa/articleshow/137038442.cms"
+    }
+   ]
+  },
+  {
+   "q": "दिल्ली मेट्रो",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-25T13:00:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "दिल्ली मेट्रो के 24 साल : 30 लाख KM सफर, फूलों से सजकर दौड़ी पहली ट्रेन 'TS#01'; ताजा हुईं 2002 की यादें",
+     "url": "https://www.jagran.com/delhi/new-delhi-city-delhi-metro-completes-24-years-dmrc-operates-firstever-train-again-from-shahdara-to-tis-hazari-40481037.html"
+    },
+    {
+     "title": "परिवहन: आज ही कश्मीरी गेट से शुरू हुआ था दिल्ली मेट्रो का सफर, अब रोजाना 4.3 लाख लोग करते हैं इससे यात्रा",
+     "url": "https://www.amarujala.com/delhi-ncr/the-delhi-metro-journey-began-today-from-kashmiri-gate-2026-12-25"
+    },
+    {
+     "title": "मेट्रो या DTC... किस पब्लिक ट्रांसपोर्ट से सबसे ज्यादा ट्रैवल करते हैं दिल्ली वाले?",
+     "url": "https://www.aajtak.in/information/story/delhi-most-used-public-transport-metro-vs-dtc-bus-daily-passengers-2026-tstsd-dskc-2728345-2026-12-22"
+    }
+   ]
+  },
+  {
+   "q": "npci dbt",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-25T13:00:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "The key to self-reliance in the hands of half the population",
+     "url": "https://www.newindianexpress.com/express-connect/2026/Dec/23/the-key-to-self-reliance-in-the-hands-of-half-the-population"
+    },
+    {
+     "title": "Over 3.25 crore women have applied for CM Kamal: UP government",
+     "url": "https://government.economictimes.indiatimes.com/news/governance/over-3-25-crore-women-have-applied-for-cm-kamal-up-government/137011569"
+    },
+    {
+     "title": "Daily Uttar Pradesh Current Affairs for UPPSC Exam (25-12-2026)",
+     "url": "https://www.drishtiias.com/statepcs/25-12-2026/uttar-pradesh"
+    }
+   ]
+  },
+  {
+   "q": "শুভেন্দু অধিকারী",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-25T13:00:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "CM Suvendu Adhikari: ... ২ হাজার ৯০০ টাকা করে অ্যাকাউন্টে পাঠিয়েছি, বড়দিনে জরুরি ঘোষণা মুখ্যমন্ত্রীর,",
+     "url": "https://bengali.abplive.com/district/cm-suvendu-adhikari-on-potteto-farmers-around-money-transfer-information-on-agriculture-breaking-news-1203083"
+    },
+    {
+     "title": "‘ধর্ষক-খুনি-মাফিয়াদের ধ্বংস করেছে বিজেপি’, মুখ্যমন্ত্রীর হুঙ্কার! ‘মা-বোনেদের উপর আঙুল তুললেই ভেঙে ফেলা হবে’, বললেন শুভেন্দু",
+     "url": "https://bartamanpatrika.com/news/the-bjp-has-wiped-out-rapists-murderers-and-the-mafia-declares-the-chief-minister-suvendu-adhikari"
+    },
+    {
+     "title": "পশ্চিমবঙ্গের কৃষকদের জন্য দারুন খবর, ২৫ ডিসেম্বর থেকেই চালু হচ্ছে ‘অটল কৃষক সম্মান নিধি’ প্রকল্প",
+     "url": "https://www.aajkaal.in/west-bengal/great-news-for-farmers-in-west-bengal-the-atal-krishak-samman-nidhi-scheme-is-set-to-launch-on-december-25th-2026-525280"
+    }
+   ]
+  },
+  {
+   "q": "హోండా యాక్టివా",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-25T13:00:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Honda Activa 7G: బ్లూటూత్‌తో హోండా యాక్టివా 7G వచ్చేస్తోంది.. లాంచ్ ఎప్పుడంటే?",
+     "url": "https://vaartha.com/business/honda-activa-7g-launch-date-expected-price-features-specs/824572/"
+    },
+    {
+     "title": "హోండా యాక్టివా లవర్స్ కు గుడ్ న్యూస్.. 2027లో ABS ఫీచర్‌తో కొత్త స్కూటర్లు!",
+     "url": "https://www.bigtvlive.com/auto/honda-activa-110-125-to-get-abs-in-2027-heres-what-we-know.html"
+    },
+    {
+     "title": "హోండా యాక్టివా 7G (Honda Activa 7G) లాంచ్ తేదీ, ధర, ఫీచర్లు",
+     "url": "https://motoroctane.com/te/honda/activa-7g"
+    }
+   ]
+  },
+  {
+   "q": "ಚಿನ್ನ",
+   "traffic": "5000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-25T12:50:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "ಚಿನ್ನದ ಬೆಲೆ ಸತತ 3ನೇ ದಿನ ಏರಿಕೆ : ಕ್ರಿಸ್‌ಮಸ್ ದಿನ ಬೆಂಗಳೂರಿನಲ್ಲಿ 10 ಗ್ರಾಂ ಬಂಗಾರದ ರೇಟ್ ಎಷ್ಟಿದೆ?",
+     "url": "https://kannada.economictimes.com/markets/gold-silver-rate/bengaluru-gold-surge-third-straight-day-christmas-2026-rates/articleshow/137033394.cms"
+    },
+    {
+     "title": "silver price drop | ನವದೆಹಲಿ: 14 ತಿಂಗಳ ಕನಿಷ್ಠ ಮಟ್ಟಕ್ಕೆ ಇಳಿದ ಬೆಳ್ಳಿ ದರ",
+     "url": "https://www.prajavani.net/business/commerce-news/delhi-silver-price-drops-to-14-month-low-4482757"
+    },
+    {
+     "title": "GOLD RATES: ಕ್ರಿಸ್ಮಸ್ ದಿನವೇ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ ಏರಿಕೆ – ಇಲ್ಲಿದೆ ಇಂದಿನ ದರಪಟ್ಟಿ!",
+     "url": "https://kannadanewsnow.com/news.php?title=gold-rates-gold-silver-prices-rise-on-christmas-day-here-is-todays-price-list"
+    }
+   ]
+  },
+  {
+   "q": "bbc radio 1",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-25T13:40:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Going Home with Vick, Katie and Jamie on Radio 1",
+     "url": "https://www.bbc.co.uk/programmes/articles/1F1Z36WNCtDWMZqJTb1QTFm/jan-slam-2027-amazing-prizes-to-be-won-throughout-january"
+    },
+    {
+     "title": "Meet BBC Radio 1's new rising Scots talent taking over airwaves on Boxing Day",
+     "url": "https://www.thescottishsun.co.uk/tvandshowbiz/17240039/bbc-radio-one-meghan-mckee-scottish-presenter/"
+    },
+    {
+     "title": "Doncaster presenter to host BBC Radio 1’s Life Hacks show",
+     "url": "https://www.doncasterfreepress.co.uk/news/doncaster-presenter-to-host-bbc-radio-1s-life-hacks-show-9522395"
+    }
+   ]
+  },
+  {
+   "q": "china",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-25T13:40:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
+    },
+    {
+     "title": "China threatens ‘resolute countermeasures’ and ‘chaos’ if Trump signs sweeping new US AI chip bill",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/china-trump-nvidia-ai-chip-b3108403.html"
+    },
+    {
+     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+    }
+   ]
+  },
+  {
+   "q": "boxing day sales 2026",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-25T13:30:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Best VPN deal: Proton VPN Plus is 70% off",
+     "url": "https://mashable.com/tech/dec-21-proton-vpn-plus-two-year-plan-deal"
+    },
+    {
+     "title": "Proton VPN Boxing Day sale 2026: grab 70% off VPN Plus for just $2.99 a month",
+     "url": "https://cybernews.com/vpn-news/proton-vpn-boxing-day-sale-2026-grab-70-off-vpn-plus-for-just-2-99-a-month/"
+    },
+    {
+     "title": "Proton VPN Plus has you covered with 70% off a 2-year plan — save $168 this Christmas",
+     "url": "https://tech.yahoo.com/vpn/deals/articles/proton-vpn-plus-covered-70-100000587.html"
+    }
+   ]
+  },
+  {
+   "q": "is wetherspoons open on christmas day",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-25T13:30:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Wetherspoons opening hours for 40 Scots pubs serving booze today",
+     "url": "https://www.thescottishsun.co.uk/money/17242523/wetherspoons-opening-hours-scots-pubs/"
+    },
+    {
+     "title": "Wetherspoons opening hours for the 650 pubs serving booze TODAY",
+     "url": "https://www.thesun.co.uk/money/41205494/wetherspoons-pub-opening-hours/"
+    },
+    {
+     "title": "The seven North Staffordshire JD Wetherspoon pubs open on Christmas Day 2026",
+     "url": "https://uk.news.yahoo.com/seven-north-staffordshire-jd-wetherspoon-154150057.html"
+    }
+   ]
+  },
+  {
+   "q": "landlord",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-25T13:20:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Sheikh Mohammed issues new laws governing Dubai rental disputes, landlord-tenant relations",
+     "url": "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995"
+    },
+    {
+     "title": "Landlords must give tenants three-month eviction notice under new Dubai law",
+     "url": "https://www.arabianbusiness.com/business/landlords-must-give-tenants-three-month-eviction-notice-under-new-dubai-law"
+    },
+    {
+     "title": "Dubai mandates lease registration, shifts rental disputes to judges under new laws",
+     "url": "https://www.khaleejtimes.com/uae/dubai-rental-laws-registered-leases-3-month-eviction-notices"
+    }
+   ]
+  },
+  {
+   "q": "george clooney",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-25T13:20:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "George Clooney and Wife Amal Face ‘Stress,’ Marriage ‘Strain’ Amid Her Latest Career Move",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/george-clooney-wife-amal-face-140019084.html"
+    },
+    {
+     "title": "Are George and Amal Clooney facing issues with their marriage? Here's what we know",
+     "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/are-george-and-amal-clooney-facing-issues-with-their-marriage-heres-what-we-know/articleshow/137031368.cms"
+    },
+    {
+     "title": "George Clooney's heist film returns to theaters for its 25th anniversary ahead of a long-awaited franchise sequel",
+     "url": "https://3dvf.com/en/25-years-ago-this-month-this-george-clooney-film-opened-in-us-theaters-and-now-returns-ahead-of-a-se/"
+    }
+   ]
+  },
+  {
+   "q": "what time is the baddies on christmas day",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-25T12:50:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Meet The Baddies voice cast and find out everything you need to know about the Julia Donaldson and Axel Scheffler adaptation",
+     "url": "https://www.bbc.co.uk/mediacentre/articles/2026/the-baddies"
+    },
+    {
+     "title": "Gavin and Stacey stars reunite for BBC Christmas Day special",
+     "url": "https://www.glasgowtimes.co.uk/entertainment/tv_radio/26784012.bbc-baddies-gavin-stacey-stars-lead-christmas-day-animation/"
+    },
+    {
+     "title": "The Baddies on BBC: What time it's on, cast and famous voices behind the characters",
+     "url": "https://uk.news.yahoo.com/baddies-bbc-time-cast-famous-070000287.html"
+    }
+   ]
+  },
+  {
+   "q": "jb gill",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-25T12:40:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Strictly Come Dancing Christmas Special 2026 celebrities and pro dancers tease fun, festive, sparkly ballroom spectacular",
+     "url": "https://www.bbc.co.uk/mediacentre/mediapacks/strictly-come-dancing-christmas-2026-celebrities"
+    },
+    {
+     "title": "Lewis Cope opens up about balancing hard work and fun for the 'Strictly Come Dancing' 2026 Christmas Special",
+     "url": "https://entertainment-focus.com/2026/12/24/lewis-cope-opens-up-about-balancing-hard-work-and-fun-for-the-strictly-come-dancing-2026-christmas-special/"
+    },
+    {
+     "title": "Picks Of The Day: Friday 25th December 2026, what to watch today",
+     "url": "https://www.tvzoneuk.com/post/picksoftheday-fri25dec26"
+    }
+   ]
+  },
+  {
+   "q": "victoria secret",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-25T12:40:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "UPDATE: Chattanooga police investigating Hamilton Place Mall fight; say behavior is ‘unacceptable’",
+     "url": "https://www.local3news.com/local-news/update-chattanooga-police-investigating-hamilton-place-mall-fight-say-behavior-is-unacceptable/article_f42d2e8b-ac3a-48bb-b71c-aee3b68d326f.html"
+    },
+    {
+     "title": "CPD continues investigation into Hamilton Place fight, works to hold suspects accountable",
+     "url": "https://newschannel9.com/news/local/chattanooga-police-respond-to-fight-involving-multiple-women-at-hamilton-place"
+    },
+    {
+     "title": "Viral mall brawl in Chattanooga results in lifetime bans from property",
+     "url": "https://www.wsmv.com/2026/12/23/viral-mall-brawl-chattanooga-results-lifetime-bans-property/"
+    }
+   ]
+  },
+  {
+   "q": "films to watch on tv",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-25T12:40:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Fatherland to Obsession: the seven best films to watch on TV this week",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week"
+    },
+    {
+     "title": "Polished by the Years",
+     "url": "https://www.nybooks.com/articles/2027/01/14/polished-by-the-years-fatherland-pawlikowski/"
+    },
+    {
+     "title": "Helena IR movie review of 'Fatherland': Embers still glow in post-war German memories",
+     "url": "https://helenair.com/life-entertainment/local/movies-tv/article_51dee662-db12-4a64-8214-65829b24b1ef.html"
+    }
+   ]
+  },
+  {
+   "q": "seed",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-25T13:10:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Bills-Broncos score predictions: Why our experts like Buffalo to close in on No. 1 seed - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7881139/2026/12/25/bills-broncos-stakeaways-result-score/"
+    },
+    {
+     "title": "Bills vs. Broncos prediction, odds, time: 2026 NFL Christmas Day picks from proven model",
+     "url": "https://www.cbssports.com/betting/news/bills-broncos-prediction-odds-time-2026-nfl-christmas-day-picks-bets/"
+    },
+    {
+     "title": "Buffalo Bills Christmas game weather: Snow hits Buffalo, but what's the forecast in Denver?",
+     "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/25/bills-broncos-weather-forecast-christmas-2026/93376673007/"
+    }
+   ]
+  },
+  {
+   "q": "h&m",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-25T13:00:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": []
+  },
+  {
+   "q": "christmas snowfall in australia",
+   "traffic": "2000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-25T12:30:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+     "url": "https://www.bbc.com/news/videos/cm799zrlxxx2o"
+    },
+    {
+     "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+     "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer"
+    },
+    {
+     "title": "Dreams of a white Christmas as snow blankets parts of NSW",
+     "url": "https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266"
+    }
+   ]
+  },
+  {
+   "q": "wildfires christchurch",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-25T12:00:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Christchurch and Selwyn under local state of emergency, as fires still uncontrolled",
+     "url": "https://www.rnz.co.nz/news/emergencies/3351371/christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled"
+    },
+    {
+     "title": "'Like the apocalypse': Canterbury blaze grows to 2900ha",
+     "url": "https://www.1news.co.nz/2026/12/25/like-the-apocalypse-canterbury-blaze-grows-to-2900ha/"
+    },
+    {
+     "title": "Hundreds spend Christmas evacuated from homes amid one of biggest wildfires in Canterbury’s history",
+     "url": "https://www.thepress.co.nz/nz-news/361140695/west-melton-residents-evacuated-christmas-morning-firefighters-tackle-uncontrolled-blaze"
+    }
+   ]
+  },
+  {
+   "q": "universal",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-25T11:50:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Emergency on Incredible Hulk Coaster at Universal Studios ends with death",
+     "url": "https://www.clickorlando.com/news/local/2026/12/23/emergency-on-incredible-hulk-coaster-at-universal-studios-ends-with-death/"
+    },
+    {
+     "title": "Man dies from medical emergency after riding Universal Orlando’s Incredible Hulk roller coaster",
+     "url": "https://www.yahoo.com/news/us/article/man-dies-from-medical-emergency-after-riding-universal-orlandos-incredible-hulk-roller-coaster-170030104.html"
+    },
+    {
+     "title": "Universal Orlando addresses death of guest who rode The Incredible Hulk Coaster",
+     "url": "https://www.wesh.com/article/islands-of-adventure-hulk-coaster-incident/74785292"
+    }
+   ]
+  },
+  {
+   "q": "sunday",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-25T11:50:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "UK and Ireland Christmas Outlook",
+     "url": "https://www.surfline.com/surf-news/uk-and-ireland-christmas-outlook/2zLsMWR1YUIGthiTOWuDQg"
+    },
+    {
+     "title": "FIRST ALERT: Christmas is cold, then rain chances return Sunday",
+     "url": "https://www.wistv.com/2026/12/25/first-alert-christmas-is-cold-then-rain-chances-return-sunday/"
+    },
+    {
+     "title": "Vanessa's Forecast: Windy to Start Off Christmas Week",
+     "url": "https://www.ktnv.com/weather/vanessas-forecast-windy-to-start-off-christmas-week"
+    }
+   ]
+  },
+  {
+   "q": "claudia schiffer",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-25T11:40:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Claudia Schiffer's Daughter Clementine Has Grown Up To Be Stunning Like Her Model Mom",
+     "url": "https://www.nickiswift.com/2341112/claudia-schiffer-daughter-clementine-vaughn-stunning-like-model-mom/"
+    },
+    {
+     "title": "Claudia Schiffer makes rare public appearance with lookalike daughter Cosima at soccer game",
+     "url": "https://www.hellomagazine.com/us/942527/claudia-schiffer-rare-public-appearance-with-lookalike-daughter-cosima-16/"
+    },
+    {
+     "title": "Claudia Schiffer, 56, and Lookalike Daughter Cosima, 16, Have a Rare Mother-Daughter Outing",
+     "url": "https://www.instyle.com/claudia-schiffer-daughter-cosima-outing-12402745"
+    }
+   ]
+  },
+  {
+   "q": "when is boxing day",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-25T11:40:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Aussies set to spend big in Boxing Day blitz",
+     "url": "https://au.finance.yahoo.com/news/aussies-set-spend-big-boxing-041003368.html"
+    },
+    {
+     "title": "Boxing Day a chance to relax or snap up a bargain",
+     "url": "https://thewest.com.au/opinion/editorials/editorial-its-a-day-to-really-relax-or-snap-up-a-bargain--c-23336913"
+    },
+    {
+     "title": "Retail faces double-edged sword ahead of Boxing Day sales",
+     "url": "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444"
+    }
+   ]
+  },
+  {
+   "q": "nike shoes",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-25T11:30:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "The Nike Wemby 1 Totality Releases Fall 2027",
+     "url": "https://sneakernews.com/2026/12/22/nike-victor-wembanyama-signature-shoe-wemby-1-totality-fall-2027/"
+    },
+    {
+     "title": "Nike Wemby 1 Totality, Victor Wembanyama’s First Signature Shoe, Releases Fall 2027",
+     "url": "https://justfreshkicks.com/nike-wemby-1-totality-jf7680-001/"
+    },
+    {
+     "title": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
+     "url": "https://www.espn.com.au/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal"
+    }
+   ]
+  },
+  {
+   "q": "qantas christmas flight cancellations",
+   "traffic": "1000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-25T11:00:00Z",
+   "observed_at": "2026-12-25T14:01:21.778495Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "At least 50 Qantas domestic flights cancelled on Christmas Eve",
+     "url": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958"
+    },
+    {
+     "title": "Christmas plans in chaos as more flights axed",
+     "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d"
+    },
+    {
+     "title": "Travellers disrupted as more Qantas flights axed amid pilots’ strike",
+     "url": "https://www.theaustralian.com.au/nation/more-qantas-flights-scrapped-across-melbourne-and-brisbane-as-pilot-industrial-action-continues/news-story/188d7c77e8fd8926e60cbbf77342ce62"
+    }
+   ]
+  },
   {
    "q": "apple iphone update security",
    "traffic": "2000+",
@@ -444,72 +1311,6 @@
    ]
   },
   {
-   "q": "jb gill",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-25T12:40:00Z",
-   "observed_at": "2026-12-25T13:00:53.865254Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Strictly Come Dancing Christmas Special 2026 celebrities and pro dancers tease fun, festive, sparkly ballroom spectacular",
-     "url": "https://www.bbc.co.uk/mediacentre/mediapacks/strictly-come-dancing-christmas-2026-celebrities"
-    },
-    {
-     "title": "Lewis Cope opens up about balancing hard work and fun for the 'Strictly Come Dancing' 2026 Christmas Special",
-     "url": "https://entertainment-focus.com/2026/12/24/lewis-cope-opens-up-about-balancing-hard-work-and-fun-for-the-strictly-come-dancing-2026-christmas-special/"
-    },
-    {
-     "title": "Picks Of The Day: Friday 25th December 2026, what to watch today",
-     "url": "https://www.tvzoneuk.com/post/picksoftheday-fri25dec26"
-    }
-   ]
-  },
-  {
-   "q": "victoria secret",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-25T12:40:00Z",
-   "observed_at": "2026-12-25T13:00:53.865254Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "UPDATE: Chattanooga police investigating Hamilton Place Mall fight; say behavior is ‘unacceptable’",
-     "url": "https://www.local3news.com/local-news/update-chattanooga-police-investigating-hamilton-place-mall-fight-say-behavior-is-unacceptable/article_f42d2e8b-ac3a-48bb-b71c-aee3b68d326f.html"
-    },
-    {
-     "title": "Viral mall brawl in Chattanooga results in lifetime bans from property",
-     "url": "https://www.wsmv.com/2026/12/23/viral-mall-brawl-chattanooga-results-lifetime-bans-property/"
-    },
-    {
-     "title": "CPD continues investigation into Hamilton Place fight, works to hold suspects accountable",
-     "url": "https://newschannel9.com/news/local/chattanooga-police-respond-to-fight-involving-multiple-women-at-hamilton-place"
-    }
-   ]
-  },
-  {
-   "q": "films to watch on tv",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-25T12:40:00Z",
-   "observed_at": "2026-12-25T13:00:53.865254Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Fatherland to Obsession: the seven best films to watch on TV this week",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week"
-    },
-    {
-     "title": "The 12 streams of Christmas – it’s the best TV shows to binge this break",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/best-tv-shows-christmas-streaming"
-    },
-    {
-     "title": "“An Iconic Sitcom Character Returns”: The 13 Best BBC Shows to Watch This Christmas",
-     "url": "https://www.esquire.com/uk/culture/tv/a74759270/bbc-christmas-2026/"
-    }
-   ]
-  },
-  {
    "q": "steel and sons cup final 2026",
    "traffic": "100+",
    "geo": "GB",
@@ -660,160 +1461,6 @@
     {
      "title": "“We Had to Go Crazy”: ‘Emily in Paris’’s Costume Designer on the Show’s Grand Finale",
      "url": "https://www.vogue.com/article/emily-in-paris-season-six-costumes"
-    }
-   ]
-  },
-  {
-   "q": "christmas snowfall in australia",
-   "traffic": "2000+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T12:30:00Z",
-   "observed_at": "2026-12-25T13:00:53.865254Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-     "url": "https://www.bbc.com/news/videos/cm799zrlxxx2o"
-    },
-    {
-     "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-     "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer"
-    },
-    {
-     "title": "Dreams of a white Christmas as snow blankets parts of NSW",
-     "url": "https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266"
-    }
-   ]
-  },
-  {
-   "q": "wildfires christchurch",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T12:00:00Z",
-   "observed_at": "2026-12-25T13:00:53.865254Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Live: Christchurch and Selwyn under local state of emergency, as fires still uncontrolled",
-     "url": "https://www.rnz.co.nz/news/emergencies/3351371/live-christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled"
-    },
-    {
-     "title": "Minister blasts evacuees breaching wildfire cordons, warns of tragedy",
-     "url": "https://www.nzherald.co.nz/nz/selwyn-state-of-emergency-declared-as-west-melton-wildfire-prompts-evacuations/VMZ6P3GFEFGSXIDKFVUOVPXAHQ/"
-    },
-    {
-     "title": "'Like the apocalypse': Canterbury blaze grows to 2900ha",
-     "url": "https://www.1news.co.nz/2026/12/25/like-the-apocalypse-canterbury-blaze-grows-to-2900ha/"
-    }
-   ]
-  },
-  {
-   "q": "universal",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T11:50:00Z",
-   "observed_at": "2026-12-25T13:00:53.865254Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Emergency on Incredible Hulk Coaster at Universal Studios ends with death",
-     "url": "https://www.clickorlando.com/news/local/2026/12/23/emergency-on-incredible-hulk-coaster-at-universal-studios-ends-with-death/"
-    },
-    {
-     "title": "Universal Orlando addresses death of guest who rode The Incredible Hulk Coaster",
-     "url": "https://www.wesh.com/article/islands-of-adventure-hulk-coaster-incident/74785292"
-    },
-    {
-     "title": "Man dies from medical emergency after riding Universal Orlando’s Incredible Hulk roller coaster",
-     "url": "https://www.yahoo.com/news/us/article/man-dies-from-medical-emergency-after-riding-universal-orlandos-incredible-hulk-roller-coaster-170030104.html"
-    }
-   ]
-  },
-  {
-   "q": "sunday",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T11:50:00Z",
-   "observed_at": "2026-12-25T13:00:53.865254Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Damp and breezy Christmas Eve in North Carolina, much colder air coming for Christmas Day",
-     "url": "https://www.wxii12.com/article/breezy-christmas-eve-north-carolina-cold-wind-rain-travel-flooding/74788786"
-    },
-    {
-     "title": "FIRST ALERT WEATHER DAY continues tonight, colder temps for Christmas",
-     "url": "https://www.wistv.com/2026/12/24/first-alert-weather-day-continues-today-rounds-rain/"
-    },
-    {
-     "title": "Dry, breezy, and colder for Christmas Day",
-     "url": "https://www.abc27.com/news/top-stories/showers-continue-to-pass-through-with-much-colder-air-tonight-christmas-day/"
-    }
-   ]
-  },
-  {
-   "q": "claudia schiffer",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T11:40:00Z",
-   "observed_at": "2026-12-25T13:00:53.865254Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Claudia Schiffer's Daughter Clementine Has Grown Up To Be Stunning Like Her Model Mom",
-     "url": "https://www.nickiswift.com/2341112/claudia-schiffer-daughter-clementine-vaughn-stunning-like-model-mom/"
-    },
-    {
-     "title": "Claudia Schiffer makes rare public appearance with lookalike daughter Cosima at soccer game",
-     "url": "https://www.hellomagazine.com/us/942527/claudia-schiffer-rare-public-appearance-with-lookalike-daughter-cosima-16/"
-    },
-    {
-     "title": "Claudia Schiffer, 56, and Lookalike Daughter Cosima, 16, Have a Rare Mother-Daughter Outing",
-     "url": "https://www.instyle.com/claudia-schiffer-daughter-cosima-outing-12402745"
-    }
-   ]
-  },
-  {
-   "q": "when is boxing day",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T11:40:00Z",
-   "observed_at": "2026-12-25T13:00:53.865254Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Aussies set to spend big in Boxing Day blitz",
-     "url": "https://au.finance.yahoo.com/news/aussies-set-spend-big-boxing-041003368.html"
-    },
-    {
-     "title": "Boxing Day a chance to relax or snap up a bargain",
-     "url": "https://thewest.com.au/opinion/editorials/editorial-its-a-day-to-really-relax-or-snap-up-a-bargain--c-23336913"
-    },
-    {
-     "title": "Retail faces double-edged sword ahead of Boxing Day sales",
-     "url": "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444"
-    }
-   ]
-  },
-  {
-   "q": "qantas christmas flight cancellations",
-   "traffic": "1000+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T11:00:00Z",
-   "observed_at": "2026-12-25T13:00:53.865254Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "At least 50 Qantas domestic flights cancelled on Christmas Eve",
-     "url": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958"
-    },
-    {
-     "title": "Christmas plans in chaos as more flights axed",
-     "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d"
-    },
-    {
-     "title": "Travellers disrupted as more Qantas flights axed amid pilots’ strike",
-     "url": "https://www.theaustralian.com.au/nation/more-qantas-flights-scrapped-across-melbourne-and-brisbane-as-pilot-industrial-action-continues/news-story/188d7c77e8fd8926e60cbbf77342ce62"
     }
    ]
   },
@@ -1519,646 +2166,6 @@
     {
      "title": "Burnham puts homelessness pledge at heart of first Christmas message",
      "url": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message"
-    }
-   ]
-  },
-  {
-   "q": "내일 날씨",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T10:50:00Z",
-   "observed_at": "2026-12-25T11:52:32.829089Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "내일부터 영하 강추위‥정부 한파재난위기경보 '주의' 격상",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003167_36918.html"
-    },
-    {
-     "title": "‘화이트 크리스마스’가 폭설로…성탄절 최강한파 온다",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747843"
-    },
-    {
-     "title": "밤 9시 한파주의보···서울 구청사 24곳 ‘응급대피소’로 24시간 개방",
-     "url": "https://www.khan.co.kr/article/202612251454021"
-    }
-   ]
-  },
-  {
-   "q": "laura linney",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T10:40:00Z",
-   "observed_at": "2026-12-25T11:52:32.829089Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Clint Eastwood's son breaks silence following legendary actor's death",
-     "url": "https://www.foxnews.com/entertainment/scott-eastwood-breaks-silence-clint-eastwood-death"
-    },
-    {
-     "title": "Leonardo DiCaprio makes rare personal online statement with tribute to Clint Eastwood",
-     "url": "https://www.euronews.com/2026/12/25/leonardo-dicaprio-makes-rare-personal-online-statement-with-tribute-to-clint-eastwood"
-    },
-    {
-     "title": "Opinion | Eastwood’s Life and Legacy Beyond the Movie Myths",
-     "url": "https://www.nytimes.com/2026/12/24/opinion/eastwood-legacy.html"
-    }
-   ]
-  },
-  {
-   "q": "hagrid new harry potter",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T10:40:00Z",
-   "observed_at": "2026-12-25T11:52:32.829089Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "‘I needed to work out why I was so unhappy and lost’: Nick Frost on defeating his demons to become Harry Potter’s new Hagrid",
-     "url": "https://www.theguardian.com/culture/2026/dec/12/nick-frost-interview-harry-potter-hbo-hagrid"
-    },
-    {
-     "title": "Nick Frost as Hagrid in the New Harry Potter Series: Personal Experiences and an Emotional New Story",
-     "url": "https://karlobag.eu/en/entertainment/nick-frost-as-hagrid-in-the-new-harry-potter-series-personal-experiences-and-an-q6mlp/"
-    },
-    {
-     "title": "Nick Frost says he put JK Rowling's gender-critical views 'aside'",
-     "url": "https://www.dailymail.com/news/article-16365245/Nick-Frost-JK-Rowling-gender-Harry-Potter.html"
-    }
-   ]
-  },
-  {
-   "q": "hbo harry potter cast",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T10:30:00Z",
-   "observed_at": "2026-12-25T11:52:32.829089Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "'Harry Potter' Cast Salaries Revealed Amid Speculation Around Paapa Essiedu's Exit After Season 1",
-     "url": "https://www.bollywoodshaadis.com/articles/harry-potter-cast-salaries-revealed-paapa-essiedu-exit-after-season-1-87996"
-    }
-   ]
-  },
-  {
-   "q": "ferrari",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T10:20:00Z",
-   "observed_at": "2026-12-25T11:52:32.829089Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "F1's 'sleeping giant' opens talks with Horner over top job... but internal stoush looms",
-     "url": "https://www.foxsports.com.au/en-AU/news/motorsport/ferrari-opens-talks-with-horner-over-top-job-reports/youe7p7xyrv51x0rgry2lgwpf"
-    },
-    {
-     "title": "Bombshell twist as Horner report rocks F1",
-     "url": "https://www.news.com.au/sport/motorsport/formula-one/bombshell-twist-as-christian-horner-report-rocks-formula-1-after-144-million-payout/news-story/ebef718668dea47ac635752a82ff05d2"
-    },
-    {
-     "title": "Christian Horner given stark Ferrari job warning after talks re-open with F1 giants",
-     "url": "https://www.planetf1.com/news/christian-horner-ferrari-demands-jacques-villeneuve"
-    }
-   ]
-  },
-  {
-   "q": "keira knightley",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T10:20:00Z",
-   "observed_at": "2026-12-25T11:52:32.829089Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "In brief: ‘Black Doves’ renewed for season 3 and more",
-     "url": "https://ruralradio.com/rrn/abc_news/in-brief-black-doves-renewed-for-season-3-and-more-abcid511eac1e/"
-    },
-    {
-     "title": "South Australian Tilda Cobham-Hervey’s feature directorial debut to premiere in competition at Sundance Film Festival 2027",
-     "url": "https://www.safilm.com.au/latest-news/tilda-cobham-herveys-feature-directorial-debut-to-premiere-in-competition-at-sundance-film-festival-2027/"
-    },
-    {
-     "title": "News from Sundance, Rotterdam, and Berlin",
-     "url": "https://www.criterion.com/current/posts/9369-news-from-sundance-rotterdam-and-berlin"
-    }
-   ]
-  },
-  {
-   "q": "paapa essiedu",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-25T10:20:00Z",
-   "observed_at": "2026-12-25T11:52:32.829089Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "'Harry Potter's New Snape Reveals Why He's Ignoring His Character's Future",
-     "url": "https://collider.com/hbo-harry-potter-paapa-essiedu-severus-snape-alan-rickman/"
-    },
-    {
-     "title": "Two 'Harry Potter' stars reveal different approaches to their HBO roles",
-     "url": "https://www.thenews.com.pk/latest/1428888-two-harry-potter-stars-and-two-different-approaches-to-roles-in-hbo-show"
-    },
-    {
-     "title": "Severus Snape: From Alan Rickman to Paapa Essiedu",
-     "url": "https://miscelana.com/2026/12/24/severus-snape-from-alan-rickman-to-paapa-essiedu/"
-    }
-   ]
-  },
-  {
-   "q": "versant power outages",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-25T09:50:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Christmas storm descends on Maine with flash flooding and high winds",
-     "url": "https://www.pressherald.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/"
-    },
-    {
-     "title": "Multiple Flash Flood Warnings Issued Across Western Maine",
-     "url": "https://www.wmtw.com/article/multiple-flash-flood-warnings-issued-across-western-maine/74792183"
-    },
-    {
-     "title": "Northern NH hit hard by Christmas Eve storm floods; officials open emergency shelter",
-     "url": "https://www.wmur.com/article/conway-christmas-eve-storm-floods-emergency-shelter/74792555"
-    }
-   ]
-  },
-  {
-   "q": "sydney kings",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-25T09:20:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Kings vs Hawks Prediction & Tips: NBL27 Round 14",
-     "url": "https://www.beforeyoubet.com.au/kings-vs-hawks-prediction-tips-nbl27-round-14"
-    },
-    {
-     "title": "Is there an NBL game on Christmas Day? Yes: Sydney Kings v Illawarra Hawks at 7.30pm",
-     "url": "https://www.nacionale.com/en/articles/is-there-an-nbl-game-on-christmas-day-2026-sydney-kings-illawarra-hawks-time-channel"
-    },
-    {
-     "title": "ROUND 14 PREVIEW – KINGS VS HAWKS",
-     "url": "https://www.sydneykings.com/news/round-14-preview---kings-vs-hawks"
-    }
-   ]
-  },
-  {
-   "q": "bel powley",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-25T09:10:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Harry Potter star reveals ‘year of hell’ after suffering multiple miscarriages while filming HBO series",
-     "url": "https://www.the-independent.com/bulletin/culture/bel-powley-harry-potter-miscarriage-b3108140.html"
-    },
-    {
-     "title": "Bel Powley opens up about pregnancy loss and how filming Harry Potter helped her through a difficult year",
-     "url": "https://www.hellomagazine.com/celebrities/942545/bel-powley-opens-up-about-pregnancy-loss-with-husband-douglas-booth/"
-    },
-    {
-     "title": "Harry Potter Star Bel Powley Hid ‘Miscarriages’ Behind Public Smiles",
-     "url": "https://www.newsbreak.com/reality-tea-1552139/5085844721761-harry-potter-star-bel-powley-hid-miscarriages-behind-public-smiles"
-    }
-   ]
-  },
-  {
-   "q": "nick frost",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-25T09:10:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Nick Frost, 54, Lost 90kg Before Playing Hagrid – Here's The Simple Rule That Keeps Him Consistent",
-     "url": "https://www.menshealth.com/uk/weight-loss/a74705973/nick-frost-90kg-weight-loss/"
-    },
-    {
-     "title": "HBO’s Harry Potter Reveals First Look at Hagrid’s Beloved Pet Dragon & Dog Fang",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/hbo-harry-potter-reveals-first-235650510.html"
-    },
-    {
-     "title": "Why Rubeus Hagrid From HBO's Harry Potter Looks So Familiar",
-     "url": "https://www.tvline.com/2339338/rubeus-hagrid-harry-potter-hbo-series-actor-nick-frost/"
-    }
-   ]
-  },
-  {
-   "q": "terremoto",
-   "traffic": "5000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-25T08:40:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Terremoto de magnitud 3.9 cerca de Anchor Point (península de Kenai, Alaska)",
-     "url": "https://www.volcanodiscovery.com/es/sismos/noticias/456959/terremoto-de-magnitud-3-9-cerca-de-anchor-point-peninsula-de-kenai-alaska.html"
-    },
-    {
-     "title": "Terremoto moderado mag. 4.0 - 42 km al oeste de Anchor Point, Borough de Península de Kenai, Alaska, Estados Unidos, Thursday 24 Dec 2026 a las 22:12 (GMT -9)",
-     "url": "https://www.volcanodiscovery.com/es/sismos/informe-sismo/23884189/mag3quake-Dec-25-2026-Southern-Alaska.html"
-    },
-    {
-     "title": "Moderado sismo de magnitud 4.0 sacude la zona de Anchorage (Alaska)",
-     "url": "https://www.volcanodiscovery.com/es/sismos/noticias/453561/moderado-sismo-de-magnitud-4-0-sacude-la-zona-de-anchorage-alaska.html"
-    }
-   ]
-  },
-  {
-   "q": "colston loveland",
-   "traffic": "5000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-25T08:40:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Bears TE Colston Loveland set to return Christmas Day against Packers",
-     "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers"
-    },
-    {
-     "title": "Cronin on Bears injuries ahead of Christmas matchup vs. Packers | 'GMFB'",
-     "url": "https://www.nfl.com/videos/cronin-on-bears-injuries-ahead-of-christmas-matchup-vs-packers-gmfb"
-    },
-    {
-     "title": "Colston Loveland (knee) cleared to play in Week 16",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/colston-loveland-knee-cleared-to-play-in-week-16"
-    }
-   ]
-  },
-  {
-   "q": "history",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-25T08:30:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Rockport artist fights cancer with paint and brushes",
-     "url": "https://www.gloucestertimes.com/news/local_news/rockport-artist-fights-cancer-with-paint-and-brushes/article_b608ed54-2328-46ba-be66-af064a2d18ac.html"
-    },
-    {
-     "title": "Spring eyed for public hearing on significant striped bass permit changes",
-     "url": "https://www.hgazette.com/news/local_news/spring-eyed-for-public-hearing-on-significant-striped-bass-permit-changes/article_01b854c1-3340-54ab-b6a2-8467584abcab.html"
-    },
-    {
-     "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
-     "url": "https://www.gloucestertimes.com/news/national_world_news/a-water-crisis-in-the-amazon-tests-brazil-s-reliance-on-hydropower-as-data-centers/article_7ed04472-4453-566d-80de-b476f71bd28b.html"
-    }
-   ]
-  },
-  {
-   "q": "star wars",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-25T08:30:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "More Ways to Watch Star Wars: Ahsoka Season 1",
-     "url": "https://www.starwars.com/news/ahsoka-special-look"
-    },
-    {
-     "title": "Star Wars' Hit 8-Part Series Lands on New Streaming Service 1 Month Before Its Return",
-     "url": "https://www.cbr.com/star-wars-ahsoka-hulu/"
-    },
-    {
-     "title": "Star Wars’ New Lightsaber Is The Perfect Weapon To Kill Jedi",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/star-wars-lightsaber-perfect-weapon-203019127.html"
-    }
-   ]
-  },
-  {
-   "q": "coach",
-   "traffic": "2000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-25T08:00:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Cowboys' Jerry Jones laments 'bum rap' about spending on coaches",
-     "url": "https://www.espn.com/nfl/story/_/id/50874641/cowboys-jerry-jones-laments-bum-rap-coach-spending"
-    },
-    {
-     "title": "‘Stop Talking,’ ‘I Will Not Let Jerry Jones Ruin My Christmas’ — Cowboys Reporters Push Back as Jerry Jones Says He Gets a ‘Bum Rap’ For Being Cheap",
-     "url": "https://sports.yahoo.com/nfl/articles/stop-talking-not-let-jerry-082951316.html"
-    },
-    {
-     "title": "Jerry Jones defends his willingness to pay coaches, while also floating a performance-based system",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-defends-his-willingness-to-pay-coaches-while-also-floating-a-performance-based-system"
-    }
-   ]
-  },
-  {
-   "q": "तुला राशि आज का राशिफल",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-25T09:50:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Kal Ka Rashifal 26 December 2026: कल 4 राशियों की चमकेगी किस्मत, धन लाभ के साथ मिलेगी तरक्की! पढ़ें राशिफल",
-     "url": "https://www.aajtak.in/religion/rashiphal/story/kal-ka-rashifal-26-december-2026-horoscope-for-tomorrow-mesh-se-meen-all-zodiac-signs-prediction-tvisz-dskc-2730688-2026-12-25"
-    },
-    {
-     "title": "25 दिसंबर 2026 लकी राशियां: कर्क-कन्या सहित 4 राशियों के लिए दिन रह सकता है शुभ, आर्थिक लाभ मिलने के योग",
-     "url": "https://www.indiatv.in/rashifal/25-december-2026-lucky-rashi-friday-special-for-4-zodiac-signs-including-cancer-virgo-guruwar-ki-bhagyashali-rashiyan-2026-12-24-1261384"
-    },
-    {
-     "title": "आज का राशिफल 25 दिसंबर 2026: इन राशि वालों को नौकरी और कारोबार में मिलेगी सफलता, चमकेगी किस्मत",
-     "url": "https://www.amarujala.com/photo-gallery/astrology/predictions/aaj-ka-rashifal-25-december-2026-daily-horoscope-predictions-for-all-12-zodiac-signs-2026-12-24"
-    }
-   ]
-  },
-  {
-   "q": "check cm kamal yojana online",
-   "traffic": "5000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-25T09:50:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "CM Kamal Yojana Crosses 3.25 Crore Registrations: Lucknow Ranks 19th, Check Which UP District Leads",
-     "url": "https://www.jagranjosh.com/general-knowledge/cm-kamal-yojana-crosses-325-crore-registrations-lucknow-ranks-19th-check-which-up-district-leads-1820015194-1"
-    },
-    {
-     "title": "10 हजार रुपये से बिजनेस का सपना देख रहीं महिलाएं, लेकिन उनके फैसले कौन ले रहा? यूपी की कमल योजना का रियलिटी चेक",
-     "url": "https://www.aajtak.in/elections/assembly-chunav/story/up-cm-kamal-yojana-reality-check-empowering-women-small-businesses-ntc-drmt-rptc-2729883-2026-12-24"
-    },
-    {
-     "title": "प्रधानमंत्री ने वाराणसी में नारी सम्मान कार्यक्रम में भाग लिया; सीएम कमल योजना का शुभारंभ किया",
-     "url": "https://www.pmindia.gov.in/hi/news_updates/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%A8%E0%A5%87-%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%B8%E0%A5%80-50/"
-    }
-   ]
-  },
-  {
-   "q": "देवेंद्र फडणवीस",
-   "traffic": "2000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-25T09:40:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "इंतजार करते रहे फडणवीस और केशव मौर्य, BJP की जनआशीर्वाद यात्रा में नहीं पहुंचीं अनुप्रिया पटेल",
-     "url": "https://www.aajtak.in/elections/assembly-chunav/story/anupriya-patel-skips-bjp-jan-ashirwad-yatra-event-kashi-bjp-apna-dal-ntc-ksrj-dskc-2730618-2026-12-25"
-    },
-    {
-     "title": "मथुरा से शुरू हुई भाजपा की जन आशीर्वाद यात्रा, दिल्ली की CM रेखा गुप्ता ने किए श्रीकृष्ण दर्शन",
-     "url": "https://www.jagran.com/uttar-pradesh/mathura-delhi-cm-rekha-gupta-kicks-off-bjp-jan-ashirwad-yatra-in-mathura-40480682.html"
-    },
-    {
-     "title": "भाजपा पुरानी शैली में अयोध्या, काशी और मथुरा से शुरू कर रही ‘जन आशीर्वाद यात्रा’",
-     "url": "https://hindi.theprint.in/india/bjp-is-starting-jan-ashirwad-yatra-in-the-old-style-from-ayodhya-kashi-and-mathura/1105410/"
-    }
-   ]
-  },
-  {
-   "q": "maldives bans christmas celebrations",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-25T09:30:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "'Contrary to Islamic faith': Maldives bans Christmas celebrations; warns businesses and tourists",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/contrary-to-islamic-faith-maldives-bans-christmas-celebrations-warns-businesses-and-tourists/articleshow/137033521.cms"
-    },
-    {
-     "title": "'Contrary To Islamic Faith': Maldives Imposes Nationwide Ban On Christmas Festivities",
-     "url": "https://www.news18.com/world/contrary-to-islamic-faith-maldives-imposes-nationwide-ban-on-christmas-festivities-ws-lrt-10482776.html"
-    },
-    {
-     "title": "Maldives bans Christmas in crackdown on non-Islamic festivals",
-     "url": "https://www.firstpost.com/world/maldives-christmas-ban-non-islamic-festivals-prohibition-islamic-ministry-circular-14069041.html"
-    }
-   ]
-  },
-  {
-   "q": "हरिद्वार",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-25T09:30:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "दिल्ली से हरिद्वार का सफर अब ढाई घंटे में होगा पूरा, कल से शुरू हो रहा नए 6 लेन हाईवे का ट्रायल",
-     "url": "https://www.indiatv.in/paisa/my-profit/delhi-to-haridwar-journey-in-just-2-5-hours-from-tomorrow-trail-run-on-6-lane-haridwar-spur-begin-december-25-2026-12-24-1261354"
-    },
-    {
-     "title": "सहारनपुर: आज से खुल गया हरिद्वार-हलगोया हाईवे, फर्राटा भर रहे वाहन",
-     "url": "https://www.amarujala.com/video-shots/uttar-pradesh/saharanpur/video-saharanpur-haridwar-halgoya-highway-opened-from-today-2026-12-25"
-    },
-    {
-     "title": "दिल्ली-देहरादून आर्थिक गलियारे से जुड़ने वाला हरिद्वार खंड 25 दिसंबर से परीक्षण के लिए खुलेगा",
-     "url": "https://hindi.theprint.in/india/haridwar-section-connecting-delhi-dehradun-economic-corridor-to-open-for-trial-runs-from-december-25-2/1102932/"
-    }
-   ]
-  },
-  {
-   "q": "क्रेडिट",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-25T09:20:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Rule Change 1st January: एलपीजी के दाम से आधार और क्रेडिट कार्ड तक, 1 जनवरी से देश में ये 5 बड़े बदलाव",
-     "url": "https://www.aajtak.in/business/utility/photo/rule-change-1st-january-new-year-2027-lpg-price-bank-credit-card-to-ac-price-hike-tutc-2729853-2026-12-25"
-    },
-    {
-     "title": "1 January 2027 New Rules: जनवरी से क्या-क्या बदलेगा? अभी जान लें वरना होगा नुकसान",
-     "url": "https://www.jagranjosh.com/general-knowledge/1-january-2027-new-rules-rbi-banking-credit-card-digital-fraud-itr-loan-recovery-sms-alert-in-hindi-1820015156-2"
-    },
-    {
-     "title": "1 जनवरी से बैंकिंग नियमों में होंगे बड़े बदलाव, डिजिटल फ्रॉड से लेकर ATM और SMS अलर्ट तक बदलेंगे नियम",
-     "url": "https://www.jagran.com/business/biz-rbi-new-banking-rules-2027-digital-fraud-atm-sms-alerts-40480080.html"
-    }
-   ]
-  },
-  {
-   "q": "mekedatu",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-25T09:20:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Mekedatu dam will turn Tamil Nadu into a desert, says Premallatha",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/mekedatu-dam-will-turn-tamil-nadu-into-a-desert-says-premallatha/article71852174.ece"
-    },
-    {
-     "title": "Former Tamil Nadu CM Stalin urges PM Modi to revoke clearance for survey of Mekedatu dam project to Karnataka",
-     "url": "https://www.deccanherald.com/india/revoke-permission-granted-to-karnataka-in-mekedatu-stalin-to-pm-4266582"
-    },
-    {
-     "title": "TTV Dhinakaran calls Cauvery a lifeline, urges political unity | Tap to know more | Inshorts",
-     "url": "https://inshorts.com/en/news/ttv-dhinakaran-calls-cauvery-a-lifeline--urges-party-unity-1798122814177"
-    }
-   ]
-  },
-  {
-   "q": "ஜேக் பிரேசர்-மெக்கர்க்",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-25T09:10:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "பிபிஎல் தொடரில் அதிவேக சதம்..! வரலாறு படைத்த ஜேக் பிரேசர் மெக்கர்க்!",
-     "url": "https://www.dinamani.com/sports/cricket/2026/Dec/22/fastest-century-in-the-bbl-jake-fraser-mcgurk-sets-a-new-record"
-    },
-    {
-     "title": "32 பந்தில் மெக்குர்க் சதம்: ‘பிக் பாஷ்’ தொடரில் சாதனை",
-     "url": "https://www.dinamalar.com/news/sports-cricket/mccurk-s-century-in-32-balls-a-record-in-the-big-bash-series/4410745"
-    },
-    {
-     "title": "பிக்பாஷ் லீக் தொடரில் அதிவேக சதம்: சாதனை படைத்த ஜேக் பிரேசர் மெக்கர்க்",
-     "url": "https://www.maalaimalar.com/sports/cricket/jake-fraser-mcgurk-holds-the-record-for-the-fastest-big-bash-league-century"
-    }
-   ]
-  },
-  {
-   "q": "pizza",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-25T09:10:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Florida pizza chain files for bankruptcy, blaming high-interest lenders",
-     "url": "https://www.foxbusiness.com/lifestyle/florida-pizza-chain-files-bankruptcy-blaming-high-interest-lenders"
-    },
-    {
-     "title": "Beloved pizza chain files Chapter 11 bankruptcy to cut high debt",
-     "url": "https://www.thestreet.com/restaurants/rustic-doughworks-files-chapter-11-bankruptcy-to-cut-high-debt"
-    },
-    {
-     "title": "Pizza chain files for bankruptcy & admits ‘ticking clock’",
-     "url": "https://nypost.com/2026/12/23/lifestyle/pizza-chain-files-for-bankruptcy-admits-ticking-clock/"
-    }
-   ]
-  },
-  {
-   "q": "ব্যাংক",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-25T08:50:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "সাইবার হামলায় সবচেয়ে বেশি ক্ষতি দুই ব্যাংকের",
-     "url": "https://www.jugantor.com/economics/1203632"
-    },
-    {
-     "title": "কবে থেকে পূর্ণমাত্রায় চালু হবে ব্যাংকগুলোর ডিজিটাল সেবা?",
-     "url": "https://www.tbsnews.net/bangla/video/news-details-582546"
-    },
-    {
-     "title": "নিরাপত্তা নিশ্চিত না হওয়া পর্যন্ত পুরোপুরি চালু হচ্ছে না ডিজিটাল ব্যাংকিং সেবা",
-     "url": "https://risingcumilla.com/%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%A8%E0%A6%BE-%E0%A6%B9%E0%A6%93%E0%A6%AF/"
-    }
-   ]
-  },
-  {
-   "q": "gmb christmas day",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-25T09:40:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Susanna Reid's return to Good Morning Britain confirmed after announcing 'break'",
-     "url": "https://www.dailystar.co.uk/tv/susanna-reids-return-good-morning-38010256"
-    },
-    {
-     "title": "Good Morning Britain's Charlotte Hawkins confirms break as she says 'I'm off'",
-     "url": "https://www.walesonline.co.uk/lifestyle/tv/good-morning-britains-charlotte-hawkins-35089826"
-    },
-    {
-     "title": "Susanna Reid flooded with support as she announces break from Good Morning Britain",
-     "url": "https://www.express.co.uk/showbiz/tv-radio/2274654/good-morning-britain-susanna-reid-break"
-    }
-   ]
-  },
-  {
-   "q": "hmrc overdue tax debt",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-25T09:40:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-     "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye"
-    },
-    {
-     "title": "HMRC owed £27bn in overdue tax this autumn amid economic squeeze",
-     "url": "https://www.dukagjini.com/en/2026/12/hmrc-owed-ps27bn-overdue-tax-autumn-economic-squeeze/"
-    }
-   ]
-  },
-  {
-   "q": "harry potter reviews",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-25T09:40:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics"
-    },
-    {
-     "title": "The new Harry Potter just doesn’t have the magic of the films",
-     "url": "https://www.telegraph.co.uk/tv/0/harry-potter-and-the-philosophers-stone-hbo-max-review/"
-    },
-    {
-     "title": "Will Harry Potter fans who turned on JK Rowling boycott TV show?",
-     "url": "https://www.thetimes.com/culture/tv-radio/article/harry-potter-jk-rowling-hbo-tv-series-j8rchrcg6"
-    }
-   ]
-  },
-  {
-   "q": "steve rosenberg",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-25T09:40:00Z",
-   "observed_at": "2026-12-25T10:06:33.410775Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Did Putin get a 'softened translation' of Sky News' question?",
-     "url": "https://news.sky.com/video/did-putin-get-a-softened-translation-of-sky-news-question-13622635"
     }
    ]
   }
