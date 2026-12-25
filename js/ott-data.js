@@ -3,14 +3,6 @@ window.FA_OTT = {
   "coming": [
     {
       "country": "US",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1761463,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "US",
       "date": "2027-01-08",
       "date_kind": "digital",
       "id": 1532610,
@@ -32,6 +24,26 @@ window.FA_OTT = {
     }
   ],
   "now": [
+    {
+      "date": "2026-12-25",
+      "date_kind": "release",
+      "id": 224377,
+      "providers": [
+        {
+          "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name": "HBO Max"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1761463,
+      "providers": [],
+      "type": "movie"
+    },
     {
       "country": "IN",
       "date": "2026-12-24",
