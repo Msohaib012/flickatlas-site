@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-24T09:51:52Z",
-    "run_id": "51559387660",
-    "status": "success",
-    "checked": {
-     "candidates": 353,
-     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "king twitter review fans hail shah rukh khan suhana khan and aryan khan in siddharth anands film 87884.html",
-      "exclusive mark mylod speaks on the grand scale of harry potter and creating the magic 87883.html",
-      "king review long live the twist 87881.html",
-      "10 essential films directed by clint eastwood that defined modern cinema 87882.amp",
-      "10 iconic clint eastwood acting roles that turned him into a global legend 87880.amp",
-      "photos shah rukh khan aishwarya rai abhishek bachchan more at anil kapoors birthday bash 87878.html",
-      "exclusive akshay oberoi reveals why he didnt read kings script shares experience of meeting srk 87879.html",
-      "anil kapoor 70th birthday party shah rukh khan king pose aishwarya rai holds abhishek bachchan hand akshay and madhavan with balloons tmovg 2729255 2026 12 24",
-      "arbaaz khan daughter face reveal one years old sipaara cute dimple look second marriage shura tmovh 2729512 2026 12 24",
-      "malaika arora bold dress anil kapoor 70th birthday party stretch marks actress trolled revealing outfit tmovh 2729432 2026 12 24",
-      "sanjay dutt wife manyata glam look off shoulder dress mother of two kids anil kapoor 70th birthday tmovh 2729639 2026 12 24",
-      "munjya fame abhay verma shahrukh khan king big offer dream role suhana khan career struggle tmovh dskc 2728908 2026 12 24",
-      "shah rukh khan king movie aryan khan surprise cameo hints at sequel to debut as hero tmova dskc 2729728 2026 12 24",
-      "shahrukh khan king public reaction suhana acting mixed reactions bad vfx ai box office tmovh dskc 2729542 2026 12 24",
-      "king movie review shah rukh khan suhana khan abhishek bachchan craft impresses tmova dskc 2729608 2026 12 24",
-      "clint eastwood movies sholay cowboy films the good bad and ugly rttm dskc 2728726 2026 12 24",
-      "aanchal khurana 1bhk home tour rented 70 thousand pitty condition slum view lives like pig tmovh 2728844 2026 12 24",
-      "sambhavna seth twins hand feet casting actress emotional moment dada dadi proud surrogacy ivf tmovh 2729710 2026 12 24",
-      "sunny leone 10 crore extortion threat hrithik boxer lawrence bishnoi gang ntc aktw rptc 2729506 2026 12 24",
-      "naseeruddin shah faces backlash and apology demands over comments on aditya dhars film dhurandhar ytvd 2729300 2026 12 24"
-     ],
-     "updated": [],
-     "count": 265,
-     "detail": "281 stories, 8 duplicates removed, 72 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-24T10:51:48Z",
     "run_id": "51569307345",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "179 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-24T10:53:57Z",
-    "run_id": "51569307345",
+    "run_at": "2026-12-25T09:54:34Z",
+    "run_id": "51765829393",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 239,
+     "detail": "RSS/Atom items across 137 sources; 12 source(s) errored"
     },
     "changed": {
      "added": [
-      "Netflix Officially Cancels Multi-Cam Sitcom 'Leanne' After Two Seasons",
-      "Nocturne Season 1 Ending Explained: Is Jurek Walter Dead?",
-      "Dil Darwaish Episode 06 Promo Released by Har Pal Geo",
-      "Lagan Lagi Episode 45 Brings New Dramatic Twists on ARY Digital"
+      "King Worldwide Box Office Day 1: SRK's Film Misses 100cr But Beats Jawan, Pathaan In Overseas For A Big Record",
+      "Mayan OTT Release Date Confirmed: When And Where To Watch Jayasurya's Occult Thriller Online",
+      "Emily In Paris 6: How To Download Emily In Paris Season 6 Full Episodes On Netflix For Offline Viewing? STEPS",
+      "Alanna Panday Second Baby FIRST Glimpse: Ahaan's Sister Welcomes Baby Girl; Ananya Drops Evil Eye Emojis",
+      "King: Did You Recognise Kal Ho Naa Ho's DJ Frankie With Suhana Khan? His Role In SRK’s Film Will Surprise You",
+      "Harry Potter: Who Is Professor Binns? HBO Brings Back A Hogwarts Professor the Movies Completely Ignored",
+      "Dada Box Office Collection Day 1: Misses Out On Nandamuri Balakrishna’s Top 5 Openers, Records Tollywood’s 7th Biggest Opening Of 2026!",
+      "The Angry Birds 3 North America Box Office: 10 Years Later, The Franchise Suffers A 51% Opening Day Crash",
+      "Dune 3 North America Box Office: Takes Just 6 Days To Surpass The Original Dune’s Entire Run!",
+      "Athimanoharam Scores Third Biggest Opening for Mohanlal in Kerala; Beats Patriot by Over 1 Crore",
+      "'King' box office collection day 2 (LIVE)",
+      "Dhanush visits Tirupati with sons after paying tribute to MGR",
+      "Ahaan Panday turns uncle again as sister Alanna welcomes baby girl; gives peek at her baby daughter",
+      "R Parthiban reveals Ajith's special biryani treat on 'Dare Devil' sets",
+      "SRK's 'King' set to get a revised version a day after release amid Durga Puja sequence row",
+      "Ram Gopal Varma backs Aditya Dhar amid Naseeruddin Shah's 'Dhurandhar' controversy",
+      "Ike Barinholtz talks about playing Elon Musk in 'Artificial'",
+      "'Monster' film mein': Qazi Touqeer reveals he has a song in Salman Khan's next",
+      "DJ Frankie returns in King: Shivohaam plays antagonist opposite Suhana",
+      "Dalip Tahil says Naseeruddin Shah is experiencing ‘senior actors' nostalgia dilemma’ amid Dhurandhar row"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 222,
+     "detail": "227 stories, 1 duplicates removed, 12 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-25T09:56:31Z",
+    "run_id": "51765829393",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "King Worldwide Box Office Day 1: Shah Rukh Khan Starrer Slashes Through Global Markets With Massive Opening",
+      "Jayasurya Starrer Mayan Sets Digital Premiere Date On JioHotstar",
+      "Legend of Zelda Wind Waker and Twilight Princess Return in New Panini Card Set",
+      "Alanna Panday and Ivor McCray Welcome Second Child, A Baby Girl"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-24T12:52:37Z",
-    "run_id": "51588634739",
-    "status": "success",
-    "checked": {
-     "candidates": 793,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 790, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 818, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-24T09:57:28Z",
-    "run_id": "51559387660",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-25T09:56:31Z",
+    "run_id": "51765829393",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 821,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 818, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2410,27 +2393,35 @@
      "count": 7
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-25T10:06:34Z",
+    "run_id": "51765829393",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "125mnkt",
+      "1et2kaq",
+      "wtmaii",
+      "17beagx",
+      "1p1jvd0",
+      "1ij4ehl",
+      "tk3tm9",
+      "1186ra2"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-24T09:57:26Z",
-    "run_id": "51559387660",
-    "status": "success",
-    "checked": {
-     "candidates": 912,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 842 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2844,19 +2835,27 @@
      "detail": "+0 new rows, 12 updated rows, 846 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-25T10:06:32Z",
+    "run_id": "51765829393",
+    "status": "success",
+    "checked": {
+     "candidates": 916,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 846 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3093,33 +3092,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-24T11:00:03Z",
-    "run_id": "51569307345",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Netflix Officially Cancels Multi-Cam Sitcom 'Leanne' After Two Seasons",
-      "Nocturne Season 1 Ending Explained: Is Jurek Walter Dead?",
-      "Dil Darwaish Episode 06 Promo Released by Har Pal Geo",
-      "Lagan Lagi Episode 45 Brings New Dramatic Twists on ARY Digital",
-      "Firoz A. Nadiadwallah Announces Massive Cinematic Adaptation of Mahabharata Told Through Lord Krishna"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3652,19 +3637,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-25T10:06:34Z",
+    "run_id": "51765829393",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "King Worldwide Box Office Day 1: Shah Rukh Khan Starrer Slashes Through Global Markets With Massive Opening",
+      "Jayasurya Starrer Mayan Sets Digital Premiere Date On JioHotstar",
+      "Legend of Zelda Wind Waker and Twilight Princess Return in New Panini Card Set",
+      "Alanna Panday and Ivor McCray Welcome Second Child, A Baby Girl"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3934,19 +3932,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4266,31 +4264,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-24T09:52:25Z",
-    "run_id": "51559387660",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 265 still unprocessed; today by category: movies 12/6, tv_dramas 5/4, episodes 1/2, box_office 4/6, celebrities_events 9/5, upcoming_releases 1/4, ott_streaming 2/4, trailers 0/3, awards 1/2, music_ost 1/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Bollywood Actor Sunny Leone Receives Ten Crore Rupee Extortion Threat",
-      "Actor Naseeruddin Shah Faces Severe Backlash and Apology Demands Over Remarks on Dhurandhar",
-      "Emily in Paris Season 6 Episode 2 Recap: Romance, Drama, and Revelations in Greece",
-      "Anubhav Sinha Credits Father for Inspiring Thappad and Assi, Reflects on Personal Patriarchy"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4796,19 +4782,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-25T09:56:30Z",
+    "run_id": "51765829393",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 222 still unprocessed; today by category: movies 6/6, tv_dramas 8/4, episodes 0/2, box_office 7/6, celebrities_events 9/5, upcoming_releases 2/4, ott_streaming 4/4, trailers 0/3, awards 0/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "King Worldwide Box Office Day 1: Shah Rukh Khan Starrer Slashes Through Global Markets With Massive Opening",
+      "Jayasurya Starrer Mayan Sets Digital Premiere Date On JioHotstar",
+      "Legend of Zelda Wind Waker and Twilight Princess Return in New Panini Card Set",
+      "Alanna Panday and Ivor McCray Welcome Second Child, A Baby Girl"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5122,24 +5120,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5484,24 +5477,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5826,19 +5819,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6088,19 +6086,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6335,19 +6333,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6631,19 +6629,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6884,19 +6882,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7126,19 +7124,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7387,6 +7385,16 @@
     "category": "Trending News",
     "run_at": "2026-12-25T09:01:45Z",
     "run_id": "51758168981",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7928,16 +7936,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-24T11:00:14Z",
     "run_id": "51569307345",
     "status": "skipped",
@@ -8174,19 +8172,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-24T09:57:37Z",
-    "run_id": "51559387660",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8421,8 +8419,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-25T09:01:45Z"
+ "updated_at": "2026-12-25T10:06:44Z"
 }
