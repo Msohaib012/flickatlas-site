@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-24T14:51:55Z",
-    "run_id": "51608461718",
-    "status": "success",
-    "checked": {
-     "candidates": 339,
-     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Janhvi Kapoor and Nitanshi Goel come together for Rahi Anil Barve’s horror film? Here’s what we know!",
-      "Pyaar Ka Pressure Cooker X Review: Yay Or Nay! Fans REACT To Karan Veer Mehra's Hosting: Bole Toh...",
-      "Call Me Bae 2 EXCLUSIVE! Music Director RUUH On Decoding Gen Z's Taste For 2nd Season: I Take Music...",
-      "Hail Mary Movie Review: Kunchacko Boban’s Film Has A Little Bit Of Drishyam, A Whole Lot Of Mystery & An Emotional Core!",
-      "Prabhas Box Office Report Card 2026: Suffers A Major Setback After Enjoying A 100% Success Rate In 2024!",
-      "Athimanoharam X Review: Slow Burn, Lalettan At His Best, & Satisfying End—Netizens Give Mixed Response To Mohanlal’s Latest Film",
-      "‘G2’: Adivi Sesh hints at March 25, 2027 release date",
-      "Chinmayi backs Naseeruddin Shah amid ‘Dhurandhar’ controversy",
-      "Darshan’s Tamil film ‘Thedal’ begins shooting with grand pooja ceremony",
-      "'That infectious smile': Padmini Kolhapure's warm wish for Anil Kapoor on his 70th birthday",
-      "‘Dragon’: Jr NTR wishes Anil Kapoor on his ‘17th Birthday’ with a joke",
-      "3 superstars, one holiday crash: Shah Rukh Khan's King, Balakrishna's Dada, Mohanlal's Athimanoharam open to cold reception",
-      "Bosco Martis: You’re responsible for making actors and stars shine",
-      "Genelia D'Souza draws ire after saying she is not a feminist and does not relate to the word which can be associated with male-bashing",
-      "Karan Johar reviews Shah Rukh Khan's King, says it made him emotional seeing Suhana Khan on screen: ‘I felt like a proud parent’",
-      "Malayalam actor Siju Wilson calls Anurag Kashyap inspiring after catching-up over dinner and movie",
-      "Genelia Deshmukh says she's no feminist, thinks it means 'going against men'",
-      "Kanye West drops unseen wedding photo with Bianca Censori, puts rumours to rest",
-      "We shared young dreams: Simi Garewal reveals her love story with Ratan Tata",
-      "‘Merry Christmas’ A Big Brother Legend Went Off On ‘Mentally Unwell’ Fans That Won’t Get Over It"
-     ],
-     "updated": [],
-     "count": 305,
-     "detail": "317 stories, 0 duplicates removed, 22 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-24T15:51:12Z",
     "run_id": "51618583550",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "305 stories, 1 duplicates removed, 16 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-24T14:52:37Z",
-    "run_id": "51608461718",
+    "run_at": "2026-12-25T14:51:13Z",
+    "run_id": "51802439616",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 292,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Superstars Face Holiday Box Office Crash as King, Dada, and Athimanoharam Open to Cold Reception",
-      "Scott Adkins' Action Thriller One Last Shot Rises to Netflix Top 10 with a Perfect Score",
-      "Exploring the Greatest Books Authored by Iconic Film Directors",
-      "Music Director Reuel Benedict on Crafting the Gen Z Sound for Call Me Bae Season 2"
+      "Pandya Store Actress Megha Sharma Loves Christmas In Mumbai, Reveals Her Favourite Bandra Tradition- EXCLUSIVE",
+      "Christmas 2026 EXCLUSIVE: Pranjali Singh Parihar Reveals Why Christmas In Bandra Feels So Special",
+      "EXCLUSIVE: Vijayendra Kumeria Shares His Most Memorable Christmas Gift And Plans With Daughter",
+      "Merry Christmas 2026: From Kartik To Kareena; Bolly Celebs Get Into Festive Mode; Spread X-Mas Cheer For Fans",
+      "Dunesday At The Indian Box Office: A Whopping 450 Crore+ Net Comes In Week 1, With Avengers: Doomsday Contributing Nearly 93%!",
+      "Moonwalk Box Office Collection Day 1: Earns Just 13% Of Prabhu Deva Starrer Badass Ravi Kumar’s Opening Day!",
+      "Eetha Box Office Collection Day 21: Becomes Shraddha Kapoor’s 5th Highest-Grossing Film In India!",
+      "Emily in Paris Creator Addresses a Potential Movie After Giving Fans Their Long-Awaited Ending",
+      "Ramayana Box Office: Completes 50 Days In Theatres – Here’s Where Its India & Worldwide Collections Stand!",
+      "Salim Khan asked Arbaaz to move out of the house when he got married: 'Independence'",
+      "Aaradhya Bachchan dances to Rajesh Khanna's iconic song: VIDEO",
+      "Arya, Nikhila Vimal and Vaishnavi Chaitanya's 'Hello Kadhal' OTT release date",
+      "Mukesh Rishi on Naseeruddin Shah's 'Dhurandhar' controversy: 'Can't insult someone like this'",
+      "Isha Rikhi says 'survived things' as she shares cryptic note months after her split from Badshah",
+      "Kareena Kapoor shares Taimur and Jeh’s adorable Christmas letters; Alia Bhatt gives peek into celebrations with Ranbir Kapoor and Raha",
+      "Allu Arjun's son Allu Ayaan takes Ayyappa Deeksha, Ram Charan's wife Upasana Konidela says this is what ‘true values and parenting’ means",
+      "Ranjini Haridas writes open letter to Genelia D'Souza amid backlash for comments on feminism, urges her to educate on the subject before speaking",
+      "Yung DSA visits Siddhivinayak Temple amid Bigg Boss 20 win controversy, almost gets mobbed by fans",
+      "Govinda gets irked as photographers keep following him, asks them to stop filming him",
+      "Rakesh Roshan’s Filmkraft Productions leases 3,000 sq ft Mumbai office to Brandmovers for  ₹8 lakh monthly rent"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 276,
+     "detail": "292 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-25T14:52:22Z",
+    "run_id": "51802439616",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Thriller The Body Reaches 83 Million Views and Secures Season 2 Renewal",
+      "Scarlett Johansson's Cult Sci-Fi Thriller Under the Skin Heads to Free Streaming",
+      "Why Tour of Duty Remains Television's Most Groundbreaking Vietnam War Series",
+      "Bollywood Stars Celebrate Christmas 2026 With Family, Friends, and Social Media Updates"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-24T18:52:12Z",
-    "run_id": "51647284185",
-    "status": "success",
-    "checked": {
-     "candidates": 793,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 790, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,31 +1906,27 @@
      "detail": "now 818, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-25T14:52:23Z",
+    "run_id": "51802439616",
+    "status": "success",
+    "checked": {
+     "candidates": 821,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 818, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-24T15:07:59Z",
-    "run_id": "51608461718",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1de04ly",
-      "1p06ho7",
-      "1azn0pe",
-      "dkezzp"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2429,27 +2407,26 @@
      "count": 5
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-24T15:07:38Z",
-    "run_id": "51608461718",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-25T14:58:19Z",
+    "run_id": "51802439616",
     "status": "success",
     "checked": {
-     "candidates": 912,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 842 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2863,19 +2840,27 @@
      "detail": "+0 new rows, 12 updated rows, 846 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-25T14:58:09Z",
+    "run_id": "51802439616",
+    "status": "success",
+    "checked": {
+     "candidates": 916,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 846 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3112,32 +3097,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-24T15:07:58Z",
-    "run_id": "51608461718",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Music Director Reuel Benedict on Crafting the Gen Z Sound for Call Me Bae Season 2",
-      "Superstars Face Holiday Box Office Crash as King, Dada, and Athimanoharam Open to Cold Reception",
-      "Scott Adkins' Action Thriller One Last Shot Rises to Netflix Top 10 with a Perfect Score",
-      "Exploring the Greatest Books Authored by Iconic Film Directors"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3671,19 +3643,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-25T14:58:18Z",
+    "run_id": "51802439616",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Bollywood Stars Celebrate Christmas 2026 With Family, Friends, and Social Media Updates",
+      "Netflix Thriller The Body Reaches 83 Million Views and Secures Season 2 Renewal",
+      "Scarlett Johansson's Cult Sci-Fi Thriller Under the Skin Heads to Free Streaming",
+      "Why Tour of Duty Remains Television's Most Groundbreaking Vietnam War Series"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3953,19 +3938,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4285,31 +4270,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-24T14:52:37Z",
-    "run_id": "51608461718",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 305 still unprocessed; today by category: movies 15/6, tv_dramas 11/4, episodes 1/2, box_office 6/6, celebrities_events 14/5, upcoming_releases 2/4, ott_streaming 5/4, trailers 0/3, awards 1/2, music_ost 1/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Superstars Face Holiday Box Office Crash as King, Dada, and Athimanoharam Open to Cold Reception",
-      "Scott Adkins' Action Thriller One Last Shot Rises to Netflix Top 10 with a Perfect Score",
-      "Exploring the Greatest Books Authored by Iconic Film Directors",
-      "Music Director Reuel Benedict on Crafting the Gen Z Sound for Call Me Bae Season 2"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4815,26 +4788,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-25T14:52:22Z",
+    "run_id": "51802439616",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 276 still unprocessed; today by category: movies 8/6, tv_dramas 12/4, episodes 0/2, box_office 9/6, celebrities_events 14/5, upcoming_releases 3/4, ott_streaming 7/4, trailers 1/3, awards 1/2, music_ost 3/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Netflix Thriller The Body Reaches 83 Million Views and Secures Season 2 Renewal",
+      "Scarlett Johansson's Cult Sci-Fi Thriller Under the Skin Heads to Free Streaming",
+      "Why Tour of Duty Remains Television's Most Groundbreaking Vietnam War Series",
+      "Bollywood Stars Celebrate Christmas 2026 With Family, Friends, and Social Media Updates"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-24T14:53:56Z",
-    "run_id": "51608461718",
-    "status": "success",
-    "checked": {
-     "candidates": 82,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5141,24 +5119,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-25T14:53:35Z",
+    "run_id": "51802439616",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 84,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5503,24 +5483,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 15,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5850,19 +5830,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6112,19 +6097,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6359,19 +6344,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6655,19 +6640,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6908,19 +6893,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7150,19 +7135,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7415,31 +7400,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-23T15:54:04Z",
-    "run_id": "51373764369",
-    "status": "success",
-    "checked": {
-     "candidates": 721,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 707"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7946,19 +7919,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-25T14:52:41Z",
+    "run_id": "51802439616",
+    "status": "success",
+    "checked": {
+     "candidates": 724,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 710"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8198,19 +8183,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-24T15:08:07Z",
-    "run_id": "51608461718",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8445,8 +8430,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-25T14:01:32Z"
+ "updated_at": "2026-12-25T14:58:27Z"
 }

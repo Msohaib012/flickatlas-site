@@ -248,6 +248,215 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-25T12:52:13Z"
   },
+  "54v8m0": {
+    "id": "54v8m0",
+    "type": "news",
+    "headline": "Bollywood Stars Celebrate Christmas 2026 With Family, Friends, and Social Media Updates",
+    "dek": "Prominent figures from the Hindi film industry shared festive greetings, personal family moments, and glimpses of their holiday gatherings on Instagram.",
+    "entities": {
+      "people": [
+        "Kartik Aaryan",
+        "Kareena Kapoor Khan",
+        "Janhvi Kapoor",
+        "Tara Sutaria",
+        "Malaika Arora",
+        "Bhumi Pednekar",
+        "Orry",
+        "Taimur",
+        "Jeh",
+        "Imran Khan",
+        "Gurfateh Pirzada",
+        "Krishna Shroff",
+        "Disha Patani",
+        "Khushi Kapoor"
+      ],
+      "titles": [
+        "Adhure Hum Adhure Tum"
+      ]
+    },
+    "keywords": [
+      "Kartik Aaryan Christmas 2026",
+      "Kareena Kapoor Khan Christmas",
+      "Bollywood celebs Christmas wishes",
+      "Adhure Hum Adhure Tum cast"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-25t171111-893-88341798200931.jpg",
+        "caption": "Bollywood Stars Celebrate Christmas 2026 With Family, Friends, and Social Media Updates",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 17:46:57 +0530"
+  },
+  "2axdix": {
+    "id": "2axdix",
+    "type": "news",
+    "headline": "Scarlett Johansson's Cult Sci-Fi Thriller Under the Skin Heads to Free Streaming",
+    "dek": "Jonathan Glazer's 2013 experimental feature starring Scarlett Johansson is set to arrive on Tubi at the start of the new year.",
+    "entities": {
+      "people": [
+        "Scarlett Johansson",
+        "Jonathan Glazer",
+        "Michel Faber",
+        "Brian Eggert",
+        "Ridley Scott",
+        "Mike Flanagan",
+        "Julie Miller",
+        "Dougie McConnell",
+        "Lynsey Taylor Mackay",
+        "James Melzer",
+        "Walter Campbell"
+      ],
+      "titles": [
+        "Under the Skin",
+        "The Martian",
+        "Hellboy",
+        "Cube",
+        "The Exorcist",
+        "The Exorcist: Martyrs"
+      ]
+    },
+    "keywords": [
+      "Under the Skin",
+      "Scarlett Johansson",
+      "Jonathan Glazer",
+      "The Exorcist Martyrs"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/scarlett-johansson-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Scarlett Johansson's Cult Sci-Fi Thriller Under the Skin Heads to Free Streaming",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 12:00:16 GMT"
+  },
+  "6xg9wk": {
+    "id": "6xg9wk",
+    "type": "news",
+    "headline": "Why Tour of Duty Remains Television's Most Groundbreaking Vietnam War Series",
+    "dek": "Long before HBO reimagined World War II with Band of Brothers, CBS delivered a gritty, 58-episode exploration of the Vietnam War that prioritized psychological realism and the heavy grind of combat.",
+    "entities": {
+      "people": [
+        "Philip Etemesi",
+        "Zev Braun",
+        "Zeke Anderson",
+        "Myron Goldman",
+        "Stanley Kubrick",
+        "Ramón Franco",
+        "Tony Becker",
+        "Stephen Caffrey",
+        "Terence Knox",
+        "Miguel A. Núñez Jr.",
+        "Stan Foster",
+        "Dan Gauthier",
+        "Eric Bruskotter",
+        "Joshua Maurer",
+        "Kim Delaney",
+        "Steve Akahoshi",
+        "Kevin Conroy",
+        "Carl Weathers",
+        "Kyle Chandler",
+        "Betsy Brantley",
+        "Neal Hickerson",
+        "Lee Majors",
+        "Alan Scarfe",
+        "Steve Duncan",
+        "L. Travis Clark"
+      ],
+      "titles": [
+        "Band of Brothers",
+        "Saving Private Ryan",
+        "Murphy's Law",
+        "Tour of Duty",
+        "Full Metal Jacket",
+        "House of the Dragon"
+      ]
+    },
+    "keywords": [
+      "Tour of Duty",
+      "Band of Brothers",
+      "Tour of Duty CBS series",
+      "Tour of Duty Vietnam War"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/band-of-brothers-two-soldiers.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why Tour of Duty Remains Television's Most Groundbreaking Vietnam War Series",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 12:00:16 GMT"
+  },
+  "pkyv7y": {
+    "id": "pkyv7y",
+    "type": "news",
+    "headline": "Netflix Thriller The Body Reaches 83 Million Views and Secures Season 2 Renewal",
+    "dek": "Netflix's dark coming-of-age horror psychodrama The Body captivates streaming audiences, landing massive viewership numbers and a quick renewal.",
+    "entities": {
+      "people": [
+        "Sofia Wylie",
+        "Marcos Melendez",
+        "Kristina Bogic",
+        "Geena Carling Meszaros",
+        "Sara Boustany",
+        "Jackson Kelly",
+        "Shirley Chen",
+        "Louisa Krause",
+        "Nnamdi Asomugha",
+        "Bella Neuspiel",
+        "Sarah Abbott",
+        "Emily Roman",
+        "Michela Luci",
+        "Julia Lowe",
+        "Kyra Pierce",
+        "Phallon Pierce",
+        "Motell Gyn Foster",
+        "Orlando Norman",
+        "Marcel Ruiz",
+        "Gabby Windey",
+        "Quinn Shephard",
+        "Gina Gammell",
+        "Kevin Phillips",
+        "Catherine Schetina",
+        "Julian Breece",
+        "Greta Heinemann",
+        "Lily Houghton"
+      ],
+      "titles": [
+        "The Body",
+        "Jennifer's Body",
+        "The Lord of the Rings: The Rings of Power",
+        "Bluey",
+        "From",
+        "Grey's Anatomy",
+        "The Neighborhood",
+        "Seinfeld",
+        "The Simpsons",
+        "Mike Molly",
+        "SEAL Team",
+        "Below",
+        "Reacher",
+        "Ted Lasso",
+        "Wednesday"
+      ]
+    },
+    "keywords": [
+      "The Body Netflix series",
+      "The Body streaming views November",
+      "The Body season 2 renewal",
+      "Sofia Wylie The Body Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/the-body-6.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Thriller The Body Reaches 83 Million Views and Secures Season 2 Renewal",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 12:00:16 GMT"
+  },
   "u4by7m": {
     "id": "u4by7m",
     "type": "news",
@@ -4806,142 +5015,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-24T10:31:10+00:00"
-  },
-  "1azmajt": {
-    "id": "1azmajt",
-    "type": "news",
-    "headline": "Actor Naseeruddin Shah Faces Severe Backlash and Apology Demands Over Remarks on Dhurandhar",
-    "dek": "Veteran actor Naseeruddin Shah has landed in major controversy following his controversial statements regarding the film Dhurandhar and its director Aditya Dhar, triggering widespread condemnation from industry figures and organizations.",
-    "entities": {
-      "people": [
-        "Naseeruddin Shah",
-        "Aditya Dhar",
-        "Karan Johar",
-        "Sandeep Reddy Vanga"
-      ],
-      "titles": [
-        "Dhurandhar"
-      ]
-    },
-    "keywords": [
-      "Naseeruddin Shah Dhurandhar",
-      "Aditya Dhar film Dhurandhar",
-      "Naseeruddin Shah controversy",
-      "Karan Johar Sandeep Reddy Vanga"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/video/202612/24_dec_26_24_12_23_12_mumbai_metro_01_poster.0000009-original_0.jpg",
-        "caption": "Actor Naseeruddin Shah Faces Severe Backlash and Apology Demands Over Remarks on Dhurandhar",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-24T09:52:25Z"
-  },
-  "2rgjex": {
-    "id": "2rgjex",
-    "type": "news",
-    "headline": "Bollywood Actor Sunny Leone Receives Ten Crore Rupee Extortion Threat",
-    "dek": "Bollywood actor Sunny Leone faces a massive extortion demand as her personal assistant receives threatening calls asking for ten crore rupees from an individual claiming ties to the Lawrence Bishnoi gang.",
-    "entities": {
-      "people": [
-        "Sunny Leone",
-        "Rithik Boxer",
-        "Lawrence Bishnoi"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Sunny Leone extortion threat",
-      "Sunny Leone 10 crore rupees",
-      "Lawrence Bishnoi gang Sunny Leone",
-      "Rithik Boxer extortion call"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/video/202612/24_dec_26_24_12_1030am_chunk_01_poster.0000009-original_0.jpg",
-        "caption": "Bollywood Actor Sunny Leone Receives Ten Crore Rupee Extortion Threat",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-24T09:52:25Z"
-  },
-  "pf77x1": {
-    "id": "pf77x1",
-    "type": "news",
-    "headline": "Emily in Paris Season 6 Episode 2 Recap: Romance, Drama, and Revelations in Greece",
-    "dek": "An in-depth look at Emily in Paris Season 6 Episode 2, featuring island getaways, romantic tension, and unexpected truths uncovered during Mindy's bachelorette celebration.",
-    "entities": {
-      "people": [
-        "Emily",
-        "Gabriel",
-        "Mindy",
-        "Alfie",
-        "Li",
-        "Fernando",
-        "Julien",
-        "Sylvie",
-        "PJ",
-        "Heatherton",
-        "Nico",
-        "Thomas"
-      ],
-      "titles": [
-        "Emily in Paris",
-        "Beauty and the Beast",
-        "Mamma Mia"
-      ]
-    },
-    "keywords": [
-      "Emily in Paris Season 6 Episode 2",
-      "Mamma Mia Here We Go Again recap",
-      "Emily and Gabriel Greece getaway",
-      "Mindy bachelorette party Emily in Paris"
-    ],
-    "images": [
-      {
-        "url": "https://pyxis.nymag.com/v1/imgs/fe9/cd2/3891c054e875c79c7b34ece14aee15c1bf-EIP-Unit-00989RC.1x.rsocial.w1200.jpg",
-        "caption": "Emily in Paris Season 6 Episode 2 Recap: Romance, Drama, and Revelations in Greece",
-        "source": "Vulture"
-      }
-    ],
-    "published": "2026-12-24T09:00:26.556Z"
-  },
-  "dvl3et": {
-    "id": "dvl3et",
-    "type": "news",
-    "headline": "Director Mark Mylod Discusses the Grand Scale and Magic of the Upcoming Harry Potter Reboot Series",
-    "dek": "Lead director and executive producer Mark Mylod opens up about bringing the wizarding world back to life for HBO, detailing the grounded approach, expanded storytelling, and a dedicated visual language for spells.",
-    "entities": {
-      "people": [
-        "Mark Mylod",
-        "John Lithgow",
-        "Corey",
-        "Francesca",
-        "Harry Potter",
-        "Draco Malfoy",
-        "Lord Voldemort",
-        "Akash Makhija",
-        "Prasanna Bisht"
-      ],
-      "titles": [
-        "Harry Potter and the Philosopher’s Stone"
-      ]
-    },
-    "keywords": [
-      "Harry Potter and the Philosopher’s Stone series",
-      "Mark Mylod Harry Potter HBO",
-      "John Lithgow Albus Dumbledore",
-      "Harry Potter release date JioHotstar HBO Max"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/exclusive-mark-mylod-speaks-on-the-grand-scale-of-harry-potter-and-creating-the1798101265.jpg",
-        "caption": "Director Mark Mylod Discusses the Grand Scale and Magic of the Upcoming Harry Potter Reboot Series",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-24T14:12:16+05:30"
   },
   "13qkz8v": {
     "id": "13qkz8v",
