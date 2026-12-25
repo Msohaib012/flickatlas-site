@@ -70297,5 +70297,506 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-01",
     "popularity": 0.3752
+  },
+  "1890099": {
+    "id": 1890099,
+    "type": "movie",
+    "title": "Lafange Ladke",
+    "poster_path": "/2BApqwPk35kcB4L8khzxlPQqURD.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Three street-smart friends scraping by on odd jobs start taking on risky gigs to change their fortunes, only to find themselves trapped in a ruthless game of deceit. When powerful and corrupt forces turn against them, their loyalty and survival are pushed to the absolute limit. With no one to trust and danger around every corner, their friendship and smarts are their only way to survive.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-18",
+    "popularity": 0
+  },
+  "1890048": {
+    "id": 1890048,
+    "type": "movie",
+    "title": "Christelle Chollet - Reconditionnée",
+    "poster_path": "/nwASgaOJEQEkuEVeLSfFAvicAgv.jpg",
+    "backdrop_path": "/dRAT4Q7xJtdc8y6Qxc0BY1OQk3A.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0
+  },
+  "1889045": {
+    "id": 1889045,
+    "type": "movie",
+    "title": "DAN: THE LOST ONE",
+    "poster_path": "/7TUtDLP9QHTZk34a2FvTDNubp4l.jpg",
+    "backdrop_path": "/cwzbhfk6mDjG9SzFjyKItLSW88W.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After someone steals his horse, cowboy Daniel finds a wanted poster offering a 50,000-rupee bounty on an outlaw. Hoping to collect the reward, Daniel sets out to find him.  Kamran Ahmed Lander as Malu \"The Malal\" and Muqeet Sheikh as Daniel. written and directed by Javed Ali Laghari.",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "ur"
+    ],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-23",
+    "popularity": 0.1495
+  },
+  "1890017": {
+    "id": 1890017,
+    "type": "movie",
+    "title": "Una bufetada a temps",
+    "poster_path": "/wlYuCW16KcJkPlR4ZSTjOQDXvlb.jpg",
+    "backdrop_path": "/lPOHtSI8wXi7ij1OVvSvEZxnUSn.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "ca",
+    "origin_country": [
+      "ES"
+    ],
+    "production_countries": [
+      "ES"
+    ],
+    "spoken_languages": [
+      "ca"
+    ],
+    "published_at": "2026-12-25",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.0582
+  },
+  "1886097": {
+    "id": 1886097,
+    "type": "movie",
+    "title": "Miljoenenjacht nieuwjaarsspecial 2027",
+    "poster_path": "/3IvmVAqRF6f7FyzAnsVLiYoSIDs.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.3885
+  },
+  "1885954": {
+    "id": 1885954,
+    "type": "movie",
+    "title": "Sunglasses at Night",
+    "poster_path": "/wUQudnXYYzPoUGmrIWjfHH3J1n.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A man wears sunglasses out on a date at night. Yes, sunglasses at night--this is some degenerate company. A new comedy.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.1406
+  },
+  "1885855": {
+    "id": 1885855,
+    "type": "movie",
+    "title": "Last Generation | The Four Horsemen of the Apocalypse",
+    "poster_path": "/7uSkhketJVUBwuFrsXOrJDnSkxE.jpg",
+    "backdrop_path": "/9l7CscP29jzjGG0eEeUjJUQjPe3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An existential microfilm exploring humanity's final days inspired by the Four Horsemen of the Apocalypse.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-25",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.1752
+  },
+  "1881416": {
+    "id": 1881416,
+    "type": "movie",
+    "title": "Luca di Mert's Wielandstreifen Berserk",
+    "poster_path": "/9BAaXoZC0W6J4798mpLlRtui0Tv.jpg",
+    "backdrop_path": "/cmNM6OV6KUWvrGbeRIElblvxBoo.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Beneath the surface of an ordinary world lies a hidden underworld shaped by violence, secrets, and forgotten truths.  When a brutal massacre at Café Le Emily à la Wieland shakes the underground, attention turns to a mysterious figure known only as ADAM, also feared as the Berserker. Surrounded by rumours and unanswered questions, his name becomes central to an investigation that uncovers something far more disturbing than an isolated act of violence.  As the search for answers deepens, the line between truth, madness, and myth begins to disappear.  Who is the Berserker, and what really happened at Café Le Emily?",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "DE"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.3416
+  },
+  "1881050": {
+    "id": 1881050,
+    "type": "movie",
+    "title": "Abductor Machine",
+    "poster_path": "/mFjsFT2p7Xm1viQH5Xvpkl8lUZv.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 1.2774
+  },
+  "1879458": {
+    "id": 1879458,
+    "type": "movie",
+    "title": "AEW Dynamite : New Year's Smash 2026",
+    "poster_path": "/nD2kMMRXNInAvuPLqMtKy83ZmKZ.jpg",
+    "backdrop_path": "/sbQmeklfytadUSENReekeUxnJs9.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "AEW New Year's Smash is an annual professional wrestling television special produced by the American promotion All Elite Wrestling (AEW). Established in 2021, the event is held around New Year's.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.2168
+  },
+  "1873295": {
+    "id": 1873295,
+    "type": "movie",
+    "title": "WE BELONG",
+    "poster_path": "/n53TdcUf1YfiYyOkjt3ii4nQjII.jpg",
+    "backdrop_path": "/o8wRH06ulCEPu8jp7hLyHRRp727.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Astana. Stadium janitor Sultan, weighing 207 kilograms, comes to a help centre to change his life, then runs a marathon wearing someone else's number 261 — for himself and for the man who never made it to the start. General producer: Aitym Zhakupov. Director: Rasul Sharafeddinov. Showrunner: Sergey Bondarev. In cinemas in 2027.",
+    "industry": "world",
+    "original_language": "ru",
+    "origin_country": [
+      "KZ"
+    ],
+    "production_countries": [
+      "KZ"
+    ],
+    "spoken_languages": [
+      "ru",
+      "kk"
+    ],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 1.9181
+  },
+  "1872816": {
+    "id": 1872816,
+    "type": "movie",
+    "title": "Rites Today for R. Harlan",
+    "poster_path": "/aSYV4vBLnAOPBpvXPoDp4XKHdBp.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "\"Harlan is considered one of the foremost cinematographers of western stories. As a former cowboy in Arizona and Texas, Harlan acquired a substantial western background and a natural love for wild, western scenery which he so aptly translates to his cinematic compositions.\" -- American Cinematographer, 1949",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-25",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.1643
+  },
+  "1870786": {
+    "id": 1870786,
+    "type": "movie",
+    "title": "The Blue Zones Evolution",
+    "poster_path": "/ibz2mS5ijiRcYaRv8RjEH5vhAzX.jpg",
+    "backdrop_path": "/v9LPTrqirjQTeoVhKj42wLQQxeL.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Twenty years after introducing the world to communities known for extraordinary healthy life spans, Dan Buettner returns with a new global journey to explore longevity hotspots. As traditional blue-zone regions face growing health challenges, he investigates the everyday habits, cultural traditions and environmental factors that may help people live not just longer, but healthier, more vibrant lives.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.3233
+  },
+  "1870326": {
+    "id": 1870326,
+    "type": "movie",
+    "title": "ERROR 404",
+    "poster_path": "/m84ls4nsVQt0FLXvD2JWu2xYnZs.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Taking a wrong turn, pressing a wrong button... When all doors seem to be unrecognizable from each other, you never know which step brings you closer to your demise. A faceless character gets lost in a never-ending mix of corridors and stairs, trying desperately to remember how he ended up in the elevator that got him there in the first place. Wandering around a weirdly familiar space, betrayed by his senses, he can’t help but question if he is stuck in a lucid nightmare or if it’s the reality itself that has something horrid coming his way. With a video camera found in the lift, he records his attempts at finding salvation from what seems to be an endless purgatory. As his “found footage” style clips mix up with still shots of corridors, empty corridors get flooded with nonsensical missing person posters and suffocating white noise.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-02",
+    "popularity": 0.533
+  },
+  "1866378": {
+    "id": 1866378,
+    "type": "movie",
+    "title": "The Rick Pack",
+    "poster_path": "/cMcm588ynBbpIFpb84KAa2LlZbH.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Richard scrounges up some cash to fund his addiction.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 1.3103
+  },
+  "1861823": {
+    "id": 1861823,
+    "type": "movie",
+    "title": "My Oranges have gone Bad",
+    "poster_path": "/h2cxQspF6yIVB5Z3FFY8uVpip0m.jpg",
+    "backdrop_path": "/k9EOfoktvfNmtDnLaqHCcc3CvaO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An expermental exploration of the body and its impending decay each pasing day",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.739
+  },
+  "1861086": {
+    "id": 1861086,
+    "type": "movie",
+    "title": "Human Hand Says Hi",
+    "poster_path": "/phVXKelQwYHis97uMRoIFajUon7.jpg",
+    "backdrop_path": "/wUbkyTVbzeal8tlGdJQhQGedIRF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A person's hand feels a profound need to talk to other people, but gets completely unnoticed. So, in a desperate attempt to be included, the hand starts to copy their owner's facial expressions to appear more human.",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.0926
+  },
+  "1860884": {
+    "id": 1860884,
+    "type": "movie",
+    "title": "Passed Life",
+    "poster_path": "/bhSqtiE6qQurj6txZTmguaBlHOC.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An aspiring filmmaker reviews his past and present, focusing on the loss of his father, mental health struggles and how the arts have saved his life.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.0328
+  },
+  "1859795": {
+    "id": 1859795,
+    "type": "movie",
+    "title": "TAPE END",
+    "poster_path": "/hOcTXy6nBhht5xsmobdPDvfRLQN.jpg",
+    "backdrop_path": "/u8tefAfW2Th8WgQZy85mR9Jfzs7.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-25",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.4465
+  },
+  "1858721": {
+    "id": 1858721,
+    "type": "movie",
+    "title": "Serpent's Den",
+    "poster_path": "/9kE6EsLqiDbBcCfexfumgfnkucC.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Jake Langmore, a terminally ill man with nothing left to lose, walks into the Serpent's Den, a forgotten underground pool hall, seeking revenge against Silas, the ruthless crime boss who murdered his father decades earlier. Armed with a homemade bomb and a dead man's switch, Jake traps Silas and his crew inside, forcing them into a deadly game of eight-ball where the stakes are life and death. As each shot is played, buried secrets, betrayals, and desperate motives emerge, exposing a botched multi-million-dollar cryptocurrency heist and turning allies against one another. With the clock ticking, tempers exploding, and survival hanging on every shot, the final game becomes a brutal psychological battle where only one person can leave the Serpent's Den alive.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-25",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.4277
   }
 };

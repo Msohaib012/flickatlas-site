@@ -1,6 +1,6 @@
 {
  "bucket": "17",
- "count": 116,
+ "count": 117,
  "titles": {
   "movie:10117": {
    "d": "Action Jackson (1988): Action/Comedy film. Story: Vengeance drives a tough Detroit cop to stay on the… See cast, budget $7M, and TMDB rating 5.5/10.",
@@ -2985,6 +2985,63 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>O Quarto Rei Mago (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 20 December 2026</li><li>Certification: L</li><li>Original language: PT</li><li>Spoken languages: PT</li></ul>\n</article>",
    "t": "O Quarto Rei Mago (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1890017": {
+   "d": "Una bufetada a temps (2027): Comedy/TV Movie film. See cast and release date 1 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w780/lPOHtSI8wXi7ij1OVvSvEZxnUSn.jpg",
+   "industry": "world",
+   "k": "Una bufetada a temps, Una bufetada a temps movie, Una bufetada a temps cast, Una bufetada a temps story, Una bufetada a temps box office collection, Una bufetada a temps budget, Una bufetada a temps review, Una bufetada a temps rating, Una bufetada a temps release date, Una bufetada a temps Comedy, Una bufetada a temps TV Movie, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Ramón Madaula"
+     },
+     {
+      "@type": "Person",
+      "name": "Montse Guallar"
+     },
+     {
+      "@type": "Person",
+      "name": "Marc Rius"
+     },
+     {
+      "@type": "Person",
+      "name": "Eudald Font"
+     },
+     {
+      "@type": "Person",
+      "name": "Clara de Ramon"
+     }
+    ],
+    "description": "Una bufetada a temps (2027): Comedy/TV Movie film. See cast and release date 1 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Marta Buchaca"
+     }
+    ],
+    "genre": [
+     "Comedy",
+     "TV Movie"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/lPOHtSI8wXi7ij1OVvSvEZxnUSn.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1890017",
+    "name": "Una bufetada a temps",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-01"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1890017"
+   },
+   "modified": "",
+   "published": "2026-12-25",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Una bufetada a temps (2027)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 January 2027</li><li>Director: Marta Buchaca</li><li>Genres: Comedy, TV Movie</li><li>Original language: CA</li><li>Spoken languages: CA</li><li>Production countries: Spain</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Ramón Madaula</li><li>Montse Guallar</li><li>Marc Rius</li><li>Eudald Font</li><li>Clara de Ramon</li></ul>\n</article>",
+   "t": "Una bufetada a temps (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:18917": {
    "d": "Alice (1988): Animation/Fantasy film. Story: A quiet young English girl named Alice finds herself… See cast, TMDB rating 7.4/10, and release date 3 August 1988.",

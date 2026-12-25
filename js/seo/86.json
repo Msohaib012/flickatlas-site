@@ -1,6 +1,6 @@
 {
  "bucket": "86",
- "count": 96,
+ "count": 98,
  "titles": {
   "movie:1064486": {
    "d": "Memoir of a Snail (2024): Animation/Comedy film. Story: Forcibly separated from her twin brother when they… See cast, budget $4.35M, and TMDB rating 8.1/10.",
@@ -2218,6 +2218,52 @@
    "t": "I saw a vulture on the balcony and a few green birds flying (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1861086": {
+   "d": "Human Hand Says Hi (2027): Comedy/Animation film. Story: A person's hand feels a profound need to talk to… See cast and release date 1 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w780/wUbkyTVbzeal8tlGdJQhQGedIRF.jpg",
+   "industry": "world",
+   "k": "Human Hand Says Hi, Human Hand Says Hi movie, Human Hand Says Hi cast, Human Hand Says Hi story, Human Hand Says Hi box office collection, Human Hand Says Hi budget, Human Hand Says Hi review, Human Hand Says Hi rating, Human Hand Says Hi release date, Human Hand Says Hi Comedy, Human Hand Says Hi Animation, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Mateus Boechat"
+     },
+     {
+      "@type": "Person",
+      "name": "Carol Boechat"
+     }
+    ],
+    "description": "Human Hand Says Hi (2027): Comedy/Animation film. Story: A person's hand feels a profound need to talk to… See cast and release date 1 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Lucas MG"
+     }
+    ],
+    "duration": "PT5M",
+    "genre": [
+     "Comedy",
+     "Animation"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/wUbkyTVbzeal8tlGdJQhQGedIRF.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1861086",
+    "name": "Human Hand Says Hi",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-01"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1861086"
+   },
+   "modified": "",
+   "published": "2026-12-25",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Human Hand Says Hi (2027)</h1>\n<p class=\"ssr-lead\">A person&#x27;s hand feels a profound need to talk to other people, but gets completely unnoticed. So, in a desperate attempt to be included, the hand starts to copy their owner&#x27;s facial expressions to appear more human.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 January 2027</li><li>Runtime: 5 minutes</li><li>Director: Lucas MG</li><li>Genres: Comedy, Animation, Horror</li><li>Certification: 12</li><li>Original language: PT</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Mateus Boechat</li><li>Carol Boechat</li></ul>\n</article>",
+   "t": "Human Hand Says Hi (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
+  },
   "movie:1866886": {
    "d": "Transgression (2026): Animation/Comedy film. Story: On a school trip to a museum, Dorian, a self-absorbed… See cast and release date 16 December 2026.",
    "img": "https://image.tmdb.org/t/p/w780/jbs3cdjQXB02OUVb007CumhgB9p.jpg",
@@ -2282,6 +2328,36 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Transgression (2026)</h1>\n<p class=\"ssr-lead\">On a school trip to a museum, Dorian, a self-absorbed sixth-grader, is bored out of his mind. While the rest of the class listens to the guide, he wanders off on his own...</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 16 December 2026</li><li>Runtime: 4 minutes</li><li>Director: Raphaël Vicat, Mani Pulisciano, Elise Bichon, Killian Dousson, Gabriel Mesure, Jais Tingbo</li><li>Genres: Animation, Comedy</li><li>Tagline: Don&#x27;t let him admire himself.</li><li>Original language: French</li><li>Spoken languages: French</li></ul>\n<h2>Top cast</h2>\n<ul><li>Mani Pulisciano as Caro / The guide (voices)</li><li>Jais Tingbo as Dorian / Security Agent (voices)</li></ul>\n</article>",
    "t": "Transgression (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1870786": {
+   "d": "The Blue Zones Evolution (2027) is a film. Story: Twenty years after introducing the world to… See cast and release date 1 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w780/v9LPTrqirjQTeoVhKj42wLQQxeL.jpg",
+   "industry": "world",
+   "k": "The Blue Zones Evolution, The Blue Zones Evolution movie, The Blue Zones Evolution cast, The Blue Zones Evolution story, The Blue Zones Evolution box office collection, The Blue Zones Evolution budget, The Blue Zones Evolution review, The Blue Zones Evolution rating, The Blue Zones Evolution release date, The Blue Zones Evolution trailer, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Dan Buettner"
+     }
+    ],
+    "description": "The Blue Zones Evolution (2027) is a film. Story: Twenty years after introducing the world to… See cast and release date 1 January 2027.",
+    "image": "https://image.tmdb.org/t/p/w780/v9LPTrqirjQTeoVhKj42wLQQxeL.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1870786",
+    "name": "The Blue Zones Evolution",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-01"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1870786"
+   },
+   "modified": "",
+   "published": "2026-12-25",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Blue Zones Evolution (2027)</h1>\n<p class=\"ssr-lead\">Twenty years after introducing the world to communities known for extraordinary healthy life spans, Dan Buettner returns with a new global journey to explore longevity hotspots. As traditional blue-zone regions face growing health challenges, he investigates the everyday habits, cultural traditions and environmental factors that may help people live not just longer, but healthier, more vibrant lives.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 January 2027</li><li>Original language: English</li><li>Production countries: United States</li><li>Official trailer: Official Trailer</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Dan Buettner as Self</li></ul>\n</article>",
+   "t": "The Blue Zones Evolution (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:19186": {
    "d": "The Parent Trap (1961): Comedy/Family film. Story: Two identical twin sisters, separated at birth by… See cast and TMDB rating 7.0/10.",

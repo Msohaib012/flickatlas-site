@@ -1,6 +1,6 @@
 {
  "bucket": "95",
- "count": 88,
+ "count": 90,
  "titles": {
   "movie:10195": {
    "d": "Thor (2011): Adventure/Fantasy film. Story: Against his father Odin's will, The Mighty Thor - a… See cast, budget $150M, and TMDB rating 6.8/10.",
@@ -1955,6 +1955,119 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Waiting Room (2026)</h1>\n<p class=\"ssr-lead\">Lu, a young hypochondriac, wears a cast that no longer serves his body. Isolated in a suffocating routine, he waits for something to break the endless repetition of his days. An unexpected impulse forces him to confront what he fears most: the risk of breaking again.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 26 November 2026</li><li>Runtime: 21 minutes</li><li>Director: Florencia Caligaris</li><li>Tagline: Life awaits beneath of fear.</li><li>Original language: Spanish</li><li>Production countries: PY</li></ul>\n<h2>Top cast</h2>\n<ul><li>Andrés Capurro as Lu</li><li>Dulce Arce as Gal</li><li>Grace Chirife as Ruth</li><li>Cristina Santier as Teodora</li></ul>\n</article>",
    "t": "Waiting Room (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1859795": {
+   "d": "TAPE END (2027): Horror film. See cast, budget $5.0k, and release date 1 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w780/u8tefAfW2Th8WgQZy85mR9Jfzs7.jpg",
+   "industry": "world",
+   "k": "TAPE END, TAPE END movie, TAPE END cast, TAPE END story, TAPE END box office collection, TAPE END budget, TAPE END review, TAPE END rating, TAPE END release date, TAPE END Horror, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Raphaël Lopez"
+     },
+     {
+      "@type": "Person",
+      "name": "Jérémy Barlozzo"
+     },
+     {
+      "@type": "Person",
+      "name": "Thom Lefevre"
+     },
+     {
+      "@type": "Person",
+      "name": "Maxime Peyron"
+     }
+    ],
+    "description": "TAPE END (2027): Horror film. See cast, budget $5.0k, and release date 1 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Raphaël Lopez"
+     },
+     {
+      "@type": "Person",
+      "name": "Jérémy Barlozzo"
+     }
+    ],
+    "genre": [
+     "Horror"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/u8tefAfW2Th8WgQZy85mR9Jfzs7.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1859795",
+    "name": "TAPE END",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-01"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1859795"
+   },
+   "modified": "",
+   "published": "2026-12-25",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>TAPE END (2027)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 January 2027</li><li>Director: Raphaël Lopez, Jérémy Barlozzo</li><li>Genres: Horror</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>Budget: $5.0k</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Raphaël Lopez as Raphaël</li><li>Jérémy Barlozzo as Jérémy</li><li>Thom Lefevre as Thom</li><li>Maxime Peyron as Clément</li></ul>\n</article>",
+   "t": "TAPE END (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
+  },
+  "movie:1873295": {
+   "d": "WE BELONG (2027): Drama/Comedy film. Story: Astana. Stadium janitor Sultan, weighing 207… See cast, budget $400.0k, and release date 1 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w780/o8wRH06ulCEPu8jp7hLyHRRp727.jpg",
+   "industry": "world",
+   "k": "WE BELONG, WE BELONG movie, WE BELONG cast, WE BELONG story, WE BELONG box office collection, WE BELONG budget, WE BELONG review, WE BELONG rating, WE BELONG release date, WE BELONG Drama, WE BELONG Comedy, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Aitym Zhakupov"
+     },
+     {
+      "@type": "Person",
+      "name": "Karlygash Zhakupova"
+     },
+     {
+      "@type": "Person",
+      "name": "Guzel Zhan"
+     },
+     {
+      "@type": "Person",
+      "name": "Sultan"
+     },
+     {
+      "@type": "Person",
+      "name": "Dulyga Akmolda"
+     }
+    ],
+    "description": "WE BELONG (2027): Drama/Comedy film. Story: Astana. Stadium janitor Sultan, weighing 207… See cast, budget $400.0k, and release date 1 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Rasul Sharafeddinov"
+     }
+    ],
+    "duration": "PT105M",
+    "genre": [
+     "Drama",
+     "Comedy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/o8wRH06ulCEPu8jp7hLyHRRp727.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1873295",
+    "name": "WE BELONG",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-01"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1873295"
+   },
+   "modified": "",
+   "published": "2026-12-25",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>WE BELONG (2027)</h1>\n<p class=\"ssr-lead\">Astana. Stadium janitor Sultan, weighing 207 kilograms, comes to a help centre to change his life, then runs a marathon wearing someone else&#x27;s number 261 — for himself and for the man who never made it to the start. General producer: Aitym Zhakupov. Director: Rasul Sharafeddinov. Showrunner: Sergey Bondarev. In cinemas in 2027.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 January 2027</li><li>Runtime: 105 minutes</li><li>Director: Rasul Sharafeddinov</li><li>Genres: Drama, Comedy</li><li>Original language: RU</li><li>Spoken languages: RU, KK</li><li>Production countries: KZ</li><li>Budget: $400.0k</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Aitym Zhakupov as Mentor Aitym</li><li>Karlygash Zhakupova as Cameo</li><li>Guzel Zhan as Elvira</li><li>Sultan as Rasul</li><li>Dulyga Akmolda as Sanych</li><li>Mikhail Kalyuzhny as Artyom Gelezhinis</li><li>Yerbolat Toguzakov as Janitor</li><li>Anna Starchenko as Yulia</li><li>Kamila Fun-So as Dinara</li><li>Ola Keyru as Malik</li></ul>\n</article>",
+   "t": "WE BELONG (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:1885895": {
    "d": "La Ch'tite Soirée (2026): Comedy/Family film. See cast and release date 26 December 2026.",
