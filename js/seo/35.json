@@ -1,6 +1,6 @@
 {
  "bucket": "35",
- "count": 93,
+ "count": 94,
  "titles": {
   "movie:1001835": {
    "d": "Wifelike (2022): Science Fiction/Mystery film. Story: A grieving detective in the near-future hunts down… See cast and TMDB rating 6.5/10.",
@@ -2206,7 +2206,7 @@
    "year": "2026"
   },
   "movie:1883535": {
-   "d": "The Wyndham Notes (2026): Documentary/Music film. Story: A portrait of Jack Wyndham, a Kitchener-based jazz… See cast and release date 25 December 2026.",
+   "d": "The Wyndham Notes (2026): Documentary/Music film. Story: A portrait of Jack Wyndham, a Kitchener-based jazz… See cast and release date 26 December 2026.",
    "img": "https://image.tmdb.org/t/p/w780/dOpRphjglRdes0Bu133rX0iaKfd.jpg",
    "industry": "world",
    "k": "The Wyndham Notes, The Wyndham Notes movie, The Wyndham Notes cast, The Wyndham Notes story, The Wyndham Notes box office collection, The Wyndham Notes budget, The Wyndham Notes review, The Wyndham Notes rating, The Wyndham Notes release date, The Wyndham Notes Documentary, The Wyndham Notes Music, international movies, FlickAtlas",
@@ -2227,7 +2227,7 @@
       "name": "Meghan Wyndham"
      }
     ],
-    "description": "The Wyndham Notes (2026): Documentary/Music film. Story: A portrait of Jack Wyndham, a Kitchener-based jazz… See cast and release date 25 December 2026.",
+    "description": "The Wyndham Notes (2026): Documentary/Music film. Story: A portrait of Jack Wyndham, a Kitchener-based jazz… See cast and release date 26 December 2026.",
     "director": [
      {
       "@type": "Person",
@@ -2244,16 +2244,72 @@
     "name": "The Wyndham Notes",
     "releasedEvent": {
      "@type": "PublicationEvent",
-     "startDate": "2026-12-25"
+     "startDate": "2026-12-26"
     },
     "url": "https://flickatlas.co.uk/movie?id=1883535"
    },
    "modified": "",
    "published": "2026-12-18",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>The Wyndham Notes (2026)</h1>\n<p class=\"ssr-lead\">A portrait of Jack Wyndham, a Kitchener-based jazz pianist who recently got diagnosed with arthritis.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Runtime: 11 minutes</li><li>Director: Oscar Yeung</li><li>Genres: Documentary, Music</li><li>Tagline: Stories from a Life of Music</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Canada</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jack Wyndham as Self</li><li>Michael Louis Johnson as Self</li><li>Meghan Wyndham as Self</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Wyndham Notes (2026)</h1>\n<p class=\"ssr-lead\">A portrait of Jack Wyndham, a Kitchener-based jazz pianist who recently got diagnosed with arthritis.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 26 December 2026</li><li>Runtime: 11 minutes</li><li>Director: Oscar Yeung</li><li>Genres: Documentary, Music</li><li>Tagline: Stories from a Life of Music</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Canada</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jack Wyndham as Self</li><li>Michael Louis Johnson as Self</li><li>Meghan Wyndham as Self</li></ul>\n</article>",
    "t": "The Wyndham Notes (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1887135": {
+   "d": "あぶない刑事ドキュメンタリー 共犯 (2027): Documentary film. See cast and release date 1 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w500/9V8s4TNNAE4azUOlbgHu2BAxjNq.jpg",
+   "industry": "world",
+   "k": "あぶない刑事ドキュメンタリー 共犯, あぶない刑事ドキュメンタリー 共犯 movie, あぶない刑事ドキュメンタリー 共犯 cast, あぶない刑事ドキュメンタリー 共犯 story, あぶない刑事ドキュメンタリー 共犯 box office collection, あぶない刑事ドキュメンタリー 共犯 budget, あぶない刑事ドキュメンタリー 共犯 review, あぶない刑事ドキュメンタリー 共犯 rating, あぶない刑事ドキュメンタリー 共犯 release date, あぶない刑事ドキュメンタリー 共犯 Documentary, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Hiroshi Tachi"
+     },
+     {
+      "@type": "Person",
+      "name": "Kyôhei Shibata"
+     },
+     {
+      "@type": "Person",
+      "name": "Koji Ichikawa"
+     },
+     {
+      "@type": "Person",
+      "name": "Haruo Ichikura"
+     },
+     {
+      "@type": "Person",
+      "name": "Hiroaki Ito"
+     }
+    ],
+    "description": "あぶない刑事ドキュメンタリー 共犯 (2027): Documentary film. See cast and release date 1 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Haruo Ichikura"
+     }
+    ],
+    "genre": [
+     "Documentary"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/9V8s4TNNAE4azUOlbgHu2BAxjNq.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1887135",
+    "name": "あぶない刑事ドキュメンタリー 共犯",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-01"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1887135"
+   },
+   "modified": "",
+   "published": "2026-12-25",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>あぶない刑事ドキュメンタリー 共犯 (2027)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 January 2027</li><li>Director: Haruo Ichikura</li><li>Genres: Documentary</li><li>Original language: Japanese</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Hiroshi Tachi</li><li>Kyôhei Shibata</li><li>Koji Ichikawa</li><li>Haruo Ichikura</li><li>Hiroaki Ito</li><li>Toshimichi Okawa</li><li>Yoshirō Oka</li><li>Seiji Okuda</li><li>Hiroshi Kashiwabara</li><li>Masatake Kondo</li></ul>\n</article>",
+   "t": "あぶない刑事ドキュメンタリー 共犯 (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:222935": {
    "d": "The Fault in Our Stars (2014): Romance/Drama film. Story: Despite the tumor-shrinking medical miracle that has… See cast, budget $14M, and TMDB rating 7.6/10.",

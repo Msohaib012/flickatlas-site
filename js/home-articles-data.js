@@ -115,6 +115,95 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-25T05:55:52Z"
   },
+  "sf2qbf": {
+    "id": "sf2qbf",
+    "type": "news",
+    "headline": "Four Essential Western Films Available to Stream on Prime Video",
+    "dek": "Discover a curated selection of four classic and modern Western masterpieces ready for streaming on Prime Video, ranging from gritty neo-Westerns to timeless genre landmarks.",
+    "entities": {
+      "people": [
+        "Michael Block",
+        "Taylor Sheridan",
+        "David Mackenzie",
+        "Chris Pine",
+        "Ben Foster",
+        "Jeff Bridges",
+        "Gil Birmingham",
+        "Nick Cave",
+        "Warren Ellis",
+        "Sergio Leone",
+        "Claudia Cardinale",
+        "Henry Fonda",
+        "Jason Robards",
+        "Charles Bronson",
+        "Ennio Morricone",
+        "John Wayne",
+        "John Ford",
+        "James Stewart",
+        "Lee Marvin",
+        "Clint Eastwood",
+        "David Webb Peoples",
+        "Morgan Freeman",
+        "Jaimz Woolvett",
+        "Gene Hackman",
+        "Richard Harris"
+      ],
+      "titles": [
+        "Hell or High Water",
+        "Yellowstone",
+        "Once Upon a Time in the West",
+        "The Man Who Shot Liberty Valance",
+        "Unforgiven"
+      ]
+    },
+    "keywords": [
+      "Hell or High Water Prime Video",
+      "Once Upon a Time in the West streaming",
+      "The Man Who Shot Liberty Valance",
+      "Unforgiven Clint Eastwood"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/hell-or-high-water-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Four Essential Western Films Available to Stream on Prime Video",
+        "source": "Collider"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 05:51:12 GMT"
+  },
+  "1mer211": {
+    "id": "1mer211",
+    "type": "news",
+    "headline": "Kim Seon Ho Enters Politics with Ghost Kim Yun Seok in My Ghostly Running Mate",
+    "dek": "tvN has revealed fresh character stills for the upcoming weekend series My Ghostly Running Mate, highlighting Kim Seon Ho's journey from a routine civil servant to a political contender guided by the spirit of a seasoned lawmaker.",
+    "entities": {
+      "people": [
+        "Kim Seon Ho",
+        "Kim Yun Seok",
+        "M Lim",
+        "Goo Young Jin",
+        "Cha Jae Rim"
+      ],
+      "titles": [
+        "My Ghostly Running Mate",
+        "Bonjour Bakery"
+      ]
+    },
+    "keywords": [
+      "My Ghostly Running Mate",
+      "Kim Seon Ho",
+      "Kim Yun Seok",
+      "My Ghostly Running Mate release date"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/25144818/My-Ghostly-Running-Mate-3-3.jpg",
+        "caption": "Kim Seon Ho Enters Politics with Ghost Kim Yun Seok in My Ghostly Running Mate",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 05:48:40 +0000"
+  },
   "1a94o6m": {
     "id": "1a94o6m",
     "type": "news",
@@ -148,6 +237,71 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 25 Dec 2026 11:08:52 +0530"
+  },
+  "8qwtr7": {
+    "id": "8qwtr7",
+    "type": "news",
+    "headline": "Dada Box Office Collection Day 1: Nandamuri Balakrishna's Film Opens to Weakest Figures Since 2020",
+    "dek": "Nandamuri Balakrishna's action drama Dada, directed by Gopichand Malineni, grossed Rs 21.75 crore globally on its opening day, marking a significant downturn compared to his previous recent releases.",
+    "entities": {
+      "people": [
+        "Nandamuri Balakrishna",
+        "Gopichand Malineni",
+        "Boyapati Srinu",
+        "Yashaswini Sri"
+      ],
+      "titles": [
+        "Dada",
+        "Akhanda 2: Thaandavam",
+        "Akhanda",
+        "Veera Simha Reddy",
+        "Bhagavanth Kesari",
+        "Daaku Maharaaj"
+      ]
+    },
+    "keywords": [
+      "Dada film box office",
+      "Nandamuri Balakrishna Dada",
+      "Dada Day 1 collection",
+      "Gopichand Malineni Dada movie"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/Dada-box-office-collection-Day-1-Nandamuri-Balakrishna.jpg",
+        "caption": "Dada Box Office Collection Day 1: Nandamuri Balakrishna's Film Opens to Weakest Figures Since 2020",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 05:27:12 +0000"
+  },
+  "1citt68": {
+    "id": "1citt68",
+    "type": "news",
+    "headline": "Super Junior Member Choi Siwon Faces Online Ridicule After Posting Generative AI Political Image",
+    "dek": "K-pop star Choi Siwon sparked heavy criticism and online mockery after sharing an artificial intelligence-altered photograph of a protest in Seoul on his Instagram Stories.",
+    "entities": {
+      "people": [
+        "Choi Siwon",
+        "Jo Hee De"
+      ],
+      "titles": [
+        "Super Junior"
+      ]
+    },
+    "keywords": [
+      "Choi Siwon",
+      "Super Junior",
+      "Jo Hee De",
+      "Seoul Seogang Bridge protest"
+    ],
+    "images": [
+      {
+        "url": "https://image.koreaboo.com/2026/12/883626666_18649364746043701_6251898462289599543_n-1.jpg",
+        "caption": "Super Junior Member Choi Siwon Faces Online Ridicule After Posting Generative AI Political Image",
+        "source": "Koreaboo"
+      }
+    ],
+    "published": "Fri, 25 Dec 2026 05:11:31 +0000"
   },
   "al37bj": {
     "id": "al37bj",
@@ -4677,168 +4831,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-24T02:00:25.062Z"
   },
-  "2xiaui": {
-    "id": "2xiaui",
-    "type": "news",
-    "headline": "Ranbir Kapoor Reportedly Boards Dhoom 4 as Yash Raj Films Prepares Next Franchise Chapter",
-    "dek": "After months of speculation and a prior denial, actor Ranbir Kapoor has reportedly signed on to headline the upcoming fourth instalment of Yash Raj Films' high-octane action franchise.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "John Abraham",
-        "Abhishek Bachchan",
-        "Uday Chopra",
-        "Hrithik Roshan",
-        "Aamir Khan",
-        "Aditya Chopra",
-        "Shridhar Raghavan",
-        "Ayan Mukerji"
-      ],
-      "titles": [
-        "Dhoom",
-        "Dhoom 4",
-        "Dhoom 2",
-        "Dhoom 3",
-        "War 2"
-      ]
-    },
-    "keywords": [
-      "Ranbir Kapoor Dhoom 4",
-      "Yash Raj Films Dhoom franchise",
-      "Dhoom 4 cast update",
-      "Ranbir Kapoor YRF action movie"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156717975,thumbsize-169999,width-1280,height-720,resizemode-75/156717975.jpg",
-        "caption": "Ranbir Kapoor Reportedly Boards Dhoom 4 as Yash Raj Films Prepares Next Franchise Chapter",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-24T01:51:47Z"
-  },
-  "zi565d": {
-    "id": "zi565d",
-    "type": "news",
-    "headline": "Kevin Feige Confirms Avengers: Secret Wars Will End MCU Multiverse Saga",
-    "dek": "Marvel Studios president Kevin Feige reveals that the Marvel Cinematic Universe will return to a singular universe in 2028 following the release of Avengers: Secret Wars.",
-    "entities": {
-      "people": [
-        "Kevin Feige",
-        "Robert Downey Jr",
-        "Inde Navarrette",
-        "Adam Driver",
-        "Sadie Sink",
-        "Ryan Gosling"
-      ],
-      "titles": [
-        "Avengers: Secret Wars",
-        "Avengers: Doomsday",
-        "Spider-Man: Beyond the Spider-Verse"
-      ]
-    },
-    "keywords": [
-      "Avengers Secret Wars",
-      "Kevin Feige",
-      "Multiverse Saga",
-      "Doctor Doom",
-      "Robert Downey Jr"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156717522,thumbsize-771796,width-1280,height-720,resizemode-75/156717522.jpg",
-        "caption": "Kevin Feige Confirms Avengers: Secret Wars Will End MCU Multiverse Saga",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-24T01:51:47Z"
-  },
-  "q3bjz5": {
-    "id": "q3bjz5",
-    "type": "news",
-    "headline": "King Overseas First Reviews Surface As Shah Rukh Khan Returns To The Big Screen For Christmas 2026",
-    "dek": "Early overseas reactions for Siddharth Anand's action thriller King highlight massive star power, high-octane action sequences, and strong advance booking numbers.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Suhana Khan",
-        "Anil Kapoor",
-        "Abhishek Bachchan",
-        "Deepika Padukone",
-        "Raghav Juyal",
-        "Jaideep Ahlawat",
-        "Jackie Shroff",
-        "Rani Mukerji",
-        "Arshad Warsi",
-        "Abhay Varma",
-        "Umair Sandhu",
-        "Zohaib Shah",
-        "Ehsaan zaidi",
-        "Kareena Kapoor Khan"
-      ],
-      "titles": [
-        "King",
-        "Pathaan",
-        "Happy New Year",
-        "Kabhi Alvida Naa Kehna",
-        "Jawan",
-        "Ramayana",
-        "Dhurandhar 2"
-      ]
-    },
-    "keywords": [
-      "King movie review",
-      "Shah Rukh Khan King",
-      "Siddharth Anand King",
-      "King advance booking"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/kingoverseasfeature-40831798067907.jpg",
-        "caption": "King Overseas First Reviews Surface As Shah Rukh Khan Returns To The Big Screen For Christmas 2026",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 06:50:17 +0530"
-  },
-  "1w4rcyg": {
-    "id": "1w4rcyg",
-    "type": "news",
-    "headline": "Kevin Feige Confirms 'Avengers: Secret Wars' Will Conclude the Multiverse Saga",
-    "dek": "Marvel Studios head Kevin Feige has shared new details about the future of the Marvel Cinematic Universe following 'Avengers: Secret Wars'.",
-    "entities": {
-      "people": [
-        "Kevin Feige",
-        "Robert Downey Jr.",
-        "Tom Holland",
-        "Andrew Garfield",
-        "Tobey Maguire"
-      ],
-      "titles": [
-        "Avengers: Secret Wars",
-        "Avengers: Doomsday",
-        "Doctor Strange",
-        "Spider-Man: No Way Home",
-        "Doctor Strange in the Multiverse of Madness",
-        "Dune: Part Three"
-      ]
-    },
-    "keywords": [
-      "Avengers: Secret Wars",
-      "Kevin Feige",
-      "Avengers: Doomsday",
-      "Robert Downey Jr. Victor von Doom"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2026/12/avengers-secret-wars-russo-brothers.jpg?w=1024",
-        "caption": "Kevin Feige Confirms 'Avengers: Secret Wars' Will Conclude the Multiverse Saga",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 01:08:17 +0000"
-  },
   "13qkz8v": {
     "id": "13qkz8v",
     "type": "news",
@@ -4864,47 +4856,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-23T17:00:31Z"
-  },
-  "1teudbw": {
-    "id": "1teudbw",
-    "type": "news",
-    "headline": "Shah Rukh Khan Starrer King Pulls Massive Numbers in Advance Bookings Ahead of Christmas Eve Release",
-    "dek": "Superstar Shah Rukh Khan returns to cinemas after a three-year gap with the action thriller King, drawing phenomenal pre-sales across domestic and international box office counters.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Siddharth Anand",
-        "Deepika Padukone",
-        "Anil Kapoor",
-        "Abhishek Bachchan",
-        "Jaideep Ahlawat",
-        "Ajay Devgn"
-      ],
-      "titles": [
-        "King",
-        "Drishyam 3",
-        "Dhurandhar 2",
-        "Ramayana",
-        "Dunki",
-        "Jawan",
-        "Pathaan"
-      ]
-    },
-    "keywords": [
-      "King advance booking collection",
-      "Shah Rukh Khan King film",
-      "King vs Drishyam 3 box office",
-      "King movie release date"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/kingvsdrishyam3feature-46541798042767.jpg",
-        "caption": "Shah Rukh Khan Starrer King Pulls Massive Numbers in Advance Bookings Ahead of Christmas Eve Release",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Wed, 23 Dec 2026 21:51:17 +0530"
   },
   "7g5d63": {
     "id": "7g5d63",
@@ -5050,6 +5001,44 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-22T15:00:18Z"
   },
+  "1et2kaq": {
+    "id": "1et2kaq",
+    "type": "news",
+    "headline": "Florence Pugh Sets Box Office Record With Avengers: Doomsday and Dune: Part Three",
+    "dek": "Actor Florence Pugh achieves a historic domestic box office milestone after starring in two simultaneous blockbuster releases.",
+    "entities": {
+      "people": [
+        "Florence Pugh",
+        "Monica Yadav",
+        "Jimmy Kimmel",
+        "Matt Haig"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Avengers: Endgame",
+        "Spider-Man: Brand New Day",
+        "The Odyssey",
+        "East of Eden",
+        "42.6 Years",
+        "The Midnight Library"
+      ]
+    },
+    "keywords": [
+      "Florence Pugh box office record",
+      "Avengers Doomsday Dune Part Three",
+      "Florence Pugh Avengers Doomsday",
+      "Florence Pugh Dune Part Three"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/22/1600x900/logo/DunesDay_Florence_1797936369374_tXBO_1797936375138_W0Xh_0c1bd76d-a090-42c9-827d-e3d16fb5bd43_wsxa.jpg",
+        "caption": "Florence Pugh Sets Box Office Record With Avengers: Doomsday and Dune: Part Three",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 22 Dec 2026 16:48:16 +0530"
+  },
   "c9222i": {
     "id": "c9222i",
     "type": "news",
@@ -5121,74 +5110,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-21T15:00:25Z"
-  },
-  "1xvxj5o": {
-    "id": "1xvxj5o",
-    "type": "news",
-    "headline": "What 7 Beloved Christmas Movie Child Stars Look Like Today",
-    "dek": "Take a look at seven unforgettable child actors from 90s and 00s holiday classics and discover where their careers and lives have taken them over the years.",
-    "entities": {
-      "people": [
-        "Olivia Wheeler",
-        "Macaulay Culkin",
-        "Kieran Culkin",
-        "Thomas Brodie-Sangster",
-        "Taylor Momsen",
-        "Benjamin Benji Kaplan",
-        "Jennifer Jenny Humphrey",
-        "Talulah Riley",
-        "Mara Wilson",
-        "Eric Lloyd",
-        "Paige Tamada",
-        "Jason Priestley",
-        "Brandon Walsh"
-      ],
-      "titles": [
-        "Home Alone",
-        "Home Alone 2: Lost in New York",
-        "The Santa Clause",
-        "Love Actually",
-        "Fallout",
-        "Running Point",
-        "Zootopia 2",
-        "Father of the Bride",
-        "She's All That",
-        "Succession",
-        "A Real Pain",
-        "How the Grinch Stole Christmas",
-        "Gossip Girl",
-        "Dear God",
-        "Nanny McPhee",
-        "Phineas and Ferb",
-        "Maze Runner",
-        "Game of Thrones",
-        "The Artful Dodger",
-        "Matilda",
-        "Mrs. Doubtfire",
-        "Miracle on 34th Street",
-        "Jesse",
-        "Dunston Checks In",
-        "Ally McBeal",
-        "The Santa Clauses",
-        "Rudolph the Red-Nosed Reindeer",
-        "School of Rock"
-      ]
-    },
-    "keywords": [
-      "Christmas movie child stars",
-      "Macaulay Culkin Home Alone",
-      "Kieran Culkin Succession",
-      "Taylor Momsen Grinch",
-      "The Santa Clause cast"
-    ],
-    "images": [
-      {
-        "url": "https://images.hellomagazine.com/horizon/landscape/1200/05f2dcaa718d-gettyimages-1495426133.jpg",
-        "caption": "What 7 Beloved Christmas Movie Child Stars Look Like Today",
-        "source": "HELLO! Magazine"
-      }
-    ],
-    "published": "Mon, 21 Dec 2026 12:30:00 GMT"
   },
   "1by6zuh": {
     "id": "1by6zuh",

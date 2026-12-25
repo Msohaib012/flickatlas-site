@@ -2011,10 +2011,10 @@
    "year": "2026"
   },
   "movie:1815079": {
-   "d": "A Funny Christmas Day (2026): Horror film. Story: A Secret Santa between friends goes wrong. See cast, budget $67, and release date 25 December 2026.",
-   "img": "https://image.tmdb.org/t/p/w500/3kOqltnARhQu2HP06aebvMh3glv.jpg",
+   "d": "A Funny Christmas Day (2026): Horror/Mystery film. Story: A Secret Santa between friends goes wrong. See cast, budget $67, and release date 25 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/qWRHF8Q9ZoMgNRoXWEp9AFoaXij.jpg",
    "industry": "world",
-   "k": "A Funny Christmas Day, A Funny Christmas Day movie, A Funny Christmas Day cast, A Funny Christmas Day story, A Funny Christmas Day box office collection, A Funny Christmas Day budget, A Funny Christmas Day review, A Funny Christmas Day rating, A Funny Christmas Day release date, A Funny Christmas Day Horror, international movies, FlickAtlas",
+   "k": "A Funny Christmas Day, A Funny Christmas Day movie, A Funny Christmas Day cast, A Funny Christmas Day story, A Funny Christmas Day box office collection, A Funny Christmas Day budget, A Funny Christmas Day review, A Funny Christmas Day rating, A Funny Christmas Day release date, A Funny Christmas Day Horror, A Funny Christmas Day Mystery, international movies, FlickAtlas",
    "ld": {
     "@context": "https://schema.org",
     "@type": "Movie",
@@ -2040,17 +2040,19 @@
       "name": "Zoé Varlet"
      }
     ],
-    "description": "A Funny Christmas Day (2026): Horror film. Story: A Secret Santa between friends goes wrong. See cast, budget $67, and release date 25 December 2026.",
+    "description": "A Funny Christmas Day (2026): Horror/Mystery film. Story: A Secret Santa between friends goes wrong. See cast, budget $67, and release date 25 December 2026.",
     "director": [
      {
       "@type": "Person",
       "name": "Mattéo Milazzo Michel"
      }
     ],
+    "duration": "PT16M",
     "genre": [
-     "Horror"
+     "Horror",
+     "Mystery"
     ],
-    "image": "https://image.tmdb.org/t/p/w500/3kOqltnARhQu2HP06aebvMh3glv.jpg",
+    "image": "https://image.tmdb.org/t/p/w780/qWRHF8Q9ZoMgNRoXWEp9AFoaXij.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1815079",
     "name": "A Funny Christmas Day",
     "releasedEvent": {
@@ -2062,7 +2064,7 @@
    "modified": "",
    "published": "2026-12-18",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>A Funny Christmas Day (2026)</h1>\n<p class=\"ssr-lead\">A Secret Santa between friends goes wrong.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Director: Mattéo Milazzo Michel</li><li>Genres: Horror</li><li>Tagline: Be careful what is offered to you...</li><li>Original language: French</li><li>Production countries: France</li><li>Budget: $67</li><li>Status: Planned</li></ul>\n<h2>Top cast</h2>\n<ul><li>Mattéo Milazzo Michel as Self / cameraman</li><li>Paul Rousselot-Bidet as Self</li><li>Alexandre Landois as The creature</li><li>Sacha Boisseau as Self</li><li>Zoé Varlet as Self</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>A Funny Christmas Day (2026)</h1>\n<p class=\"ssr-lead\">A Secret Santa between friends goes wrong.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Runtime: 16 minutes</li><li>Director: Mattéo Milazzo Michel</li><li>Genres: Horror, Mystery</li><li>Tagline: Be careful what is offered to you...</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>Budget: $67</li></ul>\n<h2>Top cast</h2>\n<ul><li>Mattéo Milazzo Michel as Self / cameraman</li><li>Paul Rousselot-Bidet as Self</li><li>Alexandre Landois as The creature</li><li>Sacha Boisseau as Self</li><li>Zoé Varlet as Self</li></ul>\n</article>",
    "t": "A Funny Christmas Day (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

@@ -33,22 +33,63 @@ window.FA_OTT = {
   ],
   "now": [
     {
+      "country": "US",
       "date": "2026-12-25",
-      "date_kind": "release",
-      "id": 224377,
-      "providers": [
-        {
-          "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
-          "name": "HBO Max"
-        }
-      ],
-      "type": "tv"
+      "date_kind": "digital",
+      "id": 1883526,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IN",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1841308,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1883023,
+      "providers": [],
+      "type": "movie"
     },
     {
       "country": "US",
       "date": "2026-12-25",
       "date_kind": "digital",
       "id": 1761463,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1884308,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IN",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1885337,
+      "providers": [
+        {
+          "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name": "YouTube"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "BR",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1866258,
       "providers": [],
       "type": "movie"
     },
@@ -66,26 +107,10 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "BR",
+      "country": "US",
       "date": "2026-12-25",
       "date_kind": "digital",
-      "id": 1866258,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "IN",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1841308,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "RU",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1874934,
+      "id": 1883667,
       "providers": [],
       "type": "movie"
     },
@@ -98,50 +123,10 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "CA",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1858686,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "US",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1883526,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "US",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1863473,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "US",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1883667,
-      "providers": [],
-      "type": "movie"
-    },
-    {
       "country": "FR",
       "date": "2026-12-25",
       "date_kind": "digital",
-      "id": 1815079,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "BD",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1816790,
+      "id": 1884176,
       "providers": [],
       "type": "movie"
     },
@@ -154,40 +139,43 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1863473,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1858686,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "country": "FR",
       "date": "2026-12-25",
       "date_kind": "digital",
-      "id": 1884176,
+      "id": 1815079,
       "providers": [],
       "type": "movie"
     },
     {
-      "country": "US",
+      "country": "RU",
       "date": "2026-12-25",
       "date_kind": "digital",
-      "id": 1884308,
+      "id": 1874934,
       "providers": [],
       "type": "movie"
     },
     {
-      "country": "US",
+      "country": "BD",
       "date": "2026-12-25",
       "date_kind": "digital",
-      "id": 1883023,
+      "id": 1816790,
       "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "IN",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1885337,
-      "providers": [
-        {
-          "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-          "name": "YouTube"
-        }
-      ],
       "type": "movie"
     },
     {

@@ -1,6 +1,6 @@
 {
  "bucket": "49",
- "count": 87,
+ "count": 88,
  "titles": {
   "movie:10349": {
    "d": "The Dark Half (1993): Mystery/Horror film. Story: Following the public's realization that Thad Beaumont… See cast, budget $15M, and TMDB rating 6.0/10.",
@@ -451,8 +451,8 @@
    "year": "2006"
   },
   "movie:1260649": {
-   "d": "Jumanji: Open World (2026): Adventure/Comedy film. Story: Our heroes have escaped the ever-changing jungles of… See cast and release date 25 December 2026.",
-   "img": "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+   "d": "Jumanji: Open World (2026): Adventure/Comedy film. Story: Our heroes have escaped the ever-changing jungles of… See cast and TMDB rating 7.8/10.",
+   "img": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
    "industry": "world",
    "k": "Jumanji: Open World, Jumanji: Open World movie, Jumanji: Open World cast, Jumanji: Open World story, Jumanji: Open World box office collection, Jumanji: Open World budget, Jumanji: Open World review, Jumanji: Open World rating, Jumanji: Open World release date, Jumanji: Open World trailer, Jumanji: Open World Adventure, Jumanji: Open World Comedy, international movies, FlickAtlas",
    "ld": {
@@ -480,7 +480,14 @@
       "name": "Alex Wolff"
      }
     ],
-    "description": "Jumanji: Open World (2026): Adventure/Comedy film. Story: Our heroes have escaped the ever-changing jungles of… See cast and release date 25 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 28,
+     "ratingValue": 7.8,
+     "worstRating": 0
+    },
+    "description": "Jumanji: Open World (2026): Adventure/Comedy film. Story: Our heroes have escaped the ever-changing jungles of… See cast and TMDB rating 7.8/10.",
     "director": [
      {
       "@type": "Person",
@@ -492,18 +499,18 @@
      "Adventure",
      "Comedy"
     ],
-    "image": "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+    "image": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1260649",
     "name": "Jumanji: Open World",
     "releasedEvent": {
      "@type": "PublicationEvent",
-     "startDate": "2026-12-25"
+     "startDate": "2026-12-31"
     },
     "url": "https://flickatlas.co.uk/movie?id=1260649"
    },
    "modified": "",
    "published": "2026-12-16",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Jumanji: Open World (2026)</h1>\n<p class=\"ssr-lead\">Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Runtime: 121 minutes</li><li>Director: Jake Kasdan</li><li>Genres: Adventure, Comedy, Fantasy</li><li>Tagline: Two worlds collide. One final game.</li><li>Certification: PG-13</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>Official trailer: New Trailer</li></ul>\n<h2>Top cast</h2>\n<ul><li>Dwayne Johnson as Dr. Smolder Bravestone</li><li>Kevin Hart as Franklin &#x27;Mouse&#x27; Finbar</li><li>Jack Black as Professor Sheldon &#x27;Shelly&#x27; Oberon</li><li>Karen Gillan as Ruby Roundhouse</li><li>Alex Wolff as Spencer Gilpin</li><li>Morgan Turner as Martha Kaply</li><li>Madison Iseman as Bethany</li><li>Ser&#x27;Darius Blain as Anthony &#x27;Fridge&#x27; Johnson</li><li>Brittany O&#x27;Grady</li><li>Burn Gorman</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Jumanji: Open World (2026)</h1>\n<p class=\"ssr-lead\">Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 31 December 2026</li><li>Runtime: 121 minutes</li><li>Director: Jake Kasdan</li><li>Genres: Adventure, Comedy, Fantasy, Action</li><li>Tagline: Two worlds collide. One final game.</li><li>Certification: PG-13</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>Official trailer: Final Trailer</li><li>TMDB rating: 7.8/10 (28 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Dwayne Johnson as Dr. Smolder Bravestone</li><li>Kevin Hart as Franklin &#x27;Mouse&#x27; Finbar</li><li>Jack Black as Professor Sheldon &#x27;Shelly&#x27; Oberon</li><li>Karen Gillan as Ruby Roundhouse</li><li>Alex Wolff as Spencer Gilpin</li><li>Morgan Turner as Martha Kaply</li><li>Madison Iseman as Bethany</li><li>Ser&#x27;Darius Blain as Anthony &#x27;Fridge&#x27; Johnson</li><li>Brittany O&#x27;Grady</li><li>Burn Gorman</li></ul>\n</article>",
    "t": "Jumanji: Open World (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
@@ -1342,6 +1349,64 @@
    "t": "Lorne (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1727549": {
+   "d": "Haunted Carnival (2026): Horror/Thriller film. Story: As the carnival turns into a death trap, the guests… See cast and release date 25 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/aqDl3kIe4hKadA53kzND8HKCcSr.jpg",
+   "industry": "world",
+   "k": "Haunted Carnival, Haunted Carnival movie, Haunted Carnival cast, Haunted Carnival story, Haunted Carnival box office collection, Haunted Carnival budget, Haunted Carnival review, Haunted Carnival rating, Haunted Carnival release date, Haunted Carnival Horror, Haunted Carnival Thriller, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Maricel Soriano"
+     },
+     {
+      "@type": "Person",
+      "name": "John Arcilla"
+     },
+     {
+      "@type": "Person",
+      "name": "Julia Barretto"
+     },
+     {
+      "@type": "Person",
+      "name": "James Reid"
+     },
+     {
+      "@type": "Person",
+      "name": "Fyang Smith"
+     }
+    ],
+    "description": "Haunted Carnival (2026): Horror/Thriller film. Story: As the carnival turns into a death trap, the guests… See cast and release date 25 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Joey De Guzman"
+     }
+    ],
+    "duration": "PT95M",
+    "genre": [
+     "Horror",
+     "Thriller"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/aqDl3kIe4hKadA53kzND8HKCcSr.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1727549",
+    "name": "Haunted Carnival",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-25"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1727549"
+   },
+   "modified": "",
+   "published": "2026-12-25",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Haunted Carnival (2026)</h1>\n<p class=\"ssr-lead\">As the carnival turns into a death trap, the guests must survive challenges while carnival freaks hunt every single one of them.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Runtime: 95 minutes</li><li>Director: Joey De Guzman</li><li>Genres: Horror, Thriller</li><li>Certification: R-13</li><li>Original language: TL</li><li>Spoken languages: TL</li><li>Production countries: PH</li></ul>\n<h2>Top cast</h2>\n<ul><li>Maricel Soriano</li><li>John Arcilla</li><li>Julia Barretto</li><li>James Reid</li><li>Fyang Smith</li><li>RK Bagatsing</li><li>Ronnie Alonte</li><li>Phi Palmos</li><li>Liezel Lopez</li><li>Charlie Fleming</li></ul>\n</article>",
+   "t": "Haunted Carnival (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1746749": {
    "d": "Play Date (2026): Comedy film. Story: A couple shows up for a dinner party, and slowly… See cast and release date 14 December 2026.",
    "img": "https://image.tmdb.org/t/p/w780/iLn7nZHqBuo6R0oygHBMDqAXYg8.jpg",
@@ -1895,7 +1960,7 @@
    },
    "modified": "",
    "published": "2026-12-18",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Details (2026)</h1>\n<p class=\"ssr-lead\">When guilt turns into obsession, every seemingly insignificant detail begins to look like evidence. A young man wages a personal war against evil, determined to prevent crimes before they happen. But as he relies solely on his own judgment, his obsession with justice leads him down a dangerous path where every hasty conclusion comes at a price.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Runtime: 28 minutes</li><li>Director: Timur Isaev</li><li>Genres: Thriller</li><li>Tagline: WATCH CAREFULLY</li><li>Original language: RU</li><li>Production countries: KZ</li><li>Budget: $250</li><li>Status: Planned</li></ul>\n<h2>Top cast</h2>\n<ul><li>Bakhyt Lesbay as The narrator</li><li>Shukhrat Yuldashev as Detective</li><li>Amelia Lee as Twins</li><li>Alexandr Sulpak as The man</li><li>Selvina Nam as Woman in the basement</li><li>Adiya Bolatova as Detective&#x27;s daughter</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Details (2026)</h1>\n<p class=\"ssr-lead\">When guilt turns into obsession, every seemingly insignificant detail begins to look like evidence. A young man wages a personal war against evil, determined to prevent crimes before they happen. But as he relies solely on his own judgment, his obsession with justice leads him down a dangerous path where every hasty conclusion comes at a price.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Runtime: 28 minutes</li><li>Director: Timur Isaev</li><li>Genres: Thriller</li><li>Tagline: WATCH CAREFULLY</li><li>Original language: RU</li><li>Production countries: KZ</li><li>Budget: $250</li></ul>\n<h2>Top cast</h2>\n<ul><li>Bakhyt Lesbay as The narrator</li><li>Shukhrat Yuldashev as Detective</li><li>Amelia Lee as Twins</li><li>Alexandr Sulpak as The man</li><li>Selvina Nam as Woman in the basement</li><li>Adiya Bolatova as Detective&#x27;s daughter</li></ul>\n</article>",
    "t": "Details (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
