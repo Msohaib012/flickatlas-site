@@ -36,6 +36,14 @@ window.FA_OTT = {
       "country": "US",
       "date": "2026-12-25",
       "date_kind": "digital",
+      "id": 1883023,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
       "id": 1883526,
       "providers": [],
       "type": "movie"
@@ -49,10 +57,10 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
+      "country": "BR",
       "date": "2026-12-25",
       "date_kind": "digital",
-      "id": 1883023,
+      "id": 1866258,
       "providers": [],
       "type": "movie"
     },
@@ -73,27 +81,6 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "IN",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1885337,
-      "providers": [
-        {
-          "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-          "name": "YouTube"
-        }
-      ],
-      "type": "movie"
-    },
-    {
-      "country": "BR",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1866258,
-      "providers": [],
-      "type": "movie"
-    },
-    {
       "country": "SE",
       "date": "2026-12-25",
       "date_kind": "digital",
@@ -104,30 +91,6 @@ window.FA_OTT = {
           "name": "SVT Play"
         }
       ],
-      "type": "movie"
-    },
-    {
-      "country": "US",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1883667,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "US",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1813012,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "FR",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1884176,
-      "providers": [],
       "type": "movie"
     },
     {
@@ -142,7 +105,44 @@ window.FA_OTT = {
       "country": "US",
       "date": "2026-12-25",
       "date_kind": "digital",
-      "id": 1863473,
+      "id": 1813012,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IN",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1885337,
+      "providers": [
+        {
+          "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name": "YouTube"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1883667,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1884176,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1815079,
       "providers": [],
       "type": "movie"
     },
@@ -155,10 +155,10 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "FR",
+      "country": "US",
       "date": "2026-12-25",
       "date_kind": "digital",
-      "id": 1815079,
+      "id": 1863473,
       "providers": [],
       "type": "movie"
     },

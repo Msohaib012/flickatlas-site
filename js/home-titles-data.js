@@ -47712,9 +47712,9 @@ window.FA_PUBLISHED = {
     "type": "tv",
     "title": "Harry Potter",
     "poster_path": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
-    "backdrop_path": "/mXFq1Njk2qSIIe2ujTSQL4Mz55y.jpg",
-    "vote_average": 7.0,
-    "vote_count": 13,
+    "backdrop_path": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+    "vote_average": 7.485,
+    "vote_count": 130,
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "industry": "world",
     "original_language": "en",
@@ -47732,7 +47732,7 @@ window.FA_PUBLISHED = {
     "status": "Returning Series",
     "providers": [],
     "first_air_date": "2026-12-25",
-    "popularity": 48.5196
+    "popularity": 519.2916
   },
   "344355": {
     "id": 344355,
@@ -49934,7 +49934,7 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Irandu Vaanam",
     "poster_path": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
-    "backdrop_path": "/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
+    "backdrop_path": "/Auyo7QrmLhxcSKdDgzUeVJFsTHb.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
@@ -49954,7 +49954,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 4.0166
+    "popularity": 12.7744
   },
   "1752428": {
     "id": 1752428,
@@ -62734,7 +62734,7 @@ window.FA_PUBLISHED = {
     "status": "In Production",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 2.4143
+    "popularity": 2.0888
   },
   "1443139": {
     "id": 1443139,
@@ -62761,7 +62761,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 2.4594
+    "popularity": 3.2897
   },
   "1635312": {
     "id": 1635312,
@@ -63981,7 +63981,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.6782
+    "popularity": 0.6155
   },
   "1884308": {
     "id": 1884308,
@@ -64056,7 +64056,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.3798
+    "popularity": 0.3262
   },
   "1884176": {
     "id": 1884176,
@@ -64088,7 +64088,7 @@ window.FA_PUBLISHED = {
   "1731310": {
     "id": 1731310,
     "type": "movie",
-    "title": "Queen Victoria Aar Goyenda Kanaichawron",
+    "title": "Queen Victoria Aar Goenda Kanaichawron",
     "poster_path": "/26XPZZOMwHx3SIFDxq3BdaALGes.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
@@ -64110,7 +64110,7 @@ window.FA_PUBLISHED = {
     "status": "In Production",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.4444
+    "popularity": 0.484
   },
   "1883667": {
     "id": 1883667,
@@ -64135,7 +64135,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.3711
+    "popularity": 0.2967
   },
   "1883535": {
     "id": 1883535,
@@ -64162,7 +64162,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.4841
+    "popularity": 0.3893
   },
   "1883526": {
     "id": 1883526,
@@ -64187,16 +64187,16 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 1.0624
+    "popularity": 1.1839
   },
   "1883023": {
     "id": 1883023,
     "type": "movie",
     "title": "The Dootle Dots Movie",
     "poster_path": "/ifchWnDtuy1jzyMuCVYDzCFYqrb.jpg",
-    "backdrop_path": null,
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "backdrop_path": "/2ApzolnjNQzM76dccTNxFzxpE3W.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
     "overview": "Featuring Hollywood stars such as Joe Estevez and Mork Prok, the Dootle Dots movie brings to life your favorite characters Sam, Mel, Cloud and... Baxter!",
     "industry": "world",
     "original_language": "en",
@@ -64214,7 +64214,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.7875
+    "popularity": 2.0641
   },
   "1875143": {
     "id": 1875143,
@@ -64237,7 +64237,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.4422
+    "popularity": 0.442
   },
   "1874934": {
     "id": 1874934,
@@ -64264,7 +64264,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.1479
+    "popularity": 0.1313
   },
   "1873316": {
     "id": 1873316,
@@ -64291,7 +64291,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.3918
+    "popularity": 0.4539
   },
   "1872745": {
     "id": 1872745,
@@ -64322,7 +64322,7 @@ window.FA_PUBLISHED = {
     "id": 1866258,
     "type": "movie",
     "title": "15 Dias para Sempre",
-    "poster_path": "/bydKrBEEGcuNaQp41Ra2Dm3qpgC.jpg",
+    "poster_path": "/ap4ANYYxS0Tprrd6wIwRjVnDmeJ.jpg",
     "backdrop_path": "/pzQARMuTc0D1aD6IypuMuIJ25L4.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -64343,7 +64343,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.4421
+    "popularity": 0.5544
   },
   "1863473": {
     "id": 1863473,
@@ -64393,7 +64393,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.5476
+    "popularity": 0.5076
   },
   "1858686": {
     "id": 1858686,
@@ -64422,7 +64422,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.2355
+    "popularity": 0.2548
   },
   "1856153": {
     "id": 1856153,
@@ -64447,7 +64447,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.116
+    "popularity": 0.1052
   },
   "1875670": {
     "id": 1875670,
@@ -64595,7 +64595,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.4425
+    "popularity": 0.3456
   },
   "1884400": {
     "id": 1884400,
@@ -64645,7 +64645,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.7947
+    "popularity": 0.5701
   },
   "1840304": {
     "id": 1840304,
@@ -64672,7 +64672,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.578
+    "popularity": 0.9538
   },
   "1828310": {
     "id": 1828310,
@@ -64700,7 +64700,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.1071
+    "popularity": 0.1652
   },
   "1826016": {
     "id": 1826016,
@@ -64725,7 +64725,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.4789
+    "popularity": 0.4092
   },
   "1825680": {
     "id": 1825680,
@@ -64775,7 +64775,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.8813
+    "popularity": 0.8437
   },
   "1823491": {
     "id": 1823491,
@@ -64798,7 +64798,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.1469
+    "popularity": 0.2695
   },
   "1821955": {
     "id": 1821955,
@@ -64823,7 +64823,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.2482
+    "popularity": 0.1694
   },
   "1821149": {
     "id": 1821149,
@@ -64848,7 +64848,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.6533
+    "popularity": 0.7359
   },
   "1817164": {
     "id": 1817164,
@@ -64899,7 +64899,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.1444
+    "popularity": 0.1297
   },
   "1815079": {
     "id": 1815079,
@@ -64926,7 +64926,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.2178
+    "popularity": 0.2815
   },
   "1813012": {
     "id": 1813012,
@@ -64936,7 +64936,7 @@ window.FA_PUBLISHED = {
     "backdrop_path": "/jCorJ6k1XB7qxdlDki0gqFvrgWp.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "Adam must retake his body from the AI occupying it to save his best friend from himself.",
+    "overview": "The biggest test of Adam’s life is in two days, but instead of studying with his friends he turns to his homemade artificial intelligence system. People can be confusing and emotional, but Adam’s AI is always Happy to Help.",
     "industry": "world",
     "original_language": "en",
     "origin_country": [
@@ -64945,13 +64945,15 @@ window.FA_PUBLISHED = {
     "production_countries": [
       "US"
     ],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "en"
+    ],
     "published_at": "2026-12-18",
     "date_kind": "release",
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.3374
+    "popularity": 0.4197
   },
   "1812681": {
     "id": 1812681,
@@ -65074,7 +65076,7 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "La Ch'tite Soirée",
     "poster_path": "/wjcX2qdQPCVvE8FXF2qopuRDdYM.jpg",
-    "backdrop_path": "/pm9kTOfxRtmkFVW3eHjNZ2BiNlV.jpg",
+    "backdrop_path": "/npMnX12sqa56gZ7GDVvZgjsZ0Rp.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
@@ -65091,10 +65093,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-19",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.0776
+    "popularity": 0.9336
   },
   "1393964": {
     "id": 1393964,
@@ -65182,10 +65184,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-19",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.138
+    "popularity": 0.5738
   },
   "1773270": {
     "id": 1773270,
@@ -65292,7 +65294,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.352
+    "popularity": 0.2957
   },
   "1530062": {
     "id": 1530062,
@@ -65365,18 +65367,20 @@ window.FA_PUBLISHED = {
     "industry": "world",
     "original_language": "en",
     "origin_country": [
-      "US"
+      "GB"
     ],
-    "production_countries": [],
+    "production_countries": [
+      "GB"
+    ],
     "spoken_languages": [
       "en"
     ],
     "published_at": "2026-12-19",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 1.2619
+    "popularity": 1.6271
   },
   "1873175": {
     "id": 1873175,
@@ -65425,10 +65429,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-19",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.1041
+    "popularity": 0.212
   },
   "1882756": {
     "id": 1882756,
@@ -65482,10 +65486,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-19",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.199
+    "popularity": 0.5981
   },
   "1151573": {
     "id": 1151573,
@@ -65537,7 +65541,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 1.2753
+    "popularity": 0.8762
   },
   "1478573": {
     "id": 1478573,
@@ -65641,10 +65645,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-19",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
-    "release_date": "2026-12-26",
-    "popularity": 1.3034
+    "release_date": "2026-12-25",
+    "popularity": 2.299
   },
   "1092934": {
     "id": 1092934,
@@ -65709,7 +65713,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.2845
+    "popularity": 0.4311
   },
   "1762119": {
     "id": 1762119,
@@ -66425,7 +66429,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.1265
+    "popularity": 0.0906
   },
   "259140": {
     "id": 259140,
@@ -66593,7 +66597,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.8608
+    "popularity": 0.7339
   },
   "1887268": {
     "id": 1887268,
@@ -66933,10 +66937,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-21",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.1813
+    "popularity": 0.2037
   },
   "1819995": {
     "id": 1819995,
@@ -67687,7 +67691,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.667
+    "popularity": 0.5865
   },
   "1881182": {
     "id": 1881182,
@@ -70917,5 +70921,515 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-01",
     "popularity": 0.4277
+  },
+  "1890365": {
+    "id": 1890365,
+    "type": "movie",
+    "title": "Hommage à Belmondo, 5 ans déjà",
+    "poster_path": "/vmaerwlhGzDTU3rxZIvy29Pf5WD.jpg",
+    "backdrop_path": "/aWZQF66MQ3RuYCCHnlVQSWpP5yd.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-02",
+    "popularity": 0.0582
+  },
+  "1824966": {
+    "id": 1824966,
+    "type": "movie",
+    "title": "Disney Parks Magical Christmas Day Parade",
+    "poster_path": "/mbKD55R4HRrBOlcdAXTuSWL9Ild.jpg",
+    "backdrop_path": null,
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "overview": "Get ready to celebrate the warmth and magic of the holidays with a tradition that has been decking the halls since 1983: Disney Parks Magical Christmas Day Parade! Year after year, families mine) tune in for the spectacular performances, beloved Disney characters, incredible storytelling, and joyful moments filmed at Walt Disney World Resort in Florida and Disneyland Resort in California. This year the tradition continues with an exciting lineup of musical performances, special features, and heartwarming stories that capture the spirit of the holidays.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 3.7036
+  },
+  "302986": {
+    "id": 302986,
+    "type": "tv",
+    "title": "On Your Ground",
+    "poster_path": "/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
+    "backdrop_path": "/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-26",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-25",
+    "popularity": 12.3022
+  },
+  "1887137": {
+    "id": 1887137,
+    "type": "movie",
+    "title": "女たちのミュニシパリズム",
+    "poster_path": "/3yREtnPhsVcqgeydLECjQr5pXvU.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-02",
+    "popularity": 0.234
+  },
+  "1842047": {
+    "id": 1842047,
+    "type": "movie",
+    "title": "The Baddies",
+    "poster_path": "/m3at6mesLxdwzOEmblWaKfZOR5M.jpg",
+    "backdrop_path": null,
+    "vote_average": 3.0,
+    "vote_count": 1,
+    "overview": "In this fairytale comedy, a Troll, a Witch and a Ghost proclaim themselves the baddest of them all, delighting in tormenting everyone they meet. But when they’re challenged to steal the girl’s blue spotty hanky, they discover they may have met their match.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 3.5307
+  },
+  "1882740": {
+    "id": 1882740,
+    "type": "movie",
+    "title": "The Shipwreck and the Ancient Computer",
+    "poster_path": "/kCszT8efoSuiJTUlffNbILsxADF.jpg",
+    "backdrop_path": "/nb5OQXUVAEYsuwXVHwtOtk7EglT.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB",
+      "FR"
+    ],
+    "spoken_languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-02",
+    "popularity": 0.1139
+  },
+  "1493004": {
+    "id": 1493004,
+    "type": "movie",
+    "title": "Bentornati al Sud",
+    "poster_path": "/9SLszcveyXSQZoaoX0XLhd0306R.jpg",
+    "backdrop_path": "/t8A6jGZygpx09fh6w6LloRYPpBK.jpg",
+    "vote_average": 5.167,
+    "vote_count": 3,
+    "overview": "Alberto has finally retired and dreams of a new life by the sea in Liguria, filled with relaxation and the pursuit of his personal passions. Meanwhile, as he tries to adjust to his new daily routine, his friend Mattia—living in Castellabate—has to contend with losing a promotion to an AI-powered robot, all while managing a far-from-simple family situation. Seeking help, Mattia calls Alberto back to the South and draws him into an ambitious venture: transforming an old local property into a B&B.",
+    "industry": "world",
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [
+      "it"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 2.6953
+  },
+  "1879467": {
+    "id": 1879467,
+    "type": "movie",
+    "title": "AEW Collision: New Year's Smash 2026",
+    "poster_path": "/ggGNfUtTrfpXYqIG6R7YRMjMF6b.jpg",
+    "backdrop_path": "/sbQmeklfytadUSENReekeUxnJs9.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "AEW New Year's Smash is an annual professional wrestling television special produced by the American promotion All Elite Wrestling (AEW). Established in 2021, the event is held around New Year's.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-02",
+    "popularity": 0.1118
+  },
+  "1795645": {
+    "id": 1795645,
+    "type": "movie",
+    "title": "Seeds of Peace: The Life of Fr. Rhoel D. Gallardo, CMF",
+    "poster_path": "/v6Vea4wC5TS2AXT6sJlTAw3JFFK.jpg",
+    "backdrop_path": "/AaUGlImJVB7JNINaLiUqzMGlirt.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Explores the ministry, abduction, and martyrdom of Servant of God Father Rhoel Gallardo, a Claretian missionary who was abducted and killed in Basilan.",
+    "industry": "world",
+    "original_language": "tl",
+    "origin_country": [
+      "PH"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "tl"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 1.8304
+  },
+  "1869792": {
+    "id": 1869792,
+    "type": "movie",
+    "title": "Robbe'",
+    "poster_path": "/uXZ4evu1oCjfrx581df7ZPoYpfb.jpg",
+    "backdrop_path": "/avMb7IKwk6avenv3vFQuMenK3ob.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Roberto looks after his gruff father, who has been bedridden for some time now. He is a simple factory worker and tries to juggle providing constant care for his father with carving out a little space for his own freedom, which, however, seems constantly under threat.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-02",
+    "popularity": 1.9367
+  },
+  "1216052": {
+    "id": 1216052,
+    "type": "movie",
+    "title": "Oceanic",
+    "poster_path": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
+    "backdrop_path": "/aO8aoLwov7WcZJfxaByeBZD0SHi.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Adyr, a brilliant scientist working at a public university in Rio de Janeiro, conducts cutting-edge research into psychedelics as a treatment for alcoholism—the disease that claimed her husband’s life. When she becomes the target of a group seeking to appropriate her work, Adyr must fight to complete her research while protecting her own life and that of her son, Tom.",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 1.9454
+  },
+  "1866743": {
+    "id": 1866743,
+    "type": "movie",
+    "title": "PWJ New Year New Enemies",
+    "poster_path": "/qJMSGAVa1xkeV9yWEiKSAecaw8l.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "January 2027 PWJ event.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-02",
+    "popularity": 0.0934
+  },
+  "1857226": {
+    "id": 1857226,
+    "type": "movie",
+    "title": "Jakten på makten",
+    "poster_path": "/rLM3MXFJ9sQEs2JepgnYPS3hX5X.jpg",
+    "backdrop_path": "/wM7V6PGz7Sdx95EYzSYP4kGJRdt.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The Social Democrats celebrated with cake—but after 82 days of political drama, it was ultimately Ulf Kristersson who got to form a government. SVT political reporter Mari Forssblad and cameraman Mikael Eriksson followed the pursuit of power from the inside: covering everything from the Centre Party’s fateful meeting to Jimmie Åkesson’s secret plans.",
+    "industry": "world",
+    "original_language": "sv",
+    "origin_country": [
+      "SE"
+    ],
+    "production_countries": [
+      "SE"
+    ],
+    "spoken_languages": [
+      "sv"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-20",
+    "popularity": 1.5615
+  },
+  "1856989": {
+    "id": 1856989,
+    "type": "movie",
+    "title": "Venice Kiss",
+    "poster_path": "/ggiPbDwzpgL8ei7GxBK2sqhpI33.jpg",
+    "backdrop_path": "/nPAl2tNdrinmhPZrWHXcA7rZh1q.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A renowned art restorer is invited to Venice by an eccentric Duke to restore a damaged painting but she soon finds her ex-boyfriend and professional rival is working as his private art dealer.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US",
+      "IT",
+      "CA"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-02",
+    "popularity": 0.884
+  },
+  "1865846": {
+    "id": 1865846,
+    "type": "movie",
+    "title": "Ardisson, nous nous sommes tant amusés",
+    "poster_path": "/Jaa4M55vLR1zAZwBznoC74GM2k.jpg",
+    "backdrop_path": "/4a3lVprgdhGnGOpxNoU9H6wVwkM.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 2.0607
+  },
+  "1856046": {
+    "id": 1856046,
+    "type": "movie",
+    "title": "Cut to Red",
+    "poster_path": "/kVW4a3taX4RVv102Q7FayeWyqvm.jpg",
+    "backdrop_path": "/y23zsDxQviOVO37TM8UKZcGVaGb.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Cut to Red is a modern horror character study directed by Christopher Bickel about a bullied, delusional outcast who becomes obsessed with a bank teller resembling his favorite 1980s B-movie actress. His fixation leads him to stalk victims and commit graphic killings to forcibly \"remake\" a teen beach comedy in his apartment using corpses as the cast.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-02",
+    "popularity": 0.9718
+  },
+  "1885953": {
+    "id": 1885953,
+    "type": "movie",
+    "title": "AEW Worlds End 2026: The Buy In",
+    "poster_path": "/iQqFp60gHC694W7dvcU1HMUkqbe.jpg",
+    "backdrop_path": "/ekWQN4ZHll4BNdC3BmQdXltUN9I.jpg",
+    "vote_average": 6.667,
+    "vote_count": 3,
+    "overview": "The free one-hour Buy In pre-show for AEW Worlds End 2026, streaming live from the Target Center in Minneapolis, Minnesota, on December 19, 2026, ahead of the pay-per-view.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-19",
+    "popularity": 1.8333
+  },
+  "1815909": {
+    "id": 1815909,
+    "type": "movie",
+    "title": "Phantasm",
+    "poster_path": "/nfIaoEaQ6Zpkfl1qRNWcLJqswUf.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Olivia takes an unknown pill, her reality warps to reveal real horrors.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-02",
+    "popularity": 0.4939
+  },
+  "1793130": {
+    "id": 1793130,
+    "type": "movie",
+    "title": "Recomece pelo Rosto",
+    "poster_path": "/jf9kpX7oAaPFe7Jagkx5gksxLKJ.jpg",
+    "backdrop_path": "/nmREAQzGL9tW5F3ga23lg307bEG.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Are you still in there? Two voices repeat instructions about memory while bodies are crossed by lights.",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-26",
+    "date_kind": "festival",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2027-01-02",
+    "popularity": 0.1867
+  },
+  "1889922": {
+    "id": 1889922,
+    "type": "movie",
+    "title": "If I May",
+    "poster_path": "/zUyM42M4gDd812PPDgXejKL32Zq.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On New Years Eve, May and Leo finally talk about their pent up \"will they, won't they\" feelings.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.2589
   }
 };

@@ -2538,8 +2538,8 @@
    "year": "2010"
   },
   "movie:1883023": {
-   "d": "The Dootle Dots Movie (2026): Family/Comedy film. Story: Featuring Hollywood stars such as Joe Estevez and… See cast and release date 25 December 2026.",
-   "img": "https://image.tmdb.org/t/p/w500/ifchWnDtuy1jzyMuCVYDzCFYqrb.jpg",
+   "d": "The Dootle Dots Movie (2026): Family/Comedy film. Story: Featuring Hollywood stars such as Joe Estevez and… See cast, budget $541.1k, and TMDB rating 10.0/10.",
+   "img": "https://image.tmdb.org/t/p/w780/2ApzolnjNQzM76dccTNxFzxpE3W.jpg",
    "industry": "world",
    "k": "The Dootle Dots Movie, The Dootle Dots Movie movie, The Dootle Dots Movie cast, The Dootle Dots Movie story, The Dootle Dots Movie box office collection, The Dootle Dots Movie budget, The Dootle Dots Movie review, The Dootle Dots Movie rating, The Dootle Dots Movie release date, The Dootle Dots Movie Family, The Dootle Dots Movie Comedy, international movies, FlickAtlas",
    "ld": {
@@ -2563,19 +2563,26 @@
       "name": "Gregg Turkington"
      }
     ],
-    "description": "The Dootle Dots Movie (2026): Family/Comedy film. Story: Featuring Hollywood stars such as Joe Estevez and… See cast and release date 25 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 10.0,
+     "worstRating": 0
+    },
+    "description": "The Dootle Dots Movie (2026): Family/Comedy film. Story: Featuring Hollywood stars such as Joe Estevez and… See cast, budget $541.1k, and TMDB rating 10.0/10.",
     "director": [
      {
       "@type": "Person",
       "name": "Gregg Turkington"
      }
     ],
-    "duration": "PT104M",
+    "duration": "PT147M",
     "genre": [
      "Family",
      "Comedy"
     ],
-    "image": "https://image.tmdb.org/t/p/w500/ifchWnDtuy1jzyMuCVYDzCFYqrb.jpg",
+    "image": "https://image.tmdb.org/t/p/w780/2ApzolnjNQzM76dccTNxFzxpE3W.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1883023",
     "name": "The Dootle Dots Movie",
     "releasedEvent": {
@@ -2586,7 +2593,7 @@
    },
    "modified": "",
    "published": "2026-12-18",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>The Dootle Dots Movie (2026)</h1>\n<p class=\"ssr-lead\">Featuring Hollywood stars such as Joe Estevez and Mork Prok, the Dootle Dots movie brings to life your favorite characters Sam, Mel, Cloud and... Baxter!</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Runtime: 104 minutes</li><li>Director: Gregg Turkington</li><li>Genres: Family, Comedy</li><li>Tagline: Live Actors Starring In....</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li></ul>\n<h2>Top cast</h2>\n<ul><li>Joe Estevez</li><li>Mark Proksch</li><li>Lee Garlington</li><li>Gregg Turkington as Postman Baggins</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Dootle Dots Movie (2026)</h1>\n<p class=\"ssr-lead\">Featuring Hollywood stars such as Joe Estevez and Mork Prok, the Dootle Dots movie brings to life your favorite characters Sam, Mel, Cloud and... Baxter!</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Runtime: 147 minutes</li><li>Director: Gregg Turkington</li><li>Genres: Family, Comedy</li><li>Tagline: Live Actors Starring In....</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>Budget: $541.1k</li><li>TMDB rating: 10.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Joe Estevez</li><li>Mark Proksch</li><li>Lee Garlington</li><li>Gregg Turkington as Postman Baggins</li></ul>\n</article>",
    "t": "The Dootle Dots Movie (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

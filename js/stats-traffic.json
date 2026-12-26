@@ -1,19 +1,19 @@
 {
   "connected": true,
-  "generated": "2026-12-26T05:52:48Z",
+  "generated": "2026-12-26T07:04:24Z",
   "realtime": {
-    "active_users": 1
+    "active_users": 2
   },
   "today": {
-    "users": 18,
-    "pageviews": 17,
-    "sessions": 18,
-    "avg_session_seconds": 2.9
+    "users": 22,
+    "pageviews": 29,
+    "sessions": 22,
+    "avg_session_seconds": 6.4
   },
   "last7": {
-    "users": 1767,
-    "pageviews": 1921,
-    "sessions": 1783,
+    "users": 1770,
+    "pageviews": 1933,
+    "sessions": 1787,
     "avg_session_seconds": 6.2
   },
   "top_pages": [
@@ -32,44 +32,44 @@
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 41,
-      "avg_time_seconds": 38.4
+      "views": 43,
+      "avg_time_seconds": 37.6
     },
     {
       "path": "/box-office/",
       "title": "Box Office Collections: Today, 7-Day & Totals | FlickAtlas",
-      "views": 19,
-      "avg_time_seconds": 21.9
+      "views": 20,
+      "avg_time_seconds": 21.1
     },
     {
       "path": "/episode-guides/",
       "title": "Pakistani Drama Episode Guides | FlickAtlas",
-      "views": 17,
-      "avg_time_seconds": 18.4
+      "views": 18,
+      "avg_time_seconds": 17.8
     },
     {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
-      "views": 17,
-      "avg_time_seconds": 10.3
+      "views": 18,
+      "avg_time_seconds": 10.0
     },
     {
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
-      "views": 17,
-      "avg_time_seconds": 9.7
+      "views": 18,
+      "avg_time_seconds": 9.4
     },
     {
       "path": "/ott/",
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
-      "views": 17,
-      "avg_time_seconds": 11.5
+      "views": 18,
+      "avg_time_seconds": 11.3
     },
     {
       "path": "/tv/",
       "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
-      "views": 17,
-      "avg_time_seconds": 9.4
+      "views": 18,
+      "avg_time_seconds": 9.1
     },
     {
       "path": "/most-awaited/",
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1717,
-      "users": 1702
+      "sessions": 1720,
+      "users": 1704
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 50,
-      "users": 49
+      "sessions": 51,
+      "users": 50
     },
     {
       "source": "instagram.com",
@@ -139,7 +139,7 @@
     },
     {
       "country": "China",
-      "users": 74
+      "users": 77
     },
     {
       "country": "Pakistan",
@@ -161,7 +161,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 1726
+      "users": 1729
     },
     {
       "device": "mobile",

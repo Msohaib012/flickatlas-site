@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-25T06:49:20Z",
-    "run_id": "51742277733",
-    "status": "success",
-    "checked": {
-     "candidates": 142,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Avengers: Doomsday Day 8 Box Office Collection in India",
-      "Anupam Kher BREAKS SILENCE on acting school vandalism after Rahul Gandhi remarks: “I will not be scared”",
-      "Athimanoharam Box Office Day 1: Mohanlal Beats Marakkar To Score 3rd Biggest Opener Of His Career!",
-      "Throwback: Ram Charan, Allu Arjun and Mega family’s 2023 Christmas",
-      "'Thagappan' X review: Jiiva gets praises for his emotional performance",
-      "UK royal family expected to attend Christmas service before King Charles III's annual broadcast",
-      "Dada box office Day 1: Balakrishna film can’t surpass Akhanda 2, Daaku Maharaaj; earns Rs 22 cr",
-      "4 Best Western Movies To Watch on Prime Video Right Now",
-      "5 Greatest Stephen King Books Released Since 2010, Ranked",
-      "Stargate SG-1 Gets New Collector's Item In February 2027",
-      "On Quaid’s 150th birth anniversary, rulers pledge to demonstrate practical commitment to his ideals",
-      "From birth date to ham sandwiches: Unpacking myths about the Quaid",
-      "Kim Seon Ho Steps Into The World Of Politics With Help From Ghost Kim Yun Seok In “My Ghostly Running Mate”",
-      "Jang Nara Is Approached By Kim Hye Yoon’s Father In “Good Partner 2”",
-      "K-Pop Star Mercilessly Mocked After Netizens Spot “Embarrassing” Detail In His Political Instagram Post",
-      "What's worth watching on Christmas Day 2026? 10 best watches for TV today",
-      "Scott Eastwood Breaks Silence on Dad Clint Eastwood’s Death, Shares Throwback Photo",
-      "‘Cherry Pie’ star Bobbie Jean Brown says people were ‘repulsed’ after she traded Hollywood excess for Jesus",
-      "divya agarwal marriage breaks after 2 years confirm divorce apurva padgaonkar cheating allegation tmovh 2729765 2026 12 24",
-      "hrithik roshan 20 years old son hrehaan transformation musical career killer look bonds with saba azad tmovh 2729801 2026 12 24"
-     ],
-     "updated": [],
-     "count": 135,
-     "detail": "142 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-25T07:51:52Z",
     "run_id": "51750393258",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "199 stories, 0 duplicates removed, 17 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-25T06:50:49Z",
-    "run_id": "51742277733",
+    "run_at": "2026-12-26T06:51:12Z",
+    "run_id": "51911599033",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 197,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Kim Seon Ho Enters Politics with Ghost Kim Yun Seok in My Ghostly Running Mate",
-      "Dada Box Office Collection Day 1: Nandamuri Balakrishna's Film Opens to Weakest Figures Since 2020",
-      "Four Essential Western Films Available to Stream on Prime Video",
-      "Super Junior Member Choi Siwon Faces Online Ridicule After Posting Generative AI Political Image"
+      "Rakesh Roshan leases 3,000 sq ft Mumbai office to Brandmovers for Rs 8 lakhs monthly rent",
+      "Orry Asks Shikhar Pahariya About His Christmas Wish; His Janhvi Kapoor Reply Is Unmissable- VIDEO",
+      "MTV Roadies 21 Elimination: Who Got Eliminated From Roadies Rebirth? Full Evicted Contestants List",
+      "Athimanoharam Worldwide Box Office Day 2: Set To Enter Mollywood’s Top 10 Grossers Of 2026 By Beating Vismaya’s Thudakkam!",
+      "Mamitha Baiju eyes NEGATIVE roles",
+      "Rashmika Mandanna says she wants to surprise audiences with ‘Mysaa’",
+      "Rajesh Khattar on voicing Robert Downey Jr.'s character in 'Avengers: Doomsday'",
+      "Ranveer Allahbadia surprises Juhi Bhatt with second proposal",
+      "Shah Rukh Khan celebrates Christmas with daughter Suhana",
+      "Hilary Swank welcomes her third child with Philip Schneider at 52, shares adorable pic with newborn on Christmas",
+      "'This time, we did it right': JK Rowling shades OG Harry Potter film series as HBO reboot show, fans livid",
+      "From Marvel to Indian films, is watching cinema becoming too much work?",
+      "Christmas 2026: Alia Bhatt, Katrina Kaif To Kareena Kapoor And Other Celebs Share Glimpse Of Love, Family And Togetherness Celebration",
+      "Warhammer’s Worldbuilding Owes Much to Fantasy’s Biggest Masterpiece",
+      "Clint Eastwood’s Western Revenge Masterpiece 'High Plains Drifter' Deserves As Much Attention as ‘Unforgiven’",
+      "19 Years Later, 'The Sopranos' Finale Still Hides a Clue Most Fans Never Noticed",
+      "6 Elite Video Games That Defined the 1980s",
+      "'Hannibal' Meets James Bond in Netflix’s 4-Part Spy Thriller Series",
+      "The Greatest 130-Minute Murder Mystery of the Decade Is Officially Returning to Netflix",
+      "Apple TV’s 3-Season Sci-Fi Epic Deserves a Second Chance"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 181,
+     "detail": "197 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-26T06:53:15Z",
+    "run_id": "51911599033",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Robert Downey Jr. Shares Massive Character List Tease For Avengers: Secret Wars",
+      "Hilary Swank Welcomes Third Child with Philip Schneider at 52",
+      "Why Killing Eve Remains a Masterclass in Obsessive Spy Thrillers",
+      "Run BTS 2.0 Christmas Special Brings Football Legend Kaká to São Paulo"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-25T09:56:31Z",
-    "run_id": "51765829393",
-    "status": "success",
-    "checked": {
-     "candidates": 821,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 818, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,29 +1906,27 @@
      "detail": "now 826, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-26T06:53:16Z",
+    "run_id": "51911599033",
+    "status": "success",
+    "checked": {
+     "candidates": 828,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 826, coming 2"
+    },
+    "reason": null
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-25T07:01:38Z",
-    "run_id": "51742277733",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "125mnkt",
-      "1et2kaq"
-     ],
-     "updated": [],
-     "count": 2
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2415,27 +2395,32 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-26T07:04:18Z",
+    "run_id": "51911599033",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "2z9pyv",
+      "y9qvb6",
+      "1giszx6",
+      "4z1552",
+      "gbhymg"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-25T07:01:10Z",
-    "run_id": "51742277733",
-    "status": "success",
-    "checked": {
-     "candidates": 916,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 13,
-     "detail": "+0 new rows, 13 updated rows, 845 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2849,19 +2834,27 @@
      "detail": "+0 new rows, 12 updated rows, 848 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-26T07:04:04Z",
+    "run_id": "51911599033",
+    "status": "success",
+    "checked": {
+     "candidates": 918,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 848 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-25T07:01:50Z",
-    "run_id": "51742277733",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3098,32 +3091,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-26T07:04:26Z",
+    "run_id": "51911599033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-25T07:01:38Z",
-    "run_id": "51742277733",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Kim Seon Ho Enters Politics with Ghost Kim Yun Seok in My Ghostly Running Mate",
-      "Dada Box Office Collection Day 1: Nandamuri Balakrishna's Film Opens to Weakest Figures Since 2020",
-      "Four Essential Western Films Available to Stream on Prime Video",
-      "Super Junior Member Choi Siwon Faces Online Ridicule After Posting Generative AI Political Image"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3656,19 +3636,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-26T07:04:18Z",
+    "run_id": "51911599033",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Robert Downey Jr. Shares Massive Character List Tease For Avengers: Secret Wars",
+      "Hilary Swank Welcomes Third Child with Philip Schneider at 52",
+      "Why Killing Eve Remains a Masterclass in Obsessive Spy Thrillers",
+      "Run BTS 2.0 Christmas Special Brings Football Legend Kaká to São Paulo"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-25T07:01:50Z",
-    "run_id": "51742277733",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3938,63 +3931,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-26T07:04:26Z",
+    "run_id": "51911599033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T06:49:48Z",
-    "run_id": "51742277733",
-    "status": "success",
-    "checked": {
-     "candidates": 512,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 40,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 38,
-      "pk_movies": 14
-     },
-     "picked": 20,
-     "skipped": 2,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
-    },
-    "changed": {
-     "added": [
-      "Then He Came (1887804)",
-      "Mr. Irrelevant (1372443)",
-      "Haunted Carnival (1727549)",
-      "Via Dolorosa (1889065)",
-      "Bye Bye Love: Detective Is in the Bar (1657317)",
-      "和爷的麻将 (1888987)",
-      "Mission: Cross 2 (1579433)",
-      "Döngü (1888697)",
-      "Sukiyaki (1621673)",
-      "Pasó Por Aquí (1887260)",
-      "Lajna – konečně film! (1664241)",
-      "Disturber (1887221)",
-      "Amir (1724161)",
-      "映画 ノーマン・ザ・スノーマン ～こどもたちのひとつ星～ (1887136)",
-      "Salute! (1698043)",
-      "あぶない刑事ドキュメンタリー 共犯 (1887135)",
-      "Ketemu Calon Mertua (1888422)",
-      "Jag är Ulla Winblad (1886182)"
-     ],
-     "updated": [],
-     "count": 18
-    },
-    "reason": null
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4270,31 +4219,65 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-25T06:50:48Z",
-    "run_id": "51742277733",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T06:51:44Z",
+    "run_id": "51911599033",
     "status": "success",
     "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 135 still unprocessed; today by category: movies 5/6, tv_dramas 5/4, episodes 0/2, box_office 6/6, celebrities_events 6/5, upcoming_releases 2/4, ott_streaming 2/4, trailers 0/3, awards 0/2, music_ost 1/2, viral 1/2"
+     "candidates": 513,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 40,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 38,
+      "pk_movies": 15
+     },
+     "picked": 20,
+     "skipped": 0,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Kim Seon Ho Enters Politics with Ghost Kim Yun Seok in My Ghostly Running Mate",
-      "Dada Box Office Collection Day 1: Nandamuri Balakrishna's Film Opens to Weakest Figures Since 2020",
-      "Four Essential Western Films Available to Stream on Prime Video",
-      "Super Junior Member Choi Siwon Faces Online Ridicule After Posting Generative AI Political Image"
+      "Hommage à Belmondo, 5 ans déjà (1890365)",
+      "Disney Parks Magical Christmas Day Parade (1824966)",
+      "On Your Ground (302986)",
+      "女たちのミュニシパリズム (1887137)",
+      "The Baddies (1842047)",
+      "The Shipwreck and the Ancient Computer (1882740)",
+      "Bentornati al Sud (1493004)",
+      "AEW Collision: New Year's Smash 2026 (1879467)",
+      "Seeds of Peace: The Life of Fr. Rhoel D. Gallardo, CMF (1795645)",
+      "Robbe' (1869792)",
+      "Oceanic (1216052)",
+      "PWJ New Year New Enemies (1866743)",
+      "Jakten på makten (1857226)",
+      "Venice Kiss (1856989)",
+      "Ardisson, nous nous sommes tant amusés (1865846)",
+      "Cut to Red (1856046)",
+      "AEW Worlds End 2026: The Buy In (1885953)",
+      "Phantasm (1815909)",
+      "Recomece pelo Rosto (1793130)",
+      "If I May (1889922)"
      ],
      "updated": [],
-     "count": 4
+     "count": 20
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4800,26 +4783,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-26T06:53:15Z",
+    "run_id": "51911599033",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 181 still unprocessed; today by category: movies 6/6, tv_dramas 5/4, episodes 0/2, box_office 4/6, celebrities_events 5/5, upcoming_releases 0/4, ott_streaming 4/4, trailers 1/3, awards 0/2, music_ost 1/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Robert Downey Jr. Shares Massive Character List Tease For Avengers: Secret Wars",
+      "Hilary Swank Welcomes Third Child with Philip Schneider at 52",
+      "Why Killing Eve Remains a Masterclass in Obsessive Spy Thrillers",
+      "Run BTS 2.0 Christmas Special Brings Football Legend Kaká to São Paulo"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-25T06:52:10Z",
-    "run_id": "51742277733",
-    "status": "success",
-    "checked": {
-     "candidates": 84,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5126,24 +5114,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-25T07:01:50Z",
-    "run_id": "51742277733",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-26T06:55:07Z",
+    "run_id": "51911599033",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 84,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5488,24 +5478,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-25T07:01:50Z",
-    "run_id": "51742277733",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-26T07:04:26Z",
+    "run_id": "51911599033",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 33,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5840,24 +5830,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-25T07:01:50Z",
-    "run_id": "51742277733",
+    "run_at": "2026-12-26T07:04:26Z",
+    "run_id": "51911599033",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 76,
+     "count": 29,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6102,24 +6092,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-25T07:01:50Z",
-    "run_id": "51742277733",
+    "run_at": "2026-12-26T07:04:26Z",
+    "run_id": "51911599033",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 2,
+     "count": 74,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6349,14 +6339,259 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-26T07:04:26Z",
+    "run_id": "51911599033",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T06:50:26Z",
-    "run_id": "51742277733",
+    "run_at": "2026-12-25T07:53:33Z",
+    "run_id": "51750393258",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T09:01:45Z",
+    "run_id": "51758168981",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T10:06:44Z",
+    "run_id": "51765829393",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T11:01:02Z",
+    "run_id": "51773225476",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T11:52:43Z",
+    "run_id": "51780529693",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T13:01:05Z",
+    "run_id": "51787779544",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T14:01:32Z",
+    "run_id": "51795083674",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T14:58:27Z",
+    "run_id": "51802439616",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T15:04:27Z",
+    "run_id": "51803879378",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T17:13:05Z",
+    "run_id": "51817308105",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T17:58:07Z",
+    "run_id": "51824644678",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T19:02:53Z",
+    "run_id": "51831951080",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T19:52:51Z",
+    "run_id": "51839111032",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T20:56:08Z",
+    "run_id": "51845688469",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T22:02:44Z",
+    "run_id": "51853148355",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T22:57:54Z",
+    "run_id": "51860008043",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-25T23:57:51Z",
+    "run_id": "51866730505",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T01:01:20Z",
+    "run_id": "51873382353",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T05:04:35Z",
+    "run_id": "51899068608",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T05:52:49Z",
+    "run_id": "51905300380",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T06:52:15Z",
+    "run_id": "51911599033",
     "status": "success",
     "checked": {
      "candidates": 50,
@@ -6367,28 +6602,30 @@
     "changed": {
      "added": [],
      "updated": [
+      "The Wyndham Notes (1883535)",
+      "La Ch'tite Soirée (1885895)",
+      "AAA Guerra de Titanes 2026 - Week 2 (1878137)",
+      "We Cry Together (1857943)",
+      "The Trust (1843733)",
+      "unbearableness (1784204)",
+      "Sunnyside (1739612)",
+      "In the Prime of Life (1666330)",
+      "ViQueens (1571521)",
+      "The winner takes it all kerstspecial 2026 (1886120)",
       "Harry Potter (224377)",
       "Irandu Vaanam (1318314)",
-      "Jumanji: Open World (1260649)",
       "Rowdy Janardhana (1389373)",
       "Reality (1443139)",
-      "Red Flag Bhalobasha Beshi (1635312)",
-      "Chiranjeevi Hanuman: The Eternal (1532239)",
       "Avira (1842444)",
-      "Once Again (1884308)",
       "Mayamrigaya (977976)",
-      "48e Festival international du cirque de Monte-Carlo (1884176)",
       "Queen Victoria Aar Goyenda Kanaichawron (1731310)",
       "High Noon (1883667)",
-      "The Wyndham Notes (1883535)",
       "The Verdict (1883526)",
       "The Dootle Dots Movie (1883023)",
       "FAUST (1875143)",
       "Rider Time RE:World (1874934)",
       "Du är den ende - en film om Lill Lindfors (1873316)",
-      "Why Are There Three Plates Every Christmas? (1872745)",
       "15 Dias para Sempre (1866258)",
-      "Guttural (1863473)",
       "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965 (1860292)",
       "I saw a vulture on the balcony and a few green birds flying (1858686)",
       "Sobre el rechazo (o excreción) (1856153)",
@@ -6397,16 +6634,14 @@
       "Wanda i jej banda (1840304)",
       "I've Got It (1828310)",
       "Bye Ol' Dentistry: Heal the Whole (1826016)",
-      "キミノオト (1825680)",
+      "Kimi no Oto: The Sound of You (1825680)",
       "仮面ライダーマイス with 仮面ライダーエグゼイド (1824798)",
       "Dunk the Halls: San Antonio Spurs vs. New York Knicks Rematch (1823491)",
       "Felix Black Xmas (1821955)",
       "Details (1821149)",
-      "Tosca – Oper im Steinbruch 2026 (1817164)",
       "Mrucha Chiasodpoi (1816790)",
       "A Funny Christmas Day (1815079)",
       "Happy to Help (1813012)",
-      "Bartu Barut (1812681)",
       "La magica Navidad de Pedrito Campeonato (1886125)",
       "Burnt Out! (1884554)",
       "13 (981361)",
@@ -6415,249 +6650,9 @@
      "count": 44
     },
     "reason": null
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T07:53:33Z",
-    "run_id": "51750393258",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T09:01:45Z",
-    "run_id": "51758168981",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T10:06:44Z",
-    "run_id": "51765829393",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T11:01:02Z",
-    "run_id": "51773225476",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T11:52:43Z",
-    "run_id": "51780529693",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T13:01:05Z",
-    "run_id": "51787779544",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T14:58:27Z",
-    "run_id": "51802439616",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T17:13:05Z",
-    "run_id": "51817308105",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T17:58:07Z",
-    "run_id": "51824644678",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T19:02:53Z",
-    "run_id": "51831951080",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T19:52:51Z",
-    "run_id": "51839111032",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T20:56:08Z",
-    "run_id": "51845688469",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T22:02:44Z",
-    "run_id": "51853148355",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T22:57:54Z",
-    "run_id": "51860008043",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T23:57:51Z",
-    "run_id": "51866730505",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-26T01:01:20Z",
-    "run_id": "51873382353",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-26T01:38:04Z",
-    "run_id": "51877863076",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-26T03:18:40Z",
-    "run_id": "51886396910",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-26T03:52:15Z",
-    "run_id": "51892792590",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-26T05:04:35Z",
-    "run_id": "51899068608",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-26T05:52:49Z",
-    "run_id": "51905300380",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
    }
   ],
   "providers_backfill": [
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-25T07:01:50Z",
-    "run_id": "51742277733",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6898,19 +6893,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-26T07:04:26Z",
+    "run_id": "51911599033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-25T07:01:50Z",
-    "run_id": "51742277733",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7140,19 +7135,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-26T07:04:26Z",
+    "run_id": "51911599033",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-25T07:01:50Z",
-    "run_id": "51742277733",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7405,31 +7400,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-26T07:04:26Z",
+    "run_id": "51911599033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-24T06:54:19Z",
-    "run_id": "51530223523",
-    "status": "success",
-    "checked": {
-     "candidates": 721,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 20; attempt cooldown deferred: 701"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7937,24 +7920,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-26T06:54:12Z",
+    "run_id": "51911599033",
+    "status": "success",
+    "checked": {
+     "candidates": 725,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 672"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-25T07:01:50Z",
-    "run_id": "51742277733",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 235,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8189,19 +8179,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-26T07:04:26Z",
+    "run_id": "51911599033",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 259,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-25T07:01:50Z",
-    "run_id": "51742277733",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8436,8 +8431,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-26T07:04:26Z",
+    "run_id": "51911599033",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-26T05:52:49Z"
+ "updated_at": "2026-12-26T07:04:26Z"
 }
