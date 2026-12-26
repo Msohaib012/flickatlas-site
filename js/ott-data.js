@@ -7530,6 +7530,22 @@ window.FA_OTT = {
       "type": "tv"
     },
     {
+      "date": "2026-10-07",
+      "date_kind": "release",
+      "id": 313346,
+      "providers": [
+        {
+          "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "name": "Crunchyroll"
+        },
+        {
+          "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+          "name": "Crunchyroll Amazon Channel"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2026-10-06",
       "date_kind": "digital",
       "id": 969681,
@@ -10309,6 +10325,18 @@ window.FA_OTT = {
         {
           "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
           "name": "VI movies and tv"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2020-10-02",
+      "date_kind": "release",
+      "id": 82596,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
         }
       ],
       "type": "tv"

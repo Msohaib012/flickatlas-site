@@ -71431,5 +71431,288 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-01",
     "popularity": 0.2589
+  },
+  "1692461": {
+    "id": 1692461,
+    "type": "movie",
+    "title": "Marriage Story",
+    "poster_path": "/mm9oKhCR58y3NiKYach1lP1o5MI.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The film delves into the depths of friendship, love, relationships, and the journey of marriage.",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 2.0515
+  },
+  "1280790": {
+    "id": 1280790,
+    "type": "movie",
+    "title": "Without Remorse",
+    "poster_path": "/xI5rWNMVLDOMtslGeCdT368K1iS.jpg",
+    "backdrop_path": "/eBQZFOhNDGqN28xCluDRiOwduA7.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "To save his daughter suffering from heart disease, personal bodyguard Shi-long works for tycoon Mr. Tak to retrieve his missing ex-lover Fong-fong and a crypto cold wallet, triggering a deadly chase with ruthless assassin Kim Dong-won. When Shi-long refuses to execute Fong-fong, Mr. Tak retaliates, revealing his abandoned TV station is actually an illegal organ-trafficking hub, and Shi-long's daughter is next. Pushed to the brink, Shi-long is forced into a desperate fight for survival.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN",
+      "HK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "cn",
+      "zh"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 3.7932
+  },
+  "1889795": {
+    "id": 1889795,
+    "type": "movie",
+    "title": "The Old Dominion Anatomy",
+    "poster_path": "/zYSUWy5ZwuwWN3xoAq0iJv3r9xO.jpg",
+    "backdrop_path": "/vuFDOZXCYjOaTJlF33K29Wqw54V.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On a December night, three friends embark on a quest through campus in the middle of finals season. One of them starts recording.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.0454
+  },
+  "1889225": {
+    "id": 1889225,
+    "type": "movie",
+    "title": "Emily in Paris: A Series Retrospective",
+    "poster_path": "/ppim5vApsrREAAXozDILBoqQ7eN.jpg",
+    "backdrop_path": "/8uAIqxAl550sTKzpxEgryCS4Ix3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Lily Collins, creator Darren Star and more look back at the bold fashion, dreamy locations and scene-stealing characters from Emily's Parisian journey.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 2.3187
+  },
+  "1881426": {
+    "id": 1881426,
+    "type": "movie",
+    "title": "Sandbox",
+    "poster_path": "/AtlydOR6igs3zElDTOVkUc9Li6W.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Reeling from the death of his best friend and facing an uncertain future, a college senior starts doing anything necessary to maintain control over his life.  But what if he can't?",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 1.9226
+  },
+  "82596": {
+    "id": 82596,
+    "type": "tv",
+    "title": "Emily in Paris",
+    "poster_path": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+    "backdrop_path": "/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+    "vote_average": 7.515,
+    "vote_count": 1637,
+    "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en",
+      "fr"
+    ],
+    "published_at": "2026-12-26",
+    "status": "Ended",
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2020-10-02",
+    "popularity": 106.9682
+  },
+  "305156": {
+    "id": 305156,
+    "type": "tv",
+    "title": "Lust",
+    "poster_path": "/7PvzBWMmLXmRIo2DhRF9hhvGele.jpg",
+    "backdrop_path": "/cPQdzgWaKlBfcLaFgA1k9QJsIOm.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "Traded to settle his father's huge casino debt, Talay braces for cruelty from his powerful new keeper, Akin—but finds unexpected care instead.",
+    "industry": "world",
+    "original_language": "th",
+    "origin_country": [
+      "TH"
+    ],
+    "production_countries": [
+      "TH"
+    ],
+    "spoken_languages": [
+      "th"
+    ],
+    "published_at": "2026-12-26",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-17",
+    "popularity": 21.1936
+  },
+  "313346": {
+    "id": 313346,
+    "type": "tv",
+    "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+    "poster_path": "/rncb111IIBmIIO9I9ENW0Xc8mca.jpg",
+    "backdrop_path": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
+    "vote_average": 8.1,
+    "vote_count": 18,
+    "overview": "Rein spent years enhancing his guildmates’ gear with magic, only to be expelled the moment he enchanted everything. Unfazed, Rein steals back his magic, pours it into his own sword, and makes the best of his newfound freedom as he sets off as an adventurer. Along the way, Rein gathers a band of fellow outcasts and together they fight monsters and carve out their place in an enchanted world.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-26",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Crunchyroll",
+        "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-10-07",
+    "popularity": 19.9616
+  },
+  "1882559": {
+    "id": 1882559,
+    "type": "movie",
+    "title": "Nadeyuva Doni",
+    "poster_path": "/uthb12xdFTqOzWSk1qfGVEchQtD.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 0.7974
+  },
+  "1216701": {
+    "id": 1216701,
+    "type": "movie",
+    "title": "Khashaba",
+    "poster_path": "/sel9NZp5YBjgzHvNRbYQHHY3xRv.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Biopic on freestyle wrestler Khashaba Dadasaheb Jadhav who won a bronze medal at the 1952 Summer Olympics in Helsinki, making him the first athlete from independent India to win an individual medal at the games.",
+    "industry": "bollywood",
+    "original_language": "mr",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "en",
+      "mr"
+    ],
+    "published_at": "2026-12-26",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-09",
+    "popularity": 1.448
   }
 };
