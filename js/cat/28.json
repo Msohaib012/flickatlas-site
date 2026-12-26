@@ -1,6 +1,6 @@
 {
  "bucket": "28",
- "count": 70,
+ "count": 71,
  "titles": {
   "movie:10128": {
    "backdrop_path": "/bsPZIQNhyqRZ5TbQbTGjbaUCdxt.jpg",
@@ -7219,6 +7219,178 @@
    "type": "movie",
    "vote_average": 7.5,
    "vote_count": 493
+  },
+  "movie:916728": {
+   "backdrop_path": "/ptwrDEMi22n9ejCA7DIs0igF7f4.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "John",
+     "n": "Casey Affleck"
+    },
+    {
+     "c": "Captain Franks",
+     "n": "Laurence Fishburne"
+    },
+    {
+     "c": "Zoe Morgan",
+     "n": "Emily Beecham"
+    },
+    {
+     "c": "Nash",
+     "n": "Tomer Capone"
+    },
+    {
+     "c": "Sam Napier",
+     "n": "David Morrissey"
+    },
+    {
+     "c": "Gale",
+     "n": "Charlotta Lövgren"
+    },
+    {
+     "c": "Gordon",
+     "n": "Mark Ebulue"
+    },
+    {
+     "c": "Voice of the Ship (voice)",
+     "n": "Nikolett Barabas"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Mikael Håfström"
+   ],
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ],
+   "id": 916728,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "An elite trio of astronauts aboard a years-long, possibly compromised mission to Saturn's moon, Titan, gears up for a highly dangerous slingshot manoeuvre that will either catapult them to Titan or into deep space.",
+   "popularity": 4.0356,
+   "poster_path": "/e6cCBe7DQOn9OFdFJ0eyVwSC8hR.jpg",
+   "production_countries": [
+    "HU",
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Hulu"
+    },
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Now TV Cinema"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+     "name": "Hulu",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",
+     "name": "Spectrum On Demand",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-26",
+   "release_date": "2024-08-30",
+   "revenue": 0,
+   "runtime": 109,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Some fears are darker than space.",
+   "title": "Slingshot",
+   "trailer": {
+    "key": "YxNGunBCDtk",
+    "name": "UK Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.078,
+   "vote_count": 300
   },
   "movie:9828": {
    "backdrop_path": "/2AnWtbrtWgZBiul29Fe3ArddSsv.jpg",

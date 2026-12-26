@@ -1,6 +1,6 @@
 {
  "bucket": "26",
- "count": 72,
+ "count": 73,
  "titles": {
   "movie:1010826": {
    "backdrop_path": "/lEMO9pVODhiWLgJzuCaYlfJkdNz.jpg",
@@ -2777,6 +2777,117 @@
    "type": "movie",
    "vote_average": 6.6,
    "vote_count": 499
+  },
+  "movie:24426": {
+   "backdrop_path": "/4KY72eR8E4VveOZ97hO7GyYuXD9.jpg",
+   "budget": 8500000,
+   "cast": [
+    {
+     "c": "Arif / Komutan Logar / Kaaya / Koobar / Enigma",
+     "n": "Cem Yılmaz"
+    },
+    {
+     "c": "Taşo",
+     "n": "Ozan Güven"
+    },
+    {
+     "c": "Dimi",
+     "n": "Özkan Uğur"
+    },
+    {
+     "c": "Mimi",
+     "n": "Nil Karaibrahimgil"
+    },
+    {
+     "c": "Karga / Kumo / Doktor",
+     "n": "Zafer Algöz"
+    },
+    {
+     "c": "Ceku",
+     "n": "Özge Özberk"
+    },
+    {
+     "c": "Cuhara",
+     "n": "Hasan Kaçan"
+    },
+    {
+     "c": "Tihulu / Bidi",
+     "n": "Muhittin Korkmaz"
+    },
+    {
+     "c": "Meto",
+     "n": "Metin Keçeci"
+    },
+    {
+     "c": "Okul Müdürü",
+     "n": "Can Yılmaz"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "13+",
+   "date_kind": "release",
+   "director": [
+    "Cem Yılmaz",
+    "Ali Taner Baltacı"
+   ],
+   "genres": [
+    "Science Fiction",
+    "Fantasy",
+    "Comedy"
+   ],
+   "id": 24426,
+   "industry": "world",
+   "origin_country": [
+    "TR"
+   ],
+   "original_language": "tr",
+   "overview": "Commander Logar escapes from the planet G.O.R.A. to Earth and finds Arif. Arif gets tricked by the evil Commander Logar into thinking that his intentions have changed but Commander Logar sends Arif 1.000.000 years into the past. After finding himself in the stone age, Arif begins to help the local tribe to defend themselves against a different, much more violent tribe and tries to find a way back to his time.",
+   "popularity": 1.2071,
+   "poster_path": "/5v3xYyHyJJKIyraRyR64szqCTkO.jpg",
+   "production_countries": [
+    "TR"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-26",
+   "release_date": "2008-12-05",
+   "revenue": 19736977,
+   "runtime": 0,
+   "source": "catalogue",
+   "spoken_languages": [
+    "tr"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "A.R.O.G",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.998,
+   "vote_count": 300
   },
   "movie:25126": {
    "backdrop_path": "/bTYoUROtBXXDivjpHV6S0zqZYwv.jpg",

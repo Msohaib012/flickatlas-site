@@ -1,6 +1,6 @@
 {
  "bucket": "65",
- "count": 64,
+ "count": 65,
  "titles": {
   "movie:1001865": {
    "backdrop_path": "/wMNY6tU9WOUeAMRfqbCYwceOl9u.jpg",
@@ -6239,6 +6239,158 @@
    "type": "movie",
    "vote_average": 6.184,
    "vote_count": 439
+  },
+  "movie:77365": {
+   "backdrop_path": "/fFt23F1shcYqwD7QgvdapZNrTvy.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Narrator (voice)",
+     "n": "Werner Herzog"
+    },
+    {
+     "c": "Self - Convicted Murderer",
+     "n": "Jason Burkett"
+    },
+    {
+     "c": "Self - Death House Chaplin (as The Reverend Richard Lopez)",
+     "n": "Richard Lopez"
+    },
+    {
+     "c": "Self - Montgomery County Sheriff's Department",
+     "n": "Damon Hall"
+    },
+    {
+     "c": "Self - Daughter and Sister to Victims",
+     "n": "Lisa Stolter-Balloun"
+    },
+    {
+     "c": "Self - Older Brother of Jeremy",
+     "n": "Charles Richardson"
+    },
+    {
+     "c": "Self - Citizen of Conroe Texas",
+     "n": "Jared Talbert"
+    },
+    {
+     "c": "Self - Former Bartender",
+     "n": "Amanda West"
+    },
+    {
+     "c": "Self - Jason Burkett's Father",
+     "n": "Delbert Burkett"
+    },
+    {
+     "c": "Self - Jason Burkett's Wife",
+     "n": "Melyssa Burkett"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG-13",
+   "date_kind": "release",
+   "director": [
+    "Werner Herzog"
+   ],
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "id": 77365,
+   "industry": "world",
+   "origin_country": [
+    "CA",
+    "DE",
+    "US",
+    "GB"
+   ],
+   "original_language": "en",
+   "overview": "We do not know when and how we will die. Death Row inmates do. Werner Herzog embarks on a dialogue with Death Row inmates, asks questions about life and death and looks deep into these individuals, their stories, their crimes.",
+   "popularity": 1.3091,
+   "poster_path": "/omYLK5w7N5YeWi4gFcNTylgvL8j.jpg",
+   "production_countries": [
+    "US",
+    "DE",
+    "CA",
+    "GB"
+   ],
+   "providers": [
+    {
+     "name": "Philo"
+    },
+    {
+     "name": "AMC+ Amazon Channel"
+    },
+    {
+     "name": "Sundance Now"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+     "name": "Philo",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png",
+     "name": "AMC+ Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/uSoP5JLrUjHWDFikg9EJKcm7IvQ.png",
+     "name": "Sundance Now",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-26",
+   "release_date": "2011-11-11",
+   "revenue": 393714,
+   "runtime": 107,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "A gaze into the abyss of the human soul.",
+   "title": "Into the Abyss",
+   "trailer": {
+    "key": "wSaTLiuRZ5Q",
+    "name": "Official Film Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.92,
+   "vote_count": 300
   },
   "movie:84165": {
    "backdrop_path": "/2DETEaybehJIuPJcWqCEXbE9STq.jpg",

@@ -1,6 +1,6 @@
 {
  "bucket": "48",
- "count": 72,
+ "count": 73,
  "titles": {
   "movie:1032948": {
    "backdrop_path": "/tz2qCTvpGXfYt63QTfIYpjGqsNi.jpg",
@@ -3257,6 +3257,215 @@
    "type": "movie",
    "vote_average": 7.27,
    "vote_count": 380
+  },
+  "movie:25748": {
+   "backdrop_path": "/ejSBZuLfTFzGftPhcOQRo576FcC.jpg",
+   "budget": 900000,
+   "cast": [
+    {
+     "c": "John Garrett",
+     "n": "Terence Knox"
+    },
+    {
+     "c": "Danny Garrett",
+     "n": "Paul Scherrer"
+    },
+    {
+     "c": "Micah",
+     "n": "Ryan Bollman"
+    },
+    {
+     "c": "Lacey Hellerstat",
+     "n": "Christie Clark"
+    },
+    {
+     "c": "Angela Casual",
+     "n": "Rosalind Allen"
+    },
+    {
+     "c": "Frank Redbear",
+     "n": "Ned Romero"
+    },
+    {
+     "c": "Dr. Richard Appleby",
+     "n": "Ed Grady"
+    },
+    {
+     "c": "Dead Guy",
+     "n": "Matthew Hunter"
+    },
+    {
+     "c": "Reporter",
+     "n": "Robert Harvey"
+    },
+    {
+     "c": "Bingo caller",
+     "n": "Bill Wagner"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "David Price"
+   ],
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "id": 25748,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "When a tabloid reporter and his son travel to a quiet Midwestern town to investigate a gruesome massacre, they fall victim to a possessed orphan named Micah.",
+   "popularity": 1.9008,
+   "poster_path": "/5UaH4zhfKT1taJGHUwPxm29ZENf.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "fuboTV"
+    },
+    {
+     "name": "MGM+ Amazon Channel"
+    },
+    {
+     "name": "Philo"
+    },
+    {
+     "name": "MGM Plus Roku Premium Channel"
+    },
+    {
+     "name": "MGM Plus"
+    },
+    {
+     "name": "Arrow Video Amazon Channel"
+    },
+    {
+     "name": "Shudder Amazon Channel"
+    },
+    {
+     "name": "ARROW"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+     "name": "fuboTV",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+     "name": "MGM+ Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+     "name": "Philo",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/surh9i8VYeeq9186fKHnUg5Q5dg.png",
+     "name": "MGM Plus Roku Premium Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/q63Uzpu7JAs566vA2G23Lk7LcID.png",
+     "name": "MGM Plus",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-26",
+   "release_date": "1992-01-29",
+   "revenue": 6980986,
+   "runtime": 92,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "These children are home alone too. But their parents are never coming back.",
+   "title": "Children of the Corn II: The Final Sacrifice",
+   "trailer": {
+    "key": "bsYaPp3UDCw",
+    "name": "Official Arrow Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 4.807,
+   "vote_count": 300
   },
   "movie:26648": {
    "backdrop_path": "/ljaYQnoTmdawkRqUquu4kCMQqO9.jpg",
