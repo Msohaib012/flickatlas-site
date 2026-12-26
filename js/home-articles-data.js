@@ -34,6 +34,32 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 26 Dec 2026 17:17:40 +0200"
   },
+  "1c416vx": {
+    "id": "1c416vx",
+    "type": "news",
+    "headline": "Mera Ghar Episode 40 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 40 aired on 2026-12-26 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/8038lQbag9I/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 40",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-26T15:00:34Z"
+  },
   "me2h2u": {
     "id": "me2h2u",
     "type": "news",
@@ -97,6 +123,153 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-26T06:29:15-08:00"
+  },
+  "8kv9i1": {
+    "id": "8kv9i1",
+    "type": "news",
+    "headline": "Dar E Nijaat Episode 42: Sheheryar Munawar Teases Major Surprise Ahead of Second Last Episode",
+    "dek": "As the hit Pakistani drama Dar E Nijaat approaches its grand finale, lead actor Sheheryar Munawar has hinted at a special surprise for viewers, while episode 42 brings a much-awaited face-off.",
+    "entities": {
+      "people": [
+        "Sheheryar Munawar",
+        "Durefishan Saleem",
+        "Umera Ahmed",
+        "Saqib Khan",
+        "Zaryab",
+        "Zaamil",
+        "Abu Bakr",
+        "Khushbakht",
+        "Abu Bakar"
+      ],
+      "titles": [
+        "Dar E Nijaat"
+      ]
+    },
+    "keywords": [
+      "Dar E Nijaat Episode 42",
+      "Sheheryar Munawar Dar E Nijaat",
+      "Dar E Nijaat second last episode",
+      "Zaryab and Zaamil face off"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/darenijaatep42feature-47391798294598.jpg",
+        "caption": "Dar E Nijaat Episode 42: Sheheryar Munawar Teases Major Surprise Ahead of Second Last Episode",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 19:58:15 +0530"
+  },
+  "1sganu0": {
+    "id": "1sganu0",
+    "type": "news",
+    "headline": "Gift Episodes 7–12 Release Schedule and Episodes 1–6 Recap",
+    "dek": "The baseball fantasy K-drama starring Kim Woo-bin hits its halfway milestone with a detailed guide to upcoming episodes and a full recap of the first six chapters.",
+    "entities": {
+      "people": [
+        "Kim Woo-bin",
+        "Jung I-ri",
+        "Jung Min-yong",
+        "Coach Yoon",
+        "Ahn Gi-man",
+        "Heo Seung-il",
+        "Cha Tae-hoon",
+        "Yoon Seo-jin",
+        "Kim Chan-yeong",
+        "Oh Dong-jae"
+      ],
+      "titles": [
+        "Gift"
+      ]
+    },
+    "keywords": [
+      "Gift K-Drama",
+      "Kim Woo-bin Gift series",
+      "Gift episodes release schedule",
+      "Deokcheon High baseball team"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/image-2026-12-11T103918.778.webp",
+        "caption": "Gift Episodes 7–12 Release Schedule and Episodes 1–6 Recap",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 14:23:05 +0000"
+  },
+  "1htpsew": {
+    "id": "1htpsew",
+    "type": "news",
+    "headline": "Good Partner Season 2 Prepares for Finale with Episode 12 and Global Streaming Schedule",
+    "dek": "As the hit legal drama Good Partner 2 heads toward its final episodes, viewers around the world look at release times and the dramatic family revelations leading up to the season finale.",
+    "entities": {
+      "people": [
+        "Cha Eun-kyung",
+        "Kang Hye-seong",
+        "Kim Ji-sang",
+        "Jin Yu-hee",
+        "Kim Seok-hoon",
+        "Kang Il-jun",
+        "Jeong Ji-young",
+        "Park Tae-soo",
+        "Jeong Hae-mi",
+        "Jang Na-ra",
+        "Kim Hye-yoon",
+        "Park Hae-jin",
+        "Kwon Hae-hyo",
+        "Choi Hong-il",
+        "Lee Hang-na",
+        "Jae-hee"
+      ],
+      "titles": [
+        "Good Partner 2"
+      ]
+    },
+    "keywords": [
+      "Good Partner 2",
+      "Cha Eun-kyung",
+      "Kang Hye-seong",
+      "Rakuten Viki streaming",
+      "Good Partner Episode 12"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/image-2026-12-11T121716.621.webp",
+        "caption": "Good Partner Season 2 Prepares for Finale with Episode 12 and Global Streaming Schedule",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 14:20:42 +0000"
+  },
+  "1j6qxdo": {
+    "id": "1j6qxdo",
+    "type": "news",
+    "headline": "Shreya Ghoshal and Rishab Rikhiram Sharma Team Up for New Single",
+    "dek": "Renowned playback singer Shreya Ghoshal and sitarist Rishab Rikhiram Sharma have joined forces for an upcoming musical project, sparking excitement among fans.",
+    "entities": {
+      "people": [
+        "Shreya Ghoshal",
+        "Rishab Rikhiram Sharma",
+        "Vishakha Pandit"
+      ],
+      "titles": [
+        "The Unstoppable India Tour"
+      ]
+    },
+    "keywords": [
+      "Shreya Ghoshal",
+      "Rishab Rikhiram Sharma",
+      "Shreya Ghoshal Rishab Rikhiram Sharma collaboration",
+      "The Unstoppable India Tour"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/26/1600x900/logo/7E8469D4-ACBA-4ED2-BF1B-9A30477D87C5_1798293546405_68Ln_1798293558526_jTAV_2c47e68b-4a15-4205-a8ef-90eddb11242e_NazV.jpeg",
+        "caption": "Shreya Ghoshal and Rishab Rikhiram Sharma Team Up for New Single",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 19:30:54 +0530"
   },
   "1jhcjxu": {
     "id": "1jhcjxu",
@@ -5035,222 +5208,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 25 Dec 2026 14:47:04 +0530"
   },
-  "1oi1peb": {
-    "id": "1oi1peb",
-    "type": "news",
-    "headline": "Shah Rukh Khan Starrer King Crosses ₹60 Crore Following Christmas Holiday Surge",
-    "dek": "Raking in strong collections at the domestic box office, Shah Rukh Khan's action entertainer King benefits from a Christmas holiday boost on day two.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Siddharth Anand",
-        "Abhishek Bachchan",
-        "Jackie Shroff",
-        "Anil Kapoor",
-        "Rani Mukerji",
-        "Deepika Padukone",
-        "Arshad Warsi",
-        "Jaideep Ahlawat",
-        "Abhay Verma",
-        "Raghav Juyal",
-        "Kareena Kapoor",
-        "Alia Bhatt",
-        "Sharvari"
-      ],
-      "titles": [
-        "King",
-        "Dhurandhar",
-        "Chhaava",
-        "Ramayana",
-        "Drishyam: The Conclusion",
-        "Pathaan",
-        "Jawan",
-        "Alpha",
-        "Dhurandhar: The Revenge"
-      ]
-    },
-    "keywords": [
-      "King box office collection",
-      "Shah Rukh Khan King film",
-      "King day 2 collection",
-      "Siddharth Anand King movie"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/King_1798186740442_mrPP_1798186740691_PaaX_5507dd7c-8ffa-4dbe-8758-304ed3cbdde7_4XMH.jpg",
-        "caption": "Shah Rukh Khan Starrer King Crosses ₹60 Crore Following Christmas Holiday Surge",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 14:43:41 +0530"
-  },
-  "1mlgcro": {
-    "id": "1mlgcro",
-    "type": "news",
-    "headline": "HBO's New Harry Potter Series Highlights 48 Differences Across Its First Two Episodes Compared to the 2001 Film",
-    "dek": "With an expanded runtime and an episodic format, HBO's television adaptation of Harry Potter introduces numerous distinct narrative choices, expanded character perspectives, and world-building alterations that set it apart from the classic feature film.",
-    "entities": {
-      "people": [
-        "Nick Frost",
-        "Harry Potter",
-        "Voldemort",
-        "James",
-        "Lily",
-        "Dursleys",
-        "Petunia",
-        "Ron",
-        "McGonagall",
-        "Hermione",
-        "Hagrid",
-        "Dudley",
-        "Albus Dumbledore",
-        "Draco Malfoy",
-        "Ollivander",
-        "Vernon",
-        "Weasley twins",
-        "Ginny",
-        "Neville",
-        "Seamus",
-        "Patels",
-        "Snape",
-        "Fat Lady"
-      ],
-      "titles": [
-        "Harry Potter and the Philosopher's Stone"
-      ]
-    },
-    "keywords": [
-      "Harry Potter HBO TV show",
-      "Harry Potter series differences movie",
-      "Nick Frost Hagrid Harry Potter",
-      "Harry Potter episode 1 2 HBO"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.mos.cms.futurecdn.net/VJYnuzsmVUS3yyLyMDFspa-1920-80.jpg",
-        "caption": "HBO's New Harry Potter Series Highlights 48 Differences Across Its First Two Episodes Compared to the 2001 Film",
-        "source": "Total Film (GamesRadar)"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 09:00:00 +0000"
-  },
-  "pl7v2m": {
-    "id": "pl7v2m",
-    "type": "news",
-    "headline": "Jayasurya Starrer Mayan Sets Digital Premiere Date On JioHotstar",
-    "dek": "The Malayalam action fantasy thriller Mayan - Beyond The Shadows, starring Jayasurya and directed by Jithin K Jose, prepares for its multi-language digital debut following its theatrical release.",
-    "entities": {
-      "people": [
-        "Jayasurya",
-        "Jithin K Jose",
-        "Nyla Usha",
-        "Aiswarya Raj",
-        "Raffi",
-        "Sreekhil Sreenivasan",
-        "Rajeev Govindan",
-        "Faisal Ali",
-        "Praveen Prabhakar",
-        "Mujeeb Majeed",
-        "Sunil Das",
-        "Sameera Saneesh",
-        "Saritha Jayasurya",
-        "Amal Chandran",
-        "Kishan Mohan",
-        "Liju Prabhakar",
-        "Gibin Gopinath",
-        "Aarsha Chandini Baiju",
-        "Niranjana Anoop",
-        "Vijay Babu"
-      ],
-      "titles": [
-        "Mayan",
-        "Mayan - Beyond The Shadows"
-      ]
-    },
-    "keywords": [
-      "Mayan OTT release",
-      "Jayasurya Mayan movie",
-      "JioHotstar Malayalam releases",
-      "Mayan Beyond The Shadows"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/mayan-81351798188994.jpg",
-        "caption": "Jayasurya Starrer Mayan Sets Digital Premiere Date On JioHotstar",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 14:29:03 +0530"
-  },
-  "1h8tmvm": {
-    "id": "1h8tmvm",
-    "type": "news",
-    "headline": "Helen Flanagan Receives Second Parking Ticket in Twenty-Four Hours Amid Ongoing Financial Struggles",
-    "dek": "Former Coronation Street star Helen Flanagan faced more trouble this week after getting two parking fines in a single day, adding to her recent financial woes and public altercations with traffic wardens.",
-    "entities": {
-      "people": [
-        "Helen Flanagan",
-        "Matilda",
-        "Robbie Talbot",
-        "Scott Sinclair",
-        "Delilah",
-        "Charlie",
-        "Angus Ashworth",
-        "Anne Kirkbride",
-        "Deirdre Barlow"
-      ],
-      "titles": [
-        "Coronation Street",
-        "I'm a Celebrity... South Africa",
-        "Celebrity Yorkshire Auction House"
-      ]
-    },
-    "keywords": [
-      "Helen Flanagan",
-      "Helen Flanagan parking ticket",
-      "Coronation Street Helen Flanagan",
-      "Helen Flanagan financial troubles"
-    ],
-    "images": [],
-    "published": "2026-12-25T08:52:19Z"
-  },
-  "1dd1zmm": {
-    "id": "1dd1zmm",
-    "type": "news",
-    "headline": "Alanna Panday and Ivor McCray Welcome Second Child, A Baby Girl",
-    "dek": "Influencer and content creator Alanna Panday has given birth to her second child, a baby girl, with husband Ivor McCray, bringing joy to the Panday family.",
-    "entities": {
-      "people": [
-        "Alanna Panday",
-        "Ivor McCray",
-        "Ananya Panday",
-        "Ahaan Panday",
-        "River",
-        "Bipasha Basu",
-        "Lisa Haydon",
-        "Maheep Kapoor"
-      ],
-      "titles": [
-        "Call Me Bae Season 2",
-        "Koffee With Karan Season 9"
-      ]
-    },
-    "keywords": [
-      "Alanna Panday second baby",
-      "Alanna Panday baby girl",
-      "Ananya Panday cousin Alanna Panday",
-      "Ahaan Panday sister baby"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-25t134251-789-42781798186376.jpg",
-        "caption": "Alanna Panday and Ivor McCray Welcome Second Child, A Baby Girl",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 13:55:01 +0530"
-  },
   "1vf5ufg": {
     "id": "1vf5ufg",
     "type": "news",
@@ -6075,25 +6032,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-15T17:00:31Z"
-  },
-  "1uipz7g": {
-    "id": "1uipz7g",
-    "type": "news",
-    "headline": "Tere Mere Darmiyan Episode 11 — Watch Online on HUM TV",
-    "dek": "Tere Mere Darmiyan episode 11 aired on 2026-12-15 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Tere Mere Darmiyan"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/5VhjffIE7Po/hqdefault.jpg",
-        "caption": "Tere Mere Darmiyan Episode 11",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-12-15T17:00:14Z"
   }
 };

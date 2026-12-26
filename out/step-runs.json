@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-25T15:03:25Z",
-    "run_id": "51803879378",
-    "status": "success",
-    "checked": {
-     "candidates": 275,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Aakasamlo Oka Tara Movie Review: Dulquer Salmaan & Satvika Veeravalli Make You Believe In Marriage Amidst Failing Relationships – Warmest Film Of The Year!",
-      "HBO Harry Potter Series vs. Movies vs. Books: 6 New Scenes That Are Not Present in The Books & Movies",
-      "Coward review: Lukas Dhont explores queer love and masculinity in sensual WW1 drama",
-      "Ranbir Kapoor and Yash's Ramayana gets Japan release date",
-      "Atlee Calls Shah Rukh Khan’s King A Wonderful Holiday Season Entertainer; Shares Special Post",
-      "Clint Eastwood Had The Most Clint Eastwood Reason For Getting Into Acting",
-      "I Watch Holidate Every Christmas, But I Think It Highlights A Struggle Rom-Coms Have Now",
-      "CBS Is Officially Replacing ‘NCIS: Origins’ Just 2 Weeks After Its Return",
-      "BritBox’s Brilliant Detective Series Delivers a Cozy Christmas Whodunit | Review",
-      "25 Years Later, HBO’s ‘Harry Potter’ Officially Debuts First Rotten Tomatoes Score",
-      "'Young Sheldon' Spin-Off Officially Returns With a 2-Episode Debut in January",
-      "Elizabeth Banks and Ted Danson’s Apple TV Comedy Officially Premieres Next Month",
-      "‘28 Years Later’ Director’s New Movie Officially Removed From Nearly 200 Theaters in Just 7 Days",
-      "Negan’s Walking Dead Series & All Shows Canceled in December 2026 So Far",
-      "Is This the End of 'Jumanji'? Director & Producer Address the Franchise's Future",
-      "8 Netflix Shows That Peaked With Season 1",
-      "3 Great Paramount+ Series to Binge-Watch This Weekend (Dec 26-27)",
-      "Amazon Scores Big in 2026 With Guy Ritchie's 8-Episode Reboot of a 139-Year-Old Franchise",
-      "Forget ‘Yellowstone,’ the Greatest Western Holds Up 67 Years Later and Ran for 431 Episodes",
-      "10 Avengers: Doomsday Rumors & Theories That Turned Out To Be False"
-     ],
-     "updated": [],
-     "count": 253,
-     "detail": "263 stories, 0 duplicates removed, 12 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-25T16:52:08Z",
     "run_id": "51817308105",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "261 stories, 0 duplicates removed, 9 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-25T15:04:18Z",
-    "run_id": "51803879378",
+    "run_at": "2026-12-26T15:09:55Z",
+    "run_id": "51965930804",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 253,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "Exploring the Major Book Deviations in HBO's Harry Potter Adaptation",
-      "King Box Office Collection Day 1: Shah Rukh Khan's Film Earns Rs 99 Crore Worldwide",
-      "Lukas Dhont Returns with Sensuous WWI Drama 'Coward'",
-      "Top Christmas Movies and Holiday Specials to Stream on Netflix in December 2026"
+      "Dar E Nijaat Episode 42 Release: Sheheryar Confirms Special Surprise As Fans Gear For Zaamil-Zaryab Face Off",
+      "Christmas Eve Box Office: Doomsday Tops $519M as Jumanji Previews Earn $5.6M",
+      "King Box Office Day 2: ₹188.30 Crore Worldwide, ₹94.50 Crore India Net",
+      "Exclusive | Shreya Ghoshal, Rishab Rikhiram Sharma collaborate for a new song",
+      "Katrina Kaif turns 'Mama Claus' for son Vihaan, shares loved-up moments with Vicky Kaushal from Christmas bash",
+      "I Spoke With The Pitt Creative Team. Now I’m Really Anxious For One Character Heading Into Season 3",
+      "Why Dungeon Crawler Carl’s Author Isn’t Worried About The Peacock Series Being 100% Accurate",
+      "Florence Pugh Is Winning Dunesday, But Shooting Dune 3 Sounds Brutal",
+      "Andrew Garfield's Artificial Surprised Me, And I Need To Talk About It",
+      "The 7 Greatest Guitarists of All Time, Ranked",
+      "NBC Officially Brings Back ‘Line of Fire’ in February",
+      "The Clint Eastwood Masterpiece That Quentin Tarantino Adores Spikes on Streaming",
+      "Dwayne Johnson’s Final Jumanji Movie Debuts to Franchise-Low Rotten Tomatoes Score",
+      "3 Best Thriller Audiobooks To Listen to Right Now",
+      "We Officially Ranked the 10 Best Space Opera Movies of All Time",
+      "'The Rookie's Newest Spin-Off Is Officially Fixing a Major Problem in the Franchise",
+      "Dune Takes Over HBO Max as Anya Taylor-Joy’s Sequel Dominates Theaters",
+      "David Corenswet Officially Confirms James Gunn’s ‘Man of Tomorrow’ Script Is Even Better Than ‘Superman’",
+      "3 Great Netflix Movies to Watch This Weekend (Dec 26-27)",
+      "45 Years Later, the 13-Episode Anti-'Star Trek' Sci-Fi Series Sets New Release With Updated Effects"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 231,
+     "detail": "253 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-26T15:10:54Z",
+    "run_id": "51965930804",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Dar E Nijaat Episode 42: Sheheryar Munawar Teases Major Surprise Ahead of Second Last Episode",
+      "Good Partner Season 2 Prepares for Finale with Episode 12 and Global Streaming Schedule",
+      "Shreya Ghoshal and Rishab Rikhiram Sharma Team Up for New Single",
+      "Gift Episodes 7–12 Release Schedule and Episodes 1–6 Recap"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-25T17:52:49Z",
-    "run_id": "51824644678",
-    "status": "success",
-    "checked": {
-     "candidates": 821,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 818, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,32 +1906,27 @@
      "detail": "now 826, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-26T15:10:55Z",
+    "run_id": "51965930804",
+    "status": "success",
+    "checked": {
+     "candidates": 828,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 826, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-25T15:04:21Z",
-    "run_id": "51803879378",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "kfllmh",
-      "gxeq05",
-      "1vf5ufg",
-      "15062n0",
-      "5tnlb2"
-     ],
-     "updated": [],
-     "count": 5
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2408,27 +2385,26 @@
      "count": 3
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-25T15:04:18Z",
-    "run_id": "51803879378",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-26T15:10:57Z",
+    "run_id": "51965930804",
     "status": "success",
     "checked": {
-     "candidates": 916,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 846 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2842,19 +2818,27 @@
      "detail": "+0 new rows, 12 updated rows, 848 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-26T15:10:55Z",
+    "run_id": "51965930804",
+    "status": "success",
+    "checked": {
+     "candidates": 918,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 848 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3091,33 +3075,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-25T15:04:20Z",
-    "run_id": "51803879378",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Exploring the Major Book Deviations in HBO's Harry Potter Adaptation",
-      "Lukas Dhont Returns with Sensuous WWI Drama 'Coward'",
-      "Top Christmas Movies and Holiday Specials to Stream on Netflix in December 2026",
-      "Mera Ghar Episode 39 — Watch Online on ARY Digital",
-      "King Box Office Collection Day 1: Shah Rukh Khan's Film Earns Rs 99 Crore Worldwide"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3649,30 +3619,33 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-25T15:03:52Z",
-    "run_id": "51803879378",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-26T15:10:56Z",
+    "run_id": "51965930804",
     "status": "success",
     "checked": {
-     "candidates": 16,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Mera Ghar Ep 39"
+      "Dar E Nijaat Episode 42: Sheheryar Munawar Teases Major Surprise Ahead of Second Last Episode",
+      "Good Partner Season 2 Prepares for Finale with Episode 12 and Global Streaming Schedule",
+      "Shreya Ghoshal and Rishab Rikhiram Sharma Team Up for New Single",
+      "Gift Episodes 7–12 Release Schedule and Episodes 1–6 Recap",
+      "Mera Ghar Episode 40 — Watch Online on ARY Digital"
      ],
-     "updated": [
-      "Mera Ghar Ep 39"
-     ],
-     "count": 2
+     "updated": [],
+     "count": 5,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3931,19 +3904,30 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-26T15:10:22Z",
+    "run_id": "51965930804",
+    "status": "success",
+    "checked": {
+     "candidates": 17,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 10 new detected"
+    },
+    "changed": {
+     "added": [
+      "Mera Ghar Ep 40"
+     ],
+     "updated": [
+      "Mera Ghar Ep 40"
+     ],
+     "count": 2
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4265,31 +4249,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-25T15:04:17Z",
-    "run_id": "51803879378",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 253 still unprocessed; today by category: movies 9/6, tv_dramas 13/4, episodes 0/2, box_office 10/6, celebrities_events 14/5, upcoming_releases 3/4, ott_streaming 8/4, trailers 1/3, awards 1/2, music_ost 3/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Exploring the Major Book Deviations in HBO's Harry Potter Adaptation",
-      "King Box Office Collection Day 1: Shah Rukh Khan's Film Earns Rs 99 Crore Worldwide",
-      "Lukas Dhont Returns with Sensuous WWI Drama 'Coward'",
-      "Top Christmas Movies and Holiday Specials to Stream on Netflix in December 2026"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4795,19 +4767,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-26T15:10:54Z",
+    "run_id": "51965930804",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 231 still unprocessed; today by category: movies 11/6, tv_dramas 17/4, episodes 0/2, box_office 7/6, celebrities_events 10/5, upcoming_releases 3/4, ott_streaming 5/4, trailers 4/3, awards 0/2, music_ost 4/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Dar E Nijaat Episode 42: Sheheryar Munawar Teases Major Surprise Ahead of Second Last Episode",
+      "Good Partner Season 2 Prepares for Finale with Episode 12 and Global Streaming Schedule",
+      "Shreya Ghoshal and Rishab Rikhiram Sharma Team Up for New Single",
+      "Gift Episodes 7–12 Release Schedule and Episodes 1–6 Recap"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5121,24 +5105,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5483,24 +5462,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 2,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5840,19 +5819,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6102,19 +6086,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6349,19 +6333,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6645,19 +6629,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6898,19 +6882,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7140,19 +7124,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7401,6 +7385,16 @@
     "category": "Trending News",
     "run_at": "2026-12-26T15:02:28Z",
     "run_id": "51963765112",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7943,16 +7937,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-25T17:13:05Z",
     "run_id": "51817308105",
     "status": "skipped",
@@ -8189,19 +8173,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-25T15:04:27Z",
-    "run_id": "51803879378",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8436,8 +8420,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-26T15:11:05Z",
+    "run_id": "51965930804",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-26T15:02:28Z"
+ "updated_at": "2026-12-26T15:11:05Z"
 }
