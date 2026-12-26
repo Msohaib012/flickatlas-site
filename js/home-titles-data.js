@@ -12060,7 +12060,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-01",
     "date_kind": "release",
     "status": "In Production",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "PK",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-10-30",
     "popularity": 3.4275
   },
@@ -18837,7 +18844,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-06",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-13",
     "popularity": 0.9924
   },
@@ -18975,7 +18995,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-06",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Sonyliv Amazon Channel",
+        "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-09-11",
     "popularity": 2.8026
   },
@@ -21156,7 +21183,32 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-07",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Paramount Plus Premium",
+        "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount Plus Essential",
+        "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount+ Amazon Channel",
+        "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount+ Roku Premium Channel",
+        "logo_path": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-09-25",
     "popularity": 202.1924
   },
@@ -27004,7 +27056,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-13",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "PK",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-20",
     "popularity": 11.4547
   },
@@ -34977,7 +35036,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-20",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "PK",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-27",
     "popularity": 2.39
   },
@@ -38266,7 +38332,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-23",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-27",
     "popularity": 0.7824
   },
@@ -40033,6 +40112,12 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [
       {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
         "region": "US",
@@ -40326,7 +40411,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-24",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "MUBI",
+        "logo_path": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "MUBI Amazon Channel",
+        "logo_path": "/w1hl8HszsPf5aAGT0mVY0O6LYP4.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-06-19",
     "popularity": 20.7875
   },
@@ -49463,7 +49561,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-03",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-10",
     "popularity": 1.2526
   },
@@ -62967,7 +63072,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-17",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "PK",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-24",
     "popularity": 0.7881
   },
@@ -64946,7 +65058,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-19",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-24",
     "popularity": 1.9995
   },

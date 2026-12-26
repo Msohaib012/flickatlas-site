@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-25T02:51:54Z",
-    "run_id": "51712331396",
-    "status": "success",
-    "checked": {
-     "candidates": 171,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Reality X Review: What Audiences Are Saying About Kiran Abbavaram's Romantic Comedy Film",
-      "‘Dune: Part Three’ box office collection day 7",
-      "Vishnu Vishal hopes ‘Irandu Vaanam’earns Rs. 80 crore",
-      "Ariana Grande's Christmas plans with Ricky Alvarez reflect their rekindled romance and family bond",
-      "Cinema revival: 2026 was box office's best year of the decade",
-      "Avengers: Doomsday cannot decide who Doctor Doom is, and RDJ pays the price",
-      "Elizabeth Olsen's Stunning 2-Part Drama Is Officially Surging on a New Streamer",
-      "Prime Video Is Ending 2026 With a Fan-Favorite Video Game Movie",
-      "5 Upcoming HBO Fantasy Shows, Ranked by Hype",
-      "‘Arrival’ Meets ‘Contact’ in Netflix’s 8-Episode Sci-Fi Series Made for Your Next Binge",
-      "ABC Confirms ‘High Potential’ Is Still One of the Biggest Shows in the World",
-      "Apple TV's ‘Ted Lasso’ Replacement Has 1 Episode Left Before Its Hiatus",
-      "How To Watch Cowboy Bebop: Where To Stream And Buy Cartoon Network's Most Critically Acclaimed Anime",
-      "Prime Video’s Upcoming Norse Fantasy Nails Thor’s Lore Better Than the MCU",
-      "The 21st Century's Best-Written Space Series Is Syfy's 4-Part Masterpiece",
-      "All 16 Episodes Of Netflix's Dark Fantasy Masterpiece Are Perfect From Start To Finish",
-      "PlayStation Plus Extra Gamers Treated To Bonus For December",
-      "Shield investors from red tape, PM orders",
-      "Supreme Court censures Sindh High Court over recall of consent order",
-      "Gilgit-Baltistan govt launches health insurance programme for civil servants"
-     ],
-     "updated": [],
-     "count": 165,
-     "detail": "169 stories, 0 duplicates removed, 2 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-25T03:51:16Z",
     "run_id": "51719895827",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "193 stories, 0 duplicates removed, 4 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-25T02:52:58Z",
-    "run_id": "51712331396",
+    "run_at": "2026-12-26T02:52:14Z",
+    "run_id": "51886396910",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 254,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Russell Brand Shuts Down Media Company Despite Substantial Profits",
-      "Nick Cannon's Baby Mamas Bre Tiesi and LaNisha Cole Explode Into Online Feud Following Netflix Show",
-      "2026 Marks the Best Box Office Year of the Decade with Record-Breaking Rebound",
-      "Brutal Ross Twist in Coronation Street Leaves Gary Devastated at Christmas"
+      "'This is the first time I am seeing Mohanlal's hair act': Tharun Moorthy",
+      "'I practiced all my romantic scenes with my sister-in-law': Kamal Haasan",
+      "Ted Grossman passes away at 95; 'Jaws' actor",
+      "Clint Eastwood's children share emotional Christmas tributes celebrating their father",
+      "'Dada' BO day 2: Nandamuri Balakrishna's film sees 57.6% drop",
+      "Abhay Verma gets emotional about going from a Shah Rukh Khan fan to his co-star in King",
+      "Rashmika Mandanna admits she has finally learnt her craft after doing 26 films, says she wants to surprise the audience with Mysaa",
+      "anil kapoor 70th birthday tribute at burj khalifa dubai son in law anand ahuja shares video photos tmovg 2731030 2026 12 25",
+      "bollywood celebs christmas celebration ms dhoni alia bhatt ranbir katrina kaif jacqueliene fernandez tmovj 2731018 2026 12 25",
+      "anupam kher speaks youth congress out on rahul gandhi how become good indian share video with mother dulari tmovg dskc 2731043 2026 12 25",
+      "genelia d souza feminism remark malayalam actress tv host ranjini haridas open letter slamming actress tmovj dskc 2731036 2026 12 25",
+      "govinda wife sunita ahuja yashvardhan bollywood debut left career for kids after marriage tmovj dskc 2731128 2026 12 26",
+      "ishan kishan wades into bigg boss 20 winner war using mc stan ek din pyar instagram post tmovg dskc 2730821 2026 12 25",
+      "king box office collection day 2 shah rukh khan suhana khan abhishek bachchan anil kapoor starrer sees dip christmas holiday tmovj dskc 2731166 2026 12 26",
+      "russo brothers avengers doomsday kids movie remark rajkumar hirani siddharth anand tmovj dskc 2730871 2026 12 25",
+      "suhana khan erases the archies criticism after action packed role in king came as big challenge tmova dskc 2730830 2026 12 26",
+      "aniruddhacharya maharaj react bigg boss 20 winner controversy qazi touqeer hindu muslim tmovg dskc 2730994 2026 12 25",
+      "aaradhya bachchan channels retro vibes dancing to jai jai shiv shankar at school annual function watch viral video article 156725758",
+      "alia bhatt christmas 2026 ranbir kapoor raha photo dump shaheen ishaan mehra article 156725361",
+      "anupam kher rahul gandhi controversy explained youth congress gaddar protest timeline article 156725620"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 181,
+     "detail": "191 stories, 6 duplicates removed, 63 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-26T02:52:56Z",
+    "run_id": "51886396910",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "King Worldwide Box Office Collection Day 2: Shah Rukh Khan Entertainer Crosses Rs 180 Crore Mark",
+      "Shah Rukh Khan Shares Heartwarming Christmas Post With Daughter Suhana As King Debuts In Theaters",
+      "Kourtney Kardashian Honors Late Grandmother Mary Jo 'MJ' Campbell With Holiday Stocking",
+      "Chiranjeevi Expresses Desire to Win National Award Under Kamal Haasan's Direction on Megaverse"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-25T05:55:52Z",
-    "run_id": "51734819874",
-    "status": "success",
-    "checked": {
-     "candidates": 822,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 819, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,31 +1906,27 @@
      "detail": "now 819, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-26T03:05:55Z",
+    "run_id": "51886396910",
+    "status": "success",
+    "checked": {
+     "candidates": 828,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 826, coming 2"
+    },
+    "reason": null
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-25T03:13:15Z",
-    "run_id": "51712331396",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "ok06jl",
-      "1teudbw",
-      "r37d05",
-      "1xvxj5o"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2422,27 +2400,28 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-26T03:18:34Z",
+    "run_id": "51886396910",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1g8shx9"
+     ],
+     "updated": [],
+     "count": 1
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-25T03:12:58Z",
-    "run_id": "51712331396",
-    "status": "success",
-    "checked": {
-     "candidates": 915,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 845 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2856,19 +2835,27 @@
      "detail": "+0 new rows, 12 updated rows, 847 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-26T03:18:10Z",
+    "run_id": "51886396910",
+    "status": "success",
+    "checked": {
+     "candidates": 917,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 847 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-25T03:13:24Z",
-    "run_id": "51712331396",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3105,32 +3092,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-25T03:13:14Z",
-    "run_id": "51712331396",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Nick Cannon's Baby Mamas Bre Tiesi and LaNisha Cole Explode Into Online Feud Following Netflix Show",
-      "2026 Marks the Best Box Office Year of the Decade with Record-Breaking Rebound",
-      "Brutal Ross Twist in Coronation Street Leaves Gary Devastated at Christmas",
-      "Russell Brand Shuts Down Media Company Despite Substantial Profits"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3663,19 +3637,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-26T03:18:33Z",
+    "run_id": "51886396910",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "King Worldwide Box Office Collection Day 2: Shah Rukh Khan Entertainer Crosses Rs 180 Crore Mark",
+      "Shah Rukh Khan Shares Heartwarming Christmas Post With Daughter Suhana As King Debuts In Theaters",
+      "Kourtney Kardashian Honors Late Grandmother Mary Jo 'MJ' Campbell With Holiday Stocking",
+      "Chiranjeevi Expresses Desire to Win National Award Under Kamal Haasan's Direction on Megaverse"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-25T03:13:24Z",
-    "run_id": "51712331396",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3945,19 +3932,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T03:13:24Z",
-    "run_id": "51712331396",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4277,31 +4264,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-25T02:52:57Z",
-    "run_id": "51712331396",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 165 still unprocessed; today by category: movies 2/6, tv_dramas 3/4, episodes 0/2, box_office 3/6, celebrities_events 3/5, upcoming_releases 0/4, ott_streaming 0/4, trailers 0/3, awards 0/2, music_ost 1/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Russell Brand Shuts Down Media Company Despite Substantial Profits",
-      "Nick Cannon's Baby Mamas Bre Tiesi and LaNisha Cole Explode Into Online Feud Following Netflix Show",
-      "2026 Marks the Best Box Office Year of the Decade with Record-Breaking Rebound",
-      "Brutal Ross Twist in Coronation Street Leaves Gary Devastated at Christmas"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4807,26 +4782,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-26T02:52:55Z",
+    "run_id": "51886396910",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 181 still unprocessed; today by category: movies 3/6, tv_dramas 2/4, episodes 0/2, box_office 1/6, celebrities_events 4/5, upcoming_releases 0/4, ott_streaming 0/4, trailers 1/3, awards 0/2, music_ost 0/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "King Worldwide Box Office Collection Day 2: Shah Rukh Khan Entertainer Crosses Rs 180 Crore Mark",
+      "Shah Rukh Khan Shares Heartwarming Christmas Post With Daughter Suhana As King Debuts In Theaters",
+      "Kourtney Kardashian Honors Late Grandmother Mary Jo 'MJ' Campbell With Holiday Stocking",
+      "Chiranjeevi Expresses Desire to Win National Award Under Kamal Haasan's Direction on Megaverse"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-25T03:06:04Z",
-    "run_id": "51712331396",
-    "status": "success",
-    "checked": {
-     "candidates": 83,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5133,24 +5113,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-25T03:13:24Z",
-    "run_id": "51712331396",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-26T03:07:27Z",
+    "run_id": "51886396910",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 84,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5495,24 +5477,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-25T03:13:24Z",
-    "run_id": "51712331396",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 17,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5842,19 +5824,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 19,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-25T03:13:24Z",
-    "run_id": "51712331396",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6104,19 +6091,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-25T03:13:24Z",
-    "run_id": "51712331396",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6351,19 +6338,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T03:13:24Z",
-    "run_id": "51712331396",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6647,33 +6634,22 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
-    "run_at": "2026-12-25T03:04:42Z",
-    "run_id": "51712331396",
-    "status": "success",
-    "checked": {
-     "candidates": 1897,
-     "processed": 1897,
-     "succeeded": 1897,
-     "failed": 0,
-     "already_have_providers": 517,
-     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1897
-    },
-    "reason": null
-   },
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
     "run_at": "2026-12-25T03:58:03Z",
     "run_id": "51719895827",
     "status": "skipped",
@@ -6900,22 +6876,33 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-26T03:05:55Z",
+    "run_id": "51886396910",
+    "status": "success",
+    "checked": {
+     "candidates": 1927,
+     "processed": 1927,
+     "succeeded": 1927,
+     "failed": 0,
+     "already_have_providers": 525,
+     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 1927
+    },
+    "reason": null
    }
   ],
   "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-12-25T03:13:24Z",
-    "run_id": "51712331396",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-12-25T03:58:03Z",
     "run_id": "51719895827",
     "status": "skipped",
@@ -7142,19 +7129,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-25T03:13:24Z",
-    "run_id": "51712331396",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7407,31 +7394,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-24T03:05:53Z",
-    "run_id": "51495019948",
-    "status": "success",
-    "checked": {
-     "candidates": 721,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 18; attempt cooldown deferred: 703"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7939,19 +7914,31 @@
      "count": 15
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-26T03:06:25Z",
+    "run_id": "51886396910",
+    "status": "success",
+    "checked": {
+     "candidates": 724,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 24; attempt cooldown deferred: 700"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-25T03:13:24Z",
-    "run_id": "51712331396",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8191,19 +8178,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-25T03:13:24Z",
-    "run_id": "51712331396",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8438,8 +8425,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-26T03:18:40Z",
+    "run_id": "51886396910",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-26T01:38:04Z"
+ "updated_at": "2026-12-26T03:18:40Z"
 }

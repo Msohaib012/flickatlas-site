@@ -179,11 +179,15 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "IN",
       "date": "2026-12-24",
       "date_kind": "digital",
       "id": 1395907,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -247,7 +251,6 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-12-24",
       "date_kind": "digital",
       "id": 1837248,
@@ -1660,6 +1663,18 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-10",
+      "date_kind": "release",
+      "id": 1786213,
+      "providers": [
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
         }
       ],
       "type": "movie"
@@ -3125,6 +3140,18 @@ window.FA_OTT = {
     {
       "date": "2026-11-27",
       "date_kind": "release",
+      "id": 1179380,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-27",
+      "date_kind": "release",
       "id": 1824693,
       "providers": [
         {
@@ -3208,6 +3235,22 @@ window.FA_OTT = {
       "date_kind": "digital",
       "id": 1831438,
       "providers": [],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-27",
+      "date_kind": "release",
+      "id": 1634545,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -3936,6 +3979,18 @@ window.FA_OTT = {
     {
       "date": "2026-11-20",
       "date_kind": "release",
+      "id": 1322273,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-20",
+      "date_kind": "release",
       "id": 203483,
       "providers": [
         {
@@ -3978,6 +4033,10 @@ window.FA_OTT = {
       "date_kind": "release",
       "id": 1650093,
       "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
         {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
@@ -4789,6 +4848,22 @@ window.FA_OTT = {
     {
       "date": "2026-11-13",
       "date_kind": "release",
+      "id": 1805816,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-13",
+      "date_kind": "release",
       "id": 1445172,
       "providers": [
         {
@@ -5190,11 +5265,27 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-11-10",
       "date_kind": "digital",
       "id": 1263337,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name": "Paramount Plus Premium"
+        },
+        {
+          "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name": "Paramount Plus Essential"
+        },
+        {
+          "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name": "Paramount+ Amazon Channel"
+        },
+        {
+          "logo_path": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name": "Paramount+ Roku Premium Channel"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -5644,14 +5735,13 @@ window.FA_OTT = {
       "type": "tv"
     },
     {
-      "country": "IN",
       "date": "2026-11-06",
       "date_kind": "digital",
       "id": 1475799,
       "providers": [
         {
-          "logo_path": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png",
-          "name": "Sony Liv"
+          "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+          "name": "Sonyliv Amazon Channel"
         }
       ],
       "type": "movie"
@@ -6324,6 +6414,18 @@ window.FA_OTT = {
       "date_kind": "digital",
       "id": 1801940,
       "providers": [],
+      "type": "movie"
+    },
+    {
+      "date": "2026-10-30",
+      "date_kind": "release",
+      "id": 1202167,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -8253,6 +8355,22 @@ window.FA_OTT = {
         {
           "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
           "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-06-19",
+      "date_kind": "release",
+      "id": 1437696,
+      "providers": [
+        {
+          "logo_path": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png",
+          "name": "MUBI"
+        },
+        {
+          "logo_path": "/w1hl8HszsPf5aAGT0mVY0O6LYP4.png",
+          "name": "MUBI Amazon Channel"
         }
       ],
       "type": "movie"

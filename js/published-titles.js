@@ -18911,7 +18911,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-10-30",
     "date_kind": "release",
     "runtime": 129,
-    "providers": []
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "PK",
+        "type": "flatrate"
+      }
+    ]
   },
   "1814086": {
     "id": 1814086,
@@ -29587,7 +29594,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-13",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1817301": {
@@ -29794,7 +29814,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-09-11",
     "date_kind": "release",
     "runtime": 164,
-    "providers": []
+    "providers": [
+      {
+        "name": "Sonyliv Amazon Channel",
+        "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ]
   },
   "1538457": {
     "id": 1538457,
@@ -33160,7 +33187,32 @@ window.FA_PUBLISHED = {
     "release_date": "2026-09-25",
     "date_kind": "release",
     "runtime": 105,
-    "providers": []
+    "providers": [
+      {
+        "name": "Paramount Plus Premium",
+        "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount Plus Essential",
+        "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount+ Amazon Channel",
+        "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Paramount+ Roku Premium Channel",
+        "logo_path": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ]
   },
   "1817236": {
     "id": 1817236,
@@ -42480,7 +42532,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-20",
     "date_kind": "release",
     "runtime": 159,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "PK",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1824359": {
@@ -55884,7 +55943,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-27",
     "date_kind": "release",
     "runtime": 123,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "PK",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1830763": {
@@ -61509,7 +61575,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-27",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1839489": {
@@ -64302,6 +64381,12 @@ window.FA_PUBLISHED = {
     "runtime": 84,
     "providers": [
       {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
         "region": "US",
@@ -64775,7 +64860,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-06-19",
     "date_kind": "release",
     "runtime": 82,
-    "providers": [],
+    "providers": [
+      {
+        "name": "MUBI",
+        "logo_path": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "MUBI Amazon Channel",
+        "logo_path": "/w1hl8HszsPf5aAGT0mVY0O6LYP4.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1764525": {
@@ -79836,7 +79934,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-10",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1784668": {
@@ -102957,7 +103062,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-24",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "PK",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1836267": {
@@ -106339,7 +106451,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-24",
     "date_kind": "release",
     "runtime": 119,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1885895": {
