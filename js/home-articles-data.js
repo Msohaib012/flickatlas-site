@@ -34,6 +34,108 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 26 Dec 2026 15:14:24 +0200"
   },
+  "1dlilkl": {
+    "id": "1dlilkl",
+    "type": "news",
+    "headline": "Netflix Unveils Teaser Trailer for Bridgerton Season 5 Highlighting Francesca's Journey",
+    "dek": "Netflix has debuted the official teaser trailer for the upcoming fifth season of Bridgerton, focusing on Francesca as she navigates her return to the marriage mart.",
+    "entities": {
+      "people": [
+        "Hannah Dodd",
+        "Masali Baduza",
+        "John",
+        "Michaela",
+        "Francesca",
+        "Amie Cranswick"
+      ],
+      "titles": [
+        "Bridgerton"
+      ]
+    },
+    "keywords": [
+      "Bridgerton season 5",
+      "Bridgerton Netflix trailer",
+      "Hannah Dodd Bridgerton",
+      "Masali Baduza Bridgerton"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/Bridgerton-s5-4.jpg",
+        "caption": "Netflix Unveils Teaser Trailer for Bridgerton Season 5 Highlighting Francesca's Journey",
+        "source": "Flickering Myth"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 11:34:45 +0000"
+  },
+  "m5fk5g": {
+    "id": "m5fk5g",
+    "type": "news",
+    "headline": "Top Apple TV Series With Fewer Than Twenty Episodes for Quick Binging",
+    "dek": "Discover a curated ranking of exceptional Apple TV shows featuring concise episode counts, perfect for viewers seeking high-production storytelling without a massive time investment.",
+    "entities": {
+      "people": [
+        "Liam Gaughan",
+        "Mark Wahlberg",
+        "Jesse Plemons",
+        "Sam Mendes",
+        "Billy Eichner",
+        "Dylan O'Brien",
+        "Luke Wilson",
+        "B.J. Novak",
+        "Paul Theroux",
+        "Peter Weir",
+        "Harrison Ford",
+        "Justin Theroux",
+        "Paul Schrader",
+        "Alexander Skarsgård",
+        "Chris Weitz",
+        "Jake Gyllenhaal",
+        "Alan J. Pakula",
+        "Renate Reinsve",
+        "Ruth Negga",
+        "David E. Kelley",
+        "Peter Sarsgaard",
+        "Matthew Rhys",
+        "Rachel Brosnahan"
+      ],
+      "titles": [
+        "The Morning Show",
+        "Severance",
+        "The Mosquito Coast",
+        "Breaking Bad",
+        "Ozark",
+        "Murderbot",
+        "About a Boy",
+        "The Golden Compass",
+        "Presumed Innocent",
+        "Big Little Lies",
+        "Ally McBeal",
+        "Fargo",
+        "True Detective",
+        "The Silence of the Lambs",
+        "Hannibal",
+        "Batman",
+        "The Dark Knight",
+        "Sherlock Holmes",
+        "The Final Problem",
+        "No Country for Old Men"
+      ]
+    },
+    "keywords": [
+      "Apple TV shows",
+      "The Mosquito Coast",
+      "Murderbot Apple TV",
+      "Presumed Innocent series"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/alexander-skarsgard-in-murderbot.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Top Apple TV Series With Fewer Than Twenty Episodes for Quick Binging",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 11:02:12 GMT"
+  },
   "1gkeun8": {
     "id": "1gkeun8",
     "type": "news",
@@ -128,6 +230,112 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-26T10:53:23Z"
+  },
+  "1u0fzyv": {
+    "id": "1u0fzyv",
+    "type": "news",
+    "headline": "The Ten Best International Films of 2026 Highlighted by Global Critics",
+    "dek": "A comprehensive look at the standout international cinematic releases of 2026, ranging from major Hollywood epics to daring independent projects and documentaries.",
+    "entities": {
+      "people": [
+        "Andy Weir",
+        "Phil Lord",
+        "Christopher Miller",
+        "Ryan Gosling",
+        "Rocky",
+        "Curry Barker",
+        "Inde Navarrette",
+        "Sebastian Stan",
+        "Renate Reinsve",
+        "Christopher Nolan",
+        "Robert Pattinson",
+        "Zach Cregger",
+        "Austin Abrams",
+        "Alejandro Iñárritu",
+        "Tom Cruise",
+        "Takashi Yamazaki",
+        "King Ghidorah",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Elizabeth Holmes",
+        "Yuval Abraham",
+        "Rachel Szor",
+        "Paweł Pawlikowski",
+        "Thomas Mann",
+        "Erika",
+        "Sandra Hüller",
+        "Łukasz Żal",
+        "Abhimanyu Mathur"
+      ],
+      "titles": [
+        "Project Hail Mary",
+        "Obsession",
+        "Fjord",
+        "The Odyssey",
+        "Resident Evil",
+        "Digger",
+        "Godzilla Minus One",
+        "Godzilla Minus Zero",
+        "You Can See Everything",
+        "NAZA",
+        "Fatherland"
+      ]
+    },
+    "keywords": [
+      "Project Hail Mary film",
+      "Christopher Nolan The Odyssey",
+      "Godzilla Minus Zero Takashi Yamazaki",
+      "Curry Barker Obsession"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/10_best_international_films_1798183906001_xHaG_1798183922194_behZ_05e14ec4-4750-458e-870d-dd3f800b58a9_Azng.png",
+        "caption": "The Ten Best International Films of 2026 Highlighted by Global Critics",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 15:37:06 +0530"
+  },
+  "1eb4f2m": {
+    "id": "1eb4f2m",
+    "type": "news",
+    "headline": "Director Siddharth Anand Removes Controversial Goddess Durga Scene from Shah Rukh Khan Starrer King After Backlash",
+    "dek": "Following public backlash and a legal notice over a fight sequence featuring women dressed as Goddess Durga, director Siddharth Anand announced that the scene has been cut from King to respect public sentiments.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Amita Sachdeva",
+        "Gauri Khan",
+        "Mamta Anand",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Vibha Maru"
+      ],
+      "titles": [
+        "King"
+      ]
+    },
+    "keywords": [
+      "King movie Durga scene",
+      "Shah Rukh Khan King controversy",
+      "Siddharth Anand King film",
+      "King runtime reduced CBFC"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/26/1600x900/king_1798278626267_JrPh_1798278626405_vHlN_6068e027-7e00-4a64-bd3f-5a312c2ed929_zWDf.png",
+        "caption": "Director Siddharth Anand Removes Controversial Goddess Durga Scene from Shah Rukh Khan Starrer King After Backlash",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 15:30:45 +0530"
   },
   "1y41z0l": {
     "id": "1y41z0l",
@@ -5087,169 +5295,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-25T05:55:52Z"
-  },
-  "9dm33g": {
-    "id": "9dm33g",
-    "type": "news",
-    "headline": "Govinda and Namrata Malla Ignite Internet With Viral Dance Video Collaboration",
-    "dek": "Bollywood icon Govinda and prominent Bhojpuri star Namrata Malla have taken the internet by storm with a newly surfaced dance collaboration showcasing their incredible energy.",
-    "entities": {
-      "people": [
-        "Govinda",
-        "Namrata Malla",
-        "Katrina Kaif"
-      ],
-      "titles": [
-        "Chikni Chameli"
-      ]
-    },
-    "keywords": [
-      "Govinda Namrata Malla dance video",
-      "Govinda viral dance 2026",
-      "Namrata Malla Bhojpuri actress",
-      "Govinda Dadri Mela crowd"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2d3b831a044-govinda-namrta-malla-243425990-16x9.jpg",
-        "caption": "Govinda and Namrata Malla Ignite Internet With Viral Dance Video Collaboration",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-25T05:55:52Z"
-  },
-  "sf2qbf": {
-    "id": "sf2qbf",
-    "type": "news",
-    "headline": "Four Essential Western Films Available to Stream on Prime Video",
-    "dek": "Discover a curated selection of four classic and modern Western masterpieces ready for streaming on Prime Video, ranging from gritty neo-Westerns to timeless genre landmarks.",
-    "entities": {
-      "people": [
-        "Michael Block",
-        "Taylor Sheridan",
-        "David Mackenzie",
-        "Chris Pine",
-        "Ben Foster",
-        "Jeff Bridges",
-        "Gil Birmingham",
-        "Nick Cave",
-        "Warren Ellis",
-        "Sergio Leone",
-        "Claudia Cardinale",
-        "Henry Fonda",
-        "Jason Robards",
-        "Charles Bronson",
-        "Ennio Morricone",
-        "John Wayne",
-        "John Ford",
-        "James Stewart",
-        "Lee Marvin",
-        "Clint Eastwood",
-        "David Webb Peoples",
-        "Morgan Freeman",
-        "Jaimz Woolvett",
-        "Gene Hackman",
-        "Richard Harris"
-      ],
-      "titles": [
-        "Hell or High Water",
-        "Yellowstone",
-        "Once Upon a Time in the West",
-        "The Man Who Shot Liberty Valance",
-        "Unforgiven"
-      ]
-    },
-    "keywords": [
-      "Hell or High Water Prime Video",
-      "Once Upon a Time in the West streaming",
-      "The Man Who Shot Liberty Valance",
-      "Unforgiven Clint Eastwood"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/hell-or-high-water-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Four Essential Western Films Available to Stream on Prime Video",
-        "source": "Collider"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 05:51:12 GMT"
-  },
-  "aiecvi": {
-    "id": "aiecvi",
-    "type": "news",
-    "headline": "Anurag Kashyap Transforms into a Terrifying Antagonist in Chiranjeevi's Kaaka Teaser",
-    "dek": "Filmmaker Anurag Kashyap steps into a chilling acting role as Anwar Malik, facing off against Chiranjeevi in Bobby Kolli's upcoming Telugu action film Kaaka.",
-    "entities": {
-      "people": [
-        "Anurag Kashyap",
-        "Chiranjeevi",
-        "Bobby Kolli",
-        "Thaman S",
-        "Dhanush",
-        "Anaswara Rajan",
-        "Nivetha Pethuraj",
-        "Sunil",
-        "Getup Srinu",
-        "Venkat K Narayana",
-        "Vijay Kartik Kannan",
-        "Avinash Kolla",
-        "Antony L Ruben",
-        "Kona Venkat",
-        "K Chakravarthy Reddy",
-        "Monica Yadav"
-      ],
-      "titles": [
-        "Kaaka",
-        "Waltair Veerayya"
-      ]
-    },
-    "keywords": [
-      "Kaaka film",
-      "Chiranjeevi Kaaka",
-      "Anurag Kashyap Anwar Malik",
-      "Bobby Kolli Kaaka teaser"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/Screenshot_2026-12-25_095454_1798173103479_lr65_1798173112038_9NLm_056efd65-79a6-4abe-bf52-f3262ec8876d_03Vz.png",
-        "caption": "Anurag Kashyap Transforms into a Terrifying Antagonist in Chiranjeevi's Kaaka Teaser",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 11:18:42 +0530"
-  },
-  "1mer211": {
-    "id": "1mer211",
-    "type": "news",
-    "headline": "Kim Seon Ho Enters Politics with Ghost Kim Yun Seok in My Ghostly Running Mate",
-    "dek": "tvN has revealed fresh character stills for the upcoming weekend series My Ghostly Running Mate, highlighting Kim Seon Ho's journey from a routine civil servant to a political contender guided by the spirit of a seasoned lawmaker.",
-    "entities": {
-      "people": [
-        "Kim Seon Ho",
-        "Kim Yun Seok",
-        "M Lim",
-        "Goo Young Jin",
-        "Cha Jae Rim"
-      ],
-      "titles": [
-        "My Ghostly Running Mate",
-        "Bonjour Bakery"
-      ]
-    },
-    "keywords": [
-      "My Ghostly Running Mate",
-      "Kim Seon Ho",
-      "Kim Yun Seok",
-      "My Ghostly Running Mate release date"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/12/25144818/My-Ghostly-Running-Mate-3-3.jpg",
-        "caption": "Kim Seon Ho Enters Politics with Ghost Kim Yun Seok in My Ghostly Running Mate",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 05:48:40 +0000"
   },
   "p0t5w5": {
     "id": "p0t5w5",
