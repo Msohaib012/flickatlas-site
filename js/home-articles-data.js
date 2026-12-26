@@ -34,6 +34,101 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 26 Dec 2026 15:14:24 +0200"
   },
+  "1gkeun8": {
+    "id": "1gkeun8",
+    "type": "news",
+    "headline": "Who is CMAT, the Irish pop powerhouse whose fans shower her in butter?",
+    "dek": "From quirky lockdown videos to a chart-topping Christmas duet with Sir Elton John and a unique obsession with Kerrygold, here is everything you need to know about CMAT.",
+    "entities": {
+      "people": [
+        "CMAT",
+        "Ciara Mary-Alice Thompson",
+        "Elton John",
+        "George Michael",
+        "Sam Fender",
+        "Nick Grimshaw",
+        "Angela Hartnett",
+        "Monsieur Bordier"
+      ],
+      "titles": [
+        "Step Into Christmas",
+        "Another Day (KFC)",
+        "If My Wife New I’d Be Dead",
+        "EURO-COUNTRY"
+      ]
+    },
+    "keywords": [
+      "CMAT",
+      "CMAT butter",
+      "Elton John Step Into Christmas",
+      "Ciara Mary-Alice Thompson"
+    ],
+    "images": [
+      {
+        "url": "https://metro.co.uk/wp-content/uploads/2026/11/SEI319501984-b87f-e1798033217446.jpg?quality=90&strip=all&w=646",
+        "caption": "Who is CMAT, the Irish pop powerhouse whose fans shower her in butter?",
+        "source": "Metro — Entertainment"
+      }
+    ],
+    "published": "2026-12-26T10:53:23Z"
+  },
+  "cpjibb": {
+    "id": "cpjibb",
+    "type": "news",
+    "headline": "Last Christmas Crowned UK Christmas Number 1 for a Record-Breaking Third Time",
+    "dek": "Wham! makes history as the first act to secure the coveted festive chart crown three times with the exact same recording, leading the UK's 75th Official Christmas Number 1 race.",
+    "entities": {
+      "people": [
+        "George Michael",
+        "Andrew Ridgeley",
+        "Sir Elton John",
+        "CMAT",
+        "Ciara Mary-Alice Thompson",
+        "Bernie Taupin",
+        "Sam Thompson",
+        "Pete Wicks",
+        "Florrie Bark",
+        "Mariah Carey",
+        "Kelly Clarkson",
+        "Kirsty MacColl",
+        "Mark Hoyle",
+        "Roxanne Hoyle",
+        "Ed Sheeran"
+      ],
+      "titles": [
+        "Last Christmas",
+        "Step Into Christmas",
+        "Christmassy",
+        "All I Want For Christmas Is You",
+        "Underneath The Tree",
+        "Fairytale Of New York",
+        "We Built This City",
+        "I Love Sausage Rolls",
+        "Don’t Stop Me Eatin",
+        "Sausage Rolls For Everyone",
+        "Food Aid",
+        "I Want To Hold Your Hand",
+        "I Feel Fine",
+        "Day Tripper",
+        "We Can Work It Out",
+        "Hello, Goodbye"
+      ]
+    },
+    "keywords": [
+      "Wham Last Christmas",
+      "George Michael Last Christmas",
+      "Andrew Ridgeley Christmas Number 1",
+      "Elton John CMAT Step Into Christmas"
+    ],
+    "images": [
+      {
+        "url": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325039675-44ef.jpg?quality=90&strip=all&w=646",
+        "caption": "Last Christmas Crowned UK Christmas Number 1 for a Record-Breaking Third Time",
+        "source": "Metro — Entertainment"
+      }
+    ],
+    "published": "2026-12-26T10:53:23Z"
+  },
   "1y41z0l": {
     "id": "1y41z0l",
     "type": "news",
@@ -255,6 +350,89 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 26 Dec 2026 09:30:12 GMT"
+  },
+  "1sphko7": {
+    "id": "1sphko7",
+    "type": "news",
+    "headline": "Har Pal Geo Unveils New Drama Offering Featuring Mikaal Zulfiqar and Hira Mani",
+    "dek": "A closer look at the plot, characters, and creative team behind the latest television serial presented by 7th Sky Entertainment.",
+    "entities": {
+      "people": [
+        "Tazeen",
+        "Mohtashim",
+        "Raza",
+        "Shehla",
+        "Rayan",
+        "Abdullah Kadwani",
+        "Asad Qureshi",
+        "Muhammad Iftikhar Iffi",
+        "Rukhsana Nigar",
+        "Mikaal Zulfiqar",
+        "Hira Mani",
+        "Ayesha Rajpoot",
+        "Ahsan Afzal Khan",
+        "Yousuf Bashir Qureshi",
+        "Uzma Hassan",
+        "Saif Ali Khan",
+        "Alee Hassan Shah",
+        "Mehboob Sultan"
+      ],
+      "titles": [
+        "Har Pal Geo"
+      ]
+    },
+    "keywords": [
+      "Mikaal Zulfiqar Hira Mani drama",
+      "Har Pal Geo television series",
+      "7th Sky Entertainment production",
+      "Muhammad Iftikhar Iffi project"
+    ],
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/quTdYqrflHs/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&amp;rs=AOn4CLDqobbRR2GCCQAB62WTioA9G2ypkQ",
+        "caption": "Har Pal Geo Unveils New Drama Offering Featuring Mikaal Zulfiqar and Hira Mani",
+        "source": "HAR PAL GEO (YouTube)"
+      }
+    ],
+    "published": "2026-12-26T09:25:03+00:00"
+  },
+  "12uot7": {
+    "id": "12uot7",
+    "type": "news",
+    "headline": "Jisoo Stuns on Christmas Red Carpet in Schiaparelli Gown and Returns to SBS Hosting",
+    "dek": "BLACKPINK's Jisoo made a glamorous comeback to SBS hosting at the 30th-anniversary SBS Gayo Daejeon, dazzling crowds in a black Schiaparelli gown and co-hosting Day 2 of the historic event.",
+    "entities": {
+      "people": [
+        "Jisoo",
+        "Shinyu",
+        "Woonhak",
+        "An Yujin",
+        "Yeonjun",
+        "Sungchan",
+        "Justin Bieber"
+      ],
+      "titles": [
+        "SBS Gayo Daejeon",
+        "Inkigayo",
+        "Mistletoe",
+        "ME",
+        "FLOWER"
+      ]
+    },
+    "keywords": [
+      "Jisoo SBS Gayo Daejeon",
+      "BLACKPINK Jisoo Schiaparelli",
+      "Jisoo hosting return",
+      "SBS Gayo Daejeon 2026"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/nexus-image_49kb.webp",
+        "caption": "Jisoo Stuns on Christmas Red Carpet in Schiaparelli Gown and Returns to SBS Hosting",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 08:57:08 +0000"
   },
   "1chsl7t": {
     "id": "1chsl7t",
@@ -5073,148 +5251,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 25 Dec 2026 05:48:40 +0000"
   },
-  "1wzrlrp": {
-    "id": "1wzrlrp",
-    "type": "news",
-    "headline": "Animated Christmas Movies To Watch During The Holiday Season",
-    "dek": "Discover a curated list of fantastic animated holiday films ranging from classic Grinch tales to inventive Santa origin stories like Klaus.",
-    "entities": {
-      "people": [
-        "Chuck Jones",
-        "Tim Burton",
-        "Satoshi Kon",
-        "Chris Van Allsburg",
-        "Charles Dickens",
-        "Jim Carrey",
-        "Sergio Pablos"
-      ],
-      "titles": [
-        "Dr Seuss's How The Grinch Stole Christmas",
-        "The Nightmare Before Christmas",
-        "Tokyo Godfathers",
-        "The Polar Express",
-        "A Christmas Carol",
-        "Arthur Christmas",
-        "Klaus",
-        "LEGO Star Wars Holiday Special",
-        "The Rise of Skywalker"
-      ]
-    },
-    "keywords": [
-      "animated Christmas movies",
-      "Klaus film",
-      "Tokyo Godfathers",
-      "Arthur Christmas",
-      "The Polar Express"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/animated-christmas-movies1798177514.jpg",
-        "caption": "Animated Christmas Movies To Watch During The Holiday Season",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-25T11:17:17+05:30"
-  },
-  "1a94o6m": {
-    "id": "1a94o6m",
-    "type": "news",
-    "headline": "King Box Office Collections: Shah Rukh Khan Starrer Earns Rs. 48 Cr on Opening Day in India",
-    "dek": "Shah Rukh Khan's latest action movie King has registered a strong opening day collection at the Indian box office, emerging as the third-highest opener for a Bollywood release this year.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan"
-      ],
-      "titles": [
-        "King",
-        "Dhurandhar: The Revenge",
-        "Drishyam: The Conclusion",
-        "Ramayana: Part One",
-        "Border 2",
-        "Pushpa 2",
-        "Avengers: Doomsday"
-      ]
-    },
-    "keywords": [
-      "King box office",
-      "Shah Rukh Khan King film",
-      "King opening day collection",
-      "King movie India collections"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2026-12/1668031053_king-2.jpg",
-        "caption": "King Box Office Collections: Shah Rukh Khan Starrer Earns Rs. 48 Cr on Opening Day in India",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 11:08:52 +0530"
-  },
-  "8qwtr7": {
-    "id": "8qwtr7",
-    "type": "news",
-    "headline": "Dada Box Office Collection Day 1: Nandamuri Balakrishna's Film Opens to Weakest Figures Since 2020",
-    "dek": "Nandamuri Balakrishna's action drama Dada, directed by Gopichand Malineni, grossed Rs 21.75 crore globally on its opening day, marking a significant downturn compared to his previous recent releases.",
-    "entities": {
-      "people": [
-        "Nandamuri Balakrishna",
-        "Gopichand Malineni",
-        "Boyapati Srinu",
-        "Yashaswini Sri"
-      ],
-      "titles": [
-        "Dada",
-        "Akhanda 2: Thaandavam",
-        "Akhanda",
-        "Veera Simha Reddy",
-        "Bhagavanth Kesari",
-        "Daaku Maharaaj"
-      ]
-    },
-    "keywords": [
-      "Dada film box office",
-      "Nandamuri Balakrishna Dada",
-      "Dada Day 1 collection",
-      "Gopichand Malineni Dada movie"
-    ],
-    "images": [
-      {
-        "url": "https://images.indianexpress.com/2026/12/Dada-box-office-collection-Day-1-Nandamuri-Balakrishna.jpg",
-        "caption": "Dada Box Office Collection Day 1: Nandamuri Balakrishna's Film Opens to Weakest Figures Since 2020",
-        "source": "Indian Express — Entertainment"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 05:27:12 +0000"
-  },
-  "1citt68": {
-    "id": "1citt68",
-    "type": "news",
-    "headline": "Super Junior Member Choi Siwon Faces Online Ridicule After Posting Generative AI Political Image",
-    "dek": "K-pop star Choi Siwon sparked heavy criticism and online mockery after sharing an artificial intelligence-altered photograph of a protest in Seoul on his Instagram Stories.",
-    "entities": {
-      "people": [
-        "Choi Siwon",
-        "Jo Hee De"
-      ],
-      "titles": [
-        "Super Junior"
-      ]
-    },
-    "keywords": [
-      "Choi Siwon",
-      "Super Junior",
-      "Jo Hee De",
-      "Seoul Seogang Bridge protest"
-    ],
-    "images": [
-      {
-        "url": "https://image.koreaboo.com/2026/12/883626666_18649364746043701_6251898462289599543_n-1.jpg",
-        "caption": "Super Junior Member Choi Siwon Faces Online Ridicule After Posting Generative AI Political Image",
-        "source": "Koreaboo"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 05:11:31 +0000"
-  },
   "p0t5w5": {
     "id": "p0t5w5",
     "type": "news",
@@ -5359,40 +5395,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-24T15:00:25Z"
-  },
-  "1giszx6": {
-    "id": "1giszx6",
-    "type": "news",
-    "headline": "Legend Of Zelda Producer Discusses Majora's Mask Development Challenges",
-    "dek": "Eiji Aonuma reflects on the rushed one-year development cycle of the classic Nintendo title and how severe time constraints shaped its unique mechanics.",
-    "entities": {
-      "people": [
-        "Chris Carter",
-        "Eiji Aonuma",
-        "Shigeru Miyamoto",
-        "Katarina Cimbaljevic"
-      ],
-      "titles": [
-        "The Legend of Zelda",
-        "Ocarina of Time",
-        "Breath of the Wild",
-        "Majora's Mask"
-      ]
-    },
-    "keywords": [
-      "Majora's Mask development",
-      "Eiji Aonuma Zelda comments",
-      "The Legend of Zelda Majora's Mask",
-      "Ocarina of Time data"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/thelegendofzeldaocarinaoftime_19-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Legend Of Zelda Producer Discusses Majora's Mask Development Challenges",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 08:00:18 GMT"
   },
   "ok06jl": {
     "id": "ok06jl",
@@ -5965,6 +5967,51 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-19T15:00:30Z"
+  },
+  "oxdf6e": {
+    "id": "oxdf6e",
+    "type": "news",
+    "headline": "Why The Queen's Gambit Remains a Masterpiece That Combines Mad Men and The Bear",
+    "dek": "Discover how Netflix's seven-part miniseries blends historical drama with high-stakes technical mastery through the unforgettable journey of Beth Harmon.",
+    "entities": {
+      "people": [
+        "Michael Block",
+        "Scott Frank",
+        "Allan Scott",
+        "Walter Tevis",
+        "Anya Taylor-Joy",
+        "Chloe Pirrie",
+        "Bill Camp",
+        "Marielle Heller",
+        "Patrick Kennedy",
+        "Jon Hamm",
+        "Jeremy Allen White",
+        "Elisabeth Moss",
+        "Moses Ingram",
+        "Thomas Brodie-Sangster",
+        "Jacob Fortune-Lloyd"
+      ],
+      "titles": [
+        "The Queen's Gambit",
+        "Mad Men",
+        "The Bear",
+        "Block Talk"
+      ]
+    },
+    "keywords": [
+      "The Queen's Gambit Netflix",
+      "Anya Taylor-Joy Beth Harmon",
+      "Scott Frank Allan Scott",
+      "The Queen's Gambit miniseries"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-bear-jeremy-allen-white-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why The Queen's Gambit Remains a Masterpiece That Combines Mad Men and The Bear",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 19 Dec 2026 13:03:12 GMT"
   },
   "3rred": {
     "id": "3rred",
