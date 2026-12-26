@@ -34,6 +34,151 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 26 Dec 2026 17:17:40 +0200"
   },
+  "me2h2u": {
+    "id": "me2h2u",
+    "type": "news",
+    "headline": "Comedian Jeff Ross Receives First Grammy Nomination on the Same Day He Learns He Is Cancer-Free",
+    "dek": "The veteran stand-up comic experienced an unforgettable whirlwind of emotions on November 16, balancing a vital health update with major career recognition.",
+    "entities": {
+      "people": [
+        "Jeff Ross",
+        "Nikki Glaser",
+        "Dave Chappelle",
+        "Trevor Noah",
+        "Wanda Sykes",
+        "Fred Armisen",
+        "Jimmy Kimmel"
+      ],
+      "titles": [
+        "Take a Banana for the Ride",
+        "Jimmy Kimmel Live!"
+      ]
+    },
+    "keywords": [
+      "Jeff Ross Grammy nomination",
+      "Take a Banana for the Ride",
+      "Jeff Ross colon cancer",
+      "Jeff Ross Best Comedy Album"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/jeff.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Comedian Jeff Ross Receives First Grammy Nomination on the Same Day He Learns He Is Cancer-Free",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 09:35:00 -0500"
+  },
+  "r4vedc": {
+    "id": "r4vedc",
+    "type": "news",
+    "headline": "Pink and Carey Hart Put Divorce Aside for Family Christmas Celebration",
+    "dek": "The pop star and her estranged husband reunited with their children for the holidays, just weeks after officially filing for divorce.",
+    "entities": {
+      "people": [
+        "Pink",
+        "Carey Hart",
+        "Willow",
+        "Jameson"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Pink Carey Hart Christmas",
+      "Pink divorce Carey Hart",
+      "Pink family Christmas children",
+      "Carey Hart Pink separation"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/14/16by9/2026/12/26/14a4b1f34f9545e493d917cad3814fb1_xl.jpg",
+        "caption": "Pink and Carey Hart Put Divorce Aside for Family Christmas Celebration",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-12-26T06:29:15-08:00"
+  },
+  "1jhcjxu": {
+    "id": "1jhcjxu",
+    "type": "news",
+    "headline": "EastEnders Outlines Linda and Johnny Carter Departure Strategy in Boxing Day Episode",
+    "dek": "The BBC One soap has unveiled details regarding Linda Carter's exit plan from Walford alongside an alliance with Kat Moon and a family move to Dover.",
+    "entities": {
+      "people": [
+        "Linda Carter",
+        "Mick Carter",
+        "Max Branning",
+        "Kat Moon",
+        "Zoe Slater",
+        "Sharon Watts",
+        "Lee Carter",
+        "Jess Fang",
+        "Nancy",
+        "Johnny Carter",
+        "Elaine Peacock",
+        "Callum Highway",
+        "Clive Masters",
+        "Cindy Beale",
+        "Ravi Gulati",
+        "Priya Nandra-Hart"
+      ],
+      "titles": [
+        "EastEnders"
+      ]
+    },
+    "keywords": [
+      "EastEnders Linda Carter exit",
+      "Max Branning revenge EastEnders",
+      "Johnny Carter Dover move",
+      "Kat Moon Cindy Beale plot"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/582775-e3dde34.jpg?resize=1200%2C630",
+        "caption": "EastEnders Outlines Linda and Johnny Carter Departure Strategy in Boxing Day Episode",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 13:53:20 GMT"
+  },
+  "1clfao": {
+    "id": "1clfao",
+    "type": "news",
+    "headline": "Khushbu Sundar Criticises Naseeruddin Shah for Refusing to Apologise Over Dhurandhar Remarks",
+    "dek": "Actor and politician Khushbu Sundar has joined the backlash against Naseeruddin Shah, defending Aditya Dhar's blockbuster film Dhurandhar and calling it a matter of national pride.",
+    "entities": {
+      "people": [
+        "Khushbu Sundar",
+        "Naseeruddin Shah",
+        "Aditya Dhar",
+        "Karan Johar",
+        "Dalip Tahil",
+        "Ranveer Singh",
+        "Akshaye Khanna",
+        "Sanjay Dutt",
+        "R Madhavan",
+        "Arjun Rampal"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Dhurandhar: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Khushbu Sundar Dhurandhar",
+      "Naseeruddin Shah Dhurandhar remark",
+      "Aditya Dhar Dhurandhar film",
+      "Dhurandhar box office collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/26/1600x900/logo/kHSUBHU_1798290246900_saa9_1798290400743_dscE_a987d618-3a81-43f6-97ae-ad6649887b43_DmZ5.jpg",
+        "caption": "Khushbu Sundar Criticises Naseeruddin Shah for Refusing to Apologise Over Dhurandhar Remarks",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 19:00:48 +0530"
+  },
   "1v18d07": {
     "id": "1v18d07",
     "type": "news",
@@ -5105,197 +5250,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 25 Dec 2026 13:55:01 +0530"
-  },
-  "p9if6l": {
-    "id": "p9if6l",
-    "type": "news",
-    "headline": "Alanna Panday and Ivor McCray Welcome Their Newborn Daughter",
-    "dek": "Alanna Panday shares a video montage on Instagram revealing her baby girl, drawing warm reactions from family and celebrity friends including Ananya Panday and Bipasha Basu.",
-    "entities": {
-      "people": [
-        "Alanna Panday",
-        "Ivor McCray",
-        "Ananya Panday",
-        "Ahaan Panday",
-        "Bipasha Basu",
-        "Aaliyah Kashyap",
-        "Edward Ivor River McCray VI"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Alanna Panday daughter",
-      "Ananya Panday",
-      "Ahaan Panday",
-      "Ivor McCray",
-      "Bipasha Basu"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/ahaan-panday-s-sister-alanna-panday-welcomes-her-daughter-ananya-panday-more1798186891.jpg",
-        "caption": "Alanna Panday and Ivor McCray Welcome Their Newborn Daughter",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-25T13:53:26+05:30"
-  },
-  "1ddfbjt": {
-    "id": "1ddfbjt",
-    "type": "news",
-    "headline": "Namit Malhotra’s Ramayana Locks Japan Release Date for January 2027 Alongside New Promotional Video",
-    "dek": "The makers of the Nitesh Tiwari directorial have announced its upcoming theatrical run in Japan, offering audiences an early look at its grand visuals.",
-    "entities": {
-      "people": [
-        "Namit Malhotra",
-        "Nitesh Tiwari",
-        "Ranbir Kapoor",
-        "Sai Pallavi",
-        "Yash",
-        "Ravie Dubey",
-        "A. R. Rahman",
-        "Hans Zimmer",
-        "Rakul Preet Singh"
-      ],
-      "titles": [
-        "Ramayana",
-        "Namit Malhotra’s Ramayana: Rise of a Legend"
-      ]
-    },
-    "keywords": [
-      "Ramayana",
-      "Namit Malhotra",
-      "Nitesh Tiwari",
-      "Ranbir Kapoor",
-      "Ramayana Japan release"
-    ],
-    "images": [
-      {
-        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/Ramayana-Japan-Release-Date.jpeg",
-        "caption": "Namit Malhotra’s Ramayana Locks Japan Release Date for January 2027 Alongside New Promotional Video",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 10:13:51 +0200"
-  },
-  "y9qvb6": {
-    "id": "y9qvb6",
-    "type": "news",
-    "headline": "Legend of Zelda Wind Waker and Twilight Princess Return in New Panini Card Set",
-    "dek": "Nintendo and Panini are teaming up for a brand-new trading card collection featuring iconic artwork spanning four decades of franchise history.",
-    "entities": {
-      "people": [
-        "Tom Wilson",
-        "Shigeru Miyamoto",
-        "Takashi Tezuka"
-      ],
-      "titles": [
-        "The Legend of Zelda",
-        "The Legend of Zelda: Wind Waker",
-        "The Legend of Zelda: Twilight Princess",
-        "The Legend of Zelda: Master Collection",
-        "Ocarina of Time",
-        "Tears of the Kingdom",
-        "Skyward Sword",
-        "Link's Awakening",
-        "Zelda II: The Adventure of Link",
-        "The Legend of Zelda: A Link to the Past",
-        "The Legend of Zelda: Majora's Mask",
-        "The Legend of Zelda: Oracle of Seasons",
-        "The Legend of Zelda: A Link to the Past and Four Swords",
-        "The Legend of Zelda: Four Swords Adventures",
-        "The Legend of Zelda: The Minish Cap",
-        "The Legend of Zelda: Phantom Hourglass",
-        "The Legend of Zelda: Spirit Tracks",
-        "The Legend of Zelda: A Link Between Worlds",
-        "The Legend of Zelda: Tri Force Heroes",
-        "The Legend of Zelda: Breath of the Wild",
-        "The Legend of Zelda: Echoes of Wisdom",
-        "Hyrule Warriors",
-        "Hyrule Warriors Legends",
-        "Cadence of Hyrule",
-        "Hyrule Warriors: Age of Calamity"
-      ]
-    },
-    "keywords": [
-      "Legend of Zelda Master Collection",
-      "Panini Legend of Zelda cards",
-      "Wind Waker Twilight Princess cards",
-      "Nintendo Panini trading cards"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/twilight-princess-link.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Legend of Zelda Wind Waker and Twilight Princess Return in New Panini Card Set",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 08:00:18 GMT"
-  },
-  "tr2m7u": {
-    "id": "tr2m7u",
-    "type": "news",
-    "headline": "A Holiday Naughty List Featuring the Worst Christmas Movies Ever Made",
-    "dek": "While everyone loves cozy holiday classics, some seasonal films end up as a lump of coal rather than a cherished annual tradition.",
-    "entities": {
-      "people": [
-        "Keira Knightley",
-        "Michael Keaton",
-        "Emilia Clarke",
-        "Henry Golding",
-        "Emma Thompson",
-        "George Michael",
-        "Matthew Broderick",
-        "Danny DeVito",
-        "Reese Witherspoon",
-        "Vince Vaughn",
-        "Tim Allen",
-        "Jamie Lee Curtis",
-        "Billy Bob Thornton",
-        "Diane Keaton",
-        "John Goodman",
-        "Olivia Wilde",
-        "Anthony Mackie",
-        "Alan Arkin",
-        "Richard Attenborough",
-        "Dylan McDermott",
-        "Elizabeth Perkins",
-        "Mara Wilson"
-      ],
-      "titles": [
-        "Home Alone",
-        "Christmas Vacation",
-        "Elf",
-        "Love Actually",
-        "The Santa Clause",
-        "The Nutcracker and the Four Realms",
-        "Last Christmas",
-        "Deck the Halls",
-        "Four Christmases",
-        "Fred Claus",
-        "Jack Frost",
-        "Christmas With the Kranks",
-        "Bad Santa 2",
-        "Love the Coopers",
-        "Miracle on 34th Street",
-        "A Christmas Prince: The Royal Wedding",
-        "A Christmas Prince"
-      ]
-    },
-    "keywords": [
-      "The Nutcracker and the Four Realms",
-      "Four Christmases",
-      "Christmas With the Kranks",
-      "Jack Frost",
-      "worst Christmas movies"
-    ],
-    "images": [
-      {
-        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20211120/rs_1200x1200-211220035925-1200-Last-Christmas-Henry-Golding-Emilia-Clark-2-movies-122021.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-        "caption": "A Holiday Naughty List Featuring the Worst Christmas Movies Ever Made",
-        "source": "E! News"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 08:00:00 GMT"
   },
   "1vf5ufg": {
     "id": "1vf5ufg",
