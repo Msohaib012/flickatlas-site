@@ -124,6 +124,38 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 26 Dec 2026 12:45:18 GMT"
   },
+  "185b3hq": {
+    "id": "185b3hq",
+    "type": "news",
+    "headline": "Claudia Winkleman Returns for The Traitors Season 5 with an Eerie New Trailer",
+    "dek": "The BBC has dropped an unnerving preview for the fifth season of The Traitors, hosted by Claudia Winkleman and scheduled to premiere on New Year's Day.",
+    "entities": {
+      "people": [
+        "Claudia Winkleman"
+      ],
+      "titles": [
+        "The Traitors",
+        "The Traitors: Uncloaked",
+        "Traitor or Faithful? Claudia Decides",
+        "The Traitors: The Recruitment Tapes",
+        "Strictly Come Dancing"
+      ]
+    },
+    "keywords": [
+      "The Traitors season 5",
+      "Claudia Winkleman The Traitors",
+      "The Traitors trailer",
+      "The Traitors release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/45908b1264d4-588132.jpg",
+        "caption": "Claudia Winkleman Returns for The Traitors Season 5 with an Eerie New Trailer",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 12:25:17 GMT"
+  },
   "17ep1x5": {
     "id": "17ep1x5",
     "type": "news",
@@ -169,6 +201,105 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 26 Dec 2026 12:00:16 GMT"
   },
+  "djm2si": {
+    "id": "djm2si",
+    "type": "news",
+    "headline": "Ryan Gosling's 156-Minute Sci-Fi Epic Is Officially the 2nd Biggest Movie of the Year",
+    "dek": "Project Hail Mary secures the second spot in IMDb's most popular films of 2026 based on global page views.",
+    "entities": {
+      "people": [
+        "Ryan Gosling",
+        "Andy Weir",
+        "Phil Lord",
+        "Christopher Miller",
+        "Curry Barker",
+        "Ryland Grace",
+        "Rocky"
+      ],
+      "titles": [
+        "Project Hail Mary",
+        "Obsession",
+        "The Martian",
+        "Artemis",
+        "The Odyssey",
+        "Michael",
+        "Spider-Man: Brand New Day",
+        "Backrooms",
+        "You Can See Everything",
+        "Resident Evil",
+        "The Rip",
+        "Disclosure Day",
+        "Toy Story 5",
+        "The Super Mario Galaxy Movie",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Star Wars: Starfighter"
+      ]
+    },
+    "keywords": [
+      "Project Hail Mary film",
+      "Ryan Gosling Project Hail Mary",
+      "Project Hail Mary IMDb popularity",
+      "Andy Weir adaptation"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/07/project-hail-mary-premiere-ryan-gosling.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Ryan Gosling's 156-Minute Sci-Fi Epic Is Officially the 2nd Biggest Movie of the Year",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 12:00:16 GMT"
+  },
+  "g6dso1": {
+    "id": "g6dso1",
+    "type": "news",
+    "headline": "Shah Rukh Khan, Rajinikanth and Mohanlal Prove Stardom Has No Age Limit at the Box Office in 2026",
+    "dek": "Veteran superstars Shah Rukh Khan, Rajinikanth and Mohanlal continue to dominate Indian cinema ticket windows in their 60s and 70s, anchoring massive commercial hits throughout 2026.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Rajinikanth",
+        "Mohanlal",
+        "Aamir Khan",
+        "Siddharth Anand",
+        "Salman Khan",
+        "Akshay Kumar",
+        "Aditya Dhar",
+        "Ram Gopal Varma",
+        "Yash",
+        "Sai Pallavi",
+        "Mamitha Baiju"
+      ],
+      "titles": [
+        "King",
+        "Jailer 2",
+        "Drishyam 3",
+        "Athimanoharam",
+        "Patriot",
+        "Coolie",
+        "Dangal",
+        "War",
+        "Fighter",
+        "Monster",
+        "Samuk"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan King box office",
+      "Rajinikanth Jailer 2 opening",
+      "Mohanlal Drishyam 3 2026",
+      "King Athimanoharam collections"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029350.jpg",
+        "caption": "Shah Rukh Khan, Rajinikanth and Mohanlal Prove Stardom Has No Age Limit at the Box Office in 2026",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 11:40:57 +0000"
+  },
   "1dlilkl": {
     "id": "1dlilkl",
     "type": "news",
@@ -201,6 +332,45 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 26 Dec 2026 11:34:45 +0000"
+  },
+  "plyesb": {
+    "id": "plyesb",
+    "type": "news",
+    "headline": "Adivi Sesh and Emraan Hashmi Starrer G2 Locks Release Date for March 2027",
+    "dek": "The high-profile action thriller G2, starring Adivi Sesh, Emraan Hashmi, and Wamiqa Gabbi, has officially announced its theatrical premiere date.",
+    "entities": {
+      "people": [
+        "Adivi Sesh",
+        "Emraan Hashmi",
+        "Wamiqa Gabbi",
+        "Vinay Kumar Sirigineedi",
+        "Mrunal Thakur",
+        "Anurag Kashyap",
+        "Prakash Raj",
+        "Sunil",
+        "Zayn Marie Khan",
+        "Shaneil Deo"
+      ],
+      "titles": [
+        "G2",
+        "Goodachari",
+        "Dacoit: Ek Prem Katha"
+      ]
+    },
+    "keywords": [
+      "G2 film release date",
+      "Adivi Sesh G2 movie",
+      "Emraan Hashmi G2 cast",
+      "Goodachari sequel G2"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/1059773889_g2-release-date-webp.webp",
+        "caption": "Adivi Sesh and Emraan Hashmi Starrer G2 Locks Release Date for March 2027",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 16:35:46 +0530"
   },
   "m5fk5g": {
     "id": "m5fk5g",
@@ -5126,172 +5296,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 25 Dec 2026 08:00:00 GMT"
-  },
-  "qnksia": {
-    "id": "qnksia",
-    "type": "news",
-    "headline": "King Box Office Collection Day 1: Shah Rukh Khan's Film Earns Rs 99 Crore Worldwide",
-    "dek": "Shah Rukh Khan and Suhana Khan's action thriller King registers a massive global opening on its first day in theatres.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Siddharth Anand",
-        "Deepika Padukone",
-        "Abhishek Bachchan",
-        "Rani Mukerji",
-        "Anil Kapoor",
-        "Jackie Shroff",
-        "Arshad Warsi",
-        "Jaideep Ahlawat",
-        "Raghav Juyal",
-        "Abhay Verma",
-        "Mahek",
-        "Srijita Sen"
-      ],
-      "titles": [
-        "King",
-        "Jawan",
-        "Pathaan",
-        "Dunki",
-        "Avengers: Doomsday"
-      ]
-    },
-    "keywords": [
-      "King box office collection Day 1",
-      "Shah Rukh Khan",
-      "Suhana Khan",
-      "Siddharth Anand King"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/king-box-office-collection-day-1-shah-rukh-khan-s-film-earns-rs-99-crore1798184180.jpg",
-        "caption": "King Box Office Collection Day 1: Shah Rukh Khan's Film Earns Rs 99 Crore Worldwide",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-25T13:08:05+05:30"
-  },
-  "24xyl4": {
-    "id": "24xyl4",
-    "type": "news",
-    "headline": "Naga Chaitanya's Vrushakarma Lands On OTT After Theatrical Run",
-    "dek": "The supernatural mystery thriller starring Naga Chaitanya and Meenakshi Chaudhary is now available for streaming on ZEE5 in five languages.",
-    "entities": {
-      "people": [
-        "Naga Chaitanya",
-        "Meenakshi Chaudhary",
-        "Karthik Varma Dandu",
-        "Sukumar",
-        "Jayaram",
-        "Sparsh Shrivastava",
-        "Baby Kiara Khanna",
-        "Satya",
-        "B. V. S. N. Prasad",
-        "Bapineedu",
-        "Ishan Saksena",
-        "Ashok Bandreddi",
-        "Ragul D. Herian",
-        "Navin Nooli",
-        "B. Ajaneesh Loknath",
-        "Sri Nagendra Tangala",
-        "Rajakrishnan M. R."
-      ],
-      "titles": [
-        "Vrushakarma"
-      ]
-    },
-    "keywords": [
-      "Vrushakarma OTT release",
-      "Naga Chaitanya Vrushakarma",
-      "Vrushakarma on ZEE5",
-      "Meenakshi Chaudhary film"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/vrushakarma-66201798183625.jpg",
-        "caption": "Naga Chaitanya's Vrushakarma Lands On OTT After Theatrical Run",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 12:58:21 +0530"
-  },
-  "lqxnl3": {
-    "id": "lqxnl3",
-    "type": "news",
-    "headline": "Sword Silence Preempted This Weekend For KBS Entertainment Awards",
-    "dek": "KBS historical drama Sword Silence skips its regular weekend broadcast to make way for the 2026 KBS Entertainment Awards, returning with a special recap and Episode 13 early next year.",
-    "entities": {
-      "people": [
-        "M Lim",
-        "Kim Si Seon",
-        "Kim Yeong Jo",
-        "Lee Hyun Wook"
-      ],
-      "titles": [
-        "Sword Silence",
-        "Hwarang: The Poet Warrior Youth",
-        "The Queen Who Crowns"
-      ]
-    },
-    "keywords": [
-      "Sword Silence drama",
-      "Sword Silence Episode 13",
-      "2026 KBS Entertainment Awards",
-      "Kim Si Seon Sword Silence"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/12/25162751/sword-silence-1.jpg",
-        "caption": "Sword Silence Preempted This Weekend For KBS Entertainment Awards",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 07:28:03 +0000"
-  },
-  "h2x8ur": {
-    "id": "h2x8ur",
-    "type": "news",
-    "headline": "Yashraj Mukhate Makes Film Music Debut With Satya Hai From Golmaal 5",
-    "dek": "Popular content creator Yashraj Mukhate has stepped into mainstream cinema music by singing and composing Satya Hai, the second track released from Rohit Shetty's upcoming comedy Golmaal 5.",
-    "entities": {
-      "people": [
-        "Yashraj Mukhate",
-        "Rohit Shetty",
-        "Alok Ranajan Srivastav",
-        "Ganesh Acharya",
-        "Ajay Devgn",
-        "Akshay Kumar",
-        "Arshad Warsi",
-        "Kunal Kemmu",
-        "Tusshar Kapoor",
-        "Shreyas Talpade",
-        "Sharman Joshi"
-      ],
-      "titles": [
-        "Golmaal 5",
-        "Dhamaal 4",
-        "De De Pyaar De 2",
-        "Raid 2",
-        "Son of Sardaar 2",
-        "Azaad"
-      ]
-    },
-    "keywords": [
-      "Golmaal 5",
-      "Yashraj Mukhate",
-      "Satya Hai song",
-      "Rohit Shetty",
-      "Ajay Devgn"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029336.jpg",
-        "caption": "Yashraj Mukhate Makes Film Music Debut With Satya Hai From Golmaal 5",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 07:09:40 +0000"
   },
   "1vf5ufg": {
     "id": "1vf5ufg",

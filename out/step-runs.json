@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-25T13:54:38Z",
-    "run_id": "51795083674",
-    "status": "success",
-    "checked": {
-     "candidates": 321,
-     "detail": "RSS/Atom items across 137 sources; 13 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan leads Indian actors in TV advertising visibility, ahead of Ranbir Kapoor and Amitabh Bachchan",
-      "MTV Roadies 21 Episode 21 Dailymotion: Who Got Evicted In Internal Voting? Kritika-Shravani Fight In Rebirth",
-      "Pandya Store Actress Megha Sharma Loves Christmas In Mumbai, Reveals Her Favourite Bandra Tradition- EXCLUSIVE",
-      "Christmas 2026 EXCLUSIVE: Pranjali Singh Parihar Reveals Why Christmas In Bandra Feels So Special",
-      "EXCLUSIVE: Vijayendra Kumeria Shares His Most Memorable Christmas Gift And Plans With Daughter",
-      "Merry Christmas 2026: From Kartik To Kareena; Bolly Celebs Get Into Festive Mode; Spread X-Mas Cheer For Fans",
-      "Dunesday At The Indian Box Office: A Whopping 450 Crore+ Net Comes In Week 1, With Avengers: Doomsday Contributing Nearly 93%!",
-      "Moonwalk Box Office Collection Day 1: Earns Just 13% Of Prabhu Deva Starrer Badass Ravi Kumar’s Opening Day!",
-      "Eetha Box Office Collection Day 21: Becomes Shraddha Kapoor’s 5th Highest-Grossing Film In India!",
-      "Emily in Paris Creator Addresses a Potential Movie After Giving Fans Their Long-Awaited Ending",
-      "Ramayana Box Office: Completes 50 Days In Theatres – Here’s Where Its India & Worldwide Collections Stand!",
-      "Salim Khan asked Arbaaz to move out of the house when he got married: 'Independence'",
-      "Aaradhya Bachchan dances to Rajesh Khanna's iconic song: VIDEO",
-      "Arya, Nikhila Vimal and Vaishnavi Chaitanya's 'Hello Kadhal' OTT release date",
-      "Mukesh Rishi on Naseeruddin Shah's 'Dhurandhar' controversy: 'Can't insult someone like this'",
-      "Isha Rikhi says 'survived things' as she shares cryptic note months after her split from Badshah",
-      "Kareena Kapoor shares Taimur and Jeh’s adorable Christmas letters; Alia Bhatt gives peek into celebrations with Ranbir Kapoor and Raha",
-      "Allu Arjun's son Allu Ayaan takes Ayyappa Deeksha, Ram Charan's wife Upasana Konidela says this is what ‘true values and parenting’ means",
-      "Ranjini Haridas writes open letter to Genelia D'Souza amid backlash for comments on feminism, urges her to educate on the subject before speaking",
-      "Yung DSA visits Siddhivinayak Temple amid Bigg Boss 20 win controversy, almost gets mobbed by fans"
-     ],
-     "updated": [],
-     "count": 292,
-     "detail": "305 stories, 1 duplicates removed, 16 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-25T14:51:13Z",
     "run_id": "51802439616",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "180 stories, 0 duplicates removed, 11 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-25T13:55:06Z",
-    "run_id": "51795083674",
+    "run_at": "2026-12-26T13:51:28Z",
+    "run_id": "51956897880",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 174,
+     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
     },
     "changed": {
      "added": [
-      "MTV Roadies 21 Episode 21 Brings High Drama, Internal Voting Twists, and Intense Clashes",
-      "Adrien Brody’s Oscar-Winning Epic The Brutalist Locks In Hulu Streaming Release Date",
-      "A Very Oscar Christmas: Exploring the Holiday Films That Won Academy Awards",
-      "Shah Rukh Khan Dominates Television Advertising Visibility Rankings"
+      "Year Ender 2026: The Vvaan, Hanuman Ansh, Ramayana- Spiritual & Faith-Based Bollywood Films",
+      "Avengers: Doomsday India Box Office Day 9: Records 51% Jump, Scores Hollywood’s Biggest-Ever 2nd Friday!",
+      "Bel Powley’s Aunt Petunia Was Trying To Protect Harry Potter? I Think We’ve Been Reading Her All Wrong!",
+      "G2 Release Date: Adivi Sesh, Emraan Hashmi ‘mysterious than ever’ starrer to hit screens on March 25, 2027",
+      "Samantha Ruth Prabhu celebrates first Christmas with son Dev; Shares glimpses of her and Raj Nidimoru from 2026",
+      "60-Plus and Unstoppable: Shah Rukh Khan, Rajinikanth and Mohanlal Prove Stardom Has No Age at the Box Office",
+      "Khushbu Sundar slams Naseeruddin Shah over ‘Dhurandhar’ remarks",
+      "Mamitha Baiju says success has not changed her as a person",
+      "Amrita Arora on losing 14 kg in a year, recalls husband’s words: ‘This is not the person I know’",
+      "Aryan Khan was reluctant to act in King, came up with idea of burning Shah Rukh Khan’s photo",
+      "Akhil Akkineni faces backlash over saying he’d turn down Rs 332 cr hit Bethlehem Kudumba Unit",
+      "‘Ranveer Singh suggested Hanumankind for Dhurandhar,’ reveals Shashwat Sachdev",
+      "‘A mix of Kamal Haasan and Rajinikanth’: How K Balachander described Chiranjeevi",
+      "King movie faces controversy over durga puja action scene and cuts made",
+      "Bashing another woman is not feminism: Arpita Khan to trolls targeting Genelia",
+      "The 10 Best Thrillers in the History of Cinema, Ranked",
+      "Stephen King's Stunning Sci-Fi Series Is the Perfect Binge Before It's Cut From Netflix",
+      "The ‘9-1-1’ Universe Officially Returns in 2 Weeks",
+      "5 Masterpiece Fantasy Books Better Than Their TV Adaptations",
+      "Netflix Is Officially Removing Robert Pattinson’s ‘Twilight’ Saga Ahead of Spin-Off Series"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 165,
+     "detail": "174 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-26T13:52:00Z",
+    "run_id": "51956897880",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Adivi Sesh and Emraan Hashmi Starrer G2 Locks Release Date for March 2027",
+      "Ryan Gosling's 156-Minute Sci-Fi Epic Is Officially the 2nd Biggest Movie of the Year",
+      "Claudia Winkleman Returns for The Traitors Season 5 with an Eerie New Trailer",
+      "Shah Rukh Khan, Rajinikanth and Mohanlal Prove Stardom Has No Age Limit at the Box Office in 2026"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-25T15:04:18Z",
-    "run_id": "51803879378",
-    "status": "success",
-    "checked": {
-     "candidates": 821,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 818, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,32 +1906,27 @@
      "detail": "now 826, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-26T13:52:00Z",
+    "run_id": "51956897880",
+    "status": "success",
+    "checked": {
+     "candidates": 828,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 826, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-25T14:01:23Z",
-    "run_id": "51795083674",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "gxeq05",
-      "1vf5ufg",
-      "cw1z6r",
-      "15062n0",
-      "5tnlb2"
-     ],
-     "updated": [],
-     "count": 5
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2410,27 +2387,26 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-25T14:01:20Z",
-    "run_id": "51795083674",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-26T13:52:03Z",
+    "run_id": "51956897880",
     "status": "success",
     "checked": {
-     "candidates": 916,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 846 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2844,19 +2820,27 @@
      "detail": "+0 new rows, 12 updated rows, 848 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-26T13:52:01Z",
+    "run_id": "51956897880",
+    "status": "success",
+    "checked": {
+     "candidates": 918,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 848 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3093,32 +3077,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-25T14:01:22Z",
-    "run_id": "51795083674",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Adrien Brody’s Oscar-Winning Epic The Brutalist Locks In Hulu Streaming Release Date",
-      "A Very Oscar Christmas: Exploring the Holiday Films That Won Academy Awards",
-      "Shah Rukh Khan Dominates Television Advertising Visibility Rankings",
-      "MTV Roadies 21 Episode 21 Brings High Drama, Internal Voting Twists, and Intense Clashes"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3651,26 +3622,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-26T13:52:02Z",
+    "run_id": "51956897880",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Adivi Sesh and Emraan Hashmi Starrer G2 Locks Release Date for March 2027",
+      "Ryan Gosling's 156-Minute Sci-Fi Epic Is Officially the 2nd Biggest Movie of the Year",
+      "Claudia Winkleman Returns for The Traitors Season 5 with an Eerie New Trailer",
+      "Shah Rukh Khan, Rajinikanth and Mohanlal Prove Stardom Has No Age Limit at the Box Office in 2026"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-25T13:54:41Z",
-    "run_id": "51795083674",
-    "status": "success",
-    "checked": {
-     "candidates": 16,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3933,19 +3910,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-26T13:51:31Z",
+    "run_id": "51956897880",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4267,31 +4251,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-25T13:55:05Z",
-    "run_id": "51795083674",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 292 still unprocessed; today by category: movies 8/6, tv_dramas 11/4, episodes 0/2, box_office 9/6, celebrities_events 13/5, upcoming_releases 3/4, ott_streaming 5/4, trailers 1/3, awards 1/2, music_ost 3/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "MTV Roadies 21 Episode 21 Brings High Drama, Internal Voting Twists, and Intense Clashes",
-      "Adrien Brody’s Oscar-Winning Epic The Brutalist Locks In Hulu Streaming Release Date",
-      "A Very Oscar Christmas: Exploring the Holiday Films That Won Academy Awards",
-      "Shah Rukh Khan Dominates Television Advertising Visibility Rankings"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4797,19 +4769,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-26T13:51:59Z",
+    "run_id": "51956897880",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 165 still unprocessed; today by category: movies 10/6, tv_dramas 13/4, episodes 0/2, box_office 7/6, celebrities_events 8/5, upcoming_releases 3/4, ott_streaming 5/4, trailers 4/3, awards 0/2, music_ost 3/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Adivi Sesh and Emraan Hashmi Starrer G2 Locks Release Date for March 2027",
+      "Ryan Gosling's 156-Minute Sci-Fi Epic Is Officially the 2nd Biggest Movie of the Year",
+      "Claudia Winkleman Returns for The Traitors Season 5 with an Eerie New Trailer",
+      "Shah Rukh Khan, Rajinikanth and Mohanlal Prove Stardom Has No Age Limit at the Box Office in 2026"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5123,24 +5107,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5485,24 +5464,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 14,
+     "count": 2,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5842,19 +5821,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6104,19 +6088,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6351,19 +6335,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6647,19 +6631,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6900,19 +6884,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7142,19 +7126,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7403,6 +7387,16 @@
     "category": "Trending News",
     "run_at": "2026-12-26T13:16:11Z",
     "run_id": "51950189614",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7945,16 +7939,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-25T14:58:27Z",
     "run_id": "51802439616",
     "status": "skipped",
@@ -8191,19 +8175,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-25T14:01:32Z",
-    "run_id": "51795083674",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8438,8 +8422,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-26T13:52:11Z",
+    "run_id": "51956897880",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-26T13:16:11Z"
+ "updated_at": "2026-12-26T13:52:11Z"
 }
