@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-25T03:51:16Z",
-    "run_id": "51719895827",
-    "status": "success",
-    "checked": {
-     "candidates": 165,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Reality X Review: What Audiences Are Saying About Kiran Abbavaram's Romantic Comedy Film",
-      "‘Dune: Part Three’ box office collection day 7",
-      "Vishnu Vishal hopes ‘Irandu Vaanam’earns Rs. 80 crore",
-      "Ariana Grande's Christmas plans with Ricky Alvarez reflect their rekindled romance and family bond",
-      "Elizabeth Olsen's Stunning 2-Part Drama Is Officially Surging on a New Streamer",
-      "Prime Video Is Ending 2026 With a Fan-Favorite Video Game Movie",
-      "5 Upcoming HBO Fantasy Shows, Ranked by Hype",
-      "‘Arrival’ Meets ‘Contact’ in Netflix’s 8-Episode Sci-Fi Series Made for Your Next Binge",
-      "ABC Confirms ‘High Potential’ Is Still One of the Biggest Shows in the World",
-      "Apple TV's ‘Ted Lasso’ Replacement Has 1 Episode Left Before Its Hiatus",
-      "How To Watch Cowboy Bebop: Where To Stream And Buy Cartoon Network's Most Critically Acclaimed Anime",
-      "Prime Video’s Upcoming Norse Fantasy Nails Thor’s Lore Better Than the MCU",
-      "The 21st Century's Best-Written Space Series Is Syfy's 4-Part Masterpiece",
-      "All 16 Episodes Of Netflix's Dark Fantasy Masterpiece Are Perfect From Start To Finish",
-      "PlayStation Plus Extra Gamers Treated To Bonus For December",
-      "Shield investors from red tape, PM orders",
-      "Supreme Court censures Sindh High Court over recall of consent order",
-      "Gilgit-Baltistan govt launches health insurance programme for civil servants",
-      "Special coin issued on Quaid’s 150th birthday",
-      "Senate pays tribute to Quaid, extends greetings to Christians"
-     ],
-     "updated": [],
-     "count": 157,
-     "detail": "165 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-25T04:54:42Z",
     "run_id": "51727320401",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "191 stories, 6 duplicates removed, 63 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-25T03:52:30Z",
-    "run_id": "51719895827",
+    "run_at": "2026-12-26T03:51:41Z",
+    "run_id": "51892792590",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 178,
+     "detail": "RSS/Atom items across 137 sources; 12 source(s) errored"
     },
     "changed": {
      "added": [
-      "Bruce Willis Unable to Recite Famous Die Hard Catchphrase Due to Frontotemporal Dementia",
-      "Hansal Mehta Defends Naseeruddin Shah Amid Dhurandhar Controversy",
-      "Adhure Hum Adhure Tum Movie Review: Imran Khan Returns in a Rom-Com Co-Starring Bhumi Pednekar",
-      "Behind the Magic: Secrets, Plotted Holes, and Set Tricks of Beloved Holiday Classics"
+      "Golmaal 5 Box Office: Will Ajay Devgn's Film Beat Previous Franchise Records? Astrologer Predicts- EXCLUSIVE",
+      "'Mayan' OTT: When and where to watch Jayasurya starrer",
+      "'Eetha' box office collections day 22 vs 'Gunmaaster G9' day 29",
+      "King worldwide box office collection day 2: Christmas cheer eludes Shah Rukh Khan film, yet it outpaces Dhurandhar, Drishyam 3 with  ₹188 crore haul",
+      "Shah Rukh Khan decorates family's Christmas tree as he celebrates with Suhana after King's release",
+      "Naseeruddin Shah says Jaane Bhi Do Yaaro’s Mahabharat scene can get ‘you lynched’ now",
+      "Shah Rukh Khan, Suhana Khan Get A Perfect Christmas Gift; King Becomes His Third Film To Enter Rs 100 Crore Club",
+      "Twilight’s Final Battle Looks Cool, But I Never Knew The Fake Snow Was So ‘Awful’ To Work With",
+      "Netflix’s New 6-Part Thriller Is Taking Over Harlan Coben’s New Year’s Day Slot",
+      "'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks",
+      "Netflix Officially Removes ‘Love Actually’ a Week After Christmas",
+      "BioWare’s Legendary Sci-Fi RPG Trilogy Is Now Available on PlayStation Plus",
+      "PlayStation Plus Members Have 10 Days Left To Claim 2 Iconic Gaming Classics",
+      "Anne Hathaway’s Psychological Thriller Officially Returns as a Streaming Hit",
+      "Marvel’s Iconic ’90s X-Men Are Facing Their Younger Selves in a New Comic",
+      "Netflix's 2-Part 'John Wick' Replacement Is the Perfect Action Thriller for Fans",
+      "Forget ‘Breaking Bad,’ Jon Hamm’s Apple TV Crime Drama Is Your Next Antihero Binge",
+      "10 Great Sci-Fi Thriller Series That Deserve Your Full Attention",
+      "5 Underrated Horror Comics Every Genre Fan Should Read",
+      "Agatha Christie Meets Doctor Who In The '90s Most Overlooked Detective Show"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 162,
+     "detail": "177 stories, 0 duplicates removed, 1 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-26T03:52:02Z",
+    "run_id": "51892792590",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "King Worldwide Box Office Collection Day 2: Shah Rukh Khan Film Crosses ₹188 Crore",
+      "Classic Television Franchise Baywatch Returns With New Legacy Sequel Series on Fox",
+      "Netflix Set to Release New Six-Part Thriller The Twin",
+      "Aaradhya Bachchan Dances To Retro Classic Jai Jai Shiv Shankar At School Annual Function"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-25T06:50:49Z",
-    "run_id": "51742277733",
-    "status": "success",
-    "checked": {
-     "candidates": 821,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 818, coming 3"
-    },
-    "reason": null
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,26 +1906,27 @@
      "detail": "now 826, coming 2"
     },
     "reason": null
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-25T03:57:55Z",
-    "run_id": "51719895827",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-26T03:52:02Z",
+    "run_id": "51892792590",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 828,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 826, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2419,27 +2402,26 @@
      "count": 1
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-25T03:57:49Z",
-    "run_id": "51719895827",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-26T03:52:08Z",
+    "run_id": "51892792590",
     "status": "success",
     "checked": {
-     "candidates": 915,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 845 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2853,19 +2835,27 @@
      "detail": "+0 new rows, 12 updated rows, 847 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-26T03:52:03Z",
+    "run_id": "51892792590",
+    "status": "success",
+    "checked": {
+     "candidates": 917,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 847 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3102,32 +3092,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-25T03:57:54Z",
-    "run_id": "51719895827",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Bruce Willis Unable to Recite Famous Die Hard Catchphrase Due to Frontotemporal Dementia",
-      "Hansal Mehta Defends Naseeruddin Shah Amid Dhurandhar Controversy",
-      "Adhure Hum Adhure Tum Movie Review: Imran Khan Returns in a Rom-Com Co-Starring Bhumi Pednekar",
-      "Behind the Magic: Secrets, Plotted Holes, and Set Tricks of Beloved Holiday Classics"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3660,19 +3637,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-26T03:52:07Z",
+    "run_id": "51892792590",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "King Worldwide Box Office Collection Day 2: Shah Rukh Khan Film Crosses ₹188 Crore",
+      "Classic Television Franchise Baywatch Returns With New Legacy Sequel Series on Fox",
+      "Netflix Set to Release New Six-Part Thriller The Twin",
+      "Aaradhya Bachchan Dances To Retro Classic Jai Jai Shiv Shankar At School Annual Function"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3942,19 +3932,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4274,31 +4264,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-25T03:52:29Z",
-    "run_id": "51719895827",
-    "status": "success",
-    "checked": {
-     "candidates": 8,
-     "detail": "news queue items drafted this run; 157 still unprocessed; today by category: movies 4/6, tv_dramas 3/4, episodes 0/2, box_office 3/6, celebrities_events 5/5, upcoming_releases 0/4, ott_streaming 0/4, trailers 0/3, awards 0/2, music_ost 1/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Bruce Willis Unable to Recite Famous Die Hard Catchphrase Due to Frontotemporal Dementia",
-      "Hansal Mehta Defends Naseeruddin Shah Amid Dhurandhar Controversy",
-      "Adhure Hum Adhure Tum Movie Review: Imran Khan Returns in a Rom-Com Co-Starring Bhumi Pednekar",
-      "Behind the Magic: Secrets, Plotted Holes, and Set Tricks of Beloved Holiday Classics"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4804,19 +4782,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-26T03:52:01Z",
+    "run_id": "51892792590",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 162 still unprocessed; today by category: movies 3/6, tv_dramas 3/4, episodes 0/2, box_office 2/6, celebrities_events 4/5, upcoming_releases 0/4, ott_streaming 1/4, trailers 1/3, awards 0/2, music_ost 0/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "King Worldwide Box Office Collection Day 2: Shah Rukh Khan Film Crosses ₹188 Crore",
+      "Classic Television Franchise Baywatch Returns With New Legacy Sequel Series on Fox",
+      "Netflix Set to Release New Six-Part Thriller The Twin",
+      "Aaradhya Bachchan Dances To Retro Classic Jai Jai Shiv Shankar At School Annual Function"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5130,24 +5120,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 8,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5492,24 +5477,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 10,
+     "count": 7,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5839,19 +5824,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6101,19 +6091,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6348,19 +6338,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6644,19 +6634,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6897,22 +6887,22 @@
      "count": 1927
     },
     "reason": null
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-12-25T05:09:37Z",
     "run_id": "51727320401",
     "status": "success",
@@ -7139,45 +7129,22 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
-    "run_at": "2026-12-25T03:57:53Z",
-    "run_id": "51719895827",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "keyword refresh: 15 articles, sources {'gemini': 15}"
-    },
-    "changed": {
-     "added": [],
-     "updated": [
-      "Shah Rukh Khan Prepares For The Ultimate Box-Office Test With Upcoming Christmas",
-      "Macaulay Culkin Confirms Adult Kevin McCallister Will Return in New Home Alone F",
-      "Jay-Z Super Bowl Halftime Teased in New Trailer With Rumi Carter",
-      "Rockstar Games Partners With Sideshow for Officially Licensed Grand Theft Auto V",
-      "Chiranjeevi Addresses Retirement Questions and Ongoing Audience Expectations in ",
-      "David Corenswet Teases Why DC Studios' 'Man of Tomorrow' Will Surpass the Origin",
-      "How Vought Rising Can Fix Soldier Boy's Controversial Arc in The Boys Final Seas",
-      "Shah Rukh Khan and Nagarjuna Gear Up for an Unprecedented Christmas Clash with K",
-      "Adivi Sesh Unveils THUNDER Glimpse for Goodachari 2",
-      "Netflix Set to Remove M. Night Shyamalan's Psychological Thriller Hit Split",
-      "Sanjay Mishra Transforms into Sai Baba in Upcoming Devotional Film Tera Sai",
-      "2026 San Quentin Film Festival Announces Winners with Ryan Coogler in Attendance",
-      "Actor and Cricketer Raja Bherwani Passes Away at 55 Following Cardiac Arrest",
-      "Taika Waititi to Direct Dungeon Crawler Carl Movie for NBCUniversal",
-      "Idris Elba Teams Up With King Charles III for Netflix Documentary The Trust"
-     ],
-     "count": 15
-    },
-    "reason": null
-   },
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
     "run_at": "2026-12-25T05:09:37Z",
     "run_id": "51727320401",
     "status": "skipped",
@@ -7404,6 +7371,39 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-26T03:52:06Z",
+    "run_id": "51892792590",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "keyword refresh: 15 articles, sources {'gemini': 14, 'mixed': 1}"
+    },
+    "changed": {
+     "added": [],
+     "updated": [
+      "Hollywood Legend Clint Eastwood Passes Away at the Age of 96",
+      "Chris Hemsworth Shares Deep Gratitude for Thor Role Amid Avengers: Doomsday Box ",
+      "Marvel Studios Confirms Avengers: Secret Wars Marks the Definitive Conclusion of",
+      "MC Stan Flushes Bigg Boss 16 Trophy Following Yung DSA's Bigg Boss 20 Victory",
+      "Love Bite Box Office Collection Day 5: Santhanam Starrer Maintains Steady Pace",
+      "Director Siddharth Anand Expresses Appreciation for Anirudh Ravichander Over Kin",
+      "Charli XCX Issues Detailed Response to Sky Ferreira Over Soundtrack Credits",
+      "Yung DSA’s Bigg Boss 20 Triumph Sparks Massive Celebrations in Yerawada and Subs",
+      "Alpaca Yoga, Wild Ayahuasca Tales, and Reddit Dramas on RHONY Season 16 Episode ",
+      "North American Box Office Crosses $10 Billion Milestone for the First Time Since",
+      "Reviewing Apple TV's Timberlake Docuseries and Its Soft Approach to Its Subject",
+      "Rapper Shyne Granted Pardon by New York Governor Kathy Hochul 25 Years After Nig",
+      "Hurmat Episode 24 Brings High Stakes and Emotional Turmoil to HUM TV",
+      "Domestic Box Office Hits $10 Billion Milestone As Cinema United Report Highlight",
+      "Rutba Episode 24 Promo Highlights Upcoming Dramatic Twists on ARY Digital"
+     ],
+     "count": 15
+    },
+    "reason": null
    }
   ],
   "overseas_sweep": [
@@ -7942,16 +7942,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-25T05:09:37Z",
     "run_id": "51727320401",
     "status": "skipped",
@@ -8188,19 +8178,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-25T03:58:03Z",
-    "run_id": "51719895827",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8435,8 +8425,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-26T03:52:15Z",
+    "run_id": "51892792590",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-26T03:18:40Z"
+ "updated_at": "2026-12-26T03:52:15Z"
 }
