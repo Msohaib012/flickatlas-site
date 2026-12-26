@@ -9,18 +9,18 @@
    "detail": "valid top 20 snapshot"
   },
   "sacnilk_boxoffice": {
-   "last_attempt_at": "2026-12-26T16:59:34Z",
-   "last_run": "2026-12-26T16:59:34Z",
+   "last_attempt_at": "2026-12-26T20:59:32Z",
+   "last_run": "2026-12-26T20:59:32Z",
    "last_status": "failed",
    "last_success": "2026-11-08T11:57:48Z",
-   "consecutive_failures": 293,
+   "consecutive_failures": 294,
    "detail": "reader timed out; last-good staging retained"
   },
   "fnn_boxoffice": {
-   "last_attempt_at": "2026-12-26T17:02:37Z",
-   "last_run": "2026-12-26T17:02:37Z",
+   "last_attempt_at": "2026-12-26T21:02:31Z",
+   "last_run": "2026-12-26T21:02:31Z",
    "last_status": "success",
-   "last_success": "2026-12-26T17:02:37Z",
+   "last_success": "2026-12-26T21:02:31Z",
    "consecutive_failures": 0,
    "detail": "validated 283 rows; 0 staging files changed"
   },
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-26T19:43:25Z"
+ "updated_at": "2026-12-26T21:02:31Z"
 }
