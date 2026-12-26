@@ -1,19 +1,19 @@
 {
   "connected": true,
-  "generated": "2026-12-26T21:12:01Z",
+  "generated": "2026-12-26T21:51:50Z",
   "realtime": {
-    "active_users": 2
+    "active_users": 0
   },
   "today": {
-    "users": 0,
-    "pageviews": 0,
-    "sessions": 0,
-    "avg_session_seconds": 0
+    "users": 2,
+    "pageviews": 7,
+    "sessions": 2,
+    "avg_session_seconds": 48.0
   },
   "last7": {
-    "users": 1414,
-    "pageviews": 1591,
-    "sessions": 1433,
+    "users": 1415,
+    "pageviews": 1598,
+    "sessions": 1435,
     "avg_session_seconds": 6.2
   },
   "top_pages": [
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1392,
-      "users": 1374
+      "sessions": 1394,
+      "users": 1375
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 28,
-      "users": 28
+      "sessions": 29,
+      "users": 29
     },
     {
       "source": "instagram.com",
@@ -138,11 +138,11 @@
       "users": 56
     },
     {
-      "country": "Argentina",
-      "users": 49
+      "country": "Pakistan",
+      "users": 50
     },
     {
-      "country": "Pakistan",
+      "country": "Argentina",
       "users": 49
     },
     {
@@ -165,7 +165,7 @@
     },
     {
       "device": "mobile",
-      "users": 41
+      "users": 42
     }
   ],
   "per_post": {}
