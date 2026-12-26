@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-25T01:51:54Z",
-    "run_id": "51704695977",
-    "status": "success",
-    "checked": {
-     "candidates": 193,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Eetha crosses Rs 172 cr: Film grosses Rs 172.48 cr worldwide",
-      "'Love Bite' BO vs 'Train': Santhanam’s film earns Rs. 15.69 crore net",
-      "'Avengers: Doomsday' box office collection day 8",
-      "King BO Collection: SRK's film grosses Rs 99.05 cr worldwide",
-      "Vishnu Vishal manifests atleast  ₹80 crore for Irandu Vaanam, so co-star Mamitha Baiju hits  ₹1000 crore in 2026",
-      "Qazi Touqeer requests people not to misinterpret Salman Khan's 'gaana-waana' remark at Bigg Boss 20 finale",
-      "Karan Johar reviews King, calls Suhana Khan SRK's worthy successor",
-      "This Love Actually Parody Eviscerates Andrew Lincoln And Keira Knightley's Famous Scene In Less Than 4 Minutes",
-      "Netflix's Twisty 10/10 Crime Thriller Gets a Massive Season 2 Update",
-      "‘Criminal Minds’ Meets ‘Monk’ in CBS’ New 13-Episode Crime Series Debuting in 2 Months",
-      "Netflix Officially Says Goodbye to ‘Emily in Paris’",
-      "17 Years Later, 'The Office' Officially Has the Grossest Scene in Sitcom History",
-      "The Most Important Fantasy Books of the 2010s, Ranked",
-      "Noah Wyle’s ‘The Pitt’ Officially Returns in 2 Weeks",
-      "Clint Eastwood's \"Greatest Western of All Time\" Is Now One of the Biggest Movies on Streaming",
-      "Natalie Portman's (Very) R-Rated Drama Saved Her Career After Star Wars",
-      "10 Best Urban Fantasy Book Series Of All Time",
-      "3 Best New HBO Max Series To Binge-Watch This Weekend (December 25–27, 2026)",
-      "All 6 Vikings Seasons, Ranked Worst To Best",
-      "Netflix’s 45-Episode Sci-Fi Masterpiece Finally Has A Cyberpunk Replacement"
-     ],
-     "updated": [],
-     "count": 176,
-     "detail": "190 stories, 0 duplicates removed, 3 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-25T02:51:54Z",
     "run_id": "51712331396",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "201 stories, 0 duplicates removed, 1 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-25T01:52:21Z",
-    "run_id": "51704695977",
+    "run_at": "2026-12-26T01:32:14Z",
+    "run_id": "51877863076",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 197,
+     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
     },
     "changed": {
      "added": [
-      "Rapper Future Faces Serious Lawsuit from Former Partner Brittni Mealy Alleging Sexual Assault and Domestic Abuse",
-      "Karan Johar Praises Suhana Khan in King, Calling Her Shah Rukh Khan's Worthy Successor",
-      "Netflix Bids Farewell to Emily in Paris With the Premiere of Its Sixth and Final Season",
-      "Qazi Touqeer Defends Salman Khan Over Bigg Boss 20 Finale Remark"
+      "3 Avengers: Secret Wars’ Most Powerful Characters After Doomsday Who Might Take Down Doctor Doom!",
+      "'King' box office collections day 2",
+      "'Avengers: Doomsday' box office collection day 9 vs 'Dune: Part Three' day 7",
+      "'Irandu Vaanam' BO day 1: Mamitha film at 70.69% in night shows",
+      "'Athimanoharam' BO day 2: Film matches 'Thudarum' collection",
+      "Netflix’s ‘Bosch’ Replacement Officially Returns for Its Final 10 Episodes in February",
+      "8 Classic Spy Books That Are Still Perfect From Start to Finish",
+      "5 Unwatchable Thriller Shows That Were Once Considered Masterpieces",
+      "3 Elite Prime Video Series to Binge This Weekend (Dec 26-27)",
+      "Every Major 'Pride and Prejudice' Interpretation, Ranked",
+      "Forget 'John Wick,' The Best Assassin Action Thriller Is Being Cut From Free Streaming",
+      "Taylor Sheridan's Hit Crime Thriller Officially Returns for Final Season Next Month",
+      "Marvel Studios Officially Explains Return of MCU Icon in 'Avengers: Secret Wars' After Cliffhanger",
+      "Star Trek Comics Gave The Franchise Its Own Version of Secret Wars",
+      "Supernatural's Best Episode From Each Season",
+      "Shrek 5 Is Going To Put The DreamWorks Franchise Back Ahead Of Its Biggest Pixar Rival",
+      "10 Most Expensive Pokémon Cards of 2026",
+      "Netflix’s 43-Episode Crime Thriller Masterpiece Is An S-Tier Binge Before It's Officially Removed",
+      "12-Episode Sci-Fi Masterpiece Is Not An Easy Binge, But It's Worth Every Second",
+      "HBO’s ‘Harry Potter’ Series Splits Critics: It’s Either ‘Spellbinding’ or a ‘Cash Grab,’ as Reviewers Grapple with J.K. Rowling’s Anti-Trans Views"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 185,
+     "detail": "193 stories, 0 duplicates removed, 4 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-26T01:32:45Z",
+    "run_id": "51877863076",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Marvel Directors Explain the Surprising Multiverse Return of an MCU Icon in 'Avengers: Doomsday'",
+      "Mystery Actor Playing Voldemort in the First Episode of the 'Harry Potter' Series Finally Revealed",
+      "Elizabeth Hurley Shares Daring Christmas 2026 Photo Wearing Just a Stocking",
+      "Paul Mescal and Sister Nell Share Holiday Duet on TikTok"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-25T04:55:22Z",
-    "run_id": "51727320401",
-    "status": "success",
-    "checked": {
-     "candidates": 822,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 819, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,35 +1906,27 @@
      "detail": "now 819, coming 2"
     },
     "reason": null
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-26T01:32:45Z",
+    "run_id": "51877863076",
+    "status": "success",
+    "checked": {
+     "candidates": 821,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 819, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-25T01:57:25Z",
-    "run_id": "51704695977",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "aka6h0",
-      "ok06jl",
-      "2zj7ch",
-      "12yp90k",
-      "1teudbw",
-      "r37d05",
-      "1ylxeyb",
-      "1xvxj5o"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2431,27 +2405,26 @@
      "count": 1
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-25T01:57:22Z",
-    "run_id": "51704695977",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-26T01:37:56Z",
+    "run_id": "51877863076",
     "status": "success",
     "checked": {
-     "candidates": 915,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 845 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2865,19 +2838,27 @@
      "detail": "+0 new rows, 13 updated rows, 846 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-26T01:37:46Z",
+    "run_id": "51877863076",
+    "status": "success",
+    "checked": {
+     "candidates": 917,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 847 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3114,32 +3095,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-25T01:57:24Z",
-    "run_id": "51704695977",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Qazi Touqeer Defends Salman Khan Over Bigg Boss 20 Finale Remark",
-      "Rapper Future Faces Serious Lawsuit from Former Partner Brittni Mealy Alleging Sexual Assault and Domestic Abuse",
-      "Karan Johar Praises Suhana Khan in King, Calling Her Shah Rukh Khan's Worthy Successor",
-      "Netflix Bids Farewell to Emily in Paris With the Premiere of Its Sixth and Final Season"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3672,19 +3640,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-26T01:37:55Z",
+    "run_id": "51877863076",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Marvel Directors Explain the Surprising Multiverse Return of an MCU Icon in 'Avengers: Doomsday'",
+      "Mystery Actor Playing Voldemort in the First Episode of the 'Harry Potter' Series Finally Revealed",
+      "Elizabeth Hurley Shares Daring Christmas 2026 Photo Wearing Just a Stocking",
+      "Paul Mescal and Sister Nell Share Holiday Duet on TikTok"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3954,19 +3935,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4286,31 +4267,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-25T01:52:20Z",
-    "run_id": "51704695977",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 176 still unprocessed; today by category: movies 2/6, tv_dramas 2/4, episodes 0/2, box_office 2/6, celebrities_events 1/5, upcoming_releases 0/4, ott_streaming 0/4, trailers 0/3, awards 0/2, music_ost 1/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Rapper Future Faces Serious Lawsuit from Former Partner Brittni Mealy Alleging Sexual Assault and Domestic Abuse",
-      "Karan Johar Praises Suhana Khan in King, Calling Her Shah Rukh Khan's Worthy Successor",
-      "Netflix Bids Farewell to Emily in Paris With the Premiere of Its Sixth and Final Season",
-      "Qazi Touqeer Defends Salman Khan Over Bigg Boss 20 Finale Remark"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4816,19 +4785,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-26T01:32:44Z",
+    "run_id": "51877863076",
+    "status": "success",
+    "checked": {
+     "candidates": 8,
+     "detail": "news queue items drafted this run; 185 still unprocessed; today by category: movies 2/6, tv_dramas 2/4, episodes 0/2, box_office 0/6, celebrities_events 2/5, upcoming_releases 0/4, ott_streaming 0/4, trailers 1/3, awards 0/2, music_ost 0/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Marvel Directors Explain the Surprising Multiverse Return of an MCU Icon in 'Avengers: Doomsday'",
+      "Mystery Actor Playing Voldemort in the First Episode of the 'Harry Potter' Series Finally Revealed",
+      "Elizabeth Hurley Shares Daring Christmas 2026 Photo Wearing Just a Stocking",
+      "Paul Mescal and Sister Nell Share Holiday Duet on TikTok"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5142,24 +5123,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5504,24 +5480,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 10,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5851,19 +5827,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 13,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6113,19 +6094,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6360,19 +6341,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6656,19 +6637,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6909,19 +6890,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7151,19 +7132,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7412,6 +7393,16 @@
     "category": "Trending News",
     "run_at": "2026-12-26T01:01:20Z",
     "run_id": "51873382353",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7954,16 +7945,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-25T03:13:24Z",
     "run_id": "51712331396",
     "status": "skipped",
@@ -8200,19 +8181,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-25T01:57:34Z",
-    "run_id": "51704695977",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8447,8 +8428,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-26T01:38:04Z",
+    "run_id": "51877863076",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-26T01:01:20Z"
+ "updated_at": "2026-12-26T01:38:04Z"
 }
