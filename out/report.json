@@ -2,18 +2,17 @@
  "today_pkt": "2026-12-26",
  "sources": 137,
  "status": {
-  "not_due": 136,
-  "error": 1
+  "not_due": 137
  },
- "queue_total": 231,
- "stories_total": 253,
+ "queue_total": 227,
+ "stories_total": 231,
  "duplicates_removed": 0,
  "categories": {
   "Box Office": 4,
   "Awards": 0,
   "Trailers": 1,
-  "Music / OST": 4,
-  "Episodes": 12,
+  "Music / OST": 3,
+  "Episodes": 9,
   "Upcoming releases": 2,
   "OTT / Streaming": 9,
   "TV & Dramas": 6,
@@ -186,10 +185,10 @@
   },
   {
    "source": "Instant Bollywood",
-   "status": "error",
+   "status": "not_due",
    "new": 0,
    "total": 0,
-   "note": "HTTP 502 (bot-block ho sakta hai)"
+   "note": "6h cadence: check not due"
   },
   {
    "source": "IndiaGlitz",

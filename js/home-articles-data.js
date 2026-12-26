@@ -95,6 +95,40 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 26 Dec 2026 09:35:00 -0500"
   },
+  "uvpp70": {
+    "id": "uvpp70",
+    "type": "news",
+    "headline": "The Seven Knights of the Marronnier Kingdom Episode 12 Global Release Schedule and Streaming Guide",
+    "dek": "Discover the exact global broadcast schedules, streaming details, and a comprehensive recap of Episode 11 as Beast Tamer embarks on a dangerous journey to the Country of Beasts.",
+    "entities": {
+      "people": [
+        "Fairouz Ai",
+        "Baribara",
+        "Saturno",
+        "Samson",
+        "Luca",
+        "Insomniac",
+        "Eleonora"
+      ],
+      "titles": [
+        "The Seven Knights of the Marronnier Kingdom"
+      ]
+    },
+    "keywords": [
+      "Seven Knights Marronnier Kingdom Episode 12",
+      "Beast Tamer",
+      "Xilonen",
+      "Amazon Prime Video"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/nexus-image_40kb-16.webp",
+        "caption": "The Seven Knights of the Marronnier Kingdom Episode 12 Global Release Schedule and Streaming Guide",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 14:31:34 +0000"
+  },
   "r4vedc": {
     "id": "r4vedc",
     "type": "news",
@@ -241,6 +275,45 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 26 Dec 2026 14:20:42 +0000"
   },
+  "1nj3qa4": {
+    "id": "1nj3qa4",
+    "type": "news",
+    "headline": "On Your Ground Global Streaming Guide: Episodes 2-10 Release Schedule and Episode 1 Recap",
+    "dek": "Explore the complete broadcast schedule, worldwide streaming options, and a detailed recap of the premiere episode for the MBC baseball romance drama On Your Ground.",
+    "entities": {
+      "people": [
+        "Han Hyo Joo",
+        "Gong Myoung",
+        "Jeon So Young",
+        "Yoo Ji Hun",
+        "Cheon Joo An",
+        "Kim Shin Rok",
+        "Cho Han Cheul",
+        "Sung Joon"
+      ],
+      "titles": [
+        "On Your Ground",
+        "Devils’ Crest",
+        "Hometown Amor",
+        "Good Partner 2"
+      ]
+    },
+    "keywords": [
+      "On Your Ground",
+      "Han Hyo Joo On Your Ground",
+      "Gong Myoung On Your Ground",
+      "On Your Ground release schedule",
+      "On Your Ground streaming guide"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/image-2026-12-25T155828.149.webp",
+        "caption": "On Your Ground Global Streaming Guide: Episodes 2-10 Release Schedule and Episode 1 Recap",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 14:16:45 +0000"
+  },
   "1j6qxdo": {
     "id": "1j6qxdo",
     "type": "news",
@@ -352,6 +425,33 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 26 Dec 2026 19:00:48 +0530"
   },
+  "8dfmk9": {
+    "id": "8dfmk9",
+    "type": "news",
+    "headline": "UK man who won £2.4 million lottery becomes world pool champion 16 years later",
+    "dek": "Neil Jones, a former tiler from Stoke-on-Trent who quit his job after a massive lottery win, has claimed a world pool championship title.",
+    "entities": {
+      "people": [
+        "Neil Jones",
+        "Vaishali Kapila"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Neil Jones",
+      "UK lottery winner",
+      "world pool champion",
+      "WPA Blackball World Championships"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/26/1600x900/logo/pooldnwedj_1798288079313_7mIA_1798288079448_FTwK_a54cc1d9-0071-4b57-bd26-8670571ecba2_SOBR.png",
+        "caption": "UK man who won £2.4 million lottery becomes world pool champion 16 years later",
+        "source": "Hindustan Times — Trending"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 18:54:30 +0530"
+  },
   "1v18d07": {
     "id": "1v18d07",
     "type": "news",
@@ -441,6 +541,37 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 26 Dec 2026 12:45:18 GMT"
+  },
+  "1m770uc": {
+    "id": "1m770uc",
+    "type": "news",
+    "headline": "Christmas Eve 2026 Box Office Dominates US and Canada as Avengers: Doomsday Clears Major Milestones",
+    "dek": "Avengers: Doomsday surges past the half-billion dollar mark in North America on Christmas Eve 2026, leading a holiday box office chart that includes strong performances from Dune: Part Three and preview screenings for new holiday releases.",
+    "entities": {
+      "people": [],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "The Angry Birds Movie 3",
+        "Jumanji: Open World",
+        "Werwulf",
+        "Mr. Irrelevant"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office",
+      "Dune Part Three box office",
+      "Christmas Eve box office 2026",
+      "The Angry Birds Movie 3"
+    ],
+    "images": [
+      {
+        "url": "https://showpulp.com/wp-content/uploads/2026/10/boxoffice-seats.jpg",
+        "caption": "Christmas Eve 2026 Box Office Dominates US and Canada as Avengers: Doomsday Clears Major Milestones",
+        "source": "ShowPulp"
+      }
+    ],
+    "published": "Sat, 26 Dec 2026 12:41:02 +0000"
   },
   "185b3hq": {
     "id": "185b3hq",
@@ -5047,166 +5178,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 25 Dec 2026 11:00:18 GMT"
-  },
-  "1inqnn8": {
-    "id": "1inqnn8",
-    "type": "news",
-    "headline": "King Box Office Day 2: Shah Rukh Khan Starrer Experiences Dip on Christmas Morning",
-    "dek": "Shah Rukh Khan's action thriller King sees a drop in morning occupancy on its second day, while trade predictions eye a massive two-day milestone.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Rani Mukerji",
-        "Jaideep Ahlawat",
-        "Anil Kapoor",
-        "Abhishek Bachchan",
-        "Ramesh Bala",
-        "Sumit Kadel"
-      ],
-      "titles": [
-        "King"
-      ]
-    },
-    "keywords": [
-      "King box office collection",
-      "Shah Rukh Khan King film",
-      "King day 2 collection",
-      "Suhana Khan King movie"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/kingday2mrngfeature-43781798193566.jpg",
-        "caption": "King Box Office Day 2: Shah Rukh Khan Starrer Experiences Dip on Christmas Morning",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 15:44:56 +0530"
-  },
-  "dai2jf": {
-    "id": "dai2jf",
-    "type": "news",
-    "headline": "Fahadh Faasil Stars in Premkumar's Thriller Asareeri as Trailer Drops Ahead of New Year Release",
-    "dek": "The official trailer for the Tamil thriller Asareeri, featuring Malayalam star Fahadh Faasil as an aspiring Chief Minister, has been released ahead of its theatrical debut.",
-    "entities": {
-      "people": [
-        "Fahadh Faasil",
-        "Premkumar",
-        "Ishari K Ganesh",
-        "Sshivada",
-        "Chethan",
-        "Harish Uthaman",
-        "Karunakaran",
-        "Charan",
-        "Govind Vasantha",
-        "Mahendran Jayaraj",
-        "Govindharaj"
-      ],
-      "titles": [
-        "Asareeri",
-        "Ashareeri",
-        "96",
-        "Meiyazhagan",
-        "Don't Trouble The Trouble",
-        "Maareesan",
-        "Idhayam Murali",
-        "Bougainvillea",
-        "Jana Nayagan",
-        "Patriot"
-      ]
-    },
-    "keywords": [
-      "Fahadh Faasil Asareeri",
-      "Premkumar Asareeri trailer",
-      "Asareeri release date",
-      "Asareeri Tamil thriller"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029338.jpg",
-        "caption": "Fahadh Faasil Stars in Premkumar's Thriller Asareeri as Trailer Drops Ahead of New Year Release",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 09:52:54 +0000"
-  },
-  "1i2kdu0": {
-    "id": "1i2kdu0",
-    "type": "news",
-    "headline": "King Worldwide Box Office Day 1: Shah Rukh Khan Starrer Slashes Through Global Markets With Massive Opening",
-    "dek": "Shah Rukh Khan makes his triumphant return to the big screen with Siddharth Anand's action thriller King, pulling off a phenomenal opening day performance across international and domestic territories despite intense screen competition.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Anil Kapoor",
-        "Abhishek Bachchan",
-        "Jaideep Ahlawat"
-      ],
-      "titles": [
-        "King",
-        "Pathaan",
-        "Avengers: Doomsday",
-        "Drishyam 3",
-        "Jawan"
-      ]
-    },
-    "keywords": [
-      "King film box office",
-      "Shah Rukh Khan King worldwide collection",
-      "King overseas opening day",
-      "Siddharth Anand King action thriller"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/kingwwday1feature-45231798191435.jpg",
-        "caption": "King Worldwide Box Office Day 1: Shah Rukh Khan Starrer Slashes Through Global Markets With Massive Opening",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 15:12:53 +0530"
-  },
-  "1khgpb": {
-    "id": "1khgpb",
-    "type": "news",
-    "headline": "Naseeruddin Shah refuses to apologise for Dhurandhar remarks, targets film bodies and Karan Johar",
-    "dek": "Naseeruddin Shah has doubled down on his critical comments about the film Dhurandhar, responding to industry backlash with a sharp column while film bodies demand an unconditional apology.",
-    "entities": {
-      "people": [
-        "Naseeruddin Shah",
-        "Aditya Dhar",
-        "Karan Johar",
-        "Rakesh Bedi",
-        "Madhur Bhandarkar",
-        "Hansal Mehta",
-        "Rahul Dholakia",
-        "Sayani Gupta",
-        "Chinmayi Sripada",
-        "Monica Yadav"
-      ],
-      "titles": [
-        "Dhurandhar",
-        "Main Vaapas Aaunga"
-      ]
-    },
-    "keywords": [
-      "Naseeruddin Shah Dhurandhar",
-      "Naseeruddin Shah apology",
-      "Dhurandhar film controversy",
-      "Aditya Dhar Dhurandhar",
-      "Naseeruddin Shah Karan Johar"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/Naseer_Shah_1798189608724_5iKC_1798189614553_5i2J_ec147cfb-e6a1-49f6-89ee-b21f434b5183_HfKS.jpg",
-        "caption": "Naseeruddin Shah refuses to apologise for Dhurandhar remarks, targets film bodies and Karan Johar",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 14:47:04 +0530"
   },
   "1vf5ufg": {
     "id": "1vf5ufg",
