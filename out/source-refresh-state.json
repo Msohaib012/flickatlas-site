@@ -1,26 +1,26 @@
 {
  "steps": {
   "trending_worldwide": {
-   "last_attempt_at": "2026-12-26T18:54:46Z",
-   "last_run": "2026-12-26T18:54:46Z",
+   "last_attempt_at": "2026-12-27T00:51:25Z",
+   "last_run": "2026-12-27T00:51:25Z",
    "last_status": "success",
-   "last_success": "2026-12-26T18:54:46Z",
+   "last_success": "2026-12-27T00:51:25Z",
    "consecutive_failures": 0,
    "detail": "valid top 20 snapshot"
   },
   "sacnilk_boxoffice": {
-   "last_attempt_at": "2026-12-26T20:59:32Z",
-   "last_run": "2026-12-26T20:59:32Z",
+   "last_attempt_at": "2026-12-27T00:58:36Z",
+   "last_run": "2026-12-27T00:58:36Z",
    "last_status": "failed",
    "last_success": "2026-11-08T11:57:48Z",
-   "consecutive_failures": 294,
+   "consecutive_failures": 295,
    "detail": "reader timed out; last-good staging retained"
   },
   "fnn_boxoffice": {
-   "last_attempt_at": "2026-12-26T21:02:31Z",
-   "last_run": "2026-12-26T21:02:31Z",
+   "last_attempt_at": "2026-12-27T01:01:39Z",
+   "last_run": "2026-12-27T01:01:39Z",
    "last_status": "success",
-   "last_success": "2026-12-26T21:02:31Z",
+   "last_success": "2026-12-27T01:01:39Z",
    "consecutive_failures": 0,
    "detail": "validated 283 rows; 0 staging files changed"
   },
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-26T23:52:54Z"
+ "updated_at": "2026-12-27T01:01:39Z"
 }

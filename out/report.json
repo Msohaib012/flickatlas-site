@@ -2,25 +2,32 @@
  "today_pkt": "2026-12-27",
  "sources": 137,
  "status": {
-  "not_due": 137
+  "not_due": 125,
+  "ok": 10,
+  "baseline": 2
  },
- "queue_total": 160,
- "stories_total": 160,
+ "queue_total": 174,
+ "stories_total": 183,
  "duplicates_removed": 0,
  "categories": {
   "Box Office": 2,
   "Awards": 0,
-  "Trailers": 1,
-  "Music / OST": 3,
-  "Episodes": 2,
-  "Upcoming releases": 0,
-  "OTT / Streaming": 6,
-  "TV & Dramas": 3,
-  "Celebrity news & events": 8,
-  "Movies": 133,
-  "Entertainment viral": 2
+  "Trailers": 3,
+  "Music / OST": 5,
+  "Episodes": 3,
+  "Upcoming releases": 1,
+  "OTT / Streaming": 4,
+  "TV & Dramas": 1,
+  "Celebrity news & events": 3,
+  "Movies": 149,
+  "Entertainment viral": 3
  },
- "dropped": {},
+ "dropped": {
+  "off-topic:weather": 1,
+  "section-page": 1,
+  "sports-section": 6,
+  "off-topic:sports": 1
+ },
  "per_source": [
   {
    "source": "AddaToday",
@@ -150,10 +157,10 @@
   },
   {
    "source": "Zee News — Entertainment",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 13,
+   "total": 64,
+   "note": ""
   },
   {
    "source": "Mid-Day — Entertainment",
@@ -178,10 +185,10 @@
   },
   {
    "source": "MissMalini",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 6,
+   "total": 23,
+   "note": ""
   },
   {
    "source": "Instant Bollywood",
@@ -269,10 +276,10 @@
   },
   {
    "source": "IMDb",
-   "status": "not_due",
+   "status": "baseline",
    "new": 0,
    "total": 0,
-   "note": "daily cadence: check not due"
+   "note": "pehli run: baseline set, queue khaali"
   },
   {
    "source": "MovieWeb",
@@ -402,10 +409,10 @@
   },
   {
    "source": "The Futon Critic",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "total": 565,
+   "note": ""
   },
   {
    "source": "TV Guide",
@@ -472,17 +479,17 @@
   },
   {
    "source": "Rolling Stone",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 2,
+   "total": 105,
+   "note": ""
   },
   {
    "source": "Vanity Fair",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 3,
+   "total": 78,
+   "note": ""
   },
   {
    "source": "ARY Digital HD (YouTube)",
@@ -493,10 +500,10 @@
   },
   {
    "source": "BrieflyShort",
-   "status": "not_due",
+   "status": "baseline",
    "new": 0,
    "total": 0,
-   "note": "daily cadence: check not due"
+   "note": "pehli run: baseline set, queue khaali"
   },
   {
    "source": "Daily Showbiz",
@@ -766,24 +773,24 @@
   },
   {
    "source": "Daily Mail — TV & Showbiz",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 29,
+   "total": 87,
+   "note": ""
   },
   {
    "source": "Metro — Entertainment",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 3,
+   "total": 109,
+   "note": ""
   },
   {
    "source": "Mirror — Showbiz",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 33,
+   "total": 130,
+   "note": ""
   },
   {
    "source": "E! News",
@@ -815,10 +822,10 @@
   },
   {
    "source": "Entertainment Weekly",
-   "status": "not_due",
+   "status": "ok",
    "new": 0,
    "total": 0,
-   "note": "daily cadence: check not due"
+   "note": ""
   },
   {
    "source": "Famous Birthdays",
@@ -843,10 +850,10 @@
   },
   {
    "source": "US Weekly",
-   "status": "not_due",
-   "new": 0,
-   "total": 0,
-   "note": "daily cadence: check not due"
+   "status": "ok",
+   "new": 23,
+   "total": 66,
+   "note": ""
   },
   {
    "source": "Entertainment Tonight",
