@@ -39,6 +39,157 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 27 Dec 2026 09:07:34 +0200"
   },
+  "1gk55px": {
+    "id": "1gk55px",
+    "type": "news",
+    "headline": "Shah Rukh Khan's King Crosses Rs 100 Crore On Day 3 Despite Legal Controversy and Scene Cuts",
+    "dek": "The action thriller directed by Siddharth Anand surpasses the Rs 100 crore milestone on its first Saturday while facing protests and runtime adjustments.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Abhay Verma",
+        "Raghav Juyal",
+        "Gauri Khan",
+        "Amita Sachdeva"
+      ],
+      "titles": [
+        "King",
+        "Pathaan"
+      ]
+    },
+    "keywords": [
+      "King box office collection",
+      "Shah Rukh Khan King movie",
+      "Siddharth Anand King film",
+      "King Durga Puja scene removed"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156728425,thumbsize-708555,width-1280,height-720,resizemode-75/156728425.jpg",
+        "caption": "Shah Rukh Khan's King Crosses Rs 100 Crore On Day 3 Despite Legal Controversy and Scene Cuts",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-27T05:52:34Z"
+  },
+  "9pjyh6": {
+    "id": "9pjyh6",
+    "type": "news",
+    "headline": "Bollywood Movies Releasing In January 2027: Ajay Devgn's Golmaal 5, Ranbir-Alia-Vicky's Love And War And More",
+    "dek": "As Bollywood transitions into the New Year, ticket counters are preparing for a bustling month with several high-profile theatrical releases scheduled for January 2027.",
+    "entities": {
+      "people": [
+        "Tanmayi Savadi",
+        "Rohit Shetty",
+        "Sanjay Leela Bhansali",
+        "Shah Rukh Khan",
+        "Akshay Kumar",
+        "Ajay Devgn",
+        "Arshad Warsi",
+        "Shreyas Talpade",
+        "Kunal Kemmu",
+        "Tusshar Kapoor",
+        "Priyamani",
+        "Sanjay Mishra",
+        "Johny Lever",
+        "Ashwini Kalesar",
+        "Mukesh Tiwari",
+        "Ranbir Kapoor",
+        "Vicky Kaushal",
+        "Alia Bhatt",
+        "Anupam Kher",
+        "Ashok Singhal",
+        "Kamakhya Narayan Singh",
+        "Sharad Kelkar",
+        "Amruta Khanvilkar",
+        "Ritwik Bhowmik",
+        "Prakash Jha",
+        "Pragati Srivastava",
+        "Ishwak Singh",
+        "Shekhar Suman",
+        "Rahul Bose"
+      ],
+      "titles": [
+        "Golmaal 5",
+        "Love And War",
+        "King",
+        "Shri Ram Janmabhoomi",
+        "Janaadesh: The Broken Verdict"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5",
+      "Love And War film",
+      "Shri Ram Janmabhoomi movie",
+      "Janaadesh The Broken Verdict",
+      "Bollywood movies January 2027"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156729001,thumbsize-541865,width-1280,height-720,resizemode-75/156729001.jpg",
+        "caption": "Bollywood Movies Releasing In January 2027: Ajay Devgn's Golmaal 5, Ranbir-Alia-Vicky's Love And War And More",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-27T05:52:34Z"
+  },
+  "17xyit9": {
+    "id": "17xyit9",
+    "type": "news",
+    "headline": "Why the 1999 Psychological Thriller Arlington Road Remains a Masterclass in Suburban Paranoia",
+    "dek": "Decades after its original release, Mark Pellington’s chilling exploration of domestic terrorism and neighborhood distrust continues to resonate as a powerful, prescient piece of cinema.",
+    "entities": {
+      "people": [
+        "Anthony Crislip",
+        "David Lynch",
+        "David Fincher",
+        "Mark Pellington",
+        "Richard Jewell",
+        "Jeff Bridges",
+        "Spencer Treat Clark",
+        "Mason Gamble",
+        "Tim Robbins",
+        "Joan Cusack",
+        "Hope Davis",
+        "Diego Pineda Pacheco"
+      ],
+      "titles": [
+        "Blue Velvet",
+        "American Beauty",
+        "Fight Club",
+        "Arlington Road",
+        "The Big Lebowski",
+        "Crazy Heart",
+        "True Grit",
+        "Bob Roberts",
+        "Rear Window",
+        "Chinatown"
+      ]
+    },
+    "keywords": [
+      "Arlington Road movie",
+      "Jeff Bridges Arlington Road",
+      "Mark Pellington thriller",
+      "Tim Robbins 1999 film"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/arlington-road-jeff-bridges-1.jpeg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why the 1999 Psychological Thriller Arlington Road Remains a Masterclass in Suburban Paranoia",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 27 Dec 2026 05:05:12 GMT"
+  },
   "1m6glt6": {
     "id": "1m6glt6",
     "type": "news",
@@ -405,6 +556,56 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-27T01:52:20Z"
+  },
+  "rgdwfw": {
+    "id": "rgdwfw",
+    "type": "news",
+    "headline": "Sorting Hat Ceremony Fails to Reignite Momentum in Second Episode of HBO's Harry Potter Series",
+    "dek": "As the new television adaptation continues its inaugural season with episode two, viewers find themselves weighing familiar narrative beats against puzzling creative departures.",
+    "entities": {
+      "people": [
+        "Luke Thallon",
+        "Lox Pratt",
+        "Anton Lesser",
+        "Katherine Parkinson",
+        "Ruari Spooner",
+        "Tristan Harland",
+        "Gabriel Harland",
+        "Gracie Cochrane",
+        "Finn Stephens",
+        "William Nash",
+        "Rory Wilmot",
+        "Leo Earley",
+        "Sienna Moosah",
+        "Paapa Essiedu",
+        "Alessia Leoni",
+        "Anjula Murali",
+        "Johnny Flynn"
+      ],
+      "titles": [
+        "Harry Potter",
+        "The Sorting Hat",
+        "Game of Thrones",
+        "Andor",
+        "The IT Crowd",
+        "Gangs of London",
+        "I May Destroy You"
+      ]
+    },
+    "keywords": [
+      "Harry Potter The Sorting Hat",
+      "Harry Potter HBO episode two",
+      "Paapa Essiedu Severus Snape",
+      "Luke Thallon Quirrell"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/209/fc8/78e30db11e2eca28fd31ad063f86455db7-janet-mcteer-dominic-mclaughlin-john-lit.1x.rsocial.w1200.jpg",
+        "caption": "Sorting Hat Ceremony Fails to Reignite Momentum in Second Episode of HBO's Harry Potter Series",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-12-27T01:21:09.203Z"
   },
   "qegzj": {
     "id": "qegzj",
@@ -4855,158 +5056,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 26 Dec 2026 00:00:16 GMT"
-  },
-  "10uxf4h": {
-    "id": "10uxf4h",
-    "type": "news",
-    "headline": "MC Stan Leaves Bigg Boss 16 Trophy on Mumbai Footpath in Viral Video",
-    "dek": "Rapper MC Stan has escalated his ongoing Bigg Boss 16 trophy controversy by allegedly leaving the winning prize on a Bandra footpath as a Christmas gift for fans.",
-    "entities": {
-      "people": [
-        "MC Stan",
-        "Salman Khan",
-        "Yung DSA",
-        "Armaan Hasib"
-      ],
-      "titles": [
-        "Bigg Boss 16",
-        "Bigg Boss 20"
-      ]
-    },
-    "keywords": [
-      "MC Stan",
-      "Bigg Boss 16",
-      "MC Stan Bigg Boss 16 trophy",
-      "Salman Khan"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/25/10886-mc-stan-bigg-boss.png",
-        "caption": "MC Stan Leaves Bigg Boss 16 Trophy on Mumbai Footpath in Viral Video",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-25T23:52:24Z"
-  },
-  "1w39lla": {
-    "id": "1w39lla",
-    "type": "news",
-    "headline": "King Day 1 Box Office Collection: Shah Rukh Khan and Suhana Khan Starrer Nears Rs 100 Crore Worldwide",
-    "dek": "The high-profile action thriller King opened to a massive worldwide gross of Rs 99.05 crore on its first day, driven by strong domestic and international audiences.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Siddharth Anand",
-        "Deepika Padukone",
-        "Abhishek Bachchan",
-        "Anil Kapoor",
-        "Rani Mukerji",
-        "Jaideep Ahlawat",
-        "Jackie Shroff",
-        "Arshad Warsi",
-        "Raghav Juyal",
-        "Abhay Verma",
-        "Akshay Oberoi",
-        "Saurabh Shukla",
-        "Kareena Kapoor Khan",
-        "Aryan Khan",
-        "Karanvir Malhotra",
-        "Kashvi Majmundar",
-        "Mukul Chadda",
-        "Seema Pahwa",
-        "Ketki Dave",
-        "Prachee Shah Paandya",
-        "Kharaj Mukherjee",
-        "Fahim Fazli",
-        "Chandan Anand"
-      ],
-      "titles": [
-        "King"
-      ]
-    },
-    "keywords": [
-      "King box office collection",
-      "Shah Rukh Khan King movie",
-      "Suhana Khan King debut",
-      "King day one worldwide gross"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/22/10614-srk-king.jpg",
-        "caption": "King Day 1 Box Office Collection: Shah Rukh Khan and Suhana Khan Starrer Nears Rs 100 Crore Worldwide",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-25T23:52:24Z"
-  },
-  "a40h8x": {
-    "id": "a40h8x",
-    "type": "news",
-    "headline": "How to Stream the New Harry Potter Television Series Online",
-    "dek": "An all-new adaptation of J.K. Rowling's beloved book series arrives on HBO Max, bringing a fresh cast to the magical world of Hogwarts.",
-    "entities": {
-      "people": [
-        "Alexis Mikulski Ruiz",
-        "Mark Mylod",
-        "J.K. Rowling",
-        "Tim Chan",
-        "Jonathan Zavaleta",
-        "Oscar Hartzog",
-        "Daniel Kreps",
-        "David Fear"
-      ],
-      "titles": [
-        "Harry Potter and the Philosopher’s Stone",
-        "Fantastic Beasts",
-        "Die Hard",
-        "Werwulf"
-      ]
-    },
-    "keywords": [
-      "Harry Potter and the Philosophers Stone TV show",
-      "Mark Mylod Harry Potter series",
-      "HBO Max Harry Potter release date",
-      "watch Harry Potter series online free"
-    ],
-    "images": [
-      {
-        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/harry-potter-philosophers-stone.jpg?crop=0px%2C2px%2C1800px%2C1014px&#038;resize=1600%2C900",
-        "caption": "How to Stream the New Harry Potter Television Series Online",
-        "source": "Rolling Stone"
-      }
-    ],
-    "published": "2026-12-25T23:52:24Z"
-  },
-  "drcpms": {
-    "id": "drcpms",
-    "type": "news",
-    "headline": "Alanna Panday and Ivor McCray Welcome Baby Girl on Christmas Day",
-    "dek": "Content creator Alanna Panday and her husband Ivor McCray announced the arrival of their second child with a heartwarming video.",
-    "entities": {
-      "people": [
-        "Alanna Panday",
-        "Ivor McCray",
-        "Ananya Panday",
-        "Ahaan Panday",
-        "River"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Alanna Panday",
-      "Ivor McCray",
-      "Ananya Panday",
-      "Alanna Panday baby girl"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/25/10897-alaana-panday.png",
-        "caption": "Alanna Panday and Ivor McCray Welcome Baby Girl on Christmas Day",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-25T23:52:24Z"
   },
   "dtl985": {
     "id": "dtl985",
