@@ -1,6 +1,6 @@
 {
  "bucket": "69",
- "count": 69,
+ "count": 70,
  "titles": {
   "movie:10069": {
    "backdrop_path": "/4TMrgGFbH22eQXy6hTcY0BzEPot.jpg",
@@ -3247,6 +3247,146 @@
    "type": "movie",
    "vote_average": 6.29,
    "vote_count": 366
+  },
+  "movie:27769": {
+   "backdrop_path": "/bv3vfyXE8oBCdbLc4WO6hDU3s3a.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Jim Norman",
+     "n": "Tim Matheson"
+    },
+    {
+     "c": "Sally Norman",
+     "n": "Brooke Adams"
+    },
+    {
+     "c": "Lawson",
+     "n": "Robert Rusler"
+    },
+    {
+     "c": "Wayne Norman",
+     "n": "Chris Demetral"
+    },
+    {
+     "c": "Scott Norman",
+     "n": "Robert Hy Gorman"
+    },
+    {
+     "c": "Mueller",
+     "n": "William Sanderson"
+    },
+    {
+     "c": "Vinnie",
+     "n": "Nicholas Sadler"
+    },
+    {
+     "c": "North",
+     "n": "Bentley Mitchum"
+    },
+    {
+     "c": "Billy",
+     "n": "Matt Nolan"
+    },
+    {
+     "c": "Kate",
+     "n": "Tasia Valenza"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Tom McLoughlin"
+   ],
+   "genres": [
+    "Horror",
+    "TV Movie",
+    "Thriller",
+    "Drama"
+   ],
+   "id": 27769,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Desperate for a job to help him support his family, Jim Norman takes a position teaching high school in the town where his brother was murdered in front of him by teenage bullies twenty-seven years before. The teens who committed the crime are long dead, but now the kids in Jim's new class keep dying and being replaced by new students who look like the deceased hoodlums.",
+   "popularity": 2.0815,
+   "poster_path": "/jOsCw4tKKyRcYU1Wygp2V6hhpNm.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-27",
+   "release_date": "1991-05-07",
+   "revenue": 0,
+   "runtime": 98,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "With \"The Shining\" and \"Misery\" Stephen King scared you to death. Now, he's going to scare you back to life.",
+   "title": "Sometimes They Come Back",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 5.885,
+   "vote_count": 300
   },
   "movie:282069": {
    "backdrop_path": "/at9UA6p81CHBHNPbnIBgXzKQycl.jpg",

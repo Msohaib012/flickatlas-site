@@ -1,6 +1,6 @@
 {
  "bucket": "42",
- "count": 101,
+ "count": 102,
  "titles": {
   "movie:10342": {
    "d": "Teaching Mrs. Tingle (1999): Comedy/Thriller film. Story: A bright high-school senior has her impending status… See cast, budget $13M, and TMDB rating 5.5/10.",
@@ -3780,6 +3780,69 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Demons 2 (1986)</h1>\n<p class=\"ssr-lead\">A group of tenants and visitors are trapped in a 10-story high-rise apartment building infested with demons who proceed to hunt the dwindling humans down.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 9 October 1986</li><li>Runtime: 91 minutes</li><li>Director: Lamberto Bava</li><li>Genres: Horror</li><li>Tagline: Let&#x27;s Party!</li><li>Certification: R</li><li>Original language: IT</li><li>Spoken languages: English, IT</li><li>Production countries: Italy</li><li>Official trailer: Official Trailer</li><li>Budget: $1.5M</li><li>TMDB rating: 6.1/10 (335 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>David Edwin Knight as George</li><li>Nancy Brilli as Hannah</li><li>Coralina Cataldi-Tassoni as Sally Day</li><li>Asia Argento as Ingrid Haller</li><li>Bobby Rhodes as Hank</li><li>Virginia Bryant as Mary</li><li>Anita Bartolucci as Miss Poole</li><li>Antonio Cantafora as Mr. Haller</li><li>Luisa Passega as Helga Haller</li><li>Davide Marotta as Demon Tommy</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Bloodstream</li><li>Rent: Bloodstream</li></ul>\n</article>",
    "t": "Demons 2 (1986) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "1986"
+  },
+  "movie:42442": {
+   "d": "Christmas Holidays (1983): Comedy film. Story: Christmas holidays on the snow of Cortina D'Ampezzo. See cast and TMDB rating 6.2/10.",
+   "img": "https://image.tmdb.org/t/p/w780/odiJW3FWhnPZpffe4tP7mkYEuN4.jpg",
+   "industry": "world",
+   "k": "Christmas Holidays, Christmas Holidays movie, Christmas Holidays cast, Christmas Holidays story, Christmas Holidays box office collection, Christmas Holidays budget, Christmas Holidays review, Christmas Holidays rating, Christmas Holidays release date, Christmas Holidays Comedy, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Jerry Calà"
+     },
+     {
+      "@type": "Person",
+      "name": "Christian De Sica"
+     },
+     {
+      "@type": "Person",
+      "name": "Claudio Amendola"
+     },
+     {
+      "@type": "Person",
+      "name": "Antonella Interlenghi"
+     },
+     {
+      "@type": "Person",
+      "name": "Karina Huff"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 300,
+     "ratingValue": 6.2,
+     "worstRating": 0
+    },
+    "description": "Christmas Holidays (1983): Comedy film. Story: Christmas holidays on the snow of Cortina D'Ampezzo. See cast and TMDB rating 6.2/10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Carlo Vanzina"
+     }
+    ],
+    "duration": "PT97M",
+    "genre": [
+     "Comedy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/odiJW3FWhnPZpffe4tP7mkYEuN4.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=42442",
+    "name": "Christmas Holidays",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "1983-12-22"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=42442"
+   },
+   "modified": "",
+   "published": "2026-12-27",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Christmas Holidays (1983)</h1>\n<p class=\"ssr-lead\">Christmas holidays on the snow of Cortina D&#x27;Ampezzo. Mario, a guy from Rome who has not much money, falls in love with the American Samantha, the girlfriend of hypochondriac Roberto. Billo, a singer and a playboy, meets Ivana: she&#x27;s married with a rich man, Donatone, but in the past she had a flirt with Billo, who wants to reignite the flame.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 22 December 1983</li><li>Runtime: 97 minutes</li><li>Director: Carlo Vanzina</li><li>Genres: Comedy</li><li>Certification: T</li><li>Original language: IT</li><li>Spoken languages: IT</li><li>Production countries: Italy</li><li>TMDB rating: 6.2/10 (300 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jerry Calà as Billo</li><li>Christian De Sica as Roberto Covelli</li><li>Claudio Amendola as Mario Marchetti</li><li>Antonella Interlenghi as Stefanella</li><li>Karina Huff as Samantha</li><li>Riccardo Garrone as Giovanni Covelli</li><li>Rossella Como as Madre di Roberto</li><li>Roberta Lerici as Diamante Covelli</li><li>Marco Urbinati as Luca Covelli</li><li>Shôko Nakahara as Asunciòn, cameriera dei Covelli</li></ul>\n</article>",
+   "t": "Christmas Holidays (1983) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "1983"
   },
   "movie:440642": {
    "d": "The Spacewalker (2017): Adventure/Drama film. Story: March 1965. In the heat of the Cold War, the USA and… See cast, budget $7.08M, and TMDB rating 7.0/10.",

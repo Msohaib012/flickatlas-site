@@ -1,6 +1,6 @@
 {
  "bucket": "42",
- "count": 74,
+ "count": 75,
  "titles": {
   "movie:10342": {
    "backdrop_path": "/i64i2v5EvY0qmpUkyKs5cSOwdGG.jpg",
@@ -5531,6 +5531,94 @@
    "type": "movie",
    "vote_average": 6.1,
    "vote_count": 335
+  },
+  "movie:42442": {
+   "backdrop_path": "/odiJW3FWhnPZpffe4tP7mkYEuN4.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Billo",
+     "n": "Jerry Calà"
+    },
+    {
+     "c": "Roberto Covelli",
+     "n": "Christian De Sica"
+    },
+    {
+     "c": "Mario Marchetti",
+     "n": "Claudio Amendola"
+    },
+    {
+     "c": "Stefanella",
+     "n": "Antonella Interlenghi"
+    },
+    {
+     "c": "Samantha",
+     "n": "Karina Huff"
+    },
+    {
+     "c": "Giovanni Covelli",
+     "n": "Riccardo Garrone"
+    },
+    {
+     "c": "Madre di Roberto",
+     "n": "Rossella Como"
+    },
+    {
+     "c": "Diamante Covelli",
+     "n": "Roberta Lerici"
+    },
+    {
+     "c": "Luca Covelli",
+     "n": "Marco Urbinati"
+    },
+    {
+     "c": "Asunciòn, cameriera dei Covelli",
+     "n": "Shôko Nakahara"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "T",
+   "date_kind": "release",
+   "director": [
+    "Carlo Vanzina"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "id": 42442,
+   "industry": "world",
+   "origin_country": [
+    "IT"
+   ],
+   "original_language": "it",
+   "overview": "Christmas holidays on the snow of Cortina D'Ampezzo. Mario, a guy from Rome who has not much money, falls in love with the American Samantha, the girlfriend of hypochondriac Roberto. Billo, a singer and a playboy, meets Ivana: she's married with a rich man, Donatone, but in the past she had a flirt with Billo, who wants to reignite the flame.",
+   "popularity": 1.1997,
+   "poster_path": "/gk7NPFDuWt3aiXBqu7CdAibSHxX.jpg",
+   "production_countries": [
+    "IT"
+   ],
+   "providers": [],
+   "providers_wtw": [],
+   "published_at": "2026-12-27",
+   "release_date": "1983-12-22",
+   "revenue": 1791553,
+   "runtime": 97,
+   "source": "catalogue",
+   "spoken_languages": [
+    "it"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Christmas Holidays",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.155,
+   "vote_count": 300
   },
   "movie:440642": {
    "backdrop_path": "/t4YhlPbrloOjukZLKol9dhfDyxS.jpg",

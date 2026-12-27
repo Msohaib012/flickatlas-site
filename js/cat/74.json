@@ -1,6 +1,6 @@
 {
  "bucket": "74",
- "count": 78,
+ "count": 79,
  "titles": {
   "movie:1049574": {
    "backdrop_path": "/rSRA1p4e3laAAJflzdgtqNlx27Y.jpg",
@@ -3182,6 +3182,110 @@
    "type": "movie",
    "vote_average": 7.3,
    "vote_count": 24
+  },
+  "movie:18874": {
+   "backdrop_path": "/xl7yVV8WH71aOBfcTgnkoGOx2qz.jpg",
+   "budget": 3200000,
+   "cast": [
+    {
+     "c": "Motoko Kusanagi (voice)",
+     "n": "Atsuko Tanaka"
+    },
+    {
+     "c": "Daisuke Aramaki (voice)",
+     "n": "Osamu Saka"
+    },
+    {
+     "c": "Togusa (voice)",
+     "n": "Koichi Yamadera"
+    },
+    {
+     "c": "Batou (voice)",
+     "n": "Akio Otsuka"
+    },
+    {
+     "c": "Ishikawa (voice)",
+     "n": "Yutaka Nakano"
+    },
+    {
+     "c": "Paz (voice)",
+     "n": "Takashi Onozuka"
+    },
+    {
+     "c": "Saito (voice)",
+     "n": "Toru Okawa"
+    },
+    {
+     "c": "Borma (voice)",
+     "n": "Taro Yamaguchi"
+    },
+    {
+     "c": "Tachikoma (voice)",
+     "n": "Sakiko Tamagawa"
+    },
+    {
+     "c": "Proto (voice)",
+     "n": "Ooki Sugiyama"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "M",
+   "date_kind": "release",
+   "director": [
+    "Kenji Kamiyama"
+   ],
+   "genres": [
+    "Animation",
+    "Action",
+    "Thriller",
+    "Crime",
+    "Science Fiction"
+   ],
+   "id": 18874,
+   "industry": "world",
+   "origin_country": [
+    "JP"
+   ],
+   "original_language": "ja",
+   "overview": "The story takes place in the year 2034, two years after the events in Ghost in the Shell: S.A.C. 2nd GIG. Female cyborg Major Motoko Kusanagi has left Public Security Section 9, an elite counter-terrorist and anti-crime unit specializing in cyber-warfare, which has expanded to a team of 20 field operatives with Togusa acting as the field lead.",
+   "popularity": 1.8572,
+   "poster_path": "/tExdDYmxqv30rtf2dMkTAVpzORf.jpg",
+   "production_countries": [
+    "JP",
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Anime Times Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/qzrhHUG8AB3kMdyjcN8QNYyeC4T.png",
+     "name": "Anime Times Amazon Channel",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-27",
+   "release_date": "2007-09-01",
+   "revenue": 0,
+   "runtime": 105,
+   "source": "catalogue",
+   "spoken_languages": [
+    "ja"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Ghost in the Shell: Stand Alone Complex - Solid State Society",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.47,
+   "vote_count": 300
   },
   "movie:207774": {
    "backdrop_path": "/j6xyaXJO4oaE99QJGxggpeLbJ7j.jpg",
