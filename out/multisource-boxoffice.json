@@ -17019,6 +17019,37 @@
         }
       }
     },
+    "1504729": {
+      "1": {
+        "date": "2026-12-24",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 75.0
+            },
+            "value": 75.0
+          },
+          "overseas": {
+            "crore": 9.75,
+            "currency": "USD",
+            "date": "2026-12-24",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-backfill": 9.75
+            },
+            "value": 1030111
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 2658
+            },
+            "value": 2658
+          }
+        },
+        "india": false
+      }
+    },
     "1505644": {
       "2": {
         "date": "2026-11-20",
