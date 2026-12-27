@@ -117881,5 +117881,748 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
+  },
+  "1883909": {
+    "id": 1883909,
+    "type": "movie",
+    "title": "Daniel Saves Christmas",
+    "poster_path": "/6tQ6tvAsaKGYFF96DT8RpSH94v3.jpg",
+    "backdrop_path": "/rL8BYHg8rrKdaEKTr3gFGNU4wwf.jpg",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "overview": "When an envious snowman steals Daniel O'Donnell’s voice and identity, the real Daniel must rediscover the spirit of Christmas, win back his wife, Majella, and save his hometown...",
+    "industry": "world",
+    "popularity": 2.2053,
+    "original_language": "en",
+    "origin_country": [
+      "IE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IE"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "346415": {
+    "id": 346415,
+    "type": "tv",
+    "title": "Dil Darwaish Mega",
+    "poster_path": "/r56ARznTww9KePKvjCimtmteoPI.jpg",
+    "backdrop_path": "/iFls2rLecxwdkZNFZsAmlXTFedr.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The story centers on Minha (Madiha Imam), an educated young woman from an affluent business family, and Abdul Hadi (Aagha Ali), a religious and principled young man from a modest middle-class background. Minha is initially engaged to Fahad, whose arrogant behavior leaves her uneasy. After an unexpected encounter brings Minha and Hadi together, their contrasting worlds and values spark both romance and friction, tested further by family opposition, misunderstandings, and Fahad's interference",
+    "industry": "pakistani",
+    "popularity": 0.2916,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [],
+    "spoken_languages": [
+      "ur"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-20",
+    "networks": [],
+    "number_of_seasons": 1,
+    "number_of_episodes": 8,
+    "channel": "",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 8,
+        "air_date": "2026-12-20",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1753102": {
+    "id": 1753102,
+    "type": "movie",
+    "title": "A Perfect Marriage",
+    "poster_path": "/7t5xKapLrAVUqul5MGkm1q7xhKe.jpg",
+    "backdrop_path": "/sX2YAzWLFVQVtwVeT99w5TlcRhp.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Mara and Joel are a struggling middle-class couple hanging on to the hope that their third IVF attempt will finally save their dream of becoming parents – and perhaps even their marriage. When Joel leaves for his out of town project, Mara’s fragile bed rest routine is interrupted by the arrival of Gab, a teenage boy claiming that Joel is his father. She reluctantly allows the boy to stay. Mara begins to experience the quiet joys of motherhood with Gab. Joel sees how the house no longer feels empty and they now live like a complete family.",
+    "industry": "world",
+    "popularity": 2.0772,
+    "original_language": "tl",
+    "origin_country": [
+      "PH"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "tagline": "What makes a family?",
+    "status": "Released",
+    "production_countries": [
+      "PH"
+    ],
+    "spoken_languages": [
+      "tl"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 117,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1727619": {
+    "id": 1727619,
+    "type": "movie",
+    "title": "2nd Miracle in Cell No.7",
+    "poster_path": "/jbu3OnRWp1F6cKzaW1tMBsgT339.jpg",
+    "backdrop_path": "/8K1rlXMsNwRaOHhKtt97miUov9x.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Bridging the events before and after Miracle in Cell No. 7, the story reveals the untold chapter of Joselito \"Lito\" Gopez, a kind kind-hearted man with an intellectual disability who grows up under the loving care of his uncle. The story also reveals how Lito met his wife wife-Yesha’s mother. The struggles and triumphs of his life as a husband and a father. And how was life after for Yesha and the inmates since Lito left them.",
+    "industry": "world",
+    "popularity": 1.9681,
+    "original_language": "tl",
+    "origin_country": [
+      "PH"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "PH"
+    ],
+    "spoken_languages": [
+      "en",
+      "tl"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 113,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "283692": {
+    "id": 283692,
+    "type": "tv",
+    "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+    "poster_path": "/u7ZpGNdkpqvCiMKjMiK3ghBiJxG.jpg",
+    "backdrop_path": "/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg",
+    "vote_average": 7.3,
+    "vote_count": 7,
+    "overview": "When office worker Takahiro Satou awakens inside his favorite sci-fi game, he finds himself commanding a powerful spaceship. He takes to the stars as Hiro the mercenary, battling enemies and gathering allies along the way. But he soon faces a big problem: he has no home and, more importantly, no carbonated drinks! There's only one thing to do…buy himself a house on a planet!",
+    "industry": "world",
+    "popularity": 7.5668,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": {
+      "key": "tiXRpYimOsQ",
+      "name": "Official Trailer [Subtitled]",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "tagline": "",
+    "status": "Ended",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "TV-14",
+    "first_air_date": "2026-10-04",
+    "networks": [
+      "TOKYO MX"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 13,
+    "channel": "TOKYO MX",
+    "episode_run_time": [
+      24
+    ],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 13,
+        "air_date": "2026-10-04",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [
+      {
+        "name": "Crunchyroll",
+        "logo_path": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Crunchyroll",
+        "logo_path": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "224021": {
+    "id": 224021,
+    "type": "tv",
+    "title": "The Åre Murders",
+    "poster_path": "/9hUh2yK71us4uO3cKeDq9ONu69.jpg",
+    "backdrop_path": "/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
+    "vote_average": 6.7,
+    "vote_count": 155,
+    "overview": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
+    "industry": "world",
+    "popularity": 11.1621,
+    "original_language": "sv",
+    "origin_country": [
+      "SE"
+    ],
+    "trailer": {
+      "key": "BY7ChjDm0GY",
+      "name": "Official Trailer [Subtitled]",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Crime",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "NO",
+      "SE"
+    ],
+    "spoken_languages": [
+      "sv"
+    ],
+    "certification": "U/A 16+",
+    "first_air_date": "2025-02-06",
+    "networks": [
+      "Netflix"
+    ],
+    "number_of_seasons": 2,
+    "number_of_episodes": 11,
+    "channel": "Netflix",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 5,
+        "air_date": "2025-02-06",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 6,
+        "air_date": "2026-12-27",
+        "name": "Season 2"
+      }
+    ],
+    "created_by": [
+      "Viveca Sten"
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "207347": {
+    "id": 207347,
+    "type": "tv",
+    "title": "Blue Box",
+    "poster_path": "/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
+    "backdrop_path": "/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
+    "vote_average": 7.9,
+    "vote_count": 121,
+    "overview": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
+    "industry": "world",
+    "popularity": 36.1087,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": {
+      "key": "tcK9Eghsfq8",
+      "name": "Official Trailer [Subtitled]",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "tagline": "Do these sports-crossed lovers have a chance?",
+    "status": "Returning Series",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "U/A 7+",
+    "first_air_date": "2024-10-03",
+    "networks": [
+      "MBS",
+      "TBS",
+      "CBC",
+      "Tulip Television",
+      "SBC",
+      "BSN",
+      "tys",
+      "NBC",
+      "HBC",
+      "RKK",
+      "i-Television",
+      "SBS",
+      "IBC",
+      "BSS",
+      "MRO",
+      "OBS",
+      "TUF",
+      "RSK",
+      "TUY",
+      "tbc",
+      "RKB",
+      "KUTV",
+      "RBC",
+      "UTY",
+      "RCC",
+      "MRT",
+      "ATV",
+      "MBC"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 37,
+    "channel": "MBS",
+    "episode_run_time": [
+      25
+    ],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 37,
+        "air_date": "2024-10-03",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "243360": {
+    "id": 243360,
+    "type": "tv",
+    "title": "Ludwig",
+    "poster_path": "/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
+    "backdrop_path": "/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
+    "vote_average": 7.77,
+    "vote_count": 178,
+    "overview": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
+    "industry": "world",
+    "popularity": 22.1482,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": {
+      "key": "imTyEPCAbc8",
+      "name": "Ludwig | Trailer - BBC",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Mystery",
+      "Crime",
+      "Drama",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-14",
+    "first_air_date": "2024-09-25",
+    "networks": [
+      "BBC One"
+    ],
+    "number_of_seasons": 2,
+    "number_of_episodes": 12,
+    "channel": "BBC One",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 1,
+        "air_date": "2026-12-26",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 6,
+        "air_date": "2024-09-25",
+        "name": "Series 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 6,
+        "air_date": "2026-08-20",
+        "name": "Series 2"
+      }
+    ],
+    "created_by": [
+      "Mark Brotherhood"
+    ],
+    "providers": [
+      {
+        "name": "BBC Player Amazon Channel",
+        "logo_path": "/w6aF2dlI8dHEnPDn2amIbYG9Jvf.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "BBC Player Amazon Channel",
+        "logo_path": "/w6aF2dlI8dHEnPDn2amIbYG9Jvf.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1890253": {
+    "id": 1890253,
+    "type": "movie",
+    "title": "Perfect Match",
+    "poster_path": "/ejDoRbLwxWXIiRz91ZH1m2nk09E.jpg",
+    "backdrop_path": "/rA2X4VnOH4qHwCxNfCA9RCmFQSe.jpg",
+    "vote_average": 10.0,
+    "vote_count": 2,
+    "overview": "In the near future, an AI matchmaking company pairs two strangers, Kamil and Hania. They have 36 hours to achieve a compatibility score above 80% or lose every memory of each other. Desperate to keep their score up, Kamil relies on AI-generated suggestions, only to make their date even worse.",
+    "industry": "pakistani",
+    "popularity": 0.1829,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Science Fiction",
+      "Comedy",
+      "Romance",
+      "Drama"
+    ],
+    "tagline": "Hit the wrong note",
+    "status": "Released",
+    "production_countries": [
+      "PK"
+    ],
+    "spoken_languages": [
+      "ur",
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-06",
+    "date_kind": "festival",
+    "runtime": 31,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "339439": {
+    "id": 339439,
+    "type": "tv",
+    "title": "Midnight Diner 6",
+    "poster_path": "/Agi1NVPqJLsvgqHxUURXhUrwHFu.jpg",
+    "backdrop_path": "/gjSzBHbV1qZPTvGYEnl5yxKTaZq.jpg",
+    "vote_average": 10.0,
+    "vote_count": 2,
+    "overview": "",
+    "industry": "world",
+    "popularity": 25.7497,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Ended",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "",
+    "first_air_date": "2026-10-21",
+    "networks": [
+      "MBS"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 10,
+    "channel": "MBS",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 10,
+        "air_date": "2026-10-21",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "336821": {
+    "id": 336821,
+    "type": "tv",
+    "title": "Fitoor e Ishq",
+    "poster_path": "/n2L6cQpaPnCxl3QIWMsR5fAIG0V.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "How long can two people remain certain when everyone around them sees things differently?",
+    "industry": "pakistani",
+    "popularity": 0.2216,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "first_air_date": "2026-10-01",
+    "networks": [
+      "HEY Tv"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "HEY Tv",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-10-01",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1691340": {
+    "id": 1691340,
+    "type": "movie",
+    "title": "Happiloop",
+    "poster_path": "/z5pNwPyvqMu2mKhozC3lj4WzQeG.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.8332,
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };

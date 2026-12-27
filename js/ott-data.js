@@ -7048,6 +7048,18 @@ window.FA_OTT = {
     {
       "date": "2026-10-21",
       "date_kind": "release",
+      "id": 339439,
+      "providers": [
+        {
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-10-21",
+      "date_kind": "release",
       "id": 338390,
       "providers": [
         {
@@ -7612,6 +7624,22 @@ window.FA_OTT = {
       "id": 1550500,
       "providers": [],
       "type": "movie"
+    },
+    {
+      "date": "2026-10-04",
+      "date_kind": "release",
+      "id": 283692,
+      "providers": [
+        {
+          "logo_path": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
+          "name": "Crunchyroll"
+        },
+        {
+          "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
+          "name": "Crunchyroll Amazon Channel"
+        }
+      ],
+      "type": "tv"
     },
     {
       "date": "2026-10-02",
@@ -9814,6 +9842,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2025-02-06",
+      "date_kind": "release",
+      "id": 224021,
+      "providers": [
+        {
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2025-01-31",
       "date_kind": "release",
       "id": 1195430,
@@ -9937,6 +9977,30 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2024-10-03",
+      "date_kind": "release",
+      "id": 207347,
+      "providers": [
+        {
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2024-09-25",
+      "date_kind": "release",
+      "id": 243360,
+      "providers": [
+        {
+          "logo_path": "/w6aF2dlI8dHEnPDn2amIbYG9Jvf.png",
+          "name": "BBC Player Amazon Channel"
         }
       ],
       "type": "tv"
