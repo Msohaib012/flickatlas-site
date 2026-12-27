@@ -69,14 +69,6 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "BR",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1866258,
-      "providers": [],
-      "type": "movie"
-    },
-    {
       "country": "US",
       "date": "2026-12-25",
       "date_kind": "digital",
@@ -85,10 +77,10 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
+      "country": "BR",
       "date": "2026-12-25",
       "date_kind": "digital",
-      "id": 1884308,
+      "id": 1866258,
       "providers": [],
       "type": "movie"
     },
@@ -138,6 +130,14 @@ window.FA_OTT = {
       "country": "US",
       "date": "2026-12-25",
       "date_kind": "digital",
+      "id": 1884308,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
       "id": 1883667,
       "providers": [],
       "type": "movie"
@@ -167,18 +167,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
-      "date": "2026-12-25",
-      "date_kind": "digital",
-      "id": 1863473,
-      "providers": [],
-      "type": "movie"
-    },
-    {
       "country": "RU",
       "date": "2026-12-25",
       "date_kind": "digital",
       "id": 1874934,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-25",
+      "date_kind": "digital",
+      "id": 1863473,
       "providers": [],
       "type": "movie"
     },

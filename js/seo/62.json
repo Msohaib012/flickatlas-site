@@ -1,6 +1,6 @@
 {
  "bucket": "62",
- "count": 110,
+ "count": 112,
  "titles": {
   "movie:1000862": {
    "d": "The Good Teacher (2024): Drama/Thriller film. Story: Julien, a young teacher, is wrongfully accused of… See cast and TMDB rating 6.4/10.",
@@ -2416,6 +2416,63 @@
    "t": "The Cutting Edge (1992) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "1992"
   },
+  "movie:1658462": {
+   "d": "Picnic (2027): Family/Romance film. See cast and release date 14 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w500/jLvcCdxrMhi0XS66D7BpXdcguFV.jpg",
+   "industry": "bollywood",
+   "k": "Picnic, Picnic movie, Picnic cast, Picnic story, Picnic box office collection, Picnic budget, Picnic review, Picnic rating, Picnic release date, Picnic Family, Picnic Romance, Indian movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Sandeep Pradeep"
+     },
+     {
+      "@type": "Person",
+      "name": "Indrajith Sukumaran"
+     },
+     {
+      "@type": "Person",
+      "name": "Dileesh Pothan"
+     },
+     {
+      "@type": "Person",
+      "name": "Akshathaa Ajit"
+     },
+     {
+      "@type": "Person",
+      "name": "Reshma Josey"
+     }
+    ],
+    "description": "Picnic (2027): Family/Romance film. See cast and release date 14 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Kiran Josey"
+     }
+    ],
+    "genre": [
+     "Family",
+     "Romance"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/jLvcCdxrMhi0XS66D7BpXdcguFV.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1658462",
+    "name": "Picnic",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-14"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1658462"
+   },
+   "modified": "",
+   "published": "2026-12-27",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Picnic (2027)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 14 January 2027</li><li>Director: Kiran Josey</li><li>Genres: Family, Romance, Comedy</li><li>Original language: Malayalam</li><li>Spoken languages: Malayalam</li><li>Production countries: India</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Sandeep Pradeep</li><li>Indrajith Sukumaran</li><li>Dileesh Pothan</li><li>Akshathaa Ajit</li><li>Reshma Josey</li><li>Sujin Sreedharan</li><li>Vijay Muthu</li><li>Pranav Prabhul</li><li>Uthara Ganga</li><li>Arshad Ali</li></ul>\n</article>",
+   "t": "Picnic (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
+  },
   "movie:1662": {
    "d": "State of Grace (1990): Drama/Crime film. Story: Hell's Kitchen, New York. Terry Noonan returns home… See cast, budget $7M, and TMDB rating 6.9/10.",
    "img": "https://image.tmdb.org/t/p/w780/rQfoRwxlkU8hdUnruoicnCuc4XO.jpg",
@@ -3301,6 +3358,63 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Fabrice Luchini lit Victor Hugo (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 15 December 2026</li><li>Genres: Comedy, Drama</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Curiosity University Amazon Channel</li></ul>\n<h2>Where to watch</h2>\n<ul><li>Streaming on Curiosity University Amazon Channel (US)</li></ul>\n</article>",
    "t": "Fabrice Luchini lit Victor Hugo (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1890962": {
+   "d": "Wally Meeds Dick Tracy (2027): Comedy/Crime film. Story: When a robbery gone wrong ends in the death of Emil… See cast and release date 1 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w780/pMrfu2qw4QSwqVgN45hccEyT09D.jpg",
+   "industry": "world",
+   "k": "Wally Meeds Dick Tracy, Wally Meeds Dick Tracy movie, Wally Meeds Dick Tracy cast, Wally Meeds Dick Tracy story, Wally Meeds Dick Tracy box office collection, Wally Meeds Dick Tracy budget, Wally Meeds Dick Tracy review, Wally Meeds Dick Tracy rating, Wally Meeds Dick Tracy release date, Wally Meeds Dick Tracy Comedy, Wally Meeds Dick Tracy Crime, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Jerry Ferrell"
+     },
+     {
+      "@type": "Person",
+      "name": "Mark McConnell"
+     },
+     {
+      "@type": "Person",
+      "name": "Ben Dietels"
+     },
+     {
+      "@type": "Person",
+      "name": "Sarah Brunner"
+     },
+     {
+      "@type": "Person",
+      "name": "Alex Blair"
+     }
+    ],
+    "description": "Wally Meeds Dick Tracy (2027): Comedy/Crime film. Story: When a robbery gone wrong ends in the death of Emil… See cast and release date 1 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Steve Rudzinski"
+     }
+    ],
+    "duration": "PT60M",
+    "genre": [
+     "Comedy",
+     "Crime"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/pMrfu2qw4QSwqVgN45hccEyT09D.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1890962",
+    "name": "Wally Meeds Dick Tracy",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-01"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1890962"
+   },
+   "modified": "",
+   "published": "2026-12-27",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Wally Meeds Dick Tracy (2027)</h1>\n<p class=\"ssr-lead\">When a robbery gone wrong ends in the death of Emil Trueheart, crime boss Big Boy flees to New York City to evade Dick Tracy. Dick Tracy follows Big Boy to the city where he&#x27;ll have to work together with the cartoonish Wally Griswold and his partner, Rick Baker, to finally bring down Big Boy&#x27;s criminal empire for good.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 January 2027</li><li>Runtime: 60 minutes</li><li>Director: Steve Rudzinski</li><li>Genres: Comedy, Crime</li><li>Tagline: The bell cannot be unrung...</li><li>Original language: English</li><li>Production countries: United States</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jerry Ferrell as Dick Tracy</li><li>Mark McConnell as Big Boy</li><li>Ben Dietels as Rick Baker</li><li>Sarah Brunner as Tess Trueheart</li><li>Alex Blair as Sticky Maxon</li><li>Melanie Celeste as Texie Garcia</li><li>David Dietz as Emil Trueheart</li><li>Andrew Gordon as Pinkie the Stabber</li><li>Sam Hice as Ribs Mocco</li><li>Steve Rudzinski as Wally Griswold</li></ul>\n</article>",
+   "t": "Wally Meeds Dick Tracy (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:194662": {
    "d": "Birdman or (The Unexpected Virtue of Ignorance) (2015): Drama/Comedy film. Story: A fading actor best known for his portrayal of a… See cast and budget $18M.",

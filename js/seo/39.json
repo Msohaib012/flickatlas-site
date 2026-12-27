@@ -1047,7 +1047,7 @@
    "year": "2026"
   },
   "movie:1443139": {
-   "d": "Reality (2026): Family/Drama film. See cast and release date 25 December 2026.",
+   "d": "Reality (2026): Family/Drama film. See cast, TMDB rating 6.0/10, and release date 25 December 2026.",
    "img": "https://image.tmdb.org/t/p/w780/sDTTL36XJvoaMbhFMoJ5n7hXYC4.jpg",
    "industry": "bollywood",
    "k": "Reality, Reality movie, Reality cast, Reality story, Reality box office collection, Reality budget, Reality review, Reality rating, Reality release date, Reality Family, Reality Drama, Indian movies, FlickAtlas",
@@ -1076,7 +1076,14 @@
       "name": "Annapoorna"
      }
     ],
-    "description": "Reality (2026): Family/Drama film. See cast and release date 25 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 6.0,
+     "worstRating": 0
+    },
+    "description": "Reality (2026): Family/Drama film. See cast, TMDB rating 6.0/10, and release date 25 December 2026.",
     "director": [
      {
       "@type": "Person",
@@ -1099,7 +1106,7 @@
    "modified": "",
    "published": "2026-12-16",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Reality (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Director: Kiran Abbavaram</li><li>Genres: Family, Drama</li><li>Original language: Telugu</li><li>Spoken languages: Telugu</li><li>Production countries: India</li></ul>\n<h2>Top cast</h2>\n<ul><li>Kiran Abbavaram</li><li>Sai Kumar</li><li>Rohini</li><li>Ramesh Indira</li><li>Annapoorna</li><li>Devika Bhat as Aalochana</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Reality (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Director: Kiran Abbavaram</li><li>Genres: Family, Drama</li><li>Original language: Telugu</li><li>Spoken languages: Telugu</li><li>Production countries: India</li><li>TMDB rating: 6.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Kiran Abbavaram</li><li>Sai Kumar</li><li>Rohini</li><li>Ramesh Indira</li><li>Annapoorna</li><li>Devika Bhat as Aalochana</li></ul>\n</article>",
    "t": "Reality (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

@@ -39,6 +39,64 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 27 Dec 2026 09:07:34 +0200"
   },
+  "1c1awrp": {
+    "id": "1c1awrp",
+    "type": "news",
+    "headline": "Irish Rugby Star Charlie Willett Announces Split From Husband Alex Holland Through Social Media",
+    "dek": "Irish rugby player Charlie Willett shared her unconventional divorce news on Instagram, capturing millions of views and opening up about the separation.",
+    "entities": {
+      "people": [
+        "Charlie Willett",
+        "Alex Holland"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Charlie Willett",
+      "Alex Holland",
+      "Charlie Willett divorce",
+      "Charlie Willett rugby"
+    ],
+    "images": [
+      {
+        "url": "https://www.usmagazine.com/wp-content/uploads/2026/12/Charlie-Williett-and-Alex-Holland-Divorce.png?crop=0px%2C256px%2C2000px%2C1051px&#038;resize=1200%2C630&#038;quality=86&#038;strip=all",
+        "caption": "Irish Rugby Star Charlie Willett Announces Split From Husband Alex Holland Through Social Media",
+        "source": "US Weekly"
+      }
+    ],
+    "published": "2026-12-27T06:22:28Z"
+  },
+  "1camxeq": {
+    "id": "1camxeq",
+    "type": "news",
+    "headline": "Vishal Dadlani Confirms Exit from Indian Idol 17, Urges Fans to Stop Sending Audition Videos",
+    "dek": "Popular singer and composer Vishal Dadlani has officially announced that he will not return as a judge for Indian Idol 17, redirecting contestants to send their audition clips directly to the network and producers.",
+    "entities": {
+      "people": [
+        "Vishal Dadlani",
+        "Himesh Reshammiya",
+        "Shreya Ghoshal"
+      ],
+      "titles": [
+        "Indian Idol",
+        "Indian Idol 17"
+      ]
+    },
+    "keywords": [
+      "Vishal Dadlani Indian Idol",
+      "Indian Idol 17 judges",
+      "Vishal Dadlani exit Indian Idol",
+      "Sony Entertainment Television Indian Idol"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b30866de4483-vishal-dadlani-272141150-16x9.png",
+        "caption": "Vishal Dadlani Confirms Exit from Indian Idol 17, Urges Fans to Stop Sending Audition Videos",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-27T06:22:28Z"
+  },
   "1gk55px": {
     "id": "1gk55px",
     "type": "news",
@@ -142,6 +200,41 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-27T05:52:34Z"
   },
+  "16190qi": {
+    "id": "16190qi",
+    "type": "news",
+    "headline": "Persona 4 Revival Officially Announced for 2027 Release",
+    "dek": "Atlus and Sega are bringing a classic JRPG back with a complete modernization, scheduled to arrive on multiple platforms early next year.",
+    "entities": {
+      "people": [
+        "Angharad Redden",
+        "Shigenori Soejima"
+      ],
+      "titles": [
+        "Persona 4 Revival",
+        "Persona 4 Golden",
+        "Persona 4",
+        "Cyberpunk 2077",
+        "Final Fantasy 10",
+        "Palworld",
+        "Pokémon"
+      ]
+    },
+    "keywords": [
+      "Persona 4 Revival",
+      "Persona 4 Revival release date",
+      "Atlus Sega Persona 4",
+      "Persona 4 Revival editions"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/playstation-face-button-logo.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Persona 4 Revival Officially Announced for 2027 Release",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 27 Dec 2026 05:30:18 GMT"
+  },
   "17xyit9": {
     "id": "17xyit9",
     "type": "news",
@@ -189,6 +282,34 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 27 Dec 2026 05:05:12 GMT"
+  },
+  "4jtrjz": {
+    "id": "4jtrjz",
+    "type": "news",
+    "headline": "Sony Announces New Transparent Controllers and Console Covers in Prism Collection",
+    "dek": "Sony is expanding its PlayStation 5 accessory lineup with the upcoming Prism Collection, featuring translucent DualSense controllers and colorful console covers arriving in early 2027.",
+    "entities": {
+      "people": [
+        "Tom Wilson"
+      ],
+      "titles": [
+        "PlayStation 5"
+      ]
+    },
+    "keywords": [
+      "PlayStation 5 Prism Collection",
+      "transparent DualSense controllers",
+      "Sony PlayStation hardware February 2027",
+      "PS5 Flare Orange Emerald Green Graphite Grey"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/ps5-hardware-reveal-trailer-2-20-screenshot.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Sony Announces New Transparent Controllers and Console Covers in Prism Collection",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 27 Dec 2026 05:00:18 GMT"
   },
   "1m6glt6": {
     "id": "1m6glt6",
@@ -4884,179 +5005,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-26T00:52:06Z"
   },
-  "58gt2x": {
-    "id": "58gt2x",
-    "type": "news",
-    "headline": "Anything But Ghosts Trailer Released: Curry Barker Returns With New Horror-Comedy",
-    "dek": "Focus Features and Blumhouse have dropped the official trailer for Anything But Ghosts, the upcoming horror-comedy directed by Curry Barker, slated for a theatrical release on May 7, 2027.",
-    "entities": {
-      "people": [
-        "Curry Barker",
-        "Cooper Tomlinson",
-        "Violet McGraw",
-        "Chris Reinacher",
-        "David Harbour",
-        "Matthew Lillard",
-        "Bryce Dallas Howard",
-        "Aaron Paul",
-        "Taylor Clemons",
-        "Rock Burwell",
-        "Jason Blum",
-        "Roy Lee",
-        "Steven Schneider",
-        "Adam Hendricks",
-        "Greg Gilreath",
-        "Ian"
-      ],
-      "titles": [
-        "Anything But Ghosts",
-        "Obsession",
-        "That’s a Bad Idea"
-      ]
-    },
-    "keywords": [
-      "Anything But Ghosts trailer",
-      "Curry Barker Anything But Ghosts",
-      "Obsession director Curry Barker",
-      "Anything But Ghosts release date"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/25/10874-anything-but-ghosts.png",
-        "caption": "Anything But Ghosts Trailer Released: Curry Barker Returns With New Horror-Comedy",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-26T00:52:06Z"
-  },
-  "1gwc1wm": {
-    "id": "1gwc1wm",
-    "type": "news",
-    "headline": "Paul Mescal and Sister Nell Share Holiday Duet on TikTok",
-    "dek": "Oscar-nominated actor Paul Mescal displayed his musical abilities by accompanying his sister Nell on the piano for a Christmas duet.",
-    "entities": {
-      "people": [
-        "Paul Mescal",
-        "Nell Mescal",
-        "Harris Dickinson",
-        "Joseph Quinn",
-        "Barry Keoghan",
-        "Paul McCartney",
-        "Franklin Shepard",
-        "Ben Platt",
-        "Beanie Feldstein",
-        "Jonathan Groff"
-      ],
-      "titles": [
-        "Have Yourself a Merry Little Christmas",
-        "The Phantom of the Opera",
-        "The Beatles",
-        "Merrily We Roll Along"
-      ]
-    },
-    "keywords": [
-      "Paul Mescal",
-      "Nell Mescal",
-      "The Beatles",
-      "Merrily We Roll Along"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/paul-song.jpg",
-        "caption": "Paul Mescal and Sister Nell Share Holiday Duet on TikTok",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 00:49:56 +0000"
-  },
-  "1cf8ycg": {
-    "id": "1cf8ycg",
-    "type": "news",
-    "headline": "Mystery Actor Playing Voldemort in the First Episode of the 'Harry Potter' Series Finally Revealed",
-    "dek": "While the main actor for Lord Voldemort in HBO's upcoming 'Harry Potter' television adaptation remains unannounced, the performer behind the mysterious dark figure in the premiere has been unmasked.",
-    "entities": {
-      "people": [
-        "Ashley Bagley",
-        "James Potter",
-        "Lily Potter",
-        "Harry Potter",
-        "Sacha Baron Cohen",
-        "Rosamund Pike"
-      ],
-      "titles": [
-        "Harry Potter",
-        "Undercover Billionaire's Accidental Bride",
-        "How to Handle Ex's Wild Uncle",
-        "How the Maid Sparked the Blind CEO's Heart",
-        "Ladies First"
-      ]
-    },
-    "keywords": [
-      "Harry Potter TV show",
-      "Ashley Bagley Voldemort",
-      "Harry Potter HBO series",
-      "Dark Figure Harry Potter actor"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/voldemort-actor.jpg",
-        "caption": "Mystery Actor Playing Voldemort in the First Episode of the 'Harry Potter' Series Finally Revealed",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 00:49:43 +0000"
-  },
-  "sy9cqd": {
-    "id": "sy9cqd",
-    "type": "news",
-    "headline": "Marvel Directors Explain the Surprising Multiverse Return of an MCU Icon in 'Avengers: Doomsday'",
-    "dek": "Anthony and Joe Russo have broken their silence regarding the controversial post-credits reveal involving Robert Downey Jr. and a familiar face.",
-    "entities": {
-      "people": [
-        "Quinton O'Connor",
-        "Robert Downey Jr.",
-        "Tony Stark",
-        "Anthony Russo",
-        "Joe Russo",
-        "Thor",
-        "Stephen McFeely",
-        "Michael Waldron",
-        "Kevin Feige",
-        "Louis D'Esposito",
-        "Jonathan Schwartz",
-        "Pedro Pascal",
-        "Chris Hemsworth",
-        "Vanessa Kirby"
-      ],
-      "titles": [
-        "Avengers: Secret Wars",
-        "Avengers: Doomsday",
-        "Avengers: Endgame",
-        "Iron Man",
-        "Spider-Man: Brand New Day",
-        "Fantastic Four",
-        "Black Panther",
-        "Thor",
-        "X-Men",
-        "The Avengers"
-      ]
-    },
-    "keywords": [
-      "Avengers: Doomsday",
-      "Avengers: Secret Wars",
-      "Robert Downey Jr.",
-      "Tony Stark",
-      "Anthony and Joe Russo"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/latverian-witches-avengers-doomsday.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Marvel Directors Explain the Surprising Multiverse Return of an MCU Icon in 'Avengers: Doomsday'",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 00:00:16 GMT"
-  },
   "dtl985": {
     "id": "dtl985",
     "type": "news",
@@ -5249,79 +5197,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-24T15:00:25Z"
   },
-  "3pxa5k": {
-    "id": "3pxa5k",
-    "type": "news",
-    "headline": "Jenna Ortega's 'Nasty' Secures September 2027 Release Date Following Title Dispute With Jennifer Aniston's 'Naughty'",
-    "dek": "Warner Bros. and Universal Pictures resolve a months-long naming standoff between two LuckyChap-produced films by shifting the psychological sports drama Nasty to September 2027.",
-    "entities": {
-      "people": [
-        "Jenna Ortega",
-        "Jennifer Aniston",
-        "Margot Robbie",
-        "Mary Bronstein",
-        "Rose Byrne",
-        "Isabella Jarosz",
-        "Justin Long",
-        "Tom Ackerley",
-        "Bronte Payne",
-        "Morgan Begg",
-        "Olivia Wilde",
-        "Jimmy Warden",
-        "Peter Dinklage",
-        "Chase Sui Wonders",
-        "Regina Hall",
-        "Ike Barinholtz",
-        "Samara Weaving",
-        "Jamie Demetriou",
-        "Dexter Sol Ansell",
-        "Kate Berlant",
-        "John Early",
-        "Kate O'Flynn",
-        "Saikat Nandy"
-      ],
-      "titles": [
-        "Nasty",
-        "Naughty",
-        "If I Had Legs I’d Kick You",
-        "Cocaine Bear",
-        "Wednesday",
-        "Scream",
-        "The Gallerist",
-        "Lily May B",
-        "The Morning Show",
-        "South Park",
-        "One Piece",
-        "Frisco King",
-        "A Kingfisher Christmas",
-        "Home Alone",
-        "Avengers: Doomsday",
-        "Kingdom Hearts 4",
-        "Germany's Got Talent",
-        "Nocturne",
-        "Werwulf",
-        "Sasaki and Peeps",
-        "Disney Twisted-Wonderland Savanaclaw",
-        "Dandivine",
-        "The Detective Is Already Dead"
-      ]
-    },
-    "keywords": [
-      "Jenna Ortega Nasty",
-      "Jennifer Aniston Naughty",
-      "Nasty release date",
-      "Naughty release date",
-      "LuckyChap films title dispute"
-    ],
-    "images": [
-      {
-        "url": "https://vviptimes.com/wp-content/uploads/2026/12/nexus-image_49kb-13.webp",
-        "caption": "Jenna Ortega's 'Nasty' Secures September 2027 Release Date Following Title Dispute With Jennifer Aniston's 'Naughty'",
-        "source": "VVIP Times"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 14:07:19 +0000"
-  },
   "13qkz8v": {
     "id": "13qkz8v",
     "type": "news",
@@ -5491,50 +5366,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-22T15:00:18Z"
-  },
-  "1u11bjk": {
-    "id": "1u11bjk",
-    "type": "news",
-    "headline": "Jennifer Aniston Concludes Filming on Olivia Wilde's Festive Comedy Naughty",
-    "dek": "The Hollywood star has officially finished shooting the holiday caper in London, describing the project as an eccentric and thrilling seasonal adventure ahead of its late 2027 theatrical release.",
-    "entities": {
-      "people": [
-        "Jennifer Aniston",
-        "Olivia Wilde",
-        "Peter Dinklage",
-        "Jimmy Warden",
-        "Margot Robbie",
-        "Tom Ackerley",
-        "Chase Sui Wonders",
-        "Regina Hall",
-        "Ike Barinholtz",
-        "Samara Weaving",
-        "Kate Berlant",
-        "John Early",
-        "Kate O'Flynn",
-        "Jamie Demetriou",
-        "Dexter Sol Ansell"
-      ],
-      "titles": [
-        "Naughty",
-        "Cocaine Bear",
-        "The Invite"
-      ]
-    },
-    "keywords": [
-      "Jennifer Aniston Naughty",
-      "Olivia Wilde film Naughty",
-      "Peter Dinklage Santa Claus movie",
-      "Naughty release date 2027"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/jennifer-aniston-wraps-olivia-wilde-s-naughty-calls-it-a-wild-and-wacky1797942949.jpg",
-        "caption": "Jennifer Aniston Concludes Filming on Olivia Wilde's Festive Comedy Naughty",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-22T18:07:08+05:30"
   },
   "c9222i": {
     "id": "c9222i",

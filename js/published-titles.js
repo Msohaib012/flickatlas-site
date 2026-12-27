@@ -76751,11 +76751,11 @@ window.FA_PUBLISHED = {
     "title": "Harry Potter",
     "poster_path": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
     "backdrop_path": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-    "vote_average": 7.485,
-    "vote_count": 130,
+    "vote_average": 7.66,
+    "vote_count": 241,
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "industry": "world",
-    "popularity": 519.2916,
+    "popularity": 598.3824,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -80510,12 +80510,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Irandu Vaanam",
     "poster_path": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
-    "backdrop_path": "/Auyo7QrmLhxcSKdDgzUeVJFsTHb.jpg",
+    "backdrop_path": "/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
     "industry": "bollywood",
-    "popularity": 12.7744,
+    "popularity": 34.5252,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -102493,7 +102493,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "bollywood",
-    "popularity": 2.0888,
+    "popularity": 1.9149,
     "original_language": "te",
     "origin_country": [
       "IN"
@@ -102532,11 +102532,11 @@ window.FA_PUBLISHED = {
     "title": "Reality",
     "poster_path": "/1VrFikUySGShzuUauSqn3Y2yNQK.jpg",
     "backdrop_path": "/sDTTL36XJvoaMbhFMoJ5n7hXYC4.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 6.0,
+    "vote_count": 1,
     "overview": "",
     "industry": "bollywood",
-    "popularity": 3.2897,
+    "popularity": 4.6039,
     "original_language": "te",
     "origin_country": [
       "IN"
@@ -102578,7 +102578,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Dibyojyoti Dutta stars opposite Divyani Mondal.",
     "industry": "bollywood",
-    "popularity": 1.1494,
+    "popularity": 1.0485,
     "original_language": "bn",
     "origin_country": [
       "IN"
@@ -104685,7 +104685,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two divine warriors in Devaloka become rivals for Avira, the guardian of a secret universe protecting the gods' most powerful weapons. Unable to choose between them, Avira seeks Lord Shiva's judgment. He sends both warriors to Earth as ordinary humans, where they must prove their worth through courage, wisdom, and character. Their journey through mortal life forms the heart of this extraordinary divine quest.",
     "industry": "bollywood",
-    "popularity": 0.6155,
+    "popularity": 0.6706,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -104726,7 +104726,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Nearly the same, but it looks quite different.",
     "industry": "world",
-    "popularity": 0.4922,
+    "popularity": 0.3242,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -104802,7 +104802,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The film is based on Rabindranath Tagore's novel Dui Bon which was first published in 1933 and is among one of Tagore's last three works.",
     "industry": "bollywood",
-    "popularity": 0.3262,
+    "popularity": 0.282,
     "original_language": "bn",
     "origin_country": [],
     "trailer": null,
@@ -104880,7 +104880,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A detective thriller based on Rajarshi Das Bhowmik's story Kalapaanir Disha.",
     "industry": "bollywood",
-    "popularity": 0.484,
+    "popularity": 0.4559,
     "original_language": "bn",
     "origin_country": [
       "IN"
@@ -104921,7 +104921,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Dutch Rattlesnake is on the run, worth $1,000 in 1871. Levi Brooks and Marshall Buckingham are both after the bounty. They have to learn to work together again to take down the outlaw or they both could die at the fangs of the rattlesnake shooter.",
     "industry": "world",
-    "popularity": 0.2967,
+    "popularity": 0.3105,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -104961,7 +104961,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A portrait of Jack Wyndham, a Kitchener-based jazz pianist who recently got diagnosed with arthritis.",
     "industry": "world",
-    "popularity": 0.3893,
+    "popularity": 0.4453,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -105003,7 +105003,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "As four jurors deliberate the fate of a man accused of murder, a lone dissenting voice challenges the others, igniting a confrontation between moral conviction and reasonable doubt.",
     "industry": "world",
-    "popularity": 1.1839,
+    "popularity": 1.0419,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -105051,7 +105051,7 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "The Dootle Dots Movie",
     "poster_path": "/ifchWnDtuy1jzyMuCVYDzCFYqrb.jpg",
-    "backdrop_path": "/2ApzolnjNQzM76dccTNxFzxpE3W.jpg",
+    "backdrop_path": "/mLTCfAp47empZxo2f3cwksgyEJP.jpg",
     "vote_average": 10.0,
     "vote_count": 1,
     "overview": "Featuring Hollywood stars such as Joe Estevez and Mork Prok, the Dootle Dots movie brings to life your favorite characters Sam, Mel, Cloud and... Baxter!",
@@ -105098,7 +105098,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Faust is about a disillusioned scholar who makes a pact with the devil in exchange for worldly experience and youthful passion.",
     "industry": "world",
-    "popularity": 0.442,
+    "popularity": 0.6049,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -105137,7 +105137,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Kadoya Tsukasa/Kamen Rider Decade travels through the worlds of various Kamen Riders, helping them with their difficulties.",
     "industry": "world",
-    "popularity": 0.1313,
+    "popularity": 0.1988,
     "original_language": "ru",
     "origin_country": [
       "US"
@@ -105220,7 +105220,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "As Pepito prepares Noche Buena, a simple question lingers through Christmas Eve.",
     "industry": "world",
-    "popularity": 2.1188,
+    "popularity": 2.1658,
     "original_language": "tl",
     "origin_country": [
       "PH"
@@ -105257,7 +105257,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.5544,
+    "popularity": 0.5254,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -105299,7 +105299,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two girls return from a late-night trip to the store where they're met by an unsettling man.",
     "industry": "world",
-    "popularity": 0.236,
+    "popularity": 0.168,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -105336,7 +105336,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.5076,
+    "popularity": 0.5354,
     "original_language": "de",
     "origin_country": [
       "DE"
@@ -105377,7 +105377,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A memoir dedicated to the grandma of the traveller, who just arrived at El Salvador for her.",
     "industry": "world",
-    "popularity": 0.2548,
+    "popularity": 0.1991,
     "original_language": "en",
     "origin_country": [
       "CA",
@@ -105420,7 +105420,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1052,
+    "popularity": 0.1662,
     "original_language": "es",
     "origin_country": [
       "CL"
@@ -105763,7 +105763,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "On Christmas Eve, two Hitmen with contrasting personalities told to meet up by their mutual boss for a mysterious mission, but as they wait in tense anticipation, their guarded secrets and unspoken conflicts starts to unravel.",
     "industry": "bollywood",
-    "popularity": 0.5701,
+    "popularity": 0.5584,
     "original_language": "en",
     "origin_country": [
       "IN"
@@ -105804,7 +105804,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.9538,
+    "popularity": 0.97,
     "original_language": "pl",
     "origin_country": [
       "PL"
@@ -106464,10 +106464,10 @@ window.FA_PUBLISHED = {
     "id": 1885895,
     "type": "movie",
     "title": "La Ch'tite Soirée",
-    "poster_path": "/wjcX2qdQPCVvE8FXF2qopuRDdYM.jpg",
+    "poster_path": "/nwQtN7VtOS4pcgemIpLHvCb6TCz.jpg",
     "backdrop_path": "/npMnX12sqa56gZ7GDVvZgjsZ0Rp.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 6.0,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
     "popularity": 0.9336,
@@ -106618,7 +106618,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Guerra de Titanes 2026 is a professional wrestling event produced by Lucha Libre AAA Worldwide. It takes place on December 19, 2026, at Arena Guadalajara in Guadalajara, Mexico.",
     "industry": "world",
-    "popularity": 0.5738,
+    "popularity": 0.7342,
     "original_language": "es",
     "origin_country": [
       "MX"
@@ -106771,7 +106771,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A romantic drama thriller about Ayaan who is frustrated by his constant arguments with his partner Amira. He discovers a mysterious pamphlet promising to fulfil any wish. Upon accepting the offer, he awakens to find that both Ayaan and Amira have shockingly lost all ability to communicate leaving them only with each other to resolve their differences.",
     "industry": "bollywood",
-    "popularity": 0.2957,
+    "popularity": 0.3318,
     "original_language": "hi",
     "origin_country": [
       "IN"
@@ -106894,13 +106894,13 @@ window.FA_PUBLISHED = {
     "id": 1843733,
     "type": "movie",
     "title": "The Trust",
-    "poster_path": "/bzGJOec0N0Qdi00Cni6qulndMMm.jpg",
-    "backdrop_path": "/aWMl2Rg6CSirhiEHpL4knp6gJAk.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "poster_path": "/bBRNwSaXHGV52oL0JmRvF7HIAQ8.jpg",
+    "backdrop_path": "/eQpylC8lxR9SRUcW053DrS42T3X.jpg",
+    "vote_average": 7.0,
+    "vote_count": 1,
     "overview": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his.",
     "industry": "world",
-    "popularity": 1.6271,
+    "popularity": 9.6568,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -106926,7 +106926,8 @@ window.FA_PUBLISHED = {
       "GB"
     ],
     "spoken_languages": [
-      "en"
+      "en",
+      "pt"
     ],
     "certification": "PG",
     "release_date": "2026-12-26",
@@ -107070,7 +107071,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Spanning decades, cultures, and quiet family secrets, Sunnyside is an intimate documentary portrait of Nicholas, a second-generation Greek-American reflecting on a lifetime of memory, identity, and profound transformation. From a cramped childhood bedroom in Sunnyside, Queens, to summers at a Long Island bungalow, the film explores the contrast between a rigid city upbringing and the fleeting freedom of youth. As Nicholas tells stories of his own path—architectural journeys in Paris, coming to terms with his identity in 1970s New York, and finding true partnership—he uncovers unspoken truths about his family's immigrant sacrifices and long-buried grief. Now the sole survivor of his family of seven, Nicholas preserves their fragile legacy, offering a deeply poignant meditation on what it means to hold the key to a forgotten past.",
     "industry": "world",
-    "popularity": 0.5981,
+    "popularity": 0.7136,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -107152,7 +107153,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Set in early 1900s China, this film follows young Mao Zedong, Cai Hesen, Xiang Jingyu, and Yang Kaihui as they study at Hunan First Normal School. It captures their quest for knowledge, purpose, and a revolutionary path to save the country.",
     "industry": "world",
-    "popularity": 0.8762,
+    "popularity": 1.1275,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -107959,7 +107960,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A struggling actor, Nikhil Dagga , 31 stands at the brink of surrender. Broke and beaten down, he retreats to a claustrophobic Mumbai apartment where intrusive neighbors and mounting debts test his resolve. When his final chance at redemption collapses, one desperate, late-night performance becomes an unexpected act of rebellion.",
     "industry": "bollywood",
-    "popularity": 1.606,
+    "popularity": 2.3501,
     "original_language": "hi",
     "origin_country": [
       "US"
@@ -107976,7 +107977,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -107997,12 +107998,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Casse-Noisette ou le Royaume de la nuit",
     "poster_path": "/eA0K5IZsetDK7v5w7pXrg45Sf8w.jpg",
-    "backdrop_path": "/wQrReQfoUiUvAUly0Am3V7Fax8M.jpg",
+    "backdrop_path": "/4s71gA91SyTkFmTWf4CyhiaJNQt.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0,
+    "popularity": 0.5416,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -108020,7 +108021,7 @@ window.FA_PUBLISHED = {
       "Family"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -108154,7 +108155,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0454,
+    "popularity": 0.266,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -108169,7 +108170,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -108231,7 +108232,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The loneliest man in the world goes through increasingly desperate lengths to make a single human connection.",
     "industry": "world",
-    "popularity": 0.097,
+    "popularity": 0.1511,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -108248,7 +108249,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "LET HIM IN.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -108312,7 +108313,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Documentary filmmaker and comedian Alex Novell spends a year impersonating Michael Jackson to confront his fear of mediocrity and, hopefully, find community and friendship",
     "industry": "world",
-    "popularity": 0.1865,
+    "popularity": 0.3792,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -108330,7 +108331,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "A masterclass in Mediocrity",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -108350,7 +108351,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A struggling actor reveals his extreme new strategy to go viral on all social media with disturbing results.",
     "industry": "world",
-    "popularity": 0.295,
+    "popularity": 0.8122,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -108387,7 +108388,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A wonderful story about a blue spix discovering a Norwegian Discord Community of one of their favorite shows on YouTube, who is attempting to get the theatrical run in their country.",
     "industry": "world",
-    "popularity": 0.172,
+    "popularity": 0.035,
     "original_language": "no",
     "origin_country": [
       "NO"
@@ -108409,14 +108410,13 @@ window.FA_PUBLISHED = {
     "tagline": "I APPEAR ONCE A YEAR, CHERISH THE MOMENT",
     "status": "In Production",
     "production_countries": [
-      "NO",
-      "MC"
+      "NO"
     ],
     "spoken_languages": [
       "no"
     ],
     "certification": "12",
-    "release_date": "2026-12-27",
+    "release_date": "2027-04-27",
     "date_kind": "release",
     "runtime": 25,
     "providers": [],
@@ -108432,7 +108432,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Seven years after his debut, Kamen Rider Shinobi returns with his final episode!",
     "industry": "world",
-    "popularity": 4.0316,
+    "popularity": 3.495,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -108450,7 +108450,7 @@ window.FA_PUBLISHED = {
       "Adventure"
     ],
     "tagline": "Cut through destiny. The Saint power awakens here!",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "JP"
     ],
@@ -108474,7 +108474,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Rob, a 75-year-old man with severe OCD, is suddenly confronted with a horrifying and seemingly lethal fear unlike anything he has ever experienced.",
     "industry": "world",
-    "popularity": 0.4064,
+    "popularity": 0.7127,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -108493,7 +108493,7 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "There is such a thing as a silent wave.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en",
@@ -108516,7 +108516,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An upcoming indie horror film based on Dr. Seuss ' The Cat in the Hat.",
     "industry": "world",
-    "popularity": 0.0919,
+    "popularity": 0.1645,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -108533,7 +108533,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -108555,7 +108555,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A film about the wild environment of Carlos Paz experienced by a group of gilasos.",
     "industry": "world",
-    "popularity": 0.005,
+    "popularity": 0.1162,
     "original_language": "es",
     "origin_country": [
       "AR"
@@ -108573,7 +108573,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "Carlos Paz",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "AR"
     ],
@@ -108597,7 +108597,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A routine elevator ride becomes a battlefield when Maya Uche, a Black activist, and Brett Kiminski, a white conservative, are trapped together between floors. With nowhere to run, their assumptions, anger, and buried grief rise to the surface, forcing both strangers to face the truth behind their politics — and the pain that made them who they are.",
     "industry": "world",
-    "popularity": 0.1525,
+    "popularity": 0.4224,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -108614,7 +108614,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "One elevator. Two wounds. No easy way out.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -108636,7 +108636,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "1977 becomes a turbulent year in Sweden. Punk arrives in full force as Sex Pistols perform across the country, while the Tuve landslide in Gothenburg becomes one of the year's biggest news stories. In Umeå, activists protest a planned school construction project by occupying a small woodland area in Ålidhem. At the same time, the travelling theatre production We Are Thousands (Vi äro tusenden) draws audiences around Sweden, and police foil a kidnapping plot targeting Anna-Greta Leijon.",
     "industry": "world",
-    "popularity": 0.2953,
+    "popularity": 0.3675,
     "original_language": "sv",
     "origin_country": [
       "SE"
@@ -108653,7 +108653,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "SE"
     ],
@@ -108677,7 +108677,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After locking eyes with a striking stranger in an art museum, a disillusioned romantic spots her everywhere he goes across the city, driving him to finally break the silence before she vanishes into the crowd forever.",
     "industry": "world",
-    "popularity": 0.3523,
+    "popularity": 0.2244,
     "original_language": "ar",
     "origin_country": [
       "EG"
@@ -108695,7 +108695,7 @@ window.FA_PUBLISHED = {
       "Romance"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "EG"
     ],
@@ -117448,6 +117448,435 @@ window.FA_PUBLISHED = {
     ],
     "certification": "",
     "release_date": "2027-01-09",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1870670": {
+    "id": 1870670,
+    "type": "movie",
+    "title": "Gorilla Tag Waised",
+    "poster_path": "/2My6XvcWoCmzblvDR2upwjJgBWe.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.9899,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-03",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1673132": {
+    "id": 1673132,
+    "type": "movie",
+    "title": "The Prisoner",
+    "poster_path": "/rI0lYKaBREn8jORCKeodXU0RIxX.jpg",
+    "backdrop_path": "/pw6YuttjXQm1C8fGL9pW9aMZXtD.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Locked in a room with nothing but memories of a tragic love, a man ventures through nostalgia, madness, and despair, until a surreal encounter with a mysterious stranger changes everything.",
+    "industry": "world",
+    "popularity": 2.1738,
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 440000,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Music"
+    ],
+    "tagline": "A man is trapped in a room. He is going crazy. ⊙",
+    "status": "Released",
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "en",
+      "ru"
+    ],
+    "certification": "",
+    "release_date": "2026-12-26",
+    "date_kind": "release",
+    "runtime": 53,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "337989": {
+    "id": 337989,
+    "type": "tv",
+    "title": "Absolute Resonance",
+    "poster_path": "/4H7El1JjoEaLY3YfmZI2BLcd3eW.jpg",
+    "backdrop_path": "/qrSWJ6h9zoAtsodFVe6L0Ex34AD.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Born with a Blank Aspect that leaves his cultivation stagnant, Li Luo uses a secret treasure left by his missing parents to obtain the Water-Light Aspect. But the power comes at the cost of his lifespan, leaving him five years to reach the Marquis Realm.",
+    "industry": "world",
+    "popularity": 1.2608,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-27",
+    "networks": [
+      "iQiyi"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 36,
+    "channel": "iQiyi",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 36,
+        "air_date": "2026-12-27",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1792017": {
+    "id": 1792017,
+    "type": "movie",
+    "title": "Rosamunde Pilcher: Für immer verborgen in Merren Cove",
+    "poster_path": "/vCbF5leGHfrPut4XphhDWlWFmJJ.jpg",
+    "backdrop_path": "/pVBam22YdI0DWbTODZ6OsN11g46.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Literary scholar Holly Penrose is commissioned to catalog the library of the recently deceased cult author Douglas Tregarris, who wrote Holly’s all-time favorite book. But then she makes a sensational discovery: The original manuscript of the famous novel reveals a shocking, previously secret truth.",
+    "industry": "world",
+    "popularity": 1.7485,
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "TV Movie",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "DE"
+    ],
+    "spoken_languages": [
+      "de"
+    ],
+    "certification": "",
+    "release_date": "2027-01-03",
+    "date_kind": "release",
+    "runtime": 90,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1890962": {
+    "id": 1890962,
+    "type": "movie",
+    "title": "Wally Meeds Dick Tracy",
+    "poster_path": "/l3R4YtVUPgoluAvxcs6umP5CaGt.jpg",
+    "backdrop_path": "/pMrfu2qw4QSwqVgN45hccEyT09D.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When a robbery gone wrong ends in the death of Emil Trueheart, crime boss Big Boy flees to New York City to evade Dick Tracy. Dick Tracy follows Big Boy to the city where he'll have to work together with the cartoonish Wally Griswold and his partner, Rick Baker, to finally bring down Big Boy's criminal empire for good.",
+    "industry": "world",
+    "popularity": 0.0388,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "tagline": "The bell cannot be unrung...",
+    "status": "In Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 60,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1890787": {
+    "id": 1890787,
+    "type": "movie",
+    "title": "Madanika",
+    "poster_path": "/a4X6ERnODyI6Y9dSASvRvAiLewY.jpg",
+    "backdrop_path": "/7mO3kbnbZ9Vkr4b4FCORE2ToSe0.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.1553,
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1563585": {
+    "id": 1563585,
+    "type": "movie",
+    "title": "Purushan",
+    "poster_path": "/px4pGQJvD67ZEUAyp9xxxkVGFkQ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 1.3208,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "",
+    "release_date": "2027-01-14",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1658462": {
+    "id": 1658462,
+    "type": "movie",
+    "title": "Picnic",
+    "poster_path": "/jLvcCdxrMhi0XS66D7BpXdcguFV.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 1.2173,
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Family",
+      "Romance",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "certification": "",
+    "release_date": "2027-01-14",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1518104": {
+    "id": 1518104,
+    "type": "movie",
+    "title": "Pocket Novel",
+    "poster_path": "/8E9HiaM2NwGbe8ikOSm5Z0yrc28.jpg",
+    "backdrop_path": "/2LUNpWVfT0XgOKN9FW7nqxh0ueE.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 1.1957,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "",
+    "release_date": "2027-01-14",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1555799": {
+    "id": 1555799,
+    "type": "movie",
+    "title": "Family Pack",
+    "poster_path": "/5rVJrUFlhshTbZ3u4o40tfacvqC.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.8853,
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-27",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "certification": "",
+    "release_date": "2027-01-14",
     "date_kind": "release",
     "runtime": 0,
     "providers": [],

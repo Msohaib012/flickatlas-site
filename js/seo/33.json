@@ -2407,8 +2407,8 @@
    "year": "2026"
   },
   "movie:1843733": {
-   "d": "The Trust (2026): Documentary film. Story: Sir Idris Elba joins forces with His Majesty King… See cast and release date 26 December 2026.",
-   "img": "https://image.tmdb.org/t/p/w780/aWMl2Rg6CSirhiEHpL4knp6gJAk.jpg",
+   "d": "The Trust (2026): Documentary film. Story: Sir Idris Elba joins forces with His Majesty King… See cast, TMDB rating 7.0/10, and release date 26 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/eQpylC8lxR9SRUcW053DrS42T3X.jpg",
    "industry": "world",
    "k": "The Trust, The Trust movie, The Trust cast, The Trust story, The Trust box office collection, The Trust budget, The Trust review, The Trust rating, The Trust release date, The Trust trailer, The Trust Documentary, international movies, FlickAtlas",
    "ld": {
@@ -2420,12 +2420,19 @@
       "name": "Idris Elba"
      }
     ],
-    "description": "The Trust (2026): Documentary film. Story: Sir Idris Elba joins forces with His Majesty King… See cast and release date 26 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 7.0,
+     "worstRating": 0
+    },
+    "description": "The Trust (2026): Documentary film. Story: Sir Idris Elba joins forces with His Majesty King… See cast, TMDB rating 7.0/10, and release date 26 December 2026.",
     "duration": "PT67M",
     "genre": [
      "Documentary"
     ],
-    "image": "https://image.tmdb.org/t/p/w780/aWMl2Rg6CSirhiEHpL4knp6gJAk.jpg",
+    "image": "https://image.tmdb.org/t/p/w780/eQpylC8lxR9SRUcW053DrS42T3X.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1843733",
     "name": "The Trust",
     "releasedEvent": {
@@ -2436,7 +2443,7 @@
    },
    "modified": "",
    "published": "2026-12-19",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>The Trust (2026)</h1>\n<p class=\"ssr-lead\">Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 26 December 2026</li><li>Runtime: 67 minutes</li><li>Genres: Documentary</li><li>Certification: PG</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United Kingdom</li><li>Official trailer: The Trust | Official Trailer | Netflix</li></ul>\n<h2>Top cast</h2>\n<ul><li>Idris Elba</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Trust (2026)</h1>\n<p class=\"ssr-lead\">Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 26 December 2026</li><li>Runtime: 67 minutes</li><li>Genres: Documentary</li><li>Certification: PG</li><li>Original language: English</li><li>Spoken languages: English, PT</li><li>Production countries: United Kingdom</li><li>Official trailer: The Trust | Official Trailer | Netflix</li><li>TMDB rating: 7.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Idris Elba</li></ul>\n</article>",
    "t": "The Trust (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
