@@ -49,19 +49,19 @@
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollybourse_boxoffice": {
-   "last_attempt_at": "2026-12-27T13:01:23Z",
-   "last_run": "2026-12-27T13:01:23Z",
+   "last_attempt_at": "2026-12-27T19:05:15Z",
+   "last_run": "2026-12-27T19:05:15Z",
    "last_status": "failed",
    "last_success": "2026-12-14T18:03:38Z",
-   "consecutive_failures": 46,
+   "consecutive_failures": 47,
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "filmibeat_boxoffice": {
-   "last_attempt_at": "2026-12-27T13:01:24Z",
-   "last_run": "2026-12-27T13:01:24Z",
+   "last_attempt_at": "2026-12-27T19:05:16Z",
+   "last_run": "2026-12-27T19:05:16Z",
    "last_status": "failed",
    "last_success": "2026-11-12T06:55:58Z",
-   "consecutive_failures": 164,
+   "consecutive_failures": 165,
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollywoodhungama_boxoffice": {
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-27T18:54:32Z"
+ "updated_at": "2026-12-27T19:05:16Z"
 }

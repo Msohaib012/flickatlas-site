@@ -6812,7 +6812,7 @@ window.FA_DAYWISE = {
     {
       "date": "2026-12-27",
       "day": "Day 4",
-      "collection": 3087163
+      "collection": 3849974
     }
   ],
   "1494621": [

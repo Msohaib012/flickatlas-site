@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-26T20:52:39Z",
-    "run_id": "52006821311",
-    "status": "success",
-    "checked": {
-     "candidates": 247,
-     "detail": "RSS/Atom items across 137 sources; 9 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "5 Most Expensive Marvel Villain Costumes Of All Time – From Green Goblin To Doctor Doom!",
-      "Tiku Talsania recalls Rishi Kapoor's wild casino night: 'He fell asleep on the table'",
-      "I Asked Yellowjackets’ Callie About Her Reaction To THAT Big Reveal",
-      "I Didn’t Expect Kevin Bacon’s Story About Clint Eastwood Telling Him To Flub A Line To Have Such A Sweet Ending",
-      "Kit Harington Is Aware He’ll Always Be Known For Game Of Thrones. Why He Embraces It Now",
-      "A TV Network Is Under Fire For Allegedly Inserting AI Ad Into Jim Carrey’s Grinch Movie",
-      "I Thought John Malkovich Was A Made Up Person Until I Watched Con Air",
-      "The 10 Best New Wave Albums of All Time, Ranked",
-      "‘Interstellar’ Meets ‘Annihilation’ in HBO Max’s 12-Episode Sci-Fi Masterpiece",
-      "Margot Robbie’s (Very) R-Rated Remake of a Romantic Classic Is One of 2026's Most Popular Movies",
-      "Scarlett Johansson’s (Very) R-Rated Sci-Fi Thriller Officially Hits Free Streaming",
-      "Alan Ritchson’s Very Action-Packed ‘Reacher’ Replacement Officially Sets Prime Video Record",
-      "5 Best Fantasy Movies With Perfect Endings",
-      "Apple TV’s ‘The Lincoln Lawyer’ Replacement Officially Returns in Early 2027",
-      "'The Simpsons' Beat Agatha Christie at Her Own Game 31 Years Ago",
-      "Dwayne Johnson's Adventure Sequel Officially Breaks New Record Despite Franchise-Low RT Score",
-      "Netflix’s 10-Part Mystery Thriller With 85% on Rotten Tomatoes Is Perfect From Start to Finish",
-      "Goodbye 'John Wick,' Netflix's 2-Part Assassin Action Thriller Officially Returns in One Month",
-      "Goodbye 'Lioness,' Netflix’s New Military Action Thriller Shoots to 466 Million Minutes in 1 Week",
-      "10 Apple TV Miniseries With Less Than 8 Episodes You Can Binge In a Weekend"
-     ],
-     "updated": [],
-     "count": 202,
-     "detail": "214 stories, 0 duplicates removed, 33 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-26T21:51:17Z",
     "run_id": "52013805765",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "270 stories, 6 duplicates removed, 80 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-26T21:51:40Z",
-    "run_id": "52013805765",
+    "run_at": "2026-12-27T19:00:39Z",
+    "run_id": "52156265774",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 259,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ramayana: Rise of a Legend Prepares for Japanese Theatrical Debut Following Massive Global Success",
-      "The 49th Annual Kennedy Center Honors: Streaming and Availability Details",
-      "Saif Ali Khan Will Not Return For Race 4, Producer Ramesh Taurani Confirms",
-      "Top Apple TV Miniseries Under 8 Episodes for Your Next Weekend Binge"
+      "Aakasamlo Oka Tara Box Office (Closing Collection): Wraps Up As Dulquer Salmaan’s 3rd Biggest Indian Grosser, But A Losing Affair!",
+      "exclusive vir hirani and sai manjrekar set to lead dhadkan remake 87925.html",
+      "monster title announcement salman khan packs a punch in his fierce new action avatar 87924.html",
+      "year ender 2026 bollywood films that kept us laughing this year 87923.amp",
+      "people stopped our car banged on the windows virat kohli speaks out on safety concerns 87922.html",
+      "15 fresh on screen bollywood pairs of 2026 that created a stir 87921.html",
+      "birthday special salman khans best romantic films 87920.html",
+      "birthday special hook step songs that helped define salman khans career 87919.html",
+      "birthday special salman khans most iconic filmfare covers 87918.html",
+      "15 best dialogues by salman khan that continue to live rent free in fans minds 87917.html",
+      "kaala bhairava and kavya kalyanram get married couple share wedding pictures 87916.html",
+      "king day 3 box office shah rukh khans action thriller inches towards rs 300 crore worldwide 87915.html",
+      "photos salman khan steps out in his signature white ganji and jeans combo 87914.html",
+      "'Call Me Bae 2' actor Vihaan Samat shares he returned to sets a week after his mom's death",
+      "'The left ideology ruined my mind': Piyush Mishra opens up about his long years in theatre",
+      "King box office collection day 4: Shah Rukh Khan and Suhana Khan's film sees no growth in first weekend, remains far behind Jawan and Pathaan",
+      "Avengers Doomsday box office collection day 11: Marvel film holds ground despite competition from King, nears  ₹500 crore mark",
+      "amitabh bachchan abhishek bachchan sunday darshan jalsa mumbai viral photos tmovg 2732473 2026 12 27",
+      "salman khan 61st birthday celebration cuts cake monster teaser dil raju vamshi paidipally tmovj 2732302 2026 12 27",
+      "salman khan 61st birthday meets fans outside galaxy apartment waves hand tmovj 2732456 2026 12 27"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 241,
+     "detail": "259 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-27T19:03:03Z",
+    "run_id": "52156265774",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "King Box Office Collection Day 4: Shah Rukh Khan and Suhana Khan's Film Struggles in First Weekend",
+      "Stephen King Sci-Fi Thriller The Institute Secures Rotten Tomatoes Audience Score for Season 2",
+      "Vir Hirani and Sai Manjrekar Reportedly Set to Headline Dhadkan Remake",
+      "Rutba Episode 24 Promo Drops Ahead of Upcoming ARY Digital Broadcast"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-26T21:51:41Z",
-    "run_id": "52013805765",
-    "status": "success",
-    "checked": {
-     "candidates": 830,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 828, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,26 +1891,27 @@
      "detail": "now 835, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-26T21:51:43Z",
-    "run_id": "52013805765",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-27T19:03:03Z",
+    "run_id": "52156265774",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 837,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 835, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2392,27 +2375,33 @@
      "count": 2
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-27T19:14:01Z",
+    "run_id": "52156265774",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "17zejuj",
+      "ydoo14",
+      "1cf8ycg",
+      "pbyr10",
+      "1nrzb4p",
+      "1k16oxn"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-26T21:11:22Z",
-    "run_id": "52006821311",
-    "status": "success",
-    "checked": {
-     "candidates": 920,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 13,
-     "detail": "+0 new rows, 13 updated rows, 849 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2826,19 +2815,27 @@
      "detail": "+0 new rows, 12 updated rows, 852 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-27T19:13:10Z",
+    "run_id": "52156265774",
+    "status": "success",
+    "checked": {
+     "candidates": 922,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 852 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3068,32 +3065,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-27T19:13:58Z",
+    "run_id": "52156265774",
+    "status": "success",
+    "checked": {
+     "candidates": 1340,
+     "detail": "released movies without a review; examined 12, Tavily searches: 24"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-26T21:51:42Z",
-    "run_id": "52013805765",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ramayana: Rise of a Legend Prepares for Japanese Theatrical Debut Following Massive Global Success",
-      "The 49th Annual Kennedy Center Honors: Streaming and Availability Details",
-      "Saif Ali Khan Will Not Return For Race 4, Producer Ramesh Taurani Confirms",
-      "Top Apple TV Miniseries Under 8 Episodes for Your Next Weekend Binge"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3613,19 +3604,34 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-27T19:14:00Z",
+    "run_id": "52156265774",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "King Box Office Collection Day 4: Shah Rukh Khan and Suhana Khan's Film Struggles in First Weekend",
+      "Stephen King Sci-Fi Thriller The Institute Secures Rotten Tomatoes Audience Score for Season 2",
+      "Rutba Episode 24 Promo Drops Ahead of Upcoming ARY Digital Broadcast",
+      "Dil Darwaish Mega Episode 9 — Watch Online on Geo TV",
+      "Dil Darwaish Mega Episode 8 — Watch Online on Geo TV",
+      "Vir Hirani and Sai Manjrekar Reportedly Set to Headline Dhadkan Remake"
+     ],
+     "updated": [],
+     "count": 6,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3886,19 +3892,32 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-27T19:01:22Z",
+    "run_id": "52156265774",
+    "status": "success",
+    "checked": {
+     "candidates": 13,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
+    },
+    "changed": {
+     "added": [
+      "Dil Darwaish Mega Ep 9",
+      "Dil Darwaish Mega Ep 8"
+     ],
+     "updated": [
+      "Dil Darwaish Mega Ep 8",
+      "Dil Darwaish Mega Ep 9"
+     ],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4202,31 +4221,19 @@
      "count": 12
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-27T19:14:09Z",
+    "run_id": "52156265774",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-26T20:53:11Z",
-    "run_id": "52006821311",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 202 still unprocessed; today by category: movies 15/6, tv_dramas 22/4, episodes 0/2, box_office 12/6, celebrities_events 13/5, upcoming_releases 5/4, ott_streaming 8/4, trailers 4/3, awards 0/2, music_ost 4/2, viral 5/2"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan Addresses Removal of Controversial Durga Puja Scene in King",
-      "Reality Box Office Collection Day 1: Kiran Abbavaram Film Earns Rs 5.90 Crore, Beats Nandamuri Balakrishna's Dada On Christmas Day",
-      "How Watching Con Air Made One Fan Realize John Malkovich Was a Real Person",
-      "Irandu Vaanam Box Office Collection Day 1: Vishnu Vishal-Mamitha Baiju Film Earns Rs 2.75 Crore"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4722,26 +4729,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-27T19:03:02Z",
+    "run_id": "52156265774",
+    "status": "success",
+    "checked": {
+     "candidates": 9,
+     "detail": "news queue items drafted this run; 241 still unprocessed; today by category: movies 10/6, tv_dramas 21/4, episodes 1/2, box_office 9/6, celebrities_events 16/5, upcoming_releases 6/4, ott_streaming 8/4, trailers 2/3, awards 1/2, music_ost 0/2, viral 6/2"
+    },
+    "changed": {
+     "added": [
+      "King Box Office Collection Day 4: Shah Rukh Khan and Suhana Khan's Film Struggles in First Weekend",
+      "Stephen King Sci-Fi Thriller The Institute Secures Rotten Tomatoes Audience Score for Season 2",
+      "Vir Hirani and Sai Manjrekar Reportedly Set to Headline Dhadkan Remake",
+      "Rutba Episode 24 Promo Drops Ahead of Upcoming ARY Digital Broadcast"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-26T20:54:32Z",
-    "run_id": "52006821311",
-    "status": "success",
-    "checked": {
-     "candidates": 85,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5048,24 +5060,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-27T19:04:28Z",
+    "run_id": "52156265774",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 86,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5400,24 +5414,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-27T19:14:09Z",
+    "run_id": "52156265774",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
+     "count": 6,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5757,19 +5771,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-27T19:14:09Z",
+    "run_id": "52156265774",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 50,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6019,19 +6038,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
+    "run_at": "2026-12-27T19:14:09Z",
+    "run_id": "52156265774",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6266,19 +6285,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-27T19:14:09Z",
+    "run_id": "52156265774",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6561,19 +6580,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-27T19:14:09Z",
+    "run_id": "52156265774",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6814,19 +6833,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-27T19:14:09Z",
+    "run_id": "52156265774",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7056,19 +7075,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-27T19:14:09Z",
+    "run_id": "52156265774",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7321,31 +7340,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-27T19:14:09Z",
+    "run_id": "52156265774",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-25T20:48:19Z",
-    "run_id": "51845688469",
-    "status": "success",
-    "checked": {
-     "candidates": 724,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 709"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7854,19 +7861,31 @@
      "count": 15
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-27T19:03:25Z",
+    "run_id": "52156265774",
+    "status": "success",
+    "checked": {
+     "candidates": 727,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 713"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8106,24 +8125,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-27T19:14:09Z",
+    "run_id": "52156265774",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-26T21:12:02Z",
-    "run_id": "52006821311",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4992,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8353,8 +8367,23 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-27T19:14:09Z",
+    "run_id": "52156265774",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3980,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ]
  },
- "updated_at": "2026-12-27T18:54:46Z"
+ "updated_at": "2026-12-27T19:14:09Z"
 }

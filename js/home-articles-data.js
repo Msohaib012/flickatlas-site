@@ -108,6 +108,84 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 27 Dec 2026 18:00:18 GMT"
   },
+  "i264j5": {
+    "id": "i264j5",
+    "type": "news",
+    "headline": "Stephen King Sci-Fi Thriller The Institute Secures Rotten Tomatoes Audience Score for Season 2",
+    "dek": "MGM+ supernatural series The Institute finishes its second season, landing a fresh Rotten Tomatoes audience score as it moves past Stephen King's original novel.",
+    "entities": {
+      "people": [
+        "Stephen King",
+        "Omar Faruque",
+        "Joe Freeman",
+        "Ben Barnes",
+        "Mary-Louise Parker",
+        "Alfie Allen",
+        "Jack Bender",
+        "Brad Turner",
+        "Jeff Renfroe",
+        "Sam Sheridan",
+        "Benjamin Cavell",
+        "Ed Redlich",
+        "Eric Dickinson",
+        "Sophie Owens-Bender",
+        "Shane Elrod",
+        "Tim Jamieson",
+        "Luke Ellis",
+        "Nolan Reeves"
+      ],
+      "titles": [
+        "The Institute",
+        "Game of Thrones",
+        "The Rookie"
+      ]
+    },
+    "keywords": [
+      "The Institute TV series",
+      "Stephen King The Institute Season 2",
+      "The Institute Rotten Tomatoes audience score",
+      "Joe Freeman Ben Barnes The Institute",
+      "The Institute MGM plus"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/bespectacled-stephen-king-scaled.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Stephen King Sci-Fi Thriller The Institute Secures Rotten Tomatoes Audience Score for Season 2",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 27 Dec 2026 18:00:16 GMT"
+  },
+  "cgrb07": {
+    "id": "cgrb07",
+    "type": "news",
+    "headline": "Rutba Episode 24 Promo Drops Ahead of Upcoming ARY Digital Broadcast",
+    "dek": "The official preview for the latest installment of the hit television serial has been released, building anticipation for tomorrow evening's premiere.",
+    "entities": {
+      "people": [
+        "Hiba Bukhari",
+        "Mehwish Hayat",
+        "Talha Chahour"
+      ],
+      "titles": [
+        "Rutba"
+      ]
+    },
+    "keywords": [
+      "Rutba Episode 24",
+      "ARY Digital drama Rutba",
+      "Hiba Bukhari Rutba",
+      "Talha Chahour Mehwish Hayat"
+    ],
+    "images": [
+      {
+        "url": "https://www.youtube.com/s/gaming/emoji/7ff574f2/emoji_u1f525.png",
+        "caption": "Rutba Episode 24 Promo Drops Ahead of Upcoming ARY Digital Broadcast",
+        "source": "ARY Digital HD (YouTube)"
+      }
+    ],
+    "published": "2026-12-27T17:51:52+00:00"
+  },
   "ax15dl": {
     "id": "ax15dl",
     "type": "news",
@@ -127,6 +205,26 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-27T17:00:15Z"
+  },
+  "1bn6nh8": {
+    "id": "1bn6nh8",
+    "type": "news",
+    "headline": "Dil Darwaish Mega Episode 9 — Watch Online on Geo TV",
+    "dek": "Dil Darwaish Mega episode 9 aired on 2026-12-27 — watch the full episode on Geo TV.",
+    "entities": {
+      "titles": [
+        "Dil Darwaish Mega"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/_kNZxrE41-4/hqdefault.jpg",
+        "caption": "Dil Darwaish Mega Episode 9",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-27T17:00:13Z"
   },
   "rgpujx": {
     "id": "rgpujx",
@@ -160,6 +258,50 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 27 Dec 2026 22:19:19 +0530"
+  },
+  "bs4n4k": {
+    "id": "bs4n4k",
+    "type": "news",
+    "headline": "King Box Office Collection Day 4: Shah Rukh Khan and Suhana Khan's Film Struggles in First Weekend",
+    "dek": "Shah Rukh Khan and Suhana Khan's action movie King opened strongly but faced a steady decline in earnings over its first weekend, remaining far behind previous blockbusters Jawan and Pathaan.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Ranveer Singh",
+        "Gauri Khan",
+        "Siddharth Anand",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jaideep Ahlawat",
+        "Arshad Warsi",
+        "Raghav Juyal",
+        "Abhay Verma",
+        "Vibha Maru"
+      ],
+      "titles": [
+        "King",
+        "Jawan",
+        "Pathaan",
+        "Dhurandhar"
+      ]
+    },
+    "keywords": [
+      "King box office collection",
+      "Shah Rukh Khan King",
+      "Suhana Khan King film",
+      "King day 4 collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/27/1600x900/logo/King_1798383878952_AbEm_1798383879133_vXJd_e4c021e4-8446-4050-8886-6474a8b0f2ff_MO4s.jpg",
+        "caption": "King Box Office Collection Day 4: Shah Rukh Khan and Suhana Khan's Film Struggles in First Weekend",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 27 Dec 2026 22:17:04 +0530"
   },
   "11kwz9f": {
     "id": "11kwz9f",
@@ -326,6 +468,26 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 27 Dec 2026 16:01:16 GMT"
+  },
+  "du725p": {
+    "id": "du725p",
+    "type": "news",
+    "headline": "Dil Darwaish Mega Episode 8 — Watch Online on Geo TV",
+    "dek": "Dil Darwaish Mega episode 8 aired on 2026-12-27 — watch the full episode on Geo TV.",
+    "entities": {
+      "titles": [
+        "Dil Darwaish Mega"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/vOsPnAGAdXM/hqdefault.jpg",
+        "caption": "Dil Darwaish Mega Episode 8",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-27T16:00:18Z"
   },
   "14mhxht": {
     "id": "14mhxht",
@@ -1589,6 +1751,44 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 27 Dec 2026 10:34:16 +0000"
+  },
+  "9pcrvu": {
+    "id": "9pcrvu",
+    "type": "news",
+    "headline": "Vir Hirani and Sai Manjrekar Reportedly Set to Headline Dhadkan Remake",
+    "dek": "A fresh cinematic take on the 2000 romantic classic Dhadkan is in the works, with Vir Hirani and Sai Manjrekar slated for the lead roles under the direction of Shri Narayan Singh.",
+    "entities": {
+      "people": [
+        "Vir Hirani",
+        "Sai Manjrekar",
+        "Shri Narayan Singh",
+        "Akshay Kumar",
+        "Shilpa Shetty",
+        "Suniel Shetty",
+        "Sunny Deol"
+      ],
+      "titles": [
+        "Dhadkan",
+        "Batti Gul Meter Chalu",
+        "Toilet: Ek Prem Katha",
+        "Yeh Jo Mohabbat Hai",
+        "Pritam and Pedro"
+      ]
+    },
+    "keywords": [
+      "Vir Hirani Dhadkan remake",
+      "Sai Manjrekar Dhadkan",
+      "Shri Narayan Singh director",
+      "Dhadkan remake cast"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/exclusive-vir-hirani-and-sai-manjrekar-set-to-lead-dhadkan-remake1798366878.jpg",
+        "caption": "Vir Hirani and Sai Manjrekar Reportedly Set to Headline Dhadkan Remake",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-27T15:55:00+05:30"
   },
   "em3i4p": {
     "id": "em3i4p",
@@ -4626,217 +4826,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 26 Dec 2026 14:20:42 +0000"
   },
-  "1nj3qa4": {
-    "id": "1nj3qa4",
-    "type": "news",
-    "headline": "On Your Ground Global Streaming Guide: Episodes 2-10 Release Schedule and Episode 1 Recap",
-    "dek": "Explore the complete broadcast schedule, worldwide streaming options, and a detailed recap of the premiere episode for the MBC baseball romance drama On Your Ground.",
-    "entities": {
-      "people": [
-        "Han Hyo Joo",
-        "Gong Myoung",
-        "Jeon So Young",
-        "Yoo Ji Hun",
-        "Cheon Joo An",
-        "Kim Shin Rok",
-        "Cho Han Cheul",
-        "Sung Joon"
-      ],
-      "titles": [
-        "On Your Ground",
-        "Devils’ Crest",
-        "Hometown Amor",
-        "Good Partner 2"
-      ]
-    },
-    "keywords": [
-      "On Your Ground",
-      "Han Hyo Joo On Your Ground",
-      "Gong Myoung On Your Ground",
-      "On Your Ground release schedule",
-      "On Your Ground streaming guide"
-    ],
-    "images": [
-      {
-        "url": "https://vviptimes.com/wp-content/uploads/2026/12/image-2026-12-25T155828.149.webp",
-        "caption": "On Your Ground Global Streaming Guide: Episodes 2-10 Release Schedule and Episode 1 Recap",
-        "source": "VVIP Times"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 14:16:45 +0000"
-  },
-  "1j6qxdo": {
-    "id": "1j6qxdo",
-    "type": "news",
-    "headline": "Shreya Ghoshal and Rishab Rikhiram Sharma Team Up for New Single",
-    "dek": "Renowned playback singer Shreya Ghoshal and sitarist Rishab Rikhiram Sharma have joined forces for an upcoming musical project, sparking excitement among fans.",
-    "entities": {
-      "people": [
-        "Shreya Ghoshal",
-        "Rishab Rikhiram Sharma",
-        "Vishakha Pandit"
-      ],
-      "titles": [
-        "The Unstoppable India Tour"
-      ]
-    },
-    "keywords": [
-      "Shreya Ghoshal",
-      "Rishab Rikhiram Sharma",
-      "Shreya Ghoshal Rishab Rikhiram Sharma collaboration",
-      "The Unstoppable India Tour"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/26/1600x900/logo/7E8469D4-ACBA-4ED2-BF1B-9A30477D87C5_1798293546405_68Ln_1798293558526_jTAV_2c47e68b-4a15-4205-a8ef-90eddb11242e_NazV.jpeg",
-        "caption": "Shreya Ghoshal and Rishab Rikhiram Sharma Team Up for New Single",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 19:30:54 +0530"
-  },
-  "1jhcjxu": {
-    "id": "1jhcjxu",
-    "type": "news",
-    "headline": "EastEnders Outlines Linda and Johnny Carter Departure Strategy in Boxing Day Episode",
-    "dek": "The BBC One soap has unveiled details regarding Linda Carter's exit plan from Walford alongside an alliance with Kat Moon and a family move to Dover.",
-    "entities": {
-      "people": [
-        "Linda Carter",
-        "Mick Carter",
-        "Max Branning",
-        "Kat Moon",
-        "Zoe Slater",
-        "Sharon Watts",
-        "Lee Carter",
-        "Jess Fang",
-        "Nancy",
-        "Johnny Carter",
-        "Elaine Peacock",
-        "Callum Highway",
-        "Clive Masters",
-        "Cindy Beale",
-        "Ravi Gulati",
-        "Priya Nandra-Hart"
-      ],
-      "titles": [
-        "EastEnders"
-      ]
-    },
-    "keywords": [
-      "EastEnders Linda Carter exit",
-      "Max Branning revenge EastEnders",
-      "Johnny Carter Dover move",
-      "Kat Moon Cindy Beale plot"
-    ],
-    "images": [
-      {
-        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/582775-e3dde34.jpg?resize=1200%2C630",
-        "caption": "EastEnders Outlines Linda and Johnny Carter Departure Strategy in Boxing Day Episode",
-        "source": "Radio Times"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 13:53:20 GMT"
-  },
-  "1clfao": {
-    "id": "1clfao",
-    "type": "news",
-    "headline": "Khushbu Sundar Criticises Naseeruddin Shah for Refusing to Apologise Over Dhurandhar Remarks",
-    "dek": "Actor and politician Khushbu Sundar has joined the backlash against Naseeruddin Shah, defending Aditya Dhar's blockbuster film Dhurandhar and calling it a matter of national pride.",
-    "entities": {
-      "people": [
-        "Khushbu Sundar",
-        "Naseeruddin Shah",
-        "Aditya Dhar",
-        "Karan Johar",
-        "Dalip Tahil",
-        "Ranveer Singh",
-        "Akshaye Khanna",
-        "Sanjay Dutt",
-        "R Madhavan",
-        "Arjun Rampal"
-      ],
-      "titles": [
-        "Dhurandhar",
-        "Dhurandhar: The Revenge"
-      ]
-    },
-    "keywords": [
-      "Khushbu Sundar Dhurandhar",
-      "Naseeruddin Shah Dhurandhar remark",
-      "Aditya Dhar Dhurandhar film",
-      "Dhurandhar box office collection"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/26/1600x900/logo/kHSUBHU_1798290246900_saa9_1798290400743_dscE_a987d618-3a81-43f6-97ae-ad6649887b43_DmZ5.jpg",
-        "caption": "Khushbu Sundar Criticises Naseeruddin Shah for Refusing to Apologise Over Dhurandhar Remarks",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 19:00:48 +0530"
-  },
-  "8dfmk9": {
-    "id": "8dfmk9",
-    "type": "news",
-    "headline": "UK man who won £2.4 million lottery becomes world pool champion 16 years later",
-    "dek": "Neil Jones, a former tiler from Stoke-on-Trent who quit his job after a massive lottery win, has claimed a world pool championship title.",
-    "entities": {
-      "people": [
-        "Neil Jones",
-        "Vaishali Kapila"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Neil Jones",
-      "UK lottery winner",
-      "world pool champion",
-      "WPA Blackball World Championships"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/26/1600x900/logo/pooldnwedj_1798288079313_7mIA_1798288079448_FTwK_a54cc1d9-0071-4b57-bd26-8670571ecba2_SOBR.png",
-        "caption": "UK man who won £2.4 million lottery becomes world pool champion 16 years later",
-        "source": "Hindustan Times — Trending"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 18:54:30 +0530"
-  },
-  "1v18d07": {
-    "id": "1v18d07",
-    "type": "news",
-    "headline": "Salman Khan and Akshay Kumar Face Off in May 2027 Box Office Clash",
-    "dek": "Two of Hindi cinema's biggest stars are gearing up for a high-profile theatrical showdown as Monster and Samuk lock in release dates just a day apart in May 2027.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Akshay Kumar",
-        "Vamshi Paidipally",
-        "Vipul Amrutlal Shah",
-        "Kanishk Varma"
-      ],
-      "titles": [
-        "Monster",
-        "Samuk"
-      ]
-    },
-    "keywords": [
-      "Salman Khan Monster",
-      "Akshay Kumar Samuk",
-      "Monster release date",
-      "Samuk sci-fi thriller",
-      "Bollywood box office clash May 2027"
-    ],
-    "images": [
-      {
-        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/620x450_11.jpg.jpeg",
-        "caption": "Salman Khan and Akshay Kumar Face Off in May 2027 Box Office Clash",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 15:14:24 +0200"
-  },
   "1cf8ycg": {
     "id": "1cf8ycg",
     "type": "news",
@@ -5164,6 +5153,40 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-23T15:00:25Z"
   },
+  "pbyr10": {
+    "id": "pbyr10",
+    "type": "news",
+    "headline": "Daniel Radcliffe Sets the Record Straight on Returning to the Wizarding World",
+    "dek": "The iconic actor who brought the Boy Who Lived to life clears the air about whether he will ever step back into the robes for Harry Potter and the Cursed Child.",
+    "entities": {
+      "people": [
+        "Daniel Radcliffe",
+        "Tom Felton",
+        "Rupert Grint",
+        "Sam Roberts",
+        "Albus Severus Potter"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Cursed Child",
+        "Harry Potter and the Deathly Hallows"
+      ]
+    },
+    "keywords": [
+      "Daniel Radcliffe Harry Potter",
+      "Harry Potter and the Cursed Child",
+      "Tom Felton Draco Malfoy",
+      "Rupert Grint Ron Weasley"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/harry-potter-and-the-deathly-hallows-part-2-daniel-radcliffe.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Daniel Radcliffe Sets the Record Straight on Returning to the Wizarding World",
+        "source": "Collider"
+      }
+    ],
+    "published": "Wed, 23 Dec 2026 00:45:12 GMT"
+  },
   "b7zz0f": {
     "id": "b7zz0f",
     "type": "news",
@@ -5236,6 +5259,42 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-22T15:00:18Z"
   },
+  "1nrzb4p": {
+    "id": "1nrzb4p",
+    "type": "news",
+    "headline": "Tom Holland Recalls Getting Punched in the Back by Paul McCartney and Mistaking Him for Jon Bernthal",
+    "dek": "During a recent cooking series appearance, the Spider-Man star shared a hilarious story about a New York dinner encounter involving a surprise physical greeting from a music legend.",
+    "entities": {
+      "people": [
+        "Tom Holland",
+        "Paul McCartney",
+        "Jon Bernthal",
+        "Sam Holland",
+        "Christopher Nolan",
+        "Robert Downey Jr.",
+        "Sam Mendes"
+      ],
+      "titles": [
+        "Pilgrimage",
+        "The Odyssey",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Tom Holland Paul McCartney",
+      "Tom Holland Jon Bernthal",
+      "Grill the Guest Tom Holland",
+      "Spider-Man Brand New Day cast"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/EKcZbMEr8YZWZBpGyyqHmY-2000-80.jpg",
+        "caption": "Tom Holland Recalls Getting Punched in the Back by Paul McCartney and Mistaking Him for Jon Bernthal",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 17:07:12 +0000"
+  },
   "c9222i": {
     "id": "c9222i",
     "type": "news",
@@ -5307,6 +5366,38 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-21T15:00:25Z"
+  },
+  "1k16oxn": {
+    "id": "1k16oxn",
+    "type": "news",
+    "headline": "Tom Holland Explains How He Slipped His Non-Alcoholic Drink Brand Into Spider-Man: Brand New Day",
+    "dek": "During a recent interview, actor Tom Holland shared the behind-the-scenes story of how he managed to place his beverage brand Bero on screen during reshoots.",
+    "entities": {
+      "people": [
+        "Tom Holland",
+        "Sam Holland",
+        "Paddy",
+        "Destin Daniel Cretton"
+      ],
+      "titles": [
+        "Spider-Man: Brand New Day",
+        "Grill the Guest"
+      ]
+    },
+    "keywords": [
+      "Tom Holland Spider-Man Brand New Day",
+      "Tom Holland Bero drink",
+      "Spider-Man Brand New Day Netflix release",
+      "Tom Holland Grill the Guest"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/tom-bero-spider-man.jpg",
+        "caption": "Tom Holland Explains How He Slipped His Non-Alcoholic Drink Brand Into Spider-Man: Brand New Day",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Mon, 21 Dec 2026 07:22:19 +0000"
   },
   "1by6zuh": {
     "id": "1by6zuh",
@@ -5660,45 +5751,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-17T15:00:02Z"
-  },
-  "vdtv9d": {
-    "id": "vdtv9d",
-    "type": "news",
-    "headline": "Bano Episode 63 — Watch Online on Geo TV",
-    "dek": "Bano episode 63 aired on 2026-12-16 — watch the full episode on Geo TV.",
-    "entities": {
-      "titles": [
-        "Bano"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/JK_qbaSfa7s/hqdefault.jpg",
-        "caption": "Bano Episode 63",
-        "source": "Geo TV"
-      }
-    ],
-    "published": "2026-12-16T17:30:09Z"
-  },
-  "1v5yb6v": {
-    "id": "1v5yb6v",
-    "type": "news",
-    "headline": "Tere Mere Darmiyan Episode 12 — Watch Online on HUM TV",
-    "dek": "Tere Mere Darmiyan episode 12 aired on 2026-12-16 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Tere Mere Darmiyan"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/0oaMc0b7_J4/hqdefault.jpg",
-        "caption": "Tere Mere Darmiyan Episode 12",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-12-16T17:00:40Z"
   }
 };
