@@ -1,8 +1,8 @@
 {
   "connected": true,
-  "generated": "2026-12-27T19:14:08Z",
+  "generated": "2026-12-27T21:06:49Z",
   "realtime": {
-    "active_users": 0
+    "active_users": 1
   },
   "today": {
     "users": 0,
@@ -11,10 +11,10 @@
     "avg_session_seconds": 0
   },
   "last7": {
-    "users": 1379,
-    "pageviews": 1553,
-    "sessions": 1399,
-    "avg_session_seconds": 6.7
+    "users": 1382,
+    "pageviews": 1571,
+    "sessions": 1402,
+    "avg_session_seconds": 7.6
   },
   "top_pages": [
     {
@@ -82,23 +82,23 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1363,
-      "users": 1343
+      "sessions": 1364,
+      "users": 1344
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 26,
-      "users": 26
-    },
-    {
-      "source": "instagram.com",
-      "medium": "referral",
-      "sessions": 5,
-      "users": 5
+      "sessions": 28,
+      "users": 28
     },
     {
       "source": "m.facebook.com",
+      "medium": "referral",
+      "sessions": 6,
+      "users": 6
+    },
+    {
+      "source": "instagram.com",
       "medium": "referral",
       "sessions": 5,
       "users": 5
@@ -135,14 +135,14 @@
     },
     {
       "country": "Pakistan",
-      "users": 51
-    },
-    {
-      "country": "Argentina",
-      "users": 46
+      "users": 52
     },
     {
       "country": "China",
+      "users": 48
+    },
+    {
+      "country": "Argentina",
       "users": 46
     },
     {
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 1339
+      "users": 1341
     },
     {
       "device": "mobile",
-      "users": 41
+      "users": 42
     }
   ],
   "per_post": {}

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-26T21:51:17Z",
-    "run_id": "52013805765",
-    "status": "success",
-    "checked": {
-     "candidates": 202,
-     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "5 Most Expensive Marvel Villain Costumes Of All Time – From Green Goblin To Doctor Doom!",
-      "Tiku Talsania recalls Rishi Kapoor's wild casino night: 'He fell asleep on the table'",
-      "I Asked Yellowjackets’ Callie About Her Reaction To THAT Big Reveal",
-      "I Didn’t Expect Kevin Bacon’s Story About Clint Eastwood Telling Him To Flub A Line To Have Such A Sweet Ending",
-      "Kit Harington Is Aware He’ll Always Be Known For Game Of Thrones. Why He Embraces It Now",
-      "A TV Network Is Under Fire For Allegedly Inserting AI Ad Into Jim Carrey’s Grinch Movie",
-      "The 10 Best New Wave Albums of All Time, Ranked",
-      "‘Interstellar’ Meets ‘Annihilation’ in HBO Max’s 12-Episode Sci-Fi Masterpiece",
-      "Margot Robbie’s (Very) R-Rated Remake of a Romantic Classic Is One of 2026's Most Popular Movies",
-      "Scarlett Johansson’s (Very) R-Rated Sci-Fi Thriller Officially Hits Free Streaming",
-      "Alan Ritchson’s Very Action-Packed ‘Reacher’ Replacement Officially Sets Prime Video Record",
-      "5 Best Fantasy Movies With Perfect Endings",
-      "Apple TV’s ‘The Lincoln Lawyer’ Replacement Officially Returns in Early 2027",
-      "'The Simpsons' Beat Agatha Christie at Her Own Game 31 Years Ago",
-      "Dwayne Johnson's Adventure Sequel Officially Breaks New Record Despite Franchise-Low RT Score",
-      "Netflix’s 10-Part Mystery Thriller With 85% on Rotten Tomatoes Is Perfect From Start to Finish",
-      "Goodbye 'John Wick,' Netflix's 2-Part Assassin Action Thriller Officially Returns in One Month",
-      "Goodbye 'Lioness,' Netflix’s New Military Action Thriller Shoots to 466 Million Minutes in 1 Week",
-      "10 Apple TV Miniseries With Less Than 8 Episodes You Can Binge In a Weekend",
-      "Why Daniel Craig's Sequel To 21-Year-Old Classic Didn't Happen Clarified By Vince Vaughn"
-     ],
-     "updated": [],
-     "count": 192,
-     "detail": "202 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-26T22:51:56Z",
     "run_id": "52020674836",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "259 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2026-12-27T20:51:53Z",
+    "run_id": "52169599611",
+    "status": "success",
+    "checked": {
+     "candidates": 277,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "King Day 5 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
+      "Exclusive| Director Apoorva Lakhia on the failure of Maatrubhumi: It’s a lesson one learns to live with",
+      "One Way Prince William And Kate Are Very Different From Charles And Diana Were",
+      "The New Zelda Movie Looks Like ‘Breath Of The Ocarina,’ But I Wanted Something Else",
+      "Apple TV’s 2-Part Mystery Thriller Is So Good, It Got a Rare 100% on Rotten Tomatoes",
+      "Taylor Sheridan Officially Brings Back 2 ‘Yellowstone’ Spin-Offs in 2027",
+      "Fox’s Hit 3-Part Crime Thriller Officially Returns in 2027",
+      "10 Greatest Mystery Movies of All Time, Ranked",
+      "6 Mystery Shows Where Every Episode Is a Flawless 10/10",
+      "CBS Officially Confirms New Timeslots for ‘FBI’ and ‘CIA’",
+      "AMC’s 3-Part Dark Fantasy Masterpiece Is Perfect From Start to Finish",
+      "10 Movies Where It's Hard to Separate the Art from the Artist",
+      "Guillermo del Toro’s ‘Pan’s Labyrinth’ Is Coming to Netflix in January",
+      "‘The Rookie’ Spinoff Gets Major Crossover Update as Showrunner Confirms OG Icons’ Return",
+      "Forget ‘Tulsa King,’ Jason Bateman’s 8-Episode Netflix Series Is a Crime Thriller You Can Binge in a Day",
+      "Sarah Jessica Parker and Rachel McAdams' Long-Awaited Movie Sequel Hits Major Production Milestone After 21 Years",
+      "‘The Pitt’ Is Great, but This 427-Episode Series Scored 144 Million Views on Netflix in 1 Month",
+      "The 10 Best Action Movies of 2026, Ranked",
+      "Paramount's 24-Part Military Thriller Hit Scores Over Half a Billion Minutes Viewed in 1 Week",
+      "HBO's Second 'Harry Potter' Episode Officially Changes Major Book 4 Hogwarts Lore"
+     ],
+     "updated": [],
+     "count": 204,
+     "detail": "213 stories, 0 duplicates removed, 64 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-12-26T23:52:01Z",
-    "run_id": "52027424929",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1452,32 @@
      "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-27T20:52:30Z",
+    "run_id": "52169599611",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Why Netflix’s Black Rabbit Is the Ultimate Crime Thriller to Stream Right Now",
+      "Director Apoorva Lakhia Opens Up on the Box-Office Failure of Maatrubhumi: May War Rest in Peace",
+      "Bing Crosby Secures First Billboard 200 No. 1 in Nearly 69 Years With Ultimate Christmas",
+      "King Day 3 Box Office: Shah Rukh Khan’s Action Thriller Inches Towards Rs 300 Crore Worldwide"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "+4 articles, +0 box-office rows, 0 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-26T22:52:22Z",
-    "run_id": "52020674836",
-    "status": "success",
-    "checked": {
-     "candidates": 830,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 828, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,26 +1891,27 @@
      "detail": "now 835, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-26T23:52:57Z",
-    "run_id": "52027424929",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-27T20:52:30Z",
+    "run_id": "52169599611",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 837,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 835, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2385,27 +2373,35 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-27T21:06:41Z",
+    "run_id": "52169599611",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "17zejuj",
+      "1w1jn1a",
+      "dylrqb",
+      "ydoo14",
+      "990f2w",
+      "1r082ek",
+      "pbyr10",
+      "1nrzb4p"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-26T21:51:41Z",
-    "run_id": "52013805765",
-    "status": "success",
-    "checked": {
-     "candidates": 920,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 850 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2819,19 +2815,27 @@
      "detail": "+0 new rows, 12 updated rows, 852 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-27T21:06:36Z",
+    "run_id": "52169599611",
+    "status": "success",
+    "checked": {
+     "candidates": 922,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 852 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3068,27 +3072,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-26T23:52:56Z",
-    "run_id": "52027424929",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3610,19 +3606,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-27T21:06:39Z",
+    "run_id": "52169599611",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Why Netflix’s Black Rabbit Is the Ultimate Crime Thriller to Stream Right Now",
+      "Director Apoorva Lakhia Opens Up on the Box-Office Failure of Maatrubhumi: May War Rest in Peace",
+      "Bing Crosby Secures First Billboard 200 No. 1 in Nearly 69 Years With Ultimate Christmas",
+      "King Day 3 Box Office: Shah Rukh Khan’s Action Thriller Inches Towards Rs 300 Crore Worldwide"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3896,19 +3905,19 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4212,31 +4221,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-26T21:51:40Z",
-    "run_id": "52013805765",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 192 still unprocessed; today by category: movies 17/6, tv_dramas 23/4, episodes 0/2, box_office 12/6, celebrities_events 13/5, upcoming_releases 5/4, ott_streaming 8/4, trailers 4/3, awards 1/2, music_ost 4/2, viral 5/2"
-    },
-    "changed": {
-     "added": [
-      "Ramayana: Rise of a Legend Prepares for Japanese Theatrical Debut Following Massive Global Success",
-      "The 49th Annual Kennedy Center Honors: Streaming and Availability Details",
-      "Saif Ali Khan Will Not Return For Race 4, Producer Ramesh Taurani Confirms",
-      "Top Apple TV Miniseries Under 8 Episodes for Your Next Weekend Binge"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4732,19 +4729,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-27T20:52:29Z",
+    "run_id": "52169599611",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 204 still unprocessed; today by category: movies 11/6, tv_dramas 21/4, episodes 1/2, box_office 10/6, celebrities_events 16/5, upcoming_releases 6/4, ott_streaming 9/4, trailers 2/3, awards 1/2, music_ost 1/2, viral 6/2"
+    },
+    "changed": {
+     "added": [
+      "Why Netflix’s Black Rabbit Is the Ultimate Crime Thriller to Stream Right Now",
+      "Director Apoorva Lakhia Opens Up on the Box-Office Failure of Maatrubhumi: May War Rest in Peace",
+      "Bing Crosby Secures First Billboard 200 No. 1 in Nearly 69 Years With Ultimate Christmas",
+      "King Day 3 Box Office: Shah Rukh Khan’s Action Thriller Inches Towards Rs 300 Crore Worldwide"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5058,24 +5067,26 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-27T20:53:47Z",
+    "run_id": "52169599611",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 86,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5410,24 +5421,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 17,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5767,19 +5778,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 20,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6029,19 +6045,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6276,19 +6292,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6571,19 +6587,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6824,19 +6840,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7066,19 +7082,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7331,31 +7347,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-25T22:52:07Z",
-    "run_id": "51860008043",
-    "status": "success",
-    "checked": {
-     "candidates": 724,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 710"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7864,19 +7868,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-27T20:52:52Z",
+    "run_id": "52169599611",
+    "status": "success",
+    "checked": {
+     "candidates": 727,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 17; attempt cooldown deferred: 710"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8116,19 +8132,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-26T21:51:51Z",
-    "run_id": "52013805765",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8363,8 +8379,18 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-27T21:06:50Z",
+    "run_id": "52169599611",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-27T19:29:08Z"
+ "updated_at": "2026-12-27T21:06:50Z"
 }
