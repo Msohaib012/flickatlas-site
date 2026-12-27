@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-26T10:51:14Z",
-    "run_id": "51937093801",
-    "status": "success",
-    "checked": {
-     "candidates": 167,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "SCOOP: Aryan Khan conceptualized and co-directed his King cameo with Siddharth Anand and Shah Rukh Khan",
-      "Hema Malini Walks 21KM Barefoot For Govardhan Parikrama In Mathura, Her Devotion Leaves Fans Emotional",
-      "Mission: Cross 2 Ending Explained: Who Betrays The President & Are The Joseon Treasures Saved?",
-      "Jumanji: Open World North America Box Office: Dwayne Johnson’s Film Beats The Next Level With Record Christmas Eve Preview Total!",
-      "King Box Office Day 3 Advance Booking & Prediction: 5.01 Lakh Tickets Sold, Set For A 30 Crore+ Saturday!",
-      "SVC63: Salman Khan & Nayanthara’s Film Set For A Much-Awaited Title Reveal!",
-      "Siddharth Anand Welcomes Audience Feedback, Trims Shah Rukh Khan's King for a Better Viewing Experience",
-      "Anubhav Sinha hits out amid Naseeruddin Shah controversy",
-      "Arya unveils Jani Master’s first look from acting debut ‘Birla Bose’",
-      "After receiving criticism for her performance in The Royals, Bhumi Pednekar says exiting season 2 was the right thing to do",
-      "Singer Kaala Bhairava marries actor Kavya Kalyanram in an intimate ceremony",
-      "Janhvi’s Christmas wish disappoints boyfriend Shikhar; Katrina celebrates with sister Isabelle",
-      "Neha Dhupia recalls people evaluating pregnancy timeline after wedding to Angad Bedi",
-      "Christmas Treat For Alliance Fans! Kunal Kemmu Beings Shooting For Season 2",
-      "Apple TV’s Newly Renewed ‘Bosch’ Replacement Series Reveals 11 Season Plan",
-      "Dungeon Crawler Carl Meets Minecraft In New Steam RPG On January 11",
-      "Ab Yeh Rishta Khatam Karo | Mera Ghar",
-      "Abu Bakar Ki Phuppo Itni Zalim Kyun Thin | Dar e Nijaat | ARY Digital",
-      "#LaganLagi Upcoming Episode 48 | #HarisWaheed | #HinaChaudhary | #SaadQureshi | #shorts",
-      "Kabab banaye ❌ Kabab Khaye ✅ | Just Zaryab Things 😂❤️ #darenijaat #shorts"
-     ],
-     "updated": [],
-     "count": 156,
-     "detail": "167 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-26T11:52:00Z",
     "run_id": "51943566879",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "178 stories, 0 duplicates removed, 6 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-26T10:53:24Z",
-    "run_id": "51937093801",
+    "run_at": "2026-12-27T08:54:32Z",
+    "run_id": "52083893863",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 188,
+     "detail": "RSS/Atom items across 137 sources; 13 source(s) errored"
     },
     "changed": {
      "added": [
-      "Last Christmas Crowned UK Christmas Number 1 for a Record-Breaking Third Time",
-      "Who is CMAT, the Irish pop powerhouse whose fans shower her in butter?",
-      "Jisoo Stuns on Christmas Red Carpet in Schiaparelli Gown and Returns to SBS Hosting",
-      "Har Pal Geo Unveils New Drama Offering Featuring Mikaal Zulfiqar and Hira Mani"
+      "Virat Kohli LASHES OUT At Fans; Condemns Invasion Of Privacy During Kabini Trip With Anushka & Their Kids",
+      "King Controversy: Protest At Kolkata Multiplex! Bajrang Dal Members Halt Mall Screening; Police Step In",
+      "Gwyneth Paltrow, Chris Martin’s daughter, Apple Martin, shares a new photo with her brother, Moses Martin",
+      "Chiranjeevi wishes Salman Khan on 61st birthday, calls him ‘dearest brother’",
+      "The Great Indian Kapil Show: Piyush Mishra confronts Sunil Grover over his mimicry, comedian doubles down",
+      "HT Rewind 2026: AR Rahman's 'communal bias' remark to Imran Khan's leave-India notice, month-wise recap of Bollywood's biggest controversies",
+      "Monster first look: Blood-soaked Salman Khan is no messiah but an avenging force of nature, reminds fans of vintage Wanted days",
+      "What Ramayana needs to do to cross  ₹2000 crore at the box office, beat Dangal to be the highest-grossing Indian film ever",
+      "Why Anushka Sharma and Virat Kohli’s fight for their children’s privacy came to a head in Karnataka",
+      "Monster title glimpse: Salman Khan is a ruthless killing machine in Vamshi Paidipally film",
+      "Vidyut Jammwal says ‘Kalyug is still here’ after high praise for Yash’s Ravana in Ramayana",
+      "Bigg Boss 20 runner-up Qazi Touqeer meets Sanjay Dutt, says ‘Khalnayak hain hum’",
+      "Nani praises Vishnu Vishal, Mamitha Baiju film Irandu Vaanam: ‘Worked like magic’",
+      "Bigg Boss Kannada 13 Winner is Dhanush, reveals SCREEN poll",
+      "Avengers Doomsday Box Office Collection Day 10 LIVE Updates: Marvel film eyes $115-125 million second weekend, earns Rs 550 cr in India",
+      "King actor says Shah Rukh Khan doesn’t hit women in axed Durga Puja scene: ‘Respect girls’",
+      "Wheel Of Time: War Of The Dragon Board Game Set For 2027",
+      "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
+      "Dafa Ho jao yahan se | Mera Ghar Episode 40",
+      "Lagan Lagi Latest Episode | Best Moment | ARY Digital"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 175,
+     "detail": "185 stories, 1 duplicates removed, 3 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-27T08:54:57Z",
+    "run_id": "52083893863",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Unleashes Ruthless Assassin Persona in Vamshi Paidipally's Action Film Monster",
+      "Mobile Suit Gundam RG Xarx-Zero Expands Voice Cast and Prepares English Livestreams for Convention",
+      "Shah Rukh Khan Starrer King Faces Protests And Multiplex Disruptions Across West Bengal Over Durga Pujo Scene",
+      "Meek Mill Drops DJ Akademiks Diss Track Titled AK47 on Christmas Day"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-26T10:53:24Z",
-    "run_id": "51937093801",
-    "status": "success",
-    "checked": {
-     "candidates": 828,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 826, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,34 +1896,27 @@
      "detail": "now 830, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-27T08:54:58Z",
+    "run_id": "52083893863",
+    "status": "success",
+    "checked": {
+     "candidates": 832,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 830, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-26T10:58:26Z",
-    "run_id": "51937093801",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "2z9pyv",
-      "p0t5w5",
-      "ok06jl",
-      "4z1552",
-      "1ij4ehl",
-      "gbhymg",
-      "oxdf6e"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2408,27 +2383,35 @@
      "count": 3
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-27T09:08:03Z",
+    "run_id": "52083893863",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "zoea6p",
+      "1gk55px",
+      "1v4rtgo",
+      "b11c1p",
+      "1b39bcg",
+      "1de04ly",
+      "516xmo",
+      "17beagx"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-26T10:58:15Z",
-    "run_id": "51937093801",
-    "status": "success",
-    "checked": {
-     "candidates": 918,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 848 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2842,19 +2825,27 @@
      "detail": "+0 new rows, 12 updated rows, 851 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-27T09:08:01Z",
+    "run_id": "52083893863",
+    "status": "success",
+    "checked": {
+     "candidates": 921,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 851 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3091,32 +3082,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-26T10:58:25Z",
-    "run_id": "51937093801",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Last Christmas Crowned UK Christmas Number 1 for a Record-Breaking Third Time",
-      "Who is CMAT, the Irish pop powerhouse whose fans shower her in butter?",
-      "Jisoo Stuns on Christmas Red Carpet in Schiaparelli Gown and Returns to SBS Hosting",
-      "Har Pal Geo Unveils New Drama Offering Featuring Mikaal Zulfiqar and Hira Mani"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3637,19 +3615,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-27T09:08:03Z",
+    "run_id": "52083893863",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Shah Rukh Khan Starrer King Faces Protests And Multiplex Disruptions Across West Bengal Over Durga Pujo Scene",
+      "Meek Mill Drops DJ Akademiks Diss Track Titled AK47 on Christmas Day",
+      "Salman Khan Unleashes Ruthless Assassin Persona in Vamshi Paidipally's Action Film Monster",
+      "Mobile Suit Gundam RG Xarx-Zero Expands Voice Cast and Prepares English Livestreams for Convention"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3915,19 +3906,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4229,31 +4220,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-26T10:53:23Z",
-    "run_id": "51937093801",
-    "status": "success",
-    "checked": {
-     "candidates": 9,
-     "detail": "news queue items drafted this run; 156 still unprocessed; today by category: movies 7/6, tv_dramas 11/4, episodes 0/2, box_office 5/6, celebrities_events 8/5, upcoming_releases 1/4, ott_streaming 4/4, trailers 2/3, awards 0/2, music_ost 3/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Last Christmas Crowned UK Christmas Number 1 for a Record-Breaking Third Time",
-      "Who is CMAT, the Irish pop powerhouse whose fans shower her in butter?",
-      "Jisoo Stuns on Christmas Red Carpet in Schiaparelli Gown and Returns to SBS Hosting",
-      "Har Pal Geo Unveils New Drama Offering Featuring Mikaal Zulfiqar and Hira Mani"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4749,26 +4728,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-27T08:54:57Z",
+    "run_id": "52083893863",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 175 still unprocessed; today by category: movies 4/6, tv_dramas 6/4, episodes 0/2, box_office 6/6, celebrities_events 7/5, upcoming_releases 4/4, ott_streaming 3/4, trailers 2/3, awards 0/2, music_ost 0/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Unleashes Ruthless Assassin Persona in Vamshi Paidipally's Action Film Monster",
+      "Mobile Suit Gundam RG Xarx-Zero Expands Voice Cast and Prepares English Livestreams for Convention",
+      "Shah Rukh Khan Starrer King Faces Protests And Multiplex Disruptions Across West Bengal Over Durga Pujo Scene",
+      "Meek Mill Drops DJ Akademiks Diss Track Titled AK47 on Christmas Day"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-26T10:54:38Z",
-    "run_id": "51937093801",
-    "status": "success",
-    "checked": {
-     "candidates": 84,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5075,24 +5059,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5427,24 +5406,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5784,19 +5763,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 13,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6046,19 +6030,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6293,19 +6277,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6588,19 +6572,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6841,19 +6825,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7083,19 +7067,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7344,6 +7328,16 @@
     "category": "Trending News",
     "run_at": "2026-12-27T07:58:56Z",
     "run_id": "52077430390",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7886,16 +7880,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-26T11:52:58Z",
     "run_id": "51943566879",
     "status": "skipped",
@@ -8132,19 +8116,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-26T10:58:35Z",
-    "run_id": "51937093801",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8379,8 +8363,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-27T09:08:12Z",
+    "run_id": "52083893863",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-27T07:58:56Z"
+ "updated_at": "2026-12-27T09:08:12Z"
 }
