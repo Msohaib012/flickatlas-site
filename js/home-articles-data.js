@@ -29,6 +29,40 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 27 Dec 2026 17:47:08 +0500"
   },
+  "15ax0s3": {
+    "id": "15ax0s3",
+    "type": "news",
+    "headline": "JK Rowling Defends Paapa Essiedu's Casting as Severus Snape in HBO Harry Potter Series",
+    "dek": "Author JK Rowling has strongly defended Paapa Essiedu taking on the role of Severus Snape in HBO's television adaptation of Harry Potter, telling critics that skin melanin is irrelevant and praising the actor's phenomenal talent.",
+    "entities": {
+      "people": [
+        "JK Rowling",
+        "Paapa Essiedu",
+        "Alan Rickman",
+        "Dominic McLaughlin",
+        "Alastair Stout",
+        "Arabella Stanton"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Philosopher's Stone"
+      ]
+    },
+    "keywords": [
+      "Paapa Essiedu Snape",
+      "JK Rowling Harry Potter show",
+      "Harry Potter HBO series cast",
+      "Severus Snape casting controversy"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/27/1600x900/logo/rowling_1798373532150_w2t2_1798373532327_TqX6_5c93a2a2-93db-43db-a388-11972dbf56a2_oSsS.png",
+        "caption": "JK Rowling Defends Paapa Essiedu's Casting as Severus Snape in HBO Harry Potter Series",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 27 Dec 2026 18:11:37 +0530"
+  },
   "1q0igy9": {
     "id": "1q0igy9",
     "type": "news",
@@ -67,6 +101,44 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 27 Dec 2026 12:38:27 GMT"
+  },
+  "mk21j5": {
+    "id": "mk21j5",
+    "type": "news",
+    "headline": "BBC Announces The Traitors Season 5 Along With Three Companion Shows",
+    "dek": "The BBC has unveiled a new teaser trailer for the fifth season of The Traitors, promising an unprecedented lineup of three accompanying programmes to air alongside the main series.",
+    "entities": {
+      "people": [
+        "Rob Leane",
+        "Ed Gamble",
+        "Claudia",
+        "Hannah Fry"
+      ],
+      "titles": [
+        "The Traitors",
+        "The Traitors: Uncloaked",
+        "Traitor or Faithful? Claudia Decides",
+        "The Traitors: The Recruitment Tapes",
+        "Celebrity Traitors",
+        "The Secret Genius of Modern Life",
+        "The Secret Genius of The Traitors"
+      ]
+    },
+    "keywords": [
+      "The Traitors season 5",
+      "The Traitors teaser",
+      "Ed Gamble The Traitors Uncloaked",
+      "Claudia Decides",
+      "The Traitors companion shows"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/Web-thumbnail-11-45c30d2.png?resize=1200%2C630",
+        "caption": "BBC Announces The Traitors Season 5 Along With Three Companion Shows",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Sun, 27 Dec 2026 12:20:31 GMT"
   },
   "18n7dfj": {
     "id": "18n7dfj",
@@ -111,6 +183,69 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 27 Dec 2026 12:00:18 GMT"
+  },
+  "y8fu6f": {
+    "id": "y8fu6f",
+    "type": "news",
+    "headline": "Guy Ritchie and Theo James Hit Series Ranks Among Most-Watched Shows of 2026",
+    "dek": "The acclaimed Netflix series starring Theo James and created by Guy Ritchie wrapped up a massive year by securing a spot in the platform's top ten most-watched shows.",
+    "entities": {
+      "people": [
+        "Guy Ritchie",
+        "Theo James",
+        "Matthew McConaughey",
+        "Colin Farrell",
+        "Charlie Hunnam",
+        "Henry Golding",
+        "Kaya Scodelario",
+        "Daniel Ings",
+        "Vinnie Jones",
+        "Joely Richardson",
+        "Joel Keller",
+        "Kshitij Rawat",
+        "Orlando Bloom",
+        "Elijah Wood",
+        "Robert Carlyle",
+        "Dexter Fletcher",
+        "Bruna Marquezine",
+        "David Caffrey",
+        "Eran Creevy",
+        "Nima Nourizadeh",
+        "Stuart Carolan",
+        "Matthew Read",
+        "Billy Mason Wood",
+        "Haleema Mirza",
+        "James Melzer"
+      ],
+      "titles": [
+        "War Machine",
+        "Apex",
+        "The Rip",
+        "I Will Find You",
+        "His Hers",
+        "The Gentlemen",
+        "Bridgerton",
+        "WWE RAW",
+        "Teach You a Lesson",
+        "Agent Kim Reactivated",
+        "One Piece"
+      ]
+    },
+    "keywords": [
+      "The Gentlemen Netflix",
+      "Theo James The Gentlemen",
+      "Guy Ritchie Netflix series",
+      "The Gentlemen Season 3",
+      "The Gentlemen Season 2"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/the-gentlemen.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Guy Ritchie and Theo James Hit Series Ranks Among Most-Watched Shows of 2026",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 27 Dec 2026 12:00:16 GMT"
   },
   "twflu0": {
     "id": "twflu0",
@@ -216,6 +351,48 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 27 Dec 2026 11:37:44 +0000"
+  },
+  "jtcigq": {
+    "id": "jtcigq",
+    "type": "news",
+    "headline": "BBC Unveils First-Look Trailer for Ruth Jones and Steve Speirs' New Sitcom Better Later",
+    "dek": "The Gavin Stacey star is back with a six-part comedy series about an unlikely friendship, set to premiere in January 2027.",
+    "entities": {
+      "people": [
+        "Ruth Jones",
+        "Steve Speirs",
+        "Kimberley Nixon",
+        "Lewes Roberts",
+        "Julian Lewis Jones",
+        "Olwen Rees",
+        "Wayne Cater",
+        "Shaheen Jafargholi",
+        "Tony Marshall",
+        "Leo Symes",
+        "Christian Tobin"
+      ],
+      "titles": [
+        "Better Later",
+        "Gavin Stacey",
+        "Stella",
+        "Ruth and Steve: From Merthyr with Love",
+        "From Porthcawl with Love"
+      ]
+    },
+    "keywords": [
+      "Better Later BBC sitcom",
+      "Ruth Jones Better Later",
+      "Steve Speirs Better Later",
+      "Better Later release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/better-later-bbc-ruth-steve-5206133-e1798366026225.jpg?resize=1200%2C630",
+        "caption": "BBC Unveils First-Look Trailer for Ruth Jones and Steve Speirs' New Sitcom Better Later",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Sun, 27 Dec 2026 11:24:04 GMT"
   },
   "19y94b8": {
     "id": "19y94b8",
@@ -4931,153 +5108,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 26 Dec 2026 08:00:56 +0000"
   },
-  "put8uz": {
-    "id": "put8uz",
-    "type": "news",
-    "headline": "The Tragedies and Trials Behind How the Grinch Stole Christmas",
-    "dek": "A look at the personal struggles, controversies, and hardships that have impacted the cast of the holiday classic How the Grinch Stole Christmas.",
-    "entities": {
-      "people": [
-        "Jim Carrey",
-        "Taylor Momsen",
-        "Chris Cornell",
-        "Kato Khandwala",
-        "Min Ah",
-        "Cathriona White",
-        "Mark Burton"
-      ],
-      "titles": [
-        "How the Grinch Stole Christmas",
-        "Gossip Girl",
-        "The Pretty Reckless"
-      ]
-    },
-    "keywords": [
-      "How the Grinch Stole Christmas cast",
-      "Jim Carrey Grinch",
-      "Taylor Momsen Cindy Lou",
-      "The Grinch movie cast tragedies"
-    ],
-    "images": [],
-    "published": "2026-12-26T07:48:50Z"
-  },
-  "1asy7zo": {
-    "id": "1asy7zo",
-    "type": "news",
-    "headline": "Shah Rukh Khan's King Crosses Global Milestones With Strong International Earnings",
-    "dek": "The action thriller led by Bollywood superstar Shah Rukh Khan maintains impressive momentum, accumulating significant figures globally within its first two days.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Jatinder Singh"
-      ],
-      "titles": [
-        "King",
-        "Jawan",
-        "Dunki",
-        "Avengers Doomsday"
-      ]
-    },
-    "keywords": [
-      "King box office",
-      "Shah Rukh Khan King",
-      "King worldwide collection",
-      "King overseas box office"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2026-12/1939841556_king-_3_-1.webp",
-        "caption": "Shah Rukh Khan's King Crosses Global Milestones With Strong International Earnings",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 13:09:06 +0530"
-  },
-  "tzyvnq": {
-    "id": "tzyvnq",
-    "type": "news",
-    "headline": "HBO Max's 58-Episode Gangster Thriller Gomorrah Praised as a Modern Masterpiece",
-    "dek": "Spanning five seasons, the acclaimed crime drama explores the violent underworld of Naples and has earned stellar ratings from critics and audiences alike.",
-    "entities": {
-      "people": [
-        "Greg MacArthur",
-        "Fortunato Cerlino",
-        "Marco D'Amore",
-        "Salvatore Esposito",
-        "Marco Palvetti",
-        "J.K. Rowling",
-        "Raymond Reddington"
-      ],
-      "titles": [
-        "The Sopranos",
-        "Boardwalk Empire",
-        "Gomorrah",
-        "The Immortal",
-        "Gomorrah: The Origins",
-        "Yellowstone",
-        "The Blacklist"
-      ]
-    },
-    "keywords": [
-      "Gomorrah HBO Max",
-      "Gomorrah crime series",
-      "Ciro Di Marzio Gomorrah",
-      "Gomorrah The Origins",
-      "Gomorrah episodes"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/gomorrah-marco-d-amore-marco-palvetti.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "HBO Max's 58-Episode Gangster Thriller Gomorrah Praised as a Modern Masterpiece",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 07:30:18 GMT"
-  },
-  "190oyk4": {
-    "id": "190oyk4",
-    "type": "news",
-    "headline": "Goodbye 2026: Tollywood Films That Worked Well at Box Office",
-    "dek": "A look back at the Telugu film industry's performance in 2026, highlighting the big-ticket hits, surprise successes, and standout performances that carried the box office.",
-    "entities": {
-      "people": [
-        "Chiranjeevi",
-        "Anil Ravipudi",
-        "Naveen Polishetty",
-        "Ram Charan",
-        "Samantha Ruth Prabhu",
-        "Akhil",
-        "Ravi Teja",
-        "Shiva Nirvana",
-        "Dulquer Salmaan",
-        "Satvika Veeravalli"
-      ],
-      "titles": [
-        "Mana Shankara Vara Prasad Garu",
-        "Anaganaga Oka Raju",
-        "Peddi",
-        "Maa Inti Bangaaram",
-        "Lenin",
-        "Irumudi",
-        "Aakasamlo Oka Tara"
-      ]
-    },
-    "keywords": [
-      "Mana Shankara Vara Prasad Garu",
-      "Anaganaga Oka Raju",
-      "Peddi",
-      "Maa Inti Bangaaram",
-      "Irumudi"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/goodbye-2026-tollywood-films-that-worked-well-at-box-office1798267853.jpg",
-        "caption": "Goodbye 2026: Tollywood Films That Worked Well at Box Office",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-26T12:31:59+05:30"
-  },
   "1h7rdo2": {
     "id": "1h7rdo2",
     "type": "news",
@@ -5110,43 +5140,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 26 Dec 2026 01:05:43 +0000"
-  },
-  "b11c1p": {
-    "id": "b11c1p",
-    "type": "news",
-    "headline": "Salman Khan and Nayanthara Starrer 'Monster' Expected to Release on Eid-Al-Adha 2027",
-    "dek": "Reports suggest that the upcoming action film Monster, starring Salman Khan and Nayanthara and directed by Vamshi Paidipally, has shifted its theatrical release window to Eid-Al-Adha 2027.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Nayanthara",
-        "Vamshi Paidipally",
-        "Dil Raju",
-        "Akshay Kumar",
-        "Shraddha Kapoor"
-      ],
-      "titles": [
-        "Monster",
-        "SVC63",
-        "Samuk",
-        "Maatrubhumi – May War Rest In Peace",
-        "Eetha"
-      ]
-    },
-    "keywords": [
-      "Salman Khan Monster release date",
-      "Monster film Nayanthara Vamshi Paidipally",
-      "SVC63 Dil Raju film news",
-      "Salman Khan 60th birthday title announcement"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156723990,thumbsize-71406,width-1280,height-720,resizemode-75/156723990.jpg",
-        "caption": "Salman Khan and Nayanthara Starrer 'Monster' Expected to Release on Eid-Al-Adha 2027",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-25T21:52:21Z"
   },
   "dtl985": {
     "id": "dtl985",
@@ -5340,81 +5333,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-24T15:00:25Z"
   },
-  "1b39bcg": {
-    "id": "1b39bcg",
-    "type": "news",
-    "headline": "Kanye West Confirms Official Wedding Celebration With Bianca Censori After Years of Secrecy",
-    "dek": "Rapper Kanye West clarifies that his recent Beverly Hills gathering was not a vow renewal, but his actual wedding ceremony with Bianca Censori, sharing the first glimpse of their long-awaited nuptials on social media.",
-    "entities": {
-      "people": [
-        "Kanye West",
-        "Bianca Censori",
-        "Kim Kardashian",
-        "Ty Dolla Sign",
-        "Don Toliver",
-        "Big Sean",
-        "Freddie Gibbs",
-        "Christian Combs",
-        "Tony Williams",
-        "Bobby Shmurda"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Kanye West",
-      "Bianca Censori",
-      "Kanye West wedding",
-      "Bianca Censori wedding celebration"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2026-12/852633113_kanye-west-declares-wedding-with-bianca-censori.webp",
-        "caption": "Kanye West Confirms Official Wedding Celebration With Bianca Censori After Years of Secrecy",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 16:22:23 +0530"
-  },
-  "1de04ly": {
-    "id": "1de04ly",
-    "type": "news",
-    "headline": "Judgment Day Starring Priyanka Chopra, Will Ferrell, and Zac Efron Sets March 2027 Release Date on Prime Video",
-    "dek": "Prime Video has announced that the action comedy Judgment Day, featuring Priyanka Chopra, Will Ferrell, and Zac Efron, will premiere on March 12, 2027.",
-    "entities": {
-      "people": [
-        "Priyanka Chopra",
-        "Will Ferrell",
-        "Zac Efron",
-        "Nicholas Stoller",
-        "SS Rajamouli",
-        "Mahesh Babu",
-        "Prithviraj Sukumaran",
-        "MM Keeravani"
-      ],
-      "titles": [
-        "Judgment Day",
-        "Forgetting Sarah Marshall",
-        "Neighbors",
-        "Varanasi",
-        "RRR",
-        "Ramayana"
-      ]
-    },
-    "keywords": [
-      "Judgment Day film",
-      "Priyanka Chopra Judgment Day",
-      "Will Ferrell Zac Efron movie",
-      "Varanasi SS Rajamouli film"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/24/1600x900/logo/JDAY_2027_FG_01101703_Still1203RC_1798099609470_xhIc_1798099620254_pVni_caf3a434-9663-4fa7-9807-75dbc1922d3d_H1L7.jpg",
-        "caption": "Judgment Day Starring Priyanka Chopra, Will Ferrell, and Zac Efron Sets March 2027 Release Date on Prime Video",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 13:41:59 +0530"
-  },
   "13qkz8v": {
     "id": "13qkz8v",
     "type": "news",
@@ -5512,49 +5430,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-23T15:00:25Z"
-  },
-  "516xmo": {
-    "id": "516xmo",
-    "type": "news",
-    "headline": "Kanye West and Bianca Censori Host Star-Studded Vow Renewal in Los Angeles",
-    "dek": "Ye and his wife celebrated their relationship with a lavish gathering in Los Angeles, surrounded by numerous high-profile rap artists and friends.",
-    "entities": {
-      "people": [
-        "Ye",
-        "Kanye West",
-        "Bianca Censori",
-        "Travis Scott",
-        "Larry Jackson",
-        "Jaden Smith",
-        "Don Toliver",
-        "Consequence",
-        "Kid Cudi",
-        "2 Chainz",
-        "Big Sean",
-        "The Game",
-        "Freddie Gibbs",
-        "North West"
-      ],
-      "titles": [
-        "Bully",
-        "Out of My Mind",
-        "Smells Like Teen Spirit"
-      ]
-    },
-    "keywords": [
-      "Kanye West Bianca Censori",
-      "Ye vow renewal ceremony",
-      "Bully album",
-      "Travis Scott Kid Cudi"
-    ],
-    "images": [
-      {
-        "url": "https://www.billboard.com/wp-content/uploads/2026/12/ye-bianca-censori-vow-renewal-courtesy-1800.jpg?w=1024",
-        "caption": "Kanye West and Bianca Censori Host Star-Studded Vow Renewal in Los Angeles",
-        "source": "Billboard"
-      }
-    ],
-    "published": "Tue, 22 Dec 2026 19:26:14 +0000"
   },
   "b7zz0f": {
     "id": "b7zz0f",
@@ -5752,51 +5627,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-21T15:00:25Z"
-  },
-  "1ij4ehl": {
-    "id": "1ij4ehl",
-    "type": "news",
-    "headline": "Quentin Tarantino’s The Further Mis-Adventures of Cliff Booth Wraps Theatrical Run and Arrives on Netflix",
-    "dek": "After completing a limited IMAX screening engagement, the Brad Pitt starrer directed by David Fincher transitions to its streaming home.",
-    "entities": {
-      "people": [
-        "Quentin Tarantino",
-        "David Fincher",
-        "Brad Pitt",
-        "Elizabeth Debicki",
-        "Peter Weller",
-        "Greta Gerwig",
-        "Ceán Chaffin",
-        "Peter Mavromates"
-      ],
-      "titles": [
-        "The Further Mis-Adventures of Cliff Booth",
-        "Once Upon a Time in Hollywood",
-        "Dune: Part Three",
-        "La Bola Negra",
-        "The Mosquito Coast",
-        "Narnia: The Magician's Nephew",
-        "Glass Onion: A Knives Out Mystery",
-        "The Popinjay Cavalier",
-        "The Killer",
-        "Mank",
-        "Mindhunter"
-      ]
-    },
-    "keywords": [
-      "The Further Mis-Adventures of Cliff Booth",
-      "Quentin Tarantino Cliff Booth Netflix",
-      "David Fincher Cliff Booth release",
-      "Brad Pitt Cliff Booth movie"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-further-mis-adventures-of-cliff-booth-2026.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Quentin Tarantino’s The Further Mis-Adventures of Cliff Booth Wraps Theatrical Run and Arrives on Netflix",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sun, 20 Dec 2026 19:00:12 GMT"
   },
   "1by6zuh": {
     "id": "1by6zuh",
