@@ -33,6 +33,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-12-25",
+      "date_kind": "release",
+      "id": 1579433,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2026-12-25",
       "date_kind": "digital",
@@ -3654,10 +3666,6 @@ window.FA_OTT = {
       "id": 1776668,
       "providers": [
         {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "name": "fuboTV"
-        },
-        {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
         },
@@ -4099,6 +4107,18 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-11-19",
+      "date_kind": "release",
+      "id": 1533928,
+      "providers": [
+        {
+          "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+          "name": "Zee5"
+        }
+      ],
+      "type": "movie"
     },
     {
       "date": "2026-11-19",
@@ -4615,6 +4635,10 @@ window.FA_OTT = {
       "id": 1776645,
       "providers": [
         {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
         },
@@ -5068,16 +5092,8 @@ window.FA_OTT = {
       "id": 1733518,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-          "name": "Amazon Prime Video"
-        },
-        {
-          "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
-          "name": "VI movies and tv"
-        },
-        {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
-          "name": "Amazon Prime Video with Ads"
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
         }
       ],
       "type": "movie"

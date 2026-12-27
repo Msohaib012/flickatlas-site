@@ -16847,20 +16847,8 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [
       {
-        "name": "Amazon Prime Video",
-        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-        "region": "IN",
-        "type": "flatrate"
-      },
-      {
-        "name": "VI movies and tv",
-        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
-        "region": "IN",
-        "type": "flatrate"
-      },
-      {
-        "name": "Amazon Prime Video with Ads",
-        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -25788,7 +25776,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-12",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Zee5",
+        "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-19",
     "popularity": 6.3774
   },
@@ -28253,6 +28248,12 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "status": "Released",
     "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
       {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
@@ -31765,12 +31766,6 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "status": "Released",
     "providers": [
-      {
-        "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
-        "type": "flatrate"
-      },
       {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
@@ -70136,7 +70131,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-25",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-25",
     "popularity": 4.9698
   },

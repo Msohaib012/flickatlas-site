@@ -26343,20 +26343,8 @@ window.FA_PUBLISHED = {
     "runtime": 113,
     "providers": [
       {
-        "name": "Amazon Prime Video",
-        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-        "region": "IN",
-        "type": "flatrate"
-      },
-      {
-        "name": "VI movies and tv",
-        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
-        "region": "IN",
-        "type": "flatrate"
-      },
-      {
-        "name": "Amazon Prime Video with Ads",
-        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -40523,7 +40511,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-19",
     "date_kind": "release",
     "runtime": 132,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Zee5",
+        "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1505644": {
@@ -44419,6 +44414,12 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "runtime": 0,
     "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
       {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
@@ -50475,12 +50476,6 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "runtime": 0,
     "providers": [
-      {
-        "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
-        "type": "flatrate"
-      },
       {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
@@ -114862,7 +114857,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-25",
     "date_kind": "release",
     "runtime": 113,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1888697": {

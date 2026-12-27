@@ -1,19 +1,19 @@
 {
   "connected": true,
-  "generated": "2026-12-27T01:57:28Z",
+  "generated": "2026-12-27T03:17:03Z",
   "realtime": {
-    "active_users": 2
+    "active_users": 1
   },
   "today": {
-    "users": 12,
-    "pageviews": 18,
-    "sessions": 12,
-    "avg_session_seconds": 12.2
+    "users": 24,
+    "pageviews": 30,
+    "sessions": 24,
+    "avg_session_seconds": 7.2
   },
   "last7": {
-    "users": 1425,
-    "pageviews": 1609,
-    "sessions": 1445,
+    "users": 1437,
+    "pageviews": 1621,
+    "sessions": 1457,
     "avg_session_seconds": 6.2
   },
   "top_pages": [
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1403,
-      "users": 1384
+      "sessions": 1416,
+      "users": 1396
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 30,
-      "users": 30
+      "sessions": 31,
+      "users": 31
     },
     {
       "source": "instagram.com",
@@ -119,11 +119,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 558
+      "users": 562
     },
     {
       "country": "Brazil",
-      "users": 206
+      "users": 207
     },
     {
       "country": "Indonesia",
@@ -131,26 +131,26 @@
     },
     {
       "country": "Singapore",
-      "users": 133
+      "users": 134
     },
     {
       "country": "China",
-      "users": 58
+      "users": 59
+    },
+    {
+      "country": "Argentina",
+      "users": 50
     },
     {
       "country": "Pakistan",
       "users": 50
     },
     {
-      "country": "Argentina",
-      "users": 49
+      "country": "United Kingdom",
+      "users": 39
     },
     {
       "country": "Bangladesh",
-      "users": 37
-    },
-    {
-      "country": "United Kingdom",
       "users": 37
     },
     {
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 1381
+      "users": 1392
     },
     {
       "device": "mobile",
-      "users": 45
+      "users": 46
     }
   ],
   "per_post": {}
