@@ -65,6 +65,93 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-27T22:52:30Z"
   },
+  "waoitu": {
+    "id": "waoitu",
+    "type": "news",
+    "headline": "NCIS Dominates Paramount+ Streaming Charts for Over 1,000 Days",
+    "dek": "The long-running military police procedural continues to hold a strong position on the platform ahead of its season 24 return.",
+    "entities": {
+      "people": [
+        "Donald P. Bellisario",
+        "Don McGill",
+        "Mark Harmon",
+        "Steven D. Binder",
+        "Leroy Jethro Gibbs"
+      ],
+      "titles": [
+        "NCIS",
+        "Tulsa King",
+        "Landman",
+        "Sheriff Country",
+        "Criminal Minds",
+        "Fire Country",
+        "CSI",
+        "The Mentalist",
+        "Law Order Special Victims Unit",
+        "Yellowstone"
+      ]
+    },
+    "keywords": [
+      "NCIS Paramount plus",
+      "NCIS season 24",
+      "NCIS streaming chart",
+      "NCIS life sentence"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/zoe-saldana-in-lioness.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "NCIS Dominates Paramount+ Streaming Charts for Over 1,000 Days",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 27 Dec 2026 22:30:16 GMT"
+  },
+  "1rtajsc": {
+    "id": "1rtajsc",
+    "type": "news",
+    "headline": "Exploring the Most Terrifying Non-Sci-Fi Episodes of The X-Files",
+    "dek": "A look back at classic installments of The X-Files that traded aliens and paranormal myths for gritty, real-world horror and psychological terror.",
+    "entities": {
+      "people": [
+        "Tim McClelland",
+        "Bruce Campbell",
+        "Nick Chinlund",
+        "Jodie Foster",
+        "Rodney Rowland",
+        "Kurtwood Smith"
+      ],
+      "titles": [
+        "The X-Files",
+        "Home",
+        "Terms of Endearment",
+        "War of the Coprophages",
+        "The Pine Bluff Variant",
+        "Our Town",
+        "Paper Hearts",
+        "Irresistible",
+        "Orison",
+        "Never Again",
+        "F. Emasculata",
+        "Hell Money",
+        "Grotesque",
+        "The Amazing Maleeni"
+      ]
+    },
+    "keywords": [
+      "The X-Files non sci fi episodes",
+      "best X-Files episodes without aliens",
+      "The X-Files Home episode",
+      "The X-Files scary human episodes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/the-x-files-the-amazing-maleeni.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Exploring the Most Terrifying Non-Sci-Fi Episodes of The X-Files",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 27 Dec 2026 22:01:16 GMT"
+  },
   "mfd79x": {
     "id": "mfd79x",
     "type": "news",
@@ -111,6 +198,31 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-27T21:51:41Z"
+  },
+  "7i5c5b": {
+    "id": "7i5c5b",
+    "type": "news",
+    "headline": "Avengers Doomsday Leads US Box Office Chart as Shah Rukh Khan Starrer King Opens Strong",
+    "dek": "The Hollywood weekend box office sees Avengers Doomsday maintain its dominance against competing titles while Shah Rukh Khan's King achieves a notable international debut.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Jumanji",
+        "Werwulf",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office",
+      "Shah Rukh Khan King",
+      "King USD 2.6 million haul",
+      "Jumanji Werwulf US box office"
+    ],
+    "images": [],
+    "published": "2026-12-28T03:19:12+05:30"
   },
   "sj803q": {
     "id": "sj803q",
@@ -4895,118 +5007,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 27 Dec 2026 00:05:23 +0530"
-  },
-  "1tk9r6c": {
-    "id": "1tk9r6c",
-    "type": "news",
-    "headline": "Avengers: Doomsday Conquers Christmas Day Box Office While Jumanji: Open World Surpasses Dune: Part Three",
-    "dek": "Marvel Studios continues its box office reign on Christmas Day as Avengers: Doomsday pulls in massive numbers and Jumanji: Open World makes a stunning debut.",
-    "entities": {
-      "people": [
-        "Jake Kasdan"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Jumanji: Open World",
-        "Dune: Part Three",
-        "Star Wars: The Force Awakens"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday box office",
-      "Jumanji Open World Christmas Day",
-      "Dune Part Three box office",
-      "Jake Kasdan Jumanji Open World"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/24195658/thor-doomsday.jpg",
-        "caption": "Avengers: Doomsday Conquers Christmas Day Box Office While Jumanji: Open World Surpasses Dune: Part Three",
-        "source": "The Playlist"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 18:25:52 +0000"
-  },
-  "feh7sz": {
-    "id": "feh7sz",
-    "type": "news",
-    "headline": "HBO's Harry Potter Series: Major Changes and Additions in the First Two Episodes",
-    "dek": "A closer look at how HBO's new television adaptation expands on the books and original films, introducing fresh scenes with the Dursleys, Hermione, Ron, and more.",
-    "entities": {
-      "people": [
-        "Nick Frost",
-        "Harry",
-        "Hermione",
-        "Ron",
-        "Dudley",
-        "Malfoy",
-        "Hagrid",
-        "Fred",
-        "George",
-        "Percy",
-        "Lucius Malfoy",
-        "Hedwig",
-        "James",
-        "Lily"
-      ],
-      "titles": [
-        "Harry Potter",
-        "Harry Potter and the Philosopher's Stone",
-        "Harry Potter and the Chamber of Secrets",
-        "Percy Jackson"
-      ]
-    },
-    "keywords": [
-      "Harry Potter HBO series",
-      "Nick Frost Hagrid Harry Potter",
-      "Harry Potter first two episodes changes",
-      "Harry Potter television adaptation"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.mos.cms.futurecdn.net/T7pojph6setRULQN7h6wB-2000-80.jpg",
-        "caption": "HBO's Harry Potter Series: Major Changes and Additions in the First Two Episodes",
-        "source": "CinemaBlend"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 18:17:11 +0000"
-  },
-  "1u006rb": {
-    "id": "1u006rb",
-    "type": "news",
-    "headline": "Harry Potter Series Sets Record UK Audience For HBO Since Game Of Thrones",
-    "dek": "The television adaptation of J.K. Rowling’s novels brought in massive overnight ratings upon its Christmas Day premiere.",
-    "entities": {
-      "people": [
-        "J.K. Rowling",
-        "King Charles III"
-      ],
-      "titles": [
-        "Harry Potter",
-        "Game Of Thrones",
-        "Succession",
-        "The Last Of Us",
-        "House Of The Dragon",
-        "The White Lotus",
-        "A Knight Of The Seven Kingdoms",
-        "The King's Speech"
-      ]
-    },
-    "keywords": [
-      "Harry Potter",
-      "Game Of Thrones",
-      "Succession",
-      "House Of The Dragon",
-      "The Last Of Us"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2026/11/textless-16x9-thumb-e1797358575484.jpg?w=1024",
-        "caption": "Harry Potter Series Sets Record UK Audience For HBO Since Game Of Thrones",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 17:57:33 +0000"
   },
   "17p6qp5": {
     "id": "17p6qp5",

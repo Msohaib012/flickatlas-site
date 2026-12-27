@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-27T02:53:11Z",
-    "run_id": "52046764800",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "King Box Office Collection Day 3: Shah Rukh Khan and Suhana Khan Starrer Crosses Rs 256 Crore Worldwide",
-      "Netflix Announces Squid Game: The VIP Challenge Premiere Date for January",
-      "Shah Rukh Khan Starrer King Trims Durga Puja Pandal Scene Following Legal Notice",
-      "HBO's Harry Potter Series Drops New Trailer for Episodes 3 to 8 Highlighting Magic and Mischief"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-27T03:52:02Z",
     "run_id": "52052961437",
     "status": "success",
@@ -1478,6 +1455,24 @@
      "updated": [],
      "count": 7,
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-27T23:18:47Z",
+    "run_id": "52185914098",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
    }
@@ -3091,29 +3086,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-27T03:16:55Z",
-    "run_id": "52046764800",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "King Box Office Collection Day 3: Shah Rukh Khan and Suhana Khan Starrer Crosses Rs 256 Crore Worldwide",
-      "Netflix Announces Squid Game: The VIP Challenge Premiere Date for January",
-      "Shah Rukh Khan Starrer King Trims Durga Puja Pandal Scene Following Legal Notice",
-      "HBO's Harry Potter Series Drops New Trailer for Episodes 3 to 8 Highlighting Magic and Mischief"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-27T03:52:08Z",
     "run_id": "52052961437",
     "status": "success",
@@ -3634,6 +3606,28 @@
      ],
      "updated": [],
      "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-27T23:18:48Z",
+    "run_id": "52185914098",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "'Lioness' & 'Landman' Are Good, But Paramount's 515-Episode Crime Series Is a 1000-Day Streaming Hit",
+      "10 Best 'The X-Files' Episodes That Aren't Even Close To Being Sci-Fi",
+      "'Doomsday' tops US box office; 'King' opens at No. 9"
+     ],
+     "updated": [],
+     "count": 3,
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
@@ -8419,5 +8413,5 @@
    }
   ]
  },
- "updated_at": "2026-12-27T23:11:28Z"
+ "updated_at": "2026-12-27T23:18:48Z"
 }
