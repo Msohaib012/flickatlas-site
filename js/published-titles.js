@@ -119212,5 +119212,590 @@ window.FA_PUBLISHED = {
     "runtime": 10,
     "providers": [],
     "providers_wtw": []
+  },
+  "1891927": {
+    "id": 1891927,
+    "type": "movie",
+    "title": "LAURA - Die Welt der Laura Dahlmeier",
+    "poster_path": "/qZFdIduUtvIQFxojDhIDodAS6VF.jpg",
+    "backdrop_path": "/v2P9dzqpoSkKPmFM2VmBSyt8E4f.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0,
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-28",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-02",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1795344": {
+    "id": 1795344,
+    "type": "movie",
+    "title": "Los Salvajes Bravos",
+    "poster_path": "/eMmVp2jKBRudS8QiP8OmrKK8BXY.jpg",
+    "backdrop_path": "/b2jI8Q7XSEm7hEiieazfQ0ThtRg.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In 1887, an Igorot veteran is forced to parade his own people as \"savages\" at a Madrid exposition. Caught between his loyalty to Spain and the survival of his people, he must use his knowledge of the empire to lead them on a daring escape home.",
+    "industry": "world",
+    "popularity": 2.1533,
+    "original_language": "tl",
+    "origin_country": [
+      "PH"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-28",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "History",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "PH"
+    ],
+    "spoken_languages": [
+      "tl"
+    ],
+    "certification": "PG",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 122,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "341099": {
+    "id": 341099,
+    "type": "tv",
+    "title": "Spirit Circle",
+    "poster_path": "/p6m72lwAFGxhIYLsyopwGkZ3CnA.jpg",
+    "backdrop_path": "/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
+    "vote_average": 9.5,
+    "vote_count": 2,
+    "overview": "Fuuta learns he's tied to a transfer student through past lives, and she vows to destroy his soul for its sin.",
+    "industry": "world",
+    "popularity": 11.0262,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-28",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ],
+    "tagline": "No matter how many times I am reborn, I'll come to kill you.",
+    "status": "Returning Series",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "TV-14",
+    "first_air_date": "2026-12-27",
+    "networks": [
+      "TOKYO MX"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 8,
+    "channel": "TOKYO MX",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 8,
+        "air_date": "2026-12-27",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1795708": {
+    "id": 1795708,
+    "type": "movie",
+    "title": "Tuff Guys",
+    "poster_path": "/mHMW6TwEgqK2bzdHA3IdHYTW6dP.jpg",
+    "backdrop_path": "/6wOYyMCIGD6JpguKJGnT9bQnHa1.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Mark's best friend is invited to a party to perform their new rap album - Mark must choose what's more important to him; his friendship or his social credibility?",
+    "industry": "world",
+    "popularity": 2.0214,
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-28",
+    "source": "tmdb",
+    "budget": 2000,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "Say what you will about them...",
+    "status": "Released",
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "14A",
+    "release_date": "2026-12-25",
+    "date_kind": "festival",
+    "runtime": 13,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "334919": {
+    "id": 334919,
+    "type": "tv",
+    "title": "Call the Midwife: Sisters in Arms",
+    "poster_path": "/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg",
+    "backdrop_path": "/9nWDXHTIAkfVxJzfrb05osMntAL.jpg",
+    "vote_average": 7.0,
+    "vote_count": 5,
+    "overview": "In September 1939, Nonnatus House is the beating heart of the East End community of Poplar. The nurses and nuns dedicate their lives to mothers, babies and the poor. But there is no gas and air, no penicillin, no cure for TB, and no welfare state. Then war is declared — and life gets even harder. While bombs rain from the sky, women give birth underground, families are shattered and whole streets are reduced to ruins. But courage and resilience triumphs as the community unites to survive.",
+    "industry": "world",
+    "popularity": 19.9241,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": {
+      "key": "4X-K8yBLPtY",
+      "name": "Call the Midwife: Sisters in Arms | Official Trailer - BBC",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-28",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "War & Politics"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "12",
+    "first_air_date": "2026-12-25",
+    "networks": [
+      "BBC One"
+    ],
+    "number_of_seasons": 2,
+    "number_of_episodes": 10,
+    "channel": "BBC One",
+    "episode_run_time": [
+      58
+    ],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 0,
+        "air_date": "",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 3,
+        "air_date": "2026-12-25",
+        "name": "Miniseries"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 7,
+        "air_date": "",
+        "name": "Series 2"
+      }
+    ],
+    "created_by": [
+      "Heidi Thomas"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1891884": {
+    "id": 1891884,
+    "type": "movie",
+    "title": "Srotas",
+    "poster_path": "/m3FKNOcCCqTyv4wyFvdSjHaEml8.jpg",
+    "backdrop_path": "/uh9al1zyZOUivqPb39wGuXquS9p.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A man struck by the gods' wrath wanders into another country with unknown people, trying to find his way home.",
+    "industry": "bollywood",
+    "popularity": 0,
+    "original_language": "en",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-28",
+    "source": "tmdb",
+    "budget": 75,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "tagline": "A Flow of Life",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi",
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 23,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1888276": {
+    "id": 1888276,
+    "type": "movie",
+    "title": "Neev : Pas Besoin d’Ajouter la Sauce",
+    "poster_path": "/p4mZy56XcbTKnbiMN1l8LVbTgzX.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 2.3119,
+    "original_language": "fr",
+    "origin_country": [
+      "CA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-28",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "PG",
+    "release_date": "2026-12-22",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1886433": {
+    "id": 1886433,
+    "type": "movie",
+    "title": "Mis palotes",
+    "poster_path": "/p5ahBuTpP6ZMs4cWWtcCqzrsAZW.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Documentary about Bianfa and graphic humor from Santa Fe.",
+    "industry": "world",
+    "popularity": 2.258,
+    "original_language": "es",
+    "origin_country": [
+      "AR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-28",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "AR"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "",
+    "release_date": "2026-12-21",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1891999": {
+    "id": 1891999,
+    "type": "movie",
+    "title": "Special Falooda",
+    "poster_path": "/5bOXjwdSmeGkuvltOPrzQWxlsMW.jpg",
+    "backdrop_path": "/sGiTkG6KLN3QwTaH3sX5jU6Ssd9.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After his retirement, a retired police inspector struggles to maintain his sense of responsibility and authority when his son is about to leave the country. When a robbery leaves them without their motorcycle and urgently needing money, Aslam finds himself caught between the principles he has lived by and a system that rewards dishonesty. As his attempts to resolve the situation through honest means repeatedly fail, he must confront how far he is willing to bend his own rules for the sake of his son.",
+    "industry": "pakistani",
+    "popularity": 0,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-28",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "tagline": "A lifetime of honesty, and nowhere to turn.",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "ur"
+    ],
+    "certification": "",
+    "release_date": "2026-12-06",
+    "date_kind": "release",
+    "runtime": 32,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "283938": {
+    "id": 283938,
+    "type": "tv",
+    "title": "Even the Student Council Has Its Holes!",
+    "poster_path": "/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
+    "backdrop_path": "/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+    "vote_average": 8.548,
+    "vote_count": 21,
+    "overview": "In a student council filled with weirdos, one new member is about to have a hell of a school year! Mizunoe Ume just wanted to avoid repeating a grade when he joined the student council. After all, it seemed like an easy fix to his current academic problems. But then, he met his fellow council members. Each of them is eccentric in their own way—one's an airhead, another's scary, one's secretly a pervert, but all in all, they're just really weird! Yet somehow, they're also oddly cute and endearing. Which means Mizunoe is stuck with them and all the chaos they bring to the table. Get ready for a slice-of-life story that's irresistibly charming, quirky, and a little bit naughty!",
+    "industry": "world",
+    "popularity": 23.9822,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": {
+      "key": "VTRVLnzhl90",
+      "name": "Main Trailer [Subtitled]",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-28",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Ended",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "16",
+    "first_air_date": "2026-10-04",
+    "networks": [
+      "Gunma TV",
+      "TOKYO MX",
+      "BS11",
+      "Tochigi TV"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 12,
+    "channel": "Gunma TV",
+    "episode_run_time": [
+      24
+    ],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 12,
+        "air_date": "2026-10-04",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1730271": {
+    "id": 1730271,
+    "type": "movie",
+    "title": "Daijii",
+    "poster_path": "/neS8LW8ycjKbCLAoxthwHowKU4o.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An ordinary family is drawn into a web of unexplained supernatural occurrences. As hidden truths surface, every clue points toward an awakening force that challenges logic and faith alike.",
+    "industry": "bollywood",
+    "popularity": 0.774,
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-28",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "certification": "",
+    "release_date": "2027-01-14",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1383500": {
+    "id": 1383500,
+    "type": "movie",
+    "title": "Ramayana: Part Two",
+    "poster_path": "/26WJR59P54VTOrXKKBUXCHQtVan.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Plot TBA. The second part of an epic duology based on the Ramayana legend.",
+    "industry": "bollywood",
+    "popularity": 6.3505,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-28",
+    "source": "tmdb",
+    "budget": 260000000,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "IN",
+      "GB"
+    ],
+    "spoken_languages": [
+      "hi",
+      "sa"
+    ],
+    "certification": "U",
+    "release_date": "2028-10-20",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };

@@ -72711,5 +72711,330 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-03-22",
     "popularity": 0.0553
+  },
+  "1891927": {
+    "id": 1891927,
+    "type": "movie",
+    "title": "LAURA - Die Welt der Laura Dahlmeier",
+    "poster_path": "/qZFdIduUtvIQFxojDhIDodAS6VF.jpg",
+    "backdrop_path": "/v2P9dzqpoSkKPmFM2VmBSyt8E4f.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-02",
+    "popularity": 0
+  },
+  "1795344": {
+    "id": 1795344,
+    "type": "movie",
+    "title": "Los Salvajes Bravos",
+    "poster_path": "/eMmVp2jKBRudS8QiP8OmrKK8BXY.jpg",
+    "backdrop_path": "/b2jI8Q7XSEm7hEiieazfQ0ThtRg.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In 1887, an Igorot veteran is forced to parade his own people as \"savages\" at a Madrid exposition. Caught between his loyalty to Spain and the survival of his people, he must use his knowledge of the empire to lead them on a daring escape home.",
+    "industry": "world",
+    "original_language": "tl",
+    "origin_country": [
+      "PH"
+    ],
+    "production_countries": [
+      "PH"
+    ],
+    "spoken_languages": [
+      "tl"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 2.1533
+  },
+  "341099": {
+    "id": 341099,
+    "type": "tv",
+    "title": "Spirit Circle",
+    "poster_path": "/p6m72lwAFGxhIYLsyopwGkZ3CnA.jpg",
+    "backdrop_path": "/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
+    "vote_average": 9.5,
+    "vote_count": 2,
+    "overview": "Fuuta learns he's tied to a transfer student through past lives, and she vows to destroy his soul for its sin.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-28",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-12-27",
+    "popularity": 11.0262
+  },
+  "1795708": {
+    "id": 1795708,
+    "type": "movie",
+    "title": "Tuff Guys",
+    "poster_path": "/mHMW6TwEgqK2bzdHA3IdHYTW6dP.jpg",
+    "backdrop_path": "/6wOYyMCIGD6JpguKJGnT9bQnHa1.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Mark's best friend is invited to a party to perform their new rap album - Mark must choose what's more important to him; his friendship or his social credibility?",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 2.0214
+  },
+  "334919": {
+    "id": 334919,
+    "type": "tv",
+    "title": "Call the Midwife: Sisters in Arms",
+    "poster_path": "/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg",
+    "backdrop_path": "/9nWDXHTIAkfVxJzfrb05osMntAL.jpg",
+    "vote_average": 7.0,
+    "vote_count": 5,
+    "overview": "In September 1939, Nonnatus House is the beating heart of the East End community of Poplar. The nurses and nuns dedicate their lives to mothers, babies and the poor. But there is no gas and air, no penicillin, no cure for TB, and no welfare state. Then war is declared — and life gets even harder. While bombs rain from the sky, women give birth underground, families are shattered and whole streets are reduced to ruins. But courage and resilience triumphs as the community unites to survive.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-28",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-25",
+    "popularity": 19.9241
+  },
+  "1891884": {
+    "id": 1891884,
+    "type": "movie",
+    "title": "Srotas",
+    "poster_path": "/m3FKNOcCCqTyv4wyFvdSjHaEml8.jpg",
+    "backdrop_path": "/uh9al1zyZOUivqPb39wGuXquS9p.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A man struck by the gods' wrath wanders into another country with unknown people, trying to find his way home.",
+    "industry": "bollywood",
+    "original_language": "en",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi",
+      "en"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0
+  },
+  "1888276": {
+    "id": 1888276,
+    "type": "movie",
+    "title": "Neev : Pas Besoin d’Ajouter la Sauce",
+    "poster_path": "/p4mZy56XcbTKnbiMN1l8LVbTgzX.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-22",
+    "popularity": 2.3119
+  },
+  "1886433": {
+    "id": 1886433,
+    "type": "movie",
+    "title": "Mis palotes",
+    "poster_path": "/p5ahBuTpP6ZMs4cWWtcCqzrsAZW.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Documentary about Bianfa and graphic humor from Santa Fe.",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "AR"
+    ],
+    "production_countries": [
+      "AR"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-21",
+    "popularity": 2.258
+  },
+  "1891999": {
+    "id": 1891999,
+    "type": "movie",
+    "title": "Special Falooda",
+    "poster_path": "/5bOXjwdSmeGkuvltOPrzQWxlsMW.jpg",
+    "backdrop_path": "/sGiTkG6KLN3QwTaH3sX5jU6Ssd9.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After his retirement, a retired police inspector struggles to maintain his sense of responsibility and authority when his son is about to leave the country. When a robbery leaves them without their motorcycle and urgently needing money, Aslam finds himself caught between the principles he has lived by and a system that rewards dishonesty. As his attempts to resolve the situation through honest means repeatedly fail, he must confront how far he is willing to bend his own rules for the sake of his son.",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "ur"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-06",
+    "popularity": 0
+  },
+  "283938": {
+    "id": 283938,
+    "type": "tv",
+    "title": "Even the Student Council Has Its Holes!",
+    "poster_path": "/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
+    "backdrop_path": "/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+    "vote_average": 8.548,
+    "vote_count": 21,
+    "overview": "In a student council filled with weirdos, one new member is about to have a hell of a school year! Mizunoe Ume just wanted to avoid repeating a grade when he joined the student council. After all, it seemed like an easy fix to his current academic problems. But then, he met his fellow council members. Each of them is eccentric in their own way—one's an airhead, another's scary, one's secretly a pervert, but all in all, they're just really weird! Yet somehow, they're also oddly cute and endearing. Which means Mizunoe is stuck with them and all the chaos they bring to the table. Get ready for a slice-of-life story that's irresistibly charming, quirky, and a little bit naughty!",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-28",
+    "status": "Ended",
+    "providers": [],
+    "first_air_date": "2026-10-04",
+    "popularity": 23.9822
+  },
+  "1730271": {
+    "id": 1730271,
+    "type": "movie",
+    "title": "Daijii",
+    "poster_path": "/neS8LW8ycjKbCLAoxthwHowKU4o.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An ordinary family is drawn into a web of unexplained supernatural occurrences. As hidden truths surface, every clue points toward an awakening force that challenges logic and faith alike.",
+    "industry": "bollywood",
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-14",
+    "popularity": 0.774
+  },
+  "1383500": {
+    "id": 1383500,
+    "type": "movie",
+    "title": "Ramayana: Part Two",
+    "poster_path": "/26WJR59P54VTOrXKKBUXCHQtVan.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Plot TBA. The second part of an epic duology based on the Ramayana legend.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN",
+      "GB"
+    ],
+    "spoken_languages": [
+      "hi",
+      "sa"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2028-10-20",
+    "popularity": 6.3505
   }
 };
