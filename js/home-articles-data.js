@@ -36,6 +36,170 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 28 Dec 2026 13:09:23 +0200"
   },
+  "1dzr7f2": {
+    "id": "1dzr7f2",
+    "type": "news",
+    "headline": "Call The Midwife Prequel Sisters In Arms Earns Five-Star Praise",
+    "dek": "TV critic Christopher Stevens awards five stars to the 1940s wartime prequel Sisters In Arms, highlighting its stellar cast and dramatic baby boom.",
+    "entities": {
+      "people": [
+        "Christopher Stevens",
+        "Olive Dobbs",
+        "Ellie McKay",
+        "Sybil",
+        "Fred Buckle",
+        "Ciaran Bowling",
+        "Neville Chamberlain",
+        "Patrick Turner",
+        "Ben Rose",
+        "Siegler",
+        "Liv Andrusier",
+        "Julie Hesmondhalgh",
+        "Sister Alice",
+        "Heidi Thomas",
+        "Sister Evangelina",
+        "Pam Ferris",
+        "Amy Booth-Steel",
+        "Helen Schlesinger",
+        "Sister Monica Joan",
+        "Sister Julienne",
+        "Helena Wilson",
+        "Jenny Agutter",
+        "Vanessa Redgrave"
+      ],
+      "titles": [
+        "Call The Midwife",
+        "Sisters In Arms"
+      ]
+    },
+    "keywords": [
+      "Sisters In Arms prequel",
+      "Call The Midwife Sisters In Arms",
+      "Christopher Stevens review",
+      "BBC1 wartime drama"
+    ],
+    "images": [],
+    "published": "2026-12-28T10:52:38Z"
+  },
+  "7jri37": {
+    "id": "7jri37",
+    "type": "news",
+    "headline": "Remembering Ian Fraser Kilmister: The Life, Times, and Legacy of Motorhead's Iconic Frontman",
+    "dek": "A comprehensive look back at the origins, musical evolution, and lasting cultural impact of the legendary British rocker known to the world as Lemmy.",
+    "entities": {
+      "people": [
+        "Lemmy",
+        "Ian Fraser Kilmister",
+        "Larry Wallis",
+        "Lucas Fox",
+        "Jimi Hendrix",
+        "Edie Clark",
+        "Phil Taylor"
+      ],
+      "titles": [
+        "Motorhead",
+        "Ace of Spades",
+        "No Sleep 'til Hammersmith",
+        "Silver Machine",
+        "Escalator"
+      ]
+    },
+    "keywords": [
+      "Lemmy",
+      "Motorhead",
+      "Ian Fraser Kilmister",
+      "Ace of Spades"
+    ],
+    "images": [
+      {
+        "url": "https://www.thefamouspeople.com/profiles/images/og-lemmy-8236.jpg",
+        "caption": "Remembering Ian Fraser Kilmister: The Life, Times, and Legacy of Motorhead's Iconic Frontman",
+        "source": "The Famous People"
+      }
+    ],
+    "published": "2026-12-28T10:52:38Z"
+  },
+  "5v6d7b": {
+    "id": "5v6d7b",
+    "type": "news",
+    "headline": "Kim Ji Hun Confronts Chaos In New Teaser For Romantic Comedy Series Hometown Amor",
+    "dek": "An upcoming romantic comedy television series has released a preview showcasing a debt collection lawyer whose life flips upside down upon inheriting a rural building.",
+    "entities": {
+      "people": [
+        "Kim Ji Hun",
+        "Park Ju Hyun",
+        "Jo Jae Yoon",
+        "Yewon",
+        "E Ezeji",
+        "Gi Ho Tae",
+        "Hong Mi Jin",
+        "Kim Il Bong",
+        "Bae Ju Mi"
+      ],
+      "titles": [
+        "Hometown Amor",
+        "The Affair Was Just the Beginning"
+      ]
+    },
+    "keywords": [
+      "Hometown Amor",
+      "Kim Ji Hun Hometown Amor",
+      "Park Ju Hyun",
+      "Hometown Amor teaser"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/28145945/kim-ji-hoon.jpg",
+        "caption": "Kim Ji Hun Confronts Chaos In New Teaser For Romantic Comedy Series Hometown Amor",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Mon, 28 Dec 2026 09:28:33 +0000"
+  },
+  "129k8er": {
+    "id": "129k8er",
+    "type": "news",
+    "headline": "King Makers Release Wo Ladki Audio On YouTube A Day After Removing Controversial Durga Fight Sequence",
+    "dek": "Makers of Shah Rukh Khan's King released the audio of Wo Ladki - KING Version on YouTube, a day after confirming the removal of its accompanying fight sequence.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Abhijeet Bhattacharya",
+        "Rana Majumdar",
+        "Amita Sachdeva",
+        "Siddharth Anand",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Raghav Juyal",
+        "Abhay Verma"
+      ],
+      "titles": [
+        "King",
+        "Wo Ladki - KING Version",
+        "Wo Ladki Jo",
+        "Baadshah"
+      ]
+    },
+    "keywords": [
+      "King film",
+      "Wo Ladki song",
+      "Shah Rukh Khan King",
+      "King movie controversy"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/28/1600x900/logo/King_1798447576644_DFN5_1798447576801_pxfh_118dfd4c-77e2-429f-9dd5-a9bf1a94be89_Qik3.png",
+        "caption": "King Makers Release Wo Ladki Audio On YouTube A Day After Removing Controversial Durga Fight Sequence",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 28 Dec 2026 14:42:14 +0530"
+  },
   "1ui3ist": {
     "id": "1ui3ist",
     "type": "news",
@@ -4820,134 +4984,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 27 Dec 2026 09:07:34 +0200"
   },
-  "1c1awrp": {
-    "id": "1c1awrp",
-    "type": "news",
-    "headline": "Irish Rugby Star Charlie Willett Announces Split From Husband Alex Holland Through Social Media",
-    "dek": "Irish rugby player Charlie Willett shared her unconventional divorce news on Instagram, capturing millions of views and opening up about the separation.",
-    "entities": {
-      "people": [
-        "Charlie Willett",
-        "Alex Holland"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Charlie Willett",
-      "Alex Holland",
-      "Charlie Willett divorce",
-      "Charlie Willett rugby"
-    ],
-    "images": [
-      {
-        "url": "https://www.usmagazine.com/wp-content/uploads/2026/12/Charlie-Williett-and-Alex-Holland-Divorce.png?crop=0px%2C256px%2C2000px%2C1051px&#038;resize=1200%2C630&#038;quality=86&#038;strip=all",
-        "caption": "Irish Rugby Star Charlie Willett Announces Split From Husband Alex Holland Through Social Media",
-        "source": "US Weekly"
-      }
-    ],
-    "published": "2026-12-27T06:22:28Z"
-  },
-  "1camxeq": {
-    "id": "1camxeq",
-    "type": "news",
-    "headline": "Vishal Dadlani Confirms Exit from Indian Idol 17, Urges Fans to Stop Sending Audition Videos",
-    "dek": "Popular singer and composer Vishal Dadlani has officially announced that he will not return as a judge for Indian Idol 17, redirecting contestants to send their audition clips directly to the network and producers.",
-    "entities": {
-      "people": [
-        "Vishal Dadlani",
-        "Himesh Reshammiya",
-        "Shreya Ghoshal"
-      ],
-      "titles": [
-        "Indian Idol",
-        "Indian Idol 17"
-      ]
-    },
-    "keywords": [
-      "Vishal Dadlani Indian Idol",
-      "Indian Idol 17 judges",
-      "Vishal Dadlani exit Indian Idol",
-      "Sony Entertainment Television Indian Idol"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b30866de4483-vishal-dadlani-272141150-16x9.png",
-        "caption": "Vishal Dadlani Confirms Exit from Indian Idol 17, Urges Fans to Stop Sending Audition Videos",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-27T06:22:28Z"
-  },
-  "79rmso": {
-    "id": "79rmso",
-    "type": "news",
-    "headline": "Ousted Bangladesh Leader Sheikh Hasina Faces Immediate Arrest Upon Return, Warns Chief Prosecutor",
-    "dek": "Chief prosecutor Aminul Islam states that ousted prime minister Sheikh Hasina will be apprehended under laws relating to crimes against humanity if she crosses the border from India.",
-    "entities": {
-      "people": [
-        "Sheikh Hasina",
-        "Aminul Islam"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Sheikh Hasina",
-      "Aminul Islam",
-      "Bangladesh chief prosecutor",
-      "Benapole crossing",
-      "Awami League"
-    ],
-    "images": [
-      {
-        "url": "https://i.dawn.com/large/2016/04/5721a6e8d5808.jpg",
-        "caption": "Ousted Bangladesh Leader Sheikh Hasina Faces Immediate Arrest Upon Return, Warns Chief Prosecutor",
-        "source": "Dawn — Images/ICON"
-      }
-    ],
-    "published": "Sun, 27 Dec 2026 11:20:49 +0500"
-  },
-  "1gk55px": {
-    "id": "1gk55px",
-    "type": "news",
-    "headline": "Shah Rukh Khan's King Crosses Rs 100 Crore On Day 3 Despite Legal Controversy and Scene Cuts",
-    "dek": "The action thriller directed by Siddharth Anand surpasses the Rs 100 crore milestone on its first Saturday while facing protests and runtime adjustments.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Suhana Khan",
-        "Abhishek Bachchan",
-        "Deepika Padukone",
-        "Anil Kapoor",
-        "Rani Mukerji",
-        "Jackie Shroff",
-        "Arshad Warsi",
-        "Jaideep Ahlawat",
-        "Abhay Verma",
-        "Raghav Juyal",
-        "Gauri Khan",
-        "Amita Sachdeva"
-      ],
-      "titles": [
-        "King",
-        "Pathaan"
-      ]
-    },
-    "keywords": [
-      "King box office collection",
-      "Shah Rukh Khan King movie",
-      "Siddharth Anand King film",
-      "King Durga Puja scene removed"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156728425,thumbsize-708555,width-1280,height-720,resizemode-75/156728425.jpg",
-        "caption": "Shah Rukh Khan's King Crosses Rs 100 Crore On Day 3 Despite Legal Controversy and Scene Cuts",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-27T05:52:34Z"
-  },
   "17p6qp5": {
     "id": "17p6qp5",
     "type": "news",
@@ -4993,80 +5029,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-26T15:00:34Z"
-  },
-  "17ep1x5": {
-    "id": "17ep1x5",
-    "type": "news",
-    "headline": "Brad Pitt's Sci-Fi Thriller Ad Astra Is Leaving Netflix",
-    "dek": "James Gray's critically acclaimed space epic starring Brad Pitt and Tommy Lee Jones is exiting Netflix on December 31, offering viewers one last chance to stream it.",
-    "entities": {
-      "people": [
-        "Brad Pitt",
-        "James Gray",
-        "Tommy Lee Jones",
-        "Roy McBride",
-        "Clifford McBride",
-        "Ethan Gross",
-        "Anthony Katagas",
-        "Arnon Milchan",
-        "Dede Gardner",
-        "Jeremy Kleiner",
-        "Rodrigo Teixeira",
-        "Liv Tyler",
-        "Ruth Negga"
-      ],
-      "titles": [
-        "Ad Astra",
-        "Disclosure Day",
-        "Project Hail Mary",
-        "Dune: Part Three",
-        "Dune",
-        "Avatar"
-      ]
-    },
-    "keywords": [
-      "Ad Astra Netflix",
-      "Brad Pitt Ad Astra",
-      "Ad Astra release date",
-      "James Gray Ad Astra"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/brad-pitt-at-the-81st-venice-international-film-festival-for-the-wolfs-premiere-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Brad Pitt's Sci-Fi Thriller Ad Astra Is Leaving Netflix",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 12:00:16 GMT"
-  },
-  "1m3g932": {
-    "id": "1m3g932",
-    "type": "news",
-    "headline": "AI Cyber Attacks Target Indian Banking Sector as Major Financial Institutions Face Unprecedented Security Breaches",
-    "dek": "A wave of sophisticated artificial intelligence-driven cyber attacks has put India's financial sector on high alert, with multiple major banks reporting service suspensions and data compromises.",
-    "entities": {
-      "people": [
-        "Rahul Sinha",
-        "Elon Musk"
-      ],
-      "titles": [
-        "India Cyber Threat Report 2027"
-      ]
-    },
-    "keywords": [
-      "AI cyber attacks Indian banks",
-      "Bank of India cyber incident",
-      "State Bank of India data breach",
-      "Indian Bank cyber attack December"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/25/10925-untitled-design-2026-12-11t224922793.png",
-        "caption": "AI Cyber Attacks Target Indian Banking Sector as Major Financial Institutions Face Unprecedented Security Breaches",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-26T00:52:06Z"
   },
   "dtl985": {
     "id": "dtl985",
@@ -5187,59 +5149,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-24T17:00:02Z"
-  },
-  "cjef7": {
-    "id": "cjef7",
-    "type": "news",
-    "headline": "Full Trailer Unveiled for Mina Shum's Vancouver-Hong Kong Dance Film 'Whatcha Want'",
-    "dek": "Mongrel Media has released the official full trailer for Mina Shum's cross-cultural dance drama starring Isabella Wei, which explores themes of personal liberation and identity.",
-    "entities": {
-      "people": [
-        "Isabella Wei",
-        "Mina Shum",
-        "Helen Dang",
-        "Ming-Na Wen",
-        "Russell Lee",
-        "Tzi Ma",
-        "Hugh Tran",
-        "Stephen Hegyes",
-        "Raymond Massey",
-        "Alex Billington"
-      ],
-      "titles": [
-        "Whatcha Want",
-        "Double Happiness",
-        "Drive She Said",
-        "Long Life & Happiness & Prosperity",
-        "Mob Princess",
-        "Ninth Floor",
-        "Meditation Park",
-        "The Good Doctor",
-        "Murdoch Mysteries",
-        "Crazy Rich Asians",
-        "Flashdance",
-        "Ha-Chan, Shake Your Booty!",
-        "The Wandering Earth 3",
-        "Saba",
-        "The Man I Love",
-        "Al Michaels Was There",
-        "Hurricanna"
-      ]
-    },
-    "keywords": [
-      "Whatcha Want film",
-      "Isabella Wei Whatcha Want",
-      "Mina Shum Vancouver dance film",
-      "Whatcha Want trailer release"
-    ],
-    "images": [
-      {
-        "url": "https://media2.firstshowing.net/firstshowing/img18/watchawantpostermainbigimgtw.jpg",
-        "caption": "Full Trailer Unveiled for Mina Shum's Vancouver-Hong Kong Dance Film 'Whatcha Want'",
-        "source": "FirstShowing.net"
-      }
-    ],
-    "published": "Thu, 24 Dec 2026 16:58:50 +0000"
   },
   "cw1z6r": {
     "id": "cw1z6r",
