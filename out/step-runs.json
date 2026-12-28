@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-27T08:54:32Z",
-    "run_id": "52083893863",
-    "status": "success",
-    "checked": {
-     "candidates": 188,
-     "detail": "RSS/Atom items across 137 sources; 13 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Virat Kohli LASHES OUT At Fans; Condemns Invasion Of Privacy During Kabini Trip With Anushka & Their Kids",
-      "King Controversy: Protest At Kolkata Multiplex! Bajrang Dal Members Halt Mall Screening; Police Step In",
-      "Gwyneth Paltrow, Chris Martin’s daughter, Apple Martin, shares a new photo with her brother, Moses Martin",
-      "Chiranjeevi wishes Salman Khan on 61st birthday, calls him ‘dearest brother’",
-      "The Great Indian Kapil Show: Piyush Mishra confronts Sunil Grover over his mimicry, comedian doubles down",
-      "HT Rewind 2026: AR Rahman's 'communal bias' remark to Imran Khan's leave-India notice, month-wise recap of Bollywood's biggest controversies",
-      "Monster first look: Blood-soaked Salman Khan is no messiah but an avenging force of nature, reminds fans of vintage Wanted days",
-      "What Ramayana needs to do to cross  ₹2000 crore at the box office, beat Dangal to be the highest-grossing Indian film ever",
-      "Why Anushka Sharma and Virat Kohli’s fight for their children’s privacy came to a head in Karnataka",
-      "Monster title glimpse: Salman Khan is a ruthless killing machine in Vamshi Paidipally film",
-      "Vidyut Jammwal says ‘Kalyug is still here’ after high praise for Yash’s Ravana in Ramayana",
-      "Bigg Boss 20 runner-up Qazi Touqeer meets Sanjay Dutt, says ‘Khalnayak hain hum’",
-      "Nani praises Vishnu Vishal, Mamitha Baiju film Irandu Vaanam: ‘Worked like magic’",
-      "Bigg Boss Kannada 13 Winner is Dhanush, reveals SCREEN poll",
-      "Avengers Doomsday Box Office Collection Day 10 LIVE Updates: Marvel film eyes $115-125 million second weekend, earns Rs 550 cr in India",
-      "King actor says Shah Rukh Khan doesn’t hit women in axed Durga Puja scene: ‘Respect girls’",
-      "Wheel Of Time: War Of The Dragon Board Game Set For 2027",
-      "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
-      "Dafa Ho jao yahan se | Mera Ghar Episode 40",
-      "Lagan Lagi Latest Episode | Best Moment | ARY Digital"
-     ],
-     "updated": [],
-     "count": 175,
-     "detail": "185 stories, 1 duplicates removed, 3 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-27T09:51:38Z",
     "run_id": "52090629404",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "284 stories, 10 duplicates removed, 75 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-27T12:52:42Z",
-    "run_id": "52111129495",
+    "run_at": "2026-12-28T09:51:22Z",
+    "run_id": "52269840668",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 277,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Shetland Stars Mark Bonnar and Ashley Jensen Reunite for New BBC Sitcom Rambling",
-      "CBFC Chief Shashi Shekhar Vempati Clarifies Certification Process Following King Controversy",
-      "NCIS: New York Season 2 Renewal Highlights Potential Gibbs Connection",
-      "TikToker Nadeem Naniwala Booked by Cyber Crime Agency Over Misinformation and Raid Assault"
+      "Tum Dena Saath Mera 2: Arunim Mishrah Recalls Emotional Scene That Reminded Him Of Family- EXCLUSIVE",
+      "Bike Ambulance Dada Day 4 Collection: Dev's Film Gets Weekend Boost; But Did It Outshine King?",
+      "Monster: DISAPPOINTED Fans Slam Salman Over AI Usage: Ise Ab Acting Rights Kisi AI Company Ko Dene Chahiye",
+      "Year Ender 2026: Pritam And Pedro, Dhai Chaal & More- Surprise OTT HITS Perfect For New Year 2027 Binge",
+      "What Went Behind Creating Visual World Of Yeh Prem Mol Liya? Cinematographer Shares Challenges- EXCLUSIVE",
+      "IIFA 2027: Telangana To Take Its Investment & Tourism Story Global Through 27th IIFA Awards",
+      "EXCLUSIVE: Will 2027 Change Salman Khan's Fortune After Series Of FLOPS? Numerologist Predicts Career Hurdles",
+      "Mayan OTT Release Date: When And Where To Watch Jayasurya's Action Fantasy Thriller Film Online",
+      "After Hardik Pandya, Rao Inderjeet Singh Yadav Shares Jacob & Co. Epic X Sport Rudra Edition Watch Moment",
+      "Kanika Maheshwari On Balancing Fitness And Busy Shooting Schedules For OT-8: Mrityu Lok- EXCLUSIVE",
+      "Club Kid Ending Explained: Why Does Peter Walk Away From The Party?",
+      "Athimanoharam Box Office Day 4: 62% Budget Recovery – Mohanlal Hits 500+ Crore Post-COVID Total!",
+      "Loki Returns To Disney+ Global Top 3 – 3 Episode Details That Could Explain His Future in Avengers: Secret Wars",
+      "Reality Box Office Day 3: Kiran Abbavaram’s Telugu Rom-Com Recovers 60% Of Its Entire Budget!",
+      "Bollywood's Rs 100 Cr Club Shows a Widening Gap in Box Office Success | Year Ender 2026",
+      "king box office collection day 4 shah rukh khans film crosses rs 300 crore worldwide 87928.html",
+      "'King' box office collectiond ay 5 (LIVE)",
+      "Morgan Eastwood shares an emotional post about her father, Clint Eastwood, days after his passing",
+      "Lenin Bharathi questions clothing discrimination with his lungi appearance",
+      "Jennifer Lopez shares a glimpse of her cosy family Christmas"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 264,
+     "detail": "277 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1447,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-28T09:52:06Z",
+    "run_id": "52269840668",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Harry Potter star Emma Watson completes Master’s degree in creative writing from Oxford",
+      "Tom King Makes Sickening Declaration of Love to Belle Dingle in Emmerdale",
+      "Telangana Partners with 27th IIFA Awards to Showcase Global Investment and Tourism",
+      "Jayasurya Starrer Mayan - Beyond The Shadows Locks OTT Release Date"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-27T09:52:34Z",
-    "run_id": "52090629404",
-    "status": "success",
-    "checked": {
-     "candidates": 832,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 830, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,34 +1886,27 @@
      "detail": "now 839, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-28T09:52:07Z",
+    "run_id": "52269840668",
+    "status": "success",
+    "checked": {
+     "candidates": 841,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 839, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-27T12:04:19Z",
-    "run_id": "52104169546",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1h7rdo2",
-      "b11c1p",
-      "1b39bcg",
-      "1de04ly",
-      "516xmo",
-      "1p1jvd0",
-      "1ij4ehl"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2385,27 +2360,26 @@
      "count": 6
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-27T09:08:01Z",
-    "run_id": "52083893863",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-28T09:52:09Z",
+    "run_id": "52269840668",
     "status": "success",
     "checked": {
-     "candidates": 921,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 851 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2819,19 +2793,27 @@
      "detail": "+0 new rows, 12 updated rows, 853 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-28T09:52:07Z",
+    "run_id": "52269840668",
+    "status": "success",
+    "checked": {
+     "candidates": 923,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 853 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3068,32 +3050,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-27T13:01:25Z",
-    "run_id": "52111129495",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "CBFC Chief Shashi Shekhar Vempati Clarifies Certification Process Following King Controversy",
-      "NCIS: New York Season 2 Renewal Highlights Potential Gibbs Connection",
-      "TikToker Nadeem Naniwala Booked by Cyber Crime Agency Over Misinformation and Raid Assault",
-      "Shetland Stars Mark Bonnar and Ashley Jensen Reunite for New BBC Sitcom Rambling"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3618,19 +3587,33 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-28T09:52:09Z",
+    "run_id": "52269840668",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Harry Potter star Emma Watson completes Master’s degree in creative writing from Oxford",
+      "Tom King Makes Sickening Declaration of Love to Belle Dingle in Emmerdale",
+      "Telangana Partners with 27th IIFA Awards to Showcase Global Investment and Tourism",
+      "Jayasurya Starrer Mayan - Beyond The Shadows Locks OTT Release Date",
+      "Shah Rukh Khan Starrer King Targets Massive Screen Count To Outshine Hollywood Blockbusters"
+     ],
+     "updated": [],
+     "count": 5,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3904,19 +3887,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4223,31 +4206,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-27T08:54:57Z",
-    "run_id": "52083893863",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 175 still unprocessed; today by category: movies 4/6, tv_dramas 6/4, episodes 0/2, box_office 6/6, celebrities_events 7/5, upcoming_releases 4/4, ott_streaming 3/4, trailers 2/3, awards 0/2, music_ost 0/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan Unleashes Ruthless Assassin Persona in Vamshi Paidipally's Action Film Monster",
-      "Mobile Suit Gundam RG Xarx-Zero Expands Voice Cast and Prepares English Livestreams for Convention",
-      "Shah Rukh Khan Starrer King Faces Protests And Multiplex Disruptions Across West Bengal Over Durga Pujo Scene",
-      "Meek Mill Drops DJ Akademiks Diss Track Titled AK47 on Christmas Day"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4753,19 +4724,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-28T09:52:05Z",
+    "run_id": "52269840668",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 264 still unprocessed; today by category: movies 2/6, tv_dramas 7/4, episodes 0/2, box_office 6/6, celebrities_events 8/5, upcoming_releases 3/4, ott_streaming 6/4, trailers 0/3, awards 0/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Harry Potter star Emma Watson completes Master’s degree in creative writing from Oxford",
+      "Tom King Makes Sickening Declaration of Love to Belle Dingle in Emmerdale",
+      "Telangana Partners with 27th IIFA Awards to Showcase Global Investment and Tourism",
+      "Jayasurya Starrer Mayan - Beyond The Shadows Locks OTT Release Date"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5086,24 +5069,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5448,24 +5426,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 13,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5785,19 +5763,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6047,19 +6025,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6294,19 +6272,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6592,19 +6570,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6845,19 +6823,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7087,19 +7065,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7348,6 +7326,16 @@
     "category": "Trending News",
     "run_at": "2026-12-28T09:11:08Z",
     "run_id": "52260216244",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7890,16 +7878,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-27T09:57:33Z",
     "run_id": "52090629404",
     "status": "skipped",
@@ -8136,19 +8114,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-27T09:08:12Z",
-    "run_id": "52083893863",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8383,8 +8361,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-28T09:52:18Z",
+    "run_id": "52269840668",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-28T09:11:08Z"
+ "updated_at": "2026-12-28T09:52:18Z"
 }

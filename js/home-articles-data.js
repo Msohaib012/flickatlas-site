@@ -147,6 +147,155 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 28 Dec 2026 07:37:24 +0000"
   },
+  "jgx156": {
+    "id": "jgx156",
+    "type": "news",
+    "headline": "Telangana Partners with 27th IIFA Awards to Showcase Global Investment and Tourism",
+    "dek": "The Government of Telangana has been named the Official State Partner for the 27th IIFA Weekend and Awards 2027, leveraging the global entertainment stage to highlight economic, technology, and cultural opportunities.",
+    "entities": {
+      "people": [
+        "Sri A. Revanth Reddy",
+        "Sheikh Nahyan bin Mubarak Al Nahyan"
+      ],
+      "titles": [
+        "27th IIFA Weekend & Awards 2027",
+        "Invest Telangana Global Summit 2026"
+      ]
+    },
+    "keywords": [
+      "Telangana IIFA Awards 2027",
+      "27th IIFA Weekend Abu Dhabi",
+      "Invest Telangana Global Summit 2026",
+      "Sri A. Revanth Reddy IIFA"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/iifa2027picfeature-12101798443189.jpg",
+        "caption": "Telangana Partners with 27th IIFA Awards to Showcase Global Investment and Tourism",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 28 Dec 2026 13:05:14 +0530"
+  },
+  "g1iujo": {
+    "id": "g1iujo",
+    "type": "news",
+    "headline": "Tom King Makes Sickening Declaration of Love to Belle Dingle in Emmerdale",
+    "dek": "Belle Dingle returns to the village following a terrifying AI-manipulated plot orchestrated by Tom King that leaves Cain Dingle fighting for his life in hospital.",
+    "entities": {
+      "people": [
+        "Tom King",
+        "Belle Dingle",
+        "Kammy Hadiq",
+        "Cain Dingle",
+        "Moira Dingle",
+        "James Chase",
+        "Eden Taylor-Draper",
+        "Shebz Miah",
+        "Jeff Hordley",
+        "Natalie J Robb",
+        "Michael Adams"
+      ],
+      "titles": [
+        "Emmerdale",
+        "Coronation Street",
+        "Hollyoaks"
+      ]
+    },
+    "keywords": [
+      "Emmerdale Tom King Belle Dingle",
+      "Tom King AI phone call Cain Dingle",
+      "Belle Dingle returns to Emmerdale",
+      "Emmerdale Christmas 2026 Tom King revenge"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2024/02/emmerdale-belle-tom-dc78e10.jpg?resize=1200%2C630",
+        "caption": "Tom King Makes Sickening Declaration of Love to Belle Dingle in Emmerdale",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Mon, 28 Dec 2026 07:30:57 GMT"
+  },
+  "8llw0x": {
+    "id": "8llw0x",
+    "type": "news",
+    "headline": "Harry Potter star Emma Watson completes Master’s degree in creative writing from Oxford",
+    "dek": "The actor shared the news of her Oxford master’s degree on Instagram, calling returning to student life a dream.",
+    "entities": {
+      "people": [
+        "Emma Watson",
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Greta Gerwig",
+        "Monica Yadav"
+      ],
+      "titles": [
+        "Harry Potter",
+        "The Perks of Being a Wallflower",
+        "The Bling Ring",
+        "Beauty and the Beast",
+        "Little Women"
+      ]
+    },
+    "keywords": [
+      "Emma Watson Oxford Master's degree",
+      "Emma Watson creative writing",
+      "Emma Watson Harry Potter",
+      "Emma Watson education",
+      "Emma Watson Instagram"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/28/1600x900/logo/US-CHRIS-COLUMBUS-HONORED-WITH-STAR-ON-HOLLYWOOD-W_1798442367437_h1ct_1798442367592_igrt_637ee9c8-8620-4077-8d2e-4ce2680bdf4a_lwpc.jpg",
+        "caption": "Harry Potter star Emma Watson completes Master’s degree in creative writing from Oxford",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 28 Dec 2026 12:59:47 +0530"
+  },
+  "1ngdjrs": {
+    "id": "1ngdjrs",
+    "type": "news",
+    "headline": "Jayasurya Starrer Mayan - Beyond The Shadows Locks OTT Release Date",
+    "dek": "The action fantasy thriller directed by Jithin K. Jose is heading to digital platforms following its theatrical run.",
+    "entities": {
+      "people": [
+        "Jayasurya",
+        "Jithin K. Jose",
+        "Nyla Usha",
+        "Aiswarya Raj",
+        "Gibin Gopinath",
+        "Aarsha Chandini Baiju",
+        "Niranjana Anoop",
+        "Vijay Babu",
+        "Raffi",
+        "Sreekhil Sreenivasan",
+        "Rajeev Govindan",
+        "Faisal Ali",
+        "Praveen Prabhakar",
+        "Mujeeb Majeed"
+      ],
+      "titles": [
+        "Mayan - Beyond The Shadows",
+        "Mayan - Chapter 1"
+      ]
+    },
+    "keywords": [
+      "Mayan Beyond The Shadows",
+      "Jayasurya Mayan movie",
+      "Mayan OTT release date",
+      "JioHotstar Malayalam releases"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/mayan-28781798442419.jpg",
+        "caption": "Jayasurya Starrer Mayan - Beyond The Shadows Locks OTT Release Date",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 28 Dec 2026 12:51:36 +0530"
+  },
   "1lr3u04": {
     "id": "1lr3u04",
     "type": "news",
@@ -4798,178 +4947,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-27T05:52:34Z"
-  },
-  "9pjyh6": {
-    "id": "9pjyh6",
-    "type": "news",
-    "headline": "Bollywood Movies Releasing In January 2027: Ajay Devgn's Golmaal 5, Ranbir-Alia-Vicky's Love And War And More",
-    "dek": "As Bollywood transitions into the New Year, ticket counters are preparing for a bustling month with several high-profile theatrical releases scheduled for January 2027.",
-    "entities": {
-      "people": [
-        "Tanmayi Savadi",
-        "Rohit Shetty",
-        "Sanjay Leela Bhansali",
-        "Shah Rukh Khan",
-        "Akshay Kumar",
-        "Ajay Devgn",
-        "Arshad Warsi",
-        "Shreyas Talpade",
-        "Kunal Kemmu",
-        "Tusshar Kapoor",
-        "Priyamani",
-        "Sanjay Mishra",
-        "Johny Lever",
-        "Ashwini Kalesar",
-        "Mukesh Tiwari",
-        "Ranbir Kapoor",
-        "Vicky Kaushal",
-        "Alia Bhatt",
-        "Anupam Kher",
-        "Ashok Singhal",
-        "Kamakhya Narayan Singh",
-        "Sharad Kelkar",
-        "Amruta Khanvilkar",
-        "Ritwik Bhowmik",
-        "Prakash Jha",
-        "Pragati Srivastava",
-        "Ishwak Singh",
-        "Shekhar Suman",
-        "Rahul Bose"
-      ],
-      "titles": [
-        "Golmaal 5",
-        "Love And War",
-        "King",
-        "Shri Ram Janmabhoomi",
-        "Janaadesh: The Broken Verdict"
-      ]
-    },
-    "keywords": [
-      "Golmaal 5",
-      "Love And War film",
-      "Shri Ram Janmabhoomi movie",
-      "Janaadesh The Broken Verdict",
-      "Bollywood movies January 2027"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156729001,thumbsize-541865,width-1280,height-720,resizemode-75/156729001.jpg",
-        "caption": "Bollywood Movies Releasing In January 2027: Ajay Devgn's Golmaal 5, Ranbir-Alia-Vicky's Love And War And More",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-27T05:52:34Z"
-  },
-  "16190qi": {
-    "id": "16190qi",
-    "type": "news",
-    "headline": "Persona 4 Revival Officially Announced for 2027 Release",
-    "dek": "Atlus and Sega are bringing a classic JRPG back with a complete modernization, scheduled to arrive on multiple platforms early next year.",
-    "entities": {
-      "people": [
-        "Angharad Redden",
-        "Shigenori Soejima"
-      ],
-      "titles": [
-        "Persona 4 Revival",
-        "Persona 4 Golden",
-        "Persona 4",
-        "Cyberpunk 2077",
-        "Final Fantasy 10",
-        "Palworld",
-        "Pokémon"
-      ]
-    },
-    "keywords": [
-      "Persona 4 Revival",
-      "Persona 4 Revival release date",
-      "Atlus Sega Persona 4",
-      "Persona 4 Revival editions"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/playstation-face-button-logo.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Persona 4 Revival Officially Announced for 2027 Release",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 27 Dec 2026 05:30:18 GMT"
-  },
-  "17xyit9": {
-    "id": "17xyit9",
-    "type": "news",
-    "headline": "Why the 1999 Psychological Thriller Arlington Road Remains a Masterclass in Suburban Paranoia",
-    "dek": "Decades after its original release, Mark Pellington’s chilling exploration of domestic terrorism and neighborhood distrust continues to resonate as a powerful, prescient piece of cinema.",
-    "entities": {
-      "people": [
-        "Anthony Crislip",
-        "David Lynch",
-        "David Fincher",
-        "Mark Pellington",
-        "Richard Jewell",
-        "Jeff Bridges",
-        "Spencer Treat Clark",
-        "Mason Gamble",
-        "Tim Robbins",
-        "Joan Cusack",
-        "Hope Davis",
-        "Diego Pineda Pacheco"
-      ],
-      "titles": [
-        "Blue Velvet",
-        "American Beauty",
-        "Fight Club",
-        "Arlington Road",
-        "The Big Lebowski",
-        "Crazy Heart",
-        "True Grit",
-        "Bob Roberts",
-        "Rear Window",
-        "Chinatown"
-      ]
-    },
-    "keywords": [
-      "Arlington Road movie",
-      "Jeff Bridges Arlington Road",
-      "Mark Pellington thriller",
-      "Tim Robbins 1999 film"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/arlington-road-jeff-bridges-1.jpeg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Why the 1999 Psychological Thriller Arlington Road Remains a Masterclass in Suburban Paranoia",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sun, 27 Dec 2026 05:05:12 GMT"
-  },
-  "4jtrjz": {
-    "id": "4jtrjz",
-    "type": "news",
-    "headline": "Sony Announces New Transparent Controllers and Console Covers in Prism Collection",
-    "dek": "Sony is expanding its PlayStation 5 accessory lineup with the upcoming Prism Collection, featuring translucent DualSense controllers and colorful console covers arriving in early 2027.",
-    "entities": {
-      "people": [
-        "Tom Wilson"
-      ],
-      "titles": [
-        "PlayStation 5"
-      ]
-    },
-    "keywords": [
-      "PlayStation 5 Prism Collection",
-      "transparent DualSense controllers",
-      "Sony PlayStation hardware February 2027",
-      "PS5 Flare Orange Emerald Green Graphite Grey"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/ps5-hardware-reveal-trailer-2-20-screenshot.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Sony Announces New Transparent Controllers and Console Covers in Prism Collection",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 27 Dec 2026 05:00:18 GMT"
   },
   "17p6qp5": {
     "id": "17p6qp5",
