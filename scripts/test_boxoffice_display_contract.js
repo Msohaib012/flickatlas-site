@@ -81,4 +81,23 @@ const viaResolve = helper.resolveMetric(
 assert(viaResolve && viaResolve.amount === handSum,
   'resolveMetric homepage fallback combines India + Overseas');
 
+// Regression (King, 2026-12-28): a verified cumulative total smaller
+// than the tracked 7-day figure (Mojo Domestic-only, International $0,
+// as_of today) must not render as Total under a larger 7 Days figure;
+// the tracked cumulative stands.
+const smallVerified = {
+  cumulative_total: {
+    scope: 'worldwide', window: 'cumulative_total', method: 'mojo_direct',
+    amount: 1000, currency: 'USD', period_end: today, as_of: today,
+    observed_at: new Date().toISOString(), source_name: 'boxofficemojo.com',
+    source_url: 'https://www.boxofficemojo.com/title/tt0000000/',
+    evidence_quote: 'Domestic $1,000 + International $0 = Worldwide $1,000',
+  },
+};
+const viaGuard = helper.resolveMetric(
+  { release_date: iso(2) }, rows, null, smallVerified,
+  'cumulative_total', today, 'bollywood');
+assert(viaGuard && viaGuard.amount === handSum,
+  'verified total below tracked 7-day figure yields to tracked cumulative');
+
 console.log('box-office display contract: PASS');

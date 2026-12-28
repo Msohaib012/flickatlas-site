@@ -540,7 +540,19 @@
       if (windowKey === "cumulative_total" && bucket !== "world"
           && verified.currency === "USD" && typeof verified.as_of === "string") {
         const tracked = trackedMetric(rows, windowKey, todayIST);
-        if (tracked && tracked.as_of > verified.as_of && tracked.amount >= verified.amount) return tracked;
+        const tracked7 = trackedMetric(rows, "last_7_days", todayIST);
+        // A verified total SMALLER than the tracked 7-day figure can
+        // never be a worldwide cumulative total (Total >= 7 Days by
+        // construction) whatever its as_of date — e.g. a Mojo direct
+        // total carrying Domestic only with International $0, dated
+        // today, for a Bollywood title whose tracked India+Overseas
+        // sum is many times larger (King, 2026-12-28: Mojo $2.64M
+        // total vs tracked 7-day ~$30.2M; homepage showed Total
+        // Rs24.99cr under 7 Days Rs286.11cr). The tracked cumulative
+        // stands instead.
+        if (tracked && tracked.amount >= verified.amount
+            && (tracked.as_of > verified.as_of
+              || (tracked7 && verified.amount < tracked7.amount))) return tracked;
       }
       return verified;
     }
