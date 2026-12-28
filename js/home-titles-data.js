@@ -47708,8 +47708,8 @@ window.FA_PUBLISHED = {
     "title": "Harry Potter",
     "poster_path": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
     "backdrop_path": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-    "vote_average": 7.66,
-    "vote_count": 241,
+    "vote_average": 7.899,
+    "vote_count": 308,
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "industry": "world",
     "original_language": "en",
@@ -47734,7 +47734,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "first_air_date": "2026-12-25",
-    "popularity": 598.3824
+    "popularity": 640.8329
   },
   "344355": {
     "id": 344355,
@@ -62736,7 +62736,7 @@ window.FA_PUBLISHED = {
     "status": "In Production",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 1.9149
+    "popularity": 1.8998
   },
   "1443139": {
     "id": 1443139,
@@ -62745,7 +62745,7 @@ window.FA_PUBLISHED = {
     "poster_path": "/1VrFikUySGShzuUauSqn3Y2yNQK.jpg",
     "backdrop_path": "/sDTTL36XJvoaMbhFMoJ5n7hXYC4.jpg",
     "vote_average": 6.0,
-    "vote_count": 1,
+    "vote_count": 2,
     "overview": "",
     "industry": "bollywood",
     "original_language": "te",
@@ -62763,7 +62763,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 4.6039
+    "popularity": 5.399
   },
   "1635312": {
     "id": 1635312,
@@ -62790,7 +62790,7 @@ window.FA_PUBLISHED = {
     "status": "Planned",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 1.0485
+    "popularity": 0.8845
   },
   "1532239": {
     "id": 1532239,
@@ -64006,7 +64006,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.3242
+    "popularity": 0.3762
   },
   "1785664": {
     "id": 1785664,
@@ -64058,7 +64058,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.282
+    "popularity": 0.2959
   },
   "1884176": {
     "id": 1884176,
@@ -64112,7 +64112,7 @@ window.FA_PUBLISHED = {
     "status": "In Production",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.4559
+    "popularity": 0.463
   },
   "1883667": {
     "id": 1883667,
@@ -64164,7 +64164,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.4453
+    "popularity": 0.5782
   },
   "1883526": {
     "id": 1883526,
@@ -64189,7 +64189,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 1.0419
+    "popularity": 1.0294
   },
   "1883023": {
     "id": 1883023,
@@ -64216,7 +64216,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 2.0641
+    "popularity": 2.638
   },
   "1875143": {
     "id": 1875143,
@@ -64239,7 +64239,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.6049
+    "popularity": 0.5799
   },
   "1874934": {
     "id": 1874934,
@@ -64266,7 +64266,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.1988
+    "popularity": 0.1553
   },
   "1873316": {
     "id": 1873316,
@@ -64293,7 +64293,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 0.4539
+    "popularity": 0.5065
   },
   "1872745": {
     "id": 1872745,
@@ -64318,7 +64318,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-25",
-    "popularity": 2.1658
+    "popularity": 2.2984
   },
   "1866258": {
     "id": 1866258,
@@ -65098,7 +65098,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.9336
+    "popularity": 3.0234
   },
   "1393964": {
     "id": 1393964,
@@ -65189,7 +65189,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.7342
+    "popularity": 0.931
   },
   "1773270": {
     "id": 1773270,
@@ -65296,7 +65296,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.3318
+    "popularity": 0.4069
   },
   "1530062": {
     "id": 1530062,
@@ -65390,7 +65390,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-26",
-    "popularity": 9.6568
+    "popularity": 10.0309
   },
   "1873175": {
     "id": 1873175,
@@ -65442,7 +65442,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.212
+    "popularity": 0.3373
   },
   "1882756": {
     "id": 1882756,
@@ -65499,7 +65499,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.7136
+    "popularity": 0.7869
   },
   "1151573": {
     "id": 1151573,
@@ -65551,7 +65551,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 1.1275
+    "popularity": 1.0368
   },
   "1478573": {
     "id": 1478573,
@@ -66024,13 +66024,13 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 2.3501
+    "popularity": 2.4043
   },
   "1886674": {
     "id": 1886674,
     "type": "movie",
     "title": "Casse-Noisette ou le Royaume de la nuit",
-    "poster_path": "/eA0K5IZsetDK7v5w7pXrg45Sf8w.jpg",
+    "poster_path": "/vYoXZdBS3JjOV55991sqhyBtNJ1.jpg",
     "backdrop_path": "/4s71gA91SyTkFmTWf4CyhiaJNQt.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -66051,7 +66051,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.5416
+    "popularity": 1.0729
   },
   "1692422": {
     "id": 1692422,
@@ -66101,7 +66101,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.266
+    "popularity": 0.748
   },
   "1619820": {
     "id": 1619820,
@@ -66154,7 +66154,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.1511
+    "popularity": 0.3496
   },
   "1648818": {
     "id": 1648818,
@@ -66204,7 +66204,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.3792
+    "popularity": 0.9731
   },
   "1858176": {
     "id": 1858176,
@@ -66227,7 +66227,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.8122
+    "popularity": 0.9549
   },
   "1839427": {
     "id": 1839427,
@@ -66281,7 +66281,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 3.495
+    "popularity": 4.3351
   },
   "1799376": {
     "id": 1799376,
@@ -66307,7 +66307,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.7127
+    "popularity": 1.1574
   },
   "1790452": {
     "id": 1790452,
@@ -66332,7 +66332,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.1645
+    "popularity": 0.3455
   },
   "1757363": {
     "id": 1757363,
@@ -66384,7 +66384,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.4224
+    "popularity": 0.9827
   },
   "1708705": {
     "id": 1708705,
@@ -66392,8 +66392,8 @@ window.FA_PUBLISHED = {
     "title": "Året var 1977",
     "poster_path": "/atnpWDgXmpdPsIzoUKbnPf4G7f4.jpg",
     "backdrop_path": "/3ArCJX9Wc6HP9jAha6YLMRyYJXt.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 5.0,
+    "vote_count": 1,
     "overview": "1977 becomes a turbulent year in Sweden. Punk arrives in full force as Sex Pistols perform across the country, while the Tuve landslide in Gothenburg becomes one of the year's biggest news stories. In Umeå, activists protest a planned school construction project by occupying a small woodland area in Ålidhem. At the same time, the travelling theatre production We Are Thousands (Vi äro tusenden) draws audiences around Sweden, and police foil a kidnapping plot targeting Anna-Greta Leijon.",
     "industry": "world",
     "original_language": "sv",
@@ -66411,7 +66411,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.3675
+    "popularity": 0.9399
   },
   "1654880": {
     "id": 1654880,
@@ -66438,7 +66438,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.2244
+    "popularity": 0.397
   },
   "1884554": {
     "id": 1884554,
@@ -66637,7 +66637,7 @@ window.FA_PUBLISHED = {
     "id": 1887268,
     "type": "movie",
     "title": "Il était une fois La Belle au bois dormant",
-    "poster_path": "/c474udkJt6m2gPolK0ndwSWgFpU.jpg",
+    "poster_path": "/xhK5pBLf08WVkeULry9A0fEjNk1.jpg",
     "backdrop_path": "/imoZL1MbmdB5fvqCKJfVyZQFal6.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -66655,10 +66655,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-21",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.0776
+    "popularity": 1.0271
   },
   "1799092": {
     "id": 1799092,
@@ -66711,10 +66711,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-21",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.0388
+    "popularity": 0.2203
   },
   "1874417": {
     "id": 1874417,
@@ -66759,10 +66759,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-21",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.0717
+    "popularity": 0.1243
   },
   "1783597": {
     "id": 1783597,
@@ -66809,10 +66809,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-21",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.3743
+    "popularity": 0.8745
   },
   "1833922": {
     "id": 1833922,
@@ -66836,10 +66836,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-21",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.3874
+    "popularity": 0.1993
   },
   "1833576": {
     "id": 1833576,
@@ -66861,10 +66861,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-21",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.1919
+    "popularity": 0.8747
   },
   "1804654": {
     "id": 1804654,
@@ -66886,10 +66886,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-21",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.222
+    "popularity": 0.2907
   },
   "1712392": {
     "id": 1712392,
@@ -66911,10 +66911,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-21",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.0815
+    "popularity": 0.2533
   },
   "1531947": {
     "id": 1531947,
@@ -66951,7 +66951,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.5836
+    "popularity": 1.0265
   },
   "1886120": {
     "id": 1886120,
@@ -66974,7 +66974,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 0.2037
+    "popularity": 0.4361
   },
   "1819995": {
     "id": 1819995,
@@ -67538,11 +67538,11 @@ window.FA_PUBLISHED = {
     "id": 1882998,
     "type": "movie",
     "title": "Fairy Rort",
-    "poster_path": "/AaSBFlmoZEIVrUC5IWAkSf9Xd8J.jpg",
-    "backdrop_path": "/6XoJYw3P0CdxtLgJmpRd6R5FXox.jpg",
+    "poster_path": "/6HGPSyQK7mPl60sSxXRMHIA3hBm.jpg",
+    "backdrop_path": "/ej7irUslMKQivTN9q7wIndRddhS.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "A trio of vexatious fairies keep playing tricks on a young park worker who continues to visit the fairies for his own greedy gain. He'll learn that fairies aren't to be messed with and their tricks can be deadly!",
+    "overview": "A trio of vexatious fairies keep playing tricks on a young park worker who continues to visit the fairies for his own greedy gain. He'll soon learn that fairies are scarier than they seem and that their tricks can be deadly!",
     "industry": "world",
     "original_language": "en",
     "origin_country": [
@@ -67556,10 +67556,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-22",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.2122
+    "popularity": 0.7819
   },
   "250307": {
     "id": 250307,
@@ -71812,7 +71812,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-26",
-    "popularity": 2.1738
+    "popularity": 2.2254
   },
   "337989": {
     "id": 337989,
@@ -71838,7 +71838,7 @@ window.FA_PUBLISHED = {
     "status": "Returning Series",
     "providers": [],
     "first_air_date": "2026-12-27",
-    "popularity": 1.2608
+    "popularity": 6.3775
   },
   "1792017": {
     "id": 1792017,
@@ -72381,5 +72381,335 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-08",
     "popularity": 0.8332
+  },
+  "1887967": {
+    "id": 1887967,
+    "type": "movie",
+    "title": "The Blue Lady",
+    "poster_path": "/1w67MORl1gV6NbSve6EVXqub1PA.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Gabriel disappears by the sea and returns changed after trying to rescue a woman. Elisa tries to understand what happened to him.",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "AR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-04",
+    "popularity": 0.1786
+  },
+  "1886406": {
+    "id": 1886406,
+    "type": "movie",
+    "title": "Little Trucks: A New Year's Adventure",
+    "poster_path": "/tGGpss8TmztXgds4PyRqSPb6yw0.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A few days before New Year’s, the power suddenly goes out at the Quarry. When Sanya the dump truck and his friend Nick set out to find the cause, they make an unexpected discovery that leads to a real adventure—involving long journeys, a fierce snowstorm, an intriguing new acquaintance, and a true test of their friendship.",
+    "industry": "world",
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-04",
+    "popularity": 0.592
+  },
+  "1885744": {
+    "id": 1885744,
+    "type": "movie",
+    "title": "WOLF",
+    "poster_path": "/6tvEgCe5DXb78dzKIhOGuQrjULf.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "nl",
+    "origin_country": [
+      "BE"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "nl"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2027-01-04",
+    "popularity": 0.7525
+  },
+  "1884287": {
+    "id": 1884287,
+    "type": "movie",
+    "title": "Wild Wild Whips",
+    "poster_path": "/s26C0qyZ1CNGc2eyMzGTE2LsuvF.jpg",
+    "backdrop_path": "/aKgX3er8EoRnQZcYGVd8O7RyGTh.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Mick Denigan is a croc hunter, champion whip-cracker and maker, and all round Territorian icon. He’s met royalty, sells his whips to world leaders, creates art using whips and self releases music on YouTube. But when he is accused of shooting an axe-wielding intruder on his property, he is ostracised from the whipcracking community, and risks losing his family and his whip cracking legacy. Will starting his own rival whipcracking association be enough for Mick to restore his tattered reputation and his relationship with his son Michael?",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "AU"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-28",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-04",
+    "popularity": 0.3338
+  },
+  "1880343": {
+    "id": 1880343,
+    "type": "movie",
+    "title": "UNCUT",
+    "poster_path": "/ArSzR6pg4QahnHmqzpuWrj1Hewz.jpg",
+    "backdrop_path": "/gy4BSd2jHfuhhzh67wxxl6mDkSF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A documentary crew follows an up-and-coming rapper until things go horribly wrong. Afterwards, two detectives try to figure out what happened.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-28",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-04",
+    "popularity": 0.1089
+  },
+  "1870678": {
+    "id": 1870678,
+    "type": "movie",
+    "title": "Amongst The Trees",
+    "poster_path": "/uIFsp7QGR76DnUtchN14jYuQa4T.jpg",
+    "backdrop_path": "/dsSydGWBp5joHAJ5HFWc5zehr8v.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In Joshua Tree, buried in a remote stretch of the Mojave Desert, two brothers-in-law coach an upstart college basketball team of top-tier players trying to turn their lives around– culminating in an unforgettable, nail-biting game with their season on the line.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-04",
+    "popularity": 1.5815
+  },
+  "1800341": {
+    "id": 1800341,
+    "type": "movie",
+    "title": "Supervised Contact",
+    "poster_path": "/z2oYkHO854lr0jtWiQ2Sj47u9Mt.jpg",
+    "backdrop_path": "/6iFhlQ706RiXt2CLul8Qig2QHAj.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A young boy's experience in supervised contact sessions with his mother and social worker.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-04",
+    "popularity": 1.1502
+  },
+  "1796836": {
+    "id": 1796836,
+    "type": "movie",
+    "title": "Ghosted",
+    "poster_path": "/vq8iXKm61flPcOuUUGjtYbiRUUS.jpg",
+    "backdrop_path": "/zNtqyvgrLLMm99zr6JutNC22JHW.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After believing her date has ghosted her, socially anxious history student Maeve attends a Halloween party, hoping to escape her feelings of isolation. There, she meets Brittany, a confident partygoer dressed as Britney Spears, and the two bond over their costumes and shared experiences of loneliness. But as Brittany encourages Maeve to embrace the night, an unusual encounter reveals that this Halloween party may hold more surprises than Maeve expects.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-04",
+    "popularity": 1.1341
+  },
+  "1625783": {
+    "id": 1625783,
+    "type": "movie",
+    "title": "Relentless",
+    "poster_path": "/ayRUGgLpbUSx8FAniLRyFP7iQEU.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A former soldier is forced back to the brutal underground arena, fighting vicious opponents and time itself. Driven by the need to secure his family's future, he faces a world where each blow could be his last.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "AU"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-04",
+    "popularity": 2.4464
+  },
+  "976521": {
+    "id": 976521,
+    "type": "movie",
+    "title": "Vettuvam",
+    "poster_path": "/x02PR8jE4KqoK7YeKZRq1vKi9Dh.jpg",
+    "backdrop_path": "/da22plU1NspztUc7jAAxlAZ9Sor.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When a relentless corporate syndicate triggers nature's destruction, a tight group of clan warriors coordinates a fierce Indra Vizha defense, choosing ancestral honor over power traps to secure leadership.",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-15",
+    "popularity": 2.1759
+  },
+  "1703718": {
+    "id": 1703718,
+    "type": "movie",
+    "title": "Harivarasanam",
+    "poster_path": "/qALTk0rnJy53QdidhoBciIwPeUN.jpg",
+    "backdrop_path": "/9dlXV039rU3MY9ikDHOFmM4VLiF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-15",
+    "popularity": 1.5365
+  },
+  "1888964": {
+    "id": 1888964,
+    "type": "movie",
+    "title": "Jodi Salamat Rave",
+    "poster_path": "/zpejASUkqmtd9Nx3cStqiDooYCU.jpg",
+    "backdrop_path": "/wKisGNBqfVPME8hIQf6nrTVoTqp.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Upcoming Pakistani Punjabi Movie.",
+    "industry": "pakistani",
+    "original_language": "pa",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "pa",
+      "ur"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-03-10",
+    "popularity": 0.206
+  },
+  "1886650": {
+    "id": 1886650,
+    "type": "movie",
+    "title": "Aakhri Boond",
+    "poster_path": "/w0WEdwVU7aAd8sQY6aSp7fTR4G5.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A careless young man learns the worth of water on the day his tap runs dry, and must decide who gets the last drop.",
+    "industry": "pakistani",
+    "original_language": "en",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "ur"
+    ],
+    "published_at": "2026-12-28",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-03-22",
+    "popularity": 0.0553
   }
 };

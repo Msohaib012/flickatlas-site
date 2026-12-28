@@ -1688,7 +1688,7 @@
    "year": "2026"
   },
   "movie:1708705": {
-   "d": "Året var 1977 (2026): Documentary film. Story: 1977 becomes a turbulent year in Sweden. Punk arrives… See cast and release date 27 December 2026.",
+   "d": "Året var 1977 (2026): Documentary film. Story: 1977 becomes a turbulent year in Sweden. Punk arrives… See cast and TMDB rating 5.0/10.",
    "img": "https://image.tmdb.org/t/p/w780/3ArCJX9Wc6HP9jAha6YLMRyYJXt.jpg",
    "industry": "world",
    "k": "Året var 1977, Året var 1977 movie, Året var 1977 cast, Året var 1977 story, Året var 1977 box office collection, Året var 1977 budget, Året var 1977 review, Året var 1977 rating, Året var 1977 release date, Året var 1977 Documentary, international movies, FlickAtlas",
@@ -1705,7 +1705,14 @@
       "name": "Anna-Greta Leijon"
      }
     ],
-    "description": "Året var 1977 (2026): Documentary film. Story: 1977 becomes a turbulent year in Sweden. Punk arrives… See cast and release date 27 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 5.0,
+     "worstRating": 0
+    },
+    "description": "Året var 1977 (2026): Documentary film. Story: 1977 becomes a turbulent year in Sweden. Punk arrives… See cast and TMDB rating 5.0/10.",
     "director": [
      {
       "@type": "Person",
@@ -1730,7 +1737,7 @@
    },
    "modified": "",
    "published": "2026-12-20",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Året var 1977 (2026)</h1>\n<p class=\"ssr-lead\">1977 becomes a turbulent year in Sweden. Punk arrives in full force as Sex Pistols perform across the country, while the Tuve landslide in Gothenburg becomes one of the year&#x27;s biggest news stories. In Umeå, activists protest a planned school construction project by occupying a small woodland area in Ålidhem. At the same time, the travelling theatre production We Are Thousands (Vi äro tusenden) draws audiences around Sweden, and police foil a kidnapping plot targeting Anna-Greta Leijon.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 27 December 2026</li><li>Director: Jonas Fohlin, Eva Tillberg</li><li>Genres: Documentary</li><li>Original language: SV</li><li>Spoken languages: SV</li><li>Production countries: SE</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jonas Fohlin as Narrator (voice)</li><li>Anna-Greta Leijon</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Året var 1977 (2026)</h1>\n<p class=\"ssr-lead\">1977 becomes a turbulent year in Sweden. Punk arrives in full force as Sex Pistols perform across the country, while the Tuve landslide in Gothenburg becomes one of the year&#x27;s biggest news stories. In Umeå, activists protest a planned school construction project by occupying a small woodland area in Ålidhem. At the same time, the travelling theatre production We Are Thousands (Vi äro tusenden) draws audiences around Sweden, and police foil a kidnapping plot targeting Anna-Greta Leijon.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 27 December 2026</li><li>Director: Jonas Fohlin, Eva Tillberg</li><li>Genres: Documentary</li><li>Original language: SV</li><li>Spoken languages: SV</li><li>Production countries: SE</li><li>TMDB rating: 5.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jonas Fohlin as Narrator (voice)</li><li>Anna-Greta Leijon</li></ul>\n</article>",
    "t": "Året var 1977 (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

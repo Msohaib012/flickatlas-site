@@ -1,6 +1,6 @@
 {
  "bucket": "44",
- "count": 101,
+ "count": 102,
  "titles": {
   "movie:10144": {
    "d": "The Little Mermaid (1989): Animation/Family film. Story: This colorful adventure tells the story of an… See cast, budget $40M, and TMDB rating 7.4/10.",
@@ -2536,6 +2536,63 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>HEAVEN (2026)</h1>\n<p class=\"ssr-lead\">Sera is a lonely young woman whose stagnant life revolves around her roommate Iris. When their co-dependent friendship starts to fall apart, Sera is forced to face the life she’s been avoiding and the possibility that Iris might be the problem.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 19 December 2026</li><li>Runtime: 19 minutes</li><li>Director: Akop Akopyan</li><li>Genres: Drama</li><li>Original language: English</li><li>Spoken languages: English</li></ul>\n<h2>Top cast</h2>\n<ul><li>Anushka Melkonian as Sera</li><li>Emma Moortgat as Iris</li></ul>\n</article>",
    "t": "HEAVEN (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1885744": {
+   "d": "WOLF (2027): Fantasy/Romance film. See cast and release date 4 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w500/6tvEgCe5DXb78dzKIhOGuQrjULf.jpg",
+   "industry": "world",
+   "k": "WOLF, WOLF movie, WOLF cast, WOLF story, WOLF box office collection, WOLF budget, WOLF review, WOLF rating, WOLF release date, WOLF Fantasy, WOLF Romance, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Stanislas Pira Bruynseels"
+     },
+     {
+      "@type": "Person",
+      "name": "Tine Roggeman"
+     },
+     {
+      "@type": "Person",
+      "name": "Vincent Van Sande"
+     },
+     {
+      "@type": "Person",
+      "name": "Tinne Oltmans"
+     },
+     {
+      "@type": "Person",
+      "name": "Chloë Onyinye"
+     }
+    ],
+    "description": "WOLF (2027): Fantasy/Romance film. See cast and release date 4 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Luca Pereș-Bota"
+     }
+    ],
+    "genre": [
+     "Fantasy",
+     "Romance"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/6tvEgCe5DXb78dzKIhOGuQrjULf.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1885744",
+    "name": "WOLF",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-04"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1885744"
+   },
+   "modified": "",
+   "published": "2026-12-28",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>WOLF (2027)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 4 January 2027</li><li>Director: Luca Pereș-Bota</li><li>Genres: Fantasy, Romance</li><li>Original language: NL</li><li>Spoken languages: NL</li><li>Status: Planned</li></ul>\n<h2>Top cast</h2>\n<ul><li>Stanislas Pira Bruynseels as Wolf</li><li>Tine Roggeman as Tess</li><li>Vincent Van Sande as Max</li><li>Tinne Oltmans as Lucie</li><li>Chloë Onyinye as Kiki</li><li>Nicolas Dillen as Otis</li><li>Peter Michel as Arnaud</li><li>Paulien De Bock as Charlotte</li></ul>\n</article>",
+   "t": "WOLF (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:19344": {
    "d": "Loving Annabelle (2007): Drama/Romance film. Story: Annabelle is the wise-beyond-her-years newcomer to an… See cast, budget $900.0k, and TMDB rating 6.6/10.",

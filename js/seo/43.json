@@ -1,6 +1,6 @@
 {
  "bucket": "43",
- "count": 91,
+ "count": 92,
  "titles": {
   "movie:10243": {
    "d": "The Flight of the Phoenix (1965): Adventure/Drama film. Story: A cargo aircraft crashes in a sandstorm in the Sahara… See cast and budget $5.36M.",
@@ -2437,6 +2437,63 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>FAUST (2026)</h1>\n<p class=\"ssr-lead\">Faust is about a disillusioned scholar who makes a pact with the devil in exchange for worldly experience and youthful passion.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 December 2026</li><li>Runtime: 15 minutes</li><li>Director: Tyris Xiong</li><li>Genres: Horror, Fantasy, Drama</li><li>Certification: PG-13</li><li>Original language: English</li><li>Budget: $300</li></ul>\n<h2>Top cast</h2>\n<ul><li>Leo Lee as Faust</li><li>Lucky Lee as Mephistopheles</li><li>Tyris Xiong as Michael</li><li>Victor Yang as Wagner</li></ul>\n</article>",
    "t": "FAUST (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1880343": {
+   "d": "UNCUT (2027): Horror/Comedy film. Story: A documentary crew follows an up-and-coming rapper… See cast, budget $35, and release date 4 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w780/gy4BSd2jHfuhhzh67wxxl6mDkSF.jpg",
+   "industry": "world",
+   "k": "UNCUT, UNCUT movie, UNCUT cast, UNCUT story, UNCUT box office collection, UNCUT budget, UNCUT review, UNCUT rating, UNCUT release date, UNCUT Horror, UNCUT Comedy, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Leonardo Monroy-Castillo"
+     },
+     {
+      "@type": "Person",
+      "name": "Maddy Mills"
+     },
+     {
+      "@type": "Person",
+      "name": "Shayla Sather"
+     },
+     {
+      "@type": "Person",
+      "name": "Abi Oylear"
+     },
+     {
+      "@type": "Person",
+      "name": "Kat Anderson"
+     }
+    ],
+    "description": "UNCUT (2027): Horror/Comedy film. Story: A documentary crew follows an up-and-coming rapper… See cast, budget $35, and release date 4 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Milind Nangalia"
+     }
+    ],
+    "duration": "PT17M",
+    "genre": [
+     "Horror",
+     "Comedy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/gy4BSd2jHfuhhzh67wxxl6mDkSF.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1880343",
+    "name": "UNCUT",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-04"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1880343"
+   },
+   "modified": "",
+   "published": "2026-12-28",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>UNCUT (2027)</h1>\n<p class=\"ssr-lead\">A documentary crew follows an up-and-coming rapper until things go horribly wrong. Afterwards, two detectives try to figure out what happened.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 4 January 2027</li><li>Runtime: 17 minutes</li><li>Director: Milind Nangalia</li><li>Genres: Horror, Comedy</li><li>Tagline: There aren&#x27;t enough stars.</li><li>Certification: R</li><li>Original language: English</li><li>Budget: $35</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Leonardo Monroy-Castillo as Dyron</li><li>Maddy Mills as Tracy</li><li>Shayla Sather as Stacy</li><li>Abi Oylear as Cynthia</li><li>Kat Anderson as Katarina</li><li>Kingsley Nguyen as Ron</li><li>Trevy Edwards as Detective 2</li><li>Sarah Betti as Detective 1</li></ul>\n</article>",
+   "t": "UNCUT (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:1880443": {
    "d": "Abeer (2026): Drama/Family film. Story: A young woman faces repeated marriage rejections due… See cast and release date 18 December 2026.",
