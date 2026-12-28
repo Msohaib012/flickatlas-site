@@ -1,19 +1,19 @@
 {
   "connected": true,
-  "generated": "2026-12-28T11:53:13Z",
+  "generated": "2026-12-28T12:28:39Z",
   "realtime": {
-    "active_users": 3
+    "active_users": 0
   },
   "today": {
-    "users": 6,
-    "pageviews": 16,
-    "sessions": 6,
-    "avg_session_seconds": 55.7
+    "users": 7,
+    "pageviews": 17,
+    "sessions": 7,
+    "avg_session_seconds": 47.7
   },
   "last7": {
-    "users": 1387,
-    "pageviews": 1587,
-    "sessions": 1409,
+    "users": 1388,
+    "pageviews": 1588,
+    "sessions": 1410,
     "avg_session_seconds": 7.7
   },
   "top_pages": [
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1370,
-      "users": 1349
+      "sessions": 1371,
+      "users": 1350
     },
     {
       "source": "(not set)",
@@ -134,12 +134,12 @@
       "users": 133
     },
     {
-      "country": "Pakistan",
+      "country": "China",
       "users": 52
     },
     {
-      "country": "China",
-      "users": 51
+      "country": "Pakistan",
+      "users": 52
     },
     {
       "country": "Argentina",
@@ -161,7 +161,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 1345
+      "users": 1346
     },
     {
       "device": "mobile",
