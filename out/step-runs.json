@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-27T10:51:49Z",
-    "run_id": "52097436139",
-    "status": "success",
-    "checked": {
-     "candidates": 211,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Tamed Episodes 11-12 Release Timings TODAY: Finale ALERT! When & Where To Watch Last Eps Online For Free?",
-      "Athimanoharam OTT Release: Where To Watch Mohanlal’s Film After Its Theatrical Run? Streaming Platform Update",
-      "Mr Irrelevant North America Box Office: David Corenswet’s Christmas Release Outperforms The Iron Claw & The Smashing Machine’s Opening Day!",
-      "Irandu Vaanam Box Office Day 2: Mamitha Baiju & Vishnu Vishal’s Small Film Turns Into A Big Surprise With 106% Jump",
-      "Avengers Doomsday India Box Office Day 10: Post-Christmas Impact Pushes The MCU Biggie Closer To The 500 Crore Club – Franchise Hits 1100 Crore!",
-      "King Box Office Collections: Shah Rukh Khan starrer tops USD 10 million overseas and Rs. 250 Cr worldwide",
-      "Avengers Doomsday Box Office: Marvel film maintains good hold on 2nd Saturday, grosses Rs 540 crore in 10 days",
-      "Eetha Box Office Collections: Shraddha Kapoor starrer holds well against King, collects Rs 127 crore in 23 days",
-      "King Box Office Collections: Shah Rukh Khan starrer nets Rs. 35 Cr on Saturday in India, 3 days cume rises to Rs. 128 Cr",
-      "Shah Rukh Khan's 'King' box office collection Day 4 [LIVE]",
-      "'King' row: CBFC chief denies watching every film as SRK starrer faces post-release cuts",
-      "Was Vishnu Vishal and Mamitha Baiju's 'Irandu Vaanam' inspired by 'Murphy'?",
-      "'Monster' teaser: Salman Khan treats fans on birthday with violent avatar and 'Kalyug hai' dialogue",
-      "‘Maaraani’ song from Sai Durgha Tej’s ‘Sambarala Yeti Gattu’ out",
-      "Kohli and Anushka Sharma's Karnataka family holiday turns SCARY as fans stop car",
-      "'Ramayana' actress Sai Pallavi attends family deity's temple festival",
-      "CBFC chairman Shashi Shekhar Vempati clarifies board members don't watch 99% films after criticism for clearing King's Durga sequence",
-      "Arbaaz Khan reveals he turned down Akshay Kumar's role in Khiladi, signed his debut film Daraar on road",
-      "BTS’ V and Jungkook’s love for RRR continues as they again recreate Naatu Naatu hook step on stage",
-      "Filmmaker Jamie Dornan recalls conversation with Robert Pattinson prior to 'Fifty Shades' release"
-     ],
-     "updated": [],
-     "count": 192,
-     "detail": "200 stories, 1 duplicates removed, 11 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-27T11:52:03Z",
     "run_id": "52104169546",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "274 stories, 2 duplicates removed, 13 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2026-12-28T11:52:25Z",
+    "run_id": "52288918702",
+    "status": "success",
+    "checked": {
+     "candidates": 258,
+     "detail": "RSS/Atom items across 137 sources; 8 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "Irandu Vaanam OTT Release: Where To Watch Vishnu Vishal And Mamitha Baiju's Film After Its Theatrical Run?",
+      "Naseeruddin Shah Condemns Fan Behaviour Towards Virat Kohli's Family, Offers 'Sincere Sympathies'",
+      "Allu Arjun shares proud moment as son Ayaan completes his Ayyappa Deeksha",
+      "Javed Akhtar DEFENDS 'Dhurandhar' and REJECTS propaganda label amid Naseeruddin Shah's remarks",
+      "'AOT' actress Satvika Veeravalli hits back at trolls criticising her looks",
+      "Baawri trailer: Taapsee and Sakshi turn saas-bahu detectives",
+      "Janhvi's to lead Anil's next production, Harsh, Veer may join",
+      "‘Avengers: Secret Wars’ to ‘How to Train Your Dragon 2’: Most awaited franchise films of 2027",
+      "When Vijayakanth took his friend away to stop him from acting in Vijay's film",
+      "Amitabh Bachchan celebrates 100 episodes of Kaun Banega Crorepati 18, wonders why cake-cutting was needed",
+      "OG King director Sujoy Ghosh is all praise for Abhishek Bachchan's performance in the film",
+      "Koffee With Karan promo: Karan Johar’s six close friends including Malaika Arora, Neha Dhupia join him for semi-final episode",
+      "West Bengal theatre owner reminds vandals he didn't make King after his theatre was damaged over Durga Puja fight scene",
+      "Neeraj Ghaywan shares impact of short film Juice on a woman's marriage after critic questions whether films like The Great Indian Kitchen change men",
+      "‘Best Koffee episode was with Kangana Ranaut’: Karan Johar reacts to Rannvijay’s choice",
+      "‘India’s biggest female superstar’ Mamitha Baiju Rs 55 cr shy of crossing Rs 1,000 cr in 2026",
+      "Siyad Koker’s ‘revenge’: How the producer made Malayalees applaud his flop Mohanlal film 24 years later",
+      "Naseeruddin Shah backs Virat Kohli after Kabini incident, 8 years after calling him ‘worst behaved’",
+      "Ex-couple Mahhi Vij and Jay Bhanushali unite for birthday celebration. Watch",
+      "John Abraham says his mother doesn’t recognise him amid dementia battle: ‘Heartbreaking’"
+     ],
+     "updated": [],
+     "count": 246,
+     "detail": "249 stories, 0 duplicates removed, 9 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-12-27T14:09:49Z",
-    "run_id": "52118249990",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-28T11:53:02Z",
+    "run_id": "52288918702",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Mamitha Baiju Nears Rs 1,000 Crore Milestone in 2026 as Hyderabad Theatres Hail Her as India's Biggest Female Superstar",
+      "J.K. Rowling Defends Paapa Essiedu's Casting as Severus Snape in HBO's Harry Potter Series",
+      "John Abraham opens up about his mother's worsening dementia battle",
+      "Serena Williams Fans React to New Photo of Daughters Olympia and Adira"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-27T11:52:29Z",
-    "run_id": "52104169546",
-    "status": "success",
-    "checked": {
-     "candidates": 832,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 830, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,29 +1891,27 @@
      "detail": "now 839, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-28T11:53:03Z",
+    "run_id": "52288918702",
+    "status": "success",
+    "checked": {
+     "candidates": 841,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 839, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-27T13:59:20Z",
-    "run_id": "52118247593",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1h7rdo2",
-      "1p1jvd0"
-     ],
-     "updated": [],
-     "count": 2
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2377,27 +2362,26 @@
      "count": 0
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-27T10:53:18Z",
-    "run_id": "52097436139",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-28T11:53:05Z",
+    "run_id": "52288918702",
     "status": "success",
     "checked": {
-     "candidates": 921,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 851 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2811,19 +2795,27 @@
      "detail": "+0 new rows, 12 updated rows, 853 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-28T11:53:03Z",
+    "run_id": "52288918702",
+    "status": "success",
+    "checked": {
+     "candidates": 923,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 853 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3060,30 +3052,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-27T14:09:50Z",
-    "run_id": "52118249990",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Sa Re Ga Ma Pa 2026 Brings Cross-Regional Musical Talent Together for Suron Ka Mahamilan Special",
-      "Mera Ghar Episode 40 Continues to Captivate Audiences with Family Drama"
-     ],
-     "updated": [],
-     "count": 2,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3611,19 +3592,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-28T11:53:04Z",
+    "run_id": "52288918702",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Mamitha Baiju Nears Rs 1,000 Crore Milestone in 2026 as Hyderabad Theatres Hail Her as India's Biggest Female Superstar",
+      "J.K. Rowling Defends Paapa Essiedu's Casting as Severus Snape in HBO's Harry Potter Series",
+      "John Abraham opens up about his mother's worsening dementia battle",
+      "Serena Williams Fans React to New Photo of Daughters Olympia and Adira"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3897,19 +3891,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4216,31 +4210,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-27T10:53:17Z",
-    "run_id": "52097436139",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 192 still unprocessed; today by category: movies 5/6, tv_dramas 9/4, episodes 0/2, box_office 6/6, celebrities_events 9/5, upcoming_releases 4/4, ott_streaming 3/4, trailers 2/3, awards 1/2, music_ost 0/2, viral 5/2"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan Unleashes His Rage In Vamshi Paidipally’s Explosive Action Entertainer The Monster",
-      "Ethan Hawke’s Acclaimed Series Faces a Mystery: Why Are Major Trophies Missing?",
-      "Suzy and Kim Seon Ho's 'Portraits of Delusion' Trailer Smashes View Milestones",
-      "Tamed Final Episodes 11-12 Release Date, Timings, And Where To Watch Online"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4746,19 +4728,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-28T11:53:02Z",
+    "run_id": "52288918702",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 246 still unprocessed; today by category: movies 3/6, tv_dramas 10/4, episodes 0/2, box_office 6/6, celebrities_events 12/5, upcoming_releases 3/4, ott_streaming 6/4, trailers 0/3, awards 0/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Mamitha Baiju Nears Rs 1,000 Crore Milestone in 2026 as Hyderabad Theatres Hail Her as India's Biggest Female Superstar",
+      "J.K. Rowling Defends Paapa Essiedu's Casting as Severus Snape in HBO's Harry Potter Series",
+      "John Abraham opens up about his mother's worsening dementia battle",
+      "Serena Williams Fans React to New Photo of Daughters Olympia and Adira"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5079,24 +5073,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5441,24 +5430,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 15,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5768,19 +5757,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 13,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6030,19 +6024,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6277,19 +6271,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6575,19 +6569,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6828,19 +6822,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7070,19 +7064,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7331,6 +7325,16 @@
     "category": "Trending News",
     "run_at": "2026-12-28T11:01:16Z",
     "run_id": "52279415474",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7873,16 +7877,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-27T12:04:27Z",
     "run_id": "52104169546",
     "status": "skipped",
@@ -8119,19 +8113,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-27T10:53:29Z",
-    "run_id": "52097436139",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8366,8 +8360,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-28T11:53:13Z",
+    "run_id": "52288918702",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-28T11:01:16Z"
+ "updated_at": "2026-12-28T11:53:13Z"
 }
