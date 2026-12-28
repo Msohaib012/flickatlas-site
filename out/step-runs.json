@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-28T00:52:39Z",
-    "run_id": "52197823033",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Tragedy Strikes Yaoundé as Stampede Claims 21 Lives Prior to Tiakola Concert",
-      "Salman Khan Celebrates 61st Birthday Behind Bulletproof Glass at Mumbai Residence",
-      "HBO's Harry Potter Series Launches to Impressive Viewership Numbers on Streaming",
-      "Rahul Vaidya and Disha Parmar Lift Pati Patni Aur Panga 2 Trophy"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "+4 articles, +0 box-office rows, 0 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-28T01:51:56Z",
     "run_id": "52205078698",
     "status": "success",
@@ -1478,6 +1455,24 @@
      "updated": [],
      "count": 8,
      "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-28T22:58:24Z",
+    "run_id": "52403007846",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
    }
@@ -3089,29 +3084,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-28T01:11:38Z",
-    "run_id": "52197823033",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Rahul Vaidya and Disha Parmar Lift Pati Patni Aur Panga 2 Trophy",
-      "Tragedy Strikes Yaoundé as Stampede Claims 21 Lives Prior to Tiakola Concert",
-      "Salman Khan Celebrates 61st Birthday Behind Bulletproof Glass at Mumbai Residence",
-      "HBO's Harry Potter Series Launches to Impressive Viewership Numbers on Streaming"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-28T01:52:43Z",
     "run_id": "52205078698",
     "status": "success",
@@ -3632,6 +3604,26 @@
      ],
      "updated": [],
      "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-28T22:58:25Z",
+    "run_id": "52403007846",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Stranger Things Returns in 2028 With Other Worlds"
+     ],
+     "updated": [],
+     "count": 1,
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
@@ -8385,5 +8377,5 @@
    }
   ]
  },
- "updated_at": "2026-12-28T22:55:11Z"
+ "updated_at": "2026-12-28T22:58:25Z"
 }
