@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-27T15:51:59Z",
-    "run_id": "52132988685",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Aditya Roy Kapur and Natasa Stankovic Spark Dating Rumors Following Social Media Activity",
-      "2026 Kennedy Center Honors: Performers, Presenters and Honorees Revealed",
-      "2026 के वो खूंखार खलनायक जिन्होंने हीरो से छीनी लाइमलाइट",
-      "How the Classic 139-Episode MacGyver Reinvented the Television Action Hero"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-27T16:52:44Z",
     "run_id": "52140426482",
     "status": "success",
@@ -1475,6 +1452,24 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-28T12:54:02Z",
+    "run_id": "52292356161",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
@@ -1912,23 +1907,6 @@
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-27T14:52:54Z",
-    "run_id": "52125534904",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2381,6 +2359,23 @@
      "count": 1
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-28T12:54:04Z",
+    "run_id": "52292356161",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
@@ -3070,30 +3065,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-27T16:02:50Z",
-    "run_id": "52132988685",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Aditya Roy Kapur and Natasa Stankovic Spark Dating Rumors Following Social Media Activity",
-      "2026 Kennedy Center Honors: Performers, Presenters and Honorees Revealed",
-      "2026 के वो खूंखार खलनायक जिन्होंने हीरो से छीनी लाइमलाइट",
-      "How the Classic 139-Episode MacGyver Reinvented the Television Action Hero",
-      "Mera Ghar Episode 41 — Watch Online on ARY Digital"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-27T17:00:46Z",
     "run_id": "52140426482",
     "status": "success",
@@ -3617,6 +3588,24 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-28T12:54:03Z",
+    "run_id": "52292356161",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": "no-new-data"
    }
   ],
   "episode_guides": [
@@ -8380,5 +8369,5 @@
    }
   ]
  },
- "updated_at": "2026-12-28T12:28:41Z"
+ "updated_at": "2026-12-28T12:54:04Z"
 }
