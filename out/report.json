@@ -2,31 +2,29 @@
  "today_pkt": "2026-12-28",
  "sources": 137,
  "status": {
-  "ok": 65,
-  "not_due": 52,
-  "unchanged": 16,
+  "ok": 62,
+  "not_due": 51,
+  "unchanged": 20,
   "error": 4
  },
- "queue_total": 276,
- "stories_total": 277,
- "duplicates_removed": 1,
+ "queue_total": 249,
+ "stories_total": 265,
+ "duplicates_removed": 0,
  "categories": {
-  "Box Office": 15,
+  "Box Office": 13,
   "Awards": 1,
-  "Trailers": 6,
-  "Music / OST": 7,
-  "Episodes": 13,
+  "Trailers": 3,
+  "Music / OST": 5,
+  "Episodes": 10,
   "Upcoming releases": 0,
-  "OTT / Streaming": 7,
+  "OTT / Streaming": 6,
   "TV & Dramas": 4,
-  "Celebrity news & events": 14,
-  "Movies": 205,
-  "Entertainment viral": 4
+  "Celebrity news & events": 6,
+  "Movies": 199,
+  "Entertainment viral": 2
  },
  "dropped": {
-  "off-topic:politics": 1,
-  "fallback-blocked-non-entertainment": 10,
-  "not-today": 1
+  "fallback-blocked-non-entertainment": 11
  },
  "per_source": [
   {
@@ -46,7 +44,7 @@
   {
    "source": "FilmiBeat",
    "status": "ok",
-   "new": 2,
+   "new": 3,
    "total": 30,
    "note": ""
   },
@@ -81,7 +79,7 @@
   {
    "source": "Sacnilk",
    "status": "ok",
-   "new": 3,
+   "new": 0,
    "total": 30,
    "note": ""
   },
@@ -109,7 +107,7 @@
   {
    "source": "Times of India — Entertainment",
    "status": "ok",
-   "new": 2,
+   "new": 1,
    "total": 20,
    "note": ""
   },
@@ -123,7 +121,7 @@
   {
    "source": "Hindustan Times — Entertainment",
    "status": "ok",
-   "new": 2,
+   "new": 0,
    "total": 30,
    "note": ""
   },
@@ -137,7 +135,7 @@
   {
    "source": "India Today — Movies",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 20,
    "note": ""
   },
@@ -263,14 +261,14 @@
   {
    "source": "ComingSoon.net",
    "status": "ok",
-   "new": 1,
+   "new": 5,
    "total": 20,
    "note": ""
   },
   {
    "source": "FirstShowing.net",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 20,
    "note": ""
   },
@@ -284,7 +282,7 @@
   {
    "source": "MovieWeb",
    "status": "ok",
-   "new": 3,
+   "new": 4,
    "total": 10,
    "note": ""
   },
@@ -305,21 +303,21 @@
   {
    "source": "Variety",
    "status": "ok",
-   "new": 3,
+   "new": 2,
    "total": 10,
    "note": ""
   },
   {
    "source": "Deadline",
    "status": "ok",
-   "new": 0,
+   "new": 3,
    "total": 12,
    "note": ""
   },
   {
    "source": "The Hollywood Reporter",
    "status": "ok",
-   "new": 3,
+   "new": 1,
    "total": 10,
    "note": ""
   },
@@ -333,7 +331,7 @@
   {
    "source": "TheWrap",
    "status": "ok",
-   "new": 1,
+   "new": 2,
    "total": 10,
    "note": ""
   },
@@ -368,7 +366,7 @@
   {
    "source": "The Playlist",
    "status": "ok",
-   "new": 1,
+   "new": 2,
    "total": 25,
    "note": ""
   },
@@ -431,14 +429,14 @@
   {
    "source": "AwardsWatch",
    "status": "ok",
-   "new": 0,
+   "new": 2,
    "total": 10,
    "note": ""
   },
   {
    "source": "Decider",
    "status": "ok",
-   "new": 2,
+   "new": 0,
    "total": 10,
    "note": ""
   },
@@ -458,10 +456,10 @@
   },
   {
    "source": "What's on Netflix",
-   "status": "unchanged",
-   "new": 0,
-   "total": 0,
-   "note": "304, feed badli nahi"
+   "status": "ok",
+   "new": 2,
+   "total": 30,
+   "note": ""
   },
   {
    "source": "Trailer Addict",
@@ -494,7 +492,7 @@
   {
    "source": "ARY Digital HD (YouTube)",
    "status": "ok",
-   "new": 15,
+   "new": 12,
    "total": 15,
    "note": ""
   },
@@ -507,15 +505,15 @@
   },
   {
    "source": "Daily Showbiz",
-   "status": "ok",
-   "new": 1,
-   "total": 10,
-   "note": ""
+   "status": "unchanged",
+   "new": 0,
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "Dawn — Images/ICON",
    "status": "ok",
-   "new": 0,
+   "new": 2,
    "total": 27,
    "note": ""
   },
@@ -528,10 +526,10 @@
   },
   {
    "source": "DramaPur",
-   "status": "not_due",
+   "status": "unchanged",
    "new": 0,
    "total": 0,
-   "note": "6h cadence: check not due"
+   "note": "304, feed badli nahi"
   },
   {
    "source": "Dramas.pk",
@@ -640,10 +638,10 @@
   },
   {
    "source": "Dramabeans",
-   "status": "ok",
+   "status": "unchanged",
    "new": 0,
-   "total": 7,
-   "note": ""
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "DramaWiki (D-Addicts)",
@@ -683,21 +681,21 @@
   {
    "source": "VVIP Times",
    "status": "ok",
-   "new": 10,
+   "new": 5,
    "total": 10,
    "note": ""
   },
   {
    "source": "allkpop",
    "status": "ok",
-   "new": 1,
+   "new": 2,
    "total": 30,
    "note": ""
   },
   {
    "source": "Koreaboo",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 10,
    "note": ""
   },
@@ -725,16 +723,16 @@
   {
    "source": "Digital Spy",
    "status": "ok",
-   "new": 3,
+   "new": 2,
    "total": 30,
    "note": ""
   },
   {
    "source": "Flickering Myth",
-   "status": "ok",
+   "status": "unchanged",
    "new": 0,
-   "total": 30,
-   "note": ""
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "Geektown",
@@ -752,10 +750,10 @@
   },
   {
    "source": "Radio Times",
-   "status": "ok",
+   "status": "unchanged",
    "new": 0,
-   "total": 30,
-   "note": ""
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "TellyMix",
@@ -802,7 +800,7 @@
   {
    "source": "Just Jared",
    "status": "ok",
-   "new": 2,
+   "new": 4,
    "total": 25,
    "note": ""
   },
@@ -816,7 +814,7 @@
   {
    "source": "TMZ",
    "status": "ok",
-   "new": 5,
+   "new": 1,
    "total": 20,
    "note": ""
   },
@@ -844,8 +842,8 @@
   {
    "source": "Page Six",
    "status": "ok",
-   "new": 5,
-   "total": 7,
+   "new": 3,
+   "total": 8,
    "note": ""
   },
   {
@@ -956,7 +954,7 @@
   {
    "source": "LADbible",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 25,
    "note": ""
   },
@@ -970,14 +968,14 @@
   {
    "source": "Rolling Stone Music",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 10,
    "note": ""
   },
   {
    "source": "Billboard",
    "status": "ok",
-   "new": 2,
+   "new": 1,
    "total": 10,
    "note": ""
   },

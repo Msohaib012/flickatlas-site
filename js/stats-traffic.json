@@ -1,19 +1,19 @@
 {
   "connected": true,
-  "generated": "2026-12-28T16:03:35Z",
+  "generated": "2026-12-28T16:55:43Z",
   "realtime": {
-    "active_users": 0
+    "active_users": 1
   },
   "today": {
-    "users": 15,
-    "pageviews": 24,
-    "sessions": 15,
-    "avg_session_seconds": 24.2
+    "users": 16,
+    "pageviews": 25,
+    "sessions": 16,
+    "avg_session_seconds": 22.7
   },
   "last7": {
-    "users": 1396,
-    "pageviews": 1595,
-    "sessions": 1418,
+    "users": 1397,
+    "pageviews": 1596,
+    "sessions": 1419,
     "avg_session_seconds": 7.7
   },
   "top_pages": [
@@ -112,14 +112,14 @@
     {
       "source": "facebook.com",
       "medium": "referral",
-      "sessions": 1,
-      "users": 1
+      "sessions": 2,
+      "users": 2
     }
   ],
   "countries": [
     {
       "country": "United States",
-      "users": 549
+      "users": 550
     },
     {
       "country": "Brazil",
@@ -165,7 +165,7 @@
     },
     {
       "device": "mobile",
-      "users": 43
+      "users": 44
     }
   ],
   "per_post": {}
