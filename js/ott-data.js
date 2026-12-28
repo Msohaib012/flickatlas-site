@@ -25,6 +25,18 @@ window.FA_OTT = {
   ],
   "now": [
     {
+      "date": "2026-12-26",
+      "date_kind": "release",
+      "id": 1843733,
+      "providers": [
+        {
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "CA",
       "date": "2026-12-26",
       "date_kind": "digital",
@@ -35,11 +47,35 @@ window.FA_OTT = {
     {
       "date": "2026-12-25",
       "date_kind": "release",
+      "id": 224377,
+      "providers": [
+        {
+          "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
+          "name": "JioHotstar"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-12-25",
+      "date_kind": "release",
       "id": 1579433,
       "providers": [
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-25",
+      "date_kind": "release",
+      "id": 1824966,
+      "providers": [
+        {
+          "logo_path": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
+          "name": "Disney Plus"
         }
       ],
       "type": "movie"
@@ -1745,11 +1781,11 @@ window.FA_OTT = {
       "id": 1866031,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         },
         {
-          "logo_path": "/rjPaInWHH1nPgtRFF17BbHN2gu.png",
+          "logo_path": "/kARynlhleZGjp5fQw7GNfO4ukN6.png",
           "name": "Netflix Kids"
         }
       ],
@@ -3472,7 +3508,7 @@ window.FA_OTT = {
       "id": 1458300,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -3570,11 +3606,11 @@ window.FA_OTT = {
       "id": 171802,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -3782,7 +3818,7 @@ window.FA_OTT = {
       "id": 290826,
       "providers": [
         {
-          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
           "name": "JioHotstar"
         }
       ],
@@ -5716,7 +5752,7 @@ window.FA_OTT = {
       "id": 307853,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -6838,7 +6874,7 @@ window.FA_OTT = {
       "id": 286171,
       "providers": [
         {
-          "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+          "logo_path": "/2mEyExltLxPUs9FxwriTBvX0GsN.png",
           "name": "Tencent Video"
         }
       ],
@@ -6859,6 +6895,30 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-10-23",
+      "date_kind": "release",
+      "id": 1788020,
+      "providers": [
+        {
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/gIiFXgVu0vdYrntL4YYCDEjSQ3v.png",
+          "name": "ManoramaMAX Amazon Channel"
+        },
+        {
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
+          "name": "Amazon Prime Video with Ads"
+        },
+        {
+          "logo_path": "/wMxQJ3IZOzM9uJi346QR642FLuZ.png",
+          "name": "AP International South Cinema Amazon Channel"
+        }
+      ],
+      "type": "movie"
     },
     {
       "date": "2026-10-23",
@@ -7127,11 +7187,11 @@ window.FA_OTT = {
       "id": 1555847,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -7159,7 +7219,7 @@ window.FA_OTT = {
       "id": 300146,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -7431,7 +7491,7 @@ window.FA_OTT = {
       "id": 284833,
       "providers": [
         {
-          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
           "name": "JioHotstar"
         }
       ],
@@ -7547,11 +7607,11 @@ window.FA_OTT = {
       "id": 288673,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -7687,7 +7747,7 @@ window.FA_OTT = {
       "id": 302882,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -7835,7 +7895,7 @@ window.FA_OTT = {
       "id": 285147,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -8108,15 +8168,15 @@ window.FA_OTT = {
       "id": 1386749,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         },
         {
-          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "logo_path": "/ayl159JbbPi1VccsaNeLxkKTCgv.png",
           "name": "Philo"
         },
         {
-          "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "logo_path": "/5LI5vushNklC7TYvvKit2uLZP38.png",
           "name": "Netflix Standard with Ads"
         }
       ],
@@ -8212,7 +8272,7 @@ window.FA_OTT = {
       "id": 284753,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -8529,7 +8589,7 @@ window.FA_OTT = {
       "id": 1057265,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -9239,11 +9299,11 @@ window.FA_OTT = {
       "id": 1083637,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -9539,8 +9599,8 @@ window.FA_OTT = {
       "id": 1061474,
       "providers": [
         {
-          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
-          "name": "JioHotstar"
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+          "name": "Netflix"
         }
       ],
       "type": "movie"
@@ -9915,7 +9975,7 @@ window.FA_OTT = {
       "id": 225385,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -10235,7 +10295,7 @@ window.FA_OTT = {
       "id": 105248,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -10427,11 +10487,11 @@ window.FA_OTT = {
       "id": 101352,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
