@@ -1,26 +1,26 @@
 {
  "steps": {
   "trending_worldwide": {
-   "last_attempt_at": "2026-12-27T18:52:46Z",
-   "last_run": "2026-12-27T18:52:46Z",
+   "last_attempt_at": "2026-12-28T00:52:08Z",
+   "last_run": "2026-12-28T00:52:08Z",
    "last_status": "success",
-   "last_success": "2026-12-27T18:52:46Z",
+   "last_success": "2026-12-28T00:52:08Z",
    "consecutive_failures": 0,
    "detail": "valid top 20 snapshot"
   },
   "sacnilk_boxoffice": {
-   "last_attempt_at": "2026-12-27T20:58:47Z",
-   "last_run": "2026-12-27T20:58:47Z",
+   "last_attempt_at": "2026-12-28T00:59:00Z",
+   "last_run": "2026-12-28T00:59:00Z",
    "last_status": "failed",
    "last_success": "2026-11-08T11:57:48Z",
-   "consecutive_failures": 300,
+   "consecutive_failures": 301,
    "detail": "reader timed out; last-good staging retained"
   },
   "fnn_boxoffice": {
-   "last_attempt_at": "2026-12-27T21:01:44Z",
-   "last_run": "2026-12-27T21:01:44Z",
+   "last_attempt_at": "2026-12-28T01:02:02Z",
+   "last_run": "2026-12-28T01:02:02Z",
    "last_status": "success",
-   "last_success": "2026-12-27T21:01:44Z",
+   "last_success": "2026-12-28T01:02:02Z",
    "consecutive_failures": 0,
    "detail": "validated 283 rows; 0 staging files changed"
   },
@@ -41,11 +41,11 @@
    "detail": "invalid release_dates response for 1874645"
   },
   "wp_boxoffice": {
-   "last_attempt_at": "2026-12-27T18:54:32Z",
-   "last_run": "2026-12-27T18:54:32Z",
+   "last_attempt_at": "2026-12-28T01:02:06Z",
+   "last_run": "2026-12-28T01:02:06Z",
    "last_status": "failed",
    "last_success": "2026-11-13T12:53:06Z",
-   "consecutive_failures": 160,
+   "consecutive_failures": 161,
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollybourse_boxoffice": {
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-27T23:11:16Z"
+ "updated_at": "2026-12-28T01:02:06Z"
 }
