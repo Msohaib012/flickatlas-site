@@ -1,8 +1,880 @@
 {
  "source": "google-rss",
- "checked_at": "2026-12-28T07:04:51.726191Z",
+ "checked_at": "2026-12-28T09:10:57.662278Z",
  "status": "ok",
  "items": [
+  {
+   "q": "venezuela",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-12-28T08:50:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Venezuela Oil",
+     "url": "https://www.wvnews.com/newsfeed/world/venezuela-oil/image_a8459c69-e30e-50f9-9ebb-ce932d8d5112.html"
+    },
+    {
+     "title": "Oil producers in Venezuela face mammoth 2027 task of repairing infrastructure to boost output",
+     "url": "https://www.reuters.com/business/energy/oil-producers-venezuela-face-mammoth-2027-task-repairing-infrastructure-boost-2026-12-21/"
+    },
+    {
+     "title": "Venezuela Oil",
+     "url": "https://www.hjnews.com/news/national/venezuela-oil/image_6d2ba223-2c42-5dce-b62a-0ad54d5f3455.html"
+    }
+   ]
+  },
+  {
+   "q": "lol",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-12-28T08:40:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Tencent to shut down League of Legends Esports Manager",
+     "url": "https://www.pocketgamer.biz/tencent-to-shut-down-league-of-legends-esports-manager/"
+    },
+    {
+     "title": "LoL Esports Manager Shuts Jan. 26, 61 Days After Notice",
+     "url": "https://shattered.io/lol-esports-manager-shutdown-jan-26-tencent-61-days-after-notice-dec-28/"
+    },
+    {
+     "title": "League Of Legends Mobile Game Officially Shutting Down On January 26",
+     "url": "https://tech.yahoo.com/gaming/articles/league-legends-mobile-game-officially-111904544.html"
+    }
+   ]
+  },
+  {
+   "q": "war",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-28T08:20:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+     "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/"
+    },
+    {
+     "title": "US ‘needs 10 years to arm for war with China’",
+     "url": "https://www.telegraph.co.uk/us/news/2026/12/27/us-needs-10-years-to-arm-for-war-with-china/"
+    },
+    {
+     "title": "US Air Force entered Iran war short-staffed, burned through munitions, probe said to find",
+     "url": "https://www.timesofisrael.com/us-air-force-entered-iran-war-short-staffed-burned-through-munitions-probe-said-to-find/"
+    }
+   ]
+  },
+  {
+   "q": "微博",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-12-28T08:20:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "知名自媒体“兽爷”微博被禁言",
+     "url": "https://news.ifeng.com/c/8zDxU7Ys3lz"
+    }
+   ]
+  },
+  {
+   "q": "the guardian",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-28T08:20:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+     "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party"
+    },
+    {
+     "title": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
+     "url": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html"
+    },
+    {
+     "title": "Donald Trump Jr. Breaks With His Father Over Iran War: ‘Not a Fan’",
+     "url": "https://www.newsweek.com/donald-trump-jr-breaks-with-his-father-over-iran-war-not-a-fan-12877063"
+    }
+   ]
+  },
+  {
+   "q": "politico",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-12-28T08:20:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Why Russia’s war against Ukraine won’t end in 2027",
+     "url": "https://www.politico.eu/article/russia-war-against-ukraine-will-continue-in-2027/"
+    },
+    {
+     "title": "Ukraine’s endgame? The hard choices at the heart of a peace deal",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/28/ukraines-endgame-the-hard-choices-at-the-heart-of-a-peace-deal/"
+    },
+    {
+     "title": "Can Ukraine and EU endure another year of Russia's war?",
+     "url": "https://www.dw.com/en/can-ukraine-and-eu-endure-another-year-of-russias-war/video-80298265"
+    }
+   ]
+  },
+  {
+   "q": "ozempic",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-12-28T08:20:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "The curious collision of cannabis and weight-loss drugs",
+     "url": "https://www.washingtonpost.com/health/2026/12/21/what-we-know-about-how-glp-1s-cannabis-interact/"
+    },
+    {
+     "title": "What happens when you smoke weed on weight-loss drugs",
+     "url": "https://www.cleveland.com/news/2026/12/what-happens-when-you-smoke-weed-on-weight-loss-drugs.html"
+    },
+    {
+     "title": "GLP-1s and weed: What to know",
+     "url": "https://www.newsnationnow.com/health/glp-1s-weed-what-to-know/"
+    }
+   ]
+  },
+  {
+   "q": "ataque a cuba",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-28T08:10:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "En vivo: Trump anuncia que EE. UU. lanzó un ataque militar contra Cuba",
+     "url": "https://www.nytimes.com/live/2026/12/28/espanol/cuba-ataque-estados-unidos"
+    },
+    {
+     "title": "Minuto a minuto: EEUU ataca Cuba y amenaza con una ofensiva más fuerte",
+     "url": "https://www.telemundo51.com/noticias/cuba/minuto-a-minuto-cuba-hoy/2859955/"
+    },
+    {
+     "title": "Estados Unidos lanzó una operación en La Habana contra objetivos militares del régimen cubano",
+     "url": "https://www.infobae.com/estados-unidos/2026/12/28/estados-unidos-lanzo-una-operacion-militar-en-la-habana-contra-objetivos-militares-del-regimen-cubano/"
+    }
+   ]
+  },
+  {
+   "q": "firefly wedding",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-12-28T08:10:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
+     "url": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204"
+    },
+    {
+     "title": "Firefly Wedding VAs Defend Controversial Romance Ahead of Season 2",
+     "url": "https://www.cbr.com/firefly-wedding-english-dub-rowan-gilvie-kieran-flitton-interview/"
+    },
+    {
+     "title": "Anime Superhero Interviews Rowan Gilvie and Kieran Flitton on \"Firefly Wedding\"",
+     "url": "https://animesuperhero.com/anime-superhero-interviews-rowan-gilvie-and-kieran-flitton-on-firefly-wedding/"
+    }
+   ]
+  },
+  {
+   "q": "raul castro",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-28T08:00:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Watch 1996 plane downing families would love to see Raúl Castro brought to justice, Rep Claudia Tenney says - FNC",
+     "url": "https://www.fox.com/watch/clip/6410203929112/1996-plane-downing-families-would-love-to-see-ra%C3%BAl-castro-brought-to-justice-rep-claudia-tenney-says"
+    },
+    {
+     "title": "The Trump administration would be interested in bringing Raúl Castro to justice in the U.S. amid pressure on the regime",
+     "url": "https://en.cibercuba.com/noticias/2026-12-26-u1-e209363-s27061-nid349239-administracion-trump-tendria-interes-llevar-raul"
+    },
+    {
+     "title": "Raul Castro Wife & Family: Yes, He’s Fidel Castro’s Brother",
+     "url": "https://www.mensjournal.com/news/raul-castro-wife-family-fidel-brother-kids-daughter-son"
+    }
+   ]
+  },
+  {
+   "q": "पुलिस",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-28T08:50:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "गुरुग्राम: नए साल के जश्न में बवालियों पर पहरा, क्लब-बार के इर्द-गिर्द बढ़ी सुरक्षा; इन चौराहों पर रहेगी नाकेबंदी - gurugram new year security police tightens grip on crime",
+     "url": "https://www.jagran.com/haryana/gurgaon-gurugram-new-year-security-police-tightens-grip-on-crime-40483807.html"
+    },
+    {
+     "title": "Gurugram News: पुलिस ने चलाए जागरूकता कार्यक्रम",
+     "url": "https://www.amarujala.com/delhi-ncr/gurgaon/the-police-conducted-awareness-programs-gurgaon-news-c-24-1-gur1002-111777-2026-12-27"
+    },
+    {
+     "title": "अंधेरी सड़कों से घर तक सुरक्षित होंगी महिलाएं, 2027 में गुरुग्राम पुलिस का जीरो टॉलरेंस प्लान",
+     "url": "https://www.livehindustan.com/ncr/gurgaon/gurugram-police-2027-plan-women-s-safety-and-cybercrime-crackdown-201798219250655.html"
+    }
+   ]
+  },
+  {
+   "q": "harry potter series hbo max",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-28T08:50:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Harry Potter Officially Beats Matt Damon’s Bridgerton Rival as #1 HBO Max Streaming Hit",
+     "url": "https://www.imdb.com/news/ni66168854/?ref_=tt_nwr_1"
+    },
+    {
+     "title": "Harry Potter Series Tops HBO Max as Original Film Returns to No. 1",
+     "url": "https://aktualita.co/en/entertainment/harry-potter-series-hbo-max-streaming-charts"
+    },
+    {
+     "title": "Before ‘Harry Potter,’ HBO Max Has Officially Found Its Newest Fantasy Hit",
+     "url": "https://collider.com/practical-magic-2-streaming-hit-hbo-max-december-2026/"
+    }
+   ]
+  },
+  {
+   "q": "nothing",
+   "traffic": "2000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-28T08:40:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery - GSMArena.com news",
+     "url": "https://www.gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php"
+    },
+    {
+     "title": "Nothing Phone (4c) listed on Flipkart ahead of India launch",
+     "url": "https://www.91mobiles.com/hub/nothing-phone-4c-flipkart-listing-india-price-specs/"
+    },
+    {
+     "title": "All Upcoming Phones Launching This Week (December 28 - January 3)",
+     "url": "https://gadgets.beebom.com/news/all-upcoming-phones-launching-this-week-december-28-january-3"
+    }
+   ]
+  },
+  {
+   "q": "মোহাম্মদ শামি",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-28T08:40:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "রাজনীতিতে নেমেই মেজাজ হারালেন শামি! প্রধানমন্ত্রীর সঙ্গে কী কথা হয়েছে? প্রশ্ন উঠতেই জবাব, ভদ্র ভাবে কথা বলুন",
+     "url": "https://www.anandabazar.com/sports/cricket/cricketer-mohammed-shami-loses-cool-after-reporters-question-him-regarding-his-meeting-with-pm-narendra-modi-dgtl/cid/1735925"
+    },
+    {
+     "title": "Mohammed Shami: রাজনীতিতে যোগ দিয়েই বড় পদ পেলেন শামি, নজর শিক্ষা, স্বাস্থ্য, খেলাধুলা",
+     "url": "https://bengali.abplive.com/sports/cricket/indian-cricketer-mohammed-shami-gets-general-secretary-post-in-rld-ahead-of-uttar-pradesh-polls-bcci-1203269"
+    },
+    {
+     "title": "কেউ যুদ্ধের ময়দান, কেউ ক্ষমতার অলিন্দে, কারও কূটনৈতিক চাল! বছরভর দাপট দেখালেন যে বিশ্বনেতারা",
+     "url": "https://www.sangbadpratidin.in/photo/look-back-2026-world-leaders-who-held-sway-throughout-the-year/"
+    }
+   ]
+  },
+  {
+   "q": "ક્રિકેટ",
+   "traffic": "5000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-28T08:20:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "IND vs SL: વૈભવ સૂર્યવંશીની છોતરા ફાડ બેટિંગ, મેચના પહેલા જ બોલ પર છગ્ગો ફટકારીને કર્યું આ મોટું કારનામું",
+     "url": "https://gujarati.news18.com/photogallery/sport/vaibhav-sooryavanshi-100-sixes-t20-cricket-2026-youngest-batter-record-ym-2691609.html"
+    },
+    {
+     "title": "CMs entry on the incident with Kohli in Kabini a new twist in the controversy",
+     "url": "https://sandesh.com/cricket/news/india/cms-entry-on-the-incident-with-kohli-in-kabini-a-new-twist-in-the-controversy"
+    },
+    {
+     "title": "IND vs SL T20I: શ્રીલંકા સામે રોમાંચક મેચમાં ભારતની 17 રનથી જીત, સીરિઝ પર 3-0થી કબજો, સૂર્યવંશી-સિરાજ છવાયા",
+     "url": "https://www.gujaratsamachar.com/news/sports/live-third-t20i-between-india-and-sri-lanka-toss-in-a-few-minutes-know-who-has-the-upper-hand-90649168048"
+    }
+   ]
+  },
+  {
+   "q": "suzlon inox wind stock news",
+   "traffic": "1000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-28T08:10:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Govt begins phased assessment of 25 GW legacy wind energy projects",
+     "url": "https://www.business-standard.com/industry/news/govt-begins-phased-assessment-of-25-gw-legacy-wind-energy-projects-126122700197_1.html"
+    },
+    {
+     "title": "Explained - Why Suzlon, Inox Wind, Tenneco Clean Air shares gained up to 7% on Monday",
+     "url": "https://www.cnbctv18.com/market/suzlon-energy-inox-wind-tenneco-clean-air-why-are-these-shares-higher-on-monday-legacy-projects-25-gw-review-repowering-potential-20061408.htm"
+    },
+    {
+     "title": "Suzlon Energy share price jumps 7%; renewable energy stock down 40% in 2026: Should you buy or sell? Outlook for 2027",
+     "url": "https://www.livemint.com/market/stock-market-news/suzlon-energy-share-price-jumps-7-renewable-energy-stock-down-40-in-2026-should-you-buy-or-sell-outlook-for-2027-11798446835953.html"
+    }
+   ]
+  },
+  {
+   "q": "शाहिद कपूर",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-28T08:00:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "क्या शाहिद कपूर ने सलमान खान के बर्थडे लुक का उड़ाया मजाक? वायरल रील रीपोस्ट से गरमाया मामला",
+     "url": "https://www.jagran.com/entertainment/bollywood-did-shahid-kapoor-take-a-dig-at-salman-khan-viral-birthday-look-in-black-ganji-repost-video-40483344.html"
+    },
+    {
+     "title": "सलमान खान के बर्थडे लुक का क्या शाहिद कपूर ने बनाया मजाक? वायरल हो रहा ये पोस्ट",
+     "url": "https://www.livehindustan.com/entertainment/bollywood/did-shahid-kapoor-take-a-dig-at-salman-khan-over-his-ganji-look-on-61st-birthday-201798421968901.html"
+    },
+    {
+     "title": "Salman Khan के बर्थडे लुक वाली रील रीपोस्ट कर चर्चा में आए Shahid Kapoor, क्या है पूरा मामला?",
+     "url": "https://www.zoomtventertainment.com/hindi/bollywood-news/shahid-kapoor-reposts-salman-khan-birthday-look-reel-sparks-debate-article-156731290"
+    }
+   ]
+  },
+  {
+   "q": "क्यूबा",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-28T08:00:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "US Cuba Tensions: क्यूबा के पास कितने सैनिक-हथियार, अमेरिकी हमले का देगा जवाब?",
+     "url": "https://www.aajtak.in/defence-news/story/cuba-military-strength-us-conflict-soldiers-weapons-drones-iran-venezuela-dskc-2732823-2026-12-28"
+    },
+    {
+     "title": "क्यूबा कैसे दशकों से अमेरिका के संभावित सैन्य हमले की तैयारी कर रहा है?",
+     "url": "https://www.bbc.com/hindi/articles/cr3ww8qxw2qyo"
+    },
+    {
+     "title": "क्यूबा पर अमेरिका का हमला, नौसेना का शिपयार्ड तबाह, राष्ट्रपति ट्रंप ने की पुष्टि",
+     "url": "https://www.indiatv.in/world/us/us-military-launched-precision-strike-against-cuba-destroyed-military-facility-naval-shipyard-trump-2026-12-28-1261919"
+    }
+   ]
+  },
+  {
+   "q": "sydney fc vs macarthur",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-28T07:50:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Sydney FC vs Macarthur FC prediction and betting tips 28 December 2026",
+     "url": "https://dailysports.net/predictions/organized-defense-against-a-potent-attack-sydney-vs-macarthur-prediction/"
+    },
+    {
+     "title": "Sydney FC vs Macarthur FC Prediction and Betting Tips | December 28th 2026",
+     "url": "https://www.sportskeeda.com/football/sydney-fc-vs-macarthur-fc-prediction-betting-tips-december-28th-2026"
+    },
+    {
+     "title": "Ins and Outs MW 10: Teams are in for Monday night clash at Allianz",
+     "url": "https://aleagues.com.au/news/ins-and-outs-mw-10-teams-are-in-for-monday-night-clash-at-allianz/"
+    }
+   ]
+  },
+  {
+   "q": "scorpio horoscope today",
+   "traffic": "1000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-28T07:50:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Virgo Horoscope Today: December 28, 2026",
+     "url": "https://www.vogue.in/content/virgo-horoscope-today-december-28-2026"
+    },
+    {
+     "title": "Today’s Daily Horoscope For All 12 Zodiac Signs – December 28, 2026",
+     "url": "https://www.idiva.com/lifestyle/astro/daily-horoscope-for-all-zodiac-signs-for-28-december-2026/18099406"
+    },
+    {
+     "title": "Love Horoscope Today, December 28, 2026: Leo May Receive Romantic Attention, Aquarius May Face an Importan",
+     "url": "https://m.economictimes.com/astrology/love-horoscope/love-horoscope-today-december-28-2026-leo-may-receive-romantic-attention-aquarius-may-face-an-important-relationship-decision-read-predictions-for-all-12-zodiac-signs/articleshow/137103175.cms"
+    }
+   ]
+  },
+  {
+   "q": "immanuel feyi-waboso",
+   "traffic": "10000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-28T08:50:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Tigers ransack Bath to storm back to top of Prem",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo"
+    },
+    {
+     "title": "Tigers storm to top of Prem Rugby table after big win at Bath",
+     "url": "https://www.skysports.com/rugby-union/news/13627865/prem-rugby-immanuel-feyi-waboso-scores-on-return-as-exeter-chiefs-beat-saracens-late-on-via-henry-slade-penalty"
+    },
+    {
+     "title": "Bath Rugby 12-27 Leicester Tigers – Gallagher PREM result and reaction as Finn Carnduff brace helps resurgent visitors to top table again",
+     "url": "https://www.tntsports.co.uk/rugby/prem/2026-2027/bath-rugby-leicester-tigers_mtc21924030/live-commentary.shtml"
+    }
+   ]
+  },
+  {
+   "q": "sergey lavrov",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-28T08:50:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+     "url": "https://www.reuters.com/world/europe/russia-wont-agree-permanent-ceasefire-lavrov-tells-tass-2026-12-28/"
+    },
+    {
+     "title": "Ukraine war latest: Russia rules out permanent ceasefire with Kyiv",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html"
+    },
+    {
+     "title": "Russia is preparing for New Year’s truce, - Peskov",
+     "url": "https://censor.net/en/news/4040864/russia-is-preparing-for-new-year-s-truce-peskov"
+    }
+   ]
+  },
+  {
+   "q": "gary neville",
+   "traffic": "2000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-28T08:50:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "'Embarrassing' - Gary Neville slams Man Utd star Mason Mount for bizarre incident as fans joke 'shot by a sniper'",
+     "url": "https://www.thesun.co.uk/sport/41527718/gary-neville-slams-mason-mount-man-utd-nottingham-forest/"
+    },
+    {
+     "title": "Gary Neville blasts 'embarrassing' Man Utd star after Nottingham Forest win",
+     "url": "https://metro.co.uk/2026/12/28/gary-neville-blasts-embarrassing-man-utd-star-nottingham-forest-win-29864256/"
+    },
+    {
+     "title": "Ex-Refs chief: Mason Mount should be banned after Man United vs Nottingham Forest controversy analysed",
+     "url": "https://www.footballinsider247.com/manchester-united/ex-refs-chief-mason-mount-should-be-banned-after-man-united-vs-nottingham-forest-controversy-analysed"
+    }
+   ]
+  },
+  {
+   "q": "polacy",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-28T08:40:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "20 tys. Polaków opuściło Wyspy Brytyjskie od lipca 2025 do czerwca 2026. Trend utrzymuje się od trzech lat",
+     "url": "https://next.gazeta.pl/next/7,151003,33195242,kolejna-fala-polakow-wyjechala-z-wielkiej-brytanii-wyjezdzaja.html"
+    },
+    {
+     "title": "Koniec brytyjskiego snu? Polacy masowo opuszczają Wyspy. Spada tam poziom życia",
+     "url": "https://www.bankier.pl/wiadomosc/koniec-brytyjskiego-snu-polacy-masowo-opuszczaja-wyspy-spada-tam-poziom-zycia-9244070.html"
+    },
+    {
+     "title": "Polacy opuszczają Wielką Brytanię szybciej, niż do niej przyjeżdżają. Nowe dane ONS",
+     "url": "https://informacje.wp.pl/wiadomosci/polacy-opuszczaja-wielka-brytanie-szybciej-niz-do-niej-przyjezdzaja-nowe-dane-ons-7366087839803808a"
+    }
+   ]
+  },
+  {
+   "q": "bbc nees",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-28T08:30:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
+    },
+    {
+     "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+     "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+    },
+    {
+     "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+     "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
+    }
+   ]
+  },
+  {
+   "q": "golf",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-28T08:30:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "TGL golf 2027: Latest scores, reports, highlights, updates and news as Tiger Woods, Rory McIlroy feature in indoor team golf league",
+     "url": "https://www.skysports.com/golf/live-blog/13627890/tgl-golf-2027-latest-scores-reports-highlights-updates-and-news-as-tiger-woods-rory-mcilroy-feature-in-indoor-team-golf-league"
+    },
+    {
+     "title": "Tiger Woods: American wants to play majors in 2027 after reflecting on 'long journey' following time away from elite level",
+     "url": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo"
+    },
+    {
+     "title": "Tiger Woods makes TGL return with Vanessa, Kai Trump supporting him",
+     "url": "https://nypost.com/2026/12/27/sports/tiger-woods-makes-tgl-return-with-vanessa-kai-trump-on-hand-to-support-him/"
+    }
+   ]
+  },
+  {
+   "q": "the chase mark labbett",
+   "traffic": "2000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-28T08:20:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Mark Labbett's Fareham girlfriend gives health update after intensive care stay",
+     "url": "https://www.dailyecho.co.uk/news/26848443.mark-labbetts-fareham-girlfriend-gives-health-update/"
+    },
+    {
+     "title": "Mark Labbett's girlfriend issues update after The Chase star rushed to intensive care",
+     "url": "https://www.express.co.uk/celebrity-news/2276880/mark-labbetts-girlfriend-issues-update"
+    },
+    {
+     "title": "Watch Mark Labbett make eerie red carpet death remark weeks before collapse",
+     "url": "https://www.aol.co.uk/articles/watch-mark-labbett-eerie-red-070000000.html"
+    }
+   ]
+  },
+  {
+   "q": "marco rubio",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-28T08:20:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+     "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio"
+    },
+    {
+     "title": "Marco Rubio’s ego could decide the fate of Cuba",
+     "url": "https://inews.co.uk/news/world/marco-rubios-ego-decide-fate-cuba-5010962"
+    },
+    {
+     "title": "After Iran War, Another Military Gamble? Rubio Warns Trump Against Cuba Intervention",
+     "url": "https://timesofindia.indiatimes.com/home/videos/after-iran-war-another-military-gamble-rubio-warns-trump-against-cuba-intervention/videoshow/137083829.cms"
+    }
+   ]
+  },
+  {
+   "q": "the telegraph",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-28T08:20:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Historian Dan Jones: British children are being taught to fetishise the marginalised",
+     "url": "https://www.telegraph.co.uk/books/authors/dan-jones-britain-fetishises-marginalised/"
+    },
+    {
+     "title": "Warrior Queen Kemi is on course to win the next election",
+     "url": "https://www.telegraph.co.uk/news/2026/12/28/warrior-queen-kemi-is-on-course-to-win-the-next-election/"
+    },
+    {
+     "title": "Badenoch’s Tories are on the up – but 2027 will be her biggest test yet",
+     "url": "https://inews.co.uk/opinion/badenoch-tories-2027-biggest-test-yet-4891041"
+    }
+   ]
+  },
+  {
+   "q": "david bedingham",
+   "traffic": "5000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-28T08:10:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "South Africa v England: second men’s cricket Test, day three – live",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live"
+    },
+    {
+     "title": "South Africa vs England, second Test, day three, Centurion",
+     "url": "https://www.skysports.com/cricket/live-blog/13627989/south-africa-vs-england-second-test-day-three-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion"
+    },
+    {
+     "title": "South Africa vs England LIVE: Second Test, day two, Centurion - cricket score & updates",
+     "url": "https://www.bbc.co.uk/sport/cricket/live/ckg8d7m3z8nt"
+    }
+   ]
+  },
+  {
+   "q": "david bedingham",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-28T08:50:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Lebanon condemns Israel's 'dangerous escalation' of attacks",
+     "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+    },
+    {
+     "title": "Israeli air strike interrupts live report in eastern Lebanon",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon"
+    },
+    {
+     "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+    }
+   ]
+  },
+  {
+   "q": "robert irwin",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-28T08:40:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Robert Irwin shares glimpse inside his ‘much-needed’ European escape with entire family",
+     "url": "https://www.nine.com.au/entertainment/celebrity/robert-irwin-family-photo-album-european-trip-christmas-20261228-p61oyg.html"
+    },
+    {
+     "title": "Robert Irwin Says He Got in ‘Much-Needed’ Time with Family Over the Holidays, Shares Photos from Trip to Europe",
+     "url": "https://people.com/robert-irwin-much-needed-time-with-family-over-the-holidays-12420385"
+    },
+    {
+     "title": "Robert Irwin Shares Dreamy Europe Trip With Bindi, Terri and Baby Grace — and Fans Cannot Stop Talking About One Sweet Detail",
+     "url": "https://www.mcgoo.com.au/robert-irwin-shares-dreamy-europe-trip-with-bindi-terri-and-baby-grace-and-fans-cannot-stop-talking-about-one-sweet-detail/"
+    }
+   ]
+  },
+  {
+   "q": "a league",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-28T08:30:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Glory not thinking about ladder amid expectations rise",
+     "url": "https://thewest.com.au/sport/perth-glory/a-league-women-perth-glory-coach-stephen-peters-not-thinking-about-ladder-ahead-of-brisbane-roar-clash-c-23346821"
+    },
+    {
+     "title": "Brisbane Roar v Perth Glory Odds",
+     "url": "https://sportsbook.fanduel.com/soccer/australian-a-league-men's/brisbane-roar-v-perth-glory-36463541"
+    },
+    {
+     "title": "Here comes the cavalry! Lawrence and co. give Glory a boost",
+     "url": "https://thewest.com.au/sport/perth-glory/a-league-men-perth-glory-captain-tom-lawrence-one-of-several-injured-players-to-return-against-brisbane-roar-c-23344169"
+    }
+   ]
+  },
+  {
+   "q": "gta6 pc",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-28T08:20:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Nexus Mods says GTA 6 PC release date is coming soon while promoting modathon",
+     "url": "https://www.notebookcheck.net/Nexus-Mods-says-GTA-6-PC-release-date-is-coming-soon-while-promoting-modathon.1489564.0.html"
+    },
+    {
+     "title": "An insider has revealed Rockstar Games' new plans for GTA VI support and the release of a PC version in 2027.",
+     "url": "https://en.gamegpu.com/news/igry/insajder-raskryl-novye-plany-rockstar-games-po-podderzhke-gta-vi-i-vykhodu-versii-dlya-pk-v-2027-godu"
+    },
+    {
+     "title": "GTA 6 PC Modathon and Vortex Support Planned by Nexus Mods; Rockstar Has Not Announced a PC Release",
+     "url": "https://windowsforum.com/news/gta-6-pc-modathon-and-vortex-support-planned-by-nexus-mods-rockstar-has-not-announced-a-pc-release.458763/"
+    }
+   ]
+  },
+  {
+   "q": "usman khawaja",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-28T08:20:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Australia stumbles into untimely transition, with NZ poised to profit in Melbourne",
+     "url": "https://www.abc.net.au/news/2026-12-27/australia-new-zealand-boxing-day-test-day-two-analysis/107539056"
+    },
+    {
+     "title": "Cummins’ Khawaja feud blamed for slump as generational change looms",
+     "url": "https://www.heraldsun.com.au/sport/cricket/australian-test-team-on-verge-of-generational-change-as-classy-kiwis-smash-hosts-in-every-facet/news-story/ddeb3a2414daa02833df0afdf6f5c1ec"
+    },
+    {
+     "title": "Fresh Green blunder stuns legends; chronic Aussie problem exposes Test batting nightmare",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-boxing-day-test-day-two-talking-points-australia-new-zealand-batting-decline-pat-cummins-fifty-rachin-ravindra/apk6ikwkivse16nfo7yyahay8"
+    }
+   ]
+  },
+  {
+   "q": "best overlooked tv shows 2026",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-28T08:10:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "The 2026 television to catch up on over the holidays",
+     "url": "https://www.washingtonpost.com/entertainment/tv/2026/12/27/2026-television-catch-up-over-holidays/"
+    },
+    {
+     "title": "The 50 best TV shows of 2026: No 1 – Furious",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/the-50-best-tv-shows-of-2026-no-1-furious"
+    },
+    {
+     "title": "Nine of the best TV shows of 2026",
+     "url": "https://theweek.com/uk/culture-life/tv-radio/nine-of-the-best-tv-shows-of-2026"
+    }
+   ]
+  },
+  {
+   "q": "bangladesh prime minister sheikh hasina",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-28T08:00:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Sheikh Hasina: Ousted PM attempts to return to Bangladesh after two years in exile",
+     "url": "https://www.bbc.com/news/live/ckjwwdlvpxzyt"
+    },
+    {
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+    },
+    {
+     "title": "Bangladesh's ousted PM Hasina plans risky return despite death sentence",
+     "url": "https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330"
+    }
+   ]
+  },
+  {
+   "q": "judi dench",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-28T08:00:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Judi Dench reveals how she almost lost Clint Eastwood…",
+     "url": "https://www.inkl.com/news/judi-dench-reveals-how-she-almost-lost-clint-eastwood-movie-role-after-mistaking-hollywood-legends-phone-call-for-a-prank"
+    },
+    {
+     "title": "Is It Too Late to Make a Run for It? by Judi Dench: Feel-good read that covers a lot of ground",
+     "url": "https://www.irishtimes.com/culture/books/review/2026/12/26/is-it-too-late-to-make-a-run-for-it-by-judi-dench-feel-good-read-that-covers-a-lot-of-ground/"
+    },
+    {
+     "title": "Judi Dench nearly hung up on Clint Eastwood before 'J. Edgar', reveals new memoir",
+     "url": "https://www.bignewsnetwork.com/news/279527970/judi-dench-nearly-hung-up-on-clint-eastwood-before-j-edgar-reveals-new-memoir"
+    }
+   ]
+  },
+  {
+   "q": "deborra-lee furness",
+   "traffic": "5000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-28T07:50:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "‘Blanket ban’: Furness’ drastic move to cut off Jackman",
+     "url": "https://www.perthnow.com.au/entertainment/celebrity-gossip/deborra-lee-furness-reportedly-considering-blocking-hugh-jackmans-number-after-43m-new-york-penthouse-sale-c-23346834"
+    },
+    {
+     "title": "‘Finally over’: Deborra-Lee Furness blocks Hugh Jackman ‘for good’",
+     "url": "https://www.news24.com.au/lifestyle/celebrity-life/finally-over-deborralee-furness-blocks-hugh-jackman-for-good-following-sale-of-43m-new-york-apartment/news-story/e7cf69648ef893a3965ada96c6fa73be"
+    },
+    {
+     "title": "Deborra-Lee Furness Still Hasn’t ‘Forgiven’ Ex Hugh Jackman for Their ‘Devastating’ Divorce",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/deborra-lee-furness-still-hasn-140015985.html"
+    }
+   ]
+  },
+  {
+   "q": "rba warning fake banknotes",
+   "traffic": "2000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-28T07:50:00Z",
+   "observed_at": "2026-12-28T09:10:57.662278Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Warning after huge spike in counterfeit cash notes circulating across Australia",
+     "url": "https://www.news24.com.au/news/australia/warning-from-rba-after-huge-spike-in-counterfeit-cash-notes-circulating-across-australia/news-story/6b7523876b759cf17fc8d193b72ffb3d"
+    },
+    {
+     "title": "Australians warned to check wallets as RBA reveals thousands of fake $50 and $100 notes in circulation",
+     "url": "https://7news.com.au/sunrise/australians-warned-to-check-wallets-as-rba-reveals-thousands-of-fake-50-and-100-notes-in-circulation-c-23345298"
+    },
+    {
+     "title": "Counterfeit money on the rise as more Aussies turn to cash",
+     "url": "https://www.nine.com.au/australia-news/counterfeit-money-on-the-rise-as-aussies-turn-to-cash-20261228-p61p23.html"
+    }
+   ]
+  },
   {
    "q": "sam elliott",
    "traffic": "500+",
@@ -1316,882 +2188,6 @@
     {
      "title": "Bigg Boss Kannada 13: ₹50 ಲಕ್ಷ ಗೆದ್ದರೂ ಧನುಷ್ ಖಾತೆಗೆ ಜಮೆಯಾಗುವುದು ₹35 ಲಕ್ಷ ಮಾತ್ರವೇ? ಇಲ್ಲಿದೆ ತೆರಿಗೆ ಲೆಕ್ಕಾಚಾರ..!",
      "url": "https://www.kannadaprabha.com/cinema/news/2026/Dec/28/bigg-boss-winner-dhanush-to-get-only-35-lakh-after-tax-deduction"
-    }
-   ]
-  },
-  {
-   "q": "donald trump cuba news",
-   "traffic": "10000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-28T04:40:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-     "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
-    },
-    {
-     "title": "Trump urged not to invade Cuba as several Republicans join opposition",
-     "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988"
-    },
-    {
-     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
-    }
-   ]
-  },
-  {
-   "q": "lakers vs grizzlies",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-28T01:50:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Lakers 110-98 Grizzlies (Dec 27, 2026) Game Recap",
-     "url": "https://www.espn.com/nba/recap?gameId=401910206"
-    },
-    {
-     "title": "Austin Reaves (illness) questionable Sunday",
-     "url": "https://www.fantasypros.com/nba/news/629518/austin-reaves-illness-questionable-sunday.php"
-    },
-    {
-     "title": "Los Angeles and Memphis face off in conference matchup",
-     "url": "https://www.foxsports.com/articles/nba/los-angeles-and-memphis-face-off-in-conference-matchup"
-    }
-   ]
-  },
-  {
-   "q": "famous birthdays",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-28T01:50:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Today’s famous birthdays list for December 27, 2026 includes celebrities Timothée Chalamet, Hayley Williams",
-     "url": "https://www.cleveland.com/entertainment/2026/12/todays-famous-birthdays-list-for-december-27-2026-includes-celebrities-timothee-chalamet-hayley-williams.html"
-    },
-    {
-     "title": "Famous birthdays for Dec. 27: Savannah Guthrie, Wilson Cruz",
-     "url": "https://www.yahoo.com/entertainment/celebrity/articles/famous-birthdays-dec-27-savannah-080007526.html"
-    },
-    {
-     "title": "Famous birthdays this week: Dec. 24-30",
-     "url": "https://nsjonline.com/article/2026/12/famous-birthdays-dec-24-30-2026/"
-    }
-   ]
-  },
-  {
-   "q": "pokemon winds and waves gameplay",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-28T01:30:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Pokémon Winds & Waves Gameplay Has Leaked",
-     "url": "https://www.imdb.com/news/ni66168348/"
-    },
-    {
-     "title": "Pokémon Winds and Waves Could Be the Start of a Very Special Generation… if They Work Properly",
-     "url": "https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027"
-    },
-    {
-     "title": "Pokémon's next game could reset the franchise",
-     "url": "https://www.tbsnews.net/splash/pokemons-next-game-could-reset-franchise-1642921"
-    }
-   ]
-  },
-  {
-   "q": "met office snow forecast",
-   "traffic": "10000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-28T01:20:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Cold end to 2026 expected in UK with snow possible in some areas | UK weather",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible"
-    },
-    {
-     "title": "Snow forecast for London in New Year as weather to turn colder in days",
-     "url": "https://www.standard.co.uk/news/london/snow-weather-forecast-new-year-b1310342.html"
-    },
-    {
-     "title": "Met Office forecasts abrupt end to mild 12C spell with rain, hail and snow heading to the South West",
-     "url": "https://www.devonlive.com/news/devon-news/met-office-forecasts-abrupt-end-11294267"
-    }
-   ]
-  },
-  {
-   "q": "glenn phillips",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-28T04:40:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Quick hits: Cummins the batter, Ravindra the bowler and a special grab",
-     "url": "https://www.abc.net.au/news/2026-12-27/quick-hits-australia-new-zealand-boxing-day-test-day-two/107534788"
-    },
-    {
-     "title": "Late twist sparks 72,000-strong MCG crowd but Australia must defy heat, surging Kiwis",
-     "url": "https://www.brisbanetimes.com.au/sport/cricket/australia-vs-new-zealand-third-test-live-smith-green-set-about-vital-rescue-mission-20261227-p61ouu.html?post=p5bnhp"
-    },
-    {
-     "title": "Stunning catch sends Steve Smith on his way",
-     "url": "https://www.theaustralian.com.au/sport/cricket/stunning-catch-sends-steve-smith-on-his-way/video/74e9d425b54bdf171a0f781cec34847f"
-    }
-   ]
-  },
-  {
-   "q": "vietjet australia",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-28T04:40:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
-     "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights"
-    },
-    {
-     "title": "First Boeing 737 MAX Delivered To Brand-New Australian Airline Taking On Qantas & Virgin",
-     "url": "https://simpleflying.com/first-boeing-737-max-vietjet-australia/"
-    },
-    {
-     "title": "Vietjet Plans to Start Australian Airline in First Half of 2027",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-24/vietjet-plans-to-start-australian-airline-in-first-half-of-2027"
-    }
-   ]
-  },
-  {
-   "q": "victoria total fire ban heatwave",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-28T04:30:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "'Uncontrollable, unpredictable' fire conditions expected for Victoria, commissioner says – video",
-     "url": "https://www.theguardian.com/australia-news/video/2026/dec/28/uncontrollable-unpredictable-fire-conditions-expected-for-victoria-commissioner-says-video"
-    },
-    {
-     "title": "Catastrophic fire danger for Vic and SA as intense rain threatens north Qld",
-     "url": "https://www.abc.net.au/news/2026-12-28/wild-weather-australia-last-week-of-year/107539940"
-    },
-    {
-     "title": "‘Stay home’: Extreme weather warning issued",
-     "url": "https://www.news.com.au/technology/environment/blackouts-hit-80000-homes-as-severe-storms-spark-major-flood-warnings/news-story/c101d44e5e72f24ce4f9334f2d32e323"
-    }
-   ]
-  },
-  {
-   "q": "mariska hargitay",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-28T04:30:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Mariska Hargitay Poses With Rarely Seen Daughter Amaya, 15, on Family Christmas Getaway",
-     "url": "https://www.instyle.com/mariska-hargitay-daughter-amaya-family-christmas-trip-utah-12420459"
-    },
-    {
-     "title": "Mariska Hargitay Was ‘Intimidated’ By Ice-T When They Started On SVU. How Things Changed",
-     "url": "https://www.cinemablend.com/television/mariska-hargitay-intimidated-by-ice-t-when-starting-svu"
-    }
-   ]
-  },
-  {
-   "q": "jaylen brown",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-28T04:30:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Jaylen Brown Drops Honest Quote About Jayson Tatum When Questioned by NBA Fan in Viral Video",
-     "url": "https://bleacherreport.com/articles/25549365-jaylen-brown-drops-honest-quote-about-jayson-tatum-when-questioned-nba-fan-viral-video"
-    },
-    {
-     "title": "76ers' Jaylen Brown can't bite his tongue when it comes to Jayson Tatum",
-     "url": "https://thesixersense.com/76ers-jaylen-brown-cant-bite-his-tongue-when-comes-jayson-tatum"
-    },
-    {
-     "title": "76ers’ Jaylen Brown still wishing Jayson Tatum well after offseason trade",
-     "url": "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-jaylen-brown-still-wishing-jayson-tatum-well-offseason-trade"
-    }
-   ]
-  },
-  {
-   "q": "shane warne",
-   "traffic": "1000+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-28T04:20:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Country duo put their own spin on MCG Warne tribute",
-     "url": "https://www.themercury.com.au/news/tasmania/absolute-buzz-tassie-wolfe-brothers-to-honour-shane-warne-at-boxing-day-test/news-story/523f91963ad25a53f6a6128a6004f383"
-    },
-    {
-     "title": "The big wet sets in on Boxing Day, but Black Caps still leave Australia on the ropes",
-     "url": "https://www.theage.com.au/sport/cricket/australia-vs-new-zealand-third-test-live-boxing-day-cricket-returns-to-the-mcg-in-a-must-win-clash-for-cummins-men-20261226-p61osb.html"
-    },
-    {
-     "title": "Jackson Warne joins The Big Break to talk the Shane Warne Legacy",
-     "url": "https://www.theaustralian.com.au/sport/cricket/jackson-warne-joins-the-big-break-to-talk-the-shane-warne-legacy/video/ccb8bf0ee8319a0180c7cce9d68c6454"
-    }
-   ]
-  },
-  {
-   "q": "brevyn spann-ford",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-28T04:20:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Cowboys take first lead at 24-20",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-take-first-lead-at-24-20"
-    },
-    {
-     "title": "Prescott hits Brevyn Spann-Ford for go-ahead Cowboys TD",
-     "url": "https://www.espn.com/video/clip/_/id/50897610"
-    },
-    {
-     "title": "WATCH: Cowboys get first lead of the night on TD from TE Spann-Ford",
-     "url": "https://touchdownwire.usatoday.com/story/sports/nfl/touchdown/2026/12/27/cowboys-jaguars-touchdown-dak-prescott-brevyn-spann-ford/93392799007/"
-    }
-   ]
-  },
-  {
-   "q": "stranger things",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-28T04:10:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Stranger Things: The First Shadow leaves the West End, and Tarantino’s Popinjay Cavalier moves into the Phoenix Theatre",
-     "url": "https://www.flickermagazine.art/post/stranger-things-the-first-shadow-west-end-closes-popinjay-cavalier"
-    },
-    {
-     "title": "Dacre Montgomery and Liv Pollock pay tribute to WA roots after tying the knot at Sydney’s Wylie’s Baths",
-     "url": "https://thewest.com.au/entertainment/dacre-montgomery-and-liv-pollock-pay-tribute-to-wa-roots-after-tying-the-knot-at-sydneys-wylies-baths--c-23339721"
-    },
-    {
-     "title": "Inside Liv Pollock and Dacre Montgomery’s misty wedding at one of Sydney’s oldest tidal pools",
-     "url": "https://www.vogue.com.au/brides/weddings/liv-pollock-and-dacre-montgomery-sydney-wedding/image-gallery/61b365836e7ab41872959b92f7aa67c2"
-    }
-   ]
-  },
-  {
-   "q": "parker washington",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-28T04:10:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Coen: Jaguars' Washington has 'chip on shoulder' entering Cowboys game",
-     "url": "https://www.bradenton.com/sports/article318736373.html"
-    },
-    {
-     "title": "Parker Washington Week 16 Outlook for Fantasy Football (2026)",
-     "url": "https://www.rotoballer.com/player-news/parker-washington-a-must-start-with-lawrence-back-in-week-16/2031882"
-    },
-    {
-     "title": "Parker Washington off the injury report",
-     "url": "https://www.aol.com/articles/parker-washington-off-injury-report-003543000.html"
-    }
-   ]
-  },
-  {
-   "q": "jetstar seoul flight technical issue",
-   "traffic": "10000+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-28T04:00:00Z",
-   "observed_at": "2026-12-28T05:01:41.762961Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Second flight blunder for major airline",
-     "url": "https://www.news.com.au/travel/travel-updates/incidents/flight-to-seoul-forced-to-dump-fuel-and-return-home-after-wing-fault/news-story/96802056f51a698e769bab36206de24e"
-    },
-    {
-     "title": "Jetstar Returns Seoul Flight to Sydney After Wing Fault",
-     "url": "https://www.suaralandak.co.id/en/jetstar-seoul-flight-wing-fault"
-    },
-    {
-     "title": "Jetstar flight forced to turn back after mid-air scare",
-     "url": "https://www.news24.com.au/news/australia/jetstar-flight-forced-to-turn-back-to-sydney-after-midair-scare-on-seoulbound-service/news-story/a4c085398ebf6aa7a76b14611124a4cc"
-    }
-   ]
-  },
-  {
-   "q": "2027 state minimum wage increases",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-28T02:50:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Minimum wage in Minnesota, Minneapolis and St. Paul rises on Jan. 1",
-     "url": "https://bringmethenews.com/minnesota-business/minimum-wage-in-minnesota-minneapolis-and-st-paul-rises-on-jan-1"
-    },
-    {
-     "title": "Minimum wage is rising in these 16 states to start 2027",
-     "url": "https://www.newsnationnow.com/business/your-money/minimum-wage-16-states-2027/"
-    },
-    {
-     "title": "Minnesota minimum wage increases Jan. 1, 2027: What workers will earn",
-     "url": "https://www.fox9.com/news/minnesotas-minimum-wage-increases-jan-1"
-    }
-   ]
-  },
-  {
-   "q": "michael buble",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-28T02:50:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Michael Bublé thanks fans for an amazing Christmas milestone",
-     "url": "https://dailyhive.com/canada/michael-buble-2026-christmas-milestone"
-    },
-    {
-     "title": "Michael Bublé Shares Adorable Childhood Photo After Becoming ‘The Most Streamed Artist in the World This Christmas’",
-     "url": "https://parade.com/news/michael-buble-shares-adorable-childhood-photo-after-becoming-the-most-streamed-artist-in-the-world-this-christmas"
-    },
-    {
-     "title": "Michael Bublé Places Two Christmas Classics on Holiday Streaming Charts",
-     "url": "https://gadget.qoo10.co.id/en/news/michael-buble-christmas-classics-holiday-streaming-charts/"
-    }
-   ]
-  },
-  {
-   "q": "dallas stars",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-28T02:40:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Boston Bruins at New Jersey Devils - NHL Game Summary - Dec 27, 2026",
-     "url": "https://www.usatoday.com/sports/nhl/event/2026/2998809/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=5"
-    },
-    {
-     "title": "Edmonton Oilers at Columbus Blue Jackets - NHL Game Summary - Dec 27, 2026",
-     "url": "https://www.usatoday.com/sports/nhl/event/2026/2999393/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=4"
-    },
-    {
-     "title": "Ottawa Senators at New York Islanders - NHL Game Summary - Dec 27, 2026",
-     "url": "https://www.usatoday.com/sports/nhl/event/2026/2998906/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=6"
-    }
-   ]
-  },
-  {
-   "q": "josh hines-allen",
-   "traffic": "20000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-28T02:40:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Quinnen Williams quickly engulfs Bhayshul Tuten for 6-yard loss directly after handoff",
-     "url": "https://www.dallascowboys.com/video/quinnen-williams-quickly-engulfs-bhayshul-tuten-for-6-yard-loss-directly-after-handoff"
-    },
-    {
-     "title": "Cam Ward slings 17-yard pass to Calvin Ridley for gain vs. Raiders",
-     "url": "https://www.nfl.com/videos/cam-ward-slings-17-yard-pass-to-calvin-ridley-for-gain-vs-raiders"
-    },
-    {
-     "title": "It’s Become Obvious How This Movie Will End for Kirk Cousins and the Vikings",
-     "url": "https://www.si.com/nfl/how-movie-ends-for-kirk-cousins-and-vikings"
-    }
-   ]
-  },
-  {
-   "q": "los angeles dodgers",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-28T02:40:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Dodgers folk hero bares all losing $52 million, going bankrupt with millions in debt",
-     "url": "https://nypost.com/2026/12/27/sports/former-dodgers-star-yasiel-puig-opens-up-about-9-4m-debt/"
-    },
-    {
-     "title": "LMB: Yasiel Puig Returns to El Águila de Veracruz After Filing for Bankruptcy in the US",
-     "url": "https://en.albat.com/thedugout/lmb-yasiel-puig-returns-to-el-aguila-de-veracruz-after-filing-for-bankruptcy-in-the-us-20261227-0028.html"
-    },
-    {
-     "title": "Puig Blames Flooding, Car Crash For Missing Ch. 11 Records",
-     "url": "https://www.law360.com/bankruptcy-authority/articles/2570787/puig-blames-flooding-car-crash-for-missing-ch-11-records"
-    }
-   ]
-  },
-  {
-   "q": "mt rose avalanche",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-28T02:40:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Avalanche closes Mount Rose Highway summit in both directions",
-     "url": "https://www.kolotv.com/2026/12/27/mount-rose-highway-summit-closed-snow-removal-repairs/"
-    },
-    {
-     "title": "Mt. Rose Highway closed in both directions after avalanche",
-     "url": "https://www.2news.com/news/california/mt-rose-highway-closed-in-both-directions-after-avalanche/article_7186c12e-e1ee-4241-bdc8-6caf7f98621c.html"
-    },
-    {
-     "title": "Highway to Tahoe-area ski resort summit closed after onslaught of snow",
-     "url": "https://www.sfchronicle.com/weather/article/tahoe-ski-resort-highway-431-22599021.php"
-    }
-   ]
-  },
-  {
-   "q": "florida",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-28T02:30:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show",
-     "url": "https://www.cnn.com/2026/12/26/us/st-petersburg-florida-apartment-stabbing"
-    },
-    {
-     "title": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
-     "url": "https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html"
-    },
-    {
-     "title": "Suspect charged in St. Pete domestic incident that left 4 dead, including 3 children",
-     "url": "https://www.wtsp.com/article/news/crime/suspect-identified-florida-st-petersburg-stabbing-murder-family/67-280cb468-4652-4187-896d-468637a5a921"
-    }
-   ]
-  },
-  {
-   "q": "is lebron playing tonight",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-28T02:30:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Bronny James defends LeBron, bests dad in NBA's first father-son duel",
-     "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel"
-    },
-    {
-     "title": "LeBron James, Bronny Sign 1-of-1 Topps Card After Making NBA History in Lakers vs. 76ers",
-     "url": "https://bleacherreport.com/articles/25549263-lebron-james-bronny-sign-1-1-topps-card-after-making-nba-history-lakers-vs-76ers"
-    },
-    {
-     "title": "Game Recap: 76ers 126, Lakers 104 (Dec. 25)",
-     "url": "https://www.nba.com/watch/video/game-recap-76ers-126-lakers-104-dec-25"
-    }
-   ]
-  },
-  {
-   "q": "fantasy television",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-28T02:30:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "15 Best Fantasy TV Shows Based On Books, Ranked",
-     "url": "https://www.tvline.com/2354256/best-fantasy-tv-shows-based-on-books-ranked/"
-    },
-    {
-     "title": "5 Best Fantasy Shows Adapted From Classic Books, Ranked",
-     "url": "https://collider.com/best-fantasy-shows-based-on-classic-books-ranked/"
-    },
-    {
-     "title": "8 Fantasy Shows With Pilot Episodes That Are 10/10, No Notes",
-     "url": "https://collider.com/fantasy-shows-pilot-episodes-perfect/"
-    }
-   ]
-  },
-  {
-   "q": "terence steele",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-28T02:20:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down",
-     "url": "https://www.espn.com/nfl/story/_/id/50844635/rams-myles-garrett-baited-cowboys-terence-steele-headbutt-fourth-down"
-    },
-    {
-     "title": "Cowboys should leave Brian Schottenheimer in LA after Terence Steele’s headbutt",
-     "url": "https://thelandryhat.com/cowboys-should-leave-brian-schottenheimer-in-la-after-terence-steele-headbutt"
-    },
-    {
-     "title": "Cowboys Trio Fined by NFL Ahead of Jaguars Clash",
-     "url": "https://www.newsbreak.com/essentially-sports-363861119/5093476053102-cowboys-trio-fined-by-nfl-ahead-of-jaguars-clash"
-    }
-   ]
-  },
-  {
-   "q": "5जी",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-28T02:50:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Reliance Jio या Vodafone Idea के सालभर चलने वाले रिचार्ज, 3999 वाले प्लान में कौन है बेहतर",
-     "url": "https://www.aajtak.in/technology/tech-news/story/jio-vs-vi-recharge-plan-2026-ttecr-dskc-2729491-2026-12-24"
-    },
-    {
-     "title": "जियो vs एयरटेल vs वीआई: 2जीबी डेली डेटा और अनलिमिटेड 5जी में किसका प्लान सबसे बेस्ट, पढ़ें पूरी तुलना",
-     "url": "https://www.amarujala.com/technology/tech-diary/jio-airtel-vi-2gb-daily-data-unlimited-5g-prepaid-plans-comparison-benefits-2026-12-27"
-    },
-    {
-     "title": "Jio, Airtel और BSNL में किसका 28 दिन वाला प्लान है सबसे किफायती और फायदेमंद?",
-     "url": "https://www.naidunia.com/technology/tech-jio-vs-airtel-vs-bsnl-best-28-days-prepaid-plans-compare-cheapest-recharge-unlimited-calling-and-free-ott-subscriptions-8486130"
-    }
-   ]
-  },
-  {
-   "q": "मुंबई",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-28T02:50:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "मुंबई के स्कूल में शिवाजी की प्रतिमा की जगह लगाई मोदी की तस्वीर : शिवसेना (उबाठा) का आरोप",
-     "url": "https://hindi.theprint.in/india/shiv-sena-alleges-modis-picture-replaced-shivajis-statue-in-mumbai-school/1108431/"
-    },
-    {
-     "title": "दादर के स्कूल में शिवाजी महाराज की मूर्ति हटाने पर विवाद, ठाकरे गुट ने 4 दिन में तस्वीर हटाने की दी चेतावनी",
-     "url": "https://navbharatlive.com/maharashtra/mumbai/dadar-shivaji-statue-row-ubt-ultimatum-avinash-jadhav-bjp-remark-rgs12"
-    },
-    {
-     "title": "शिवसेना ने १० दिनों का दिया अल्टीमेटम…मोदी की तस्वीर हटाओ, शिवराय का लगाओ…नहीं तो होगा उग्र आंदोलन",
-     "url": "https://www.hindisaamana.com/shiv-sena-has-issued-a-10-day-ultimatum-remove-modis-photograph-and-replace-it-with-one-of-shivray-chhatrapati-shivaji-maharaj-otherwise-there-will-be-an-intense-agitation/"
-    }
-   ]
-  },
-  {
-   "q": "scooter",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-28T02:50:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "16-year-old girl riding scooter hit, killed by ambulance",
-     "url": "https://www.actionnews5.com/2026/12/27/16-year-old-girl-riding-scooter-hit-killed-by-ambulance/"
-    },
-    {
-     "title": "16-year-old girl on scooter killed after being struck by Virtua ambulance in Pennsauken, New Jersey",
-     "url": "https://6abc.com/post/pedestrian-killed-being-struck-vehicle-virtua-ambulance-damaged-pennsauken-new-jersey/20184483/"
-    },
-    {
-     "title": "A 16-year-old girl died after a Virtua Health ambulance struck her in Camden County",
-     "url": "https://www.inquirer.com/south-jersey/virtua-health-pennsauken-collision-ambulance-camden-county-20261221.html"
-    }
-   ]
-  },
-  {
-   "q": "sindarov chess",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-28T02:50:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Gukesh out-earned Magnus Carlsen, Pragg to end 2nd in 2026 prize money list",
-     "url": "https://indianexpress.com/article/sports/chess/gukesh-out-earned-magnus-carlsen-pragg-2026-prize-money-list-11023117/"
-    },
-    {
-     "title": "Sindarov tops global chess prize money rankings",
-     "url": "https://www.uzdaily.uz/en/sindarov-tops-global-chess-prize-money-rankings/"
-    },
-    {
-     "title": "Gukesh & Praggnanandhaa Out-Earn Carlsen in 2026 Chess Money List",
-     "url": "https://english.mathrubhumi.com/sports/other-sports/2026-chess-prize-money-rankings-d-gukesh-r-praggnanandhaa-magnus-carlsen-javokhir-sindarov-n9cziuiy"
-    }
-   ]
-  },
-  {
-   "q": "બેટિંગ",
-   "traffic": "5000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-28T02:50:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "એક કેલેન્ડર વર્ષમાં સૌથી વધુ T20 રન બનાવનાર 5 બેટ્સમેન, ઈશાન કિશન નંબર 1; યાદીમાં ત્રણ ભારતીય ખેલાડી",
-     "url": "https://gujarati.news18.com/photogallery/sport/top-5-batsman-with-most-runs-in-a-calendar-year-in-t20is-abhishek-sharma-ishan-kishan-rizwan-suryakumar-yadav-jg-ws-b-2691098.html"
-    },
-    {
-     "title": "IND vs SL T20I: શ્રીલંકા સામે રોમાંચક મેચમાં ભારતની 17 રનથી જીત, સીરિઝ પર 3-0થી કબજો, સૂર્યવંશી-સિરાજ છવાયા",
-     "url": "https://www.gujaratsamachar.com/news/sports/live-third-t20i-between-india-and-sri-lanka-toss-in-a-few-minutes-know-who-has-the-upper-hand-90649168048"
-    },
-    {
-     "title": "People reached the stadium wearing gold chains the atmosphere at MCG came to a standstill at 350 pm",
-     "url": "https://sandesh.com/cricket/news/people-reached-the-stadium-wearing-gold-chains-the-atmosphere-at-mcg-came-to-a-standstill-at-350-pm"
-    }
-   ]
-  },
-  {
-   "q": "அருவி",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-28T02:50:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "தொடா் விடுமுறை: குமரி மாவட்டத்தில் அலைமோதும் சுற்றுலாப் பயணிகள்",
-     "url": "https://www.dinamani.com/all-editions/edition-thirunelveli/kanyakumari/2026/Dec/26/extended-holidays-tourists-flock-to-kanyakumari-district"
-    },
-    {
-     "title": "Kumari | குமரியின் குற்றாலத்தில் வந்து குவிந்த மக்கள் பட்டாளம்",
-     "url": "https://www.thanthitv.com/news/tamilnadu/kumari-crowds-flock-to-the-kutralam-of-the-kanyakumari-region"
-    },
-    {
-     "title": "குற்றாலம் அருவிகளில் அலைமோதும் ஐயப்ப பக்தர்கள் கூட்டம்",
-     "url": "https://www.dailythanthi.com/news/tamilnadu/crowds-of-ayyappa-devotees-throng-the-courtallam-waterfalls"
-    }
-   ]
-  },
-  {
-   "q": "शेख़ हसीना",
-   "traffic": "2000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-28T02:40:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "तस्वीरों में देखिए, शेख़ हसीना की वापसी से पहले कोलकाता से पेट्रापोल तक का नज़ारा",
-     "url": "https://www.bbc.com/hindi/live/c38xxqdv5pg7t"
-    },
-    {
-     "title": "LIVE: शेख हसीना के समर्थकों पर बांग्लादेश में फायरिंग, एक की मौत और सैकड़ों घायल, आज अपने वतन लौटेंगी पूर्व",
-     "url": "https://www.indiatv.in/india/national/sheikh-hasina-arrived-in-kolkata-enter-bangladesh-via-petrapole-border-accompanied-by-800-supporters-2026-12-28-1261869"
-    },
-    {
-     "title": "शेख हसीना की वापसी पर NSA अजित डोभाल अलर्ट, 28 दिसंबर को लेकर हलचल तेज",
-     "url": "https://www.aajtak.in/india/news/story/sheikh-hasina-bangladesh-return-india-bangladesh-nsa-ajit-doval-monitoring-situation-ntc-acwi-rptc-2732682-2026-12-28"
-    }
-   ]
-  },
-  {
-   "q": "ക്രിക്കറ്റ് ലോകകപ്പ്",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-28T02:40:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "ഇന്ത്യക്കൊപ്പം എനിക്ക് ലോകകപ്പ് കളിക്കണം: ആഗ്രഹം വെളിപ്പെടുത്തി സൂപ്പർതാരം",
-     "url": "https://chandrikadaily.com/thilak-varma-says-he-want-to-play-worldcup-for-indian-team.html"
-    },
-    {
-     "title": "2027 ഏകദിന ലോകകപ്പ് ലക്ഷ്യമാക്കി തിലക് വർമ്മ; എല്ലാം അനുകൂലമായാൽ ടീമിലുണ്ടാകുമെന്ന് താരം!",
-     "url": "https://www.expresskerala.com/news/tilak-varma-eyes-the-2027-odi-world-cup-the-player-says-he-could-be-in-the-team-if-everything-falls-into-place.html"
-    },
-    {
-     "title": "'എല്ലാം അനുകൂലമായാൽ ഞാൻ ലോകകപ്പ് ടീമിലുണ്ടാകും'- തിലക് വർമ | തിലക് വർമ്മയുടെ ലക്ഷ്യം 2027 ഏകദിന ലോകകപ്പ് | Tilak Varma Eyes 2027 ODI World Cup Spot Ahead of Zimbabwe Series",
-     "url": "https://www.mathrubhumi.com/sports/cricket/tilak-varma-eyes-2027-odi-world-cup-spot-hy1pu1i4"
-    }
-   ]
-  },
-  {
-   "q": "aaj tak live",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-28T02:40:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "विराट कोहली बोले, 'गाड़ी रोकना, बच्चों को डराना हद पार करना है'",
-     "url": "https://www.bbc.com/hindi/watch/cky88p9999e1o"
-    },
-    {
-     "title": "विराट कोहली के साथ हुई घटना पर प्रियांक खड़गे का तंज, बोले- भारत में हीरो पूजने की संस्कृति",
-     "url": "https://www.aajtak.in/india/news/story/virat-kohli-kabini-trip-security-incident-karnataka-minister-response-ntc-acwi-dskc-2732695-2026-12-28"
-    },
-    {
-     "title": "'कार रोकी, खिड़कियां पीटीं...' Anushka-Virat की फैमिली ट्रिप पर फैंस ने की हद पार, क्रिकेटर ने की भावुक अपील",
-     "url": "https://www.jagran.com/entertainment/bollywood-virat-kohli-appeals-to-fans-to-give-anushka-and-his-family-some-privacy-shares-kabini-incident-40482853.html"
-    }
-   ]
-  },
-  {
-   "q": "abp ananda live",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-28T02:40:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "সীমান্ত লাগোয়া গ্রামে তল্লাশি, বেড়েছে টহল",
-     "url": "https://www.anandabazar.com/amp/west-bengal/north-bengal/tight-security-at-india-bangladesh-border-area-of-north-bengal-regarding-sheikh-hasinas-return-prnt/cid/1735974"
-    },
-    {
-     "title": "পেট্রাপোলে দাঁড়িয়ে ট্রাকের সারি, মালগাড়ি বন্ধ গেদে-দর্শনায়! হাসিনা ফেরার আবহে কড়া নজর সীমান্তে",
-     "url": "https://www.sangbadpratidin.in/bengal/tensions-growing-at-border-on-sheikh-hasina-bangladesh-return/pid/1492752/"
-    },
-    {
-     "title": "হাসিনার প্রত্যাবর্তন ঘিরে পেট্রাপোলে নজিরবিহীন সুরক্ষা, পাঁচ স্তরের নিরাপত্তা বলয়ে মুড়ল বন্দর চত্বর",
-     "url": "https://www.aajkaal.in/west-bengal/unprecedented-security-at-petrapole-ahead-of-sheikh-hasinas-return-land-port-area-enveloped-in-a-five-tier-security-cordon-525579"
-    }
-   ]
-  },
-  {
-   "q": "warriors vs timberwolves",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-28T01:00:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Minnesota Timberwolves vs Golden State Warriors Prediction, Picks & Odds | NBA Sunday",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/minnesota-timberwolves-vs-golden-state-warriors-prediction-odds-6020032/"
-    },
-    {
-     "title": "Player Props, Picks & Injury Reports for T-wolves vs Warriors",
-     "url": "https://www.sportsbettingdime.com/news/nba/player-props-picks-injury-reports-t-wolves-vs-warriors/"
-    },
-    {
-     "title": "Warriors vs. Timberwolves Preview: Butler, Moody Return Update",
-     "url": "https://bvmsports.com/2026/12/27/warriors-vs-timberwolves-preview-butler-moody-return-update/"
-    }
-   ]
-  },
-  {
-   "q": "cowboys vs jaguars",
-   "traffic": "1000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-28T00:50:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Gut Feeling: Cowboys-Jaguars staff predictions",
-     "url": "https://www.dallascowboys.com/news/gut-feeling-cowboys-jaguars-staff-predictions"
-    },
-    {
-     "title": "NFL predictions: Expect fireworks from Liam Coen’s offense on Sunday Night Football",
-     "url": "https://sports.yahoo.com/nfl/articles/nfl-predictions-expect-fireworks-liam-001627160.html"
-    },
-    {
-     "title": "Dallas Cowboys-Jacksonville Jaguars Announcer Pairing & Referee Assignment For Week 16",
-     "url": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-jacksonville-jaguars-announcer-pairing-referee-assignment-nfl-week-16"
-    }
-   ]
-  },
-  {
-   "q": "cavaliers vs wizards",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-28T00:40:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Cavs vs Wizards Through the Lens",
-     "url": "https://www.nba.com/cavaliers/photos/photogallery-wascle-261227"
-    },
-    {
-     "title": "[Official-!LIVE™\"] Washington Wizards vs Cleveland Cavaliers Live free NBA 27, December 2026",
-     "url": "https://www.enterprise-journal.com/node/566435"
-    },
-    {
-     "title": "Wizards Cavaliers Basketball",
-     "url": "https://www.corsicanadailysun.com/sports/national_sports/wizards-cavaliers-basketball/image_3d5ced55-2319-51b4-8647-192dbaa258e4.html"
-    }
-   ]
-  },
-  {
-   "q": "kylie jenner",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-28T00:40:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Kylie Jenner Reveals the Ultra-Rare Christmas Present She Got From Mom Kris",
-     "url": "https://www.harpersbazaar.com/celebrity/latest/a74798382/kylie-jenner-reveals-christmas-present-rare-blue-crocodile-hermes-birkin-bag-photos/"
-    },
-    {
-     "title": "Kylie Jenner Reveals the Ultra-Rare Christmas Present She Got From Mom Kris",
-     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kylie-jenner-reveals-ultra-rare-172329496.html"
-    },
-    {
-     "title": "Kylie Jenner’s Red-Hot Latex Snow-Covered Dress Plunges to Her Ribs at Glitzy Christmas Party",
-     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kylie-jenner-red-hot-latex-175339078.html"
-    }
-   ]
-  },
-  {
-   "q": "sam altman",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-28T00:30:00Z",
-   "observed_at": "2026-12-28T03:10:09.083309Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
-     "url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html"
-    },
-    {
-     "title": "Exclusive | Sam Altman’s Napa compound gets major upgrades as Silicon Valley elites buzz over doomsday bunkers",
-     "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/"
-    },
-    {
-     "title": "Sam Altman's Apparent Doomsday Bunker Reportedly Got Bigger",
-     "url": "https://gizmodo.com/sam-altman-further-bolsters-the-doomsday-prepper-part-of-his-personal-brand-2000856810"
     }
    ]
   }
