@@ -2447,10 +2447,10 @@
    "year": "2026"
   },
   "movie:1870500": {
-   "d": "Helena : Le Hélé Tour la dernière (2026): Music film. See cast and release date 29 December 2026.",
-   "img": "https://image.tmdb.org/t/p/w500/z4GpEZECSiBbt1LYfWoGUBOCB22.jpg",
+   "d": "Helena : Le Hélé Tour La dernière (2026): Music film. See cast, TMDB rating 7.0/10, and release date 23 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/pRh9etKupysa9G7C2SoYldET9IZ.jpg",
    "industry": "world",
-   "k": "Helena : Le Hélé Tour la dernière, Helena : Le Hélé Tour la dernière movie, Helena : Le Hélé Tour la dernière cast, Helena : Le Hélé Tour la dernière story, Helena : Le Hélé Tour la dernière box office collection, Helena : Le Hélé Tour la dernière budget, Helena : Le Hélé Tour la dernière review, Helena : Le Hélé Tour la dernière rating, Helena : Le Hélé Tour la dernière release date, Helena : Le Hélé Tour la dernière Music, international movies, FlickAtlas",
+   "k": "Helena : Le Hélé Tour La dernière, Helena : Le Hélé Tour La dernière movie, Helena : Le Hélé Tour La dernière cast, Helena : Le Hélé Tour La dernière story, Helena : Le Hélé Tour La dernière box office collection, Helena : Le Hélé Tour La dernière budget, Helena : Le Hélé Tour La dernière review, Helena : Le Hélé Tour La dernière rating, Helena : Le Hélé Tour La dernière release date, Helena : Le Hélé Tour La dernière Music, international movies, FlickAtlas",
    "ld": {
     "@context": "https://schema.org",
     "@type": "Movie",
@@ -2460,7 +2460,14 @@
       "name": "Héléna Bailly"
      }
     ],
-    "description": "Helena : Le Hélé Tour la dernière (2026): Music film. See cast and release date 29 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 7.0,
+     "worstRating": 0
+    },
+    "description": "Helena : Le Hélé Tour La dernière (2026): Music film. See cast, TMDB rating 7.0/10, and release date 23 December 2026.",
     "director": [
      {
       "@type": "Person",
@@ -2470,20 +2477,20 @@
     "genre": [
      "Music"
     ],
-    "image": "https://image.tmdb.org/t/p/w500/z4GpEZECSiBbt1LYfWoGUBOCB22.jpg",
+    "image": "https://image.tmdb.org/t/p/w780/pRh9etKupysa9G7C2SoYldET9IZ.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1870500",
-    "name": "Helena : Le Hélé Tour la dernière",
+    "name": "Helena : Le Hélé Tour La dernière",
     "releasedEvent": {
      "@type": "PublicationEvent",
-     "startDate": "2026-12-29"
+     "startDate": "2026-12-23"
     },
     "url": "https://flickatlas.co.uk/movie?id=1870500"
    },
    "modified": "",
    "published": "2026-12-22",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Helena : Le Hélé Tour la dernière (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 29 December 2026</li><li>Director: Stéphane Bohée</li><li>Genres: Music</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Héléna Bailly</li></ul>\n</article>",
-   "t": "Helena : Le Hélé Tour la dernière (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Helena : Le Hélé Tour La dernière (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 23 December 2026</li><li>Director: Stéphane Bohée</li><li>Genres: Music</li><li>Certification: AL</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>TMDB rating: 7.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Héléna Bailly</li></ul>\n</article>",
+   "t": "Helena : Le Hélé Tour La dernière (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1884400": {

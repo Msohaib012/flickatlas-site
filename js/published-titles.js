@@ -76751,11 +76751,11 @@ window.FA_PUBLISHED = {
     "title": "Harry Potter",
     "poster_path": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
     "backdrop_path": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-    "vote_average": 7.899,
-    "vote_count": 308,
+    "vote_average": 7.93,
+    "vote_count": 350,
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "industry": "world",
-    "popularity": 640.8329,
+    "popularity": 666.3437,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -80523,13 +80523,13 @@ window.FA_PUBLISHED = {
     "id": 1318314,
     "type": "movie",
     "title": "Irandu Vaanam",
-    "poster_path": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+    "poster_path": "/h1A9FuxDaeNtxQiPY5tYxkxo7Xn.jpg",
     "backdrop_path": "/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 10.0,
+    "vote_count": 7,
     "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
     "industry": "bollywood",
-    "popularity": 34.5252,
+    "popularity": 76.8892,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -102507,7 +102507,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "bollywood",
-    "popularity": 1.8998,
+    "popularity": 1.8612,
     "original_language": "te",
     "origin_country": [
       "IN"
@@ -102550,7 +102550,7 @@ window.FA_PUBLISHED = {
     "vote_count": 2,
     "overview": "",
     "industry": "bollywood",
-    "popularity": 5.399,
+    "popularity": 5.2101,
     "original_language": "te",
     "origin_country": [
       "IN"
@@ -102592,7 +102592,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Dibyojyoti Dutta stars opposite Divyani Mondal.",
     "industry": "bollywood",
-    "popularity": 0.8845,
+    "popularity": 0.9194,
     "original_language": "bn",
     "origin_country": [
       "IN"
@@ -104699,7 +104699,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two divine warriors in Devaloka become rivals for Avira, the guardian of a secret universe protecting the gods' most powerful weapons. Unable to choose between them, Avira seeks Lord Shiva's judgment. He sends both warriors to Earth as ordinary humans, where they must prove their worth through courage, wisdom, and character. Their journey through mortal life forms the heart of this extraordinary divine quest.",
     "industry": "bollywood",
-    "popularity": 0.6706,
+    "popularity": 0.7273,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -104740,7 +104740,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Nearly the same, but it looks quite different.",
     "industry": "world",
-    "popularity": 0.3762,
+    "popularity": 0.4758,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -104816,7 +104816,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The film is based on Rabindranath Tagore's novel Dui Bon which was first published in 1933 and is among one of Tagore's last three works.",
     "industry": "bollywood",
-    "popularity": 0.2959,
+    "popularity": 0.2743,
     "original_language": "bn",
     "origin_country": [],
     "trailer": null,
@@ -104894,7 +104894,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A detective thriller based on Rajarshi Das Bhowmik's story Kalapaanir Disha.",
     "industry": "bollywood",
-    "popularity": 0.463,
+    "popularity": 0.4973,
     "original_language": "bn",
     "origin_country": [
       "IN"
@@ -104975,7 +104975,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A portrait of Jack Wyndham, a Kitchener-based jazz pianist who recently got diagnosed with arthritis.",
     "industry": "world",
-    "popularity": 0.5782,
+    "popularity": 0.6358,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -106484,7 +106484,7 @@ window.FA_PUBLISHED = {
     "vote_count": 1,
     "overview": "",
     "industry": "world",
-    "popularity": 3.0234,
+    "popularity": 2.7107,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -106785,7 +106785,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A romantic drama thriller about Ayaan who is frustrated by his constant arguments with his partner Amira. He discovers a mysterious pamphlet promising to fulfil any wish. Upon accepting the offer, he awakens to find that both Ayaan and Amira have shockingly lost all ability to communicate leaving them only with each other to resolve their differences.",
     "industry": "bollywood",
-    "popularity": 0.4069,
+    "popularity": 0.453,
     "original_language": "hi",
     "origin_country": [
       "IN"
@@ -107099,7 +107099,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Spanning decades, cultures, and quiet family secrets, Sunnyside is an intimate documentary portrait of Nicholas, a second-generation Greek-American reflecting on a lifetime of memory, identity, and profound transformation. From a cramped childhood bedroom in Sunnyside, Queens, to summers at a Long Island bungalow, the film explores the contrast between a rigid city upbringing and the fleeting freedom of youth. As Nicholas tells stories of his own path—architectural journeys in Paris, coming to terms with his identity in 1970s New York, and finding true partnership—he uncovers unspoken truths about his family's immigrant sacrifices and long-buried grief. Now the sole survivor of his family of seven, Nicholas preserves their fragile legacy, offering a deeply poignant meditation on what it means to hold the key to a forgotten past.",
     "industry": "world",
-    "popularity": 0.7869,
+    "popularity": 0.7522,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -107181,7 +107181,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Set in early 1900s China, this film follows young Mao Zedong, Cai Hesen, Xiang Jingyu, and Yang Kaihui as they study at Hunan First Normal School. It captures their quest for knowledge, purpose, and a revolutionary path to save the country.",
     "industry": "world",
-    "popularity": 1.0368,
+    "popularity": 1.1537,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -108013,7 +108013,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A struggling actor, Nikhil Dagga , 31 stands at the brink of surrender. Broke and beaten down, he retreats to a claustrophobic Mumbai apartment where intrusive neighbors and mounting debts test his resolve. When his final chance at redemption collapses, one desperate, late-night performance becomes an unexpected act of rebellion.",
     "industry": "bollywood",
-    "popularity": 2.4043,
+    "popularity": 2.5151,
     "original_language": "hi",
     "origin_country": [
       "US"
@@ -108056,7 +108056,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 1.0729,
+    "popularity": 1.0837,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -108208,7 +108208,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.748,
+    "popularity": 0.5357,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -108285,7 +108285,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The loneliest man in the world goes through increasingly desperate lengths to make a single human connection.",
     "industry": "world",
-    "popularity": 0.3496,
+    "popularity": 0.306,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -108366,7 +108366,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Documentary filmmaker and comedian Alex Novell spends a year impersonating Michael Jackson to confront his fear of mediocrity and, hopefully, find community and friendship",
     "industry": "world",
-    "popularity": 0.9731,
+    "popularity": 0.6071,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -108404,7 +108404,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A struggling actor reveals his extreme new strategy to go viral on all social media with disturbing results.",
     "industry": "world",
-    "popularity": 0.9549,
+    "popularity": 0.9613,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -108485,7 +108485,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Seven years after his debut, Kamen Rider Shinobi returns with his final episode!",
     "industry": "world",
-    "popularity": 4.3351,
+    "popularity": 4.4179,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -108527,7 +108527,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Rob, a 75-year-old man with severe OCD, is suddenly confronted with a horrifying and seemingly lethal fear unlike anything he has ever experienced.",
     "industry": "world",
-    "popularity": 1.1574,
+    "popularity": 0.8882,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -108554,7 +108554,7 @@ window.FA_PUBLISHED = {
     ],
     "certification": "NR",
     "release_date": "2026-12-27",
-    "date_kind": "festival",
+    "date_kind": "release",
     "runtime": 30,
     "providers": [],
     "providers_wtw": []
@@ -108608,7 +108608,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A film about the wild environment of Carlos Paz experienced by a group of gilasos.",
     "industry": "world",
-    "popularity": 0.1162,
+    "popularity": 0.5762,
     "original_language": "es",
     "origin_country": [
       "AR"
@@ -108650,7 +108650,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A routine elevator ride becomes a battlefield when Maya Uche, a Black activist, and Brett Kiminski, a white conservative, are trapped together between floors. With nowhere to run, their assumptions, anger, and buried grief rise to the surface, forcing both strangers to face the truth behind their politics — and the pain that made them who they are.",
     "industry": "world",
-    "popularity": 0.9827,
+    "popularity": 0.692,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -108730,7 +108730,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After locking eyes with a striking stranger in an art museum, a disillusioned romantic spots her everywhere he goes across the city, driving him to finally break the silence before she vanishes into the crowd forever.",
     "industry": "world",
-    "popularity": 0.397,
+    "popularity": 0.3987,
     "original_language": "ar",
     "origin_country": [
       "EG"
@@ -109120,13 +109120,13 @@ window.FA_PUBLISHED = {
     "id": 1887268,
     "type": "movie",
     "title": "Il était une fois La Belle au bois dormant",
-    "poster_path": "/xhK5pBLf08WVkeULry9A0fEjNk1.jpg",
-    "backdrop_path": "/imoZL1MbmdB5fvqCKJfVyZQFal6.jpg",
+    "poster_path": "/eogYt6szh0yaDkfbX5q3eBBRtoZ.jpg",
+    "backdrop_path": "/lYQPLo5gxKWYJPzZoyC5vlgCqGQ.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 1.0271,
+    "popularity": 1.58,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -109211,7 +109211,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2203,
+    "popularity": 0.4259,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -109294,7 +109294,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1243,
+    "popularity": 0.2538,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -109413,7 +109413,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The Memory Pencils document an evening of karaoke at The Regency Tavern",
     "industry": "world",
-    "popularity": 0.1993,
+    "popularity": 0.2224,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -109431,7 +109431,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "Released",
+    "status": "Post Production",
     "production_countries": [
       "GB"
     ],
@@ -109440,7 +109440,7 @@ window.FA_PUBLISHED = {
     ],
     "certification": "",
     "release_date": "2026-12-28",
-    "date_kind": "festival",
+    "date_kind": "release",
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
@@ -109455,7 +109455,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Ten strangers who have been kidnapped by an unknown assailant awaken to find themselves dressed like clowns and trapped inside an abandoned warehouse. What ensues is a horrifying tale inspired by true events whereby the strangers must face their inner demons if they are to survive a terrifying nightmare of revenge.",
     "industry": "world",
-    "popularity": 0.8747,
+    "popularity": 1.1204,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -109517,7 +109517,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Hopeless romantic Lacki finds himself lost in Sydney, Australia after missing his connecting flight. Desperate for money to book another plane home to Slovakia, Lacki falls in with the wrong crowd, coming close to love and death in the harbour city.",
     "industry": "world",
-    "popularity": 0.2907,
+    "popularity": 0.5372,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -109557,7 +109557,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two friends, Luke Turvil and Callum Read, take a break from hectic city life one Thursday for a journey, equal in distance and emotional breadth, they will never forget.",
     "industry": "world",
-    "popularity": 0.2533,
+    "popularity": 0.3724,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -109572,14 +109572,14 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "They're goin' to Petersfield Railway Station",
-    "status": "Released",
+    "status": "Post Production",
     "production_countries": [],
     "spoken_languages": [
       "en"
     ],
     "certification": "",
     "release_date": "2026-12-28",
-    "date_kind": "festival",
+    "date_kind": "release",
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
@@ -109594,7 +109594,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two teenagers protesting political repression must flee, taking with them only their love and a dog.",
     "industry": "world",
-    "popularity": 1.0265,
+    "popularity": 0.9857,
     "original_language": "sr",
     "origin_country": [
       "RS",
@@ -109649,7 +109649,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4361,
+    "popularity": 0.389,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -110392,7 +110392,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "are we the person we show or the person we hide?",
     "industry": "world",
-    "popularity": 0.1679,
+    "popularity": 0.194,
     "original_language": "en",
     "origin_country": [
       "GE"
@@ -110409,7 +110409,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -110471,14 +110471,14 @@ window.FA_PUBLISHED = {
   "1870500": {
     "id": 1870500,
     "type": "movie",
-    "title": "Helena : Le Hélé Tour la dernière",
-    "poster_path": "/z4GpEZECSiBbt1LYfWoGUBOCB22.jpg",
-    "backdrop_path": null,
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "title": "Helena : Le Hélé Tour La dernière",
+    "poster_path": "/iKF1Wgy7Wp6YkOmLWaEDR6vOJ9h.jpg",
+    "backdrop_path": "/pRh9etKupysa9G7C2SoYldET9IZ.jpg",
+    "vote_average": 7.0,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3206,
+    "popularity": 0.5693,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -110495,15 +110495,15 @@ window.FA_PUBLISHED = {
       "Music"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
     "spoken_languages": [
       "fr"
     ],
-    "certification": "",
-    "release_date": "2026-12-29",
+    "certification": "AL",
+    "release_date": "2026-12-23",
     "date_kind": "release",
     "runtime": 0,
     "providers": [],
@@ -110519,7 +110519,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2012,
+    "popularity": 0.2589,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -110536,11 +110536,11 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
-    "release_date": "2026-12-29",
+    "release_date": "2026-12-28",
     "date_kind": "release",
     "runtime": 0,
     "providers": [],
@@ -110556,7 +110556,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "End the year with a spectacular finale: BTS LIVE in cinemas. The record-breaking journey continues as BTS’s history-making tour across Asia makes its way to the big screen. Join BTS for the grand year-end finale in Jakarta in December and experience the breathtaking performances and electrifying energy of BTS’s stadium tour. Don't miss your chance to witness BTS WORLD TOUR 'ARIRANG' in all its glory in cinemas worldwide.",
     "industry": "world",
-    "popularity": 4.4041,
+    "popularity": 3.1189,
     "original_language": "ko",
     "origin_country": [
       "KR"
@@ -110573,7 +110573,7 @@ window.FA_PUBLISHED = {
       "Music"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "KR"
     ],
@@ -110598,7 +110598,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "2026 brought another World Cup on the other side of the Atlantic, with Swedish hopes of repeating the feat from the magical \"bronze summer\" of 1994. Relive the story of an island nation that won everyone over, Lionel Messi’s quest for yet another World Cup title, and the Norwegian team that went further than they ever had before in a tournament. Emil Eiman Roslund and Alexander Ahlkvist take us back to the biggest moments from this summer’s World Cup in the USA, Canada, and Mexico.",
     "industry": "world",
-    "popularity": 1.5749,
+    "popularity": 1.4224,
     "original_language": "sv",
     "origin_country": [
       "SE",
@@ -110616,7 +110616,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "SE"
     ],
@@ -110641,7 +110641,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A detective tries to retrieve a stolen tape that can't be allowed to go public.",
     "industry": "world",
-    "popularity": 0.1072,
+    "popularity": 0.2384,
     "original_language": "en",
     "origin_country": [
       "TW"
@@ -110661,7 +110661,7 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "Why did you have to say the word?",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -110683,7 +110683,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A trio of vexatious fairies keep playing tricks on a young park worker who continues to visit the fairies for his own greedy gain. He'll soon learn that fairies are scarier than they seem and that their tricks can be deadly!",
     "industry": "world",
-    "popularity": 0.7819,
+    "popularity": 0.9659,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -117558,7 +117558,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Locked in a room with nothing but memories of a tragic love, a man ventures through nostalgia, madness, and despair, until a surreal encounter with a mysterious stranger changes everything.",
     "industry": "world",
-    "popularity": 2.2254,
+    "popularity": 2.1887,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -117602,7 +117602,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Born with a Blank Aspect that leaves his cultivation stagnant, Li Luo uses a secret treasure left by his missing parents to obtain the Water-Light Aspect. But the power comes at the cost of his lifespan, leaving him five years to reach the Marquis Realm.",
     "industry": "world",
-    "popularity": 6.3775,
+    "popularity": 5.3547,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -119298,11 +119298,11 @@ window.FA_PUBLISHED = {
     "title": "Spirit Circle",
     "poster_path": "/p6m72lwAFGxhIYLsyopwGkZ3CnA.jpg",
     "backdrop_path": "/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
-    "vote_average": 9.5,
-    "vote_count": 2,
+    "vote_average": 6.7,
+    "vote_count": 3,
     "overview": "Fuuta learns he's tied to a transfer student through past lives, and she vows to destroy his soul for its sin.",
     "industry": "world",
-    "popularity": 11.0262,
+    "popularity": 16.4866,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -119795,6 +119795,599 @@ window.FA_PUBLISHED = {
     "release_date": "2028-10-20",
     "date_kind": "release",
     "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1890791": {
+    "id": 1890791,
+    "type": "movie",
+    "title": "Missed Call",
+    "poster_path": "/9G5gllUIugBupOFASX3C8xrHcsf.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An RJ gives his number out to the whole city on air and promises one person, \"Call me whenever you need me. I'm always there.\" Then unknown calls begin, while somewhere across the city a young woman on the last bus home realises she may be in danger. A Hindi horror thriller about women's safety and the calls we answer, the ones we miss, and what happens in between.",
+    "industry": "bollywood",
+    "popularity": 0.1745,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 29,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "346795": {
+    "id": 346795,
+    "type": "tv",
+    "title": "Kaalchakra: Paap Ka Bandhan",
+    "poster_path": "/aVkhJN1WsLKLmYV6ssWB9AMRyl3.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After heartbreak and his father's sudden death, struggling trainer Kunal defies a warning and opens the forbidden Karndwar, summoning the demon Karnpishachini. Offered endless wealth and power, he performs six deadly tasks, losing his humanity. As Kunal becomes a vessel for an ancient evil, a villager, Chetna, and a sceptical cop, Prashant, race against time to stop the impending catastrophe.",
+    "industry": "bollywood",
+    "popularity": 1.742,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": {
+      "key": "VjoyeIvYCa4",
+      "name": "Kaalchakra - Bond of Sins | Official Trailer | Akanksha Puri, Ravi Bhatia & Aparna Dixit",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "first_air_date": "2026-12-24",
+    "networks": [],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-12-24",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1892379": {
+    "id": 1892379,
+    "type": "movie",
+    "title": "À vos marcs, prêts... cafés !",
+    "poster_path": "/oIpFzKrP30gzR0tSEBgie2fU4XZ.jpg",
+    "backdrop_path": "/dKOKskQdPfGTUUMgjp4YuPMmjAE.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0388,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr",
+      "pt",
+      "vi"
+    ],
+    "certification": "TP",
+    "release_date": "2027-01-05",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1888999": {
+    "id": 1888999,
+    "type": "movie",
+    "title": "Yekifle Tarik",
+    "poster_path": "/dBenYc57FEDT2u8Alwu0ATdCVMD.jpg",
+    "backdrop_path": "/wwNobEgjJfpqBSvibuizBe0lVOr.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A Film by Amanuel Tilahun Tadesse & Mikiyas Ephraim",
+    "industry": "world",
+    "popularity": 1.9838,
+    "original_language": "am",
+    "origin_country": [
+      "ET"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "Thriller",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "ET"
+    ],
+    "spoken_languages": [
+      "am"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 110,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1892281": {
+    "id": 1892281,
+    "type": "movie",
+    "title": "Tanguy Pastureau - Un monde hostile",
+    "poster_path": "/s6hy5SODqeO1bp2bT6fmGPl9hfF.jpg",
+    "backdrop_path": "/8inOW3saMETVkL4EBWtIW3J8Wht.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0776,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "TP",
+    "release_date": "2027-01-05",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1890773": {
+    "id": 1890773,
+    "type": "movie",
+    "title": "THE GOLD BALLOON",
+    "poster_path": "/fyLwJ9eT3ulhTQFWeQ66MUGoSu6.jpg",
+    "backdrop_path": "/vdYkRcZRhWT4vcixaaX9qbAak22.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2872,
+    "original_language": "pt",
+    "origin_country": [
+      "PT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "M/12",
+    "release_date": "2027-01-05",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1889481": {
+    "id": 1889481,
+    "type": "movie",
+    "title": "Jānis Krevics",
+    "poster_path": "/2tLTgq8eyLkMZIxoQcWm74qVBtU.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Documentary about Latvian DJ and political candidate Janis Krevics.",
+    "industry": "world",
+    "popularity": 0.3773,
+    "original_language": "lv",
+    "origin_country": [
+      "LV"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "lv"
+    ],
+    "certification": "",
+    "release_date": "2027-01-05",
+    "date_kind": "release",
+    "runtime": 60,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1889435": {
+    "id": 1889435,
+    "type": "movie",
+    "title": "Emilian z Kamienicy. Wbrew wszystkiemu dalej",
+    "poster_path": "/zYkHSnAyKkVcKnVeBe4t4c24pif.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.4638,
+    "original_language": "pl",
+    "origin_country": [
+      "PL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "PL"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-05",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1882777": {
+    "id": 1882777,
+    "type": "movie",
+    "title": "Preppy Murder",
+    "poster_path": "/v6VPY3MyumBEh20Md05yQJHPUa9.jpg",
+    "backdrop_path": "/1UW7H2wic8wd5UOM9kf7TOWA71b.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Jennifer Levin was brutally killed by Robert Chambers in Central Park in 1986, their circle of Manhattan prep school friends was shattered and everyone buried their trauma. Now, with toxic masculinity on the rise, these friends can't escape what happened to them as teenagers and they must confront the demons of their past.",
+    "industry": "world",
+    "popularity": 1.5663,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "L_5nnNq-kU8",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "The scandal that defined an era.",
+    "status": "Post Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2027-01-05",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1862257": {
+    "id": 1862257,
+    "type": "movie",
+    "title": "NJPW New Year Dash !! 2027",
+    "poster_path": "/iOuiD3pMUB2g8naJBvsb4p8O5nl.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "NJPW New Year Dash !! 2027 took place on January 5, 2027, at Ota City General Gymnasium in Tokyo, Japan, the night after Wrestle Kingdom 21. The event served as New Japan Pro-Wrestling's traditional follow-up to Wrestle Kingdom, establishing new rivalries and storylines for the year ahead.",
+    "industry": "world",
+    "popularity": 0.714,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "en",
+      "ja"
+    ],
+    "certification": "",
+    "release_date": "2027-01-05",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1857573": {
+    "id": 1857573,
+    "type": "movie",
+    "title": "Death Border",
+    "poster_path": "/4KSfgVJCH7fFLqgYot8j8ghxCQ2.jpg",
+    "backdrop_path": "/zW1LIUnGGHzIzpOLaGOEKQ87cIg.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On the Day of the Dead, a group of patriots patrolling the Arizona and Mexico border run into drug runners, border bandits, humanitarian groups and the undocumented. None of them know a killer is out in the desert with its own vigilante agenda, and on this night everybody is fair game.",
+    "industry": "world",
+    "popularity": 2.9129,
+    "original_language": "en",
+    "origin_country": [
+      "ES"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Horror",
+      "Thriller"
+    ],
+    "tagline": "This is America. Enter at your own risk.",
+    "status": "Post Production",
+    "production_countries": [
+      "ES"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "NR",
+    "release_date": "2027-01-05",
+    "date_kind": "release",
+    "runtime": 77,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1829259": {
+    "id": 1829259,
+    "type": "movie",
+    "title": "3AM: HAUNTED PHONE NUMBER CHALLENGE! *REAL*",
+    "poster_path": "/mjoVQVdXwgcB89TemMX0ufCv92q.jpg",
+    "backdrop_path": "/jD8eWtxCQ68folDSrl2B7jkDCJH.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Determined to find their next big break after scouring the internet for \"haunted\" phone numbers, an unknown caller gifts a mysterious location to three young YouTubers.",
+    "industry": "world",
+    "popularity": 0.784,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 666,
+    "revenue": 666666,
+    "genres": [
+      "Horror",
+      "Comedy",
+      "Thriller",
+      "Documentary"
+    ],
+    "tagline": "DO NOT TRY THIS AT HOME!!!",
+    "status": "In Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "PG-13",
+    "release_date": "2027-01-05",
+    "date_kind": "release",
+    "runtime": 20,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1560850": {
+    "id": 1560850,
+    "type": "movie",
+    "title": "Full Moon Rising: The Charles Band Story",
+    "poster_path": "/dVsbuaSjtUMzSrq8qz0g5Gvg5ns.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A brand new feature documentary about the incredible life and career of prolific film producer and director Charles Band.",
+    "industry": "world",
+    "popularity": 0.6444,
+    "original_language": "en",
+    "origin_country": [
+      "GB",
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2027-01-05",
+    "date_kind": "release",
+    "runtime": 97,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1892071": {
+    "id": 1892071,
+    "type": "movie",
+    "title": "Eastkids",
+    "poster_path": "/kBkSs7VysnbnNh8Ixv1f1zETlFB.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The younger generation in the East German city of Chemnitz is finding its way into adulthood differently today than their parents did under socialism. How does the former industrial metropolis manage to take them by the hand as they grow up?",
+    "industry": "world",
+    "popularity": 0.0582,
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "de"
+    ],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "festival",
+    "runtime": 89,
     "providers": [],
     "providers_wtw": []
   }
