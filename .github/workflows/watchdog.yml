@@ -94,7 +94,10 @@ jobs:
       - name: Commit verdict + state if changed
         if: always()
         env:
-          RETRY_ADD: out/ai-watch.json out/ai-watch-state.json
+          # scripts/registry.json: ai_watch.py prunes DNS-dead sources
+          # from it (2026-12-29 failure: the unstaged registry edit made
+          # every pull --rebase fail, so the verdict never landed).
+          RETRY_ADD: out/ai-watch.json out/ai-watch-state.json scripts/registry.json
           RETRY_REGEN: ''
           RETRY_MESSAGE: 'watchdog: hourly verdict'
           RETRY_HTML_BUMP: '0'

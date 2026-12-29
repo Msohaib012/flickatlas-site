@@ -41,6 +41,7 @@ jobs:
           python3 -m py_compile scripts/home_boxoffice_worldwide.py
           python3 scripts/test_home_boxoffice_worldwide.py
           python3 scripts/test_daywise_30day_policy.py
+          python3 scripts/test_seo_news_dedupe.py
           python3 scripts/test_sitewide_seo_metadata.py
           python3 scripts/test_pipeline_schedule.py
           python3 scripts/test_recent_hindi_discovery.py

@@ -133,15 +133,20 @@ for path, parser in shells:
 # the assertions below (slimmed file + published titles + news).
 # Catalogue-only chunk entries are out of scope here — the catalogue
 # build validates those — so filter title keys to published ids.
-_published_ids = set(seo.read_js_map(
-    ROOT / "js/published-titles.js", "FA_PUBLISHED"))
+_published_records = seo.read_js_map(
+    ROOT / "js/published-titles.js", "FA_PUBLISHED")
+# Family matters: TMDB ids collide across movie/tv (e.g. 335787 is a
+# published TV show and a catalogue-only movie), so an id-only filter
+# pulls catalogue entries into scope and fails on their compact titles.
+_published_keys = {"%s:%s" % (record.get("type") or "movie", item_id)
+                   for item_id, record in _published_records.items()}
 
 
 def _in_monolith_universe(key):
-    family, _, item_id = key.partition(":")
+    family, _, _item_id = key.partition(":")
     if key == "home" or family in ("cat", "daywise", "news"):
         return True
-    return item_id in _published_ids
+    return key in _published_keys
 
 
 generated_meta = {k: v for k, v in seo.load_all_meta(ROOT).items()
@@ -395,7 +400,10 @@ assert "Sitemap: https://flickatlas.co.uk/sitemap.xml" in robots
 assert (ROOT / "robots.txt").read_text(encoding="utf-8") == robots
 
 seo.PUBLISHED = seo.read_js_map(ROOT / "js/published-titles.js", "FA_PUBLISHED")
-seo.ARTICLES = articles_store.read_articles(str(ROOT))
+# Mirror seo_assets.main(): duplicate headlines keep only the newest
+# article in SEO output, so the expected sitemap dedupes the same way.
+seo.ARTICLES, _dropped_dupes = seo.dedupe_articles_by_headline(
+    articles_store.read_articles(str(ROOT)))
 seo.DAYWISE = seo.read_js_map(ROOT / "js/daywise-data.js", "FA_DAYWISE")
 for entry in seo.ARTICLES.values():
     entry["_pub"] = seo.parse_date(entry.get("published"))
@@ -447,7 +455,10 @@ lastmods = {
     "daywise": maximum([seo.parse_date(seo.page_lastmod(row)) for rows in seo.DAYWISE.values()
                         for row in rows]),
 }
-expected_sitemap, url_count = seo.build_sitemap(lastmods)
+# Mirror seo_assets.main(): noindex titles stay out of the sitemap.
+_noindex_keys = {key for key, value in generated_meta.items()
+                 if isinstance(value, dict) and value.get("robots")}
+expected_sitemap, url_count = seo.build_sitemap(lastmods, _noindex_keys)
 # Stage 1a (2026-11-14): build_sitemap() is now the MAIN sitemap;
 # sitemap.xml is the index (main + per-bucket catalogue sitemaps).
 actual_sitemap = (ROOT / "sitemap-main.xml").read_text(encoding="utf-8")

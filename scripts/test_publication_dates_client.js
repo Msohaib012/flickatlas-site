@@ -57,7 +57,23 @@ for (const [file, family] of [['published-titles.js','title'],['articles-data.js
     const text = fs.readFileSync(path.join(__dirname,'..','js',f),'utf8');
     Object.assign(records, JSON.parse(text.slice(text.indexOf('{'),text.lastIndexOf('}')+1)));
   }
+  // seo_assets dedupes articles by headline (newest kept, 2026-12-29):
+  // older duplicate-headline copies have no generated news entry.
+  let newsWinners = null;
+  if (family === 'news') {
+    newsWinners = new Map();
+    for (const [id, record] of Object.entries(records)) {
+      const headline = String(record.headline || '').replace(/\s+/g, ' ').trim().toLowerCase()
+        || 'entertainment update';
+      const rank = `${String(record.published || '').slice(0, 10)}|${id}`;
+      if (!newsWinners.has(headline) || rank > newsWinners.get(headline).rank) {
+        newsWinners.set(headline, {id, rank});
+      }
+    }
+    newsWinners = new Set([...newsWinners.values()].map(w => w.id));
+  }
   for (const [id, record] of Object.entries(records)) {
+    if (newsWinners && !newsWinners.has(id)) continue;
     const key = family === 'title' ? `${record.type === 'tv' ? 'tv' : 'movie'}:${id}` : `news:${id}`;
     const dates = JSON.parse(JSON.stringify(UI.publicationDates(record)));
     assert.deepStrictEqual(dates, {published:generated[key].published,modified:generated[key].modified}, key);

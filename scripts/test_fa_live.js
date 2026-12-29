@@ -5,8 +5,9 @@ const assert = require("assert");
 const index = fs.readFileSync("index.html", "utf8");
 const bo = fs.readFileSync("box-office/index.html", "utf8");
 const live = fs.readFileSync("js/fa-live.js", "utf8");
-assert(index.includes("/js/fa-live.js?v=fa-live-"), "homepage loads fa-live");
-assert(bo.includes("/js/fa-live.js?v=fa-live-"), "box-office page loads fa-live");
+/* The pipeline re-stamps ?v= hourly (fa-YYYYMMDDHHMM), so match any stamp. */
+assert(/\/js\/fa-live\.js\?v=[A-Za-z0-9_-]+/.test(index), "homepage loads fa-live");
+assert(/\/js\/fa-live\.js\?v=[A-Za-z0-9_-]+/.test(bo), "box-office page loads fa-live");
 assert(index.indexOf("fa-live.js") > index.indexOf("page-index.js"), "fa-live after page-index");
 assert(live.includes("FA_DAYWISE") && live.includes("FA_PUBLISHED"), "own pipeline data only");
 assert(!/verticalbox/i.test(live + index + bo), "no other site name/link");

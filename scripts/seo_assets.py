@@ -464,6 +464,33 @@ def news_title(headline):
     return plain_text(headline) or "Entertainment Update"
 
 
+def dedupe_articles_by_headline(articles):
+    """One SEO entry per headline (2026-12-29 deploy-blocker fix).
+
+    The article store can hold two slugs with the identical headline
+    (the same story published twice); emitting both produced duplicate
+    compacted news titles in js/seo-news/*, which the sitewide SEO test
+    rightly rejects — and that blocked every deploy. The SEO layer now
+    keeps only the newest article per normalized headline (published
+    date, then slug, for determinism) and drops the older copies from
+    the generated meta/sitemap/llms output. The article store itself
+    is untouched: removing a published post stays an editorial call.
+    Returns (deduped_map, dropped_slugs).
+    """
+    winners = {}
+    for slug in sorted(articles):
+        entry = articles[slug] or {}
+        key = news_title(entry.get("headline")).casefold()
+        rank = (parse_date(entry.get("published")) or "", slug)
+        if key not in winners or rank > winners[key][0]:
+            winners[key] = (rank, slug)
+    keep = {slug for _rank, slug in winners.values()}
+    deduped = {slug: articles[slug] for slug in sorted(articles)
+               if slug in keep}
+    dropped = [slug for slug in sorted(articles) if slug not in keep]
+    return deduped, dropped
+
+
 def img_url(entry, kind="backdrop"):
     """TMDB image: w780 backdrop preferred for OG, else w500 poster."""
     base = IMG
@@ -634,7 +661,16 @@ def title_ssr(entry, dw, review, worldwide, credits=None):
             facts.append("Episode runtime: %d minutes" % runtimes[0])
     trailer = entry.get("trailer")
     if isinstance(trailer, dict) and plain_text(trailer.get("name")):
-        facts.append("Official trailer: %s" % plain_text(trailer.get("name")))
+        # TMDB trailer names carry playback claims ("Watch Now
+        # [Subtitled]") that the SSR blocklist forbids; strip those
+        # phrases, keeping the descriptive remainder.
+        trailer_name = re.sub(
+            r"\b(?:watch|stream|download|play)\s+(?:online|now|free)\b|"
+            r"\bonline\s+watch\b|\bfull\s+(?:movie|episode)\b",
+            "", plain_text(trailer.get("name")), flags=re.I)
+        trailer_name = re.sub(r"\s+", " ", trailer_name).strip(" -–—|")
+        facts.append("Official trailer: %s" % trailer_name
+                     if trailer_name else "Official trailer available")
     budget = _number(entry.get("budget"))
     if budget > 0:
         facts.append("Budget: %s" % fmt_money(budget))
@@ -2014,6 +2050,11 @@ def main():
     PUBLISHED = read_js_map(os.path.join(ROOT, "js", "published-titles.js"),
                             "FA_PUBLISHED")
     ARTICLES = articles_store.read_articles(ROOT)
+    ARTICLES, _dropped_dupes = dedupe_articles_by_headline(ARTICLES)
+    if _dropped_dupes:
+        print("seo_assets: dropped %d duplicate-headline article(s) "
+              "from SEO output (newest kept): %s"
+              % (len(_dropped_dupes), ", ".join(_dropped_dupes)))
     DAYWISE = read_js_map(os.path.join(ROOT, "js", "daywise-data.js"),
                           "FA_DAYWISE")
     REVIEWS = read_js_map(os.path.join(ROOT, "js", "reviews-data.js"),
