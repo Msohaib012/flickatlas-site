@@ -38,6 +38,40 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 29 Dec 2026 10:26:57 +0000"
   },
+  "smxomn": {
+    "id": "smxomn",
+    "type": "news",
+    "headline": "Yash Raj Films Prepares For Mardaani 4 With Rani Mukerji And Director Abhiraj Minawala",
+    "dek": "Following the success of Mardaani 3, Yash Raj Films is reportedly moving forward with the fourth installment of the cop thriller franchise, featuring Rani Mukerji and directed by Abhiraj Minawala.",
+    "entities": {
+      "people": [
+        "Rani Mukerji",
+        "Abhiraj Minawala",
+        "Shivani Shivaji Roy"
+      ],
+      "titles": [
+        "Mardaani",
+        "Mardaani 2",
+        "Mardaani 3",
+        "Mardaani 4"
+      ]
+    },
+    "keywords": [
+      "Mardaani 4",
+      "Rani Mukerji",
+      "Abhiraj Minawala",
+      "Yash Raj Films",
+      "Mardaani 3 box office"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029389.jpg",
+        "caption": "Yash Raj Films Prepares For Mardaani 4 With Rani Mukerji And Director Abhiraj Minawala",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 10:26:15 +0000"
+  },
   "kz1l61": {
     "id": "kz1l61",
     "type": "news",
@@ -113,6 +147,43 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 29 Dec 2026 11:57:33 +0200"
+  },
+  "msffk": {
+    "id": "msffk",
+    "type": "news",
+    "headline": "Yeom Jung Ah and Mun Ka Young Begin Filming Thriller Film Two Pieces",
+    "dek": "Actors Yeom Jung Ah and Mun Ka Young have officially started production on the upcoming thriller film Two Pieces, directed by Min Yong Geun.",
+    "entities": {
+      "people": [
+        "Yeom Jung Ah",
+        "Mun Ka Young",
+        "Min Yong Geun",
+        "Lily Alice"
+      ],
+      "titles": [
+        "Two Pieces",
+        "Hometown Amor",
+        "Soul Judgement of Jiu Chuan",
+        "Pursuit of Jade",
+        "Sunshine Through the Rain",
+        "Where the Mask Ends",
+        "My Journey to You"
+      ]
+    },
+    "keywords": [
+      "Two Pieces film",
+      "Yeom Jung Ah Two Pieces",
+      "Mun Ka Young Two Pieces",
+      "Min Yong Geun Two Pieces"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/DyvVPq_2d.jpg",
+        "caption": "Yeom Jung Ah and Mun Ka Young Begin Filming Thriller Film Two Pieces",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 09:48:13 +0000"
   },
   "bf687p": {
     "id": "bf687p",
@@ -195,6 +266,40 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 29 Dec 2026 15:08:30 +0530"
   },
+  "1f0behg": {
+    "id": "1f0behg",
+    "type": "news",
+    "headline": "Hong Kyung, Choi Hyun Wook, and Baek Seung Hwan to Star in Netflix Film Follow the Light",
+    "dek": "Netflix has officially announced its upcoming original movie Follow the Light, featuring a stellar young cast embarking on a chaotic US road trip.",
+    "entities": {
+      "people": [
+        "Hong Kyung",
+        "Choi Hyun Wook",
+        "Baek Seung Hwan",
+        "Jason Yu",
+        "Lily Alice"
+      ],
+      "titles": [
+        "Follow the Light",
+        "Weak Hero Class 1",
+        "Sleep"
+      ]
+    },
+    "keywords": [
+      "Follow the Light Netflix film",
+      "Hong Kyung Choi Hyun Wook",
+      "Baek Seung Hwan Follow the Light",
+      "Jason Yu director Sleep"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/ONlpqP_2d.jpg",
+        "caption": "Hong Kyung, Choi Hyun Wook, and Baek Seung Hwan to Star in Netflix Film Follow the Light",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 08:53:31 +0000"
+  },
   "1v1t1t": {
     "id": "1v1t1t",
     "type": "news",
@@ -236,6 +341,47 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 29 Dec 2026 14:20:15 +0530"
+  },
+  "1poiuts": {
+    "id": "1poiuts",
+    "type": "news",
+    "headline": "King Box Office Day 6: Action Thriller Nears Rs 200 Crore Domestic Net and Eyes Fighter Worldwide Record",
+    "dek": "Shah Rukh Khan and Abhishek Bachchan's action thriller King is projected to cross the Rs 200 crore domestic mark on its sixth day, closing in on major box office milestones.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Abhishek Bachchan",
+        "Siddharth Anand",
+        "Christa Lincy",
+        "Prabhas",
+        "Aditya Dhar"
+      ],
+      "titles": [
+        "King",
+        "Dhoom 3",
+        "Fighter",
+        "Happy New Year",
+        "Pathaan",
+        "War",
+        "Jana Nayagan",
+        "Dunki",
+        "Salaar"
+      ]
+    },
+    "keywords": [
+      "King box office",
+      "King Day 6 collection",
+      "Shah Rukh Khan King",
+      "Abhishek Bachchan Dhoom 3"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029386.jpg",
+        "caption": "King Box Office Day 6: Action Thriller Nears Rs 200 Crore Domestic Net and Eyes Fighter Worldwide Record",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 08:44:46 +0000"
   },
   "mjov5": {
     "id": "mjov5",
@@ -4490,232 +4636,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 28 Dec 2026 12:14:55 +0530"
-  },
-  "10baek9": {
-    "id": "10baek9",
-    "type": "news",
-    "headline": "THE BOYZ Member Younghoon Announces Upcoming Military Enlistment at Seoul Concert",
-    "dek": "During the final performance of the ZENERATION III tour at the KSPO Dome, Younghoon shared that he will begin his mandatory service in mid-February.",
-    "entities": {
-      "people": [
-        "Younghoon",
-        "Sangyeon",
-        "R Suhaila"
-      ],
-      "titles": [
-        "ZENERATION III",
-        "The Stealer",
-        "THRILL RIDE",
-        "MAVERICK",
-        "Love Revolution",
-        "One the Woman",
-        "Tale of the Nine Tailed 1938",
-        "Love And Wifi In The Palace"
-      ]
-    },
-    "keywords": [
-      "Younghoon enlistment",
-      "THE BOYZ Younghoon",
-      "ZENERATION III concert",
-      "Younghoon military service"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/12/28142727/younghoon-1.jpg",
-        "caption": "THE BOYZ Member Younghoon Announces Upcoming Military Enlistment at Seoul Concert",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 06:26:42 +0000"
-  },
-  "172uykr": {
-    "id": "172uykr",
-    "type": "news",
-    "headline": "Taapsee Pannu and Sakshi Tanwar Star in Prime Video Murder Mystery 'Baawri'",
-    "dek": "The Hindi-language feature flips the classic Indian television saas-bahu dynamic on its head, casting Taapsee Pannu as a police sub-inspector who serves as the boss to her mother-in-law and junior constable, played by Sakshi Tanwar.",
-    "entities": {
-      "people": [
-        "Taapsee Pannu",
-        "Sakshi Tanwar",
-        "Anupam Sinha",
-        "Maqbool Khan",
-        "Anubhav Sinha",
-        "Manoj Tripathi",
-        "Dhrub Kumar Dubey",
-        "Sagar Ravindra Shirgaonkar",
-        "Saurabh Shukla"
-      ],
-      "titles": [
-        "Baawri",
-        "Jolly LLB",
-        "Mulk",
-        "Thappad",
-        "Assi"
-      ]
-    },
-    "keywords": [
-      "Baawri",
-      "Taapsee Pannu Baawri",
-      "Sakshi Tanwar Prime Video",
-      "Baawri release date"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/Baawri-key-art.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "Taapsee Pannu and Sakshi Tanwar Star in Prime Video Murder Mystery 'Baawri'",
-        "source": "Variety"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 06:24:00 +0000"
-  },
-  "1k15ss3": {
-    "id": "1k15ss3",
-    "type": "news",
-    "headline": "Beyond the Gates Weekly Spoilers: Tensions Rise for the Duprees and Romance Navigates Rough Patches",
-    "dek": "Explore the upcoming twists on Beyond the Gates for the week of December 28 to January 1, featuring high drama among the Duprees, romantic turbulence, and a special holiday broadcast schedule.",
-    "entities": {
-      "people": [
-        "Nicole",
-        "Dani",
-        "Andre",
-        "Leslie",
-        "Ted",
-        "Naomi",
-        "Chelsea",
-        "Bill",
-        "Vanessa",
-        "Anita",
-        "Kat",
-        "Shanice",
-        "Vernon",
-        "Daena",
-        "Hayley",
-        "Joey",
-        "Ashley",
-        "Derek",
-        "Ritika Singh"
-      ],
-      "titles": [
-        "Beyond the Gates",
-        "General Hospital",
-        "The Young and the Restless",
-        "The Bold and the Beautiful",
-        "Jennifer's Body",
-        "The Walking Dead: Dead City"
-      ]
-    },
-    "keywords": [
-      "Beyond the Gates spoilers",
-      "Beyond the Gates December 28",
-      "Beyond the Gates CBS",
-      "Nicole and Anita Beyond the Gates",
-      "Andre and Dani Beyond the Gates"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-1-3.webp?resize=1200,630",
-        "caption": "Beyond the Gates Weekly Spoilers: Tensions Rise for the Duprees and Romance Navigates Rough Patches",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 06:22:18 +0000"
-  },
-  "fxp7tz": {
-    "id": "fxp7tz",
-    "type": "news",
-    "headline": "Shah Rukh Khan Starrer King Targets Top Five Finish in 2026 Worldwide Box Office",
-    "dek": "Director Siddharth Anand's King registers an impressive four-day opening weekend, earning massive numbers globally and eyeing a spot among the year's top grossers.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Deepika Padukone",
-        "Suhana Khan",
-        "Sunit Jangir",
-        "Christa Lincy",
-        "Shashi Shekhar Vempati"
-      ],
-      "titles": [
-        "King",
-        "Ramayana",
-        "Dhurandhar 2: The Revenge",
-        "Jailer 2",
-        "Drishyam 3: The Conclusion",
-        "Hanuman Ansh",
-        "Border 2",
-        "Toxic",
-        "Peddi",
-        "Mirzapur The Movie",
-        "Bethlehem Kudumba Unit",
-        "Avengers: Doomsday",
-        "Pathaan",
-        "Jawan",
-        "Dunki",
-        "Monster"
-      ]
-    },
-    "keywords": [
-      "King box office",
-      "Shah Rukh Khan King 2026",
-      "King worldwide collection",
-      "Siddharth Anand King film"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029362.jpg",
-        "caption": "Shah Rukh Khan Starrer King Targets Top Five Finish in 2026 Worldwide Box Office",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 05:40:31 +0000"
-  },
-  "1ljynaw": {
-    "id": "1ljynaw",
-    "type": "news",
-    "headline": "Jack Black Backs Inde Navarrette for Best Actress Oscar for Her Role in Obsession",
-    "dek": "While making the press rounds for his own holiday release, actor Jack Black shared his enthusiastic endorsement for Inde Navarrette's leading performance.",
-    "entities": {
-      "people": [
-        "Jack Black",
-        "Inde Navarrette",
-        "Dana Carvey",
-        "David Spade",
-        "Curry Barker",
-        "Oliva Colman",
-        "Hannah Einbinder",
-        "Julianne Moore",
-        "Olivia Wilde",
-        "Zendaya",
-        "Jake Kasdan",
-        "Dwayne Johnson",
-        "Kevin Hart"
-      ],
-      "titles": [
-        "Obsession",
-        "Jumanji: Open World",
-        "Wicker",
-        "Teenage Sex and Death at Camp Miasma",
-        "The Debut",
-        "The Invite",
-        "The Drama",
-        "Jumanji: Welcome to the Jungle",
-        "Jumanji: The Next Level"
-      ]
-    },
-    "keywords": [
-      "Inde Navarrette Obsession",
-      "Jack Black podcast",
-      "Obsession box office",
-      "Inde Navarrette Golden Globes"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/US-ENTERTAINMENT-FILM-PREMIERE-2026-Gotham-Film-Awards-Arrivals-1000.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "Jack Black Backs Inde Navarrette for Best Actress Oscar for Her Role in Obsession",
-        "source": "Variety"
-      }
-    ],
-    "published": "Sun, 27 Dec 2026 20:53:30 +0000"
   },
   "ax15dl": {
     "id": "ax15dl",

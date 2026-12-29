@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-28T10:52:06Z",
-    "run_id": "52279415474",
-    "status": "success",
-    "checked": {
-     "candidates": 287,
-     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Delhi HC rejects Sukesh Chandrashekhar’s plea to take down Love, Scam aur Dhokha from Netflix",
-      "Koffee With Karan 9: Did KWK9 Cancel Alia Bhatt's Episode? Semi-Final Ep Promo Sparks Reddit Debate",
-      "King Box Office Day 5 (Mrng Trend): SRK's Film Struggles To Earn 5Cr; Trade Expert Predicts Monday Result",
-      "Irandu Vaanam Vs Athimanoharam Kerala Box Office Collection: How The Two Christmas Releases Fared?",
-      "Ahan Shetty Birthday: Suniel Shetty’s Emotional Note for Son",
-      "Dune 3 India Box Office Day 10: Timothee Chalamet & Zendaya’s Threequel Might Wrap Its Run Crossing The 50 Crore Mark!",
-      "Did Robert Downey Jr. Really Perform As Doctor Doom? His Stunt Double’s Involvement Raises Questions!",
-      "Latest OTT Releases This Week (December 28-January 3): Mayan-Beyond The Shadows, Alias Rukmini, The Twin & More To Stream Online",
-      "12 12 12 Ending Explained: Who Really Wins the Zurich Heist & What Happens To Paul And Jack?",
-      "Sasaki And Peeps Season 2 Ending Explained: Does Sasaki Finally Get The Quiet Life He Wants?",
-      "Nocturne Ending Explained: Is Jurek Walter Really Dead?",
-      "Shah Rukh Khan's King Leads India's Christmas Weekend Top 5 as South Cinema Shines",
-      "Ramayana Concludes Historic BMS Run With 18.80 Million Ticket Sales, Outperforming Dhurandhar 2 Despite a Shorter Run",
-      "Shraddha Kapoor's Eetha Retains Half Its Weekend Business With 74% Fewer Shows Amid Competition With King and Avengers Doomsday",
-      "King Outgrosses 10 South Films Combined Over Christmas Weekend, Reversing the Dunki vs Salaar Narrative After Three Years",
-      "Golmaal 5 Box Office: Can Ajay Devgn and Akshay Kumar Deliver the Franchise's Second Rs 200 Crore Grosser After Nine Years?",
-      "Charlie Sheen says he was inspired by Johnny Depp to start smoking",
-      "Who is Vetri? Actor winning praise as fans hate his character in 'Irandu Vaanam'",
-      "Agnihotri steps away from X to focus on his next film",
-      "Vijay Sethupathi's mega fan meet gets police permission"
-     ],
-     "updated": [],
-     "count": 270,
-     "detail": "274 stories, 2 duplicates removed, 13 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-28T11:52:25Z",
     "run_id": "52288918702",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "284 stories, 2 duplicates removed, 117 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-28T13:53:42Z",
-    "run_id": "52308671833",
+    "run_at": "2026-12-29T11:51:34Z",
+    "run_id": "52514433587",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 283,
+     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
     },
     "changed": {
      "added": [
-      "Avengers: Doomsday Drives Viewers Back to Disney+ to Revisit Loki",
-      "Netflix Officially Sets Release Date and First-Look Images for World War II Survival Thriller Play Dead",
-      "Hogwarts Legacy 2 To Feature Narrative Ties With The Upcoming HBO Harry Potter Series",
-      "Vijay Sethupathi defends Tamil cinema against blame for rising crime rates"
+      "Lin Yu Shu Death Reason: Lesson In Love Actress Found Dead At 33 Amid Death Rumors; Police Hint At...",
+      "Rashmika Mandanna Drops Her Soft Image With Mysaa: All You Need To Know",
+      "January 2027 OTT Releases: Netflix, JioHotstar, ZEE5 List",
+      "3 Avengers: Doomsday Locations That Could Be Doctor Doom’s Biggest Blind Spots!",
+      "Dada North America Box Office: A 4-Day Opening Weekend Still Falls 10% Short Of Akhanda 2’s Day 1!",
+      "Box Office: ‘King’ Shah Rukh Khan Overtakes Akshay Kumar To Claim #4 Spot In Koimoi Star Ranking!",
+      "Jailer 2 Leads South India in BMS Ticket Sales, Suriya Claims Three of Kollywood's Top Five Spots | Year Ender 2026",
+      "Rani Mukerji's Mardaani 4 Reportedly in Development; Set to Begin Filming in May 2027",
+      "Irandu Vaanam OTT Release Rights Reportedly Acquired by Netflix Amid Strong Box Office Run",
+      "King Box Office Day 6 Prediction Sees Film Near Rs 200 Cr India Net and Overtake Fighter Worldwide",
+      "Producer-distributor urge to reconsider January 1 releases amid screen crunch",
+      "Big B sent sent voice ntoes to Raju Shrivastava everyday when he was in coma",
+      "Javier Ambrossi and Javier Calvo’s ‘La Bola Negra’ is generating Oscar buzz",
+      "Mahesh Babu surprised as KTR reveals secret meetings with son Gautam",
+      "Prithviraj to direct new horror comedy featuring Indrajith, Jayasurya, Narain",
+      "Padmini reviews niece Shraddha Kapoor's Eetha",
+      "Ramkumar reveals 10 heroes rejected 'Irandu Vaanam'",
+      "Rashmika Mandanna recalls challenging shoot in Kerala forests for 'Mysaa'",
+      "Huma Qureshi rents out 936-sq-ft Mumbai apartment for  ₹72,000 per month",
+      "No pressure to start afresh this New Year; revisit these comfort watches instead"
      ],
      "updated": [],
-     "count": 4,
-     "detail": "+4 articles, +0 box-office rows, 0 rows updated"
+     "count": 267,
+     "detail": "283 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,45 +1452,32 @@
      "detail": "+4 articles, +1 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-29T11:52:02Z",
+    "run_id": "52514433587",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Yash Raj Films Prepares For Mardaani 4 With Rani Mukerji And Director Abhiraj Minawala",
+      "Yeom Jung Ah and Mun Ka Young Begin Filming Thriller Film Two Pieces",
+      "Hong Kyung, Choi Hyun Wook, and Baek Seung Hwan to Star in Netflix Film Follow the Light",
+      "King Box Office Day 6: Action Thriller Nears Rs 200 Crore Domestic Net and Eyes Fighter Worldwide Record"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-28T12:03:51Z",
-    "run_id": "52290689667",
-    "status": "success",
-    "checked": {
-     "candidates": 841,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 839, coming 2"
-    },
-    "reason": "no-new-data"
-   },
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-28T13:53:43Z",
-    "run_id": "52308671833",
-    "status": "success",
-    "checked": {
-     "candidates": 841,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 839, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,28 +1873,45 @@
      "detail": "now 860, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-29T11:52:05Z",
+    "run_id": "52514433587",
+    "status": "success",
+    "checked": {
+     "candidates": 862,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 860, coming 2"
+    },
+    "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-29T11:52:06Z",
+    "run_id": "52514433587",
+    "status": "success",
+    "checked": {
+     "candidates": 862,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 860, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-28T12:28:31Z",
-    "run_id": "52290689667",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "sj803q"
-     ],
-     "updated": [],
-     "count": 1
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2414,27 +2395,32 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-29T12:02:31Z",
+    "run_id": "52514433587",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "mjov5",
+      "1ymvia0",
+      "1bvdt74",
+      "1lod0va",
+      "apc16p"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-28T11:00:54Z",
-    "run_id": "52279415474",
-    "status": "success",
-    "checked": {
-     "candidates": 923,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 853 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2848,19 +2834,27 @@
      "detail": "+0 new rows, 12 updated rows, 855 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-29T12:02:22Z",
+    "run_id": "52514433587",
+    "status": "success",
+    "checked": {
+     "candidates": 925,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 855 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3097,32 +3091,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-28T14:00:59Z",
-    "run_id": "52308671833",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Hogwarts Legacy 2 To Feature Narrative Ties With The Upcoming HBO Harry Potter Series",
-      "Vijay Sethupathi defends Tamil cinema against blame for rising crime rates",
-      "Avengers: Doomsday Drives Viewers Back to Disney+ to Revisit Loki",
-      "Netflix Officially Sets Release Date and First-Look Images for World War II Survival Thriller Play Dead"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3647,19 +3628,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-29T12:02:30Z",
+    "run_id": "52514433587",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Yash Raj Films Prepares For Mardaani 4 With Rani Mukerji And Director Abhiraj Minawala",
+      "Yeom Jung Ah and Mun Ka Young Begin Filming Thriller Film Two Pieces",
+      "Hong Kyung, Choi Hyun Wook, and Baek Seung Hwan to Star in Netflix Film Follow the Light",
+      "King Box Office Day 6: Action Thriller Nears Rs 200 Crore Domestic Net and Eyes Fighter Worldwide Record"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3927,19 +3921,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4247,31 +4241,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-28T10:52:37Z",
-    "run_id": "52279415474",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 270 still unprocessed; today by category: movies 3/6, tv_dramas 9/4, episodes 0/2, box_office 6/6, celebrities_events 9/5, upcoming_releases 3/4, ott_streaming 6/4, trailers 0/3, awards 0/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "King Makers Release Wo Ladki Audio On YouTube A Day After Removing Controversial Durga Fight Sequence",
-      "Kim Ji Hun Confronts Chaos In New Teaser For Romantic Comedy Series Hometown Amor",
-      "Call The Midwife Prequel Sisters In Arms Earns Five-Star Praise",
-      "Remembering Ian Fraser Kilmister: The Life, Times, and Legacy of Motorhead's Iconic Frontman"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4777,26 +4759,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-29T11:52:01Z",
+    "run_id": "52514433587",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 267 still unprocessed; today by category: movies 7/6, tv_dramas 8/4, episodes 0/2, box_office 8/6, celebrities_events 11/5, upcoming_releases 4/4, ott_streaming 5/4, trailers 1/3, awards 0/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Yash Raj Films Prepares For Mardaani 4 With Rani Mukerji And Director Abhiraj Minawala",
+      "Yeom Jung Ah and Mun Ka Young Begin Filming Thriller Film Two Pieces",
+      "Hong Kyung, Choi Hyun Wook, and Baek Seung Hwan to Star in Netflix Film Follow the Light",
+      "King Box Office Day 6: Action Thriller Nears Rs 200 Crore Domestic Net and Eyes Fighter Worldwide Record"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-28T10:54:00Z",
-    "run_id": "52279415474",
-    "status": "success",
-    "checked": {
-     "candidates": 86,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5110,24 +5097,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-29T11:53:54Z",
+    "run_id": "52514433587",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 88,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5472,19 +5461,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5809,19 +5803,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6071,19 +6065,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6318,19 +6312,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6614,19 +6608,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6867,19 +6861,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7109,19 +7103,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7374,31 +7368,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-27T13:53:07Z",
-    "run_id": "52118247593",
-    "status": "success",
-    "checked": {
-     "candidates": 727,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 712"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7903,19 +7885,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-29T11:53:00Z",
+    "run_id": "52514433587",
+    "status": "success",
+    "checked": {
+     "candidates": 729,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 680"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8155,19 +8149,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-28T11:01:16Z",
-    "run_id": "52279415474",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8402,8 +8396,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-29T12:02:40Z",
+    "run_id": "52514433587",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-29T10:53:56Z"
+ "updated_at": "2026-12-29T12:02:40Z"
 }
