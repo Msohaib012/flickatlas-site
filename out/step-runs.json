@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-28T12:02:47Z",
-    "run_id": "52290689667",
-    "status": "success",
-    "checked": {
-     "candidates": 246,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Irandu Vaanam OTT Release: Where To Watch Vishnu Vishal And Mamitha Baiju's Film After Its Theatrical Run?",
-      "Allu Arjun shares proud moment as son Ayaan completes his Ayyappa Deeksha",
-      "Javed Akhtar DEFENDS 'Dhurandhar' and REJECTS propaganda label amid Naseeruddin Shah's remarks",
-      "'AOT' actress Satvika Veeravalli hits back at trolls criticising her looks",
-      "Baawri trailer: Taapsee and Sakshi turn saas-bahu detectives",
-      "Janhvi's to lead Anil's next production, Harsh, Veer may join",
-      "‘Avengers: Secret Wars’ to ‘How to Train Your Dragon 2’: Most awaited franchise films of 2027",
-      "When Vijayakanth took his friend away to stop him from acting in Vijay's film",
-      "Amitabh Bachchan celebrates 100 episodes of Kaun Banega Crorepati 18, wonders why cake-cutting was needed",
-      "OG King director Sujoy Ghosh is all praise for Abhishek Bachchan's performance in the film",
-      "Koffee With Karan promo: Karan Johar’s six close friends including Malaika Arora, Neha Dhupia join him for semi-final episode",
-      "West Bengal theatre owner reminds vandals he didn't make King after his theatre was damaged over Durga Puja fight scene",
-      "Neeraj Ghaywan shares impact of short film Juice on a woman's marriage after critic questions whether films like The Great Indian Kitchen change men",
-      "‘Best Koffee episode was with Kangana Ranaut’: Karan Johar reacts to Rannvijay’s choice",
-      "Siyad Koker’s ‘revenge’: How the producer made Malayalees applaud his flop Mohanlal film 24 years later",
-      "Ex-couple Mahhi Vij and Jay Bhanushali unite for birthday celebration. Watch",
-      "Siddharth Anand reacts to claims of paid negativity against King, calls Shah Rukh Khan ‘unshakable’",
-      "Dar-e-Nijaat crosses 5 bn views worldwide, penultimate episode gets 59 mn views in India: report",
-      "Ratheesh ‘hated’ acting, refused Mammootty film; asked before death: ‘Who’ll look after my family?’",
-      "Vivek Agnihotri steps away from X to focus on next film"
-     ],
-     "updated": [],
-     "count": 234,
-     "detail": "246 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-28T13:52:04Z",
     "run_id": "52308671833",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "360 stories, 8 duplicates removed, 82 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-28T15:52:56Z",
-    "run_id": "52330104417",
+    "run_at": "2026-12-29T13:51:18Z",
+    "run_id": "52534618178",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 351,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Veteran Malayalam Producer and Distributor Siyad Koker Passes Away at 74",
-      "Uncovering the Hidden Financial Realities of Securing an Academy Award Nomination",
-      "King Worldwide Box Office Day 4: Shah Rukh Khan Starrer Enters Rs 300 Crore Club",
-      "Wolf Cre3k Debuts Official Teaser Trailer Ahead of March 2027 Release"
+      "Humari Radha Actress Vaidehi Nair On Making TV Lead Debut After 8 Years, New Year 2027 Resolutions- EXCLUSIVE",
+      "Indian Idol 17 EXCLUSIVE: Aaroh Shankar Returns After Season 16. What He Hopes To Learn From Shreya-Himesh?",
+      "Sita Ramam To Aakasamlo Oka Tara; Is Dulquer Salmaan Telugu Cinema's New Favourite Green-Flag Husband? | EXCL",
+      "Who Is Mamitha Baiju? Age, Education, Movies, Career And Irandu Vaanam Role",
+      "King: SRK's Red Chillies Site Under Cyber Attack Amid Controversy? Dhurandhar Pic With Warning Text Goes Viral",
+      "Animated Movies Box Office 2026: Toy Story 5 Takes The Crown, Check Out The Top 5 Worldwide Grossers!",
+      "Dune 3 IMAX Box Office: Timothee Chalamet-Led Film Becomes 3rd Fastest Film To Cross The $100M Milestone Worldwide!",
+      "Mardaani 4 Exclusive: Rani Mukerji starrer to go on floors in May 2027; Abhiraj Minawala to direct",
+      "4 Malayalam and Tamil OTT Releases to Watch This Week: Jayasurya’s Mayan Chapter 1 to Arya’s Hello Kadhal",
+      "Dune Part 3 Box Office Collections: Timothée Chalamet and Zendaya starrer collects Rs 1.50 crore on 2nd Monday, grosses Rs 48 crore in 11 days",
+      "Avengers Doomsday Box Office: Marvel film adds Rs 6.75 crore on 2nd Monday, grosses Rs 564 crore in 12 days",
+      "Irandu Vaanam Box Office: Vishnu Vishal and Mamitha Baiju starrer records EXTRAORDINARY 1st Monday, grosses Rs 35 crore in 4 days",
+      "Eetha Box Office: Shraddha Kapoor starrer collects Rs 1.25 crore on 4th Monday, nets Rs 131 crore in 25 days",
+      "Mahesh Babu, Nagarjuna Akkineni and Chiranjeevi appear together for star-studded wedding in Hyderabad; WATCH",
+      "King Box Office: Shah Rukh Khan starrer posts Rs. 14.50 Cr on Monday in India, Rs. 179 Cr in 5 days",
+      "rashmika mandanna talks about learning the gond language and culture for mysaa 87951.html",
+      "exclusive niharika lyra dutt on call me bae 2 ananya panday and richie mehtas next 87955.html",
+      "king day 5 box office shah rukh khans action drama witnesses a massive drop in collections 87954.html",
+      "night to remember highlights of the aspect filmfare ott awards 2026_ 87948.html",
+      "shah rukh khans red chillies entertainment website reportedly hacked amid ongoing king controversy 87953.html"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 344,
+     "detail": "351 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-29T13:52:18Z",
+    "run_id": "52534618178",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Memorable Moments and Big Winners at The Aspect Filmfare OTT Awards 2026",
+      "Netflix Confirms Third Season of The Hunting Wives for 2027 Release",
+      "CBS Medical Drama Watson Sets January 2027 Netflix US Release Date",
+      "Bel Powley Shares Surprising Production Update for Season 2 of HBO's Harry Potter"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-28T15:52:57Z",
-    "run_id": "52330104417",
-    "status": "success",
-    "checked": {
-     "candidates": 841,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 839, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,30 +1891,27 @@
      "detail": "now 860, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-29T13:52:18Z",
+    "run_id": "52534618178",
+    "status": "success",
+    "checked": {
+     "candidates": 862,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 860, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-28T14:01:00Z",
-    "run_id": "52308671833",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "sj803q",
-      "me2h2u",
-      "1h7rdo2"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2424,27 +2403,28 @@
      "count": 5
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-29T14:02:50Z",
+    "run_id": "52534618178",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "apc16p"
+     ],
+     "updated": [],
+     "count": 1
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-28T12:28:10Z",
-    "run_id": "52290689667",
-    "status": "success",
-    "checked": {
-     "candidates": 923,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 853 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2858,19 +2838,27 @@
      "detail": "+0 new rows, 12 updated rows, 855 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-29T14:02:33Z",
+    "run_id": "52534618178",
+    "status": "success",
+    "checked": {
+     "candidates": 926,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 13,
+     "detail": "+0 new rows, 13 updated rows, 855 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3107,33 +3095,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-29T14:02:59Z",
+    "run_id": "52534618178",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-28T16:03:26Z",
-    "run_id": "52330104417",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Veteran Malayalam Producer and Distributor Siyad Koker Passes Away at 74",
-      "Uncovering the Hidden Financial Realities of Securing an Academy Award Nomination",
-      "King Worldwide Box Office Day 4: Shah Rukh Khan Starrer Enters Rs 300 Crore Club",
-      "Wolf Cre3k Debuts Official Teaser Trailer Ahead of March 2027 Release",
-      "Mera Ghar Episode 42 — Watch Online on ARY Digital"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3657,19 +3631,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-29T14:02:49Z",
+    "run_id": "52534618178",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Confirms Third Season of The Hunting Wives for 2027 Release",
+      "CBS Medical Drama Watson Sets January 2027 Netflix US Release Date",
+      "Bel Powley Shares Surprising Production Update for Season 2 of HBO's Harry Potter",
+      "Memorable Moments and Big Winners at The Aspect Filmfare OTT Awards 2026"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3937,19 +3924,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-29T13:51:22Z",
+    "run_id": "52534618178",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 7 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4257,31 +4251,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-29T14:02:59Z",
+    "run_id": "52534618178",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-28T12:03:50Z",
-    "run_id": "52290689667",
-    "status": "success",
-    "checked": {
-     "candidates": 8,
-     "detail": "news queue items drafted this run; 234 still unprocessed; today by category: movies 5/6, tv_dramas 11/4, episodes 1/2, box_office 6/6, celebrities_events 12/5, upcoming_releases 3/4, ott_streaming 6/4, trailers 0/3, awards 0/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "When is EastEnders returning to BBC One and iPlayer after the Christmas break?",
-      "Six Massive Monocultural Movies That Did Not Age Well",
-      "Sisters in Arms Cast Open Up About Emotional Reactions to Watching the Series",
-      "Emma Stone’s Greatest Dramatic Performances Ranked"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4787,26 +4769,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-29T13:52:17Z",
+    "run_id": "52534618178",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 344 still unprocessed; today by category: movies 7/6, tv_dramas 11/4, episodes 0/2, box_office 10/6, celebrities_events 12/5, upcoming_releases 4/4, ott_streaming 6/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Memorable Moments and Big Winners at The Aspect Filmfare OTT Awards 2026",
+      "Netflix Confirms Third Season of The Hunting Wives for 2027 Release",
+      "CBS Medical Drama Watson Sets January 2027 Netflix US Release Date",
+      "Bel Powley Shares Surprising Production Update for Season 2 of HBO's Harry Potter"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-28T12:05:17Z",
-    "run_id": "52290689667",
-    "status": "success",
-    "checked": {
-     "candidates": 86,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5120,24 +5107,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-29T13:54:13Z",
+    "run_id": "52534618178",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 88,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5482,24 +5471,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-29T14:02:59Z",
+    "run_id": "52534618178",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 15,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5814,24 +5803,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
+    "run_at": "2026-12-29T14:02:59Z",
+    "run_id": "52534618178",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 72,
+     "count": 2,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6081,19 +6070,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
+    "run_at": "2026-12-29T14:02:59Z",
+    "run_id": "52534618178",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6328,19 +6317,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-29T14:02:59Z",
+    "run_id": "52534618178",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6624,19 +6613,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-29T14:02:59Z",
+    "run_id": "52534618178",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6877,19 +6866,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-29T14:02:59Z",
+    "run_id": "52534618178",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7119,19 +7108,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-29T14:02:59Z",
+    "run_id": "52534618178",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7384,31 +7373,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-29T14:02:59Z",
+    "run_id": "52534618178",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-27T15:52:19Z",
-    "run_id": "52132988685",
-    "status": "success",
-    "checked": {
-     "candidates": 727,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 713"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7913,19 +7890,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-29T13:53:14Z",
+    "run_id": "52534618178",
+    "status": "success",
+    "checked": {
+     "candidates": 729,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 42; attempt cooldown deferred: 687"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8165,19 +8154,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-29T14:02:59Z",
+    "run_id": "52534618178",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-28T12:28:41Z",
-    "run_id": "52290689667",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8412,8 +8401,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-29T14:02:59Z",
+    "run_id": "52534618178",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-29T12:56:38Z"
+ "updated_at": "2026-12-29T14:02:59Z"
 }

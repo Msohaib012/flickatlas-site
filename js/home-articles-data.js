@@ -86,6 +86,87 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 29 Dec 2026 12:05:00 +0000"
   },
+  "zi51yn": {
+    "id": "zi51yn",
+    "type": "news",
+    "headline": "Bel Powley Shares Surprising Production Update for Season 2 of HBO's Harry Potter",
+    "dek": "The actor portraying Aunt Petunia in the upcoming television adaptation reveals that her work on the sophomore season is nearly complete.",
+    "entities": {
+      "people": [
+        "Bel Powley",
+        "Lenny Rush",
+        "Daniel Rigby",
+        "Dominic McLaughlin",
+        "J.K. Rowling"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Chamber of Secrets",
+        "Harry Potter and the Prisoner of Azkaban",
+        "The Philosopher's Stone"
+      ]
+    },
+    "keywords": [
+      "Bel Powley Harry Potter",
+      "HBO Harry Potter season 2",
+      "Harry Potter and the Chamber of Secrets TV series",
+      "Bel Powley Aunt Petunia Dursley"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/harry-potter-daneil-rigby-and-bel-powley-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Bel Powley Shares Surprising Production Update for Season 2 of HBO's Harry Potter",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 12:00:19 GMT"
+  },
+  "1xx1u0k": {
+    "id": "1xx1u0k",
+    "type": "news",
+    "headline": "CBS Medical Drama Watson Sets January 2027 Netflix US Release Date",
+    "dek": "The canceled CBS medical drama Watson is officially heading to Netflix in the United States on Tuesday, January 26th, 2027, bringing both of its seasons to the platform.",
+    "entities": {
+      "people": [
+        "Craig Sweeny",
+        "Morris Chestnut",
+        "Eve Harlow",
+        "Peter Mark Kendall",
+        "Inga Schlingmann",
+        "Ritchie Coster",
+        "Rochelle Aytes",
+        "Randall Park",
+        "Robert Carlyle",
+        "Sherlock Holmes",
+        "Moriarty",
+        "Dr. John Watson"
+      ],
+      "titles": [
+        "Watson",
+        "SEAL Team",
+        "Mayor of Kingstown",
+        "House",
+        "Elementary",
+        "The Neighborhood",
+        "Beyond the Gates",
+        "Elsbeth"
+      ]
+    },
+    "keywords": [
+      "Watson CBS Netflix release date",
+      "Watson series Netflix January 2027",
+      "Morris Chestnut Watson show",
+      "Watson Craig Sweeny CBS"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/watson-sets-netflix-release-date.jpg",
+        "caption": "CBS Medical Drama Watson Sets January 2027 Netflix US Release Date",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 11:53:21 +0000"
+  },
   "s91ywr": {
     "id": "s91ywr",
     "type": "news",
@@ -121,6 +202,50 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 29 Dec 2026 17:01:02 +0530"
+  },
+  "56f7q9": {
+    "id": "56f7q9",
+    "type": "news",
+    "headline": "Netflix Confirms Third Season of The Hunting Wives for 2027 Release",
+    "dek": "The hit drama series starring Malin Åkerman and Brittany Snow is officially slated to make its triumphant return to streaming in 2027.",
+    "entities": {
+      "people": [
+        "Chris McPherson",
+        "Malin Åkerman",
+        "Brittany Snow",
+        "Sophie O'Neil",
+        "Margo Banks",
+        "Felicity Huffman",
+        "Dove Cameron",
+        "Christian Clemenson",
+        "Branton Box",
+        "Alex Fitzalan",
+        "Rebecca Cutter"
+      ],
+      "titles": [
+        "The Hunting Wives",
+        "Wednesday",
+        "Bridgerton",
+        "Ginny Georgia",
+        "Desperate Housewives",
+        "56 Days",
+        "Widow's Bay"
+      ]
+    },
+    "keywords": [
+      "The Hunting Wives Season 3",
+      "Netflix The Hunting Wives",
+      "Brittany Snow Malin Akerman",
+      "Felicity Huffman The Hunting Wives"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/netflix.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Confirms Third Season of The Hunting Wives for 2027 Release",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 11:30:19 GMT"
   },
   "1o50oz5": {
     "id": "1o50oz5",
@@ -235,6 +360,103 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 29 Dec 2026 10:26:15 +0000"
+  },
+  "1waugmq": {
+    "id": "1waugmq",
+    "type": "news",
+    "headline": "Memorable Moments and Big Winners at The Aspect Filmfare OTT Awards 2026",
+    "dek": "The seventh edition of the Filmfare OTT Awards brought together streaming stars, emotional acceptance speeches, and historic regional expansions.",
+    "entities": {
+      "people": [
+        "Aksha Kamboj",
+        "Jitesh Pillaai",
+        "Honey Trehan",
+        "Aryan Khan",
+        "Vir Hirani",
+        "Vedika Pinto",
+        "Ravi Kishan",
+        "Sheeba Chaddha",
+        "Raghav Juyal",
+        "Sunita Rajwar",
+        "Jim Sarbh",
+        "Mona Singh",
+        "Rahul Bhat",
+        "Geetika Vidya Ohlyan",
+        "Tisca Chopra",
+        "Anurag Kashyap",
+        "Vaibhav Vishant",
+        "Ramandeep Yadav",
+        "Mahima Makwana",
+        "Pooja Tolani",
+        "Garima Sadhwani",
+        "Gauri Khan",
+        "Babil Khan",
+        "Geetanjali Kulkarni",
+        "Madhuri Dixit",
+        "Triptii Dimri",
+        "Dharna Durga",
+        "Sara Ali Khan",
+        "Ibrahim",
+        "Divya Dutta",
+        "Nikkhil Advani",
+        "Mahatma Gandhi",
+        "Rasika Dugal",
+        "Prosit Roy",
+        "Imtiaz Ali",
+        "Om Raut",
+        "Nitesh Tiwari",
+        "Akash Makhija",
+        "Konkona Sen Sharma",
+        "Amol Parashar",
+        "Tiger Shroff",
+        "Jaideep Ahlawat",
+        "Abhay Verma",
+        "Monika Panwar",
+        "Barun Sobti",
+        "Vikrant Massey",
+        "Suvinder Vicky",
+        "Meenakshi Seshadri",
+        "Manisha Koirala",
+        "Anup Soni"
+      ],
+      "titles": [
+        "Kohrra: Season 2",
+        "The Ba***ds Of Bollywood",
+        "Satluj",
+        "Raakh",
+        "Maamla Legal Hai Season 2",
+        "Bakaiti Season 1",
+        "The Great Shamsuddin Family",
+        "Saali Mohabbat",
+        "The Chronicles of the 4.5 Gang",
+        "Kuttram Purindhavan: The Guilty One",
+        "Mayasabha",
+        "Jerax",
+        "Abracadabra",
+        "Razaa",
+        "Khelne Chalogi",
+        "Bhintila Paath",
+        "Pulp Fiction",
+        "Maa Behen",
+        "Chiraiya",
+        "Freedom At Midnight",
+        "Delhi Crime: Season 3"
+      ]
+    },
+    "keywords": [
+      "Aspect Filmfare OTT Awards 2026",
+      "Filmfare OTT South winners",
+      "Aryan Khan Filmfare award",
+      "Kohrra Season 2 awards"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/filmfare-ott-cover-filmfare-ott-cover-filmfare-ott-cover1798532545.jpg",
+        "caption": "Memorable Moments and Big Winners at The Aspect Filmfare OTT Awards 2026",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-29T15:53:13+05:30"
   },
   "kz1l61": {
     "id": "kz1l61",
@@ -4511,155 +4733,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 28 Dec 2026 07:37:24 +0000"
-  },
-  "jgx156": {
-    "id": "jgx156",
-    "type": "news",
-    "headline": "Telangana Partners with 27th IIFA Awards to Showcase Global Investment and Tourism",
-    "dek": "The Government of Telangana has been named the Official State Partner for the 27th IIFA Weekend and Awards 2027, leveraging the global entertainment stage to highlight economic, technology, and cultural opportunities.",
-    "entities": {
-      "people": [
-        "Sri A. Revanth Reddy",
-        "Sheikh Nahyan bin Mubarak Al Nahyan"
-      ],
-      "titles": [
-        "27th IIFA Weekend & Awards 2027",
-        "Invest Telangana Global Summit 2026"
-      ]
-    },
-    "keywords": [
-      "Telangana IIFA Awards 2027",
-      "27th IIFA Weekend Abu Dhabi",
-      "Invest Telangana Global Summit 2026",
-      "Sri A. Revanth Reddy IIFA"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/iifa2027picfeature-12101798443189.jpg",
-        "caption": "Telangana Partners with 27th IIFA Awards to Showcase Global Investment and Tourism",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 13:05:14 +0530"
-  },
-  "g1iujo": {
-    "id": "g1iujo",
-    "type": "news",
-    "headline": "Tom King Makes Sickening Declaration of Love to Belle Dingle in Emmerdale",
-    "dek": "Belle Dingle returns to the village following a terrifying AI-manipulated plot orchestrated by Tom King that leaves Cain Dingle fighting for his life in hospital.",
-    "entities": {
-      "people": [
-        "Tom King",
-        "Belle Dingle",
-        "Kammy Hadiq",
-        "Cain Dingle",
-        "Moira Dingle",
-        "James Chase",
-        "Eden Taylor-Draper",
-        "Shebz Miah",
-        "Jeff Hordley",
-        "Natalie J Robb",
-        "Michael Adams"
-      ],
-      "titles": [
-        "Emmerdale",
-        "Coronation Street",
-        "Hollyoaks"
-      ]
-    },
-    "keywords": [
-      "Emmerdale Tom King Belle Dingle",
-      "Tom King AI phone call Cain Dingle",
-      "Belle Dingle returns to Emmerdale",
-      "Emmerdale Christmas 2026 Tom King revenge"
-    ],
-    "images": [
-      {
-        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2024/02/emmerdale-belle-tom-dc78e10.jpg?resize=1200%2C630",
-        "caption": "Tom King Makes Sickening Declaration of Love to Belle Dingle in Emmerdale",
-        "source": "Radio Times"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 07:30:57 GMT"
-  },
-  "8llw0x": {
-    "id": "8llw0x",
-    "type": "news",
-    "headline": "Harry Potter star Emma Watson completes Master’s degree in creative writing from Oxford",
-    "dek": "The actor shared the news of her Oxford master’s degree on Instagram, calling returning to student life a dream.",
-    "entities": {
-      "people": [
-        "Emma Watson",
-        "Daniel Radcliffe",
-        "Rupert Grint",
-        "Greta Gerwig",
-        "Monica Yadav"
-      ],
-      "titles": [
-        "Harry Potter",
-        "The Perks of Being a Wallflower",
-        "The Bling Ring",
-        "Beauty and the Beast",
-        "Little Women"
-      ]
-    },
-    "keywords": [
-      "Emma Watson Oxford Master's degree",
-      "Emma Watson creative writing",
-      "Emma Watson Harry Potter",
-      "Emma Watson education",
-      "Emma Watson Instagram"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/28/1600x900/logo/US-CHRIS-COLUMBUS-HONORED-WITH-STAR-ON-HOLLYWOOD-W_1798442367437_h1ct_1798442367592_igrt_637ee9c8-8620-4077-8d2e-4ce2680bdf4a_lwpc.jpg",
-        "caption": "Harry Potter star Emma Watson completes Master’s degree in creative writing from Oxford",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 12:59:47 +0530"
-  },
-  "1ngdjrs": {
-    "id": "1ngdjrs",
-    "type": "news",
-    "headline": "Jayasurya Starrer Mayan - Beyond The Shadows Locks OTT Release Date",
-    "dek": "The action fantasy thriller directed by Jithin K. Jose is heading to digital platforms following its theatrical run.",
-    "entities": {
-      "people": [
-        "Jayasurya",
-        "Jithin K. Jose",
-        "Nyla Usha",
-        "Aiswarya Raj",
-        "Gibin Gopinath",
-        "Aarsha Chandini Baiju",
-        "Niranjana Anoop",
-        "Vijay Babu",
-        "Raffi",
-        "Sreekhil Sreenivasan",
-        "Rajeev Govindan",
-        "Faisal Ali",
-        "Praveen Prabhakar",
-        "Mujeeb Majeed"
-      ],
-      "titles": [
-        "Mayan - Beyond The Shadows",
-        "Mayan - Chapter 1"
-      ]
-    },
-    "keywords": [
-      "Mayan Beyond The Shadows",
-      "Jayasurya Mayan movie",
-      "Mayan OTT release date",
-      "JioHotstar Malayalam releases"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/mayan-28781798442419.jpg",
-        "caption": "Jayasurya Starrer Mayan - Beyond The Shadows Locks OTT Release Date",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 12:51:36 +0530"
   },
   "ax15dl": {
     "id": "ax15dl",
