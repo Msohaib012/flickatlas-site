@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-28T09:51:22Z",
-    "run_id": "52269840668",
-    "status": "success",
-    "checked": {
-     "candidates": 277,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Tum Dena Saath Mera 2: Arunim Mishrah Recalls Emotional Scene That Reminded Him Of Family- EXCLUSIVE",
-      "Bike Ambulance Dada Day 4 Collection: Dev's Film Gets Weekend Boost; But Did It Outshine King?",
-      "Monster: DISAPPOINTED Fans Slam Salman Over AI Usage: Ise Ab Acting Rights Kisi AI Company Ko Dene Chahiye",
-      "Year Ender 2026: Pritam And Pedro, Dhai Chaal & More- Surprise OTT HITS Perfect For New Year 2027 Binge",
-      "What Went Behind Creating Visual World Of Yeh Prem Mol Liya? Cinematographer Shares Challenges- EXCLUSIVE",
-      "IIFA 2027: Telangana To Take Its Investment & Tourism Story Global Through 27th IIFA Awards",
-      "EXCLUSIVE: Will 2027 Change Salman Khan's Fortune After Series Of FLOPS? Numerologist Predicts Career Hurdles",
-      "Mayan OTT Release Date: When And Where To Watch Jayasurya's Action Fantasy Thriller Film Online",
-      "After Hardik Pandya, Rao Inderjeet Singh Yadav Shares Jacob & Co. Epic X Sport Rudra Edition Watch Moment",
-      "Kanika Maheshwari On Balancing Fitness And Busy Shooting Schedules For OT-8: Mrityu Lok- EXCLUSIVE",
-      "Club Kid Ending Explained: Why Does Peter Walk Away From The Party?",
-      "Athimanoharam Box Office Day 4: 62% Budget Recovery – Mohanlal Hits 500+ Crore Post-COVID Total!",
-      "Loki Returns To Disney+ Global Top 3 – 3 Episode Details That Could Explain His Future in Avengers: Secret Wars",
-      "Reality Box Office Day 3: Kiran Abbavaram’s Telugu Rom-Com Recovers 60% Of Its Entire Budget!",
-      "Bollywood's Rs 100 Cr Club Shows a Widening Gap in Box Office Success | Year Ender 2026",
-      "king box office collection day 4 shah rukh khans film crosses rs 300 crore worldwide 87928.html",
-      "'King' box office collectiond ay 5 (LIVE)",
-      "Morgan Eastwood shares an emotional post about her father, Clint Eastwood, days after his passing",
-      "Lenin Bharathi questions clothing discrimination with his lungi appearance",
-      "Jennifer Lopez shares a glimpse of her cosy family Christmas"
-     ],
-     "updated": [],
-     "count": 264,
-     "detail": "277 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-28T10:52:06Z",
     "run_id": "52279415474",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "286 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2026-12-29T10:51:58Z",
+    "run_id": "52504674119",
+    "status": "success",
+    "checked": {
+     "candidates": 401,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "Lin Yu Shu Death Reason: Lesson In Love Actress Found Dead At 33 Amid Death Rumors; Police Hint At...",
+      "Hello Kadhal OTT Release Date: When And Where To Watch Arya And Nikhila Vimal's Film Online",
+      "Rashmika Mandanna Drops Her Soft Image With Mysaa: All You Need To Know",
+      "January 2027 OTT Releases: Netflix, JioHotstar, ZEE5 List",
+      "3 Avengers: Doomsday Locations That Could Be Doctor Doom’s Biggest Blind Spots!",
+      "Train Box Office (Closing Collection): Vijay Sethupathi’s Film Recovers Just 22% Of Its Budget, Ends As A Flop!",
+      "Eetha Box Office Collection Day 25: Knocks Down Akshay Kumar’s Welcome To The Jungle!",
+      "Dada North America Box Office: A 4-Day Opening Weekend Still Falls 10% Short Of Akhanda 2’s Day 1!",
+      "Box Office: ‘King’ Shah Rukh Khan Overtakes Akshay Kumar To Claim #4 Spot In Koimoi Star Ranking!",
+      "Jailer 2 Leads South India in BMS Ticket Sales, Suriya Claims Three of Kollywood's Top Five Spots | Year Ender 2026",
+      "Rani Mukerji's Mardaani 4 Reportedly in Development; Set to Begin Filming in May 2027",
+      "How Are You Even Surviving Without Watching Irandu Vaanam? Memes Take Over Social Media",
+      "Irandu Vaanam OTT Release Rights Reportedly Acquired by Netflix Amid Strong Box Office Run",
+      "King Box Office Day 6 Prediction Sees Film Near Rs 200 Cr India Net and Overtake Fighter Worldwide",
+      "Producer-distributor urge to reconsider January 1 releases amid screen crunch",
+      "Big B sent sent voice ntoes to Raju Shrivastava everyday when he was in coma",
+      "Javier Ambrossi and Javier Calvo’s ‘La Bola Negra’ is generating Oscar buzz",
+      "Mahesh Babu surprised as KTR reveals secret meetings with son Gautam",
+      "Prithviraj to direct new horror comedy featuring Indrajith, Jayasurya, Narain",
+      "Padmini reviews niece Shraddha Kapoor's Eetha"
+     ],
+     "updated": [],
+     "count": 283,
+     "detail": "284 stories, 2 duplicates removed, 117 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-12-28T12:54:02Z",
-    "run_id": "52292356161",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-29T10:53:41Z",
+    "run_id": "52504674119",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Jim Caviezel's Zero A.D.: The Birth of Christ Loses Over 1,500 Theaters Ahead of Christmas",
+      "SBS Drama 'Nine to Six' Pauses Weekly Broadcast for Year-End Awards",
+      "Tamil Romantic Comedy-Drama Hello Kadhal Sets Digital Premiere on ZEE5",
+      "Project Hail Mary Crosses $688 Million Worldwide at the Box Office"
+     ],
+     "updated": [],
+     "count": 9,
+     "detail": "+4 articles, +1 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-28T11:53:03Z",
-    "run_id": "52288918702",
-    "status": "success",
-    "checked": {
-     "candidates": 841,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 839, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,26 +1891,27 @@
      "detail": "now 860, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-28T11:53:05Z",
-    "run_id": "52288918702",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-29T10:53:42Z",
+    "run_id": "52504674119",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 862,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 860, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2409,27 +2397,26 @@
      "count": 7
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-28T09:52:07Z",
-    "run_id": "52269840668",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-29T10:53:45Z",
+    "run_id": "52504674119",
     "status": "success",
     "checked": {
-     "candidates": 923,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 853 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2843,19 +2830,27 @@
      "detail": "+0 new rows, 12 updated rows, 855 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-29T10:53:42Z",
+    "run_id": "52504674119",
+    "status": "success",
+    "checked": {
+     "candidates": 925,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 855 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3092,27 +3087,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-28T12:54:03Z",
-    "run_id": "52292356161",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3637,19 +3624,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-29T10:53:44Z",
+    "run_id": "52504674119",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Jim Caviezel's Zero A.D.: The Birth of Christ Loses Over 1,500 Theaters Ahead of Christmas",
+      "SBS Drama 'Nine to Six' Pauses Weekly Broadcast for Year-End Awards",
+      "Tamil Romantic Comedy-Drama Hello Kadhal Sets Digital Premiere on ZEE5",
+      "Project Hail Mary Crosses $688 Million Worldwide at the Box Office"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3917,19 +3917,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4237,31 +4237,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-28T09:52:05Z",
-    "run_id": "52269840668",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 264 still unprocessed; today by category: movies 2/6, tv_dramas 7/4, episodes 0/2, box_office 6/6, celebrities_events 8/5, upcoming_releases 3/4, ott_streaming 6/4, trailers 0/3, awards 0/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Harry Potter star Emma Watson completes Master’s degree in creative writing from Oxford",
-      "Tom King Makes Sickening Declaration of Love to Belle Dingle in Emmerdale",
-      "Telangana Partners with 27th IIFA Awards to Showcase Global Investment and Tourism",
-      "Jayasurya Starrer Mayan - Beyond The Shadows Locks OTT Release Date"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4767,19 +4755,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-29T10:53:40Z",
+    "run_id": "52504674119",
+    "status": "success",
+    "checked": {
+     "candidates": 8,
+     "detail": "news queue items drafted this run; 283 still unprocessed; today by category: movies 6/6, tv_dramas 8/4, episodes 0/2, box_office 7/6, celebrities_events 11/5, upcoming_releases 2/4, ott_streaming 5/4, trailers 1/3, awards 0/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Jim Caviezel's Zero A.D.: The Birth of Christ Loses Over 1,500 Theaters Ahead of Christmas",
+      "SBS Drama 'Nine to Six' Pauses Weekly Broadcast for Year-End Awards",
+      "Tamil Romantic Comedy-Drama Hello Kadhal Sets Digital Premiere on ZEE5",
+      "Project Hail Mary Crosses $688 Million Worldwide at the Box Office"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5100,24 +5100,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5462,19 +5457,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5799,19 +5799,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6061,19 +6061,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6308,19 +6308,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6604,19 +6604,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6857,19 +6857,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7099,19 +7099,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7360,6 +7360,16 @@
     "category": "Trending News",
     "run_at": "2026-12-29T09:58:59Z",
     "run_id": "52494884477",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7899,16 +7909,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-28T11:01:16Z",
     "run_id": "52279415474",
     "status": "skipped",
@@ -8145,19 +8145,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-28T09:52:18Z",
-    "run_id": "52269840668",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8392,8 +8392,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-29T10:53:56Z",
+    "run_id": "52504674119",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-29T09:58:59Z"
+ "updated_at": "2026-12-29T10:53:56Z"
 }
