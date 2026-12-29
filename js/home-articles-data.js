@@ -33,6 +33,38 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-29T04:26:30Z"
   },
+  "1kbmuz3": {
+    "id": "1kbmuz3",
+    "type": "news",
+    "headline": "Netflix Series Star Seolhyun Captivates Internet Users With Unedited Photos",
+    "dek": "Unfiltered images of the Tantara actress and former idol have taken over online communities, sparking widespread admiration for her proportions.",
+    "entities": {
+      "people": [
+        "Seolhyun",
+        "Kim Min Hui",
+        "Yang Ja",
+        "Minja"
+      ],
+      "titles": [
+        "Tantara",
+        "AOA"
+      ]
+    },
+    "keywords": [
+      "Seolhyun Tantara",
+      "Seolhyun unedited photos",
+      "Seolhyun viral photos",
+      "Tantara Netflix series"
+    ],
+    "images": [
+      {
+        "url": "https://image.koreaboo.com/2026/12/post2-2026-12-29T132255.258.jpg",
+        "caption": "Netflix Series Star Seolhyun Captivates Internet Users With Unedited Photos",
+        "source": "Koreaboo"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 04:24:45 +0000"
+  },
   "z9p4md": {
     "id": "z9p4md",
     "type": "news",
@@ -4730,53 +4762,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 27 Dec 2026 22:01:16 GMT"
-  },
-  "mfd79x": {
-    "id": "mfd79x",
-    "type": "news",
-    "headline": "Sayli Kamble Patil and Ashish Kulkarni Triumph as Winners of Indian Idol Legends Return",
-    "dek": "The inaugural all-star edition of the reality television singing competition concludes with former contestants Sayli Kamble Patil and Ashish Kulkarni claiming the victory.",
-    "entities": {
-      "people": [
-        "Sayli Kamble Patil",
-        "Ashish Kulkarni",
-        "Himesh Reshammiya",
-        "Aditya Narayan",
-        "Rithvik Dhanjani",
-        "Shreya Ghoshal",
-        "Salman Ali",
-        "Mohd. Danish",
-        "Rishi Singh",
-        "Anshika Chonkar",
-        "Devender Pal Singh",
-        "Mayuri Saha",
-        "Manasi Ghosh",
-        "Manraj Veer",
-        "Myscmme Bosu",
-        "Tanishk Shukla",
-        "Vishal Dadlani"
-      ],
-      "titles": [
-        "Indian Idol Legends Return",
-        "Indian Idol",
-        "Indian Idol Season 12",
-        "Indian Idol Season 17"
-      ]
-    },
-    "keywords": [
-      "Sayli Kamble Patil Ashish Kulkarni",
-      "Indian Idol Legends Return winner",
-      "Himesh Reshammiya Indian Idol",
-      "Indian Idol Season 17 premiere date"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156731305,thumbsize-1660391,width-1280,height-720,resizemode-75/156731305.jpg",
-        "caption": "Sayli Kamble Patil and Ashish Kulkarni Triumph as Winners of Indian Idol Legends Return",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-27T21:51:41Z"
   },
   "ax15dl": {
     "id": "ax15dl",
