@@ -1,6 +1,6 @@
 {
  "bucket": "82",
- "count": 77,
+ "count": 78,
  "titles": {
   "movie:102382": {
    "backdrop_path": "/k0hlAzTryCYX1O1LyC6P8tAa8s0.jpg",
@@ -3811,6 +3811,110 @@
    "type": "movie",
    "vote_average": 6.498,
    "vote_count": 455
+  },
+  "movie:293982": {
+   "backdrop_path": "/r3nuY1fTkjqKxaUYjJi4OThoXJx.jpg",
+   "budget": 6283170,
+   "cast": [
+    {
+     "c": "Stefan Zawadzki",
+     "n": "Józef Pawłowski"
+    },
+    {
+     "c": "Alicja 'Biedronka'",
+     "n": "Zofia Wichłacz"
+    },
+    {
+     "c": "Kama",
+     "n": "Anna Próchniak"
+    },
+    {
+     "c": "Władek 'Beksa'",
+     "n": "Antoni Królikowski"
+    },
+    {
+     "c": "'Góral'",
+     "n": "Maurycy Popiel"
+    },
+    {
+     "c": "'Rogal'",
+     "n": "Filip Gurłacz"
+    },
+    {
+     "c": "Aleksander",
+     "n": "Michał Mikołajczak"
+    },
+    {
+     "c": "Beata",
+     "n": "Karolina Staniec"
+    },
+    {
+     "c": "Ewa",
+     "n": "Jaśmina Polak"
+    },
+    {
+     "c": "Lieutenant Franciszek 'Kobra'",
+     "n": "Tomasz Schuchardt"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "16",
+   "date_kind": "release",
+   "director": [
+    "Jan Komasa"
+   ],
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "id": 293982,
+   "industry": "world",
+   "origin_country": [
+    "PL"
+   ],
+   "original_language": "pl",
+   "overview": "City of Warsaw, Poland, August 1st, 1944. Citizens have experienced inhuman acts of terror and violence during five long years of Nazi occupation. As the Soviet Army relentlessly approaches, the youngest and bravest among them rise up as one and face tyranny fighting street by street, but the price to pay will be high and hard the way to freedom…",
+   "popularity": 2.4858,
+   "poster_path": "/k9WOOkVur2Gwo93wuiKzJDm2mUK.jpg",
+   "production_countries": [
+    "PL"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "GB"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "GB"
+    }
+   ],
+   "published_at": "2026-12-29",
+   "release_date": "2014-09-19",
+   "revenue": 0,
+   "runtime": 127,
+   "source": "catalogue",
+   "spoken_languages": [
+    "de",
+    "pl"
+   ],
+   "status": "Released",
+   "tagline": "Love in the times of the Apocalypse.",
+   "title": "Warsaw 44",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.658,
+   "vote_count": 300
   },
   "movie:298582": {
    "backdrop_path": "/t6LhhNQUXXq8w0EvHBcnuBZHV7s.jpg",

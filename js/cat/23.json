@@ -1,6 +1,6 @@
 {
  "bucket": "23",
- "count": 77,
+ "count": 78,
  "titles": {
   "movie:1023": {
    "backdrop_path": "/iVnsOj0MtVE1lzfillNAPqCdhpR.jpg",
@@ -3303,6 +3303,192 @@
    "type": "movie",
    "vote_average": 6.2,
    "vote_count": 335
+  },
+  "movie:296523": {
+   "backdrop_path": "/xEaNiGowJgrS8wHKZdPjnKgZI06.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Gabriel Drummer",
+     "n": "Shia LaBeouf"
+    },
+    {
+     "c": "Devin Roberts",
+     "n": "Jai Courtney"
+    },
+    {
+     "c": "Captain Peyton",
+     "n": "Gary Oldman"
+    },
+    {
+     "c": "Natalie Drummer",
+     "n": "Kate Mara"
+    },
+    {
+     "c": "Sergeant Miller",
+     "n": "Tory Kittles"
+    },
+    {
+     "c": "Charles",
+     "n": "Clifton Collins Jr."
+    },
+    {
+     "c": "Johnathan Drummer",
+     "n": "Charlie Shotwell"
+    },
+    {
+     "c": "Taylor",
+     "n": "Jose Pablo Cantillo"
+    },
+    {
+     "c": "Stanton",
+     "n": "Justin Smith"
+    },
+    {
+     "c": "Spori",
+     "n": "Paul Sado"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Dito Montiel"
+   ],
+   "genres": [
+    "Thriller",
+    "Drama",
+    "War"
+   ],
+   "id": 296523,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "When a U.S. Marine returns home from Afghanistan, he finds that the place he once called home is no better than the battlefields he fought on overseas. Accompanied by his best friend, he searches desperately for the whereabouts of his estranged son and wife. In their search, the two intercept a man carrying vital information about his family.",
+   "popularity": 2.5494,
+   "poster_path": "/6sv6YqD7CPbk1Wn7ayq5zosPeCi.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Cinemax Amazon Channel"
+    },
+    {
+     "name": "Cinemax Apple TV channel"
+    },
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/m0MUtCbanDjAOwTqLj3xonDmMlQ.png",
+     "name": "Cinemax Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/4kMkJr0eONe6VkYwRofX2A7xoRt.png",
+     "name": "Cinemax Apple TV channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/gpijFQEkC53P6LWgZNvSPi0jX2P.png",
+     "name": "Spectrum On Demand",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-29",
+   "release_date": "2017-02-25",
+   "revenue": 167085,
+   "runtime": 90,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "He's coming home to the war he never left.",
+   "title": "Man Down",
+   "trailer": {
+    "key": "-BWSVJ9F_AY",
+    "name": "Official UK Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.02,
+   "vote_count": 300
   },
   "movie:306523": {
    "backdrop_path": "/7YtpumXXnVSQOgqAKQDeDeieF7i.jpg",

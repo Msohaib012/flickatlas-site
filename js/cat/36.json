@@ -1,6 +1,6 @@
 {
  "bucket": "36",
- "count": 61,
+ "count": 62,
  "titles": {
   "movie:10536": {
    "backdrop_path": "/jkYdRAhshaRwiRAB4KdDz1Ocj4e.jpg",
@@ -5815,6 +5815,209 @@
    "type": "movie",
    "vote_average": 5.0,
    "vote_count": 382
+  },
+  "movie:84336": {
+   "backdrop_path": "/pi6H83hc192nBTEDJbpNkm8TCZE.jpg",
+   "budget": 6300000,
+   "cast": [
+    {
+     "c": "Colette McVeigh",
+     "n": "Andrea Riseborough"
+    },
+    {
+     "c": "Mac",
+     "n": "Clive Owen"
+    },
+    {
+     "c": "Kate Fletcher",
+     "n": "Gillian Anderson"
+    },
+    {
+     "c": "Gerry",
+     "n": "Aidan Gillen"
+    },
+    {
+     "c": "Connor",
+     "n": "Domhnall Gleeson"
+    },
+    {
+     "c": "Ma",
+     "n": "Brid Brennan"
+    },
+    {
+     "c": "Kevin Mulville",
+     "n": "David Wilmot"
+    },
+    {
+     "c": "Ian Gilmour",
+     "n": "Stuart Graham"
+    },
+    {
+     "c": "Brendan",
+     "n": "Martin McCann"
+    },
+    {
+     "c": "Young Collette",
+     "n": "Maria Laird"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "James Marsh"
+   ],
+   "genres": [
+    "Thriller"
+   ],
+   "id": 84336,
+   "industry": "world",
+   "origin_country": [
+    "US",
+    "IE",
+    "GB"
+   ],
+   "original_language": "en",
+   "overview": "In 1990s Belfast, a woman is forced to betray all she believes in for the sake of her son.",
+   "popularity": 1.9988,
+   "poster_path": "/ihkceEMJK4XtHXgw97ggsrE3ExP.jpg",
+   "production_countries": [
+    "FR",
+    "IE",
+    "GB"
+   ],
+   "providers": [
+    {
+     "name": "fuboTV"
+    },
+    {
+     "name": "Magnolia Selects Amazon Channel"
+    },
+    {
+     "name": "Warriors and Gangsters Amazon Channel"
+    },
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
+     "name": "fuboTV",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/wa47u0PUumQhlYISZdjIk6RMIc8.png",
+     "name": "Magnolia Selects Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/dbJXIwws47A5pKvLkFpndXqAMMB.png",
+     "name": "Warriors and Gangsters Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/evn6Ed6uIHQnTMKt9cuHtV9IqfJ.png",
+     "name": "FlixFling",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/evn6Ed6uIHQnTMKt9cuHtV9IqfJ.png",
+     "name": "FlixFling",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-29",
+   "release_date": "2012-02-12",
+   "revenue": 1777709,
+   "runtime": 101,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Shadow Dancer",
+   "trailer": {
+    "key": "-jdSpJ0EtMk",
+    "name": "Official Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 5.975,
+   "vote_count": 300
   },
   "movie:89636": {
    "backdrop_path": "/au3nAjeEjip1JWIzG8MdNtaGFF7.jpg",
